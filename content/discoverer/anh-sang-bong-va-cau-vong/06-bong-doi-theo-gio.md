@@ -32,6 +32,7 @@ vi: Em giải thích được bóng thay đổi thế nào khi Mặt Trời di c
 3.en: When the Sun is high, shadows are short.
 3.vi: Khi Mặt Trời lên cao, bóng ngắn.
 > Từ chuyển động thấy được của Mặt Trời tới hai quy luật đối nhau. Mười; tám; tám từ.
+> K1–K16 (SK-158, 10/12, content-editor N): K1 đạt (w1 nhắc bài 5, ô đầu mở bằng Mặt Trời mọc, lên cao, lặn mà bé đã biết); K3 đạt (`sundial` chỉ ở ví dụ và từ vựng, sau khi bóng đã tả); K5 đạt (câu trục hỏi bóng ngả phía nào khi Mặt Trời đi; ô cuối "Opposite sides" trả lời bằng "A shadow always points away from the Sun", ví dụ một là câu hỏi dẫn); K8 đạt; K9 đạt; K10 đạt (q3 chọn "orange sunset sky" nay có trong ô Low Sun; q5 và explanation dựa ô Opposite sides); K13 đạt; K14 tự đếm 1 (sundial; `noon`, `dawn` đã học ở bài 01); K15 ≤ 3 ví dụ mỗi ô; K16 một số ("twelve") ở một `fact`. An toàn: không câu nào bảo bé nhìn lên tìm Mặt Trời. Ghép ý chính (tính tay): ý một, hai, ba giữ nguyên câu chính ô The Sun's path, Low Sun, High Sun (gap 5, 2, 2 theo dev); ô Low Sun, High Sun giữ nhãn "Low Sun", "High Sun" để không hoà.
 > [CẦN KIỂM] Bóng ngắn nhất lúc giữa trưa theo Mặt Trời (Mặt Trời cao nhất), dài lúc sáng sớm, chiều muộn; bóng luôn ngả ngược phía Mặt Trời. Nguồn: BBC Bitesize KS2 "How do shadows change during the day?"; NASA Space Place, "Shadows and the Sun".
 
 ## Khởi động
@@ -50,15 +51,16 @@ recall_from.lesson: anh-sang-bong-va-cau-vong/bong-tu-dau-ra
 prompt.en: Which moth makes the biggest shadow?
 prompt.vi: Con bướm đêm nào tạo ra bóng to nhất?
 image.brief: Dùng lại hình `explore_closer` ở bài `anh-sang-bong-va-cau-vong/bong-tu-dau-ra` (giấy cắt).
-image.alt.en: A moth near a torch, then near the wall
-image.alt.vi: Bướm đêm gần đèn pin, rồi gần vách hang
-hint.en: Which moth is closest to the light?
-hint.vi: Con bướm nào gần nguồn sáng nhất?
+image.alt.en: A moth near the light, then near the wall
+image.alt.vi: Bướm đêm gần nguồn sáng, rồi gần vách hang
+hint.en: Think how far each moth is from the light.
+hint.vi: Em nghĩ xem mỗi con bướm cách nguồn sáng bao xa.
 explanation_correct.en: Yes! Closer to the light, the shadow is bigger.
 explanation_correct.vi: Đúng rồi! Càng gần nguồn sáng, bóng càng to.
-explanation_wrong.en: The moth by the torch. Close to light means big.
-explanation_wrong.vi: Con bướm sát đèn pin. Gần nguồn sáng thì bóng to.
-> Ba thẻ giấy cắt của Chơi bài 5, `alt` chép đúng chỗ gốc. Hình câu hỏi app ẩn.
+explanation_wrong.en: The moth closest to the light. Closer means bigger.
+explanation_wrong.vi: Con bướm gần nguồn sáng nhất. Càng gần thì bóng càng to.
+> Ba thẻ giấy cắt của Chơi bài 5. `alt` đổi so với chỗ gốc để không còn chữ "torch", "đèn pin" ngoài bài 05 (SK-158, phiên chính 10/12); hình giữ nguyên, hoạ sĩ không phải vẽ lại.
+> dựa trên bài `bong-tu-dau-ra` (ô Closer to light: bướm sát nguồn sáng thì bóng to).
 
 #### option w1_wall
 correct: false
@@ -72,21 +74,21 @@ image.alt.vi: Bướm đêm đậu sát trên vách hang
 
 #### option w1_middle
 correct: false
-feedback.en: Halfway gives a middle size. Look closer to the torch.
-feedback.vi: Ở giữa thì bóng cỡ vừa. Em nhìn gần đèn pin hơn.
+feedback.en: Halfway gives a middle size. Look closer to the light.
+feedback.vi: Ở giữa thì bóng cỡ vừa. Em nhìn con gần nguồn sáng hơn.
 label.en: the moth halfway
 label.vi: bướm ở giữa
 image.brief: Dùng lại hình `arrange_middle` ở bài `anh-sang-bong-va-cau-vong/bong-tu-dau-ra` (giấy cắt).
-image.alt.en: A moth halfway between the torch and wall
-image.alt.vi: Bướm đêm ở khoảng giữa đèn pin và vách
+image.alt.en: A moth halfway between the light and the wall
+image.alt.vi: Bướm đêm ở khoảng giữa nguồn sáng và vách
 
 #### option w1_torch
 correct: true
-label.en: the moth by the torch
-label.vi: bướm sát đèn pin
+label.en: the moth closest to the light
+label.vi: bướm gần nguồn sáng nhất
 image.brief: Dùng lại hình `arrange_torch` ở bài `anh-sang-bong-va-cau-vong/bong-tu-dau-ra` (giấy cắt).
-image.alt.en: A moth flying right by the torch
-image.alt.vi: Bướm đêm bay sát đèn pin
+image.alt.en: A moth flying right next to the light
+image.alt.vi: Bướm đêm bay sát nguồn sáng
 
 ### w2
 id: 903e7cf5-df07-4fa1-aa4e-740a505bf301
@@ -108,17 +110,21 @@ explanation_correct.vi: Đúng rồi! Ta quay cùng Trái Đất, nên Mặt Tr�
 explanation_wrong.en: It is true. Earth spins, and the Sun seems to move.
 explanation_wrong.vi: Câu này đúng. Trái Đất quay, và Mặt Trời như di chuyển.
 feedback_false.en: Remember: day and night come from Earth spinning.
-feedback_false.vi: Em nhớ nhé: ngày và đêm có là do Trái Đất quay.
+feedback_false.vi: Em nhớ nhé: ngày và đêm là do Trái Đất quay.
+> dựa trên bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem` (Trái Đất quay nên Mặt Trời như đi ngang trời).
 
 ## Học
 
-> Bốn ô: đường đi của Mặt Trời, Mặt Trời thấp, Mặt Trời cao, hai phía của bóng.
+> Câu hỏi trục: Which way does a shadow point as the Sun moves? · Khi Mặt Trời đi, bóng ngả về phía nào?
+
+> Bốn ô: đường đi của Mặt Trời, Mặt Trời thấp, Mặt Trời cao, hai phía của bóng. Ô cuối "Opposite sides" trả lời câu trục (bóng luôn ngả ra xa Mặt Trời).
 > Ghép ý chính với ô: ý một ghép ô The Sun's path; ý hai ghép ô Low Sun; ý ba ghép ô High Sun (đều nguyên câu). Ô Opposite sides là ví dụ thêm. Nhờ dev chạy `validate --key-points`.
+> `version` explore 1 → 2 (SK-158): câu chính ô Opposite sides đổi ý (từ "bóng sáng và chiều ngả ngược nhau" sang "bóng luôn ngả ra xa Mặt Trời") để ô cuối trả lời câu trục và để q5 có chỗ dựa (K10).
 
 ### explore
 id: b3c552e2-faed-4303-9864-d2b4c431b0f3
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -139,8 +145,8 @@ examples.1.en: the Sun rises low in the east
 examples.1.vi: Mặt Trời mọc thấp ở phía đông
 examples.2.en: it climbs high by the middle of the day
 examples.2.vi: tới giữa ngày, Mặt Trời lên cao
-examples.3.en: it sinks low and sets in the west
-examples.3.vi: Mặt Trời xuống thấp rồi lặn ở phía tây
+examples.3.en: it sets in the west, and shadows vanish
+examples.3.vi: Mặt Trời lặn ở phía tây, bóng biến mất
 > Nối Explorer *Bầu trời ngày và đêm* (Mặt Trời mọc, lên cao, lặn).
 
 #### group explore_long
@@ -149,9 +155,10 @@ label.vi: Mặt Trời thấp
 color: do_son
 sentence.en: When the Sun is low, shadows are long.
 sentence.vi: Khi Mặt Trời ở thấp, bóng dài.
-fact.en: Early morning shadows point toward the west.
-fact.vi: Bóng lúc sáng sớm ngả về phía tây.
-> [CẦN KIỂM] Mặt Trời mọc phía đông nên bóng buổi sáng ngả về phía tây. Nguồn (chưa mở): NASA Space Place, "Shadows"; BBC Bitesize KS2 "Shadows during the day".
+fact.en: A late afternoon shadow can be longer than the tree.
+fact.vi: Bóng buổi chiều muộn có thể dài hơn cả cái cây.
+> [CẦN KIỂM] So sánh mới (SK-158): khi Mặt Trời thấp hơn khoảng bốn mươi lăm độ thì bóng dài hơn vật; chiều muộn Mặt Trời rất thấp nên bóng thường dài hơn cây. Nguồn (chưa mở): NASA Space Place, "Shadows"; BBC Bitesize KS2 "Shadows during the day". Ý "bóng sáng ngả về phía tây" chuyển xuống ví dụ của ô Opposite sides.
+> [CẦN KIỂM] Ví dụ ba: bầu trời ửng cam lúc Mặt Trời mọc và lặn (ánh sáng đi qua nhiều không khí hơn). Nguồn (chưa mở): NASA Space Place, "Why is the sky blue?"; UK Met Office, "Why are sunsets red?". Chữ cho bé chỉ nói "ửng cam", không giải thích vì sao.
 image.brief: [ảnh, đã chọn 03/12] Một cái cây đứng một mình trên tuyết, bóng cây rất dài trên mặt tuyết, chụp ngang tầm; Mặt Trời không có trong khung; không người, không xe, không chữ. Không dùng hươu cao cổ: ảnh hợp giấy phép duy nhất không qua luật tiêu đề CC BY. Thẻ `q2_length` và từ `length` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): lone tree long shadow snow
 image.alt.en: A lone tree with a very long shadow on snow
 image.alt.vi: Cái cây đứng một mình, bóng rất dài trên tuyết
@@ -159,8 +166,8 @@ examples.1.en: in the early morning, shadows stretch far
 examples.1.vi: sáng sớm, bóng kéo dài ra xa
 examples.2.en: in the late afternoon, they stretch far again
 examples.2.vi: chiều muộn, bóng lại kéo dài
-examples.3.en: low light comes in from the side
-examples.3.vi: ánh sáng thấp chiếu xiên từ một bên
+examples.3.en: the sky glows orange at sunrise and sunset
+examples.3.vi: bầu trời ửng cam lúc Mặt Trời mọc và lặn
 
 #### group explore_short
 label.en: High Sun
@@ -185,20 +192,21 @@ examples.3.vi: buổi trưa con vật khó tìm được bóng râm
 label.en: Opposite sides
 label.vi: Hai phía ngược nhau
 color: cham
-sentence.en: Morning shadows and evening shadows point opposite ways.
-sentence.vi: Bóng buổi sáng và bóng buổi chiều ngả về hai phía ngược nhau.
-fact.en: Sundials tell the time using a moving shadow.
-fact.vi: Đồng hồ mặt trời chỉ giờ nhờ một cái bóng di chuyển.
+sentence.en: A shadow always points away from the Sun.
+sentence.vi: Bóng luôn ngả ra xa phía Mặt Trời.
+fact.en: A moving shadow can tell the time, like a sundial.
+fact.vi: Một cái bóng di chuyển có thể chỉ giờ, như đồng hồ mặt trời.
 > [CẦN KIỂM] Nguồn (chưa mở): Royal Museums Greenwich, "How does a sundial work?"; Encyclopaedia Britannica, "Sundial", https://www.britannica.com/technology/sundial. Bản rà 20/11 cho phép đồng hồ mặt trời làm ví dụ.
+> [CẦN KIỂM] Mặt Trời mọc phía đông nên bóng buổi sáng ngả về phía tây; chiều ngược lại (đúng gần như khắp nơi trên Trái Đất; đúng hẳn đông, tây chỉ vào ngày phân). Nguồn (chưa mở): NASA Space Place, "Shadows"; BBC Bitesize KS2 "Shadows during the day". Ví dụ ba nối ô The Sun's path.
 image.brief: [hình vẽ] Giấy cắt style E (SK-096), khung 4:3, chia hai nửa cùng một cái cây: nửa trái, Mặt Trời thấp bên trái, bóng cây dài ngả sang phải; nửa phải, Mặt Trời thấp bên phải, bóng cây dài ngả sang trái. Bóng màu xanh sẫm, ngả đúng phía ngược Mặt Trời. Không chữ, không mũi tên, không số.
 image.alt.en: A tree's long shadow, morning one way, evening the other
 image.alt.vi: Bóng dài của cây, sáng ngả một phía, chiều ngả phía kia
-examples.1.en: Sun on one side, shadow on the other
-examples.1.vi: Mặt Trời một phía, bóng phía bên kia
+examples.1.en: which way does the shadow go?
+examples.1.vi: bóng ngả về phía nào?
 examples.2.en: in the morning, shadows point west
 examples.2.vi: buổi sáng, bóng ngả về phía tây
-examples.3.en: in the evening, shadows point east
-examples.3.vi: buổi chiều, bóng ngả về phía đông
+examples.3.en: in the evening, the opposite way: east
+examples.3.vi: buổi chiều, bóng ngả ngược lại, về phía đông
 
 ### new_words
 id: c7c5259e-2ac3-4d61-95e9-9839fd1c9849
@@ -313,6 +321,7 @@ explanation_correct.vi: Đúng rồi! Giữa trưa, Mặt Trời lên cao nhất
 explanation_wrong.en: The answer is noon. Shadows are shortest then.
 explanation_wrong.vi: Đáp án là buổi trưa. Lúc đó bóng ngắn nhất.
 > DOK 1: nhớ lại ý chính một, ba. Ô trống là từ core `noon`. Ba thẻ cùng là lúc trong ngày. Hình câu hỏi app ẩn.
+> dựa trên ô High Sun (ví dụ một: buổi trưa Mặt Trời ở cao; câu chính: Mặt Trời cao thì bóng ngắn) và ô The Sun's path (lúc bình minh Mặt Trời mọc thấp, ban đêm đã lặn).
 > SK-096 (03/12, sau validate): đổi từ `single_choice` sang `fill_blank_bank` để dãy format bài 6 khác bài 5 và bài 7 (`topic_quiz_same_sequence`). Giữ `id`, giữ khoá và hình của ba thẻ.
 
 #### bank q1_noon
@@ -360,6 +369,7 @@ explanation_correct.vi: Đúng rồi! Bóng dài, rồi ngắn, rồi lại dài
 explanation_wrong.en: The answer is length. Shadows get longer and shorter.
 explanation_wrong.vi: Đáp án là chiều dài. Bóng dài ra và ngắn lại.
 > Câu Từ mới (SK-047): ô trống là từ core `length`. Ba thẻ cùng là danh từ. Hình câu hỏi app ẩn.
+> dựa trên ô Low Sun (bóng kéo dài sáng sớm, chiều muộn) và ô High Sun (bóng co lại buổi trưa): bóng đổi chiều dài trong ngày.
 
 #### bank q2_length
 label.en: length
@@ -405,6 +415,7 @@ explanation_correct.vi: Đúng rồi! Bóng dài và trời hoàng hôn nghĩa l
 explanation_wrong.en: The rocks' short shadows mean a high Sun.
 explanation_wrong.vi: Bóng ngắn của mấy hòn đá nghĩa là Mặt Trời ở cao.
 > DOK 2: suy vị trí Mặt Trời từ bằng chứng (bóng, màu trời). **Ba đáp án đúng.** Hình câu hỏi app ẩn.
+> dựa trên ô Low Sun (câu chính: Mặt Trời thấp thì bóng dài; ví dụ ba: trời ửng cam lúc mặt trời mọc và lặn) và ô High Sun (bóng ngắn khi Mặt Trời cao, cho lựa chọn sai "rocks").
 
 #### option q3_cow
 correct: true
@@ -451,13 +462,14 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-096), khung 4:3: một cái c
 image.alt.en: A lone tree on a grassy field
 image.alt.vi: Cái cây đứng một mình trên đồng cỏ
 answer: q4_early, q4_mid, q4_late, q4_noon
-hint.en: As the Sun climbs, the shadow gets shorter.
-hint.vi: Mặt Trời càng lên cao, bóng càng ngắn lại.
+hint.en: Think of a tree's shadow just after sunrise.
+hint.vi: Em nghĩ tới bóng cây ngay sau lúc Mặt Trời mọc.
 explanation_correct.en: Yes! The shadow shrinks as the Sun climbs.
 explanation_correct.vi: Đúng rồi! Bóng co lại khi Mặt Trời lên cao.
 explanation_wrong.en: Longest first, shortest at noon.
 explanation_wrong.vi: Bóng dài nhất trước, ngắn nhất lúc giữa trưa.
 > DOK 2: xếp bốn mức theo ý chính hai, ba, chỉ nửa buổi sáng (khác vòng một ngày của Chơi). Bốn thẻ dọc khoảng 0,72:1, cùng cây; **không vẽ Mặt Trời trong thẻ** (bé xếp theo chiều dài bóng); bóng ngả sang phải, ngắn dần. Thẻ trong file không theo thứ tự đúng.
+> dựa trên ô Low Sun, High Sun (Mặt Trời càng lên cao, bóng càng ngắn; sáng sớm dài, giữa trưa ngắn nhất).
 
 #### item q4_late
 label.en: mid-morning: a short shadow
@@ -498,8 +510,8 @@ image.brief: [ảnh, đã chọn 03/12] Hai cái cây trên bãi cỏ công viê
 image.alt.en: Two trees with long shadows on a park lawn
 image.alt.vi: Hai cái cây có bóng dài trên bãi cỏ công viên
 answer: false
-hint.en: Is the shadow on the Sun's side, or opposite?
-hint.vi: Bóng ở cùng phía Mặt Trời, hay phía ngược lại?
+hint.en: Think where the tree blocks the light.
+hint.vi: Em nghĩ xem cái cây chắn ánh sáng ở phía nào.
 explanation_correct.en: Yes! Shadows always point away from the Sun.
 explanation_correct.vi: Đúng rồi! Bóng luôn ngả ra xa Mặt Trời.
 explanation_wrong.en: It is not true. A shadow points away from the Sun.
@@ -507,6 +519,7 @@ explanation_wrong.vi: Câu này chưa đúng. Bóng ngả ra xa Mặt Trời.
 feedback_true.en: The tree blocks light. Where does the dark patch fall?
 feedback_true.vi: Cái cây chắn ánh sáng. Chỗ tối rơi về phía nào?
 > DOK 2: áp ý "bóng ngả ngược phía Mặt Trời" (ô Opposite sides, bài 5 ý chính một).
+> dựa trên ô Opposite sides (câu chính: "A shadow always points away from the Sun"; ví dụ hai: buổi sáng bóng ngả về phía tây). Gợi ý dùng "opposite" là nhãn của ô.
 
 ### q6
 id: 40b2285f-95c0-4701-8c27-be44bff1adba
@@ -537,6 +550,7 @@ explanation_wrong.en: Na is right. A high Sun makes short shadows.
 explanation_wrong.vi: Na nói đúng. Mặt Trời cao thì bóng ngắn.
 feedback_false.en: Look at the zebra. Is its noon shadow long?
 feedback_false.vi: Em nhìn con ngựa vằn. Bóng giữa trưa có dài không?
+> dựa trên ô High Sun (câu chính: Mặt Trời cao thì bóng ngắn; ví dụ hai: bóng co lại, nằm sát chân vật).
 > DOK 3: Na nói **đúng** (bài thứ hai Na đúng, cùng bài 3). Bé phải kiểm lý lẽ "cao thì ngắn" chứ không theo cảm giác "trưa nắng to thì bóng to". `explanation_correct` đúng chữ `correction` của `shadow_longest_at_noon`. VI dùng "bóng của Na" để rõ ai nói.
 
 ## Từ vựng
@@ -595,12 +609,12 @@ name.en: Zero shadow day
 name.vi: Ngày không bóng
 tag.en: Sun right overhead
 tag.vi: Mặt Trời ngay đỉnh đầu
-fact.en: Near the equator, some noons have almost no shadows.
-fact.vi: Gần xích đạo, có những buổi trưa gần như không có bóng.
+fact.en: In the tropics, a few noons have almost no shadows.
+fact.vi: Ở vùng nhiệt đới, có vài buổi trưa gần như không có bóng.
 image.brief: [ảnh, đã chọn 03/12] Một ki-ốt nhỏ ở Lahaina (Hawaii) giữa trưa ngày không bóng, gần như không thấy bóng dưới chân, chụp ngang tầm; không người làm chủ thể, không chữ. Thẻ vuông. Từ khoá tìm ảnh (EN): Lahaina noon kiosk no shadow
 image.alt.en: A small kiosk at noon with almost no shadow
 image.alt.vi: Ki-ốt nhỏ giữa trưa gần như không có bóng
-> [CẦN KIỂM] Ở giữa hai chí tuyến, mỗi năm có một hoặc hai ngày Mặt Trời ở thiên đỉnh lúc giữa trưa. Nguồn (chưa mở): Astronomical Society of India, "Zero Shadow Day"; NASA, "Subsolar point". Ảnh là Lahaina (khoảng hai mươi mốt độ Bắc, trong chí tuyến; Hawaii gọi là "Lahaina Noon"); `fact` nói "near the equator" theo nghĩa rộng là vùng nhiệt đới, nhờ người chuyên môn xác nhận cách nói này chấp nhận được.
+> [CẦN KIỂM] Ở giữa hai chí tuyến, mỗi năm có một hoặc hai ngày Mặt Trời ở thiên đỉnh lúc giữa trưa. Nguồn (chưa mở): Astronomical Society of India, "Zero Shadow Day"; NASA, "Subsolar point". Ảnh là Lahaina (khoảng hai mươi mốt độ Bắc, trong chí tuyến; Hawaii gọi là "Lahaina Noon"); `fact` vòng 2 nói "In the tropics" (thay "near the equator") cho khớp ảnh Lahaina; `_topic.md` bảng Thẻ thưởng hàng 6 (M) cần đổi cùng chữ.
 
 ## Ghi chú cho hoạ sĩ
 

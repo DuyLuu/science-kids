@@ -11,6 +11,12 @@ import XCTest
 /// - `testLesson8ArrangeBoardToReward`: lesson 8 *Rainbows* (capstone, `arrange_board` `row`):
 ///   the board right at the first check, the quiz (q1 `true_false`), Thưởng.
 ///
+/// SK-158 (ios-dev 10/12): read again against the rewritten md. Lesson 4 keeps three baskets and
+/// its card keys; lesson 8 keeps the 6-place `row` (one fixed), q1 `true_false`, its card names
+/// shortened (read from the pack, so no change here). New tests of the rewrite:
+/// `SK117DiscovererPlayUITests.testLightLesson7BasketsToReward`,
+/// `testEveryLightAndSoundLessonOpensItsPlay`.
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor

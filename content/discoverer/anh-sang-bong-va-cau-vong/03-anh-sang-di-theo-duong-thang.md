@@ -32,6 +32,7 @@ vi: Em chỉ ra được ánh sáng đi theo đường thẳng.
 3.vi: Lá chắn ánh sáng đi thẳng, nên nền rừng tối mờ.
 > Từ thấy được (tia nắng) tới hệ quả (không nhìn qua góc), rồi tới áp dụng (rừng nhiều tầng). Ba và năm; bốn và năm; chín từ.
 > [CẦN KIỂM] Ánh sáng đi thẳng trong một môi trường đồng nhất; rừng mưa nhiệt đới chỉ khoảng hai phần trăm ánh nắng tới nền rừng. Nguồn: Institute of Physics, "Light travels in straight lines"; Encyclopaedia Britannica, "Tropical rainforest: canopy".
+> K1–K16 (SK-158, 10/12): bậc sửa tại chỗ có sửa Học (trước trượt: K5 không câu trục và không câu hỏi dẫn, K4 "đi thẳng" chưa có so sánh, K10 q3 đáp án "dưới biển", "vào hang" chỉ có ở từ vựng, K12 hint q5, q6 hỏi có/không, K13 q1, q2, q5 giải thích không có lý do hay chép ý chính; máy: `arrange_label_long` 03:266 thẻ "Dương xỉ trong bóng râm" 23 > 21 ký tự) → sau 0/16. K14 = 2 (treetops, ray). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ (dài nhất 9); ví dụ ≤ 10 từ (một ví dụ 10 từ ở ô Round corners, còn lại ≤ 8); ≤ 3 ví dụ mỗi ô. Câu chính ô Sunbeams giữ nguyên chữ cho *Âm thanh* (`03:133`).
 
 ## Khởi động
 
@@ -111,6 +112,9 @@ image.alt.vi: Trái Đất nhìn từ vũ trụ
 
 ## Học
 
+> Câu hỏi trục: What happens when something gets in light's way? · Chuyện gì xảy ra khi có vật cản đường ánh sáng?
+
+> SK-158: ví dụ ô Sunbeams nói thêm hang và biển (q3 hỏi hai nơi ấy, trước chỉ có ở từ vựng) và có so sánh sợi dây căng; ví dụ một ô Round corners là câu hỏi dẫn; ô cuối Dim forest floor trả lời trục. Không đổi thứ tự hay số ô; ghép ý chính vẫn [1,2,4] → ios-dev: dòng `QuizWaveOneTests` không đổi.
 > Bốn ô, từ thấy tận mắt tới suy ra.
 > - Tia nắng (ý chính một): tia nắng xuyên sương trong rừng.
 > - Qua góc (ý chính hai): con cáo nấp sau khúc gỗ đổ.
@@ -140,10 +144,11 @@ image.alt.en: Straight sunbeams shining through a misty forest
 image.alt.vi: Tia nắng thẳng tắp chiếu qua khu rừng có sương
 examples.1.en: sunbeams shine straight through gaps in clouds
 examples.1.vi: tia nắng chiếu thẳng qua kẽ mây
-examples.2.en: mist and dust help us see the beams
-examples.2.vi: sương và bụi giúp ta thấy rõ tia nắng
-examples.3.en: each beam stays straight from start to end
-examples.3.vi: mỗi tia nắng thẳng từ đầu tới cuối
+examples.2.en: beams reach into caves and the sea, too
+examples.2.vi: tia nắng cũng rọi vào hang và xuống biển
+examples.3.en: each beam is straight, like a pulled string
+examples.3.vi: mỗi tia nắng thẳng, như sợi dây kéo căng
+> [CẦN KIỂM] So sánh mới (SK-158, K4): tia nắng thẳng như sợi dây kéo căng (cả hai là một đường thẳng giữa hai điểm). Chỗ khác thật: ánh sáng không cần "căng"; chỉ để bé hình dung đường thẳng. Ví dụ hai thay "sương và bụi giúp thấy tia nắng" (ý ấy chỉ để giải thích ảnh, không phải ý chính). Nguồn (chưa mở): Institute of Physics, "Light travels in straight lines"; BBC Bitesize KS2 "How light travels".
 
 #### group explore_corner
 label.en: Round corners
@@ -157,8 +162,8 @@ fact.vi: Âm thanh đi vòng qua góc dễ hơn ánh sáng rất nhiều.
 image.brief: [ảnh, đã chọn 03/12] Một con cáo ló mặt ra từ dưới một khúc gỗ đổ trong rừng, phần thân còn lại khuất sau khúc gỗ, chụp ngang tầm; không người, không chữ. Từ khoá tìm ảnh (EN): fox peeking from under fallen log
 image.alt.en: A fox peeking out from under a fallen log
 image.alt.vi: Con cáo ló mặt ra từ dưới khúc gỗ đổ
-examples.1.en: a fox hides behind a fallen log
-examples.1.vi: con cáo nấp sau một khúc gỗ đổ
+examples.1.en: can we see a fox behind a log or rock?
+examples.1.vi: em có nhìn thấy con cáo sau khúc gỗ hay tảng đá không?
 examples.2.en: light from the fox cannot bend to us
 examples.2.vi: ánh sáng từ con cáo không vòng tới chỗ ta được
 examples.3.en: we hear it rustle, but we cannot see it
@@ -224,8 +229,8 @@ layout: stack
 prompt.en: Which layer of the forest gets the most light?
 prompt.vi: Tầng nào của khu rừng nhận nhiều ánh sáng nhất?
 background_image.brief: [hình vẽ] Nền giấy cắt style E (SK-096), khung 5:6: lát cắt một khu rừng mưa bốn tầng cao bằng nhau. Tầng trên cùng là ngọn cây xanh tươi, nhiều mảng vàng hoe; tầng hai là cành lớn, dây leo, ít mảng vàng hơn; tầng ba là bụi cây thấp, xanh sẫm, vài đốm vàng nhỏ; tầng dưới cùng là nền đất nâu tối, lá mục. Vài dải giấy mảnh vàng hoe thẳng từ trên chiếu xuống, ngắn dần, chỉ một dải tới tầng ba, không dải nào tới đáy. Không chữ, không mũi tên, không người, không con vật.
-background_image.alt.en: A rainforest in four layers, brightest at the top
-background_image.alt.vi: Khu rừng mưa bốn tầng, sáng nhất ở trên cùng
+background_image.alt.en: A rainforest, brightest at the top and darker below
+background_image.alt.vi: Khu rừng mưa, sáng nhất ở trên và tối dần xuống dưới
 messages.start.en: Put each card in its layer, top to bottom.
 messages.start.vi: Em đặt mỗi thẻ vào đúng tầng, từ trên xuống dưới.
 messages.done.en: Great! Each layer of leaves blocks more light.
@@ -264,7 +269,7 @@ image.alt.vi: Ngọn cây rừng mưa đầy nắng nhìn từ trên cao
 
 #### card arrange_shade
 label.en: Ferns in the shade
-label.vi: Dương xỉ trong bóng râm
+label.vi: Dương xỉ dưới tán lá
 feedback.en: Ferns grow under trees. Is this high or low?
 feedback.vi: Dương xỉ mọc dưới tán cây. Ở cao hay ở thấp?
 image.brief: [ảnh] Đám dương xỉ xanh sẫm mọc dưới tán cây, vài đốm nắng nhỏ trên lá, chụp ngang tầm thấp; không người, không chữ. Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): ferns in shade forest understory
@@ -283,6 +288,7 @@ image.alt.vi: Con khỉ mũ trên cành, nắng rơi lốm đốm
 
 ## Quiz
 
+> Dựa trên ô (K10): q1 ô Sunbeams; q2 ô Dim forest floor; q3 ô Sunbeams (ví dụ một, hai; hình ốc xoắn là bẫy ngoài ô); q4 ô Round corners; q5 ô Round corners và ô Sunbeams (hang); q6 ô Round corners và ô Dim forest floor.
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Bốn format: `fill_blank_bank` (q1, q2), `single_choice` (q4), `multi_choice` (q3, **ba** đáp án đúng), `true_false` (q5 Sai, q6 Đúng lời Na).
 > Kiểu hình: q4 toàn giấy cắt; mọi câu khác toàn ảnh chụp.
 > Ảnh hiện trong lượt không lặp: w1 `explore_living` bài 2, w2 bốn ảnh mượn; q1 bốn ảnh; q2 bốn ảnh; q3 năm ảnh; q4 bốn hình giấy cắt; q5 `q3_cave` bài 1; q6 ảnh mới.
@@ -302,8 +308,8 @@ sentence.vi: Ánh sáng đi theo đường {1}, như tia nắng.
 answers: q1_straight
 hint.en: Think of the beams in the misty forest.
 hint.vi: Em nghĩ tới những tia nắng trong rừng có sương.
-explanation_correct.en: Yes! Light travels in straight lines.
-explanation_correct.vi: Đúng rồi! Ánh sáng đi theo đường thẳng.
+explanation_correct.en: Yes! Like a pulled string, light goes straight.
+explanation_correct.vi: Đúng rồi! Như sợi dây kéo căng, ánh sáng đi thẳng.
 explanation_wrong.en: The answer is straight, like sunbeams.
 explanation_wrong.vi: Đáp án là thẳng, như tia nắng.
 > DOK 1: nhớ lại ý chính một. Ô trống là từ core `straight`. Ba thẻ cùng là tính từ chỉ hình dạng đường. Hình câu hỏi app ẩn.
@@ -349,8 +355,8 @@ sentence.vi: Lá {1} ánh nắng, nên nền rừng tối mờ.
 answers: q2_block
 hint.en: Leaves stop light from getting through. Which word?
 hint.vi: Lá không cho ánh sáng lọt qua. Từ nào?
-explanation_correct.en: Yes! Leaves block the light from above.
-explanation_correct.vi: Đúng rồi! Lá chắn ánh sáng từ phía trên.
+explanation_correct.en: Yes! Leaves block the light, so it is dim below.
+explanation_correct.vi: Đúng rồi! Lá chắn ánh sáng, nên ở bên dưới tối mờ.
 explanation_wrong.en: The answer is block. Leaves stop the light.
 explanation_wrong.vi: Đáp án là chắn. Lá ngăn ánh sáng lại.
 > Câu Từ mới (SK-047): ô trống là từ core `block`. Ba thẻ cùng là động từ. Hình câu hỏi app ẩn.
@@ -394,8 +400,8 @@ image.alt.en: Sunny rainforest treetops seen from above
 image.alt.vi: Ngọn cây rừng mưa đầy nắng nhìn từ trên cao
 hint.en: Look for beams. Are their edges straight?
 hint.vi: Em tìm các tia sáng. Mép tia có thẳng không?
-explanation_correct.en: Yes! Beams in clouds, water and caves are straight.
-explanation_correct.vi: Đúng rồi! Tia nắng qua mây, dưới nước, vào hang đều thẳng.
+explanation_correct.en: Yes! Beams in clouds, sea and caves are straight.
+explanation_correct.vi: Đúng rồi! Tia nắng qua mây, dưới biển, vào hang đều thẳng.
 explanation_wrong.en: The three sunbeams are straight. A snail shell is not light.
 explanation_wrong.vi: Ba tia nắng đều thẳng. Vỏ ốc không phải ánh sáng.
 > DOK 2: áp ý chính một vào ba nơi mới (trên trời, dưới nước, trong hang). **Ba đáp án đúng.** Hình câu hỏi app ẩn.
@@ -483,18 +489,19 @@ image.alt.vi: Con chuột nằm sâu trong khúc gỗ rỗng
 ### q5
 id: 5adb767b-18e1-436f-a79c-12e97a8fbd1d
 format: true_false
-version: 1
+version: 2
+> `version` 1 → 2 (SK-158 dev A2, phiên chính 10/12): câu hỏi đổi điều được hỏi (trước: ánh sáng có tới được sau khúc rẽ không; nay: tia nắng có cong quanh khúc rẽ không). Đáp án vẫn Sai.
 dok: 2
-prompt.en: A cave turns a corner. Sunlight shines past the bend.
-prompt.vi: Hang rẽ một khúc. Ánh nắng chiếu được qua khúc rẽ.
+prompt.en: A cave turns a corner. A sunbeam curves round the bend.
+prompt.vi: Hang rẽ một khúc. Tia nắng cong theo khúc rẽ.
 image.brief: Dùng lại hình `q3_cave` ở bài `anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay`. Từ khoá tìm ảnh (EN): cave entrance dark interior rock
 image.alt.en: Looking out from a dark cave
 image.alt.vi: Nhìn từ trong hang tối ra cửa hang
 answer: false
-hint.en: Can light turn a corner?
-hint.vi: Ánh sáng có rẽ được không?
-explanation_correct.en: Yes! Past the bend, the cave is totally dark.
-explanation_correct.vi: Đúng rồi! Qua khúc rẽ, hang tối đen hoàn toàn.
+hint.en: Think of the fox behind the log.
+hint.vi: Em nghĩ tới con cáo nấp sau khúc gỗ.
+explanation_correct.en: Yes! Light goes straight, so a beam cannot curve round.
+explanation_correct.vi: Đúng rồi! Ánh sáng đi thẳng, nên tia nắng không cong theo khúc rẽ được.
 explanation_wrong.en: It is not true. Light goes straight, not round bends.
 explanation_wrong.vi: Câu này chưa đúng. Ánh sáng đi thẳng, không vòng qua khúc rẽ.
 feedback_true.en: Remember the fox behind the log. Could light bend?
@@ -522,8 +529,8 @@ answer: true
 image.brief: [ảnh] Một con cú đậu sát sau một thân cây to, chỉ ló một phần đầu và một mắt ra ngoài, chụp ngang tầm; không người, không chữ. Khác ảnh cú bài 1. Từ khoá tìm ảnh (EN): owl hiding behind tree trunk peeking
 image.alt.en: An owl half hidden behind a tree trunk
 image.alt.vi: Con cú nấp một nửa sau thân cây
-hint.en: Can light bend round a thick trunk?
-hint.vi: Ánh sáng có vòng qua thân cây to được không?
+hint.en: What does a thick trunk do to light?
+hint.vi: Thân cây to làm gì với ánh sáng?
 explanation_correct.en: Light travels in straight lines. It cannot turn corners.
 explanation_correct.vi: Ánh sáng đi theo đường thẳng. Ánh sáng không rẽ qua góc được.
 explanation_wrong.en: Na is right. Light cannot bend round the tree.

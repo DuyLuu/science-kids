@@ -24,14 +24,15 @@ vi: Em phân loại được các vật theo lượng ánh sáng đi qua.
 > Ba từ dài dồn ở bài này; mỗi từ có một ô Học, một giỏ, một thẻ từ mang đúng tên.
 
 ## Ý chính
-1.en: Transparent things let light through. We see clearly through them.
-1.vi: Vật trong suốt cho ánh sáng đi qua. Ta nhìn rõ qua chúng.
-2.en: Translucent things let some light through. Things look blurry.
-2.vi: Vật trong mờ cho một phần ánh sáng đi qua. Mọi thứ trông nhoè.
-3.en: Opaque things block all light. We cannot see through.
-3.vi: Vật chắn sáng chặn hết ánh sáng. Ta không nhìn xuyên qua được.
-> Ba nhóm xếp theo lượng ánh sáng đi qua: tất cả, một phần, không có. Năm và năm; năm và ba; năm và bốn từ.
+1.en: Light passes right through clear water. It is transparent.
+1.vi: Ánh sáng đi xuyên qua nước trong. Nước trong là vật trong suốt.
+2.en: Light glows through thin petals, but shapes look blurry. They are translucent.
+2.vi: Ánh sáng xuyên qua cánh hoa mỏng, nhưng hình trông nhoè. Cánh hoa là vật trong mờ.
+3.en: A rock blocks all light. It is opaque.
+3.vi: Hòn đá chặn hết ánh sáng. Hòn đá là vật chắn sáng.
+> Ba nhóm xếp theo lượng ánh sáng đi qua: tất cả, một phần, không có. Mỗi ý tả bằng một vật quen trước, tên gọi sau (K3, K8). Sáu và ba; chín và ba; năm và ba từ.
 > [CẦN KIỂM] Định nghĩa ba nhóm theo chương trình tiểu học. Tên VI theo SGK (mục Tên gọi ở `_topic.md`). Nguồn: BBC Bitesize KS2 "Transparent, translucent and opaque"; Science Learning Hub, "Light and materials".
+> K1–K16 (SK-158, 10/12): bậc viết lại chữ (đổi ý chính và câu chính ba ô, sửa Học và Quiz; không đổi thứ tự, số ô, hình) (trước trượt: K1 ô đầu mở bằng thuật ngữ mới (máy báo `rubric_lead_sentence` 04:129), K3 và K8 ý chính "X things let light through" mở bằng tên gọi, K4 "trong mờ" chưa có so sánh, K5 không câu trục và không câu hỏi dẫn, K10 q5 (nước đục), q6 (đá phấn, màu sắc) chưa có ở ô Học và `correction` "dù có màu gì" chưa được dạy, K12 q4 hint chép ý, K13 q2, q3 giải thích không có lý do) → sau 0/16, riêng K1 ô đầu dùng lệnh miễn `> K1, K3:` (xin pm nhận, lý do ở ô Transparent). K14 = 3 (transparent, translucent, opaque; chạm trần, không thêm thuật ngữ nào: `blurry` đã gặp ở *Sương, mây và giọt nước* theo máy, giữ trong từ vựng). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính: ô 2 dài nhất 9 từ mỗi câu ≤ 10; ví dụ ≤ 8 từ; ≤ 3 ví dụ mỗi ô.
 
 ## Khởi động
 
@@ -111,6 +112,9 @@ image.alt.vi: Tinh thể muối nhỏ hình khối vuông
 
 ## Học
 
+> Câu hỏi trục: Which things let no light through at all? · Thứ nào không cho chút ánh sáng nào đi qua?
+
+> SK-158: câu chính ba ô Transparent, Translucent, Opaque tả bằng vật quen trước rồi mới đặt tên (K1, K3, K8); ví dụ ba ô Transparent là câu hỏi dẫn; ô Translucent so sánh sương mù; ô cuối Opaque trả lời trục và nói thêm "đá màu trắng cũng chắn sáng" (q6 cần). `fact` ô Transparent đổi thành "bùn làm nước đục" (q5 cần). Không đổi thứ tự hay số ô. Ghép ý chính: ô 1 nay là câu chính mới, kỳ vọng vẫn [1,3,4] → dev chạy lại `--key-points`, ios-dev xem dòng `QuizWaveOneTests`.
 > Bốn ô, theo lượng ánh sáng đi qua: trong suốt (nước), trong suốt (sứa, ví dụ con vật), trong mờ (cánh hoa), chắn sáng (đá).
 > Ghép ý chính với ô: ý một ghép ô Transparent; ý hai ghép ô Translucent; ý ba ghép ô Opaque (đều nguyên câu). Ô See-through animals là ví dụ thêm. Nhờ dev chạy `validate --key-points`.
 
@@ -126,11 +130,11 @@ complete_when: all_seen
 label.en: Transparent
 label.vi: Trong suốt
 color: cham
-sentence.en: Transparent things let light through. We see clearly through them.
-sentence.vi: Vật trong suốt cho ánh sáng đi qua. Ta nhìn rõ qua chúng.
-fact.en: Pure water looks clear, but deep water looks blue.
-fact.vi: Nước sạch trông trong veo, nhưng nước sâu trông xanh lam.
-> [CẦN KIỂM] Nước hấp thụ một ít ánh sáng đỏ, nên lớp nước dày có màu xanh lam. Nguồn (chưa mở): USGS Water Science School, "Why is the ocean blue?"; NOAA Ocean Service, "Why is the ocean blue?", https://oceanservice.noaa.gov/facts/oceanblue.html.
+sentence.en: Light passes right through clear water. It is transparent.
+sentence.vi: Ánh sáng đi xuyên qua nước trong. Nước trong là vật trong suốt.
+fact.en: Mud turns clear water brown and cloudy.
+fact.vi: Bùn làm nước trong thành nước nâu và đục.
+> [CẦN KIỂM] `fact` mới (SK-158, K10): bùn lơ lửng làm nước đục, ánh sáng qua được ít hơn (độ đục); câu không nói "chặn thêm ánh sáng" để q5 còn việc suy ra. Thay `fact` cũ "nước sâu trông xanh lam" (ý ngoài ba ý chính). Nguồn (chưa mở): USGS Water Science School, "Turbidity and water"; Encyclopaedia Britannica, "Turbidity".
 image.brief: [ảnh] Dòng suối nông nước trong vắt, thấy rõ từng viên sỏi nhiều màu dưới đáy, chụp từ trên xuống; không người, không chân, không chữ. Lựa chọn `q1_clear` và từ `transparent` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): crystal clear stream water pebbles bottom
 image.alt.en: Clear stream water with pebbles on the bottom
 image.alt.vi: Nước suối trong vắt, thấy sỏi dưới đáy
@@ -138,8 +142,9 @@ examples.1.en: clear water lets us see pebbles below
 examples.1.vi: nước trong cho ta thấy sỏi bên dưới
 examples.2.en: clear ice lets light pass through
 examples.2.vi: băng trong cho ánh sáng đi qua
-examples.3.en: air is transparent, so we see far
-examples.3.vi: không khí trong suốt nên ta nhìn được xa
+examples.3.en: but can light pass through everything?
+examples.3.vi: nhưng ánh sáng có đi qua được mọi thứ không?
+> K1, K3: ô đầu của bài này chính là ô dạy từ `transparent`, và ý chính một phải còn tên gọi để Tổng kết nghe được. Câu đầu tả bằng nước trong ("Light passes right through clear water."), tên gọi ở câu hai ("It is transparent."), ví dụ ba là câu hỏi dẫn. Giữ câu chính nguyên chữ với ý chính một. Máy báo `rubric_lead_sentence` vì câu hai có thuật ngữ mới (04:129 trước, nặng hơn: mở bằng thuật ngữ); xin pm nhận lệnh miễn. Cách khác (bỏ tên gọi khỏi ý chính một) làm ba ý lệch nhau: ý hai, ba có thuật ngữ, ý một không; đổi thứ tự ô để ô đầu không dạy thuật ngữ thì là dựng lại.
 
 #### group explore_jelly
 label.en: See-through animals
@@ -164,8 +169,8 @@ examples.3.vi: vài loài tôm và cá cũng trong suốt
 label.en: Translucent
 label.vi: Trong mờ
 color: vang_hoe
-sentence.en: Translucent things let some light through. Things look blurry.
-sentence.vi: Vật trong mờ cho một phần ánh sáng đi qua. Mọi thứ trông nhoè.
+sentence.en: Light glows through thin petals, but shapes look blurry. They are translucent.
+sentence.vi: Ánh sáng xuyên qua cánh hoa mỏng, nhưng hình trông nhoè. Cánh hoa là vật trong mờ.
 fact.en: Thin petals glow when the sun shines behind them.
 fact.vi: Cánh hoa mỏng sáng lên khi nắng chiếu từ phía sau.
 > [CẦN KIỂM] Cánh hoa mỏng cho ánh sáng tán xạ đi qua. Nguồn (chưa mở): Royal Horticultural Society, "Flower structure"; Science Learning Hub, "Light and materials".
@@ -174,8 +179,9 @@ image.alt.en: Thin red petals glowing with sun behind them
 image.alt.vi: Cánh hoa đỏ mỏng sáng lên vì nắng chiếu sau lưng
 examples.1.en: light glows through thin leaves and petals
 examples.1.vi: ánh sáng xuyên qua lá và cánh hoa mỏng
-examples.2.en: in thick fog, trees look blurry
-examples.2.vi: trong sương dày, cây trông nhoè
+examples.2.en: thick fog is like that: trees look blurry
+examples.2.vi: sương mù dày cũng vậy: cây trông nhoè
+> [CẦN KIỂM] So sánh mới (SK-158, K4): sương mù dày giống cánh hoa mỏng ở chỗ cho ánh sáng đi qua nhưng làm hình nhoè (sương là vô số giọt nước nhỏ làm ánh sáng toả đi, như bài *Sương, mây và giọt nước*). Chỗ khác thật: sương không phải vật rắn mỏng. "Sương mù là vật trong mờ" vẫn nằm trong mục "Còn mở" 3 của `_topic.md`. Nguồn (chưa mở): BBC Bitesize KS2 "Transparent, translucent and opaque"; UK Met Office, "How fog forms".
 examples.3.en: we see light, but not clear shapes
 examples.3.vi: ta thấy ánh sáng, nhưng không thấy rõ hình
 
@@ -183,21 +189,21 @@ examples.3.vi: ta thấy ánh sáng, nhưng không thấy rõ hình
 label.en: Opaque
 label.vi: Chắn sáng
 color: nau_dat
-sentence.en: Opaque things block all light. We cannot see through.
-sentence.vi: Vật chắn sáng chặn hết ánh sáng. Ta không nhìn xuyên qua được.
-fact.en: Deep down, even clear water lets no light through.
-fact.vi: Xuống thật sâu, đến nước trong cũng không cho ánh sáng qua.
-> [CẦN KIỂM] Dưới khoảng một nghìn mét, biển không còn ánh nắng. Nguồn (chưa mở): NOAA Ocean Service, "How far does light travel in the ocean?", https://oceanservice.noaa.gov/facts/light_travel.html; Smithsonian Ocean, "The deep sea".
+sentence.en: A rock blocks all light. It is opaque.
+sentence.vi: Hòn đá chặn hết ánh sáng. Hòn đá là vật chắn sáng.
+fact.en: Cave walls are opaque, so deep caves stay dark.
+fact.vi: Vách hang chắn sáng, nên hang sâu tối đen.
+> SK-158 vòng 2: `fact` cũ "nước trong sâu cũng không cho ánh sáng qua" mâu thuẫn với ô Transparent (nước trong cho ánh sáng đi qua); thay bằng ý cùng ô, nối bài một (hang tối đen). Đá hang là đá, đã nằm trong ví dụ một.
 image.brief: [ảnh, đã chọn 03/12] Một tảng đá tròn phủ địa y vàng nằm giữa cỏ khô dưới nắng, chụp ngang tầm; không người, không chữ khắc. Thẻ `q2_opaque` và từ `opaque` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): round boulder yellow lichen dry grass
 image.alt.en: A round rock with yellow lichen in dry grass
 image.alt.vi: Tảng đá tròn phủ địa y vàng giữa cỏ khô
 examples.1.en: rocks, tree trunks and shells are opaque
 examples.1.vi: đá, thân cây và vỏ ốc là vật chắn sáng
-examples.2.en: no light comes out the other side
-examples.2.vi: không có ánh sáng ra được phía bên kia
-examples.3.en: opaque things make the darkest shadows
-examples.3.vi: vật chắn sáng tạo ra bóng tối nhất
-> Ví dụ ba mở đường cho bài 5 (bóng).
+examples.2.en: white rocks block all the light, too
+examples.2.vi: đá màu trắng cũng chặn hết ánh sáng
+examples.3.en: light stops at them, like at a wall
+examples.3.vi: ánh sáng dừng lại ở chúng, như dừng trước bức tường
+> SK-158: ví dụ hai thay "no light comes out the other side" (lặp lại câu chính) bằng ý "màu không quyết định" (q6; K10). Ví dụ ba là so sánh bức tường (K4). Bỏ ví dụ "darkest shadows" vì bài 5 sẽ dạy bóng; q4 hỏi vệt tối nhất nên bé suy từ "chặn hết ánh sáng". [CẦN KIỂM] So sánh bức tường: vật chắn sáng giống bức tường với ánh sáng (cả hai không cho đi qua). Chỗ khác thật: ánh sáng bị chặn chứ không "đập vào" như bóng; ví dụ không nói chỗ ấy. Nguồn (chưa mở): BBC Bitesize KS2 "Transparent, translucent and opaque"; Science Learning Hub, "Light and materials".
 
 ### new_words
 id: 23b12a2f-f398-4916-87a7-1946bdcb9b9b
@@ -311,6 +317,7 @@ image.alt.vi: Thân cây cổ thụ to trong rừng
 
 ## Quiz
 
+> Dựa trên ô (K10): q1 ô Transparent (nước trong, băng trong; hai bẫy là đá, thân cây ở ô Opaque); q2 ô Opaque (hòn đá); q3 ô Translucent (cánh hoa, sương mù dày; hai bẫy: băng trong ở ô Transparent, mai rùa ở ô Opaque); q4 ô Opaque (vỏ ốc) và ô Transparent, Translucent (hai bẫy); q5 ô Transparent (`fact` bùn làm nước đục) và ô Opaque; q6 ô Opaque (ví dụ hai, đá màu trắng).
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, **hai** đáp án đúng), `true_false` (q5 Đúng, q6 Sai lời Na).
 > Kiểu hình: q4 toàn giấy cắt; mọi câu khác toàn ảnh chụp.
 
@@ -375,8 +382,8 @@ sentence.vi: Hòn đá là vật {1}. Không chút ánh sáng nào qua được.
 answers: q2_opaque
 hint.en: It blocks all the light. Which word means that?
 hint.vi: Nó chặn hết ánh sáng. Từ nào có nghĩa đó?
-explanation_correct.en: Yes! A rock is opaque.
-explanation_correct.vi: Đúng rồi! Hòn đá là vật chắn sáng.
+explanation_correct.en: Yes! No light passes a rock, so it is opaque.
+explanation_correct.vi: Đúng rồi! Không chút ánh sáng nào qua được hòn đá, nên đá là vật chắn sáng.
 explanation_wrong.en: The answer is opaque. It blocks all light.
 explanation_wrong.vi: Đáp án là chắn sáng. Đá chặn hết ánh sáng.
 > Câu Từ mới (SK-047): ô trống là từ core `opaque`. Ba thẻ cùng là tính từ. Câu VI có chữ "vật" đứng trước ô trống cho xuôi. Hình câu hỏi app ẩn.
@@ -418,10 +425,10 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `tray_wing`. Từ khoá tìm ảnh (EN): dragonfly clear wings close up leaf behind
 image.alt.en: A dragonfly with clear wings on a twig
 image.alt.vi: Con chuồn chuồn cánh trong suốt đậu trên cành
-hint.en: Light glows through, but shapes are not clear.
-hint.vi: Ánh sáng xuyên qua, nhưng hình không rõ.
-explanation_correct.en: Yes! Thin petals and fog are translucent.
-explanation_correct.vi: Đúng rồi! Cánh hoa mỏng và sương mù là vật trong mờ.
+hint.en: Think of a leaf held up to the sun.
+hint.vi: Em nghĩ tới chiếc lá giơ lên trước mặt trời.
+explanation_correct.en: Yes! Petals and fog pass some light but blur shapes.
+explanation_correct.vi: Đúng rồi! Cánh hoa và sương mù cho một phần ánh sáng qua nhưng làm hình nhoè.
 explanation_wrong.en: Petals and fog are translucent. Ice is clear. Shells block light.
 explanation_wrong.vi: Cánh hoa và sương mù trong mờ. Băng thì trong. Mai rùa chặn ánh sáng.
 > DOK 2: áp ý chính hai, phân biệt với hai nhóm kia. **Hai đáp án đúng.** Hình câu hỏi app ẩn.
@@ -472,8 +479,8 @@ prompt.vi: Nắng chiếu vào từng thứ. Thứ nào để lại vệt tối 
 image.brief: [hình vẽ] Giấy cắt style E (SK-096), khung 4:3: Mặt Trời ở góc trên, một dải giấy mảnh vàng hoe thẳng chiếu xuống một nền đất phẳng màu nâu nhạt; nền trống, chưa có vật. Không chữ, không mũi tên, không số.
 image.alt.en: The Sun shining down on flat, empty ground
 image.alt.vi: Mặt Trời chiếu xuống nền đất phẳng, trống
-hint.en: Which one lets no light through at all?
-hint.vi: Thứ nào không cho chút ánh sáng nào qua?
+hint.en: Which one stops the Sun's light best?
+hint.vi: Thứ nào chặn ánh nắng tốt nhất?
 explanation_correct.en: Yes! The opaque shell blocks all the light.
 explanation_correct.vi: Đúng rồi! Vỏ ốc là vật chắn sáng, chặn hết ánh sáng.
 explanation_wrong.en: The shell. It is opaque, so its patch is darkest.
@@ -519,8 +526,8 @@ image.brief: [ảnh] Một con sông nước đục màu nâu phù sa chảy qua
 image.alt.en: A muddy brown river flowing through a forest
 image.alt.vi: Con sông nước nâu đục chảy qua rừng
 answer: true
-hint.en: Can you see the bottom of this river?
-hint.vi: Em có thấy đáy con sông này không?
+hint.en: Think of mud turning clear water brown.
+hint.vi: Em nghĩ tới bùn làm nước trong thành nước nâu.
 explanation_correct.en: Yes! Mud blocks light, so we cannot see the bottom.
 explanation_correct.vi: Đúng rồi! Bùn chặn ánh sáng, nên ta không thấy đáy.
 explanation_wrong.en: It is true. Mud in water blocks light.

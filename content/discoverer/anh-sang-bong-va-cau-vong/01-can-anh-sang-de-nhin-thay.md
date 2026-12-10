@@ -33,6 +33,7 @@ vi: Em giải thích được vì sao cần ánh sáng để nhìn thấy.
 3.vi: Ánh sáng hắt lại từ mọi vật rồi đi vào mắt ta.
 > Ba ý đi từ thấy được (có nắng thì thấy) tới so sánh (tối mờ và tối đen) rồi tới cách nhìn (ánh sáng đi vào mắt). Sáu; bốn và năm; chín từ.
 > [CẦN KIỂM] Ta thấy một vật khi ánh sáng từ vật (tự phát ra hay hắt lại) đi vào mắt; không có ánh sáng thì mắt nào cũng không thấy. Nguồn: Institute of Physics, "How we see"; Science Learning Hub (University of Waikato), "Light and sight".
+> K1–K16 (SK-158, 10/12): bậc sửa tại chỗ có sửa Học (ví dụ) và vài lựa chọn Quiz (trước trượt: K5 không có câu trục và không có câu hỏi dẫn, K4 "ánh sáng đi vào mắt" chưa có so sánh, K10 q5 nói Mặt Trăng mà ô Học chưa nói, K12 hint q3, q4, q5, q6 (hỏi có/không hay lộ thứ tự), K13 q3 không có lý do) → sau 0/16. K14 = 2 (total darkness, bounce; thẻ Chơi "Moonlit night" đổi thành "Full Moon night" để bỏ `moonlit night`; trước 3). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ (dài nhất 9, ý chính ba); ví dụ ≤ 9 từ; ≤ 3 ví dụ mỗi ô. K11 nhẹ còn lại: q2 thẻ "salty", "sticky" (kiểu câu Từ mới, giữ vì ảnh `q2_salty` đang được bài khác mượn).
 
 ## Khởi động
 
@@ -48,7 +49,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-song-the-nao/cay-thich-nghi-voi-noi-kho
-prompt.en: Water lilies have floating leaves to reach the sunlight.
+prompt.en: Water lilies have floating leaves that catch sunlight.
 prompt.vi: Cây súng có lá nổi trên mặt nước để đón nắng.
 image.brief: Dùng lại hình `explore_lily` ở bài `cay-song-the-nao/cay-thich-nghi-voi-noi-kho`. Từ khoá tìm ảnh (EN): water lily pads pond flowers stems underwater
 image.alt.en: Round lily pads and flowers floating on a pond
@@ -62,7 +63,7 @@ explanation_wrong.en: It is true. Lily leaves float to catch sunlight.
 explanation_wrong.vi: Câu này đúng. Lá súng nổi lên để đón nắng.
 feedback_false.en: Look at the pond. Where are the leaves?
 feedback_false.vi: Em nhìn mặt ao. Lá súng nằm ở đâu?
-> Câu khẳng định đúng nguyên ý chính ba của bài được ôn. Mở đầu chủ đề bằng "ánh nắng".
+> Câu khẳng định đúng nguyên câu chính ô Pond của bài được ôn (SK-158 soát lại: bài *Cây thích nghi với nơi khó* lô 9 viết "Water lilies have floating leaves that catch sunlight."; chữ cùng nghĩa nên giữ `version`). Mở đầu chủ đề bằng "ánh nắng".
 
 ### w2
 id: 38f275d1-e6db-4c2c-aa0c-381b91c221f8
@@ -137,6 +138,9 @@ feedback_false.vi: Em nhìn màu xanh nhạt dần khi xuống sâu.
 
 ## Học
 
+> Câu hỏi trục: What must happen for our eyes to see something? · Điều gì phải xảy ra để mắt em nhìn thấy một vật?
+
+> SK-158: ví dụ ô đầu thành câu hỏi dẫn ("so how does light help us see?"), ô cuối trả lời (ánh sáng hắt khỏi vật rồi đi vào mắt). Ô cuối "Into our eyes" có so sánh quả bóng nảy khỏi bức tường. Ví dụ ô cuối nhắc Mặt Trăng để q5 có chỗ dựa (K10). Ghép ý chính vẫn [1,2,4] (không đổi nhãn, câu chính) → ios-dev: dòng `QuizWaveOneTests` không đổi.
 > Bốn ô. Ô đầu là ý chính một (nhắc Explorer: ban ngày sáng, ban đêm tối), rồi tối mờ, tối đen, đường đi của ánh sáng vào mắt.
 > - Ánh sáng để nhìn (ý chính một): đồng cỏ nhiều hoa dưới nắng.
 > - Tối mờ (ý chính hai): cú lúc chạng vạng.
@@ -169,9 +173,9 @@ examples.1.en: by day, sunlight lights up the fields
 examples.1.vi: ban ngày, ánh nắng chiếu sáng cánh đồng
 examples.2.en: at night, the same fields look dark
 examples.2.vi: ban đêm, cũng cánh đồng ấy trông tối om
-examples.3.en: more light helps us see more clearly
-examples.3.vi: càng nhiều ánh sáng, ta càng nhìn rõ
-> Nhắc Explorer *Bầu trời ngày và đêm* bài 2 (ban ngày sáng, ban đêm tối) bằng ví dụ một, hai.
+examples.3.en: so how does light help us see?
+examples.3.vi: vậy ánh sáng giúp ta nhìn thấy bằng cách nào?
+> Nhắc Explorer *Bầu trời ngày và đêm* bài 2 (ban ngày sáng, ban đêm tối) bằng ví dụ một, hai. Ví dụ ba (SK-158) là câu hỏi dẫn (K5); ý "càng nhiều ánh sáng, càng rõ" đã nằm ở Chơi và ô Dim light.
 
 #### group explore_dim
 label.en: Dim light
@@ -179,8 +183,8 @@ label.vi: Ánh sáng mờ
 color: gi_dong
 sentence.en: Owls see in dim light. Nobody sees in total darkness.
 sentence.vi: Cú nhìn được khi trời tối mờ. Trong bóng tối hoàn toàn thì không ai nhìn thấy.
-fact.en: An owl's eyes are so big they cannot turn.
-fact.vi: Mắt cú to tới mức không đảo qua lại được.
+fact.en: An owl's eyes are fixed, so it turns its head.
+fact.vi: Mắt cú không đảo được, nên cú xoay cả cái đầu.
 > [CẦN KIỂM] Mắt cú hình ống, gắn chặt trong hốc mắt, nên cú phải xoay cả đầu. Nguồn (chưa mở): Cornell Lab of Ornithology, "All About Birds: owls", https://www.allaboutbirds.org/; Encyclopaedia Britannica, "Owl", https://www.britannica.com/animal/owl. Khác `fact` Explorer "An owl turns its head to look back." (nói vì sao, không nói xoay đầu).
 image.brief: [ảnh, đã chọn 03/12] Một con cú đậu trong bụi cỏ khô, thấy rõ đôi mắt to, chụp ngang tầm; không người, không lồng, không dây điện, không chữ. Khác ảnh câu q6 (cú lợn bay lúc chạng vạng). Câu q2 (`q2_dim`) và từ `dim` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): owl perched dusk twilight branch
 image.alt.en: An owl sitting in dry grass
@@ -223,13 +227,14 @@ fact.vi: Một lỗ nhỏ màu đen trong mỗi mắt để ánh sáng đi vào.
 image.brief: [hình vẽ] Giấy cắt style E (SK-096), khung 4:3: Mặt Trời ở góc trên trái, một bông hoa đỏ trên đồng cỏ ở giữa, một con ếch xanh to ngồi bên phải quay mặt về bông hoa, thấy rõ một mắt; một dải giấy mảnh vàng hoe thẳng từ Mặt Trời tới cánh hoa, một dải nữa thẳng từ cánh hoa tới mắt ếch; dải **không có đầu mũi tên**. Không chữ, không số, không người. Từ `bounce` dùng lại (bản 4:3).
 image.alt.en: Sunlight bouncing off a flower into a frog's eye
 image.alt.vi: Ánh nắng hắt từ bông hoa vào mắt ếch
-examples.1.en: sunlight lands on a red flower
-examples.1.vi: ánh nắng rơi xuống một bông hoa đỏ
-examples.2.en: some light bounces off toward the frog
-examples.2.vi: một phần ánh sáng hắt về phía con ếch
-examples.3.en: it goes into the frog's eyes, so it sees
-examples.3.vi: ánh sáng đi vào mắt ếch, nên ếch nhìn thấy
+examples.1.en: sunlight bounces off a flower, like a ball
+examples.1.vi: ánh nắng hắt khỏi bông hoa, như quả bóng nảy ra
+examples.2.en: some of it goes into the frog's eyes
+examples.2.vi: một phần ánh sáng đi vào mắt con ếch
+examples.3.en: sunlight bounces off the Moon, too
+examples.3.vi: ánh nắng cũng hắt lại từ Mặt Trăng
 > Ô này đặt nền cho bài 7 (mọi vật hắt lại ánh sáng).
+> [CẦN KIỂM] So sánh mới (SK-158, K4): ánh sáng hắt khỏi bông hoa giống quả bóng nảy khỏi bức tường (cả hai bị dội lại khi gặp vật). Chỗ khác thật: ánh sáng hắt đi mọi hướng và không "nảy" từng nhịp như bóng; ví dụ không nói tới chỗ khác ấy. Ví dụ ba (Mặt Trăng hắt ánh nắng) nối *Hệ Mặt Trời* bài 4, chỗ dựa cho q5. Nguồn (chưa mở): Institute of Physics, "Reflection"; BBC Bitesize KS2 "How we see".
 
 ### new_words
 id: 36ccb2c4-b10b-40c7-b6e8-b00cc8c847e0
@@ -302,17 +307,18 @@ feedback.en: The sky is getting light. Is it bright yet?
 feedback.vi: Trời đang sáng dần. Đã sáng hẳn chưa?
 
 #### card arrange_moonlit
-label.en: Moonlit night
-label.vi: Đêm trăng
+label.en: Full Moon night
+label.vi: Đêm trăng tròn
 image.brief: Dùng lại hình `q3_moonlight` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): full moon above dark trees night
 image.alt.en: A full moon above dark trees at night
 image.alt.vi: Trăng tròn trên những tán cây tối lúc đêm
 feedback.en: The Moon gives a little light. Is it a lot?
 feedback.vi: Trăng cho một chút ánh sáng. Có nhiều không?
-> `feedback` không nói ô đúng. `alt` thẻ mượn chép đúng chỗ gốc.
+> `feedback` không nói ô đúng. `alt` thẻ mượn chép đúng chỗ gốc. SK-158 (K14): nhãn "Moonlit night" đổi thành "Full Moon night" (cùng ảnh, cùng nghĩa, khớp `alt`), bỏ thuật ngữ `moonlit night`; khoá `arrange_moonlit` giữ.
 
 ## Quiz
 
+> Dựa trên ô (K10): q1 ô Light to see; q2 ô Dim light; q3 ô Total darkness (và Dim light cho ba lựa chọn sai); q4 ô Into our eyes; q5 ô Into our eyes (ví dụ ba, Mặt Trăng); q6 ô Dim light và Total darkness.
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, **một** đáp án đúng), `order_sequence` (q4), `true_false` (q5 Đúng, q6 Sai lời Na).
 > Kiểu hình: q4 toàn giấy cắt; mọi câu khác toàn ảnh chụp.
 > Ảnh hiện trong lượt không lặp (luật ảnh 11): w1 `explore_lily`, w2 bốn ảnh mượn, w3 `explore_far_below`; q1 `explore_light`, `tray_rain`… (xem từng câu); q3 ảnh mới và ba thẻ Chơi; q4 năm hình giấy cắt; q5 `q1_moon` mượn; q6 ảnh mới. Hình câu q1, q2, q3 app ẩn.
@@ -421,12 +427,12 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `arrange_starry`. Từ khoá tìm ảnh (EN): starry night sky dark trees silhouette no moon
 image.alt.en: Stars above dark trees on a moonless night
 image.alt.vi: Sao trên hàng cây tối trong đêm không trăng
-hint.en: Look for a place with no light at all.
-hint.vi: Em tìm nơi hoàn toàn không có ánh sáng.
-explanation_correct.en: Yes! Deep in a cave, there is no light.
-explanation_correct.vi: Đúng rồi! Sâu trong hang không có chút ánh sáng nào.
-explanation_wrong.en: Only the deep cave has no light at all.
-explanation_wrong.vi: Chỉ có hang sâu là hoàn toàn không có ánh sáng.
+hint.en: Which place do the Sun, Moon and stars never reach?
+hint.vi: Nơi nào Mặt Trời, trăng và sao không bao giờ chiếu tới?
+explanation_correct.en: Yes! No light reaches deep caves, so eyes see nothing.
+explanation_correct.vi: Đúng rồi! Ánh sáng không tới được hang sâu, nên mắt không thấy gì.
+explanation_wrong.en: Moon, dawn and noon give light. Deep caves give none.
+explanation_wrong.vi: Trăng, bình minh và trưa nắng đều cho ánh sáng. Hang sâu thì không.
 > DOK 2: áp ý chính hai: đêm trăng, bình minh có ít nhiều ánh sáng; chỉ hang sâu tối đen. **Một đáp án đúng** (bảng `multi_choice` ở `_topic.md`). Ba lựa chọn sai là thẻ Chơi (khác lượt), một ảnh mới. Hình câu hỏi app ẩn.
 
 #### option q3_cave
@@ -441,8 +447,8 @@ image.alt.vi: Nhìn từ trong hang tối ra cửa hang
 correct: false
 feedback.en: The Moon still gives a little light.
 feedback.vi: Trăng vẫn cho một chút ánh sáng.
-label.en: a moonlit night
-label.vi: đêm trăng
+label.en: a full Moon night
+label.vi: đêm trăng tròn
 image.brief: Dùng lại hình `q3_moonlight` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): full moon above dark trees night
 image.alt.en: A full moon above dark trees at night
 image.alt.vi: Trăng tròn trên những tán cây tối lúc đêm
@@ -478,8 +484,8 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-096), khung 4:3, cùng bộ m
 image.alt.en: The Sun, a red flower and a frog
 image.alt.vi: Mặt Trời, bông hoa đỏ và con ếch
 answer: q4_sun, q4_flower, q4_bounce, q4_eye
-hint.en: Light starts at the Sun and ends in the eye.
-hint.vi: Ánh sáng bắt đầu từ Mặt Trời và kết thúc trong mắt.
+hint.en: Think of the frog looking at the flower.
+hint.vi: Em nghĩ tới con ếch đang nhìn bông hoa.
 explanation_correct.en: Yes! The light bounced off the flower into the eye.
 explanation_correct.vi: Đúng rồi! Ánh sáng hắt từ bông hoa vào mắt ếch.
 explanation_wrong.en: Sun, then flower, then bounce, then into the eye.
@@ -525,8 +531,8 @@ image.brief: Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-qua
 image.alt.en: A bright full Moon in a black sky
 image.alt.vi: Trăng tròn sáng trên nền trời đen
 answer: true
-hint.en: Does the Moon make light, or bounce it?
-hint.vi: Mặt Trăng tự phát sáng hay hắt ánh sáng lại?
+hint.en: Is the Moon more like the flower or the Sun?
+hint.vi: Mặt Trăng giống bông hoa hay giống Mặt Trời hơn?
 explanation_correct.en: Yes! Sunlight bounces off the Moon into our eyes.
 explanation_correct.vi: Đúng rồi! Ánh nắng hắt từ Mặt Trăng vào mắt ta.
 explanation_wrong.en: It is true. The Moon bounces sunlight to us.
@@ -556,8 +562,8 @@ answer: false
 image.brief: [ảnh, đã chọn 03/12] Một con cú lợn đang bay lúc chạng vạng, trời đã tối mờ, chụp ngang; không người, không đèn đường, không chữ. Khác ảnh `explore_dim` (cú đậu trong bụi cỏ khô). Từ khoá tìm ảnh (EN): barn owl flying at dusk
 image.alt.en: A barn owl flying at dusk
 image.alt.vi: Con cú lợn bay lúc chạng vạng
-hint.en: Is a night ever totally dark outdoors?
-hint.vi: Ngoài trời ban đêm có khi nào tối đen hoàn toàn không?
+hint.en: What gives some light on a night outdoors?
+hint.vi: Ngoài trời ban đêm, thứ gì cho một chút ánh sáng?
 explanation_correct.en: Eyes need some light. Owls see well in dim light.
 explanation_correct.vi: Mắt cần có chút ánh sáng. Cú nhìn rõ khi trời tối mờ.
 explanation_wrong.en: Na mixed it up. Stars and Moon give owls some light.

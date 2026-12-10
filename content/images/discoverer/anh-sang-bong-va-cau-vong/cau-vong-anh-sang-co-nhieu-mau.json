@@ -161,8 +161,20 @@
       "lesson": "anh-sang-bong-va-cau-vong/bong-tu-dau-ra"
     },
     "q2.q2_cloud": {
-      "same_as": "q2_cloud",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_congestus_clouds_(27075262952).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cumulus_congestus_clouds_%2827075262952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cumulus congestus clouds (27075262952)",
+      "author": "HO JJ from Taipei, Taiwan",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-158 (dev 10/12): thẻ từ 1:1 cần ảnh vuông; same_as w3.w3_cloud (5:2) lệch khung ×2,5, nên mục riêng cùng nguồn CC0 với cay-song-the-nao/re-hut-nuoc w3.w3_cloud (cùng tác giả, giấy phép), crop vuông 0.667×1 từ left 0.2 (cùng crop với khung-long q2.q2_sky, đã duyệt). Designer xem lại nếu muốn vị trí khác."
     },
     "q3": {
       "same_as": "explore_far_below",

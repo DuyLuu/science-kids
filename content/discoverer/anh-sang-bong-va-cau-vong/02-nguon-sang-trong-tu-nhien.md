@@ -24,14 +24,15 @@ vi: Em kể được những thứ trong tự nhiên tự phát ra ánh sáng.
 > Phân biệt hai nhóm: tự phát sáng (nguồn sáng) và chỉ hắt ánh sáng lại. Không dạy vì sao vật nóng phát sáng, không dạy phát quang sinh học bằng hoá học.
 
 ## Ý chính
-1.en: A light source makes its own light. The Sun is one.
-1.vi: Nguồn sáng là thứ tự phát ra ánh sáng. Mặt Trời là một nguồn sáng.
+1.en: The Sun makes its own light.
+1.vi: Mặt Trời tự phát ra ánh sáng.
 2.en: Lightning, fireflies and some sea animals make light, too.
 2.vi: Tia sét, đom đóm và vài con vật biển cũng phát ra ánh sáng.
 3.en: Many bright things only bounce light, like water and snow.
 3.vi: Nhiều thứ sáng lấp lánh chỉ hắt ánh sáng lại, như nước và tuyết.
-> Từ cụ thể (Mặt Trời) tới nhiều ví dụ, rồi tới ranh giới khó (thứ sáng nhưng không phải nguồn sáng). Sáu và bốn; chín; mười từ.
+> Từ cụ thể (Mặt Trời) tới nhiều ví dụ, rồi tới ranh giới khó (thứ sáng nhưng không phải nguồn sáng). Sáu; chín; mười từ.
 > [CẦN KIỂM] Nguồn sáng tự nhiên gồm Mặt Trời và các ngôi sao, tia sét, dung nham, sinh vật phát quang; Mặt Trăng, nước, tuyết chỉ phản xạ. Nguồn: BBC Bitesize KS2 "Light sources"; Science Learning Hub, "Bioluminescence".
+> K1–K16 (SK-158, 10/12): bậc viết lại chữ có sửa Học (trước trượt: K1 ô đầu mở bằng định nghĩa "A light source makes its own light" (máy báo `rubric_lead_sentence` 02:158), K3/K8 ý chính một dạng "X là <thuật ngữ>", K5 không câu trục, ô cuối không nói cách phân biệt, K10 q3 đáp án "glowing waves" chỉ có ở từ vựng và q4 lựa chọn sai "rainbow", "sunbeams" chưa có ở ô Học, K4 "hắt lại" chưa có so sánh, K13 q1, q3, q5 giải thích không có lý do) → sau 0/16. K14 = 1 (light source; `lava`, `sparkle`, `glow` là từ thường hay đã học ở bài trước theo máy). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ (dài nhất 10, ý chính ba); ví dụ ≤ 9 từ; ≤ 3 ví dụ mỗi ô. Câu chính ô Bounced giữ nguyên chữ cho *Âm thanh* (`02:217`).
 
 ## Khởi động
 
@@ -135,6 +136,9 @@ feedback_true.vi: Em nhìn xem: chỉ phía quay về Mặt Trời là sáng.
 
 ## Học
 
+> Câu hỏi trục: How can we tell if something makes its own light? · Làm sao biết một thứ có tự phát ra ánh sáng hay không?
+
+> SK-158: ô The Sun: câu chính và ý chính một còn "The Sun makes its own light." (tên "nguồn sáng" chuyển xuống ví dụ hai, sau phần tả). Ô Living lights bỏ ví dụ "sứa và cá biển sâu" thay bằng "nấm và sóng biển" (q3 hỏi nấm, sóng nên ô phải nói; q5 dựa vào câu chính "some sea animals"), ví dụ ba là câu hỏi dẫn sang ô cuối. Ô cuối Bounced trả lời trục bằng phép thử "trong bóng tối nó còn sáng không?" và có so sánh quả bóng. Ô Sun: ví dụ một nói tia nắng, cầu vồng cần Mặt Trời (q4 dùng làm lựa chọn sai). Không đổi thứ tự hay số ô; ghép ý chính vẫn [1,3,4] → ios-dev: dòng `QuizWaveOneTests` không đổi.
 > Bốn ô, từ nguồn sáng lớn nhất tới thứ chỉ hắt lại.
 > - Mặt Trời (ý chính một): Mặt Trời lặn trên biển.
 > - Tia sét (ví dụ thêm).
@@ -155,21 +159,21 @@ complete_when: all_seen
 label.en: The Sun
 label.vi: Mặt Trời
 color: vang_hoe
-sentence.en: A light source makes its own light. The Sun is one.
-sentence.vi: Nguồn sáng là thứ tự phát ra ánh sáng. Mặt Trời là một nguồn sáng.
+sentence.en: The Sun makes its own light.
+sentence.vi: Mặt Trời tự phát ra ánh sáng.
 fact.en: Sunlight takes about eight minutes to reach Earth.
 fact.vi: Ánh nắng đi khoảng tám phút mới tới Trái Đất.
 > [CẦN KIỂM] Khoảng tám phút hai mươi giây. Nguồn (chưa mở): NASA Science, "Sun: facts", https://science.nasa.gov/sun/facts/; Encyclopaedia Britannica, "Sun", https://www.britannica.com/place/Sun.
 image.brief: [ảnh] Mặt Trời lặn sát mặt biển, đĩa Mặt Trời cam mờ sau lớp mây mỏng, trời cam hồng, chụp ngang; không người, không thuyền, không chữ. Nhóm `tray_own` và từ `light source` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): sunset over the sea orange sky
 image.alt.en: The orange Sun setting over the sea
 image.alt.vi: Mặt Trời màu cam lặn trên biển
-examples.1.en: the Sun lights up the whole day
-examples.1.vi: Mặt Trời chiếu sáng cả ban ngày
-examples.2.en: stars are suns, very far away
-examples.2.vi: các ngôi sao là những mặt trời ở rất xa
+examples.1.en: sunbeams and rainbows need the Sun
+examples.1.vi: tia nắng và cầu vồng đều cần Mặt Trời
+examples.2.en: the Sun and far stars are light sources
+examples.2.vi: Mặt Trời và các ngôi sao xa là những nguồn sáng
 examples.3.en: never look straight at the Sun
 examples.3.vi: không bao giờ nhìn thẳng vào Mặt Trời
-> Ví dụ hai nối *Hệ Mặt Trời* bài 3 (Mặt Trời là ngôi sao gần ta nhất).
+> Ví dụ hai nối *Hệ Mặt Trời* bài 3 (Mặt Trời là ngôi sao gần ta nhất) và là chỗ đầu tiên gọi tên "nguồn sáng", sau khi câu chính đã tả "tự phát ra ánh sáng" (K1, K3: ô đầu hết thuật ngữ mới, máy báo `rubric_lead_sentence` 02:158 trước). Ý chính một và câu chính ô đầu rút còn một câu, vẫn khớp nguyên chữ.
 
 #### group explore_lightning
 label.en: Lightning
@@ -185,8 +189,8 @@ image.alt.en: A lightning bolt flashing over the sea at night
 image.alt.vi: Tia sét loé sáng trên biển lúc đêm
 examples.1.en: lightning flashes during big storms
 examples.1.vi: tia sét loé lên trong những cơn giông lớn
-examples.2.en: its light comes and goes in a blink
-examples.2.vi: ánh sáng của sét đến rồi đi trong chớp mắt
+examples.2.en: very hot lava glows like this, too
+examples.2.vi: dung nham rất nóng cũng phát sáng như thế
 examples.3.en: the flash lights up the whole sky
 examples.3.vi: vệt sáng làm cả bầu trời sáng bừng
 
@@ -204,11 +208,11 @@ image.alt.en: Many fireflies glowing in a forest at night
 image.alt.vi: Rất nhiều đom đóm phát sáng trong rừng đêm
 examples.1.en: fireflies glow to find each other
 examples.1.vi: đom đóm phát sáng để tìm nhau
-examples.2.en: some jellyfish and deep sea fish glow
-examples.2.vi: vài loài sứa và cá biển sâu phát sáng
-examples.3.en: some mushrooms glow in dark forests
-examples.3.vi: vài loài nấm phát sáng trong rừng tối
-> Ví dụ hai nối *Biển sâu tối tăm*.
+examples.2.en: some mushrooms and sea waves glow at night
+examples.2.vi: vài loài nấm và sóng biển phát sáng ban đêm
+examples.3.en: but does every bright thing make light?
+examples.3.vi: nhưng thứ nào sáng cũng tự phát ra ánh sáng sao?
+> SK-158: ví dụ hai thay "sứa và cá biển sâu" (câu chính đã nói "some sea animals"; q5 nối *Biển sâu tối tăm* bằng chính ảnh của bài đó) bằng nấm và sóng biển để q3 đúng K10. Ví dụ ba là câu hỏi dẫn (K5) sang ô Bounced light. [CẦN KIỂM] Sóng biển phát sáng do sinh vật phù du phát quang khi bị khuấy động (đã có nguồn ở q3 `q3_waves`); câu không nói "do sinh vật nào".
 
 #### group explore_bounced
 label.en: Bounced light
@@ -222,12 +226,13 @@ fact.vi: Tuyết mới rơi hắt lại gần hết ánh nắng.
 image.brief: [ảnh, đã chọn 03/12] Bờ biển đá, nắng lấp lánh thành muôn đốm sáng trên mặt biển, Mặt Trời không có trong khung; không người, không thuyền, không chữ. Nhóm `tray_bounce` và từ `sparkle` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): sunlight sparkling on sea water glitter
 image.alt.en: Sunlight sparkling on the sea by rocky cliffs
 image.alt.vi: Ánh nắng lấp lánh trên mặt biển cạnh bờ đá
-examples.1.en: water sparkles, but only in sunlight
-examples.1.vi: nước lấp lánh, nhưng chỉ khi có nắng
+examples.1.en: the sea bounces sunlight, like a ball
+examples.1.vi: mặt biển hắt ánh nắng lại, như quả bóng nảy ra
 examples.2.en: the Moon bounces sunlight down to us
 examples.2.vi: Mặt Trăng hắt ánh nắng xuống chỗ ta
-examples.3.en: in the dark, these things go dark too
-examples.3.vi: trong bóng tối, những thứ này cũng tối theo
+examples.3.en: ask: would it still shine in the dark?
+examples.3.vi: em hỏi: trong bóng tối nó còn sáng không?
+> [CẦN KIỂM] So sánh mới (SK-158, K4): mặt biển, tuyết hắt ánh nắng lại giống quả bóng nảy khỏi bức tường (như bài một). Chỗ khác thật: ánh sáng hắt đi mọi hướng; ví dụ không nói chỗ ấy. Ví dụ ba là phép thử cho câu trục, trùng lời nhắn `start` của Chơi và gợi ý q6. Nguồn (chưa mở): Institute of Physics, "Light sources and reflection"; BBC Bitesize KS2 "Light sources".
 
 ### new_words
 id: cd89ef2b-ff9b-4f8e-ba29-0aef0256ed6e
@@ -334,6 +339,7 @@ image.alt.vi: Những giọt nước lấp lánh trên mạng nhện
 
 ## Quiz
 
+> Dựa trên ô (K10): q1 ô Lightning (đáp án), ô Bounced light (hai bẫy: Mặt Trăng, mặt hồ); q2 ô Living lights (đom đóm) và từ `light source` ở ô The Sun; q3 ô Living lights (nấm, sóng biển; ví dụ hai) và ô Bounced light (hai bẫy: tuyết, nước hắt ánh nắng); q4 ô Living lights (đom đóm) và ô The Sun (tia nắng, cầu vồng cần Mặt Trời); q5 ô Living lights ("some sea animals"); q6 ô Bounced light.
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, **hai** đáp án đúng), `true_false` (q5 Đúng, q6 Sai lời Na). Toàn ảnh chụp.
 > Ảnh hiện trong lượt không lặp: w1 `explore_dark`, w2 bốn hình giấy cắt, w3 `explore_sunlit`; q1 `q1_cloud` (bài *Nhật thực*) và ba ảnh; q2 bốn ảnh; q3 năm ảnh mới; q4 bốn ảnh; q5 `explore_glow`; q6 `tray_snow`.
 
@@ -349,10 +355,10 @@ image.alt.en: A thick cloud with sunlight around its edge
 image.alt.vi: Đám mây dày, nắng toả quanh mép mây
 hint.en: Which one would shine on a dark night?
 hint.vi: Thứ nào vẫn sáng trong đêm tối?
-explanation_correct.en: Yes! Lightning makes its own bright light.
-explanation_correct.vi: Đúng rồi! Tia sét tự phát ra ánh sáng rất mạnh.
-explanation_wrong.en: The answer is lightning. It is a light source.
-explanation_wrong.vi: Đáp án là tia sét. Tia sét là một nguồn sáng.
+explanation_correct.en: Yes! A storm flash needs no Sun to shine.
+explanation_correct.vi: Đúng rồi! Tia sét loé sáng mà không cần Mặt Trời.
+explanation_wrong.en: The answer is lightning. It shines without the Sun.
+explanation_wrong.vi: Đáp án là tia sét. Tia sét sáng mà không cần Mặt Trời.
 > DOK 1: nhận ra một nguồn sáng của ô Học. Hai bẫy đều sáng mà không tự phát sáng. Hình câu hỏi app ẩn.
 
 #### option q1_lightning
@@ -443,8 +449,8 @@ image.alt.en: A dark, damp forest floor at night
 image.alt.vi: Nền rừng ẩm và tối lúc đêm
 hint.en: Would it still shine on a moonless night?
 hint.vi: Trong đêm không trăng nó có còn sáng không?
-explanation_correct.en: Yes! Glowing mushrooms and glowing waves make light.
-explanation_correct.vi: Đúng rồi! Nấm phát sáng và sóng phát sáng tự tạo ra ánh sáng.
+explanation_correct.en: Yes! They glow with no Sun, so they make light.
+explanation_correct.vi: Đúng rồi! Chúng sáng mà không cần Mặt Trời, nên chúng tự tạo ra ánh sáng.
 explanation_wrong.en: The mushrooms and the waves glow. The others bounce light.
 explanation_wrong.vi: Nấm và sóng tự phát sáng. Hai thứ kia chỉ hắt ánh sáng.
 > DOK 2: áp ý chính hai, ba vào ví dụ mới. **Hai đáp án đúng.** Hình câu hỏi app ẩn; khó tìm thì thay bằng ảnh rừng tối bất kỳ.
@@ -545,8 +551,8 @@ image.alt.vi: Con vật biển sâu có đốm sáng trong bóng tối
 answer: true
 hint.en: Does any sunlight reach that deep?
 hint.vi: Ánh nắng có xuống tới chỗ sâu thế không?
-explanation_correct.en: Yes! They glow where no sunlight reaches.
-explanation_correct.vi: Đúng rồi! Chúng tự phát sáng ở nơi ánh nắng không tới.
+explanation_correct.en: Yes! With no sunlight, the glow must be their own.
+explanation_correct.vi: Đúng rồi! Không có ánh nắng, nên ánh sáng ấy phải là của chính chúng.
 explanation_wrong.en: It is true. Their glow is their own light.
 explanation_wrong.vi: Câu này đúng. Ánh sáng đó do chúng tự phát ra.
 feedback_false.en: No sunlight is down there. Where does the glow come from?

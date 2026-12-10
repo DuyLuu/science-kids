@@ -25,13 +25,14 @@ vi: Em giải thích được ánh nắng và mưa tạo ra cầu vồng thế n
 > An toàn (G3): lăng kính chỉ là ảnh, không rủ bé cầm hay nhìn qua lăng kính về phía Mặt Trời; dạy "quay lưng về Mặt Trời mới thấy cầu vồng".
 
 ## Ý chính
-1.en: Sunlight looks white, but it is a mix of colours.
-1.vi: Ánh nắng trông có màu trắng, nhưng thật ra là hỗn hợp nhiều màu.
+1.en: Sunlight looks white, but it hides a mix of colours.
+1.vi: Ánh nắng trông có màu trắng, nhưng bên trong ẩn một hỗn hợp nhiều màu.
 2.en: Raindrops split sunlight into colours. We see a rainbow.
 2.vi: Giọt mưa tách ánh nắng thành nhiều màu. Ta thấy cầu vồng.
 3.en: Rainbow colours always come in the same order.
 3.vi: Các màu của cầu vồng luôn xếp theo cùng một thứ tự.
 > Từ điều bất ngờ (ánh nắng có nhiều màu) tới cách cầu vồng hình thành rồi quy luật thứ tự màu. Mười; năm và bốn; tám từ.
+> K1–K16 (SK-158, 10/12, content-editor N): trước trượt `rubric_lead_sentence` (08:130 "it is a mix" dạng định nghĩa) → nay "it hides a mix", giữ nguyên ý và từ `mix` cho *Âm thanh* (câu mới ghi ở Thảo luận). K1 đạt (w1, w2 nhắc bài 7, bài 3; ô đầu mở bằng ánh nắng trắng bé đã thấy); K4 đạt (vòng 2: ô Raindrops có so sánh "Each raindrop works like a tiny prism", nối ảnh lăng kính của ô Hidden colours; trước đó thiếu); K3 đạt (`prism` chỉ ở ví dụ và từ vựng, sau khi ý đã tả; `split` đặt sau "colours hide in light"); K5 đạt (câu trục "What do we need to see a rainbow?"; ô cuối "More rainbows" trả lời: ánh nắng và giọt nước, kể cả ở thác; ví dụ một là câu hỏi dẫn); K8 đạt; K9 đạt; K10 đạt (năm thẻ Chơi nay có chỗ dựa trong ô Raindrops: đi thẳng, vào giọt, tách, hắt lại; q3 bốn lựa chọn dựa ô Raindrops và More rainbows); K13 đạt; K14 tự đếm 1 (prism; `rainbow` đã học ở Explorer, `mix`, `split` là từ thường); K15 ≤ 3 ví dụ mỗi ô; K16 không số. An toàn: lăng kính chỉ là ảnh, "quay lưng về Mặt Trời" ở ô Raindrops. Ghép ý chính (tính tay): ý một ghép ô Hidden colours (nguyên câu); ý hai, ba giữ.
 > [CẦN KIỂM] Ánh sáng trắng gồm nhiều màu; giọt nước khúc xạ, phản xạ bên trong rồi khúc xạ lần nữa, tách màu; cầu vồng chính luôn đỏ ở ngoài, tím ở trong (cầu vồng phụ đảo ngược, không dạy). Nguồn: NASA Space Place, "What causes a rainbow?", https://spaceplace.nasa.gov/rainbows/; UK Met Office, "How are rainbows formed?".
 
 ## Khởi động
@@ -61,6 +62,7 @@ explanation_wrong.en: It is true. Still water shows a clear picture.
 explanation_wrong.vi: Câu này đúng. Mặt nước lặng cho hình rõ.
 feedback_false.en: Can you see the trees upside down here?
 feedback_false.vi: Em có thấy hàng cây lộn ngược ở đây không?
+> dựa trên bài `mat-ho-guong-va-anh-sang-phan-chieu` (ô Still water: mặt nước nhẵn, lặng phản chiếu hình rõ như gương).
 
 ### w2
 id: 8fae21a3-44bd-48ed-b695-24be50b4c03a
@@ -81,6 +83,7 @@ explanation_correct.vi: Đúng rồi! Ánh nắng đi theo đường thẳng.
 explanation_wrong.en: The answer is straight lines, like sunbeams.
 explanation_wrong.vi: Đáp án là đường thẳng, như tia nắng.
 > Ba ảnh mượn, `alt` chép đúng chỗ gốc. Hình câu hỏi app ẩn.
+> dựa trên bài `anh-sang-di-theo-duong-thang` (ô Sunbeams: tia nắng đi theo đường thẳng).
 
 #### option w2_straight
 correct: true
@@ -112,13 +115,17 @@ image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
 
 ## Học
 
-> Bốn ô: ánh nắng nhiều màu (lăng kính), giọt mưa tách màu, thứ tự màu, cầu vồng ở thác nước.
+> Câu hỏi trục: What do we need to see a rainbow? · Em cần gì để thấy cầu vồng?
+
+> Bốn ô: ánh nắng nhiều màu (lăng kính), giọt mưa tách màu, thứ tự màu, cầu vồng ở thác nước. Ô cuối "More rainbows" trả lời câu trục: ánh nắng và giọt nước, ở đâu cũng được (thác nước, bụi nước).
 > Ghép ý chính với ô: ý một ghép ô Hidden colours; ý hai ghép ô Raindrops; ý ba ghép ô Colour order (đều nguyên câu). Ô More rainbows là ví dụ thêm. Nhờ dev chạy `validate --key-points`.
+> `version` explore 1 → 2 (SK-158): câu chính ô Hidden colours đổi chữ ("it is a mix" → "it hides a mix"; cùng ý) và câu chính ô More rainbows đổi ý (từ "bụi nước thác, hơi sương biển cũng tạo cầu vồng" sang "ánh nắng và giọt nước tạo cầu vồng, cả ở thác") để ô cuối trả lời câu trục; ví dụ ô Raindrops thêm "đi thẳng" và "hắt lại" cho năm thẻ Chơi (K10).
+> Thứ tự ô và số ô giữ nguyên; không phải dựng lại.
 
 ### explore
 id: 01e9a19c-2fde-4f3d-8c4a-b594e5ee4d72
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -127,8 +134,8 @@ complete_when: all_seen
 label.en: Hidden colours
 label.vi: Màu ẩn trong nắng
 color: vang_hoe
-sentence.en: Sunlight looks white, but it is a mix of colours.
-sentence.vi: Ánh nắng trông có màu trắng, nhưng thật ra là hỗn hợp nhiều màu.
+sentence.en: Sunlight looks white, but it hides a mix of colours.
+sentence.vi: Ánh nắng trông có màu trắng, nhưng bên trong ẩn một hỗn hợp nhiều màu.
 fact.en: Mixing all rainbow colours of light makes white light.
 fact.vi: Trộn mọi màu ánh sáng của cầu vồng lại sẽ được ánh sáng trắng.
 > [CẦN KIỂM] Trộn ánh sáng (không phải trộn màu vẽ) các màu cầu vồng cho ánh sáng trắng. Nguồn (chưa mở): Institute of Physics, "Colour and light"; Encyclopaedia Britannica, "Colour: the visible spectrum". Câu nói "colours of light" để khỏi nhầm với trộn màu vẽ (ra màu nâu).
@@ -148,16 +155,17 @@ label.vi: Giọt mưa
 color: cham
 sentence.en: Raindrops split sunlight into colours. We see a rainbow.
 sentence.vi: Giọt mưa tách ánh nắng thành nhiều màu. Ta thấy cầu vồng.
-fact.en: Each raindrop sends you just one colour.
-fact.vi: Mỗi giọt mưa chỉ gửi tới mắt em một màu.
-> [CẦN KIỂM] Với một người xem, mỗi giọt nước góp một màu (theo góc); hàng triệu giọt ghép thành cầu vồng. Nguồn (chưa mở): UK Met Office, "How are rainbows formed?"; Atmospheric Optics (Les Cowley), "Rainbow formation", https://atoptics.co.uk/.
+fact.en: Each raindrop works like a tiny prism.
+fact.vi: Mỗi giọt mưa giống như một lăng kính tí hon.
+> [CẦN KIỂM] So sánh mới (SK-158 vòng 2): giọt mưa như lăng kính tí hon vì cả hai làm ánh sáng trắng tách ra nhiều màu; chỗ khác thật là giọt tròn, màu tách nhờ ánh sáng đi vào rồi hắt ra mặt sau giọt (ví dụ không nói). Thay fact cũ "mỗi giọt chỉ gửi tới mắt một màu" (ý khó, không câu nào dựa vào). Nguồn (chưa mở): NASA Space Place, "What causes a rainbow?"; UK Met Office, "How are rainbows formed?"; Atmospheric Optics (Les Cowley), "Rainbow formation", https://atoptics.co.uk/.
+> [CẦN KIỂM] So sánh mới (SK-158): ví dụ một, hai nói chuỗi giản lược "ánh nắng đi thẳng vào giọt mưa, giọt mưa tách ánh sáng rồi hắt lại ra phía trước" (đi vào, tách màu, phản xạ ở mặt sau giọt, đi ra). Không nói "khúc xạ", "phản xạ bên trong". Chuỗi này đã có dòng `[CẦN KIỂM]` ở `_topic.md` mục Còn mở 3. Nguồn (chưa mở): NASA Space Place, "What causes a rainbow?"; UK Met Office, "How are rainbows formed?".
 image.brief: [ảnh, đã chọn 03/12] Một cầu vồng trên đầm lầy, chụp xa; không người, không nhà, không đường, không chữ. Khác ảnh `q4_rainbow` bài 2 (đồi khô, trời xám). Hình câu hỏi q1 và từ `split` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): bright rainbow over field dark rain shower sunlight
 image.alt.en: A rainbow over a wet marsh
 image.alt.vi: Cầu vồng trên đầm lầy
-examples.1.en: sunlight shines into falling raindrops
-examples.1.vi: ánh nắng chiếu vào những giọt mưa đang rơi
-examples.2.en: each drop splits the light into colours
-examples.2.vi: mỗi giọt mưa tách ánh sáng thành nhiều màu
+examples.1.en: sunlight goes straight into falling raindrops
+examples.1.vi: ánh nắng đi thẳng vào những giọt mưa đang rơi
+examples.2.en: the colours bounce back out of the drop
+examples.2.vi: các màu hắt ngược ra khỏi giọt mưa
 examples.3.en: turn your back to the Sun to see it
 examples.3.vi: quay lưng về Mặt Trời thì mới thấy cầu vồng
 
@@ -167,14 +175,14 @@ label.vi: Thứ tự màu
 color: do_son
 sentence.en: Rainbow colours always come in the same order.
 sentence.vi: Các màu của cầu vồng luôn xếp theo cùng một thứ tự.
-fact.en: Red is always on the outside of a rainbow.
-fact.vi: Màu đỏ luôn nằm ở mép ngoài cầu vồng.
+fact.en: In a main rainbow, red is on the outside.
+fact.vi: Ở cầu vồng chính, màu đỏ nằm ở mép ngoài.
 > [CẦN KIỂM] Đúng với cầu vồng chính; cầu vồng phụ (mờ hơn, phía ngoài) có thứ tự đảo ngược. Nguồn (chưa mở): NOAA SciJinks, "What causes a rainbow?", https://scijinks.gov/rainbow/; Atmospheric Optics, "Secondary bow". Không nhắc cầu vồng phụ cho bé.
 image.brief: [ảnh] Cận cảnh một đoạn cầu vồng trên nền mây xám, thấy rõ các dải đỏ, cam, vàng, xanh lá, xanh dương, tím từ ngoài vào trong, chụp xa bằng ống dài; không người, không chữ. Từ `rainbow` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): rainbow close up colour bands grey clouds
 image.alt.en: Rainbow bands from red outside to violet inside
 image.alt.vi: Các dải cầu vồng, đỏ ở ngoài, tím ở trong
 examples.1.en: red, orange, yellow, green, blue, violet
-examples.1.vi: đỏ, cam, vàng, lục, lam, tím
+examples.1.vi: đỏ, cam, vàng, xanh lục, xanh lam, tím
 examples.2.en: the order never changes
 examples.2.vi: thứ tự đó không bao giờ đổi
 examples.3.en: the colours blend softly into each other
@@ -185,20 +193,21 @@ examples.3.vi: các màu hoà dịu vào nhau
 label.en: More rainbows
 label.vi: Thêm cầu vồng
 color: gi_dong
-sentence.en: Waterfall spray and sea mist can make rainbows too.
-sentence.vi: Bụi nước thác và hơi sương biển cũng tạo ra được cầu vồng.
+sentence.en: Sunlight and water drops make rainbows, even at waterfalls.
+sentence.vi: Ánh nắng và giọt nước tạo ra cầu vồng, cả ở thác nước.
 fact.en: A rainbow is really a full circle.
 fact.vi: Cầu vồng thật ra là một vòng tròn khép kín.
 > [CẦN KIỂM] Từ trên cao (máy bay, vách núi) có thể thấy cầu vồng tròn; trên mặt đất, đất che mất nửa dưới. Nguồn (chưa mở): NOAA SciJinks, "Why is a rainbow curved?"; Atmospheric Optics, "Rainbow circles".
+> Ô cuối nay nói điều kiện chung (ánh nắng và giọt nước) để trả lời câu trục; "sea mist", "dewdrops" bỏ khỏi chữ bé đọc (không còn ô nào dựa vào; ví dụ sương mai ở ô cũ không có ảnh).
 image.brief: [ảnh] Một thác nước lớn tung bụi nước trắng, một cầu vồng hiện trong bụi nước dưới nắng, chụp xa; không người, không lan can, không chữ. Lựa chọn `q3_waterfall` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): waterfall spray rainbow sunlight Iguazu Victoria Falls
 image.alt.en: A rainbow in the spray of a big waterfall
 image.alt.vi: Cầu vồng trong bụi nước của thác lớn
-examples.1.en: big waterfalls throw up clouds of spray
-examples.1.vi: thác lớn tung lên những đám bụi nước
-examples.2.en: sunlight on the spray makes a rainbow
-examples.2.vi: nắng chiếu vào bụi nước tạo ra cầu vồng
-examples.3.en: dewdrops can sparkle in many colours too
-examples.3.vi: giọt sương cũng có thể lấp lánh nhiều màu
+examples.1.en: where else do water drops fill the air?
+examples.1.vi: còn đâu nữa có đầy giọt nước trong không khí?
+examples.2.en: big waterfalls throw up clouds of spray
+examples.2.vi: thác lớn tung lên những đám bụi nước
+examples.3.en: sunlight on the spray makes a rainbow
+examples.3.vi: nắng chiếu vào bụi nước tạo ra cầu vồng
 
 ### new_words
 id: dbf2c7ac-002d-445b-b663-6988471168b5
@@ -260,7 +269,7 @@ image.alt.vi: Con thỏ quay lưng về Mặt Trời, phía trước là mưa
 > Thẻ ô mốc, không cần `feedback`.
 
 #### card arrange_split
-label.en: The drop splits the colours
+label.en: Drop splits the light
 label.vi: Giọt mưa tách màu
 feedback.en: Light must be inside the drop before it splits.
 feedback.vi: Ánh sáng phải vào trong giọt mưa rồi mới tách màu.
@@ -269,7 +278,7 @@ image.alt.en: White light fanning into colours inside a raindrop
 image.alt.vi: Ánh sáng trắng toả thành nhiều màu trong giọt mưa
 
 #### card arrange_eyes
-label.en: The rabbit sees a rainbow
+label.en: Rabbit sees rainbow
 label.vi: Thỏ thấy cầu vồng
 feedback.en: Seeing is the last step. Light must reach eyes.
 feedback.vi: Nhìn thấy là bước cuối. Ánh sáng phải tới được mắt.
@@ -278,7 +287,7 @@ image.alt.en: The rabbit looking at a rainbow over the rain
 image.alt.vi: Con thỏ ngắm cầu vồng trên màn mưa
 
 #### card arrange_straight
-label.en: Sunlight travels straight
+label.en: Sunlight goes straight
 label.vi: Ánh nắng đi thẳng
 feedback.en: First the light must leave the Sun and travel.
 feedback.vi: Trước hết ánh sáng phải rời Mặt Trời và đi tới.
@@ -287,8 +296,8 @@ image.alt.en: A straight beam of sunlight reaching the rain
 image.alt.vi: Tia nắng thẳng tắp đi tới màn mưa
 
 #### card arrange_bounce
-label.en: Colours bounce back out
-label.vi: Màu dội ngược ra
+label.en: Colours bounce back
+label.vi: Màu hắt ngược ra
 feedback.en: The colours must split before they come back out.
 feedback.vi: Các màu phải tách ra rồi mới dội ngược ra ngoài.
 image.brief: [hình vẽ] Giấy cắt style E (SK-096), thẻ vuông 1:1: giọt mưa phóng to; dải sáu màu chạm mặt sau giọt rồi quay ra phía trước, lối ra cùng phía với lối vào. Không chữ, không mũi tên, không số.
@@ -296,7 +305,7 @@ image.alt.en: Colours bouncing back out of a raindrop
 image.alt.vi: Các màu dội ngược ra khỏi giọt mưa
 
 #### card arrange_enter
-label.en: Light goes into a raindrop
+label.en: Light enters the drop
 label.vi: Ánh sáng vào giọt mưa
 feedback.en: A raindrop is transparent. When does light get in?
 feedback.vi: Giọt mưa trong suốt. Khi nào ánh sáng đi vào?
@@ -304,6 +313,8 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-096), thẻ vuông 1:1: một
 image.alt.en: A beam of white light entering a raindrop
 image.alt.vi: Tia sáng trắng đi vào một giọt mưa
 > `feedback` mọi thẻ tối đa mười từ, nói thứ tự trước sau bằng ý khoa học, không nói số ô.
+> Nhãn thẻ rút cho `arrange_label_long` (EN ≤ 22 ký tự; SK-158): Sun behind the rabbit 21 · Sunlight goes straight 22 · Light enters the drop 21 · Drop splits the light 21 · Colours bounce back 19 · Rabbit sees rainbow 19. Nghĩa giữ, khoá thẻ giữ, hình giữ.
+> dựa trên ô Raindrops (ví dụ một: ánh nắng đi thẳng vào giọt mưa; ví dụ hai: các màu hắt ngược ra khỏi giọt; câu chính: ta thấy cầu vồng; ví dụ ba: quay lưng về Mặt Trời). Capstone ôn các bài trước nên mỗi thẻ cũng trỏ về bài 3, 4, 7, 1 theo ghi chú đầu mục Chơi.
 
 ## Quiz
 
@@ -329,6 +340,7 @@ explanation_wrong.vi: Câu này đúng. Ta cần có nắng và mưa cùng một
 feedback_false.en: Think of a rainbow after a sunny shower.
 feedback_false.vi: Em nhớ cầu vồng sau cơn mưa có nắng.
 > DOK 1: nhớ lại ý chính hai. Đáp án Đúng (q5, q6 đều Sai, nên câu này cân lại).
+> dựa trên ô Raindrops (câu chính: giọt mưa tách ánh nắng thành màu, ta thấy cầu vồng) và ô More rainbows (ánh nắng và giọt nước).
 > SK-096 (03/12, sau validate): đổi từ `single_choice` sang `true_false` để dãy format bài 8 khác bài 7 (`topic_quiz_same_sequence`). Giữ `id`. Bỏ ba lựa chọn cũ (`q1_rain_sun`, `q1_sand`, `q1_clouds`); hình câu hỏi đổi sang `explore_drops` (ảnh của lựa chọn đúng cũ), dev bỏ ba mục lựa chọn trong file ảnh.
 
 ### q2
@@ -351,6 +363,7 @@ explanation_correct.vi: Đúng rồi! Ánh nắng là hỗn hợp nhiều màu.
 explanation_wrong.en: The answer is mix. Many colours are mixed in sunlight.
 explanation_wrong.vi: Đáp án là hỗn hợp. Nhiều màu trộn trong ánh nắng.
 > Câu Từ mới (SK-047): ô trống là từ core `mix`. Ba thẻ cùng là danh từ. Hình câu hỏi app ẩn.
+> dựa trên ô Hidden colours (câu chính: "it hides a mix of colours"; ví dụ ba: các màu vốn ẩn trong ánh sáng). Từ `mix` giữ nguyên chữ nên `version` giữ 1.
 
 #### bank q2_mix
 label.en: mix
@@ -373,7 +386,7 @@ label.en: cloud
 label.vi: đám mây
 feedback.en: Clouds are water drops in the sky.
 feedback.vi: Mây là những giọt nước trên trời.
-image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): white cloud blue sky
+image.brief: Mục riêng `q2_cloud`, cùng nguồn CC0 với `w3_cloud` ở bài `cay-song-the-nao/re-hut-nuoc` (đám mây trắng trên trời xanh; crop vuông 1:1 cho thẻ từ; SK-158). Từ khoá tìm ảnh (EN): white cloud blue sky
 image.alt.en: A white cloud in the sky
 image.alt.vi: Đám mây trắng trên trời
 
@@ -389,13 +402,14 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_far_below` ở bài `dai-duong/bien-sau-toi-tam`. Từ khoá tìm ảnh (EN): sunlight fading deep blue ocean water
 image.alt.en: Sunlight fading into deep blue water
 image.alt.vi: Nắng nhạt dần trong làn nước xanh thẳm
-hint.en: You need sunlight and water drops together.
-hint.vi: Em cần ánh nắng và giọt nước cùng lúc.
+hint.en: Think what a waterfall throws into the air.
+hint.vi: Em nghĩ thác nước tung gì lên không.
 explanation_correct.en: Yes! Sunny waterfall spray can make a rainbow.
 explanation_correct.vi: Đúng rồi! Bụi nước thác dưới nắng tạo được cầu vồng.
 explanation_wrong.en: Only the sunny waterfall has light and water drops.
 explanation_wrong.vi: Chỉ thác nước có nắng mới có cả ánh sáng và giọt nước.
 > DOK 2: áp ý chính hai vào nơi mới; mỗi lựa chọn sai thiếu một thứ (thiếu ánh sáng hay thiếu nước). **Một đáp án đúng.** Hình câu hỏi app ẩn.
+> dựa trên ô More rainbows (câu chính: ánh nắng và giọt nước tạo cầu vồng, cả ở thác nước; ví dụ hai, ba: thác tung bụi nước, nắng chiếu vào thì có cầu vồng) và ô Raindrops (cần nắng và mưa). Hang, sa mạc, đêm không trăng thiếu ánh nắng hay giọt nước.
 
 #### option q3_cave
 correct: false
@@ -446,12 +460,13 @@ image.brief: Dùng lại hình `explore_dew` ở bài `nuoc-doi-dang/suong-may-v
 image.alt.en: Shiny drops on a spider web
 image.alt.vi: Những giọt nước lấp lánh trên mạng nhện
 answer: q4_red, q4_yellow, q4_green, q4_blue, q4_violet
-hint.en: Red is outside. Violet is inside.
-hint.vi: Đỏ ở ngoài. Tím ở trong.
+hint.en: Think of the bands, from the outside in.
+hint.vi: Em nghĩ tới các dải màu, từ ngoài vào trong.
 explanation_correct.en: Yes! Red, yellow, green, blue, then violet.
 explanation_correct.vi: Đúng rồi! Đỏ, vàng, lục, lam, rồi tím.
 explanation_wrong.en: Rainbow order: red, yellow, green, blue, violet.
 explanation_wrong.vi: Thứ tự cầu vồng: đỏ, vàng, lục, lam, tím.
+> dựa trên ô Colour order (ví dụ một: đỏ, cam, vàng, lục, lam, tím; câu chính: thứ tự không đổi; fact: đỏ ở mép ngoài). Năm thẻ chỉ dùng năm màu có trong ví dụ một.
 > DOK 2: áp ý chính ba (thứ tự màu không đổi). Năm thẻ ảnh chụp, mỗi thẻ một vật tự nhiên mang một màu (bỏ cam và chàm cho gọn). Thẻ trong file không theo thứ tự đúng. Hình câu hỏi app ẩn; không dùng ảnh cầu vồng ở hình câu để khỏi lộ đáp án.
 
 #### item q4_green
@@ -508,6 +523,7 @@ explanation_wrong.en: It is not true. Turn your back to the Sun.
 explanation_wrong.vi: Câu này chưa đúng. Em quay lưng về Mặt Trời.
 feedback_true.en: The colours bounce back out. Which way do they go?
 feedback_true.vi: Các màu dội ngược ra. Chúng đi về phía nào?
+> dựa trên ô Raindrops (ví dụ ba: "turn your back to the Sun to see it"; ví dụ hai: các màu hắt ngược ra khỏi giọt, nên Mặt Trời ở sau lưng).
 > DOK 2: áp chuỗi của Chơi vào vị trí người xem. Câu an toàn: dạy quay lưng về Mặt Trời (không nhìn Mặt Trời).
 
 ### q6
@@ -539,6 +555,7 @@ explanation_wrong.en: Na mixed it up. Raindrops show the colours hiding inside.
 explanation_wrong.vi: Na nhầm rồi. Giọt mưa cho thấy các màu ẩn bên trong.
 feedback_true.en: If sunlight had one colour, could rainbows have many?
 feedback_true.vi: Nếu ánh nắng chỉ có một màu, cầu vồng có nhiều màu được không?
+> dựa trên ô Hidden colours (câu chính: ánh nắng trông trắng nhưng ẩn nhiều màu; ví dụ hai, ba: lăng kính toả dải màu, màu vốn ẩn trong ánh sáng) và ô Raindrops (giọt mưa tách màu).
 > DOK 3: bắt lỗi "trông thế nào thì là thế ấy" bằng bằng chứng (lăng kính, cầu vồng). Lời Na hai câu, bốn và năm từ. `explanation_correct` đúng chữ `correction` của `sunlight_is_one_colour`.
 
 ## Từ vựng
@@ -608,7 +625,7 @@ image.alt.vi: Cầu vồng nhạt trên thác nước lúc đêm
 
 - **Hình giấy cắt style E (sáu):** sáu thẻ Chơi vuông 1:1 cùng bộ (thỏ nâu, Mặt Trời vàng hoe thấp sau lưng, màn mưa xám, giọt mưa phóng to): Mặt Trời sau lưng thỏ; tia nắng thẳng tới màn mưa; ánh sáng trắng vào giọt (chưa có màu); tách màu trong giọt; màu dội ngược ra cùng phía lối vào; thỏ ngắm cầu vồng (đỏ ngoài, tím trong). Dải sáng là dải giấy mảnh, **không đầu mũi tên**. Không chữ, không số, không người.
 - **Ảnh mới cần tìm (bảy):** ô Học `explore_white` (lăng kính, không tay), `explore_drops` (cầu vồng trên đầm lầy), `explore_order` (cận cảnh dải màu), `explore_more` (cầu vồng ở thác); thẻ `q4_violet` (oải hương), `q4_blue` (bướm Morpho); hình câu q6 (ngọn cây phủ tuyết trong sương nắng trắng); thẻ `moonbow_card`.
-- **Ảnh mượn:** bài 7 `explore_still`; bài 3 `q1_river`, `explore_beams`; bài 2 `explore_sun`, `q4_rainbow`; bài 5 `explore_block`; bài 1 `q3_cave`, `arrange_starry`; *Trái Đất tự quay* `explore_rise`; *Nhật thực* `q1_cloud` (SK-117 lô 3, khoá cũ `tray_cloud_sun`); *Lá làm thức ăn cho cây* `tray_sunlight`, `q5_sand`; *Nước bay hơi* `tray_rain`; *Đất và nước trên Trái Đất* `q2_cloud`; *Biển sâu tối tăm* `explore_far_below`; *Cây thích nghi với nơi khó* `explore_recall`; *Sương, mây và giọt nước* `explore_dew`; *Rễ hút nước* `q1_flower`, `q1_leaves`, `tray_sunflower`.
+- **Ảnh mượn:** bài 7 `explore_still`; bài 3 `q1_river`, `explore_beams`; bài 2 `explore_sun`, `q4_rainbow`; bài 5 `explore_block`; bài 1 `q3_cave`, `arrange_starry`; *Trái Đất tự quay* `explore_rise`; *Nhật thực* `q1_cloud` (SK-117 lô 3, khoá cũ `tray_cloud_sun`); *Lá làm thức ăn cho cây* `tray_sunlight`, `q5_sand`; *Nước bay hơi* `tray_rain`; *Rễ hút nước* `w3_cloud` (thay `q2_cloud` của *Đất và nước trên Trái Đất*, SK-158); *Biển sâu tối tăm* `explore_far_below`; *Cây thích nghi với nơi khó* `explore_recall`; *Sương, mây và giọt nước* `explore_dew`; *Rễ hút nước* `q1_flower`, `q1_leaves`, `tray_sunflower`.
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_white` ba (ô Học, thẻ q2, từ prism); `explore_drops` ba (ô Học, lựa chọn q1, từ split); `explore_order` hai (ô Học, từ rainbow); `explore_more` hai (ô Học, lựa chọn q3); `q4_rainbow` hai (hình câu q5, từ mix).
 - **Đúng khoa học:** mọi cầu vồng chính đỏ ở ngoài, tím ở trong; Mặt Trời luôn ở **sau lưng** người xem (thỏ); ảnh cầu vồng thật, không ghép, không chỉnh màu mạnh; ảnh lăng kính không có tay, không có nhãn.
 - **Màu:** Học: Màu ẩn trong nắng `vang_hoe`, Giọt mưa `cham`, Thứ tự màu `do_son`, Thêm cầu vồng `gi_dong`.

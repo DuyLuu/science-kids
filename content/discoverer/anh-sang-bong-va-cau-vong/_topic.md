@@ -23,7 +23,7 @@ ai_draft: true
 en: Light, shadows and rainbows
 vi: Ánh sáng, bóng và cầu vồng
 > Giữ đúng tên ở `content/syllabus.json` (key `introduction-to-light-and-shadows`, Discoverer số mười hai). `id` để trống: dev chạy `ids` rồi gắn `topic_id` vào danh mục (như SK-095). `oak_unit_ref` là trường nội bộ, không hiện cho bé.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-096, ngày 03/12/2026.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-096, ngày 03/12/2026. SK-158 (10/12/2026): viết lại theo rubric K1–K16; content-editor M sửa bài 01–04 và phần chung, N sửa bài 05–08.
 
 ## Câu hỏi lớn
 en: How does light help us see, make shadows and rainbows?
@@ -92,8 +92,8 @@ note: Bài sáu (*Bóng đổi theo giờ*): ý chính ba; câu q6 gắn key, **
 id: 80093c39-543e-4d97-97fa-0e636f9a9948
 statement.en: Only shiny things reflect light.
 statement.vi: Chỉ vật bóng loáng mới phản chiếu ánh sáng.
-correction.en: Everything we see reflects light. Smooth things show clear pictures.
-correction.vi: Mọi vật ta nhìn thấy đều hắt lại ánh sáng. Vật nhẵn cho hình rõ.
+correction.en: Most things we see reflect light. Smooth things show clear pictures.
+correction.vi: Hầu hết vật ta nhìn thấy hắt lại ánh sáng. Vật nhẵn cho hình rõ.
 > Nối bài một ý chính ba (ánh sáng hắt lại từ mọi vật vào mắt). [CẦN KIỂM] Quan niệm "chỉ gương, nước mới phản chiếu" (dự án SPACE; chưa tra lại). Nguồn khoa học: Institute of Physics, "Reflection"; Science Learning Hub, "Reflection of light".
 note: Bài bảy (*Mặt hồ, gương và ánh sáng phản chiếu*): ý chính một; câu q6 gắn key (Na chưa đúng: "Bark is rough, not shiny. So it reflects no light."). Nháp AI 03/12/2026.
 
@@ -182,19 +182,6 @@ capstone: true
 > Mọi dòng `id:` để trống. Thứ tự chạy `ids`: file này trước, rồi bài 1 tới bài 8 đúng thứ tự (Khởi động bài sau trỏ bài trước).
 > Trong mục Ghi chú, số bài viết bằng chữ số cho dễ tra (máy không đọc mục này). Mọi chữ trẻ đọc hay nghe vẫn viết số bằng chữ.
 
-### Tiến độ (03/12)
-
-| Bài | File | Trạng thái |
-| --- | --- | --- |
-| 1 | `01-can-anh-sang-de-nhin-thay.md` | soạn xong, chờ `ids`, `validate` (Chơi `axis`) |
-| 2 | `02-nguon-sang-trong-tu-nhien.md` | soạn xong, chờ `ids`, `validate` (Chơi giỏ) |
-| 3 | `03-anh-sang-di-theo-duong-thang.md` | soạn xong, chờ `ids`, `validate` (Chơi `stack`) |
-| 4 | `04-vat-nao-cho-anh-sang-di-qua.md` | soạn xong, chờ `ids`, `validate` (Chơi ba giỏ) |
-| 5 | `05-bong-tu-dau-ra.md` | soạn xong, chờ `ids`, `validate` (Chơi `axis`) |
-| 6 | `06-bong-doi-theo-gio.md` | soạn xong, chờ `ids`, `validate` (Chơi `cycle` có nhãn mũi tên) |
-| 7 | `07-mat-ho-guong-va-anh-sang-phan-chieu.md` | soạn xong, chờ `ids`, `validate` (Chơi giỏ) |
-| 8 | `08-cau-vong-anh-sang-co-nhieu-mau.md` | soạn xong, chờ `ids`, `validate` (Chơi `row` sáu ô, capstone) |
-
 ### Nguồn
 
 - SK-096 (PM 03/12, chế độ tự chạy). Khuôn: `content/discoverer/cay-song-the-nao/` (SK-095, qua validate 0 lỗi và tester) và các lỗi đã sửa ở SK-095.
@@ -260,6 +247,8 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 - Mọi câu, lựa chọn, thẻ từ, thẻ xếp thứ tự, giỏ, thẻ Chơi có `image.brief` + `alt.en` + `alt.vi`; ảnh chụp có "Từ khoá tìm ảnh (EN)".
 - Ý chính: câu chính của ô Học dùng đúng nguyên câu ý chính.
 - G5: mỗi ý có ví dụ ở nhiều nơi trên thế giới (đom đóm, cực quang để ngoài; sa mạc, rừng mưa, cánh đồng muối Bolivia, thác nước); ví dụ gần bé (đom đóm, ruộng, ao có cò) đứng cạnh, không là ví dụ duy nhất.
+- SK-158 (rubric K1–K16): mỗi bài có `> Câu hỏi trục: <EN> · <VI>` ngay dưới `## Học`, ô cuối trả lời; ít nhất một ví dụ là câu hỏi dẫn. Câu chính ô đầu không mở bằng thuật ngữ mới (K1): bài 02 tả "tự phát ra ánh sáng" trước rồi gọi tên ở ví dụ ô đầu; bài 04 giữ lệnh miễn `> K1, K3:` vì ô đầu là ô dạy từ. Mỗi so sánh đời thường mới có dòng `> [CẦN KIỂM]`: quả bóng nảy khỏi tường (bài 01, 02, "hắt lại"), sợi dây kéo căng (bài 03), sương mù như cánh hoa mỏng, bức tường (bài 04).
+- SK-158 (K10): mỗi bài có dòng `> Dựa trên ô` ở đầu mục Quiz, nói câu nào dựa trên ô Học nào.
 
 ### Tên gọi thống nhất cả chủ đề
 
@@ -291,7 +280,7 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | cầu vồng | rainbow | cầu vồng | Từ `core` bài 8 |
 | hỗn hợp · tách | mix · split | hỗn hợp · tách | Từ `core` bài 8 |
 | lăng kính | prism | lăng kính | `extra` bài 8 |
-| đèn pin | torch | đèn pin | Chỉ trong bài 5 (Chơi, câu q5); "torch" theo chính tả Anh |
+| đèn pin | torch | đèn pin | Chỉ trong bài 5 (ô Học, Chơi, câu q5); "torch" theo chính tả Anh |
 
 ### Ranh giới với các nhóm khác
 
@@ -315,7 +304,7 @@ EN và VI; không tính dòng `>`, `image.brief`, `note`, mục Ghi chú:
 - mức hiểu, để sau: "refraction", "refract", "khúc xạ", "wavelength", "bước sóng", "photon", "spectrum" (chỉ được trong `fact` nếu cần, hiện không dùng), "quang phổ", "retina", "võng mạc", "lens", "thấu kính", "angle of incidence", "góc tới";
 - G3, an toàn: "laser", "candle", "nến", "fire", "lửa", "flame", "broken mirror", "gương vỡ", "glass" khi nói đồ thuỷ tinh bé cầm (lăng kính chỉ trong ảnh, không rủ bé cầm); không câu nào bảo bé nhìn Mặt Trời, nhìn qua lăng kính về phía Mặt Trời, chiếu đèn vào mắt;
 - pháp lý (SK-058): "map", "bản đồ".
-- "Torch" · "đèn pin" chỉ ở bài 5 (Chơi, câu q5) và luôn chiếu vào vách, không chiếu vào mắt.
+- "Torch" · "đèn pin" chỉ ở bài 5 (ô Học, Chơi, câu q5) và luôn chiếu vào vách, không chiếu vào mắt.
 
 ### An toàn (G3)
 
@@ -354,7 +343,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 | Bài | w1 | w2 | w3 |
 | --- | --- | --- | --- |
-| 1 (77) | `cay-song-the-nao/cay-thich-nghi-voi-noi-kho` (hôm trước), TF "Water lilies have floating leaves to reach the sunlight." · Đúng | `cay-song-the-nao/la-lam-thuc-an-cho-cay` (bảy bài), SC "What do green leaves spread out to catch?" · ánh nắng | `dai-duong/bien-sau-toi-tam` (hai mươi bảy bài, rất xa), TF "Deep down in the sea, it is very dark." · Đúng |
+| 1 (77) | `cay-song-the-nao/cay-thich-nghi-voi-noi-kho` (hôm trước), TF "Water lilies have floating leaves that catch sunlight." · Đúng (SK-158: khớp câu chính ô Pond sau lô 9; cùng nghĩa, giữ `version`) | `cay-song-the-nao/la-lam-thuc-an-cho-cay` (bảy bài), SC "What do green leaves spread out to catch?" · ánh nắng | `dai-duong/bien-sau-toi-tam` (hai mươi bảy bài, rất xa), TF "Deep down in the sea, it is very dark." · Đúng |
 | 2 (78) | bài 1 (hôm trước), TF "In total darkness, no eyes can see." · Đúng | `cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao` (bảy bài), SC "Which bean plant grew in the dark box?" · cây vàng nhợt | `he-mat-troi/mat-trang-trang-tron-trang-khuyet` (ba mươi bảy bài, rất xa), TF "The Moon makes its own light." · Sai |
 | 3 (79) | bài 2 (hôm trước), TF "A firefly makes its own light." · Đúng | `he-mat-troi/nhat-thuc-va-nguyet-thuc` (ba mươi bốn bài, rất xa), SC "In a solar eclipse, what blocks the Sun?" · Mặt Trăng | — |
 | 4 (80) | bài 3 (hôm trước), TF "Light travels in straight lines." · Đúng | `nuoc-doi-dang/suong-may-va-giot-nuoc` (hai mươi mốt bài, rất xa), SC "What is fog made of?" · giọt nước nhỏ | — |
@@ -370,7 +359,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 | Bài | Câu `true_false` | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "Water lilies have floating leaves to reach the sunlight." | Đúng |
+| 1 | w1 "Water lilies have floating leaves that catch sunlight." | Đúng |
 | 1 | w3 "Deep down in the sea, it is very dark." | Đúng |
 | 1 | q5 "We see the Moon because sunlight bounces off it." | Đúng |
 | 1 | q6 `see_in_total_dark` "Owls hunt at night. So owls see in total darkness." | Sai |
@@ -379,7 +368,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 2 | q5 "Deep sea animals can glow where sunlight never reaches." | Đúng |
 | 2 | q6 `shiny_means_light_source` "Snow sparkles brightly in the sun. So snow makes light." | Sai |
 | 3 | w1 "A firefly makes its own light." | Đúng |
-| 3 | q5 "A cave turns a corner. Sunlight shines past the bend." | Sai |
+| 3 | q5 "A cave turns a corner. A sunbeam curves round the bend." | Sai |
 | 3 | q6 `light_goes_round_corners` "Light goes straight. So the tree hides the owl." | **Đúng** |
 | 4 | w1 "Light travels in straight lines." | Đúng |
 | 4 | q5 "Muddy water blocks more light than clear water." | Đúng |
@@ -394,10 +383,11 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 7 | q5 "A heron's reflection comes from light bouncing off water." | Đúng |
 | 7 | q6 `only_shiny_things_reflect` "Bark is rough, not shiny. So it reflects no light." | Sai |
 | 8 | w1 "A calm lake can show a clear reflection." | Đúng |
+| 8 | q1 "To see a rainbow, we need sunshine and rain." | Đúng |
 | 8 | q5 "To see a rainbow, you face the Sun." | Sai |
 | 8 | q6 `sunlight_is_one_colour` "Sunlight looks white. So it has just one colour." | Sai |
 
-- Cả chủ đề: hai mươi sáu câu, mười bốn Đúng, mười hai Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
+- Cả chủ đề: hai mươi bảy câu, mười sáu Đúng, mười một Sai (đếm lại 10/12, SK-158, khi thêm 08 q1). Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047)
 
@@ -425,7 +415,7 @@ Key `light_colour`, tên "Light and colour cards" · "Thẻ ánh sáng và màu 
 | 3 | `sun_dapples_card` Sun dapples · Đốm nắng | common | Light through tiny gaps · Nắng lọt qua kẽ lá | During an eclipse, sun spots under trees become crescents. · Khi có nhật thực, đốm nắng dưới tán cây thành hình lưỡi liềm. |
 | 4 | `glass_frog_card` Glass frog · Ếch thuỷ tinh | common | See-through belly · Bụng trong suốt | From below, you can see a glass frog's heart beat. · Nhìn từ dưới lên, em thấy được tim ếch thuỷ tinh đang đập. |
 | 5 | `black_heron_card` Black heron · Diệc đen | common | Makes its own shade · Tự che bóng râm | It spreads its wings like an umbrella to spot fish. · Nó xoè cánh như chiếc ô để dễ nhìn thấy cá. |
-| 6 | `zero_shadow_day_card` Zero shadow day · Ngày không bóng | common | Sun right overhead · Mặt Trời ngay đỉnh đầu | Near the equator, some noons have almost no shadows. · Gần xích đạo, có những buổi trưa gần như không có bóng. |
+| 6 | `zero_shadow_day_card` Zero shadow day · Ngày không bóng | common | Sun right overhead · Mặt Trời ngay đỉnh đầu | In the tropics, a few noons have almost no shadows. · Ở vùng nhiệt đới, có vài buổi trưa gần như không có bóng. |
 | 7 | `salt_flat_mirror_card` Salar de Uyuni · Cánh đồng muối Uyuni | common | A mirror after rain · Tấm gương sau mưa | After rain, this salt flat mirrors the whole sky. · Sau mưa, cánh đồng muối này phản chiếu cả bầu trời. |
 | 8 | `moonbow_card` Moonbow · Cầu vồng đêm trăng | **rare** | A rainbow at night · Cầu vồng ban đêm | Bright moonlight on waterfall spray can make a pale rainbow. · Ánh trăng sáng chiếu vào bụi nước thác có thể tạo ra cầu vồng nhạt. |
 
@@ -433,7 +423,7 @@ Key `light_colour`, tên "Light and colour cards" · "Thẻ ánh sáng và màu 
 
 ### Còn mở
 
-1. *(dev)* Chạy `ids` (file này trước, rồi bài 1 tới 8), gắn `topic_id` và tám `lesson_id` vào `content/syllabus.json` key `introduction-to-light-and-shadows`, rồi `validate --min-app-version 0.3.0 --topic-summary`. Tám bài chưa qua máy lần nào.
-2. *(ios-dev)* Bộ thẻ mới `light_colour`: khoá `collectible.set.light_colour`, EN "Light and colour cards", VI "Thẻ ánh sáng và màu sắc".
+(Mục 1 và 2 của bản SK-096 đã xong và đã xoá ở SK-158; số 3, 4 giữ nguyên để các ticket và `cho-duy.md` còn trỏ đúng.)
+
 3. *(chuyên môn, Duy)* `[CẦN KIỂM]` của cả chủ đề; nguồn `fact` chưa mở (tester mở). Chỗ cần xem kỹ: chuỗi đơn giản hoá của cầu vồng (bài 8: vào giọt → tách màu → dội lại → ra mắt); "sương mù là vật trong mờ" (bài 4); bóng của bướm đêm theo khoảng cách (bài 5); ngày không bóng gần xích đạo (bài 6).
 4. *(designer)* Ảnh khó tìm hợp giấy phép, xem từng bài và mục Thảo luận của SK-096.

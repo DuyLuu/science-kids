@@ -24,14 +24,15 @@ vi: Em giải thích được vì sao có mặt phẳng cho hình phản chiếu
 > Không dạy: góc tới, góc phản xạ, ảnh ngược chiều (Scientist).
 
 ## Ý chính
-1.en: Light bounces off everything. This is called reflection.
-1.vi: Ánh sáng hắt lại từ mọi vật. Hiện tượng này gọi là phản chiếu.
+1.en: Light bounces off most things we can see.
+1.vi: Ánh sáng hắt lại từ hầu hết các vật ta nhìn thấy.
 2.en: Smooth, still water reflects a clear picture, like a mirror.
 2.vi: Mặt nước nhẵn và lặng phản chiếu hình rõ, như một tấm gương.
-3.en: Ripples and rough surfaces break the picture up.
-3.vi: Sóng gợn và mặt sần sùi làm hình phản chiếu vỡ ra.
-> Từ ý chung (mọi vật hắt ánh sáng, nối bài 1) tới mặt nhẵn (hình rõ) và mặt sần (hình vỡ). Năm và năm; mười; tám từ.
-> [CẦN KIỂM] Mọi vật nhìn thấy được đều phản xạ ánh sáng; mặt nhẵn phản xạ đều nên cho ảnh, mặt nhám phản xạ tán xạ nên không cho ảnh. Nguồn: Institute of Physics, "Reflection"; Science Learning Hub, "Reflection of light".
+3.en: Little waves and rough surfaces break the picture up.
+3.vi: Sóng nhỏ và mặt sần sùi làm hình phản chiếu vỡ ra.
+> Từ ý chung (mọi vật hắt ánh sáng, nối bài 1) tới mặt nhẵn (hình rõ) và mặt sần (hình vỡ). Bảy; mười; tám từ.
+> K1–K16 (SK-158, 10/12, content-editor N): trước trượt `rubric_lead_sentence` (07:129 "This is called reflection" là định nghĩa; K8 "gọi là") → nay ý một bỏ "called"; `reflect` được đặt tên ở ví dụ hai của ô một ("light that bounces back is reflected") sau khi ý đã tả. K1 đạt (w1, w2 nhắc bài 6, bài 2; ô đầu mở bằng vách đá mà bé thấy được nhờ ánh sáng hắt lại); K3 đạt; K5 đạt (câu trục hỏi vì sao hồ có lúc rõ có lúc vỡ; ô cuối "Ripples" trả lời, ví dụ một là câu hỏi dẫn); K8 đạt; K9 đạt; K10 đạt (q3 "sand" chỉ dựa vào "rough things" của ô một; ghi ở q3); K13 đạt; K14 tự đếm 1 (reflect; `mirror`, `smooth`, `ripple` là từ thường, `smooth` đã học); K15 ≤ 3 ví dụ mỗi ô; K16 một số ("twelve percent" chỉ ở [CẦN KIỂM], `fact` không số). Câu chính ô Still water (07:149) giữ nguyên chữ cho *Âm thanh* bài 06 (tiếng vọng). Ghép ý chính (tính tay): ý một ghép ô Most things reflect (nguyên câu); ý hai, ba giữ.
+> [CẦN KIỂM] Hầu hết vật nhìn thấy được phản xạ ánh sáng (vật tự phát sáng như đom đóm, Mặt Trời là ngoại lệ, SK-158 N-B); mặt nhẵn phản xạ đều nên cho ảnh, mặt nhám phản xạ tán xạ nên không cho ảnh. Nguồn: Institute of Physics, "Reflection"; Science Learning Hub, "Reflection of light".
 
 ## Khởi động
 
@@ -60,6 +61,7 @@ explanation_wrong.en: It is true. A high Sun makes short shadows.
 explanation_wrong.vi: Câu này đúng. Mặt Trời cao thì bóng ngắn.
 feedback_false.en: Look under the palm trees. Long or short?
 feedback_false.vi: Em nhìn dưới gốc dừa. Bóng dài hay ngắn?
+> dựa trên bài `bong-doi-theo-gio` (ô High Sun: giữa trưa Mặt Trời cao nên bóng ngắn).
 
 ### w2
 id: ec7a88b2-f5a3-4a37-93a8-d225aa54eee3
@@ -80,6 +82,7 @@ explanation_correct.vi: Đúng rồi! Đom đóm là một nguồn sáng.
 explanation_wrong.en: The firefly. The Moon and snow only bounce light.
 explanation_wrong.vi: Đáp án là đom đóm. Mặt Trăng và tuyết chỉ hắt ánh sáng lại.
 > Ba ảnh mượn, `alt` chép đúng chỗ gốc. Hình câu hỏi app ẩn.
+> dựa trên bài `nguon-sang-trong-tu-nhien` (ô nguồn sáng: đom đóm tự phát sáng; Mặt Trăng, tuyết chỉ hắt ánh sáng lại).
 
 #### option w2_firefly
 correct: true
@@ -111,23 +114,26 @@ image.alt.vi: Đỉnh núi tuyết sáng loá dưới nắng
 
 ## Học
 
-> Bốn ô: mọi vật hắt ánh sáng (vách đá sần), mặt hồ lặng, gương, sóng gợn.
-> Ghép ý chính với ô: ý một ghép ô Everything reflects; ý hai ghép ô Still water; ý ba ghép ô Ripples (đều nguyên câu). Ô Mirror là ví dụ thêm. Nhờ dev chạy `validate --key-points`.
+> Câu hỏi trục: Why does a lake show a clear picture only sometimes? · Vì sao có lúc mặt hồ cho hình rõ, có lúc không?
+
+> Bốn ô: mọi vật hắt ánh sáng (vách đá sần), mặt hồ lặng, gương, sóng gợn. Ô cuối "Ripples" trả lời câu trục (gió làm gợn sóng thì hình vỡ, gió ngừng thì hình rõ trở lại).
+> Ghép ý chính với ô: ý một ghép ô Most things reflect; ý hai ghép ô Still water; ý ba ghép ô Ripples (đều nguyên câu). Ô Mirror là ví dụ thêm. Nhờ dev chạy `validate --key-points`.
 
 ### explore
 id: 9f204323-3db9-4837-84f8-c4934baa01fa
 type: explore_groups
-version: 1
+version: 2
+> `version` 1 → 2 (SK-158 vòng 2): câu chính ô Most things reflect đổi nghĩa ("everything" → "most things", vì Mặt Trời, đom đóm tự phát sáng chứ không hắt ánh sáng; tester N-B), nhãn ô đổi, ô Ripples đổi câu chính ("Little waves"). `explanation_correct` q6 đổi cùng nghĩa; `_topic.md` `correction` (M) phải khớp.
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
 
 #### group explore_everything
-label.en: Everything reflects
-label.vi: Mọi vật đều hắt sáng
+label.en: Most things reflect
+label.vi: Hầu hết vật hắt sáng
 color: nau_dat
-sentence.en: Light bounces off everything. This is called reflection.
-sentence.vi: Ánh sáng hắt lại từ mọi vật. Hiện tượng này gọi là phản chiếu.
+sentence.en: Light bounces off most things we can see.
+sentence.vi: Ánh sáng hắt lại từ hầu hết các vật ta nhìn thấy.
 fact.en: The Moon reflects only a little of the sunlight.
 fact.vi: Mặt Trăng chỉ hắt lại một ít ánh nắng chiếu vào nó.
 > [CẦN KIỂM] Độ phản xạ trung bình của Mặt Trăng khoảng mười hai phần trăm, gần bằng nhựa đường cũ. Nguồn (chưa mở): NASA Science, "Moon: facts"; Encyclopaedia Britannica, "Moon: albedo".
@@ -136,11 +142,12 @@ image.alt.en: A rough, layered sandstone cliff by the sea
 image.alt.vi: Vách đá cát nhiều lớp sần sùi bên bờ biển
 examples.1.en: we see this rock because light bounces off it
 examples.1.vi: ta thấy vách đá vì ánh sáng hắt lại từ nó
-examples.2.en: rough things scatter light every way
-examples.2.vi: vật sần sùi hắt ánh sáng đi mọi hướng
-examples.3.en: so they show no clear picture
-examples.3.vi: nên chúng không cho hình phản chiếu rõ
+examples.2.en: light that bounces back is reflected
+examples.2.vi: ánh sáng hắt lại như vậy là ánh sáng phản chiếu
+examples.3.en: rough things bounce it every which way
+examples.3.vi: vật sần sùi hắt ánh sáng đi lộn xộn mọi hướng
 > Nối bài 1 ý chính ba (ánh sáng hắt từ vật vào mắt).
+> [CẦN KIỂM] So sánh mới (SK-158): "bounces it every which way" nói vật sần hắt ánh sáng đi lộn xộn nhiều hướng (phản xạ khuếch tán), nên không cho hình rõ; chỉ nói bằng lời thường, không nói "tán xạ". Nguồn (chưa mở): Institute of Physics, "Reflection"; Science Learning Hub, "Reflection of light".
 
 #### group explore_still
 label.en: Still water
@@ -167,8 +174,8 @@ label.vi: Gương
 color: vang_hoe
 sentence.en: A mirror is very smooth, so its picture is clear.
 sentence.vi: Gương rất nhẵn, nên hình trong gương rõ nét.
-fact.en: Elephants and magpies can recognise themselves in mirrors.
-fact.vi: Voi và chim ác là nhận ra chính mình trong gương.
+fact.en: Elephants can recognise themselves in mirrors.
+fact.vi: Voi nhận ra được chính mình trong gương.
 > [CẦN KIỂM] Thử nghiệm gương: voi châu Á (Plotnik và cộng sự, 2006), chim ác là (Prior và cộng sự, 2008; kết quả sau còn tranh luận). Nguồn (chưa mở): PNAS, Plotnik, de Waal, Reiss (2006); PLoS Biology, Prior, Schwarz, Güntürkün (2008).
 image.brief: [ảnh] Một con mèo con ngồi nhìn hình mình trong một tấm gương đứng đặt trên sàn gỗ, thấy cả mèo và hình mèo trong gương, chụp ngang tầm thấp; gương nguyên, khung trơn, không nhà tắm, không người, không tay, không chữ. Hình câu q3 và từ `mirror` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): kitten looking at reflection in mirror
 image.alt.en: A kitten looking at itself in a mirror
@@ -184,18 +191,18 @@ examples.3.vi: nên ta thấy hình rất rõ trong gương
 label.en: Ripples
 label.vi: Sóng gợn
 color: gi_dong
-sentence.en: Ripples and rough surfaces break the picture up.
-sentence.vi: Sóng gợn và mặt sần sùi làm hình phản chiếu vỡ ra.
+sentence.en: Little waves and rough surfaces break the picture up.
+sentence.vi: Sóng nhỏ và mặt sần sùi làm hình phản chiếu vỡ ra.
 fact.en: One raindrop makes rings that spread across a pond.
 fact.vi: Một giọt mưa tạo ra những vòng tròn lan khắp mặt ao.
 > [CẦN KIỂM] Sóng mặt nước lan toả từ điểm giọt mưa rơi. Nguồn (chưa mở): Encyclopaedia Britannica, "Capillary wave"; Science Learning Hub, "Waves".
 image.brief: [ảnh] Mặt hồ gợn sóng nhẹ, hình phản chiếu hàng cây bị vỡ thành những vệt màu lượn sóng, chụp ngang mặt nước; không người, không thuyền, không chữ. Từ `ripple` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): rippled lake water broken reflection trees
 image.alt.en: Ripples breaking up the trees' reflection
 image.alt.vi: Sóng gợn làm vỡ hình hàng cây phản chiếu
-examples.1.en: wind makes ripples on a lake
-examples.1.vi: gió tạo sóng gợn trên mặt hồ
-examples.2.en: the reflection wobbles and breaks up
-examples.2.vi: hình phản chiếu rung rinh rồi vỡ ra
+examples.1.en: what does wind do to a calm lake?
+examples.1.vi: gió làm gì với mặt hồ đang lặng?
+examples.2.en: wind makes ripples, or little waves
+examples.2.vi: gió tạo sóng gợn, tức những con sóng nhỏ
 examples.3.en: when the wind stops, the picture comes back
 examples.3.vi: khi gió ngừng, hình rõ trở lại
 
@@ -316,13 +323,14 @@ prompt.vi: Hình nào cho thấy hình phản chiếu rõ?
 image.brief: Dùng lại hình `explore_dew` ở bài `nuoc-doi-dang/suong-may-va-giot-nuoc`. Từ khoá tìm ảnh (EN): dew drops spider web morning
 image.alt.en: Shiny drops on a spider web
 image.alt.vi: Những giọt nước lấp lánh trên mạng nhện
-hint.en: Look for still, smooth water.
-hint.vi: Em tìm mặt nước lặng và nhẵn.
+hint.en: Which one could you use to see your face?
+hint.vi: Em dùng thứ nào để nhìn thấy mặt mình?
 explanation_correct.en: Yes! The still lake works like a mirror.
 explanation_correct.vi: Đúng rồi! Mặt hồ lặng giống như tấm gương.
 explanation_wrong.en: The still lake. Moss and wool are not smooth.
 explanation_wrong.vi: Mặt hồ lặng. Rêu và len không nhẵn.
 > DOK 1: nhận ra ý chính hai. Hình câu hỏi app ẩn.
+> dựa trên ô Still water (câu chính: nước nhẵn, lặng cho hình rõ như gương) và ô Most things reflect (vật sần không cho hình rõ, cho rêu và lông cừu).
 
 #### option q1_lake
 correct: true
@@ -372,6 +380,7 @@ explanation_correct.vi: Đúng rồi! Mặt nước lặng phản chiếu hàng 
 explanation_wrong.en: The answer is reflect. Light bounces back off the water.
 explanation_wrong.vi: Đáp án là phản chiếu. Ánh sáng hắt lại từ mặt nước.
 > Câu Từ mới (SK-047): ô trống là từ core `reflect`. Ba thẻ cùng là động từ. Hình câu hỏi app ẩn.
+> dựa trên ô Still water (câu chính: "reflects a clear picture", hàng cây hiện lộn ngược dưới nước) và ví dụ hai của ô Most things reflect ("light that bounces back is reflected").
 
 #### bank q2_reflect
 label.en: reflect
@@ -410,13 +419,14 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_mirror`. Từ khoá tìm ảnh (EN): kitten looking at reflection in mirror
 image.alt.en: A kitten looking at itself in a mirror
 image.alt.vi: Mèo con nhìn chính mình trong gương
-hint.en: Which ones are smooth and still?
-hint.vi: Bề mặt nào nhẵn và lặng?
+hint.en: Which ones could show your face?
+hint.vi: Thứ nào cho em thấy mặt mình?
 explanation_correct.en: Yes! A still puddle and smooth ice show clear pictures.
 explanation_correct.vi: Đúng rồi! Vũng nước lặng và mặt băng nhẵn cho hình rõ.
 explanation_wrong.en: The puddle and the ice. Choppy water and sand break pictures.
 explanation_wrong.vi: Vũng nước và mặt băng. Nước gợn sóng và cát làm vỡ hình.
 > DOK 2: áp ý chính hai, ba; bẫy là hồ có gió (là nước mà không rõ). **Hai đáp án đúng.** Hình câu hỏi app ẩn.
+> dựa trên ô Still water (ví dụ hai: vũng nước và mặt băng nhẵn cũng cho hình rõ), ô Ripples (hồ có gió thì hình vỡ) và ô Most things reflect (ví dụ ba: vật sần hắt ánh sáng đi mọi hướng, cho "sand dune"; cát chỉ dựa vào chữ "rough").
 
 #### option q3_windy
 correct: false
@@ -465,13 +475,14 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-096), khung 4:3: một mặt 
 image.alt.en: A still lake with a tree reflected clearly
 image.alt.vi: Mặt hồ lặng có hình cây phản chiếu rõ
 answer: q4_still, q4_duck, q4_broken, q4_calm
-hint.en: Ripples come after the splash, then fade away.
-hint.vi: Sóng gợn đến sau cú đáp nước, rồi tan dần.
+hint.en: Think what a splash does to still water.
+hint.vi: Em nghĩ cú đáp nước làm gì với mặt nước lặng.
 explanation_correct.en: Yes! Ripples break the picture, then it comes back.
 explanation_correct.vi: Đúng rồi! Sóng gợn làm vỡ hình, rồi hình rõ trở lại.
 explanation_wrong.en: Still, splash, broken ripples, then still again.
 explanation_wrong.vi: Lặng, vịt đáp nước, sóng làm vỡ hình, rồi lặng lại.
 > DOK 2: áp ý chính hai, ba vào một chuỗi đổi trạng thái. Câu EN hai câu, bảy và năm từ. Bốn thẻ dọc khoảng 0,72:1, cùng cảnh. Thẻ trong file không theo thứ tự đúng.
+> dựa trên ô Ripples (ví dụ một, hai, ba: gió gợn sóng thì hình vỡ, gió ngừng thì hình rõ trở lại) và ô Still water (hồ lặng cho hình rõ).
 
 #### item q4_broken
 label.en: ripples break up the picture
@@ -521,6 +532,7 @@ explanation_wrong.vi: Câu này đúng. Mặt nước hắt ánh sáng từ con 
 feedback_false.en: Remember the frog and the flower. Light bounces.
 feedback_false.vi: Em nhớ con ếch và bông hoa nhé. Ánh sáng hắt lại.
 > DOK 2: nối ý chính một, hai với bài 1 (ánh sáng hắt vào mắt).
+> dựa trên ô Most things reflect (ví dụ một: ta thấy vật vì ánh sáng hắt lại từ nó) và ô Still water (con diệc và hình của nó trên ao lặng).
 
 ### q6
 id: 19a35797-9eec-419c-81a3-56f22852da00
@@ -545,12 +557,13 @@ image.alt.en: Rough, cracked tree bark up close
 image.alt.vi: Vỏ cây sần sùi, nứt nẻ chụp gần
 hint.en: Can you see the bark? How?
 hint.vi: Em có nhìn thấy vỏ cây không? Nhờ đâu?
-explanation_correct.en: Everything we see reflects light. Smooth things show clear pictures.
-explanation_correct.vi: Mọi vật ta nhìn thấy đều hắt lại ánh sáng. Vật nhẵn cho hình rõ.
+explanation_correct.en: Most things we see reflect light. Smooth things show clear pictures.
+explanation_correct.vi: Hầu hết vật ta nhìn thấy đều hắt lại ánh sáng. Vật nhẵn cho hình rõ.
 explanation_wrong.en: Na mixed it up. We see bark because it reflects light.
 explanation_wrong.vi: Na nhầm rồi. Ta thấy vỏ cây vì nó hắt lại ánh sáng.
 feedback_true.en: If bark reflected no light, could we see it?
 feedback_true.vi: Nếu vỏ cây không hắt ánh sáng, ta có thấy nó không?
+> dựa trên ô Most things reflect (câu chính: ánh sáng hắt lại từ hầu hết vật ta nhìn thấy; ví dụ ba: vật sần hắt ánh sáng đi lộn xộn) và ô Still water (nhẵn, lặng thì hình rõ).
 > DOK 3: tách "hắt ánh sáng" (mọi vật) và "cho hình rõ" (vật nhẵn). Lời Na hai câu, năm và năm từ. `explanation_correct` đúng chữ `correction` của `only_shiny_things_reflect`.
 
 ## Từ vựng

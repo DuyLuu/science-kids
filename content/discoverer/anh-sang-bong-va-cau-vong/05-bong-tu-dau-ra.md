@@ -27,11 +27,12 @@ vi: Em giải thích được bóng hình thành thế nào và đổi cỡ ra s
 ## Ý chính
 1.en: A shadow forms when something blocks light.
 1.vi: Bóng hình thành khi có vật chắn ánh sáng.
-2.en: A shadow has the same outline as the thing.
-2.vi: Bóng có đường viền giống hình dáng của vật.
+2.en: A shadow has the same shape as the thing.
+2.vi: Bóng có hình dạng giống như vật.
 3.en: Closer to the light, a shadow grows bigger.
 3.vi: Vật càng gần nguồn sáng, bóng càng to.
-> Từ cách bóng hình thành, tới hình dáng, tới cỡ. Bảy; chín; tám từ.
+> Từ cách bóng hình thành, tới hình dạng, tới cỡ. Bảy; chín; tám từ.
+> K1–K16 (SK-158, 10/12, content-editor N): K1 đạt (w1 nhắc vật chắn sáng; ô đầu nói điều bé đã thấy dưới tán cây); K3 đạt (ý chính hai nay nói "shape" bằng lời thường, `outline` chỉ đặt tên ở ví dụ của ô ba sau khi ý đã tả); K5 đạt (ô cuối "Closer to light" trả lời câu trục, ví dụ một là câu hỏi dẫn); K8 đạt (không "called"); K9 đạt; K10 đạt (mỗi câu có dòng `dựa trên ô`; ba lời giải thích sai của q3 chỉ dùng "opaque" và "blocks light" của ô một); K13 đạt (q1, q3, q5 có "vì/nên" hay so sánh, không chép câu chính); K14 tự đếm 2 (outline, cast; `shade` là từ thường, `moth` là tên con vật, không in đậm, không hỏi như khái niệm); K15 ≤ 3 ví dụ mỗi ô; K16 không số. Đèn pin chỉ ở bài này, đặt trên đá, chiếu vào vách. Ghép ý chính (tính tay): ý hai ghép ô Same shape (nguyên câu); ý một, ba giữ như cũ.
 > [CẦN KIỂM] Bóng là vùng ánh sáng bị vật chắn sáng chặn; với nguồn sáng nhỏ, vật càng gần nguồn thì bóng càng to. Bóng có thể bị kéo dài, méo khi ánh sáng chiếu xiên (bài 6), nên ý hai nói "đường viền", không nói "y hệt". Nguồn: BBC Bitesize KS2 "How are shadows formed?"; Institute of Physics, "Shadows".
 
 ## Khởi động
@@ -60,6 +61,7 @@ explanation_correct.vi: Đúng rồi! Thân cây to chặn hết ánh sáng.
 explanation_wrong.en: The answer is the tree trunk. It blocks all light.
 explanation_wrong.vi: Đáp án là thân cây. Thân cây chặn hết ánh sáng.
 > Ba ảnh chụp mượn từ bài 4, `alt` chép đúng chỗ gốc. Hình câu hỏi app ẩn.
+> dựa trên bài `vat-nao-cho-anh-sang-di-qua` (ô Opaque: vật chắn sáng không cho ánh sáng qua).
 
 #### option w1_jelly
 correct: false
@@ -110,15 +112,18 @@ explanation_wrong.en: It is true. We change one thing, then compare.
 explanation_wrong.vi: Câu này đúng. Ta đổi một thứ, rồi so sánh.
 feedback_false.en: Look: the plants match. Only one thing differs.
 feedback_false.vi: Em nhìn: hai cây giống nhau. Chỉ khác một thứ.
+> dựa trên bài `cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao` (ô Fair test: đổi một thứ, giữ nguyên phần còn lại).
 
 ## Học
 
-> Bốn ô, từ ví dụ quen tới quy luật.
+> Câu hỏi trục: How can we make a shadow bigger? · Làm sao để bóng to hơn?
+
+> Bốn ô, từ ví dụ quen tới quy luật. Ô cuối "Closer to light" trả lời câu trục.
 > - Chắn ánh sáng (ý chính một): cây keo và bóng trên thảo nguyên.
 > - Bóng mây (ví dụ thêm): bóng mây trên đồi.
 > - Đường viền (ý chính hai): bóng lạc đà trên cát.
 > - Gần nguồn sáng (ý chính ba): giấy cắt, bướm đêm ở hai khoảng cách tới đèn pin.
-> Ghép ý chính với ô: ý một ghép ô Blocking light; ý hai ghép ô Same outline; ý ba ghép ô Closer to light (đều nguyên câu). Nhờ dev chạy `validate --key-points`.
+> Ghép ý chính với ô: ý một ghép ô Blocking light; ý hai ghép ô Same shape; ý ba ghép ô Closer to light (đều nguyên câu). Nhờ dev chạy `validate --key-points`.
 
 ### explore
 id: f8415cd0-d3f1-4da8-a9c5-ce18839980db
@@ -142,8 +147,8 @@ image.alt.en: A lone acacia tree and its shadow on dry land
 image.alt.vi: Cây keo đứng một mình và bóng của nó trên đồng khô
 examples.1.en: the tree blocks sunlight, so the ground is dark
 examples.1.vi: cây chắn ánh nắng, nên mặt đất bên dưới tối
-examples.2.en: no light reaches the shadow
-examples.2.vi: ánh sáng không chiếu tới chỗ bóng
+examples.2.en: with no light, there is nothing to block
+examples.2.vi: không có ánh sáng thì không có gì để chắn
 examples.3.en: opaque things make the darkest shadows
 examples.3.vi: vật chắn sáng tạo ra bóng tối nhất
 
@@ -167,11 +172,11 @@ examples.3.en: thick clouds cast darker shadows
 examples.3.vi: mây dày đổ bóng tối hơn
 
 #### group explore_shape
-label.en: Same outline
-label.vi: Cùng đường viền
+label.en: Same shape
+label.vi: Cùng hình dạng
 color: nau_dat
-sentence.en: A shadow has the same outline as the thing.
-sentence.vi: Bóng có đường viền giống hình dáng của vật.
+sentence.en: A shadow has the same shape as the thing.
+sentence.vi: Bóng có hình dạng giống như vật.
 fact.en: Shadows are dark, even when the thing is colourful.
 fact.vi: Bóng luôn tối, dù vật có nhiều màu sắc.
 > [CẦN KIỂM] Bóng là nơi thiếu ánh sáng nên không mang màu của vật (ánh sáng xung quanh có thể làm bóng hơi xanh). Nguồn (chưa mở): Institute of Physics, "Shadows"; BBC Bitesize KS2 "Shadows".
@@ -180,8 +185,8 @@ image.alt.en: Camels and their long shadows on the sand
 image.alt.vi: Đàn lạc đà và những cái bóng dài trên cát
 examples.1.en: we can tell a camel from its shadow
 examples.1.vi: nhìn bóng là ta biết đó là lạc đà
-examples.2.en: the hump and long neck show in the shadow
-examples.2.vi: bướu và cổ dài hiện trong bóng
+examples.2.en: the edge of the shadow is its outline
+examples.2.vi: mép của bóng chính là đường viền của nó
 examples.3.en: we cannot see eyes or colours in it
 examples.3.vi: trong bóng ta không thấy mắt hay màu sắc
 
@@ -197,8 +202,8 @@ fact.vi: Khi vật sát vách, mép bóng trông sắc nét hơn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-096), khung 4:3, chia hai nửa cùng cảnh: một đèn pin nằm trên tảng đá bên trái, chiếu một dải giấy vàng hoe tới vách hang bên phải. Nửa trên: bướm đêm nâu bay sát đèn pin, bóng bướm trên vách rất to. Nửa dưới: bướm đêm bay sát vách, bóng nhỏ cỡ con bướm. Không tay, không người, không chữ, không mũi tên, không số.
 image.alt.en: A moth near a torch, then near the wall
 image.alt.vi: Bướm đêm gần đèn pin, rồi gần vách hang
-examples.1.en: a moth flies close to the torch
-examples.1.vi: một con bướm đêm bay sát đèn pin
+examples.1.en: what if a moth flies close to the light?
+examples.1.vi: nếu bướm đêm bay sát nguồn sáng thì sao?
 examples.2.en: its shadow on the wall is huge
 examples.2.vi: bóng của nó trên vách rất to
 examples.3.en: near the wall, its shadow is small
@@ -306,6 +311,7 @@ explanation_correct.vi: Đúng rồi! Có vật chắn ánh sáng thì có bóng
 explanation_wrong.en: A shadow forms when something blocks light.
 explanation_wrong.vi: Bóng hình thành khi có vật chắn ánh sáng.
 > DOK 1: nhớ lại ý chính một. Hình câu hỏi app ẩn.
+> dựa trên ô Blocking light (cây chắn nắng nên bóng tối; nước, gió không chắn được ánh sáng).
 
 #### option q1_block
 correct: true
@@ -338,23 +344,24 @@ image.alt.vi: Cỏ cao ngả rạp theo gió
 ### q2
 id: 9c382ce6-e0b1-43f2-8959-43a46a17b046
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `arrange_starry` ở bài `anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay`. Từ khoá tìm ảnh (EN): starry night sky dark trees silhouette no moon
 image.alt.en: Stars above dark trees on a moonless night
 image.alt.vi: Sao trên hàng cây tối trong đêm không trăng
-sentence.en: A shadow has the same {1} as the thing.
-sentence.vi: Bóng có cùng {1} với vật.
+sentence.en: The edge of a shadow is its {1}.
+sentence.vi: Mép của cái bóng là {1} của nó.
 answers: q2_outline
 hint.en: Think of the camels' long necks on the sand.
 hint.vi: Em nghĩ tới những cái cổ dài của lạc đà trên cát.
-explanation_correct.en: Yes! A shadow shows the thing's outline.
-explanation_correct.vi: Đúng rồi! Bóng cho thấy đường viền của vật.
+explanation_correct.en: Yes! The edge of a shadow is its outline.
+explanation_correct.vi: Đúng rồi! Mép của bóng là đường viền của nó.
 explanation_wrong.en: The answer is outline. Shadows have no colour or smell.
 explanation_wrong.vi: Đáp án là đường viền. Bóng không có màu hay mùi.
 > Câu Từ mới (SK-047): ô trống là từ core `outline`. Ba thẻ cùng là danh từ. Hình câu hỏi app ẩn.
+> dựa trên ô Same shape (ví dụ hai: "the edge of the shadow is its outline"; ví dụ ba: bóng không có màu). `version` 1 → 2 (SK-158): câu hỏi đổi từ "same {1} as the thing" sang "edge of a shadow is its {1}" vì ô ba nay tả hình dạng trước, đặt tên `outline` sau. Đáp án vẫn `q2_outline`, ba thẻ giữ.
 
 #### bank q2_outline
 label.en: outline
@@ -386,20 +393,21 @@ id: 9540b3f0-b8c8-4649-9746-ce781d2b053d
 format: multi_choice
 version: 1
 dok: 2
-prompt.en: Which one makes the darkest shadow?
-prompt.vi: Thứ nào tạo ra bóng tối nhất?
+prompt.en: Opaque things block light. Which makes the darkest shadow?
+prompt.vi: Vật chắn sáng chặn ánh sáng. Thứ nào tạo ra bóng tối nhất?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cloud shadows on dry brown hills
 image.alt.en: Dark cloud shadows on dry brown hills
 image.alt.vi: Bóng mây tối trên đồi nâu khô
-hint.en: Which one lets no light through at all?
-hint.vi: Thứ nào không cho chút ánh sáng nào qua?
+hint.en: Which one blocks the most light?
+hint.vi: Thứ nào chắn được nhiều ánh sáng nhất?
 explanation_correct.en: Yes! The opaque shell blocks all the light.
 explanation_correct.vi: Đúng rồi! Mai rùa chắn sáng, chặn hết ánh sáng.
 explanation_wrong.en: Only the tortoise shell is opaque. It blocks all light.
 explanation_wrong.vi: Chỉ có mai rùa là vật chắn sáng. Mai rùa chặn hết ánh sáng.
 > DOK 2: nối bài 4 với bóng (vật chắn sáng cho bóng tối nhất, vật trong mờ cho bóng nhạt, vật trong suốt gần như không có bóng). **Một đáp án đúng.** Hình câu hỏi app ẩn.
+> dựa trên ô Blocking light (ví dụ ba: "opaque things make the darkest shadows"; ví dụ một: vật chắn ánh nắng thì bóng tối). Ba gợi ý sai chỉ nói "not opaque", đúng chữ của ô. `hint` đổi để không lộ "no light through at all" (K4).
 
 #### option q3_tortoise
 correct: true
@@ -411,8 +419,8 @@ image.alt.vi: Con rùa có mai dày trên bãi cỏ
 
 #### option q3_ice
 correct: false
-feedback.en: Clear ice lets light through. Its shadow is very faint.
-feedback.vi: Băng trong cho ánh sáng qua. Bóng của nó rất nhạt.
+feedback.en: Clear ice is not opaque. Its shadow is very faint.
+feedback.vi: Băng trong không phải vật chắn sáng. Bóng của nó rất nhạt.
 label.en: a clear icicle
 label.vi: cột băng trong
 image.brief: Dùng lại hình `q3_ice` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien`. Từ khoá tìm ảnh (EN): clear icicle hanging from branch sunlight
@@ -421,8 +429,8 @@ image.alt.vi: Cột băng trong suốt lấp lánh dưới nắng
 
 #### option q3_leaf
 correct: false
-feedback.en: Some light glows through a thin leaf. Its shadow is pale.
-feedback.vi: Một phần ánh sáng xuyên qua lá mỏng. Bóng của nó nhạt.
+feedback.en: A thin leaf is not fully opaque. Its shadow is pale.
+feedback.vi: Lá mỏng không chắn hết ánh sáng. Bóng của nó nhạt.
 label.en: a thin leaf
 label.vi: chiếc lá mỏng
 image.brief: Dùng lại hình `explore_recall` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): backlit green leaf veins sunlight
@@ -431,8 +439,8 @@ image.alt.vi: Chiếc lá xanh có gân lá sáng lên dưới nắng
 
 #### option q3_fog
 correct: false
-feedback.en: Fog lets some light through. It makes no dark shadow.
-feedback.vi: Sương mù cho một phần ánh sáng qua. Không có bóng tối rõ.
+feedback.en: Fog is not opaque. It makes no dark shadow.
+feedback.vi: Sương mù không phải vật chắn sáng. Nó không tạo bóng tối rõ.
 label.en: thick fog
 label.vi: sương mù dày
 image.brief: Dùng lại hình `tray_mist` ở bài `anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua`. Từ khoá tìm ảnh (EN): foggy pine forest trees fading into mist
@@ -457,6 +465,7 @@ explanation_correct.vi: Đúng rồi! Bóng trượt theo bên dưới đám mâ
 explanation_wrong.en: The cloud comes, covers the tree, then moves away.
 explanation_wrong.vi: Mây tới, che cái cây, rồi trôi đi.
 > DOK 2: áp ý chính một vào vật đang chuyển động. Bốn thẻ dọc khoảng 0,72:1, cùng cảnh; mây trôi từ trái sang phải, bóng mây luôn ngay bên dưới đám mây, ngả đúng phía ngược Mặt Trời. Thẻ trong file không theo thứ tự đúng. Câu EN hai câu, sáu và năm từ.
+> dựa trên ô Cloud shadows (ví dụ hai: "the shadow slides along with the cloud"; ví dụ một: mây tới thì cánh đồng tối).
 
 #### item q4_patch
 label.en: the shadow covers the tree
@@ -506,6 +515,7 @@ explanation_wrong.vi: Câu này chưa đúng. Gần nguồn sáng thì bóng to 
 feedback_true.en: Think of the moth game. Close means big or small?
 feedback_true.vi: Em nghĩ tới trò bướm đêm. Gần thì to hay nhỏ?
 > DOK 2: áp ý chính ba vào con vật khác. Đèn pin chiếu vào vách, ếch quay lưng về đèn (không chiếu vào mắt).
+> dựa trên ô Closer to light (câu chính; ví dụ một, hai: bướm sát đèn thì bóng trên vách rất to). Đèn pin ở đây là hình của ô, chỉ ở bài 05.
 
 ### q6
 id: 8675e979-427c-4575-aadc-5feec5ad14ca
@@ -536,6 +546,7 @@ explanation_wrong.en: Na mixed it up. In total darkness, there are no shadows.
 explanation_wrong.vi: Na nhầm rồi. Trong bóng tối hoàn toàn, không có bóng.
 feedback_true.en: A shadow is blocked light. Is there light to block?
 feedback_true.vi: Bóng là chỗ ánh sáng bị chắn. Có ánh sáng để chắn không?
+> dựa trên ô Blocking light (ví dụ hai: "with no light, there is nothing to block"; câu chính: bóng hình thành khi vật chắn ánh sáng).
 > DOK 3: bắt lỗi "bóng là thứ vật luôn mang theo". Lời Na hai câu, sáu và năm từ. `explanation_correct` đúng chữ `correction` của `shadow_without_light`. Ảnh chụp dơi cần có ánh sáng để chụp; brief không vẽ bóng dơi rõ để khỏi mâu thuẫn.
 
 ## Từ vựng
