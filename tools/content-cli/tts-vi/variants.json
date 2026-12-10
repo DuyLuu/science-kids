@@ -5806,6 +5806,44 @@
           ],
           "chosen_at": "2026-11-16T11:17:44.967Z"
         },
+        "Chim cánh cụt và hải cẩu giữ ấm theo cùng một cách.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chim cánh cục và hải cẩu giữ ấm theo cùng một cách",
+            "chim cánh cục và hải cẩu giữ ấm theo cùng một cách"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.234Z"
+        },
+        "Chim cánh cụt đứng sát nhau. Hải cẩu có lớp mỡ dày.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chim cánh cục đứng sát nhau hải cẩu có lớp mỡ dày",
+            "chim cánh cục đứng sát nhau hải cẩu có lớp mỡ dày"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.235Z"
+        },
         "Chim có lông vũ, còn bò sát có vảy.": {
           "variant": 0,
           "flags_before": [
@@ -9193,6 +9231,27 @@
             4
           ],
           "chosen_at": "2026-11-26T03:52:47.632Z"
+        },
+        "Chồi cây giữ cho lá non được an toàn và ấm.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "trồi cây giữ cho lá non được an toàn và ấm",
+            "rồi cây giữ cho lá non được an toàn và ấm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:58:39.592Z"
         },
         "Chồi mọc lên nhờ kho thức ăn": {
           "variant": 3,
@@ -19335,6 +19394,27 @@
           ],
           "chosen_at": "2026-12-03T10:47:14.338Z"
         },
+        "Câu này đúng. Nhiều cây ra lộc non vào mùa xuân.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "câu này đúng nhiều cây ra lọc non vào mùa xuân",
+            "câu này đúng nhiều cây ra lọc non vào mùa xuân"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:58:39.595Z"
+        },
         "Câu này đúng. Nhiều lá li ti làm thành một lá phượng.": {
           "variant": 0,
           "flags_before": [
@@ -28355,6 +28435,25 @@
           ],
           "chosen_at": "2026-11-10T17:03:48.994Z"
         },
+        "Em bắt đầu từ bộ phận nằm trên cánh tay nhé.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em bắt đầu từ bộ phận nằm trên cánh tay nhé",
+            "em bắt đầu từ bộ phận nằm trên cánh tay nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T18:04:19.606Z"
+        },
         "Em chỉ thấy một phần nhỏ xíu của quả bóng khổng lồ, nên trông phẳng.": {
           "variant": 0,
           "flags_before": [
@@ -30992,6 +31091,25 @@
           ],
           "chosen_at": "2026-11-24T09:21:38.677Z"
         },
+        "Em nghĩ tới lúc mọi người cùng vui chơi nhé.": {
+          "variant": 1,
+          "flags_before": [
+            "cut_end"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ tới lúc mọi người cùng vui chơi nhé",
+            "em nghĩ tới lúc mọi người cùng vui chơi nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:58:39.597Z"
+        },
         "Em nghĩ tới lúc người ta đào một cái giếng sâu nhé.": {
           "variant": 0,
           "flags_before": [
@@ -33158,6 +33276,25 @@
           ],
           "chosen_at": "2026-12-03T10:06:33.934Z"
         },
+        "Em nghĩ xem mỗi nơi có bao nhiêu nước nhé.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ xem mỗi nơi có bao nhiêu nước nhé",
+            "em nghĩ xem mỗi nơi có bao nhiêu nước nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.252Z"
+        },
         "Em nghĩ xem mỗi thứ có bao nhiêu pô-líp nhé.": {
           "variant": 2,
           "flags_before": [
@@ -35044,6 +35181,25 @@
             4
           ],
           "chosen_at": "2026-12-09T19:04:31.581Z"
+        },
+        "Em nhìn xem thứ gì phủ trên mặt đất nhé.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nhìn xem thứ gì phủ trên mặt đất nhé",
+            "em nhìn xem thứ gì phủ trên mặt đất nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.250Z"
         },
         "Em nhìn xem đôi tai to hay nhỏ nhé.": {
           "variant": 0,
@@ -38132,6 +38288,25 @@
           ],
           "chosen_at": "2026-11-17T18:08:12.626Z"
         },
+        "Em tưởng tượng một chiếc thuyền đi thật xa đất liền nhé.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em tưởng tượng một chiếc thuyền đi thật xa đất liền nhé",
+            "em tưởng tượng một chiếc thuyền đi thật xa đất liền nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.241Z"
+        },
         "Em tự hỏi ai xây nên đá xơ trô-ma-tô-lít, và chúng mọc ở đâu.": {
           "variant": 1,
           "flags_before": [
@@ -41217,6 +41392,25 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:44.931Z"
+        },
+        "Gấu trắng sống ở tận phía bắc Trái Đất.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gấu trắng sống ở tận phía bắc trái đất",
+            "gấu trắng sống ở tận phía bắc trái đất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.248Z"
         },
         "Gấu trắng và chim cánh cụt sống ở hai nơi rất xa nhau.": {
           "variant": 0,
@@ -46833,6 +47027,25 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.337Z"
         },
+        "Khi nước dâng lên, còng đóng kín cửa hang.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "khi nước dâng lên còng đóng kính cửa hang",
+            "khi nước dâng lên còng đóng kính cửa hang"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.239Z"
+        },
         "Khi nước lên, còng lấy bùn đóng kín cửa hang.": {
           "variant": 1,
           "flags_before": [
@@ -47353,6 +47566,27 @@
             4
           ],
           "chosen_at": "2026-11-17T19:16:41.855Z"
+        },
+        "Khuỷu tay và đầu gối giúp em co duỗi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "khủyểu tay và đầu gối giúp em co dũi",
+            "khủyểu tay và đầu gối giúp em co dũi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T18:04:19.601Z"
         },
         "Khí bốc lên tạo mây ở lưng chừng núi. Vì thế mưa nhiều nhất ở sườn giữa.": {
           "variant": 3,
@@ -51991,6 +52225,25 @@
           ],
           "chosen_at": "2026-12-05T23:52:48.959Z"
         },
+        "Lúa mọc tốt trong nước.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lúa mọc tốt trong nước",
+            "lúa mọc tốt trong nước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:58:39.595Z"
+        },
         "Lúa mọc tốt trên đồng bằng.": {
           "variant": 0,
           "flags_before": [
@@ -52205,6 +52458,25 @@
             4
           ],
           "chosen_at": "2026-12-08T12:28:45.343Z"
+        },
+        "Lưỡi em nếm được vị ngọt và vị chua.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lưỡi em nếm được vị ngọt và vị chua",
+            "lưỡi em nếm được vị ngọt và vị chua"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T18:04:19.609Z"
         },
         "Lưỡi em nếm được vị ngọt, chua, mặn và đắng.": {
           "variant": 0,
@@ -56591,6 +56863,27 @@
           ],
           "chosen_at": "2026-12-05T23:52:48.994Z"
         },
+        "Mùa xuân, ong bay tới thăm những bông hoa.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mùa xuân ông bay tới thăm những bông hoa",
+            "mùa xuân ông bay tới thăm những bông hoa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:58:39.587Z"
+        },
         "Mùa xuân, ong lại bay về với những bông hoa.": {
           "variant": 0,
           "flags_before": [
@@ -56847,6 +57140,25 @@
             4
           ],
           "chosen_at": "2026-11-17T19:16:41.932Z"
+        },
+        "Mũi em nhận ra rất nhiều mùi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mũi em nhận ra rất nhiều mùi",
+            "mũi em nhận ra rất nhiều mùi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T18:04:19.609Z"
         },
         "Mũi làm ấm và làm sạch không khí.": {
           "variant": 0,
@@ -57775,6 +58087,46 @@
             4
           ],
           "chosen_at": "2026-11-14T13:04:33.627Z"
+        },
+        "Mắt giúp em biết khi nào quả xoài chín.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mắt giúp em biết khi nào quả xoài chính",
+            "mắt giúp em biết khi nào quả xoài chính"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T18:04:19.609Z"
+        },
+        "Mắt, tai, mũi, lưỡi, da: năm giác quan.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mắt tai mũi lưỡi da nằm giác quan",
+            "mắt tai mũi lưỡi da nằm giác quan"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T18:04:19.607Z"
         },
         "Mặt Trăng chỉ hắt lại một ít ánh nắng chiếu vào nó.": {
           "variant": 1,
@@ -70830,6 +71182,27 @@
           ],
           "chosen_at": "2026-11-24T18:06:46.533Z"
         },
+        "Nước ở ốc đảo nằm sâu dưới đất, giống nước giếng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nước ở ốc đảo nằm sâu dưới đất giống nước diến",
+            "nước ở ốc đảo nằm sâu dưới đất giống nước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.245Z"
+        },
         "Nước, hơi ấm và không khí đánh thức hạt, nên hạt bắt đầu nảy mầm. Trước hết hạt hút nước và trương lên. Rồi vỏ hạt nứt ra. Rễ nhú ra và mọc xuống. Chồi mọc lên, dùng thức ăn trong kho.": {
           "variant": 0,
           "flags_before": [
@@ -74051,6 +74424,25 @@
             4
           ],
           "chosen_at": "2026-12-04T14:18:57.986Z"
+        },
+        "Quần áo ướt phơi nắng khô rất nhanh.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "quần áo ướt phơi nắng khô rất nhanh",
+            "quần áo ướt phơi nắng khô rất nhanh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:58:39.587Z"
         },
         "Quỳ xuống": {
           "variant": 1,
@@ -80638,6 +81030,25 @@
           ],
           "chosen_at": "2026-11-16T11:17:44.971Z"
         },
+        "Sếu kiếm ăn. Còng đào hang.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "xếu kiếm ăn còng đào hang",
+            "xếu kiếm ăn còng đào hang"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.236Z"
+        },
         "Sếu nhảy múa, bật cao giữa đầm lầy đấy!": {
           "variant": 1,
           "flags_before": [
@@ -84688,6 +85099,27 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.893Z"
         },
+        "Thứ tự là khuỷu tay, đầu gối, rồi bàn chân.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "thứ tự là khủy tay đầu gối rồi bàn chân",
+            "thứ tự là khủyểu tay đầu gối rồi bàn chân"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T18:04:19.606Z"
+        },
         "Thứ tự là ngựa vằn, voi, hươu cao cổ.": {
           "variant": 1,
           "flags_before": [
@@ -84748,6 +85180,27 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:45.026Z"
+        },
+        "Thứ tự là sa mạc, đồng cỏ xavan, rừng mưa nhiệt đới. Nơi sau mưa nhiều hơn nơi trước.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "thứ tự là sa mạc đồng cỏ sa van rừng mưa nhiệt đới nơi sau mưa nhiều hơn nơi trước",
+            "thứ tự là sa mạc đồng cỏ sa van rừng mưa nhiệt đới nơi sau mưa nhiều hơn nơi trước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.246Z"
         },
         "Thứ tự là trăng lưỡi liềm, nửa vầng, rồi trăng tròn.": {
           "variant": 1,
@@ -89040,6 +89493,25 @@
             4
           ],
           "chosen_at": "2026-12-08T17:48:46.535Z"
+        },
+        "Trứng gà có vỏ cứng. Gà con chui ra từ trứng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trứng gà có vỏ cứng gà con chui ra từ trứng",
+            "trứng gà có vỏ cứng gà con chui ra từ trứng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T18:05:29.486Z"
         },
         "Trứng khủng long": {
           "variant": 2,
@@ -98055,6 +98527,25 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:45.020Z"
+        },
+        "Xa-ha-ra là sa mạc khô, đầy cát.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sa ha ra là sa mạc khô đầy cát",
+            "sa ha ra là sa mạc khô đầy cát"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.245Z"
         },
         "Xa-ha-ra nằm trong một đới khí hậu khô.": {
           "variant": 0,
@@ -119499,6 +119990,25 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.450Z"
         },
+        "Đàn lớn": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đàn lớn",
+            "đàn lớn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.241Z"
+        },
         "Đào hố sâu trong vườn, gần mặt đất có gì?": {
           "variant": 0,
           "flags_before": [
@@ -123451,6 +123961,25 @@
           ],
           "chosen_at": "2026-12-04T08:02:46.716Z"
         },
+        "Đáp án là linh dương đầu bò. Chúng đi rất xa.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đáp án là linh dương đầu bò chúng đi rất xa",
+            "đáp án là linh dương đầu bò chúng đi rất xa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.244Z"
+        },
         "Đáp án là lá cải. Sâu ăn lá cây.": {
           "variant": 1,
           "flags_before": [
@@ -126298,6 +126827,27 @@
           ],
           "chosen_at": "2026-11-25T02:25:45.223Z"
         },
+        "Đôi tai to giúp con vật sa mạc mát mẻ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đôi tai to giúp con vật sa mạc mát mẻ",
+            "đôi tay to giúp con vật sa mạc mát mẻ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.243Z"
+        },
         "Đôi tai to giúp cáo fennec mát mẻ.": {
           "variant": 1,
           "flags_before": [
@@ -127357,6 +127907,27 @@
           ],
           "chosen_at": "2026-12-03T11:10:16.112Z"
         },
+        "Đúng rồi! Cánh tay gập lại ở khuỷu tay.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi cánh tay gặp lại ở khủyu tay",
+            "đúng rồi cánh tay gặp lại ở khủyu tay"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T18:04:19.609Z"
+        },
         "Đúng rồi! Cánh tí hon của muỗi rung nhanh nên tiếng vo ve cao.": {
           "variant": 3,
           "flags_before": [
@@ -127689,6 +128260,25 @@
             4
           ],
           "chosen_at": "2026-11-14T06:36:14.632Z"
+        },
+        "Đúng rồi! Cả hai đều là con non của động vật có vú.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi cả hai đều là con non của động vật có vú",
+            "đúng rồi cả hai đều là con non của động vật có vú"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T18:04:19.600Z"
         },
         "Đúng rồi! Cổ họng to rung chậm nên tiếng trầm.": {
           "variant": 3,
@@ -128688,6 +129278,25 @@
             4
           ],
           "chosen_at": "2026-12-02T16:25:12.556Z"
+        },
+        "Đúng rồi! Lúc ấy hoa đào nở và cây ra lộc non.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi lúc ấy hoa đào nở và cây ra lộc non",
+            "đúng rồi lúc ấy hoa đào nở và cây ra lộc non"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:58:39.593Z"
         },
         "Đúng rồi! Lạp Hộ trượt về tây, khuất gần Mặt Trời, rồi hiện lại ở phía đông.": {
           "variant": 1,
@@ -129862,6 +130471,25 @@
           ],
           "chosen_at": "2026-11-24T09:21:38.614Z"
         },
+        "Đúng rồi! Rất nhiều cá bơi trong làn nước ấm.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi rất nhiều cá bơi trong làng nước ấm",
+            "đúng rồi rất nhiều cá bơi trong làng nước ấm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.239Z"
+        },
         "Đúng rồi! Rễ đước giữ chặt lớp bùn.": {
           "variant": 1,
           "flags_before": [
@@ -130709,6 +131337,27 @@
           ],
           "chosen_at": "2026-11-19T23:12:23.975Z"
         },
+        "Đúng rồi! Trứng ếch biến thành nòng nọc.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi trứng ếch biến thành nồng nọc",
+            "đúng rồi trứng ếch biến thành nòng nọc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T18:05:29.485Z"
+        },
         "Đúng rồi! Trứng ếch nở thành nòng nọc.": {
           "variant": 1,
           "flags_before": [
@@ -131344,6 +131993,25 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:45.017Z"
+        },
+        "Đúng rồi! Đôi tai to giúp nó mát mẻ.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi đôi tai to giúp nó mát mẻ",
+            "đúng rồi đôi tai to giúp nó mát mẻ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T17:51:04.255Z"
         },
         "Đúng rồi! Đất nứt ra, nước biển tràn vào, và đại dương từ từ rộng ra.": {
           "variant": 0,
