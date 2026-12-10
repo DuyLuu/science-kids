@@ -19,7 +19,7 @@ vi: Ngày và đêm
 ## Mục tiêu
 en: I can tell day and night apart.
 vi: Em phân biệt được ban ngày và ban đêm.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-061. Mọi dòng `id:` để trống.
+> Trạng thái: nháp do AI soạn, chưa duyệt. Lô SK-163 (11/12/2026): soi theo rubric K1–K16 ngưỡng Explorer, sửa chữ vòng 1. Ticket gốc SK-061.
 > Ý của SK-061: ban ngày trời sáng, có Mặt Trời; ban đêm trời tối, có trăng, sao; ban ngày đi học, chơi; ban đêm ngủ; có con vật thức ban đêm (cú, dơi, đom đóm). Không dạy vì sao có ngày và đêm (Discoverer #7 bài 1–3).
 
 ## Ý chính
@@ -30,6 +30,7 @@ vi: Em phân biệt được ban ngày và ban đêm.
 3.en: Some animals wake up at night.
 3.vi: Có con vật thức dậy vào ban đêm.
 > Từ cụ thể tới trừu tượng: bầu trời ban ngày, bầu trời ban đêm (hai cảnh đối nhau), rồi một điều bé ít để ý (con vật thức đêm).
+> K1–K16 (SK-163, 11/12): K1 Đ (ô đầu `explore_day`, ngôi nhà ban ngày); K3 Đ (`awake` đứng sau câu tả "wake up"); K4 không áp; K5 Đ (mạch ngày, đêm, con vật thức đêm, giờ ngủ); K8, K9 Đ; K10 Đ (q4 nay có "walk and play outside" ở `fact` ô Day; q5 dấu hiệu trăng sao thấy rõ trong hình ô Night); K11 Đ (0 phủ định; q4 hai hình tối: ghi việc designer); K12 Đ (q6 hint bỏ `dusk`); K13 Đ, q6 `> K13 miễn`; K14 máy 2 (bedtime, awake), `dusk` bỏ khỏi chữ bé nghe; K15 Đ; K16 Đ.
 > Ghép với ô Học (`KeyPointPictures.match`): ý 1 → Day (day, sky, bright), ý 2 → Night (night, sky, dark), ý 3 → Night animals (animal, wak, night). Ô Bedtime không ghép.
 
 ## Khởi động
@@ -43,6 +44,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am
+> ôn bài bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am, ô Warm sunshine (thẻ mèo sưởi nắng)
 prompt.en: Cats lie in the sun to keep warm.
 prompt.vi: Mèo nằm phơi nắng cho ấm.
 image.brief: Dùng lại hình `tray_cat` ở bài `bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am`. Từ khoá tìm ảnh (EN): cat sunbathing
@@ -66,6 +68,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: chuoi-thuc-an/con-vat-kiem-an-the-nao
+> ôn bài chuoi-thuc-an/con-vat-kiem-an-the-nao, ô Hunt ("An owl hunts. It listens for mice.")
 prompt.en: Which animal hunts mice?
 prompt.vi: Con nào bắt chuột?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -99,6 +102,7 @@ image.alt.vi: Con thỏ trắng trên cỏ
 
 ## Học
 
+> Câu hỏi trục: What is the sky like by day and at night? · Bầu trời ban ngày và ban đêm trông thế nào?
 > Bốn ô. Hai ô đầu là **hình vẽ giấy cắt** cùng một ngôi nhà, cùng khung cảnh, ban ngày và ban đêm (SK-061 khuyến nghị designer 2: ảnh chụp khó cùng khung qua nhiều giờ). Hai ô sau là ảnh chụp.
 > SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu q2 ("In the day, we see the Sun.") dựa vào hình ô Day (Mặt Trời tròn trên trời xanh) và câu chính. Câu q5 (DOK 2, "We can see the Sun at night.") dựa vào câu chính ô Night ("the sky is dark") và hình đêm (trăng, sao, không Mặt Trời); ví dụ "we see the Moon and stars" nay chỉ nghe ở `explanation_correct`. Câu q3, q6 dựa vào câu chính ô Night animals ("Owls and bats wake up at night.") và ảnh cú; ba ví dụ ô này là ba món của kệ Chơi, bé thấy bằng ảnh món và nhãn nhóm (mắt to, ngủ treo ngược, phát sáng). Câu q4 dựa vào câu chính ô Bedtime. Không `fact` nào nói câu sửa q6 (`everyone_sleeps_at_night`, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
 > SK-071 (29/11): ba nhãn nhóm cũ (mắt to, ngủ treo ngược, phát sáng) không còn; ba dấu hiệu đó nay ở `feedback` của thẻ cú, dơi, đom đóm trong giỏ "Awake at night". Câu q3, q6 không đổi.
@@ -118,8 +122,9 @@ label.vi: Ban ngày
 color: vang_hoe
 sentence.en: By day, the sky is bright and blue.
 sentence.vi: Ban ngày, bầu trời sáng và xanh.
-fact.en: Bees visit flowers in the daytime.
-fact.vi: Ong bay đi tìm hoa vào ban ngày.
+fact.en: We walk and play outside by day.
+fact.vi: Ban ngày, mình đi dạo và chơi ngoài trời.
+> K10 (SK-163): `fact` cũ nói ong, không ai hỏi tới; đổi sang việc bé làm ngoài trời để q4 ("walking outside") có chỗ dạy ở chỗ app đọc (ví dụ "we play outside" không được đọc vì ô có `fact`). Dòng nguồn ong ở trên là của câu cũ.
 > Đã kiểm E2 (nguồn đã dẫn) Ong mật và phần lớn loài ong đi kiếm mật, phấn hoa lúc trời sáng, tối thì về tổ. Nguồn (đã mở 27/11): WWF-UK, "Be more bee", https://www.wwf.org.uk/node/52041 ("Most bees are diurnal and will be back in the nest by sundown, the day's work complete."); *Frontiers in Ecology and Evolution* (2020; nhóm IISER Thiruvananthapuram, Lund University), https://www.frontiersin.org/articles/10.3389/fevo.2020.566964/full ("Bees are typically day-active"). Có loài ong kiếm ăn cả đêm trăng sáng (hiếm, ví dụ ong khổng lồ *Apis dorsata*); câu dạng chung vẫn đúng. U.S. Forest Service 403. Khớp, không đổi câu.
 > Luật 7: hình ô (giấy cắt ngôi nhà ban ngày, gà mái trong sân) không có ong (ô ngoài ảnh duy nhất của bài, Quyết định 40). Câu cho bé một con vật bận rộn ban ngày, đối lại ô Night animals; không nói "con vật nào cũng ngủ đêm" hay câu sửa q6 (`everyone_sleeps_at_night`, Quyết định 26). Không chép ví dụ ("the Sun is up in the sky", "we go to school", "we play outside"); không nói thấy Mặt Trời (câu q5, DOK 2). Câu chính tám từ, `fact` sáu từ (chữ in mười bốn). Từ ngoài: "bees", "daytime" (daytime có ở chủ đề; bees ở Starters? ước lượng).
 image.brief: [hình vẽ] Giấy cắt style E, không nét viền, màu từ design tokens: một ngôi nhà nhỏ mái ngói đỏ, hiên trước có chum nước, bên cạnh cây cau và bụi chuối, sân đất, phía sau là cánh đồng lúa xanh và rặng tre; bầu trời xanh sáng, Mặt Trời là một hình tròn giấy vàng ở góc trên (không mặt người, không tia nhọn chói), hai đám mây trắng; một con gà mái trong sân; cửa sổ không bật đèn. Không người, không chữ, không bóng đổ dưới vật. Cùng bố cục, cùng góc nhìn, cùng cỡ với `explore_night` (chỉ đổi trời, ánh sáng, chi tiết ngày và đêm). Khung vuông ở Học; khung 17:10 thẻ hai lựa chọn câu q1 và câu w1 bài 3; khung 4:3 câu q2; thẻ từ 2:1.
@@ -159,8 +164,9 @@ examples.3.vi: mình đi ngủ
 label.en: Night animals
 label.vi: Con vật thức đêm
 color: nau_dat
-sentence.en: Owls and bats wake up at night.
-sentence.vi: Cú và dơi thức dậy vào ban đêm.
+sentence.en: An owl wakes up at night.
+sentence.vi: Con cú thức dậy vào ban đêm.
+> SK-163 vòng 2 (Z2, 11/12): câu chính cũ "Owls and bats wake up at night." nói dơi mà ảnh `explore_owl` chỉ có một con cú (K3); đổi thành điều thấy được. Dơi vẫn học ở giỏ "Awake at night" (ảnh riêng) và thẻ thưởng `night_sky_card`. Điều hỏi các câu Quiz không đổi (q3, q6 hỏi con cú).
 fact.en: An owl flies with almost no sound.
 fact.vi: Cú bay gần như không phát ra tiếng động.
 > Đã kiểm E2 (nguồn đã dẫn) Lông cánh cú có mép tơ mềm nên cú bay gần như không có tiếng. Nguồn (đã mở 27/11): National Audubon Society, "The silent flight of owls, explained", https://www.audubon.org/magazine/silent-flight-of-owls-explained ("Even large owls, like Barred and Barn Owls, manage to fly nearly silently through the trees."); Barn Owl Trust, "Barn owl adaptations", https://barnowltrust.org.uk/barn-owl-facts/barn-owl-adaptations ("The owls' feathers are very soft – another adaptation for quiet flight;" · "Silent flight enables the birds to hear the tiny sounds…"). Không phải loài cú nào cũng bay êm như nhau; "an owl" vẫn ổn. All About Birds 403, không cần. Khớp, không đổi câu. Câu không nói vì sao (mép lông), không nói săn mồi (luật 5; `_topic.md`: cú chỉ là con vật thức đêm).
@@ -171,8 +177,8 @@ image.alt.en: An owl on a branch
 image.alt.vi: Con cú đậu trên cành
 examples.1.en: owls hunt mice in the dark
 examples.1.vi: cú bắt chuột trong đêm tối
-examples.2.en: bats fly out at dusk
-examples.2.vi: dơi bay ra lúc chập tối
+examples.2.en: bats fly out in the dark
+examples.2.vi: dơi bay ra khi trời tối
 examples.3.en: fireflies glow at night
 examples.3.vi: đom đóm lập loè ban đêm
 > Ba ví dụ là ba món bắt buộc của kệ Chơi.
@@ -326,6 +332,7 @@ id: 3998ed08-001a-4299-b401-ecd13cd68b07
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Night ("At night, the sky is dark."; hình ngôi nhà ban đêm)
 prompt.en: Which picture shows night?
 prompt.vi: Hình nào là ban đêm?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -362,6 +369,7 @@ id: 304cbfc8-4271-48cf-8040-192785923d9b
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Day (hình ngôi nhà ban ngày có Mặt Trời tròn; "the sky is bright and blue")
 prompt.en: In the day, we see the Sun.
 prompt.vi: Ban ngày, mình thấy Mặt Trời.
 image.brief: Dùng lại hình `explore_day`.
@@ -370,8 +378,9 @@ image.alt.vi: Ngôi nhà dưới trời xanh đầy nắng
 answer: true
 hint.en: Look up at the sky in the picture.
 hint.vi: Em nhìn lên bầu trời trong hình nhé.
-explanation_correct.en: Yes! We play outside in the daylight.
-explanation_correct.vi: Đúng rồi! Ban ngày mình ra ngoài chơi.
+explanation_correct.en: Yes! The Sun is up by day.
+explanation_correct.vi: Đúng rồi! Ban ngày Mặt Trời ở trên trời.
+> version giữ 1 (SK-163 vòng 3): giải thích đúng điều được hỏi; cần clip.
 explanation_wrong.en: This is true. The Sun is up by day.
 explanation_wrong.vi: Câu này đúng. Ban ngày có Mặt Trời trên trời.
 feedback_false.en: The round Sun shines in this sky.
@@ -383,6 +392,7 @@ id: 3c23ba3b-facd-4caa-ac41-4f92d1bde680
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Night animals ("An owl wakes up at night.")
 prompt.en: An owl wakes up at night.
 prompt.vi: Con cú thức dậy vào ban đêm.
 image.brief: Dùng lại hình `explore_owl`. Từ khoá tìm ảnh (EN): great horned owl perched
@@ -391,8 +401,9 @@ image.alt.vi: Con cú đậu trên cành
 answer: true
 hint.en: Think of big eyes in the dark.
 hint.vi: Em nghĩ tới đôi mắt to nhìn được trong đêm nhé.
-explanation_correct.en: Yes! An owl sees well at night.
-explanation_correct.vi: Đúng rồi! Cú nhìn rõ trong đêm.
+explanation_correct.en: Yes! An owl wakes up at night.
+explanation_correct.vi: Đúng rồi! Con cú thức dậy vào ban đêm.
+> version giữ 1 (SK-163 vòng 3): bỏ ý mới "sees well"; cần clip.
 explanation_wrong.en: This is true. An owl hunts at night.
 explanation_wrong.vi: Câu này đúng. Cú đi săn ban đêm.
 feedback_false.en: Owls sleep by day and hunt at night.
@@ -405,6 +416,7 @@ id: 05b7d18d-f2ff-4be7-bfe0-d112f4a62842
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Day (câu chính "the sky is bright and blue" và `fact` "We walk and play outside by day."); ô Bedtime, ô Night animals cho hai lựa chọn sai
 prompt.en: Which one happens when the sky is bright?
 prompt.vi: Việc nào diễn ra khi bầu trời sáng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -452,6 +464,7 @@ id: 9771d1f4-91d7-41b6-b708-76e2e0ef7a1e
 format: true_false
 version: 1
 dok: 2
+> dựa trên ô Night (câu chính "the sky is dark"; hình đêm có trăng, sao, không Mặt Trời)
 prompt.en: We can see the Sun at night.
 prompt.vi: Ban đêm, mình thấy được Mặt Trời.
 image.brief: Dùng lại hình `explore_night`.
@@ -474,14 +487,17 @@ format: true_false
 version: 1
 dok: 2
 misconception: everyone_sleeps_at_night
+> dựa trên ô Night animals ("An owl wakes up at night."; ảnh cú mắt mở)
 prompt.en: All animals sleep at night.
 prompt.vi: Con vật nào cũng ngủ vào ban đêm.
-image.brief: Dùng lại hình `explore_owl`. Từ khoá tìm ảnh (EN): great horned owl perched
-image.alt.en: An owl on a branch
-image.alt.vi: Con cú đậu trên cành
+image.brief: [ảnh] Ảnh thật khác `explore_owl`: một con cú tai ngắn đậu trên bụi cây, mở to đôi mắt vàng nhìn thẳng, thấy cả con, không người, không chữ (PD, ảnh có sẵn của Discoverer). Từ khoá tìm ảnh (EN): short-eared owl yellow eyes
+image.alt.en: An owl with big yellow eyes
+image.alt.vi: Con cú mắt vàng to
 answer: false
-hint.en: Think of bats flying at dusk.
-hint.vi: Em nghĩ tới đàn dơi bay lúc chập tối nhé.
+hint.en: Look at the owl's wide, open eyes.
+hint.vi: Em nhìn đôi mắt mở to của con cú nhé.
+> version giữ 1 (SK-163): chỉ đổi lời gợi ý (bỏ `dusk` chưa dạy, K12).
+> K13 miễn (SK-163): `explanation_correct` đúng câu `correction` ở `_topic.md` để thẻ Tổng kết dùng (pm chốt 11/12).
 explanation_correct.en: Some animals sleep by day, wake at night.
 explanation_correct.vi: Có con vật ngủ ban ngày, thức ban đêm.
 explanation_wrong.en: This is false. Owls hunt at night.

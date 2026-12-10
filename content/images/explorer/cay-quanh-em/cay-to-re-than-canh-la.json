@@ -205,14 +205,40 @@
       "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     },
     "q4.q4_trunk": {
-      "same_as": "learn.explore.explore_tree_trunk"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bark_Trunk_Acer_Rubrum_Red_Maple_Tree_Massachusetts.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Bark_Trunk_Acer_Rubrum_Red_Maple_Tree_Massachusetts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bark Trunk Acer Rubrum Red Maple Tree Massachusetts",
+      "author": "EgorovaSvetlana",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Designer 11/12, SK-163 vòng 2: thân cây khác để thẻ q4 không trùng lựa chọn q1/q5 (option_and_card).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.312,
+        "width": 1.0,
+        "height": 0.375
+      }
     },
     "q4.q4_leaves": {
       "same_as": "q4.q4_green",
       "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
     },
     "q4.q4_roots": {
-      "same_as": "learn.explore.explore_roots"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exposed_mango_tree_roots.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Exposed_mango_tree_roots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Exposed mango tree roots",
+      "author": "Aaron Escobar",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Designer 11/12, SK-163 vòng 2: rễ cây lộ ra khác để thẻ q4 không trùng lựa chọn q1/q5 (option_and_card).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.261,
+        "width": 1.0,
+        "height": 0.677
+      }
     },
     "q5": {
       "same_as": "q6",

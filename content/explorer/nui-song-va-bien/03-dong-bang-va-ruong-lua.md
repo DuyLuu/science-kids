@@ -20,17 +20,19 @@ vi: Đồng bằng
 ## Mục tiêu
 en: I can tell what a plain looks like.
 vi: Em nhận ra được đồng bằng.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-058. Mọi dòng `id:` khác để trống.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026, ticket SK-058; rà lại theo rubric K1–K16 ngưỡng Explorer ở lô SK-163 (11/12/2026, vòng 1, Y). Mọi dòng `id:` khác để trống.
 > SK-075 (27/11): Mục tiêu giữ (đã nói đồng bằng chung). Hệ quả: `content/syllabus.json` (tên bài), `_topic.md` (bảng bài, ghép ý chính), `04-song-va-ho.md` w1 và `06-hang-dong.md` w3 (trỏ bài này; không đổi chữ, căn cứ vẫn còn: ý chính một, câu chính ô Plain).
 > SK-058 khuyến nghị 8 (nguyên tắc N1, N5): trọng tâm là **đồng bằng**, một địa hình tự nhiên; ruộng lúa chỉ là hình quen để bé nhận ra đồng bằng. Không dạy trồng, cấy, gặt lúa (Discoverer #11 bài 4, lúa làm ví dụ; lộ trình 22/11). Không ruộng bậc thang ở bất kỳ chỗ nào (ruộng bậc thang nằm trên núi). Không phù sa, không vì sao có đồng bằng (Discoverer #10).
 
 ## Ý chính
-1.en: A plain is wide, flat land.
-1.vi: Đồng bằng là vùng đất rộng và bằng phẳng.
+1.en: Wide, flat land is a plain.
+1.vi: Đất rộng và bằng phẳng gọi là đồng bằng.
 2.en: Plains are often near big rivers.
 2.vi: Đồng bằng thường ở gần những con sông lớn.
 3.en: Farms, villages and towns are on plains.
 3.vi: Trên đồng bằng có ruộng đồng, làng xóm và phố xá.
+> K1–K16 (SK-163, 11/12): K1 Đ (ô đầu `> K1, K3:`) · K2 Đ · K3 Đ · K4 Đ (không ý trừu tượng) · K5 Đ (trục; ô Plain, Near rivers, Villages and towns, Rice fields) · K6 Đ · K7 soát ở tester · K8, K9 Đ (ý 1 viết lại phần tả trước, tên "plain" sau, 6 từ; ghép ô Plain vẫn bốn từ chung: wide, flat, land, plain) · K10 Đ (có dòng) · K11 Đ · K12 Đ (hint q4 đổi, 6 từ, không nêu lúa hay đáp án) · K13 Đ · K14 0–1 ("plain" đã học ở bài 1; "delta" thẻ thưởng nếu máy đếm) · K15 Đ · K16 Đ. G5 Đ: Hanoi cạnh đồng bằng Bali, `fact` Bắc Mỹ, châu Phi.
+> version giữ 1 (SK-163): chỉ đổi lời (ý chính 1, hint q4); câu hỏi, lựa chọn, đáp án giữ.
 > Từ cụ thể tới trừu tượng: hình dáng đồng bằng, rồi đồng bằng nằm cạnh gì (sông), rồi trên đồng bằng có gì (ruộng, làng, phố). Ý chính ba mang ý sửa `plain_is_one_field`.
 > SK-075 (27/11, G2, G5): ý chính ba cũ "Rice fields, villages and towns are on plains." · "Trên đồng bằng có ruộng lúa, làng xóm và phố xá.". "Farms" · "ruộng đồng" là ý chung của thế giới (lúa ở châu Á, lúa mì ở đồng bằng Bắc Mỹ: `fact` ô "Rice fields"). Ruộng lúa giữ bên trong ô Học "Rice fields", câu w2, q3, kệ Chơi, từ `rice_field`, đứng cạnh `fact` "Many farms grow food on plains." (nguồn Mỹ) và ảnh đồng bằng Bali. Bảy từ EN.
 > Ghép ý chính sau SK-075 (theo `validate --key-points` 28/11): ý một → Plain (`plain`, `wide`, `flat`, `land`), ý hai → Near rivers (năm từ), ý ba → Villages and towns (`villag`, `town`, `plain`; ô Rice fields nay chỉ chung `plain`). Kết quả như cũ, ý ba nay thắng rõ hơn.
@@ -48,6 +50,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: nui-song-va-bien/nui-va-doi
+> ôn bài nui-song-va-bien/nui-va-doi, ô Hill (câu chính "Hills are lower and rounder than mountains.").
 prompt.en: Which one is a hill?
 prompt.vi: Hình nào là quả đồi?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -63,13 +66,13 @@ explanation_wrong.vi: Đáp án là quả đồi. Đồi thấp và tròn.
 
 #### option w1_mountain
 correct: false
-feedback.en: This peak is tall and steep.
-feedback.vi: Đỉnh núi này cao và dốc đứng.
+feedback.en: This mountain is tall and steep.
+feedback.vi: Ngọn núi này cao và dốc đứng.
 label.en: mountain
 label.vi: ngọn núi
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
-image.alt.en: A tall, steep peak
-image.alt.vi: Đỉnh cao, sườn dốc đứng
+image.alt.en: A tall, steep mountain
+image.alt.vi: Ngọn núi cao, sườn dốc đứng
 
 #### option w1_hill
 correct: true
@@ -86,6 +89,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-cac-mua/mua-mua-va-mua-kho
+> ôn bài thoi-tiet-va-cac-mua/mua-mua-va-mua-kho, ô Fields (câu chính "Rain makes the rice fields green."); ảnh ruộng lúa đúng ô đó.
 prompt.en: Rain makes the rice fields dry.
 prompt.vi: Mưa làm ruộng lúa khô cạn.
 image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
@@ -104,6 +108,7 @@ feedback_true.vi: Lúa ở đây xanh tốt, đẫm nước.
 
 ## Học
 
+> Câu hỏi trục: What is a plain like? · Đồng bằng trông thế nào?
 > Bốn ô, từ hình dáng đồng bằng (ảnh nhìn từ trên cao) tới những gì có trên đồng bằng.
 > SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Quyết định 44: bốn `fact` nói về đồng bằng nói chung, không nhắc lúa, ruộng, Việt Nam (SK-075 sẽ đổi tên bài và ý chính ba). Câu q4 (DOK 2, "Which land is easier to walk across?") trước dựa vào ví dụ ba ô Plain ("easy to walk across"); nay bé suy từ câu chính ô Plain ("wide, flat land") và ảnh đồi dốc của lựa chọn kia, đúng DOK 2; gợi ý q4 (đi lên dốc và đi trên đất bằng) đỡ thêm. Câu q2, q3, q6 đúng chữ câu chính các ô Near rivers, Rice fields, Villages and towns. Không `fact` nào nói câu sửa q6 (`plain_is_one_field`, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
 > Chữ cần dạy trước khi hỏi (trước SK-070): "easy to walk across" (q4) ở ô Plain; "big rivers" (q2) ở ô Near rivers; "rice needs flat, wet fields" (q3) ở ô Rice fields; "villages", "towns" (q6) ở ô Villages and towns.
@@ -120,10 +125,12 @@ complete_when: all_seen
 label.en: Plain
 label.vi: Đồng bằng
 color: vang_hoe
+> K1, K3: `explore_plain` (ruộng trải dài tít tắp) cho thấy đất rộng và bằng; "plain" đã gặp ở ô Flat land bài 1, câu chính tả ý ngay khi ảnh hiện nên không là thuật ngữ mới.
 sentence.en: A plain is wide, flat land.
 sentence.vi: Đồng bằng là vùng đất rộng và bằng phẳng.
-fact.en: Some zebras are called plains zebras.
-fact.vi: Có loài ngựa vằn tên là ngựa vằn đồng bằng.
+fact.en: A plain has no big hills.
+fact.vi: Đồng bằng không có đồi núi lớn.
+> SK-163 (11/12, vòng 2, K3): `fact` cũ "Some zebras are called plains zebras." bỏ vì hình ô không có ngựa vằn; nay nói điều thấy trong hình (đất phẳng, không đồi núi gần). Các dòng `>` về ngựa vằn ngay dưới là lịch sử. `fact` sáu từ. Từ ngoài: không. Không câu Quiz dựa vào `fact` này.
 > Đã kiểm SK-111 (San Diego Zoo Wildlife Alliance, National Geographic) Ngựa vằn đồng bằng (*Equus quagga*, plains zebra) là loài ngựa vằn phổ biến nhất, sống ở đồng cỏ, xavan châu Phi. Nguồn (đã mở 27/11): San Diego Zoo Wildlife Alliance, "Zebra", https://animals.sandiegozoo.org/animals/zebra ("Plains zebras are the most abundant and the smallest of the three zebra species."); National Geographic, "Plains zebra", https://www.nationalgeographic.com/animals/mammals/p/plains-zebra ("Plains zebras are the most common species."). Animal Diversity Web chỉ ghi tên "Burchell's zebra", không dùng. Khớp, không đổi câu.
 > Luật 7: ảnh ô là đồng bằng trồng cây nhìn từ flycam, không có ngựa vằn (một ô duy nhất của bài nói con vật ngoài ảnh, Quyết định 40). Quyết định 44: nói đồng bằng nói chung, không lúa, ruộng, Việt Nam. Không chữ "walk", "easy", "steep", "field" của câu q4, q5, q6 (DOK 2). Không chép ví dụ. Câu chính sáu từ, `fact` sáu từ (chữ in mười hai). Từ ngoài: "zebras" (?).
 image.brief: [ảnh] Đồng bằng chụp từ flycam hay máy bay, nhìn chếch xuống: rất nhiều thửa ruộng xanh phẳng chia ô, vài con kênh hay một dòng sông nhỏ, vài cụm làng có mái nhà và cây xanh nằm giữa ruộng, đất phẳng trải tới chân trời; không núi gần, không đồi; không ruộng bậc thang; không ảnh vệ tinh, không thấy bờ biển; không người nhìn rõ, không chữ, không biển quảng cáo. Ưu tiên đồng bằng sông Cửu Long hay đồng bằng sông Hồng (`alt` không nêu tên nơi). Ảnh ngang có khoảng trống (khung vuông Học, kệ Chơi; thẻ ba lựa chọn 5:2 q1; thẻ hai lựa chọn 17:10 q4; khung 4:3 q5, q6; thẻ `order_sequence` vuông bài 6). Từ khoá tìm ảnh (EN): Mekong Delta fields aerial; Red River Delta aerial; flat farmland aerial Vietnam
@@ -165,8 +172,9 @@ label.vi: Làng và phố
 color: nau_dat
 sentence.en: Many villages and towns are on plains.
 sentence.vi: Nhiều làng xóm và phố xá nằm trên đồng bằng.
-fact.en: Seen from up high, towns glow at night.
-fact.vi: Ban đêm, nhìn từ trên cao, phố sáng đèn.
+fact.en: Houses stand close together in towns.
+fact.vi: Trong thị trấn, nhà cửa đứng sát nhau.
+> SK-163 (11/12, vòng 2, K3): `fact` cũ "Seen from up high, towns glow at night." bỏ vì hình ô là làng ban ngày; nay nói điều thấy (nhà cửa san sát). Các dòng `>` về đèn đêm ngay dưới là lịch sử. `fact` sáu từ. Từ ngoài: không. Không câu Quiz dựa vào `fact` này.
 > Đã kiểm SK-111 (NASA Black Marble, ESA) Ban đêm, nhìn từ máy bay hay từ vũ trụ, thành phố, thị trấn là những đốm sáng đèn. Nguồn (đã mở 27/11): NASA, "Black Marble", https://www.nasa.gov/black-marble ("The night side of our planet twinkles with light, and the first thing to stand out is the cities."); European Space Agency, "Night lights", https://www.esa.int/ESA_Multimedia/Images/2013/10/Night_lights ("Photograph taken from onboard the International Space Station showing a nighttime Paris and London." · "London and Paris brighten up a European night"). Nguồn nói thành phố lớn; câu nói "towns" (nới nhẹ, chấp nhận). Link Earth Observatory cũ chuyển về trang chủ, NOAA NCEI 404. Khớp, không đổi câu. Câu không nói "từ vũ trụ" (ranh giới Discoverer #7).
 > Luật 7: ảnh ô là làng ban ngày; câu nói lúc ban đêm, ảnh không thấy, không trái ảnh. Nối ý "từ trên cao" của bài 1. Không nói "đồng bằng chỉ là một cánh đồng" hay "có làng, có phố" (câu sửa q6 `plain_is_one_field`, Quyết định 26; câu chính đã mang ý có làng, phố). Không nêu tên nơi (G5), không chép ví dụ ("Hanoi lies on a plain", "roads link the villages", "many people live on plains"). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "glow" (?).
 image.brief: [ảnh] Một làng quê trên đồng bằng chụp từ xa hay từ flycam: mái nhà giữa luỹ tre, cây xanh, xung quanh là ruộng phẳng, có thể thấy một con đường làng; đất phẳng, không núi đồi gần; không người nhìn rõ, không biển hiệu, không chữ. Ảnh ngang có khoảng trống. Từ khoá tìm ảnh (EN): Vietnamese village rice fields; village bamboo rice paddies aerial; rural village Vietnam
@@ -292,8 +300,8 @@ label.en: Mountain
 label.vi: Ngọn núi
 group: tray_highland
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
-image.alt.en: A tall, steep peak
-image.alt.vi: Đỉnh cao, sườn dốc đứng
+image.alt.en: A tall, steep mountain
+image.alt.vi: Ngọn núi cao, sườn dốc đứng
 feedback.en: Look at its steep, rocky sides.
 feedback.vi: Em nhìn sườn núi dốc và nhiều đá nhé.
 
@@ -321,6 +329,7 @@ id: a22d9ce9-36d4-49fa-9e4e-aa6187a759e2
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Plain (câu chính "A plain is wide, flat land.").
 prompt.en: Which picture shows a plain?
 prompt.vi: Hình nào là đồng bằng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -336,13 +345,13 @@ explanation_wrong.vi: Đáp án là đồng bằng. Đồng bằng rộng và ph
 
 #### option q1_mountain
 correct: false
-feedback.en: This peak is high and steep.
-feedback.vi: Đỉnh núi này cao và dốc.
+feedback.en: This mountain is high and steep.
+feedback.vi: Ngọn núi này cao và dốc.
 label.en: mountain
 label.vi: ngọn núi
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
-image.alt.en: A tall, steep peak
-image.alt.vi: Đỉnh cao, sườn dốc đứng
+image.alt.en: A tall, steep mountain
+image.alt.vi: Ngọn núi cao, sườn dốc đứng
 
 #### option q1_plain
 correct: true
@@ -367,6 +376,7 @@ id: 1ee407df-ad1e-4a22-be0c-5250a6448438
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Near rivers (câu chính "Plains are often near big rivers.").
 prompt.en: Plains are often near big rivers.
 prompt.vi: Đồng bằng thường ở gần những con sông lớn.
 image.brief: Dùng lại hình `explore_water` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): winding river aerial fields
@@ -388,6 +398,7 @@ id: 875627a9-6bdb-469f-adda-613deed3b596
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Rice fields (câu chính "Many rice fields grow on the plains.").
 prompt.en: Many rice fields grow on the plains.
 prompt.vi: Trên đồng bằng có nhiều ruộng lúa.
 image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
@@ -410,13 +421,14 @@ id: a71e544f-d9ec-4c91-80c6-3da14ae657f1
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Near rivers (câu chính "Plains are often near big rivers.").
 prompt.en: Which land is often beside a big river?
 prompt.vi: Cạnh những con sông lớn thường là vùng đất nào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of rice fields that need lots of water.
-hint.vi: Em nghĩ tới ruộng lúa cần thật nhiều nước nhé.
+hint.en: Look for land with no slope.
+hint.vi: Em tìm chỗ đất không có dốc nhé.
 explanation_correct.en: Yes! Plains are often near big rivers.
 explanation_correct.vi: Đúng rồi! Đồng bằng thường ở gần những con sông lớn.
 explanation_wrong.en: The answer is the plain. It lies near rivers.
@@ -429,7 +441,7 @@ explanation_wrong.vi: Đáp án là đồng bằng. Đồng bằng nằm gần s
 correct: true
 label.en: plain
 label.vi: đồng bằng
-image.brief: Dùng lại hình `explore_plain`. Từ khoá tìm ảnh (EN): Mekong Delta fields aerial
+image.brief: [ảnh] Ảnh thật khác `explore_plain`: ruộng phẳng thành luống kéo dài tới chân trời ("corn rows", CC BY 2.0), không người, không chữ. Từ khoá tìm ảnh (EN): flat crop field rows horizon
 image.alt.en: Fields stretching far away
 image.alt.vi: Ruộng đồng trải dài tít tắp
 
@@ -439,15 +451,16 @@ feedback.en: Mountains are high, steep land.
 feedback.vi: Núi là vùng đất cao, dốc.
 label.en: mountain
 label.vi: ngọn núi
-image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
-image.alt.en: A tall, steep peak
-image.alt.vi: Đỉnh cao, sườn dốc đứng
+image.brief: [ảnh] Ảnh thật khác `tray_mountain`: ba đỉnh núi cao phủ xanh, sườn dốc ("Three Peak Green", PD), không người, không chữ. Từ khoá tìm ảnh (EN): steep green mountain peaks
+image.alt.en: A tall, steep mountain
+image.alt.vi: Ngọn núi cao, sườn dốc đứng
 
 ### q5
 id: b30b7e03-e1ab-4dcf-8cee-08aedeb57237
 format: true_false
 version: 1
 dok: 2
+> dựa trên ô Plain (câu chính "A plain is wide, flat land.") và bài 2 (đồi dốc hơn đồi thoai thoải; ô Hill).
 prompt.en: A plain is steeper than a hill.
 prompt.vi: Đồng bằng dốc hơn quả đồi.
 image.brief: Dùng lại hình `explore_plain`. Từ khoá tìm ảnh (EN): Mekong Delta fields aerial
@@ -470,11 +483,12 @@ format: true_false
 version: 1
 dok: 2
 misconception: plain_is_one_field
+> dựa trên ô Villages and towns (câu chính "Many villages and towns are on plains.") và ô Rice fields.
 prompt.en: A plain is just one big field.
 prompt.vi: Đồng bằng chỉ là một cánh đồng to.
-image.brief: Dùng lại hình `explore_plain`. Từ khoá tìm ảnh (EN): Mekong Delta fields aerial
-image.alt.en: Fields stretching far away
-image.alt.vi: Ruộng đồng trải dài tít tắp
+image.brief: [ảnh] Ảnh thật khác `explore_plain`: đồng cỏ phẳng rộng tới chân trời, trời xanh, không người, không nhà, không chữ ("Ruts and swales with curved prairie horizon", PD). Từ khoá tìm ảnh (EN): flat grassland plain horizon
+image.alt.en: Flat grassland stretching far away
+image.alt.vi: Đồng cỏ phẳng trải dài tít tắp
 answer: false
 hint.en: Think what else you see on plains.
 hint.vi: Em nghĩ xem trên đồng bằng còn có gì nữa nhé.
@@ -482,8 +496,10 @@ explanation_correct.en: A plain has fields, villages and towns.
 explanation_correct.vi: Đồng bằng có ruộng đồng, có làng, có phố.
 explanation_wrong.en: This is false. Plains have villages and towns, too.
 explanation_wrong.vi: Câu này sai. Đồng bằng còn có làng và phố.
-feedback_true.en: Look, houses stand among these fields.
-feedback_true.vi: Nhìn kìa, giữa ruộng còn có nhà cửa.
+feedback_true.en: Look, this plain is wide and green.
+feedback_true.vi: Nhìn kìa, đồng bằng này rộng và xanh.
+> version giữ 1 (SK-163 vòng 3): bỏ phủ định và chữ chưa dạy; cần clip.
+> version giữ 1 (SK-163, đồng bộ ảnh vòng 2 11/12): ảnh q6 đổi sang đồng cỏ phẳng (không còn thấy nhà), nên chỉ đổi lời `feedback_true` cho khớp ảnh (K3); prompt, đáp án, giải thích không đổi. Cần `tts` `feedback_true`.
 > Câu misconception (`plain_is_one_field`), bằng hình, DOK 2: bé hiểu "đồng bằng" là "một cánh đồng" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: đồng bằng rộng, có nhiều thứ, không chỉ một cánh đồng. Hình đồng bằng nhìn từ trên cao (đúng vật được nói tới). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > Lượt sửa 19/11 theo ảnh thật (designer lệch 3: đồng bằng Bali, thấy đường thẳng và hàng dừa, không thấy cụm nhà): `feedback_true` cũ "Look, houses stand among these fields." · "Nhìn kìa, giữa ruộng còn có nhà cửa." → "Look, roads and trees cross these fields." · "Nhìn kìa, giữa ruộng còn có đường và cây.". Rà ảnh tester c7 (phiên chính chốt): ảnh có nhà rõ ở dải trên (designer cắt lấy nửa phải), nên trả lại câu cũ "Look, houses stand among these fields." · "Nhìn kìa, giữa ruộng còn có nhà cửa." (bằng chứng mạnh hơn cho `plain_is_one_field`).
 > [CẦN KIỂM] Quan niệm `plain_is_one_field` (mục Misconceptions ở `_topic.md`).

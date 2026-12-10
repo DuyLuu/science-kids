@@ -19,18 +19,20 @@ vi: Cây to: rễ, thân, cành, lá
 ## Mục tiêu
 en: I can name the parts of a tree.
 vi: Em gọi tên được các bộ phận của cây to.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-051. Mọi dòng `id:` để trống; chạy `ids` sau bài 2 (câu w1 trỏ bài 2).
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E3 (SK-163, content-editor W, 11/12): sửa tại chỗ (tự chấm, câu hỏi trục, dòng `>` cho mọi câu, hint q4). Ticket gốc SK-051 (18/11/2026). Mọi dòng `id:` để trống; chạy `ids` sau bài 2 (câu w1 trỏ bài 2).
 > Sườn: Oak Y1 L2 `structure-of-a-tree` (`docs/oak/identifying-plants-and-their-basic-parts.md`). Bỏ phần in vỏ cây bằng bút sáp và đi xem cây ngoài trời; thay bằng ảnh. Câu "hình cây thiếu rễ, chọn phần thiếu" của sườn không làm được vì app ẩn hình câu hỏi khi mọi lựa chọn có hình (SK-043); thay bằng câu q1 và câu q4 (`_topic.md` mục Lệch).
 > Sửa `trees_not_plants` ở ý chính một, ô Học A tree is a plant và câu q6 (gắn key).
 > Hình chính là cây bàng, không phải cây đa (rễ phụ thòng xuống dễ làm bé nghĩ rễ không ở dưới đất). Không gọi cây chuối là cây to.
 
 ## Ý chính
-1.en: A tree is a plant, too.
+1.en: A tree is a big plant, too.
 1.vi: Cây to cũng là thực vật.
 2.en: Roots hide under the ground.
 2.vi: Rễ cây nằm dưới đất.
 3.en: The trunk holds up the branches and leaves.
 3.vi: Thân cây đỡ cành và lá.
+> K1–K16 (SK-163, 11/12): K1 Đạt (ô đầu cây bàng cả cây); K2 Đạt; K3 Đạt (tên thấy được root, trunk, branch, bark đi cùng hình); K4 Đạt; K5 Đạt (mạch từ cả cây xuống rễ, thân, cành và lá); K6 Đạt (ô nhiều nhất 13 từ); K7 Đạt; K8–K9 Đạt (ý 3 trùng nguyên câu chính ô Trunk nên ghép ô đó, không ghép ô Branches); K10 thêm dòng `>`; K11 Đạt; K12 sửa hint q4 (không nói tên thẻ cuối); K13 Đạt; K14 ≤ 2 (tree, plant đã học; bộ phận cây là tên thấy được); K15 Đạt; K16 Đạt.
+> version giữ 1 (SK-163): chỉ đổi lời (hint q4; vòng 2: ý chính 1 thêm "big" để tên thuật ngữ không mở vị ngữ; `fact` thẻ kapok "bloom" thành "open"); đáp án, lựa chọn, điều được hỏi không đổi.
 > Từ ý xếp nhóm (cây to là thực vật) xuống từng bộ phận, theo thứ tự từ dưới lên: rễ, thân, cành và lá. Ý một đặt trước vì là misconception của bài.
 
 ## Khởi động
@@ -44,6 +46,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/cay-can-gi-de-lon
+> ôn bài cay-quanh-em/cay-can-gi-de-lon, ô No light (câu chính "leaves turn pale", hình giá đỗ trắng)
 prompt.en: Bean sprouts grow green in the dark.
 prompt.vi: Giá đỗ ủ trong tối có màu xanh lá.
 image.brief: Dùng lại hình `explore_dark` ở bài `cay-quanh-em/cay-can-gi-de-lon`. Từ khoá tìm ảnh (EN): bean sprouts
@@ -67,6 +70,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: sinh-vat-song-o-dau/nhung-noi-song-nho-xiu
+> ôn bài sinh-vat-song-o-dau/nhung-noi-song-nho-xiu, ô On a tree trunk (kiến bò trên thân cây)
 prompt.en: Ants can live on a tree trunk.
 prompt.vi: Kiến có thể sống trên thân cây.
 image.brief: Dùng lại hình `explore_trunk` ở bài `sinh-vat-song-o-dau/nhung-noi-song-nho-xiu`. Từ khoá tìm ảnh (EN): ants trail on tree bark
@@ -85,6 +89,7 @@ feedback_false.vi: Thân cây là nơi sống của kiến.
 
 ## Học
 
+> Câu hỏi trục: Cây to có những bộ phận nào, mỗi bộ phận ở đâu? (ô cuối "Branches and leaves" và các ô rễ, thân trả lời)
 > Bốn ô: cây to là thực vật (cây bàng cả cây), rễ, thân cây, cành và lá. Đi từ cả cây tới từng bộ phận, từ dưới lên.
 > Ví dụ ba ô Roots là lời dặn rửa tay sau khi sờ đất (một lần trong chủ đề, SK-051). Ví dụ một ô Branches and leaves là câu duy nhất trong chủ đề về "lá làm thức ăn" (SK-051 cho phép một câu, không giải thích).
 > SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lời dặn rửa tay (SK-051 tiêu chí An toàn bắt buộc) chuyển vào `fact` ô Roots, nói kèm lý do (Quyết định 29; câu an toàn duy nhất của bài). Câu "lá làm thức ăn" chuyển vào `fact` ô Branches and leaves (vẫn là câu duy nhất của chủ đề, không giải thích). Ý câu q2 ("vỏ cây bọc thân", ví dụ một ô Trunk) nay ở `fact` ô Trunk; ý câu q3 ("cành mọc ra từ thân", ví dụ ba ô Trunk) dựa vào câu chính ô Trunk và ảnh thân cây có cành toả ra. Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
@@ -106,6 +111,7 @@ sentence.vi: Cây to cũng là thực vật.
 fact.en: Indian almond branches grow out like steps.
 fact.vi: Cành bàng mọc toả ra như những bậc thang.
 > Đã kiểm SK-111 (NParks Singapore, UF IFAS) Cây bàng (*Terminalia catappa*) có cành mọc ngang thành từng tầng (tán hình tháp, như bậc thang). Nguồn (đã mở 26/11): National Parks Board Singapore, Flora & Fauna Web, "Terminalia catappa", https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181 ("Plant Shape Tiered" · "It is a pagoda-shaped tree"); University of Florida IFAS, Center for Aquatic and Invasive Plants, "Terminalia catappa", https://plant-directory.ifas.ufl.edu/plant-directory/terminalia-catappa/ ("Branches conspicuously whorled and horizontally tiered, spreading to 10 m.").
+> K1, K3: `explore_tree` cho thấy cả cây bàng ở bãi biển với gốc, thân, cành toả ngang; câu chính xếp cây to vào thực vật khi bé đang nhìn một cây thật.
 > Luật 7 (sửa 27/11, SK-070 lô 4, "Designer lô 4"): khung ảnh (cây bàng đứng riêng trên bãi biển Anse de Nogent) thấy cành toả ngang thành một tán rộng, không thấy tầng; câu không trái ảnh. Giữ câu (PM, "Nghiệm thu PM lô 3" mục 3). Nếu PM muốn câu khớp hẳn ảnh: câu thay "Indian almond trees often grow near the sea." (cần nguồn mới). `fact` không nói mệnh đề sửa của câu q6 (`trees_not_plants`, Quyết định 26). Không trùng `fact` thẻ cây gạo (cành trơ lá).
 image.brief: [ảnh] Cả một cây bàng to đứng riêng ở sân trường, công viên hay ven đường, thấy gốc, thân, các cành toả ngang thành tầng và tán lá to; chụp từ xa vừa, trời sáng; không trẻ em nhìn rõ mặt, không biển, không chữ. Không dùng cây đa. Ảnh ngang (khung vuông ô Học, thẻ ba lựa chọn 5:2 câu q5, khung 4:3 câu q6, thẻ từ 2:1). Hình gốc của cả chủ đề (bài 6 câu w2 dùng lại). Từ khoá tìm ảnh (EN): Terminalia catappa tree; Indian almond tree whole; tropical almond tree
 image.alt.en: An Indian almond tree
@@ -294,6 +300,7 @@ id: 3527c27b-54a9-4e48-aacc-4dc28eefc0c5
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Roots (câu chính "Roots hide under the ground.", hình rễ ở gốc cây)
 prompt.en: Which part is under the ground?
 prompt.vi: Bộ phận nào nằm dưới đất?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -340,6 +347,7 @@ id: 466c2b4a-b5f7-418e-b695-35230288e84f
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Trunk (`fact` "Bark is like a tree's skin.", hình thân cây vỏ sần)
 prompt.en: Bark covers a tree trunk.
 prompt.vi: Vỏ cây bọc quanh thân cây.
 image.brief: Dùng lại hình `tray_bark`. Từ khoá tìm ảnh (EN): tree bark close-up
@@ -362,6 +370,7 @@ id: 6896a830-4bc5-4073-a64c-fa5a397e07bc
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Trunk (câu chính "The trunk holds up the branches and leaves.", hình cành toả ra từ thân)
 prompt.en: Branches grow out of the roots.
 prompt.vi: Cành cây mọc ra từ rễ.
 image.brief: Dùng lại hình `mango_card` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): mango tree fruit
@@ -383,14 +392,15 @@ id: d6e1b9a1-e430-4a6c-b4d4-76231bcc5ae0
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô Roots, Trunk, Branches and leaves (rễ dưới đất, thân đỡ cành và lá; thấy ở hình ba ô)
 prompt.en: Start at the ground. Go up the tree.
 prompt.vi: Bắt đầu từ dưới đất. Em xếp dần lên ngọn cây nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_roots, q4_trunk, q4_leaves
-hint.en: Leaves are up high, in the sun.
-hint.vi: Lá ở trên cao, đón nắng.
+hint.en: Think of what grows highest on a tree.
+hint.vi: Em nghĩ xem bộ phận nào mọc cao nhất trên cây nhé.
 explanation_correct.en: Yes! The trunk joins the roots and leaves.
 explanation_correct.vi: Đúng rồi! Thân cây nối rễ với lá.
 explanation_wrong.en: The order is roots, trunk, then leaves.
@@ -401,7 +411,7 @@ explanation_wrong.vi: Thứ tự là rễ, thân, rồi lá.
 #### item q4_trunk
 label.en: trunk
 label.vi: thân cây
-image.brief: Dùng lại hình `explore_tree_trunk`. Từ khoá tìm ảnh (EN): tree trunk bark
+image.brief: [ảnh] Ảnh thật khác `explore_tree_trunk`: thân một cây to vỏ xám sần, chụp gần, kín khung ngang, không người, không chữ (Bark Trunk Acer Rubrum, CC0). Từ khoá tìm ảnh (EN): tree trunk bark
 image.alt.en: A thick tree trunk
 image.alt.vi: Thân cây to
 
@@ -415,7 +425,7 @@ image.alt.vi: Lá xanh trên cành cây
 #### item q4_roots
 label.en: roots
 label.vi: rễ cây
-image.brief: Dùng lại hình `explore_roots`. Từ khoá tìm ảnh (EN): tree roots exposed
+image.brief: [ảnh] Ảnh thật khác `explore_roots`: rễ cây xoài trồi lên mặt đất ở gốc, cắt vừa phần rễ, không người, không chữ (Exposed mango tree roots, CC BY 2.0). Từ khoá tìm ảnh (EN): tree roots exposed
 image.alt.en: Big roots at the bottom of a tree
 image.alt.vi: Rễ to ở gốc cây
 
@@ -424,6 +434,7 @@ id: fa7d2681-2aa8-41cc-b6ba-31911c5d9097
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Branches and leaves (câu chính "Branches hold leaves, flowers and fruit.", hình chùm xoài trên cành)
 prompt.en: Oranges grow on a tree. Which part holds them?
 prompt.vi: Quả cam mọc trên cây. Bộ phận nào giữ quả cam?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -474,6 +485,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: trees_not_plants
+> dựa trên ô A tree is a plant (câu chính "A tree is a plant, too.", hình cây bàng)
 prompt.en: Trees and plants are two different things.
 prompt.vi: Cây to và thực vật là hai thứ khác nhau.
 image.brief: Dùng lại hình `explore_tree`. Từ khoá tìm ảnh (EN): Terminalia catappa tree
@@ -549,7 +561,7 @@ name.en: Kapok tree
 name.vi: Cây gạo
 tag.en: A tall tree by the village
 tag.vi: Cây cao đầu làng
-fact.en: Its red flowers bloom on bare branches.
+fact.en: Its red flowers open on bare branches.
 fact.vi: Hoa gạo đỏ nở trên cành trơ lá.
 image.brief: [ảnh] Một cây gạo cao đang nở hoa đỏ rực trên các cành trụi lá, nền trời xanh, chụp từ xa vừa thấy thân và cả tán; không người nhìn rõ mặt, không chữ. Loài phải là *Bombax ceiba* (không lẫn cây vông, cây phượng). Ảnh vuông được. Từ khoá tìm ảnh (EN): Bombax ceiba tree flowers; red silk cotton tree bloom
 image.alt.en: Red flowers on a bare tree

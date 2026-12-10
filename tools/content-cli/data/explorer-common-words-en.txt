@@ -30,3 +30,9 @@ bitter
 prickly
 clothes
 tummy
+# SK-163 (D0, 11/12/2026): times of day and a place a 5-7 year old knows
+noon
+sunset
+sunrise
+countryside
+steep

@@ -86,8 +86,9 @@
       }
     },
     "w3": {
-      "same_as": "w3",
-      "lesson": "noi-song-tren-trai-dat/moi-con-vat-mot-noi-song"
+      "same_as": "learn.explore.explore_summer",
+      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he",
+      "note": "Designer (agent) 11/12, SK-163: câu w3 nay hỏi hoa phượng (Flame trees have red flowers in summer), trỏ hình hoa phượng đỏ explore_summer ở bài Mùa xuân và mùa hè (Public domain); trước trỏ w3 của noi-song-tren-trai-dat/moi-con-vat-mot-noi-song (hoa sen)."
     },
     "learn.explore.explore_petals": {
       "same_as": "tray.tray_lotus",
@@ -239,18 +240,18 @@
     },
     "q4.q4_sunflower": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sunflower_head_2026_G1.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Sunflower_head_2026_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sunflower head 2026 G1",
-      "author": "George Chernilevsky",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_3 của learn.explore.explore_sunflower.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Closeup_of_field_sunflower.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Closeup_of_field_sunflower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Closeup of field sunflower",
+      "author": "John Seb Barber",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Designer 11/12, SK-163 vòng 2: ảnh hướng dương thứ hai để q4 không trùng q1/q2 (twice_in_run); đầu hướng dương nở, cánh vàng, nền trời xanh.",
       "crop": {
-        "left": 0.167,
-        "top": 0.3,
-        "width": 0.667,
-        "height": 0.4
+        "left": 0.0,
+        "top": 0.229,
+        "width": 1.0,
+        "height": 0.441
       }
     },
     "q5": {
@@ -317,7 +318,7 @@
         "height": 0.751
       }
     },
-    "vocab.bloom": {
+    "vocab.sunflower": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Sunflower_head_2026_G1.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Sunflower_head_2026_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -325,7 +326,7 @@
       "author": "George Chernilevsky",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung vocab của learn.explore.explore_sunflower.",
+      "note": "Designer (agent) 18/11, SK-051: bản cắt khung vocab của learn.explore.explore_sunflower. · 11/12, SK-163: khoá đổi từ vocab.bloom sang vocab.sunflower (từ vựng bloom bỏ, thay bằng sunflower); ảnh là bông hướng dương, giữ nguyên.",
       "crop": {
         "left": 0.167,
         "top": 0.25,

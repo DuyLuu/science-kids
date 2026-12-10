@@ -63,25 +63,25 @@ statement.en: River water just stays in one place.
 statement.vi: Nước sông chỉ nằm yên một chỗ.
 correction.en: River water keeps flowing along.
 correction.vi: Nước sông luôn chảy đi.
-note: Dạy ở bài 4: ý chính một, ô Học River (ví dụ "leaves float down the river"), câu q6 gắn key ("River water just stays in one place.", Sai, hình sông có gợn sóng `explore_river`). Bài 5 w1 ôn lại ("Which one has flowing water?"). Chỉ dạy "nước sông chảy, nước hồ đứng yên" ở mức thấy; nước chảy từ đâu tới đâu để Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* (SK-058 khuyến nghị 2; SK-061 bỏ *Nước quanh em* khỏi Explorer; số #10 theo lộ trình 22/11, SK-063 mục D). Nháp AI 19/11/2026.
+note: Dạy ở bài 4: ý chính một, ô Học River (câu chính "A river is long. Its water flows."; SK-163: hint q6 "Look at the ripples on the water."), câu q6 gắn key ("River water just stays in one place.", Sai, hình sông có gợn sóng `explore_river`). Bài 5 w1 ôn lại ("Which one has flowing water?"). Chỉ dạy "nước sông chảy, nước hồ đứng yên" ở mức thấy; nước chảy từ đâu tới đâu để Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* (SK-058 khuyến nghị 2; SK-061 bỏ *Nước quanh em* khỏi Explorer; số #10 theo lộ trình 22/11, SK-063 mục D). Nháp AI 19/11/2026.
 > [CẦN KIỂM] Nguồn quan niệm: trẻ nhìn mặt sông rộng, nước chảy chậm, dễ nghĩ sông là "cái hồ dài". Sự thật cần người chuyên môn xem: nước sông chảy về phía hạ lưu; vùng có thuỷ triều (sông Hồng gần biển, sông Mê Kông ở đồng bằng) nước có lúc chảy chậm hay chảy ngược theo con nước; mùa khô có suối cạn. Câu "keeps flowing along" đúng ở mức trẻ năm tới bảy tuổi? SK-111 giữ cờ: dòng quan niệm, không có trang dẫn; cần người chuyên môn.
 
 ### islands_float
 id: 426a4d4d-54f1-40b2-802a-ec82326f2149
 statement.en: An island floats on the sea.
 statement.vi: Hòn đảo trôi nổi trên mặt biển.
-correction.en: An island stands on the sea floor.
-correction.vi: Hòn đảo đứng vững trên đáy biển.
-note: Dạy ở bài 5: ý chính hai, ô Học Island (ví dụ "islands stay in one place"), câu q6 gắn key ("An island floats on the sea.", Sai, hình hòn đảo `explore_island`). Chữ VI dùng "trôi nổi" cho rõ nghĩa trôi, vì "đảo nổi lên giữa biển" là cách nói thường ngày đúng nghĩa (nhô lên). Không dùng phương án sea_has_no_bottom. Nháp AI 19/11/2026.
+correction.en: An island stays in one place.
+correction.vi: Hòn đảo ở yên một chỗ.
+note: Dạy ở bài 5: ý chính hai, ô Học Island (SK-163: `fact` "An island stays in one place."; trước là ví dụ ba, app không đọc), câu q6 gắn key ("An island floats on the sea.", Sai, hình hòn đảo `explore_island`). Chữ VI dùng "trôi nổi" cho rõ nghĩa trôi, vì "đảo nổi lên giữa biển" là cách nói thường ngày đúng nghĩa (nhô lên). Không dùng phương án sea_has_no_bottom. Nháp AI 19/11/2026.
 > [CẦN KIỂM] Nguồn quan niệm: "đảo nổi trên mặt nước như cái bè" có trong các danh sách quan niệm sai địa lý của trẻ tiểu học (nguồn cụ thể chưa tra). Sự thật: đảo là phần đất nhô lên, chân đảo liền với đáy biển. Đảo nổi thật (đảo cỏ, bè thực vật) có nhưng hiếm, bài không nói. SK-111 giữ cờ: dòng quan niệm, nguồn cụ thể chưa tra.
 
 ### caves_are_small
 id: 650dd4a4-39da-4ca5-b93f-e23aa8b89eeb
 statement.en: Every cave is small, like a hole.
 statement.vi: Hang nào cũng nhỏ, như một cái lỗ.
-correction.en: Some caves are huge, bigger than houses.
-correction.vi: Có hang rất rộng, to hơn cả ngôi nhà.
-note: Dạy ở bài 6: ý chính ba, ô Học Huge caves (ví dụ "boats can go into some caves"), câu q6 gắn key ("Every cave is small, like a hole.", Sai, hình cửa hang `explore_cave`). Không dùng phương án caves_are_dug_by_people (dạy được bằng câu q5 đường hầm, nhưng chạm "hang hình thành thế nào", ngoài phạm vi). Nháp AI 19/11/2026.
+correction.en: Some caves are huge, like a big hall.
+correction.vi: Có hang rất rộng, như một căn phòng lớn.
+note: Dạy ở bài 6: ý chính ba, ô Học Huge caves (câu chính "Some caves are huge, like a big hall."; SK-163: hint q6 "Think of a big hall inside rock.", không còn dựa vào ví dụ "boats can go into some caves"), câu q6 gắn key ("Every cave is small, like a hole.", Sai, hình cửa hang `explore_cave`). Không dùng phương án caves_are_dug_by_people (dạy được bằng câu q5 đường hầm, nhưng chạm "hang hình thành thế nào", ngoài phạm vi). Nháp AI 19/11/2026.
 > [CẦN KIỂM] Nguồn quan niệm: tranh, phim hoạt hình vẽ hang là lỗ nhỏ trong vách đá, hang thú. Sự thật: Việt Nam có nhiều hang rất rộng (Phong Nha có sông ngầm, thuyền chở khách vào được; Sơn Đoòng có lòng hang rộng hàng trăm mét). SK-111 giữ cờ: dòng quan niệm và số liệu, không có trang dẫn.
 
 ## Lộ trình
@@ -141,7 +141,8 @@ capstone: true
 
 ## Ghi chú
 
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-058. Lượt này viết `_topic.md` và sáu bài; thêm một dòng ranh giới ở `content/explorer/noi-song-tren-trai-dat/_topic.md`.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026, ticket SK-058; rà lại theo rubric K1–K16 ngưỡng Explorer ở lô SK-163 (11/12/2026, vòng 1, Y): ý chính bài 3, 5, 6 viết lại (tên đứng sau phần tả, K8); thẻ `landforms` còn ba thẻ ở Việt Nam trên sáu (G5); bỏ "tunnel" và "peak" khỏi chữ bé nghe; `stalactite`, `fansipan` là tên thấy được, `steep` chữ thường (pm 11/12).
+> **K14 `nui-song-va-bien` (SK-163):** cả sáu bài ≤ 2 thuật ngữ khái niệm (cave, bay, plain; còn lại chữ thường hoặc tên thấy được). **Quy ước:** ví dụ chỉ nằm ở `examples` khi ô có `fact` không làm cơ sở câu hỏi hay gợi ý (app không đọc).
 > `id` của chủ đề và sáu bài đã có sẵn (danh mục `content/syllabus.json`). Mọi dòng `id:` khác để trống. Thứ tự chạy `ids`: file này trước, rồi bài 1 tới bài 6 đúng thứ tự. Khởi động bài sau trỏ bài trước của chủ đề này (đã có id từ frontmatter); các câu ôn chủ đề khác trỏ sang *Những nơi sống trên Trái Đất*, *Thời tiết và các mùa*, *Lớn lên*, đều đã có id.
 > Trong mục Ghi chú, số bài viết bằng chữ số cho dễ tra (máy không đọc mục này). Mọi chữ trẻ đọc hay nghe vẫn viết số bằng chữ.
 
@@ -162,7 +163,7 @@ capstone: true
   - A = 1: núi, đồi, sông, hồ, bãi biển, hang là cảnh bé thấy bằng mắt (tận nơi hoặc qua ảnh). Nhìn từ trên cao ở bài 1 là một bước khó hơn nhưng vẫn bằng ảnh, nên không lên 2.
   - B = 1: chỉ cần trải nghiệm đời sống (đi chơi biển, qua sông, thấy ruộng). *Những nơi sống trên Trái Đất*, *Thời tiết và các mùa* có ích nhưng bài không dựa vào.
   - C = 1: sáu quan niệm sai đều sửa được bằng ảnh, không có quan niệm "cứng đầu" theo rubric.
-  - D = 2: mỗi bài hai, ba từ mới dễ đọc (mountain, hill, plain, river, lake, beach, island, bay, cave); "steep", "peak", "torch" là từ `extra`.
+  - D = 2: mỗi bài hai, ba từ mới dễ đọc (mountain, hill, plain, river, lake, beach, island, bay, cave); "steep" là chữ thường, "stalactite" là từ `extra` (SK-163: bỏ "peak", "torch" khỏi chữ bé nghe).
   - E = 1: quan sát, gọi tên, phân loại đơn giản; có ba câu xếp thứ tự (cao tới thấp, nhỏ tới lớn, núi xuống biển) nhưng không đo, không thí nghiệm. Nếu chấm E = 2 thì bảy điểm, vẫn Mức 1.
 
 ### Tổng quan sáu bài
@@ -170,11 +171,11 @@ capstone: true
 | Bài · file | `stage` | Ý chính (EN · VI) | Key q6 · format · đáp án | Từ `core` · `extra` | Thẻ thưởng |
 | --- | --- | --- | --- | --- | --- |
 | 1 · `01-dat-lien-va-bien.md` | `opener` | From up high, we see land and sea. · Nhìn từ trên cao, mình thấy đất liền và biển. / Some land is high. Some land is flat. · Có chỗ đất cao, có chỗ đất bằng phẳng. / Rivers and lakes are water on land. · Sông và hồ là nước nằm trên đất liền. | `land_all_flat` · TF · Sai | land, sea · flat, high | `cape_card` Mũi đất |
-| 2 · `02-nui-va-doi.md` | `core` | Mountains are very high and steep. · Núi rất cao và dốc. / Hills are lower and rounder than mountains. · Đồi thấp hơn và tròn hơn núi. / High on a mountain, the air is cool. · Lên cao trên núi, không khí mát. | `mountain_top_warmer` · TF · Sai | mountain, hill · steep, peak | `fansipan_card` Núi Phan Xi Păng |
-| 3 · `03-dong-bang-va-ruong-lua.md` | `core` | A plain is wide, flat land. · Đồng bằng là vùng đất rộng và bằng phẳng. / Plains are often near big rivers. · Đồng bằng thường ở gần những con sông lớn. / Farms, villages and towns are on plains. · Trên đồng bằng có ruộng đồng, làng xóm và phố xá. (SK-075; cũ: "Rice fields, villages and towns are on plains.") | `plain_is_one_field` · TF · Sai | plain, rice_field · village, wide | `mekong_delta_card` Đồng bằng sông Cửu Long |
-| 4 · `04-song-va-ho.md` | `core` | A river is long. Its water flows. · Sông dài. Nước sông chảy đi. / A lake has land all around. Its water is still. · Hồ có đất bao quanh. Nước hồ đứng yên. / People live, travel and fish by rivers. · Người ta sống, đi lại và đánh cá bên sông. | `river_water_still` · TF · Sai | river, lake · flow, boat | `ba_be_card` Hồ Ba Bể |
-| 5 · `05-bai-bien-dao-va-vinh.md` | `core` | Beaches can be sandy or rocky. · Bãi biển có bãi cát, có bãi đá. / An island has water all around it. · Đảo có nước bao quanh. / A bay is sea curving into the land. · Vịnh là chỗ biển lượn vào đất liền. | `islands_float` · TF · Sai | beach, island, bay · sand, wave | `ha_long_bay_card` Vịnh Hạ Long (rare) |
-| 6 · `06-hang-dong.md` | `review` | A cave is a big space inside rock. · Hang là khoảng trống lớn trong núi đá. / Caves are dark and cool inside. · Trong hang tối và mát. / Some caves are huge, like a big hall. · Có hang rất rộng, như một căn phòng lớn. | `caves_are_small` · TF · Sai | cave, rock · dark, stalactite, torch | `son_doong_card` Hang Sơn Đoòng (rare) |
+| 2 · `02-nui-va-doi.md` | `core` | Mountains are very high and steep. · Núi rất cao và dốc. / Hills are lower and rounder than mountains. · Đồi thấp hơn và tròn hơn núi. / High on a mountain, the air is cool. · Lên cao trên núi, không khí mát. | `mountain_top_warmer` · TF · Sai | mountain, hill · steep, cool (SK-163: bỏ `peak`) | `fansipan_card` Núi Phan Xi Păng |
+| 3 · `03-dong-bang-va-ruong-lua.md` | `core` | Wide, flat land is a plain. · Đất rộng và bằng phẳng gọi là đồng bằng. / Plains are often near big rivers. · Đồng bằng thường ở gần những con sông lớn. / Farms, villages and towns are on plains. · Trên đồng bằng có ruộng đồng, làng xóm và phố xá. (SK-075; cũ: "Rice fields, villages and towns are on plains.") | `plain_is_one_field` · TF · Sai | plain, rice_field · village, wide | `mekong_delta_card` Đồng bằng sông Cửu Long |
+| 4 · `04-song-va-ho.md` | `core` | A river is long. Its water flows. · Sông dài. Nước sông chảy đi. / A lake has land all around. Its water is still. · Hồ có đất bao quanh. Nước hồ đứng yên. / People live, travel and fish by rivers. · Người ta sống, đi lại và đánh cá bên sông. | `river_water_still` · TF · Sai | river, lake · flow, boat | `mountain_lake_card` Hồ trên núi (SK-163 G5: trước là `ba_be_card` Hồ Ba Bể) |
+| 5 · `05-bai-bien-dao-va-vinh.md` | `core` | Beaches can be sandy or rocky. · Bãi biển có bãi cát, có bãi đá. / An island has water all around it. · Đảo có nước bao quanh. / Sea curving into land is a bay. · Biển lượn vào đất liền gọi là vịnh. | `islands_float` · TF · Sai | beach, island, bay · sand, wave | `rock_islands_card` Những đảo đá (rare; SK-163 G5: trước là `ha_long_bay_card` Vịnh Hạ Long) |
+| 6 · `06-hang-dong.md` | `review` | A big space inside rock is a cave. · Khoảng trống lớn trong núi đá gọi là hang. / Caves are dark and cool inside. · Trong hang tối và mát. / Some caves are huge, like a big hall. · Có hang rất rộng, như một căn phòng lớn. | `caves_are_small` · TF · Sai | cave, rock · dark, stalactite (SK-163: bỏ `torch`) | `son_doong_card` Hang Sơn Đoòng (rare) |
 
 - Tên bài EN · VI khớp `content/syllabus.json` từng chữ: Land and sea · Đất liền và biển (`dat-lien-va-bien`); Mountains and hills · Núi và đồi (`nui-va-doi`); Plains · Đồng bằng (`dong-bang-va-ruong-lua`; SK-075 27/11 đổi tên từ "Plains and rice fields" · "Đồng bằng và ruộng lúa" theo G2, G5, slug giữ; phiên chính sửa `content/syllabus.json`); Rivers and lakes · Sông và hồ (`song-va-ho`); Beaches, islands and bays · Bãi biển, đảo và vịnh (`bai-bien-dao-va-vinh`); Caves · Hang động (`hang-dong`). Slug bài do content-editor đặt.
 - Mục tiêu "I can…" tối đa tám từ: bài 1 "I can spot land and water from above."; bài 2 "I can tell mountains and hills apart."; bài 3 "I can tell what a plain looks like."; bài 4 "I can tell rivers and lakes apart."; bài 5 "I can name beaches, islands and bays."; bài 6 "I can say what a cave is like."
@@ -219,7 +220,7 @@ capstone: true
 | đất liền · biển | land · sea | đất liền (khi đặt cạnh biển); đất · biển | Từ `core` bài 1. Không "Earth", "Trái Đất" trong chữ bé nghe (để Discoverer #7 *Hệ Mặt Trời*). Không "ocean" (đã là từ `core` của #4 bài 5) |
 | đất cao · đất bằng | high land · flat land | đất cao · đất bằng; bằng phẳng | Nhãn ô Học bài 1 và nhãn nhóm Chơi bài 1, 6 (nhóm bắt buộc) dùng đúng chữ này. Nhóm bẫy bài 3 gọi "Not on a plain" · "Không ở đồng bằng" (tester n10) |
 | núi · đồi | mountain · hill | núi; ngọn núi · đồi; quả đồi | "Núi cao, dốc; đồi thấp, tròn" |
-| đỉnh · dốc | peak; top · steep | đỉnh; đỉnh núi · dốc; dốc đứng | "peak", "steep" là từ `extra` bài 2 |
+| đỉnh · dốc | top · steep | đỉnh; đỉnh núi · dốc; dốc đứng | **SK-163:** bỏ "peak" khỏi chữ bé nghe (dùng "mountain", "mountain top"); "steep" là chữ thường bài 2 |
 | đồng bằng | plain | đồng bằng | **Không** "cánh đồng" để chỉ đồng bằng; "cánh đồng", "ruộng đồng" là những thửa ruộng trên đồng bằng |
 | ruộng lúa · lúa non | rice field · young rice | ruộng lúa · lúa non | Không "ruộng bậc thang" trong chữ bé nghe (SK-058 khuyến nghị 8) |
 | làng · phố | village · town | làng; làng xóm · phố; phố xá | Không giả định bé ở quê hay ở phố |
@@ -232,12 +233,12 @@ capstone: true
 | mũi đất | cape | mũi đất | Chỉ ở thẻ bài 1 |
 | hang · cửa hang · trần hang | cave · cave mouth · cave roof | hang; hang động · cửa hang · trần hang | Bài 6 nói "hang", tên bài "Hang động" |
 | nhũ đá | stalactite (stalactites) | nhũ đá | Từ thật, `extra` bài 6 (quyết định 4, tester C3; như "chrysalis" ở *Lớn lên*). Lời tả cho trẻ: "like long stone drips from the roof" · "như những giọt đá dài rủ từ trần hang". **Không** "rock icicles", "icicle" (thuật ngữ tự đặt; cột băng lạ với trẻ Việt Nam). Không "thạch nhũ" |
-| đường hầm | tunnel | đường hầm | Chỉ là món bẫy bài 6, câu q5 |
-| đèn pin | torch | đèn pin | Chính tả Anh ("torch", không "flashlight"), như "autumn" của #5 |
+| ~~đường hầm~~ | ~~tunnel~~ | | **Bỏ khỏi #9 (SK-163, pm 11/12):** lựa chọn sai `q5_tunnel` của bài 6 thay bằng `q5_cliff` (vách đá đặc, "rock wall" · "vách đá"); không "tunnel" trong chữ bé nghe |
+| ~~đèn pin~~ | ~~torch~~ | | **Bỏ khỏi #9 (SK-163, vòng 2):** không còn trong chữ bé nghe; khối từ vựng `torch` bỏ |
 | người lớn | a grown-up | người lớn | Câu an toàn bài 4, 5, 6 |
 
 - **Tên nơi** (chi tiết ở mục Pháp lý và tên nơi): EN không dấu "Fansipan", "Mekong", "Ba Be Lake", "Ha Long Bay", "Phong Nha", "Son Doong", "Cat Ba", "Phu Quoc", "Ly Son", "Hoan Kiem Lake", "Red River", "Hanoi"; VI "Phan Xi Păng", "sông Mê Kông", "hồ Ba Bể", "vịnh Hạ Long", "động Phong Nha", "hang Sơn Đoòng", "Cát Bà", "Phú Quốc", "Lý Sơn", "Hồ Gươm", "sông Hồng", "Hà Nội". "Đồng bằng sông Cửu Long" chỉ ở thẻ bài 3.
-- **Đọc bằng máy:** nghe thử EN "Fansipan", "Mekong", "Ba Be", "Ha Long", "Phong Nha", "Son Doong", "Cat Ba, Phu Quoc, Ly Son", "Hoan Kiem", "Mekong Delta", "stalactites", "steep", "torch"; VI "Phan Xi Păng", "Sơn Đoòng", "Lý Sơn", "nhũ đá", "dốc đứng", "thoai thoải".
+- **Đọc bằng máy:** nghe thử EN "Fansipan", "Mekong", "Ba Be", "Ha Long", "Phong Nha", "Son Doong", "Cat Ba, Phu Quoc, Ly Son", "Hoan Kiem", "Mekong Delta", "stalactites", "steep"; VI "Phan Xi Păng", "Sơn Đoòng", "Lý Sơn", "nhũ đá", "dốc đứng", "thoai thoải".
 - **Chuỗi `.en` không có dấu tiếng Việt.** VI không ký hiệu, không chữ số, không viết tắt.
 
 ### Quy ước hình cả chủ đề (TEMPLATE mục A "Hình", SK-033, SK-043, SK-058 khuyến nghị 1, 5, 6, 7)
@@ -308,8 +309,8 @@ Key `landforms`, tên "Landform cards" · "Thẻ núi sông" (phiên chính ch�
 | 1 | `cape_card` Cape · Mũi đất | common | Land poking into the sea · Đất chìa ra biển | A cape has sea on three sides. · Mũi đất có biển ở ba phía. | ảnh mới, mũi đất nhìn từ trên cao | Định nghĩa "mũi đất" |
 | 2 | `fansipan_card` Fansipan · Núi Phan Xi Păng | common | High in the clouds · Cao tít trong mây | Sometimes, snow falls on its top. · Có năm, tuyết rơi trên đỉnh núi. | `explore_fansipan` | Tuyết rơi trên đỉnh Phan Xi Păng (một số năm) |
 | 3 | `mekong_delta_card` Mekong Delta · Đồng bằng sông Cửu Long | common | Rivers everywhere · Sông ngòi chằng chịt | Here, many people travel by boat. · Ở đây, nhiều người đi lại bằng thuyền. | ảnh mới, kênh rạch có xuồng | Đi lại bằng thuyền, xuồng |
-| 4 | `ba_be_card` Ba Be Lake · Hồ Ba Bể | common | A lake among mountains · Hồ giữa núi rừng | Ba Be is three lakes joined together. · Hồ Ba Bể gồm ba hồ nối liền nhau. | `tray_ba_be` | Ba hồ Pé Lầm, Pé Lù, Pé Lèng |
-| 5 | `ha_long_bay_card` Ha Long Bay · Vịnh Hạ Long | rare | Rocky islands in the sea · Đảo đá giữa biển | Ha Long Bay has over a thousand islands. · Vịnh Hạ Long có hơn một nghìn hòn đảo. | `tray_rock_islands` | Số đảo (Discoverer cũng viết "hơn một nghìn") |
+| 4 | `mountain_lake_card` Mountain lake · Hồ trên núi (SK-163 G5: trước là `ba_be_card`) | common | A lake among mountains · Hồ giữa núi rừng | Some lakes lie high among mountains. · Có hồ nằm trên cao, giữa núi rừng. | `tray_ba_be` | Hồ giữa núi (chữ không nêu tên nơi) |
+| 5 | `rock_islands_card` Rocky islands · Những đảo đá (SK-163 G5, K16: trước là `ha_long_bay_card`) | rare | Rocky islands in the sea · Đảo đá giữa biển | Some rocky islands rise straight from the sea. · Có những hòn đảo đá mọc thẳng từ mặt biển lên. | `tray_rock_islands` | Đảo đá dốc đứng mọc thẳng từ biển ([CẦN KIỂM]) |
 | 6 | `son_doong_card` Son Doong Cave · Hang Sơn Đoòng | rare | A forest inside a cave · Có cả rừng trong hang | Son Doong has a jungle inside it. · Trong hang Sơn Đoòng có cả một khu rừng. | ảnh mới, đúng hang | Rừng trong hố sụt của hang |
 
 - Không trùng thẻ đã có (grep `^### \w+_card` trong `content/explorer/` 19/11; Discoverer có `ha_long` ở bộ `earth`, khác key, khác nhóm tuổi). Không làm thẻ dơi (đã có `bat_card` ở #1), thẻ sen (`lotus_card` ở #2).
@@ -412,11 +413,11 @@ Key `landforms`, tên "Landform cards" · "Thẻ núi sông" (phiên chính ch�
 | Bài | `core` (vào `word_list`) | `extra` | Hình từ |
 | --- | --- | --- | --- |
 | 1 | `land` land · đất liền; `sea` sea · biển | `flat` flat · bằng phẳng; `high` high · cao | `explore_high`; `tray_sea`; `explore_flat`; `tray_mountain` |
-| 2 | `mountain` mountain · núi; `hill` hill · đồi | `steep` steep · dốc; `peak` peak · đỉnh núi | `tray_mountain` (bài 1); ảnh đồi cỏ xanh thoai thoải (giỏ "Hill" cũ; từ SK-114 F2 là hình gốc của từ `hill`, không còn `tray_grass_hills`); `tray_mountain` (bài 1); `tray_mountain` (bài 1, từ lượt 2) |
+| 2 | `mountain` mountain · núi; `hill` hill · đồi | `steep` steep · dốc; `cool` cool · mát (SK-163: thay `peak`) | `tray_mountain` (bài 1); ảnh đồi cỏ xanh thoai thoải (giỏ "Hill" cũ; từ SK-114 F2 là hình gốc của từ `hill`, không còn `tray_grass_hills`); `tray_mountain` (bài 1); `tray_mountain` (bài 1, từ lượt 2) |
 | 3 | `plain` plain · đồng bằng; `rice_field` rice field · ruộng lúa | `village` village · làng; `wide` wide · rộng | `explore_plain`; `q2_rice` (Discoverer *Khủng long* bài 1); `explore_village`; `explore_plain` |
 | 4 | `river` river · sông; `lake` lake · hồ | `flow` flow · chảy; `boat` boat · thuyền | `explore_river`; `explore_lake`; `explore_water` (bài 1); `explore_by_river` |
 | 5 | `beach` beach · bãi biển; `island` island · hòn đảo; `bay` bay · vịnh | `sand` sand · cát; `wave` wave · sóng | `explore_sandy`; `explore_island`; `explore_bay`; `explore_sandy`; ảnh riêng sóng xô vào đá (từ 19/11) |
-| 6 | `cave` cave · hang; `rock` rock · đá | `dark` dark · tối; `stalactite` stalactite · nhũ đá (thêm 19/11); `torch` torch · đèn pin | `explore_cave`; `explore_rock_icicles`; `explore_dark`; `explore_rock_icicles`; ảnh mới đèn pin |
+| 6 | `cave` cave · hang; `rock` rock · đá | `dark` dark · tối; `stalactite` stalactite · nhũ đá (thêm 19/11); SK-163: bỏ `torch` | `explore_cave`; `explore_rock_icicles`; `explore_dark`; `explore_rock_icicles` |
 
 - Không từ nào trùng giữa sáu bài hay với từ vựng Explorer đã có (grep `^### <key>$` cả `content/explorer/` 19/11: 0 kết quả). "pond", "field", "ocean", "water", "dry", "wet" đã là từ ở chủ đề khác nên không làm lại.
 
@@ -430,12 +431,12 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | --- | --- | --- | --- | --- |
 | `explore_above` · 1 | **hình vẽ giấy cắt:** toàn cảnh nhìn chếch từ trên cao: núi, đồi, đồng bằng có sông, bãi cát, biển, một hòn đảo nhỏ | — (hình vẽ) | Land and sea seen from up high · Đất liền và biển nhìn từ trên cao | 1 (Học, q6); 2 (w1) |
 | `explore_water` · 1 | dải sông uốn qua ruộng lúa, chụp từ trên cao; không thấy biển (ảnh thật: sông Tràng An, lúa sắp chín, thuyền khách nhỏ) | winding river aerial fields | Water winding through rice fields · Dải nước uốn lượn qua ruộng lúa | 1 (Học); 3 (Học, q2); 4 (tray, q5, từ `flow`). Lượt 4: không còn ở kệ bài 1, 3 (ảnh có ruộng, núi, nước đôi) |
-| `tray_mountain` · 1 | một đỉnh núi cao, sườn dốc, có mây | steep mountain peak clouds | A tall, steep peak · Đỉnh cao, sườn dốc đứng | 1 (tray, q1, từ `high`); 2 (Học, tray, q1, q4, q6, từ `mountain`, `steep`); 3 (tray, q1, q4, w1); 6 (tray, q3, q4) |
+| `tray_mountain` · 1 | một đỉnh núi cao, sườn dốc, có mây | steep mountain peak clouds | A tall, steep mountain · Ngọn núi cao, sườn dốc đứng (SK-163: bỏ "peak" khỏi alt) | 1 (tray, q1, từ `high`); 2 (Học, tray, q1, q4, q6, từ `mountain`, `steep`); 3 (tray, q1, q4, w1); 6 (tray, q3, q4) |
 | `tray_hill` · 1 | một quả đồi thấp, đỉnh tròn, phủ cỏ hay chè (ảnh SK-111 C, 01/12: nhiều quả đồi cỏ tròn nối nhau, sương mỏng, Commons CC BY 2.0; thay đồi chè lệch tên tác giả) | round green hill | A low, round, green slope · Sườn đất thấp, tròn, xanh mướt | 1 (tray, q3); 2 (Học, tray, q1, q2, q4); 3 (w1); 6 (tray, q1, w3). Lượt 4: kệ bài 3 dùng ảnh đồi cỏ xanh của bài 2 thay ảnh này (từ SK-114 vòng 2 trỏ từ `hill` bài 2, không trỏ `tray_grass_hills`) |
 | `tray_sea` · 1 | biển rộng tới chân trời, không thấy đất (ảnh lượt 2: biển khơi Avşa, CC0; không còn chép mục Discoverer) | open sea horizon | Wide blue water to the sky · Nước xanh mênh mông tới chân trời | 1 (tray, q1, từ `sea`); 3 (q1); 4 (tray, q1, q4); 6 (tray) |
 | `q3_building` · 1 (trước `tray_building`, SK-071 bước 2) | toà nhà cao tầng, không chữ | tall building blue sky | A tall building · Toà nhà cao tầng | 1 (q3, q5). Trước 29/11: 1 (tray, q3, q5); 2 (tray) |
 | `q3_pool` · 4 (trước `tray_pool` bài 1, SK-071 bước 2) | bể bơi ngoài trời vắng người | empty outdoor swimming pool | An empty swimming pool · Bể bơi vắng người | 4 (q3). Trước 29/11: 1 (tray); 4 (tray, q3); 6 (tray) |
-| `explore_fansipan` · 2 | dãy Phan Xi Păng mờ sương (ảnh đúng nơi, CC0) | Fansipan peak | Fansipan, tall and misty · Phan Xi Păng cao vút, mờ sương | 2 (Học, tray, q3, thẻ) |
+| `explore_fansipan` · 2 | dãy Phan Xi Păng mờ sương (ảnh đúng nơi, CC0) | Fansipan peak | Fansipan, tall, with clouds · Phan Xi Păng cao vút, có mây (SK-163: bỏ "misty") | 2 (Học, tray, q3, thẻ) |
 | `explore_cool` · 2 | biển mây dưới các đỉnh núi (ảnh SK-111 C, 01/12: các đỉnh núi tối nhô khỏi biển mây trắng, Commons CC BY 2.0, không phải Việt Nam) | sea of clouds mountains | Clouds below the mountain tops · Mây trắng dưới các đỉnh núi | 2 (Học, q5); 6 (w2) |
 | `explore_plain` · 3 | đồng bằng nhìn từ trên cao: nhiều thửa ruộng, phẳng tới chân trời (ảnh thật ở Bali, có đường thẳng, hàng dừa, không thấy nhà) | Mekong Delta fields aerial | Fields stretching far away · Ruộng đồng trải dài tít tắp | 3 (Học, q1, q4, q5, q6, từ `plain`, `wide`; không vào kệ từ 19/11); 4 (w1); 6 (q4, w3) |
 | `explore_village` · 3 | làng giữa ruộng lúa: nhà giữa luỹ tre, cây xanh, ruộng phía trước (ảnh lượt 2: Quảng Ngãi, CC0) | Vietnamese village rice fields | Houses among trees and fields · Nhà cửa giữa cây xanh và ruộng | 3 (Học, tray, từ `village`) |
@@ -499,7 +500,7 @@ Mọi ý chưa chắc có dòng `> [CẦN KIỂM]` ngay dưới trường trong 
 > [CẦN KIỂM] Nhiều hang ở Việt Nam nằm trong núi đá vôi; trong hang tối và mát; nước nhỏ giọt từ trần hang; nhũ đá "stalactite", lời tả "giọt đá dài rủ từ trần" đúng ở mức thấy; không nên chạm vào nhũ đá; động Phong Nha có sông ngầm, thuyền chở khách vào hang; hang Sơn Đoòng có rừng trong lòng hang (ở hố sụt), là một trong những hang lớn nhất thế giới; đường hầm do người đào.
 
 **Tên gọi EN**
-> [CẦN KIỂM] "plain" cho đồng bằng (trẻ dễ lẫn với tính từ "plain"); "stalactite" (từ khó, `extra`); hai định nghĩa ở mức thấy "A lake has land all around it." (bài 4) và "A bay is sea curving into the land." (bài 5) (tester 19/11); "cape" cho mũi đất; "torch" hay "flashlight"; "rice field" hay "paddy"; "Mekong Delta" và "đồng bằng sông Cửu Long"; "Ba Be Lake"; "Son Doong Cave".
+> [CẦN KIỂM] "plain" cho đồng bằng (trẻ dễ lẫn với tính từ "plain"); "stalactite" (từ khó, `extra`); hai định nghĩa ở mức thấy "A lake has land all around it." (bài 4) và "A bay is sea curving into the land." (bài 5) (tester 19/11); "cape" cho mũi đất; "rice field" hay "paddy"; "Mekong Delta" và "đồng bằng sông Cửu Long"; "Ba Be Lake"; "Son Doong Cave".
 
 ### Đề xuất cho người khác
 

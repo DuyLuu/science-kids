@@ -19,7 +19,7 @@ vi: Các vì sao
 ## Mục tiêu
 en: I can say what stars look like.
 vi: Em kể được các vì sao trông thế nào.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-061. Mọi dòng `id:` để trống.
+> Trạng thái: nháp do AI soạn, chưa duyệt. Lô SK-163 (11/12/2026): soi theo rubric K1–K16 ngưỡng Explorer, sửa chữ vòng 1. Ticket gốc SK-061.
 > Ý của SK-061: đêm trời quang thấy nhiều sao lấp lánh; ở quê thấy nhiều sao hơn ở phố nhiều đèn; sao trông nhỏ vì ở rất xa (chỉ mô tả khoảng cách, khuyến nghị 1). Không nói sao là "mặt trời ở xa", không chòm sao, Ngân Hà, sao băng, Sao Mai, Sao Hôm (Discoverer #7, Scientist #2).
 > Chữ "vì sao" chỉ xuất hiện trong "các vì sao", "những vì sao" (SK-061 khuyến nghị 1, lưu ý khi grep).
 
@@ -31,6 +31,7 @@ vi: Em kể được các vì sao trông thế nào.
 3.en: Stars are big, but very far away.
 3.vi: Sao rất to, nhưng ở rất xa.
 > Từ cụ thể tới trừu tượng: điều bé thấy (nhiều sao), cách sao trông ra sao (lấp lánh, nhỏ), rồi một ý bé phải tin bằng lời (sao to nhưng ở rất xa). Ý ba sửa `stars_are_tiny`; EN không có "because", VI không có "vì".
+> K1–K16 (SK-163, 11/12): K1 Đ (ô đầu `explore_starry`, trời sao quen); K3 nghi nhẹ ở ô Twinkle (tên đứng cùng câu với tả "look very small", hình tĩnh không thấy lấp lánh; `fact` đỏ, xanh và ví dụ bỏ): giữ, ghi `> K3:` nếu tester đồng ý; K4 Đ (ô Very far nay có so sánh máy bay bé tí ở `fact`, `> [CẦN KIỂM]`); K5 Đ (mạch nhiều sao, lấp lánh và nhỏ, xa, đèn phố); K8, K9 Đ; K10 Đ (q5 "clouds hide the stars" nay ở `fact` ô Starry night; q6 hint "plane" nay đã dạy ở `fact` ô Very far); K11 Đ (0 phủ định; q4 pháo hoa và sao cùng "đốm sáng đêm": tester mở hình); K12 Đ; K13 Đ, q6 `> K13 miễn`; K14 máy 2 (twinkle, starry night), `flicker`, `stargazing` bỏ, `countryside` chữ thường; K15 Đ; K16 Đ (bỏ "thousands" ở thẻ thưởng).
 > Ghép với ô Học (`KeyPointPictures.match`): ý 1 → Starry night (clear, night, star), ý 2 → Twinkle (star, twinkl, look, small), ý 3 → Very far (star, big, far, away). Ô City lights không ghép.
 > [CẦN KIỂM] Sao rất to (nhiều sao to hơn Mặt Trời) nhưng ở rất xa.
 
@@ -45,6 +46,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: bau-troi-ngay-va-dem/mat-trang-doi-hinh
+> ôn bài bau-troi-ngay-va-dem/mat-trang-doi-hinh, ô Thin Moon ("A thin Moon looks curved, like a smile.")
 prompt.en: Which one is a thin Moon?
 prompt.vi: Đâu là trăng lưỡi liềm?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -83,6 +85,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan
+> ôn bài bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan, ô Lights on ("After sunset, the streetlights come on.")
 prompt.en: Streetlights come on at sunrise.
 prompt.vi: Đèn đường bật sáng lúc Mặt Trời mọc.
 image.brief: Dùng lại hình `explore_lights` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): streetlights dusk street
@@ -106,14 +109,15 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am
+> ôn bài bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am, ô Keep eyes safe ("Never look right at the Sun.")
 prompt.en: Bright sunshine can hurt our eyes.
 prompt.vi: Nắng chói có thể làm đau mắt mình.
 image.brief: Dùng lại hình `explore_safe` ở bài `bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am`. Từ khoá tìm ảnh (EN): child sun hat walking from behind
 image.alt.en: A child in a sun hat, from behind
 image.alt.vi: Bạn nhỏ đội nón, nhìn từ phía sau
 answer: true
-hint.en: Think of squinting on a sunny day.
-hint.vi: Em nhớ lúc phải nheo mắt ngoài nắng nhé.
+hint.en: Think of a very sunny day.
+hint.vi: Em nhớ một ngày nắng rất gắt nhé.
 explanation_correct.en: Yes! Never look right at the Sun.
 explanation_correct.vi: Đúng rồi! Không bao giờ nhìn thẳng vào Mặt Trời.
 explanation_wrong.en: This is true. Keep your eyes safe.
@@ -124,6 +128,7 @@ feedback_false.vi: Bạn nhỏ này đội nón khi ra nắng.
 
 ## Học
 
+> Câu hỏi trục: What do stars look like? · Các vì sao trông thế nào?
 > Bốn ô: ba ảnh chụp và ô Very far là hình vẽ giấy cắt (lượt 3) người lớn và em nhỏ ngắm sao (chụp từ phía sau) và câu "go stargazing with a grown-up" (SK-061 khuyến nghị 3: chỉ là ví dụ ô Học, không thành câu quiz).
 > SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu q5 (DOK 2, "We see stars best on cloudy nights.") trước có ví dụ hai ô Starry night ("clouds can hide the stars"); nay bé suy từ câu chính ô đó ("On clear nights, the sky fills with stars.") và gợi ý (mây che Mặt Trời, ý đã học ở *Thời tiết và các mùa*). Câu q3 (ở đâu thấy nhiều sao hơn) dựa vào câu chính ô City lights ("City lights hide many stars."); ví dụ "in the countryside, we see more" nay chỉ nghe ở `explanation_correct`. Câu q4, q6 dựa vào câu chính ô Very far; `fact` không nói thêm to, xa (Quyết định 26). Lời dặn "go stargazing with a grown-up" (ví dụ ba ô Very far) chuyển vào `fact` ô Night sky bài 6 (một lần trong chủ đề; PM xác nhận 27/11, Quyết định 47: bài 5 không có lời dặn, hình ô đã có người lớn đi cùng). Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
 > Chữ cần dạy trước khi hỏi (trước SK-070): "on clear nights", "clouds can hide the stars" (q1, q5) ở ô Starry night; "twinkle" (q2) ở ô Twinkle; "far things look small" (q4, q6) ở ô Very far; "in the countryside, we see more" (q3) ở ô City lights.
@@ -142,8 +147,9 @@ label.vi: Đêm đầy sao
 color: cham
 sentence.en: On clear nights, the sky fills with stars.
 sentence.vi: Đêm trời quang, bầu trời đầy sao.
-fact.en: Stars are still there in the daytime.
-fact.vi: Ban ngày, các vì sao vẫn ở trên trời đấy.
+fact.en: Clouds can hide the stars.
+fact.vi: Mây có thể che khuất các vì sao.
+> K10 (SK-163): `fact` cũ ("Stars are still there in the daytime.") bỏ; q5 ("We see stars best on cloudy nights.") cần "mây che sao" ở chỗ app đọc, trước chỉ ở ví dụ hai (không đọc khi ô có `fact`). Ý "sao vẫn có ban ngày" không còn ở bài; dòng nguồn Caltech, NASA ở trên là của câu cũ.
 > Đã kiểm E2 (nguồn đã dẫn) Ban ngày sao vẫn ở trên trời, chỉ là ánh sáng Mặt Trời làm bầu trời quá sáng nên mình không thấy. Nguồn (đã mở 27/11): Caltech IPAC, Cool Cosmos, "Why do stars only come out at night?", https://coolcosmos.ipac.caltech.edu/ask/212-Why-do-stars-only-come-out-at-night- ("The stars are in the sky both day and night." · "During the day our star, the Sun, makes our sky so bright that we cannot see the much dimmer stars."); NASA Goddard Space Flight Center, Cosmicopia (bản lưu), https://science.gsfc.nasa.gov/attic/cosmicopia.gsfc.nasa.gov/qa_star.html ("…because the sky is so bright (due to the Sun being bright), other stars are not visible."). Không tìm thấy trang Royal Museums Greenwich; StarDate 403. Khớp, không đổi câu. Câu không nói vì sao không thấy (không "because"; không nói Mặt Trời là ngôi sao, Discoverer #7).
 > Ảnh ô là trời đêm đầy sao trên rặng cây; câu nói điều ảnh không thấy (ban ngày), không trái ảnh. Không chữ "cloudy", "best" của câu q5 (DOK 2), không nói to nhỏ, xa gần (q6 `stars_are_tiny`). Không trùng `fact` thẻ `starry_sky_card` ("On dark nights, we see thousands of stars."). Không chép ví dụ ("stars come out after sunset", "clouds can hide the stars", "darker nights show more stars"). Câu chính tám từ, `fact` sáu từ (chữ in mười bốn). Từ ngoài: "daytime" (từ của chủ đề, bài 2).
 image.brief: [ảnh] Bầu trời đêm đầy sao trên một vùng quê: rặng cây, mái nhà hay đồi thấp in đen ở mép dưới, phía trên là rất nhiều chấm sao trắng; không thấy dải Ngân Hà rõ, không vệt sao băng, không chòm sao nối nét, không vệt sao xoay tròn (ảnh phơi sáng lâu); không người, không đèn lớn, không chữ. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, thẻ ba lựa chọn 5:2 câu q1, thẻ hai lựa chọn 17:10 câu q3, khung 4:3 câu q6, thẻ từ 2:1). Từ khoá tìm ảnh (EN): starry night sky countryside; night sky stars trees silhouette; stars over village
@@ -176,8 +182,8 @@ examples.1.en: some stars look brighter
 examples.1.vi: có ngôi sao trông sáng hơn
 examples.2.en: they look like dots of light
 examples.2.vi: sao trông như những chấm sáng
-examples.3.en: their light seems to flicker
-examples.3.vi: ánh sao như nhấp nháy
+examples.3.en: their light seems to shake
+examples.3.vi: ánh sao như rung rinh
 > Hình gốc của chủ đề (kệ, câu q2, q4, từ `star`; bài 6 q5). `alt` không có chữ "sky", "far", "light" vì câu q4 hỏi "Which light is far up in the sky?" và đáp án là ảnh này.
 > Câu chính nói "look very small" (trông nhỏ); ô sau sửa thành "big, but very far away". Không giải thích vì sao sao lấp lánh (không khí, Scientist).
 > [CẦN KIỂM] Sao lấp lánh khi nhìn bằng mắt thường.
@@ -188,8 +194,10 @@ label.vi: Rất xa
 color: nau_dat
 sentence.en: Stars are big, but very far away.
 sentence.vi: Sao rất to, nhưng ở rất xa.
-fact.en: Wait a while, and you see more stars.
-fact.vi: Đứng ngắm một lúc, em sẽ thấy thêm nhiều sao.
+fact.en: A plane high up looks tiny, too.
+fact.vi: Chiếc máy bay bay cao cũng trông bé tí.
+> K4, K10 (SK-163): `fact` cũ ("Wait a while, and you see more stars.") không nói về xa; thay bằng so sánh đời thường cho ý rất xa: vật ở xa trông nhỏ, như máy bay trên cao. Q6 hint nhắc máy bay nên cần dạy ở đây.
+> [CẦN KIỂM] So sánh mới: máy bay bay cao trông nhỏ vì ở xa; người chuyên môn xác nhận. Nguồn ở dòng "Đã kiểm E2" phía trên là của câu cũ.
 > Đã kiểm E2 (nguồn đã dẫn) Mắt cần khoảng hai mươi tới ba mươi phút trong tối để quen bóng đêm; khi đó thấy được nhiều sao mờ hơn. Nguồn (đã mở 27/11): National Park Service, "Stargazing", https://www.nps.gov/articles/000/idkt_stargazing.htm ("it takes 20-30 minutes for the human eye to maximize its ability to see in very low light conditions." · "…best able to enjoy the dark night sky if you give your eyes plenty of opportunity to adapt"); NASA Science, "How to find good places to stargaze", https://science.nasa.gov/skywatching/how-to-find-good-places-to-stargaze/ ("Finally, allow time for your eyes to become dark adapted." · "It can take half an hour or more for your vision to become fully sensitive…"). Thêm: Royal Museums Greenwich, https://rmg.co.uk/stories/topics/astronomy-naked-eye ("Allow your eyes to adjust to the darkness for at least 15 minutes"). **Nới:** "see more stars" suy từ "mắt nhạy hơn trong tối", nguồn không nói nguyên văn; chấp nhận. Link RMG "beginners guide" cũ trả 404. Khớp, không đổi câu. Câu không nêu số phút.
 > Khớp hình (người lớn và em nhỏ đứng ngắm sao). Câu chính là câu sửa `stars_are_tiny` có từ trước; `fact` không nói thêm to, xa (Quyết định 26, `_topic.md`: hai câu khoảng cách không nói thêm). Lời dặn "go stargazing with a grown-up" (ví dụ ba, `_topic.md` An toàn khuyến nghị 3) **không vào `fact` bài này**: hình đã có người lớn đi cùng, và lời dặn này đi vào `fact` ô Night sky bài 6 (một lần trong chủ đề; PM xác nhận 27/11, Quyết định 47). Không chép ví dụ một ("far things look small"), hai. Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: không.
 image.brief: [hình vẽ] Giấy cắt style E (designer vẽ 20/11 vì không có ảnh hợp lệ): một người lớn và một em nhỏ đứng hay ngồi cạnh nhau trên đồi cỏ hay sân nhà, ngước nhìn bầu trời đêm đầy sao, chụp từ phía sau, chỉ thấy dáng in đen; không thấy mặt, không đèn pin chiếu vào mắt, không kính thiên văn, không ống nhòm, không chữ. Có người lớn đi cùng (SK-061 khuyến nghị designer 6). Ảnh ngang có khoảng trống (khung vuông ở Học, thẻ từ 2:1; bài 6 ô Far away). Từ khoá tìm ảnh (EN): parent child stargazing silhouette; family looking at stars night; adult child night sky back view
@@ -199,7 +207,7 @@ examples.1.en: far things look small
 examples.1.vi: vật ở xa trông nhỏ
 examples.2.en: much farther away than the Moon
 examples.2.vi: còn xa hơn Mặt Trăng rất nhiều
-examples.3.en: go stargazing with a grown-up
+examples.3.en: watch the stars with a grown-up
 examples.3.vi: ngắm sao cùng người lớn
 > Ô sửa `stars_are_tiny` (chỉ mô tả khoảng cách). Ví dụ ba là câu an toàn "cùng người lớn" của bài 5 (SK-061 khuyến nghị 3).
 > [CẦN KIỂM] Sao xa hơn Mặt Trăng rất nhiều.
@@ -258,8 +266,8 @@ label.en: Far away
 label.vi: Ở rất xa
 color: cham
 image.brief: Dùng lại hình `explore_sunrise` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): misty sunrise rice field
-image.alt.en: A pink sky over misty fields
-image.alt.vi: Trời hồng trên cánh đồng sương
+image.alt.en: A pink sky over the fields
+image.alt.vi: Trời hồng trên cánh đồng
 > **E2 29/11 tối (PM chốt sau E1 mục 5; tester SK-071 E1e mục 5):** ảnh giỏ cũ là hình vẽ ô Học Very far (`explore_far`) đứng giữa sáu thẻ ảnh chụp. Đổi sang **ảnh chụp có sẵn** Mặt Trời mọc trên cánh đồng sương (ô Học bài 3): Mặt Trời là thứ phát sáng ở rất xa bé đã học (bài 1, bài 3; bài 6 ô Far away "The Sun, Moon and stars are very far."), khác hẳn ba thẻ giỏ này (trời sao, sao sáng, trăng tròn: đều là ảnh đêm). Designer: mục `tray.tray_far` → `same_as` `learn.explore.explore_sunrise` của `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan` (crop vuông). Không cần `tts`. Hai ảnh giỏ nay cùng là ảnh chụp.
 
 #### group tray_near
@@ -346,6 +354,7 @@ id: 17e701df-5705-4f28-84ba-957c2730b2c5
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Starry night ("On clear nights, the sky fills with stars."; hình trời sao)
 prompt.en: Which picture shows a starry sky?
 prompt.vi: Hình nào là bầu trời đầy sao?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -392,6 +401,7 @@ id: 58300328-321b-488f-846d-cb0fc401906c
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Twinkle ("Stars twinkle and look very small."; hình chấm sáng trên nền tím)
 prompt.en: Stars twinkle in the night sky.
 prompt.vi: Sao lấp lánh trên bầu trời đêm.
 image.brief: Dùng lại hình `explore_twinkle`. Từ khoá tìm ảnh (EN): bright stars night sky
@@ -400,8 +410,9 @@ image.alt.vi: Chấm sáng trên nền tím thẫm
 answer: true
 hint.en: Think of stars on a clear night.
 hint.vi: Em nhớ lại những ngôi sao đêm trời quang nhé.
-explanation_correct.en: Yes! Their light seems to flicker.
-explanation_correct.vi: Đúng rồi! Ánh sao như nhấp nháy.
+explanation_correct.en: Yes! Stars sparkle in the dark.
+explanation_correct.vi: Đúng rồi! Sao lấp lánh trong đêm tối.
+> version giữ 1 (SK-163): chỉ đổi lời giải thích (bỏ `flicker`, K14).
 explanation_wrong.en: This is true. Stars twinkle at night.
 explanation_wrong.vi: Câu này đúng. Ban đêm sao lấp lánh.
 feedback_false.en: These stars sparkle in the dark sky.
@@ -413,6 +424,7 @@ id: 08ea113c-83ce-4722-96af-a4002e5405f8
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô City lights ("City lights hide many stars."; hình thành phố không sao)
 prompt.en: Where do we see more stars?
 prompt.vi: Ở đâu mình thấy nhiều sao hơn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -450,6 +462,7 @@ id: bffd5b10-4a36-4a00-918a-7842ad3835ad
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Twinkle ("Stars twinkle and look very small."); ô City lights (đèn đường), thẻ Chơi pháo hoa cho hai lựa chọn sai
 prompt.en: Which lights twinkle and look very small?
 prompt.vi: Ánh sáng nào lấp lánh và trông bé xíu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -497,6 +510,7 @@ id: f9697546-e111-45be-8dc9-ff16fc3ff112
 format: true_false
 version: 1
 dok: 2
+> dựa trên ô Starry night ("On clear nights…" và `fact` "Clouds can hide the stars.")
 prompt.en: We see stars best on cloudy nights.
 prompt.vi: Đêm nhiều mây là lúc ngắm sao rõ nhất.
 image.brief: [ảnh] Bầu trời đêm phủ mây dày xám, không thấy ngôi sao nào, có thể có ánh sáng mờ sau mây; phía dưới là ngọn cây hay mái nhà in đen; không trăng rõ, không người, không chữ. Ảnh ngang (khung 4:3). Từ khoá tìm ảnh (EN): cloudy night sky; overcast night clouds; night clouds no stars
@@ -519,6 +533,8 @@ format: true_false
 version: 1
 dok: 2
 misconception: stars_are_tiny
+> dựa trên ô Very far ("Stars are big, but very far away."; `fact` "A plane high up looks tiny, too.")
+> K13 miễn (SK-163): `explanation_correct` đúng câu `correction` ở `_topic.md` để thẻ Tổng kết dùng (pm chốt 11/12).
 prompt.en: Stars are tiny, like little sparkles.
 prompt.vi: Sao bé tí, như những đốm lấp lánh.
 image.brief: Dùng lại hình `explore_starry`. Từ khoá tìm ảnh (EN): starry night sky countryside
@@ -592,8 +608,9 @@ name.en: Starry sky
 name.vi: Bầu trời sao
 tag.en: Lights far, far away
 tag.vi: Ánh sáng ở tít xa
-fact.en: On dark nights, we see thousands of stars.
-fact.vi: Đêm thật tối, mình thấy được hàng nghìn ngôi sao.
+fact.en: On dark nights, we see many stars.
+fact.vi: Đêm thật tối, mình thấy được rất nhiều ngôi sao.
+> K16 (SK-163): bỏ "thousands"/"hàng nghìn" (số lớn không mốc, `fact_numbers`).
 image.brief: [ảnh] Bầu trời đầy sao dày đặc trên núi hay đồng quê rất tối, đường chân trời là dãy đồi hay rặng cây in đen; không trăng, không dải Ngân Hà rõ, không vệt sao băng, không chòm sao nối nét, không người, không chữ. Khác `explore_starry` (nhiều sao hơn, cảnh khác) và khác thẻ `night_sky_card` bài 2 (không trăng, không làng). Khung vuông. Từ khoá tìm ảnh (EN): dark sky many stars hills; star filled sky mountains; night sky full of stars silhouette
 image.alt.en: A sky packed with tiny lights
 image.alt.vi: Bầu trời dày đặc những đốm sáng

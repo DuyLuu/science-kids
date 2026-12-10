@@ -268,8 +268,20 @@
       "note": "Designer (agent) 18/11, SK-051 quyết định 16: ảnh riêng (4320×3240), trang gốc ghi CC0, Category:Mimosa pudica. Lá kép trinh nữ chụp gần, không hoa; cắt 5:2 bỏ vệt hồng góc trên trái và gờ trắng phía dưới."
     },
     "q5.q5_almond": {
-      "same_as": "vocab.leaf",
-      "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Terminalia_catappa_near_Calibishie_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Terminalia_catappa_near_Calibishie_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Terminalia catappa near Calibishie (1)",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Designer 11/12, SK-163 vòng 2: ảnh lá bàng thứ hai để q5 không trùng q1/q6 (twice_in_run).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.084,
+        "width": 1.0,
+        "height": 0.832
+      }
     },
     "q6": {
       "same_as": "learn.explore.explore_alive",

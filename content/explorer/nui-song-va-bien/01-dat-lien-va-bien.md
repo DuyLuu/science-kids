@@ -19,7 +19,7 @@ vi: Đất liền và biển
 ## Mục tiêu
 en: I can spot land and water from above.
 vi: Em chỉ ra được đất liền và nước khi nhìn từ trên cao.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-058. Mọi dòng `id:` khác để trống; chạy `ids` sau `_topic.md`.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026, ticket SK-058; rà lại theo rubric K1–K16 ngưỡng Explorer ở lô SK-163 (11/12/2026, vòng 1, Y). Mọi dòng `id:` khác để trống.
 > Bài mở chủ đề: nhìn toàn cảnh từ trên cao, chia mặt đất thành đất cao, đất bằng và nơi có nước; giới thiệu năm bài sau (núi và đồi, đồng bằng, sông và hồ, bờ biển; hang ở bài 6). Sửa `land_all_flat` ở ô High land, Flat land và câu q6.
 > Ranh giới với Discoverer #7 *Hệ Mặt Trời* (Trái Đất là quả cầu; Duy chốt 19/11): chỉ nhìn từ máy bay, flycam, đỉnh đồi; có hình vẽ giấy cắt minh hoạ đất liền và biển; không ảnh, hình Trái Đất từ vũ trụ, không quả cầu, không bản đồ.
 
@@ -30,6 +30,8 @@ vi: Em chỉ ra được đất liền và nước khi nhìn từ trên cao.
 2.vi: Có chỗ đất cao, có chỗ đất bằng phẳng.
 3.en: Rivers and lakes are water on land.
 3.vi: Sông và hồ là nước nằm trên đất liền.
+> K1–K16 (SK-163, 11/12): K1 Đ (ô đầu là hình vẽ cảnh nhìn từ máy bay, câu chính không thuật ngữ mới) · K2 Đ · K3 Đ · K4 Đ (không ý trừu tượng) · K5 Đ (trục, ô xếp từ toàn cảnh tới đất cao, đất bằng, nước) · K6 Đ · K7 soát ở tester · K8, K9 Đ (ý mỗi câu ≤ 8 từ, không thuật ngữ; `kp_name` ở ý 2 chờ số máy: chữ "flat" là chữ thường nên không đổi chữ) · K10 Đ (có dòng `> dựa trên ô`; w1 đổi sang ô thật của E2) · K11 Đ · K12 Đ · K13 Đ (`q6` = correction theo thiết kế SK-047) · K14 2 (plain, cape thẻ thưởng) · K15 Đ · K16 Đ (thẻ `cape_card` có `[CẦN KIỂM]` số đếm).
+> K8: "high" và "flat" ở ý 2 là tính từ mô tả (như "tall", "wide"), không đặt tên khái niệm; ý 2 chỉ nói đất có chỗ cao, chỗ bằng. Phiên chính nhận miễn `rubric_key_point_name` (SK-163, 11/12).
 > Từ cụ thể tới trừu tượng: điều bé thấy khi nhìn xuống (đất, biển), rồi chia đất theo hình dạng (cao, bằng), rồi chia nước theo chỗ nằm (trên đất liền hay ngoài biển).
 > Ghép với ô Học (`KeyPointPictures.match`): ý 1 → From up high (bốn từ chung), ý 2 → High land (hai từ, ô cùng thứ tự; Flat land cũng hai từ nhưng không hơn), ý 3 → Water on land (bốn từ). Ô Flat land không ghép.
 > [CẦN KIỂM] "Sông và hồ là nước trên đất liền": đúng ở mức thấy; đầm phá, hồ nước mặn ven biển là ngoại lệ, bài không nói.
@@ -41,25 +43,26 @@ vi: Em chỉ ra được đất liền và nước khi nhìn từ trên cao.
 ### w1
 id: 8b46d83f-be2b-4f9e-9c4d-6e3ea7e3d4e4
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: noi-song-tren-trai-dat/bien-va-dai-duong
-prompt.en: Sea water tastes salty.
-prompt.vi: Nước biển có vị mặn.
-image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): empty beach blue sea
+> ôn bài noi-song-tren-trai-dat/bien-va-dai-duong, ô Shallow water (câu chính "Near the beach, the water is shallow.").
+prompt.en: Near the beach, the sea is shallow.
+prompt.vi: Gần bãi biển, nước biển nông.
+image.brief: Dùng lại hình `explore_beach` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong` (cùng ảnh với `q3` của `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`). Từ khoá tìm ảnh (EN): empty beach blue sea
 image.alt.en: A beach by the sea
 image.alt.vi: Bãi biển vắng
 answer: true
-hint.en: Think of sea water on your lips.
-hint.vi: Em nhớ lại vị nước biển dính trên môi nhé.
-explanation_correct.en: Yes! The sea has lots of salt.
-explanation_correct.vi: Đúng rồi! Trong nước biển có nhiều muối.
-explanation_wrong.en: This is true. Sea water is salty.
-explanation_wrong.vi: Câu này đúng. Nước biển có vị mặn.
-feedback_false.en: People make salt from sea water.
-feedback_false.vi: Người ta làm muối từ nước biển.
-> Ôn ý chính một của #4 bài 5 ("The ocean is huge and salty."). Chỉ ôn ở Khởi động; bài 5 của chủ đề này không dạy lại "biển mặn" (SK-058 khuyến nghị 3). Câu mới, khác "Sea water tastes sweet." của Discoverer.
+hint.en: Look at the sand under the water.
+hint.vi: Em nhìn lớp cát dưới nước nhé.
+explanation_correct.en: Yes! Sunlight reaches the sand.
+explanation_correct.vi: Đúng rồi! Ánh nắng chiếu xuống tận lớp cát.
+explanation_wrong.en: This is true. You can see the sand.
+explanation_wrong.vi: Câu này đúng. Em nhìn thấy cát dưới nước.
+feedback_false.en: The sand shows through the water.
+feedback_false.vi: Em thấy cát ngay dưới mặt nước.
+> SK-163 (11/12): câu cũ "Sea water tastes salty." ôn ý "biển mặn" của #4 bài 5, nhưng E2 đổi ý chính bài đó sang "Near the beach, the sea is shallow." và bỏ ô "mặn"; recall hỏng nên đổi câu sang ô còn sống (`explore_beach`). Điều được hỏi đổi nên `version` 1 → 2. Designer: mục chọn ảnh trỏ `same_as` `explore_beach` của `noi-song-tren-trai-dat/bien-va-dai-duong`, crop 4:3.
 
 ### w2
 id: 9c5bb83a-f34c-44ce-8f10-cfc55e49a3ee
@@ -68,6 +71,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: noi-song-tren-trai-dat/nam-cuc
+> ôn bài noi-song-tren-trai-dat/nam-cuc, ô Icy land (câu chính "The Antarctic is icy land, far south."); ảnh `explore_land` đứng đúng ô đó.
 prompt.en: The Antarctic is hot, sandy land.
 prompt.vi: Nam Cực là vùng đất nóng, đầy cát.
 image.brief: Dùng lại hình `explore_land` ở bài `noi-song-tren-trai-dat/nam-cuc`. Từ khoá tìm ảnh (EN): Transantarctic Mountains
@@ -86,6 +90,7 @@ feedback_true.vi: Băng tuyết phủ kín những ngọn núi này.
 
 ## Học
 
+> Câu hỏi trục: What do we see when we look down from up high? · Nhìn xuống từ trên cao, em thấy những gì?
 > Bốn ô, từ toàn cảnh nhìn từ trên cao (hình vẽ) tới từng loại đất và nước (ảnh chụp). Ô From up high là hình vẽ giấy cắt duy nhất của ô Học (Duy chốt 19/11); ba ô kia là ảnh.
 > SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu q4 (DOK 2, "Which picture has both land and sea?") dựa vào câu chính ô From up high ("we see land and sea") và hình toàn cảnh; ví dụ "the beach is where land meets sea" thôi được đọc, ý đó nay chỉ nghe ở `explanation_correct` sau khi chọn (bé vẫn suy được: hình có cát và nước). Câu q1, q3 dựa vào ảnh ô Flat land (ruộng lúa), câu chính ô High land và kệ Chơi (ngọn núi, quả đồi ở nhóm Đất cao; ruộng lúa ở nhóm Đất bằng). Gợi ý q3 "as flat as a table" là cách so, không cần bé đã nghe ví dụ. Không `fact` nào nói "đất có chỗ cao, chỗ bằng" (câu q6 `land_all_flat`, Quyết định 26) hay "toà nhà không phải đất" (q5). Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
 > Chữ cần dạy trước khi hỏi (trước SK-070): "beach is where land meets sea" (q4) ở ô From up high; "mountains are very high", "hills are lower and round" (q1, q3) ở ô High land; "rice fields on flat land" (q1, q3) ở ô Flat land; "a lake has land all around" (bài 2 trở đi) ở ô Water on land.
@@ -104,8 +109,11 @@ label.vi: Nhìn từ trên cao
 color: cham
 sentence.en: From a plane, we see land and sea.
 sentence.vi: Từ máy bay, mình thấy đất liền và biển.
-fact.en: In a cup, sea water looks clear.
-fact.vi: Đựng trong cốc, nước biển trông trong veo.
+> K1, K3: `explore_above` (hình giấy cắt) cho thấy đất liền và biển nhìn từ trên cao; câu chính nói đúng hai thứ đó, không có thuật ngữ mới.
+fact.en: The sea looks blue from up high.
+> SK-163 A2 (phiên chính, 11/12): rút `fact` từ tám còn bảy từ cho ô ≤ 15 từ (measure-explorer); VI giữ; chỉ đổi lời.
+fact.vi: Nhìn từ trên cao, biển trông xanh.
+> SK-163 (11/12, vòng 2, K2/K3): `fact` cũ "In a cup, sea water looks clear." bỏ vì khác ý ô và không thấy trong hình; nay là điều thấy trong hình giấy cắt (biển xanh nhìn từ trên cao). Các dòng `>` về cốc nước ngay dưới là lịch sử. `fact` sáu từ. Từ ngoài: không. Ô Học không có `version`; không câu Quiz dựa vào `fact` này.
 > Đã kiểm E2 (nguồn đã dẫn) Nước biển nhìn rộng thì xanh, nhưng múc một ít vào cốc thì trông gần như không màu. Nguồn (đã mở 27/11): University of Illinois Physics, "Ask the Van", https://van.physics.illinois.edu/ask/listing/22358 ("A glass of water appears clear because the amount of water is too small for this effect to be noticeable"); University of Puerto Rico Mayagüez (S. Cruz-Pol), "Why is the ocean blue?", https://ece.uprm.edu/~pol/OceanBlue ("Although water appears clear in small quantities (like a glass of water)" · "the blue color becomes visible the more water we look through"). Thêm, đúng chữ "nước biển": UF/IFAS Extension Escambia County, https://blogs.ifas.ufl.edu/escambiaco/2017/06/30/seawater-its-a-blue-ocean ("and it is clear… like a glass of water."). USGS chặn máy bằng hộp xác minh; NOAA "Why is the ocean blue?" không nói ý cốc nước. Khớp, không đổi câu.
 > Ý của tên ô và ảnh (biển xanh nhìn từ trên cao), thêm chi tiết bất ngờ; không chép ví dụ một ("the sea looks wide and blue": chung hai chữ "sea", "looks"). Không chữ "land", "both" của câu q4 (DOK 2), không nói đất cao, đất bằng (q6 `land_all_flat`). Câu chính tám từ, `fact` bảy từ (chữ in mười lăm). Từ ngoài Starters/Movers (ước lượng): "clear".
 image.brief: [hình vẽ] Giấy cắt style E, không nét viền, màu từ design tokens: một vùng đất và biển nhìn chếch từ trên cao (như nhìn qua cửa sổ máy bay). Phía xa là dãy núi nhọn màu xanh đậm và vài quả đồi tròn xanh nhạt; ở giữa là đồng bằng phẳng chia ô ruộng xanh, một dòng sông uốn khúc chảy qua, một cái hồ nhỏ có bờ bao quanh, vài mái nhà nhỏ; phía trước là dải bãi cát vàng, rồi biển xanh chiếm khoảng một phần ba khung, có vài gợn sóng trắng và một hòn đảo nhỏ có cây. Đường chân trời thẳng, không cong; không thấy Trái Đất hình cầu, không vũ trụ, không quả địa cầu, không bản đồ, không la bàn; đường bờ biển là một đoạn cong đơn giản, không giống hình dạng bờ biển một nước nào; không người, không máy bay trong hình, không chữ. Ảnh ngang có khoảng trống (khung vuông ở Học, khung 4:3 câu q6, câu w1 bài 2).
@@ -148,8 +156,9 @@ label.vi: Đất bằng
 color: vang_hoe
 sentence.en: Plains are wide, flat land.
 sentence.vi: Đồng bằng là vùng đất rộng, bằng phẳng.
-fact.en: On some plains, grass grows taller than you.
-fact.vi: Ở vài đồng bằng, cỏ mọc cao hơn cả em.
+fact.en: Many plains are green with crops.
+fact.vi: Nhiều đồng bằng xanh mướt cây trồng.
+> SK-163 (11/12, vòng 2, K3): `fact` cũ "On some plains, grass grows taller than you." bỏ vì hình ô là ruộng xanh, không có cỏ cao; nay nói điều thấy trong hình, không nêu lúa hay nơi (G5). Các dòng `>` về cỏ cao ngay dưới là lịch sử. `fact` sáu từ. Từ ngoài: không. Không câu Quiz dựa vào `fact` này.
 > Đã kiểm E2 (nguồn đã dẫn) Có đồng bằng cỏ (đồng cỏ cao ở Bắc Mỹ) mà cỏ cao hơn người lớn (khoảng hai mét). Nguồn (đã mở 27/11): National Park Service, Tallgrass Prairie National Preserve, "Plants at the Preserve", https://home.nps.gov/tapr/learn/nature/plants-at-the-preserve.htm ("Though many grass species grow taller than people,"); Missouri Department of Conservation, "Big Bluestem", https://mdc.mo.gov/discover-nature/field-guide/big-bluestem ("Flowering stems can be 2 to nearly 10 feet tall, reaching the greater heights in moister soils."). Link NPS `plants.htm` cũ trả 404, U.S. Forest Service 403. Khớp, không đổi câu. So với em theo kiểu vui (luật 5).
 > Luật 7: ảnh ô là ruộng lúa xanh; câu nói đồng bằng cỏ ở nơi khác, không có trong ảnh (một ô duy nhất của bài nói vật ngoài ảnh, Quyết định 40). Ví dụ chung của thế giới (G5). Không nói lúa (G5, Quyết định 44 cho bài 3). Không chép ví dụ ba ("you can see very far"). Câu chính năm từ, `fact` tám từ (chữ in mười ba). Từ ngoài: "plains" là từ của bài; "grass", "taller" trong Starters/Movers.
 image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
@@ -173,7 +182,7 @@ sentence.vi: Sông và hồ chứa nước trên đất liền.
 fact.en: River water is not salty like the sea.
 fact.vi: Nước sông không mặn như nước biển.
 > Đã kiểm E2 (nguồn đã dẫn) Nước sông là nước ngọt, chỉ có rất ít muối; nước biển mặn. Nguồn (đã mở 27/11): NOAA Ocean Service, "Why is the ocean salty, but rivers flowing into it are not?", https://oceanservice.noaa.gov/facts/riversnotsalty.html ("Rain replenishes freshwater in rivers and streams, so they don't taste salty."); Woods Hole Oceanographic Institution, "What makes the ocean salty?", https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/ ("The water flowing into the ocean comes from freshwater streams and rivers." · "But those bodies of water don't seem salty-not like the ocean."). WHOI ghi nước sông vẫn có chút muối; câu nói "not salty like the sea", đúng. NOAA `whysalty.html` không nói ý sông; USGS chặn máy. Khớp, không đổi câu.
-> Nối với Khởi động w1 ("Sea water tastes salty.") và ví dụ ba ("the sea is much wider"), không chép. Ảnh ô thấy sông giữa ruộng; câu nói vị, không trái ảnh. Không nói nước chảy (ý của bài 4, `river_water_still`) hay đường đi của nước (Discoverer #10). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "salty" (đã có ở w1 bài này).
+> Nối với ví dụ ba ("the sea is much wider"), không chép (SK-163: w1 nay ôn biển nông của E2, không còn câu "mặn" làm mốc; "salty" là chữ thường Explorer). Ảnh ô thấy sông giữa ruộng; câu nói vị, không trái ảnh. Không nói nước chảy (ý của bài 4, `river_water_still`) hay đường đi của nước (Discoverer #10). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "salty" (đã có ở w1 bài này).
 image.brief: [ảnh] Chụp từ flycam hay máy bay, nhìn chếch xuống: một dải sông uốn lượn qua những thửa ruộng xanh và vườn cây, thấy rõ cả hai bờ; không thấy biển, không thấy cửa sông; có thể có một con thuyền nhỏ; ưu tiên cảnh Việt Nam; không ảnh vệ tinh, không thấy hình dạng cả một vùng; không lũ, không nước tràn ruộng; không người nhìn rõ, không chữ. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, thẻ hai lựa chọn 17:10 câu q5 bài 4). Từ khoá tìm ảnh (EN): winding river aerial fields; river bend drone farmland; Vietnam river aerial
 image.alt.en: Water winding through rice fields
 image.alt.vi: Dải nước uốn lượn qua ruộng lúa
@@ -248,8 +257,8 @@ label.en: Mountain
 label.vi: Ngọn núi
 group: tray_high
 image.brief: [ảnh] Một ngọn núi cao đứng riêng, đỉnh nhọn, sườn dốc nhiều đá và cây, mây trắng vờn quanh đỉnh hay sườn, chụp từ xa ngang tầm hoặc từ dưới lên; thấy rõ cả ngọn núi từ chân tới đỉnh; không sông, suối, thác, hồ; không miệng núi lửa, không khói; không tuyết phủ dày (tránh cảnh núi ôn đới); không người, không cáp treo, không cột mốc, không chữ. Ưu tiên núi miền Bắc Việt Nam, nhưng `alt` không nêu tên nơi. Có thể chép mục `tray_mountain` của Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (Three Peak Green, PD) nếu ảnh đó dốc, nhọn rõ. Ảnh ngang có khoảng trống (món Chơi vuông, thẻ ba lựa chọn 5:2, thẻ `order_sequence` vuông). Từ khoá tìm ảnh (EN): steep mountain peak clouds; rocky mountain peak; Hoang Lien Son mountains
-image.alt.en: A tall, steep peak
-image.alt.vi: Đỉnh cao, sườn dốc đứng
+image.alt.en: A tall, steep mountain
+image.alt.vi: Ngọn núi cao, sườn dốc đứng
 feedback.en: Look at its steep, rocky sides.
 feedback.vi: Em nhìn sườn núi dốc và nhiều đá nhé.
 > Hình gốc của cả chủ đề (q1, từ `high`; bài 2 ô Mountain, kệ, q1, q4, q6, từ `mountain`, `steep`; bài 3 kệ, q1, q4, w1; bài 6 kệ, q3, q4). `alt` không có chữ "mountain" · "núi" vì bài 2 câu q1 hỏi "Which one is a mountain?".
@@ -315,6 +324,7 @@ id: 411abf1c-0a76-43f1-92c5-57e7222046ce
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô From up high (câu chính "From a plane, we see land and sea.") và thẻ Sea ở Chơi (ảnh `tray_sea` đã gặp).
 prompt.en: Which picture shows the sea?
 prompt.vi: Hình nào là biển?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -335,8 +345,8 @@ feedback.vi: Núi là chỗ đất rất cao.
 label.en: mountain
 label.vi: ngọn núi
 image.brief: Dùng lại hình `tray_mountain`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
-image.alt.en: A tall, steep peak
-image.alt.vi: Đỉnh cao, sườn dốc đứng
+image.alt.en: A tall, steep mountain
+image.alt.vi: Ngọn núi cao, sườn dốc đứng
 
 #### option q1_sea
 correct: true
@@ -361,6 +371,7 @@ id: 5f0456e7-3c88-4c9b-b2e8-685ac311c0ac
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô High land (câu chính "Mountains and hills are high land.").
 prompt.en: Mountains and hills are high land.
 prompt.vi: Núi và đồi là những chỗ đất cao.
 image.brief: Dùng lại hình `explore_land` ở bài `discoverer/be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): hills tea plantation Vietnam village
@@ -382,6 +393,7 @@ id: 9d07b2a5-bde0-4a59-976e-66742b0274fa
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Water on land (câu chính "Rivers and lakes hold water on land.") và thẻ River ở Chơi.
 prompt.en: Which one is water on land?
 prompt.vi: Đâu là nước trên đất liền?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -430,6 +442,7 @@ id: 98a06ce6-aaf2-4d86-b636-1963961efc26
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô From up high (câu chính "From a plane, we see land and sea."; hình vẽ cho thấy đất liền và biển).
 prompt.en: Which picture has both land and sea?
 prompt.vi: Hình nào có cả đất liền và biển?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -478,6 +491,7 @@ id: 2f71d80a-c559-4124-8c78-7c6943022e60
 format: true_false
 version: 1
 dok: 2
+> dựa trên ô High land (núi, đồi là đất cao) và lựa chọn toà nhà ở q3 (bé vừa thấy hình toà nhà do người xây).
 prompt.en: Tall buildings are high land.
 prompt.vi: Toà nhà cao là chỗ đất cao.
 image.brief: Dùng lại hình `q3_building`. Từ khoá tìm ảnh (EN): tall building blue sky
@@ -486,8 +500,9 @@ image.alt.vi: Toà nhà cao tầng
 answer: false
 hint.en: Think who made this tall thing.
 hint.vi: Em nghĩ xem ai làm ra thứ cao này nhé.
-explanation_correct.en: People build tall buildings on land.
-explanation_correct.vi: Người ta xây toà nhà cao trên đất.
+explanation_correct.en: Yes! People made this building.
+explanation_correct.vi: Đúng rồi! Toà nhà này do người làm ra.
+> version giữ 1 (SK-163 vòng 3): giải thích bác lại ý "đất cao"; cần clip.
 explanation_wrong.en: This is false. People built this building.
 explanation_wrong.vi: Câu này sai. Toà nhà này do người xây.
 feedback_true.en: Workers built this, floor by floor.
@@ -500,14 +515,16 @@ format: true_false
 version: 1
 dok: 2
 misconception: land_all_flat
+> dựa trên ô High land và ô Flat land (câu chính "Mountains and hills are high land." / "Plains are wide, flat land."); hình toàn cảnh có cả núi và đồng bằng.
 prompt.en: The land is flat everywhere.
 prompt.vi: Ở đâu đất cũng bằng phẳng.
 image.brief: [hình vẽ] Cùng bản vẽ giấy cắt toàn cảnh của ô From up high, khung 4:3 (designer 19/11 xuất thành file riêng cho câu này và bài 2 w1): núi nhọn, đồi tròn, ruộng chia ô, sông uốn khúc, hồ có bờ, mái nhà, bãi cát, biển, đảo nhỏ; chân trời thẳng, không chữ, không bản đồ.
 image.alt.en: Land and sea seen from up high
 image.alt.vi: Đất liền và biển nhìn từ trên cao
 answer: false
-hint.en: Think of the mountains you have seen.
-hint.vi: Em nghĩ tới những ngọn núi em từng thấy nhé.
+hint.en: Look at the picture again.
+hint.vi: Em nhìn lại bức hình nhé.
+> version giữ 1 (SK-163 vòng 3): hint không nói gần đáp án; cần clip.
 explanation_correct.en: Some land is high, some is flat.
 explanation_correct.vi: Có chỗ đất cao, có chỗ đất bằng.
 explanation_wrong.en: This is false. Mountains and hills are high.
@@ -562,8 +579,8 @@ term.vi: cao
 example.en: Birds fly high above the hills.
 example.vi: Chim bay cao trên những quả đồi.
 image.brief: Dùng lại hình `tray_mountain`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
-image.alt.en: A tall, steep peak
-image.alt.vi: Đỉnh cao, sườn dốc đứng
+image.alt.en: A tall, steep mountain
+image.alt.vi: Ngọn núi cao, sườn dốc đứng
 
 ## Thưởng
 
@@ -575,6 +592,7 @@ name.en: Cape
 name.vi: Mũi đất
 tag.en: Land poking into the sea
 tag.vi: Đất chìa ra biển
+> [CẦN KIỂM] SK-163 K16: số đếm "three sides" (mũi đất nhô ra biển, nước ở ba phía); ảnh thẻ cần cho thấy rõ ba phía biển, người chuyên môn xác nhận.
 fact.en: A cape has sea on three sides.
 fact.vi: Mũi đất có biển ở ba phía.
 image.brief: [ảnh] Một mũi đất chìa ra biển nhìn từ trên cao hoặc từ đỉnh đồi: dải đất có cây xanh hoặc đá nhô ra, biển xanh ở ba phía, sóng trắng quanh chân; có ngọn hải đăng nhỏ không chữ thì tốt; chỉ thấy một đoạn bờ ngắn, không thấy hình dạng cả vùng bờ biển; không ảnh vệ tinh; không người, không chữ, không cờ. Ưu tiên mũi đất Việt Nam nhưng `alt` không nêu tên nơi; tiêu đề ảnh ở nguồn không có tên biển (Quy ước hình số bốn). Từ khoá tìm ảnh (EN): headland aerial sea; cape lighthouse aerial; rocky headland sea

@@ -19,18 +19,21 @@ vi: Vật sống nào cũng có vòng đời
 ## Mục tiêu
 en: I can name the life cycle stages.
 vi: Em kể được các chặng của vòng đời.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-053. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`, trước bài 2.
+> Trạng thái: **nháp do AI soạn, chưa duyệt; soi Explorer lô E3 (SK-163, 11/12).** Ticket gốc SK-053.
 > Ticket ghi "I can name the stages of a life cycle." (chín từ); rút còn bảy từ cho đúng luật Explorer tối đa tám từ, giữ ý. Câu VI giữ đúng ticket.
 > Sườn: Oak Y2 *New life* L3 `animal-life-cycles` (`docs/oak/new-life.md`): con vật lớn lên và thay đổi từ lúc sinh tới lúc trưởng thành; chặng đường đó là vòng đời; misconception "chỉ có hai chặng". Không chép câu, hình, ví dụ của sườn.
 > Bốn chặng trong chữ bé nghe: sinh ra, lớn lên, có con, già đi. Chữ "die" · "chết" chỉ ở ô Plants, too, gắn với cây, nối liền với "hạt lại mọc thành cây mới" (SK-053 "Bốn chặng và cách nói").
 
 ## Ý chính
-1.en: Living things are born and grow.
-1.vi: Vật sống sinh ra rồi lớn lên.
-2.en: They have young, then grow old.
-2.vi: Lớn rồi có con, rồi già đi.
-3.en: The young start a new life cycle.
-3.vi: Con non lại bắt đầu một vòng mới.
+1.en: Living things start small, like puppies.
+1.vi: Vật sống bắt đầu từ nhỏ xíu, như chó con.
+2.en: Puppies grow, then grow old.
+2.vi: Chó con lớn lên, rồi già đi.
+> SK-163 vòng 3 (R3, 11/12): ý 2 đổi từ "They have young, then grow old." để hết trùng ý "có con" với ý 3 và chung "grow", "old" với ô Grow (ô Grow có ý chính); chữ bé nghe đổi, cần clip. Bảng `KeyPointPicturesTests` của bài này cần dev chạy lại `--key-points` để xác nhận máy ghép.
+3.en: Grown dogs have puppies. Life starts again.
+3.vi: Chó lớn có chó con. Sự sống lại bắt đầu.
+> SK-163 vòng 2 (X2, 11/12): ý 1 bỏ "born" (thuật ngữ trong Từ vựng, dạng "are born" không mạo từ) và chung hai từ với ô Born ("small", "puppies"); ý 3 chung ba từ với ô Have young ("grown", "dogs", "puppies"), vẫn mang ý vòng bắt đầu lại ("Life starts again"). Từ "life cycle" chỉ ở `done` Chơi và màn Từ vựng.
+> K1–K16 (SK-163, 11/12): K1 ô đầu ảnh chó con mới sinh, câu chính nói điều thấy; K2 mỗi ô một ý; K3 "life cycle" nghe sau khi bé ráp vòng chó, ở câu `done` và màn Từ vựng (hình vòng); K4 không có ý bé không thấy; K5 mạch kể sinh ra, lớn lên, có con, già đi, cây cũng vậy; K6 mọi câu ≤ 8 từ (`fact` ô Have young rút còn 8); K8, K9 ý chính một và ba không còn thuật ngữ ("born", "life cycle"), ý một ghép ô Born, ý ba ghép ô Have young (vòng 2); K10 mọi câu có dòng dựa trên; K11 không phủ định ở prompt; K12 hint chỉ dấu hiệu thấy; K13 một lý do (w1 còn một câu); K14 = 1 (life cycle); K15 `fact` một ý; K16 không số.
 > Đúng chữ ở "Bảng soạn" SK-053. Từ cụ thể tới trừu tượng: một chú chó sinh ra và lớn lên, có con rồi già đi, rồi ý "vòng" (con non bắt đầu lại).
 > [CẦN KIỂM] Ý chính hai nói chung cho vật sống ("They"); chữ bé nghe ở ô Have young nói "can have puppies", không nói con vật nào cũng có con.
 
@@ -45,6 +48,8 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: sinh-vat-song-o-dau/vat-song-hay-khong-song
+> ôn bài sinh-vat-song-o-dau/vat-song-hay-khong-song, ô Alive (vật sống lớn lên, đồ vật không lớn; hình ô tô đồ chơi là thẻ Chơi của bài đó)
+> version giữ 1 (SK-163): chỉ đổi lời `explanation_correct` (một câu lý do).
 prompt.en: A toy car grows bigger and bigger.
 prompt.vi: Chiếc ô tô đồ chơi lớn dần, lớn dần.
 image.brief: Dùng lại hình `tray_car` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): red plastic toy car side view
@@ -53,8 +58,8 @@ image.alt.vi: Chiếc ô tô đồ chơi màu đỏ
 answer: false
 hint.en: Think of what living things can do.
 hint.vi: Em nghĩ xem vật sống làm được gì nhé.
-explanation_correct.en: Only living things grow. A toy car never grows.
-explanation_correct.vi: Chỉ vật sống mới lớn lên. Ô tô đồ chơi không bao giờ lớn.
+explanation_correct.en: Only living things grow.
+explanation_correct.vi: Chỉ vật sống mới lớn lên.
 explanation_wrong.en: This is false. A toy car stays the same.
 explanation_wrong.vi: Câu này sai. Ô tô đồ chơi lúc nào cũng vậy.
 feedback_true.en: A toy car is not alive.
@@ -68,14 +73,16 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/cay-moc-len-tu-hat
+> ôn bài cay-quanh-em/cay-moc-len-tu-hat, ô đầu (cây to mọc từ hạt; hình cây xoài to `explore_big_tree`). Nếu W đổi khoá ảnh hay câu chính ô đó thì báo X.
 prompt.en: A big mango tree grew from a seed.
 prompt.vi: Cây xoài to đã mọc lên từ một hạt.
 image.brief: Dùng lại hình `explore_big_tree` ở bài `cay-quanh-em/cay-moc-len-tu-hat`. Từ khoá tìm ảnh (EN): mango tree
 image.alt.en: A big mango tree
 image.alt.vi: Cây xoài to
 answer: true
-hint.en: Remember the mango seed.
-hint.vi: Em nhớ lại hạt xoài nhé.
+hint.en: Think of how a big tree starts.
+hint.vi: Em nghĩ xem cây lớn bắt đầu từ đâu nhé.
+> version giữ 1 (SK-163 vòng 3): hint không lặp chữ câu hỏi; cần clip.
 explanation_correct.en: Yes! A tree starts its life as a seed.
 explanation_correct.vi: Đúng rồi! Cây bắt đầu cuộc đời từ một hạt.
 explanation_wrong.en: This is true. Big trees grow from seeds.
@@ -86,6 +93,7 @@ feedback_false.vi: Hạt xoài mọc thành cây xoài.
 
 ## Học
 
+> Câu hỏi trục: How does a dog's life go round? · Cuộc đời một chú chó đi qua những chặng nào?
 > Năm ô: bốn chặng của một chú chó (sinh ra, lớn lên, có con, già đi), rồi một ô cây để thấy cây cũng có vòng đời (bài 5 dạy kỹ). Năm ô thay vì bốn như *Cây quanh em*, vì bốn chặng cần bốn ô và ý "cây cũng vậy" cần một ô riêng để chữ "chết" chỉ gắn với cây (SK-053).
 > Bốn ảnh chó nên cùng màu lông (vàng hay nâu, kiểu chó ta) để bé thấy một con vật qua các chặng; không bắt buộc cùng một con.
 > SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý chính ba ("The young start a new life cycle.", ví dụ hai ô Have young) chuyển vào `fact` ô Have young bằng chú chó cụ thể (ngoại lệ hai luật 4). Ý câu q3 (chó con mới sinh mắt nhắm, ví dụ một ô Born) dựa vào ảnh ô Born và ảnh câu q3 (cùng ảnh, thấy rõ mắt nhắm). Gợi ý câu q4 ("Old dogs have grey fur.") dựa vào ảnh ô Grow old và `fact` ô đó. Chữ "die" · "chết" ở ví dụ ba ô Plants, too không còn được đọc: trong chủ đề chữ này nay chỉ ở bài 5 (ý chính ba, câu chính ô Grow old). Câu w2 bài 2 ("Which dog is old?") dựa vào ảnh mõm bạc và `fact` ô Grow old. Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
@@ -111,6 +119,7 @@ fact.vi: Lúc mới sinh, chó con chưa có cái răng nào.
 image.brief: [ảnh] Ba, bốn chú chó con mới sinh nằm sát nhau trên chăn hay ổ rơm, mắt còn nhắm, lông ngắn màu vàng hay nâu, chụp gần; thấy rõ mắt nhắm; không máu, không nhau thai, không cảnh đang sinh, không tay người, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học, món Chơi, thẻ `order_sequence`; thẻ ba lựa chọn 5:2; khung 4:3 câu q3; thẻ từ 2:1). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): newborn puppies; newborn puppies eyes closed; litter of newborn puppies
 image.alt.en: Tiny puppies with closed eyes
 image.alt.vi: Những chú chó con nhỏ xíu, mắt nhắm
+> K1, K3: `explore_born` cho thấy chó con nhỏ xíu, mắt nhắm; câu chính "Puppies are born small." nói đúng điều thấy, "born" (từ thường) đi cùng nhãn ô và hình.
 examples.1.en: their eyes are still closed
 examples.1.vi: mắt chó con còn nhắm
 examples.2.en: they drink their mum's milk
@@ -146,7 +155,7 @@ label.vi: Có con
 color: gi_dong
 sentence.en: A grown dog can have puppies.
 sentence.vi: Chó lớn lên có thể có chó con.
-fact.en: One day, these puppies can have puppies, too.
+fact.en: These puppies can have puppies one day.
 fact.vi: Mai này, những chú chó con này cũng có thể có con.
 > [CẦN KIỂM] Chó con lớn lên (khoảng sáu tháng tới hai tuổi tuỳ giống) có thể có con, bắt đầu một vòng đời mới. Nguồn (đã mở 26/11; trang cho người lớn đọc): VCA Animal Hospitals, "Estrus Cycles in Dogs", https://vcahospitals.com/know-your-pet/estrus-cycles-in-dogs ("On average, puberty occurs in dogs at about six months of age, but this can vary by breed."); Cornell University College of Veterinary Medicine, Riney Canine Health Center, "Dog estrous cycles", https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/dog-estrous-cycles ("A dog's first heat can start between the age of 6-24 months"). SK-111 giữ cờ: dòng số liệu (tuổi sinh sản); nguồn đỡ, chờ người kiểm.
 > **Ngoại lệ ghi ở TEMPLATE** (ngoại lệ hai luật 4): mang ý chính ba ("The young start a new life cycle."), trước chỉ ở ví dụ hai; câu chính ô này phải giữ chặng "có con" (ghép ý chính hai, câu q6). Nói cụ thể bằng chú chó, không chép chữ ý chính. "These puppies" bám chữ "puppies" của câu chính bé vừa nghe. Nói "can", không nói con vật nào cũng có con (SK-053). Không giao phối, không sinh nở. Lệch Quyết định 21 (chi tiết bất ngờ yếu): PM chấp nhận 26/11, Quyết định 36.
@@ -192,9 +201,9 @@ label.vi: Cây cũng vậy
 color: vang_hoe
 sentence.en: Big trees get old, too.
 sentence.vi: Cây to cũng già đi.
-fact.en: Big old trees keep growing every year.
-fact.vi: Cây to già vẫn lớn thêm mỗi năm.
-> Đã kiểm SK-111 (Stephenson 2014 Nature, Science News) Cây to, già vẫn tiếp tục lớn (khối lượng tăng mỗi năm). Nguồn (đã mở 26/11): Stephenson và cộng sự (2014), *Nature*, "Rate of tree carbon accumulation increases continuously with tree size" (PDF tại Russo Lab, University of Nebraska–Lincoln), https://russolab.unl.edu/PDF/Stephenson%20et%20al%202014%20Nature.pdf ("for most species mass growth rate increases continuously with tree size."); Science News (Society for Science), "Trees' growth keeps climbing with age", https://www.sciencenews.org/?p=15438 ("As trees grow older and bigger, they bulk up faster and faster"). Phụ: University of Nebraska–Lincoln Research, https://research.unl.edu/blog/massive-trees-keep-growing-at-a-faster-rate-3/. Đổi 26/11 (chốt nguồn): bản đầu "Old trees can still grow fruit and seeds." **không có nguồn đỡ** (Qiu và cộng sự 2021, PNAS, cho thấy sức ra hạt giảm ở cây to, già).
+fact.en: Old trees have thick, rough trunks.
+fact.vi: Cây già có thân to, sần sùi.
+> SK-163 vòng 2 (X2, 11/12): `fact` đổi từ "Big old trees keep growing every year." sang điều thấy trong hình cây đa (thân to, sần), để dấu hiệu của q5 nằm ở ô Học (K10). Bỏ ý "lớn thêm mỗi năm" nên hết cờ `[CẦN KIỂM]` nguồn Nature (Stephenson 2014); fact mới là điều quan sát được, không cần nguồn số liệu. Ý đã bỏ vẫn đúng nhưng không còn ở chữ bé nghe.
 > Nói chặng "già đi" của cây bằng một chi tiết tích cực, không nói chết (luật 5; SK-053: chữ "chết" chỉ ở bài 5). Không còn nói hạt, vòng đời cây (ví dụ hai, bốn không còn được đọc; bài 5 dạy). Không lộ đáp án câu q5 ("Which plant is old?"): câu chính "Big trees get old, too." đã nối "to" với "già" từ trước; bé vẫn phải nhìn thân to, sần. Khác `fact` lô 1 #2/1 ("Some bamboo grows a lot in one day."). Luật 7: ảnh cây đa to.
 image.brief: [ảnh] Một cây rất to và già (cây đa, cây bàng, cây sấu hay cây to quen ở Việt Nam), thân to, gốc sần sùi nhiều u mấu, có vài cành khô trơ trụi, vẫn còn lá (dưới gốc có ít lá rụng cũng được, theo ý Duy 18/11 "hình cây già, lá rụng", nhưng không phải dấu hiệu chính); chụp từ xa vừa thấy cả cây và thấy rõ gốc, thân sần; dấu hiệu "già" phải là thân, gốc, cành khô, **không** dựa vào lá vàng hay lá rụng (lá vàng là dấu hiệu mùa, bé học ở *Thời tiết và các mùa* bài 3); không người nhìn rõ mặt, không cây bị chặt, không cây đổ, không cây chết khô cả cây, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học và món Chơi, thẻ ba lựa chọn 5:2 câu q5). Từ khoá tìm ảnh (EN): old tree thick gnarled trunk; ancient banyan tree trunk; old tree rough bark dead branches
 image.alt.en: A big tree with a thick, rough trunk
@@ -299,6 +308,7 @@ id: c7fb9e75-91d3-4f75-b02b-57ac2c347eeb
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Born (câu chính "Puppies are born small.", hình chó con mắt nhắm); chó già ở ô Grow old, mèo là hình đã gặp
 prompt.en: Which one was just born?
 prompt.vi: Con nào vừa mới sinh ra?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -345,6 +355,7 @@ id: 3c14892f-c40a-4a8b-bb1d-d637e3300992
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Grow (câu chính "Puppies grow bigger and stronger.", hình chó con chơi trên cỏ)
 prompt.en: A puppy grows into a big dog.
 prompt.vi: Chó con lớn lên thành chó to.
 image.brief: Dùng lại hình `explore_grow`. Từ khoá tìm ảnh (EN): puppy playing grass
@@ -366,6 +377,7 @@ id: 104c686a-11c3-4b3b-abcc-e1184d306077
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Have young (`fact` "These puppies can have puppies one day.", hình chó mẹ và đàn con) và bảng ráp vòng chó vừa chơi (`done` "The puppies start a new life cycle!")
 prompt.en: Newborn puppies start a new life cycle.
 prompt.vi: Chó con mới sinh bắt đầu một vòng đời mới.
 image.brief: Dùng lại hình `explore_born`. Từ khoá tìm ảnh (EN): newborn puppies
@@ -388,14 +400,16 @@ id: b6b90f6e-cfd6-4879-8322-ec40311778d9
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô Born, Grow, Grow old (ba hình chó con mới sinh, chó con chơi, chó mõm bạc; `fact` ô Grow old "Old dogs often get grey faces.")
+> version giữ 1 (SK-163): chỉ đổi lời hint.
 prompt.en: Start with the newborn puppies. Put them in order.
 prompt.vi: Bắt đầu từ chó con mới sinh. Em xếp theo thứ tự nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_born, q4_grow, q4_old
-hint.en: Old dogs have grey fur.
-hint.vi: Chó già có lông bạc.
+hint.en: Look at the fur around the mouth.
+hint.vi: Em nhìn lông quanh mõm nhé.
 explanation_correct.en: Yes! Puppies grow up, then grow old.
 explanation_correct.vi: Đúng rồi! Chó con lớn lên, rồi già đi.
 explanation_wrong.en: The order is newborn, puppy, then old dog.
@@ -406,14 +420,14 @@ explanation_wrong.vi: Thứ tự là chó mới sinh, chó con, rồi chó già.
 #### item q4_old
 label.en: old dog
 label.vi: chó già
-image.brief: Dùng lại hình `explore_old`. Từ khoá tìm ảnh (EN): old dog grey muzzle
+image.brief: [ảnh] Ảnh thật khác `explore_old`: một chú chó labrador già, mõm lông bạc, nhìn gần, không người, không chữ ("Old dog - senior labrador", CC BY 3.0). Từ khoá tìm ảnh (EN): old dog grey muzzle
 image.alt.en: A dog with a grey face
 image.alt.vi: Chú chó có mõm bạc
 
 #### item q4_born
 label.en: newborn puppies
 label.vi: chó con mới sinh
-image.brief: Dùng lại hình `explore_born`. Từ khoá tìm ảnh (EN): newborn puppies
+image.brief: [ảnh] Ảnh thật khác `explore_born`: đàn chó con mới sinh nằm sát nhau, mắt nhắm, không người, không chữ ("Indian pariah dog puppy litter", CC BY 4.0). Từ khoá tìm ảnh (EN): newborn puppies
 image.alt.en: Tiny puppies with closed eyes
 image.alt.vi: Những chú chó con nhỏ xíu, mắt nhắm
 
@@ -429,6 +443,8 @@ id: f6e63905-06e0-460b-a42b-48dd149a3abb
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Plants, too (câu chính "Big trees get old, too.", `fact` "Old trees have thick, rough trunks.", hình cây đa thân to, sần)
+> version giữ 1 (SK-163): chỉ đổi lời `fact` ô nguồn; prompt, lựa chọn, đáp án không đổi.
 prompt.en: Which plant is old?
 prompt.vi: Cây nào đã già?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -440,7 +456,7 @@ explanation_correct.en: Yes! Old trees have a thick, rough trunk.
 explanation_correct.vi: Đúng rồi! Cây già có thân to, gốc sần.
 explanation_wrong.en: The answer is the old tree.
 explanation_wrong.vi: Đáp án là cây già, thân to và sần.
-> DOK 2: áp chặng "già đi" (học bằng chú chó) sang cây. Dấu hiệu là thân to, sần (ảnh thật không thấy rõ cành khô; designer 19/11), không phải lá vàng (lá vàng là dấu hiệu mùa; tester C2). Hai lựa chọn sai là hàng cây non (bé đã gặp ở *Sinh vật sống ở đâu?* bài 1) và cây non mới trồng thân mảnh có cọc chống (ảnh mới 19/11, thay cây xoài cổ thụ có quả vốn cũng là cây già; tester B2, designer lượt 3). Đáp án là ảnh của ô Plants, too và kệ Chơi hôm nay. Gợi ý "nhìn thân cây" giờ so được: thân to, sần ↔ thân mảnh.
+> DOK 2: áp chặng "già đi" (học bằng chú chó) sang cây. Dấu hiệu là thân to, sần (ảnh thật không thấy rõ cành khô; designer 19/11), không phải lá vàng (lá vàng là dấu hiệu mùa; tester C2). Hai lựa chọn sai là hàng cây non (bé đã gặp ở *Sinh vật sống ở đâu?* bài 1) và cây non thân mảnh (ảnh 19/11 là cây có cọc chống; từ 11/12 vòng 2 là bạch đàn non không cọc, thay cây xoài cổ thụ có quả vốn cũng là cây già; tester B2, designer lượt 3). Đáp án là ảnh của ô Plants, too và kệ Chơi hôm nay. Gợi ý "nhìn thân cây" giờ so được: thân to, sần ↔ thân mảnh.
 > `alt` ba lựa chọn (19/11, tester B2): không có chữ "young", "old", "non", "già", và `alt` đáp án không lặp lời giải "thân to, gốc sần". Hai `alt` là `alt` riêng ở chỗ này (`q5_young`, `q5_old_tree`; ảnh, key giữ như hình gốc). Lưu ý: trên thẻ lựa chọn Explorer, VoiceOver đọc `label` chứ không đọc `alt` (`ExplorerQuestionStep.swift`, hình trong thẻ có `accessibilityLabel: nil`), nên `label` "old tree" · "young plants" · "young tree" vẫn lộ đáp án với người dùng VoiceOver; mắt bé không thấy `label` trước khi chọn (app đọc `label` sau khi chạm). Đã báo phiên chính.
 
 #### option q5_young
@@ -469,7 +485,7 @@ feedback.en: This young tree has a thin trunk.
 feedback.vi: Cây non này thân còn mảnh.
 label.en: young tree
 label.vi: cây non mới trồng
-image.brief: [ảnh] Một cây non mới trồng giữa bãi cỏ công viên (cây anh đào), thân mảnh, thẳng, có cọc gỗ chống ở gốc; tán lá xanh thưa phía trên; nền đồi cây xanh thẫm và trời xanh; không chữ, không người. Khung 5:2 cắt nửa dưới tán, thấy rõ thân từ gốc. Ảnh mới chỉ dùng ở câu này (19/11, designer lượt 3; thay hình `explore_big_tree` của *Cây quanh em* bài 1 theo tester B2). Từ khoá tìm ảnh (EN): young tree staked park; newly planted tree; sapling with stake
+image.brief: [ảnh] Một cây non thân mảnh, thẳng, dưới trời xanh (bạch đàn, "Eucalyptus parvula", CC BY 4.0, designer vòng 2 11/12), không cọc chống, không chữ, không người. Khung 5:2 thấy rõ thân mảnh. Ảnh mới chỉ dùng ở câu này. Từ khoá tìm ảnh (EN): young eucalyptus tree thin trunk; sapling blue sky
 image.alt.en: A tree with a thin trunk
 image.alt.vi: Cây thân mảnh
 > Key `q5_mango` giữ từ bản đầu (không đổi key); ảnh từ 19/11 lượt 3 không còn là cây xoài, chữ không nhắc xoài. `feedback`, `label`, `alt` đổi theo ảnh. `alt` không có chữ "young" · "non" (luật ba lựa chọn q5, tester B2). `label` "young tree" · "cây non mới trồng" khác nhãn `q5_young` "young plants" · "cây non"; Explorer không hiện `label` trên thẻ, app chỉ đọc sau khi bé chạm (VoiceOver vẫn đọc `label` trước, xem dòng `>` của câu q5).
@@ -480,6 +496,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: life_cycle_two_stages
+> dựa trên ô Grow old (câu chính "Old dogs move slowly and rest.", `fact` "Old dogs often get grey faces.") và ô Have young
 prompt.en: Animals are only babies or grown-ups.
 prompt.vi: Con vật chỉ có lúc nhỏ và lúc lớn thôi.
 image.brief: Dùng lại hình `explore_young`. Từ khoá tìm ảnh (EN): mother dog with puppies
@@ -488,8 +505,9 @@ image.alt.vi: Chó mẹ và đàn chó con
 answer: false
 hint.en: Think of a dog, newborn to very old.
 hint.vi: Em nghĩ về một chú chó, từ lúc mới sinh tới lúc rất già.
-explanation_correct.en: Animals are born, grow, have young, grow old.
-explanation_correct.vi: Con vật sinh ra, lớn lên, có con, rồi già đi.
+explanation_correct.en: Yes! Dogs grow old and get grey faces.
+explanation_correct.vi: Đúng rồi! Chó già đi và bạc lông ở mặt.
+> version giữ 1 (SK-163, X2 vòng 2): `explanation_correct` rút từ liệt kê bốn chặng sang một lý do thấy được (chó già mặt bạc, đúng `fact` ô Grow old và hình chó mõm bạc); prompt, đáp án không đổi. Câu `correction` ở `_topic.md` (bốn chặng) không đổi.
 explanation_wrong.en: This is false. Animals grow old, too.
 explanation_wrong.vi: Câu này sai. Con vật còn già đi nữa.
 feedback_true.en: Old dogs have grey fur on their face.
@@ -569,7 +587,7 @@ image.alt.vi: Chó mẹ và đàn chó con
 
 - **Loại hình:** toàn ảnh chụp thật, cộng một hình ghép (thẻ từ `life_cycle`). Không hình tự vẽ. Không cảnh chó đang sinh, không máu, không nhau thai, không chó ốm hay bị thương; chó già trông khoẻ, sạch.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** chó con mới sinh mắt nhắm (`explore_born`), chó già mõm bạc (`explore_old`; bài 2 w2, bài 6 w2 dùng lại).
-- **Ảnh mới chỉ dùng ở bài này:** cây non mới trồng thân mảnh, có cọc chống (`q5_mango`, thêm 19/11 theo tester B2; ảnh lượt 3 là cây anh đào non, không còn là xoài), chó con chơi trên cỏ (`explore_grow`), chó mẹ với đàn con đã mở mắt (`explore_young`), cây to già thân sần, gốc u mấu, có cành khô (`explore_plants_too`; brief đổi 19/11 theo tester C2, key giữ nguyên; ảnh đã chọn là cây đa to, thân sần nhiều rễ phụ, cành khô không rõ, nên chữ chỉ nói thân to, sần).
+- **Ảnh mới chỉ dùng ở bài này:** cây non thân mảnh dưới trời xanh (`q5_mango`, thêm 19/11 theo tester B2; từ 11/12 vòng 2 là cây bạch đàn non, không cọc chống, không còn là cây anh đào hay xoài), chó con chơi trên cỏ (`explore_grow`), chó mẹ với đàn con đã mở mắt (`explore_young`), cây to già thân sần, gốc u mấu, có cành khô (`explore_plants_too`; brief đổi 19/11 theo tester C2, key giữ nguyên; ảnh đã chọn là cây đa to, thân sần nhiều rễ phụ, cành khô không rõ, nên chữ chỉ nói thân to, sần).
 - **Bốn ảnh chó:** nên cùng màu lông (vàng hay nâu) để bé thấy một con vật qua các chặng; không cần cùng một con. Ảnh đã chọn: `explore_young` chó mẹ trắng nâu, ba ảnh kia màu vàng; chữ không nói cùng màu, không nói cùng một con. Không vòng cổ, thẻ tên có chữ.
 - **Hình ghép (một):** thẻ từ `life_cycle`, khung 2:1, bốn ảnh chó và mũi tên, một mũi tên cong vòng về (brief ở mục Từ vựng). Không chữ.
 - **Ảnh dùng lại:** *Sinh vật sống ở đâu?* bài 1 `tray_car` (w1), `explore_plants` (q5); *Cây quanh em* bài 1 `explore_big_tree` (w2; q5 đổi sang ảnh mới `q5_mango` 19/11); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre, hình câu q1, q4, q5), bài 1 `explore_pets` (thẻ Chơi "Chó đã lớn", từ 29/11); Discoverer *Khủng long* `w3_cat` (q1). Từ 29/11 (SK-080) không còn dùng ở bài này: `w1_chick`, `tray_rubber_duck`, `w3_hen`, `q6` khủng long đồ chơi (món khay cũ).

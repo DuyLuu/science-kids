@@ -19,7 +19,7 @@ vi: Cây mọc lên từ hạt
 ## Mục tiêu
 en: I know many plants grow from seeds.
 vi: Em biết nhiều cây mọc lên từ hạt.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-051. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`, trước bài 2.
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E3 (SK-163, content-editor W, 11/12): sửa tại chỗ; `mung bean`, `shoot`, `sprouting bean`, `seedling` nạp tên thấy được (có hình lúc nói), `sprout` giữ là thuật ngữ khái niệm duy nhất. Ticket gốc SK-051 (18/11/2026). Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`, trước bài 2.
 > Sườn: Oak Y2 *Growing plants* L1 `plants-from-seeds` (`docs/oak/growing-plants.md`). Ý mở đầu "cây quanh nhà, quanh trường" của Y1 L1 thành ví dụ một ô Seeds. Phần gieo hạt, theo dõi nhiều ngày của sườn thành chuỗi ba hình (câu q4); kính lúp không dùng.
 > Sửa `trees_not_from_seeds` ở ô Big trees, câu q5 và câu q6 (gắn key).
 > Chữ bé nghe chỉ nói "many plants" · "nhiều cây", không "mọi cây", "cây nào cũng", "every plant", "all plants grow from seeds" (SK-051).
@@ -32,6 +32,8 @@ vi: Em biết nhiều cây mọc lên từ hạt.
 3.en: The root grows down. The shoot grows up.
 3.vi: Rễ mọc xuống, mầm vươn lên.
 > Từ cụ thể tới trừu tượng: hạt bé cầm được, so hình và cỡ các hạt, rồi điều xảy ra khi hạt nảy mầm.
+> K1–K16 (SK-163, 11/12): K1 Đạt (ô đầu hạt đậu xanh, câu chính không là định nghĩa); K2 Đạt; K3 Đạt (`shoot` lần nói đầu `explore_sprout` thấy mầm; `sprout` đứng sau tả "hút nước"); K4 Đạt (`fact` ô đầu so với "cây con tí hon", có `[CẦN KIỂM]`); K5 Đạt (mạch kể hạt, cỡ hạt, nảy mầm, cây to); K6 Đạt (ô nhiều nhất 14 từ); K7 sửa hai câu VI (w1, q3); K8–K9 Đạt; K10 thêm dòng `>` cho mọi câu; K11 Đạt ("Only" chỉ giới hạn, không phủ định); K12 Đạt; K13 sửa q5; K14 = 1 (`sprout`; `shoot`, `mung bean`, `sprouting bean`, `seedling` là tên thấy được); K15 Đạt; K16 Đạt.
+> version giữ 1 (SK-163): chỉ đổi lời (VI w1, q3; giải thích q5); không đổi đáp án, lựa chọn, điều được hỏi.
 > [CẦN KIỂM] "Nhiều cây mọc lên từ hạt": dương xỉ, rêu không có hạt; mía, sắn trồng bằng khúc thân. Bài không nói "mọi cây".
 
 ## Khởi động
@@ -45,8 +47,9 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: sinh-vat-song-o-dau/vat-song-hay-khong-song
+> ôn bài sinh-vat-song-o-dau/vat-song-hay-khong-song, ô Plants (câu chính "They grow.", hình cây non)
 prompt.en: A young plant stays small forever.
-prompt.vi: Cây non mãi mãi chỉ nhỏ như thế.
+prompt.vi: Cây non cứ bé mãi, không lớn lên.
 image.brief: Dùng lại hình `explore_plants` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): young vegetable seedlings soil row
 image.alt.en: Young plants in the soil
 image.alt.vi: Cây non mọc trên đất
@@ -68,6 +71,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: co-the-cua-em/nem-va-so
+> ôn bài co-the-cua-em/nem-va-so, ô Touch (câu chính "prickly", hình quả mít gai; E2 đổi `fact` thành "biggest fruit", ô còn đúng)
 prompt.en: A jackfruit has a smooth skin.
 prompt.vi: Vỏ quả mít nhẵn nhụi.
 image.brief: Dùng lại hình `explore_feel` ở bài `co-the-cua-em/nem-va-so`. Từ khoá tìm ảnh (EN): jackfruit whole close up
@@ -86,6 +90,7 @@ feedback_true.vi: Vỏ mít phủ đầy gai nhỏ.
 
 ## Học
 
+> Câu hỏi trục: Cây bắt đầu từ đâu và lớn lên thế nào? (ô cuối "Big trees, too" trả lời: cả cây to cũng mọc từ một hạt)
 > Bốn ô: hạt (hạt đậu xanh), hạt nhiều hình nhiều cỡ (hạt mít), hạt nảy mầm (rễ xuống, mầm lên), cây to cũng từ hạt (cây xoài). Ô cuối sửa `trees_not_from_seeds`.
 > Ví dụ một ô Seeds đưa ý "cây quanh em" (cây to, cây hoa, rau quanh nhà); ví dụ ba là lời dặn an toàn về hạt (SK-051 mục An toàn).
 > SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý câu q5 ("hạt nào ra cây nấy", ví dụ hai ô Seeds) nay dựa vào câu chính ô "Big trees, too" ("A big mango tree grows from a seed.") và gợi ý q5. Ý câu q2 (hạt đậu nhỏ, hạt mít to; ví dụ một, hai ô "Shapes and sizes") dựa vào câu chính ô đó và ảnh hai ô đầu (đậu xanh, hạt mít). Lời dặn "đừng nhét hạt vào mũi, vào tai" (ví dụ ba ô Seeds) **không chuyển vào `fact`**: SK-051 chỉ buộc "không câu nào rủ bé cho hạt vào miệng, mũi, tai", không buộc có lời dặn; luật Quyết định 29 (lời dặn an toàn trong `fact` chỉ khi `_topic.md` buộc). PM chốt bỏ 26/11, Quyết định 34. Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
@@ -117,6 +122,7 @@ examples.2.en: each seed makes its own plant
 examples.2.vi: hạt của cây nào mọc ra cây ấy
 examples.3.en: keep seeds out of noses and ears
 examples.3.vi: đừng nhét hạt vào mũi, vào tai
+> K1, K3: `explore_seeds` cho thấy nhiều hạt đậu xanh khô nhỏ, tròn; câu chính nói "seeds" khi bé đang nhìn đúng những hạt đó (tên thấy được `seed`, `mung bean`).
 > `alt` cố ý không có chữ "seed" · "hạt" (ảnh là đáp án câu q1 "Which one is a seed?"; Quy ước hình số sáu).
 > Ví dụ hai dạy trước câu q5 (hạt xoài mọc ra cây xoài). Ví dụ ba là lời dặn an toàn duy nhất về hạt trong chủ đề. Từ SK-070 lô 3 hai ví dụ này không còn được đọc (dòng `>` đầu mục Học).
 > [CẦN KIỂM] Một số hạt có độc (đậu sống, hạt táo); bài không nêu tên, chỉ dặn không nhét hạt vào mũi, tai.
@@ -263,6 +269,7 @@ id: ec99f275-5100-4200-b413-60be84158fbb
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Seeds (câu chính "Many plants grow from seeds.", hình hạt đậu xanh là đáp án)
 prompt.en: Which one is a seed?
 prompt.vi: Cái nào là hạt?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -310,6 +317,7 @@ id: 6af57b03-ea82-449d-8e32-bad4f17af466
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Shapes and sizes (câu chính "Seeds have many shapes and sizes.", hình hạt mít to cạnh hạt đậu nhỏ ở ô Seeds)
 prompt.en: Seeds come in many sizes.
 prompt.vi: Hạt có nhiều cỡ khác nhau.
 image.brief: Dùng lại hình `explore_jackfruit_seeds`. Từ khoá tìm ảnh (EN): jackfruit seeds
@@ -331,8 +339,9 @@ id: 5af6e64c-8576-4361-bd4c-83d4a328569e
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Root and shoot (câu chính "The root grows down. The shoot grows up.", hình `explore_sprout`)
 prompt.en: The shoot grows down into the soil.
-prompt.vi: Mầm mọc đâm xuống đất.
+prompt.vi: Mầm đâm xuống đất.
 image.brief: Dùng lại hình `explore_sprout`. Từ khoá tìm ảnh (EN): bean germination root shoot
 image.alt.en: A bean seed with a root and shoot
 image.alt.vi: Hạt đậu có rễ và mầm
@@ -352,6 +361,7 @@ id: fad64be5-98b4-43eb-ab4d-0b45bbcd6735
 format: true_false
 version: 1
 dok: 2
+> dựa trên ô Root and shoot (câu chính: rễ luôn xuống, mầm luôn lên; hình `explore_sprout`)
 prompt.en: Plant a seed upside down. The shoot still grows up.
 prompt.vi: Gieo hạt lộn ngược. Mầm vẫn vươn lên trên.
 image.brief: Dùng lại hình `arrange_seeds`.
@@ -375,6 +385,7 @@ id: cb1f32f4-0e41-4f7e-b8e8-3565f83384cc
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Big trees, too (câu chính "A big mango tree grows from a seed.", hình cây xoài to)
 prompt.en: A mango seed grows into what?
 prompt.vi: Hạt xoài lớn lên thành cây gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -382,8 +393,8 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Each seed makes its own kind of plant.
 hint.vi: Hạt của cây nào thì mọc ra cây ấy.
-explanation_correct.en: Yes! It grows into a big mango tree.
-explanation_correct.vi: Đúng rồi! Hạt xoài mọc thành cây xoài to.
+explanation_correct.en: Yes! Each seed grows its own plant.
+explanation_correct.vi: Đúng rồi! Hạt nào mọc ra cây nấy.
 explanation_wrong.en: The answer is the mango tree. It makes mangoes.
 explanation_wrong.vi: Đáp án là cây xoài. Cây xoài ra quả xoài.
 > DOK 2: áp ý "hạt nào ra cây nấy" vào hạt xoài. Từ SK-070 lô 3 ví dụ "each seed makes its own plant" (ô Seeds) không còn được đọc; bé dựa vào câu chính ô "Big trees, too" ("A big mango tree grows from a seed.") và gợi ý. Hai lựa chọn sai cũng là cây mọc từ hạt (lúa, sen), nên bé phải nghĩ "hạt nào ra cây nấy", không chỉ "cái gì mọc từ hạt". Gợi ý là cách nghĩ, không gọi tên cây xoài.
@@ -426,6 +437,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: trees_not_from_seeds
+> dựa trên ô Big trees, too (câu chính "A big mango tree grows from a seed.", hình cây xoài to)
 prompt.en: Only small plants grow from seeds.
 prompt.vi: Chỉ cây nhỏ mới mọc lên từ hạt.
 image.brief: Dùng lại hình `explore_big_tree`. Từ khoá tìm ảnh (EN): mango tree

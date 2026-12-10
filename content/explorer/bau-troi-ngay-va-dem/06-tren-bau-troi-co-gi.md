@@ -19,7 +19,7 @@ vi: Trên bầu trời có gì?
 ## Mục tiêu
 en: I can name things in the sky.
 vi: Em gọi tên được những thứ trên bầu trời.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-061. Mọi dòng `id:` để trống.
+> Trạng thái: nháp do AI soạn, chưa duyệt. Lô SK-163 (11/12/2026): soi theo rubric K1–K16 ngưỡng Explorer, sửa chữ vòng 1. Ticket gốc SK-061.
 > Bài ôn cả chủ đề (`review`): ban ngày có Mặt Trời, mây; ban đêm có trăng, sao; chim, máy bay, diều bay gần; Mặt Trời, Mặt Trăng, sao ở rất xa; ngắm trời an toàn (không nhìn thẳng vào Mặt Trời, ngắm sao cùng người lớn). Không Trái Đất là quả cầu, không quả địa cầu, không ảnh Trái Đất từ vũ trụ (Discoverer #7 bài 1).
 
 ## Ý chính
@@ -30,6 +30,7 @@ vi: Em gọi tên được những thứ trên bầu trời.
 3.en: Kites fly near. The Moon is far.
 3.vi: Diều bay gần. Mặt Trăng ở rất xa.
 > Từ cụ thể tới trừu tượng: hai bầu trời bé đã học (bài 1, 2, 4, 5), rồi ý mới của bài ôn: gần và xa (sửa `moon_follows_me`).
+> K1–K16 (SK-163, 11/12): K1 Đ (ô đầu Day sky, nắng xuyên mây quen); K3 Đ; K4 Đ (ý xa: câu chính ô Far away và hình người ngước nhìn; ý gần: diều có dây); K5 Đ (mạch ngày, đêm, gần, xa); K8, K9 Đ (ý 3 hai câu mỗi câu ≤ 8 từ); K10 Đ (q4 "plane" nay ở `fact` ô Near us; q6 dựa câu chính ô Far away "very far", vế "everywhere" chỉ nghe ở giải thích theo Quyết định 26); K11 Đ (0 phủ định); K12 Đ (q4 hint không nói tên mục cuối); K13 Đ, q6 `> K13 miễn`; K14 máy 0; K15 Đ; K16 Đ.
 > Ghép với ô Học (`KeyPointPictures.match`): ý 1 → Day sky (day, see, sun, cloud), ý 2 → Night sky (night, see, moon, star), ý 3 → Near us (kit, fly, near). Ô Far away không ghép.
 
 ## Khởi động
@@ -43,6 +44,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: bau-troi-ngay-va-dem/cac-vi-sao
+> ôn bài bau-troi-ngay-va-dem/cac-vi-sao, ô City lights ("City lights hide many stars.")
 prompt.en: City lights hide many stars.
 prompt.vi: Đèn thành phố che khuất nhiều ngôi sao.
 image.brief: Dùng lại hình `explore_city` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`. Từ khoá tìm ảnh (EN): city night skyline glow sky
@@ -66,6 +68,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: bau-troi-ngay-va-dem/ngay-va-dem
+> ôn bài bau-troi-ngay-va-dem/ngay-va-dem, ô Night animals ("An owl wakes up at night.")
 prompt.en: Owls sleep all night long.
 prompt.vi: Cú ngủ suốt cả đêm.
 image.brief: Dùng lại hình `explore_owl` ở bài `bau-troi-ngay-va-dem/ngay-va-dem`. Từ khoá tìm ảnh (EN): great horned owl perched
@@ -89,6 +92,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan
+> ôn bài bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan, ô Sunrise ("In the morning, the Sun rises slowly.")
 prompt.en: What happens early in the morning?
 prompt.vi: Sáng sớm có gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -122,6 +126,7 @@ image.alt.vi: Con gà trống đang gáy
 
 ## Học
 
+> Câu hỏi trục: What do we see in the sky? · Trên bầu trời, mình thấy những gì?
 > Bốn ô, toàn ảnh chụp. Hai ô đầu ôn hai bầu trời; hai ô sau là ý mới: gần và xa.
 > Ô Day sky nhắc lại "never look right at the Sun" (SK-061 khuyến nghị 3, tiêu chí content-editor). Ô Night sky có câu "go stargazing with a grown-up" (chỉ là ví dụ, không thành câu quiz).
 > SK-070 lô 4 (27/11, nháp AI; làm sau cùng vì SK-061 chờ Duy): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Hai lời dặn (ô Day sky "never look right at the Sun", ô Night sky "go stargazing with a grown-up"): một lời dặn mỗi bài (Quyết định 29), giữ lời "cùng người lớn" ở `fact` ô Night sky, kèm lý do "trời tối"; lời dặn mắt thôi được đọc ở bài này (đã là câu chính bài 1). PM chốt 27/11, Quyết định 47. Câu q1, q3 dựa vào câu chính ô Day sky, Night sky. Câu q2 dựa vào câu chính ô Near us. Câu q4 (DOK 2, xếp diều, máy bay, trăng) trước có ví dụ ba ô Near us ("a plane looks small up high"); nay bé dựa vào ba hình, câu chính ô Near us, Far away, gợi ý ("The Moon is the farthest.") và hiểu biết đời thường (máy bay bay cao hơn diều). Câu q5 (DOK 2) dựa vào câu chính ô Far away ("stars are very far"). Câu q6 (`moon_follows_me`) dựa vào câu chính ô Far away và gợi ý; `fact` ô Far away (Mặt Trời to hơn Mặt Trăng, Quyết định 49) không đụng q4, q5, q6; vế "we see it everywhere" (ví dụ ba) nay chỉ nghe ở `explanation_correct`; không `fact` nào nói câu sửa (Quyết định 26). Ví dụ bốn ô Night sky (trăng ban ngày, nối thẻ `day_moon_card`) thôi được đọc: thẻ tự nói ý đó. Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
@@ -173,7 +178,7 @@ examples.1.en: the Moon changes shape
 examples.1.vi: trăng đổi hình
 examples.2.en: stars twinkle far away
 examples.2.vi: sao lấp lánh ở tít xa
-examples.3.en: go stargazing with a grown-up
+examples.3.en: watch the stars with a grown-up
 examples.3.vi: ngắm sao cùng người lớn
 examples.4.en: sometimes the Moon is out by day
 examples.4.vi: có hôm, trăng hiện cả ban ngày
@@ -187,8 +192,10 @@ label.vi: Ở gần mình
 color: gi_dong
 sentence.en: Birds and kites fly near us.
 sentence.vi: Chim và diều bay gần mình.
-fact.en: Kites need wind to stay up high.
-fact.vi: Diều cần có gió mới bay lên cao được.
+fact.en: A kite flies on a long string.
+fact.vi: Con diều bay trên một sợi dây dài.
+> SK-163 vòng 2 (Z2, 11/12): `fact` "A plane flies high in the sky." nói máy bay mà hình ô là diều giấy (K3); đổi sang điều thấy (dây diều). Sáu từ. **Đánh đổi K10 (pm xem):** chữ "plane" của q4 (xếp diều, máy bay, trăng) không còn ở câu chính hay `fact`; bé gặp "plane" ở nhãn và hình của chính lựa chọn q4 và ở giải thích. Nếu pm muốn giữ "plane" ở ô Học, cần designer thêm ảnh có máy bay vào ô hoặc nhận K10 nhẹ.
+> K10 (SK-163): `fact` cũ (diều cần gió) bỏ; q4 xếp diều, máy bay, trăng cần "máy bay" đã được nói ở chỗ app đọc (ví dụ "a plane looks small up high" không đọc vì ô có `fact`). Không nói máy bay cao hơn diều (đó là giải thích q4). Nguồn NASA, Smithsonian ở dòng trên là của câu cũ.
 > Đã kiểm E2 (nguồn đã dẫn) Diều bay được nhờ gió thổi vào mặt diều; không có gió thì diều rơi xuống. Nguồn (đã mở 27/11): NASA Glenn Research Center, "Beginner's Guide to Kites: Kite flying", https://www.grc.nasa.gov/www/k-12/airplane/kitefly.html ("On windy days, this velocity plus a small tug on the line is usually enough velocity to lift the kite into the air."); Science Learning Hub (New Zealand), "Gliders and kites", https://www.sciencelearn.org.nz/resources/306-gliders-and-kites ("To fly, a kite must have wind (moving air particles)."). Thêm: Smithsonian National Air and Space Museum, https://airandspace.si.edu/stories/editorial/how-kites-fly ("Wind is obviously a big part of kite flying."). Trang `kite1.html` không nói gió. Khớp, không đổi câu. Câu không nói "lực nâng".
 > Khớp ảnh (diều giấy bay trên trời xanh, dây diều kéo xuống). Không chép ví dụ ("we hold the kite string", "birds land on the trees", "a plane looks small up high"); không chữ "plane", "nearest" của câu q4 (DOK 2). Câu chính sáu từ, `fact` bảy từ (chữ in mười ba). Từ ngoài: không. **SK-061 chờ Duy.**
 image.brief: [ảnh] Một con diều giấy (ưu tiên diều sáo, diều cánh cong Việt Nam) bay trên cánh đồng hay bãi cỏ, trời xanh có mây; thấy rõ dây diều kéo xuống mép khung; có thể có vài con chim nhỏ bay xa; không người rõ mặt (nếu có người thì chỉ thấy tay cầm dây hay dáng xa), không chữ, không logo trên diều. Ảnh ngang có khoảng trống (khung vuông ở Học, khung 4:3 câu q2, thẻ `order_sequence` vuông, thẻ ba lựa chọn 5:2 câu q5, thẻ từ 2:1). Từ khoá tìm ảnh (EN): kite flying field sky; paper kite blue sky string; Vietnamese kite flying
@@ -305,8 +312,8 @@ label.en: Sunrise
 label.vi: Mặt Trời mọc
 group: tray_day
 image.brief: Dùng lại hình `explore_sunrise` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): misty sunrise rice field
-image.alt.en: A pink sky over misty fields
-image.alt.vi: Trời hồng trên cánh đồng sương
+image.alt.en: A pink sky over the fields
+image.alt.vi: Trời hồng trên cánh đồng
 feedback.en: Look! The Sun is just coming up.
 feedback.vi: Em nhìn kìa, Mặt Trời vừa nhô lên.
 
@@ -354,6 +361,7 @@ id: 0cee8436-ef16-44a3-8c05-de5ca6053d45
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Night sky ("At night, we see the Moon and stars."; ôn bài 2, 4)
 prompt.en: Which one do we see at night?
 prompt.vi: Ban đêm, mình thấy gì trên trời?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -400,6 +408,7 @@ id: f6c00fc8-d660-4d83-8223-ed6a026992d7
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Near us ("Birds and kites fly near us."; hình diều có dây)
 prompt.en: A kite flies near us.
 prompt.vi: Con diều bay gần mình.
 image.brief: Dùng lại hình `explore_near`. Từ khoá tìm ảnh (EN): kite flying field sky
@@ -421,6 +430,7 @@ id: c3a72b06-7e73-4171-808d-4d47615b8bea
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Day sky ("By day, we see the Sun and clouds."; hình nắng lọt qua mây; ôn bài thoi-tiet-va-cac-mua/thoi-tiet-hom-nay)
 prompt.en: Clouds can hide the Sun by day.
 prompt.vi: Ban ngày, mây có thể che Mặt Trời.
 image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): sun behind clouds
@@ -442,14 +452,17 @@ id: fc7aa02c-22c4-4209-9e28-62154cb2cd95
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô Near us (diều, câu chính "Birds and kites fly near us."), ô Far away (trăng ở rất xa); thấy rõ trong ba hình
+> K10 miễn (SK-163): máy bay là tên thấy được ở hình lựa chọn, hiểu biết chung, phiên chính nhận 11/12.
 prompt.en: Start with the nearest. Put them in order.
 prompt.vi: Bắt đầu từ thứ gần nhất. Em xếp theo thứ tự nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_kite, q4_plane, q4_moon
-hint.en: The Moon is the farthest.
-hint.vi: Mặt Trăng ở xa nhất.
+hint.en: Think of how high each one is.
+hint.vi: Em nghĩ xem mỗi thứ ở cao cỡ nào nhé.
+> version giữ 1 (SK-163): chỉ đổi lời gợi ý (không nói tên mục cuối, K12).
 explanation_correct.en: Yes! A plane flies higher than a kite.
 explanation_correct.vi: Đúng rồi! Máy bay bay cao hơn diều.
 explanation_wrong.en: The order is kite, plane, then Moon.
@@ -483,8 +496,10 @@ id: 75d0c537-43b3-4c8b-a42c-fee67d1bac2e
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which one do we see in the day sky?
-prompt.vi: Ban ngày, mình thấy gì trên bầu trời?
+> dựa trên ô Day sky ("By day, we see the Sun and clouds."); thẻ Chơi Mặt Trời mọc cho đáp án sunrise
+prompt.en: Which one is in the day sky?
+prompt.vi: Cái nào ở trên bầu trời ban ngày?
+> version giữ 1 (SK-163): chỉ rút prompt còn 7 từ (vòng 2, Z2; điều hỏi, lựa chọn, đáp án không đổi; cần clip TTS mới cho prompt).
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -513,8 +528,8 @@ correct: true
 label.en: sunrise
 label.vi: Mặt Trời mọc
 image.brief: Dùng lại hình `explore_sunrise` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): misty sunrise rice field
-image.alt.en: A pink sky over misty fields
-image.alt.vi: Trời hồng trên cánh đồng sương
+image.alt.en: A pink sky over the fields
+image.alt.vi: Trời hồng trên cánh đồng
 
 #### option q5_owl
 correct: false
@@ -532,6 +547,8 @@ format: true_false
 version: 1
 dok: 2
 misconception: moon_follows_me
+> dựa trên ô Far away ("The Sun, Moon and stars are very far.")
+> K13 miễn (SK-163): `explanation_correct` đúng câu `correction` ở `_topic.md` để thẻ Tổng kết dùng (pm chốt 11/12).
 prompt.en: The Moon follows me when I walk.
 prompt.vi: Mặt Trăng đi theo em khi em đi.
 image.brief: Dùng lại hình `explore_full` ở bài `bau-troi-ngay-va-dem/mat-trang-doi-hinh`. Từ khoá tìm ảnh (EN): full moon over trees

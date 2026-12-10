@@ -19,7 +19,7 @@ vi: Lá cây nhiều hình, nhiều cỡ
 ## Mục tiêu
 en: I can compare leaves of different plants.
 vi: Em so sánh được lá của các loại cây.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-051. Mọi dòng `id:` để trống; chạy `ids` sau bài 5 (câu w1 trỏ bài 5, câu w2 trỏ bài 3).
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E3 (SK-163, content-editor W, 11/12): viết lại chữ (ý chính 2, 3 mỗi ý ghép một ô; giải thích q1, q3, q4 nói dấu hiệu thấy được). Ticket gốc SK-051 (18/11/2026). Mọi dòng `id:` để trống; chạy `ids` sau bài 5 (câu w1 trỏ bài 5, câu w2 trỏ bài 3).
 > Sườn: Oak Y1 L3 `naming-trees` (`docs/oak/identifying-plants-and-their-basic-parts.md`). Lá của sườn (sồi, nhựa ruồi, sung dâu) thay bằng lá chuối, lá bàng, lá dừa, lá phượng (SK-051). Kính lúp, tra sách, tra mạng của sườn thành nhìn lá, chọn cây.
 > Không gọi cây chuối, cây dừa là "tree" hay "cây to": chữ bé nghe nói "banana plant", "coconut palm". Vì vậy mục tiêu và ý chính ba nói "plant" (sườn và "Bảng soạn" nói "tree").
 > Sửa `all_leaves_look_same` ở ý chính một, bốn ô Học, phần Chơi và câu q6 (gắn key). Câu w2 ôn `trees_not_plants` của bài 3 (sườn khuyên lặp ý này ở lesson này), không gắn key.
@@ -27,12 +27,14 @@ vi: Em so sánh được lá của các loại cây.
 ## Ý chính
 1.en: Leaves come in many shapes and sizes.
 1.vi: Lá cây có nhiều hình, nhiều cỡ.
-2.en: Look closely to compare leaves.
-2.vi: Nhìn kỹ để so sánh các chiếc lá.
-3.en: A leaf can help us name a plant.
-3.vi: Nhìn lá có thể biết tên cây.
-> Ý ba đổi "tree" ở "Bảng soạn" thành "plant" (lá chuối, lá dừa không phải lá cây to). Bản VI giữ nguyên.
-> Từ cụ thể tới trừu tượng: nhìn từng chiếc lá, so sánh, rồi dùng hình lá để biết tên cây.
+2.en: Some leaves are very long. Some are round.
+2.vi: Có lá rất dài, có lá tròn.
+3.en: Some leaves have many tiny leaves.
+3.vi: Có lá gồm nhiều lá nhỏ li ti.
+> SK-163 (11/12): ý 2, 3 cũ ("Look closely to compare leaves.", "A leaf can help us name a plant.") không ghép ô Học nào (K8, K9). Mỗi ý nay một việc, ghép đúng ô (Long leaves, Round leaves; Tiny leaves). Nghĩa Oak "nhìn lá để biết tên cây" giữ ở các ô (mỗi ô gọi tên cây theo hình lá), giỏ Chơi và q4, q5. `_topic.md` mục bảng bài 6 đổi cùng vòng.
+> K1–K16 (SK-163, 11/12): K1 Đạt (ô đầu lá chuối); K2 Đạt; K3 Đạt; K4 Đạt; K5 Đạt (khuôn song song: dài, tròn, xẻ dải, li ti); K6 Đạt (ô nhiều nhất 14 từ); K7 Đạt; K8–K9 sửa ý 2, 3; K10 thêm dòng `>`; K11 Đạt; K12 Đạt; K13 sửa q1, q3, q4 (lý do là dấu hiệu thấy được); K14 ≤ 2 (`shape`; `leaf` là tên thấy được); K15 Đạt; K16 Đạt.
+> version giữ 1 (SK-163): chỉ đổi lời (ý chính, giải thích q1, q3, q4; vòng 2: ý 2 thêm "very" để thuật ngữ `long` không mở vị ngữ, câu chính ô Long leaves nói "shape" để ý 1 chung hai gốc từ `leaf`, `shape` với ô đó, dòng `> dựa trên` q6 ghi tên ô); đáp án, lựa chọn, điều được hỏi không đổi.
+> Từ cụ thể tới trừu tượng: nhìn từng loại lá (dài, tròn, xẻ dải, li ti).
 
 ## Khởi động
 
@@ -45,6 +47,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay
+> ôn bài cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay, ô Stems and leaves (câu chính "We eat some stems and leaves."; hình bó rau muống)
 prompt.en: Which one do we eat the leaves of?
 prompt.vi: Rau nào mình ăn lá?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -82,6 +85,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/cay-to-re-than-canh-la
+> ôn bài cay-quanh-em/cay-to-re-than-canh-la, ô A tree is a plant (câu chính "A tree is a plant, too."; hình cây bàng)
 prompt.en: An Indian almond tree is a plant.
 prompt.vi: Cây bàng là một loài thực vật.
 image.brief: Dùng lại hình `explore_tree` ở bài `cay-quanh-em/cay-to-re-than-canh-la`. Từ khoá tìm ảnh (EN): Terminalia catappa tree
@@ -100,6 +104,7 @@ feedback_false.vi: Cây bàng có rễ và lá như các cây khác.
 
 ## Học
 
+> Câu hỏi trục: Lá của các cây khác nhau thế nào? (ô cuối "Tiny leaves" cùng ba ô trước trả lời: dài, tròn, xẻ dải, li ti)
 > Bốn ô, bốn kiểu lá khác hẳn nhau: lá chuối (rất dài, to), lá bàng (to, tròn bầu), lá dừa (xẻ thành nhiều lá nhỏ dài), lá phượng (gồm rất nhiều lá li ti). Mỗi ô là một ví dụ sửa `all_leaves_look_same`.
 > Nhãn ô Long leaves, Round leaves, Tiny leaves trùng nhãn nhóm phần Chơi (một ý một nhãn).
 > SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý câu q4 (lá bàng đỏ vẫn là lá bàng, ví dụ một ô Round leaves) dựa vào câu chính *Thời tiết và các mùa* bài 3 ("Indian almond leaves turn red in winter.") và gợi ý "Look at the leaf's shape, not colour."; câu q4 vẫn là DOK 2 (nhận lá theo hình). Không `fact` nào nói "lá có nhiều hình" (mệnh đề sửa câu q6, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
@@ -113,11 +118,12 @@ prompt.vi: Chạm từng hình
 complete_when: all_seen
 
 #### group explore_banana_leaf
+> K1, K3: `explore_banana_leaf` cho thấy một tàu lá chuối rất dài, to; câu chính tả đúng điều bé thấy (dài, rộng) trước khi nhóm "Long leaves" được gọi tên.
 label.en: Long leaves
 label.vi: Lá dài
 color: cham
-sentence.en: A banana leaf is very long and wide.
-sentence.vi: Lá chuối rất dài và to.
+sentence.en: A banana leaf has a long, wide shape.
+sentence.vi: Lá chuối có hình dài và rộng.
 fact.en: Banana stems are made of rolled leaves.
 fact.vi: Thân cây chuối là do nhiều lớp lá cuộn lại.
 > Đã kiểm SK-111 (UF IFAS, Purdue NewCROP) "Thân" cây chuối là thân giả, gồm các bẹ lá cuộn chặt vào nhau. Nguồn (đã mở 26/11): University of Florida IFAS (EDIS), "Banana Growing in the Florida Home Landscape", https://ask.ifas.ufl.edu/publication/MG040 ("pseudostems (upright, trunk-like structures) formed by tightly packed concentric layers of leaf sheaths"); Purdue University NewCROP, J. Morton, "Banana", https://hort.purdue.edu/newcrop/morton/banana.html ("stem (properly "pseudostem") which is a cylinder of leaf-petiole sheaths."). Phụ: ProMusa, "Morphology of banana plant", https://www.promusa.org/Morphology+of+banana+plant ("a compact assemblage of overlapping and spirally arranged leaf sheaths"). "Rolled leaves" là cách nói giản lược cho bẹ lá xếp lớp.
@@ -315,6 +321,7 @@ id: 6c39ca4d-5139-4921-a951-d80899fb51d6
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Round leaves (câu chính "Indian almond leaves are wide and round."; hình lá bàng)
 prompt.en: Which leaf is wide and round?
 prompt.vi: Lá nào to, tròn bầu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -322,8 +329,9 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Look at the edges of each leaf.
 hint.vi: Em nhìn viền của từng chiếc lá nhé.
-explanation_correct.en: Yes! They turn red before they fall.
-explanation_correct.vi: Đúng rồi! Lá bàng chuyển đỏ trước khi rụng.
+explanation_correct.en: Yes! These leaves are wide and round.
+explanation_correct.vi: Đúng rồi! Những chiếc lá này rộng và tròn.
+> version giữ 1 (SK-163 vòng 3): bỏ cách nói "edges curve round and wide"; cần clip.
 explanation_wrong.en: The answer is the Indian almond leaves. They are round.
 explanation_wrong.vi: Đáp án là lá bàng. Lá bàng tròn bầu.
 > DOK 1: nhớ lại ô Round leaves, nhìn hình lá. Ba kiểu lá khác hẳn nhau (tròn bầu; xẻ nhiều dải; li ti).
@@ -361,6 +369,7 @@ id: e570fb0e-c11e-40d8-a3b6-23e422c24272
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Tiny leaves (câu chính "Flame tree leaves are made of tiny leaves."; hình lá phượng)
 prompt.en: Flame tree leaves are made of tiny leaves.
 prompt.vi: Lá phượng gồm rất nhiều lá nhỏ li ti.
 image.brief: Dùng lại hình `explore_flame_leaf`. Từ khoá tìm ảnh (EN): Delonix regia leaves
@@ -382,6 +391,7 @@ id: ceb08dc7-94b8-4af8-b22d-10dc55c5510e
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Long leaves (câu chính "A banana leaf has a long, wide shape."; hình tàu lá chuối)
 prompt.en: A banana leaf is small and round.
 prompt.vi: Lá chuối nhỏ và tròn.
 image.brief: Dùng lại hình `explore_banana_leaf`. Từ khoá tìm ảnh (EN): banana leaf
@@ -390,8 +400,8 @@ image.alt.vi: Tàu lá chuối to và dài
 answer: false
 hint.en: Look at how long it is.
 hint.vi: Em nhìn xem chiếc lá dài thế nào nhé.
-explanation_correct.en: A banana leaf is very long and wide.
-explanation_correct.vi: Lá chuối rất dài và to.
+explanation_correct.en: It stretches long and wide.
+explanation_correct.vi: Lá chuối dài và rộng ra.
 explanation_wrong.en: This is false. It is long and big.
 explanation_wrong.vi: Câu này sai. Lá chuối dài và to.
 feedback_true.en: A banana leaf can cover you in rain.
@@ -403,6 +413,7 @@ id: a85b0b44-be57-402a-86b7-788389560a94
 format: true_false
 version: 1
 dok: 2
+> dựa trên ô Round leaves (câu chính lá bàng to, tròn; thẻ giỏ Round, Many strips) và ô Many strips (lá dừa xẻ nhiều dải)
 prompt.en: This leaf is from a coconut palm.
 prompt.vi: Chiếc lá này là lá dừa.
 image.brief: Dùng lại hình `almond_card` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa red leaves
@@ -411,8 +422,8 @@ image.alt.vi: Lá đỏ trên cành
 answer: false
 hint.en: Look at the leaf's shape, not colour.
 hint.vi: Em nhìn hình dáng lá, đừng nhìn màu nhé.
-explanation_correct.en: These are red Indian almond leaves.
-explanation_correct.vi: Đây là lá bàng đã chuyển đỏ.
+explanation_correct.en: This leaf is wide and round.
+explanation_correct.vi: Chiếc lá này to và tròn bầu.
 explanation_wrong.en: This is false. It is an Indian almond leaf.
 explanation_wrong.vi: Câu này sai. Đây là lá bàng.
 feedback_true.en: A coconut leaf splits into long strips.
@@ -425,6 +436,7 @@ id: d81864e1-854c-40aa-af72-5c38eeb119ec
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Tiny leaves (câu chính lá phượng gồm nhiều lá li ti) và thẻ Chơi lá trinh nữ (cùng nhiều lá nhỏ)
 prompt.en: Which leaves look like flame tree leaves?
 prompt.vi: Lá nào trông giống lá phượng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -466,7 +478,7 @@ feedback.en: Indian almond leaves are wide and round.
 feedback.vi: Lá bàng to, tròn bầu.
 label.en: Indian almond leaves
 label.vi: lá bàng
-image.brief: Dùng lại hình `explore_alive` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
+image.brief: [ảnh] Ảnh thật khác `explore_alive`: lá bàng to, tròn bầu, xanh, chụp gần, không người, không chữ ("Terminalia catappa near Calibishie (1)", CC BY 4.0). Từ khoá tìm ảnh (EN): Terminalia catappa leaves
 image.alt.en: Green leaves on a branch
 image.alt.vi: Lá xanh trên cành cây
 
@@ -476,6 +488,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: all_leaves_look_same
+> dựa trên ô Long leaves, Round leaves, Many strips, Tiny leaves (lá chuối dài, lá bàng tròn, lá dừa xẻ dải, lá phượng li ti; thấy ở bốn hình)
 prompt.en: Every leaf has the same shape.
 prompt.vi: Mọi chiếc lá đều có cùng một hình.
 image.brief: Dùng lại hình `explore_alive` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch

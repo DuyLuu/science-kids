@@ -19,7 +19,7 @@ vi: Mặt Trời cho ánh sáng và hơi ấm
 ## Mục tiêu
 en: I can say what the Sun gives us.
 vi: Em kể được Mặt Trời cho mình những gì.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-061. Mọi dòng `id:` để trống.
+> Trạng thái: nháp do AI soạn, chưa duyệt. Lô SK-163 (11/12/2026): soi theo rubric K1–K16 ngưỡng Explorer, sửa chữ vòng 1. Ticket gốc SK-061.
 > Bài mở chủ đề: Mặt Trời cho ánh sáng (trời sáng), hơi ấm (sưởi ấm, phơi khô), cây cần nắng; và an toàn mắt là ý chính (SK-061 khuyến nghị 3). Không nói Mặt Trời là một ngôi sao, không nói Mặt Trời "đi" đâu (Discoverer #7).
 
 ## Ý chính
@@ -30,6 +30,7 @@ vi: Em kể được Mặt Trời cho mình những gì.
 3.en: Never look right at the Sun.
 3.vi: Không bao giờ nhìn thẳng vào Mặt Trời.
 > Từ cụ thể tới trừu tượng: điều bé thấy (trời sáng), điều bé cảm thấy và thấy nắng làm (ấm, khô), rồi một quy tắc giữ an toàn.
+> K1–K16 (SK-163, 11/12): K1 Đ (ô đầu `explore_light`, nắng xuyên tán lá, "The Sun lights up the day."); K3 Đ; K4 không áp (ý đều thấy được); K5 Đ (mạch: ánh sáng, hơi ấm, an toàn mắt, cây); K8, K9 Đ (mỗi ý một câu ≤ 8 từ, 0 thuật ngữ); K10 Đ (mọi câu có dòng dựa trên ô); K11 Đ (0 phủ định ở prompt); K12 Đ (q5 hint bỏ "?"); K13 Đ, riêng q6 xem dòng `> K13 miễn`; K14 máy chờ dev (sun, sunshine thường); K15 Đ; K16 Đ (bỏ "six sunny hours" ở `fact` ô Plants need sun).
 > Ghép với ô Học (`KeyPointPictures.match`): ý 1 → Light (sun, light, day), ý 2 → Warm sunshine (sunshin, warm, dri), ý 3 → Keep eyes safe (never, look, right, sun). Ô Plants need sun không ghép.
 
 ## Khởi động
@@ -43,6 +44,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-cac-mua/thoi-tiet-hom-nay
+> ôn bài thoi-tiet-va-cac-mua/thoi-tiet-hom-nay, ô Cloudy ("Clouds can hide the Sun for a while.")
 prompt.en: The Sun is behind the clouds.
 prompt.vi: Mặt Trời đang ở sau những đám mây.
 image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): sun behind clouds
@@ -66,6 +68,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/cay-can-gi-de-lon
+> ôn bài cay-quanh-em/cay-can-gi-de-lon, ô What plants need ("Plants need water, light and warmth.")
 prompt.en: A plant by a sunny window grows well.
 prompt.vi: Cây đặt bên cửa sổ có nắng lớn tốt.
 image.brief: Dùng lại hình `explore_needs` ở bài `cay-quanh-em/cay-can-gi-de-lon`.
@@ -84,6 +87,7 @@ feedback_false.vi: Cây này có lá xanh, khoẻ mạnh.
 
 ## Học
 
+> Câu hỏi trục: What does the Sun do for us? · Mặt Trời làm gì cho mình?
 > Bốn ô: ba ảnh chụp và một hình vẽ giấy cắt (ô Keep eyes safe, designer vẽ 20/11 vì không có ảnh hợp lệ). Ô Keep eyes safe mang ý chính ba (an toàn mắt); hình không có người nhìn lên trời.
 > SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu q6 (`safe_to_look_at_sun`) dựa vào câu chính ô Keep eyes safe ("Never look right at the Sun."); vế "It hurts your eyes" (ví dụ một) nay chỉ nghe ở `explanation_correct` sau khi chọn, `fact` không nói (Quyết định 26, brief lô 4). Câu q1, q2, q3, q5 dựa vào câu chính các ô Light, Warm sunshine, Plants need sun. Câu q4 (DOK 2, dép ướt) dựa vào câu chính ô Warm sunshine ("dries clothes") và gợi ý. Món "thóc phơi", "mèo sưởi nắng" của kệ Chơi (ví dụ một, hai ô Warm sunshine) bé thấy bằng ảnh món, nhãn món đọc khi chạm. Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
 > Chữ cần dạy trước khi hỏi (trước SK-070): "lights up the day" (q1) ở ô Light; "dries clothes" (q2), "farmers dry rice" (kệ, q4) ở ô Warm sunshine; "plants grow well in the sunshine" (q3, q5) ở ô Plants need sun; "it can hurt your eyes" (q6) ở ô Keep eyes safe.
@@ -124,8 +128,9 @@ label.vi: Nắng ấm
 color: nau_dat
 sentence.en: Sunshine warms us and dries clothes.
 sentence.vi: Nắng sưởi ấm mình và phơi khô quần áo.
-fact.en: Lizards warm up by sitting in the sun.
-fact.vi: Thằn lằn nằm phơi nắng cho ấm người.
+fact.en: Wet clothes dry fast on sunny days.
+fact.vi: Ngày có nắng, quần áo ướt mau khô.
+> K2, K3 (SK-163): `fact` cũ nói thằn lằn, hình ô là quần áo phơi trên dây (`explore_warm`) nên đổi sang điều thấy trong hình; ý nguồn "nắng làm khô đồ" đã ghi `> [CẦN KIỂM]` ở ví dụ dưới. Chữ thằn lằn bỏ, nhãn nguồn ở dòng "Đã kiểm E2" phía trên là của câu cũ.
 > Đã kiểm E2 (nguồn đã dẫn) Bò sát (thằn lằn, rắn, rùa) không tự giữ ấm cơ thể như người, nên nằm phơi nắng cho ấm. Nguồn (đã mở 27/11): San Diego Zoo Wildlife Alliance, "Reptiles", https://animals.sandiegozoo.org/animals/reptiles ("Ectothermic - depend on warmth from sunlight to become warm and active." · "…must bask in the sun or find a warm spot to get warm and become active."); National Park Service, Zion National Park, "Reptiles", https://home.nps.gov/zion/learn/nature/reptiles.htm ("…ectotherms that soak up the sun to warm up internally and get moving." · "Larger lizards will begin to bask later in the morning…"). Khớp, không đổi câu. Câu không nói "máu lạnh" (khái niệm mới).
 > Luật 7: ảnh ô là quần áo phơi trên dây, không có thằn lằn (ô ngoài ảnh duy nhất của bài, Quyết định 40). Khớp nhóm "Keeps warm" của kệ Chơi (món mèo sưởi nắng); không lặp ví dụ một ("a cat naps in the warm sun"). Tránh khuôn câu w1 bài 2 ("Cats lie in the sun to keep warm."): bản nháp "Lizards lie in the sun to warm up." chung năm chữ liền, đã đổi. Không nói khô, nhanh (câu q4 "Where do wet sandals dry fastest?", DOK 2). Không chép ví dụ hai, ba. Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Từ ngoài: "lizards".
 image.brief: [ảnh] Quần áo nhiều màu phơi trên dây ngoài sân, nắng chiếu rõ, trời xanh; thấy cả dây phơi; quần áo trơn, không chữ, không hình in, không nhãn hiệu; không người. Ưu tiên sân nhà Việt Nam (tường vôi, cây cau, chum nước). Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, khung 4:3 câu q2). Từ khoá tìm ảnh (EN): clothes drying line sunny yard; laundry hanging sunshine; washing line sun
@@ -170,8 +175,9 @@ label.vi: Cây cần nắng
 color: gi_dong
 sentence.en: Plants grow well in the sunshine.
 sentence.vi: Cây lớn tốt khi có nắng.
-fact.en: Most vegetables need six sunny hours a day.
-fact.vi: Phần lớn rau cần sáu tiếng có nắng mỗi ngày.
+fact.en: Most vegetables need lots of sunshine.
+fact.vi: Phần lớn các loại rau cần rất nhiều nắng.
+> K16 (SK-163): bỏ "six sunny hours a day" (số có đơn vị giờ, `fact_numbers`); nguồn Iowa State, Illinois ở dòng dưới vẫn đỡ ý "cần nhiều nắng".
 > Đã kiểm E2 (nguồn đã dẫn) Phần lớn rau trồng trong vườn cần ít nhất sáu tới tám giờ nắng trực tiếp mỗi ngày. Nguồn (đã mở 27/11): Iowa State University Extension, "Which vegetables will grow in partial shade?", https://yardandgarden.extension.iastate.edu/faq/which-vegetables-will-grow-partial-shade ("Most vegetables require at least 6 hours of direct sun each day to produce a good crop."); University of Illinois Extension, "Get started" (gardening), https://extension.illinois.edu/gardening/get-started ("Most fruiting vegetables need at least 6 to 8 hours of sunlight for best growth."). Illinois nói rau ăn quả, Iowa State nói "most vegetables". RHS không có trang nêu con số. Khớp, không đổi câu. Một con số (sáu), không quá mười (luật 2).
 > Khớp ảnh (luống rau xanh trong nắng). Không chữ "dark", "cupboard" của câu q5 (DOK 2 "Plants grow well in a dark cupboard.", Sai); câu chính đã mang ý cây cần nắng, `fact` thêm chi tiết (bao lâu). Không quang hợp (`_topic.md`). Không chép ví dụ ("rice grows in sunny fields", "vegetables grow in sunny gardens", "trees love the sunshine"). Câu chính năm từ, `fact` tám từ (chữ in mười ba). Từ ngoài: "vegetables" (từ của bài, nhãn kệ).
 image.brief: [ảnh] Một vườn rau xanh tốt (rau muống, rau cải) trong nắng sáng, chụp ngang tầm thấp thấy rõ từng luống; không người, không biển, không chữ, không nhà kính. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, thẻ ba lựa chọn 5:2 câu q3, khung 4:3 câu w2 bài 4). Từ khoá tìm ảnh (EN): vegetable garden sunshine Vietnam; green vegetable rows sunny; water spinach garden
@@ -296,6 +302,7 @@ id: 09c7bae9-1ccf-4b2c-b23c-ce4be8e1a0d8
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Light ("The Sun lights up the day.")
 prompt.en: What lights up the sky by day?
 prompt.vi: Ban ngày, cái gì làm bầu trời sáng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -334,6 +341,7 @@ id: f7128ccf-d7d2-4a75-a7cf-42b9bc06daec
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Warm sunshine (câu chính "dries clothes"; `fact` quần áo ướt mau khô)
 prompt.en: Sunshine dries wet clothes.
 prompt.vi: Nắng làm khô quần áo ướt.
 image.brief: Dùng lại hình `explore_warm`. Từ khoá tìm ảnh (EN): clothes drying line sunny yard
@@ -355,6 +363,7 @@ id: 20b9e0f1-7539-43e3-a680-a7d0b1a0d743
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Plants need sun ("Plants grow well in the sunshine."; hình luống rau)
 prompt.en: Which one needs sunshine to grow?
 prompt.vi: Cái nào cần nắng để lớn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -403,6 +412,7 @@ id: b4a5609a-c298-4aba-be9b-60b025a4bd05
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Warm sunshine (câu chính "dries clothes" và `fact` "Wet clothes dry fast on sunny days."; dép ướt là cùng việc, áp vào chỗ mới)
 prompt.en: Where do wet sandals dry fastest?
 prompt.vi: Dép ướt để đâu mau khô nhất?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -451,14 +461,16 @@ id: 2f99e606-5735-4274-8fb7-ee32be4c00c4
 format: true_false
 version: 1
 dok: 2
-prompt.en: On a cloudy day, the Sun still gives light.
-prompt.vi: Trời nhiều mây, Mặt Trời vẫn cho mình ánh sáng.
+> dựa trên ô Light (câu chính "The Sun lights up the day."; hình tia nắng xuyên mây, ôn bài thoi-tiet-va-cac-mua/thoi-tiet-hom-nay)
+prompt.en: On cloudy days, the Sun still shines.
+prompt.vi: Những ngày nhiều mây, Mặt Trời vẫn chiếu sáng.
 image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): sun behind clouds
 image.alt.en: Sunbeams through the clouds
 image.alt.vi: Tia nắng xuyên qua mây
 answer: true
-hint.en: Is it dark outside on a cloudy day?
-hint.vi: Trời nhiều mây, bên ngoài có tối om không?
+hint.en: Look at the light around the clouds.
+hint.vi: Em nhìn ánh sáng quanh những đám mây nhé.
+> version giữ 1 (SK-163): chỉ đổi lời gợi ý (bỏ câu hỏi có/không, K12) và rút prompt còn 7 từ (vòng 2, Z2; điều hỏi, đáp án không đổi; cần clip TTS mới).
 explanation_correct.en: Yes! Daylight comes through the clouds.
 explanation_correct.vi: Đúng rồi! Ánh sáng ban ngày vẫn xuyên qua mây.
 explanation_wrong.en: This is true. Sunlight still comes through the clouds.
@@ -476,6 +488,8 @@ format: true_false
 version: 1
 dok: 2
 misconception: safe_to_look_at_sun
+> dựa trên ô Keep eyes safe ("Never look right at the Sun.")
+> K13 miễn (SK-163): `explanation_correct` đúng câu `correction` ở `_topic.md` để thẻ Tổng kết "Ý sai → Ý đúng" dùng (pm chốt 11/12).
 prompt.en: It is safe to look at the Sun.
 prompt.vi: Nhìn thẳng vào Mặt Trời là an toàn.
 image.brief: Dùng lại hình `explore_light`. Từ khoá tìm ảnh (EN): sunlight through trees morning

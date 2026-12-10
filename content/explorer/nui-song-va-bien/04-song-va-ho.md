@@ -19,7 +19,7 @@ vi: Sông và hồ
 ## Mục tiêu
 en: I can tell rivers and lakes apart.
 vi: Em phân biệt được sông và hồ.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-058. Mọi dòng `id:` khác để trống.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026, ticket SK-058; rà lại theo rubric K1–K16 ngưỡng Explorer ở lô SK-163 (11/12/2026, vòng 1, Y). Mọi dòng `id:` khác để trống.
 > SK-058 khuyến nghị 2: chỉ dạy nhận ra sông (dài, nước chảy) và hồ (bờ bao quanh, nước đứng yên). Không dạy nước chảy từ đâu tới đâu (suối → sông → biển), không mưa, không nước ngầm, thác: để Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* (SK-061; mưa ở mức thấy đã có ở Explorer #5). Một câu an toàn ở ô Học (khuyến nghị 7), không thành câu hỏi.
 
 ## Ý chính
@@ -29,6 +29,8 @@ vi: Em phân biệt được sông và hồ.
 2.vi: Hồ có đất bao quanh. Nước hồ đứng yên.
 3.en: People live, travel and fish by rivers.
 3.vi: Người ta sống, đi lại và đánh cá bên sông.
+> K1–K16 (SK-163, 11/12): K1 Đ (ô đầu `> K1, K3:`) · K2 Đ · K3 Đ · K4 Đ (không ý trừu tượng) · K5 Đ (trục; ô River, Lake, Mekong, By the river) · K6 Đ (câu chính ô River tách hai câu ngắn) · K7 soát ở tester · K8, K9 Đ · K10 Đ (có dòng; q4 pond nay ở `fact` ô Lake, không còn ở `examples`) · K11 Đ (`q3_pool` giữ: hình bể bơi khác hẳn, câu hỏi "chở người" quyết bằng hình cái thuyền trên sông; tester xem) · K12 Đ (hint q4, q5, q6 đổi, không lộ đáp án) · K13 Đ · K14 0–1 (catfish, bank nếu máy đếm) · K15 Đ · K16 Đ (thẻ Ba Bể đổi sang thẻ hồ chung, không còn số "ba"). G5: ô Mekong đứng cạnh sông lớn khác ("flows through many countries").
+> version giữ 1 (SK-163): chỉ đổi lời (câu chính ô River, `fact` ô Lake, hint q4, q5, q6); câu hỏi, lựa chọn, đáp án giữ.
 > Từ cụ thể tới trừu tượng: hình dáng sông, rồi so với hồ, rồi con người sống cạnh sông. Ý chính một mang ý sửa `river_water_still`.
 > Ghép với ô Học (`KeyPointPictures.match`): ý 1 → River (bốn từ chung), ý 2 → Lake (ba), ý 3 → By the river (năm). Ô The Mekong không ghép.
 > [CẦN KIỂM] "Nước hồ đứng yên" ở mức thấy (hồ vẫn có sóng khi gió); "nước sông chảy đi" (vùng có thuỷ triều nước sông có lúc chảy chậm, chảy ngược).
@@ -44,6 +46,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: nui-song-va-bien/dong-bang-va-ruong-lua
+> ôn bài nui-song-va-bien/dong-bang-va-ruong-lua, ô Plain (câu chính "A plain is wide, flat land.").
 prompt.en: A plain is wide, flat land.
 prompt.vi: Đồng bằng là vùng đất rộng và bằng phẳng.
 image.brief: Dùng lại hình `explore_plain` ở bài `nui-song-va-bien/dong-bang-va-ruong-lua`. Từ khoá tìm ảnh (EN): Mekong Delta fields aerial
@@ -67,6 +70,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay
+> ôn bài noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay, ô Swamp (câu chính "Swamp water is fresh, like a pond."); ảnh đầm sen đúng ô đó.
 prompt.en: Lotus swamps are full of salty water.
 prompt.vi: Đầm sen đầy nước mặn.
 image.brief: Dùng lại hình `explore_swamp` ở bài `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay`. Từ khoá tìm ảnh (EN): freshwater marsh lotus
@@ -85,6 +89,7 @@ feedback_true.vi: Sen mọc ở nước ngọt, nước lặng.
 
 ## Học
 
+> Câu hỏi trục: How are a river and a lake different? · Sông và hồ khác nhau thế nào?
 > Bốn ô: sông, hồ (so hai loại nước trên đất liền), một con sông lớn (Mê Kông), rồi người sống bên sông.
 > SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu an toàn ô River (ví dụ ba) nay ở `fact` kèm lý do (sông có chỗ sâu; PM chốt 27/11, Quyết định 46: bài 4 sông sâu, bài 5 đá ướt trơn, bài 6 hang tối). Câu q6 (`river_water_still`) dựa vào câu chính ô River ("its water flows") và ảnh sông gợn chảy; gợi ý q6 (chiếc lá thả xuống sông) là cảnh quen, không cần ví dụ một. Câu q4 (DOK 2, xếp ao, hồ, biển từ nhỏ tới lớn) trước có ví dụ hai ô Lake ("a pond is like a small lake"); nay bé dựa vào ba ảnh (ao làng nhỏ, hồ thấy bờ, biển tới chân trời), hiểu biết đời thường về ao và gợi ý q4 ("The sea is the biggest."). Câu q3 dựa vào câu chính ô By the river ("travel … by rivers") và ảnh bờ sông có thuyền. Câu q5 dựa vào ảnh `explore_water` (đã gặp ở bài 1, 3) và gợi ý "like a ribbon". Không `fact` nào nói nước sông chảy (câu sửa q6, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
 > Chữ cần dạy trước khi hỏi (trước SK-070): "leaves float down the river" (q6 gợi ý) và "ripples" (q6 phản hồi) ở ô River; "the water stays still", "a pond is like a small lake" (q1, q4) ở ô Lake; "boats" (q3) ở ô By the river.
@@ -103,8 +108,9 @@ complete_when: all_seen
 label.en: River
 label.vi: Sông
 color: cham
-sentence.en: A river is long, and its water flows.
-sentence.vi: Sông dài, nước sông chảy đi.
+> K1, K3: `explore_river` (sông rộng, gợn nước chảy) là cảnh bé quen; câu chính tả điều thấy trong ảnh (dài, nước chảy), không thuật ngữ mới ("river", "flow" là chữ thường).
+sentence.en: A river is long. Its water flows.
+sentence.vi: Sông dài. Nước sông chảy đi.
 fact.en: Rivers can be deep; stay with grown-ups.
 fact.vi: Sông có chỗ rất sâu, em nhớ đi cùng người lớn nhé.
 > [CẦN KIỂM] Sông có chỗ sâu hơn mình nghĩ, đáy có thể sâu xuống đột ngột; trẻ nhỏ chỉ ra gần sông cùng người lớn. Nguồn (đã mở 27/11): Canal & River Trust (Anh), "Water safety information for children of primary school age", https://canalrivertrust.org.uk/explorers/schools/water-safety/information-and-advice/water-safety-information-for-children-of-primary-school-age ("Water can be much deeper or shallower than expected and cause serious harm if jumping in." · "Never go near water without an adult."); Safe Kids Worldwide, https://www.safekids.org/node/33197 ("there might be a sudden drop-off further out." · "open water rarely has depth markings, making it difficult to know if kids are getting into water…"). Thêm: Royal Life Saving Society Australia, "Rivers and creeks", https://www.royallifesaving.com.au/stay-safe-active/locations/inland-waterways/rivers-and-creeks (mở bằng trình duyệt: "Check the depth of the water and look for submerged objects by using a stick." · "Actively supervise children around water"). Nguồn là tổ chức an toàn, không phải cơ quan khoa học. Khớp điều kiện nguồn nhánh chính của Quyết định 46 (nguồn nói sông có chỗ sâu, độ sâu khó đoán). SK-111 giữ cờ: dòng an toàn (đuối nước); nguồn đỡ đúng câu, chờ người kiểm.
@@ -128,8 +134,9 @@ label.vi: Hồ
 color: gi_dong
 sentence.en: A lake has land all around it.
 sentence.vi: Hồ có đất bao quanh.
-fact.en: Calm lakes show the trees like a mirror.
-fact.vi: Mặt hồ lặng in bóng cây như tấm gương.
+fact.en: A pond is a small lake.
+fact.vi: Ao là một cái hồ nhỏ.
+> SK-163 (11/12): `fact` cũ "Calm lakes show the trees like a mirror." bỏ (không vừa với câu chính trong 15 từ cùng ý "ao là hồ nhỏ"); câu q4 xếp ao, hồ, biển cần "pond" ở chữ ô đọc được, vì `examples` (ví dụ hai "a pond is like a small lake") app không đọc khi ô có `fact`. Hai dòng `>` ngay dưới nói về "mirror" là lịch sử. "Pond" là chữ thường Explorer; câu 5 từ, `fact` 6 từ.
 > Đã kiểm SK-111 (Science Learning Hub, The Physics Classroom) Mặt nước lặng, phẳng phản chiếu ánh sáng như gương (phản xạ gương); mặt nước gợn thì ảnh vỡ ra. Nguồn (đã mở 27/11): Science Learning Hub (New Zealand), "Reflection of light", https://www.sciencelearn.org.nz/resources/48-reflection-of-light ("When the water in a lake or sea is very still, the reflection of the landscape is perfect" · "if there are ripples or waves in the water, the reflection becomes distorted."); The Physics Classroom, "Specular vs. Diffuse Reflection", https://www.physicsclassroom.com/tutorial/reflection-and-mirrors/reflection/specular-vs-diffuse-reflection (mở bằng trình duyệt: "Reflection off of smooth surfaces such as mirrors or a calm body of water leads to a type of reflection known as specular reflection."). Khớp, không đổi câu.
 > Khớp ảnh (mặt nước lặng phản chiếu trời và cây). Không chép ví dụ một ("the water stays still"): câu không có chữ "still". Không so to nhỏ hồ, ao, biển (câu q4, DOK 2), không nói nhìn từ trên cao (q5). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "mirror" (?).
 image.brief: [ảnh] Một hồ nước rộng, mặt nước phẳng lặng phản chiếu trời và cây, thấy rõ bờ bên kia và bờ hai bên (bờ bao quanh), hàng cây hay đồi thấp trên bờ; không công trình nổi tiếng (không tháp, chùa, cầu đỏ), không thuyền đạp vịt, không người, không chữ. Có thể chép mục `tray_lake` của Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (Calm Waters, PD) nếu thấy bờ bao quanh. Ảnh ngang có khoảng trống (khung vuông, thẻ 5:2, 17:10, 4:3). Từ khoá tìm ảnh (EN): calm lake trees shore; still lake reflection; lake surrounded by trees
@@ -281,8 +288,8 @@ feedback.en: Look! It winds along like a ribbon.
 feedback.vi: Em nhìn xem, nó uốn lượn như dải lụa.
 
 #### item tray_ba_be
-label.en: Ba Be Lake
-label.vi: Hồ Ba Bể
+label.en: Mountain lake
+label.vi: Hồ trên núi
 group: tray_lakes
 image.brief: [ảnh] **Cần ảnh đúng hồ Ba Bể, giấy phép hợp lệ (CC0, PD, PDM, CC BY); thiếu thì bỏ tên** (ảnh hồ giữa núi đồi chung, nhãn dự phòng). Mặt hồ xanh lặng nằm giữa núi rừng, chụp từ trên cao hay từ bờ, thấy núi bao quanh; có thể có một con thuyền nhỏ ở xa; trang gốc ghi rõ là hồ Ba Bể; không người nhìn rõ, không chữ, không biển hiệu. Khác `explore_lake` (khác ảnh; hồ này có núi quanh). Ảnh vuông hay ngang (món Chơi vuông, thẻ thưởng vuông). Từ khoá tìm ảnh (EN): Ba Be Lake; Ba Be National Park lake; lake among mountains Vietnam
 image.alt.en: A green lake among mountains
@@ -304,6 +311,7 @@ id: 3941efc6-7a95-4ea4-ac44-6a7178e42bbd
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Lake (câu chính "A lake has land all around it.") và thẻ Lake ở Chơi.
 prompt.en: Which one is a lake?
 prompt.vi: Hình nào là cái hồ?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -350,6 +358,7 @@ id: 58d1df9c-4684-4762-93c5-a90f763eafd8
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Lake (câu chính "A lake has land all around it.").
 prompt.en: A lake has land all around it.
 prompt.vi: Hồ có đất bao quanh.
 image.brief: Dùng lại hình `explore_lake`. Từ khoá tìm ảnh (EN): calm lake trees shore
@@ -371,6 +380,7 @@ id: 1d1f4799-1ea3-4919-a119-9dda86de8a56
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô By the river (câu chính "People live, travel and fish by rivers.").
 prompt.en: Where can a boat carry people?
 prompt.vi: Thuyền chở người đi ở đâu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -409,14 +419,15 @@ id: c2a8310c-3843-40c3-9a9e-05a0d7b332ad
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô Lake (`fact` "A pond is a small lake."; hình hồ) và hình biển mênh mông đã gặp ở kệ Chơi bài này và bài 1.
 prompt.en: Start with the smallest. Put them in order.
 prompt.vi: Bắt đầu từ chỗ nhỏ nhất. Em xếp theo thứ tự nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_pond, q4_lake, q4_sea
-hint.en: The sea is the biggest.
-hint.vi: Biển là rộng nhất.
+hint.en: Look at how wide each water is.
+hint.vi: Em nhìn xem mỗi chỗ nước rộng tới đâu nhé.
 explanation_correct.en: Yes! The sea is far bigger than lakes.
 explanation_correct.vi: Đúng rồi! Biển rộng hơn hồ rất nhiều.
 explanation_wrong.en: The order is pond, lake, then sea.
@@ -427,14 +438,14 @@ explanation_wrong.vi: Thứ tự là ao, hồ, rồi biển.
 #### item q4_lake
 label.en: lake
 label.vi: hồ
-image.brief: Dùng lại hình `explore_lake`. Từ khoá tìm ảnh (EN): calm lake trees shore
+image.brief: [ảnh] Ảnh thật khác `explore_lake`: một cái hồ lặng, cây mọc quanh bờ, thấy bờ bên kia ("Mirror Lake", PD), không người, không chữ. Từ khoá tìm ảnh (EN): calm lake trees shore
 image.alt.en: Calm water ringed by trees
 image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
 
 #### item q4_sea
 label.en: sea
 label.vi: biển
-image.brief: Dùng lại hình `tray_sea` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): open sea horizon
+image.brief: [ảnh] Ảnh thật khác `tray_sea`: biển xanh mở tới chân trời, không thấy bờ ("Open Ocean", CC BY 2.0), không người, không chữ. Từ khoá tìm ảnh (EN): open sea horizon
 image.alt.en: Wide blue water to the sky
 image.alt.vi: Nước xanh mênh mông tới chân trời
 
@@ -452,13 +463,14 @@ id: 7ca5fe2d-dfaf-4be4-88b7-f8305bcfe58a
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô By the river (câu chính "People live, travel and fish by rivers.") và ô River (nước chảy đi).
 prompt.en: A boat goes to the next town. On which one?
 prompt.vi: Thuyền đi sang thị trấn bên cạnh. Thuyền đi trên đâu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of water that flows a long way.
-hint.vi: Em nghĩ tới dòng nước chảy rất xa nhé.
+hint.en: Look for water that winds along.
+hint.vi: Em tìm dòng nước uốn lượn nhé.
 explanation_correct.en: Yes! People travel and fish by rivers.
 explanation_correct.vi: Đúng rồi! Người ta đi lại và đánh cá trên sông.
 explanation_wrong.en: The answer is the river. It flows from place to place.
@@ -480,7 +492,7 @@ feedback.en: A lake has land all around it.
 feedback.vi: Hồ có đất bao quanh.
 label.en: lake
 label.vi: cái hồ
-image.brief: Dùng lại hình `explore_lake`. Từ khoá tìm ảnh (EN): calm lake trees shore
+image.brief: [ảnh] Ảnh thật khác `explore_lake` và `q4_lake`: hồ lặng có cây vàng mùa thu quanh bờ (Centennial Park, crop 5:2 riêng), không người, không chữ. Từ khoá tìm ảnh (EN): calm lake trees shore
 image.alt.en: Calm water ringed by trees
 image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
 
@@ -490,14 +502,15 @@ format: true_false
 version: 1
 dok: 2
 misconception: river_water_still
+> dựa trên ô River (câu chính "A river is long. Its water flows."; ảnh gợn sóng chảy).
 prompt.en: River water just stays in one place.
 prompt.vi: Nước sông chỉ nằm yên một chỗ.
 image.brief: Dùng lại hình `explore_river`. Từ khoá tìm ảnh (EN): wide river ripples
 image.alt.en: A wide river with ripples
 image.alt.vi: Dòng sông rộng gợn sóng
 answer: false
-hint.en: Think of a leaf dropped in a river.
-hint.vi: Em nghĩ tới chiếc lá thả xuống sông nhé.
+hint.en: Look at the ripples on the water.
+hint.vi: Em nhìn những gợn sóng trên mặt nước nhé.
 explanation_correct.en: River water keeps flowing along.
 explanation_correct.vi: Nước sông luôn chảy đi.
 explanation_wrong.en: This is false. River water flows along.
@@ -555,17 +568,18 @@ image.alt.vi: Bờ sông tấp nập, có cây cầu
 
 ## Thưởng
 
-### ba_be_card
+### mountain_lake_card
 id: eac7b4b7-88a0-45ad-8316-3a2ff229c0af
 set: landforms
 rarity: common
-name.en: Ba Be Lake
-name.vi: Hồ Ba Bể
+name.en: Mountain lake
+name.vi: Hồ trên núi
 tag.en: A lake among mountains
 tag.vi: Hồ giữa núi rừng
-fact.en: Ba Be is three lakes joined together.
-fact.vi: Hồ Ba Bể gồm ba hồ nối liền nhau.
-image.brief: Dùng lại hình `tray_ba_be`. Từ khoá tìm ảnh (EN): Ba Be Lake
+> SK-163 (11/12, G5): bộ `landforms` 5/6 thẻ là nơi ở Việt Nam; pm chốt tối đa một nửa. Thẻ Hồ Ba Bể đổi sang thẻ dự phòng "Mountain lake" (có sẵn ở dòng `>` dưới), key `ba_be_card` → `mountain_lake_card`, giữ `id`. **Dev: grep mọi chỗ trỏ `ba_be_card` (test, thẻ, CMS).** Ảnh giữ `tray_ba_be`, chữ bé nghe không nêu tên nơi.
+fact.en: Some lakes lie high among mountains.
+fact.vi: Có hồ nằm trên cao, giữa núi rừng.
+image.brief: Dùng lại hình `tray_ba_be`. Từ khoá tìm ảnh (EN): lake among mountains
 image.alt.en: A green lake among mountains
 image.alt.vi: Hồ nước xanh giữa núi rừng
 > Bộ `set: landforms`.

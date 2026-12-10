@@ -290,8 +290,9 @@
       "same_as": "learn.explore.explore_piglets"
     },
     "tray.tray_hatch": {
-      "same_as": "learn.explore.explore_eggs",
-      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+      "same_as": "learn.explore.explore_hatch",
+      "lesson": "lon-len/con-vat-de-trung",
+      "note": "Designer (agent) 11/12, SK-163: giỏ Hatches nay thấy gà con đang chui ra khỏi vỏ (explore_hatch, khung vuông); trước trỏ explore_eggs (ổ trứng nguyên, chưa thấy nở)."
     },
     "tray.tray_ducklings": {
       "same_as": "learn.explore.explore_ducklings",
@@ -299,19 +300,19 @@
     },
     "q2.q2_calf": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Water_buffalo_suckling_calf,_Bario,_Sarawak_1.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Water_buffalo_suckling_calf%2C_Bario%2C_Sarawak_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Water buffalo suckling calf, Bario, Sarawak 1",
-      "author": "watchsmart",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Buffalo_Calf_and_Cattle_Egret_in_Aswan,_Egypt.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Buffalo_Calf_and_Cattle_Egret_in_Aswan%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Buffalo Calf and Cattle Egret in Aswan, Egypt",
+      "author": "Mohamed Suttra",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0,
-        "top": 0.1,
+        "top": 0.27,
         "width": 1,
-        "height": 0.533
+        "height": 0.56
       },
-      "note": "designer 29/11 tối: cùng ảnh explore_calf, crop 5:2 cho lựa chọn q2 (thấy cả trâu mẹ và nghé đang bú)"
+      "note": "Designer (agent) 11/12 vòng 3, SK-163: thay ảnh. Nghé thấy cả thân, bốn chân dài, đứng bên bờ cỏ cạnh một con diệc bạc nhỏ làm thước; không con lớn, không dây thép; cắt 5:2 (khung thẻ choice_3 theo image-slots.json, không phải 1,75:1). Vòng 1-2 dùng bản chép của q3 ở goi-ten-va-nhom-dong-vat/dong-vat-co-vu (Alex S. Pronove, CC0) chỉ thấy mõm và chân nên bỏ."
     },
     "q2.q2_puppies": {
       "same_as": "explore_born",

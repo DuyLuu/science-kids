@@ -138,11 +138,36 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_lake": {
-      "same_as": "learn.explore.explore_lake"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mount_Hood_reflected_in_Mirror_Lake%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mount Hood reflected in Mirror Lake, Oregon",
+      "author": "Oregon's Mt. Hood Territory.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "note": "Designer 11/12, SK-163 vòng 2: hồ phản chiếu núi (PD) thay explore_lake để thẻ q4 không trùng q1/q2 (option_and_card).",
+      "crop": {
+        "left": 0.1,
+        "top": 0.0,
+        "width": 0.801,
+        "height": 1.0
+      }
     },
     "q4.q4_sea": {
-      "same_as": "tray.tray_sea",
-      "lesson": "nui-song-va-bien/dat-lien-va-bien"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Open_Ocean_(3212977602).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Open_Ocean_%283212977602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Open Ocean (3212977602)",
+      "author": "Anderson Mancini from Sao Paulo, Brazil",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Designer 11/12, SK-163 vòng 2: biển xanh (CC BY 2.0) thay tray_sea (Avşa) để thẻ q4 không trùng lựa chọn q1 (option_and_card).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.186,
+        "width": 1.0,
+        "height": 0.814
+      }
     },
     "q4.q4_pond": {
       "same_as": "q1",
@@ -157,7 +182,20 @@
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
     "q5.q5_lake": {
-      "same_as": "learn.explore.explore_lake"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_at_Centennial_Park_Lake_(30289030835).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Autumn_at_Centennial_Park_Lake_%2830289030835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Autumn at Centennial Park Lake (30289030835)",
+      "author": "James Mann from Moncton, New Brunswick, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Designer 11/12, SK-163 vòng 2: hồ thu (ảnh khác) thay explore_lake ở q5 (twice_in_run).",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.656,
+        "height": 1
+      }
     },
     "q6": {
       "same_as": "learn.explore.explore_river"
@@ -188,7 +226,7 @@
         "height": 0.41
       }
     },
-    "reward.ba_be_card": {
+    "reward.mountain_lake_card": {
       "same_as": "tray.tray_ba_be"
     },
     "tray.tray_seas": {

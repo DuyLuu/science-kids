@@ -494,6 +494,16 @@ describe("SK-161: tên thấy được của Explorer (data/explorer-picture-nam
       assert.equal(lists.common.has(key(word)), false, `không ở danh sách chung: ${word}`);
     }
   });
+  test("SK-163 (D0): 12 từ bổ sung ở picture-names; năm từ ở explorer-common; không từ nào vào danh sách chung", () => {
+    const lists = loadWordLists();
+    const key = (word: string) => phraseKeys(word, lists.sameRoot).join(" ");
+    for (const word of ["piglet", "shoot", "mung bean", "sprouting bean", "petal", "newborn puppy", "duckling", "chrysalis", "seedling", "stalactite", "fansipan", "bean pod", "streetlight"]) assert.ok(lists.explorerPictureNames!.has(key(word)), `picture-names: ${word}`);
+    for (const word of ["noon", "sunset", "sunrise", "countryside", "steep"]) {
+      assert.ok(lists.explorerCommon!.has(key(word)), `explorer-common: ${word}`);
+      assert.equal(lists.common.has(key(word)), false, `không ở danh sách chung: ${word}`);
+    }
+    assert.equal(lists.explorerPictureNames!.has(key("streetlights on")), false);
+  });
   test("Explorer: tên thấy được không tính, in riêng ở pictureNames (cả cụm và số nhiều); tên nhóm vẫn tính", () => {
     const terms = analyzeGroup([row("explorer", names)], lists)[0]!.terms;
     assert.deepEqual(terms.candidates.map((c) => c.term), ["mammal"]);

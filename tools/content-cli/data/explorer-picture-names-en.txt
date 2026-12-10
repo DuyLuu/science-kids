@@ -99,3 +99,17 @@ date palm
 tusk
 flipper
 claw
+# SK-163 (D0, 11/12/2026, approved by the main session): plant parts and stages, young animals, landforms with their own picture
+piglet
+shoot
+mung bean
+sprouting bean
+petal
+newborn puppy
+duckling
+chrysalis
+seedling
+stalactite
+fansipan
+bean pod
+streetlight

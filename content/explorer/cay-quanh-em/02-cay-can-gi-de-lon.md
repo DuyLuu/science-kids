@@ -19,7 +19,7 @@ vi: Cây cần gì để lớn?
 ## Mục tiêu
 en: I can say what plants need to grow.
 vi: Em kể được cây cần gì để lớn.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-051. Mọi dòng `id:` để trống; chạy `ids` sau bài 1 (câu w2 trỏ bài 1; nhiều hình dùng lại của bài 1).
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E3 (SK-163, content-editor W, 11/12): viết lại chữ (câu chính ô No water, lời q4, hint q1). Ticket gốc SK-051 (18/11/2026). Mọi dòng `id:` để trống; chạy `ids` sau bài 1 (câu w2 trỏ bài 1; nhiều hình dùng lại của bài 1).
 > Sườn: gộp bốn lesson Oak Y2 *Growing plants*: L3 `what-plants-need-to-grow-and-stay-healthy` (khung "nước, ánh sáng, hơi ấm"), L5 `plants-without-water` (ô No water), L7 `plants-without-light` (ô No light), L6 `plants-without-warmth` (ô Warmth). Thí nghiệm theo dõi nhiều tuần thành so sánh hai chậu cây (câu q3) và chuỗi "tươi, rũ, khô" (câu q4). Không fair test, không đo, không nhiệt kế.
 > Ranh giới với *Sinh vật sống ở đâu?* bài 5 (đã dạy "Plants need water, light and air", nơi sống, xương rồng, sen): bài này nhắc lại nước, ánh sáng, thêm hơi ấm và dấu hiệu khi thiếu. Không dạy lại nơi sống; không câu hỏi xương rồng hay sen; không nói "cây cần đất".
 > Sửa `more_water_is_better` ở ví dụ bắt buộc ô No water và câu q6 (gắn key).
@@ -31,6 +31,8 @@ vi: Em kể được cây cần gì để lớn.
 2.vi: Thiếu nước, cây héo rũ.
 3.en: With no light, leaves turn pale.
 3.vi: Thiếu ánh sáng, lá vàng nhợt.
+> K1–K16 (SK-163, 11/12): K1 Đạt; K2 Đạt; K3 Đạt; K4 Đạt; K5 Đạt (khung, thiếu nước, thiếu sáng, hơi ấm); K6 Đạt (ô No water 8 + 7 = 15 từ); K7 Đạt; K8–K9 Đạt; K10 sửa q4 (bước "khô" nay có ở câu chính ô No water) và thêm dòng `>`; K11 sửa q4 (bỏ "Nobody"); K12 sửa hint q1 (bỏ "sunny"); K13 Đạt; K14 ≤ 2 (`sprout` đã học ở bài 1; `bean sprouts`, `potato sprouts` là tên thấy được); K15 Đạt; K16 Đạt.
+> version giữ 1 (SK-163): chỉ đổi lời (câu chính, `fact` ô No water; prompt q4; hint q1); đáp án, lựa chọn, điều được hỏi không đổi. Chạm Quyết định 33 (`fact` ô No water mang bằng chứng cho q6): `fact` nay "Pot holes let extra water out." (vòng 2: trả lại "extra" bằng cách rút còn 6 từ, 8 + 6 = 14) vẫn là bằng chứng nước thừa thoát ra, không có "too much", "weak", "bad"; lý do: câu chính thêm "then dries" nên phải rút `fact` để ≤ 15 từ, và dấu hiệu q6 phải ở câu app đọc.
 > Ý một là khung; ý hai, ba là dấu hiệu nhìn thấy khi thiếu. Hơi ấm chỉ ở ô Warmth và ví dụ (thiếu ấm khó thấy ở Việt Nam).
 > Không có "nhiệt độ", "temperature", số độ, nhiệt kế trong chữ bé nghe (SK-051).
 
@@ -46,6 +48,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: sinh-vat-song-o-dau/noi-song-cua-cay
+> ôn bài sinh-vat-song-o-dau/noi-song-cua-cay, ô Plants (cây cần nước; hình lúa non trên ruộng nước)
 prompt.en: Plants need water to stay alive.
 prompt.vi: Cây cần nước để sống.
 image.brief: Dùng lại hình `tray_rice` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`. Từ khoá tìm ảnh (EN): young rice plants flooded paddy
@@ -54,8 +57,8 @@ image.alt.vi: Lúa non trên ruộng nước
 answer: true
 hint.en: Think of rice in a wet field.
 hint.vi: Em nghĩ tới cây lúa trên ruộng nước nhé.
-explanation_correct.en: Yes! Plants also need light and air.
-explanation_correct.vi: Đúng rồi! Cây còn cần ánh sáng và không khí.
+explanation_correct.en: Yes! Plants also need light and warmth.
+explanation_correct.vi: Đúng rồi! Cây còn cần ánh sáng và hơi ấm.
 explanation_wrong.en: This is true. Plants need water to live.
 explanation_wrong.vi: Câu này đúng. Cây cần nước để sống.
 feedback_false.en: With no water, plants dry up.
@@ -69,6 +72,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/cay-moc-len-tu-hat
+> ôn bài cay-quanh-em/cay-moc-len-tu-hat, ô Seeds (câu chính "Many plants grow from seeds.", hình hạt đậu xanh)
 prompt.en: Which one can grow into a plant?
 prompt.vi: Cái nào có thể mọc thành cây?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -101,9 +105,10 @@ image.alt.vi: Đậu xanh nhỏ
 
 ## Học
 
+> Câu hỏi trục: Cây cần gì để lớn khoẻ, và thiếu thì cây ra sao? (ô cuối "Warmth" cùng các ô thiếu nước, thiếu sáng trả lời)
 > Bốn ô: điều cây cần (khung), thiếu nước (héo), thiếu ánh sáng (vàng nhợt), hơi ấm. Mỗi ô thiếu có ví dụ "chữa kịp thì cây khoẻ lại" (Oak L5, L7).
 > Ô No light nói thân dài ra thì luôn kèm "yếu" (SK-051). Ô No water có ví dụ bắt buộc "too much water is bad, too" (dạy trước câu q6), không giải thích úng rễ.
-> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ví dụ bắt buộc "too much water is bad, too" (ô No water; câu q6 `more_water_is_better`) **không chuyển nguyên văn vào `fact`** (Quyết định 26: `fact` không nói mệnh đề sửa của câu q6 cùng bài). Câu chính, tên ô, ảnh ô này chỉ nói thiếu nước, nên theo Quyết định 33 (PM 26/11, bổ sung Quyết định 26) `fact` ô No water mang một **bằng chứng**, không mang mệnh đề sửa: "Pots have holes to let extra water out." Câu q6 vẫn phải suy (nước thừa phải thoát ra, vậy càng nhiều nước chưa chắc càng tốt), nối với gợi ý "Think of a pot that stays soaking wet." Ví dụ "bean sprouts grow in the dark" (ô No light) không còn được đọc: câu q5 nay đúng DOK 2 hơn (bé suy từ màu nhợt), đúng điều dòng `>` câu q5 mong; câu w1 bài 3 dựa vào câu chính, tên ô và ảnh ô No light. "Che nilon" (ví dụ một ô Warmth) không còn được đọc; không câu hỏi nào cần. Bảng hệ quả ở cùng mục ticket.
+> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ví dụ bắt buộc "too much water is bad, too" (ô No water; câu q6 `more_water_is_better`) **không chuyển nguyên văn vào `fact`** (Quyết định 26: `fact` không nói mệnh đề sửa của câu q6 cùng bài). Câu chính, tên ô, ảnh ô này chỉ nói thiếu nước, nên theo Quyết định 33 (PM 26/11, bổ sung Quyết định 26) `fact` ô No water mang một **bằng chứng**, không mang mệnh đề sửa: "Pot holes let extra water out." (SK-163 vòng 2, rút từ "Pots have holes to let extra water out.") Câu q6 vẫn phải suy (nước thừa phải thoát ra, vậy càng nhiều nước chưa chắc càng tốt), nối với gợi ý "Think of a pot that stays soaking wet." Ví dụ "bean sprouts grow in the dark" (ô No light) không còn được đọc: câu q5 nay đúng DOK 2 hơn (bé suy từ màu nhợt), đúng điều dòng `>` câu q5 mong; câu w1 bài 3 dựa vào câu chính, tên ô và ảnh ô No light. "Che nilon" (ví dụ một ô Warmth) không còn được đọc; không câu hỏi nào cần. Bảng hệ quả ở cùng mục ticket.
 
 ### explore
 id: 4d7d6ca4-2239-4a29-9970-b1940d41c94a
@@ -119,9 +124,11 @@ label.vi: Cây cần gì
 color: gi_dong
 sentence.en: Plants need water, light and warmth.
 sentence.vi: Cây cần nước, ánh sáng và hơi ấm.
-fact.en: In space, plants grow under lamps.
-fact.vi: Ngoài vũ trụ, cây mọc dưới ánh đèn.
+fact.en: A sunny window gives plants light.
+fact.vi: Cửa sổ có nắng cho cây ánh sáng.
+> SK-163 vòng 2 (K3, K4, K15): `fact` cũ "In space, plants grow under lamps." (NASA, ISS) xa với bé và hình chậu bên cửa sổ không có đèn; thay bằng điều thấy trong hình. Chỉ đổi lời, không đổi ý chính; nguồn NASA ở dòng dưới không còn đỡ câu này.
 > Đã kiểm SK-111 (NASA, ISS National Lab) Trên trạm vũ trụ, cây được trồng dưới đèn (đèn LED thay ánh sáng Mặt Trời). Nguồn (đã mở 26/11): NASA, "Growing Plants in Space", https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space/ ("A bank of light emitting diodes (LEDs) above the plants produces a spectrum of light suited for the plants' growth."); ISS National Laboratory, "Which Lights Do Plants Like?", https://issnationallab.org/stem/lesson-plans/which-lights-do-plants-like-from-adventures-of-the-agronauts/ ("…astronauts in orbit are testing plant growth under various colors of LED light.").
+> K1, K3: `explore_needs` cho thấy chậu cây xanh bên cửa sổ có nắng, vật bé thấy hằng ngày; câu chính nói nước, ánh sáng, hơi ấm sau khi bé thấy cây khoẻ.
 > Ý "cây cần ánh sáng" bằng một ví dụ thế giới bất ngờ (G5). Không nói cây cần đất. Luật 7: ảnh chậu cây bên cửa sổ, không có đèn. Khác câu ví dụ từ `light` ("Plants need light from the Sun.").
 image.brief: [ảnh] Một chậu cây lá xanh tươi, lá vươn thẳng, đặt cạnh cửa sổ có nắng chiếu vào, đất trong chậu hơi ẩm; chụp ngang thấy cả chậu và cây; không người, không chậu có chữ, không chữ. Ảnh vuông hoặc ngang có khoảng trống (khung vuông ô Học, món Chơi, khung 4:3 câu q2, thẻ từ 2:1). Hình gốc của cả chủ đề. Câu q3, q4 dùng bộ chậu vẽ (`q4_fresh`, `explore_wilt`, `q4_dry`), không dùng ảnh này. Từ khoá tìm ảnh (EN): healthy potted plant sunlight; houseplant by sunny window; green potted plant windowsill
 image.alt.en: A green plant by a sunny window
@@ -138,10 +145,11 @@ examples.3.vi: những ngày trời ấm áp
 label.en: No water
 label.vi: Thiếu nước
 color: cham
-sentence.en: With no water, a plant wilts.
-sentence.vi: Thiếu nước, cây héo rũ.
-fact.en: Pots have holes to let extra water out.
-fact.vi: Chậu cây có lỗ để nước thừa chảy ra.
+sentence.en: With no water, a plant wilts, then dries.
+sentence.vi: Thiếu nước, cây héo rũ, rồi khô.
+fact.en: Pot holes let extra water out.
+fact.vi: Lỗ ở đáy chậu cho nước thừa chảy ra.
+> SK-163 (11/12): câu chính thêm "then dries" để bước "khô" của q4 có ở ô Học (trước chỉ ở `examples.1`, app không đọc khi ô có `fact`). Vòng 2: `fact` thành "Pot holes let extra water out." (6 từ, tổng 8 + 6 = 14) để dấu hiệu "nước thừa" của q6 nằm ở câu app đọc; vẫn không có "too much", "weak", "bad" (Quyết định 33). Ý chính hai giữ.
 > Đã kiểm SK-111 (Illinois Extension, RHS) Chậu trồng cây cần lỗ ở đáy để nước thừa thoát ra. Nguồn (đã mở 26/11): University of Illinois Extension, "Container drainage options", https://extension.illinois.edu/container-gardens/container-drainage-options ("A hole at the bottom of the container is critical. It allows water in the soil to drain freely so adequate air is available for the roots."); Royal Horticultural Society, "Growing plants in containers", https://www.rhs.org.uk/container-gardening/growing-plants-in-containers ("It is essential to have drainage holes in the base of a container").
 > **Ngoại lệ theo Quyết định 33** (bổ sung Quyết định 26): câu chính, tên ô, ảnh ô này không mang được bằng chứng cho câu q6 (`more_water_is_better`), nên `fact` mang một bằng chứng (nước thừa phải thoát ra), **không** nói mệnh đề sửa; không chữ "too much", "weak", "bad". Câu q6 vẫn phải suy. Đổi 26/11 (PM) từ bản đầu "Most of a green plant is water." (có thể đẩy bé về "tưới càng nhiều càng tốt"). Quyết định 30: "extra" là từ ngoài Starters/Movers duy nhất (bản PM "drains out" thêm một từ nữa nên viết lại thành "let … out"). EN tám từ, chữ in mười bốn. Luật 7: hình vẽ chậu đất nung nhìn ngang, không thấy lỗ đáy chậu. Không trùng câu ví dụ từ `wilt`, `water`.
 image.brief: [hình vẽ] Một chậu đất nung đặt trên mặt tủ trước cửa sổ có nắng, cây trong chậu héo rũ: thân cong gập, lá còn xanh nhưng cụp rũ xuống; đất trong chậu vẫn sẫm màu như ở `q4_fresh`, dấu hiệu nhìn thấy là lá rũ; vẽ gần thực tế, cùng nét, cùng nền, cùng chậu và cửa sổ với `q4_fresh`, `q4_dry` (bộ ba chậu tươi, rũ, khô); không người, không chữ, không nét viền. Khung vuông ô Học, thẻ `order_sequence`, thẻ hai lựa chọn 17:10, thẻ từ 2:1. Hình gốc của cả chủ đề.
@@ -316,13 +324,14 @@ id: 343a30c4-9ac8-408d-8412-bc1401409d70
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô What plants need (câu chính "Plants need water, light and warmth.")
 prompt.en: Which one do plants need to grow?
 prompt.vi: Cây cần thứ nào để lớn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of a plant by a sunny window.
-hint.vi: Em nghĩ tới chậu cây bên cửa sổ có nắng nhé.
+hint.en: Think of a plant at a window.
+hint.vi: Em nghĩ tới chậu cây đặt bên cửa sổ nhé.
 explanation_correct.en: Yes! Plants need light, water and warmth.
 explanation_correct.vi: Đúng rồi! Cây cần ánh sáng, nước và hơi ấm.
 explanation_wrong.en: The answer is light. Plants need light to grow.
@@ -363,6 +372,7 @@ id: bc49254f-8137-4a2e-8aeb-69d2f432176d
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô No light (câu chính "With no light, leaves turn pale.", `fact` giá đỗ chuyển xanh ngoài nắng, hình giá đỗ trắng)
 prompt.en: Plants grow best in the dark.
 prompt.vi: Cây lớn tốt nhất ở chỗ tối.
 image.brief: Dùng lại hình `explore_needs`. Từ khoá tìm ảnh (EN): healthy potted plant sunlight
@@ -385,6 +395,7 @@ id: 62ce596c-9ac7-42d1-8f98-609d83e3620e
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô No water (câu chính "With no water, a plant wilts, then dries.", hình chậu cây rũ lá)
 prompt.en: Which plant needs water?
 prompt.vi: Cây nào đang cần nước?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -421,16 +432,17 @@ id: 0b7e0a85-6739-41f8-a449-ba69bd1f16aa
 format: order_sequence
 version: 1
 dok: 2
-prompt.en: Nobody waters it. Start with the fresh plant.
-prompt.vi: Không ai tưới cây. Em xếp từ lúc cây còn tươi nhé.
+> dựa trên ô No water (câu chính nói héo rũ, rồi khô; hình chậu rũ lá)
+prompt.en: The pot stays dry for days. Start with the fresh plant.
+prompt.vi: Chậu cây khô nhiều ngày. Em xếp từ lúc cây còn tươi nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_fresh, q4_drooping, q4_dry
 hint.en: A plant dries a little more each day.
 hint.vi: Mỗi ngày, cây lại khô thêm một chút.
-explanation_correct.en: Yes! Water it early, before it dries.
-explanation_correct.vi: Đúng rồi! Em nhớ tưới sớm, trước khi cây khô.
+explanation_correct.en: Yes! The plant goes from fresh to dry.
+explanation_correct.vi: Đúng rồi! Cây đi từ tươi tới khô.
 explanation_wrong.en: The order is fresh, drooping, then dry.
 explanation_wrong.vi: Thứ tự là tươi, rũ lá, rồi khô héo.
 > DOK 2: xếp ba dáng cây theo thời gian không được tưới (Oak L5: một ngày, một tuần, một tháng; chữ bé nghe không nói số ngày). Đúng một thứ tự. `prompt` nêu thẻ đầu; gợi ý là cách nghĩ, không gọi tên ba thẻ. Thẻ trong file không theo thứ tự đúng.
@@ -463,6 +475,7 @@ id: b3c9e98d-67ce-40bd-8c2c-d5a19a0dad58
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô No light (câu chính "leaves turn pale", hình giá đỗ trắng nhợt)
 prompt.en: Look closely. Which plant grew in the dark?
 prompt.vi: Em nhìn kỹ nhé. Cây nào đã lớn lên ở chỗ tối?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -514,6 +527,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: more_water_is_better
+> dựa trên ô No water (`fact` "Pot holes let extra water out." là bằng chứng: có nước thừa, phải cho thoát ra)
 prompt.en: The more water, the better for plants.
 prompt.vi: Tưới càng nhiều nước, cây càng tốt.
 image.brief: Dùng lại hình `tray_watering_can` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): watering can
@@ -522,13 +536,13 @@ image.alt.vi: Bình tưới cây
 answer: false
 hint.en: Think of a pot that stays soaking wet.
 hint.vi: Em nghĩ tới chậu cây lúc nào cũng sũng nước nhé.
-explanation_correct.en: Too much water makes plants weak, too.
-explanation_correct.vi: Tưới quá nhiều nước, cây cũng yếu.
+explanation_correct.en: Too much water makes plants weak.
+explanation_correct.vi: Tưới quá nhiều nước làm cây yếu.
 explanation_wrong.en: This is false. Too much water is bad.
 explanation_wrong.vi: Câu này sai. Tưới quá nhiều cũng không tốt.
 feedback_true.en: Some plants need only a little water.
 feedback_true.vi: Có cây chỉ cần một chút nước.
-> Câu misconception (`more_water_is_better`), DOK 2: bé vừa học "thiếu nước thì héo" dễ suy ra "càng nhiều càng tốt" và chạm Đúng. Bé áp ví dụ ba ô No water để bác câu nói (từ SK-070 lô 3 ví dụ này không còn được đọc; bằng chứng nay ở `fact` ô No water "Pots have holes to let extra water out.", Quyết định 33: bé suy từ "nước thừa phải thoát ra", không nghe câu sửa; gợi ý "a pot that stays soaking wet" nối với câu đó). Câu chỉ kiểm một việc: nhiều nước hơn có luôn tốt hơn không.
+> Câu misconception (`more_water_is_better`), DOK 2: bé vừa học "thiếu nước thì héo" dễ suy ra "càng nhiều càng tốt" và chạm Đúng. Bé áp ví dụ ba ô No water để bác câu nói (từ SK-070 lô 3 ví dụ này không còn được đọc; bằng chứng nay ở `fact` ô No water "Pot holes let extra water out.", Quyết định 33: bé suy từ "nước thừa phải thoát ra", không nghe câu sửa; gợi ý "a pot that stays soaking wet" nối với câu đó). Câu chỉ kiểm một việc: nhiều nước hơn có luôn tốt hơn không.
 > Hình là bình tưới cây (vật được nói tới), không có chậu cây úng hay cây khô, nên không tự làm bằng chứng cho phía nào. `explanation_correct` là đúng câu `correction` ở `_topic.md`. Không giải thích úng rễ; `feedback_true` không nêu xương rồng (ranh giới với *Sinh vật sống ở đâu?* bài 5).
 
 ## Từ vựng

@@ -148,17 +148,56 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_rocky": {
-      "same_as": "learn.explore.explore_rocky"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Basalt_rocks_at_G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Basalt_rocks_at_G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Basalt rocks at Gành Đá Đĩa",
+      "author": "Prince Roy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Designer 11/12, SK-163 vòng 2: đá đen bên bờ biển (CC BY 2.0) thay explore_rocky để thẻ q4 không trùng q1/q2 (twice_in_run).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.205,
+        "width": 1.0,
+        "height": 0.795
+      }
     },
     "q4.q4_sandy": {
-      "same_as": "learn.explore.explore_sandy"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Da_Nang_beach_(44810989724).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Da_Nang_beach_%2844810989724%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Da Nang beach (44810989724)",
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Designer 11/12, SK-163 vòng 2: bãi biển cát Đà Nẵng (CC BY 2.0) thay explore_sandy để thẻ q4 không trùng w3/q1 (twice_in_run).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.225,
+        "width": 1.0,
+        "height": 0.75
+      }
     },
     "q5": {
       "same_as": "learn.explore.explore_bay",
       "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_bay`"
     },
     "q6": {
-      "same_as": "learn.explore.explore_island"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Hinitsa_islet_in_Greece_(48760168286).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Aerial_view_of_Hinitsa_islet_in_Greece_%2848760168286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aerial view of Hinitsa islet in Greece (48760168286)",
+      "author": "dronepicr",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Designer 11/12, SK-163 vòng 2: đảo nhìn từ trên cao (CC BY 2.0) thay explore_island ở câu q6 (twice_in_run).",
+      "crop": {
+        "left": 0.057,
+        "top": 0.0,
+        "width": 0.886,
+        "height": 1.0
+      }
     },
     "vocab.beach": {
       "source": "Wikimedia Commons",
@@ -201,7 +240,7 @@
       },
       "note": "SK-058 (designer 19/11): sóng biển xanh trắng xô vào một tảng đá tối, tung bọt (Heceta, Oregon, Mỹ); không người, không chữ. Thay ảnh bãi đá learn.explore.explore_rocky cho thẻ từ wave vì ảnh Boulders Beach nước lặng, sóng nhỏ, không đọc ra \"sóng\"."
     },
-    "reward.ha_long_bay_card": {
+    "reward.rock_islands_card": {
       "same_as": "tray.tray_rock_islands"
     },
     "tray.tray_sandy": {

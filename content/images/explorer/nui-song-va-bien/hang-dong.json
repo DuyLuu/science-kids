@@ -107,22 +107,6 @@
       "same_as": "tray.tray_sea",
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
-    "tray.tray_tunnel": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Modestas_Urbonas_2015-04-14_(Unsplash).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Modestas_Urbonas_2015-04-14_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Modestas Urbonas 2015-04-14 (Unsplash)",
-      "author": "Modestas Urbonas modestasu",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.1,
-        "top": 0.25,
-        "width": 0.6,
-        "height": 0.75
-      },
-      "note": "SK-058 (designer 19/11): con đường nhựa có vạch vàng uốn vào cửa đường hầm vòm đá xuyên qua sườn núi phủ cây; không xe, không người, không biển báo, không chữ. Khung vuông lấy cửa hầm và con đường."
-    },
     "tray.tray_pool": {
       "same_as": "q3.q3_pool",
       "lesson": "nui-song-va-bien/song-va-ho"
@@ -173,8 +157,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_plain": {
-      "same_as": "learn.explore.explore_plain",
-      "lesson": "nui-song-va-bien/dong-bang-va-ruong-lua"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schwanheimer_D%C3%BCne,_meadow_with_single_tree.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Schwanheimer_D%C3%BCne%2C_meadow_with_single_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A big tree alone in a green meadow",
+      "author": "Gerda Arendt",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Designer 11/12, SK-163 vòng 2: đồng cỏ phẳng có cây (CC0) thay explore_plain của đồng bằng để thẻ q4 không trùng lựa chọn w3_plain (option_and_card).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.267,
+        "width": 1.0,
+        "height": 0.667
+      }
     },
     "q4.q4_beach": {
       "same_as": "learn.explore.explore_sandy",
@@ -203,24 +199,38 @@
     "q5.q5_cave": {
       "same_as": "learn.explore.explore_cave"
     },
-    "q5.q5_tunnel": {
+    "q5.q5_cliff": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Modestas_Urbonas_2015-04-14_(Unsplash).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Modestas_Urbonas_2015-04-14_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Modestas Urbonas 2015-04-14 (Unsplash)",
-      "author": "Modestas Urbonas modestasu",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_Capitan_Granite_(mid-Cretaceous,_103_Ma;_El_Capitan,_Yosemite_Valley,_Sierra_Nevada_Mountains,_California,_USA)_5.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/El_Capitan_Granite_%28mid-Cretaceous%2C_103_Ma%3B_El_Capitan%2C_Yosemite_Valley%2C_Sierra_Nevada_Mountains%2C_California%2C_USA%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "El Capitan Granite (mid-Cretaceous, 103 Ma; El Capitan, Yosemite Valley, Sierra Nevada Mountains, California, USA) 5",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.1,
-        "top": 0.25,
-        "width": 0.6,
-        "height": 0.75
+        "left": 0,
+        "top": 0.054,
+        "width": 1,
+        "height": 0.9453
       },
-      "note": "SK-071/SK-079 (designer 29/11): nơi giữ brief gốc; chép mục ảnh đang trỏ ({\"same_as\":\"tray.tray_tunnel\"}), cùng ảnh, cùng crop, để chỗ khác same_as về đây."
+      "note": "Designer (agent) 11/12, SK-163: ảnh mới thay q5_tunnel. Vách đá granit xám dựng đứng (El Capitan, Yosemite), liền một mảng, không miệng hang, không hốc tối, không đường, không người, không chữ; trời xanh ở mép trên, vài cây rất nhỏ trên đỉnh. Cắt 17:10 (khung thẻ hai lựa chọn). Khác rõ explore_cave bằng mắt. q5_tunnel và tray_tunnel (cùng ảnh Modestas Urbonas) bỏ sau khi grep same_as, brief Dùng lại hình và tên khoá toàn content: không chỗ nào trỏ."
     },
     "q6": {
-      "same_as": "learn.explore.explore_cave"
+      "source": "Openverse/Flickr",
+      "openverse_id": "ba3ccd9a-4fae-46a0-ba9b-0feec33ae62a",
+      "source_url": "https://www.flickr.com/photos/44124370018@N01/43011379065",
+      "file_url": "https://live.staticflickr.com/1815/43011379065_4e180a23e2_b.jpg",
+      "title": "Sun beam into the Sentinel Cave",
+      "author": "daveynin",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "Designer 11/12, SK-163 vòng 2: hang động có tia nắng (CC BY 2.0) thay explore_cave ở câu q6 (twice_in_run). Vòng 3: crop hẹp bên phải (bỏ màn hình điện thoại góc dưới trái), giữ tia nắng và đống đá.",
+      "crop": {
+        "left": 0.3,
+        "top": 0.2,
+        "width": 0.7,
+        "height": 0.526
+      }
     },
     "vocab.cave": {
       "source": "Wikimedia Commons",
@@ -259,16 +269,6 @@
         "height": 0.33
       },
       "note": "SK-058 (designer 19/11): lối đi trong hang Sửng Sốt (vịnh Hạ Long) có hàng đèn vàng ấm soi đường, xung quanh tối dần, vách đá gồ ghề; crop lấy nửa dưới (lối đi, đèn), bỏ phần trần có nhũ đá (SK-058 n11). Không người, không chữ. Lượt 2: cùng ảnh learn.explore.explore_dark, mục cắt 2:1 riêng cho thẻ từ, không có biển báo."
-    },
-    "vocab.torch": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Enlygte_latarka_ubt.JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Enlygte_latarka_ubt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Enlygte latarka ubt",
-      "author": "© 2010 by Tomasz Sienicki [user: tsca , mail: tomasz.sienicki at gmail.com]",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "note": "SK-058 (designer 19/11): một chiếc đèn pin kim loại đang bật, đầu đèn sáng xanh, đặt trên nền sáng; không chữ, không nhãn hiệu thấy được. Không có ảnh đèn pin chiếu chùm sáng trong bóng tối mà không có người hay nhãn hiệu."
     },
     "reward.son_doong_card": {
       "source": "Wikimedia Commons",

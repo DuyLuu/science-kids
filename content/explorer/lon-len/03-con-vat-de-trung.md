@@ -19,19 +19,21 @@ vi: Con vật đẻ trứng
 ## Mục tiêu
 en: I can order a hen's life cycle.
 vi: Em xếp được vòng đời của con gà.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-053. Mọi dòng `id:` để trống; chạy `ids` sau bài 2 (Khởi động w2 trỏ bài 2).
+> Trạng thái: **nháp do AI soạn, chưa duyệt; soi Explorer lô E3 (SK-163, 11/12).** Ticket gốc SK-053.
 > Ticket ghi "I can put the life cycle of a hen in order." (mười một từ); rút còn bảy từ. Câu VI giữ đúng ticket.
 > Bài mở rộng (`extension: true`, SK-053 quyết định 3): ý lấy từ Oak Y2 *New life* L3 (vòng đời gà, trứng nở ra con non nhỏ), không gắn slug Oak. Không chép câu, hình, ví dụ của sườn.
 > Ranh giới (SK-053): *Gọi tên và nhóm động vật* bài 3 đã dạy "chim đẻ trứng, phần lớn bò sát cũng vậy", rùa đẻ trứng trong cát; bài 4 cá, ếch đẻ trứng trong nước. Bài này nhắc lại ở Khởi động w1 và ô Lay eggs; phần mới là **nở ra, con non nhỏ, lớn lên rồi lại đẻ trứng**. Không dùng lại câu q4 "How does a hen grow? Tap in order." (trứng, gà con, gà mái) của bài 3 chủ đề đó: câu xếp thứ tự ở đây là con vịt.
 > Cá chỉ nói "nhiều loài cá đẻ trứng" (SK-053). Không trứng ăn ở nhà, không trứng có phôi, không ấp máy.
 
 ## Ý chính
-1.en: Hens, ducks, turtles and many fish lay eggs.
-1.vi: Gà, vịt, rùa và nhiều loài cá đẻ trứng.
+1.en: Many animals lay eggs, like hens.
+1.vi: Nhiều con vật đẻ trứng, như gà mái.
+> SK-163 vòng 2 (X2, 11/12, K3): ý một và câu chính ô Lay eggs bỏ tên vịt, rùa, cá (hình ô chỉ có trứng trong ổ rơm). Vịt, rùa con vẫn có ở ô Ducklings và thẻ Chơi; ý "nhiều loài cá đẻ trứng" (ticket SK-053) còn ở bài *Gọi tên và nhóm động vật* bài 4 và Khởi động w1, không dạy lại ở đây. Chung đủ từ với ô Lay eggs (câu giống nhau).
 2.en: A chick hatches from an egg.
 2.vi: Gà con nở ra từ quả trứng.
-3.en: Some chicks grow into hens and lay eggs.
-3.vi: Có gà con lớn lên thành gà mái, rồi lại đẻ trứng.
+3.en: Some chicks grow into hens.
+3.vi: Có gà con lớn lên thành gà mái.
+> K1–K16 (SK-163, 11/12): K1 ô đầu ổ trứng, câu chính một ý; K2 mỗi ô một ý; K3 "hatch" nghe ở ô Hatch có ảnh gà con chui khỏi vỏ; K4 không có ý bé không thấy; K5 mạch kể đẻ trứng, nở, lớn lên, vịt và rùa; K6 câu ≤ 8 từ, ý chính 3 và câu chính ô Grow up còn một động từ; K8, K9 ý chính ghép câu chính ô; K10 mọi câu có dòng dựa trên; K11 không phủ định ở prompt (q3 là câu sai bé bác); K12 hint chỉ dấu hiệu (q5 hỏi mai rùa); K13 một lý do; K14 = 0 ("hatch" đã học ở bài 2; chick, duckling là tên thấy được); K15 `fact` một ý; K16 không số. Ý "gà con lớn rồi lại đẻ trứng" (vòng) ở `done` của Chơi và ô Lay eggs.
 > Lệch chữ "Bảng soạn": ý một thêm "many" trước "fish" · "nhiều loài" trước "cá" (ticket buộc chỉ nói "nhiều loài cá đẻ trứng"), vừa tám từ. Ý ba "The chick grows into a hen." · "Gà con lớn thành gà mái, lại đẻ trứng." viết thành một câu tám từ có "Some" · "Có gà con": giữ ý vòng (lớn lên **rồi** lại đẻ trứng) mà không nói gà con nào cũng thành gà mái (có con thành gà trống). Sửa theo tester N3, 19/11 (bản trước tách hai câu làm mất ý vòng).
 
 ## Khởi động
@@ -45,6 +47,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: goi-ten-va-nhom-dong-vat/chim-va-bo-sat
+> ôn bài goi-ten-va-nhom-dong-vat/chim-va-bo-sat, ô Eggs (chim đẻ trứng trong tổ; hình chim sẻ là thẻ Chơi của bài Hô hấp)
 prompt.en: A sparrow lays eggs.
 prompt.vi: Chim sẻ đẻ trứng.
 image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
@@ -68,6 +71,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: lon-len/con-vat-de-con
+> ôn bài lon-len/con-vat-de-con, ô Milk (nghé bú trâu mẹ, câu chính "Babies drink milk and grow up.")
 prompt.en: Which baby grows into a buffalo?
 prompt.vi: Con non nào lớn lên thành con trâu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -101,6 +105,7 @@ image.alt.vi: Đàn lợn con đang bú
 
 ## Học
 
+> Câu hỏi trục: How do animals that lay eggs start life? · Con vật đẻ trứng bắt đầu cuộc đời thế nào?
 > Bốn ô: ổ trứng (ô nhắc lại "nhiều con vật đẻ trứng"), gà con nở ra, gà con lớn lên rồi gà mái lại đẻ trứng, vịt con và rùa con cũng nở từ trứng. Ô Hatch sửa trước `egg_hatches_adult` (ví dụ "the chick is tiny").
 > SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ví dụ "the chick is tiny, not a hen" (ô Hatch; câu q6 `egg_hatches_adult`) **không chuyển vào `fact`** (Quyết định 26): bằng chứng là câu chính ô Hatch và ảnh gà con nhỏ trong vỏ trứng. Ý câu q2 ("gà con mổ vỏ chui ra", ví dụ một ô Hatch) nay ở `fact` ô Hatch (răng mổ vỏ trên mỏ) và ảnh. Ý "rùa biển con bò ra biển" (ví dụ hai ô Ducklings; câu w2 *Núi, sông và biển* bài 5) chuyển vào `fact` ô Ducklings. Gợi ý câu q5 ("Remember the eggs in the sand.") trước dựa vào ví dụ hai ô Lay eggs; nay dựa vào câu chính ô Lay eggs (rùa đẻ trứng), ảnh rùa con trên cát ở kệ Chơi và *Gọi tên và nhóm động vật* bài 3. Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
@@ -116,10 +121,11 @@ complete_when: all_seen
 label.en: Lay eggs
 label.vi: Đẻ trứng
 color: nau_dat
-sentence.en: Hens, ducks, turtles and many fish lay eggs.
-sentence.vi: Gà, vịt, rùa và nhiều loài cá đẻ trứng.
-fact.en: Most ducks lay eggs in the morning.
-fact.vi: Phần lớn vịt đẻ trứng vào buổi sáng.
+sentence.en: Many animals lay eggs, like hens.
+sentence.vi: Nhiều con vật đẻ trứng, như gà mái.
+fact.en: Eggs sit in a soft nest of straw.
+fact.vi: Trứng nằm trong ổ rơm mềm.
+> SK-163 vòng 2 (X2, 11/12, K3): câu chính cũ "Hens, ducks, turtles and many fish lay eggs." và `fact` cũ (vịt đẻ buổi sáng) nói con vật mà hình ô (trứng trong ổ rơm) không có. Câu mới nói điều chung, `fact` mới nói điều thấy; hết cờ nguồn giờ đẻ của vịt (các dòng nguồn ngay dưới giữ làm lịch sử). Quiz không dựa vào `fact` này. Cần clip mới.
 > Đã kiểm SK-111 (Poultry Extension, UGA Extension) Vịt nhà thường đẻ trứng vào sáng sớm. Nguồn (đã mở 26/11): University of Kentucky (J. Jacob), Poultry Extension trên extension.org, "Feeding Ducks", https://poultry.extension.org/articles/poultry-management/nutrition/feeding-ducks/ ("Ducks lay more than 95-98% of their eggs in the morning by 9 AM."); University of Georgia Cooperative Extension, "Managing ducks for eggs" (PDF), https://poultry.caes.uga.edu/content/dam/caes-subsite/poultry/documents/archived-poultry-tips/managing-ducks-for-eggs-mar-06.pdf ("Most duck eggs are laid before 7 a.m.").
 > Câu chính tám từ nên `fact` bảy từ (chữ in mười lăm). Khác ý `fact` lô 2 #5 bài 3 ("Hens lay fewer eggs on short days."): con vịt, giờ đẻ. Không trứng ăn ở nhà (`_topic.md` An toàn). Luật 7: ảnh trứng trong ổ rơm, không thấy vịt.
 image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest
@@ -162,8 +168,8 @@ examples.3.vi: gà con bé xíu, chưa phải gà mái
 label.en: Grow up
 label.vi: Lớn lên
 color: gi_dong
-sentence.en: Some chicks grow into hens and lay eggs.
-sentence.vi: Có gà con lớn lên thành gà mái, rồi lại đẻ trứng.
+sentence.en: Some chicks grow into hens.
+sentence.vi: Có gà con lớn lên thành gà mái.
 fact.en: Chicks warm up under their mum.
 fact.vi: Gà con chui vào dưới gà mẹ cho ấm.
 > Đã kiểm SK-111 (Edgar 2016 Animals, USDA) Gà con nằm dưới gà mẹ để được ủ ấm. Nguồn (đã mở 26/11): Edgar và cộng sự (2016), *Animals* (University of Bristol), PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC4730119/ ("One study found that day-old brooded chicks spent 60% of their time resting under the hen." · "Mother hens provide an important source of warmth and darkness for their chicks"); USDA, Farmers' Bulletin 1376 (tài liệu lưu trữ, Internet Archive), https://archive.org/download/CAT87203522/farmbul1376.pdf ("the weaklings can always find shelter and heat under her"). Đổi 26/11 (chốt nguồn): bỏ "wings" · "cánh" (hai nguồn nói "under the hen").
@@ -185,8 +191,9 @@ label.vi: Vịt con
 color: cham
 sentence.en: Ducklings and baby turtles hatch, too.
 sentence.vi: Vịt con, rùa con cũng nở ra từ trứng.
-fact.en: Little turtles find the ocean on their own.
-fact.vi: Rùa con tự mình tìm đường ra biển.
+fact.en: Ducklings have fluffy feathers and flat beaks.
+fact.vi: Vịt con có lông tơ và cái mỏ dẹt.
+> SK-163 vòng 2 (X2, 11/12, K3): `fact` cũ nói rùa con mà hình ô là đàn vịt con. Đổi sang điều thấy (lông tơ, mỏ dẹt), cũng là dấu hiệu q3 (hint "beak and feathers"). Câu chính giữ "Ducklings and baby turtles hatch, too." vì q5 (DOK 2) và Khởi động w1 bài 4 dựa vào đó; rùa còn được thấy ở thẻ Chơi `tray_turtles` (nợ K3 nhẹ của câu chính, giữ có lý do). **Việc cho Y (nui/05 w2):** ý "rùa con bò ra biển" không còn ở `fact` ô Ducklings; ô nguồn nay là thẻ Chơi rùa con (hình, nhãn, "crawl on"); sửa dòng `> ôn bài` `nui/05:88`, `:103` cho khớp.
 > Đã kiểm SK-111 (NOAA Ocean Service, National Park Service) Rùa biển con nở trong cát rồi tự bò ra biển, không có rùa mẹ dẫn. Nguồn (đã mở 26/11): NOAA National Ocean Service, "How do baby sea turtles find the ocean?", https://oceanservice.noaa.gov/facts/turtle-hatch.html ("the mother turtle slowly drags herself back to the ocean" · "the turtles find their way to the ocean via the downward slope of the beach"); National Park Service, Cape Hatteras National Seashore, "Sea Turtles", https://www.nps.gov/caha/learn/nature/seaturtles.htm ("this majestic reptile slowly makes her way back to the ocean" · "The hatchlings use a combination of cues to find the ocean"). Ý "tự mình" suy từ hai trang: rùa mẹ về biển từ trước, rùa con tự tìm ra biển (cả đàn cùng đi), không có mẹ dẫn.
 > Đổi 26/11 (tester lô 3, Nên sửa 4): bản trước "Baby sea turtles find the sea by themselves." chung năm trên tám từ với ví dụ hai. Câu mới chung hai chữ ("turtles", "the"); "ocean" là chữ của hai nguồn ("find their way to the ocean", "find the ocean"); "Little turtles" bám "baby turtles" của câu chính. Quyết định 30: "ocean" có thể ngoài Starters/Movers (một từ). EN tám từ, chữ in mười bốn. Nguồn giữ nguyên.
 > Mang ý ví dụ hai ("baby sea turtles crawl to the sea"), mà câu w2 *Núi, sông và biển* bài 5 ("Baby sea turtles crawl to the sea.", DOK 1) cần, kèm chi tiết bất ngờ (không có mẹ dẫn). Nói tích cực ("tự mình"), không nói bị săn, không nói số trứng. Khác `fact` lô 0 #4 bài 5 ("Sea turtles swim very far across the sea.", "Sea turtles sleep underwater on the reef.") và lô 1 #2 bài 4 ("Sea turtles swim up to breathe air."). Luật 7: ảnh đàn vịt con, không có rùa (rùa ở kệ Chơi, câu q5).
@@ -313,6 +320,7 @@ id: bcf408aa-1689-4a8c-87fe-d554c3988e32
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Ducklings (câu chính "Ducklings and baby turtles hatch, too.", hình đàn vịt con) và ô Hatch
 prompt.en: Which baby hatched from an egg?
 prompt.vi: Con non nào nở ra từ trứng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -359,6 +367,7 @@ id: 66e54ced-f53c-4d6d-a8fc-59680b822aee
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Hatch (`fact` "Chicks use a tiny beak tooth to hatch.", hình gà con chui khỏi vỏ)
 prompt.en: A chick pecks out of its egg.
 prompt.vi: Gà con tự mổ vỏ để chui ra khỏi trứng.
 image.brief: Dùng lại hình `explore_hatch`. Từ khoá tìm ảnh (EN): chick hatching from egg
@@ -380,16 +389,19 @@ id: 62777e02-a57c-479a-8e12-8b337d323b3a
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Ducklings (câu chính, hình đàn vịt con) và bài 2 (con non bú sữa); giỏ "Hatches" hôm nay
+> version giữ 1 (SK-163): chỉ đổi lời hint (dấu hiệu thấy được: mỏ, lông; không nói "nở từ trứng"); prompt, đáp án không đổi.
 prompt.en: Ducklings drink milk from their mum.
 prompt.vi: Vịt con bú sữa vịt mẹ.
 image.brief: Dùng lại hình `explore_ducklings`. Từ khoá tìm ảnh (EN): ducklings
 image.alt.en: A group of fluffy ducklings
 image.alt.vi: Đàn vịt con lông tơ
 answer: false
-hint.en: Remember how ducklings start their life.
-hint.vi: Em nhớ xem vịt con bắt đầu cuộc đời thế nào nhé.
-explanation_correct.en: Ducklings hatch from eggs. They peck at food.
-explanation_correct.vi: Vịt con nở ra từ trứng, rồi tự mổ thức ăn.
+hint.en: Think of a duckling's beak and feathers.
+hint.vi: Em nghĩ tới cái mỏ và bộ lông của vịt con nhé.
+explanation_correct.en: Ducklings hatch from eggs, like chicks.
+explanation_correct.vi: Vịt con nở ra từ trứng, như gà con.
+> version giữ 1 (SK-163 vòng 3): bỏ ý mới "peck at food"; cần clip.
 explanation_wrong.en: This is false. Ducklings hatch from eggs.
 explanation_wrong.vi: Câu này sai. Vịt con nở ra từ trứng.
 feedback_true.en: Ducklings hatch from eggs, like chicks.
@@ -402,6 +414,7 @@ id: 5180ac35-4cc4-4697-89dd-e438f9020a9a
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô Ducklings (hình vịt con) và ô Lay eggs, Grow up (trứng, con non nở, con lớn); thẻ vịt lớn là hình mới ở câu này
 prompt.en: Start with the duck eggs. Put them in order.
 prompt.vi: Bắt đầu từ những quả trứng vịt. Em xếp theo thứ tự nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -435,22 +448,24 @@ image.alt.vi: Trứng vịt trong ổ
 #### item q4_ducklings
 label.en: ducklings
 label.vi: vịt con
-image.brief: Dùng lại hình `explore_ducklings`. Từ khoá tìm ảnh (EN): ducklings
-image.alt.en: A group of fluffy ducklings
-image.alt.vi: Đàn vịt con lông tơ
+image.brief: [ảnh] Ảnh thật khác `explore_ducklings`: đàn vịt con lông tơ đứng trên cỏ, không người, không chữ ("Ducklings in the grass", CC BY 2.0). Từ khoá tìm ảnh (EN): ducklings grass
+image.alt.en: Fluffy ducklings in the grass
+image.alt.vi: Đàn vịt con lông tơ trên cỏ
 
 ### q5
 id: 575c7086-e629-4da4-81dd-9e7f778daf31
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Ducklings (câu chính "Ducklings and baby turtles hatch, too.") và thẻ Chơi rùa biển con (hình rùa con trên cát)
+> version giữ 1 (SK-163): chỉ đổi lời hint.
 prompt.en: Which baby starts in an egg, too?
 prompt.vi: Còn con non nào nở ra từ trứng nữa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Remember the eggs in the sand.
-hint.vi: Em nhớ lại những quả trứng trong cát nhé.
+hint.en: Look for the baby with a shell.
+hint.vi: Em tìm con non có cái mai nhé.
 explanation_correct.en: Yes! Baby turtles hatch from eggs in sand.
 explanation_correct.vi: Đúng rồi! Rùa con nở ra từ trứng trong cát.
 explanation_wrong.en: The answer is the baby turtles. They hatched.
@@ -492,6 +507,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: egg_hatches_adult
+> dựa trên ô Hatch (câu chính "A chick hatches from an egg.", hình gà con bé xíu chui khỏi vỏ) và ô Grow up
 prompt.en: A big hen hatches out of an egg.
 prompt.vi: Từ quả trứng nở ra ngay con gà mái to.
 image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest

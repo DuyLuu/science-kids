@@ -154,10 +154,36 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_old": {
-      "same_as": "learn.explore.explore_old"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:43_Old_dog_-_senior_labrador_dog_with_collar_resting_on_sidewalk.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/43_Old_dog_-_senior_labrador_dog_with_collar_resting_on_sidewalk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "43 Old dog - senior labrador dog with collar resting on sidewalk",
+      "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "Designer 11/12, SK-163 vòng 2: chó già (CC BY 3.0) thay explore_old để thẻ q4 không trùng lựa chọn q1_old_dog (option_and_card).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.125,
+        "width": 1.0,
+        "height": 0.75
+      }
     },
     "q4.q4_born": {
-      "same_as": "learn.explore.explore_born"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Indian_pariah_dog_puppy_litter.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Indian_pariah_dog_puppy_litter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Indian pariah dog puppy litter",
+      "author": "Wasir kasab",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Designer 11/12, SK-163 vòng 2: chó con mới sinh (CC BY 4.0) thay explore_born để thẻ q4 không trùng lựa chọn q1/q3 (option_and_card).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.312,
+        "width": 1.0,
+        "height": 0.375
+      }
     },
     "q4.q4_grow": {
       "same_as": "learn.explore.explore_grow"
@@ -188,19 +214,19 @@
     },
     "q5.q5_mango": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sannomaru_Square_The_sakura_J%C5%8Dnai_Ch%C5%AB%C5%8D-ku_Fukuoka_20260629_153636.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Sannomaru_Square_The_sakura_J%C5%8Dnai_Ch%C5%AB%C5%8D-ku_Fukuoka_20260629_153636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sannomaru Square The sakura Jōnai Chūō-ku Fukuoka 20260629 153636",
-      "author": "Hirho",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eucalyptus_parvula_(small-leaved_gum,_Kybean_gum),_young_tree_(SaatPilot).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Eucalyptus_parvula_%28small-leaved_gum%2C_Kybean_gum%29%2C_young_tree_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Eucalyptus parvula (small-leaved gum, Kybean gum), young tree (SaatPilot)",
+      "author": "Steffen Bauer (www.saatpilot.de)",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Designer 11/12, SK-163 vòng 2: thay ảnh hoa anh đào (cảnh bị cắt chỉ còn tán lá tối, không thấy thân mảnh) bằng cây bạch đàn non thân mảnh dưới trời xanh (CC BY 4.0, không người); alt md 'A tree with a thin trunk' vẫn đúng.",
       "crop": {
-        "left": 0,
-        "top": 0.28,
-        "width": 1,
-        "height": 0.4
-      },
-      "note": "Designer (agent) 19/11 lượt 3, SK-053 (tester B2, ios-dev chạy thử): thay cây xoài non lượt 2 vì không cắt được khung 5:2 nào vừa bỏ hai cây chuối vừa giữ thân cây xoài ở giữa (chuối mọc sát ngay trái thân). Ảnh mới: cây anh đào non mới trồng giữa bãi cỏ công viên, thân mảnh thẳng có cọc gỗ chống, tán lá xanh thưa phía trên; nền rừng cây xanh thẫm và trời xanh. Khung 5:2 lấy nửa dưới tán và cả thân xuống tới cọc. Không người, không chữ. Ảnh gốc 6144×6144."
+        "left": 0.0,
+        "top": 0.29,
+        "width": 1.0,
+        "height": 0.32
+      }
     },
     "q6": {
       "same_as": "learn.explore.explore_young"

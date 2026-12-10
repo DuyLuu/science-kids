@@ -19,7 +19,7 @@ vi: Cây có hoa: rễ, thân, lá, hoa
 ## Mục tiêu
 en: I can name parts of a flowering plant.
 vi: Em gọi tên được bộ phận của cây có hoa.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-051. Mọi dòng `id:` để trống; chạy `ids` sau bài 3 (câu w1 trỏ bài 3).
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E3 (SK-163, content-editor W, 11/12): sửa tại chỗ (tự chấm, câu hỏi trục, dòng `>` cho mọi câu); `petal` nạp tên thấy được. Ticket gốc SK-051 (18/11/2026). Mọi dòng `id:` để trống; chạy `ids` sau bài 3 (câu w1 trỏ bài 3).
 > Sườn: Oak Y1 L5 `structure-of-a-flowering-plant` (`docs/oak/identifying-plants-and-their-basic-parts.md`). "Nhổ cây xem rễ" của sườn thành ảnh cây còn nguyên rễ (ô Four parts); "nối bộ phận với số trên hình" thành chọn hình bộ phận. Ý "cây đổi theo thời gian" nói qua nụ, hoa, quả (không qua bốn mùa Anh).
 > Ý chính một rút còn tám từ: "Bảng soạn" ghi "A flowering plant has roots, a stem, leaves and flowers." (mười từ). Ví dụ ô Four parts nhắc quả và hạt để nối bài 5 (SK-051).
 > Sửa `plant_same_all_year` ở ý chính ba, ô Bud, flower, fruit, câu q4 và câu q6 (gắn key).
@@ -31,6 +31,8 @@ vi: Em gọi tên được bộ phận của cây có hoa.
 2.vi: Nhìn kỹ để thấy từng bộ phận.
 3.en: A plant changes: bud, flower, then fruit.
 3.vi: Cây đổi dần: nụ, rồi hoa, rồi quả.
+> K1–K16 (SK-163, 11/12): K1 Đạt (ô đầu hình vẽ cây hoa còn nguyên rễ; "flowering plants" đạt nhờ K3); K2 Đạt; K3 Đạt; K4 Đạt; K5 Đạt (từ cả cây, thân, nhìn kỹ, tới nụ hoa quả); K6 Đạt; K7 Đạt; K8–K9 Đạt; K10 thêm dòng `>`; K11 Đạt; K12 Đạt; K13 Đạt; K14 ≤ 2 (`flowering plant`; `petal` là tên thấy được); K15 Đạt; K16 Đạt ("ten o'clock" là tên hoa).
+> version giữ 1 (SK-163): chỉ đổi lời (vòng 2: `fact` ô Look closely, giải thích q4); đáp án, lựa chọn, điều được hỏi không đổi.
 > Từ cụ thể tới trừu tượng: bốn bộ phận nhìn thấy, cách nhìn kỹ, rồi cây đổi theo thời gian.
 > Ý ba có dấu hai chấm trong EN và VI: nghe thử giọng đọc.
 
@@ -45,6 +47,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/cay-to-re-than-canh-la
+> ôn bài cay-quanh-em/cay-to-re-than-canh-la, ô Trunk (câu chính "The trunk holds up the branches and leaves.")
 prompt.en: Which part holds up the branches?
 prompt.vi: Bộ phận nào đỡ các cành cây?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -82,6 +85,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong
+> ôn bài sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong, ô Sensitive plant (lá cụp lại khi chạm; hình cây trinh nữ)
 prompt.en: Sensitive plant leaves stay open when touched.
 prompt.vi: Chạm vào, lá trinh nữ vẫn xoè ra.
 image.brief: Dùng lại hình `explore_sensitive` ở bài `sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong`. Từ khoá tìm ảnh (EN): Mimosa pudica leaves flowers
@@ -100,6 +104,7 @@ feedback_true.vi: Lá cụp lại rất nhanh, một lúc sau mới xoè.
 
 ## Học
 
+> Câu hỏi trục: Cây có hoa có những bộ phận nào và đổi ra sao theo thời gian? (ô cuối "Bud, flower, fruit" trả lời)
 > Bốn ô: bốn bộ phận (cây còn nguyên rễ), thân, nhìn kỹ (hoa mười giờ), nụ, hoa, quả (cây ớt). Ô Four parts nhắc quả và hạt để nối bài 5.
 > SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý câu q3 ("nụ là hoa còn khép", ví dụ một ô Bud, flower, fruit) dựa vào câu chính ô đó (nụ đứng trước hoa) và cách loại trừ (hoa mười giờ đã nở, xoài là quả). Ý câu q5 ("hoa thành quả", ví dụ hai) dựa vào câu chính ô đó và `fact` ô đó (quả ớt bắt đầu từ bông hoa trắng); câu q5 vẫn là áp sang cây xoài. Câu w1 bài 5 ("What comes after the flower?") dựa vào câu chính ô đó. Câu w1 *Lớn lên* bài 5 ("A bud opens into a flower.") dựa vào câu chính ô đó (nụ rồi hoa) và ảnh nụ bí. Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
@@ -130,6 +135,7 @@ examples.2.en: a stem with green leaves
 examples.2.vi: thân có lá xanh
 examples.3.en: flowers, then fruit and seeds
 examples.3.vi: hoa, rồi quả và hạt
+> K1, K3: `explore_parts` (hình vẽ) cho thấy một cây hoa nhổ lên còn nguyên rễ, thân, lá, hoa; câu chính nói "flowering plants" và bốn bộ phận khi bé đang nhìn đủ bốn bộ phận đó.
 > Ví dụ ba nhắc quả và hạt (SK-051: để bài 5 không đột ngột).
 > [CẦN KIỂM] Cây hoa nhỏ nhấc khỏi chậu thấy đủ rễ, thân, lá, hoa (hoa mười giờ, cúc).
 > Sửa 18/11 lượt 2 (tester B4): brief đổi từ `[ảnh]` sang `[hình vẽ]`, tả đúng hình đã chọn; bỏ dòng từ khoá (hình vẽ không tìm ảnh, để `images search` không đi tìm ảnh chụp thay hình vẽ).
@@ -162,8 +168,11 @@ label.vi: Nhìn kỹ
 color: cham
 sentence.en: Look closely to see each part.
 sentence.vi: Nhìn kỹ để thấy từng bộ phận.
-fact.en: Ten o'clock flowers keep water in thick leaves.
-fact.vi: Hoa mười giờ trữ nước trong những chiếc lá mọng.
+fact.en: Ten o'clock flowers are bright, with thick leaves.
+fact.vi: Hoa mười giờ tươi màu, lá mọng.
+> SK-163 vòng 3 (R3): bỏ "Bright" (đọc như mọi hoa sáng màu đều có lá dày); dấu hiệu "bright" ở hint q1; cần clip.
+> SK-163 vòng 3 (phiên chính): dấu hiệu q1 ("bright") phải ở câu chính hoặc `fact` (K10; hint không tính), nên `fact` thành "Ten o'clock flowers are bright, with thick leaves." (8 từ, ô 14 từ); "are bright" nói về hoa mười giờ, không còn đọc thành "hoa sáng màu nào cũng lá dày". Chỉ đổi lời, cần clip.
+> SK-163 vòng 2 (K2, K10): câu chính ô là lời dặn "Look closely…" và trùng ý chính 2 (giữ để ý 2 ghép ô này). Dấu hiệu q1 ("bright") nay nằm ở `fact`, điều thấy trong hình; bỏ vế "trữ nước" (không câu nào dùng).
 > Đã kiểm SK-111 (Wisconsin Extension, NC State Extension) Hoa mười giờ (*Portulaca grandiflora*) có lá mọng nước, chịu hạn. Nguồn (đã mở 26/11): University of Wisconsin–Madison Extension, "Moss rose, Portulaca grandiflora", https://hort.extension.wisc.edu/articles/moss-rose-portulaca-grandiflora/ ("Moss rose is a semi-succulent plant that stores water in its fleshy leaves and stems."); NC State Extension, Plant Toolbox, "Portulaca grandiflora", https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/ ("The plant has succulent leaves that are fleshy and narrow"). Lá mảnh, mọng; "thick" chấp nhận được.
 > Hợp ảnh (`alt` "Bright flowers with thick leaves"; designer ghi lá mọng hình kim) và ý chính hai (nhìn kỹ thì thấy lá mọng). Gọi tên hoa vì câu chính ô này không nhắc hoa nào (bài học lô 2 mục 5). Không trùng `fact` thẻ hoa mười giờ ("It opens wide when the Sun is bright.") và `explanation_correct` câu q1. Gần khuôn `fact` cây xương rồng lô 1 (#2 bài 5, "A cactus keeps water inside, like a bottle."): khác cây, khác chủ đề; câu thứ hai cùng ý trong cả bộ, không thêm câu thứ ba.
 image.brief: [ảnh] Cây hoa mười giờ đang nở, chụp gần: thấy cánh hoa màu tươi (ảnh đã chọn: hoa kép màu hồng), lá nhỏ mọng, thân đỏ nhạt bò trên mặt chậu; không tay, không chậu có chữ, không chữ. Đúng loài *Portulaca grandiflora*. Ảnh vuông hoặc ngang (khung vuông ô Học, món Chơi, thẻ ba lựa chọn 5:2, thẻ từ 2:1, thẻ thưởng). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): Portulaca grandiflora; moss rose flowers; portulaca flowers pot
@@ -322,6 +331,7 @@ id: 017a25d0-2e8f-4410-a4bb-29778926d28f
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Look closely (hình hoa mười giờ với cánh tươi; `fact` về hoa mười giờ) và ô Four parts (hoa là một bộ phận)
 prompt.en: Which one is a flower?
 prompt.vi: Cái nào là bông hoa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -370,6 +380,7 @@ id: 3f113bdc-ca94-446c-bff8-c57052dcae81
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Stem (câu chính "A stem holds up leaves and flowers.", hình thân mang hoa)
 prompt.en: A stem holds up the flowers.
 prompt.vi: Thân cây đỡ những bông hoa.
 image.brief: Dùng lại hình `explore_stem`. Từ khoá tìm ảnh (EN): zinnia plant stem
@@ -391,6 +402,7 @@ id: f117d247-0565-4474-ac92-c15d60d868d2
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Bud, flower, fruit (câu chính "bud, flower, then fruit"; hình cây ớt có nụ, hoa, quả)
 prompt.en: Which one is a bud?
 prompt.vi: Cái nào là nụ hoa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -437,6 +449,7 @@ id: d162acad-d5ee-4a68-a3b5-98a293bcdbfd
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô Bud, flower, fruit (câu chính nụ, rồi hoa, rồi quả; `fact` quả ớt bắt đầu từ hoa)
 prompt.en: Start with the bud. Put them in order.
 prompt.vi: Bắt đầu từ nụ. Em xếp theo thứ tự nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -445,8 +458,8 @@ image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_bud, q4_flower, q4_pumpkin
 hint.en: Think of how a flower changes.
 hint.vi: Em nghĩ xem bông hoa đổi thế nào nhé.
-explanation_correct.en: Yes! Seeds will grow inside the pumpkin.
-explanation_correct.vi: Đúng rồi! Trong quả bí sẽ có hạt.
+explanation_correct.en: Yes! A bud opens, then a pumpkin grows.
+explanation_correct.vi: Đúng rồi! Nụ nở ra, rồi quả bí lớn lên.
 explanation_wrong.en: The order is bud, flower, then pumpkin.
 explanation_wrong.vi: Thứ tự là nụ, hoa, rồi quả bí.
 > DOK 2: áp ý chính ba (học trên cây ớt) vào cây bí, xếp ba ảnh theo thời gian (SK-051 "nụ → hoa → quả"). Đúng một thứ tự. `prompt` nêu thẻ đầu; gợi ý là cách nghĩ, không gọi tên ba thẻ. Thẻ trong file không theo thứ tự đúng.
@@ -469,7 +482,7 @@ image.alt.vi: Quả bí non trên dây
 #### item q4_bud
 label.en: pumpkin bud
 label.vi: nụ hoa bí
-image.brief: Dùng lại hình `tray_bud`. Từ khoá tìm ảnh (EN): pumpkin flower bud
+image.brief: [ảnh] Ảnh thật khác `tray_bud`: một nụ hoa bí khác, cánh vàng còn khép trên dây, chụp gần, không tay, không chữ (CC0, RoRo). Từ khoá tìm ảnh (EN): pumpkin flower bud
 image.alt.en: Closed yellow petals on a vine
 image.alt.vi: Cánh vàng còn khép trên dây bí
 
@@ -478,6 +491,7 @@ id: 5dfc5ab0-e7ae-448f-956b-5540af1c8111
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Stem (câu chính thân đỡ lá và hoa; hình thân xanh mảnh) và ô Four parts
 prompt.en: It is thin and green. It holds a flower. Which part?
 prompt.vi: Nó mảnh và xanh. Nó đỡ một bông hoa. Đó là bộ phận nào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -499,9 +513,9 @@ feedback.en: Leaves are green, but they hold no flowers.
 feedback.vi: Lá cũng xanh, nhưng lá không đỡ hoa.
 label.en: leaf
 label.vi: lá cây
-image.brief: Dùng lại hình `explore_alive` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
-image.alt.en: Green leaves on a branch
-image.alt.vi: Lá xanh trên cành cây
+image.brief: [ảnh] Một chiếc lá khoai môn to, xanh, chụp gần, không hoa, không chữ (ảnh có sẵn của Discoverer, PD). Từ khoá tìm ảnh (EN): taro leaf
+image.alt.en: A green leaf
+image.alt.vi: Một chiếc lá xanh
 
 #### option q5_stem
 correct: true
@@ -528,6 +542,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: plant_same_all_year
+> dựa trên ô Bud, flower, fruit (câu chính "A plant changes: bud, flower, then fruit.")
 prompt.en: A plant looks the same all year.
 prompt.vi: Cây lúc nào trông cũng như nhau.
 image.brief: Dùng lại hình `explore_parts`.

@@ -187,7 +187,8 @@
     },
     "w2": {
       "same_as": "tray.tray_lime",
-      "lesson": "co-the-cua-em/nam-giac-quan-cua-em"
+      "lesson": "co-the-cua-em/nam-giac-quan-cua-em",
+      "note": "Designer (agent) 11/12, SK-163: md w2 nay ghi explore_tastes ở nem-va-so (recall_from). explore_tastes là same_as của tray_lime ở nam-giac-quan-cua-em, mà luật chọn ảnh không cho same_as trỏ vào một same_as sang bài khác, nên trỏ thẳng về ảnh gốc tray_lime: cùng quả chanh cắt đôi, không đổi gì với bé. tray_lime không đổi."
     },
     "tray.tray_carrot": {
       "same_as": "learn.explore.explore_eat_roots"

@@ -137,7 +137,20 @@
       "same_as": "learn.explore.explore_night"
     },
     "q6": {
-      "same_as": "learn.explore.explore_owl"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Short-Eared_Owl_on_Seedskadee_NWR_(23726668236).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Short-Eared_Owl_on_Seedskadee_NWR_%2823726668236%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Short-Eared Owl on Seedskadee NWR (23726668236)",
+      "author": "USFWS Mountain-Prairie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Short-Eared_Owl_on_Seedskadee_NWR_(23726668236).jpg",
+      "note": "Designer 11/12, SK-163 vòng 2: cú tai ngắn mắt vàng mở to (PD) thay explore_owl ở câu q6 để không trùng w2/q3 (twice_in_run); hợp hint 'wide, open eyes'.",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.992,
+        "height": 1.0
+      }
     },
     "vocab.day": {
       "own": {

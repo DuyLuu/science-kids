@@ -234,7 +234,7 @@
         "width": 0.5625,
         "height": 1.0
       },
-      "note": "SK-061 (designer 19/11): nửa vầng trăng trắng nhạt giữa trời xanh ban ngày, khác explore_day_moon bài 4 (trăng gần tròn có ngọn thông); cắt vuông, trăng giữa khung. Không có cành cây (ảnh trăng ban ngày có cành hợp giấy phép đều trăng quá nhỏ)."
+      "note": "SK-061 (designer 19/11): nửa vầng trăng trắng nhạt giữa trời xanh ban ngày, khác explore_day_moon bài 4 (Half moon during daytime, CC BY 4.0, CarpeCarpe, đổi 11/12 SK-163; ảnh bài 4 là trăng nửa vầng giữa trời xanh có vệt mây, ảnh thẻ này là trăng nửa khác); cắt vuông, trăng giữa khung. Không có cành cây (ảnh trăng ban ngày có cành hợp giấy phép đều trăng quá nhỏ)."
     },
     "tray.tray_night": {
       "same_as": "q3.q3_countryside",

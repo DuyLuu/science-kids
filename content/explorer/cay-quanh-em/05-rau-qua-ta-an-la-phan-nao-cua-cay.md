@@ -19,7 +19,7 @@ vi: Rau quả ta ăn là phần nào của cây?
 ## Mục tiêu
 en: I can tell which plant part we eat.
 vi: Em nói được mình ăn bộ phận nào của cây.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-051. Mọi dòng `id:` để trống; chạy `ids` sau bài 4 (câu w1 trỏ bài 4; hình dùng lại của bài 4).
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E3 (SK-163, content-editor W, 11/12): sửa tại chỗ (ý chính 2, 3 cắt còn một việc, K13 q2, q4, VI q1, đồng bộ ảnh w2). Ticket gốc SK-051 (18/11/2026). Mọi dòng `id:` để trống; chạy `ids` sau bài 4 (câu w1 trỏ bài 4; hình dùng lại của bài 4).
 > Bài mới (`extension: true`, không có lesson Oak). Ý lấy từ starter quiz Oak Y2 L1, L3 (rau ta ăn đều từ cây; ăn được một số phần của cây). Bài vận dụng (`apply`): dùng bộ phận của bài 3, 4 cho mâm cơm, thêm quả và hạt.
 > Mỗi rau quả chỉ gắn một bộ phận như bảng ở `_topic.md` mục Đúng khoa học. Rau muống chỉ ở ô Stems and leaves (ăn cả thân lẫn lá), không làm lựa chọn gắn một bộ phận. Không khoai tây, khoai lang, hành, gừng. Nói "hạt lạc", không "củ lạc". Cà chua là "quả".
 > An toàn: không câu nào rủ bé nếm, ăn thứ lạ; rau quả là món người lớn nấu, người lớn đưa (ví dụ ô Flowers).
@@ -28,10 +28,14 @@ vi: Em nói được mình ăn bộ phận nào của cây.
 ## Ý chính
 1.en: Vegetables and fruit come from plants.
 1.vi: Rau và quả đều từ cây mà ra.
-2.en: We eat roots, stems and leaves.
-2.vi: Ta ăn rễ, thân và lá của cây.
-3.en: We eat flowers, fruits and seeds, too.
-3.vi: Ta còn ăn hoa, quả và hạt.
+2.en: We eat some roots, like carrots.
+2.vi: Ta ăn rễ của một số cây, như cà rốt.
+3.en: We eat fruit and seeds, too.
+3.vi: Ta còn ăn quả và hạt.
+> SK-163 (11/12): ý 2, 3 trước gộp ba bộ phận mỗi ý (K8, K9: ghép nhiều ô). Mỗi ý nay một việc, ghép đúng một ô (Roots; Fruits and seeds). Thân, lá, hoa vẫn dạy ở ô Stems and leaves, Flowers, giỏ Chơi và Quiz. Giữ nghĩa bài Oak (ăn các bộ phận của cây). `_topic.md` mục bảng bài 5 đổi cùng vòng.
+> K1–K16 (SK-163, 11/12): K1 Đạt (cà rốt còn lá, thấy hằng ngày); K2 Đạt; K3 Đạt; K4 Đạt; K5 Đạt (từ rễ lên hoa, quả, hạt); K6 Đạt (ô nhiều nhất 15 từ); K7 sửa VI q1; K8–K9 sửa ý 2, 3 (mỗi ý ghép một ô); K10 thêm dòng `>`; K11 Đạt; K12 Đạt; K13 sửa q2, q4 (lý do thấy được); K14 ≤ 2 (`vegetable`, `plant part`; `fruit`, `seed` là tên thấy được); K15 Đạt; K16 Đạt. G5: cà rốt, súp lơ, mía, cà chua, củ cải đứng cạnh rau muống, hạt sen.
+> version giữ 1 (SK-163): chỉ đổi lời (ý chính, giải thích q2, q4, VI q1; vòng 2: hint q1 không nhắc gà, câu chính ô Stems and leaves); đáp án, lựa chọn, điều được hỏi không đổi. w2: `image.brief` khớp JSON ảnh (`tray_lime` của `nam-giac-quan-cua-em`, quả chanh cắt đôi); `recall_from` giữ `nem-va-so`, ô Tastes.
+> SK-163 vòng 2, K9 (nhận có điều kiện, phiên chính 11/12): ý 2 (rễ), ý 3 (quả và hạt) giữ nghĩa "ăn một số phần của cây"; thân, lá có ở ô Stems and leaves và ở Quiz (q2 mía là thân, q3, q5 rau cải là lá). Ý 1 chung hai gốc từ (vegetable, plant) với câu chính ô Stems and leaves "Some vegetables are plant stems and leaves." nên ghép ô đó (máy `[2,1,4]`).
 > Ý một đổi từ "The food we eat comes from plants." ở "Bảng soạn" (sai khoa học: thịt, trứng, cá không từ cây; phần Chơi dùng chính ý này làm bẫy). Bản VI giữ ý câu Duy chốt ("rau quả ta ăn đều từ cây mà ra").
 > SK-071 bước 2 (29/11): Chơi đổi sang giỏ theo bộ phận (rễ, hoa, hạt); món bẫy trứng, cá đã bỏ. Ý chính không đổi.
 > Từ cụ thể tới trừu tượng: mâm cơm quen, rồi xếp từng món vào bộ phận cây, từ dưới đất (rễ) lên tới hoa, quả, hạt.
@@ -47,6 +51,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/cay-co-hoa-re-than-la-hoa
+> ôn bài cay-quanh-em/cay-co-hoa-re-than-la-hoa, ô Bud, flower, fruit (câu chính "bud, flower, then fruit")
 prompt.en: What comes after the flower?
 prompt.vi: Sau bông hoa là gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -84,9 +89,10 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: co-the-cua-em/nem-va-so
+> ôn bài co-the-cua-em/nem-va-so, ô Tastes (câu chính "Lime tastes sour. Sugar tastes sweet.", hình chanh cắt đôi)
 prompt.en: A lime tastes sweet.
 prompt.vi: Quả chanh có vị ngọt.
-image.brief: Dùng lại hình `tray_lime` ở bài `co-the-cua-em/nam-giac-quan-cua-em`. Từ khoá tìm ảnh (EN): lime cut in half wooden board
+image.brief: Dùng lại hình `tray_lime` ở bài `co-the-cua-em/nam-giac-quan-cua-em` (khớp JSON ảnh; quả chanh cắt đôi, cùng vật với ô Tastes của bài `recall_from` `nem-va-so`). Từ khoá tìm ảnh (EN): lime cut in half
 image.alt.en: A lime cut in half
 image.alt.vi: Quả chanh cắt đôi
 answer: false
@@ -102,6 +108,7 @@ feedback_true.vi: Đường và xoài chín mới có vị ngọt.
 
 ## Học
 
+> Câu hỏi trục: Ta ăn bộ phận nào của cây? (ô cuối "Fruits and seeds" cùng các ô rễ, thân và lá, hoa trả lời)
 > Bốn ô theo ba ý chính: rễ (cà rốt), thân và lá (rau muống), hoa (súp lơ), quả và hạt (cà chua). Mỗi ô một ảnh, các món khác ở ví dụ.
 > Ô Roots sửa `food_not_from_plants` (dạy trước câu q6). Ô Flowers có hai ví dụ an toàn: người lớn nấu, em chỉ ăn món người lớn đưa.
 > SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý câu q2 ("mía là thân", ví dụ hai ô Stems and leaves) nay ở `fact` ô đó. Lời dặn an toàn ô Flowers (`_topic.md` mục An toàn: rau quả là món người lớn nấu, người lớn đưa) chuyển vào `fact` ô Flowers, nói bằng lý do (Quyết định 29; câu an toàn duy nhất của bài): bài dạy "ta ăn hoa" nên phải có câu nói nhiều hoa không ăn được. Câu q3 (hạt lạc là hạt) dựa vào loại trừ (cà rốt là rễ ở câu chính ô Roots; rau cải là lá nhìn thấy ở ảnh) và tên VI "hạt lạc". Câu q4 (củ cải trắng lớn dưới đất, DOK 2) thành suy luận thật: bé so dáng củ cải với cà rốt (câu chính ô Roots, gợi ý "Think of where carrots grow."). Câu q5 (xoài mọc từ hoa) dựa vào bài 4 (câu chính ô Bud, flower, fruit và câu q5 bài 4 về chính quả xoài). Câu w1 bài 6 (rau cải là lá) dựa vào loại trừ và ảnh. Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
@@ -133,6 +140,7 @@ examples.2.en: it grows under the soil
 examples.2.vi: cà rốt lớn lên dưới đất
 examples.3.en: the green leaves stay above
 examples.3.vi: lá xanh ở trên mặt đất
+> K1, K3: `explore_eat_roots` cho thấy cà rốt còn chùm lá xanh, món bé quen ở mâm cơm; câu chính nói cà rốt là rễ của cây khi bé thấy củ cạnh lá (tên thấy được `root`).
 > Ô sửa `food_not_from_plants`: câu chính là đúng câu `correction` ở `_topic.md`. Ảnh có lá để bé thấy cà rốt là một phần của cây. `alt` không có chữ "root" (ảnh là đáp án câu q1).
 > [CẦN KIỂM] Cà rốt, củ cải trắng là rễ (rễ củ).
 
@@ -140,8 +148,8 @@ examples.3.vi: lá xanh ở trên mặt đất
 label.en: Stems and leaves
 label.vi: Thân và lá
 color: gi_dong
-sentence.en: We eat some stems and leaves.
-sentence.vi: Mình ăn thân và lá của một số cây.
+sentence.en: Some vegetables are plant stems and leaves.
+sentence.vi: Có rau là thân và lá của cây.
 fact.en: Sugarcane stems come from a giant grass.
 fact.vi: Thân mía là thân của một loài cỏ khổng lồ.
 > Đã kiểm SK-111 (USDA ERS, UF IFAS) Mía (*Saccharum officinarum*) thuộc họ Lúa (họ cỏ), cây cao, phần ta ăn là thân. Nguồn (đã mở 26/11): USDA Economic Research Service, "Sugar and Sweeteners: Background", https://www.ers.usda.gov/topics/crops/sugar-and-sweeteners/background ("Sugarcane, a tall perennial grass, is grown in tropical and semitropical climates."); University of Florida IFAS, Gardening Solutions, "Sugarcane", https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/sugarcane/ ("This perennial grass from the genus Saccharum" · "Sugarcane is only grown from stalk cuttings"). "Giant" ≈ "tall" của nguồn.
@@ -329,14 +337,15 @@ id: 6754fe1b-9702-4956-92a6-e286243109b2
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Roots (câu chính "A carrot is the root of a plant.": rau củ từ cây) và bài goi-ten-va-nhom-dong-vat/chim-va-bo-sat, ô Birds (chim đẻ trứng; hình ổ trứng trong rơm)
 prompt.en: Eggs come from plants.
-prompt.vi: Trứng có từ cây cối.
+prompt.vi: Trứng lấy từ cây.
 image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest
 image.alt.en: Eggs in a nest of straw
 image.alt.vi: Trứng trong ổ rơm
 answer: false
-hint.en: Think of the hen in the yard.
-hint.vi: Em nghĩ tới con gà mái ngoài sân nhé.
+hint.en: Look at where the eggs are.
+hint.vi: Em nhìn xem trứng nằm ở đâu nhé.
 explanation_correct.en: A hen lays eggs. Eggs come from animals.
 explanation_correct.vi: Gà mái đẻ trứng. Trứng có từ con vật.
 explanation_wrong.en: This is false. Hens lay eggs.
@@ -351,6 +360,7 @@ id: a384a448-5d66-4c26-a733-27522708fa74
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Stems and leaves (`fact` "Sugarcane stems come from a giant grass.")
 prompt.en: Sugarcane is a stem.
 prompt.vi: Cây mía là thân cây.
 image.brief: [ảnh] Một bó cây mía tím đã chặt ngọn, dựng đứng hoặc nằm ngang, thấy rõ các đốt; chụp ngang; không người, không dao, không chữ. Ảnh ngang (khung 4:3 câu q2, thẻ thưởng vuông). Hình gốc của bài (thẻ thưởng dùng lại). Từ khoá tìm ảnh (EN): sugarcane stalks; purple sugarcane bundle
@@ -359,8 +369,8 @@ image.alt.vi: Những cây mía tím
 answer: true
 hint.en: Look at its long, tall shape.
 hint.vi: Em nhìn dáng dài, thẳng của cây mía nhé.
-explanation_correct.en: Yes! Sugarcane is a sweet, juicy stem.
-explanation_correct.vi: Đúng rồi! Mía là thân cây ngọt, nhiều nước.
+explanation_correct.en: Yes! It is the tall stem of a grass.
+explanation_correct.vi: Đúng rồi! Đó là thân cao của một loài cỏ.
 explanation_wrong.en: This is true. We eat the sugarcane stem.
 explanation_wrong.vi: Câu này đúng. Mình ăn thân cây mía.
 feedback_false.en: This tall stalk is the stem.
@@ -373,6 +383,7 @@ id: 89c518b4-be07-4dff-8563-80d8d52fad7c
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Fruits and seeds (câu chính "A tomato is a fruit with seeds inside."; hình cà chua có quả) và ô Roots, Stems and leaves để loại trừ
 prompt.en: Which one is a seed we eat?
 prompt.vi: Món nào là hạt mình ăn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -419,6 +430,7 @@ id: ca8d9847-eae4-4975-a9d2-e4cad834805f
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Roots (câu chính "A carrot is the root of a plant."; hình cà rốt cạnh lá, củ ở dưới)
 prompt.en: Which one grew under the ground?
 prompt.vi: Món nào đã lớn lên dưới đất?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -426,8 +438,8 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of where carrots grow.
 hint.vi: Em nghĩ xem cà rốt lớn lên ở đâu nhé.
-explanation_correct.en: Yes! A white radish is a root.
-explanation_correct.vi: Đúng rồi! Củ cải trắng là rễ.
+explanation_correct.en: Yes! It grows in the soil, like carrots.
+explanation_correct.vi: Đúng rồi! Củ cải lớn dưới đất, như cà rốt.
 explanation_wrong.en: The answer is the white radish. It is a root.
 explanation_wrong.vi: Đáp án là củ cải trắng. Củ cải là rễ.
 > DOK 2: áp ý "rễ ở dưới đất" (bài 3) và ô Roots (cà rốt) vào một món khác (củ cải trắng; từ SK-070 lô 3 ví dụ một ô Roots không còn được đọc, nên bé so dáng củ cải còn lá với cà rốt ở ảnh ô Roots, theo gợi ý). Lựa chọn sai mọc trên mặt đất. Không có hạt lạc trong câu (quả lạc cũng ở dưới đất, sẽ nước đôi).
@@ -465,6 +477,7 @@ id: 9456d14e-84c2-4ab9-ab00-dee7d3fbd748
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Fruits and seeds (câu chính "A tomato is a fruit with seeds inside."; hình cà chua) và bài cay-quanh-em/cay-co-hoa-re-than-la-hoa, ô Bud, flower, fruit (hoa thành quả)
 prompt.en: Which one is a fruit from a flower?
 prompt.vi: Món nào là quả, mọc ra từ hoa?
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 5·q5):** giữ ý 5.3, SC, DOK 2, ba lựa chọn và đáp án; `prompt` thêm từ `core` "fruit" (trước "Which one grew from a flower?"). Câu 5 vẫn SC như `## Lộ trình`. Bé vẫn phải xếp ba món theo bộ phận cây (rễ, lá, quả). Cần `tts` lại `prompt.en`, `prompt.vi` (id giữ). Bài 4 câu q5 (xoài mọc từ hoa) đã đổi ở E2; ý "hoa thành quả" bé học ở bài 4 qua ô "Bud, flower, fruit", câu q4 (nụ → hoa → quả bí) và Chơi.
@@ -514,6 +527,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: food_not_from_plants
+> dựa trên ô Roots (câu chính "A carrot is the root of a plant."; hình cà rốt còn lá xanh)
 prompt.en: Carrots are made in a factory.
 prompt.vi: Cà rốt được làm ra trong nhà máy.
 image.brief: [ảnh] Một rổ cà rốt đã cắt lá, xếp trong rổ tre hay trên mẹt ở chợ, chụp gần; không tem giá, không biển, không túi có chữ, không người nhìn rõ mặt. Ảnh ngang (khung 4:3). Từ khoá tìm ảnh (EN): carrots in basket; carrots market basket

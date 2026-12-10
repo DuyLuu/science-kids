@@ -44,11 +44,11 @@ note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception và exit quiz Oa
 id: 83969c80-3680-40b1-8e9d-9c222eb41e2f
 statement.en: Plants grow best with lots of water.
 statement.vi: Tưới càng nhiều nước, cây càng tốt.
-correction.en: Too much water makes plants weak, too.
-correction.vi: Tưới quá nhiều nước, cây cũng yếu.
+correction.en: Too much water makes plants weak.
+correction.vi: Tưới quá nhiều nước làm cây yếu.
 note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y2 L5 plants-without-water (quá nhiều hay quá ít nước đều làm cây yếu). Dạy ở bài 2: ví dụ bắt buộc ô No water ("too much water is bad, too"), câu q6 gắn key ("The more water, the better for plants.", Sai, hình bình tưới). Không giải thích úng rễ. Câu correction đổi chữ "bad" của ticket thành "weak" để EN và VI cùng ý ("cây cũng yếu"). Không dùng hotter_is_better, dark_makes_plants_short (một bài một key; hai ý này thành ví dụ ô Warmth, ô No light). Nháp AI 18/11/2026.
 > [CẦN KIỂM] Tưới quá nhiều nước làm nhiều loại cây yếu đi (trừ cây sống dưới nước như sen, lúa nước); câu cho bé không nêu loài, không nói úng rễ.
-> SK-070 lô 3 (26/11, nháp AI): ví dụ bắt buộc ô No water không còn được đọc (ô có `fact`). PM chốt 26/11, Quyết định 33: `fact` ô No water mang **bằng chứng**, không mang câu sửa: "Pots have holes to let extra water out." · "Chậu cây có lỗ để nước thừa chảy ra." (Illinois Extension, RHS). Câu q6 vẫn phải suy.
+> SK-070 lô 3 (26/11, nháp AI): ví dụ bắt buộc ô No water không còn được đọc (ô có `fact`). PM chốt 26/11, Quyết định 33: `fact` ô No water mang **bằng chứng**, không mang câu sửa: "Pot holes let extra water out." · "Lỗ ở đáy chậu cho nước thừa chảy ra." (Illinois Extension, RHS; SK-163 vòng 2 rút còn 6 từ). Câu q6 vẫn phải suy.
 
 ### trees_not_plants
 id: a47dfe05-01f4-46f6-b96d-f12d7966b8b4
@@ -201,11 +201,11 @@ capstone: true
 | --- | --- | --- | --- | --- | --- |
 | 1 · `01-cay-moc-len-tu-hat.md` | `opener` | Many plants grow from seeds. · Nhiều cây mọc lên từ hạt. / Seeds have many shapes and sizes. · Hạt có nhiều hình, nhiều cỡ. / The root grows down. The shoot grows up. · Rễ mọc xuống, mầm vươn lên. | `trees_not_from_seeds` · TF · Sai | seed, shoot · root, soil | `jackfruit_card` Cây mít |
 | 2 · `02-cay-can-gi-de-lon.md` | `core` | Plants need water, light and warmth. · Cây cần nước, ánh sáng và hơi ấm. / With no water, a plant wilts. · Thiếu nước, cây héo rũ. / With no light, leaves turn pale. · Thiếu ánh sáng, lá vàng nhợt. | `more_water_is_better` · TF · Sai | water, light · warm, wilt | `bean_sprout_card` Giá đỗ |
-| 3 · `03-cay-to-re-than-canh-la.md` | `core` | A tree is a plant, too. · Cây to cũng là thực vật. / Roots hide under the ground. · Rễ cây nằm dưới đất. / The trunk holds up the branches and leaves. · Thân cây đỡ cành và lá. | `trees_not_plants` · TF · Sai | tree, trunk (`tree_trunk`), branch · bark | `kapok_card` Cây gạo (rare) |
+| 3 · `03-cay-to-re-than-canh-la.md` | `core` | A tree is a big plant, too. · Cây to cũng là thực vật. / Roots hide under the ground. · Rễ cây nằm dưới đất. / The trunk holds up the branches and leaves. · Thân cây đỡ cành và lá. | `trees_not_plants` · TF · Sai | tree, trunk (`tree_trunk`), branch · bark | `kapok_card` Cây gạo (rare) |
 | 4 · `04-cay-co-hoa-re-than-la-hoa.md` | `core` | Flowering plants have roots, stems, leaves and flowers. · Cây có hoa có rễ, thân, lá và hoa. / Look closely to see each part. · Nhìn kỹ để thấy từng bộ phận. / A plant changes: bud, flower, then fruit. · Cây đổi dần: nụ, rồi hoa, rồi quả. | `plant_same_all_year` · TF · Sai | stem, flower · bud, flowering plant | `portulaca_card` Hoa mười giờ |
-| 5 · `05-rau-qua-ta-an-la-phan-nao-cua-cay.md` | `apply` | Vegetables and fruit come from plants. · Rau và quả đều từ cây mà ra. / We eat roots, stems and leaves. · Ta ăn rễ, thân và lá của cây. / We eat flowers, fruits and seeds, too. · Ta còn ăn hoa, quả và hạt. | `food_not_from_plants` · TF · Sai | vegetable, fruit · plant part, carrot | `sugarcane_card` Cây mía |
-| 6 · `06-la-cay-nhieu-hinh-nhieu-co.md` | `core` | Leaves come in many shapes and sizes. · Lá cây có nhiều hình, nhiều cỡ. / Look closely to compare leaves. · Nhìn kỹ để so sánh các chiếc lá. / A leaf can help us name a plant. · Nhìn lá có thể biết tên cây. | `all_leaves_look_same` · TF · Sai | leaf, shape · long, round | `coconut_card` Cây dừa |
-| 7 · `07-hoa-nhieu-mau-nhieu-hinh.md` | `review` | Some plants have flowers. Some do not. · Có cây có hoa, có cây không có hoa. / Flowers come in many colours and shapes. · Hoa có nhiều màu, nhiều hình. / Look at flowers, but do not pick them. · Mình ngắm hoa, không hái hoa. | `all_plants_have_flowers` · TF · Sai | petal, colour · fern, bloom | `fern_card` Dương xỉ (rare) |
+| 5 · `05-rau-qua-ta-an-la-phan-nao-cua-cay.md` | `apply` | Vegetables and fruit come from plants. · Rau và quả đều từ cây mà ra. / We eat some roots, like carrots. · Ta ăn rễ của một số cây, như cà rốt. / We eat fruit and seeds, too. · Ta còn ăn quả và hạt. (SK-163: mỗi ý một việc; thân, lá, hoa dạy ở ô, giỏ, Quiz) | `food_not_from_plants` · TF · Sai | vegetable, fruit · plant part, carrot | `sugarcane_card` Cây mía |
+| 6 · `06-la-cay-nhieu-hinh-nhieu-co.md` | `core` | Leaves come in many shapes and sizes. · Lá cây có nhiều hình, nhiều cỡ. / Some leaves are very long. Some are round. · Có lá rất dài, có lá tròn. / Some leaves have many tiny leaves. · Có lá gồm nhiều lá nhỏ li ti. (SK-163: mỗi ý ghép một ô; nghĩa "nhìn lá để biết tên cây" giữ ở tên ô, giỏ, q4, q5) | `all_leaves_look_same` · TF · Sai | leaf, shape · long, round | `coconut_card` Cây dừa |
+| 7 · `07-hoa-nhieu-mau-nhieu-hinh.md` | `review` | Some plants have flowers. Some do not. · Có cây có hoa, có cây không có hoa. / Flowers come in many colours and shapes. · Hoa có nhiều màu, nhiều hình. / Look at flowers, but do not pick them. · Mình ngắm hoa, không hái hoa. | `all_plants_have_flowers` · TF · Sai | petal, colour · fern, sunflower (SK-163: bỏ `bloom`) | `fern_card` Dương xỉ (rare) |
 
 - Tên bài EN · VI khớp `content/syllabus.json` từng chữ (dev đã đổi 18/11): Plants from seeds · Cây mọc lên từ hạt; What plants need to grow · Cây cần gì để lớn?; Parts of a tree · Cây to: rễ, thân, cành, lá; Parts of a flowering plant · Cây có hoa: rễ, thân, lá, hoa; Plant parts we eat · Rau quả ta ăn là phần nào của cây?; Leaves of many shapes · Lá cây nhiều hình, nhiều cỡ; Flowers of many colours · Hoa nhiều màu, nhiều hình.
 - Slug bài do content-editor đặt (danh mục không có slug bài): `cay-moc-len-tu-hat`, `cay-can-gi-de-lon`, `cay-to-re-than-canh-la`, `cay-co-hoa-re-than-la-hoa`, `rau-qua-ta-an-la-phan-nao-cua-cay`, `la-cay-nhieu-hinh-nhieu-co`, `hoa-nhieu-mau-nhieu-hinh`.
@@ -241,7 +241,7 @@ capstone: true
 | cành · vỏ cây · lá | branch · bark · leaf (leaves) | cành · vỏ cây · lá | |
 | hoa · nụ · cánh hoa · quả | flower · bud · petal · fruit | hoa; bông hoa · nụ; nụ hoa · cánh hoa · quả | "Quả" theo nghĩa bộ phận cây (cà chua là quả). Không "trái" (giữ một cách gọi). |
 | cây có hoa | flowering plant | cây có hoa | [CẦN KIỂM] tên EN với trẻ. |
-| nở hoa | bloom | nở; nở hoa | |
+| nở hoa | bloom | nở; nở hoa | SK-163: bỏ khỏi chữ bé nghe (E2 đã bỏ ở `mua-xuan-va-mua-he`); thẻ từ vựng bài 7 đổi sang `sunflower`. |
 | rau · bộ phận của cây | vegetable · plant part | rau; rau củ · bộ phận của cây | |
 | nước · ánh sáng · hơi ấm | water · light · warmth; warm | nước · ánh sáng · hơi ấm; ấm | Không "nhiệt độ", "temperature", số độ, nhiệt kế. |
 | héo · vàng nhợt | wilt · pale | héo; héo rũ · vàng nhợt | |
@@ -258,7 +258,7 @@ capstone: true
 | cà chua · chuối · cam · xoài | tomato · banana(s) · orange · mango | cà chua · chuối; nải chuối · cam · xoài | Quả. |
 | hạt lạc · hạt đậu · hạt sen | peanuts · beans · lotus seeds | hạt lạc · hạt đậu · hạt sen | **Không "củ lạc".** |
 | hoa sen · hướng dương · hoa giấy · hoa mười giờ · hoa mai · hoa đào | lotus · sunflower · bougainvillea · ten o'clock flower · yellow apricot blossom · peach blossom | như cột VI | **Hoa giấy chỉ nói "hoa giấy"**, không "cánh hoa giấy" (phần màu là lá bắc). Không đặt hoa đào cạnh hoa mai trong một câu, một kệ. |
-| dương xỉ · rêu | fern · moss | dương xỉ; cây dương xỉ · rêu | Hai ví dụ duy nhất của "cây không có hoa". |
+| dương xỉ · rêu | fern · moss | dương xỉ; cây dương xỉ · rêu | Hai ví dụ duy nhất của "cây không có hoa". SK-163: chữ bé nghe chỉ còn dương xỉ (ô No flowers chỉ có hình dương xỉ; `moss` bỏ). |
 | trinh nữ | sensitive plant | cây trinh nữ | Như *Sinh vật sống ở đâu?* bài 2. |
 
 - **Đọc bằng máy:** nghe thử EN "shoot", "Indian almond", "flame tree", "kapok", "bougainvillea", "ten o'clock flower", "mustard greens", "water spinach", "cauliflower", "sugarcane"; VI "rau muống", "súp lơ", "hoa giấy", "dương xỉ", "giá đỗ", "hạt lạc", "vàng nhợt", "héo rũ".
@@ -401,7 +401,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | 6 | q4 "This leaf is from a coconut palm." | Sai |
 | 6 | q6 `all_leaves_look_same` "Every leaf has the same shape." | Sai |
 | 7 | w2 "Roots grow at the top of a tree." | Sai |
-| 7 | w3 "Lotus flowers bloom in summer." | Đúng |
+| 7 | w3 "Flame trees have red flowers in summer." (SK-163, bump; cũ "Lotus flowers bloom in summer.") | Đúng |
 | 7 | q2 "A sunflower is round, like the Sun." | Đúng |
 | 7 | q3 "We pick the flowers we see in parks." | Sai |
 | 7 | q6 `all_plants_have_flowers` "Every plant has flowers." | Sai |
@@ -429,7 +429,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | 4 | `cay-quanh-em/cay-to-re-than-canh-la` (bài trước), SC "Which part holds up the branches?" · thân cây ✓; lá | `sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong` (#2 bài 2, trinh nữ), TF "Sensitive plant leaves stay open when touched." · Sai | — |
 | 5 | `cay-quanh-em/cay-co-hoa-re-than-la-hoa` (bài trước), SC "What comes after the flower?" · quả bí non ✓; nụ | `co-the-cua-em/nem-va-so` (#6 bài 6, chanh chua), TF "A lime tastes sweet." · Sai | — |
 | 6 | `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay` (bài trước), SC "Which one do we eat the leaves of?" · rau cải ✓; cà rốt | `cay-quanh-em/cay-to-re-than-canh-la` (cách hai bài, `trees_not_plants`), TF "An Indian almond tree is a plant." · Đúng | — |
-| 7 | `cay-quanh-em/la-cay-nhieu-hinh-nhieu-co` (bài trước), SC "Which leaf has lots of tiny leaves?" · lá phượng ✓; lá chuối | `cay-quanh-em/cay-to-re-than-canh-la` (cách bốn bài), TF "Roots grow at the top of a tree." · Sai | `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (#5 bài 2, khoảng một tháng), TF "Lotus flowers bloom in summer." · Đúng |
+| 7 | `cay-quanh-em/la-cay-nhieu-hinh-nhieu-co` (bài trước), SC "Which leaf has lots of tiny leaves?" · lá phượng ✓; lá chuối | `cay-quanh-em/cay-to-re-than-canh-la` (cách bốn bài), TF "Roots grow at the top of a tree." · Sai | `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (#5 bài 2, khoảng một tháng), TF "Flame trees have red flowers in summer." · Đúng (SK-163: ô Summer sau E2 chỉ còn hoa phượng) |
 
 - Nếp SK-045: mỗi bài một câu ôn bài ngay trước và một câu ôn mốc dài. Bài 1 chưa có bài trước trong chủ đề nên cả hai ôn chủ đề khác (#2 theo SK-051, #6 là chủ đề ngay trước). Bài 7 (`review`) có ba câu: bài 6, bài 3, và *Thời tiết và các mùa* (mốc khoảng một tháng: #6 sáu bài và #7 sáu bài trước đó, ba bài mỗi tuần).
 - Câu ôn chủ đề khác là câu mới, không chép câu hỏi cũ: bài 1 w2 khác "Which one feels prickly?" của #6 bài 6 q3; bài 3 w2 viết lại câu chính ô `explore_trunk`; bài 4 w2 nói ngược chiều câu q2 của #2 bài 2; bài 5 w2 khác "Which one tastes sour?" của #6 bài 6 q1; bài 7 w3 không có trong câu hỏi nào của #5 (hoa sen ở #5 bài 2 là món kệ Chơi nhóm Hoa).
@@ -499,7 +499,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `jackfruit_card` Jackfruit tree · Cây mít | common | Big fruit, many seeds · Quả to, nhiều hạt | Its fruit grows right on the trunk. · Quả mít mọc ngay trên thân cây. | ảnh mới: quả mít treo trên thân cây | Quả mít mọc trên thân, cành to |
 | 2 | `bean_sprout_card` Bean sprouts · Giá đỗ | common | Grown in the dark · Ủ trong bóng tối | Bean sprouts grow from mung bean seeds. · Giá đỗ mọc lên từ hạt đậu xanh. | `explore_dark` | Giá đỗ ủ từ đậu xanh (cũng có giá đậu nành) |
-| 3 | `kapok_card` Kapok tree · Cây gạo | rare | A tall tree by the village · Cây cao đầu làng | Its red flowers bloom on bare branches. · Hoa gạo đỏ nở trên cành trơ lá. | ảnh mới: cây gạo nở hoa đỏ, cành trụi lá (truy vấn chỉ `Bombax ceiba`, `red silk cotton tree`; bỏ "kapok tree" vì dễ ra cây gòn *Ceiba pentandra*, tester N3) | Cây gạo ra hoa khi rụng hết lá (khoảng tháng Ba ở miền Bắc); tên EN thẻ chờ PM, người chuyên môn chốt: "Kapok tree" hay "Red silk cotton tree" |
+| 3 | `kapok_card` Kapok tree · Cây gạo | rare | A tall tree by the village · Cây cao đầu làng | Its red flowers open on bare branches. · Hoa gạo đỏ nở trên cành trơ lá. | ảnh mới: cây gạo nở hoa đỏ, cành trụi lá (truy vấn chỉ `Bombax ceiba`, `red silk cotton tree`; bỏ "kapok tree" vì dễ ra cây gòn *Ceiba pentandra*, tester N3) | Cây gạo ra hoa khi rụng hết lá (khoảng tháng Ba ở miền Bắc); tên EN thẻ chờ PM, người chuyên môn chốt: "Kapok tree" hay "Red silk cotton tree" |
 | 4 | `portulaca_card` Ten o'clock flower · Hoa mười giờ | common | Opens in the morning sun · Nở khi nắng lên | It opens wide when the Sun is bright. · Trời nắng to, hoa mười giờ nở xoè. | `explore_look` | Hoa mười giờ nở khi nắng lên, khép chiều; tên EN |
 | 5 | `sugarcane_card` Sugarcane · Cây mía | common | A sweet stem · Thân cây ngọt | Sugar is made from sugarcane stems. · Đường được làm từ thân cây mía. | hình câu `q2` | Đường ở Việt Nam chủ yếu làm từ mía |
 | 6 | `coconut_card` Coconut palm · Cây dừa | common | Long leaves in the wind · Lá dài đung đưa trong gió | Its leaves can be longer than a bed. · Tàu lá dừa có thể dài hơn cái giường. | `explore_coconut_leaf` | Tàu lá dừa dài khoảng bốn tới sáu mét |

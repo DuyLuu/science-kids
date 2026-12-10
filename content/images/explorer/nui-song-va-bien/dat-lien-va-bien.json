@@ -1,8 +1,9 @@
 {
   "images": {
     "w1": {
-      "same_as": "q3",
-      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
+      "same_as": "learn.explore.explore_beach",
+      "lesson": "noi-song-tren-trai-dat/bien-va-dai-duong",
+      "note": "Designer (agent) 11/12, SK-163: câu w1 ôn bài 5 của Những nơi sống trên Trái Đất (Biển và đại dương, ô Beach); trước trỏ q3 của goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien (cùng bãi biển vắng) nên #9 mượn trực tiếp ảnh của #1."
     },
     "w2": {
       "same_as": "learn.explore.explore_land",

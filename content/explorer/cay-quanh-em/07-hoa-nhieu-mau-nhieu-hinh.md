@@ -19,7 +19,7 @@ vi: Hoa nhiều màu, nhiều hình
 ## Mục tiêu
 en: I can compare flowers by colour and shape.
 vi: Em so sánh được hoa theo màu và hình.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-051. Mọi dòng `id:` để trống; chạy `ids` sau bài 6 (Khởi động trỏ bài 6 và bài 3).
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E3 (SK-163, content-editor W, 11/12): viết lại chữ (w3 bump vì ô `recall_from` đã đổi ở E2; bỏ `bloom`, `moss`; bỏ số ở `fact` ô Petals; K13 q4). Ticket gốc SK-051 (18/11/2026). Mọi dòng `id:` để trống; chạy `ids` sau bài 6 (Khởi động trỏ bài 6 và bài 3).
 > Sườn: Oak Y1 L6 `common-flowering-plants` (`docs/oak/identifying-plants-and-their-basic-parts.md`). Hoa của sườn (anh túc, lưu ly, cúc) thay bằng sen, hướng dương, hoa giấy, hoa mai, hoa phượng. Không app nhận diện cây (sườn có): gọi tên hoa bằng chọn hình.
 > Bài `review`: Khởi động ôn trộn bài 6, bài 3 và *Thời tiết và các mùa* (mốc khoảng một tháng); câu q5 nối bài 1, 4, 5 (hạt có từ hoa).
 > Ví dụ cây không có hoa chỉ là dương xỉ, rêu; không cỏ, lúa, xoài. Chỉ nói "hoa giấy", không "cánh hoa giấy" (phần màu là lá bắc). Có câu ngắm hoa, không hái (ý chính ba, ô Colours, câu q3).
@@ -32,12 +32,17 @@ vi: Em so sánh được hoa theo màu và hình.
 2.vi: Hoa có nhiều màu, nhiều hình.
 3.en: Look at flowers, but do not pick them.
 3.vi: Mình ngắm hoa, không hái hoa.
+> K1–K16 (SK-163, 11/12): K1 Đạt (ô đầu bông sen); K2 Đạt; K3 sửa (bỏ `moss`, không có hình); K4 Đạt; K5 Đạt (khuôn song song: cánh, hình, màu, cây không hoa); K6 sửa ô Petals (16 thành 15 từ); K7 Đạt; K8–K9 Đạt (ý 3 ghép `fact` ô Colours); K10 sửa w3, thêm dòng `>`; q5 miễn `> K10:` (câu ôn nối bài 4); K11 Đạt; K12 Đạt; K13 sửa q4; K14 ≤ 2 (bỏ `bloom`, `moss`; `petal`, `fern` là tên thấy được); K15 Đạt; K16 sửa (bỏ "three days" ở `fact`). G5: sen, hoa giấy, phượng đứng cạnh hướng dương, dương xỉ.
+> version: w3 bump 1 thành 2 (đổi điều được hỏi: hoa sen thành hoa phượng, theo ô `recall_from` còn lại ở E2). Các câu khác `> version giữ 1 (SK-163): chỉ đổi lời` (câu chính ô No flowers, `fact` ô Petals, giải thích q4, q6; từ vựng `bloom` thành `sunflower`).
+> K4 (SK-163 vòng 2): ý 1 nay chung hai gốc từ (`plant`, `flower`) với câu chính ô No flowers ("Ferns are plants with no flowers.") nên ghép ô đó. Ý 3 là lời dặn ứng xử, không có ô nào tả điều đó bằng chữ trùng; app lấy ô Petals cho ý 3 (0 từ chung, ô còn lại; ô Colours thuộc ý 2; khớp bảng `KeyPointPicturesTests` [4,3,1]). Miễn K4 cho ý 3.
+> ghép tay (SK-163 vòng 3): ý 3 → ô Petals (app thực ghép như vậy); pm đã nhận cảnh báo `key_point_picture` 11/12.
+> Vòng 2: câu chính ô No flowers thêm "plants" (6 từ, ô 13 từ), q5 `explanation_correct` nêu lý do (hoa có thể thành quả), dòng `> ôn bài` q5 đứng ngay trước `prompt.en`. Chỉ đổi lời: `> version giữ 1 (SK-163)`.
 > Ý ba đổi từ "We look at flowers, we do not pick them." ở "Bảng soạn" (chín từ) cho đủ tám từ; bản VI giữ đúng câu ticket.
 > Thứ tự ô Học đi từ cụ thể (cánh hoa sen, hình hoa hướng dương, màu hoa giấy) tới ý phân loại (cây không có hoa).
 
 ## Khởi động
 
-> Ba câu, ôn trộn: w1 bài 6 (bài trước, lá phượng li ti), w2 bài 3 (cách bốn bài, rễ ở dưới đất), w3 *Thời tiết và các mùa* bài 2 (mốc khoảng một tháng; hoa sen là món nhóm Hoa ở kệ Chơi bài đó).
+> Ba câu, ôn trộn: w1 bài 6 (bài trước, lá phượng li ti), w2 bài 3 (cách bốn bài, rễ ở dưới đất), w3 *Thời tiết và các mùa* bài 2 (mốc khoảng một tháng; ô Summer của bài đó chỉ còn hoa phượng đỏ, SK-163).
 
 ### w1
 id: eeb444bd-b506-4480-98ca-b3d070cb72ea
@@ -46,6 +51,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/la-cay-nhieu-hinh-nhieu-co
+> ôn bài cay-quanh-em/la-cay-nhieu-hinh-nhieu-co, ô Tiny leaves (câu chính "Flame tree leaves are made of tiny leaves."; hình lá phượng)
 prompt.en: Which leaf has lots of tiny leaves?
 prompt.vi: Lá nào gồm rất nhiều lá li ti?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -84,6 +90,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/cay-to-re-than-canh-la
+> ôn bài cay-quanh-em/cay-to-re-than-canh-la, ô Roots (câu chính "Roots hide under the ground."; hình rễ ở gốc cây)
 prompt.en: Roots grow at the top of a tree.
 prompt.vi: Rễ mọc ở ngọn cây.
 image.brief: Dùng lại hình `explore_roots` ở bài `cay-quanh-em/cay-to-re-than-canh-la`. Từ khoá tìm ảnh (EN): tree roots exposed
@@ -103,29 +110,32 @@ feedback_true.vi: Lá mới mọc ở trên cao, không phải rễ.
 ### w3
 id: ea462aff-0c7e-4107-80a3-8bc5837d5cf4
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-cac-mua/mua-xuan-va-mua-he
-prompt.en: Lotus flowers bloom in summer.
-prompt.vi: Hoa sen nở vào mùa hè.
-image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
-image.alt.en: A lotus flower on a pond
-image.alt.vi: Bông hoa sen trên mặt ao
+> ôn bài thoi-tiet-va-cac-mua/mua-xuan-va-mua-he, ô Summer (câu chính "Flame trees have red flowers in hot summer."; hình hoa phượng đỏ `explore_summer`)
+prompt.en: Flame trees have red flowers in summer.
+prompt.vi: Cây phượng có hoa đỏ vào mùa hè.
+image.brief: Dùng lại hình `explore_summer` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (SK-163: trước dùng `w1_lotus`; designer đổi `same_as`). Từ khoá tìm ảnh (EN): Delonix regia flowers
+image.alt.en: A tree with red flowers
+image.alt.vi: Cây có hoa đỏ
 answer: true
-hint.en: Think of hot days by the pond.
-hint.vi: Em nghĩ tới những ngày nóng bên ao sen nhé.
-explanation_correct.en: Yes! Flame trees bloom in summer, too.
-explanation_correct.vi: Đúng rồi! Hoa phượng cũng nở vào mùa hè.
-explanation_wrong.en: This is true. Lotus flowers bloom in summer.
-explanation_wrong.vi: Câu này đúng. Sen nở vào mùa hè.
-feedback_false.en: Pink lotus flowers open on hot days.
-feedback_false.vi: Hoa sen hồng nở vào những ngày nóng.
-> Mốc ôn khoảng một tháng (`_topic.md` mục Khởi động). Ở bài nguồn hoa sen là món nhóm Hoa của kệ Chơi, không là câu hỏi; câu này mới. SK-070 lô 2 (26/11): ý "sen nở mùa hè" trước chỉ ở ví dụ ba ô Summer bài nguồn; nay ở `fact` ô đó ("Lotus flowers open in summer, too.", chốt nguồn 26/11).
+hint.en: Think of hot, sunny days.
+hint.vi: Em nghĩ tới những ngày nắng nóng nhé.
+explanation_correct.en: Red flowers open on hot days.
+explanation_correct.vi: Hoa đỏ nở vào những ngày nóng.
+explanation_wrong.en: This is true. Flame trees have red flowers in summer.
+explanation_wrong.vi: Câu này đúng. Cây phượng có hoa đỏ vào mùa hè.
+feedback_false.en: Look at the red flowers on this tree.
+feedback_false.vi: Em nhìn những bông hoa đỏ trên cây này.
+> SK-163 (11/12, bump 1 thành 2): câu cũ hỏi "Lotus flowers bloom in summer." (Đúng) nhưng E2 (SK-162) bỏ hoa sen và `bloom` khỏi ô Summer của `mua-xuan-va-mua-he`; ô đó nay chỉ còn hoa phượng. Câu mới hỏi lại đúng điều ô còn dạy; không dùng `bloom`. Hoa sen vẫn ở ô Petals, giỏ Chơi và q4 của bài này.
+> (Ghi chú cũ trước SK-163, về câu hoa sen:) Mốc ôn khoảng một tháng (`_topic.md` mục Khởi động). Ở bài nguồn hoa sen là món nhóm Hoa của kệ Chơi, không là câu hỏi; câu này mới. SK-070 lô 2 (26/11): ý "sen nở mùa hè" trước chỉ ở ví dụ ba ô Summer bài nguồn; nay ở `fact` ô đó ("Lotus flowers open in summer, too.", chốt nguồn 26/11).
 > [CẦN KIỂM] Hoa sen nở vào mùa hè (đã ghi ở *Thời tiết và các mùa* mục Đúng khoa học).
 
 ## Học
 
+> Câu hỏi trục: Hoa khác nhau thế nào, và cây nào không có hoa? (ô cuối "No flowers" cùng các ô cánh, hình, màu trả lời)
 > Bốn ô: cánh hoa (sen), hình hoa (hướng dương), màu hoa (hoa giấy), cây không có hoa (dương xỉ, rêu). Ô Colours có lời dặn ngắm, không hái và cành có gai.
 > Ô Shapes không nói hạt hướng dương ở đâu, để câu q5 là bé tự nối từ bài 4, 5 (hoa thành quả, trong quả có hạt).
 > SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lý do của ý chính ba "ngắm hoa, không hái" (ví dụ hai ô Colours; câu q3) chuyển vào `fact` ô Colours bằng một sự thật khoa học ("Picked flowers lose water and soon wilt."); ngoại lệ hai luật 4 (một phần). Lời dặn "cành hoa giấy có gai nhọn" (ví dụ ba ô Colours) **không còn được đọc**: PM chốt bỏ 26/11, Quyết định 35. Câu q4 (hoa nào hồng như hoa đào) dựa vào chữ câu hỏi ("pink") và câu chính ô Petals (sen hồng), không cần ví dụ hoa đào. Gợi ý câu q6 ("Think of a damp, shady forest floor.") trước dựa vào ví dụ một ô No flowers (dương xỉ ưa râm, ẩm), nay dựa vào ảnh dương xỉ ở nền rừng; câu q6 dựa vào câu chính ô No flowers. `fact` ô Shapes không nói hạt hướng dương (câu q5). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
@@ -144,8 +154,10 @@ label.vi: Cánh hoa
 color: cham
 sentence.en: A lotus has big, soft pink petals.
 sentence.vi: Hoa sen có cánh to, mềm, màu hồng.
-fact.en: Each lotus flower lasts only about three days.
-fact.vi: Mỗi bông sen chỉ nở chừng ba ngày.
+fact.en: A lotus flower lasts a few days.
+fact.vi: Mỗi bông sen chỉ nở được vài ngày.
+> K1, K3: `w1_lotus` cho thấy một bông sen hồng, cánh to, mềm; câu chính nói "petals" khi bé đang nhìn đúng những cánh đó (tên thấy được `petal`).
+> SK-163 (11/12): `fact` bỏ số "three days" (K16: ảnh không đếm được ba ngày) và rút 8 thành 7 từ để ô ≤ 15 từ (8 + 7). "A few days" vẫn là điều thú vị, giữ `[CẦN KIỂM]` bên dưới (nguồn nói ba ngày).
 > [CẦN KIỂM] Mỗi bông sen (*Nelumbo nucifera*) nở khoảng ba ngày rồi cánh rụng. Nguồn (đã mở 26/11): NC State Extension, Plant Toolbox, "Nelumbo nucifera", https://plants.ces.ncsu.edu/plants/nelumbo-nucifera/ ("Each blossom lasts for three days."); National Parks Board Singapore, Flora & Fauna Web, "Nelumbo nucifera", https://www.nparks.gov.sg/florafaunaweb/flora/8/4/8471 ("The flowers last for about 3 days, closing at night and re-opening the following morning."). SK-111 giữ cờ: dòng số liệu (số ngày hoa nở); nguồn đỡ đúng số, chờ người kiểm.
 > Một con số (ba), không quá mười. Không trùng `fact` lô 1 về sen (#2 bài 5: "A lotus flower opens in the morning sun.", "Water rolls off a lotus leaf in drops.") và lô 2 (#5 bài 2: "Lotus flowers open in summer, too."). Không nói hạt (câu q5). Nối ý chính ba (ngắm hoa vì hoa chỉ nở ít ngày). Hợp ảnh bông sen trên ao.
 image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
@@ -208,8 +220,9 @@ examples.3.vi: cành hoa giấy có gai nhọn
 label.en: No flowers
 label.vi: Không có hoa
 color: gi_dong
-sentence.en: Ferns and moss have no flowers.
-sentence.vi: Dương xỉ và rêu không có hoa.
+sentence.en: Ferns are plants with no flowers.
+sentence.vi: Dương xỉ là cây không có hoa.
+> SK-163 (11/12): bỏ `moss` · "rêu" (ô chỉ có hình dương xỉ, K3: tên thấy được đi cùng hình của chính nó).
 fact.en: Young fern leaves are curled like a snail.
 fact.vi: Lá dương xỉ non cuộn tròn như con ốc.
 > Đã kiểm SK-111 (NYBG, UF IFAS Extension) Lá non của dương xỉ mọc ra cuộn tròn (đọt cuộn, "fiddlehead"), rồi duỗi dần. Nguồn (đã mở 26/11): New York Botanical Garden, Steere Herbarium, The Hand Lens, https://sweetgum.nybg.org/science/the-hand-lens/explore/narratives-details/?irn=7484 ("Marvel for a moment at a fiddlehead, the new frond of a fern." · "It coils inward on itself"); University of Florida IFAS Extension, Escambia County, "Weekly What Is It: Ferns", https://blogs.ifas.ufl.edu/escambiaco/2023/06/27/weekly-what-is-it-ferns/ ("They emerge from the ground in springtime as thin, upright stems with curled tops."). "Như con ốc" là phép so sánh.
@@ -219,8 +232,8 @@ image.alt.en: A fern
 image.alt.vi: Cây dương xỉ
 examples.1.en: ferns like shady, damp places
 examples.1.vi: dương xỉ thích chỗ râm, ẩm
-examples.2.en: moss grows on old, damp walls
-examples.2.vi: rêu mọc trên tường cũ, ẩm
+examples.2.en: a fern has many small leaves
+examples.2.vi: dương xỉ có nhiều lá nhỏ
 examples.3.en: they are plants, too
 examples.3.vi: chúng cũng là cây
 > Ô sửa `all_plants_have_flowers`. Chỉ dương xỉ, rêu làm ví dụ cây không có hoa (SK-051). Hình chép mục Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `fern` (`same_as` không sang nhóm tuổi khác), như *Sinh vật sống ở đâu?* bài 5.
@@ -359,6 +372,7 @@ id: 937d7f4a-1e75-44a8-9eed-13228f02396b
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Shapes (hình hướng dương cánh vàng quanh tâm) và ô Colours (hoa có nhiều màu)
 prompt.en: Which flower has yellow petals?
 prompt.vi: Hoa nào có cánh hoa màu vàng?
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 7·q1):** giữ ý 7.2, SC, DOK 1, ba lựa chọn và đáp án; `prompt` thêm từ `core` "petals" (trước "Which flower is yellow?"). Cần `tts` lại `prompt.en`, `prompt.vi` (id giữ).
@@ -407,6 +421,7 @@ id: f96ded7a-6ba3-4434-ba3c-5bfd0db22fdb
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Shapes (câu chính "A sunflower is round, like the Sun."; hình hướng dương)
 prompt.en: A sunflower is round, like the Sun.
 prompt.vi: Hoa hướng dương tròn như Mặt Trời.
 image.brief: Dùng lại hình `explore_sunflower`. Từ khoá tìm ảnh (EN): sunflower
@@ -428,6 +443,7 @@ id: 5cd7f243-c3ac-40e2-8f08-e507d04f9f2c
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Colours (`fact` "Picked flowers lose water and soon wilt."; hình giàn hoa giấy)
 prompt.en: We pick the flowers we see in parks.
 prompt.vi: Thấy hoa trong công viên, mình hái hoa.
 image.brief: Dùng lại hình `q1_flowers` ở bài `sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho`. Từ khoá tìm ảnh (EN): colorful flower bed sunny garden
@@ -449,6 +465,7 @@ id: 7eb4208c-b8d2-4d06-ab3d-e615be25cfe5
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Petals (câu chính "A lotus has big, soft pink petals."; hình sen hồng); hoa đào hồng ở bài thoi-tiet-va-cac-mua/mua-xuan-va-mua-he, ô Spring
 prompt.en: Which flower is pink, like peach blossoms?
 prompt.vi: Hoa nào màu hồng, giống hoa đào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -456,8 +473,8 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Look for a soft, light colour.
 hint.vi: Em tìm màu nhạt, dịu nhé.
-explanation_correct.en: Yes! Pink lotus flowers bloom in summer.
-explanation_correct.vi: Đúng rồi! Sen hồng nở vào mùa hè.
+explanation_correct.en: Yes! Its petals are soft and pink.
+explanation_correct.vi: Đúng rồi! Cánh sen mềm, màu hồng.
 explanation_wrong.en: The answer is the lotus. It is pink.
 explanation_wrong.vi: Đáp án là hoa sen. Sen màu hồng.
 > DOK 2: so màu một hoa bé nhớ (hoa đào, *Thời tiết và các mùa* bài 2, ví dụ ba ô Petals) với ba hoa trước mặt. Từ SK-070 lô 3 ví dụ ba ô Petals không còn được đọc; câu hỏi tự nói màu ("pink" · "hồng"), câu chính ô Petals nói sen màu hồng. Không có hoa mai trong câu (luật không đặt hoa đào cạnh hoa mai); không có hoa giấy (cũng hồng, sẽ hai đáp án).
@@ -486,7 +503,7 @@ feedback.en: A sunflower is bright yellow.
 feedback.vi: Hoa hướng dương màu vàng tươi.
 label.en: sunflower
 label.vi: hoa hướng dương
-image.brief: Dùng lại hình `explore_sunflower`. Từ khoá tìm ảnh (EN): sunflower
+image.brief: [ảnh] Ảnh thật khác `explore_sunflower`: một bông hướng dương vàng cận cảnh ngoài ruộng, không người, không chữ ("Closeup of field sunflower", CC BY 2.0). Từ khoá tìm ảnh (EN): sunflower closeup
 image.alt.en: A big yellow sunflower
 image.alt.vi: Bông hướng dương vàng to
 
@@ -495,6 +512,8 @@ id: 79eacef2-5f6f-4ca6-a9a9-c0a1088cb3ee
 format: single_choice
 version: 1
 dok: 2
+> K10: miễn có lý do (SK-163, xin pm nhận): q5 là câu ôn nối bài 4 theo thiết kế bài `review` (hoa thành quả); ý "hoa thành quả" không có ở ô Học của bài 7 mà ở bài 4, và lời Chơi `messages.done` của chính bài này ("Flowers become fruits."); thẻ Chơi `tray_pumpkin` `feedback` "It grew where a flower was."
+> ôn bài cay-quanh-em/cay-co-hoa-re-than-la-hoa, ô Bud, flower, fruit (câu chính "A plant changes: bud, flower, then fruit."; nối ô Colours của bài này, `fact` hoa hái thì héo)
 prompt.en: Leave a flower on its plant. What can it become?
 prompt.vi: Để bông hoa ở lại trên cây. Hoa có thể thành gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -502,8 +521,8 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of the pumpkin flower.
 hint.vi: Em nhớ lại bông hoa bí nhé.
-explanation_correct.en: Yes! So we look, and let flowers grow.
-explanation_correct.vi: Đúng rồi! Vì vậy mình ngắm hoa, để hoa ở lại trên cây.
+explanation_correct.en: Yes! A flower can become fruit.
+explanation_correct.vi: Đúng rồi! Hoa có thể thành quả.
 explanation_wrong.en: The answer is fruit. A flower can become fruit.
 explanation_wrong.vi: Đáp án là quả. Hoa có thể thành quả.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 7·q5):** câu cũ "Where do sunflower seeds grow?" (ôn ý 4.3, không gắn ý bài 7) thay bằng câu hỏi ý chính ba (7.3 ngắm hoa, không hái; trước chỉ có câu q3 DOK 1). `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, không đổi khoá format; không chuyển sang q4 (q4 là câu DOK 2 duy nhất của ý 7.2). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
@@ -544,6 +563,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: all_plants_have_flowers
+> dựa trên ô No flowers (câu chính "Ferns are plants with no flowers."; hình dương xỉ)
 prompt.en: Every plant has flowers.
 prompt.vi: Cây nào cũng có hoa.
 image.brief: Dùng lại hình `explore_plants` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): young vegetable seedlings soil row
@@ -554,10 +574,10 @@ hint.en: Think of a damp, shady forest floor.
 hint.vi: Em nghĩ tới nền rừng râm, ẩm nhé.
 explanation_correct.en: Some plants, like ferns, have no flowers.
 explanation_correct.vi: Có cây không có hoa, như dương xỉ.
-explanation_wrong.en: This is false. Ferns and moss have none.
-explanation_wrong.vi: Câu này sai. Dương xỉ, rêu không có hoa.
-feedback_true.en: Moss is a plant with no flowers.
-feedback_true.vi: Rêu là cây không có hoa.
+explanation_wrong.en: This is false. Ferns have none.
+explanation_wrong.vi: Câu này sai. Dương xỉ không có hoa.
+feedback_true.en: A fern is a plant with no flowers.
+feedback_true.vi: Dương xỉ là cây không có hoa.
 > Câu misconception (`all_plants_have_flowers`), DOK 2: bé vừa xem nhiều hoa đẹp dễ nghĩ cây nào cũng có hoa và chạm Đúng. Bé áp ô No flowers và kệ Chơi để bác câu nói. Câu chỉ kiểm một việc. Từ SK-070 lô 3 gợi ý ("damp, shady forest floor") không còn ví dụ một ô No flowers đỡ; bé dựa vào ảnh dương xỉ ở nền rừng và câu chính ô đó. `fact` ô No flowers không nói ý sửa (Quyết định 26).
 > Hình là hàng cây non nói chung (vật được nói tới: "cây"), không phải luống hoa (đẩy bé về phía misconception) hay dương xỉ (bằng chứng của đáp án). Cây non chưa có hoa không phải là lý do: `explanation_correct` nói đúng lý do (dương xỉ). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 
@@ -597,13 +617,14 @@ image.brief: Dùng lại hình `explore_no_flowers`. Từ khoá tìm ảnh (EN):
 image.alt.en: A fern
 image.alt.vi: Cây dương xỉ
 
-### bloom
-id: c979c0f2-316e-45e9-ab3c-60b9c9a807ff
+### sunflower
+id: b488fc7a-3225-4252-8879-f23f08cbc8c3
+> id mới (SK-163 vòng 3): khối mới thay bloom
 tier: extra
-term.en: bloom
-term.vi: nở hoa
-example.en: Sunflowers bloom in the sunshine.
-example.vi: Hoa hướng dương nở dưới nắng.
+term.en: sunflower
+term.vi: hoa hướng dương
+example.en: A sunflower is round and yellow.
+example.vi: Hoa hướng dương tròn và vàng.
 image.brief: Dùng lại hình `explore_sunflower`. Từ khoá tìm ảnh (EN): sunflower
 image.alt.en: A big yellow sunflower
 image.alt.vi: Bông hướng dương vàng to

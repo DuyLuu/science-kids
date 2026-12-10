@@ -668,15 +668,25 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // 3 both fit Keep safe best (`same_best_group`, warning accepted by phiên chính 11/12): 3
         // takes it, 2 takes Look, 1 takes Smell.
         "co-the-cua-em/nhin-ngui-va-nghe": [2, 1, 4],
+        // SK-163 (ios-dev 11/12, lô E3, pack not built yet): Explorer #7–#10 reviewed to the K1–K16
+        // rubric at the Explorer threshold. Rows from dev's "dev pha A2" table of `validate
+        // --key-points` (25 lessons, 21 as before; dev A3 measures again on the built pack). Four
+        // rows change: `rau-qua-ta-an-la-phan-nao-cua-cay` [1, 2, 4] → [2, 1, 4] (key point 1 takes
+        // "Stems and leaves", 2 takes "Roots"), `la-cay-nhieu-hinh-nhieu-co` joins with [1, 2, 4]
+        // (key point 3 takes "Tiny leaves"), `hoa-nhieu-mau-nhieu-hinh` [1, 3, 2] → [4, 3, 1],
+        // `vong-doi-cua-cay` [1, 2, 4] → [1, 3, 4] (key point 2 takes "Fruit and seeds").
         "cay-quanh-em/cay-co-hoa-re-than-la-hoa": [1, 3, 4],
-        // Weak but not wrong: key point 3 ("do not pick them") has no group of its own and takes
-        // the leftover one.
-        "cay-quanh-em/hoa-nhieu-mau-nhieu-hinh": [1, 3, 2],
-        "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay": [1, 2, 4],
-        "lon-len/vat-song-nao-cung-co-vong-doi": [1, 4, 3],
+        // Weak but not wrong (`key_point_picture` accepted by phiên chính 11/12, SK-163): key
+        // point 3 ("do not pick them") shares no word with a group and takes the leftover one,
+        // "Petals"; 1 takes "No flowers", 2 takes "Colours".
+        "cay-quanh-em/hoa-nhieu-mau-nhieu-hinh": [4, 3, 1],
+        "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay": [2, 1, 4],
+        "cay-quanh-em/la-cay-nhieu-hinh-nhieu-co": [1, 2, 4],
+        // SK-163 vòng 3 (dev A3): `lon-len/vat-song-nao-cung-co-vong-doi` [1, 4, 3] left the table:
+        // key point 2 is now "Puppies grow, then grow old." and takes "Grow", so it keeps 1, 2, 3.
         "lon-len/con-vat-de-con": [1, 2, 4],
         "lon-len/con-vat-doi-hinh-dang": [1, 2, 4],
-        "lon-len/vong-doi-cua-cay": [1, 2, 4],
+        "lon-len/vong-doi-cua-cay": [1, 3, 4],
         "lon-len/muon-lon-len-con-vat-can-gi": [2, 1, 4],
         // Added by the tester 19/11 (SK-058, "Rà ảnh (tester 19/11, lượt 2)"): *Núi, sông và biển*,
         // read against the Học group and the picture each one takes. *Đồng bằng và ruộng lúa* keeps

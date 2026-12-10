@@ -43,13 +43,13 @@
     },
     "learn.explore.explore_day_moon": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Big_Moon_in_Daytime_(9105997796).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Big_Moon_in_Daytime_%289105997796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Big Moon in Daytime (9105997796)",
-      "author": "denebola2025 from North Ogden, UT, USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "SK-061 (designer 19/11): trăng gần tròn trắng nhạt trên trời xanh ban ngày, ngọn thông in đen ở góc trái dưới; không Mặt Trời, không người."
+      "source_url": "https://commons.wikimedia.org/wiki/File:Half_moon_during_daytime.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Half_moon_during_daytime.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Half moon during daytime",
+      "author": "CarpeCarpe",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Designer (agent) 11/12, SK-163: thay ảnh cũ (Big Moon in Daytime 9105997796, CC BY 2.0: trăng gần tròn, không phải nửa vầng) bằng nửa vầng trăng trắng nhạt giữa trời xanh ban ngày, một vệt mây mỏng ở mép trái; không Mặt Trời, không người, không chữ. Câu chính ô Moon by day là \"Sometimes we see half a Moon by day.\" nên ảnh phải là trăng nửa. Giữ khoá vì bài 6 (q4_moon, tray_pale_moon, q6) và chính bài này (q6, tray) trỏ khoá này; khác ảnh reward.day_moon_card của bài 6 (028 Moon in Blue Sky). Ảnh gốc 2339x1751, không crop: các khung vuông, 4:3, 2:1 cắt giữa, trăng nằm giữa khung."
     },
     "learn.explore.explore_mid_autumn": {
       "own": {
@@ -187,22 +187,6 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q5.q5_lantern": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bubble_Field_-_Flickr_-_Todd_Baker_((_technowannabe.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Bubble_Field_-_Flickr_-_Todd_Baker_%28%28_technowannabe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Bubble Field - Flickr - Todd Baker (( technowannabe",
-      "author": "Todd Baker from Elmhurst, IL, United States",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.45,
-        "width": 1.0,
-        "height": 0.55
-      },
-      "note": "SK-061 (designer 19/11): mục cắt riêng khung ngang (thẻ lựa chọn 5:2, thẻ từ 2:1) của cùng ảnh tray_lantern: hai đèn lồng giấy tròn đang sáng ở nửa dưới ảnh, nền tối; không chữ, không người."
-    },
     "q5.q5_banana": {
       "same_as": "tray.tray_banana"
     },
@@ -263,6 +247,22 @@
         "height": 0.27
       },
       "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh bau-troi-ngay-va-dem/mat-trang-doi-hinh tray.tray_moon_roofs; ghi đủ nguồn vì same_as không mang crop riêng. Lấy dải trên cùng để thấy trăng tròn (mái nhà nằm ngoài khung)."
+    },
+    "q5.q5_ball": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_cherry_utility_ball_in_a_field.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/A_cherry_utility_ball_in_a_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A cherry utility ball in a field",
+      "author": "David Morris",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Designer 11/12, SK-163 vòng 2 (Z2): quả bóng đỏ một màu trên bãi cỏ nắng ban ngày (CC BY 2.0), không người, không logo (có hình hoạ nhỏ in trên thân bóng), crop 5:2 bỏ sân chơi xa; thay q5_lantern. Alt md 'An orange ball on green grass' nên đổi thành 'A red ball on green grass' · 'Quả bóng đỏ trên bãi cỏ xanh'.",
+      "crop": {
+        "left": 0,
+        "top": 0.44,
+        "width": 1,
+        "height": 0.533
+      }
     }
   }
 }

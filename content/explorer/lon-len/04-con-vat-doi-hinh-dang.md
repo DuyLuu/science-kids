@@ -19,7 +19,7 @@ vi: Con vật đổi hình dạng
 ## Mục tiêu
 en: I can tell how frogs and butterflies change.
 vi: Em kể được con ếch, con bướm đổi hình dạng ra sao.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-053. Mọi dòng `id:` để trống; chạy `ids` sau bài 3 (Khởi động w2 trỏ bài 3; hình `explore_calf` của bài 2).
+> Trạng thái: **nháp do AI soạn, chưa duyệt; soi Explorer lô E3 (SK-163, 11/12).** Ticket gốc SK-053.
 > Ticket ghi "I can tell how a frog and a butterfly change." (mười từ); đổi sang số nhiều còn tám từ. Câu VI giữ đúng ticket.
 > Sườn: Oak Y2 *New life* L4 `changes-in-animal-life-cycles` (vòng đời cho thấy con vật lớn lên, thay đổi; ví dụ trứng ếch → nòng nọc → ếch con → ếch) và misconception của L2 (con non không phải lúc nào cũng là bản thu nhỏ của bố mẹ; sâu và bướm, nòng nọc và ếch). Ý "có con không giống bố mẹ" của L1 nằm ở bài này. Bỏ phần "ghi lại bằng ảnh, nhật ký, theo dõi nhiều ngày" của L4 (SK-053). Không chép câu, hình, ví dụ của sườn.
 > Ranh giới (SK-053): *Gọi tên và nhóm động vật* bài 4 đã dạy ếch đẻ trứng trong nước, "A tadpole is a baby frog", và câu q4 xếp trứng ếch → nòng nọc → ếch. Bài này nhắc lại ở Khởi động w1; phần mới là **các chặng giữa** (nòng nọc mọc chân, ếch con còn đuôi) và **vòng đời con bướm**. Câu xếp thứ tự ở đây là sâu → nhộng → bướm, không lặp câu của bài đó.
@@ -32,6 +32,7 @@ vi: Em kể được con ếch, con bướm đổi hình dạng ra sao.
 2.vi: Nòng nọc lớn lên thành con ếch.
 3.en: This caterpillar becomes a butterfly.
 3.vi: Con sâu này lớn lên thành con bướm.
+> K1–K16 (SK-163, 11/12): K1 ô đầu ảnh trâu mẹ và nghé; K2 mỗi ô một ý; K3 "tadpole" cùng hình vòng ếch, "chrysalis" lần đầu ở thẻ Chơi có hình riêng, "cabbage white" cùng hình vòng bướm; K4 không có ý bé không thấy; K5 mạch kể giống mẹ, nòng nọc thành ếch, sâu, bướm; K6 câu ≤ 8 từ, `fact` ô Tadpole còn một mệnh đề; K8, K9 ý chính ghép câu chính ô; K10 mọi câu có dòng dựa trên; K11 không phủ định ở prompt; K12 hint chỉ điều bé thấy hay đã nghe; K13 một lý do; K14 = 0 (tadpole, caterpillar, chrysalis là tên thấy được); K15 `fact` một ý; K16 không số.
 > Lệch chữ "Bảng soạn": ý ba "A caterpillar becomes a butterfly." đổi "A" thành "This" cho khớp câu VI "Con sâu này" và luật SK-053 (nhiều loài sâu thành bướm đêm).
 > Từ cụ thể tới trừu tượng: con non giống mẹ (nghé), con non khác hẳn mẹ (nòng nọc), rồi một vòng đời có bốn hình rất khác nhau (bướm).
 
@@ -46,6 +47,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: goi-ten-va-nhom-dong-vat/ca-va-luong-cu
+> ôn bài goi-ten-va-nhom-dong-vat/ca-va-luong-cu, ô Amphibians (`fact` "Frogs lay soft, jelly-like eggs in water.", hình ếch)
 prompt.en: Frogs lay their eggs in water.
 prompt.vi: Ếch đẻ trứng dưới nước.
 image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
@@ -69,6 +71,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: lon-len/con-vat-de-trung
+> ôn bài lon-len/con-vat-de-trung, ô Ducklings (câu chính "Ducklings and baby turtles hatch, too.", hình vịt con)
 prompt.en: What hatches from a duck egg?
 prompt.vi: Từ quả trứng vịt nở ra con gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -104,6 +107,7 @@ image.alt.vi: Nòng nọc dưới nước
 
 ## Học
 
+> Câu hỏi trục: How do some baby animals change as they grow? · Có con non lớn lên đổi hình dạng thế nào?
 > Bốn ô: nghé giống mẹ (con non giống bố mẹ), vòng đời ếch, con sâu bướm cải trắng, vòng đời bướm. Ô 2 và ô 4 là hình ghép dạng vòng tròn từ ảnh chụp và mũi tên (SK-053 quyết định 8), không chữ.
 > Lời dặn an toàn ở ô Caterpillar: chỉ nhìn, không sờ sâu (sâu róm gây ngứa; ví dụ ba, từ SK-070 lô 3 không còn được đọc, Quyết định 37). Không câu nào rủ bé bắt ếch, nòng nọc, sâu.
 > SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lời dặn "chỉ nhìn, không sờ sâu" (ví dụ ba ô Caterpillar, SK-053 mục An toàn) không còn được đọc và không vào `fact` (PM chốt bỏ 26/11, Quyết định 37: SK-053 chỉ buộc "không câu nào rủ bé sờ sâu"); `fact` ô Caterpillar là sự thật tự nhiên (sâu lột da khi lớn). Ý câu q3 ("bướm này đẻ trứng trên lá cải", ví dụ ba ô Butterfly) nay ở `fact` ô Butterfly. Ý câu w2 bài 5 ("con bướm chui ra từ nhộng", ví dụ hai ô Butterfly) dựa vào câu chính ô Butterfly, hình vòng bướm (sâu, nhộng, bướm) và câu q4 (xếp sâu, nhộng, bướm). Ý câu q5 ("mèo con trông như mèo nhỏ", ví dụ hai ô Like mum) dựa vào câu chính ô Like mum và câu chính ô Kittens bài 2 ("A kitten grows into a cat."); câu q5 vẫn là DOK 2. Gợi ý câu q1 ("Think of who eats the cabbage leaves.") dựa vào ảnh ô Caterpillar (sâu trên lá cải). Không `fact` nào nói ý sửa câu q6 (`young_look_like_parents`, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
@@ -144,8 +148,9 @@ label.vi: Nòng nọc thành ếch
 color: cham
 sentence.en: A tadpole grows into a frog.
 sentence.vi: Nòng nọc lớn lên thành con ếch.
-fact.en: Most tadpoles eat plants, but frogs eat insects.
-fact.vi: Phần lớn nòng nọc ăn cây cỏ, còn ếch ăn côn trùng.
+fact.en: A tadpole eats plants in the water.
+fact.vi: Nòng nọc ăn cây cỏ dưới nước.
+> SK-163 (K6, K15): `fact` cũ "Most tadpoles eat plants, but frogs eat insects." có hai mệnh đề nối "but"; rút còn một ý (nòng nọc ăn cây cỏ), cùng nguồn Woodland Trust, St Andrews ở dòng `>` ngay dưới. Câu chính 6 + `fact` 7 = 13 từ.
 > Đã kiểm SK-111 (Woodland Trust, University of St Andrews) Phần lớn nòng nọc ăn tảo, cây nhỏ dưới nước; ếch trưởng thành ăn côn trùng, sâu bọ. Nguồn (đã mở 26/11): Woodland Trust, "What do frogs eat?", https://www.woodlandtrust.org.uk/blog/2019/03/what-do-frogs-eat/ ("Tadpoles eat algae in the ponds they grow in." · "Small frogs eat insects such as flies and moths, as well as snails, slugs and worms."); University of St Andrews, Tadpoles, "Food chains", https://tadpoles.wp.st-andrews.ac.uk/kids/food-chains/ ("Young tadpoles feed by grazing the surface of pond weeds and also eating tiny floating plants called algae."). St Andrews ghi nòng nọc lớn có ăn con vật nhỏ, nên giữ chữ "Most".
 > Không nói nòng nọc là cá, không nói mang (câu q2 "A tadpole grows into a fish.", Sai). Không nói ý sửa câu q6. Khác `fact` lô 1 #1 bài 4 ("Tadpoles grow legs, then lose their tails.") và #2 bài 4 ("Pond plants give tadpoles a place to hide."): khác ý (thức ăn đổi khi lớn). Không cảnh săn mồi chi tiết ("eat insects" là thức ăn, không tả bắt). Luật 7: hình vòng ếch, không thấy thức ăn.
 image.brief: [sơ đồ ghép ảnh] Khung vuông, năm ảnh tròn cùng cỡ xếp thành một vòng theo chiều kim đồng hồ: trứng ếch (`q4_eggs` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`), nòng nọc (`explore_tadpoles` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`), nòng nọc mọc chân (`tray_tadpole_legs`), ếch con còn đuôi (`tray_froglet`), ếch (`q4_frog` ở bài `khung-long/khung-long-la-gi`); giữa hai ảnh liền nhau là một mũi tên cong chỉ theo chiều kim đồng hồ, mũi tên cuối từ ếch về trứng ếch; nền giấy trơn; không chữ, không số, không nét viền.
@@ -167,8 +172,9 @@ examples.4.vi: ếch con nhảy lên bờ
 label.en: Caterpillar
 label.vi: Con sâu
 color: gi_dong
-sentence.en: This caterpillar hatched from a tiny egg.
-sentence.vi: Con sâu này nở ra từ một quả trứng nhỏ xíu.
+sentence.en: This caterpillar eats cabbage leaves.
+sentence.vi: Con sâu này ăn lá cải.
+> SK-163 vòng 2 (X2, 11/12): câu chính cũ "This caterpillar hatched from a tiny egg." nói trứng mà hình (sâu trên lá cải) không có trứng (K3). Câu mới là điều thấy trong hình, và đưa dấu hiệu "cabbage" của q3 vào câu chính ô Học (K10); ý trứng nở ra sâu vẫn ở `explanation_correct` q3 và ô Butterfly. Cần clip mới cho câu chính (EN, VI).
 fact.en: This caterpillar sheds its skin as it grows.
 fact.vi: Con sâu này lột da khi lớn dần.
 > [CẦN KIỂM] Sâu bướm cải trắng (*Pieris rapae*) lột da bốn lần trong lúc lớn. Nguồn (đã mở 26/11): Animal Diversity Web (University of Michigan Museum of Zoology), "Pieris rapae", https://animaldiversity.org/accounts/Pieris_rapae/ ("During this period of development, the larvae undergo five instars and four molts."); Florida Museum of Natural History, "Butterfly Life Cycle" (PDF), https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/16/2022/08/Butterfly-Life-Cycle.pdf ("their skin … becomes tight and eventually splits and sheds, revealing new skin beneath. This is called molting and occurs several times as the larva grows."). SK-111 giữ cờ: dòng số liệu (số lần lột); Animal Diversity Web đỡ đúng số bốn, chờ người kiểm.
@@ -343,6 +349,7 @@ id: a9bc5447-351c-4cde-bb96-5c0fe1966a69
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Butterfly (câu chính "This caterpillar becomes a butterfly.", hình vòng bướm) và ô Caterpillar (hình sâu trên lá cải)
 prompt.en: Which one becomes a butterfly?
 prompt.vi: Con nào sẽ thành con bướm?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -391,9 +398,10 @@ id: a1059422-0f93-4679-b27d-60ffa742ea1f
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Tadpole to frog (câu chính "A tadpole grows into a frog.", hình vòng ếch)
 prompt.en: A tadpole grows into a fish.
 prompt.vi: Nòng nọc lớn lên thành con cá.
-image.brief: Dùng lại hình `explore_tadpoles` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
+image.brief: [ảnh] Ảnh thật khác `explore_tadpoles`: nhiều nòng nọc nhỏ bơi dưới nước, không người, không chữ ("Tadpoles in Viksjoen", CC BY 4.0). Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
 image.alt.en: Tadpoles in water
 image.alt.vi: Nòng nọc dưới nước
 answer: false
@@ -412,13 +420,15 @@ id: b18fb193-614f-4603-827a-677bafd23ef2
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Butterfly (`fact` "Cabbage white butterflies lay eggs one by one.", hình vòng bướm có trứng trên lá cải) và ô Caterpillar (câu chính "This caterpillar eats cabbage leaves.", hình sâu trên lá cải)
+> version giữ 1 (SK-163): chỉ đổi lời hint, thêm dấu hiệu "cabbage leaves" vào câu chính ô Caterpillar; prompt, lựa chọn, đáp án không đổi.
 prompt.en: Where do cabbage white butterflies lay eggs?
 prompt.vi: Bướm cải trắng đẻ trứng ở đâu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of where the caterpillar eats.
-hint.vi: Em nghĩ xem con sâu ăn ở đâu nhé.
+hint.en: Think of what a caterpillar eats.
+hint.vi: Em nghĩ xem con sâu ăn gì nhé.
 explanation_correct.en: Yes! Then tiny caterpillars hatch out there.
 explanation_correct.vi: Đúng rồi! Rồi sâu non nhỏ xíu nở ra ngay đó.
 explanation_wrong.en: The answer is the cabbage leaf.
@@ -460,6 +470,7 @@ id: a1b3e43f-cbbf-410e-915b-2942b9ee50a2
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô Butterfly (hình vòng bướm: trứng, sâu, nhộng, bướm) và thẻ Chơi Chrysalis (hình nhộng)
 prompt.en: Start with the caterpillar. Put them in order.
 prompt.vi: Bắt đầu từ con sâu. Em xếp theo thứ tự nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -485,9 +496,9 @@ image.alt.vi: Con bướm trắng trên bông hoa
 #### item q4_caterpillar
 label.en: caterpillar
 label.vi: con sâu
-image.brief: Dùng lại hình `explore_plant_food` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): cabbage white caterpillar eating leaf
-image.alt.en: A caterpillar on a cabbage leaf
-image.alt.vi: Con sâu trên lá cải
+image.brief: [ảnh] Ảnh thật khác `explore_plant_food`: một con sâu xanh đang ăn mép một chiếc lá xanh, chụp gần, không tay, không chữ ("A caterpillar eating the edge of a leaf", CC0); không nói là lá cải. Từ khoá tìm ảnh (EN): caterpillar eating leaf edge
+image.alt.en: A caterpillar on a green leaf
+image.alt.vi: Con sâu trên lá xanh
 
 #### item q4_chrysalis
 label.en: chrysalis
@@ -501,13 +512,15 @@ id: 739152a2-9b2a-4dc5-bdfc-46af27e01a17
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Tadpole to frog (câu chính "A tadpole grows into a frog.", hình vòng ếch có nòng nọc mọc chân) và thẻ Chơi Tadpole with legs
+> version giữ 1 (SK-163): chỉ đổi lời hint.
 prompt.en: A tadpole grows legs. What will it become?
 prompt.vi: Nòng nọc mọc chân. Nó sẽ thành con gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of the tadpole's mum.
-hint.vi: Em nghĩ tới mẹ của nòng nọc nhé.
+hint.en: Think of the tadpole with tiny legs.
+hint.vi: Em nghĩ tới chú nòng nọc có hai chân nhỏ nhé.
 explanation_correct.en: Yes! Its tail goes, and it becomes a frog.
 explanation_correct.vi: Đúng rồi! Đuôi mất dần, nòng nọc thành con ếch.
 explanation_wrong.en: The answer is the frog. A tadpole becomes a frog.
@@ -530,9 +543,9 @@ image.alt.vi: Con cá chép đang bơi
 correct: true
 label.en: frog
 label.vi: con ếch
-image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
-image.alt.en: A frog seen from the front
-image.alt.vi: Con ếch nhìn từ phía trước
+image.brief: [ảnh] Ảnh thật khác `q4_frog`: một con ếch xanh ngồi trên lá súng, thấy cả thân, không người, không chữ ("Rana esculenta on Nymphaea", CC BY 3.0). Từ khoá tìm ảnh (EN): green frog on lily pad
+image.alt.en: A green frog on a leaf
+image.alt.vi: Con ếch xanh trên lá
 
 #### option q5_lizard
 correct: false
@@ -551,6 +564,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: young_look_like_parents
+> dựa trên ô Tadpole to frog (hình vòng ếch) và ô Butterfly (hình vòng bướm: sâu khác hẳn bướm); ô Like mum là ý đối lập
 prompt.en: A baby animal always looks like its parents.
 prompt.vi: Con non nào cũng giống bố mẹ.
 image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view

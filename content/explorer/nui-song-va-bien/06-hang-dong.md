@@ -19,17 +19,20 @@ vi: Hang động
 ## Mục tiêu
 en: I can say what a cave is like.
 vi: Em nói được hang động trông như thế nào.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-058. Mọi dòng `id:` khác để trống.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026, ticket SK-058; rà lại theo rubric K1–K16 ngưỡng Explorer ở lô SK-163 (11/12/2026, vòng 1, Y). Mọi dòng `id:` khác để trống.
 > Bài `review`: phần mới là hang (khoảng trống lớn trong núi đá, tối và mát); Khởi động ôn trộn bài 5, 2, 3; kệ Chơi và câu q4 ôn cả chủ đề (đất cao, nơi có nước, núi xuống biển).
 > Không dạy hang hình thành thế nào, nhũ đá hình thành thế nào (nước bào mòn đá vôi: Discoverer #10, Scientist #3); không tiếng vọng, dơi định vị (Discoverer #13); không thác trong hang. Một câu an toàn ở ô Học (khuyến nghị 7). Tên Phong Nha, Sơn Đoòng chỉ vào chữ bé nghe khi có ảnh đúng nơi (khuyến nghị 6); từ 19/11 chỉ còn Sơn Đoòng (thẻ thưởng), Phong Nha bỏ vì ảnh không chắc đúng nơi.
 
 ## Ý chính
-1.en: A cave is a big space inside rock.
-1.vi: Hang là khoảng trống lớn trong núi đá.
+1.en: A big space inside rock is a cave.
+1.vi: Khoảng trống lớn trong núi đá gọi là hang.
 2.en: Caves are dark and cool inside.
 2.vi: Trong hang tối và mát.
 3.en: Some caves are huge, like a big hall.
 3.vi: Có hang rất rộng, như một căn phòng lớn.
+> K8: "dark" và "cool" ở ý 2 là tính từ mô tả điều bé thấy và cảm thấy, không đặt tên khái niệm. Phiên chính nhận miễn `rubric_key_point_name` (SK-163, 11/12).
+> K1–K16 (SK-163, 11/12): K1 Đ (ô đầu `> K1, K3:`; ảnh cửa hang tối bé thấy được) · K2 Đ · K3 Đ · K4 Đ (ý 3 có so sánh "like a big hall"; ý 2 "cool" nối lời dặn ở ô Cool up high bài 2) · K5 Đ (trục; ô Cave, Dark and cool, Stalactites, Huge caves) · K6 Đ · K7 soát ở tester · K8, K9 Đ (ý 1 viết lại: phần tả trước, "cave" sau, 8 từ; ghép ô Cave: big, spac, insid, rock, cav) · K10 Đ (có dòng; q6 hint không còn dựa vào `examples`) · K11 Đ (q5 dựng lại: hai lựa chọn khác nhau rõ bằng hình, có miệng hang hay vách đá đặc) · K12 Đ (hint q4, q6 đổi) · K13 Đ (q1, q5 đổi) · K14 ≤ 2 (cave; "stalactite" tên thấy được theo pm; "tunnel" đã bỏ) · K15 Đ · K16 Đ.
+> version giữ 1 (SK-163): chỉ đổi lời (ý chính 1, hint q4 và q6, giải thích q1); `q5` bump 2 vì đổi lựa chọn và điều được hỏi (dựng lại, xem dòng ở q5).
 > Từ cụ thể tới trừu tượng: hang là gì (thấy cửa hang), bên trong ra sao (tối, mát), rồi hang có thể rộng tới mức nào. Ý chính ba mang ý sửa `caves_are_small`.
 > Ghép với ô Học (`KeyPointPictures.match`): ý 1 → Cave (năm từ chung), ý 2 → Dark and cool (bốn), ý 3 → Huge caves (bốn). Ô Stalactites không ghép (đổi tên ô 19/11 không làm đổi kết quả ghép: ý 1 với ô này còn một từ chung, trước là hai).
 > [CẦN KIỂM] "Hang là khoảng trống lớn trong núi đá": đúng ở mức thấy với hang đá vôi Việt Nam; có hang trong đất, băng, đá núi lửa, bài không nói.
@@ -45,6 +48,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: nui-song-va-bien/bai-bien-dao-va-vinh
+> ôn bài nui-song-va-bien/bai-bien-dao-va-vinh, ô Island (câu chính "An island has water all around it.").
 prompt.en: An island has water all around it.
 prompt.vi: Đảo có nước bao quanh.
 image.brief: Dùng lại hình `explore_island` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): small island aerial
@@ -53,8 +57,9 @@ image.alt.vi: Khoảnh đất xanh nhỏ giữa biển
 answer: true
 hint.en: Look at the edges of the land.
 hint.vi: Em nhìn quanh mép đất nhé.
-explanation_correct.en: Yes! Islands can be big or small.
-explanation_correct.vi: Đúng rồi! Đảo có đảo to, đảo nhỏ.
+explanation_correct.en: Yes! Water is all around an island.
+explanation_correct.vi: Đúng rồi! Nước vây quanh một hòn đảo.
+> version giữ 1 (SK-163 vòng 3): giải thích đúng điều ô nguồn; cần clip.
 explanation_wrong.en: This is true. Water is all around an island.
 explanation_wrong.vi: Câu này đúng. Nước bao quanh hòn đảo.
 feedback_false.en: Sea surrounds this land on every side.
@@ -68,19 +73,20 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: nui-song-va-bien/nui-va-doi
+> ôn bài nui-song-va-bien/nui-va-doi, ô Cool up high (câu chính "High on a mountain, the air is cool.").
 prompt.en: Mountain tops feel hotter than the plains.
 prompt.vi: Trên đỉnh núi nóng hơn ở đồng bằng.
 image.brief: Dùng lại hình `explore_cool` ở bài `nui-song-va-bien/nui-va-doi`. Từ khoá tìm ảnh (EN): sea of clouds mountains
 image.alt.en: Clouds below the mountain tops
 image.alt.vi: Mây trắng dưới các đỉnh núi
 answer: false
-hint.en: Think of clouds below the peaks.
+hint.en: Think of clouds below the mountain tops.
 hint.vi: Em nghĩ tới mây trắng dưới các đỉnh núi nhé.
 explanation_correct.en: High on a mountain, the air is cooler.
 explanation_correct.vi: Lên cao trên núi, không khí mát hơn.
 explanation_wrong.en: This is false. Mountain tops are cool.
 explanation_wrong.vi: Câu này sai. Trên đỉnh núi trời mát.
-feedback_true.en: Clouds and chilly wind wrap these peaks.
+feedback_true.en: Clouds and chilly wind wrap these mountain tops.
 feedback_true.vi: Mây và gió lạnh bao quanh những đỉnh núi này.
 > Ôn `mountain_top_warmer` (giãn cách sau bài 2 q6), câu mới so với đồng bằng (bài 3). `explanation_correct` là đúng câu `correction` ở `_topic.md`. Không gắn `misconception` (chỉ câu q6 của Quiz gắn key).
 
@@ -91,6 +97,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: nui-song-va-bien/dong-bang-va-ruong-lua
+> ôn bài nui-song-va-bien/dong-bang-va-ruong-lua, ô Plain (câu chính "A plain is wide, flat land.").
 prompt.en: Which land is wide and flat?
 prompt.vi: Đất nào rộng và bằng phẳng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -124,9 +131,10 @@ image.alt.vi: Ruộng đồng trải dài tít tắp
 
 ## Học
 
+> Câu hỏi trục: What is a cave like inside? · Bên trong hang trông thế nào?
 > Bốn ô: cửa hang (hang là gì), bên trong hang (tối, mát), nhũ đá (điều bé thấy trong hang), hang rất rộng (sửa `caves_are_small`).
 > SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu an toàn ô Cave (ví dụ ba) nay ở `fact` kèm lý do (tối); lời nhắc "look, but do not touch" ô Stalactites bỏ (không bắt buộc, không câu nào rủ bé chạm; PM xác nhận bỏ 27/11, Quyết định 46). Câu q1, q5 dựa vào câu chính ô Cave ("a big space inside rock") và ảnh cửa hang đá; câu q2 vào câu chính ô Dark and cool; câu q3 vào câu chính ô Stalactites. Câu q6 (`caves_are_small`) dựa vào câu chính ô Huge caves ("Some caves are huge, like a big hall.") và ảnh người bé xíu; gợi ý q6 (thuyền đi vào hang) là cảnh bé nghe trong gợi ý, không cần ví dụ ba. Câu q4 (đi từ núi xuống biển) ôn bài 1–5. Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
-> Chữ cần dạy trước khi hỏi (trước SK-070): "cave mouth", "rocky mountains" (q1, q5) ở ô Cave; "torch", "dark", "cool" (q2) ở ô Dark and cool; "stalactites", "hang down" (q3) ở ô Stalactites; "boats can go into some caves" (q6 gợi ý) ở ô Huge caves.
+> Chữ cần dạy trước khi hỏi (trước SK-070): "cave mouth", "rocky mountains" (q1, q5) ở ô Cave; "dark", "cool" (q2; SK-163: bỏ "torch") ở ô Dark and cool; "stalactites", "hang down" (q3) ở ô Stalactites; "boats can go into some caves" (q6 gợi ý) ở ô Huge caves.
 > **Câu an toàn** (khuyến nghị 7): ví dụ ba ô Cave "go into caves with a grown-up" · "chỉ vào hang cùng người lớn". Lời nhắc giữ hang: ví dụ ba ô Stalactites "look, but do not touch" · "chỉ nhìn, không chạm vào". Không thành câu Khởi động, Quiz.
 
 ### explore
@@ -141,6 +149,7 @@ complete_when: all_seen
 label.en: Cave
 label.vi: Hang
 color: nau_dat
+> K1, K3: `explore_cave` (miệng hang tối trong vách đá) là cảnh bé nhìn thấy ngay; câu chính tả đúng điều thấy ("a big space inside rock") và đặt tên "cave" cho ô, tên ô là tên thấy được của vật trong ảnh.
 sentence.en: A cave is a big space inside rock.
 sentence.vi: Hang là khoảng trống lớn trong núi đá.
 fact.en: In dark caves, stay with a grown-up.
@@ -170,17 +179,17 @@ sentence.vi: Trong hang tối và mát.
 fact.en: Some cave fish have no eyes.
 fact.vi: Có loài cá sống trong hang không có mắt.
 > Đã kiểm SK-111 (National Park Service Mammoth Cave, National Eye Institute) Có loài cá sống cả đời trong hang tối (ví dụ cá hang Mexico *Astyanax mexicanus*) không có mắt. Nguồn (đã mở 27/11): National Park Service, Mammoth Cave National Park, "Fish", https://www.nps.gov/maca/learn/nature/fish.htm ("Complete darkness has caused them to evolve without eyes and without pigment." · "Eyeless and unpigmented, these fish are found only in two areas of the world."); National Eye Institute (NIH), "Gene found that causes eyes to wither in cavefish", https://www.nei.nih.gov/research-and-training/research-news/gene-found-causes-eyes-wither-cavefish ("a blind, cave-dwelling form without eyes" · "With no need for vision, many of them lost functional eyes."). NPS ghi một loài cá hang còn mắt thoái hoá ẩn dưới da, hợp chữ "some". Animal Diversity Web không có nội dung bài, NPS `cave-life.htm` 404. Khớp, không đổi câu.
-> Luật 7: ảnh ô là lối đi trong hang có đèn vàng, không thấy cá (ô ngoài ảnh duy nhất của bài, Quyết định 40). Câu nối với ý "tối" của tên ô. Không nói con vật đáng sợ. Không chép ví dụ ("bring a torch to see", "water drips from the roof", "the air feels cool and damp"). Câu q2 (DOK 1) dựa vào câu chính. Câu chính tám từ, `fact` sáu từ (chữ in mười bốn). Từ ngoài: không.
+> Luật 7: ảnh ô là lối đi trong hang có đèn vàng, không thấy cá (ô ngoài ảnh duy nhất của bài, Quyết định 40). Câu nối với ý "tối" của tên ô. Không nói con vật đáng sợ. Không chép ví dụ ("sunlight does not reach far inside", "water drips from the roof", "the air feels cool and damp"). Câu q2 (DOK 1) dựa vào câu chính. Câu chính tám từ, `fact` sáu từ (chữ in mười bốn). Từ ngoài: không.
 image.brief: [ảnh] Bên trong hang: một lối đi giữa hai vách đá, chỉ có ánh đèn trắng hay vàng ấm soi một khoảng, xung quanh tối dần; thấy vách đá ướt, có thể có vài giọt nước; **không thấy nhũ đá rủ từ trần** (ảnh này là lựa chọn sai của câu q3 "What hangs from a cave roof?"); ánh đèn không màu sặc sỡ (không xanh lá, tím); không người, hay người rất nhỏ ở xa quay lưng; không biển chỉ dẫn, chữ, lan can có chữ. Ảnh ngang có khoảng trống (khung vuông Học, khung 4:3 q2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): inside cave lamp path; cave passage light; dark cave interior
 image.alt.en: A dim path between rock walls
 image.alt.vi: Lối đi mờ tối giữa vách đá
-examples.1.en: bring a torch to see
-examples.1.vi: mang đèn pin để nhìn
+examples.1.en: sunlight does not reach far inside
+examples.1.vi: ánh nắng không chiếu vào sâu được
 examples.2.en: water drips from the roof
 examples.2.vi: nước nhỏ giọt từ trần hang
 examples.3.en: the air feels cool and damp
 examples.3.vi: không khí mát và ẩm
-> Ảnh mới (câu q2, câu q3 lựa chọn sai, từ `dark`). Ví dụ một dạy trước từ `torch` và câu q2.
+> Ảnh mới (câu q2, câu q3 lựa chọn sai, từ `dark`). Ví dụ một (SK-163 vòng 2: trước là "bring a torch to see") nay nói ý của hint q2 (ánh nắng); app không đọc `examples` khi ô có `fact`.
 > Ảnh đã chọn (designer 19/11, lệch 13): lối đi hang Sửng Sốt (Hạ Long, CC0) có hàng đèn vàng; đã cắt bỏ trần có nhũ đá, mép phải còn vài khối măng đá trắng đứng (không rủ từ trần). Ví dụ hai "water drips from the roof" là lời chung; chữ không nêu tên nơi; khớp.
 > [CẦN KIỂM] Trong hang tối, mát, ẩm; nước nhỏ giọt từ trần hang.
 
@@ -312,8 +321,8 @@ label.en: Mountain
 label.vi: Ngọn núi
 group: tray_high
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
-image.alt.en: A tall, steep peak
-image.alt.vi: Đỉnh cao, sườn dốc đứng
+image.alt.en: A tall, steep mountain
+image.alt.vi: Ngọn núi cao, sườn dốc đứng
 feedback.en: Look at its pointy top in the sky.
 feedback.vi: Em nhìn đỉnh nhọn vươn lên trời của nó nhé.
 
@@ -359,6 +368,7 @@ id: 9cd10664-1eb4-49de-9cce-aab5de395493
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Cave (câu chính "A cave is a big space inside rock."; ảnh miệng hang tối).
 prompt.en: Which one is a cave?
 prompt.vi: Hình nào là hang động?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -366,8 +376,8 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Look for a dark way into rock.
 hint.vi: Em tìm lối đi tối dẫn vào trong đá nhé.
-explanation_correct.en: Yes! It leads to a space inside rock.
-explanation_correct.vi: Đúng rồi! Lối này dẫn vào khoảng trống trong núi đá.
+explanation_correct.en: Yes! You can see a dark way in.
+explanation_correct.vi: Đúng rồi! Em thấy một lối tối đi vào trong.
 explanation_wrong.en: The answer is the cave. It goes into rock.
 explanation_wrong.vi: Đáp án là hang động. Hang ăn sâu vào núi đá.
 > DOK 1: nhận ra hang (ô Cave). Ba ảnh khác hẳn nhau: đồi xanh, cửa hang tối, dòng sông. Đường hầm không ở câu này (để câu q5, DOK 2).
@@ -405,6 +415,7 @@ id: 57027b82-5e6d-4e87-9419-b24e3c7c98bb
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Dark and cool (câu chính "Inside a cave, it is dark and cool.").
 prompt.en: Caves are dark and cool inside.
 prompt.vi: Trong hang tối và mát.
 image.brief: Dùng lại hình `explore_dark`. Từ khoá tìm ảnh (EN): inside cave lamp path
@@ -413,19 +424,21 @@ image.alt.vi: Lối đi mờ tối giữa vách đá
 answer: true
 hint.en: Think how far sunlight can reach.
 hint.vi: Em nghĩ xem ánh nắng chiếu vào được tới đâu nhé.
-explanation_correct.en: Yes! Bring a torch to see inside.
-explanation_correct.vi: Đúng rồi! Vào hang, nhớ mang đèn pin nhé.
+explanation_correct.en: Yes! Sunlight cannot reach far inside.
+explanation_correct.vi: Đúng rồi! Ánh nắng không chiếu vào sâu được.
 explanation_wrong.en: This is true. Caves are dark and cool.
 explanation_wrong.vi: Câu này đúng. Trong hang tối và mát.
 feedback_false.en: Only lamps light this rocky path.
 feedback_false.vi: Chỉ có những ngọn đèn soi lối đi đá này.
 > DOK 1: nhớ lại ý chính hai. Hình là đúng vật được nói tới.
+> version giữ 1 (SK-163, vòng 2): chỉ đổi lời `explanation_correct` (bỏ "torch", chưa dạy trước câu này; nay nói đúng ý của hint "sunlight"). Dấu hiệu "dark and cool" nằm ở câu chính ô Dark and cool.
 
 ### q3
 id: d83201b1-fc6f-45ad-a02b-2580cffeb2d8
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Stalactites (câu chính "Stalactites hang down from the cave roof."; ảnh `explore_rock_icicles`) và thẻ Chơi Stalactites.
 prompt.en: What hangs from a cave roof?
 prompt.vi: Thứ gì rủ xuống từ trần hang?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -463,14 +476,15 @@ id: 56bc975a-5425-4c43-977c-f214bae7b42c
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô Mountain (bài 2, núi cao), ô Plain (bài 3, đất bằng) và ô Sandy beach (bài 5, bãi cát cạnh biển); ba hình đã gặp ở các bài đó.
 prompt.en: Start high on a mountain. Walk down to the sea.
 prompt.vi: Bắt đầu từ trên núi cao. Em đi dần xuống biển nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_mountain, q4_plain, q4_beach
-hint.en: The beach is right by the sea.
-hint.vi: Bãi biển nằm sát biển.
+hint.en: Think of walking downhill.
+hint.vi: Em nghĩ tới lúc đi xuống dốc nhé.
 explanation_correct.en: Yes! The land gets lower near the sea.
 explanation_correct.vi: Đúng rồi! Gần biển, đất thấp dần.
 explanation_wrong.en: The order is mountain, plain, then beach.
@@ -481,9 +495,9 @@ explanation_wrong.vi: Thứ tự là núi, đồng bằng, rồi bãi biển.
 #### item q4_plain
 label.en: plain
 label.vi: đồng bằng
-image.brief: Dùng lại hình `explore_plain` ở bài `nui-song-va-bien/dong-bang-va-ruong-lua`. Từ khoá tìm ảnh (EN): Mekong Delta fields aerial
-image.alt.en: Fields stretching far away
-image.alt.vi: Ruộng đồng trải dài tít tắp
+image.brief: [ảnh] Ảnh thật khác `explore_plain`: đồng cỏ xanh phẳng, có một cái cây lớn đứng riêng, không người, không chữ ("A big tree alone in a green meadow", CC0). Từ khoá tìm ảnh (EN): flat green meadow single tree
+image.alt.en: A flat green meadow with one tree
+image.alt.vi: Đồng cỏ xanh phẳng có một cái cây
 
 #### item q4_beach
 label.en: beach
@@ -496,25 +510,27 @@ image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 label.en: mountain
 label.vi: núi
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
-image.alt.en: A tall, steep peak
-image.alt.vi: Đỉnh cao, sườn dốc đứng
+image.alt.en: A tall, steep mountain
+image.alt.vi: Ngọn núi cao, sườn dốc đứng
 
 ### q5
 id: 91014189-11ae-406c-bcd0-70b8902f86da
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Which space inside rock did nature make?
-prompt.vi: Khoảng trống nào trong đá do tự nhiên tạo ra?
+> dựa trên ô Cave (câu chính "A cave is a big space inside rock."; ảnh miệng hang tối).
+prompt.en: Which one has space inside rock?
+prompt.vi: Hình nào có khoảng trống trong đá?
+> SK-163 (11/12, dựng lại): câu cũ "…did nature make?" quyết đáp án bằng "tự nhiên hay người làm" (bé không thấy, chưa dạy) và hai lựa chọn cùng là lối tối vào núi (K10, K11). Đổi sang đúng câu chính ô Cave; lựa chọn sai `q5_tunnel` bỏ (pm chốt: bỏ "tunnel" khỏi #9), thay `q5_cliff` (vách đá đặc, không miệng hang). Điều được hỏi và lựa chọn đổi nên `version` 1 → 2.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look closely at the walls and floor.
-hint.vi: Em nhìn kỹ vách và nền nhé.
-explanation_correct.en: Yes! A cave is a big space inside rock.
-explanation_correct.vi: Đúng rồi! Hang là một khoảng trống lớn bên trong đá.
-explanation_wrong.en: The answer is the cave. People dug the tunnel.
-explanation_wrong.vi: Đáp án là hang động. Đường hầm do người đào.
+hint.en: Look for an opening in the rock.
+hint.vi: Em tìm chỗ có lối mở vào trong đá nhé.
+explanation_correct.en: Yes! A dark opening leads inside.
+explanation_correct.vi: Đúng rồi! Cửa tối dẫn vào bên trong.
+explanation_wrong.en: The answer is the cave. This rock is solid.
+explanation_wrong.vi: Đáp án là hang động. Vách đá này đặc.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #9 6·q5):** câu cũ "Which one did people make?" (không gắn ý chính, `—`) thay bằng câu hỏi ý chính một (6.1, trước chỉ có câu DOK 1), có từ `core` "rock". `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, giữ hai lựa chọn (hang, đường hầm), đáp án đổi sang hang. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, giải thích, `feedback` (hang nay đúng, không cần `feedback`; đường hầm cần `feedback` mới). Đáp án đúng nay ở chỗ một trong file.
 > DOK 2: cả hai là khoảng trống trong đá; bé phải nhìn vách, nền (đá gồ ghề tự nhiên hay vòm bê tông nhẵn, đường nhựa) để chọn cái tự nhiên tạo ra, đúng ý chính một. Gợi ý chỉ chỗ nhìn, không nói "bê tông", "đường".
 
@@ -526,15 +542,16 @@ image.brief: Dùng lại hình `explore_cave`. Từ khoá tìm ảnh (EN): cave 
 image.alt.en: A dark opening in a rocky hill
 image.alt.vi: Cửa tối trong vách núi đá
 
-#### option q5_tunnel
+#### option q5_cliff
 correct: false
-feedback.en: People dug this tunnel for cars.
-feedback.vi: Người ta đào đường hầm này cho xe đi.
-label.en: tunnel
-label.vi: đường hầm
-image.brief: [ảnh] Cửa một đường hầm cho xe xuyên qua núi: vòm bê tông nhẵn, con đường nhựa có vạch kẻ đi vào trong tối, sườn núi có cây phía trên; không xe, không người; không biển báo, biển tên hầm, chữ, số. Ảnh ngang có khoảng trống (thẻ hai lựa chọn 17:10). Từ khoá tìm ảnh (EN): road tunnel entrance mountain; tunnel portal road; highway tunnel entrance
-image.alt.en: A road going into a hill
-image.alt.vi: Con đường dẫn vào trong núi
+feedback.en: This rock wall has no opening.
+feedback.vi: Vách đá này không có cửa nào.
+label.en: rock wall
+label.vi: vách đá
+image.brief: [ảnh] **Ảnh mới (designer chọn: CC0, PD, PDM hoặc CC BY có ghi công; không AI).** Một vách đá dựng đứng, đặc, màu xám nâu, có vài vết nứt nhỏ và rêu thưa; **không có miệng hang, hốc tối, đường, cây lớn che vách**; không thác, không người, không chữ; khung rõ là một mảng đá liền, không lối vào. Ảnh ngang có khoảng trống (thẻ hai lựa chọn 17:10). Khác rõ `explore_cave` bằng mắt (cave có miệng tối vào trong). Từ khoá tìm ảnh (EN): rock cliff face wall; solid rock wall limestone cliff
+image.alt.en: A tall wall of grey rock
+image.alt.vi: Vách đá xám dựng đứng
+> SK-163 (11/12, dựng lại): thay `q5_tunnel`. **Designer: grep `same_as` và brief "Dùng lại hình" toàn `content/images/` và `content/` cho khoá `q5_tunnel` (và `tray_tunnel` cũ) trước khi bỏ; mục ảnh `q5.q5_tunnel` thành `q5.q5_cliff` ảnh mới.** `alt` không có chữ "space", "inside", "cave".
 > Hình gốc của bài (SK-071 bước 2, 29/11: brief gốc chép từ thẻ `tray_tunnel` của khay cũ, đã bỏ). `alt` không có chữ "people", "make" · "người", "làm ra" vì câu hỏi là "Which one did people make?". Designer chuyển mục `tray.tray_tunnel` sang `q5.q5_tunnel`, cùng ảnh.
 > SK-071 bước 2: đường hầm không còn ở Chơi, nên đáp án là ảnh mới duy nhất cạnh ảnh hang quen (`_topic.md` Quy ước hình số ba). Không sửa Quiz lượt này; PM chọn ở SK-071 (Lô bước 2, chủ đề `nui-song-va-bien`, mục "Kiểm Quiz"). *(E2 29/11 tối: đáp án nay là hang (ảnh quen), đường hầm là lựa chọn sai, nên hết chỗ "đáp án là ảnh mới duy nhất".)*
 
@@ -544,20 +561,22 @@ format: true_false
 version: 1
 dok: 2
 misconception: caves_are_small
+> dựa trên ô Huge caves (câu chính "Some caves are huge, like a big hall.").
 prompt.en: Every cave is small, like a hole.
 prompt.vi: Hang nào cũng nhỏ, như một cái lỗ.
-image.brief: Dùng lại hình `explore_cave`. Từ khoá tìm ảnh (EN): cave entrance limestone
-image.alt.en: A dark opening in a rocky hill
-image.alt.vi: Cửa tối trong vách núi đá
+image.brief: [ảnh] Ảnh thật khác `explore_cave`: bên trong một hang tối có tia nắng chiếu xuống từ cửa ("Sun beam into the Sentinel Cave", CC BY 2.0), không người, không chữ. Từ khoá tìm ảnh (EN): cave interior sun beam
+image.alt.en: Sunlight shining into a dark cave
+image.alt.vi: Tia nắng chiếu vào hang tối
 answer: false
-hint.en: Think of boats going into a cave.
-hint.vi: Em nghĩ tới thuyền đi vào trong hang nhé.
-explanation_correct.en: Some caves are huge, bigger than houses.
-explanation_correct.vi: Có hang rất rộng, to hơn cả ngôi nhà.
+hint.en: Think of a big hall inside rock.
+hint.vi: Em nghĩ tới một căn phòng lớn trong đá nhé.
+explanation_correct.en: Some caves are huge, like a big hall.
+explanation_correct.vi: Có hang rất rộng, như một căn phòng lớn.
 explanation_wrong.en: This is false. Some caves are huge.
 explanation_wrong.vi: Câu này sai. Có hang rất rộng.
 feedback_true.en: Some caves have a whole river inside.
 feedback_true.vi: Có hang rộng tới mức có cả dòng sông bên trong.
+> version giữ 1 (SK-163, vòng 2): chỉ đổi lời `explanation_correct` (bỏ "bigger than houses", chưa dạy; nay đúng câu chính ô Huge caves), đồng bộ `correction` ở `_topic.md`; câu hỏi, đáp án giữ.
 > Câu misconception (`caves_are_small`), bằng hình, DOK 2: bé nghĩ hang là cái lỗ nhỏ trong vách đá sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: hang có thể rất rộng không. Hình là cửa hang (vật bé phải nghĩ tới), không phải ảnh hang khổng lồ, để hình không làm bằng chứng thay cho việc nhớ. `explanation_correct` là đúng câu `correction` ở `_topic.md`. Gợi ý trỏ một cảnh quen của ô Huge caves (thuyền vào hang), không trỏ câu chính ô đó.
 
 ## Từ vựng
@@ -609,17 +628,7 @@ image.brief: Dùng lại hình `explore_dark`. Từ khoá tìm ảnh (EN): insid
 image.alt.en: A dim path between rock walls
 image.alt.vi: Lối đi mờ tối giữa vách đá
 
-### torch
-id: 8994cf81-5719-4b95-94c0-945bd8352617
-tier: extra
-term.en: torch
-term.vi: đèn pin
-example.en: Switch on your torch in the cave.
-example.vi: Vào hang, em bật đèn pin lên.
-image.brief: [ảnh] Một chiếc đèn pin cầm tay đang bật, chụp ngang. Ảnh đã chọn (designer 19/11, lệch 8): đèn pin kim loại đang bật, đầu đèn sáng xanh, trên nền sáng (không phải chùm sáng trong tối: ảnh loại đó hợp giấy phép đều có người hoặc nhãn hiệu); có thể thấy bàn tay cầm đèn (không thấy mặt); không nhãn hiệu, logo, chữ trên đèn. Ảnh ngang (thẻ từ 2:1). Từ khoá tìm ảnh (EN): flashlight beam dark; torch light beam; hand holding flashlight
-image.alt.en: A torch that is switched on
-image.alt.vi: Chiếc đèn pin đang bật
-> Ảnh mới, chỉ dùng ở thẻ từ này. Chính tả Anh "torch" (như "autumn" của #5); [CẦN KIỂM] dùng "torch" hay "flashlight".
+> SK-163 (11/12, vòng 2): khối từ vựng `torch` (id 8994cf81-5719-4b95-94c0-945bd8352617) bỏ có lý do: thẻ từ vựng có hiện cho bé, mà "torch" không còn trong chữ bé nghe (q2 `explanation_correct` đổi; ví dụ một ô Dark and cool đổi) nên thẻ sẽ dạy một từ chưa từng gặp (K14). **Designer:** bỏ mục ảnh `torch` khỏi JSON ảnh bài 6 (chỉ dùng ở thẻ từ này; grep `same_as` trước khi bỏ). **Dev:** bỏ `torch` khỏi từ vựng, `word_list` nếu có.
 
 ## Thưởng
 
@@ -644,7 +653,7 @@ image.alt.vi: Khu rừng trong lòng hang khổng lồ
 ## Ghi chú cho hoạ sĩ
 
 - **Loại hình:** toàn ảnh chụp thật (CC0, PD, PDM, CC BY có ghi công). Không hình vẽ.
-- **Ảnh mới (sáu):** `explore_cave` (cửa hang tự nhiên), `explore_dark` (lối đi trong hang có hàng đèn), `explore_rock_icicles` (nhũ đá, ánh sáng tự nhiên), `explore_big_cave` (lòng hang rất rộng, lối đi gỗ, du khách bé xíu; chữ không nêu tên nơi), `tray_tunnel` (cửa đường hầm xuyên núi), `torch` (đèn pin), cộng `son_doong_card` (**cần ảnh đúng hang Sơn Đoòng**; phần lớn ảnh có bản quyền riêng, có thể phải dùng thẻ dự phòng).
+- **Ảnh mới (sáu):** `explore_cave` (cửa hang tự nhiên), `explore_dark` (lối đi trong hang có hàng đèn), `explore_rock_icicles` (nhũ đá, ánh sáng tự nhiên), `explore_big_cave` (lòng hang rất rộng, lối đi gỗ, du khách bé xíu; chữ không nêu tên nơi), `tray_tunnel` (cửa đường hầm xuyên núi), cộng `son_doong_card` (**cần ảnh đúng hang Sơn Đoòng**; phần lớn ảnh có bản quyền riêng, có thể phải dùng thẻ dự phòng).
 - **Hang khác đường hầm rõ bằng mắt** (luật Explorer số bảy): hang có vách đá gồ ghề, cây cỏ quanh cửa, không bê tông; đường hầm có vòm bê tông nhẵn, đường nhựa có vạch. Câu q5 đặt hai ảnh cạnh nhau.
 - **Ánh đèn trong hang:** trắng hay vàng ấm; không đèn màu sặc sỡ (Quy ước hình số chín ở `_topic.md`).
 - **Không:** thác lớn, nước xiết, người leo vách, trẻ em trong hang không có người lớn, biển chỉ dẫn có chữ; không ảnh dơi ở câu q3 (nước đôi với "treo trên trần hang").
@@ -674,4 +683,4 @@ image.alt.vi: Khu rừng trong lòng hang khổng lồ
 - **Khoá ảnh đổi chỗ:** `tray_tunnel` → `q5_tunnel` (bài này).
 - **Khởi động:** w1 → `nui-song-va-bien/bai-bien-dao-va-vinh`, w2 → `nui-song-va-bien/nui-va-doi`, w3 → `nui-song-va-bien/dong-bang-va-ruong-lua` (ba bài có id sẵn).
 - **Thẻ thưởng:** `son_doong_card` (dự phòng `phong_nha_card`, rồi `stalactite_card`), bộ `landforms`, `rarity: rare`.
-- **Từ EN có thể ngoài Starters/Movers:** cave, rock, stalactite, stalactites, torch, damp, drips, hall, huge, tunnel, dug, Phong Nha, Son Doong, jungle. Nghe thử giọng EN đọc "Phong Nha", "Son Doong", "stalactites"; giọng VI đọc "Sơn Đoòng", "nhũ đá", "gồ ghề", "nhỏ giọt".
+- **Từ EN có thể ngoài Starters/Movers:** cave, rock, stalactite, stalactites, damp, drips, hall, huge, tunnel, dug, Phong Nha, Son Doong, jungle. Nghe thử giọng EN đọc "Phong Nha", "Son Doong", "stalactites"; giọng VI đọc "Sơn Đoòng", "nhũ đá", "gồ ghề", "nhỏ giọt".

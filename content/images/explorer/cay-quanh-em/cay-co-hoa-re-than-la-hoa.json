@@ -276,15 +276,40 @@
       "same_as": "tray.tray_pumpkin_flower"
     },
     "q4.q4_bud": {
-      "same_as": "tray.tray_bud"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cucurbita_pepo_%22zapallo_de_Angola%22_semiller%C3%ADa_La_Paulita_-_polinizaci%C3%B3n_(mascVE3-femVE1)_-_1_-_pimpollo_femenino,_d%C3%ADa_anterior_a_la_antesis_(apertura_floral).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Cucurbita_pepo_%22zapallo_de_Angola%22_semiller%C3%ADa_La_Paulita_-_polinizaci%C3%B3n_%28mascVE3-femVE1%29_-_1_-_pimpollo_femenino%2C_d%C3%ADa_anterior_a_la_antesis_%28apertura_floral%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cucurbita pepo \"zapallo de Angola\" semillería La Paulita - polinización (mascVE3-femVE1) - 1 - pimpollo femenino, día anterior a la antesis (apertura floral)",
+      "author": "RoRo",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Designer 11/12, SK-163 vòng 2: nụ hoa bí khác (CC0) để thẻ q4 không trùng lựa chọn q3_bud (option_and_card).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.296,
+        "width": 1.0,
+        "height": 0.408
+      }
     },
     "q5": {
       "same_as": "q6",
       "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     },
     "q5.q5_leaf": {
-      "same_as": "vocab.leaf",
-      "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Big_taro_leaf_in_a_plantation_in_the_interior_of_Niue.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Big_taro_leaf_in_a_plantation_in_the_interior_of_Niue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A big green taro leaf",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Big_taro_leaf_in_a_plantation_in_the_interior_of_Niue.jpg",
+      "note": "Designer 11/12, SK-163 vòng 2: lá khoai môn (PD) thay lá bàng để q5 không trùng w1/q1 (twice_in_run); crop 5:2.",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.371
+      }
     },
     "q5.q5_root": {
       "source": "Wikimedia Commons",

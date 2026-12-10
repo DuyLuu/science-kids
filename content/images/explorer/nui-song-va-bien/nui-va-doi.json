@@ -118,27 +118,51 @@
     },
     "q4.q4_hill": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Rolling_Hills_-_Flickr_-_Jaykhuang.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Rolling_Hills_-_Flickr_-_Jaykhuang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Rolling Hills - Flickr - Jaykhuang",
-      "author": "Jay Huang from Pleasanton, USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roadtrip_(Unsplash_bY5ULeKr4bk).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Roadtrip_%28Unsplash_bY5ULeKr4bk%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Roadtrip (Unsplash bY5ULeKr4bk)",
+      "author": "Roman Bozhko romanbozhko",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Designer 11/12, SK-163 vòng 2: đồi cỏ thoai thoải (CC0) thay Rolling Hills để thẻ q4 không trùng q1/q2 (option_and_card).",
       "crop": {
-        "left": 0.05,
-        "top": 0.0,
-        "width": 0.4,
-        "height": 1.0
-      },
-      "note": "SK-111 C (designer 01/12): thay ảnh Openverse/Flickr lệch tên tác giả (\"Long Coc tea hill\" như tray.tray_hill bài 1) bằng ảnh Wikimedia Commons có tác giả rõ trên trang gốc, kiểm lại khi images fetch. Cùng ảnh mới của tray.tray_hill bài 1 (Jay Huang, CC BY 2.0), mục cắt dọc 0,8:1 (800×1000) riêng cho thẻ order_sequence; cũng hết image_small (bản cũ 461×576)."
+        "left": 0.0,
+        "top": 0.125,
+        "width": 1.0,
+        "height": 0.75
+      }
     },
     "q4.q4_fields": {
-      "same_as": "learn.explore.explore_flat",
-      "lesson": "nui-song-va-bien/dat-lien-va-bien"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rice_field_in_Tehsil_Chunian,_Punjab,_Pakistan_-_panoramio_(7).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Rice_field_in_Tehsil_Chunian%2C_Punjab%2C_Pakistan_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rice field in Tehsil Chunian, Punjab, Pakistan - panoramio (7)",
+      "author": "Kamran sardar",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "Designer 11/12, SK-163 vòng 2: ruộng lúa xanh (CC BY 3.0) thay explore_flat để thẻ q4 không trùng q1/q5 (option_and_card).",
+      "crop": {
+        "left": 0.101,
+        "top": 0.0,
+        "width": 0.799,
+        "height": 1.0
+      }
     },
     "q4.q4_mountain": {
-      "same_as": "q4.q4_mountain",
-      "lesson": "nui-song-va-bien/hang-dong"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Himalayas,_Cholatse,_Nepal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Himalayas%2C_Cholatse%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Himalayas, Cholatse, Nepal",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Designer 11/12, SK-163 vòng 2: đỉnh núi tuyết Cholatse (CC BY 4.0) thay tray_mountain để thẻ q4 không trùng lựa chọn q1 (option_and_card).",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.801,
+        "height": 1.0
+      }
     },
     "q5": {
       "same_as": "w1",
@@ -173,9 +197,9 @@
       "same_as": "tray.tray_mountain",
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
-    "vocab.peak": {
-      "same_as": "tray.tray_mountain",
-      "lesson": "nui-song-va-bien/dat-lien-va-bien"
+    "vocab.cool": {
+      "same_as": "learn.explore.explore_cool",
+      "note": "Designer (agent) 11/12, SK-163: từ vựng peak bỏ, thay bằng cool (biển mây dưới các đỉnh núi, explore_cool); trước vocab.peak trỏ tray_mountain ở dat-lien-va-bien."
     },
     "reward.fansipan_card": {
       "same_as": "learn.explore.explore_fansipan"

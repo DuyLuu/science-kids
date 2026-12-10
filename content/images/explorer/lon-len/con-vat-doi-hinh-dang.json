@@ -194,8 +194,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q2": {
-      "same_as": "learn.explore.explore_tadpoles",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpoles_in_Viksjoen_Ale_municipality_Vastergotland_Sweden_on_May_16_2024.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tadpoles_in_Viksjoen_Ale_municipality_Vastergotland_Sweden_on_May_16_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tadpoles in Viksjoen Ale municipality Vastergotland Sweden on May 16 2024",
+      "author": "R. Henrik Nilsson",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Designer 11/12, SK-163 vòng 2: nòng nọc dưới nước (CC BY 4.0) thay explore_tadpoles ở câu q2 để không trùng w2/q1 (twice_in_run).",
+      "crop": {
+        "left": 0.001,
+        "top": 0.0,
+        "width": 0.998,
+        "height": 1.0
+      }
     },
     "q3": {
       "same_as": "w1",
@@ -207,8 +219,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_caterpillar": {
-      "same_as": "learn.explore.explore_plant_food",
-      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caterpillar_feeding_on_leaf_-_20140906_121127_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Caterpillar_feeding_on_leaf_-_20140906_121127_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A caterpillar eating the edge of a leaf",
+      "author": "Daniel Mietchen",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Designer 11/12, SK-163 vòng 2: sâu ăn mép lá (CC0) thay ảnh explore_plant_food để thẻ q4 không trùng lựa chọn q1 (option_and_card).",
+      "crop": {
+        "left": 0.103,
+        "top": 0.0,
+        "width": 0.795,
+        "height": 1.0
+      }
     },
     "q4.q4_chrysalis": {
       "same_as": "tray.tray_chrysalis"
@@ -329,13 +353,19 @@
     },
     "q5.q5_frog": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
-      "author": "Thomas Brown",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q4.q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không qua nhóm tuổi; brief `q4_frog`)."
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rana_esculenta_on_Nymphaea_edit.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Rana_esculenta_on_Nymphaea_edit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rana esculenta on Nymphaea edit",
+      "author": "Grand-Duc , Niabot (edit)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "Designer 11/12, SK-163 vòng 2: ếch xanh trên lá súng (CC BY 3.0) thay ảnh ếch gốc để q5 không trùng w1/q6 (twice_in_run).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.108,
+        "width": 1.0,
+        "height": 0.784
+      }
     },
     "q5.q5_lizard": {
       "source": "Wikimedia Commons",

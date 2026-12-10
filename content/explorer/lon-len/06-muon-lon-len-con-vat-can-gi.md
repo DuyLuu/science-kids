@@ -19,7 +19,7 @@ vi: Muốn lớn lên, con vật cần gì?
 ## Mục tiêu
 en: I know what all animals need to grow.
 vi: Em biết con vật nào cũng cần thức ăn, nước và không khí.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-053. Mọi dòng `id:` để trống; chạy `ids` sau bài 5 (Khởi động trỏ bài 5 và bài 1).
+> Trạng thái: **nháp do AI soạn, chưa duyệt; soi Explorer lô E3 (SK-163, 11/12).** Ticket gốc SK-053.
 > Ticket ghi "I can say what all animals need to grow." (chín từ); đổi "can say" thành "know" còn tám từ. Câu VI giữ đúng ticket.
 > Sườn: Oak Y2 *New life* L5 `the-basic-needs-of-animals` (con vật, kể cả người, cần thức ăn, nước, không khí; misconception "mỗi con vật cần những thứ khác nhau"). Không chép câu, hình, ví dụ của sườn.
 > `stage: review`: Khởi động ôn trộn bài 1 và bài 5, cộng một câu ôn chủ đề cách khoảng một tháng.
@@ -32,6 +32,7 @@ vi: Em biết con vật nào cũng cần thức ăn, nước và không khí.
 2.vi: Mỗi con ăn một món khác nhau.
 3.en: People need the same things, too.
 3.vi: Người cũng cần những thứ đó.
+> K1–K16 (SK-163, 11/12): K1 ô đầu ảnh trâu gặm cỏ, bé thấy hằng ngày; K2 mỗi ô một ý; K3 không thuật ngữ mới (air, need là từ thường); K4 không có ý bé không thấy; K5 mạch kể thức ăn, nước, không khí, người cũng vậy; K6 câu ≤ 8 từ; K8, K9 ý chính ghép câu chính ô (ý 1 trải ba ô, ghép theo từ); K10 mọi câu có dòng dựa trên; K11 không phủ định ở prompt; K12 hint chỉ dấu hiệu, w3 bỏ "chest"; K13 một lý do; K14 = 0; K15 `fact` một ý; K16 không số.
 > Đúng chữ ở "Bảng soạn" SK-053.
 
 ## Khởi động
@@ -45,6 +46,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: lon-len/vong-doi-cua-cay
+> ôn bài lon-len/vong-doi-cua-cay, ô Grow old (câu chính "Old plants die.", hình cây đậu khô ngả nâu)
 prompt.en: Old bean plants dry and turn brown.
 prompt.vi: Cây đậu già khô lại, ngả nâu.
 image.brief: Dùng lại hình `explore_dry` ở bài `lon-len/vong-doi-cua-cay`. Từ khoá tìm ảnh (EN): dry bean plants end of season
@@ -69,6 +71,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: lon-len/vat-song-nao-cung-co-vong-doi
+> ôn bài lon-len/vat-song-nao-cung-co-vong-doi, ô Born và ô Grow old (chó con mới sinh, chó mõm bạc)
 prompt.en: An old dog was born old.
 prompt.vi: Chú chó già sinh ra đã già rồi.
 image.brief: Dùng lại hình `explore_old` ở bài `lon-len/vat-song-nao-cung-co-vong-doi`. Từ khoá tìm ảnh (EN): old dog grey muzzle
@@ -92,17 +95,19 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: co-the-cua-em/bo-phan-ben-trong-co-the
+> ôn bài co-the-cua-em/bo-phan-ben-trong-co-the, ô Breathe (câu chính "Your lungs help you breathe.", hình phổi); đã kiểm 11/12: ô còn đúng chữ sau E2
+> version giữ 1 (SK-163): chỉ đổi lời hint và `explanation_wrong` (bỏ "chest": không có trong ô nguồn).
 prompt.en: Which part helps you breathe?
 prompt.vi: Bộ phận nào giúp em thở?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of the parts in your chest.
-hint.vi: Em nghĩ tới bộ phận trong ngực nhé.
+hint.en: Think of what fills with air.
+hint.vi: Em nghĩ xem cái gì đầy không khí nhé.
 explanation_correct.en: Yes! Your lungs help you breathe.
 explanation_correct.vi: Đúng rồi! Phổi giúp em thở.
-explanation_wrong.en: The answer is the lungs. They are in your chest.
-explanation_wrong.vi: Đáp án là phổi. Phổi nằm trong lồng ngực em.
+explanation_wrong.en: The answer is the lungs. They help you breathe.
+explanation_wrong.vi: Đáp án là phổi. Phổi giúp em thở.
 > SK-081 (29/11 tối, nháp AI): đổi `true_false` ("Your stomach helps you breathe.", Sai) → `single_choice` hai lựa chọn, cùng ý, vì ba câu Khởi động trước đều `true_false` (`warmup_same_format`, R5). Câu q3 *Cơ thể của em* bài 3 nay là `true_false` ("You breathe with your heart.", từ 29/11 tối), nên câu này không trùng câu bài nguồn. Hai hình vẽ cùng nét của *Hô hấp* (phổi, dạ dày), như câu w2 bài 6 *Cơ thể của em*. Chữ mới **cần clip**: `prompt`, `explanation_correct`, `explanation_wrong`, `feedback` của lựa chọn dạ dày (EN, VI).
 
 #### option w3_lungs
@@ -125,6 +130,7 @@ image.alt.vi: Dạ dày
 
 ## Học
 
+> Câu hỏi trục: What do all animals need to live? · Con vật nào cũng cần gì để sống và lớn lên?
 > Bốn ô: thức ăn (món khác nhau), nước, không khí, người cũng vậy. Ô Food nhắc lại *Chuỗi thức ăn* bài 1 bằng một câu, nhấn ý "món khác nhau, cùng cần ăn".
 > Ảnh mới chủ yếu là chó (uống nước, thở hổn hển) để bé thấy cùng một con vật cần cả nước và không khí; chó cũng là con vật của bài 1.
 > SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý câu q4 (trâu và mèo ăn món khác nhau nhưng đều cần nước) dựa vào câu chính ô Food ("Animals eat different food to grow."), ô Water ("Animals need water to drink.") và ảnh trâu gặm cỏ; mèo bắt chuột là hiểu biết đời thường. Ý câu q5 (người cũng cần thức ăn, nước, không khí; ví dụ một tới ba ô People, too) dựa vào câu chính ô đó ("People need the same things, too."), cộng ba câu chính trước. Không `fact` nào nói ý sửa câu q6 ("All animals need food, water and air."; Quyết định 26). `fact` ô Air không nói mục đích thở hổn hển (`_topic.md`: chỉ tả "thở nhanh"). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
@@ -143,8 +149,9 @@ label.vi: Thức ăn
 color: vang_hoe
 sentence.en: Animals eat different food to grow.
 sentence.vi: Mỗi con vật ăn món khác nhau để lớn.
-fact.en: Cats can hardly taste sweet food.
-fact.vi: Loài mèo hầu như không nếm được vị ngọt.
+fact.en: A buffalo eats a lot of grass.
+fact.vi: Con trâu ăn rất nhiều cỏ.
+> SK-163 vòng 2 (X2, 11/12, K3): `fact` cũ nói mèo mà hình ô là trâu gặm cỏ; đổi sang điều thấy trong hình. Nguồn mèo (Li 2005) ở dòng dưới giữ làm lịch sử, `fact` mới là quan sát thường, không số liệu. Cần clip mới. Quiz không dựa vào `fact` này.
 > Đã kiểm SK-111 (Li 2005 PLoS Genetics, Monell Center) Mèo thiếu thụ thể vị ngọt nên gần như không nếm được vị ngọt. Nguồn (đã mở 26/11): Li và cộng sự (2005), *PLoS Genetics*, "Pseudogenization of a Sweet-Receptor Gene Accounts for Cats' Indifference toward Sugar", https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.0010003 ("the cat lacks the receptor likely necessary for detection of sweet stimuli" · tóm tắt: "may be unable to detect the sweetness of sugars"; trang mở được bằng máy); Monell Chemical Senses Center, thông cáo trên EurekAlert, https://www.eurekalert.org/news-releases/547458 ("The T1R2 protein is not made and thus is unavailable to join with T1R3 to form a working sweet taste receptor."; trang chặn máy, mở bằng trình duyệt). Đổi 26/11: bỏ "at all" (chốt nguồn), rồi "cannot" → "can hardly" · "hầu như không" (sau tester lô 3, cho sát chữ "may be unable" của bài gốc). Quyết định 30: "hardly" có thể ngoài Starters/Movers (một từ). EN sáu từ, chữ in mười hai.
 > Bất ngờ, gắn ý chính hai (mỗi con ăn món khác nhau). Không nói con vật cần thứ khác nhau (gần misconception câu q6): câu nói vị giác, không nói nhu cầu. Khác `fact` lô 1 về trâu (#1 bài 6 "A buffalo chews its food again and again.", #1 bài 1 "Buffaloes love to cool off in mud."). Luật 7: ảnh trâu gặm cỏ, không có mèo (mèo ở câu q4, q6).
 image.brief: Dùng lại hình `explore_plants` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
@@ -184,8 +191,9 @@ label.vi: Không khí
 color: gi_dong
 sentence.en: Animals breathe air all the time.
 sentence.vi: Con vật lúc nào cũng hít thở không khí.
-fact.en: A cow breathes much slower than a mouse.
-fact.vi: Con bò thở chậm hơn chú chuột rất nhiều.
+fact.en: A panting dog breathes very fast.
+fact.vi: Chú chó thở hổn hển thở rất nhanh.
+> SK-163 vòng 2 (X2, 11/12, K3): `fact` cũ nói bò, chuột mà hình ô là chó thở hổn hển; đổi sang điều thấy trong hình. Hết số liệu nhịp thở nên hết cờ `[CẦN KIỂM]` nguồn Groningen, MSD ở dòng dưới (giữ làm lịch sử). Cần clip mới. Quiz không dựa vào `fact` này.
 > [CẦN KIỂM] Lúc nghỉ, chuột thở khoảng chín mươi tới một trăm tám mươi lần mỗi phút, bò khoảng hai mươi sáu tới năm mươi lần. Nguồn (đã mở 26/11): University Medical Center Groningen, "Murine physiology", https://www.rug.nl/research/pediatrics/liverdigestivemetabolicdiseases/mousephysiology (chuột "90 - 180 breaths/min"); MSD Veterinary Manual, bảng "Resting respiratory rates", https://www.msdvetmanual.com/multimedia/table/resting-respiratory-rates ("Dairy cow | 26–50"). Phụ: Jackson Laboratory, Green Book, https://informatics.jax.org/greenbook/tables/table16-6.shtml (chuột "163 (84-230)/minute"). Đổi 26/11 (chốt nguồn): bản đầu "Small animals breathe faster than big ones." chỉ đỡ một phần (một nguồn cũ nói quy luật chung; bảng MSD có chỗ ngược quy luật). SK-111 giữ cờ: dòng số liệu (nhịp thở); nguồn đỡ, chờ người kiểm.
 > Đảo vế so với đề xuất agent ("A mouse breathes much faster than a cow.") để khỏi lặp khuôn "a mouse … much faster than" của `fact` lô 2 #6 bài 3 ("A mouse's heart beats much faster than yours."). Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Không nói mục đích thở hổn hển (`_topic.md`). Không nói cá, mang (SK-053). Gần chữ câu ví dụ từ `breathe` ("A dog breathes fast after running."), khác ý. Luật 7: ảnh một chú chó, không có bò, chuột. Câu nói nhịp thở khác nhau, **không** nói con vật cần thứ khác nhau (gần misconception câu q6 "Each animal needs different things to live."): cả bò lẫn chuột đều thở, chỉ nhanh chậm khác nhau (tester lô 3, Góp ý 2).
 image.brief: [ảnh] Một chú chó thè lưỡi thở hổn hển sau khi chạy, đứng hay nằm trên cỏ, nhìn nghiêng hay chéo thấy cả con; chó trông khoẻ; không vòng cổ có chữ, không người, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học, khung 4:3 câu q2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): dog panting; dog panting tongue out; dog panting grass
@@ -206,8 +214,9 @@ label.vi: Người cũng vậy
 color: nau_dat
 sentence.en: People need the same things, too.
 sentence.vi: Người cũng cần những thứ như con vật.
-fact.en: Your breath has water in it.
-fact.vi: Trong hơi thở của em có nước đấy.
+fact.en: Bubbles hold the air you blow out.
+fact.vi: Bong bóng chứa hơi em thổi ra.
+> SK-163 vòng 2 (X2, 11/12, K3): `fact` cũ nói nước trong hơi thở mà hình ô là bong bóng, không thấy nước; đổi sang điều thấy (bong bóng đầy hơi thổi). Cần clip mới. Quiz không dựa vào `fact` này.
 > Đã kiểm SK-111 (Illinois Physics Ask the Van, WSU Ask Dr. Universe) Hơi thở ra có hơi nước; trời lạnh hơi nước gặp lạnh thành giọt nhỏ, nên thấy "khói" khi thở. Nguồn (đã mở 26/11): University of Illinois Physics, Ask the Van, https://van.physics.illinois.edu/ask/listing/1475 ("Your breath is saturated with water vapor"); Washington State University, Ask Dr. Universe, "Why do mirrors fog when you breathe on them?", https://askdruniverse.wsu.edu/2021/02/26/mirrors-fog-breathe/ ("you also breathe out teeny tiny droplets of water.").
 > Nối ảnh bong bóng (hơi thở thổi bong bóng, ví dụ bốn) với hai nhu cầu nước và không khí. Không nói mệnh đề sửa câu q6 (Quyết định 26). Khác `fact` lô 1 #2 bài 1 ("You breathe air, even when you sleep."). Luật 7: ảnh bong bóng xà phòng, không thấy hơi nước.
 image.brief: [ảnh] Một bạn nhỏ thổi bong bóng xà phòng ngoài trời, chụp từ phía sau hay nghiêng sao cho không nhận ra mặt (hoặc chỉ thấy bàn tay cầm que thổi và những quả bong bóng bay), nền cây xanh mờ; không chữ, không nhãn hiệu trên lọ xà phòng. Ảnh ngang có khoảng trống (khung vuông ô Học, khung 4:3 câu q5). Từ khoá tìm ảnh (EN): child blowing bubbles from behind; soap bubbles child outdoors; blowing bubbles hands
@@ -358,6 +367,7 @@ id: 1731c66e-36d3-4722-a6aa-be39ddc5cc33
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Water (câu chính "Animals need water to drink.", hình chó uống nước)
 prompt.en: Which one can animals drink?
 prompt.vi: Con vật uống được thứ nào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -404,6 +414,7 @@ id: 15c5c9ea-768a-4fdd-833b-4463a551e248
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Air (câu chính "Animals breathe air all the time.", hình chó thở hổn hển)
 prompt.en: Animals need air to breathe.
 prompt.vi: Con vật cần không khí để thở.
 image.brief: Dùng lại hình `explore_air`. Từ khoá tìm ảnh (EN): dog panting
@@ -426,6 +437,7 @@ id: f1d7340d-c3b9-4634-a045-6f788b971646
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Water (hình chó uống nước) và ô Air (hình chó thở), cộng ô Food
 prompt.en: A dog only needs food to live.
 prompt.vi: Chú chó chỉ cần thức ăn là sống được.
 image.brief: Dùng lại hình `explore_water`. Từ khoá tìm ảnh (EN): dog drinking water
@@ -447,12 +459,15 @@ id: 4cf862f5-8f7e-4c35-acfd-3e6e70459b19
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Food (câu chính "Animals eat different food to grow.", hình trâu gặm cỏ)
+> ôn bài goi-ten-va-nhom-dong-vat/con-vat-an-gi (mèo ăn thịt, cá; hình cá chép đã gặp)
+> version giữ 1 (SK-163): chỉ đổi lời hint (bỏ câu chép lại ý ô Food).
 prompt.en: A buffalo eats grass. What does a cat eat?
 prompt.vi: Trâu ăn cỏ. Còn mèo ăn gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Animals eat different food. Think of a cat.
+hint.en: Think of what a cat likes to eat.
 hint.vi: Mỗi con vật ăn món khác nhau. Em nghĩ tới con mèo nhé.
 explanation_correct.en: Yes! Different animals eat different food.
 explanation_correct.vi: Đúng rồi! Mỗi con vật ăn một món khác nhau.
@@ -495,6 +510,7 @@ id: c6f13d56-5001-48c0-828a-5859698eef91
 format: true_false
 version: 1
 dok: 2
+> dựa trên ô People, too (câu chính "People need the same things, too.", hình bé thổi bong bóng); ba ô Food, Water, Air trước đó
 prompt.en: People need food, water and air, like animals.
 prompt.vi: Người cũng cần thức ăn, nước và không khí như con vật.
 image.brief: Dùng lại hình `explore_you`. Từ khoá tìm ảnh (EN): child blowing bubbles from behind
@@ -503,8 +519,9 @@ image.alt.vi: Bong bóng xà phòng bay trong không khí
 answer: true
 hint.en: Think of what you did today.
 hint.vi: Em nghĩ xem hôm nay em đã ăn, uống và thở thế nào nhé.
-explanation_correct.en: Yes! People are animals, too.
-explanation_correct.vi: Đúng rồi! Con người cũng là động vật.
+explanation_correct.en: Yes! People need them, too.
+explanation_correct.vi: Đúng rồi! Con người cũng cần chúng.
+> version giữ 1 (SK-163 vòng 3): không dạy "người là động vật" ở bài này; cần clip.
 explanation_wrong.en: This is true. You need all three, too.
 explanation_wrong.vi: Câu này đúng. Em cũng cần cả ba thứ.
 feedback_false.en: You eat, drink and breathe every day.
@@ -517,6 +534,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: animals_need_different_things
+> dựa trên ô Food, Water, Air (câu chính ba ô: con vật nào cũng cần thức ăn, nước, không khí; hình mèo là hình đã gặp)
 prompt.en: Each animal needs different things to live.
 prompt.vi: Mỗi con vật cần những thứ khác nhau để sống.
 image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view

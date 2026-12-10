@@ -159,7 +159,20 @@
       "note": "Designer (agent) 19/11 lượt 2, SK-053 (tester c3): thay vịt Laufente xám bằng vịt mái lông nâu đốm (vịt trời Anas platyrhynchos, tổ tiên của vịt nhà) đang bước trên bờ ao, mỏ vàng cam, chân cam; vài con vịt bơi mờ phía sau. Hợp chuỗi trứng vịt → vịt con lông vàng đầu nâu hơn vịt xám đứng thẳng. Flickr ghi CC0 (đã mở trang 19/11)."
     },
     "q4.q4_ducklings": {
-      "same_as": "learn.explore.explore_ducklings"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ducklings_in_the_grass.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ducklings_in_the_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ducklings in the grass",
+      "author": "Alex Lee from Miami, Fl, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Designer 11/12, SK-163 vòng 2: vịt con trên cỏ (CC BY 2.0) thay explore_ducklings để thẻ q4 không trùng lựa chọn q1/q3 (option_and_card).",
+      "crop": {
+        "left": 0.0,
+        "top": 0.192,
+        "width": 1.0,
+        "height": 0.615
+      }
     },
     "q5": {
       "same_as": "w1",

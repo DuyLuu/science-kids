@@ -19,7 +19,7 @@ vi: Con vật đẻ con
 ## Mục tiêu
 en: I can tell how babies grow up.
 vi: Em kể được con non và em bé lớn lên thế nào.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-053. Mọi dòng `id:` để trống; chạy `ids` sau bài 1 (Khởi động w2 trỏ bài 1).
+> Trạng thái: **nháp do AI soạn, chưa duyệt; soi Explorer lô E3 (SK-163, 11/12).** Ticket gốc SK-053.
 > Ticket ghi "I can tell how baby animals and people grow up." (mười từ); rút còn bảy từ. "Babies" trong tiếng Anh gọi cả con non lẫn em bé; câu VI giữ đúng ticket.
 > Sườn: Oak Y2 *New life* L1 `young-animals` (con giống mẹ; có con không giống hệt mẹ) và L2 `growing-up` (con non lớn dần thành con trưởng thành); ví dụ người (em bé, trẻ em, người lớn, người già) lấy từ L3. Không chép câu, hình, ví dụ của sườn.
 > Ranh giới (SK-053): *Gọi tên và nhóm động vật* bài 2 đã dạy "con non của động vật có vú bú sữa mẹ" và "trâu đẻ con, không đẻ trứng". Bài này nhắc lại ở Khởi động w1 và một câu Học (ô Milk); phần mới là **mẹ đẻ ra, rồi lớn dần qua các chặng**, cả ở người. Không dùng lại câu hỏi của bài đó.
@@ -32,6 +32,7 @@ vi: Em kể được con non và em bé lớn lên thế nào.
 2.vi: Con non bú sữa rồi lớn lên.
 3.en: People grow up, too.
 3.vi: Người cũng lớn lên như vậy.
+> K1–K16 (SK-163, 11/12): K1 ô đầu ảnh lợn mẹ và đàn con, câu chính nói đúng điều thấy; K2 mỗi ô một ý; K3 "hatch" nay nghe lần đầu ở giỏ "Hatches" có hình gà con chui khỏi vỏ (`explore_hatch`), "adult" ở q2 và màn Từ vựng; K4 không có ý bé không thấy (`fact` xương có `[CẦN KIỂM]`); K5 mạch kể mẹ đẻ, bú sữa, mèo lớn, người lớn lên; K6 câu ≤ 8 từ; K8, K9 ý chính ghép câu chính ô; K10 mọi câu có dòng dựa trên; K11 q1 bỏ phủ định, q2 ảnh nghé đứng riêng; K12 hint chỉ dấu hiệu; K13 một lý do; K14 = 2 (hatch, adult; `piglet` vào danh sách tên); K15 `fact` một ý; K16 thẻ thưởng bỏ "ten".
 > Đúng chữ ở "Bảng soạn" SK-053, trừ ý một: "born from mum" không tự nhiên trong tiếng Anh nên viết lại thành "give birth to" (tester N6, 19/11). Từ cụ thể tới trừu tượng: lợn mẹ và đàn con, nghé bú sữa, mèo con lớn thành mèo, rồi người lớn lên qua các chặng.
 
 ## Khởi động
@@ -45,6 +46,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: goi-ten-va-nhom-dong-vat/dong-vat-co-vu
+> ôn bài goi-ten-va-nhom-dong-vat/dong-vat-co-vu, ô Milk (con non của thú bú sữa mẹ; ảnh mèo mẹ, gà mẹ); thêm câu chính ô Milk hôm nay "Babies drink milk and grow up."
 prompt.en: Which mum feeds her babies milk?
 prompt.vi: Con mẹ nào cho con bú sữa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -83,6 +85,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: lon-len/vat-song-nao-cung-co-vong-doi
+> ôn bài lon-len/vat-song-nao-cung-co-vong-doi, ô Grow old (`fact` "Old dogs often get grey faces.", hình mõm bạc)
 prompt.en: Which dog is old?
 prompt.vi: Chú chó nào đã già?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -116,6 +119,7 @@ image.alt.vi: Những chú chó con nhỏ xíu, mắt nhắm
 
 ## Học
 
+> Câu hỏi trục: How do baby animals and people grow up? · Con non và em bé lớn lên thế nào?
 > Bốn ô: lợn mẹ và đàn lợn con (mẹ đẻ ra), nghé bú sữa (ô nhắc lại ý của *Gọi tên và nhóm động vật* bài 2), mèo con lớn thành mèo (có con khác màu mẹ, ý Oak L1), người lớn lên qua bốn chặng.
 > Ô People là hình tự vẽ (SK-053 quyết định 8), cùng nét với ba thẻ câu q4.
 > SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lời dặn rửa tay sau khi chạm con vật (SK-053 tiêu chí An toàn bắt buộc, ví dụ ba ô Kittens) chuyển vào `fact` ô Kittens, nói kèm lý do (Quyết định 29; câu an toàn duy nhất của bài). Ý câu q2 và câu w2 bài 3 ("nghé lớn lên thành con trâu", ví dụ ba ô Milk) dựa vào ảnh ô Milk (nghé bú trâu mẹ, cả hai trong khung), câu chính ô đó ("Babies drink milk and grow up.") và chủ đề số một (bé đã gặp nghé, trâu); không đưa vào `fact` để câu q5 (DOK 2, cùng ý) không thành nhớ lại. Ý câu q4 (em bé → trẻ em → người lớn, ví dụ hai, ba ô People) dựa vào hình vẽ bốn người ô People và gợi ý. `fact` ô People không nói ý sửa câu q6 (`grown_ups_never_babies`, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
@@ -141,6 +145,7 @@ fact.vi: Mỗi chú lợn con có một chỗ bú quen của riêng mình.
 image.brief: [ảnh] Một con lợn mẹ nằm nghiêng trên rơm, một đàn lợn con hồng hay đen nằm sát bụng mẹ đang bú, chụp ngang trong chuồng sạch; không cảnh đang sinh, không máu, không người, không thẻ tai có chữ, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học và món Chơi, thẻ ba lựa chọn 5:2, thẻ hai lựa chọn 17:10, khung 4:3 câu q3, thẻ từ 2:1, thẻ thưởng vuông). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): piglets nursing sow; sow with piglets straw; piglets suckling
 image.alt.en: Piglets drinking milk
 image.alt.vi: Đàn lợn con đang bú
+> K1, K3: `explore_piglets` cho thấy lợn mẹ nằm cạnh đàn lợn con; câu chính nói đúng điều thấy (lợn mẹ có đàn con), tên `piglets` đi cùng hình của chính nó.
 examples.1.en: kittens and puppies, too
 examples.1.vi: mèo con, chó con cũng vậy
 examples.2.en: a pig mum has many piglets
@@ -204,8 +209,9 @@ label.vi: Con người
 color: cham
 sentence.en: People grow up, too.
 sentence.vi: Con người cũng lớn lên như vậy.
-fact.en: Babies have more bones than grown-ups!
-fact.vi: Em bé có nhiều xương hơn người lớn đấy!
+fact.en: Grown-ups are taller than children.
+fact.vi: Người lớn cao hơn các bạn nhỏ.
+> SK-163 vòng 2 (X2, 11/12, K3, K4): `fact` cũ (em bé nhiều xương hơn) nói điều bé không thấy trong hình vẽ bốn người. Đổi sang điều thấy (người lớn cao hơn bạn nhỏ); hết cờ số liệu xương, các dòng nguồn xương ngay dưới giữ làm lịch sử. Cần clip mới.
 > [CẦN KIỂM] Em bé sinh ra có khoảng ba trăm xương; lớn lên, nhiều xương liền lại, người lớn còn hai trăm lẻ sáu. Nguồn (đã mở 26/11): Cleveland Clinic, "How Many Bones Does a Baby Have?", https://health.clevelandclinic.org/how-many-bones-does-a-baby-have ("A newborn has 275 to 300 bones, while most adults have 206." · "As a baby grows, their smaller bones join together to create larger bones"); Case Western Reserve University, tin "Anatomy's Darin Croft explains why adults have nearly 100 fewer bones than when they are born", https://case.edu/news/anatomys-darin-croft-explains-why-adults-have-nearly-100-fewer-bones-when-they-are-born ("People are surprised that babies have more bones and adults have fewer."). SK-111 giữ cờ: dòng số liệu (số xương); nguồn đỡ, chờ người kiểm.
 > Không con số trong chữ bé nghe (luật brief lô 2–3: không số lớn). Không so cơ thể bé với bạn; so em bé với người lớn. Không nói mệnh đề sửa câu q6 ("Every grown-up was a baby once."; Quyết định 26). Không trùng câu ví dụ từ `baby`, `adult`. Luật 7: hình vẽ bốn người, không thấy xương.
 image.brief: [hình vẽ] Bốn người đứng hay ngồi thành một hàng từ nhỏ tới lớn, vẽ nghiêng hay từ phía sau, không vẽ nét mặt: một em bé mặc bộ quần áo liền thân đang bò, một bạn nhỏ mặc áo phông quần soóc, một người lớn, một người già tóc bạc lưng hơi còng; quần áo trơn, không chữ, không hình in; nền kem trơn; không mũi tên, không chữ, không nét viền; vẽ gần thực tế. Cùng nét, cùng nền với `q4_baby`, `q4_child`, `q4_adult`. Khung vuông ô Học.
@@ -262,9 +268,10 @@ image.alt.vi: Nghé đang bú sữa
 label.en: Hatches
 label.vi: Nở từ trứng
 color: nau_dat
-image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest
-image.alt.en: Eggs in a nest of straw
-image.alt.vi: Trứng trong ổ rơm
+image.brief: Dùng lại hình `explore_hatch` ở bài `lon-len/con-vat-de-trung`. Từ khoá tìm ảnh (EN): chick hatching from egg
+image.alt.en: A chick coming out of its shell
+image.alt.vi: Gà con đang chui ra khỏi vỏ trứng
+> SK-163 (11/12, K3): trước ảnh giỏ là ổ trứng nguyên (`explore_eggs`) nên chữ "Hatches" nghe lần đầu mà không có hình nở. Đổi sang `explore_hatch` (gà con chui khỏi vỏ); chữ giữ. Gà con trong ảnh giỏ khác loài hai thẻ (vịt con, nòng nọc). Dòng "giỏ trứng không thấy gà con" ở đầu mục Chơi hết hiệu lực. Việc designer: mục chọn ảnh `tray.tray_hatch` của bài này `same_as` `explore_hatch` của `con-vat-de-trung`, crop vuông; bài 3 giữ `q4_egg`.
 > Sửa 29/11 chiều (tester "Lô nội dung 2" mục c): tên cũ "Hatches from an egg" · "Nở ra từ trứng" bốn từ EN, quá quy ước một tới ba từ. Tên mới "Hatches" · "Nở từ trứng": một từ EN (chữ "hatch" bé học ở bài 3, câu q1 bài này có "not hatched"), VI ba tiếng giữ chữ "trứng" để bé năm tuổi hiểu ngay. Hai tên vẫn cùng dạng động từ ("Drinks milk / Hatches"). Cần sinh lại clip nhãn giỏ EN và VI.
 
 #### item tray_litter
@@ -327,20 +334,22 @@ feedback.vi: Mắt chúng còn nhắm. Ai nuôi chúng nhỉ?
 ### q1
 id: 7be9ea02-c5ce-40d5-8ebf-291369605fd7
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which baby was born, not hatched?
+> dựa trên ô Mum gives birth (câu chính "A pig mum gives birth to piglets.", ảnh lợn mẹ và đàn con); chick, tadpoles là con non nở từ trứng, bé thấy ở giỏ "Hatches" hôm nay
+prompt.en: Which baby did a mum give birth to?
 prompt.vi: Con non nào do mẹ đẻ ra?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of who drinks milk from mum.
-hint.vi: Em nghĩ xem con non nào bú sữa mẹ nhé.
+hint.en: Look for the baby next to its mum.
+hint.vi: Em tìm con non đang nằm cạnh mẹ nhé.
 explanation_correct.en: Yes! Piglets are born, then drink milk.
 explanation_correct.vi: Đúng rồi! Lợn con do mẹ đẻ ra, rồi bú sữa mẹ.
 explanation_wrong.en: The answer is the piglets. Their mum had them.
 explanation_wrong.vi: Đáp án là đàn lợn con. Lợn mẹ đẻ ra chúng.
-> DOK 1: nhớ lại ô Mum gives birth. Hai lựa chọn sai đều nở từ trứng, nên "not hatched" trong câu EN là gợi nghĩa, không phải bẫy phủ định. Ba ảnh bé đã gặp ở ô Học và kệ Chơi hôm nay. *(SK-071 bước 2, 29/11: thẻ gà con bỏ khỏi Chơi; đàn lợn con, nòng nọc vẫn là thẻ, nên đáp án vẫn là ảnh quen, không phải ảnh lạ duy nhất. 29/11 chiều: đàn lợn con không còn là thẻ Chơi, nhưng vẫn là ô Học "Mum gives birth" hôm nay, nên đáp án vẫn là ảnh quen.)*
+> SK-163 (11/12): câu cũ "Which baby was born, not hatched?" có phủ định (K11); đổi thành câu khẳng định, bump 1 → 2 (đổi điều được hỏi: không còn "hatched"). Hint cũ nêu nhóm đáp án ("drinks milk"); hint mới chỉ dấu hiệu thấy trong hình (mẹ nằm cạnh con).
+> DOK 1: nhớ lại ô Mum gives birth. Hai lựa chọn sai đều nở từ trứng. Ba ảnh bé đã gặp ở ô Học và kệ Chơi hôm nay. *(SK-071 bước 2, 29/11: thẻ gà con bỏ khỏi Chơi; đàn lợn con, nòng nọc vẫn là thẻ, nên đáp án vẫn là ảnh quen, không phải ảnh lạ duy nhất. 29/11 chiều: đàn lợn con không còn là thẻ Chơi, nhưng vẫn là ô Học "Mum gives birth" hôm nay, nên đáp án vẫn là ảnh quen.)*
 
 #### option q1_chick
 correct: false
@@ -373,19 +382,21 @@ image.alt.vi: Nòng nọc dưới nước
 ### q2
 id: 3d5c858b-148b-4d02-9501-6a6fd56c3931
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which one is an adult?
-prompt.vi: Con nào là con vật đã lớn?
+> dựa trên ô Kittens (câu chính "A kitten grows into a cat.", hình mèo mẹ) và ô Milk (nghé còn bú); chó con mới sinh là hình đã gặp ở bài 1
+prompt.en: Which one is all grown up?
+prompt.vi: Con nào đã lớn hẳn rồi?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for the one that is all grown up.
-hint.vi: Em tìm con đã lớn hẳn nhé.
+hint.en: Look at how big each one is.
+hint.vi: Em nhìn xem con nào to hơn cả nhé.
 explanation_correct.en: Yes! A kitten grows into an adult cat.
 explanation_correct.vi: Đúng rồi! Mèo con lớn lên thành mèo lớn.
 explanation_wrong.en: The answer is the cat. It is an adult.
 explanation_wrong.vi: Đáp án là con mèo. Mèo đã lớn rồi.
+> SK-163 (11/12): prompt "Which one is an adult?" → "Which one is all grown up?" (không dùng chữ lựa chọn/từ mới trong câu hỏi; "adult" giữ ở giải thích và màn Từ vựng); ảnh `q2_calf` đổi từ `explore_calf` (có cả trâu mẹ lớn trong khung, hai lựa chọn cùng là con lớn) sang nghé đứng riêng `q3` ở `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` (việc designer, ghi ở ticket). Bump 1 → 2 (đổi lựa chọn và điều được hỏi).
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #8 2·q2):** danh sách đề xuất đổi câu TF cũ "A calf grows into a buffalo." sang SC, ý 2.2, có từ `core` "adult". E1a đã đổi sang SC "Which one is a calf?" (lý do ở dòng dưới) nhưng chưa có "adult"; E2 đổi chữ câu sang "Which one is an adult?" (cùng ô, SC, DOK 1, ý 2.2: con non lớn lên thành con vật đã lớn). Hai con non (nghé, chó con mới sinh) là lựa chọn sai; đáp án là mèo lớn (ô Kittens "A kitten grows into a cat."). Không dùng trâu (đáp án câu q5 cũ; q5 nay hỏi ý 2.1 nhưng vẫn có trâu). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` lựa chọn (`q2_cat` mới; `q2_calf` nay là lựa chọn sai, `feedback` mới). Đáp án đúng vẫn ở chỗ một trong file.
 > *(E1a, 29/11 tối, lịch sử:)* câu cũ `true_false` "A calf grows into a buffalo." (Đúng) đổi sang `single_choice` "Which one is a calf?", cùng vai, vì dãy sáu format của bài 1 tới 5 trước đây giống hệt nhau và câu cũ nói sẵn đáp án câu q5.
 
@@ -403,9 +414,9 @@ feedback.en: A calf is a baby. It still drinks milk.
 feedback.vi: Nghé còn bé. Nghé vẫn bú sữa mẹ.
 label.en: calf
 label.vi: con nghé
-image.brief: Dùng lại hình `explore_calf`. Từ khoá tìm ảnh (EN): water buffalo calf suckling
-image.alt.en: A buffalo calf drinking milk
-image.alt.vi: Nghé đang bú sữa
+image.brief: [ảnh] "Buffalo Calf and Cattle Egret in Aswan, Egypt" (Mohamed Suttra, CC BY 4.0, Wikimedia Commons; designer SK-163 vòng 3), nghé đứng một mình thấy cả thân, chân dài, con diệc bạc nhỏ bên chân làm thước; khung 5:2. Từ khoá tìm ảnh (EN): buffalo calf cattle egret
+image.alt.en: A young buffalo with a small bird
+image.alt.vi: Con nghé với một chú chim nhỏ
 
 #### option q2_puppies
 correct: false
@@ -424,6 +435,8 @@ id: f014f51d-029f-484b-9041-0fd5ecb2d552
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Mum gives birth (câu chính "A pig mum gives birth to piglets.", ảnh lợn mẹ và đàn con) và giỏ "Hatches" hôm nay (ảnh gà con chui khỏi vỏ)
+> version giữ 1 (SK-163): chỉ đổi lời `explanation_wrong` (bỏ "born, not hatched": `_topic.md` cấm cụm này ở câu `true_false`; câu giờ khẳng định, không phủ định); prompt, đáp án không đổi.
 prompt.en: A piglet hatches from an egg.
 prompt.vi: Lợn con nở ra từ quả trứng.
 image.brief: Dùng lại hình `explore_piglets`. Từ khoá tìm ảnh (EN): piglets nursing sow
@@ -434,8 +447,8 @@ hint.en: Look at the piglets and their mum.
 hint.vi: Em nhìn đàn lợn con và lợn mẹ nhé.
 explanation_correct.en: A pig mum gives birth to piglets.
 explanation_correct.vi: Lợn mẹ đẻ ra đàn lợn con.
-explanation_wrong.en: This is false. Piglets are born, not hatched.
-explanation_wrong.vi: Câu này sai. Lợn con do mẹ đẻ ra.
+explanation_wrong.en: This is false. A pig mum gives birth to piglets.
+explanation_wrong.vi: Câu này sai. Lợn mẹ đẻ ra lợn con.
 feedback_true.en: Piglets drink milk. Chicks hatch from eggs.
 feedback_true.vi: Lợn con bú sữa mẹ. Gà con mới nở từ trứng.
 > DOK 1: nhớ lại ý chính một. `explanation_correct` là câu chính ô Mum gives birth, đứng một mình được.
@@ -445,14 +458,16 @@ id: 1ee68b78-2c1c-46c6-976a-59427a814643
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô People (hình vẽ bốn người từ nhỏ tới lớn; `fact` "Grown-ups are taller than children." khớp hình)
+> version giữ 1 (SK-163): chỉ đổi lời hint (không đổi đáp án, thẻ, điều được hỏi).
 prompt.en: Start with the baby. Put them in order.
 prompt.vi: Bắt đầu từ em bé. Em xếp theo thứ tự nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_baby, q4_child, q4_adult
-hint.en: The grown-up is the tallest.
-hint.vi: Người lớn là người cao nhất.
+hint.en: Look for the tallest one.
+hint.vi: Em tìm người cao nhất nhé.
 explanation_correct.en: Yes! A child grows into a grown-up.
 explanation_correct.vi: Đúng rồi! Trẻ em lớn lên thành người lớn.
 explanation_wrong.en: The order is baby, child, then grown-up.
@@ -486,6 +501,7 @@ id: 1cf34fcb-9d05-4cc6-ac74-62272e8d0574
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Mum gives birth (câu chính, lợn mẹ) và ô Milk (ảnh nghé bú trâu mẹ, câu chính "Babies drink milk and grow up."); gà mái, ếch đẻ trứng bé đã gặp ở chủ đề số một và giỏ "Hatches" hôm nay
 prompt.en: Like a pig mum, which mum gives birth?
 prompt.vi: Giống lợn mẹ, con mẹ nào đẻ ra con?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -534,6 +550,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: grown_ups_never_babies
+> dựa trên ô People (câu chính "People grow up, too.", hình vẽ bốn người từ em bé tới người lớn)
 prompt.en: Grown-ups were born big, like now.
 prompt.vi: Người lớn sinh ra đã to như bây giờ.
 image.brief: Dùng lại hình `q4_adult`.
@@ -608,15 +625,16 @@ set: life_cycles
 rarity: common
 name.en: Pig
 name.vi: Con lợn
-tag.en: Many piglets at once
-tag.vi: Một lứa nhiều con
-fact.en: A pig mum can have ten piglets.
-fact.vi: Lợn mẹ có thể đẻ mười lợn con một lứa.
+tag.en: A big family
+tag.vi: Một đại gia đình
+fact.en: A pig mum can have many piglets.
+fact.vi: Lợn mẹ có thể đẻ nhiều lợn con một lứa.
 image.brief: Dùng lại hình `explore_piglets`. Từ khoá tìm ảnh (EN): piglets nursing sow
 image.alt.en: Piglets drinking milk
 image.alt.vi: Đàn lợn con đang bú
 > Bộ `set: life_cycles`. Không trùng thẻ đã có (`buffalo_card` ở *Gọi tên và nhóm động vật* bài 6, nên không làm thẻ trâu).
-> [CẦN KIỂM] Lợn nái một lứa thường đẻ khoảng tám tới mười hai con; câu nói "có thể đẻ mười".
+> SK-163 (K16): bỏ số "ten" (ảnh đàn lợn con không đếm được mười); thẻ nói "nhiều". Tag đổi theo để không trùng fact.
+> [CẦN KIỂM] Lợn nái một lứa thường đẻ nhiều con (khoảng tám tới mười hai); bài chỉ nói "nhiều".
 
 ## Ghi chú cho hoạ sĩ
 
