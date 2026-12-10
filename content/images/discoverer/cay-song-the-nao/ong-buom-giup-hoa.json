@@ -165,9 +165,21 @@
       },
       "note": "Cùng ảnh với cay-song-the-nao/hoa-va-su-thu-phan tray.tray_corn, crop riêng theo khung chỗ dùng (gợi ý images check, 02/12 lượt 6). SK-095 designer 02/12 (lượt 6): cờ ngô trổ phấn trên ruộng ngô, nền trời nhạt; cắt vuông phần trên."
     },
-    "q3.q3_sugarcane": {
-      "same_as": "tray_sugar",
-      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    "q3.q3_rice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rice-flower,katori-city,japan.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Rice-flower%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rice-flower,katori-city,japan",
+      "author": "katorisi",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.4
+      },
+      "note": "SK-157 vòng 2 (designer 10/12): mục riêng thay same_as tray_rice (ảnh vuông lệch khung 5:2 của thẻ lựa chọn); cùng ảnh bông lúa trổ hoa của hoa-va-su-thu-phan tray.tray_rice, chép nguyên credit, crop 5:2 ngang."
     },
     "q4": {
       "same_as": "arrange.arrange_bees"
@@ -229,14 +241,8 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "Vườn táo nở hoa trắng, Hà Lan; không người, không biển. Nguồn 4896x3264."
     },
-    "vocab.nectar": {
-      "same_as": "learn.explore.explore_nectar"
-    },
     "vocab.pollinator": {
       "same_as": "q4.q4_pollinators"
-    },
-    "vocab.hive": {
-      "same_as": "q4.q4_hives"
     },
     "vocab.wildflower": {
       "same_as": "learn.explore.explore_fewer"
@@ -256,6 +262,15 @@
         "height": 1
       },
       "note": "Chim ruồi cái bay lượn hút mật hoa cúc Mexico đỏ cam; cắt vuông quanh chim và hoa. Lệch brief: hoa không hình ống. Nguồn 6000x4000."
+    },
+    "vocab.visit": {
+      "same_as": "learn.explore.explore_nectar"
+    },
+    "vocab.nest": {
+      "same_as": "q4.q4_hives"
+    },
+    "vocab.fruit": {
+      "same_as": "learn.explore.explore_fruit"
     }
   }
 }

@@ -111,8 +111,8 @@ note: Bài tám (*Cây mới từ cành, từ củ*): câu q6 gắn key (Na chư
 id: 3443abe1-7f76-4098-9151-5e0d841a30ec
 statement.en: Desert plants do not need water.
 statement.vi: Cây ở sa mạc không cần nước.
-correction.en: Desert plants need water, too. They store it carefully.
-correction.vi: Cây sa mạc cũng cần nước. Chúng trữ nước rất khéo.
+correction.en: Desert plants need water, too. Many hold it in thick stems.
+correction.vi: Cây sa mạc cũng cần nước. Nhiều cây giữ nước trong thân mập.
 > Khác `plants_grow_anywhere` (Explorer *Nơi sống của cây*): key này nói nhu cầu của cây ở nơi khô, không nói cây sống ở đâu. Không đụng ý "cây cố gắng thay đổi để thích nghi" (Scientist *Di truyền và thích nghi* bài 4 đào sâu).
 > [CẦN KIỂM] Nguồn khoa học: U.S. National Park Service, "Saguaro National Park: Saguaro cactus"; Desert Botanical Garden.
 note: Bài chín (*Cây thích nghi với nơi khó*): câu q6 gắn key (Na chưa đúng: "Cactuses live where it hardly rains. So they need no water."), `explanation_correct` đúng chữ `correction`. Nháp AI 02/12/2026.
@@ -200,6 +200,14 @@ capstone: true
 > Dòng `id:` để trống. Thứ tự chạy `ids`: file này trước, rồi bài 1 tới bài 9 đúng thứ tự (Khởi động bài sau trỏ bài trước).
 > Trong mục Ghi chú, số bài viết bằng chữ số cho dễ tra (máy không đọc mục này). Mọi chữ trẻ đọc hay nghe vẫn viết số bằng chữ.
 
+### SK-157 (10/12): phần chung do content-editor K giữ
+
+- Viết lại theo rubric K1–K16: bài 01–04 (K), bài 05–09 (L). Tự chấm ở mục `## Ý chính` từng bài.
+- Đã đổi phần chung: bảng bài (từ `extra` bài 1 `taproot` → `float`; ý chính một của bài 4 bỏ "nutrients"), bảng Tên gọi (bỏ `taproot`), bảng Khởi động bài 1 w1, mục "Còn mở" 1 và 3.
+- Bài 03: bỏ ô Học "Thức ăn để dành" (K15, K5); ghép ý chính vẫn [2,3,4].
+- Bài 02 ô Cây rất cao: ví dụ cây dừa đổi sang bạch đàn Úc (G5: thêm châu Đại Dương).
+- → L: bài 05–09 còn cần ví dụ ở châu Phi (cây bao-báp, keo) nếu muốn đủ năm châu; bài 01–04 đã có châu Á, Bắc Mỹ, Nam Mỹ, Âu, Úc.
+
 ### Tiến độ (02/12)
 
 | Bài | File | Trạng thái |
@@ -260,10 +268,10 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 
 | Bài · file | Tên EN · VI | Ý chính (rút gọn) | Key câu q6 · Na | Từ `core` · `extra` | Thẻ thưởng |
 | --- | --- | --- | --- | --- | --- |
-| 1 · `01-re-hut-nuoc.md` | Roots take up water · Rễ hút nước | Rễ giữ chặt cây trong đất · rễ hút nước từ đất nhờ lông hút nhỏ li ti · vài cây không có rễ: rêu thấm nước khắp mình | `plants_drink_through_leaves` · chưa đúng | root hair, anchor, moss · taproot | `banyan_card` |
+| 1 · `01-re-hut-nuoc.md` | Roots take up water · Rễ hút nước | Rễ giữ chặt cây trong đất · rễ hút nước từ đất nhờ lông hút nhỏ li ti · vài cây không có rễ: rêu thấm nước khắp mình | `plants_drink_through_leaves` · chưa đúng | root hair, anchor, moss · float (SK-157: bỏ taproot) | `banyan_card` |
 | 2 · `02-nuoc-di-trong-than-cay.md` | Water moves up the stem · Nước đi trong thân cây | Nước đi từ rễ, lên thân, tới lá · trong thân có những ống nhỏ dẫn nước · cả cây cao nhất cũng đưa nước lên tới ngọn | `stem_only_holds_up` · **đúng** | stem (dùng lại), tube, travel · celery | `redwood_card` |
 | 3 · `03-la-lam-thuc-an-cho-cay.md` | Leaves make food · Lá làm thức ăn cho cây | Lá xanh hứng ánh nắng · lá dùng ánh nắng, nước và không khí làm ra thức ăn (đường) · khi làm thức ăn, lá nhả ra khí ô-xi | `plants_eat_soil` · chưa đúng | sunlight, sugar, oxygen (dùng lại) · photosynthesis | `giant_water_lily_card` |
-| 4 · `04-thi-nghiem-cay-thieu-mot-thu-thi-sao.md` | Testing what plants need · Thí nghiệm: cây thiếu một thứ thì sao? | Cây cần ánh sáng, nước, không khí, hơi ấm và chất khoáng · thử nghiệm công bằng: chỉ đổi một thứ, giữ nguyên mọi thứ khác · so kết quả: thứ được đổi gây ra khác biệt | `test_two_changes` · chưa đúng | fair test, nutrient, result · fertiliser | `sunflower_card` |
+| 4 · `04-thi-nghiem-cay-thieu-mot-thu-thi-sao.md` | Testing what plants need · Thí nghiệm: cây thiếu một thứ thì sao? | Cây cần ánh sáng, nước, không khí và hơi ấm (chất khoáng có ô riêng, SK-157) · thử nghiệm công bằng: chỉ đổi một thứ, giữ nguyên mọi thứ khác · so kết quả: thứ được đổi gây ra khác biệt | `test_two_changes` · chưa đúng | fair test, nutrient, result · fertiliser | `sunflower_card` |
 | 5 · `05-hoa-va-su-thu-phan.md` | Flowers and pollination · Hoa và sự thụ phấn | Hoa giúp cây tạo ra hạt · phấn hoa phải tới phần giữa của một hoa khác · gió hay con vật mang phấn đi | `flowers_only_pretty` · chưa đúng | pollen, petal (dùng lại), pollination · nectar | `corpse_flower_card` (Titan arum · hoa xác thối, mùi để gọi ruồi) |
 | 6 · `06-ong-buom-giup-hoa.md` | Bees and butterflies help flowers · Ong, bướm giúp hoa; vì sao chúng ít dần? | Ong, bướm tới hoa uống mật, phấn dính vào mình · nhờ chúng, nhiều cây ra quả và hạt · ít hoa dại, ít chỗ làm tổ thì ong, bướm ít dần | `bees_only_make_honey` · **đúng** | nectar, pollinator, hive · wildflower | `hummingbird_card` (chim ruồi cũng thụ phấn) |
 | 7 · `07-hat-di-xa.md` | How seeds travel · Hạt đi xa: nhờ gió, nước và con vật | Hạt đi xa để có chỗ mọc · gió mang hạt nhẹ có cánh, có lông · nước mang hạt nổi; con vật mang hạt có móc, hạt trong quả | `seeds_fall_under_parent` · chưa đúng | spread, hook, float · parachute | `squirting_cucumber_card` (lượt 6 đổi từ `coconut_card`: dừa đã là ô Học) |
@@ -296,7 +304,6 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | rễ | root | rễ | Từ core Explorer, không lấy làm từ mới |
 | lông hút | root hair | lông hút; lông rễ nhỏ li ti | Từ `core` bài 1. Không "tế bào lông hút" |
 | giữ chặt | anchor | giữ chặt (như mỏ neo) | Từ `core` bài 1 |
-| rễ cọc | taproot | rễ cọc | `extra` bài 1 |
 | rêu | moss | rêu | Từ `core` bài 1. Rêu có "sợi bám" (rhizoid) chứ không có rễ thật: chữ cho bé nói "no real roots" · "không có rễ thật" |
 | hút (nước) | take up; soak up | hút | "take up" ở tên bài; "soak up" cho rêu. Không "absorb" làm từ core |
 | thân | stem | thân; thân cây | Dùng lại core Explorer ở bài 2 (ghi lý do) |
@@ -405,7 +412,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 | Bài | w1 | w2 | w3 |
 | --- | --- | --- | --- |
-| 1 | `song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho` (hôm trước), TF "Plants can live in rivers and lakes, too." · Đúng | `song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam` (ba bài), TF "Rain stays on top of the ground. It never soaks in." · Sai | `da-va-dat/the-nao-la-dat-tot` (ba mươi lăm bài, rất xa), SC "Which one lives in soil?" · giun đất |
+| 1 | `song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho` (hôm trước), TF "River, lake and pond water is not salty." · Đúng (SK-157: ôn ý chính một của bài đó; "cây sống ở sông" chỉ là ví dụ nhắc qua nên đổi, K10) | `song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam` (ba bài), TF "Rain stays on top of the ground. It never soaks in." · Sai | `da-va-dat/the-nao-la-dat-tot` (ba mươi lăm bài, rất xa), SC "Which one lives in soil?" · giun đất |
 | 2 | bài 1 (hôm trước), TF "Leaves take up water from the soil." · Sai | `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau` (tám bài, khoảng một tuần), TF "River water always flows downhill." · Đúng | `da-va-dat/dat-gom-nhung-gi` (ba mươi tám bài, rất xa), TF "Soil has tiny bits of rock, air and water." · Đúng |
 | 3 | bài 2 (hôm trước), TF "Tiny tubes in the stem carry water up." · Đúng | `dai-duong/sinh-vat-phu-du` (mười bảy bài), TF "Some plankton use sunlight to make food, like plants." · Đúng | `nuoc-doi-dang/khong-khi-o-quanh-ta` (mười lăm bài), TF "Air is invisible, so it is not really there." · Sai |
 
@@ -424,8 +431,8 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 | Bài | Câu `true_false` | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "Plants can live in rivers and lakes, too." | Đúng |
-| 1 | w2 "Rain stays on top of the ground. It never soaks in." | Sai |
+| 1 | w1 "River, lake and pond water is not salty." | Đúng |
+| 1 | w2 "Rain stays on top of the ground. It does not soak in." | Sai |
 | 1 | q5 "This plant grows in dry, cracked soil. Its roots find lots of water." | Sai |
 | 1 | q6 `plants_drink_through_leaves` "Rain falls on the leaves. So plants drink through their leaves." | Sai |
 | 2 | w1 "Leaves take up water from the soil." | Sai |
@@ -493,9 +500,9 @@ Key `plant_life`, tên "Plant life" · "Đời sống của cây" (theo Quyết 
 
 ### Còn mở
 
-1. *(phiên chính, dev)* Chạy `validate` cho cả chín bài sau lượt 6; bài 4–9 chưa qua máy lần nào.
+1. *(đã xong, SK-095 và SK-157)* `validate` chín bài đã chạy ở "dev số trước" SK-157.
 2. *(đã xong lượt 6)* Bài 9 capstone dùng `arrange_board/axis` bậc 4 (ráp hình lớn năm thẻ), không còn giỏ.
-3. *(PM, chuyên môn)* Từ `extra` "photosynthesis" ở bài 3: giữ hay bỏ (Oak Y3 có nhắc từ này; #8 đã hứa "quang hợp ở #11 bài 3"). Biên tập giữ ở mức từ đọc thêm.
+3. *(đã quyết, content-editor K, SK-157 10/12)* "photosynthesis" `extra` bài 3: **giữ**, theo quyết định pm (K14 máy bài 3 = 1 ≤ 3; #8 *Đại dương* đã hẹn "quang hợp ở #11 bài 3"). Chỉ ở từ vựng `extra` bài 3; không ở Học, Chơi, Quiz. Chủ đề không còn câu hỏi mở về từ này.
 4. *(chuyên môn, Duy)* `[CẦN KIỂM]` của cả chủ đề; nguồn `fact` chưa mở bằng máy (tester mở).
 5. *(designer)* Ảnh khó tìm hợp giấy phép: lông hút rễ thật (bài 1), cần tây ngả đỏ (bài 2), rong có bọt khí (bài 3), lúa trổ bông thấy bao phấn (bài 5), giỏ phấn ong mật và tổ ong hoang (bài 6), trụ mầm đước đang trôi và cỏ may bám vải (bài 7), rễ xương rồng lộ trên cát (bài 9, nếu không có thì cả câu q3 đổi sang giấy cắt), rễ thở mắm, bần (không nhầm rễ chống đước). Phương án thay ghi trong brief.
 6. *(chuyên môn)* Bài 9 ý hai nói "mangroves" chung; rễ thở dạng cọc là của mắm, bần, còn đước có rễ chống (ví dụ ba của ô đã nói). Xác nhận cách nói này đủ đúng ở mức biết.

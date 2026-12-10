@@ -27,11 +27,12 @@ vi: Em kể được hoa giúp cây tạo ra hạt thế nào.
 ## Ý chính
 1.en: A flower is the part that makes seeds.
 1.vi: Hoa là bộ phận làm ra hạt.
-2.en: To make seeds, pollen must reach a flower's middle.
-2.vi: Để tạo ra hạt, phấn hoa phải tới được phần giữa của hoa.
+2.en: Pollen must reach the middle of a flower.
+2.vi: Phấn hoa phải tới được phần giữa của một bông hoa.
 3.en: Animals or the wind carry pollen from flower to flower.
 3.vi: Con vật hay gió mang phấn từ hoa này sang hoa khác.
-> Ba ý đi từ thấy được (quả non mọc ở chỗ hoa vừa tàn) tới nhỏ li ti (phấn hoa) rồi tới cách phấn đi (con vật, gió). Tám, chín và mười từ.
+> Ba ý đi từ thấy được (quả non mọc ở chỗ hoa vừa tàn) tới nhỏ li ti (phấn hoa) rồi tới cách phấn đi (con vật, gió). Tám, tám và mười từ.
+> K1–K16 (SK-157, 10/12, content-editor L): K1 đạt (ô đầu nhắc quả táo, bé đã thấy); K3 đạt (tả ý rồi mới đặt tên "pollen"); K5 đạt (ô cuối, "Carrying pollen", trả lời câu trục); K8 đạt; K9 đạt (ba ý một câu, ≤ 10 từ); K10, K13 soát rồi; K14 tự đếm 3 (pollen, pollination, nectar; petal đã học ở Explorer); K15 ≤ 3 ví dụ mỗi ô; K16 không số. Ghép ý chính (tính tay): ý một ghép ô Seeds from flowers (chung flower, part, make, seed; ô Pollen chỉ chung flower, hơn ≥ 2); ý hai ghép ô Pollen (pollen, reach, middle, flower; ô Carrying pollen chỉ chung pollen, flower, hơn 2); ý ba ghép ô Carrying pollen (hơn ô Wind ≥ 2). Đổi chữ ý hai và câu chính ô Pollen để gap không còn 1 Ô Gió nay đứng trước ô Mang phấn → ios-dev: dòng `cay-song-the-nao/hoa-va-su-thu-phan` là [1, 2, 4] (thêm mới; dev A5 đã báo thiếu dòng này).
 > [CẦN KIỂM] Thụ phấn: phấn từ nhị tới đầu nhuỵ; sau thụ tinh, bầu nhuỵ thành quả, noãn thành hạt. Nhiều cây cần phấn của hoa khác (thụ phấn chéo), một số tự thụ phấn. Nguồn: Royal Botanic Gardens Kew, "Pollination"; U.S. Forest Service, "What is pollination?". Chữ cho bé nói "a flower's middle", "from flower to flower".
 
 ## Khởi động
@@ -113,7 +114,9 @@ image.alt.vi: Những chiếc lá xanh to dưới nắng
 
 ## Học
 
-> Bốn ô ứng với ba ý chính; ý ba có hai ô (con vật mang phấn, gió mang phấn) để chuẩn bị Chơi.
+> Câu hỏi trục: Who carries pollen from flower to flower? · Ai mang phấn từ bông hoa này sang bông hoa khác?
+
+> Bốn ô ứng với ba ý chính; ý ba có hai ô (gió mang phấn, rồi con vật mang phấn) để chuẩn bị Chơi. Ô cuối "Carrying pollen" trả lời câu trục.
 > - Hạt từ hoa (ý chính một): cành táo, cánh hoa vừa rụng, quả non nhú ra.
 > - Phấn hoa (ý chính hai): cận cảnh phấn vàng giữa hoa.
 > - Mang phấn (ý chính ba): ong lấm tấm phấn trên hoa.
@@ -152,8 +155,8 @@ examples.3.vi: hạt lớn lên bên trong quả
 label.en: Pollen
 label.vi: Phấn hoa
 color: gi_dong
-sentence.en: To make seeds, pollen must reach a flower's middle.
-sentence.vi: Để tạo ra hạt, phấn hoa phải tới được phần giữa của hoa.
+sentence.en: Pollen must reach the middle of a flower.
+sentence.vi: Phấn hoa phải tới được phần giữa của một bông hoa.
 fact.en: Pollen grains are so tiny they look like dust.
 fact.vi: Hạt phấn hoa nhỏ tới mức trông như bụi.
 > [CẦN KIỂM] Hạt phấn thường cỡ vài phần trăm mi-li-mét, mắt thường thấy như bột mịn. Nguồn (chưa mở): Encyclopaedia Britannica, "Pollen", https://www.britannica.com/science/pollen; U.S. Forest Service, "Pollen", https://www.fs.usda.gov/wildflowers/pollinators/. Không có số.
@@ -162,29 +165,10 @@ image.alt.en: Yellow pollen dusting the middle of a flower
 image.alt.vi: Phấn vàng phủ phần giữa của bông hoa
 examples.1.en: pollen is a fine yellow powder
 examples.1.vi: phấn hoa là thứ bột vàng mịn
-examples.2.en: it grows near the middle of the flower
-examples.2.vi: phấn mọc gần phần giữa của hoa
+examples.2.en: it is made on thin stalks inside the flower
+examples.2.vi: phấn được tạo ra trên những cọng mảnh trong hoa
 examples.3.en: often it must reach another flower
 examples.3.vi: thường phấn phải tới được một bông hoa khác
-
-#### group explore_animals
-label.en: Carrying pollen
-label.vi: Mang phấn
-color: do_son
-sentence.en: Animals or the wind carry pollen from flower to flower.
-sentence.vi: Con vật hay gió mang phấn từ hoa này sang hoa khác.
-fact.en: Some flowers have lines that guide insects to the middle.
-fact.vi: Có loài hoa có những đường vân dẫn côn trùng vào giữa hoa.
-> [CẦN KIỂM] Nhiều hoa có "vệt dẫn mật" (nectar guides), có vệt chỉ thấy dưới tia cực tím mà ong nhìn được. Nguồn (chưa mở): U.S. Forest Service, "Pollinator syndromes", https://www.fs.usda.gov/wildflowers/pollinators/syndromes.shtml; Encyclopaedia Britannica, "Nectar guide". Câu mười từ, không nói tia cực tím.
-image.brief: [ảnh] Một con ong nghệ (bumblebee) lấm tấm phấn vàng đang đậu giữa một bông hoa vàng, chụp cận (designer 02/12: ảnh chọn là hoa vàng, không phải hoa tím); không tay, không tổ ong nuôi có chữ, không chữ. Giỏ `tray_animals` dùng lại; hình câu q2 dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): bumblebee covered pollen purple flower
-image.alt.en: A bee dusted with yellow pollen on a flower
-image.alt.vi: Con ong lấm tấm phấn vàng đậu trên hoa
-examples.1.en: bees, butterflies and birds visit flowers
-examples.1.vi: ong, bướm và chim tới thăm hoa
-examples.2.en: pollen sticks to them and rides along
-examples.2.vi: phấn dính vào mình chúng và đi theo
-examples.3.en: bright petals help animals find flowers
-examples.3.vi: cánh hoa rực rỡ giúp con vật tìm ra hoa
 
 #### group explore_wind
 label.en: Wind
@@ -205,6 +189,26 @@ examples.2.vi: chúng làm ra rất nhiều phấn nhẹ
 examples.3.en: their flowers need no bright petals
 examples.3.vi: hoa của chúng không cần cánh rực rỡ
 > [CẦN KIỂM] Lúa là cây họ cỏ, hoa nhờ gió nhưng phần lớn tự thụ phấn trong hoa. Nguồn: International Rice Research Institute, "Rice flower and pollination". Chữ cho bé chỉ nói lúa "dùng gió", không nói "chỉ nhờ gió".
+> Đổi thứ tự (SK-157): ô Gió lên trước ô Mang phấn để ô cuối trả lời câu trục (K5). Ví dụ một có ngô (châu Mỹ), lúa (châu Á), cỏ (khắp nơi): G5 đạt.
+
+#### group explore_animals
+label.en: Carrying pollen
+label.vi: Mang phấn
+color: do_son
+sentence.en: Animals or the wind carry pollen from flower to flower.
+sentence.vi: Con vật hay gió mang phấn từ hoa này sang hoa khác.
+fact.en: Some flowers have lines that guide insects to the middle.
+fact.vi: Có loài hoa có những đường vân dẫn côn trùng vào giữa hoa.
+> [CẦN KIỂM] Nhiều hoa có "vệt dẫn mật" (nectar guides), có vệt chỉ thấy dưới tia cực tím mà ong nhìn được. Nguồn (chưa mở): U.S. Forest Service, "Pollinator syndromes", https://www.fs.usda.gov/wildflowers/pollinators/syndromes.shtml; Encyclopaedia Britannica, "Nectar guide". Câu mười từ, không nói tia cực tím.
+image.brief: [ảnh] Một con ong nghệ (bumblebee) lấm tấm phấn vàng đang đậu giữa một bông hoa vàng, chụp cận (designer 02/12: ảnh chọn là hoa vàng, không phải hoa tím); không tay, không tổ ong nuôi có chữ, không chữ. Giỏ `tray_animals` dùng lại; hình câu q2 dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): bumblebee covered pollen purple flower
+image.alt.en: A bee dusted with yellow pollen on a flower
+image.alt.vi: Con ong lấm tấm phấn vàng đậu trên hoa
+examples.1.en: bees, butterflies and birds visit flowers
+examples.1.vi: ong, bướm và chim tới thăm hoa
+examples.2.en: pollen sticks to them and rides along
+examples.2.vi: phấn dính vào mình chúng và đi theo
+examples.3.en: bright petals help animals find flowers
+examples.3.vi: cánh hoa rực rỡ giúp con vật tìm ra hoa
 
 ### new_words
 id: 9c82bbab-7e83-4afb-902b-337e7a54b891
@@ -246,7 +250,7 @@ label.vi: Gió mang phấn
 color: cham
 image.brief: [ảnh] Bông cỏ lá ngón đang trổ, bao phấn treo lủng lẳng ngoài bông, nền trời xanh, crop 1:1 bỏ phần ngón tay cầm; không chữ. Không dùng lại hình vẽ `explore_wind` (luật một câu một kiểu hình). Từ khoá tìm ảnh (EN): grass flower head anthers dangling
 image.alt.en: A grass flower head with dangling pollen sacs
-image.alt.vi: Bông cỏ trổ, bao phấn treo lủng lẳng
+image.alt.vi: Bông cỏ trổ, túi phấn nhỏ treo lủng lẳng
 
 #### item tray_sunflower
 label.en: Sunflower
@@ -614,7 +618,7 @@ example.vi: Bướm hút mật hoa ngọt từ những bông hoa.
 image.brief: Dùng lại hình `q3_butterfly`. Từ khoá tìm ảnh (EN): butterfly on flowers wings open close up
 image.alt.en: A butterfly with open wings on some flowers
 image.alt.vi: Con bướm xoè cánh đậu trên chùm hoa
-> Từ đọc thêm; bài 6 nâng lên `core`.
+> Từ đọc thêm, **khối dạy duy nhất** của `nectar` trong chủ đề (SK-157). Bài 6 bỏ khối `nectar` riêng, dùng chữ thường "nectar" trong câu (không in đậm, không khối từ vựng).
 
 ## Thưởng
 

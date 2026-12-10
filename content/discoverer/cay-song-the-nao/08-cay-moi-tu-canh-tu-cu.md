@@ -17,7 +17,7 @@ vi: Cây mới từ cành, từ củ
 > Khớp từng chữ danh mục (`content/syllabus.json`, key `what-plants-do-and-what-they-need`, bài 8).
 
 ## Mục tiêu
-en: I can tell how new plants grow from stems and tubers.
+en: I can tell how stems and tubers grow plants.
 vi: Em kể được cây mới mọc lên từ cành và từ củ thế nào.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-095 lượt 6, ngày 02/12/2026. Mọi dòng `id:` để trống.
 > Bài mở rộng, không có lesson Oak (bảng map `_topic.md`). Mức biết: có cây mọc từ đoạn thân, củ, ngó; cây mới giống cây mẹ. Không dạy chữ "vô tính", "nhân giống", "clone" (mức hiểu, để Scientist *Vòng đời và sinh sản*).
@@ -29,9 +29,10 @@ vi: Em kể được cây mới mọc lên từ cành và từ củ thế nào.
 1.vi: Có cây mọc lại được từ một đoạn thân.
 2.en: A potato has eyes. Each eye can grow a new plant.
 2.vi: Củ khoai tây có mắt. Mỗi mắt có thể mọc thành một cây mới.
-3.en: These new plants are just like the parent plant.
-3.vi: Những cây mới này giống hệt cây mẹ.
+3.en: The baby plant is a copy of its parent.
+3.vi: Cây con là bản sao của cây mẹ.
 > Ba ý đi từ thấy được (đoạn cành ra rễ) tới củ có mắt rồi tới ý chung (cây mới giống cây mẹ). Chín; năm và bảy; chín từ.
+> K1–K16 (SK-157, 10/12, content-editor L): K1 đạt (ô đầu nhắc hạt, bé đã học); K3 đạt (tả "mọc từ đoạn thân" rồi mới gọi "cutting"); K5 đạt (ô cuối trả lời câu trục); K8 đạt; K9 đạt; K10, K13 soát rồi; K14 tự đếm 2 (tuber, leafy plant theo máy; `cutting`, `eye` là từ thường trong ngữ cảnh, `runner` SK-144 đã nhận); K15 ≤ 3 ví dụ mỗi ô; K16 một số mỗi ô, bỏ số trong `fact` ô Mắt khoai tây. Ghép ý chính (tính tay): ý ba đổi chữ để hết gap 1 (trước đây chung "new", "plants" với ô From a seed và ô Potato eyes): nay ý ba ghép ô Just like the parent với chung baby, plant, copy, parent; các ô khác chỉ chung "plant" (1), gap ≥ 3.
 > [CẦN KIỂM] Cành giâm ra rễ (húng quế, rau muống, liễu); mắt khoai tây là chồi ngủ, mỗi mắt mọc được một mầm; cây mọc từ cành, củ, ngó mang gen y như cây mẹ. Nguồn: Royal Horticultural Society, "Propagation: cuttings"; University of Minnesota Extension, "Growing potatoes in the home garden".
 
 ## Khởi động
@@ -71,7 +72,7 @@ recall_from.kind: lesson
 recall_from.lesson: cay-song-the-nao/la-lam-thuc-an-cho-cay
 prompt.en: Where can a plant store extra food?
 prompt.vi: Cây có thể để dành thức ăn dư ở đâu?
-image.brief: Dùng lại hình `explore_store` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
+image.brief: Dùng lại hình `tray_makes` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
 image.alt.en: Ripe mangoes hanging among green leaves
 image.alt.vi: Những quả xoài chín treo giữa lá xanh
 hint.en: Think of a carrot under the ground.
@@ -86,7 +87,7 @@ explanation_wrong.vi: Đáp án là trong rễ, như củ cà rốt.
 correct: true
 label.en: in its roots
 label.vi: trong rễ
-image.brief: Dùng lại hình của từ `taproot` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): fresh carrots with leaves on table
+image.brief: [ảnh] Mấy củ cà rốt còn lá đặt trên bàn gỗ, crop 4:3 (SK-157 designer 10/12: ảnh riêng của bài này, bài 1 đã bỏ từ `taproot`; CC BY 2.0, cogdogblog). Từ khoá tìm ảnh (EN): fresh carrots with leaves on table
 image.alt.en: Fresh carrots with green tops on a table
 image.alt.vi: Mấy củ cà rốt còn lá đặt trên bàn
 
@@ -111,7 +112,9 @@ image.alt.en: Dark, wet soil after rain
 image.alt.vi: Đất sẫm màu, ẩm ướt sau mưa
 ## Học
 
-> Bốn ô. Ô đầu nhắc lại cách quen (hạt), ba ô sau ứng với ba ý chính.
+> Câu hỏi trục: Do new plants from stems and tubers match their parent? · Cây mới mọc từ cành, từ củ có giống cây mẹ không?
+
+> Bốn ô. Ô đầu nhắc lại cách quen (hạt), ba ô sau ứng với ba ý chính. Ô cuối "Just like the parent" trả lời câu trục.
 > - Hạt (nhắc lại, Explorer *Lớn lên*): hạt đậu nảy mầm.
 > - Cành giâm (ý chính một): cành húng quế ra rễ trong cốc nước trơn.
 > - Mắt củ (ý chính hai): củ khoai tây mọc mầm ở mắt.
@@ -173,9 +176,9 @@ label.vi: Mắt khoai tây
 color: nau_dat
 sentence.en: A potato has eyes. Each eye can grow a new plant.
 sentence.vi: Củ khoai tây có mắt. Mỗi mắt có thể mọc thành một cây mới.
-fact.en: One potato plant can grow ten or more new potatoes.
-fact.vi: Một cây khoai tây có thể ra mười củ mới hay hơn nữa.
-> [CẦN KIỂM] Một khóm khoai tây thường cho khoảng năm tới hai mươi củ tuỳ giống, đất. Nguồn (chưa mở): University of Minnesota Extension, "Growing potatoes in the home garden", https://extension.umn.edu/; International Potato Center (CIP), "Potato facts", https://cipotato.org/. **Nguồn đỡ một phần:** số thay đổi; chữ cho bé "ten or more". Câu mười từ, một con số.
+fact.en: A potato plant can grow many new potatoes.
+fact.vi: Một cây khoai tây có thể ra nhiều củ khoai mới.
+> [CẦN KIỂM] Một khóm khoai tây thường cho khoảng năm tới hai mươi củ tuỳ giống, đất. Nguồn (chưa mở): University of Minnesota Extension, "Growing potatoes in the home garden", https://extension.umn.edu/; International Potato Center (CIP), "Potato facts", https://cipotato.org/. SK-157: bỏ số ("ten or more") để hết cảnh báo `fact_numbers`; chữ "many" đứng đúng với khoảng năm tới hai mươi. Câu tám từ.
 image.brief: [ảnh] Một củ khoai tây đã mọc mầm: từ mấy chỗ lõm (mắt) trên vỏ nhú ra những mầm ngắn xanh tím, chụp cận trên nền gỗ hay nền đất trơn; không tay, không túi có chữ, không chữ. Thẻ Chơi `arrange_shoot` và lựa chọn `q1_eyes` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): sprouting potato tuber close up shoots from eyes
 image.alt.en: A potato with short shoots growing from its eyes
 image.alt.vi: Củ khoai tây có mầm ngắn mọc ra từ mắt
@@ -191,8 +194,8 @@ examples.3.vi: củ khoai lang cũng nảy mầm mới
 label.en: Just like the parent
 label.vi: Giống cây mẹ
 color: do_son
-sentence.en: These new plants are just like the parent plant.
-sentence.vi: Những cây mới này giống hệt cây mẹ.
+sentence.en: The baby plant is a copy of its parent.
+sentence.vi: Cây con là bản sao của cây mẹ.
 fact.en: Strawberry runners grow roots wherever they touch soil.
 fact.vi: Ngó dâu tây chạm đất ở đâu là ra rễ ở đó.
 > [CẦN KIỂM] Cây dâu tây thả ngó (thân bò), đầu ngó chạm đất ra rễ thành cây con. Nguồn (chưa mở): Royal Horticultural Society, "Strawberries: propagating from runners", https://www.rhs.org.uk/; University of Minnesota Extension, "Growing strawberries", https://extension.umn.edu/. Câu tám từ.
@@ -471,7 +474,7 @@ dok: 2
 prompt.en: Put the cutting's story in order.
 prompt.vi: Em xếp câu chuyện của cành giâm theo thứ tự.
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), khung 4:3: một bậu cửa sổ có nắng, trên đó một cốc thuỷ tinh trơn đựng nước và một chậu đất trơn cạnh nhau, chưa có cây. Không mũi tên, không chữ, không số, không người, không dao, kéo. Cùng bộ mảnh với bốn thẻ.
-image.alt.en: A glass of water and a pot on a sunny sill
+image.alt.en: A glass of water and a pot on a sill
 image.alt.vi: Cốc nước và chậu đất trên bậu cửa có nắng
 answer: q5_glass, q5_roots, q5_soil, q5_plant
 hint.en: Roots must grow before it goes in soil.

@@ -296,7 +296,7 @@ label.vi: Đồi cát
 group: tray_broken
 feedback.en: Sand is made of tiny grains. Is it smooth?
 feedback.vi: Cát gồm những hạt nhỏ. Nó có nhẵn không?
-image.brief: Dùng lại hình `q5_sand` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Thẻ vuông 1:1. Lựa chọn `q3_sand` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): dry sand trickling down dune
+image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Thẻ vuông 1:1. Lựa chọn `q3_sand` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): dry sand trickling down dune
 image.alt.en: Dry sand trickling down a dune
 image.alt.vi: Cát khô chảy xuống sườn đồi cát
 > `feedback` mọi thẻ tối đa mười từ, không gọi tên giỏ.
@@ -442,7 +442,7 @@ feedback.en: Sand is rough grains. It shows no picture.
 feedback.vi: Cát là những hạt sần. Cát không cho hình phản chiếu.
 label.en: a sand dune
 label.vi: đồi cát
-image.brief: Dùng lại hình `q5_sand` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): dry sand trickling down dune
+image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand trickling down dune
 image.alt.en: Dry sand trickling down a dune
 image.alt.vi: Cát khô chảy xuống sườn đồi cát
 

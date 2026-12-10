@@ -86,7 +86,7 @@ explanation_wrong.vi: Đáp án là thức ăn. Lá làm ra đường cho cây.
 correct: true
 label.en: food
 label.vi: thức ăn
-image.brief: Dùng lại hình `explore_store` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
+image.brief: Dùng lại hình `tray_makes` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
 image.alt.en: Ripe mangoes hanging among green leaves
 image.alt.vi: Những quả xoài chín treo giữa lá xanh
 

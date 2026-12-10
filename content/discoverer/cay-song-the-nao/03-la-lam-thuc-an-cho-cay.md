@@ -34,6 +34,7 @@ vi: Em kể được lá làm thức ăn cho cây thế nào.
 3.vi: Khi làm thức ăn, lá nhả ra khí ô-xi.
 > Ba ý đi từ thấy được (lá hứng nắng) tới không thấy (lá làm đường) rồi tới hệ quả (ô-xi, bằng chứng là bọt khí của rong). Bảy; chín và bốn; tám từ.
 > [CẦN KIỂM] Quang hợp: lá dùng ánh sáng, nước và khí các-bô-níc trong không khí làm ra đường, nhả khí ô-xi. Nguồn: Encyclopaedia Britannica, "Photosynthesis"; NASA Earth Observatory, "Photosynthesis". Chữ cho bé nói "air" vì khí các-bô-níc là một phần của không khí; "food is sugar" là cách nói giản lược (đường đơn rồi thành tinh bột).
+> K1–K16 (SK-157, 10/12): bậc viết lại chữ, có sửa Học và một lựa chọn Quiz (trước trượt: K4 nặng ("the leaf joins them into sugar" không so sánh), K6 ví dụ 10 từ, K11 q5 "sand", K12 hint q3 và q5, K13 q1, q3, K15 ô Ô-xi mở ý khác và ô "Thức ăn để dành" ngoài ba ý chính) → sau 0/16. K14 = 1 (photosynthesis, chỉ ở từ vựng `extra`; `sunlight`, `sugar`, `oxygen`, `air` là từ thường hay đã học). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ (dài nhất 9); ví dụ ≤ 8 từ; ≤ 3 ví dụ mỗi ô.
 
 ## Khởi động
 
@@ -100,8 +101,8 @@ prompt.vi: Mình không nhìn thấy không khí. Hình nào cho thấy không k
 image.brief: Dùng lại hình `explore_sky` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): clear blue sky flat grassy field
 image.alt.en: A clear sky over a flat, grassy field
 image.alt.vi: Bầu trời trong trên cánh đồng cỏ phẳng
-hint.en: Think what moving air can push or lift.
-hint.vi: Em nghĩ xem không khí chuyển động đẩy hay nâng được gì nhé.
+hint.en: Think what moving air can push.
+hint.vi: Em nghĩ xem không khí chuyển động đẩy được gì nhé.
 explanation_correct.en: Yes! Wind is moving air. It lifts the kites.
 explanation_correct.vi: Đúng rồi! Gió là không khí chuyển động. Gió nâng những cánh diều.
 explanation_wrong.en: The answer is the kites. Moving air lifts them.
@@ -138,7 +139,10 @@ image.alt.vi: Mặt hồ phẳng lặng như gương
 
 ## Học
 
-> Năm ô: ô đầu nhắc bài 2, ba ô ứng với ba ý chính, thêm ô "Thức ăn để dành" (đường cây làm ra đi đâu; nối Explorer *Rau quả ta ăn là phần nào của cây* ở mức một câu).
+> Câu hỏi trục: What goes into a leaf, and what comes out? · Cái gì đi vào lá, và cái gì đi ra?
+
+> SK-157 (K15, K5): bỏ ô "Thức ăn để dành" (`explore_store`, ý ngoài ba ý chính, và làm ô cuối không còn trả lời câu trục). Còn bốn ô; ô cuối Khí ô-xi trả lời trục (lá làm ra đường, nhả ô-xi). Ảnh xoài chín giữ làm ảnh giỏ `tray_makes` (một chỗ). Ghép ý chính vẫn [2,3,4] (ô 1 nước tới lá, ô 2 hứng nắng, ô 3 làm thức ăn, ô 4 ô-xi) → ios-dev: dòng `QuizWaveOneTests` không đổi. Bản gốc của ô, giữ để tra:
+> Năm ô (bản SK-095): ô đầu nhắc lại, ba ô ứng với ba ý chính, thêm ô "Thức ăn để dành" (đường cây làm ra đi đâu; nối Explorer *Rau quả ta ăn là phần nào của cây* ở mức một câu).
 > - Nước tới lá (nhắc bài 2): gân lá.
 > - Hứng nắng (ý chính một): tán lá đón nắng; lá chuối, lá sen.
 > - Làm thức ăn (ý chính hai): giấy cắt, lá với nắng, nước, không khí.
@@ -190,8 +194,8 @@ examples.1.en: most leaves are wide and flat
 examples.1.vi: phần lớn lá rộng và dẹt
 examples.2.en: banana and lotus leaves are huge
 examples.2.vi: lá chuối, lá sen rất to
-examples.3.en: leaves spread out so they do not shade each other
-examples.3.vi: lá xoè ra để không che nắng cho nhau
+examples.3.en: leaves spread out to share the light
+examples.3.vi: lá xoè ra để chia nhau ánh sáng
 
 #### group explore_food
 label.en: Making food
@@ -205,15 +209,14 @@ fact.vi: Lá chỉ làm được thức ăn khi có ánh sáng.
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), khung dọc: một chiếc lá to xanh lá nhìn nghiêng trên cuống; vài dải giấy mảnh vàng hoe chiếu xiên xuống lá (ánh nắng, không đầu mũi tên); vài chấm nước gỉ đồng ở cuống lá; vài hạt tròn trong suốt nhỏ quanh lá (không khí); trong lá vài hạt trắng nhỏ như hạt đường. Không mũi tên, không chữ, không số. Từ `photosynthesis` dùng lại (bản 4:3).
 image.alt.en: A leaf with sunlight, water and air coming in
 image.alt.vi: Chiếc lá cùng ánh nắng, nước và không khí đi vào
-examples.1.en: sunlight gives the leaf energy
-examples.1.vi: ánh nắng cho lá năng lượng
-examples.2.en: water comes up the stem
-examples.2.vi: nước đi lên theo thân
-examples.3.en: air comes in through the leaf
-examples.3.vi: không khí đi vào qua lá
-examples.4.en: the leaf joins them into sugar
-examples.4.vi: lá ghép chúng lại thành đường
-> Không nói "lỗ khí", "khí khổng" (mục Chữ cấm); ví dụ ba chỉ nói không khí vào qua lá.
+examples.1.en: a leaf works like a small kitchen
+examples.1.vi: lá làm việc như một gian bếp nhỏ
+examples.2.en: sunlight gives the energy, like a stove
+examples.2.vi: ánh nắng cho năng lượng, như bếp lửa
+examples.3.en: water and air are mixed into sugar
+examples.3.vi: nước và không khí được trộn thành đường
+> [CẦN KIỂM] So sánh mới (SK-157, K4): lá như gian bếp; ánh nắng như bếp lửa vì cả hai cho năng lượng; nước và không khí như nguyên liệu. Chỗ khác thật: lá không "nấu" bằng lửa, ánh nắng không làm nóng lá để chín; "trộn" là cách nói giản lược của việc ghép các chất (bé không cần biết cách). Không nói "bếp" ở chỗ nào khác, không rủ bé vào bếp, nếm hay ăn (G3). Nguồn (chưa mở): Encyclopaedia Britannica, "Photosynthesis"; Science Learning Hub, "Photosynthesis".
+> Không nói "lỗ khí", "khí khổng" (mục Chữ cấm). Bỏ ví dụ "water comes up the stem" (đã ở ô đầu) và "the leaf joins them into sugar" (K4 trượt nặng ở bản rà mẫu B4); còn ba ví dụ (K15).
 
 #### group explore_oxygen
 label.en: Oxygen
@@ -221,39 +224,19 @@ label.vi: Khí ô-xi
 color: cham
 sentence.en: As they make food, leaves give out oxygen.
 sentence.vi: Khi làm thức ăn, lá nhả ra khí ô-xi.
-fact.en: Plants and plankton make the oxygen we breathe.
-fact.vi: Cây và phù du làm ra khí ô-xi mình hít thở.
+fact.en: Pondweed gives out bubbles faster in bright light.
+fact.vi: Dưới ánh sáng mạnh, rong nhả bọt khí nhanh hơn.
 > [CẦN KIỂM] Gần như toàn bộ ô-xi trong không khí do sinh vật quang hợp (cây trên cạn, tảo và phù du ở biển) tạo ra. Nguồn (chưa mở): NOAA Ocean Service, "How much oxygen comes from the ocean?", https://oceanservice.noaa.gov/facts/ocean-oxygen.html; NASA Earth Observatory. Không có số; không nói ai làm "phần lớn".
 image.brief: [hình vẽ] Giấy cắt style E (SK-095): cành rong đuôi chó dưới nước, nắng chiếu, trên lá có nhiều bọt khí nhỏ bám và vài bọt đang nổi lên; không tay, không ống sục khí, không chữ, không mũi tên. (Designer 02/12: Commons chỉ có ảnh bọt từ máy sục khí, không hợp luật ảnh 10, nên vẽ thay.) Chỉ dùng ở ô Học này (một chỗ): từ lượt 6 sau designer, thẻ Chơi `tray_oxygen` và thẻ từ `q5_oxygen` là ảnh chụp riêng, bài 9 `arrange_pondweed` cũng là ảnh chụp riêng (luật một câu một kiểu hình).
 image.alt.en: Water plant with tiny bubbles under water
 image.alt.vi: Rong dưới nước có những bọt khí nhỏ
 examples.1.en: under water, you can see it as bubbles
 examples.1.vi: dưới nước, em thấy ô-xi thành bọt khí
-examples.2.en: we need oxygen with every breath
-examples.2.vi: mỗi hơi thở, mình đều cần ô-xi
-examples.3.en: forests and seas give it to the air
-examples.3.vi: rừng và biển đưa ô-xi vào không khí
-> Ví dụ hai nối *Vì sao ta phải thở?* (ý chính ba), một câu.
-
-#### group explore_store
-label.en: Stored food
-label.vi: Thức ăn để dành
-color: nau_dat
-sentence.en: Plants store extra sugar in fruit, roots and seeds.
-sentence.vi: Cây để dành đường dư trong quả, rễ và hạt.
-fact.en: Sugarcane keeps lots of sugar inside its tall stems.
-fact.vi: Cây mía cất rất nhiều đường trong thân cao của nó.
-> [CẦN KIỂM] Mía tích đường sucrose trong thân. Nguồn (chưa mở): Encyclopaedia Britannica, "Sugarcane", https://www.britannica.com/plant/sugarcane; Food and Agriculture Organization, "Sugarcane". **Nguồn đỡ một phần:** câu chính nói quả, rễ, hạt; `fact` thêm thân (mía) là điều bất ngờ, không mâu thuẫn. Không rủ bé nếm, ăn (mục An toàn).
-image.brief: [ảnh] Chùm xoài chín còn treo trên cây giữa lá xanh, chụp ngang tầm; không người, không giỏ, không chữ. (Designer 02/12: ảnh chọn là xoài chín vỏ đỏ tím, không phải xoài vàng; alt không nói màu.) Khung dọc. Giỏ `tray_makes` dùng lại. Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
-image.alt.en: Ripe mangoes hanging among green leaves
-image.alt.vi: Những quả xoài chín treo giữa lá xanh
-examples.1.en: sweet mangoes and apples store sugar
-examples.1.vi: xoài, táo ngọt là nhờ đường để dành
-examples.2.en: potatoes and carrots store food underground
-examples.2.vi: khoai tây, cà rốt cất thức ăn dưới đất
-examples.3.en: seeds store food for the new plant
-examples.3.vi: hạt cất thức ăn cho cây con
-> Ví dụ hai, ba nối Explorer *Rau quả ta ăn là phần nào của cây* và *Cây mọc lên từ hạt* (mức một câu). Khoai tây là thân củ, không gọi là rễ: câu chính nói "roots" cho cà rốt; ví dụ hai nói "underground", không xếp khoai tây vào rễ (SK-051 dòng 100).
+examples.2.en: on land, the oxygen drifts into the air
+examples.2.vi: trên cạn, khí ô-xi bay vào không khí
+examples.3.en: we breathe in the oxygen leaves give out
+examples.3.vi: mình hít khí ô-xi mà lá nhả ra
+> K15 (SK-157): ô một ý (lá nhả ô-xi); ví dụ ba là nối *Vì sao ta phải thở?*. `fact` mới (bám ảnh bọt khí): [CẦN KIỂM] rong nhả bọt nhanh hơn khi sáng hơn (thí nghiệm lớp học quen thuộc, trong giới hạn ánh sáng vừa phải). Nguồn (chưa mở): Nuffield Foundation / Royal Society of Biology, *Practical Biology*, "Photosynthesis in pondweed"; Britannica, "Photosynthesis". Ý "cây và phù du làm ra ô-xi" bỏ khỏi `fact` (đã ở bài *Sinh vật phù du*, câu w2).
 
 ### new_words
 id: 5d5bc7df-17c5-403b-8a50-d78bdf0daf32
@@ -293,7 +276,7 @@ image.alt.vi: Lá xanh sáng lên dưới nắng
 label.en: Leaf makes
 label.vi: Lá làm ra
 color: do_son
-image.brief: Dùng lại hình `explore_store`. Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
+image.brief: [ảnh] Chùm xoài chín còn treo trên cây giữa lá xanh, chụp ngang tầm, khung dọc; không người, không giỏ, không chữ. (SK-157: trước là hình ô `explore_store`, nay chỉ dùng cho giỏ; designer giữ ảnh đã chọn, xoài chín vỏ đỏ tím.) Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
 image.alt.en: Ripe mangoes hanging among green leaves
 image.alt.vi: Những quả xoài chín treo giữa lá xanh
 
@@ -365,8 +348,8 @@ image.alt.en: Tall grass bending in the wind
 image.alt.vi: Cỏ cao ngả rạp theo gió
 hint.en: Think which part catches the sunlight.
 hint.vi: Em nghĩ xem bộ phận nào hứng ánh nắng nhé.
-explanation_correct.en: Yes! Leaves make food, using sunlight, water and air.
-explanation_correct.vi: Đúng rồi! Lá làm thức ăn từ ánh nắng, nước và không khí.
+explanation_correct.en: Yes! Leaves catch sunlight, so they can make food.
+explanation_correct.vi: Đúng rồi! Lá hứng ánh nắng nên làm được thức ăn.
 explanation_wrong.en: The answer is the leaves. They catch sunlight to make food.
 explanation_wrong.vi: Đáp án là lá. Lá hứng nắng để làm thức ăn.
 > DOK 1: nhớ lại ý chính hai. Bẫy rễ (quan niệm "ăn từ đất"), hoa. Ba ảnh chụp. Hình câu hỏi app ẩn.
@@ -433,12 +416,12 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_food`.
 image.alt.en: A leaf in the sun
 image.alt.vi: Chiếc lá dưới nắng
-hint.en: Remember the pictures that go into a leaf.
-hint.vi: Em nhớ lại những thứ đi vào lá nhé.
-explanation_correct.en: Yes! Sunlight, water and air all go into making food.
-explanation_correct.vi: Đúng rồi! Ánh nắng, nước và không khí đều dùng để làm thức ăn.
-explanation_wrong.en: Leaves use sunlight, water and air. Not soil.
-explanation_wrong.vi: Lá dùng ánh nắng, nước và không khí. Không dùng đất.
+hint.en: Think of a small kitchen. What does it need?
+hint.vi: Em nghĩ tới một gian bếp nhỏ. Bếp cần những gì?
+explanation_correct.en: Yes! Like a kitchen, a leaf takes in all three.
+explanation_correct.vi: Đúng rồi! Như gian bếp, lá nhận cả ba thứ ấy.
+explanation_wrong.en: Leaves use sunlight, water and air. Soil is not food.
+explanation_wrong.vi: Lá dùng ánh nắng, nước và không khí. Đất không phải thức ăn.
 > DOK 2: phân loại theo ý chính hai. **Ba đáp án đúng** (ánh nắng, nước, không khí; lượt 6 thêm "không khí" để hết lỗi `multi_choice_correct_spread`: cả chủ đề ba câu một đáp án, ba câu hai đáp án, ba câu ba đáp án, bảng `multi_choice` ở `_topic.md`). Ba đáp án đúng trông khác hẳn nhau (trời có tia nắng; mặt nước có giọt mưa; đồi cỏ rạp theo gió). Bẫy đất (quan niệm q6), ánh trăng (ánh sáng quá yếu).
 > Ảnh `tray_air` nay ba chỗ: thẻ Chơi, hình câu q1 (app ẩn), lựa chọn `q3_air`; trong lượt chỉ hiện một lần (hình câu q1 bị ẩn).
 > Hình câu hỏi app ẩn: giấy cắt `explore_food`, `alt` viết lại ngắn không kể ba thứ đi vào (không lộ đáp án). Câu có hình câu giấy cắt và lựa chọn ảnh chụp: hình câu bị ẩn trên màn nên không trộn trên màn; nếu tester thấy cần, đổi hình câu sang `explore_sun` (đã ba chỗ) thì chọn ảnh khác.
@@ -537,18 +520,18 @@ image.alt.vi: Con sâu đốm đang ăn mép lá
 ### q5
 id: 7440ae02-52a8-4d20-84be-c583c6cb21d0
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: [ảnh] Một ao có hoa súng nở, nắng chiếu, chụp từ bờ; không thấy bọt khí (không lộ đáp án), không người, không chữ. (Designer 02/12: ảnh chọn là ao có súng nở, không thấy rong dưới đáy; alt không nói rong. Hình câu app ẩn vì mọi thẻ có hình.) Từ khoá tìm ảnh (EN): pond water lilies blooming sunlight
 image.alt.en: A sunny pond with water lilies in bloom
 image.alt.vi: Ao nắng có hoa súng đang nở
-sentence.en: In the sun, pondweed makes tiny bubbles of {1}.
-sentence.vi: Dưới nắng, rong làm ra những bọt {1} nhỏ li ti.
+sentence.en: In the sun, pondweed gives out tiny bubbles of {1}.
+sentence.vi: Dưới nắng, rong nhả ra những bọt {1} nhỏ li ti.
 answers: q5_oxygen
-hint.en: Think what leaves give out while making food.
-hint.vi: Em nghĩ xem lá nhả ra gì khi làm thức ăn nhé.
+hint.en: Think what you see rising from the leaves.
+hint.vi: Em nghĩ xem em thấy gì nổi lên từ những chiếc lá nhé.
 explanation_correct.en: Yes! The bubbles show the leaves are making food.
 explanation_correct.vi: Đúng rồi! Bọt khí cho thấy lá đang làm thức ăn.
 explanation_wrong.en: The answer is oxygen. Leaves give it out in sunlight.
@@ -571,14 +554,14 @@ image.brief: [ảnh] Cỏ nước mọc dưới hồ trong, nắng chiếu, từ
 image.alt.en: Water plant with tiny bubbles under water
 image.alt.vi: Rong dưới nước có những bọt khí nhỏ
 
-#### bank q5_sand
-label.en: sand
-label.vi: cát
-feedback.en: Sand is not a gas. It cannot make bubbles.
-feedback.vi: Cát không phải chất khí. Cát không làm ra bọt khí.
-image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
-image.alt.en: Dry sand trickling down a dune
-image.alt.vi: Cát khô chảy xuống sườn đồi cát
+#### bank q5_water
+label.en: water
+label.vi: nước
+feedback.en: Water goes into the leaf. The bubbles come out.
+feedback.vi: Nước đi vào lá. Bọt khí thì đi ra.
+image.brief: [ảnh] Một dòng suối trong chảy qua đá cuội, chụp gần, nước trong thấy đáy; không bọt trắng, không người, không chữ. Cùng kiểu ảnh chụp với hai thẻ kia, khác ảnh giọt mưa `tray_water` của q3 (K11, SK-157: thay thẻ "sand" vô lý bằng ý bé có thể nghĩ thật; ảnh `tray_sand` bỏ khỏi bài. `→ designer` ảnh mới CC0/PD/CC BY.) Từ khoá tìm ảnh (EN): clear stream over pebbles close up
+image.alt.en: Clear water running over small pebbles
+image.alt.vi: Nước trong chảy qua những viên sỏi nhỏ
 
 ### q6
 id: 597d34b6-bd1a-488f-88b6-1129d1347fa5
@@ -690,7 +673,7 @@ image.alt.vi: Lá súng nia tròn khổng lồ, mép dựng lên, nổi trên n�
   - `explore_food` (giấy cắt): ô Học, hình câu q3 (app ẩn), từ `photosynthesis` (ba).
   - `explore_oxygen` (giấy cắt): ô Học (một).
   - `q5_oxygen` (ảnh chụp): thẻ từ q5, thẻ Chơi `tray_oxygen` (hai).
-  - `explore_store`: ô Học, giỏ `tray_makes` (hai).
+  - ảnh xoài (trước là `explore_store`, ô Học đã bỏ ở SK-157): giỏ `tray_makes` (một).
   - `tray_sunlight`: thẻ Chơi, lựa chọn `q3_sunlight`, từ `sunlight` (ba).
   - `tray_water`: thẻ Chơi, lựa chọn `q3_water` (hai).
   - `tray_air`: thẻ Chơi, hình câu q1 (app ẩn), lựa chọn `q3_air` (ba).

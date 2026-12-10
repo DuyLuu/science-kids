@@ -91,7 +91,10 @@
       "title": "Pondweed under water giving off tiny air bubbles",
       "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai3.mjs; Commons chỉ có ảnh máy sục khí và tranh cũ, không có ảnh rong nhả bọt hợp giấy phép (luật ảnh 10)"
     },
-    "learn.explore.explore_store": {
+    "tray.tray_uses": {
+      "same_as": "learn.explore.explore_sun"
+    },
+    "tray.tray_makes": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -105,13 +108,7 @@
         "width": 0.671,
         "height": 1
       },
-      "note": "SK-095 designer 02/12 (lượt 6): chùm xoài chín vỏ đỏ tím treo trên cành giữa lá; cắt vuông. Brief muốn xoài vàng; Commons không có ảnh xoài vàng trên cây hợp giấy phép."
-    },
-    "tray.tray_uses": {
-      "same_as": "learn.explore.explore_sun"
-    },
-    "tray.tray_makes": {
-      "same_as": "learn.explore.explore_store"
+      "note": "SK-095 designer 02/12 (lượt 6): chùm xoài chín vỏ đỏ tím treo trên cành giữa lá; cắt vuông. Brief muốn xoài vàng; Commons không có ảnh xoài vàng trên cây hợp giấy phép. SK-157 (designer 10/12): ô Học explore_store đã bỏ; ảnh xoài này nay là mục riêng của nhóm Chơi tray_makes (không còn same_as)."
     },
     "tray.tray_sunlight": {
       "source": "Wikimedia Commons",
@@ -275,10 +272,6 @@
       },
       "note": "SK-095 designer 02/12 (lượt 6, sửa luật một câu một kiểu hình): thay same_as explore_oxygen (hình vẽ) vì q5 còn lại toàn ảnh chụp. Ảnh dưới nước: cỏ nước dưới hồ nhả những chuỗi bọt khí nhỏ bay lên (mô tả gốc: oxygen bubbles do quang hợp, không phải máy sục khí). Crop 1:1 phía phải, nơi chuỗi bọt rõ nhất; bọt nhỏ, ở khung thẻ vẫn thấy được thành vệt chấm. Nguồn 4000x3000."
     },
-    "q5.q5_sand": {
-      "same_as": "tray_sand",
-      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
-    },
     "q6": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Schwanheimer_D%C3%BCne,_meadow_with_single_tree.jpg",
@@ -329,6 +322,23 @@
         "height": 1
       },
       "note": "SK-095 designer 02/12 (lượt 6): lá súng nia tròn mép dựng nổi kín mặt nước, nhìn từ trên; cắt vuông."
+    },
+    "q5.q5_water": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "6bf26447-222b-40e6-a2d1-cc8aad52ae0b",
+      "source_url": "https://www.flickr.com/photos/99624358@N00/4746400516",
+      "file_url": "https://live.staticflickr.com/4077/4746400516_c62d059bd9_b.jpg",
+      "title": "Under the Stream",
+      "author": "halseike",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.05,
+        "top": 0.2,
+        "width": 0.6,
+        "height": 0.8
+      },
+      "note": "SK-157 (designer 10/12, lô 9): nước suối trong chảy qua sỏi, nhìn sát đáy (mô tả: sỏi dưới nước nắng, không bọt trắng); crop 1:1 phần trái và dưới, 614 px, bỏ bọt li ti ở góc trên phải, vì thẻ này là đáp án sai 'water' và không được giống bọt khí của thẻ oxygen. Nguồn Openverse/Flickr (halseike), license CC BY 2.0 ghi theo Openverse; trang gốc Flickr chưa mở bằng trình duyệt, images fetch kiểm lại ở nguồn."
     }
   }
 }

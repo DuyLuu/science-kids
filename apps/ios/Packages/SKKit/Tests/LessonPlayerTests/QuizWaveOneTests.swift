@@ -789,9 +789,17 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "bao-ve-thien-nhien/loai-dang-gap-nguy-hiem": [1, 2, 4],
         "bao-ve-thien-nhien/luoi-thuc-an": [2, 3, 4],
         // Scientist #2 `cac-vi-sao-va-vu-tru`: moved to the SK-130 block below (rewritten 07/12).
+        // SK-157 (ios-dev 10/12; `validate --key-points` on the md, dev pha A2, and again with
+        // `keyPointPictures` of reference-engine.mjs on the md: 0 `key_point_picture`, 0 ties):
+        // Discoverer #11 rewritten to the K1–K16 rubric. One row joins: `hoa-va-su-thu-phan`
+        // [1, 2, 4] (key point 3 now takes Học group 4; it kept 1, 2, 3 before). The other
+        // eight hold. Every key point leads the next group by two points or more (closest:
+        // `la-lam-thuc-an-cho-cay` 3, `hoa-va-su-thu-phan` 3, `ong-buom-giup-hoa` 3,
+        // `cay-moi-tu-canh-tu-cu` 2).
         "cay-song-the-nao/cay-moi-tu-canh-tu-cu": [2, 3, 4],
         "cay-song-the-nao/cay-thich-nghi-voi-noi-kho": [2, 3, 4],
         "cay-song-the-nao/hat-di-xa": [1, 2, 4],
+        "cay-song-the-nao/hoa-va-su-thu-phan": [1, 2, 4],
         "cay-song-the-nao/la-lam-thuc-an-cho-cay": [2, 3, 4],
         "cay-song-the-nao/nuoc-di-trong-than-cay": [2, 3, 5],
         "cay-song-the-nao/ong-buom-giup-hoa": [2, 3, 4],
@@ -860,6 +868,10 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // SK-110 (pack 8c007520b447, 06/12, lượt 10): Scientist #9 `trai-dat-dang-nong-len` 8/8
         // move, read against `keyPointPictures` of reference-engine.mjs on every lesson of the pack
         // (175 rows, the 167 before unchanged, SK-117 lô 4–5 included).
+        // SK-156 (ios-dev 10/12; `validate --key-points` on the md, dev pha A2, and again with
+        // `keyPointPictures` of reference-engine.mjs on the md: 0 `key_point_picture`, 0 ties):
+        // Scientist #9 rewritten to the K1–K16 rubric; the eight rows hold. Weak but not wrong
+        // (one point over the next paragraph): `khi-nha-kinh` 1, `bang-tan-nuoc-bien-dang` 1.
         "trai-dat-dang-nong-len/nhien-lieu-hoa-thach": [2, 3, 4],
         "trai-dat-dang-nong-len/khi-nha-kinh": [2, 3, 4],
         "trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang": [2, 3, 4],

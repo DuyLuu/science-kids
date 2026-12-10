@@ -6,12 +6,24 @@
       "lesson": "cay-song-the-nao/hat-di-xa"
     },
     "w2": {
-      "same_as": "explore_store",
+      "same_as": "tray.tray_makes",
       "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
     },
     "w2.w2_roots": {
-      "same_as": "taproot",
-      "lesson": "cay-song-the-nao/re-hut-nuoc"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013-365-219_New_Garden_Harvest_(9464324056).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/2013-365-219_New_Garden_Harvest_%289464324056%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "2013-365-219 New Garden Harvest (9464324056)",
+      "author": "cogdogblog",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.42,
+        "top": 0.2,
+        "width": 0.58,
+        "height": 0.65
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cà rốt còn lá trên bàn gỗ (không có ảnh cà rốt trên đất hợp giấy phép tốt hơn); cắt 4:3 bỏ bắp cải. SK-157 (designer 10/12, lô 9): bài 1 bỏ từ taproot nên mục này thành mục riêng (chép nguyên credit, crop), hết same_as."
     },
     "w2.w2_air": {
       "same_as": "tray_air",

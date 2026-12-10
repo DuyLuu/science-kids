@@ -29,9 +29,10 @@ vi: Em kể được cây thích nghi với nơi khó sống thế nào.
 1.vi: Cây xương rồng trữ nước trong thân. Lá của nó là gai.
 2.en: Mangroves have breathing roots that poke up from salty mud.
 2.vi: Cây rừng ngập mặn có rễ thở nhô lên khỏi bùn mặn.
-3.en: Water lilies have floating leaves to reach the sunlight.
-3.vi: Cây súng có lá nổi trên mặt nước để đón nắng.
-> Ba ý đi qua ba nơi khó: khô (sa mạc), mặn và bùn (ven biển), ngập nước (ao hồ). Bảy và bốn; mười; chín từ.
+3.en: Water lilies have floating leaves that catch sunlight.
+3.vi: Cây súng có lá nổi trên mặt nước, đón được nắng.
+> Ba ý đi qua ba nơi khó: khô (sa mạc), mặn và bùn (ven biển), ngập nước (ao hồ). Bảy và bốn; mười; tám từ.
+> K1–K16 (SK-157, 10/12, content-editor L): K1 đạt (ô đầu nhắc sa mạc, mưa hiếm, bé quen); K3 đạt (tả lá gai, rễ nhô rồi mới gọi "adapted", "spine"); K5 đạt (ô cuối đóng lại câu trục bằng ví dụ ba); K8 đạt; K9 đạt; K10, K13 soát rồi; K14 tự đếm 2 (adapted, breathing root; `spine`, `store` máy không tính); K15 ≤ 3 ví dụ mỗi ô; K16 một số ("twice") ở ô Salty mud. Không Lamarck: bỏ "to reach the sunlight", "poke up to get air" (nghe như cây có ý định); chữ nay chỉ nói cây **có** lá nổi, rễ thở. Ví dụ bốn châu lục: sa-gu-a-rô (Bắc Mỹ), mắm, bần (châu Á), súng (khắp nơi), welwitschia (châu Phi), lô hội (châu Phi, Á). Ghép ý chính: gap [4, 5, 4] giữ nguyên (ý ba nay ghép nguyên câu ô Pond).
 > [CẦN KIỂM] Xương rồng trữ nước trong thân mọng, lá biến thành gai giảm mất nước. Cây mắm, bần có rễ thở (rễ khí sinh nhô lên khỏi bùn); cây đước có rễ chống (rễ cà kheo) chứ không có rễ thở dạng cọc: chữ cho bé nói "mangroves" chung, ảnh `explore_mangrove` phải là rễ thở của mắm hay bần. Súng có lá nổi, cuống lá dài mềm. Nguồn: U.S. National Park Service, "Saguaro cactus"; Smithsonian Ocean, "Mangroves"; Royal Botanic Gardens Kew, "Water lilies".
 
 ## Khởi động
@@ -111,7 +112,9 @@ image.alt.en: A full moon above dark trees at night
 image.alt.vi: Trăng tròn trên những tán cây tối lúc đêm
 ## Học
 
-> Bốn ô. Ô đầu nói chung "nơi khó sống" và chữ "adapted"; ba ô sau ứng với ba ý chính.
+> Câu hỏi trục: How do plants live in hard places? · Cây sống ở nơi khó thế nào?
+
+> Bốn ô. Ô đầu nói chung "nơi khó sống" và chữ "adapted"; ba ô sau ứng với ba ý chính. Ô cuối "Pond" kết bằng ví dụ ba, trả lời câu trục.
 > - Nơi khó (mở bài): sa mạc khô sau cơn mưa hiếm hoi.
 > - Sa mạc (ý chính một): xương rồng sa-gu-a-rô.
 > - Bùn mặn ven biển (ý chính hai): rễ thở của cây mắm nhô lên khỏi bùn.
@@ -143,8 +146,8 @@ examples.1.en: deserts get very little rain
 examples.1.vi: sa mạc có rất ít mưa
 examples.2.en: muddy seashores are salty and often flooded
 examples.2.vi: bờ biển bùn thì mặn và hay ngập nước
-examples.3.en: each plant is adapted to where it lives
-examples.3.vi: mỗi loài cây thích nghi với nơi nó sống
+examples.3.en: each plant fits the place where it lives
+examples.3.vi: mỗi loài cây hợp với nơi nó sống
 > Ô nối ba bài đầu: rễ, thân, lá ở mỗi nơi làm việc theo cách riêng. Ví dụ ba dùng từ core `adapt` (dạng "adapted"), không nói "cây cố gắng".
 
 #### group explore_cactus
@@ -159,13 +162,14 @@ fact.vi: Thân cây sa-gu-a-rô phình to ra sau mỗi trận mưa.
 image.brief: [ảnh] Một cây xương rồng sa-gu-a-rô cao có tay nhánh, thân xanh có nếp gấp dọc và gai, đứng giữa sa mạc, trời xanh, chụp ngang tầm; không người, không biển, không chữ. Khác ảnh `q3_cactus` bài 1 (cây xương rồng thấp trên cát). Lựa chọn `q1_stem` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): saguaro cactus desert blue sky
 image.alt.en: A tall saguaro cactus with arms in the desert
 image.alt.vi: Cây xương rồng sa-gu-a-rô cao có tay nhánh giữa sa mạc
-examples.1.en: a thick stem holds lots of water
-examples.1.vi: thân mập chứa được nhiều nước
+examples.1.en: African aloes store water in juicy leaves
+examples.1.vi: cây lô hội châu Phi trữ nước trong lá mọng
 examples.2.en: thin spines lose less water than wide leaves
 examples.2.vi: gai mảnh làm mất ít nước hơn lá to
-examples.3.en: spines also keep thirsty animals away
-examples.3.vi: gai còn giữ cho con vật khát nước tránh xa
-> [CẦN KIỂM] Gai giảm mất nước (ít bề mặt), che bóng một chút, và ngăn con vật ăn thân. Nguồn: Encyclopaedia Britannica, "Cactus"; Desert Botanical Garden, "Cactus adaptations".
+examples.3.en: wide, shallow roots catch rain fast
+examples.3.vi: rễ nông toả rộng hứng mưa thật nhanh
+> [CẦN KIỂM] Lô hội (Aloe, gốc châu Phi và bán đảo Ả Rập) trữ nước trong lá mọng; rễ xương rồng nông, toả rộng hút nhanh mưa thấm lớp đất mặt. Nguồn (chưa mở): Royal Botanic Gardens Kew, "Aloe", https://powo.science.kew.org/; U.S. National Park Service, "Saguaro cactus". SK-157 vòng 2 (K10): ví dụ một, ba nay có "juicy leaves", "wide, shallow roots" để q3 trả lời được từ ô Học; vẫn có ví dụ châu Phi (lô hội, thay bao báp). Không hình mới (ảnh `q3_aloe` đã có).
+> [CẦN KIỂM] Gai giảm mất nước (ít bề mặt) và che bóng một chút. Nguồn: Encyclopaedia Britannica, "Cactus"; Desert Botanical Garden, "Cactus adaptations".
 
 #### group explore_mangrove
 label.en: Salty mud
@@ -181,8 +185,8 @@ image.alt.en: Many small roots poking up from muddy ground
 image.alt.vi: Rất nhiều rễ nhỏ nhô lên khỏi mặt bùn
 examples.1.en: mud has very little air for roots
 examples.1.vi: bùn có rất ít không khí cho rễ
-examples.2.en: these roots poke up to get air
-examples.2.vi: những rễ này nhô lên để lấy không khí
+examples.2.en: air gets in through these roots
+examples.2.vi: không khí đi vào qua những rễ này
 examples.3.en: other mangroves stand on tall, curved roots
 examples.3.vi: có cây rừng ngập mặn đứng trên những rễ cong cao
 > Ví dụ ba: cây đước có rễ chống (nhắc Explorer *Rừng ngập mặn và đầm lầy*), để bé không nghĩ mọi cây rừng ngập mặn đều có rễ thở dạng cọc. Không chữ "oxygen" ở đây để khỏi lẫn với bài 3 (lá nhả ô-xi); nói "air".
@@ -191,8 +195,8 @@ examples.3.vi: có cây rừng ngập mặn đứng trên những rễ cong cao
 label.en: Pond
 label.vi: Ao hồ
 color: cham
-sentence.en: Water lilies have floating leaves to reach the sunlight.
-sentence.vi: Cây súng có lá nổi trên mặt nước để đón nắng.
+sentence.en: Water lilies have floating leaves that catch sunlight.
+sentence.vi: Cây súng có lá nổi trên mặt nước, đón được nắng.
 fact.en: Long, bendy stalks let the leaves rise with the water.
 fact.vi: Cuống lá dài và mềm giúp lá nổi lên theo mực nước.
 > [CẦN KIỂM] Cuống lá súng dài, mềm, có ống khí, để lá nằm trên mặt nước khi mực nước thay đổi. Nguồn (chưa mở): Royal Botanic Gardens Kew, "Nymphaea", https://powo.science.kew.org/; Encyclopaedia Britannica, "Water lily", https://www.britannica.com/plant/water-lily. Câu mười từ. Khác `fact` thẻ `giant_water_lily_card` bài 3 (lá to như nia).
@@ -203,9 +207,9 @@ examples.1.en: roots stay deep in the pond mud
 examples.1.vi: rễ nằm sâu dưới bùn đáy ao
 examples.2.en: flat leaves float up into the sunshine
 examples.2.vi: lá phẳng nổi lên đón nắng
-examples.3.en: lotus leaves let raindrops roll right off
-examples.3.vi: lá sen làm giọt mưa lăn tuột đi
-> [CẦN KIỂM] Lá sen có lớp phủ sáp li ti khiến nước vo tròn, lăn đi ("hiệu ứng lá sen"). Nguồn: Encyclopaedia Britannica, "Lotus effect". G5: súng (khắp thế giới) cạnh sen (gần bé).
+examples.3.en: each plant here is adapted to its home
+examples.3.vi: mỗi cây ở đây thích nghi với nơi sống của nó
+> SK-157: ví dụ ba đổi từ lá sen (hiệu ứng lá sen, [CẦN KIỂM] cũ) sang câu đóng bài, trả lời câu trục (K5). Sen vẫn có ở thẻ Chơi `arrange_lotus`. Ví dụ ô này: súng (khắp thế giới); không còn ví dụ riêng của Việt Nam.
 
 ### new_words
 id: 6c0c5d34-d0da-4f4d-9ff0-7aff14cc44e4
@@ -348,7 +352,7 @@ feedback.en: Desert sand dries out fast. The cactus keeps water inside.
 feedback.vi: Cát sa mạc khô rất nhanh. Xương rồng giữ nước bên trong mình.
 label.en: in the sand
 label.vi: trong cát
-image.brief: Dùng lại hình `q5_sand` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): dry sand trickling down dune
+image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand trickling down dune
 image.alt.en: Dry sand trickling down a dune
 image.alt.vi: Cát khô chảy xuống sườn đồi cát
 
@@ -404,7 +408,7 @@ id: 40b744aa-6fca-416c-93fd-abe46e883a3f
 format: multi_choice
 version: 1
 dok: 2
-prompt.en: Which ones help a plant live in a very dry place?
+prompt.en: Which help a plant live in a dry place?
 prompt.vi: Những đặc điểm nào giúp cây sống ở nơi rất khô?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
@@ -573,10 +577,10 @@ image.alt.en: A raindrop on the tip of a cactus spine
 image.alt.vi: Giọt mưa đọng trên gai xương rồng
 hint.en: Why does a cactus need a fat stem?
 hint.vi: Vì sao cây xương rồng cần một cái thân mập?
-explanation_correct.en: Desert plants need water, too. They store it carefully.
-explanation_correct.vi: Cây sa mạc cũng cần nước. Chúng trữ nước rất khéo.
-explanation_wrong.en: Na mixed it up. A cactus stores rain to use later.
-explanation_wrong.vi: Na nhầm rồi. Xương rồng trữ nước mưa để dùng dần.
+explanation_correct.en: Desert plants need water, too. Many hold it in thick stems.
+explanation_correct.vi: Cây sa mạc cũng cần nước. Nhiều cây giữ nước trong thân mập.
+explanation_wrong.en: Na mixed it up. A cactus holds rain in its stem.
+explanation_wrong.vi: Na nhầm rồi. Xương rồng giữ nước mưa trong thân.
 feedback_true.en: Remember the stem swelling after rain. Why store water?
 feedback_true.vi: Em nhớ thân cây phình to sau mưa. Trữ nước để làm gì?
 > DOK 3: bắt lỗi kết luận vội (ít mưa nên không cần nước) bằng ý chính một và chuỗi câu q4. Lời Na hai câu, sáu và năm từ. `explanation_correct` đúng chữ `correction` của `desert_plants_need_no_water`, đứng một mình được.

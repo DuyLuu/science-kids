@@ -363,7 +363,7 @@ feedback.en: Cut trees mean less fruit and fewer leaves to eat.
 feedback.vi: Cây bị chặt thì ít quả, ít lá để ăn hơn.
 label.en: They get more food
 label.vi: Chúng có thêm thức ăn
-image.brief: Dùng lại hình `explore_store` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
+image.brief: Dùng lại hình `tray_makes` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
 image.alt.en: Ripe mangoes hanging among green leaves
 image.alt.vi: Những quả xoài chín treo giữa lá xanh
 

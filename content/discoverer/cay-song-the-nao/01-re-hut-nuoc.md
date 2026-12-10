@@ -34,6 +34,7 @@ vi: Em kể được rễ giúp cây lấy nước thế nào.
 3.vi: Vài loài cây không có rễ thật. Rêu thấm nước qua khắp thân mình.
 > Ba ý đi từ thấy được (rễ to bám đất) tới khó thấy (lông hút) rồi tới ngoại lệ (rêu). Ý hai tách hai câu (bảy và bốn từ); ý ba tách hai câu (bảy và sáu từ).
 > [CẦN KIỂM] Rêu không có rễ thật, chỉ có sợi bám (rhizoid) giữ vào đá, đất; nước thấm qua lá, thân mỏng. Nguồn: Royal Botanic Gardens Kew, "Mosses and liverworts"; British Bryological Society, "What are bryophytes?".
+> K1–K16 (SK-157, 10/12): bậc dựng lại nhẹ (trước trượt K14 = 6: root hair, stem, moss, petals, anchor, taproot; K1 ô đầu có "stem"; K4 lông hút chưa so sánh; K5 chưa có câu trục; K10 w1 hỏi chi tiết nhắc qua; K11 q3 chưa nói; K12 hint w3 nêu bộ phận; K13 q1, q2 không có lý do). Sau: tự chấm 0/16 trượt. K14 = 3 (root hair, anchor, moss; bỏ `stem`, `petals`, `taproot` khỏi bài; stem dạy ở bài 2). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ; ví dụ ≤ 8 từ; ≤ 3 ví dụ mỗi ô.
 
 ## Khởi động
 
@@ -45,25 +46,25 @@ vi: Em kể được rễ giúp cây lấy nước thế nào.
 ### w1
 id: f1ee3623-e35b-4cbb-b696-26308342106a
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho
-prompt.en: Plants can live in rivers and lakes, too.
-prompt.vi: Cây cũng sống được ở sông và hồ.
+prompt.en: River, lake and pond water is not salty.
+prompt.vi: Nước sông, hồ và ao không mặn.
 image.brief: Dùng lại hình `explore_fresh` ở bài `song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho`. Từ khoá tìm ảnh (EN): freshwater fish underwater river plants pebbles
 image.alt.en: Many salmon swimming over pebbles in a clear river
 image.alt.vi: Đàn cá hồi bơi trên nền sỏi trong dòng sông trong
 answer: true
-hint.en: Think of green things growing in a pond.
-hint.vi: Em nghĩ tới những thứ xanh mọc trong ao nhé.
-explanation_correct.en: Yes! Lotus, reeds and water weeds live in fresh water.
-explanation_correct.vi: Đúng rồi! Sen, lau sậy và rong sống ở nước ngọt.
-explanation_wrong.en: Rivers and lakes have plants. Reeds and lotus grow there.
-explanation_wrong.vi: Sông và hồ có cây. Lau sậy và sen mọc ở đó.
-feedback_false.en: Fish share rivers and lakes with many plants.
-feedback_false.vi: Cá sống chung ở sông, hồ với nhiều loài cây.
-> Câu khẳng định khớp ý chính một của bài được ôn ("Fish, shrimps, snails and plants live there."). Hình là dòng sông có cá (tình huống), không thấy cây (không lộ đáp án).
+hint.en: Think of the water you meet in a river.
+hint.vi: Em nghĩ tới thứ nước mình gặp ở một con sông nhé.
+explanation_correct.en: Yes! It is fresh water, where water plants grow.
+explanation_correct.vi: Đúng rồi! Đó là nước ngọt, nơi cây thuỷ sinh mọc.
+explanation_wrong.en: River water is fresh, not salty. Water plants grow in it.
+explanation_wrong.vi: Nước sông là nước ngọt, không mặn. Cây thuỷ sinh mọc trong đó.
+feedback_false.en: Fresh water is not salty. Fish and plants live there.
+feedback_false.vi: Nước ngọt không mặn. Cá và cây sống ở đó.
+> K10 (SK-157): ôn ý chính một của bài được ôn ("not salty ... fresh water"), không còn hỏi "cây sống ở sông" (chỉ là ví dụ nhắc qua ở bài đó). `version` 1 → 2 vì hỏi điều khác (đáp án vẫn Đúng). Câu hai của `explanation_correct` mở đường cho cây trong nước (ô Rễ trong nước).
 
 ### w2
 id: c83a2e88-da71-49a7-985d-2e7eeb27a2b4
@@ -72,8 +73,8 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam
-prompt.en: Rain stays on top of the ground. It never soaks in.
-prompt.vi: Nước mưa đọng trên mặt đất, không bao giờ thấm xuống.
+prompt.en: Rain stays on top of the ground. It does not soak in.
+prompt.vi: Nước mưa đọng trên mặt đất, không thấm xuống.
 image.brief: Dùng lại hình `explore_soak` ở bài `song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam`.
 image.alt.en: A cut-away hill with rain on top
 image.alt.vi: Sườn đồi cắt ngang, có mưa trên đỉnh
@@ -101,8 +102,8 @@ prompt.vi: Giun và kiến sống trong đất. Còn gì sống trong đất n�
 image.brief: Dùng lại hình `explore_tunnels` ở bài `da-va-dat/the-nao-la-dat-tot`. Từ khoá tìm ảnh (EN): ant nest entrance soil mound close up
 image.alt.en: A mound of soil dug up by ants
 image.alt.vi: Ụ đất kiến đào đùn lên
-hint.en: Think of the part of a plant under the ground.
-hint.vi: Em nghĩ tới phần của cây nằm dưới đất nhé.
+hint.en: Think of something alive that stays in soil.
+hint.vi: Em nghĩ tới thứ còn sống và nằm yên trong đất nhé.
 explanation_correct.en: Yes! Roots live in soil. Today we see their job.
 explanation_correct.vi: Đúng rồi! Rễ cây sống trong đất. Hôm nay mình xem rễ làm gì.
 explanation_wrong.en: The answer is plant roots. They grow down into soil.
@@ -123,7 +124,7 @@ feedback.en: Clouds float high in the sky, far above soil.
 feedback.vi: Mây trôi trên trời cao, xa hẳn mặt đất.
 label.en: a cloud
 label.vi: đám mây
-image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): cloud white blue sky
+image.brief: [ảnh] Một đám mây trắng nổi trên nền trời xanh, chụp ngang, không cây, không nhà, không chữ. (SK-157: ảnh `q2_cloud` của bài cũ không còn; `→ designer` chọn ảnh mới CC0/PD/CC BY. Bài 2 dùng lại ảnh này.) Từ khoá tìm ảnh (EN): cloud white blue sky
 image.alt.en: A white cloud in the sky
 image.alt.vi: Đám mây trắng trên trời
 
@@ -138,6 +139,8 @@ image.alt.en: A smooth stone
 image.alt.vi: Hòn đá cuội
 
 ## Học
+
+> Câu hỏi trục: Do all plants need roots to get water? · Cây nào cũng cần rễ để lấy nước phải không?
 
 > Năm ô: ô đầu nhắc lại, rồi ba ô ứng với ba ý chính, thêm một ô "Rễ trong nước" (chuẩn bị cho Chơi và câu q3, không ghép ý chính).
 > - Bộ phận của cây (nhắc lại Explorer *Cây quanh em* bài 3, 4, một câu).
@@ -160,18 +163,18 @@ complete_when: all_seen
 label.en: Plant parts
 label.vi: Bộ phận của cây
 color: vang_hoe
-sentence.en: Plants have roots, a stem, leaves and often flowers.
-sentence.vi: Cây có rễ, thân, lá, và thường có cả hoa.
+sentence.en: Plants have roots, leaves and often flowers.
+sentence.vi: Cây có rễ, có lá, và thường có cả hoa.
 fact.en: Even in an upside-down seed, the root grows down.
 fact.vi: Dù hạt nằm lộn ngược, rễ vẫn mọc quay xuống đất.
 > [CẦN KIỂM] Rễ luôn mọc hướng xuống theo trọng lực (hướng trọng lực của rễ), dù hạt đặt theo chiều nào. Nguồn (chưa mở): Encyclopaedia Britannica, "Gravitropism", https://www.britannica.com/science/gravitropism; NASA, "Plants in space: which way is down?", https://www.nasa.gov/ (trang về thí nghiệm rễ cây trên trạm vũ trụ; tester tìm link cụ thể). Không nói chữ "gravity" cho bé.
-image.brief: [hình vẽ] Giấy cắt style E (SK-095): một cây đậu con trên nền trơn sáng màu, thấy đủ rễ trắng, thân, hai ba lá xanh, cả cây nằm gọn giữa khung dọc; không tay, không chậu, không chữ, không thước. (Designer 02/12: Commons không có ảnh hợp giấy phép, đã vẽ thay.)
-image.alt.en: A young bean plant with roots, stem and leaves
-image.alt.vi: Cây đậu non có rễ, thân và lá
+image.brief: [hình vẽ] Giấy cắt style E (SK-095): một cây đậu con trên nền trơn sáng màu, thấy đủ rễ trắng, hai ba lá xanh, cả cây nằm gọn giữa khung dọc; không tay, không chậu, không chữ, không thước. (Designer 02/12: Commons không có ảnh hợp giấy phép, đã vẽ thay.)
+image.alt.en: A young bean plant with roots and leaves
+image.alt.vi: Cây đậu non có rễ và lá
 examples.1.en: roots grow down into the soil
 examples.1.vi: rễ mọc xuống đất
-examples.2.en: the stem grows up to the light
-examples.2.vi: thân vươn lên phía ánh sáng
+examples.2.en: the leaves reach up to the light
+examples.2.vi: lá vươn lên phía ánh sáng
 examples.3.en: but what do roots do down there?
 examples.3.vi: nhưng rễ ở dưới đó làm gì?
 > Câu chính nhắc Explorer *Cây quanh em* bài 4 (gần nguyên ý chính một của bài đó), mức thấy. Ảnh mới, không dùng lại ảnh ô Học của Explorer (luật ảnh 11).
@@ -208,12 +211,13 @@ fact.vi: Mỗi sợi lông hút chỉ sống vài ngày, rồi sợi mới mọc
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), khung dọc: lát cắt đất nâu nhìn ngang, một rễ con trắng ngà đi xuống giữa các hạt đất tròn, đoạn gần đầu rễ phủ dày lông hút mảnh như sợi bông; giữa các hạt đất có những chấm nước gỉ đồng nằm sát lông hút; mặt đất có một cây con hai lá ở mép trên. Không mũi tên, không chữ, không số, không tay. Từ `root_hair` dùng lại (bản 4:3).
 image.alt.en: A young root covered in tiny hairs, deep in soil
 image.alt.vi: Rễ non phủ đầy lông hút nhỏ, nằm sâu trong đất
-examples.1.en: root hairs grow near the tip of a root
-examples.1.vi: lông hút mọc gần đầu rễ
-examples.2.en: they touch the wet soil all around
-examples.2.vi: lông hút chạm vào đất ẩm xung quanh
+examples.1.en: like a fluffy brush, they touch more soil
+examples.1.vi: như một chiếc chổi bông xù, chúng chạm được nhiều đất hơn
+examples.2.en: they grow near the tip of a root
+examples.2.vi: chúng mọc gần đầu rễ
 examples.3.en: water from the soil goes into the root
 examples.3.vi: nước trong đất đi vào rễ
+> [CẦN KIỂM] So sánh mới (SK-157): lông hút như chổi bông xù, vì nhiều sợi nhỏ làm rễ chạm được nhiều đất hơn (diện tích tiếp xúc lớn). Chỗ khác thật: lông hút là một phần của rễ, không rời ra như chổi; không nói "hút như bọt biển". Nguồn (chưa mở): Science Learning Hub, "Roots"; Royal Horticultural Society, "Roots".
 > Ảnh thật lông hút (cây cải con nảy mầm trên giấy ẩm) có thể dùng ở thẻ từ `q2_hairs`; ô Học cần thấy đất và nước nên dùng giấy cắt (sơ đồ, TEMPLATE đoạn Hình).
 
 #### group explore_water
@@ -302,8 +306,8 @@ image.alt.vi: Bèo cái nổi, rễ thõng xuống nước
 label.en: Sunflower
 label.vi: Hướng dương
 group: tray_soil
-feedback.en: Look at its tall stem. Where does it stand?
-feedback.vi: Em nhìn thân cao của cây. Cây đứng ở đâu?
+feedback.en: Look at this tall plant. Where does it stand?
+feedback.vi: Em nhìn cây cao này. Cây đứng ở đâu?
 image.brief: [ảnh] Một cây hướng dương đang nở đứng trên ruộng đất, thấy thân và gốc chạm đất, chụp ngang tầm; không người, không hàng rào có chữ, không chữ. Thẻ vuông 1:1, cây giữa khung. Từ khoá tìm ảnh (EN): single sunflower plant growing field soil
 image.alt.en: A tall sunflower growing in a field
 image.alt.vi: Cây hướng dương cao mọc trên ruộng
@@ -353,12 +357,12 @@ dok: 1
 prompt.en: Which part takes up water from the soil?
 prompt.vi: Bộ phận nào hút nước từ đất?
 image.brief: Dùng lại hình `explore_recall`. Từ khoá tìm ảnh (EN): bean seedling roots stem leaves white background
-image.alt.en: A young bean plant with roots, stem and leaves
-image.alt.vi: Cây đậu non có rễ, thân và lá
+image.alt.en: A young bean plant with roots and leaves
+image.alt.vi: Cây đậu non có rễ và lá
 hint.en: Think which part touches the wet soil.
 hint.vi: Em nghĩ xem bộ phận nào chạm vào đất ẩm nhé.
-explanation_correct.en: Yes! Roots reach into the soil and take up water.
-explanation_correct.vi: Đúng rồi! Rễ len vào đất và hút nước.
+explanation_correct.en: Yes! Roots touch wet soil, so they take up water.
+explanation_correct.vi: Đúng rồi! Rễ chạm vào đất ẩm nên hút được nước.
 explanation_wrong.en: The answer is the roots. They grow in wet soil.
 explanation_wrong.vi: Đáp án là rễ. Rễ mọc trong đất ẩm.
 > DOK 1: nhớ lại ý chính hai. Hai bẫy: lá (quan niệm q6), hoa. Ba ảnh chụp ngoài trời.
@@ -383,8 +387,8 @@ image.alt.vi: Cành lá xanh tươi
 
 #### option q1_flower
 correct: false
-feedback.en: A flower sits at the top of a stem.
-feedback.vi: Bông hoa nằm trên đầu thân cây.
+feedback.en: A flower grows high up, in the air.
+feedback.vi: Bông hoa mọc ở trên cao, trong không khí.
 label.en: a flower
 label.vi: bông hoa
 image.brief: [ảnh] Một bông hoa dâm bụt đỏ (hay một bông hoa lớn khác) trên cây, chụp gần, không thấy đất; không tay, không lọ, không chữ. Từ khoá tìm ảnh (EN): red hibiscus flower on plant close up
@@ -394,7 +398,7 @@ image.alt.vi: Bông hoa đỏ trên cây xanh
 ### q2
 id: 28448638-bbe0-4efd-8ee8-9f1e51b6a9c1
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -406,35 +410,35 @@ sentence.vi: Những {1} nhỏ li ti hút nước từ đất.
 answers: q2_hairs
 hint.en: Think of the fuzzy parts near a root tip.
 hint.vi: Em nghĩ tới phần lông tơ gần đầu rễ nhé.
-explanation_correct.en: Yes! Root hairs touch the wet soil all around.
-explanation_correct.vi: Đúng rồi! Lông hút chạm vào đất ẩm xung quanh.
+explanation_correct.en: Yes! Like a fluffy brush, they touch lots of soil.
+explanation_correct.vi: Đúng rồi! Như chổi bông xù, chúng chạm vào rất nhiều đất.
 explanation_wrong.en: The answer is root hairs. They take up water.
 explanation_wrong.vi: Đáp án là lông hút. Lông hút hút nước vào rễ.
 > Câu Từ mới (SK-047): ô trống là từ core `root_hair` (số nhiều). Câu EN, VI không chứa gốc từ của đáp án ("root", "lông hút"). Ba thẻ cùng là danh từ số nhiều, **cả ba là hình giấy cắt** (designer 02/12: không có ảnh lông hút hợp giấy phép, dùng phương án thay).
 > Hình câu hỏi: hướng dương (thẻ Chơi `tray_sunflower`, khác lượt; app ẩn hình câu vì mọi thẻ có hình). Hai chỗ.
 
-#### bank q2_petals
-label.en: petals
-label.vi: cánh hoa
-feedback.en: Petals are on flowers, high above the soil.
-feedback.vi: Cánh hoa nằm trên bông hoa, cao trên mặt đất.
-image.brief: [hình vẽ] Giấy cắt style E (SK-095), cùng bộ với `q2_hairs`, `q2_seeds`: vài cánh hoa hồng nhạt trên nền trơn; không tay, không chữ.
-image.alt.en: A few pink petals, close up
-image.alt.vi: Mấy cánh hoa hồng nhạt, chụp gần
+#### bank q2_leaves
+label.en: leaves
+label.vi: lá
+feedback.en: Leaves hang in the air, far from the soil.
+feedback.vi: Lá treo trên cao, xa mặt đất.
+image.brief: [hình vẽ] Giấy cắt style E (SK-095), cùng bộ với `q2_hairs`, `q2_seeds`: vài chiếc lá xanh trên nền trơn; không tay, không chữ. (SK-157: thay thẻ `q2_petals`, bỏ từ "petals" khỏi bài để K14 ≤ 3; `→ designer` vẽ thẻ mới.)
+image.alt.en: A few green leaves, close up
+image.alt.vi: Mấy chiếc lá xanh, chụp gần
 
 #### bank q2_hairs
 label.en: root hairs
 label.vi: lông hút
-image.brief: [hình vẽ] Giấy cắt style E (SK-095), cùng bộ với `q2_petals`, `q2_seeds`: rễ cây con có lớp lông hút trắng mịn quanh rễ, trên nền trơn; không tay, không chữ, không thước. (Designer 02/12: không có ảnh lông hút hợp giấy phép; cả ba thẻ câu này là hình vẽ.)
+image.brief: [hình vẽ] Giấy cắt style E (SK-095), cùng bộ với `q2_leaves`, `q2_seeds`: rễ cây con có lớp lông hút trắng mịn quanh rễ, trên nền trơn; không tay, không chữ, không thước. (Designer 02/12: không có ảnh lông hút hợp giấy phép; cả ba thẻ câu này là hình vẽ.)
 image.alt.en: A seedling root covered in fine white hairs
 image.alt.vi: Rễ cây con phủ lớp lông trắng mịn
 
 #### bank q2_seeds
 label.en: seeds
 label.vi: hạt
-feedback.en: Seeds grow into new plants. They do not soak water up for roots.
-feedback.vi: Hạt nảy mầm thành cây mới, không hút nước cho rễ.
-image.brief: [hình vẽ] Giấy cắt style E (SK-095), cùng bộ với `q2_hairs`, `q2_petals`: một nhúm hạt khô trên nền trơn; không tay, không bao bì, không chữ. (Bài 4 `q3_seeds` và bài 5 `q2_seeds` không dùng lại hình này nữa, dùng ảnh hạt đậu xanh.)
+feedback.en: Seeds are not the part that soaks up water.
+feedback.vi: Hạt không phải phần hút nước vào cây.
+image.brief: [hình vẽ] Giấy cắt style E (SK-095), cùng bộ với `q2_hairs`, `q2_leaves`: một nhúm hạt khô trên nền trơn; không tay, không bao bì, không chữ. (Bài 4 `q3_seeds` và bài 5 `q2_seeds` không dùng lại hình này nữa, dùng ảnh hạt đậu xanh.)
 image.alt.en: A small pile of dry seeds
 image.alt.vi: Một nhúm hạt khô
 
@@ -454,7 +458,7 @@ hint.en: Remember the plants that float, and the moss.
 hint.vi: Em nhớ lại những cây nổi trên nước, và cây rêu nhé.
 explanation_correct.en: Yes! Rice, water lettuce and cactus all have roots.
 explanation_correct.vi: Đúng rồi! Lúa, bèo cái và xương rồng đều có rễ.
-explanation_wrong.en: Rice, water lettuce and cactus have roots. Moss has none.
+explanation_wrong.en: Rice, water lettuce and cactus have roots. Moss has no real roots.
 explanation_wrong.vi: Lúa, bèo cái và xương rồng có rễ. Rêu thì không có rễ thật.
 > DOK 2: phân loại bốn cây theo ý chính hai, ba và ô Rễ trong nước. **Ba đáp án đúng** (bảng `multi_choice` ở `_topic.md`). Ba đáp án đúng trông khác hẳn nhau (ruộng lúa xanh, bèo cái nổi, xương rồng trên cát); `alt` không chung chữ "roots". Bẫy rêu nhắm ý chính ba. Bốn ảnh chụp ngoài trời.
 > `hint` trỏ cách nghĩ (hai nhóm cây đặc biệt của bài), không nói cây nào có rễ.
@@ -634,17 +638,17 @@ image.brief: Dùng lại ảnh của `explore_moss`, cắt riêng một mục ch
 image.alt.en: A soft green cushion of moss on a rock
 image.alt.vi: Đệm rêu xanh mềm trên hòn đá
 
-### taproot
-id: a2f6f725-623c-405f-8713-087f2a9eb784
+### float
+id: 39120a0e-1b93-4b4c-93b1-bff2274cee5f
 tier: extra
-term.en: taproot
-term.vi: rễ cọc
-example.en: A carrot is a big, thick taproot.
-example.vi: Củ cà rốt là một cái rễ cọc to, mập.
-image.brief: [ảnh] Vài củ cà rốt vừa thu hoạch còn nguyên lá, đặt trên bàn, chụp gần; không tay, không giỏ có chữ, không chữ. (Designer 02/12: ảnh chọn là cà rốt trên bàn, không ở trong đất.) Thẻ từ 4:3. Từ khoá tìm ảnh (EN): fresh carrots with leaves on table
-image.alt.en: Fresh carrots with green tops on a table
-image.alt.vi: Mấy củ cà rốt còn lá đặt trên bàn
-> [CẦN KIỂM] Củ cà rốt là rễ cọc phình to (như Explorer *Rau quả ta ăn là phần nào của cây*, `food_not_from_plants`). Nguồn: Royal Horticultural Society, "Carrots".
+term.en: float
+term.vi: nổi
+example.en: Water hyacinth floats on the river.
+example.vi: Lục bình nổi trên mặt sông.
+image.brief: Dùng lại hình `tray_hyacinth` (thẻ Chơi; hai chỗ).
+image.alt.en: Water hyacinth with purple flowers floating on a river
+image.alt.vi: Khóm lục bình hoa tím nổi trên sông
+> SK-157: bỏ khối `taproot` (`id` a2f6f725…, rễ cọc) vì K14 máy 6 > 3; "float" là từ đã học (ôn, không in đậm ở Học), giữ đủ bốn khối từ vựng. Ảnh cà rốt `taproot` bỏ, grep `same_as` trước khi xoá file ảnh (→ designer).
 
 ## Thưởng
 

@@ -17,20 +17,21 @@ vi: Hạt đi xa: nhờ gió, nước và con vật
 > Khớp từng chữ danh mục (`content/syllabus.json`, key `what-plants-do-and-what-they-need`, bài 7).
 
 ## Mục tiêu
-en: I can tell how seeds travel by wind, water and animals.
+en: I can name three ways seeds travel.
 vi: Em kể được hạt đi xa nhờ gió, nước và con vật.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-095 lượt 6, ngày 02/12/2026. Mọi dòng `id:` để trống.
 > Lesson Oak *seed-formation-and-seed-dispersal*: chỉ lấy ý hạt đi xa; bỏ phần vòng đời (Explorer *Lớn lên* bài 5; Scientist *Vòng đời và sinh sản* bài 5). Không dạy chữ "dispersal" (mục Chữ cấm); dùng "travel", "spread".
 > G1–G5: cây phong, bồ công anh, bạch dương, sồi (ôn đới), dừa (bờ biển nhiệt đới khắp thế giới) đứng cạnh cỏ may, cây gạo, đước, sen (gần bé). Hạt ké, cỏ may chỉ nhìn (mục An toàn).
 
 ## Ý chính
-1.en: Seeds travel away to find space to grow.
-1.vi: Hạt đi xa để tìm chỗ trống mà mọc.
+1.en: Seeds that land far away get room to grow.
+1.vi: Hạt rơi xa cây mẹ thì có chỗ để mọc.
 2.en: Light seeds with wings or fluff ride the wind.
 2.vi: Hạt nhẹ có cánh hay có lông bay theo gió.
 3.en: Some seeds float away. Animals carry hooked seeds and fruit.
 3.vi: Có hạt trôi theo nước. Con vật mang đi hạt có móc và hạt trong quả.
 > Ba ý đi từ vì sao (cần chỗ trống) tới cách đi bằng gió rồi bằng nước và con vật. Tám; chín; bốn và sáu từ.
+> K1–K16 (SK-157, 10/12, content-editor L): K1 đạt (ô đầu mở bằng cây con trong rừng, bé quen); K3 đạt ("spread", "float" sau khi tả ý); K5 đạt (ô cuối trả lời câu trục); K8 đạt; K9 đạt; K10, K13 soát rồi; K14 tự đếm 3 theo `--unbold group` (hook, parachute, mangrove; `spread`, `float` là từ thường máy không tính ở HEAD; `mangrove` là tên cây có ảnh, không đổi so với HEAD); K15 ≤ 3 ví dụ mỗi ô; K16 không số. Không Lamarck: ý một bỏ "để tìm chỗ" (ý định của hạt), nói hạt rơi xa thì có chỗ mọc. Ví dụ bốn châu lục: cây phong (Bắc Mỹ), bồ công anh (châu Âu), cây dầu (châu Á), dừa (vùng biển nhiệt đới), sồi, bông gạo/gòn (Mỹ, Phi, Á). Ghép ý chính (tính tay): ý một ghép ô Room to grow (chung `grow`, `room`, `seeds`...; các ô khác chỉ chung `seeds`), gap ≥ 3.
 > [CẦN KIỂM] Hạt phát tán nhờ gió (hạt nhẹ, có cánh, có lông), nước (quả nổi), con vật (quả thịt được ăn, hạt có móc bám lông, hạt được chôn giấu); hạt mọc ngay dưới cây mẹ phải tranh ánh sáng, nước. Nguồn: Royal Botanic Gardens Kew, "Seed dispersal"; Smithsonian Gardens, "Seed dispersal".
 
 ## Khởi động
@@ -112,7 +113,9 @@ image.alt.vi: Rễ cây len trong đất
 
 ## Học
 
-> Bốn ô ứng với ba ý chính; ý ba có hai ô (nước, con vật) để chuẩn bị Chơi ba giỏ.
+> Câu hỏi trục: How do seeds get far from their parent plant? · Hạt đi xa khỏi cây mẹ bằng cách nào?
+
+> Bốn ô ứng với ba ý chính; ý ba có hai ô (nước, con vật) để chuẩn bị Chơi ba giỏ. Ô cuối "By animals" nhắc lại ba cách đi (gió, nước, con vật) nên trả lời câu trục.
 > - Chỗ để mọc (ý chính một): cây con mọc ở khoảng trống có nắng trong rừng.
 > - Nhờ gió (ý chính hai): quả cánh cây phong.
 > - Nhờ nước (ví dụ của ý ba): quả dừa nảy mầm trên bãi cát.
@@ -132,8 +135,8 @@ complete_when: all_seen
 label.en: Room to grow
 label.vi: Chỗ để mọc
 color: nau_dat
-sentence.en: Seeds travel away to find space to grow.
-sentence.vi: Hạt đi xa để tìm chỗ trống mà mọc.
+sentence.en: Seeds that land far away get room to grow.
+sentence.vi: Hạt rơi xa cây mẹ thì có chỗ để mọc.
 fact.en: Some seeds can wait for years before they sprout.
 fact.vi: Có loại hạt chờ nhiều năm rồi mới nảy mầm.
 > [CẦN KIỂM] Nhiều hạt ngủ nghỉ trong đất nhiều năm, chờ đủ nước, ánh sáng, hơi ấm mới nảy mầm. Nguồn (chưa mở): Royal Botanic Gardens Kew, "Millennium Seed Bank: seed dormancy", https://www.kew.org/; Encyclopaedia Britannica, "Dormancy", https://www.britannica.com/science/dormancy.
@@ -144,8 +147,8 @@ examples.1.en: under the parent tree it is dark and crowded
 examples.1.vi: dưới gốc cây mẹ thì tối và chật chội
 examples.2.en: far away there may be light and water
 examples.2.vi: ở xa có thể có ánh sáng và nước
-examples.3.en: so seeds spread out to find room
-examples.3.vi: nên hạt lan ra xa để tìm chỗ mọc
+examples.3.en: so seeds that land far get more room
+examples.3.vi: nên hạt rơi xa có thêm chỗ để mọc
 
 #### group explore_wind
 label.en: By wind
@@ -163,8 +166,8 @@ examples.1.en: dandelion seeds have fluffy parachutes
 examples.1.vi: hạt bồ công anh có chiếc dù lông
 examples.2.en: maple seeds have one thin wing
 examples.2.vi: quả cây phong có một chiếc cánh mỏng
-examples.3.en: dipterocarp fruits have two long wings
-examples.3.vi: quả cây dầu có hai cánh dài
+examples.3.en: some rainforest tree fruits have long wings
+examples.3.vi: quả của vài loài cây rừng mưa có cánh dài
 > Ví dụ ba: cây dầu (Dipterocarpus) ở rừng Đông Nam Á, có ở nước ta, đứng cạnh cây phong ôn đới (G5).
 
 #### group explore_water

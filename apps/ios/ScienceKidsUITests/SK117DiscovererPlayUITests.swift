@@ -141,6 +141,21 @@ import XCTest
 /// - `testEveryRiversLessonOpensItsPlay`: the 7 lessons opened right at Chơi, each shows its
 ///   baskets or its board.
 ///
+/// SK-157 (10/12): Discoverer #11 *How plants live* (`what-plants-do-and-what-they-need`, slug
+/// `cay-song-the-nao`, not bundled) rewritten to the K1–K16 rubric (SK-125 lô 9). Lesson 5 key
+/// points now take Học groups 1, 2, 4 (`KeyPointPicturesTests`); lesson 1 word `taproot` left,
+/// `float` new, q2 `q2_leaves` for `q2_petals`; lesson 3 Học group `explore_store` left, q5
+/// `q5_water` for `q5_sand`; lesson 6 words `nectar` left, `hive` now `nest`, `visit`, `fruit`
+/// new, q3 `q3_rice` for `q3_sugarcane`. Chơi kept, card keys too, so `SK095PlantsUITests` (map,
+/// lesson 1 baskets, lesson 9 axis) reads the pack and needs no change.
+///
+/// - `testPlantsLesson6RowToReward`: lesson 6 *Bees and butterflies help flowers* (four Học
+///   pages; the 5-place `row` board; q5 an `arrange_board` question) to Thưởng, Tổng kết read
+///   against the pack (one card per key point with its words; `word_list` only, so no `nectar`,
+///   no `hive`; the objective). Shots `sk157-p6-*`.
+/// - `testEveryPlantsLessonOpensItsPlay`: the 9 lessons opened right at Chơi, each shows its
+///   baskets or its board.
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -149,6 +164,7 @@ final class SK117DiscovererPlayUITests: XCTestCase {
     static let waterKey = "introduction-to-states-of-matter-and-changing-states"
     static let solarKey = "new-solar-system"
     static let riversKey = "new-rivers-and-lakes"
+    static let plantsKey = "what-plants-do-and-what-they-need"
     /// Lô 4 and lô 5: (syllabus key, lesson numbers, shot tag).
     static let batch4: [(String, [Int], String)] = [
         ("new-earth-surface", [3, 5], "es"), ("new-dinosaurs", [1, 5], "dn"), ("new-breathing", [2, 3], "br"),
@@ -368,6 +384,24 @@ final class SK117DiscovererPlayUITests: XCTestCase {
 
     func testEveryRiversLessonOpensItsPlay() throws {
         XCTAssertEqual(openEveryPlay([(Self.riversKey, 7)], tag: { _ in "rv" }), 7, "7 lessons opened")
+    }
+
+    // MARK: SK-157
+
+    func testPlantsLesson6RowToReward() throws {
+        let lesson = try lesson(Self.plantsKey, 6)
+        XCTAssertEqual(lesson.playLayout, "row", "cay-song lesson 6 plays a row board")
+        XCTAssertEqual(slotCount(lesson), 5, "cay-song lesson 6: 5 places")
+        XCTAssertFalse(lesson.arrangePlaces.isEmpty, "free places on the board")
+        // SK-157: four Học groups; key points take groups 2, 3, 4.
+        XCTAssertEqual(lesson.exploreGroupKeys.count, 4, "cay-song lesson 6: four Học groups, got \(lesson.exploreGroupKeys)")
+        XCTAssertTrue(lesson.quiz.contains { $0.format == "arrange_board" }, "cay-song lesson 6 has an arrange_board question")
+        XCTAssertFalse(lesson.words.isEmpty, "cay-song lesson 6 has new words")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk157-p6")
+    }
+
+    func testEveryPlantsLessonOpensItsPlay() throws {
+        XCTAssertEqual(openEveryPlay([(Self.plantsKey, 9)], tag: { _ in "pl" }), 9, "9 lessons opened")
     }
 
     func testEveryBatch4LessonOpensItsPlay() throws {

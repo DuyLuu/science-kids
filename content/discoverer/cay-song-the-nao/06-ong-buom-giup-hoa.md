@@ -26,11 +26,12 @@ vi: Em giải thích được ong, bướm giúp hoa thế nào.
 ## Ý chính
 1.en: Bees and butterflies visit flowers to drink nectar.
 1.vi: Ong và bướm tới hoa để uống mật hoa.
-2.en: Pollen sticks to them, so plants can make fruit.
-2.vi: Phấn hoa dính vào mình chúng, nhờ đó cây kết được quả.
-3.en: Fewer wild flowers and nesting places mean fewer bees.
-3.vi: Ít hoa dại và ít chỗ làm tổ thì ong ít đi.
+2.en: Bees carry pollen between flowers, so plants make fruit.
+2.vi: Ong mang phấn hoa giữa các bông hoa, nhờ đó cây kết quả.
+3.en: With fewer flowers and nests, there are fewer bees.
+3.vi: Có ít hoa và ít chỗ làm tổ thì ong cũng ít đi.
 > Ba ý đi từ thấy được (bướm hút mật) tới hệ quả (cây kết quả) rồi tới chuỗi nhân quả (ít hoa, ít ong). Tám, chín và chín từ.
+> K1–K16 (SK-157, 10/12, content-editor L): K1 đạt (ô đầu nhắc bài 5); K3 đạt ("pollinator" chỉ sau khi tả con vật mang phấn); K5 đạt (ô cuối trả lời câu trục); K8 đạt; K9 đạt; K10, K13 soát rồi; K14 tự đếm 1 từ mới (pollinator; nectar, pollen đã học ở bài 05, `nest` là từ thường), `--unbold group` dự kiến ≤ 3 sau khi bỏ `hive`, `wildflower`, `wild`, nhãn "Fewer bees"; K15 ≤ 3 ví dụ mỗi ô; K16 không số. Giọng không doạ: không "tuyệt chủng", "nguy cấp", "thuốc trừ sâu", "ô nhiễm"; không cảnh ong chết; ô cuối kết bằng hy vọng (hoa mọc lại thì ong quay về). Ghép ý chính (tính tay): ý ba ghép ô Fewer flowers (nguyên câu; chung với ô Sweet nectar chỉ "flowers"); ý một, hai giữ như cũ (gap 4, 4). Ý chính ba không còn "wild", "nesting".
 > [CẦN KIỂM] Ong, bướm uống mật và ăn phấn; phấn dính vào lông, chân rồi rơi vào hoa khác. Ở nhiều nơi số ong hoang dã, bướm giảm, một nguyên nhân chính là mất nơi có hoa và chỗ làm tổ. Nguồn: U.S. Forest Service, "Pollinators"; FAO, "Why bees matter" (2018). Chữ cho bé không nói số, không nói "nguy cấp".
 
 ## Khởi động
@@ -112,7 +113,9 @@ image.alt.vi: Cành lá xanh tươi
 
 ## Học
 
-> Bốn ô: ô đầu nhắc bài 5 (phấn phải đi), ba ô ứng với ba ý chính.
+> Câu hỏi trục: What happens when flowers get fewer? · Điều gì xảy ra khi hoa ít đi?
+
+> Bốn ô: ô đầu nhắc bài 5 (phấn phải đi), ba ô ứng với ba ý chính. Ô cuối "Fewer flowers" trả lời câu trục.
 > - Phấn đi đường (nhắc bài 5): chân ong mật đầy phấn.
 > - Mật hoa (ý chính một): bướm duỗi vòi hút mật.
 > - Quả và hạt (ý chính hai): quả bí bên hoa bí.
@@ -153,9 +156,9 @@ label.vi: Mật hoa ngọt
 color: vang_hoe
 sentence.en: Bees and butterflies visit flowers to drink nectar.
 sentence.vi: Ong và bướm tới hoa để uống mật hoa.
-fact.en: A butterfly tastes with its feet.
-fact.vi: Con bướm nếm vị bằng chân.
-> [CẦN KIỂM] Bướm có cơ quan cảm nhận vị ở chân, chạm lá, hoa để "nếm". Nguồn (chưa mở): Smithsonian, "Butterflies taste with their feet", https://www.si.edu/; U.S. Forest Service, "Butterfly facts", https://www.fs.usda.gov/wildflowers/pollinators/. Câu sáu từ.
+fact.en: A butterfly senses sweetness with its feet.
+fact.vi: Con bướm biết vị ngọt bằng đôi chân.
+> [CẦN KIỂM] Bướm có cơ quan cảm nhận vị ở chân, chạm lá, hoa là biết. Nguồn (chưa mở): Smithsonian, "Butterflies taste with their feet", https://www.si.edu/; U.S. Forest Service, "Butterfly facts", https://www.fs.usda.gov/wildflowers/pollinators/. Câu bảy từ. Đổi "tastes" thành "senses sweetness" (SK-157) để tránh chữ "nếm" trong chữ bé nghe (G3).
 image.brief: [ảnh] Một con bướm đậu trên hoa, vòi hút mật dài duỗi vào giữa bông hoa, chụp cận nghiêng thấy rõ vòi; khác ảnh `q3_butterfly` của bài 5; không tay, không chữ. Lựa chọn `q1_nectar` và từ `nectar` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): butterfly proboscis drinking nectar flower
 image.alt.en: A butterfly sipping nectar from a flower
 image.alt.vi: Con bướm đang hút mật hoa
@@ -170,8 +173,8 @@ examples.3.vi: ong biến một phần mật hoa thành mật ong
 label.en: Fruit and seeds
 label.vi: Quả và hạt
 color: do_son
-sentence.en: Pollen sticks to them, so plants can make fruit.
-sentence.vi: Phấn hoa dính vào mình chúng, nhờ đó cây kết được quả.
+sentence.en: Bees carry pollen between flowers, so plants make fruit.
+sentence.vi: Ong mang phấn hoa giữa các bông hoa, nhờ đó cây kết quả.
 fact.en: Squash flowers open in the morning and close by noon.
 fact.vi: Hoa bí nở buổi sáng và khép lại trước trưa.
 > [CẦN KIỂM] Hoa bí (Cucurbita) chỉ nở một buổi sáng, khép lại khoảng giữa trưa; ong phải tới trong lúc ấy. Nguồn (chưa mở): University of Minnesota Extension, "Pollinating squash and pumpkins", https://extension.umn.edu/; U.S. Department of Agriculture, "Squash bees", https://www.usda.gov/. Câu mười từ. Đổi "pumpkin" thành "squash" (02/12) cho khớp ảnh bí non xanh.
@@ -187,24 +190,24 @@ examples.3.vi: mật ong chỉ là một món quà của loài ong
 > [CẦN KIỂM] Ví dụ hai: ở nhiều cây ăn quả (táo, dâu tây), hoa được thụ phấn đủ thì quả to và đều hơn. Nguồn: Royal Horticultural Society, "Pollination of fruit". Ví dụ ba không nói ý sửa của câu q6 (`bees_only_make_honey`) bằng chữ của `correction`.
 
 #### group explore_fewer
-label.en: Fewer bees
-label.vi: Ong ít đi
+label.en: Fewer flowers
+label.vi: Ít hoa
 color: nau_dat
-sentence.en: Fewer wild flowers and nesting places mean fewer bees.
-sentence.vi: Ít hoa dại và ít chỗ làm tổ thì ong ít đi.
-fact.en: Many wild bees live alone and nest in the ground.
-fact.vi: Nhiều loài ong hoang dã sống một mình và làm tổ dưới đất.
-> [CẦN KIỂM] Phần lớn loài ong không sống thành đàn; nhiều loài làm tổ trong đất. Nguồn (chưa mở): U.S. Forest Service, "Ground-nesting bees", https://www.fs.usda.gov/wildflowers/pollinators/; Royal Horticultural Society, "Solitary bees", https://www.rhs.org.uk/. Câu mười từ.
-image.brief: [ảnh] Một dải hoa dại nhiều màu (cúc trắng, hoa vàng, hoa tím) mọc dọc bờ ruộng hay ven đường quê, chụp ngang tầm; không người, không biển, không chữ. (Designer 02/12: ảnh chọn không thấy ong; alt chỉ tả dải hoa.) Thẻ câu q5 `q5_meadow` và từ `wildflower` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): wildflower strip field edge bees
-image.alt.en: A strip of wild flowers beside a field
-image.alt.vi: Một dải hoa dại bên cánh đồng
+sentence.en: With fewer flowers and nests, there are fewer bees.
+sentence.vi: Có ít hoa và ít chỗ làm tổ thì ong cũng ít đi.
+fact.en: Many bees live alone and nest in the ground.
+fact.vi: Nhiều loài ong sống một mình và làm tổ dưới đất.
+> [CẦN KIỂM] Phần lớn loài ong không sống thành đàn; nhiều loài làm tổ trong đất. Nguồn (chưa mở): U.S. Forest Service, "Ground-nesting bees", https://www.fs.usda.gov/wildflowers/pollinators/; Royal Horticultural Society, "Solitary bees", https://www.rhs.org.uk/. Câu chín từ.
+image.brief: [ảnh] Một dải hoa dại nhiều màu (cúc trắng, hoa vàng, hoa tím) mọc dọc bờ ruộng hay ven đường quê, chụp ngang tầm; không người, không biển, không chữ. (Designer 02/12: ảnh chọn không thấy ong; alt chỉ tả dải hoa.) Thẻ câu q5 `q5_meadow` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): wildflower strip field edge bees
+image.alt.en: A strip of flowers beside a field
+image.alt.vi: Một dải hoa bên cánh đồng
 examples.1.en: neat lawns have very few flowers
 examples.1.vi: bãi cỏ cắt gọn có rất ít hoa
 examples.2.en: bees need flowers from spring to autumn
 examples.2.vi: ong cần hoa từ mùa xuân tới mùa thu
-examples.3.en: wild flowers help bees come back
-examples.3.vi: hoa dại giúp ong quay trở lại
-> Ô nhẹ nhàng (mục An toàn): ảnh là nơi ong sống tốt, ví dụ ba kết thúc bằng điều tốt.
+examples.3.en: when flowers grow back, bees return
+examples.3.vi: hoa mọc lại thì ong quay về
+> Ô nhẹ nhàng (mục An toàn): ảnh là nơi ong sống tốt, ví dụ ba kết thúc bằng hy vọng. Đổi nhãn "Fewer bees" thành "Fewer flowers" và bỏ "wild" (SK-157): giảm K14 `--unbold group`, và trả lời đúng câu trục. Ví dụ khắp thế giới: bãi cỏ cắt gọn, đồng hoa ở Âu, Mỹ, Á đều như nhau; không nói riêng nước nào.
 
 ### new_words
 id: 2ce19d3e-b12d-432c-9176-9c5a24508c22
@@ -212,7 +215,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ mới
-term_keys: nectar, pollinator, hive
+term_keys: pollinator, nest, visit
 
 ## Chơi
 
@@ -257,15 +260,15 @@ arrow.en: so
 arrow.vi: nên
 
 #### card arrange_flowers
-label.en: Fewer wild flowers
-label.vi: Ít hoa dại
+label.en: Fewer flowers
+label.vi: Ít hoa
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), thẻ vuông 1:1, bộ mảnh "khoảnh vườn": bãi cỏ xanh cắt ngắn, chỉ còn một bông hoa vàng nhỏ ở góc. Không mũi tên, không chữ, không số, không người.
 image.alt.en: Short grass with just one small flower
 image.alt.vi: Bãi cỏ ngắn chỉ còn một bông hoa nhỏ
 
 #### card arrange_bees
-label.en: Fewer bees and butterflies
-label.vi: Ít ong và bướm
+label.en: Fewer visitors
+label.vi: Ít ong, bướm tới
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), thẻ vuông 1:1, cùng khoảnh vườn: trời xanh trống, chỉ một con ong nhỏ bay ở xa. Không mũi tên, không chữ, không số. Hình câu q4 (app ẩn) dùng lại.
 image.alt.en: An empty sky with only one small bee
 image.alt.vi: Bầu trời trống, chỉ có một con ong nhỏ
@@ -376,7 +379,7 @@ feedback_false.vi: Những viên vàng trên chân ong là phấn hoa.
 ### q3
 id: 435fdcc2-ce46-4463-b31b-a9173619690f
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which of these grew thanks to animal pollinators?
 prompt.vi: Thứ nào lớn lên được là nhờ con vật thụ phấn?
@@ -385,20 +388,20 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_fruit`. Từ khoá tìm ảnh (EN): young squash fruit behind flower
 image.alt.en: A young green squash growing behind its flower
 image.alt.vi: Quả bí non xanh lớn lên sau bông hoa
-hint.en: Think which one came from a bright, sweet flower.
-hint.vi: Em nghĩ xem thứ nào đến từ một bông hoa rực rỡ, có mật ngọt.
+hint.en: Think which fruit needs visitors to its flowers.
+hint.vi: Em nghĩ xem quả nào cần khách tới thăm hoa nhé.
 explanation_correct.en: Yes! Mango flowers need visitors to make fruit.
 explanation_correct.vi: Đúng rồi! Hoa xoài cần khách tới thăm mới kết quả.
-explanation_wrong.en: Mangoes need animal visitors. Corn uses wind. Sugarcane grows from stems.
-explanation_wrong.vi: Xoài cần con vật tới thăm hoa. Ngô nhờ gió. Mía mọc từ đoạn thân.
-> DOK 2: áp ý chính hai và bài 5 (gió hay con vật). **Một đáp án đúng** trong ba (bảng `multi_choice` ở `_topic.md`). Bẫy ngô (nhờ gió, bài 5), mía (người ta trồng từ đoạn thân, nối bài 8). Ba ảnh chụp mượn. Hình câu hỏi app ẩn.
-> [CẦN KIỂM] Xoài thụ phấn chủ yếu nhờ ruồi, ong; mía trồng bằng hom (đoạn thân). Nguồn: FAO, "Mango pollination"; Encyclopaedia Britannica, "Sugarcane: cultivation".
+explanation_wrong.en: Mangoes need animal visitors. Corn and rice use wind.
+explanation_wrong.vi: Xoài cần con vật tới thăm hoa. Ngô và lúa nhờ gió.
+> DOK 2: áp ý chính hai và bài 5 (gió hay con vật). **Một đáp án đúng** trong ba (bảng `multi_choice` ở `_topic.md`). Bẫy ngô và lúa (nhờ gió, bài 5; vòng 2 thay mía bằng lúa). Ba ảnh chụp mượn. Hình câu hỏi app ẩn.
+> [CẦN KIỂM] Xoài thụ phấn chủ yếu nhờ ruồi, ong; lúa nhờ gió. Nguồn: FAO, "Mango pollination"; IRRI, "Rice flower and pollination".
 
 #### option q3_mango
 correct: true
 label.en: mangoes
 label.vi: quả xoài
-image.brief: Dùng lại hình `explore_store` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
+image.brief: Dùng lại hình `tray_makes` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
 image.alt.en: Ripe mangoes hanging among green leaves
 image.alt.vi: Những quả xoài chín treo giữa lá xanh
 
@@ -412,15 +415,16 @@ image.brief: Dùng lại hình `tray_corn` ở bài `cay-song-the-nao/hoa-va-su-
 image.alt.en: Pale corn tassels at the top of tall plants
 image.alt.vi: Cờ ngô vàng nhạt trên ngọn cây ngô cao
 
-#### option q3_sugarcane
+#### option q3_rice
 correct: false
-feedback.en: Sugarcane is grown from pieces of stem.
-feedback.vi: Mía được trồng từ những đoạn thân.
-label.en: sugarcane
-label.vi: mía
-image.brief: Dùng lại hình `tray_sugar` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): sugarcane stalks field close
-image.alt.en: Tall sugarcane stems growing in a field
-image.alt.vi: Thân mía cao mọc trên ruộng
+feedback.en: Rice flowers are plain. The wind carries their pollen.
+feedback.vi: Hoa lúa giản dị. Gió mang phấn của lúa đi.
+label.en: rice
+label.vi: lúa
+image.brief: Dùng lại hình `tray_rice` ở bài `cay-song-the-nao/hoa-va-su-thu-phan`. Từ khoá tìm ảnh (EN): rice flowering anthers panicle close up
+image.alt.en: Rice in flower, with tiny white pollen sacs
+image.alt.vi: Bông lúa trổ hoa, có túi phấn trắng nhỏ
+> SK-157 vòng 2 (K10): thay `q3_sugarcane` (kiến thức bài 08) bằng `q3_rice`, đã dạy ở bài 05 ô Wind. `version` 1 thành 2. Ảnh `tray_rice` có sẵn (mượn từ bài 05), không cần ảnh mới; ảnh `tray_sugar` hết dùng ở bài này → designer: bỏ chỗ dùng. [CẦN KIỂM] lúa thụ phấn nhờ gió: IRRI (đã ghi ở bài 05).
 
 ### q4
 id: b9ea4969-b101-4546-a043-c8f6fee68041
@@ -445,12 +449,12 @@ explanation_wrong.vi: Đáp án là con vật thụ phấn. Chúng mang phấn c
 > [CẦN KIỂM] Có loài dơi (dơi ăn mật) thụ phấn cho cây, ví dụ cây chuối rừng, sầu riêng, cây thùa. Nguồn: U.S. Forest Service, "Bat pollination".
 
 #### bank q4_hives
-label.en: hives
+label.en: nests
 label.vi: tổ ong
-feedback.en: A hive is a bee home, not a helper.
+feedback.en: A nest is a bee home, not a helper.
 feedback.vi: Tổ ong là nhà của ong, không phải con vật giúp hoa.
-image.brief: [ảnh] Một tổ ong mật hoang treo dưới cành cây, thấy những tầng sáp vàng phủ ong, chụp từ xa vừa đủ; không thùng ong nuôi có chữ, không người, không tay, không chữ. Từ `hive` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): wild honeybee comb hanging tree branch
-image.alt.en: A wild bee nest hanging from a branch
+image.brief: [ảnh] Một tổ ong mật hoang treo dưới cành cây, thấy những tầng sáp vàng phủ ong, chụp từ xa vừa đủ; không thùng ong nuôi có chữ, không người, không tay, không chữ. Từ `nest` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): wild honeybee comb hanging tree branch
+image.alt.en: A bee nest hanging from a branch
 image.alt.vi: Tổ ong hoang treo dưới cành cây
 
 #### bank q4_pollinators
@@ -481,8 +485,8 @@ hint.en: Bees go where there are lots of flowers.
 hint.vi: Ong tìm tới nơi có thật nhiều hoa.
 explanation_correct.en: Yes! More kinds of flowers feed more bees.
 explanation_correct.vi: Đúng rồi! Càng nhiều loại hoa thì càng nuôi được nhiều ong.
-explanation_wrong.en: A lawn, then a few flowers, then a wild meadow.
-explanation_wrong.vi: Bãi cỏ, rồi vườn ít hoa, rồi đồng hoa dại.
+explanation_wrong.en: A lawn, then a few flowers, then a flower meadow.
+explanation_wrong.vi: Bãi cỏ, rồi vườn ít hoa, rồi đồng hoa.
 axis.low.en: Fewer bees
 axis.low.vi: Ít ong
 axis.high.en: More bees
@@ -499,11 +503,11 @@ answer: q5_few
 answer: q5_meadow
 
 #### card q5_meadow
-label.en: Wild meadow
-label.vi: Đồng hoa dại
+label.en: Flower meadow
+label.vi: Đồng hoa
 image.brief: Dùng lại hình `explore_fewer`. Từ khoá tìm ảnh (EN): wildflower strip field edge bees
-image.alt.en: A strip of wild flowers beside a field
-image.alt.vi: Một dải hoa dại bên cánh đồng
+image.alt.en: A strip of flowers beside a field
+image.alt.vi: Một dải hoa bên cánh đồng
 
 #### card q5_lawn
 label.en: Short lawn
@@ -553,17 +557,17 @@ feedback_false.vi: Quả chỉ lớn lên sau khi phấn hoa tới được hoa.
 
 ## Từ vựng
 
-### nectar
-id: 634c3506-cf4d-4c7d-818d-8bf34dff0b17
+### visit
+id: 35acff7b-ffbc-4159-b9ca-67d1f643627d
 tier: core
-term.en: nectar
-term.vi: mật hoa
-example.en: Butterflies drink sweet nectar from flowers.
-example.vi: Bướm uống mật hoa ngọt từ những bông hoa.
+term.en: visit
+term.vi: tới thăm
+example.en: Butterflies visit flowers to sip nectar.
+example.vi: Bướm tới thăm hoa để hút mật hoa.
 image.brief: Dùng lại hình `explore_nectar`. Từ khoá tìm ảnh (EN): butterfly proboscis drinking nectar flower
 image.alt.en: A butterfly sipping nectar from a flower
 image.alt.vi: Con bướm đang hút mật hoa
-> Bài 5 có `nectar` ở mức `extra`; bài này nâng lên `core` (từ chính của ý chính một).
+> SK-157: bỏ khối `nectar` (id `634c3506`) của bài này; `nectar` chỉ còn một khối dạy, ở bài 05 (`da6293ed`, `extra`). Bài 06 dùng "nectar" như chữ thường, không in đậm. Khối `visit` thay chỗ, mượn ảnh `explore_nectar` (vẫn ba chỗ). Lý do bỏ: một từ hai khối khác id làm máy đếm K14 hai lần; bài 05 dạy trước nên đã học.
 
 ### pollinator
 id: 015528d9-4b83-47bb-a21a-9ced4f786230
@@ -576,16 +580,29 @@ image.brief: Dùng lại hình `q4_pollinators`. Từ khoá tìm ảnh (EN): bee
 image.alt.en: A bee and a butterfly on the same flowers
 image.alt.vi: Con ong và con bướm cùng đậu trên chùm hoa
 
-### hive
+### nest
 id: 47ccc85c-75ad-4c3e-ad5d-f9e2809a9316
 tier: core
-term.en: hive
-term.vi: tổ ong
-example.en: Honeybees live together in a hive.
+term.en: nest
+term.vi: tổ
+example.en: Honeybees live together in a nest.
 example.vi: Ong mật sống chung trong một tổ.
 image.brief: Dùng lại hình `q4_hives`. Từ khoá tìm ảnh (EN): wild honeybee comb hanging tree branch
-image.alt.en: A wild bee nest hanging from a branch
+image.alt.en: A bee nest hanging from a branch
 image.alt.vi: Tổ ong hoang treo dưới cành cây
+> SK-157: khối `hive` đổi thành `nest` (từ thường, giữ `id`). `hive` là thuật ngữ mới thứ tư của K14.
+
+### fruit
+id: 94d5bdec-0e42-4955-b7dd-1d9f00a133ef
+tier: extra
+term.en: fruit
+term.vi: quả
+example.en: Fruit grows after pollen reaches the flower.
+example.vi: Quả lớn lên sau khi phấn hoa tới bông hoa.
+image.brief: Dùng lại hình `explore_fruit`. Từ khoá tìm ảnh (EN): young squash fruit behind flower
+image.alt.en: A young green squash growing behind its flower
+image.alt.vi: Quả bí non xanh lớn lên sau bông hoa
+> SK-157: khối mới `fruit`, từ thường.
 
 ### wildflower
 id: 1957b8e5-0335-4a40-b593-88fc2eb8911c
@@ -595,8 +612,9 @@ term.vi: hoa dại
 example.en: Wildflowers feed bees from spring to autumn.
 example.vi: Hoa dại nuôi ong từ mùa xuân tới mùa thu.
 image.brief: Dùng lại hình `explore_fewer`. Từ khoá tìm ảnh (EN): wildflower strip field edge bees
-image.alt.en: A strip of wild flowers beside a field
-image.alt.vi: Một dải hoa dại bên cánh đồng
+image.alt.en: A strip of flowers beside a field
+image.alt.vi: Một dải hoa bên cánh đồng
+> SK-157 vòng 1b: khôi phục khối `wildflower` (giữ `id` cũ) vì từ `wild` còn được *Bảo vệ thiên nhiên* 02 dùng không in đậm; bỏ khối thì bài đó vượt trần K14. Bài 06 vẫn ≤ 3.
 
 ## Thưởng
 
@@ -623,11 +641,11 @@ image.alt.vi: Chim ruồi bay lượn bên bông hoa cam
 - **Ảnh mượn:** bài 5 `explore_wind` (w1), `tray_corn` (q3), `tray_hibiscus` (q4); bài 1 `tray_dandelion` (hình câu w2, app ẩn), `explore_anchor`, `q1_flower`, `q1_leaves` (w2), `q6` (q1); `q1_petals` nay là ảnh mới của bài này (designer lượt 6); bài 3 `explore_store`, `tray_sugar` (q3).
 - **Số chỗ dùng mỗi ảnh trong bài (tối đa ba; không ảnh nào hiện hai lần trong lượt):**
   - `explore_recall`: ô Học, hình câu q1 (app ẩn), hình câu q2 (ba).
-  - `explore_nectar`: ô Học, lựa chọn `q1_nectar`, từ `nectar` (ba).
-  - `explore_fruit`: ô Học, hình câu q3 (app ẩn) (hai).
-  - `explore_fewer`: ô Học, thẻ `q5_meadow`, từ `wildflower` (ba).
+  - `explore_nectar`: ô Học, lựa chọn `q1_nectar`, từ `visit` (ba).
+  - `explore_fruit`: ô Học, hình câu q3 (app ẩn), từ `fruit` (ba).
+  - `explore_fewer`: ô Học, thẻ `q5_meadow` (hai). Ảnh `q5_meadow` alt đổi "wild flowers" thành "flowers" (SK-157): ảnh giữ.
   - `arrange_bees` (giấy cắt): thẻ Chơi, hình câu q4 (app ẩn) (hai).
-  - `q4_hives`, `q4_pollinators`: thẻ từ, từ vựng (hai mỗi ảnh).
+  - `q4_hives` (thẻ từ, nhãn nay là "nests"), `q4_pollinators`: thẻ từ, từ vựng (hai mỗi ảnh).
   - Mọi ảnh khác: một chỗ.
 - **Đúng khoa học (luật ảnh 10):** `explore_recall` thấy rõ giỏ phấn ở chân sau ong mật; `explore_nectar` thấy vòi bướm cắm vào hoa (không phải bướm đậu lá); `q4_hives` là tổ ong mật hoang (tầng sáp lộ ra), không phải tổ ong vò vẽ giấy xám; chim ruồi là chim ruồi thật (châu Mỹ), không nhầm bướm sphinx (bướm đêm giống chim ruồi).
 - **Màu:** Học: Phấn hoa lên đường `gi_dong`, Mật hoa ngọt `vang_hoe`, Quả và hạt `do_son`, Ong ít đi `nau_dat`.
@@ -635,7 +653,7 @@ image.alt.vi: Chim ruồi bay lượn bên bông hoa cam
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, bốn nhóm, mỗi nhóm có `fact`), `word_list` (`new_words`, ba từ core: nectar, pollinator, hive).
+  - Học: `explore_groups` (`explore`, bốn nhóm, mỗi nhóm có `fact`), `word_list` (`new_words`, ba từ core: pollinator, nest, visit; thêm `fruit` extra). SK-157: bỏ khối `nectar` (dạy ở bài 05), `hive` thành `nest`, `wildflower` bỏ.
   - Chơi: `arrange_board` (`arrange`), `layout: row`, năm ô, `fixed: arrange_s1, arrange_s5`, `arrow.*` ở ô hai tới năm. Discoverer `check_all`. `thinking_tool: causal_chain`.
   - Khởi động: w1 `true_false` Đúng (`cay-song-the-nao/hoa-va-su-thu-phan`), w2 `single_choice` ba lựa chọn (`cay-song-the-nao/re-hut-nuoc`). DOK 1.
   - Quiz: `single_choice` (q1), `true_false` (q2 Đúng; q6 Đúng, `speaker: na`, `misconception: bees_only_make_honey`), `multi_choice` (q3, ba lựa chọn, một đúng), `fill_blank_bank` (q4), `arrange_board` `axis` (q5, ba thẻ). Năm format. DOK 1, 1, 2, 2, 2, 3.

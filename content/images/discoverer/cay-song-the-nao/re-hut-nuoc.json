@@ -18,8 +18,20 @@
       "lesson": "da-va-dat/the-nao-la-dat-tot"
     },
     "w3.w3_cloud": {
-      "same_as": "q2_cloud",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_congestus_clouds_(27075262952).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cumulus_congestus_clouds_%2827075262952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cumulus congestus clouds (27075262952)",
+      "author": "HO JJ from Taipei, Taiwan",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-157 (designer 10/12, lô 9): mục riêng, hết same_as q2_cloud (đích đã bỏ). Ảnh mây trắng trời xanh (Cumulus congestus, CC0) chép nguyên credit từ khung-long/khung-long-la-gi q2.q2_sky, crop 5:2 ngang (toàn bề ngang, 60% chiều cao từ trên) cho thẻ lựa chọn ba ô; không chim, không máy bay, không chữ. Bài 2 dùng lại."
     },
     "w3.w3_stone": {
       "same_as": "w1_stone",
@@ -182,14 +194,6 @@
     "q2": {
       "same_as": "tray.tray_sunflower"
     },
-    "q2.q2_petals": {
-      "own": {
-        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.q2.q2_petals.jpg",
-        "method": "drawn"
-      },
-      "title": "A few pink petals, close up",
-      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs; cả ba thẻ q2 giấy cắt cùng nét (lông hút không có ảnh)"
-    },
     "q2.q2_hairs": {
       "own": {
         "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.q2.q2_hairs.jpg",
@@ -336,22 +340,6 @@
       },
       "note": "SK-095 designer 02/12 (lượt 6): cùng ảnh explore_moss, cắt riêng 4:3 cho thẻ từ."
     },
-    "vocab.taproot": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2013-365-219_New_Garden_Harvest_(9464324056).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/2013-365-219_New_Garden_Harvest_%289464324056%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "2013-365-219 New Garden Harvest (9464324056)",
-      "author": "cogdogblog",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.42,
-        "top": 0.2,
-        "width": 0.58,
-        "height": 0.65
-      },
-      "note": "SK-095 designer 02/12 (lượt 6): cà rốt còn lá trên bàn gỗ (không có ảnh cà rốt trên đất hợp giấy phép tốt hơn); cắt 4:3 bỏ bắp cải."
-    },
     "reward.banyan_card": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Ficus_benghalensis_aerial_roots.jpg",
@@ -367,6 +355,17 @@
         "height": 0.75
       },
       "note": "SK-095 designer 02/12 (lượt 6): gốc đa với nhiều rễ phụ đã cắm đất thành cột; cắt vuông."
+    },
+    "q2.q2_leaves": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.q2.q2_leaves.jpg",
+        "method": "drawn"
+      },
+      "title": "Green leaves on dark soil",
+      "note": "SK-157 (designer 10/12, lô 9): giấy cắt style E, thẻ vuông cùng bộ q2_hairs, q2_seeds, thay q2_petals; mã design/illustrations/cay-song-the-nao/lo9.mjs (kit15.mjs)."
+    },
+    "vocab.float": {
+      "same_as": "tray.tray_hyacinth"
     }
   }
 }

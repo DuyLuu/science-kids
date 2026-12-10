@@ -33,6 +33,7 @@ vi: Em kể được nước đi lên trong cây thế nào.
 3.vi: Cả những cây cao nhất cũng đưa được nước lên tới lá trên ngọn.
 > Ba ý đi từ điều thấy được bằng thí nghiệm (nước lên tới lá) tới điều không thấy (ống nhỏ trong thân) rồi tới điều khó tin (cây rất cao). Chín, tám và mười từ.
 > [CẦN KIỂM] Nước đi lên qua mạch gỗ (xylem), những ống rất nhỏ chạy từ rễ lên lá. Nguồn: Science Learning Hub (University of Waikato), "Plant transport"; Encyclopaedia Britannica, "Xylem". Chữ cho bé chỉ nói "tiny tubes" · "ống nhỏ li ti".
+> K1–K16 (SK-157, 10/12): bậc sửa tại chỗ (trước trượt 3/16: K4 ống nhỏ chưa so sánh; K12 hint q5 dùng chữ định nghĩa "tiny tubes"; hint w3 (VI) nói tên đáp án "nước", máy `hint_reveals_answer` 02:103) → sau 0/16. K14 = 1 (celery; `stem`, `travel`, `tube` là từ của bài, `stem` đã học ở Explorer; máy HEAD = 1). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ; ví dụ ≤ 8 từ; ≤ 3 ví dụ mỗi ô. Ví dụ cây: gỗ đỏ (Bắc Mỹ), bạch đàn (Úc), tre (châu Á), hướng dương, ngô (châu Mỹ), cần tây (châu Âu).
 
 ## Khởi động
 
@@ -99,8 +100,8 @@ prompt.vi: Đất có những mảnh đá nhỏ và không khí. Còn gì nữa?
 image.brief: Dùng lại hình `explore_jar` ở bài `da-va-dat/dat-gom-nhung-gi`.
 image.alt.en: A jar of water with layers of soil
 image.alt.vi: Lọ nước có các lớp đất
-hint.en: Remember what came out of a jar of soil.
-hint.vi: Em nhớ lại lọ đất ngâm nước tách ra những gì nhé.
+hint.en: Remember the jar of soil that settled into layers.
+hint.vi: Em nhớ lại lọ đất đã lắng thành từng lớp nhé.
 explanation_correct.en: Yes! Roots take up the water hidden in soil.
 explanation_correct.vi: Đúng rồi! Rễ hút phần nước nằm ẩn trong đất.
 explanation_wrong.en: The answer is water. Roots take it from the soil.
@@ -131,11 +132,13 @@ feedback.en: Clouds float high in the sky, far above soil.
 feedback.vi: Mây trôi trên trời cao, xa hẳn mặt đất.
 label.en: clouds
 label.vi: mây
-image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): cloud white blue sky
+image.brief: Dùng lại hình `w3_cloud` ở bài `cay-song-the-nao/re-hut-nuoc` (SK-157: ảnh `q2_cloud` của bài cũ không còn). Từ khoá tìm ảnh (EN): cloud white blue sky
 image.alt.en: A white cloud in the sky
 image.alt.vi: Đám mây trắng trên trời
 
 ## Học
+
+> Câu hỏi trục: How does water reach the top of a tall tree? · Nước lên tới ngọn một cây rất cao bằng cách nào?
 
 > Năm ô: ô đầu nhắc bài 1, ba ô ứng với ba ý chính, thêm ô "Nước pha màu" (bằng chứng cho ý một, hai; chuẩn bị câu q4, q6).
 > - Từ rễ (nhắc bài 1).
@@ -206,11 +209,12 @@ image.alt.en: A stem cut open, with thin tubes running up inside
 image.alt.vi: Thân cây cắt dọc, bên trong có những ống mảnh chạy lên
 examples.1.en: the tubes run from the roots to each leaf
 examples.1.vi: ống chạy từ rễ lên tới từng chiếc lá
-examples.2.en: they are much thinner than a hair
-examples.2.vi: ống còn mảnh hơn sợi tóc rất nhiều
-examples.3.en: water moves up them, little by little
-examples.3.vi: nước đi lên trong ống, từng chút một
-> [CẦN KIỂM] Mạch gỗ rộng cỡ vài phần trăm tới vài phần mười mi-li-mét, nhiều mạch mảnh hơn sợi tóc. Nguồn: Encyclopaedia Britannica, "Xylem". Ví dụ hai không có số.
+examples.2.en: each tube is like a very thin straw
+examples.2.vi: mỗi ống giống một chiếc ống hút rất mảnh
+examples.3.en: they are much thinner than a hair
+examples.3.vi: ống còn mảnh hơn sợi tóc rất nhiều
+> [CẦN KIỂM] Mạch gỗ rộng cỡ vài phần trăm tới vài phần mười mi-li-mét, nhiều mạch mảnh hơn sợi tóc. Nguồn: Encyclopaedia Britannica, "Xylem". Ví dụ ba không có số.
+> [CẦN KIỂM] So sánh mới (SK-157): ống nhỏ trong thân như những ống hút rất mảnh, vì nước đi dọc theo một ống hẹp. Chỗ khác thật: cây không "hút" như người hút ống hút; nước bị kéo lên khi lá mất nước. Câu cho bé chỉ nói hình dạng, không nói cách nước lên. Nguồn (chưa mở): Science Learning Hub, "Plant transport"; Royal Society of Biology, "Water transport in plants".
 
 #### group explore_colour
 label.en: Coloured water
@@ -246,11 +250,12 @@ image.alt.en: Very tall redwood trees seen from below
 image.alt.vi: Những cây gỗ đỏ rất cao nhìn từ dưới gốc
 examples.1.en: a redwood can be taller than a very tall building
 examples.1.vi: cây gỗ đỏ có thể cao hơn cả một toà nhà rất cao
-examples.2.en: a coconut palm lifts water to its top, too
-examples.2.vi: cây dừa cũng đưa nước lên tận ngọn
+examples.2.en: a gum tree in Australia lifts water, too
+examples.2.vi: cây bạch đàn ở nước Úc cũng đưa nước lên cao
 examples.3.en: no pump, only tiny tubes
 examples.3.vi: không có máy bơm, chỉ có những ống nhỏ
-> [CẦN KIỂM] Ví dụ một: cây gỗ đỏ cao nhất khoảng một trăm mười lăm mét, cao hơn toà nhà ba mươi tầng. Nguồn: U.S. National Park Service, Redwood National and State Parks. Ví dụ hai, cây dừa là ví dụ gần bé, đứng cạnh cây gỗ đỏ (G5).
+> [CẦN KIỂM] Bạch đàn núi (mountain ash, Eucalyptus regnans) ở Úc là cây có hoa cao nhất, cỡ trên một trăm mét. Nguồn (chưa mở): Forestry Tasmania hay Parks Victoria, "Eucalyptus regnans"; Encyclopaedia Britannica, "Eucalyptus". Thêm châu Đại Dương cho G5; cây dừa (châu Á) bỏ khỏi ô này.
+> [CẦN KIỂM] Ví dụ một: cây gỗ đỏ cao nhất khoảng một trăm mười lăm mét, cao hơn toà nhà ba mươi tầng. Nguồn: U.S. National Park Service, Redwood National and State Parks.
 
 ### new_words
 id: 44bed54a-1e88-4360-886e-60767ac83a0f
@@ -514,8 +519,8 @@ prompt.vi: Cọng cần tây ngâm trong nước đỏ một ngày, rồi đư�
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), khung 4:3: hai cọng cần tây xanh đứng trong cốc nước đỏ son trên bàn gỗ, lá trên ngọn hơi ngả đỏ; không dao, không tay, không chữ, không số, không mũi tên.
 image.alt.en: Celery standing in a glass of red water
 image.alt.vi: Cọng cần tây đứng trong cốc nước đỏ
-hint.en: Water travels up only inside the tiny tubes.
-hint.vi: Nước chỉ đi lên bên trong những ống nhỏ.
+hint.en: Think of a thin straw standing in a glass.
+hint.vi: Em nghĩ tới một chiếc ống hút mảnh cắm trong cốc nhé.
 explanation_correct.en: Yes! Each red dot is a bundle of tiny tubes.
 explanation_correct.vi: Đúng rồi! Mỗi chấm đỏ là một bó ống nhỏ.
 explanation_wrong.en: The answer is red dots in a row. Those are tubes.

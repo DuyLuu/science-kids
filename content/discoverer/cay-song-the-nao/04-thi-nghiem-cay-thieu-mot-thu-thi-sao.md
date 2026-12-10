@@ -25,13 +25,14 @@ vi: Em biết làm thử nghiệm công bằng để xem cây cần gì.
 > G1–G5: tên bài, Mục tiêu, ý chính không có người, nghề, nước. Ví dụ: đậu, hướng dương, rau muống (gần bé) đứng cạnh cây sồi rụng lá, phân trộn vườn ở mọi nơi.
 
 ## Ý chính
-1.en: Plants need light, water, air, warmth and nutrients.
-1.vi: Cây cần ánh sáng, nước, không khí, hơi ấm và chất khoáng.
+1.en: Plants need light, water, air and warmth.
+1.vi: Cây cần ánh sáng, nước, không khí và hơi ấm.
 2.en: A fair test changes one thing. Everything else stays the same.
 2.vi: Thử nghiệm công bằng chỉ đổi một thứ. Mọi thứ khác giữ nguyên.
 3.en: Compare the results. The one change made the difference.
 3.vi: So sánh kết quả. Thứ được đổi tạo ra khác biệt.
-> Ba ý đi từ điều bé đã biết một phần (cây cần gì) tới cách thử (đổi một thứ) rồi tới cách kết luận (so kết quả). Tám; sáu và bốn; ba và sáu từ.
+> Ba ý đi từ điều bé đã biết một phần (cây cần gì) tới cách thử (đổi một thứ) rồi tới cách kết luận (so kết quả). Bảy; sáu và bốn; ba và sáu từ. SK-157: ý một bỏ "nutrients" (K1: câu đầu ô đầu không có thuật ngữ mới; chất khoáng có ô riêng, tả bằng lời thường trước rồi mới gọi tên).
+> K1–K16 (SK-157, 10/12): bậc viết lại chữ (trước trượt: K1 ô đầu có "nutrients" (máy `rubric_lead_sentence` 04:137); K3 ô Chất khoáng nêu tên "Nutrients" trước khi tả; K15 ô đầu mở thêm ý chất khoáng ở ví dụ hai) → sau 0/16. K14 = 2 (nutrients, fertiliser; `fair test`, `result` đã học ở *Đá và đất* hay từ thường). Tự soát K3, K5, K8, K10, K13 đạt; q6 chỉ đổi hai thứ (Na) nên bắt đúng lỗi "đổi hai thứ". Câu chính ≤ 10 từ; ví dụ ≤ 8 từ.
 > [CẦN KIỂM] Cây cần ánh sáng, nước, không khí (khí các-bô-níc cho lá, ô-xi cho rễ), nhiệt độ thích hợp và chất khoáng từ đất. Nguồn: Royal Horticultural Society, "Plant nutrients"; Encyclopaedia Britannica, "Plant: nutrition". Chữ cho bé chỉ nói "air".
 
 ## Khởi động
@@ -114,6 +115,8 @@ image.alt.vi: Nước nhỏ giọt vào cốc
 
 ## Học
 
+> Câu hỏi trục: How can we find out what a plant needs? · Làm sao em biết một cây cần gì?
+
 > Bốn ô ứng với ba ý chính và một ô chất khoáng (nối ý chính một, chuẩn bị câu q1).
 > - Cây cần gì (ý chính một): luống đậu dưới nắng; nhắc Explorer *Cây cần gì để lớn* một câu ở ví dụ.
 > - Chất khoáng: lá rụng mục thành đất màu.
@@ -134,8 +137,8 @@ complete_when: all_seen
 label.en: What plants need
 label.vi: Cây cần gì
 color: vang_hoe
-sentence.en: Plants need light, water, air, warmth and nutrients.
-sentence.vi: Cây cần ánh sáng, nước, không khí, hơi ấm và chất khoáng.
+sentence.en: Plants need light, water, air and warmth.
+sentence.vi: Cây cần ánh sáng, nước, không khí và hơi ấm.
 fact.en: Many seeds sprout in the dark, under the soil.
 fact.vi: Nhiều hạt nảy mầm trong bóng tối, dưới lớp đất.
 > [CẦN KIỂM] Phần lớn hạt nảy mầm không cần ánh sáng (dùng thức ăn dự trữ trong hạt); một số loài lại cần ánh sáng để nảy mầm. Nguồn (chưa mở): Royal Horticultural Society, "Seed sowing: germination", https://www.rhs.org.uk/; Encyclopaedia Britannica, "Germination", https://www.britannica.com/science/germination. Chữ "many" vì có loài cần sáng.
@@ -144,26 +147,26 @@ image.alt.en: Healthy bean plants in sunny, damp soil
 image.alt.vi: Luống đậu xanh tốt trên đất ẩm, dưới nắng
 examples.1.en: light and air for the leaves
 examples.1.vi: ánh sáng và không khí cho lá
-examples.2.en: water and nutrients from the soil
-examples.2.vi: nước và chất khoáng từ đất
+examples.2.en: water from the soil
+examples.2.vi: nước từ trong đất
 examples.3.en: warmth to help it grow
 examples.3.vi: hơi ấm giúp cây lớn
-> Nhắc Explorer *Cây cần gì để lớn* (nước, ánh sáng, hơi ấm) bằng chính câu chính; thêm không khí và chất khoáng là phần mới.
+> Nhắc Explorer *Cây cần gì để lớn* (nước, ánh sáng, hơi ấm) bằng chính câu chính; thêm không khí là phần mới. Chất khoáng chuyển sang ô sau (SK-157).
 
 #### group explore_nutrients
 label.en: Nutrients
 label.vi: Chất khoáng
 color: nau_dat
-sentence.en: Nutrients in soil keep a plant healthy, like vitamins.
-sentence.vi: Chất khoáng trong đất giúp cây khoẻ, giống như vitamin.
+sentence.en: Soil gives plants tiny things that keep them healthy. We call them nutrients.
+sentence.vi: Đất cho cây những thứ rất nhỏ giúp cây khoẻ. Mình gọi đó là chất khoáng.
 fact.en: Fallen leaves rot and put nutrients back into soil.
 fact.vi: Lá rụng mục đi, trả chất khoáng lại cho đất.
 > [CẦN KIỂM] Lá rụng bị nấm, vi khuẩn, giun phân huỷ, trả chất dinh dưỡng khoáng về đất. Nguồn (chưa mở): USDA Natural Resources Conservation Service, "Soil health: nutrient cycling", https://www.nrcs.usda.gov/; Encyclopaedia Britannica, "Decomposition", https://www.britannica.com/science/decomposition.
 image.brief: [ảnh] Cận cảnh lớp lá rụng nâu đang mục trên nền đất mùn sẫm màu; không tay, không dụng cụ, không chữ. (Designer 02/12: ảnh chọn không có mầm cây; cùng ảnh với chủ đề *Đất* `q5_humus`, cắt 4:3.) Lựa chọn `q1_nutrients` và từ `nutrient` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): rotting leaves forest floor dark soil
 image.alt.en: Brown leaves rotting into dark soil
 image.alt.vi: Lá nâu đang mục dần thành đất sẫm màu
-examples.1.en: nutrients are not food for the plant
-examples.1.vi: chất khoáng không phải thức ăn của cây
+examples.1.en: like vitamins, they help but are not food
+examples.1.vi: như vitamin, chúng giúp cây nhưng không phải thức ăn
 examples.2.en: roots take them up with water
 examples.2.vi: rễ hút chất khoáng cùng với nước
 examples.3.en: without them, leaves can turn yellow
@@ -268,8 +271,8 @@ label.vi: Nhợt và gầy
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), thẻ vuông 1:1, cùng chậu, cùng đất: cây đậu vàng nhợt, thân cao gầy ngả nghiêng, lá nhỏ xíu. Không mũi tên, không chữ, không số, không tay.
 image.alt.en: A pale yellow bean plant, tall and thin
 image.alt.vi: Cây đậu vàng nhợt, cao và gầy
-feedback.en: Yellow and thin: this plant hardly saw light.
-feedback.vi: Vàng và gầy: cây này gần như không thấy ánh sáng.
+feedback.en: Pale and thin: this plant hardly saw light.
+feedback.vi: Nhợt và gầy: cây này gần như không thấy ánh sáng.
 
 #### card arrange_sun
 label.en: Dark green
@@ -382,8 +385,8 @@ image.alt.vi: Hai cây đậu giống nhau, một cây trong hộp tối
 #### bank q2_seedling
 label.en: seedling
 label.vi: cây con
-feedback.en: A seedling is the young plant you test.
-feedback.vi: Cây con là cây non mình đem ra thử.
+feedback.en: A young plant is not a word that fits here.
+feedback.vi: Từ này không hợp với chỗ trống trong câu.
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), thẻ 4:3: một cây đậu con hai lá mầm xanh nhú khỏi mặt đất nâu, nền kem trơn, không chậu. Không mũi tên, không chữ, không số, không tay.
 image.alt.en: A small bean seedling with two first leaves
 image.alt.vi: Cây đậu con có hai lá mầm
@@ -467,8 +470,8 @@ explanation_wrong.vi: Hai cây giống nhau, một cây vào tối, tưới như
 > DOK 2: xếp bốn bước của thử nghiệm (ý chính hai, ba). Bốn thẻ giấy cắt cùng bàn gỗ, cùng hai chậu, thẻ dọc khoảng 0,72:1 (luật khung 2, vẽ riêng, không `same_as` tới hình ô Học). Thẻ trong file không theo thứ tự đúng. Hình câu hỏi app ẩn.
 
 #### item q4_water
-label.en: both get the same water
-label.vi: hai chậu được tưới như nhau
+label.en: both get the same water all week
+label.vi: hai chậu được tưới như nhau cả tuần
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), thẻ dọc khoảng 0,72:1, cùng bàn gỗ, cùng hai chậu: chậu ngoài nắng và chậu trong hộp tối, trên mặt đất mỗi chậu có ba giọt nước chàm bằng nhau. Không bình tưới, không tay, không mũi tên, không chữ, không số.
 image.alt.en: The same water drops on both pots
 image.alt.vi: Hai chậu có số giọt nước như nhau
