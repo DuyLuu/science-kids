@@ -6468,6 +6468,25 @@
           ],
           "chosen_at": "2026-11-19T23:12:23.998Z"
         },
+        "Chim và dơi giúp": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chim và dơi giúp",
+            "chim và dơi giúp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.137Z"
+        },
         "Chim và thú giữ cơ thể ấm cả vào ngày lạnh. Chúng là động vật hằng nhiệt: tự tạo nhiệt trong cơ thể. Chim có lông vũ, thú có lông mao. Cá, lưỡng cư và bò sát ấm lên hay mát đi theo nơi ở quanh chúng.": {
           "variant": 0,
           "flags_before": [
@@ -6509,6 +6528,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.861Z"
+        },
+        "Chim ăn ong ít mồi hơn": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "chìm ăn ong ít mồi hơn",
+            "chìm ăn ong ít mồi hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.106Z"
         },
         "Chim ở vùng ngập nước": {
           "variant": 2,
@@ -8323,6 +8363,25 @@
             4
           ],
           "chosen_at": "2026-12-04T07:11:07.863Z"
+        },
+        "Chỉ còn ít thỏ. Thức ăn cho linh miêu còn đủ không?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chỉ còn ít thỏ thức ăn cho linh miêu còn đủ không",
+            "chỉ còn ít thỏ thức ăn cho linh miêu còn đủ không"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.088Z"
         },
         "Chỉ còn đỉnh cột buồm": {
           "variant": 0,
@@ -15961,6 +16020,25 @@
           ],
           "chosen_at": "2026-12-08T12:28:45.295Z"
         },
+        "Cái ao cho ếch thức ăn, nước và chỗ nấp.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cái ao cho ếch thức ăn nước và chỗ nấp",
+            "cái ao cho ếch thức ăn nước và chỗ nấp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.112Z"
+        },
         "Cái bóng có mép cong là bằng chứng cho thấy Trái Đất tròn.": {
           "variant": 2,
           "flags_before": [
@@ -23541,6 +23619,25 @@
           ],
           "chosen_at": "2026-12-04T07:11:07.873Z"
         },
+        "Cỏ bị gặm trụi. Không có linh miêu giữ cho số thỏ cân bằng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cỏ bị gặm trụi không có linh miêu giữ cho số thỏ cân bằng",
+            "cỏ bị gặm trụi không có linh miêu giữ cho số thỏ cân bằng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.101Z"
+        },
         "Cỏ khô": {
           "variant": 1,
           "flags_before": [
@@ -26510,6 +26607,25 @@
             4
           ],
           "chosen_at": "2026-12-03T12:48:26.167Z"
+        },
+        "Dơi mang hạt đi vào ban đêm, còn chim mang vào ban ngày.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "dơi mang hạt đi vào ban đêm còn chim mang vào ban ngày",
+            "dơi mang hạt đi vào ban đêm còn chim mang vào ban ngày"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.140Z"
         },
         "Dơi nghe tiếng vọng": {
           "variant": 1,
@@ -31249,6 +31365,25 @@
           ],
           "chosen_at": "2026-12-10T01:25:28.506Z"
         },
+        "Em nghĩ tới thức ăn, nước và chỗ nấp.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ tới thức ăn nước và chỗ nấp",
+            "em nghĩ tới thức ăn nước và chỗ nấp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.125Z"
+        },
         "Em nghĩ tới tấm gương.": {
           "variant": 2,
           "flags_before": [
@@ -33284,6 +33419,25 @@
             4
           ],
           "chosen_at": "2026-12-03T07:30:41.430Z"
+        },
+        "Em nghĩ xem điều gì đã giúp gấu trúc.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ xem điều gì đã giúp gấu trúc",
+            "em nghĩ xem điều gì đã giúp gấu trúc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.135Z"
         },
         "Em nghĩ xem điều nào cần kính thiên văn, điều nào có từ trước khi có kính.": {
           "variant": 0,
@@ -46988,6 +47142,44 @@
           ],
           "chosen_at": "2026-12-03T03:23:48.948Z"
         },
+        "Không có linh miêu, cái gì ngăn thỏ ăn hết cỏ?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "không có linh miêu cái gì ngăn thỏ ăn hết cỏ",
+            "không có linh miêu cái gì ngăn thỏ ăn hết cỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.106Z"
+        },
+        "Không có linh miêu, thỏ có thể ăn quá nhiều cỏ.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "không có linh miêu thỏ có thể ăn quá nhiều cỏ",
+            "không có linh miêu thỏ có thể ăn quá nhiều cỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.106Z"
+        },
         "Không có ong, có những cây ăn quả ra ít quả hơn hẳn.": {
           "variant": 0,
           "flags_before": [
@@ -49482,6 +49674,44 @@
             4
           ],
           "chosen_at": "2026-11-29T20:05:32.015Z"
+        },
+        "Linh miêu săn thỏ tuyết. Thỏ tuyết là … của linh miêu.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "linh miêu săn thỏ tuyết thỏ tuyết là của linh miêu",
+            "linh miêu săn thỏ tuyết thỏ tuyết là của linh miêu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.094Z"
+        },
+        "Linh miêu săn thỏ để ăn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "linh miêu săn thỏ để ăn",
+            "linh miêu săn thỏ để ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.081Z"
         },
         "Linh miêu ít đi": {
           "variant": 0,
@@ -58982,6 +59212,27 @@
           ],
           "chosen_at": "2026-12-04T07:11:07.862Z"
         },
+        "Một con bọ rùa ăn rất nhiều con rệp nhỏ.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "một con bọ rùa ăn rất nhiều con rẹp nhỏ",
+            "một con bọ rùa ăn rất nhiều con rẹp nhỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.084Z"
+        },
         "Một con ong mang phấn hoa tới chính giữa bông hoa. Phấn hoa mọc trên những cọng mảnh quanh đó. Ta gọi chúng là nhị hoa. Con ong thả phấn lên chóp dính ở giữa. Chóp ấy là đầu nhuỵ. Giờ hoa có thể tạo ra hạt.": {
           "variant": 2,
           "flags_before": [
@@ -60967,6 +61218,25 @@
           ],
           "chosen_at": "2026-12-03T11:10:16.119Z"
         },
+        "Na nhầm rồi. Khi rái cá quay về, tảo bẹ mọc lại.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "na nhầm rồi khi rái cá quay về tảo bẹ mọc lại",
+            "na nhầm rồi khi rái cá quay về tảo bẹ mọc lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.109Z"
+        },
         "Na nhầm rồi. Không có hoa thì không có hạt.": {
           "variant": 1,
           "flags_before": [
@@ -61350,6 +61620,25 @@
             4
           ],
           "chosen_at": "2026-12-04T07:50:44.973Z"
+        },
+        "Na nói đúng. Linh miêu giữ cho thỏ không ăn quá nhiều.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "na nói đúng linh miêu giữ cho thỏ không ăn quá nhiều",
+            "na nói đúng linh miêu giữ cho thỏ không ăn quá nhiều"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.106Z"
         },
         "Na nói đúng. Mình đào giếng trong đất rắn, nên vỏ Trái Đất là rắn.": {
           "variant": 1,
@@ -63277,6 +63566,27 @@
             4
           ],
           "chosen_at": "2026-12-04T08:02:46.732Z"
+        },
+        "Ngọn đồi trơ trụi không có cây hay cỏ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ngọn đồi chơ chuỗi không có cây hay cỏ",
+            "ngọn đồi chơ trụi không có cây hay cỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.123Z"
         },
         "Ngồi ngoài nắng": {
           "variant": 1,
@@ -72601,6 +72911,25 @@
           ],
           "chosen_at": "2026-11-28T22:47:08.670Z"
         },
+        "Quá nhiều thỏ mà không có linh miêu. Chuyện gì có thể xảy ra?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "quá nhiều thỏ mà không có linh miêu chuyện gì có thể xảy ra",
+            "quá nhiều thỏ mà không có linh miêu chuyện gì có thể xảy ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.094Z"
+        },
         "Quạt làm mát, nhưng không đo được gì.": {
           "variant": 1,
           "flags_before": [
@@ -73202,6 +73531,27 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.401Z"
         },
+        "Rong biển khổng lồ có thể cao ngang cây gỗ lớn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ròng biển khổng lồ có thể cao ngang cây gỗ lớn",
+            "rồng biển khổng lồ có thể cao ngang cây gỗ lớn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.011Z"
+        },
         "Ruộng lúa do con người làm, rất lâu sau này.": {
           "variant": 1,
           "flags_before": [
@@ -73277,6 +73627,25 @@
             4
           ],
           "chosen_at": "2026-11-22T13:31:27.211Z"
+        },
+        "Ruộng một loại cây": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ruộng một loại cây",
+            "ruộng một loại cây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.115Z"
         },
         "Ruộng trũng ven sông bị ngập nước trước.": {
           "variant": 3,
@@ -97368,6 +97737,25 @@
           ],
           "chosen_at": "2026-11-17T19:16:41.881Z"
         },
+        "ai săn thỏ? cáo, cú và đại bàng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ai săn thỏ cáo cú và đại bàng",
+            "ai săn thỏ cáo cú và đại bàng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.011Z"
+        },
         "ai sống ở bờ đá nhỉ?": {
           "variant": 1,
           "flags_before": [
@@ -97386,6 +97774,27 @@
             4
           ],
           "chosen_at": "2026-12-08T23:00:23.407Z"
+        },
+        "ai ăn nhím biển? rái cá biển": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ai ăn nhiếm biển rái cá biển",
+            "ai ăn nhiếm biển rái cá biển"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.106Z"
         },
         "ao hồ, sông suối cạn nước": {
           "variant": 1,
@@ -100599,6 +101008,27 @@
           ],
           "chosen_at": "2026-12-04T07:50:44.965Z"
         },
+        "cá voi lưng gù quay lại khi ít con bị bắt hơn": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cá voi lưng gù quay lại khi ít con bị bắt hơn",
+            "cá voi lưng gù quay lại khi đít con bị bắt hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.133Z"
+        },
         "cá voi lưng gù, cá nhỏ và con hà cũng ăn phù du": {
           "variant": 2,
           "flags_before": [
@@ -101566,6 +101996,27 @@
             4
           ],
           "chosen_at": "2026-11-14T06:36:14.619Z"
+        },
+        "còn bao nhiêu đười ươi? chỉ còn ít": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "còn bao nhiêu đùi ươi chỉ còn ít",
+            "còn bao nhiêu đười ươi chỉ còn ít"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.127Z"
         },
         "còn vũng nhỏ, suối vẫn chảy": {
           "variant": 1,
@@ -107746,6 +108197,25 @@
           ],
           "chosen_at": "2026-12-03T02:38:01.673Z"
         },
+        "nai sừng tấm có thể ăn cây non ít hơn": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nai sừng tấm có thể ăn cây non ít hơn",
+            "nai sừng tấm có thể ăn cây non ít hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.084Z"
+        },
         "nai sừng tấm thôi ăn hết cây non": {
           "variant": 7,
           "flags_before": [
@@ -110922,6 +111392,27 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.405Z"
         },
+        "rong biển nuôi nhiều con vật biển": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ròng biển nuôi nhiều con vật biển",
+            "rồng biển nuôi nhiều con vật biển"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.006Z"
+        },
         "rung lắc": {
           "variant": 1,
           "flags_before": [
@@ -111002,6 +111493,27 @@
             4
           ],
           "chosen_at": "2026-12-04T08:02:46.724Z"
+        },
+        "ruộng cũ ở Cốt-xta Ri-ca đã thành rừng trở lại": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ruộng cũ ở cốt esterica đã thành rừng trở lại",
+            "ruộng cũ ở cốt esterica đã thành rừng trở lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.140Z"
         },
         "ruộng lúa": {
           "variant": 1,
@@ -114517,6 +115029,27 @@
           ],
           "chosen_at": "2026-11-19T23:12:23.970Z"
         },
+        "trơ trụi": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "chơ chuỗi",
+            "chơ trụi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.121Z"
+        },
         "trời ban ngày tối sầm trong vài phút": {
           "variant": 0,
           "flags_before": [
@@ -115318,6 +115851,27 @@
             4
           ],
           "chosen_at": "2026-12-04T07:50:44.961Z"
+        },
+        "voọc Cát Bà chỉ sống trên một hòn đảo, số rất ít": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vọc các bà chỉ sống trên một hòn đảo số rất ít",
+            "vọc các bà chỉ sống trên một hòn đảo số rất ít"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.128Z"
         },
         "voọc và vượn sống ở đây": {
           "variant": 0,
@@ -122533,6 +123087,25 @@
           ],
           "chosen_at": "2026-11-29T20:05:32.014Z"
         },
+        "Đáp án là rừng tự nhiên. Ở đó nhiều thức ăn và chỗ nấp nhất.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đáp án là rừng tự nhiên ở đó nhiều thức ăn và chỗ nấp nhất",
+            "đáp án là rừng tự nhiên ở đó nhiều thức ăn và chỗ nấp nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.125Z"
+        },
         "Đáp án là sa thạch. Sa thạch thấm nước.": {
           "variant": 1,
           "flags_before": [
@@ -125418,6 +125991,27 @@
           ],
           "chosen_at": "2026-12-05T23:52:49.096Z"
         },
+        "Đúng rồi! Cái ao cho ếch thức ăn, nước và chỗ nấp.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi cái ao cho ếch thức ăn nước và chỗ nắp",
+            "đúng rồi cái ao cho ếch thức ăn nước và chỗ nấp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.118Z"
+        },
         "Đúng rồi! Cái đuôi xù cũng giúp cáo giữ ấm.": {
           "variant": 1,
           "flags_before": [
@@ -126503,6 +127097,25 @@
           ],
           "chosen_at": "2026-11-17T19:16:41.877Z"
         },
+        "Đúng rồi! Không có linh miêu, nên thỏ có thể gặm trụi cỏ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi không có linh miêu nên thỏ có thể gặm trụi cỏ",
+            "đúng rồi không có linh miêu nên thỏ có thể gặm trụi cỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.097Z"
+        },
         "Đúng rồi! Không có ong, cây, quả và chim đều thay đổi.": {
           "variant": 1,
           "flags_before": [
@@ -126696,6 +127309,25 @@
             4
           ],
           "chosen_at": "2026-12-04T08:02:46.713Z"
+        },
+        "Đúng rồi! Linh miêu săn thỏ tuyết, nên thỏ tuyết là con mồi.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi linh miêu săn thỏ tuyết nên thỏ tuyết là con mồi",
+            "đúng rồi linh miêu săn thỏ tuyết nên thỏ tuyết là con mồi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.091Z"
         },
         "Đúng rồi! Linh miêu săn thỏ tuyết.": {
           "variant": 1,
@@ -132709,6 +133341,27 @@
           ],
           "chosen_at": "2026-12-04T07:50:44.963Z"
         },
+        "Đười ươi sinh con chậm, nên số lượng tăng cũng chậm.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đùi ươi sinh con chậm nên số lượng tăng cũng chậm",
+            "đười ươi sinh con chậm nên số lượng tăng cũng chậm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.131Z"
+        },
         "Đường Trái Đất đi quanh Mặt Trời là quỹ đạo.": {
           "variant": 0,
           "flags_before": [
@@ -133725,6 +134378,25 @@
             4
           ],
           "chosen_at": "2026-12-08T12:28:45.329Z"
+        },
+        "Đất trống không có thức ăn hay chỗ nấp.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đất trống không có thức ăn hay chỗ nấp",
+            "đất trống không có thức ăn hay chỗ nấp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.125Z"
         },
         "Đất trống nóng lên nhanh hơn nước, nên khí ấm bốc lên. Khí ấm nhẹ hơn, và trên cao nó nguội đi rồi chìm xuống. Khí mát hơn tràn vào thế chỗ. Vì nắng sưởi không đều, nên không khí cứ chuyển động. Dòng không khí ấy là gió.": {
           "variant": 0,
@@ -137763,6 +138435,25 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.975Z"
         },
+        "Ếch ăn con vật khác để lấy thức ăn.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ếch ăn con vật khác để lấy thức ăn",
+            "ếch ăn con vật khác để lấy thức ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.078Z"
+        },
         "Ếch đẻ hàng nghìn trứng, nhưng phần lớn không lớn nổi.": {
           "variant": 0,
           "flags_before": [
@@ -138427,6 +139118,27 @@
             4
           ],
           "chosen_at": "2026-12-04T06:54:23.794Z"
+        },
+        "Ở Nam Cực, nhiều loài cá voi, hải cẩu và chim cánh cụt ăn tôm krill.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ở nam cực nhiều loài cá voi hải cẩu và chim cánh cục ăn tôm creel",
+            "ở nam cực nhiều loài cá voi hải cẩu và chim cánh cục ăn tôm creel"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T09:24:49.014Z"
         },
         "Ở Việt Nam, người ta đã trồng lại cả một khu rừng ngập mặn.": {
           "variant": 1,
