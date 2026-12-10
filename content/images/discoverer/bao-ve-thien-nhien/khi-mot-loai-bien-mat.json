@@ -210,9 +210,9 @@
       "same_as": "learn.explore.explore_fruit",
       "lesson": "cay-song-the-nao/ong-buom-giup-hoa"
     },
-    "q3.q3_moon": {
-      "same_as": "q1.q1_moon",
-      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    "q3.q3_more": {
+      "same_as": "tray.tray_makes",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
     },
     "q3.q3_flowers": {
       "same_as": "learn.explore.explore_fewer",

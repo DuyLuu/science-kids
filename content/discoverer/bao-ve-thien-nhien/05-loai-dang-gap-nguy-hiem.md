@@ -32,6 +32,7 @@ vi: Em nói được vì sao một số sinh vật đang gặp nguy hiểm.
 3.en: With help, some species have come back.
 3.vi: Được giúp đỡ, một số loài đã quay trở lại.
 > Từ nghĩa của "gặp nguy hiểm" tới hai nguyên nhân (nối bài 4) rồi tới hy vọng. Mười; bốn và bảy; bảy từ.
+> K1–K16 (SK-160, 10/12): K3 ô Học mở bằng đười ươi mẹ con (quen từ bài 4); K5 câu hỏi dẫn ở ví dụ 1 ô Very few left ("how many orangutans are left?"), ô cuối "With help" trả lời câu trục (được giúp thì gấu trúc, cá voi, hổ quay lại); K8 câu ô đầu giữ "gặp nguy hiểm khi còn rất ít" (Scientist `vong-doi-va-sinh-san/08:97` hỏi lại); K10 Quiz chỉ dùng điều ô Học bài này và bài 4; K13 q3, q4 có "vì"; K14 dự kiến 2 (orchid, endangered), `shelter` đã bỏ khỏi bài ("a hiding place"); K15 một sự kiện mỗi câu; K16 fact bỏ "eight years", không chữ số. Giọng: ba ví dụ ô một ở ba nơi (đười ươi châu Á, khỉ đột châu Phi, voọc Cát Bà), ô hồi phục `explore_help`, ô cuối hướng hy vọng; "we can" đã bỏ (ô `tray` done).
 > [CẦN KIỂM] Mất nơi sống và khai thác quá mức là hai mối đe doạ lớn nhất với các loài (IUCN Sách Đỏ). Nguồn (chưa mở): IUCN Red List, "Threats classification scheme"; WWF, "Living Planet Report" (WWF hay chặn máy).
 
 ## Khởi động
@@ -52,12 +53,12 @@ prompt.vi: Nơi nào là nhà của nhiều con vật nhất?
 image.brief: Dùng lại hình `explore_better` ở bài `bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song`. Từ khoá tìm ảnh (EN): kingfisher perched clear river bank
 image.alt.en: A kingfisher sitting beside a clear river
 image.alt.vi: Chim bói cá đậu bên dòng sông trong
-hint.en: Think of food, water and shelter.
-hint.vi: Em nghĩ tới thức ăn, nước và chỗ trú.
+hint.en: Think of food, water and a hiding place.
+hint.vi: Em nghĩ tới thức ăn, nước và chỗ nấp.
 explanation_correct.en: Yes! A wild forest gives homes to the most animals.
 explanation_correct.vi: Đúng rồi! Rừng tự nhiên là nhà của nhiều con vật nhất.
-explanation_wrong.en: The wild forest. It has the most food and shelter.
-explanation_wrong.vi: Đáp án là rừng tự nhiên. Ở đó nhiều thức ăn và chỗ trú nhất.
+explanation_wrong.en: The wild forest. It has the most food and hiding places.
+explanation_wrong.vi: Đáp án là rừng tự nhiên. Ở đó nhiều thức ăn và chỗ nấp nhất.
 > Ba ảnh mượn từ Chơi bài 4, `alt` chép đúng chỗ gốc. Hình câu hỏi app ẩn.
 
 #### option w1_wild
@@ -70,8 +71,8 @@ image.alt.vi: Rừng mưa hoang dã rậm rạp, nhiều tầng cây
 
 #### option w1_bare
 correct: false
-feedback.en: Bare ground has no food or shelter.
-feedback.vi: Đất trống không có thức ăn hay chỗ trú.
+feedback.en: Bare ground has no food or hiding place.
+feedback.vi: Đất trống không có thức ăn hay chỗ nấp.
 label.en: bare ground
 label.vi: bãi đất trống
 image.brief: Dùng lại hình `arrange_bare` ở bài `bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song`. Từ khoá tìm ảnh (EN): bare cleared land red soil no vegetation
@@ -112,6 +113,8 @@ feedback_false.vi: Rùa biển con nở ra ở đâu?
 
 ## Học
 
+> Câu hỏi trục: Why are some living things in danger? Can they come back? · Vì sao một số sinh vật gặp nguy hiểm? Chúng có quay lại được không?
+
 > Bốn ô: chỉ còn rất ít (ý một), bị bắt hay bị hái (ý hai, nửa sau; nửa đầu "mất nơi sống" là ý của bài 4, có ở giỏ Chơi), cây cũng gặp nguy hiểm (ô chuẩn bị cho câu q6), được giúp thì quay về (ý ba).
 > Ghép ý chính với ô: ý một ghép ô Very few left; ý hai ghép ô Caught or picked; ý ba ghép ô With help (đều nguyên câu). Nhờ dev chạy `validate --key-points`.
 
@@ -129,19 +132,19 @@ label.vi: Chỉ còn rất ít
 color: do_son
 sentence.en: A species is in danger when very few are left.
 sentence.vi: Một loài gặp nguy hiểm khi chỉ còn rất ít.
-fact.en: Orangutan mothers care for each baby for about eight years.
-fact.vi: Đười ươi mẹ chăm mỗi đứa con trong khoảng tám năm.
-> [CẦN KIỂM] Đười ươi con ở với mẹ khoảng bảy tới tám năm; mẹ sinh con cách nhau lâu nên số đười ươi tăng rất chậm. Nguồn (chưa mở): Smithsonian's National Zoo, "Orangutan"; San Diego Zoo Wildlife Alliance, "Orangutan", https://animals.sandiegozoo.org/animals/orangutan.
+fact.en: Orangutans have babies slowly, so numbers grow slowly.
+fact.vi: Đười ươi sinh con chậm, nên số lượng tăng cũng chậm.
+> [CẦN KIỂM] Đười ươi mẹ sinh con cách nhau nhiều năm (con ở với mẹ khoảng bảy tới tám năm, số chỉ ở ghi chú) nên số đười ươi tăng rất chậm. Nguồn (chưa mở): Smithsonian's National Zoo, "Orangutan"; San Diego Zoo Wildlife Alliance, "Orangutan", https://animals.sandiegozoo.org/animals/orangutan.
 image.brief: [ảnh] Một con đười ươi mẹ ôm con trên cành cây trong rừng Bóc-nê-ô hay Su-ma-tra, chụp ngang; ảnh hoang dã, không chuồng, không trại cứu hộ có người, không dây, không chữ. Giỏ `tray_home` và lựa chọn `q1_few` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): orangutan mother baby wild tree
 image.alt.en: A mother orangutan holding her baby in a tree
 image.alt.vi: Đười ươi mẹ ôm con trên cây
-examples.1.en: only a few orangutans live in the wild
-examples.1.vi: chỉ còn ít đười ươi sống trong tự nhiên
-examples.2.en: the shy saola lives in forests of Vietnam and Laos
-examples.2.vi: sao la nhút nhát sống trong rừng Việt Nam và Lào
-examples.3.en: very few Cat Ba langurs are left on their island
-examples.3.vi: voọc Cát Bà chỉ còn rất ít trên đảo của chúng
-> [CẦN KIỂM] Sao la (Pseudoryx nghetinhensis) và voọc Cát Bà (Trachypithecus poliocephalus) là loài cực kỳ nguy cấp. Nguồn (chưa mở): IUCN Red List, "Saola"; IUCN Red List, "Cat Ba langur".
+examples.1.en: how many orangutans are left? only a few
+examples.1.vi: còn bao nhiêu đười ươi? chỉ còn ít
+examples.2.en: only a few mountain gorillas live in Africa
+examples.2.vi: chỉ còn ít khỉ đột núi sống ở châu Phi
+examples.3.en: few Cat Ba langurs live on one island
+examples.3.vi: voọc Cát Bà chỉ sống trên một hòn đảo, số rất ít
+> [CẦN KIỂM] Khỉ đột núi (Gorilla beringei beringei) chỉ còn vài nghìn con, số đã tăng nhờ được giữ gìn (số chỉ ở ghi chú, chữ bé đọc không nêu số). Voọc Cát Bà (Trachypithecus poliocephalus) rất hiếm, chỉ ở một đảo. SK-160 bỏ ví dụ sao la để hai ví dụ Việt Nam không đứng cạnh nhau (G5). Nguồn (chưa mở): IUCN Red List, "Mountain gorilla"; IUCN Red List, "Cat Ba langur".
 
 #### group explore_taken
 label.en: Caught or picked
@@ -159,8 +162,9 @@ examples.1.en: too many pangolins are caught
 examples.1.vi: quá nhiều tê tê bị bắt
 examples.2.en: too many big fish are caught at sea
 examples.2.vi: quá nhiều cá lớn bị đánh bắt ngoài biển
-examples.3.en: some koalas lose their gum trees
-examples.3.vi: có những con gấu túi mất cây bạch đàn
+examples.3.en: too many sharks are caught by fishing boats
+examples.3.vi: quá nhiều cá mập bị tàu đánh cá bắt
+> [CẦN KIỂM] Nhiều loài cá mập giảm mạnh vì bị đánh bắt quá mức (SK-160 tester vòng 2). Nguồn (chưa mở): IUCN Red List, đánh giá cá mập và cá đuối đại dương 2021 (Pacoureau et al., Nature 2021). Không ghi số trong chữ bé đọc.
 
 #### group explore_plants
 label.en: Plants too
@@ -189,14 +193,15 @@ sentence.en: With help, some species have come back.
 sentence.vi: Được giúp đỡ, một số loài đã quay trở lại.
 fact.en: There are more wild giant pandas now than before.
 fact.vi: Bây giờ có nhiều gấu trúc sống hoang dã hơn trước.
+> [CẦN KIỂM] Cá voi quay lại khi ít con bị bắt hơn (sau lệnh cấm săn thương mại; SK-160 nói "fewer were caught" thay "stopped hunting"). Nguồn (chưa mở): NOAA Fisheries, "Humpback whale".
 > [CẦN KIỂM] Số gấu trúc lớn hoang dã tăng nhờ bảo vệ rừng tre; IUCN đổi từ "nguy cấp" sang "sắp nguy cấp" năm 2016. Nguồn (chưa mở): IUCN Red List, "Giant panda"; Smithsonian's National Zoo, "Giant panda".
 image.brief: [ảnh] Một con gấu trúc lớn ngồi ăn tre trong rừng tre, chụp ngang; ảnh hoang dã hay khu bảo tồn tự nhiên, không chuồng, không tường, không người, không chữ. Từ `wild` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): giant panda eating bamboo forest
 image.alt.en: A giant panda eating bamboo in a forest
 image.alt.vi: Gấu trúc lớn ăn tre trong rừng
-examples.1.en: pandas came back when bamboo forests were kept safe
-examples.1.vi: gấu trúc tăng lên khi rừng tre được giữ gìn
-examples.2.en: humpback whales came back when people stopped hunting them
-examples.2.vi: cá voi lưng gù quay lại khi người ta thôi săn chúng
+examples.1.en: pandas came back with safe bamboo forests
+examples.1.vi: gấu trúc tăng lên nhờ rừng tre được giữ gìn
+examples.2.en: humpback whales came back when fewer were caught
+examples.2.vi: cá voi lưng gù quay lại khi ít con bị bắt hơn
 examples.3.en: tigers are slowly coming back in some forests
 examples.3.vi: hổ đang dần quay lại ở một số khu rừng
 
@@ -221,11 +226,11 @@ type: sort_into_groups
 version: 1
 prompt.en: Why is each one in danger?
 prompt.vi: Vì sao mỗi loài này gặp nguy hiểm?
-messages.start.en: Was its home taken, or was it taken?
-messages.start.vi: Nơi sống của nó bị mất, hay chính nó bị bắt, bị hái?
-messages.done.en: Great! When we know why, we can help.
-messages.done.vi: Tuyệt! Biết vì sao rồi, ta sẽ biết cách giúp.
-> `prompt` sáu từ; `start` tám từ; `done` tám từ. Chữ mới, **cần clip**.
+messages.start.en: Did it lose its home, or was it taken?
+messages.start.vi: Nó mất nơi sống, hay chính nó bị bắt, bị hái?
+messages.done.en: Great! People can help when they know why.
+messages.done.vi: Tuyệt! Khi biết vì sao, mọi người có thể giúp.
+> `prompt` sáu từ; `start` tám từ; `done` tám từ. SK-160: bỏ "we can help" (luật "We can" chỉ ở ô cuối bài 06), chủ thể là "people" chung. Chữ mới, **cần clip**.
 
 #### group tray_home
 label.en: Lost its home
@@ -297,8 +302,8 @@ image.alt.vi: Con cá ngừ vây xanh to đang bơi
 label.en: Slipper orchid
 label.vi: Lan hài
 group: tray_taken
-feedback.en: People love its flowers. What happens to the wild ones?
-feedback.vi: Người ta rất thích hoa của nó. Lan mọc hoang sẽ ra sao?
+feedback.en: People love its flowers. Are there many wild ones?
+feedback.vi: Người ta rất thích hoa của nó. Còn nhiều cây mọc hoang không?
 image.brief: [ảnh] Một bông lan hài khác loài với ảnh `explore_plants` (màu khác), mọc trong rừng hay trên đá, chụp gần; không chậu, không nhãn, không tay, không chữ. Thẻ vuông 1:1. Bài 6 câu w1 và từ `orchid` dùng lại. Từ khoá tìm ảnh (EN): Paphiopedilum flower in forest close up
 image.alt.en: A slipper orchid flower in the forest
 image.alt.vi: Bông lan hài trong rừng
@@ -319,12 +324,13 @@ prompt.vi: Khi nào một loài gặp nguy hiểm?
 image.brief: Dùng lại hình `explore_help`. Từ khoá tìm ảnh (EN): giant panda eating bamboo forest
 image.alt.en: A giant panda eating bamboo in a forest
 image.alt.vi: Gấu trúc lớn ăn tre trong rừng
-hint.en: Think of what could make a species disappear.
-hint.vi: Em nghĩ xem điều gì có thể làm một loài biến mất.
+hint.en: Think about how many are left.
+hint.vi: Em nghĩ xem còn lại bao nhiêu.
 explanation_correct.en: Yes! When very few are left, a species is in danger.
 explanation_correct.vi: Đúng rồi! Khi chỉ còn rất ít, loài đó gặp nguy hiểm.
-explanation_wrong.en: When very few are left. Then it could disappear.
-explanation_wrong.vi: Đáp án là khi chỉ còn rất ít. Khi đó loài có thể biến mất.
+explanation_wrong.en: The answer is when very few are left.
+explanation_wrong.vi: Đáp án là khi chỉ còn rất ít.
+> dựa trên ô Very few left (gặp nguy hiểm khi chỉ còn rất ít).
 > DOK 1: nhớ ý chính một. Hình câu hỏi app ẩn.
 
 #### option q1_few
@@ -374,6 +380,7 @@ explanation_correct.en: Yes! Tigers are endangered, but people are helping them.
 explanation_correct.vi: Đúng rồi! Hổ đang gặp nguy hiểm, nhưng con người đang giúp chúng.
 explanation_wrong.en: The answer is endangered. Very few tigers are left.
 explanation_wrong.vi: Đáp án là đang gặp nguy hiểm. Chỉ còn rất ít hổ.
+> dựa trên ô Very few left (chỉ còn rất ít thì gặp nguy hiểm) và ô With help (hổ đang dần quay lại, nên "people are helping them").
 > Câu Từ mới (SK-047): ô trống là từ core `endangered`. Ba thẻ cùng là tính từ. "wild" (từ core) có trong câu nhưng không là đáp án. Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Hổ là loài nguy cấp (IUCN); số hổ hoang dã ở vài nước đang tăng. Nguồn (chưa mở): IUCN Red List, "Tiger"; Smithsonian's National Zoo, "Tiger".
 
@@ -420,6 +427,7 @@ explanation_correct.en: Yes! Safe forests, beaches and flowers help species reco
 explanation_correct.vi: Đúng rồi! Rừng, bãi biển và hoa dại được giữ gìn giúp các loài hồi phục.
 explanation_wrong.en: Safe forests, quiet beaches and wild flowers all help.
 explanation_wrong.vi: Rừng được giữ, bãi biển yên tĩnh và hoa dại đều giúp ích.
+> dựa trên ô With help (rừng tre được giữ gìn thì gấu trúc tăng lên). Bãi biển yên tĩnh cho rùa (nối Khởi động w2: rùa mẹ lên bờ đẻ trứng) và hoa dại là việc mới: DOK 2 áp ý "được giúp thì quay về" cho cảnh mới (tiền lệ SK-159).
 > DOK 2: áp ý chính hai, ba vào việc làm được. **Ba đáp án đúng**, trông khác nhau (suối rừng, rùa con trên cát, dải hoa). Hình câu hỏi app ẩn. Không lựa chọn nào bảo bé tự làm việc của người lớn (G3).
 
 #### option q3_forest
@@ -472,6 +480,7 @@ explanation_correct.en: Yes! Gibbons live high in trees. No trees, no home.
 explanation_correct.vi: Đúng rồi! Vượn sống trên ngọn cây. Không còn cây là không còn nhà.
 explanation_wrong.en: They lost their homes when the forest was cut.
 explanation_wrong.vi: Đáp án là chúng mất nhà khi rừng bị chặt.
+> dựa trên ô Caught or picked (câu chính "Some lose their homes") và ô Plants too (ví dụ "plants lose their homes too"); vượn là loài mới, cùng quy luật mất nơi sống (DOK 2).
 > DOK 2: áp ý chính hai vào loài mới (vượn, có ở rừng Việt Nam và Đông Nam Á), chọn đúng nguyên nhân từ câu chuyện. Hình câu hỏi app ẩn.
 
 #### option q4_home
@@ -507,20 +516,21 @@ id: 0d7df323-daf3-4cf0-aee3-0dbe3787efa6
 format: true_false
 version: 1
 dok: 2
-prompt.en: Protecting whales helped many whales come back.
-prompt.vi: Nhờ được bảo vệ, nhiều cá voi đã quay trở lại.
+prompt.en: Protecting humpback whales helped them come back.
+prompt.vi: Nhờ được bảo vệ, cá voi lưng gù đã quay trở lại.
 image.brief: Dùng lại hình `explore_humpback` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): humpback whale mother calf underwater NOAA
 image.alt.en: A big whale and a baby whale swimming
 image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
 answer: true
-hint.en: Remember the giant pandas that came back.
-hint.vi: Em nhớ chuyện gấu trúc đã tăng lên.
-explanation_correct.en: Yes! Humpback whales are now common in many seas.
-explanation_correct.vi: Đúng rồi! Giờ cá voi lưng gù đã nhiều trở lại ở nhiều vùng biển.
+hint.en: Think of what helped the pandas.
+hint.vi: Em nghĩ xem điều gì đã giúp gấu trúc.
+explanation_correct.en: Yes! Many humpback whales are back.
+explanation_correct.vi: Đúng rồi! Nhiều cá voi lưng gù đã quay lại.
 explanation_wrong.en: It is true. Many humpback whales are back.
 explanation_wrong.vi: Câu này đúng. Nhiều cá voi lưng gù đã quay lại.
 feedback_false.en: Think again. Did pandas come back with help?
 feedback_false.vi: Em nghĩ lại nhé. Được giúp, gấu trúc có tăng lên không?
+> dựa trên ô With help (ví dụ "whales came back when fewer were caught"; gấu trúc quay về nhờ được giúp).
 > DOK 2: áp ý chính ba vào loài khác (cá voi, nối *Cá voi và rùa biển đi xa*).
 > [CẦN KIỂM] Cá voi lưng gù tăng mạnh sau lệnh cấm săn cá voi thương mại; nhiều quần thể đã rời danh sách nguy cấp. Nguồn (chưa mở): NOAA Fisheries, "Humpback whale"; IUCN Red List, "Humpback whale".
 
@@ -553,6 +563,7 @@ explanation_wrong.en: Na is right. Too many wild orchids were picked.
 explanation_wrong.vi: Na nói đúng. Lan rừng bị hái quá nhiều.
 feedback_false.en: Can a plant be taken from the wild too?
 feedback_false.vi: Cây có thể bị lấy khỏi tự nhiên không?
+> dựa trên ô Plants too (cây cũng có thể gặp nguy hiểm, như một số loài lan rừng; lan bị hái).
 > DOK 3: **Na nói đúng** (bài 2 và bài 5, không liền nhau, như #13). Bé còn giữ ý "chỉ con vật mới gặp nguy hiểm" sẽ chọn "Na chưa đúng". `explanation_correct` đúng chữ `correction` của `only_animals_endangered`. Lời Na năm và bốn từ.
 
 ## Từ vựng

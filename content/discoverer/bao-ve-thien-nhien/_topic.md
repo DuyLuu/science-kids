@@ -23,7 +23,7 @@ ai_draft: true
 en: Caring for nature
 vi: Bảo vệ thiên nhiên
 > Giữ đúng tên ở `content/syllabus.json` (key `living-things-and-the-environment`, Discoverer số mười bốn). `id` để trống: dev chạy `ids` rồi gắn `topic_id` vào danh mục (như SK-096, SK-097). `oak_unit_ref` là trường nội bộ, không hiện cho bé.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-098, ngày 03/12/2026.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soạn ở SK-098 (03/12/2026); viết lại theo rubric K1–K16 ở SK-160 (10/12/2026, lô 11 giai đoạn 2 của SK-125): Q làm bài 01–03 và phần chung, R làm bài 04–06.
 
 ## Câu hỏi lớn
 en: How are living things linked, and how can we help?
@@ -48,7 +48,7 @@ statement.vi: Con săn mồi có hại cho thiên nhiên.
 correction.en: Predators help keep nature in balance.
 correction.vi: Con săn mồi giúp giữ thiên nhiên cân bằng.
 > [CẦN KIỂM] Trẻ xem con săn mồi là "kẻ xấu", muốn bỏ chúng để cứu con mồi (Allen 2010; chưa tra lại). Nguồn khoa học: U.S. National Park Service, "Wolf reintroduction changes ecosystem in Yellowstone"; Encyclopaedia Britannica, "Predation".
-note: Bài hai (*Săn mồi và cân bằng tự nhiên*): ý chính ba; câu q6 gắn key, **Na nói đúng** ("Without foxes, rabbits could eat too much grass.", đáp án Đúng): bé còn giữ ý sai sẽ chọn "Na chưa đúng". Nháp AI 03/12/2026.
+note: Bài hai (*Săn mồi và cân bằng tự nhiên*): ý chính ba; câu q6 gắn key, **Na nói đúng** ("Without lynx, hares could eat too much grass.", đáp án Đúng; SK-160 đổi từ cáo và thỏ sang linh miêu và thỏ rừng cho khớp ô Học): bé còn giữ ý sai sẽ chọn "Na chưa đúng". Nháp AI 03/12/2026.
 
 ### one_loss_changes_nothing
 id: 5924270c-ca0d-4c13-8052-6dec5312768a
@@ -97,6 +97,7 @@ play: sort_into_groups
 q5: true_false
 q6: true_false
 tier: 1
+> SK-160 (Q): bài 1 không còn dùng "kelp" (nói "seaweed") và "predator" (bank q2 thay `q2_predator` bằng `q2_chain`), để K14 bài 1 về 3.
 > Chơi: hai giỏ "Producer" · "Consumer"; sáu thẻ ảnh (cỏ, hoa súng, cây sồi · hải quỳ, sâu bướm, diệc). Bậc 1: một tiêu chí, ô Học làm mẫu cả hai giỏ; thẻ khó là hải quỳ (trông như cây nhưng là con vật).
 
 ### 02-san-moi-va-can-bang-tu-nhien
@@ -105,6 +106,7 @@ play: arrange_board/cycle
 q5: true_false
 q6: true_false
 tier: 1
+> SK-160 (Q): nhãn EN ba thẻ Chơi đổi sang lời thường ("Lynx go up", "Hares go down", "Lynx go down"); `predator` là từ mới của bài này cùng `prey` (K14 = 2).
 > Chơi: vòng thỏ tuyết và linh miêu bốn ô, ô mốc "Lots of hares", ba thẻ giấy cắt (linh miêu đông lên → thỏ ít đi → linh miêu ít đi), không nhãn mũi tên. Nền giấy cắt 5:6 rừng thông phủ tuyết. Bậc 1: vòng ngắn, bốn thẻ chỉ khác số con, bé đếm bằng mắt.
 
 ### 03-khi-mot-loai-bien-mat
@@ -113,6 +115,7 @@ play: arrange_board/row
 q5: true_false
 q6: true_false
 tier: 2
+> SK-160 (Q): ô đầu "All sea otters are one kind of animal." (chỉ tả; tên "species" ở ví dụ 1); `kelp` là từ mới thứ ba của bài (K14 = 3).
 > Chơi: chuỗi năm ô rừng tảo bẹ, ô mốc "No sea otters", bốn thẻ giấy cắt (nhím biển nhiều lên → nhím ăn tảo bẹ → tảo bẹ biến mất → cá mất nơi ở), không nhãn mũi tên. Bậc 2: chuỗi dài hơn bài 2, một mắt xích gián tiếp (cá không bị rái cá ăn nhưng vẫn mất nhà).
 
 ### 04-con-nguoi-thay-doi-noi-song
@@ -142,20 +145,9 @@ capstone: true
 
 ## Ghi chú
 
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-098, ngày 03/12/2026. File này là bản kế hoạch chung cho cả sáu bài.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soạn ở SK-098 (03/12/2026), viết lại ở SK-160 (10/12/2026). File này là bản kế hoạch chung cho cả sáu bài.
 > Mọi dòng `id:` để trống. Thứ tự chạy `ids`: file này trước, rồi bài 1 tới bài 6 đúng thứ tự (Khởi động bài sau trỏ bài trước).
 > Trong mục Ghi chú, số bài viết bằng chữ số cho dễ tra (máy không đọc mục này). Mọi chữ trẻ đọc hay nghe vẫn viết số bằng chữ.
-
-### Tiến độ (03/12)
-
-| Bài | File | Trạng thái |
-| --- | --- | --- |
-| 1 | `01-luoi-thuc-an.md` | soạn xong, chờ `ids`, `validate` (Chơi giỏ) |
-| 2 | `02-san-moi-va-can-bang-tu-nhien.md` | soạn xong, chờ `ids`, `validate` (Chơi `cycle` bốn ô, nền 5:6) |
-| 3 | `03-khi-mot-loai-bien-mat.md` | soạn xong, chờ `ids`, `validate` (Chơi `row` năm ô) |
-| 4 | `04-con-nguoi-thay-doi-noi-song.md` | soạn xong, chờ `ids`, `validate` (Chơi `axis` bốn ô) |
-| 5 | `05-loai-dang-gap-nguy-hiem.md` | soạn xong, chờ `ids`, `validate` (Chơi giỏ) |
-| 6 | `06-giu-thien-nhien.md` | soạn xong, chờ `ids`, `validate` (Chơi `row` sáu ô, capstone) |
 
 ### Nguồn
 
@@ -201,7 +193,7 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | 1 · `01-luoi-thuc-an.md` | Food webs · Lưới thức ăn | Cây và rong biển là sinh vật sản xuất · con vật là sinh vật tiêu thụ · nhiều chuỗi nối thành lưới | `one_food_only` · chưa đúng | food_web, producer, consumer · grassland | `krill_card` |
 | 2 · `02-san-moi-va-can-bang-tu-nhien.md` | Predators, prey and balance · Săn mồi và cân bằng tự nhiên | Con săn mồi và con mồi · nhiều mồi thì thú săn đông lên · có thú săn, con mồi không ăn hết cây cỏ | `predators_are_bad` · **đúng** | predator, prey, balance · hare | `wolf_card` |
 | 3 · `03-khi-mot-loai-bien-mat.md` | When a species disappears · Khi một loài biến mất | Loài là một kiểu sinh vật · mất một loài làm nhiều loài khác thay đổi · loài quay về thì loài khác hồi phục | `one_loss_changes_nothing` · chưa đúng | species, disappear, kelp · sea_urchin | `sea_otter_card` |
-| 4 · `04-con-nguoi-thay-doi-noi-song.md` | People change habitats · Con người thay đổi nơi sống: rừng, sông, biển | Nơi sống cho thức ăn, nước, chỗ trú · chặt rừng thì con vật mất nhà · rác và nước bẩn hại sông, biển | `litter_disappears` · chưa đúng | habitat, pollution, litter · shelter | `beaver_card` |
+| 4 · `04-con-nguoi-thay-doi-noi-song.md` | People change habitats · Con người thay đổi nơi sống: rừng, sông, biển | Nơi sống cho thức ăn, nước, chỗ trú · chặt rừng thì con vật mất nhà · rác và nước bẩn hại sông, biển | `litter_disappears` · chưa đúng | habitat, pollution, litter · bare | `beaver_card` |
 | 5 · `05-loai-dang-gap-nguy-hiem.md` | Living things in danger · Loài đang gặp nguy hiểm | Còn rất ít là gặp nguy hiểm · mất nơi sống hay bị bắt, hái quá nhiều · được giúp thì quay về | `only_animals_endangered` · **đúng** | endangered, rare, wild · orchid | `pangolin_card` |
 | 6 · `06-giu-thien-nhien.md` | Protecting nature · Giữ thiên nhiên: khu bảo tồn và trồng rừng | Khu bảo tồn giữ nơi sống · trồng cây bản địa giúp rừng mọc lại · nơi sống quay về thì cả lưới quay về | `lost_forest_forever` · chưa đúng | nature_reserve, replant, native · mangrove | `cassowary_card` (**`rare`**) |
 
@@ -230,11 +222,11 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | lưới thức ăn | food web | lưới thức ăn | Từ `core` bài 1 |
 | chuỗi thức ăn | food chain | chuỗi thức ăn | Đã học ở Explorer |
 | sinh vật sản xuất · tiêu thụ | producer · consumer | sinh vật sản xuất · sinh vật tiêu thụ | Từ `core` bài 1 |
-| con săn mồi · con mồi | predator · prey | con săn mồi · con mồi | Từ `core` bài 2. Không "thú dữ", "kẻ săn" |
+| con săn mồi · con mồi | predator · prey | con săn mồi · con mồi | Từ `core` bài 2 (bài 1 không dùng, SK-160). Không "thú dữ", "kẻ săn". Nhãn thẻ Chơi bài 2 nói "go up", "go down", không "fewer" |
 | cân bằng | balance | cân bằng; sự cân bằng | Từ `core` bài 2 |
 | loài | species | loài | Từ `core` bài 3 |
 | biến mất | disappear | biến mất; không còn | Từ `core` bài 3. Không "tuyệt chủng", "chết hết" trong chữ bé nghe |
-| tảo bẹ | kelp | tảo bẹ | Từ `core` bài 3 |
+| tảo bẹ | kelp | tảo bẹ | Từ `core` bài 3. Bài 1 nói "seaweed · rong biển" (SK-160, để K14 bài 1 về 3) |
 | nơi sống | habitat | nơi sống | Từ `core` bài 4. Không "môi trường sống" cho đỡ dài |
 | ô nhiễm · rác | pollution · litter, rubbish | ô nhiễm · rác | Từ `core` bài 4 |
 | đang gặp nguy hiểm | endangered | đang gặp nguy hiểm | Từ `core` bài 5. Không "nguy cấp", "Sách Đỏ" |
@@ -264,7 +256,9 @@ EN và VI; không tính dòng `>`, `image.brief`, `note`, mục Ghi chú:
 - ranh giới: "climate change", "global warming", "biến đổi khí hậu", "nóng lên toàn cầu", "recycle", "tái chế";
 - G3, đổ lỗi, kêu gọi: "bad people", "người xấu", "your fault", "lỗi của em", "buy", "mua", "donate", "quyên góp"; không câu nào bảo bé tự trồng cây, vào rừng, nhặt rác ở sông, bắt hay nuôi con vật hoang dã;
 - mức hiểu, để sau: "ecosystem", "hệ sinh thái", "biodiversity", "đa dạng sinh học", "trophic", "bậc dinh dưỡng", "photosynthesis", "quang hợp", "IUCN", "Sách Đỏ", "nguy cấp";
-- pháp lý (SK-058): "map", "bản đồ".
+- pháp lý (SK-058): "map", "bản đồ";
+- giữ giọng hy vọng, không gợi cảnh bạo lực hay chợ thú (SK-160, pm 10/12): "poach", "poacher", "săn trộm", "trade", "buôn bán", "dead", "chết", "dying" (nói "bị bắt" là đủ ý; "cây chết" chỉ khi thật cần và ghi lý do);
+- quy lỗi (SK-160): "because of us", "our fault", "tại chúng ta", "do con người gây ra" ở dạng quy lỗi.
 
 ### An toàn (G3)
 
@@ -305,7 +299,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 5 (96) | bài 4 (hôm trước), SC "Which place has homes for the most animals?" · rừng tự nhiên | `dai-duong/ca-voi-va-rua-bien-di-xa` (bốn mươi lăm bài, mép trên mốc rất xa), TF "Mother sea turtles come to the beach to lay eggs." · Đúng | — |
 | 6 (97) | bài 5 (hôm trước), SC "Which one is in danger because people picked too many?" · lan hài | `cay-song-the-nao/hat-di-xa` (hai mươi ba bài, rất xa), TF "Hooked seeds float away on the wind." · Sai | — |
 
-- Bài 1 ba câu (đủ hai mốc, ôn Discoverer #11 như ticket gợi ý); bài 2–6 hai câu, hai format. Mọi câu trỏ bài Discoverer.
+- Bài 1 ba câu (đủ hai mốc, w1 ôn Discoverer #13 bài 07, w2 ôn *Cây sống*, w3 ôn *Đại dương*); bài 2–6 hai câu, hai format. Mọi câu trỏ bài Discoverer.
 - Bài 2 và bài 5 cùng ôn *Cá voi và rùa biển đi xa* nhưng khác ý (cá voi lưng gù sinh con ở biển ấm · rùa mẹ lên bờ đẻ trứng), cách nhau ba bài.
 
 ### Đáp án Đúng/Sai
@@ -318,7 +312,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 1 | q6 `one_food_only` "Foxes eat rabbits. So foxes eat nothing else." | Sai |
 | 2 | w2 "Humpback whales swim to warm seas to have babies." | Đúng |
 | 2 | q5 "Without wolves, elk can eat too many young trees." | Đúng |
-| 2 | q6 `predators_are_bad` "Without foxes, rabbits could eat too much grass." | **Đúng** |
+| 2 | q6 `predators_are_bad` "Without lynx, hares could eat too much grass." | **Đúng** |
 | 3 | w2 "Bees carry pollen from flower to flower." | Đúng |
 | 3 | q5 "If kelp disappears, fish lose a place to hide." | Đúng |
 | 3 | q6 `one_loss_changes_nothing` "Sea otters are small. So losing them changes nothing." | Sai |
@@ -329,11 +323,11 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 5 | q5 "Protecting whales helped many whales come back." | Đúng |
 | 5 | q6 `only_animals_endangered` "Some orchids are in danger. People picked too many." | **Đúng** |
 | 6 | w2 "Hooked seeds float away on the wind." | Sai |
-| 6 | q1 "A nature reserve keeps wild places safe." | Đúng |
+| 6 | q1 "People cut down the forest in a nature reserve." (SK-160, trước là câu Đúng chép ô đầu) | **Sai** |
 | 6 | q5 "Fish numbers can grow inside a sea reserve." | Đúng |
 | 6 | q6 `lost_forest_forever` "This hill is bare now. So a forest can never grow here." | Sai |
 
-- Cả chủ đề: hai mươi câu, mười bốn Đúng, sáu Sai (như #13 mười bốn và chín). Bản đầu nghiêng mười sáu và bốn vì giọng hy vọng làm nhiều câu khẳng định; đã đổi bài 4 w1 và bài 6 w2 thành câu Sai (ôn lại ý cũ, không thêm ý mới).
+- Cả chủ đề: hai mươi câu, mười ba Đúng, bảy Sai. Bản đầu nghiêng mười sáu và bốn vì giọng hy vọng làm nhiều câu khẳng định; đã đổi bài 4 w1, bài 6 w2 thành câu Sai (ôn lại ý cũ, không thêm ý mới) và bài 6 q1 thành câu Sai (SK-160, tránh chép câu chính ô đầu).
 - Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047)
@@ -341,11 +335,11 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | Bài | Câu | Số đáp án đúng |
 | --- | --- | --- |
 | 1 | q3 "Which of these are consumers?" (bọ rùa, cá mập voi; sai: hai sinh vật sản xuất) | hai |
-| 2 | q3 "Too many rabbits and no foxes. What could happen?" (đất bị gặm trụi; sai: ba ý khác) | một |
-| 3 | q3 "Bees disappear from a meadow. What could change?" (ít quả, ít hoa, chim trảu thiếu mồi; sai: Mặt Trăng) | ba |
+| 2 | q3 "Too many hares and no lynx. What could happen?" (đất bị gặm trụi; sai: ba ý khác) | một |
+| 3 | q3 "Bees disappear from a meadow. What could change?" (ít quả, ít hoa, chim ăn ong thiếu mồi; sai: "More fruits grow") | ba |
 | 4 | q3 "Which of these can harm a river?" (rác, bùn đất; sai: hai ý khác) | hai |
 | 5 | q3 "Which of these can help species in danger?" (giữ rừng già, bãi biển yên tĩnh cho rùa, để hoa dại mọc; sai: bỏ rác bên bờ sông) | ba |
-| 6 | q3 "A rainforest was cut. Which trees should people plant?" (cây vốn mọc ở đó; sai: xương rồng, thông xứ tuyết, một loại cây thành hàng) | một |
+| 6 | q3 "A rainforest was cut. Which trees help it grow back best?" (cây vốn mọc ở đó; sai: xương rồng, thông xứ tuyết, một loại cây thành hàng) | một |
 
 - Phân bổ: một đáp án hai câu, hai đáp án hai câu, ba đáp án hai câu; không số nào quá một nửa (`multi_choice_correct_spread`).
 
@@ -355,7 +349,7 @@ Key `nature_keepers`, tên "Nature keepers cards" · "Thẻ loài giữ thiên n
 
 | Bài | Key · tên EN · VI | `rarity` | `tag` EN · VI | Em có biết? EN · VI |
 | --- | --- | --- | --- | --- |
-| 1 | `krill_card` Krill · Tôm krill | common | Tiny food for a whole sea · Món ăn nhỏ nuôi cả vùng biển | Krill can glow with tiny lights on their bodies. · Tôm krill có thể phát sáng nhờ những đốm sáng nhỏ trên thân. |
+| 1 | `krill_card` Krill · Tôm krill | common | Tiny food for many sea animals · Món ăn nhỏ nuôi nhiều con vật biển | Krill can glow with tiny lights on their bodies. · Tôm krill có thể phát sáng nhờ những đốm sáng nhỏ trên thân. |
 | 2 | `wolf_card` Grey wolf · Sói xám | common | A hunter that brings balance · Thợ săn giữ cân bằng | Wolves live and hunt together in family groups. · Sói sống và đi săn cùng nhau theo bầy gia đình. |
 | 3 | `sea_otter_card` Sea otter · Rái cá biển | common | Keeper of the kelp forest · Người gác rừng tảo bẹ | Sea otters hold paws while they sleep on the water. · Rái cá biển nắm tay nhau khi ngủ trên mặt nước. |
 | 4 | `beaver_card` Beaver · Hải ly | common | Nature's pond builder · Thợ xây ao của thiên nhiên | Beaver dams make ponds where frogs and fish can live. · Đập của hải ly tạo ra ao cho ếch và cá sinh sống. |
@@ -367,7 +361,5 @@ Key `nature_keepers`, tên "Nature keepers cards" · "Thẻ loài giữ thiên n
 
 ### Còn mở
 
-1. *(dev)* Chạy `ids` (file này trước, rồi bài 1 tới 6), gắn `topic_id` và sáu `lesson_id` vào `content/syllabus.json` key `living-things-and-the-environment`, rồi `validate --min-app-version 0.3.0 --topic-summary` và `--key-points`. Sáu bài chưa qua máy lần nào. Key từ có gạch dưới: `food_web`, `sea_urchin`, `nature_reserve` (`term.en` có dấu cách).
-2. *(ios-dev)* Bộ thẻ mới `nature_keepers`: khoá `collectible.set.nature_keepers`, EN "Nature keepers cards", VI "Thẻ loài giữ thiên nhiên".
-3. *(chuyên môn, Duy)* `[CẦN KIỂM]` của cả chủ đề; nguồn `fact` chưa mở (tester mở). Chỗ cần xem kỹ: chu kỳ thỏ tuyết và linh miêu (bài 2, chu kỳ còn do thức ăn); sói Yellowstone giúp liễu mọc lại (bài 2, giới khoa học còn bàn mức độ); rái cá, nhím biển, tảo bẹ (bài 3); mối đe doạ chính từng loài ở giỏ bài 5; đười ươi mẹ chăm con khoảng tám năm (bài 5); gấu trúc tăng (bài 5); cá voi lưng gù quay lại (bài 5); rừng ngập mặn Cần Giờ trồng lại (bài 6); cá tăng trong khu bảo tồn biển (bài 6); đà điểu đầu mào rải hạt (bài 6).
-4. *(designer)* Ảnh khó tìm hợp giấy phép: linh miêu Canada và thỏ tuyết trong tuyết, sói Yellowstone (NPS), rái cá biển mẹ con, "urchin barren", đười ươi mẹ con hoang dã, tê tê hoang dã (không tay người), tê tê cuộn tròn, lan hài mọc hoang (hai loài khác màu), cá ngừ vây xanh đang bơi, cây ngập mặn non mới trồng, dơi quả ăn quả, đà điểu đầu mào. Xem từng bài và mục Thảo luận của SK-098.
+1. *(chuyên môn, Duy)* `[CẦN KIỂM]` của cả chủ đề; nguồn `fact` chưa mở (tester mở). Chỗ cần xem kỹ: chu kỳ thỏ tuyết và linh miêu (bài 2, chu kỳ còn do thức ăn); sói Yellowstone giúp liễu mọc lại (bài 2, giới khoa học còn bàn mức độ); rái cá, nhím biển, tảo bẹ (bài 3); mối đe doạ chính từng loài ở giỏ bài 5; đười ươi mẹ chăm con khoảng tám năm (bài 5); gấu trúc tăng (bài 5); cá voi lưng gù quay lại (bài 5); rừng ngập mặn Cần Giờ trồng lại (bài 6); cá tăng trong khu bảo tồn biển (bài 6); đà điểu đầu mào rải hạt (bài 6).
+2. *(designer)* Ảnh khó tìm hợp giấy phép: linh miêu Canada và thỏ tuyết trong tuyết, sói Yellowstone (NPS), rái cá biển mẹ con, "urchin barren", đười ươi mẹ con hoang dã, tê tê hoang dã (không tay người), tê tê cuộn tròn, lan hài mọc hoang (hai loài khác màu), cá ngừ vây xanh đang bơi, cây ngập mặn non mới trồng, dơi quả ăn quả, đà điểu đầu mào. Xem từng bài và mục Thảo luận của SK-098.

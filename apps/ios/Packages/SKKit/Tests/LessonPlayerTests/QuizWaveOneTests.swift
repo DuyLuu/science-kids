@@ -791,6 +791,9 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu": [1, 2, 4],
         "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien": [1, 3, 4],
         "anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua": [1, 3, 4],
+        // SK-160 (ios-dev 10/12; `validate --key-points` on the md, dev pha A2): Discoverer #14
+        // rewritten to the K1–K16 rubric, every row holds (6/6); `san-moi-va-can-bang-tu-nhien`
+        // and `con-nguoi-thay-doi-noi-song` keep 1, 2, 3 (no row). No ties; closest lead 2 points.
         "bao-ve-thien-nhien/giu-thien-nhien": [1, 2, 4],
         "bao-ve-thien-nhien/khi-mot-loai-bien-mat": [1, 3, 4],
         "bao-ve-thien-nhien/loai-dang-gap-nguy-hiem": [1, 2, 4],

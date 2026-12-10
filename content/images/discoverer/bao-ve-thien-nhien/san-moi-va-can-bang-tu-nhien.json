@@ -215,8 +215,7 @@
       "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
     },
     "q3": {
-      "same_as": "learn.explore.explore_recall",
-      "lesson": "bao-ve-thien-nhien/luoi-thuc-an"
+      "same_as": "arrange.arrange_many_hares"
     },
     "q3.q3_bare": {
       "source": "Openverse/Flickr",
@@ -286,8 +285,7 @@
       "same_as": "learn.explore.explore_balance"
     },
     "q6": {
-      "same_as": "q6",
-      "lesson": "bao-ve-thien-nhien/luoi-thuc-an"
+      "same_as": "arrange.arrange_fewer_lynx"
     },
     "vocab.predator": {
       "source": "Wikimedia Commons",

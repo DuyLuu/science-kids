@@ -252,8 +252,8 @@
     "vocab.litter": {
       "same_as": "learn.explore.explore_water"
     },
-    "vocab.shelter": {
-      "same_as": "arrange.arrange_wild"
+    "vocab.bare": {
+      "same_as": "arrange.arrange_bare"
     },
     "reward.beaver_card": {
       "source": "Wikimedia Commons",

@@ -181,6 +181,24 @@ import XCTest
 /// - `testEveryLightAndSoundLessonOpensItsPlay`: the 15 lessons opened right at Chơi, each shows
 ///   its baskets or its board.
 ///
+/// SK-160 (10/12): Discoverer #14 *Caring for nature* (`living-things-and-the-environment`, slug
+/// `bao-ve-thien-nhien`, 6 lessons) rewritten to the K1–K16 rubric (SK-125 lô 11). Key points
+/// unchanged against Học (`KeyPointPicturesTests`, 6/6). Lesson 1 q2 wrong card `q2_chain` for
+/// `q2_predator`; lesson 2 three EN names of the `cycle` board ("Lynx go up", "Hares go down",
+/// "Lynx go down"); lesson 3 q1 new question (right answer "all the sea otters"), q3 option
+/// `q3_more` for `q3_moon`; lesson 4 word `bare` for `shelter`; lesson 6 q1 now false. Chơi kind,
+/// layout and card keys kept, so `SK098NatureUITests` (map, lesson 5 baskets, lesson 6 row) reads
+/// the pack and needs no change.
+///
+/// - `testNaturePackRebuiltForSK160`: the pack carries those changes (no app; fails fast on a pack
+///   not rebuilt after SK-160).
+/// - `testNatureLesson1BasketsToReward`: lesson 1 *Food webs* (four Học pages; two baskets; q2
+///   `fill_blank_bank`, q4 `order_sequence`) to Thưởng, Tổng kết read against the pack (one card
+///   per key point with its words; `word_list` only, so no `grassland`; the objective). Shots
+///   `sk160-n1-*`. Lessons 5 and 6 already play to Thưởng in `SK098NatureUITests`.
+/// - `testEveryNatureLessonOpensItsPlay`: the 6 lessons opened right at Chơi, each shows its
+///   baskets or its board.
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -192,6 +210,7 @@ final class SK117DiscovererPlayUITests: XCTestCase {
     static let plantsKey = "what-plants-do-and-what-they-need"
     static let lightKey = "introduction-to-light-and-shadows"
     static let soundKey = "introduction-to-sound"
+    static let natureKey = "living-things-and-the-environment"
     /// Lô 4 and lô 5: (syllabus key, lesson numbers, shot tag).
     static let batch4: [(String, [Int], String)] = [
         ("new-earth-surface", [3, 5], "es"), ("new-dinosaurs", [1, 5], "dn"), ("new-breathing", [2, 3], "br"),
@@ -459,6 +478,56 @@ final class SK117DiscovererPlayUITests: XCTestCase {
     func testEveryLightAndSoundLessonOpensItsPlay() throws {
         let seen = openEveryPlay([(Self.lightKey, 8), (Self.soundKey, 7)], tag: { $0 == Self.lightKey ? "li" : "so" })
         XCTAssertEqual(seen, 15, "15 lessons opened")
+    }
+
+    // MARK: SK-160
+
+    func testNaturePackRebuiltForSK160() throws {
+        let rebuilt = "(pack not rebuilt after SK-160?)"
+        // Lesson 1 q2: the wrong card `q2_predator` left for `q2_chain`.
+        let food = try lesson(Self.natureKey, 1)
+        let q2 = try XCTUnwrap(food.quiz.first { $0.format == "fill_blank_bank" }, "bao-ve lesson 1: a fill_blank_bank question")
+        let bank = (q2.raw["bank"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String }
+        XCTAssertTrue(bank.contains("q2_chain"), "bao-ve lesson 1 q2: `q2_chain` in the bank \(rebuilt), got \(bank)")
+        XCTAssertFalse(bank.contains("q2_predator"), "bao-ve lesson 1 q2: `q2_predator` left \(rebuilt), got \(bank)")
+        // Lesson 2: three EN names of the cycle board reworded.
+        let balance = try lesson(Self.natureKey, 2)
+        XCTAssertEqual(balance.playLayout, "cycle", "bao-ve lesson 2 plays a cycle board")
+        let names = (play(balance)["cards"] as? [[String: Any]] ?? [])
+            .compactMap { ($0["label"] as? [String: Any])?["en"] as? String }
+        for name in ["Lynx go up", "Hares go down", "Lynx go down"] {
+            XCTAssertTrue(names.contains(name), "bao-ve lesson 2: card '\(name)' \(rebuilt), got \(names)")
+        }
+        // Lesson 3: q1 right answer "all the sea otters"; q3 option `q3_more` for `q3_moon`.
+        let gone = try lesson(Self.natureKey, 3)
+        let q1 = try XCTUnwrap(gone.quiz.first { $0.key == "q1" }, "bao-ve lesson 3: q1")
+        let right = (q1.raw["options"] as? [[String: Any]] ?? []).filter { $0["correct"] as? Bool == true }
+            .compactMap { ($0["label"] as? [String: Any])?["en"] as? String }
+        XCTAssertEqual(right, ["all the sea otters"], "bao-ve lesson 3 q1: the right answer \(rebuilt)")
+        let q3 = try XCTUnwrap(gone.quiz.first { $0.key == "q3" }, "bao-ve lesson 3: q3")
+        XCTAssertTrue(q3.optionKeys.contains("q3_more"), "bao-ve lesson 3 q3: `q3_more` \(rebuilt), got \(q3.optionKeys)")
+        XCTAssertFalse(q3.optionKeys.contains("q3_moon"), "bao-ve lesson 3 q3: `q3_moon` left \(rebuilt), got \(q3.optionKeys)")
+        // Lesson 6 q1 (version 2): now a false statement.
+        let keep = try lesson(Self.natureKey, 6)
+        let first = try XCTUnwrap(keep.quiz.first, "bao-ve lesson 6: a quiz")
+        XCTAssertEqual(first.format, "true_false", "bao-ve lesson 6 q1 is true_false")
+        XCTAssertFalse(first.isTrue, "bao-ve lesson 6 q1: the answer is now false \(rebuilt)")
+    }
+
+    func testNatureLesson1BasketsToReward() throws {
+        let lesson = try lesson(Self.natureKey, 1)
+        XCTAssertEqual(play(lesson)["type"] as? String, "sort_into_groups", "bao-ve lesson 1 plays baskets")
+        XCTAssertEqual(Set(lesson.sortCards.map(\.group)).count, 2, "bao-ve lesson 1: two baskets")
+        // SK-160: four Học groups (the food chain recalled first); key points take groups 2, 3, 4.
+        XCTAssertEqual(lesson.exploreGroupKeys.count, 4, "bao-ve lesson 1: four Học groups, got \(lesson.exploreGroupKeys)")
+        XCTAssertTrue(lesson.quiz.contains { $0.format == "fill_blank_bank" }, "bao-ve lesson 1 has a fill_blank_bank question")
+        XCTAssertTrue(lesson.quiz.contains { $0.format == "order_sequence" }, "bao-ve lesson 1 has an order_sequence question")
+        XCTAssertFalse(lesson.words.isEmpty, "bao-ve lesson 1 has new words")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk160-n1")
+    }
+
+    func testEveryNatureLessonOpensItsPlay() throws {
+        XCTAssertEqual(openEveryPlay([(Self.natureKey, 6)], tag: { _ in "na" }), 6, "6 lessons opened")
     }
 
     func testEveryBatch4LessonOpensItsPlay() throws {

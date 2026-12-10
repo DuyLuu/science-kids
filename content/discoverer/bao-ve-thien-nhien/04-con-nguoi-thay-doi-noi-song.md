@@ -24,13 +24,14 @@ vi: Em kể được con người làm rừng, sông và biển thay đổi th�
 > Giọng (ticket SK-098): nói việc xảy ra, không đổ lỗi cho bé hay gia đình, không chữ "bad people", không kêu gọi mua bán, quyên góp. Không ảnh cháy rừng có lửa, không bãi rác, không biển đầy rác, không con vật mắc rác. Ô cuối là chuyện sông sạch lại, con vật quay về.
 
 ## Ý chính
-1.en: A habitat gives living things food, water and shelter.
-1.vi: Nơi sống cho sinh vật thức ăn, nước và chỗ trú.
+1.en: A habitat gives food, water and a hiding place.
+1.vi: Nơi sống cho thức ăn, nước và chỗ nấp.
 2.en: When forests are cut down, animals lose their homes.
 2.vi: Khi rừng bị chặt, con vật mất nhà.
 3.en: Rubbish and dirty water can harm rivers and seas.
 3.vi: Rác và nước bẩn có thể làm hại sông và biển.
 > Từ khái niệm nơi sống tới hai cách con người làm nơi sống thay đổi: lấy đất (rừng) và làm bẩn (sông, biển). Chín; chín; chín từ.
+> K1–K16 (SK-160, 10/12): K3 ô Học mở bằng cái ao, rừng mưa quen thuộc; K5 câu hỏi dẫn ở ví dụ 1 ô Habitats ("where do orangutans live?"), mạch kể từ ô một tới ô cuối, ô cuối "Getting better" trả lời câu trục (sông sạch thì cá, chim, rái cá quay về); mọi câu Quiz có dòng `> dựa trên ô` (8/8, SK-160 vòng 2); K8 ô đầu tả cái ao trước, "habitat" nói sau ở ví dụ và nhãn; K10 mọi lựa chọn dùng điều ô Học bài này đã nói; K13 q2, q3, q4, q6 có "vì/nên" hay chuỗi; K14 dự kiến 3 (habitat, litter, pollution; bỏ `shelter`, nói "a hiding place"; `bare` từ thường); K15 một sự kiện mỗi câu; K16 không chữ số, fact không đơn vị. Giọng: không tên nước, không "you/em" ở việc hại; ô hồi phục `explore_better`.
 > [CẦN KIỂM] Mất nơi sống là mối đe doạ lớn nhất với các loài trên cạn; rác nhựa và nước bẩn hại sông, biển. Nguồn (chưa mở): IUCN, "Habitat loss"; NOAA Marine Debris Program, "What is marine debris?", https://marinedebris.noaa.gov/.
 
 ## Khởi động
@@ -111,8 +112,10 @@ image.alt.vi: Dải băng rộng nằm giữa những ngọn núi
 
 ## Học
 
-> Bốn ô: nơi sống là gì (ý một), rừng bị chặt (ý hai), sông và biển bị bẩn (ý ba), sông sạch lại (ví dụ hy vọng, nối sang bài 6).
-> Ghép ý chính với ô: ý một ghép ô Habitats; ý hai ghép ô Forests; ý ba ghép ô Rivers and seas (đều nguyên câu). Ô Getting better chung "river" với ý ba (một từ). Nhờ dev chạy `validate --key-points`.
+> Câu hỏi trục: How do people change animal homes? Can they get better? · Con người làm nơi ở của con vật thay đổi thế nào? Chúng có tốt lên được không?
+
+> Bốn ô: nơi sống là gì (ý một), rừng bị chặt (ý hai), sông và biển bị bẩn (ý ba), sông sạch lại (ví dụ hy vọng, nối sang bài 6). Ô cuối Getting better trả lời nửa sau câu trục: sông sạch lại thì cá, chim, rái cá quay về.
+> Ghép ý chính với ô: ý một ghép ô Habitats (ô tả cái ao trước, ý chính nói "habitat" sau; chung food, water, hiding place); ý hai ghép ô Forests; ý ba ghép ô Rivers and seas (đều nguyên câu). Ô Getting better chung "river" với ý ba (một từ). Nhờ dev chạy lại `validate --key-points` (SK-160 đổi câu ô một).
 > Ví dụ khắp thế giới: rừng mưa A-ma-dôn, Bóc-nê-ô (đười ươi), sông ở châu Âu (rái cá quay về); ví dụ gần bé (ruộng, ao, sông quê) ở ô và câu hỏi.
 
 ### explore
@@ -127,16 +130,16 @@ complete_when: all_seen
 label.en: Habitats
 label.vi: Nơi sống
 color: cham
-sentence.en: A habitat gives living things food, water and shelter.
-sentence.vi: Nơi sống cho sinh vật thức ăn, nước và chỗ trú.
-fact.en: One rainforest tree can be home to many insects.
-fact.vi: Chỉ một cây trong rừng mưa có thể là nhà của rất nhiều loài sâu bọ.
+sentence.en: A pond gives frogs food, water and a hiding place.
+sentence.vi: Cái ao cho ếch thức ăn, nước và chỗ nấp.
+fact.en: A big rainforest tree can be home to many insects.
+fact.vi: Một cây to trong rừng mưa có thể là nhà của rất nhiều loài sâu bọ.
 > [CẦN KIỂM] Một cây gỗ lớn trong rừng mưa có thể có hàng trăm loài côn trùng (số chỉ ở ghi chú). Nguồn (chưa mở): Smithsonian Tropical Research Institute, "Insects in the canopy"; Erwin 1982, "Tropical forests: their richness in Coleoptera", The Coleopterists Bulletin.
 image.brief: [ảnh] Một con suối nhỏ chảy giữa rừng mưa nhiệt đới rậm, cây cao, dây leo, dương xỉ, chụp ngang tầm; không người, không cầu, không lối đi, không chữ. Thẻ từ `q1_habitat` và từ `habitat` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): rainforest stream lush ferns tall trees
 image.alt.en: A small stream running through a thick rainforest
 image.alt.vi: Con suối nhỏ chảy giữa rừng mưa rậm rạp
-examples.1.en: a pond is a habitat for frogs
-examples.1.vi: cái ao là nơi sống của ếch
+examples.1.en: where do orangutans live? in a rainforest
+examples.1.vi: đười ươi sống ở đâu? trong rừng mưa
 examples.2.en: a coral reef is a habitat for fish
 examples.2.vi: rạn san hô là nơi sống của cá
 examples.3.en: a hollow tree is a home for owls
@@ -173,11 +176,11 @@ fact.vi: Có những con rùa biển tưởng túi ni lông trôi nổi là sứ
 image.brief: [ảnh] Một chai nhựa mắc trong cỏ ở mép sông, nước vẫn trong, chụp gần ngang mặt nước (ảnh đã chọn có một chai); **ít rác**, không bãi rác, không con vật, không người, không nhãn hiệu đọc được, không chữ. Thẻ từ `q1_litter` và từ `litter` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): plastic bottle caught riverbank grass
 image.alt.en: A plastic bottle caught in grass at the river's edge
 image.alt.vi: Một chai nhựa mắc trong cỏ ở mép sông
-examples.1.en: rubbish in rivers flows to the sea
-examples.1.vi: rác trên sông trôi ra biển
+examples.1.en: rubbish in rivers often flows to the sea
+examples.1.vi: rác trên sông thường trôi ra biển
 examples.2.en: mud from bare hills makes rivers cloudy
 examples.2.vi: đất từ đồi trọc làm sông đục
-examples.3.en: dirty water makes it hard for fish to breathe
+examples.3.en: dirty water is hard for fish to breathe
 examples.3.vi: nước bẩn làm cá khó thở
 
 #### group explore_better
@@ -192,8 +195,8 @@ fact.vi: Rái cá đã quay về nhiều dòng sông sau khi nước được l�
 image.brief: [ảnh] Một con chim bói cá đậu bên dòng sông nước trong, chụp ngang; không người, không rác, không chữ. Ảnh đã chọn: chim đậu trên bờ dốc sát sông, không phải trên cành. Hình câu q5 dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): kingfisher perched clear river bank
 image.alt.en: A kingfisher sitting beside a clear river
 image.alt.vi: Chim bói cá đậu bên dòng sông trong
-examples.1.en: trees are planted along the banks
-examples.1.vi: cây được trồng dọc hai bờ
+examples.1.en: trees planted on the banks hold the soil
+examples.1.vi: cây trồng ở hai bờ giữ đất lại
 examples.2.en: rubbish is picked out of the water
 examples.2.vi: rác được vớt khỏi mặt nước
 examples.3.en: fish, otters and kingfishers come back
@@ -209,7 +212,7 @@ term_keys: habitat, pollution, litter
 
 ## Chơi
 
-> Trục `arrange_board` `axis` (`spectrum`), bậc 2: "Fewest animals" → "Most animals", bốn ô, ô mốc cuối (rừng tự nhiên), ba thẻ bé đặt. Bốn ảnh chụp cảnh, không con vật trong ảnh: bé suy số con vật từ số loại cây, nước, chỗ trú (ý chính một), không đếm con vật trên hình.
+> Trục `arrange_board` `axis` (`spectrum`), bậc 2: "Fewest animals" → "Most animals", bốn ô, ô mốc cuối (rừng tự nhiên), ba thẻ bé đặt. Bốn ảnh chụp cảnh, không con vật trong ảnh: bé suy số con vật từ số loại cây, nước, chỗ nấp (ý chính một), không đếm con vật trên hình.
 > Thẻ khó: ruộng một loại cây (xanh tốt nhưng chỉ một loại cây) và công viên có cây và ao.
 > Kiểm trùng Quiz: câu q4 xếp đường đi của chai nhựa, không xếp nơi sống.
 > [CẦN KIỂM] Thứ tự đa dạng sinh vật: đất trống < ruộng độc canh < công viên có cây và ao < rừng tự nhiên. Nguồn (chưa mở): Royal Society for the Protection of Birds, "Gardens and parks for wildlife"; Encyclopaedia Britannica, "Biodiversity loss: agriculture".
@@ -256,7 +259,7 @@ image.alt.vi: Công viên có cây to, bụi cây và ao lau sậy
 #### card arrange_wild
 label.en: Wild forest
 label.vi: Rừng tự nhiên
-image.brief: [ảnh] Rừng mưa tự nhiên nhiều tầng: cây cao, cây nhỡ, dây leo, cây bụi, chụp từ trong rừng hay bìa rừng; không người, không lối đi, không chữ. Thẻ vuông 1:1. Khác ảnh `explore_habitat` (không có suối). Hình câu q2 (app ẩn) và từ `shelter` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): tropical rainforest layers interior
+image.brief: [ảnh] Rừng mưa tự nhiên nhiều tầng: cây cao, cây nhỡ, dây leo, cây bụi, chụp từ trong rừng hay bìa rừng; không người, không lối đi, không chữ. Thẻ vuông 1:1. Khác ảnh `explore_habitat` (không có suối). Hình câu q2 (app ẩn) dùng lại (hai chỗ); 05 w1 mượn. Từ khoá tìm ảnh (EN): tropical rainforest layers interior
 image.alt.en: A thick, wild rainforest with many layers
 image.alt.vi: Rừng mưa hoang dã rậm rạp, nhiều tầng cây
 > Thẻ ô mốc, không cần `feedback`.
@@ -266,13 +269,13 @@ label.en: Bare ground
 label.vi: Bãi đất trống
 feedback.en: Is there anything to eat or hide under here?
 feedback.vi: Ở đây có gì để ăn hay để nấp không?
-image.brief: [ảnh] Một bãi đất trống vừa san phẳng, đất nâu đỏ, không cây cỏ, phía xa có đồi, chụp ngang; không máy móc, không người, không biển báo, không rác, không chữ. Thẻ vuông 1:1. Bài 5 câu w1 và bài 6 câu q6 dùng lại. Từ khoá tìm ảnh (EN): bare cleared land red soil no vegetation
+image.brief: [ảnh] Một bãi đất trống vừa san phẳng, đất nâu đỏ, không cây cỏ, phía xa có đồi, chụp ngang; không máy móc, không người, không biển báo, không rác, không chữ. Thẻ vuông 1:1. Bài 5 câu w1 và từ `bare` dùng lại. Từ khoá tìm ảnh (EN): bare cleared land red soil no vegetation
 image.alt.en: Flat, bare ground with no plants
 image.alt.vi: Bãi đất bằng phẳng, trơ trụi, không cây cỏ
 
 #### card arrange_field
 label.en: Field of one crop
-label.vi: Ruộng trồng một loại cây
+label.vi: Ruộng một loại cây
 feedback.en: Only one kind of plant grows here. Who can live?
 feedback.vi: Ở đây chỉ trồng một loại cây. Những ai sống được?
 image.brief: [ảnh] Một cánh đồng ngô (hay lúa mì) rộng, cây cùng một loại trồng thẳng hàng tới chân trời, chụp ngang; không người, không máy, không hàng rào có biển, không chữ. Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): cornfield rows to horizon single crop
@@ -300,10 +303,11 @@ sentence.vi: Cái ao là {1} của ếch và chuồn chuồn.
 answers: q1_habitat
 hint.en: Think of what a pond gives the frogs.
 hint.vi: Em nghĩ xem cái ao cho ếch những gì.
-explanation_correct.en: Yes! A pond gives frogs food, water and shelter.
-explanation_correct.vi: Đúng rồi! Cái ao cho ếch thức ăn, nước và chỗ trú.
+explanation_correct.en: Yes! A pond gives frogs food, water and a hiding place.
+explanation_correct.vi: Đúng rồi! Cái ao cho ếch thức ăn, nước và chỗ nấp.
 explanation_wrong.en: The answer is habitat. A habitat is a home.
 explanation_wrong.vi: Đáp án là nơi sống. Nơi sống là nhà của sinh vật.
+> dựa trên ô Habitats (cái ao cho ếch thức ăn, nước, chỗ nấp).
 > Câu Từ mới (SK-047): ô trống là từ core `habitat`. Ba thẻ cùng là danh từ số ít. Hình câu hỏi app ẩn.
 
 #### bank q1_habitat
@@ -347,6 +351,7 @@ explanation_correct.en: Yes! Animals lose their homes and their food.
 explanation_correct.vi: Đúng rồi! Con vật mất nhà và mất cả thức ăn.
 explanation_wrong.en: They lose their homes. The forest was their habitat.
 explanation_wrong.vi: Đáp án là chúng mất nhà. Rừng là nơi sống của chúng.
+> dựa trên ô Forests (rừng bị chặt thì con vật mất nhà; đười ươi cần rừng rộng để tìm quả).
 > DOK 1: nhớ ý chính hai. Hình câu hỏi app ẩn.
 
 #### option q2_lose
@@ -389,12 +394,13 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_better`. Từ khoá tìm ảnh (EN): kingfisher perched clear river bank
 image.alt.en: A kingfisher sitting beside a clear river
 image.alt.vi: Chim bói cá đậu bên dòng sông trong
-hint.en: Which ones would make the water dirty?
-hint.vi: Điều nào làm nước sông bẩn?
+hint.en: Think of clear water and muddy water.
+hint.vi: Em nghĩ tới nước trong và nước đục.
 explanation_correct.en: Yes! Rubbish and mud both make river water dirty.
 explanation_correct.vi: Đúng rồi! Rác và bùn đất đều làm nước sông bẩn.
 explanation_wrong.en: Rubbish and mud from bare land. Both dirty the water.
 explanation_wrong.vi: Đáp án là rác và bùn từ đất trống. Cả hai làm bẩn nước.
+> dựa trên ô Rivers and seas (rác làm hại sông; đất từ đồi trọc làm sông đục). Hai lựa chọn sai: ếch bên sông (cư dân của nơi sống, ô Habitats) và hàng cây ven bờ (ô Getting better).
 > DOK 2: áp ý chính ba cho cảnh mới. **Hai đáp án đúng**, trông khác nhau (rác mắc ở mép suối, nước bùn chảy tràn từ đất trống). Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Đất từ đồi trọc trôi xuống làm nước đục, phủ lên chỗ cá đẻ; cây ven sông giữ đất bờ. Nguồn (chưa mở): U.S. Environmental Protection Agency, "Sediments"; USGS Water Science School, "Sediment and suspended sediment".
 
@@ -447,10 +453,11 @@ image.alt.vi: Chiếc chai nhựa nằm trên bờ sông có cỏ
 answer: q4_bank, q4_float, q4_sea
 hint.en: Which way does a river flow?
 hint.vi: Dòng sông chảy về đâu?
-explanation_correct.en: Yes! Rivers carry rubbish all the way to the sea.
-explanation_correct.vi: Đúng rồi! Dòng sông mang rác đi suốt tới tận biển.
+explanation_correct.en: Yes! Rivers carry rubbish on, often to the sea.
+explanation_correct.vi: Đúng rồi! Dòng sông mang rác đi tiếp, thường ra tới biển.
 explanation_wrong.en: Riverbank first, then down the river, then the sea.
 explanation_wrong.vi: Bờ sông trước, rồi trôi theo dòng sông, rồi ra biển.
+> dựa trên ô Rivers and seas (rác trên sông thường trôi ra biển).
 > DOK 2: áp ý chính ba thành chuỗi (sông chảy ra biển, ôn *Sông bắt đầu từ đâu?*). Ba thẻ giấy cắt cùng một chai, cùng màu. Thẻ xếp lẫn (app xáo). Câu này dựng sẵn bằng chứng cho câu q6.
 
 #### item q4_sea
@@ -485,14 +492,15 @@ image.brief: Dùng lại hình `explore_better`. Từ khoá tìm ảnh (EN): kin
 image.alt.en: A kingfisher sitting beside a clear river
 image.alt.vi: Chim bói cá đậu bên dòng sông trong
 answer: true
-hint.en: What do tree roots and shade do for a river?
-hint.vi: Rễ cây và bóng mát giúp gì cho dòng sông?
-explanation_correct.en: Yes! Roots hold the soil. Shade keeps the water cool.
-explanation_correct.vi: Đúng rồi! Rễ giữ đất. Bóng cây giữ nước mát.
-explanation_wrong.en: It is true. Trees keep rivers clean and cool.
-explanation_wrong.vi: Câu này đúng. Cây giữ cho sông sạch và mát.
+hint.en: Think of what roots do to the soil.
+hint.vi: Em nghĩ rễ cây làm gì với đất.
+explanation_correct.en: Yes! Roots hold the soil, so the water stays clean.
+explanation_correct.vi: Đúng rồi! Rễ giữ đất, nên nước sông sạch hơn.
+explanation_wrong.en: It is true. Tree roots help keep rivers clean.
+explanation_wrong.vi: Câu này đúng. Rễ cây giúp giữ cho sông sạch.
 feedback_false.en: Think of the clean river where otters came back.
 feedback_false.vi: Em nghĩ tới dòng sông sạch, nơi rái cá đã quay về.
+> dựa trên ô Getting better (cây trồng ở hai bờ giữ đất lại; sông sạch thì cá và chim quay về). "Rễ giữ đất, nên nước sạch hơn" nối ví dụ 1 của ô; DOK 2 áp quy luật cho cảnh mới (tiền lệ SK-159).
 > DOK 2: áp ý chính ba theo chiều ngược (việc làm sông tốt lên); nối câu q3 (bùn từ đồi trọc). Mở đường cho bài 6.
 > [CẦN KIỂM] Dải cây ven sông giữ đất bờ, lọc bùn, che nắng giữ nước mát cho cá. Nguồn (chưa mở): U.S. Department of Agriculture, "Riparian forest buffers"; Woodland Trust, "Trees and rivers".
 
@@ -525,6 +533,7 @@ explanation_wrong.en: Na mixed it up. The bottle floats on to the sea.
 explanation_wrong.vi: Na nhầm rồi. Chiếc chai trôi tiếp ra biển.
 feedback_true.en: Where does the river carry the bottle next?
 feedback_true.vi: Dòng sông mang chiếc chai đi tiếp tới đâu?
+> dựa trên ô Rivers and seas (rác trên sông thường trôi ra biển, không tự biến mất).
 > DOK 3: bắt lỗi "trôi khỏi mắt là biến mất". Lời Na hai câu, bảy và bốn từ. `explanation_correct` đúng chữ `correction` của `litter_disappears`. Ảnh câu là dòng sông sạch (không rác) để không có cảnh rác đầy.
 
 ## Từ vựng
@@ -562,17 +571,18 @@ image.brief: Dùng lại hình `explore_water`. Từ khoá tìm ảnh (EN): plas
 image.alt.en: A plastic bottle caught in grass at the river's edge
 image.alt.vi: Một chai nhựa mắc trong cỏ ở mép sông
 
-### shelter
-id: bf629d8e-e8de-491f-9d99-7825e6911318
+### bare
+id: ce9cd1e5-acb9-497e-9b00-1edb497f34ed
 tier: extra
-term.en: shelter
-term.vi: chỗ trú
-example.en: Thick forest gives animals shelter from rain.
-example.vi: Rừng rậm cho con vật chỗ trú mưa.
-image.brief: Dùng lại hình `arrange_wild`. Từ khoá tìm ảnh (EN): tropical rainforest layers interior
-image.alt.en: A thick, wild rainforest with many layers
-image.alt.vi: Rừng mưa hoang dã rậm rạp, nhiều tầng cây
-> "habitat" là từ Explorer (*Nơi sống của con vật*, *Mỗi con vật một nơi sống*); Discoverer chưa dạy làm từ mới, bài này dạy lại ở mức "nơi sống cho thức ăn, nước, chỗ trú" (G5: bé có thể chưa học Explorer). `pollution` chưa xuất hiện câu Từ mới; câu q1 hỏi `habitat`.
+term.en: bare
+term.vi: trơ trụi
+example.en: A bare hill has no trees or grass.
+example.vi: Ngọn đồi trơ trụi không có cây hay cỏ.
+image.brief: Dùng lại hình `arrange_bare`. Từ khoá tìm ảnh (EN): bare cleared land red soil no vegetation
+image.alt.en: Flat, bare ground with no plants
+image.alt.vi: Bãi đất bằng phẳng, trơ trụi, không cây cỏ
+> SK-160: thay khối từ `shelter` (extra, từ mới thứ tư của máy K14) bằng `bare` (từ thường; chữ "shelter" bỏ khỏi bài, nói "a hiding place"). Giữ `id:` khối cũ vì khối chỉ đổi từ; dev kiểm khoá term `shelter` không còn chỗ trỏ.
+> "habitat" là từ Explorer (*Nơi sống của con vật*, *Mỗi con vật một nơi sống*); Discoverer chưa dạy làm từ mới, bài này dạy lại ở mức "nơi sống cho thức ăn, nước, chỗ nấp" (G5: bé có thể chưa học Explorer). `pollution` chưa xuất hiện câu Từ mới; câu q1 hỏi `habitat`. SK-160: bỏ `shelter` (nói "a hiding place"), khối thứ tư là `bare`.
 
 ## Thưởng
 
@@ -596,7 +606,7 @@ image.alt.vi: Con hải ly bơi trong ao của nó
 - **Hình giấy cắt style E (ba):** câu q4, ba thẻ dọc khoảng 0,72:1 cùng một chiếc chai nhựa xanh nhạt: nằm trên bờ sông có cỏ; nổi giữa dòng sông, xa xa thấy biển; nằm ở mép sóng trên bãi cát (cua nhỏ ở xa, không chạm chai). **Không mũi tên, không chữ, không số**, không người. Chai không có nhãn.
 - **Ảnh mới cần tìm (mười hai):** ô Học `explore_habitat` (suối trong rừng mưa), `explore_forest` (mép rừng giáp ruộng chụp từ trên cao), `explore_water` (một chai mắc trong cỏ ở mép sông), `explore_better` (bói cá bên sông trong); thẻ Chơi `arrange_bare`, `arrange_field`, `arrange_park`, `arrange_wild`; lựa chọn `q3_litter`, `q3_muddy`, `q3_trees`; thẻ `beaver_card`.
 - **Ảnh mượn:** `explore_species` (bài 3); `explore_hollow`, `explore_birds` (*Hồ, đầm và vùng ngập nước*); `explore_recall` (*Cây thích nghi với nơi khó*); `explore_glacier` (*Băng ở hai cực và trên núi cao*); `w1_stone` (*Vì sao ta phải thở*); `explore_store` (*Lá làm thức ăn cho cây*); `q2_rain` (*Nóng lên, lạnh đi*); `explore_animal` (#13/1); `explore_recall` (*Sông bắt đầu từ đâu?*).
-- **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_habitat` ba (ô Học, thẻ từ q1, từ habitat); `explore_water` ba (ô Học, thẻ từ q1, từ litter); `arrange_wild` ba (thẻ Chơi, hình câu q2 ẩn, từ shelter); `explore_better` ba (ô Học, hình câu q3 ẩn, hình câu q5); `explore_forest` hai (ô Học, lựa chọn q2); `arrange_park` hai (thẻ Chơi, hình câu q1 ẩn); `q3_muddy` hai (lựa chọn q3, từ pollution).
+- **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_habitat` ba (ô Học, thẻ từ q1, từ habitat); `explore_water` ba (ô Học, thẻ từ q1, từ litter); `arrange_wild` hai (thẻ Chơi, hình câu q2 ẩn; 05 w1 mượn); `arrange_bare` ba (thẻ Chơi, từ bare; 05 w1 mượn); `explore_better` ba (ô Học, hình câu q3 ẩn, hình câu q5); `explore_forest` hai (ô Học, lựa chọn q2); `arrange_park` hai (thẻ Chơi, hình câu q1 ẩn); `q3_muddy` hai (lựa chọn q3, từ pollution).
 - **Giọng hình (ticket SK-098):** không lửa, không khói, không gốc cây chặt cận cảnh, không máy ủi; rác chỉ vài món, không bãi rác, không biển đầy rác, không con vật mắc rác; không người làm chủ thể.
 - **Bốn thẻ Chơi** cùng là ảnh cảnh chụp ngang, ánh sáng ban ngày, **không con vật trong ảnh** (bé suy, không đếm). Đất trống không có rác, không có máy.
 - **Màu:** Học: Nơi sống `cham`, Rừng `nau_dat`, Sông và biển `do_son`, Tốt dần lên `vang_hoe`.
@@ -611,4 +621,4 @@ image.alt.vi: Con hải ly bơi trong ao của nó
 - **Hai key `explore_recall` khác bài trong một bài** (*Cây thích nghi với nơi khó* ở w2, *Sông bắt đầu từ đâu?* ở câu q6): cùng key, khác bài, khác ảnh.
 - **Màn Chơi, ví dụ để kiểm:** đặt "Park with a pond" ở ô một → Kiểm tra → thẻ về kho, in `feedback` "Trees, bushes and a pond. Who might live here?"; đặt đúng ba ô → `done`.
 - **Giọng đọc:** nghe thử VI "đười ươi", "bói cá", "hải ly", "đồi trọc", "chuồn chuồn"; EN "habitat", "pollution", "litter", "orangutan", "kingfisher", "beaver".
-- **Từ EN có thể ngoài Starters/Movers:** habitat, pollution, litter, shelter, rubbish, orangutan, kingfisher, otter, dragonfly, crop, beaver, dam, jellyfish, plastic.
+- **Từ EN có thể ngoài Starters/Movers:** habitat, pollution, litter, bare, rubbish, orangutan, kingfisher, otter, dragonfly, crop, beaver, dam, jellyfish, plastic.

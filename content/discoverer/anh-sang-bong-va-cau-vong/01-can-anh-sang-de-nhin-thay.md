@@ -30,7 +30,7 @@ vi: Em giải thích được vì sao cần ánh sáng để nhìn thấy.
 2.en: Owls see in dim light. Nobody sees in total darkness.
 2.vi: Cú nhìn được khi trời tối mờ. Trong bóng tối hoàn toàn thì không ai nhìn thấy.
 3.en: Light bounces off things and goes into our eyes.
-3.vi: Ánh sáng hắt lại từ mọi vật rồi đi vào mắt ta.
+3.vi: Ánh sáng hắt lại từ các vật rồi đi vào mắt ta.
 > Ba ý đi từ thấy được (có nắng thì thấy) tới so sánh (tối mờ và tối đen) rồi tới cách nhìn (ánh sáng đi vào mắt). Sáu; bốn và năm; chín từ.
 > [CẦN KIỂM] Ta thấy một vật khi ánh sáng từ vật (tự phát ra hay hắt lại) đi vào mắt; không có ánh sáng thì mắt nào cũng không thấy. Nguồn: Institute of Physics, "How we see"; Science Learning Hub (University of Waikato), "Light and sight".
 > K1–K16 (SK-158, 10/12): bậc sửa tại chỗ có sửa Học (ví dụ) và vài lựa chọn Quiz (trước trượt: K5 không có câu trục và không có câu hỏi dẫn, K4 "ánh sáng đi vào mắt" chưa có so sánh, K10 q5 nói Mặt Trăng mà ô Học chưa nói, K12 hint q3, q4, q5, q6 (hỏi có/không hay lộ thứ tự), K13 q3 không có lý do) → sau 0/16. K14 = 2 (total darkness, bounce; thẻ Chơi "Moonlit night" đổi thành "Full Moon night" để bỏ `moonlit night`; trước 3). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ (dài nhất 9, ý chính ba); ví dụ ≤ 9 từ; ≤ 3 ví dụ mỗi ô. K11 nhẹ còn lại: q2 thẻ "salty", "sticky" (kiểu câu Từ mới, giữ vì ảnh `q2_salty` đang được bài khác mượn).
@@ -220,7 +220,7 @@ label.en: Into our eyes
 label.vi: Đi vào mắt
 color: do_son
 sentence.en: Light bounces off things and goes into our eyes.
-sentence.vi: Ánh sáng hắt lại từ mọi vật rồi đi vào mắt ta.
+sentence.vi: Ánh sáng hắt lại từ các vật rồi đi vào mắt ta.
 fact.en: A tiny dark hole in each eye lets light in.
 fact.vi: Một lỗ nhỏ màu đen trong mỗi mắt để ánh sáng đi vào.
 > [CẦN KIỂM] Con ngươi là lỗ để ánh sáng vào mắt; tối thì con ngươi mở to. Nguồn (chưa mở): National Eye Institute, "How the eyes work", https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work; Encyclopaedia Britannica, "Pupil", https://www.britannica.com/science/pupil.

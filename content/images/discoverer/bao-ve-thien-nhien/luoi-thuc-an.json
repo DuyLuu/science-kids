@@ -207,7 +207,7 @@
       "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1. Diệc xám đứng trong nước nông, không ngậm cá. Nguồn 12000x8000."
     },
     "q1": {
-      "same_as": "learn.explore.explore_recall"
+      "same_as": "q1.q1_sunflower"
     },
     "q1.q1_sunflower": {
       "source": "Wikimedia Commons",
@@ -236,9 +236,8 @@
     "q2.q2_consumer": {
       "same_as": "learn.explore.explore_consumers"
     },
-    "q2.q2_predator": {
-      "same_as": "tray.tray_wolf",
-      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    "q2.q2_chain": {
+      "same_as": "learn.explore.explore_web"
     },
     "q3": {
       "same_as": "tray.tray_heron"

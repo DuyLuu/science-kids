@@ -15,6 +15,12 @@ import XCTest
 ///   native trees" · "Trồng cây bản địa") are checked (`expectWhole`); labels as in
 ///   `content/discoverer/bao-ve-thien-nhien/06-giu-thien-nhien.md` (shortened 04/12).
 ///
+/// SK-160 (10/12, SK-125 lô 11): the topic rewritten to the K1–K16 rubric. Read again against the
+/// md: lesson 5 baskets (`tray_home`, `tray_taken` "Taken too much") and lesson 6 `row` board
+/// (`arrange_seeds` "Birds drop seeds", `arrange_saplings` "New native trees") kept; lesson 6 q1
+/// is still `true_false` but now false (version 2), which `PackPlay.answerRight` reads from the
+/// pack. No change here; the new checks are in `SK117DiscovererPlayUITests` (MARK SK-160).
+///
 /// Long labels: a SwiftUI `Text` cut short draws "…" but its button keeps the whole string as its
 /// accessibility label, so a test cannot read the cut. `expectWhole` checks what it can (the
 /// element's label is the pack's whole name, the element lies inside the window and is at least

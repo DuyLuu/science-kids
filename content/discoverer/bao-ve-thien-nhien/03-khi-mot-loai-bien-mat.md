@@ -24,14 +24,15 @@ vi: Em nói được điều gì thay đổi khi một loài biến mất.
 > Giọng: không nói "chết hết", "tuyệt chủng" ở chữ bé nghe; nói "biến mất", "không còn". Ô cuối là chuyện rái cá quay về, rừng tảo bẹ mọc lại (hy vọng). Không kể chuyện săn rái cá lấy lông.
 
 ## Ý chính
-1.en: A species is one kind of living thing.
-1.vi: Một loài là một kiểu sinh vật.
+1.en: All sea otters are one kind of animal.
+1.vi: Mọi con rái cá biển là cùng một kiểu con vật.
 2.en: In a food web, losing one species changes many others.
 2.vi: Trong lưới thức ăn, mất một loài làm nhiều loài khác thay đổi.
 3.en: When a species returns, others can recover too.
 3.vi: Khi một loài quay về, các loài khác cũng có thể hồi phục.
-> Từ khái niệm (loài) tới chuyện mất một loài, rồi tới chuyện loài quay về. Tám; mười; tám từ.
+> Từ ví dụ quen (rái cá biển) tới tên "loài", rồi tới chuyện mất một loài, rồi tới chuyện loài quay về. Tám; mười; tám từ. SK-160 vòng 2: ý 1 chỉ tả, tên "species" chuyển xuống ví dụ 1 ô One kind (K1); đã đổi nguyên câu ở ô One kind. Chạy lại `--key-points` (ý 3 gap 2 ở HEAD).
 > [CẦN KIỂM] Rái cá biển ăn nhím biển; nơi mất rái cá, nhím biển tăng và gặm trụi rừng tảo bẹ; nơi rái cá quay lại, tảo bẹ mọc lại. Nguồn (chưa mở): Estes và Palmisano 1974, "Sea otters: their role in structuring nearshore communities", Science; U.S. Geological Survey, "Sea otters and kelp forests"; Monterey Bay Aquarium, "Sea otters and kelp".
+> K1–K16 (SK-160, 10/12): bậc **viết lại chữ** (không đổi thứ tự, không thêm bớt ô; trước trượt K5 chưa có câu trục; K8 ô đầu "A species is…" và q1 "What is a species?" chép định nghĩa (K12); K10 q4 rắn, chuột và đại bàng chưa có ở ô, q3 lựa chọn "The Moon gets brighter" vô lý lấp chỗ (K11); K16 "thickest", "whole") → sau 0/16 (tự soát, chưa chạy máy). K14 dự kiến **3** (species, sea urchin, kelp; `kelp` thành từ mới ở bài này vì bài 1 không còn dùng; không thêm từ nào nữa). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ; ví dụ ≤ 8; ≤ 3 ví dụ mỗi ô. Ví dụ: rái cá biển, nhím biển, tảo bẹ (Bắc Mỹ bờ Thái Bình Dương, New Zealand), sư tử (châu Phi), lúa (châu Á), diệc (chung), ong và hoa (chung), rắn và chuột (ruộng lúa, châu Á, đứng cạnh ví dụ khác).
 
 ## Khởi động
 
@@ -111,7 +112,9 @@ feedback_false.vi: Ở mỗi bông hoa, cái gì dính vào chân ong?
 
 ## Học
 
-> Bốn ô: loài là gì (ý một), rừng tảo bẹ và ai ăn ai (chuỗi ba bậc), mất một loài (ý hai), loài quay về (ý ba).
+> Câu hỏi trục: What happens when one species disappears? · Điều gì xảy ra khi một loài biến mất?
+
+> Có mạch kể rái cá biển: ăn nhím biển, nhím biển ăn tảo bẹ, mất rái cá thì tảo bẹ mất, rái cá quay về thì tảo bẹ mọc lại. Ô cuối (Coming back) kết bằng hồi phục. Câu hỏi dẫn ở ví dụ ba ô Kelp forest ("who eats the urchins?"). Bốn ô: loài là gì (ý một), rừng tảo bẹ và ai ăn ai (chuỗi ba bậc), mất một loài (ý hai), loài quay về (ý ba).
 > Ghép ý chính với ô: ý một ghép ô One kind; ý hai ghép ô One goes missing; ý ba ghép ô Coming back (đều nguyên câu). Ba ô đều có "species"; mỗi ý vẫn chung nhiều từ nhất với ô của mình. Nhờ dev chạy `validate --key-points`.
 
 ### explore
@@ -126,17 +129,17 @@ complete_when: all_seen
 label.en: One kind
 label.vi: Một loài
 color: do_son
-sentence.en: A species is one kind of living thing.
-sentence.vi: Một loài là một kiểu sinh vật.
-fact.en: Sea otters have the thickest fur of any animal.
-fact.vi: Rái cá biển có bộ lông dày nhất trong mọi loài vật.
-> [CẦN KIỂM] Rái cá biển có mật độ lông cao nhất trong giới động vật (không có lớp mỡ dày như hải cẩu). Nguồn (chưa mở): Monterey Bay Aquarium, "Sea otter"; U.S. Fish and Wildlife Service, "Southern sea otter".
+sentence.en: All sea otters are one kind of animal.
+sentence.vi: Mọi con rái cá biển là cùng một kiểu con vật.
+fact.en: Sea otters have very thick, soft fur.
+fact.vi: Rái cá biển có bộ lông rất dày và mềm.
+> [CẦN KIỂM] SK-160 (K16): bỏ "thickest… of any animal", nói "very thick". Rái cá biển có mật độ lông cao nhất trong giới động vật (không có lớp mỡ dày như hải cẩu). Nguồn (chưa mở): Monterey Bay Aquarium, "Sea otter"; U.S. Fish and Wildlife Service, "Southern sea otter".
 image.brief: [ảnh] Một con rái cá biển nằm ngửa nổi trên mặt nước xanh, hai chân trước khép trên ngực, chụp ngang mặt nước; không người, không thuyền, không thẻ đánh dấu, không chữ. Lựa chọn `q1_kind` và từ `species` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): sea otter floating on back
 image.alt.en: A sea otter floating on its back
 image.alt.vi: Con rái cá biển nằm ngửa nổi trên mặt nước
-examples.1.en: all sea otters are one species
-examples.1.vi: mọi con rái cá biển là một loài
-examples.2.en: lions are another species
+examples.1.en: that kind is a species
+examples.1.vi: kiểu đó là một loài
+examples.2.en: a lion is another species
 examples.2.vi: sư tử là một loài khác
 examples.3.en: rice is a plant species
 examples.3.vi: lúa là một loài cây
@@ -157,8 +160,8 @@ examples.1.en: kelp makes food from sunlight
 examples.1.vi: tảo bẹ làm ra thức ăn từ ánh nắng
 examples.2.en: urchins nibble the kelp
 examples.2.vi: nhím biển gặm tảo bẹ
-examples.3.en: otters dive down to catch urchins
-examples.3.vi: rái cá lặn xuống bắt nhím biển
+examples.3.en: who eats the urchins? sea otters
+examples.3.vi: ai ăn nhím biển? rái cá biển
 
 #### group explore_gone
 label.en: One goes missing
@@ -222,9 +225,9 @@ prompt.vi: Rái cá biển đã biến mất. Chuyện gì xảy ra tiếp?
 fixed: arrange_s1
 messages.start.en: The first card is set. Follow what happens.
 messages.start.vi: Thẻ đầu đã đặt sẵn. Em lần theo chuyện xảy ra nhé.
-messages.done.en: Great! Losing one species changed the whole kelp forest.
-messages.done.vi: Tuyệt! Mất một loài làm cả rừng tảo bẹ thay đổi.
-> `prompt` ba và bốn từ; `start` năm và ba từ; `done` chín từ. Chữ mới, **cần clip**.
+messages.done.en: Great! One species changes many. Its return helps them recover.
+messages.done.vi: Tuyệt! Một loài làm nhiều loài đổi. Khi nó về, các loài khác hồi phục.
+> `prompt` ba và bốn từ; `start` năm và ba từ; `done` năm và sáu từ (SK-160: bỏ "whole", kết bằng hồi phục, cùng nghĩa, giữ `version`). Chữ mới, **cần clip**.
 
 #### slot arrange_s1
 answer: arrange_gone
@@ -294,33 +297,35 @@ image.alt.vi: Nhím biển bò lên tảo bẹ, tảo thưa dần
 ### q1
 id: 7cd9c408-df9e-4645-be28-57e12982710b
 format: single_choice
-version: 1
+version: 2
+> `version` 1 → 2 (SK-160 vòng 1): trước hỏi "What is a species?" và đáp án chép nguyên định nghĩa (K12); nay hỏi chọn ví dụ là một loài, đổi lựa chọn.
 dok: 1
-prompt.en: What is a species?
-prompt.vi: Loài là gì?
+prompt.en: Which of these is one species?
+prompt.vi: Cái nào là một loài?
 image.brief: Dùng lại hình `explore_kelp`. Từ khoá tìm ảnh (EN): purple sea urchins kelp rocky reef
 image.alt.en: Purple sea urchins on rocks among kelp
 image.alt.vi: Những con nhím biển tím trên đá giữa tảo bẹ
-hint.en: Think of all the sea otters together.
-hint.vi: Em nghĩ tới tất cả rái cá biển gộp lại.
-explanation_correct.en: Yes! All sea otters belong to one species.
-explanation_correct.vi: Đúng rồi! Mọi con rái cá biển thuộc cùng một loài.
-explanation_wrong.en: The answer is one kind of living thing.
-explanation_wrong.vi: Đáp án là một kiểu sinh vật.
+hint.en: Think of all the lions in the world.
+hint.vi: Em nghĩ tới tất cả sư tử trên thế giới.
+explanation_correct.en: Yes! All sea otters are one kind, so one species.
+explanation_correct.vi: Đúng rồi! Mọi con rái cá biển là cùng một kiểu, nên là một loài.
+explanation_wrong.en: The answer is all the sea otters. They are one kind.
+explanation_wrong.vi: Đáp án là tất cả rái cá biển. Chúng là cùng một kiểu.
 > DOK 1: nhớ ý chính một. Hình câu hỏi app ẩn.
+> dựa trên ô One kind (mọi con rái cá biển là một kiểu con vật, kiểu đó là một loài).
 
 #### option q1_kind
 correct: true
-label.en: one kind of living thing
-label.vi: một kiểu sinh vật
+label.en: all the sea otters
+label.vi: tất cả rái cá biển
 image.brief: Dùng lại hình `explore_species`. Từ khoá tìm ảnh (EN): sea otter floating on back
 image.alt.en: A sea otter floating on its back
 image.alt.vi: Con rái cá biển nằm ngửa nổi trên mặt nước
 
 #### option q1_home
 correct: false
-feedback.en: That is a place, not a kind of living thing.
-feedback.vi: Đó là một nơi chốn, không phải một kiểu sinh vật.
+feedback.en: A home is a place, not a kind of animal.
+feedback.vi: Nơi ở là một chỗ, không phải một kiểu con vật.
 label.en: a home for animals
 label.vi: nơi ở của con vật
 image.brief: Dùng lại hình `explore_sponge` ở bài `song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc`. Từ khoá tìm ảnh (EN): wetland marsh shallow water grass Everglades NPS
@@ -329,10 +334,10 @@ image.alt.vi: Cỏ cao mọc trong nước nông, có lạch nước nhỏ
 
 #### option q1_rock
 correct: false
-feedback.en: Rocks are not alive. A species is alive.
-feedback.vi: Đá không phải vật sống. Một loài thì là vật sống.
-label.en: a kind of rock
-label.vi: một loại đá
+feedback.en: A stone is not alive. A species is alive.
+feedback.vi: Hòn đá không phải vật sống. Một loài thì là vật sống.
+label.en: a smooth stone
+label.vi: một hòn đá nhẵn
 image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
 image.alt.en: A smooth stone
 image.alt.vi: Hòn đá cuội
@@ -352,11 +357,12 @@ sentence.vi: Một loài có thể {1} nếu không còn con nào.
 answers: q2_disappear
 hint.en: Think of the kelp forest with no otters.
 hint.vi: Em nghĩ tới rừng tảo bẹ không còn rái cá.
-explanation_correct.en: Yes! When none are left anywhere, a species disappears.
-explanation_correct.vi: Đúng rồi! Khi không còn con nào ở đâu cả, loài đó biến mất.
+explanation_correct.en: Yes! With none left in a place, it disappears there.
+explanation_correct.vi: Đúng rồi! Khi không còn con nào ở một nơi, loài đó biến mất ở nơi ấy.
 explanation_wrong.en: The answer is disappear. No more are left.
 explanation_wrong.vi: Đáp án là biến mất. Không còn con nào nữa.
 > Câu Từ mới (SK-047): ô trống là từ core `disappear`. Ba thẻ cùng là động từ. Hình câu hỏi app ẩn.
+> dựa trên ô One goes missing (mất một loài, không còn rái cá).
 
 #### bank q2_disappear
 label.en: disappear
@@ -386,7 +392,8 @@ image.alt.vi: Rùa biển đang bơi
 ### q3
 id: 5b8543e7-eb28-447e-b0ab-79f91cdcbcfb
 format: multi_choice
-version: 1
+version: 2
+> `version` 1 → 2 (SK-160 vòng 1): lựa chọn sai "The Moon gets brighter" (vô lý lấp chỗ, K11) đổi thành "More fruits grow" (sai có lý: trái với ý ong mang phấn hoa); khoá `q3_moon` thành `q3_more`.
 dok: 2
 prompt.en: Bees disappear from a meadow. What could change?
 prompt.vi: Ong biến mất khỏi một đồng hoa. Điều gì có thể thay đổi?
@@ -400,8 +407,9 @@ hint.vi: Em nghĩ xem ong làm gì cho hoa.
 explanation_correct.en: Yes! Without bees, plants, fruit and birds all change.
 explanation_correct.vi: Đúng rồi! Không có ong, cây, quả và chim đều thay đổi.
 explanation_wrong.en: Fewer fruits, fewer flowers and less food for bee-eaters.
-explanation_wrong.vi: Ít quả hơn, ít hoa hơn và chim trảu ít mồi hơn.
+explanation_wrong.vi: Ít quả hơn, ít hoa hơn và chim ăn ong ít mồi hơn.
 > DOK 2: áp ý chính hai vào lưới khác (đồng hoa). **Ba đáp án đúng.** Hình câu hỏi app ẩn.
+> dựa trên ô One goes missing (mất một loài làm nhiều loài khác thay đổi, như chuỗi rái cá, nhím biển, tảo bẹ, cá). Premise ong mang phấn hoa nằm ở câu Khởi động w2.
 > [CẦN KIỂM] Ít ong thụ phấn thì cây ra ít quả, ít hạt, nên năm sau ít hoa dại; chim trảu (bee-eater) ăn ong. Nguồn (chưa mở): Food and Agriculture Organization, "Why bees matter"; RSPB, "Bee-eater".
 
 #### option q3_fruit
@@ -412,15 +420,15 @@ image.brief: Dùng lại hình `explore_fruit` ở bài `cay-song-the-nao/ong-bu
 image.alt.en: A young green squash growing behind its flower
 image.alt.vi: Quả bí non xanh lớn lên sau bông hoa
 
-#### option q3_moon
+#### option q3_more
 correct: false
-feedback.en: The Moon is far away. Bees do not change it.
-feedback.vi: Mặt Trăng ở rất xa. Ong không làm Mặt Trăng thay đổi.
-label.en: The Moon gets brighter
-label.vi: Mặt Trăng sáng hơn
-image.brief: Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA
-image.alt.en: A bright full Moon in a black sky
-image.alt.vi: Trăng tròn sáng trên nền trời đen
+feedback.en: Without bees, less pollen is carried. Fruit grows less.
+feedback.vi: Không có ong, ít phấn hoa được mang đi. Quả ra ít hơn.
+label.en: More fruits grow
+label.vi: Cây ra nhiều quả hơn
+image.brief: Dùng lại hình `tray_makes` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay` (xoài chín treo giữa lá; thay `q1_moon` của #4). Designer: gỡ khoá `q3_moon`, thêm `q3_more` trỏ `tray_makes`; đã kiểm hình này không xuất hiện ở chỗ khác trong lượt Khởi động + Quiz của bài 03. Từ khoá tìm ảnh (EN): ripe mangoes hanging on tree leaves
+image.alt.en: Ripe mangoes hanging among green leaves
+image.alt.vi: Những quả xoài chín treo giữa lá xanh
 
 #### option q3_flowers
 correct: true
@@ -433,10 +441,10 @@ image.alt.vi: Một dải hoa dại bên cánh đồng
 #### option q3_beeeater
 correct: true
 label.en: Less food for bee-eaters
-label.vi: Chim trảu ít mồi hơn
+label.vi: Chim ăn ong ít mồi hơn
 image.brief: [ảnh] Một con chim trảu châu Âu nhiều màu (lưng nâu vàng, bụng xanh) đậu trên cành khô, chụp ngang; không con ong trong mỏ (để bé tự suy), không người, không chữ. Từ khoá tìm ảnh (EN): European bee-eater perched branch
 image.alt.en: A colourful bee-eater bird sitting on a branch
-image.alt.vi: Con chim trảu nhiều màu đậu trên cành
+image.alt.vi: Con chim ăn ong nhiều màu đậu trên cành
 > Ba đáp án đúng trông khác hẳn nhau (quả bí, dải hoa, con chim).
 
 ### q4
@@ -444,18 +452,19 @@ id: a73e6be2-dfe7-4ed0-8e73-57e0b84bd926
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Snakes vanish from rice fields. What grows in number?
-prompt.vi: Rắn biến mất khỏi ruộng lúa. Thứ gì sẽ nhiều lên?
+prompt.en: Snakes eat rats in a rice field. The snakes disappear. What grows in number?
+prompt.vi: Rắn ăn chuột trong ruộng lúa. Rắn biến mất. Thứ gì sẽ nhiều lên?
 image.brief: Dùng lại hình `tray_grass` ở bài `bao-ve-thien-nhien/luoi-thuc-an`. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
 image.alt.en: Thick green grass in the sun
 image.alt.vi: Cỏ xanh mọc dày dưới nắng
-hint.en: Think of what snakes like to eat.
-hint.vi: Em nghĩ xem rắn thích ăn gì.
+hint.en: Think about who lost a hunter.
+hint.vi: Em nghĩ xem ai vừa mất đi con săn mình.
 explanation_correct.en: Yes! Snakes eat rats. With no snakes, rats grow in number.
 explanation_correct.vi: Đúng rồi! Rắn ăn chuột. Không có rắn, chuột sẽ nhiều lên.
 explanation_wrong.en: The answer is rats. Snakes eat rats.
 explanation_wrong.vi: Đáp án là chuột. Rắn ăn chuột.
 > DOK 2: áp ý chính hai vào ví dụ gần bé (ruộng lúa), đứng cạnh ví dụ rừng tảo bẹ. Hình câu hỏi app ẩn.
+> dựa trên ô One goes missing ("no otters, so more urchins": mất con săn mồi thì con mồi nhiều lên). SK-160 (K10): đề nêu sẵn "rắn ăn chuột" vì ô Học không có rắn; chữ đề đổi "vanish" thành "disappear" (từ của bài), cùng nghĩa, giữ `version`.
 > [CẦN KIỂM] Rắn ăn chuột ruộng; nơi rắn bị bắt nhiều, chuột phá lúa tăng. Nguồn (chưa mở): International Rice Research Institute, "Rodents in rice"; Encyclopaedia Britannica, "Rat snake".
 
 #### option q4_rat
@@ -494,8 +503,8 @@ dok: 2
 prompt.en: If kelp disappears, fish lose a place to hide.
 prompt.vi: Nếu tảo bẹ biến mất, cá mất chỗ ẩn nấp.
 image.brief: Dùng lại hình `explore_producers` ở bài `bao-ve-thien-nhien/luoi-thuc-an`. Từ khoá tìm ảnh (EN): giant kelp forest underwater sunlight
-image.alt.en: Tall kelp under the sea with sunlight shining through
-image.alt.vi: Rừng tảo bẹ cao dưới biển, nắng rọi qua
+image.alt.en: Tall seaweed under the sea with sunlight shining through
+image.alt.vi: Rừng rong biển cao dưới biển, nắng rọi qua
 answer: true
 hint.en: Remember who lives among the kelp.
 hint.vi: Em nhớ những ai sống giữa tảo bẹ.
@@ -506,6 +515,7 @@ explanation_wrong.vi: Câu này đúng. Tảo bẹ là nhà của cá.
 feedback_false.en: Where do small fish hide from bigger fish?
 feedback_false.vi: Cá nhỏ trốn cá lớn ở đâu?
 > DOK 2: áp ý chính hai, nối với `fact` ô Kelp forest và thẻ cuối của Chơi.
+> dựa trên ô Kelp forest (rừng tảo bẹ là nhà của nhiều loài cá) và ô One goes missing (tảo bẹ ít đi, nên cá ít đi).
 
 ### q6
 id: cf440175-8e4a-4e5f-9fa8-e5d16b580053
@@ -530,13 +540,14 @@ image.alt.en: A mother sea otter with her pup in the kelp
 image.alt.vi: Rái cá biển mẹ ôm con giữa đám tảo bẹ
 hint.en: Remember the urchins and the kelp.
 hint.vi: Em nhớ chuyện nhím biển và tảo bẹ.
-explanation_correct.en: When one species disappears, others in the web change too.
-explanation_correct.vi: Khi một loài biến mất, các loài khác trong lưới cũng thay đổi.
-explanation_wrong.en: Na mixed it up. Without otters, urchins ate the kelp.
-explanation_wrong.vi: Na nhầm rồi. Không có rái cá, nhím biển ăn hết tảo bẹ.
+explanation_correct.en: When one species disappears, others in the web change too. Its return helps them recover.
+explanation_correct.vi: Khi một loài biến mất, các loài khác trong lưới cũng thay đổi. Loài đó quay về thì các loài khác hồi phục.
+explanation_wrong.en: Na mixed it up. When otters return, kelp grows again.
+explanation_wrong.vi: Na nhầm rồi. Khi rái cá quay về, tảo bẹ mọc lại.
 feedback_true.en: What did the urchins do when otters were gone?
 feedback_true.vi: Khi không còn rái cá, nhím biển đã làm gì?
 > DOK 3: bắt lỗi "con vật nhỏ thì mất cũng không sao". Lời Na hai câu, bốn và năm từ. `explanation_correct` đúng chữ `correction` của `one_loss_changes_nothing`.
+> dựa trên ô One goes missing (mất rái cá thì nhím biển nhiều lên và ăn tảo bẹ).
 
 ## Từ vựng
 
@@ -583,7 +594,7 @@ example.vi: Nhím biển tròn và phủ đầy gai.
 image.brief: Dùng lại hình `arrange_urchins`.
 image.alt.en: Many purple urchins under a thick kelp forest
 image.alt.vi: Rất nhiều nhím biển tím dưới rừng tảo bẹ dày
-> "kelp" đã có trong `fact` bài 1 (chưa là từ mới); bài này dạy làm từ `core`.
+> SK-160: bài 1 nói "seaweed", không còn "kelp"; bài này dạy `kelp` làm từ `core` (từ mới thứ ba cùng `species`, `sea urchin`; K14 = 3, chạm trần).
 
 ## Thưởng
 
@@ -606,7 +617,7 @@ image.alt.vi: Những con rái cá biển nổi sát bên nhau
 
 - **Hình giấy cắt style E (năm):** Chơi, năm thẻ vuông 1:1 cùng cảnh rừng tảo bẹ nhìn ngang: không rái cá ở mặt biển (tảo dày, vài nhím, nhiều cá); nhiều nhím biển (tảo vẫn dày); nhím bò lên gốc tảo (tảo thưa, dải đứt trôi); đáy đá trơ phủ nhím (gần hết tảo); hai con cá bơi ra xa. **Không mũi tên, không chữ, không số**, không rái cá chết.
 - **Ảnh mới cần tìm (chín):** ô Học `explore_species` (rái cá nằm ngửa), `explore_kelp` (nhím biển giữa tảo bẹ), `explore_gone` (đáy đá trơ đầy nhím), `explore_return` (rái cá mẹ và con giữa tảo); lựa chọn `q3_beeeater`, `q4_rat`, `q4_eagle`, `q4_rice`; thẻ `sea_otter_card`.
-- **Ảnh mượn:** `explore_hunt`, `explore_numbers`, `explore_balance`, `explore_small` (bài 2); `explore_producers` (bài 1); `explore_recall`, `explore_nectar`, `explore_fruit`, `explore_fewer` (*Ong bướm giúp hoa*); `explore_sponge` (*Hồ, đầm và vùng ngập nước*); `w1_stone` (*Vì sao ta phải thở*); `explore_space` (*Hạt đi xa*); `explore_turtle` (*Cá voi và rùa biển đi xa*); `q1_moon` (*Trái Đất quay quanh Mặt Trời một năm*); `tray_grass` (bài 1, gốc chuyển từ *Sinh vật phù du* ở SK-117).
+- **Ảnh mượn:** `explore_hunt`, `explore_numbers`, `explore_balance`, `explore_small` (bài 2); `explore_producers` (bài 1); `explore_recall`, `explore_nectar`, `explore_fruit`, `explore_fewer` (*Ong bướm giúp hoa*); `explore_sponge` (*Hồ, đầm và vùng ngập nước*); `w1_stone` (*Vì sao ta phải thở*); `explore_space` (*Hạt đi xa*); `explore_turtle` (*Cá voi và rùa biển đi xa*); `tray_makes` (*Lá làm thức ăn cho cây*, SK-160 thay `q1_moon` của *Trái Đất quay quanh Mặt Trời một năm*; khoá `q3_more`); `tray_grass` (bài 1, gốc chuyển từ *Sinh vật phù du* ở SK-117).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_species` ba (ô Học, lựa chọn q1, từ species); `explore_kelp` ba (ô Học, hình câu q1 ẩn, từ kelp); `explore_gone` ba (ô Học, thẻ từ q2, từ disappear); `explore_return` ba (ô Học, hình câu q2 ẩn, hình câu q6); `arrange_urchins` hai (thẻ Chơi, từ sea_urchin).
 - **Đúng khoa học:** nhím biển tím (Strongylocentrotus purpuratus) hay nhím biển đỏ đúng vùng tảo bẹ Thái Bình Dương; "urchin barren" là ảnh thật vùng nhím phủ đá; rái cá là rái cá biển (Enhydra lutris), không phải rái cá sông; chim trảu đúng loài bee-eater (Merops), diều hoa (Spilornis cheela) đúng loài ăn rắn.
 - **Màu:** Học: Một loài `do_son`, Rừng tảo bẹ `cham`, Khi một loài mất đi `vang_hoe`, Quay trở lại `gi_dong`.
@@ -617,6 +628,7 @@ image.alt.vi: Những con rái cá biển nổi sát bên nhau
   - Học: `explore_groups` (bốn nhóm, có `fact`), `word_list` (species, disappear, kelp).
   - Chơi: `arrange_board` `layout: row`, năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, không `arrow.*`. `thinking_tool: causal_chain`.
   - Khởi động: w1 `single_choice` (trỏ bài 2), w2 `true_false` Đúng (trỏ *Ong bướm giúp hoa*).
+  - SK-160: q1 và q3 `version` 2; q1 đổi đề và lựa chọn (đáp án đúng "all the sea otters"); q3 thẻ sai `q3_moon` thành `q3_more`; `explore_producers` đổi `alt` ở q5 (chép theo bài 1).
   - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, **ba** đúng), `single_choice` (q4, ba lựa chọn), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: one_loss_changes_nothing`). DOK 1, 1, 2, 2, 2, 3.
 - **Key từ `sea_urchin`**: `term.en` là "sea urchin".
 - **Màn Chơi, ví dụ để kiểm:** đặt "Fish lose their home" ở ô hai → Kiểm tra → thẻ về kho, in `feedback` "Kelp was home for fish. Where can they hide now?"; đặt đúng năm ô → `done`.

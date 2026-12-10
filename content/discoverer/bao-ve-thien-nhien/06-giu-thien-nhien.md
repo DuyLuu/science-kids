@@ -31,13 +31,14 @@ vi: Em giải thích được khu bảo tồn và rừng trồng mới giúp thi
 3.en: When habitats return, the whole food web returns too.
 3.vi: Khi nơi sống quay về, cả lưới thức ăn cũng quay về.
 > Từ việc giữ (khu bảo tồn) tới việc làm lại (trồng rừng) rồi tới kết quả (lưới thức ăn quay về, nối bài 1). Bảy; tám; chín từ.
+> K1–K16 (SK-160, 10/12): K3 ô đầu tả "người ta giữ nơi hoang dã" trước, đặt tên "nature reserve" sau (ví dụ 1); K5 câu hỏi dẫn ở ví dụ 1 ô Planting trees ("which trees grew here long ago?"), ô cuối "Life returns" trả lời câu trục bằng việc mọi người làm (ví dụ 1: giữ nơi hoang dã, trồng cây, làm sạch sông; ví dụ 2: ruộng cũ thành rừng) rồi mới tới một câu mời "We can" theo Quyết định pm; mọi câu Quiz có dòng `> dựa trên ô` (8/8, SK-160 vòng 2); K8 không "X is called Y"; K10 Quiz chỉ dùng điều ô Học bài này và bài trước; K12 q1 không còn chép câu chính; K13 q2, q3, q4, q6 có "vì/nên" hay chuỗi; K14 dự kiến 3 (nature reserve, native, replant; nhãn ô đổi "Birds and bats help"); K15 một sự kiện mỗi câu; K16 fact không chữ số, bỏ "whole", "most". Ô hồi phục/hy vọng: cả bài. Giữ ý "rừng mọc lại được" và khoá `explore_plant` (Scientist `trai-dat-dang-nong-len/08:133`).
 > [CẦN KIỂM] Khu bảo tồn giữ nơi sống và giúp số loài tăng; trồng cây bản địa giúp rừng phục hồi nhanh hơn và có nhiều loài hơn trồng một loại cây. Nguồn (chưa mở): IUCN, "Protected areas"; Royal Botanic Gardens Kew, "Restoring forests with native trees" (Di Sacco và cộng sự 2021, "Ten golden rules for reforestation", Global Change Biology).
 
 ## Khởi động
 
 > Hai câu, DOK một, hai format. Bài này là bài thứ chín mươi bảy của Discoverer.
 > - w1 ôn bài 5 (hôm trước): loài nguy hiểm vì bị hái quá nhiều.
-> - w2 ôn *Hạt đi xa* (hai mươi ba bài trước, mốc "rất xa"): hạt có móc đi nhờ con vật, không nhờ gió (đáp án Sai). Mở đường cho ô Những kẻ mang hạt và câu q4.
+> - w2 ôn *Hạt đi xa* (hai mươi ba bài trước, mốc "rất xa"): hạt có móc đi nhờ con vật, không nhờ gió (đáp án Sai). Mở đường cho ô "Birds and bats help" và câu q4.
 
 ### w1
 id: 28dc63ad-cc5e-45b1-b01d-9bd739b8a51d
@@ -111,8 +112,10 @@ feedback_true.vi: Những chiếc móc nhỏ có bám được vào gió không?
 
 ## Học
 
-> Bốn ô: khu bảo tồn (ý một), trồng cây bản địa (ý hai), con vật mang hạt (nối *Hạt đi xa*, giúp rừng tự dày lên), sự sống quay về (ý ba).
-> Ghép ý chính với ô: ý một ghép ô Safe places; ý hai ghép ô Planting trees; ý ba ghép ô Life returns (đều nguyên câu). Nhờ dev chạy `validate --key-points`.
+> Câu hỏi trục: How can people help nature come back? · Con người giúp thiên nhiên quay về thế nào?
+
+> Bốn ô: khu bảo tồn (ý một), trồng cây bản địa (ý hai), chim và dơi giúp (nối *Hạt đi xa*, giúp rừng tự dày lên), sự sống quay về (ý ba). Ô cuối Life returns trả lời câu trục bằng việc mọi người làm (giữ nơi hoang dã, trồng lại) và một câu mời "We can…" (Quyết định pm 10/12, chỉ chỗ này).
+> Ghép ý chính với ô: ý một ghép ô Safe places (ô tả trước "People keep wild places safe", ý chính đặt tên "nature reserve" sau); ý hai ghép ô Planting trees; ý ba ghép ô Life returns (đều nguyên câu, riêng ý một gần nguyên câu). Nhờ dev chạy lại `validate --key-points` (SK-160 đổi câu ô một; ý một cần giữ cách biệt ≥ 2 điểm).
 
 ### explore
 id: 29ecf698-51e2-4b5c-9a01-decf0f0be506
@@ -126,18 +129,19 @@ complete_when: all_seen
 label.en: Safe places
 label.vi: Nơi được giữ gìn
 color: cham
-sentence.en: A nature reserve keeps wild habitats safe.
-sentence.vi: Khu bảo tồn thiên nhiên giữ an toàn cho những nơi sống hoang dã.
+sentence.en: People keep wild places safe for animals and plants.
+sentence.vi: Người ta giữ gìn những nơi hoang dã cho con vật và cây cỏ.
 fact.en: Some reserves are under the sea, protecting coral reefs.
 fact.vi: Có những khu bảo tồn nằm dưới biển, giữ gìn rạn san hô.
 > [CẦN KIỂM] Khu bảo tồn biển giữ rạn san hô, cỏ biển; ví dụ rạn san hô Great Barrier Reef, khu bảo tồn biển Cù Lao Chàm. Nguồn (chưa mở): NOAA Ocean Service, "What is a marine protected area?", https://oceanservice.noaa.gov/facts/mpa.html; IUCN, "Marine protected areas". `fact` mang ý cho câu q5.
 image.brief: [ảnh] Một thung lũng hoang dã rộng trong vườn quốc gia: rừng phủ kín sườn núi, có dòng sông uốn qua, chụp từ cao hay ngang tầm; không người, không đường, không nhà, không biển báo, không chữ. Hình câu q1 và từ `nature_reserve` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): national park wilderness valley forest river
 image.alt.en: A wide wild valley with forest and a river
 image.alt.vi: Thung lũng hoang dã rộng có rừng và dòng sông
-examples.1.en: wild animals and plants live there safely
-examples.1.vi: con vật và cây hoang dã sống ở đó an toàn
-examples.2.en: no one cuts trees or hunts there
-examples.2.vi: không ai chặt cây hay săn bắt ở đó
+examples.1.en: this valley is a nature reserve
+examples.1.vi: thung lũng này là một khu bảo tồn thiên nhiên
+examples.2.en: people do not cut trees or catch animals
+examples.2.vi: người ta không chặt cây hay bắt con vật ở đó
+> [CẦN KIỂM] SK-160 vòng 2: một số khu bảo tồn cho khai thác có kiểm soát (IUCN loại IV–VI), nên ví dụ nói "people do not…" cho khu bảo tồn nghiêm ngặt như thung lũng trong ảnh, không "no one". Nguồn (chưa mở): IUCN, "Protected area categories".
 examples.3.en: visitors walk quietly and look
 examples.3.vi: khách đến thăm đi nhẹ nhàng và ngắm nhìn
 
@@ -147,28 +151,28 @@ label.vi: Trồng cây
 color: gi_dong
 sentence.en: Planting native trees helps a forest grow back.
 sentence.vi: Trồng cây bản địa giúp rừng mọc lại.
-fact.en: In Vietnam, people replanted a whole mangrove forest.
-fact.vi: Ở Việt Nam, người ta đã trồng lại cả một khu rừng ngập mặn.
-> [CẦN KIỂM] Rừng ngập mặn Cần Giờ (Thành phố Hồ Chí Minh) bị tàn phá trong chiến tranh, được trồng lại từ năm 1978, nay là khu dự trữ sinh quyển thế giới (UNESCO, năm 2000). Nguồn (chưa mở): UNESCO, "Can Gio Mangrove Biosphere Reserve", https://en.unesco.org/biosphere/aspac/can-gio; Ramsar hay FAO, "Mangrove restoration in Viet Nam". G5: ví dụ Việt Nam nằm cạnh ví dụ thế giới (ô Life returns, câu q3).
+fact.en: People replanted mangrove forests on muddy shores in many places.
+fact.vi: Ở nhiều nơi, người ta đã trồng lại rừng ngập mặn trên bãi bùn ven biển.
+> [CẦN KIỂM] SK-160: fact nói chung "nhiều nơi" (bỏ "Việt Nam", bỏ "whole"). Rừng ngập mặn được trồng lại ở nhiều nước nhiệt đới (ví dụ Indonesia, Philippines, Kenya, Việt Nam). Nguồn (chưa mở): FAO, "The world's mangroves 2000–2020"; Global Mangrove Alliance, "State of the World's Mangroves". Rừng ngập mặn Cần Giờ (Thành phố Hồ Chí Minh) bị tàn phá trong chiến tranh, được trồng lại từ năm 1978, nay là khu dự trữ sinh quyển thế giới (UNESCO, năm 2000). Nguồn (chưa mở): UNESCO, "Can Gio Mangrove Biosphere Reserve", https://en.unesco.org/biosphere/aspac/can-gio; Ramsar hay FAO, "Mangrove restoration in Viet Nam". G5: ví dụ Việt Nam nằm cạnh ví dụ thế giới (ô Life returns, câu q3).
 image.brief: [ảnh] Những cây ngập mặn non mới trồng thành hàng thưa trên bãi bùn ven biển lúc nước ròng, phía xa là rừng ngập mặn già xanh thẫm, chụp ngang tầm; không người, không thuyền, không cọc có chữ, không rác, không chữ. Thẻ từ `q2_replant` và từ `replant` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): mangrove restoration planting seedlings mudflat
 image.alt.en: Young mangrove trees planted in mud by the sea
 image.alt.vi: Những cây ngập mặn non được trồng trên bãi bùn ven biển
-examples.1.en: native trees grew in this place long ago
-examples.1.vi: cây bản địa vốn mọc ở nơi này từ lâu
+examples.1.en: which trees grew here long ago? native trees
+examples.1.vi: cây nào vốn mọc ở đây từ lâu? cây bản địa
 examples.2.en: they suit the soil and the rain here
 examples.2.vi: chúng hợp với đất và mưa ở đây
-examples.3.en: local animals know these trees and eat from them
-examples.3.vi: con vật nơi đây quen những cây này và ăn từ chúng
+examples.3.en: local animals eat from these trees
+examples.3.vi: con vật nơi đây ăn quả và lá từ những cây này
 
 #### group explore_seeds
-label.en: Seed carriers
-label.vi: Những kẻ mang hạt
+label.en: Birds and bats help
+label.vi: Chim và dơi giúp
 color: vang_hoe
 sentence.en: Birds and bats carry seeds into new forests.
 sentence.vi: Chim và dơi mang hạt vào những khu rừng mới.
-fact.en: Fruit bats drop seeds at night, while most birds sleep.
-fact.vi: Dơi quả thả hạt vào ban đêm, khi phần lớn chim đã ngủ.
-> [CẦN KIỂM] Dơi quả (flying fox) ăn quả ban đêm, bay xa và thả hạt ở bãi trống, giúp rừng mọc lại. Nguồn (chưa mở): Bat Conservation International, "Bats as seed dispersers"; Smithsonian Tropical Research Institute, "Bats and forest regeneration".
+fact.en: Bats carry seeds at night, and birds by day.
+fact.vi: Dơi mang hạt đi vào ban đêm, còn chim mang vào ban ngày.
+> [CẦN KIỂM] SK-160: fact nay "dơi mang hạt đi vào ban đêm, còn chim mang vào ban ngày" (bỏ "most birds sleep"). Dơi quả (flying fox) ăn quả ban đêm, bay xa và thả hạt ở bãi trống, giúp rừng mọc lại. Nguồn (chưa mở): Bat Conservation International, "Bats as seed dispersers"; Smithsonian Tropical Research Institute, "Bats and forest regeneration".
 image.brief: [ảnh] Một con dơi quả (flying fox) treo trên cành, cầm một quả chín, chụp gần lúc chạng vạng hay ban ngày; ảnh hoang dã, không tay người, không lồng, không chữ. Ảnh đã chọn: dơi quả Seychelles cầm quả, chưa cắn, nên alt nói "holding", không nói "eating". Khác ảnh dơi ở *Âm thanh quanh ta* bài 6. Hình câu q3 (app ẩn) dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): flying fox holding fruit tree
 image.alt.en: A fruit bat holding a fruit in a tree
 image.alt.vi: Con dơi quả cầm một quả chín trên cây
@@ -191,12 +195,13 @@ fact.vi: Sâu bọ thường quay về trước, rồi tới những loài chim 
 image.brief: [ảnh] Một con chim tu-căng đậu trên cành giữa rừng non xanh, chụp ngang; ảnh hoang dã, không người, không chuồng, không chữ. Hình câu q2 (app ẩn) dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): keel-billed toucan perched forest Costa Rica
 image.alt.en: A toucan perched in a green forest
 image.alt.vi: Con chim tu-căng đậu giữa rừng xanh
-examples.1.en: old farms in Costa Rica grew back into forest
-examples.1.vi: ruộng cũ ở Cốt-xta Ri-ca đã mọc lại thành rừng
-examples.2.en: insects and small birds came back
-examples.2.vi: sâu bọ và chim nhỏ quay về
-examples.3.en: then owls, snakes and wild cats came too
-examples.3.vi: rồi cú, rắn và mèo rừng cũng quay về
+examples.1.en: people keep places safe, plant trees, clean rivers
+examples.1.vi: người ta giữ gìn nơi hoang dã, trồng cây, làm sạch sông
+examples.2.en: old farms in Costa Rica became forest again
+examples.2.vi: ruộng cũ ở Cốt-xta Ri-ca đã thành rừng trở lại
+examples.3.en: We can enjoy nature and leave it be.
+examples.3.vi: Em có thể ngắm nhìn thiên nhiên và để cây cỏ, con vật được yên.
+> SK-160 (Quyết định pm 10/12): ví dụ 3 là câu mời duy nhất của chủ đề ("We can…" · "Em có thể…"): quý, ngắm, để yên; không trồng, nhặt, vào rừng. Nếu pm muốn đặt câu này chỗ khác (ví dụ lời `messages.done` của Chơi) thì ghi → pm.
 
 ### new_words
 id: ff78b328-a2df-4c51-be75-4e4448eb07aa
@@ -249,8 +254,8 @@ answer: arrange_hunters
 #### card arrange_tall
 label.en: Trees grow tall
 label.vi: Cây lớn lên cao
-feedback.en: Trees need time to grow. What must come first?
-feedback.vi: Cây cần thời gian để lớn. Việc gì phải có trước?
+feedback.en: Trees need time to grow. What comes first?
+feedback.vi: Cây cần thời gian để lớn. Việc gì có trước?
 image.brief: [hình vẽ] Giấy cắt style E (SK-098), thẻ vuông 1:1, cùng ngọn đồi: những cây non nay đã cao ngang nhau, tán lá xanh, có hoa nhỏ và vài quả; chưa có con vật. Không chữ, không mũi tên, không số.
 image.alt.en: The same hill with young trees grown tall
 image.alt.vi: Ngọn đồi với những cây non đã lớn cao
@@ -302,29 +307,30 @@ image.alt.vi: Bướm, ong và chim nhỏ giữa những tán cây
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `true_false` (q1, q5, q6 lời Na), `fill_blank_bank` (q2), `multi_choice` (q3, **một** đáp án đúng), `order_sequence` (q4). Dãy q1 tới q4 TF·FB·MC·OS khác bài 5 (SC·FB·MC·SC).
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `true_false` (q1 Sai, q5, q6 lời Na), `fill_blank_bank` (q2), `multi_choice` (q3, **một** đáp án đúng), `order_sequence` (q4). Dãy q1 tới q4 TF·FB·MC·OS khác bài 5 (SC·FB·MC·SC).
 > Ảnh hiện trong lượt không lặp: w1 ba ảnh bài 5; w2 `explore_animals` (*Hạt đi xa*); q1 `explore_reserve`; q2 ba thẻ; q3 bốn ảnh; q4 ba thẻ giấy cắt; q5 `explore_reef` (#13/3); q6 `arrange_hill`.
 
 ### q1
 id: 33312c38-dcae-40b0-a0e4-842ace4dd9f6
 format: true_false
-version: 1
+version: 2
+> `version` 1 → 2 (SK-160): câu q1 trước chép câu chính ô đầu (K12, đáp án Đúng); nay hỏi điều khác (trong khu bảo tồn có ai chặt rừng không), đáp án Sai.
 dok: 1
-prompt.en: A nature reserve keeps wild places safe.
-prompt.vi: Khu bảo tồn thiên nhiên giữ an toàn cho những nơi hoang dã.
+prompt.en: People cut down the forest in a nature reserve.
+prompt.vi: Trong khu bảo tồn thiên nhiên, người ta chặt rừng.
 image.brief: Dùng lại hình `explore_reserve`. Từ khoá tìm ảnh (EN): national park wilderness valley forest river
 image.alt.en: A wide wild valley with forest and a river
 image.alt.vi: Thung lũng hoang dã rộng có rừng và dòng sông
-answer: true
+answer: false
 hint.en: Think about the wide, wild valley.
 hint.vi: Em nghĩ tới thung lũng hoang dã rộng lớn.
-explanation_correct.en: Yes! No one cuts or hunts there.
-explanation_correct.vi: Đúng rồi! Ở đó không ai chặt cây hay săn bắt.
-explanation_wrong.en: It is true. Reserves protect wild habitats.
-explanation_wrong.vi: Câu này đúng. Khu bảo tồn bảo vệ nơi sống hoang dã.
-feedback_false.en: What happens to the trees and animals inside a reserve?
-feedback_false.vi: Cây và con vật trong khu bảo tồn được đối xử thế nào?
-> DOK 1: nhớ ý chính một.
+explanation_correct.en: Yes! A reserve keeps its trees and animals safe.
+explanation_correct.vi: Đúng rồi! Khu bảo tồn giữ an toàn cho cây và con vật.
+explanation_wrong.en: A reserve keeps its trees and animals safe.
+explanation_wrong.vi: Khu bảo tồn giữ an toàn cho cây và con vật.
+feedback_true.en: What does a reserve do for trees and animals?
+feedback_true.vi: Khu bảo tồn làm gì cho cây và con vật?
+> DOK 1: nhớ ý chính một, nay bằng câu Sai (đọc "khu bảo tồn" đúng nghĩa, không đọc thuộc câu). Dựa trên ô Safe places. Ghi → ios-dev: q1 đổi Đúng thành Sai; dãy Đúng/Sai q1 Sai, q5 Đúng, q6 Sai.
 
 ### q2
 id: 2962dae8-a2ff-4790-8dd3-b74d82db5005
@@ -339,12 +345,13 @@ image.alt.vi: Con chim tu-căng đậu giữa rừng xanh
 sentence.en: People {1} trees where an old forest was cut.
 sentence.vi: Người ta {1} cây ở nơi rừng cũ bị chặt.
 answers: q2_replant
-hint.en: Which word means putting trees back in the ground?
-hint.vi: Từ nào nghĩa là đưa cây trở lại mặt đất?
-explanation_correct.en: Yes! Replanting helps the forest grow back.
-explanation_correct.vi: Đúng rồi! Trồng lại giúp rừng mọc lại.
+hint.en: Think of what people do on a bare hill.
+hint.vi: Em nghĩ tới việc người ta làm trên đồi trọc.
+explanation_correct.en: Yes! Replanting gives the forest new trees to grow.
+explanation_correct.vi: Đúng rồi! Trồng lại cho rừng những cây mới để lớn lên.
 explanation_wrong.en: The answer is replant. People plant trees again.
 explanation_wrong.vi: Đáp án là trồng lại. Người ta trồng cây một lần nữa.
+> dựa trên ô Planting trees (người ta trồng cây ở nơi rừng cũ bị chặt thì rừng mọc lại).
 > Câu Từ mới (SK-047): ô trống là từ core `replant`; câu không có gốc "plant". Ba thẻ cùng là động từ. Hình câu hỏi app ẩn.
 
 #### bank q2_replant
@@ -367,7 +374,7 @@ image.alt.vi: Mặt hồ đóng băng giữa mùa đông
 label.en: bounce
 label.vi: hắt lại
 feedback.en: Light bounces off things. People do not bounce trees.
-feedback.vi: Ánh sáng hắt lại từ mọi vật. Cây thì không hắt lại.
+feedback.vi: Ánh sáng hắt lại từ các vật. Cây thì không hắt lại.
 image.brief: Dùng lại hình `explore_everything` ở bài `anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu`. Từ khoá tìm ảnh (EN): layered sandstone sea cliff
 image.alt.en: A rough, layered sandstone cliff by the sea
 image.alt.vi: Vách đá cát nhiều lớp sần sùi bên bờ biển
@@ -377,8 +384,8 @@ id: 73c3e539-ab1f-43a6-b059-ddb940683cbf
 format: multi_choice
 version: 1
 dok: 2
-prompt.en: A rainforest was cut. Which trees should people plant?
-prompt.vi: Một khu rừng mưa bị chặt. Người ta nên trồng cây nào?
+prompt.en: A rainforest was cut. Which trees help it grow back best?
+prompt.vi: Một khu rừng mưa bị chặt. Cây nào giúp rừng mọc lại tốt nhất?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_seeds`. Từ khoá tìm ảnh (EN): flying fox holding fruit tree
@@ -390,6 +397,7 @@ explanation_correct.en: Yes! Trees that grew there before suit the rainforest.
 explanation_correct.vi: Đúng rồi! Cây vốn mọc ở đó hợp với rừng mưa.
 explanation_wrong.en: Only the trees that grew there before. They fit best.
 explanation_wrong.vi: Chỉ có cây vốn mọc ở đó. Chúng hợp nhất.
+> dựa trên ô Planting trees (cây bản địa vốn mọc ở nơi này, hợp đất và mưa ở đây, con vật nơi đây ăn từ chúng). Cây xương rồng, thông xứ tuyết là cây hợp nơi khác (nối *Cây thích nghi với nơi khó*); chỉ một loại cây nối bài 4 (DOK 2 áp quy luật cho cảnh mới).
 > DOK 2: áp ý chính hai (cây bản địa) vào chỗ mới, loại cây hợp nơi khác (nối *Cây thích nghi với nơi khó*) và ruộng một loại cây (bài 4). **Một đáp án đúng.** Hình câu hỏi app ẩn.
 
 #### option q3_native
@@ -447,7 +455,8 @@ explanation_correct.en: Yes! The bird carries the seed to a new place.
 explanation_correct.vi: Đúng rồi! Con chim mang hạt tới một nơi mới.
 explanation_wrong.en: Eat the fig, fly away, then a tree sprouts.
 explanation_wrong.vi: Chim ăn quả sung, bay đi, rồi cây mới nảy mầm.
-> DOK 2: áp ô Kẻ mang hạt và *Hạt đi xa* thành chuỗi. Ba thẻ giấy cắt cùng một con chim, cùng màu. Thẻ xếp lẫn (app xáo).
+> dựa trên ô "Birds and bats help" (chim và dơi mang hạt vào khu rừng mới; chim hồng hoàng nuốt quả sung, hạt rơi xa, cây mới mọc).
+> DOK 2: áp ô "Birds and bats help" và *Hạt đi xa* thành chuỗi. Ba thẻ giấy cắt cùng một con chim, cùng màu. Thẻ xếp lẫn (app xáo).
 
 #### item q4_sprout
 label.en: A new tree sprouts
@@ -489,6 +498,7 @@ explanation_wrong.en: It is true. Kept safe, fish can grow in number.
 explanation_wrong.vi: Câu này đúng. Được giữ an toàn, số cá có thể tăng.
 feedback_false.en: Think of the pandas and whales that came back.
 feedback_false.vi: Em nghĩ tới gấu trúc và cá voi đã tăng lên.
+> dựa trên ô Safe places (fact "some reserves are under the sea, protecting coral reefs"). "Số cá tăng" nối bài 5 (loài tăng lên khi được giúp, ô With help) và Khởi động; DOK 2 áp ý chính một cho biển (tiền lệ SK-159).
 > DOK 2: áp ý chính một vào biển (dùng `fact` của ô Safe places), nối bài 5 (loài tăng lên khi được giúp).
 > [CẦN KIỂM] Trong khu bảo tồn biển cấm đánh bắt, số cá và kích cỡ cá thường tăng rõ. Nguồn (chưa mở): Lester và cộng sự 2009, "Biological effects within no-take marine reserves: a global synthesis", Marine Ecology Progress Series; NOAA Ocean Service, "Marine protected areas".
 
@@ -521,6 +531,7 @@ explanation_wrong.en: Na is not right. Planted trees and seeds bring forests bac
 explanation_wrong.vi: Na chưa đúng. Cây được trồng và hạt mang tới sẽ đưa rừng quay về.
 feedback_true.en: What happened to the bare hill in our game?
 feedback_true.vi: Ngọn đồi trọc trong trò chơi đã ra sao?
+> dựa trên ô Planting trees (rừng ngập mặn được trồng lại trên bãi bùn) và ô Life returns (nơi sống quay về thì sự sống quay về); bé tự dựng bằng chứng ở Chơi (đồi trọc thành rừng).
 > DOK 3: Na chưa đúng. Bé đã tự dựng bằng chứng ở Chơi (đồi trọc thành rừng) và ở ô Planting trees (rừng ngập mặn trồng lại). `explanation_correct` đúng chữ `correction` của `lost_forest_forever`. Lời Na năm và bảy từ.
 
 ## Từ vựng
@@ -596,7 +607,7 @@ image.alt.vi: Con đà điểu đầu mào có mào cao trong rừng mưa
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_reserve` ba (ô Học, hình câu q1, từ nature_reserve); `explore_plant` ba (ô Học, thẻ từ q2, từ replant); `explore_seeds` hai (ô Học, hình câu q3 ẩn); `explore_return` hai (ô Học, hình câu q2 ẩn); `q3_native` (mượn) hai (lựa chọn q3, từ native); `arrange_hill` hai (thẻ Chơi, hình câu q6); `q4_eat` hai (thẻ q4, hình câu q4 ẩn).
 - **Đúng khoa học:** cây ngập mặn trồng ở bãi bùn ven biển (đước, mắm), không nhầm rừng tràm; dơi quả đúng loài ăn quả (Pteropus), không dơi ăn côn trùng; đà điểu đầu mào đúng loài phương nam (mào, cổ xanh, yếm đỏ).
 - **Giọng hình (ticket SK-098):** không lửa, khói, gốc cây chặt cận cảnh, máy; không con vật trong lồng, không thú săn ngậm mồi.
-- **Màu:** Học: Nơi được giữ gìn `cham`, Trồng cây `gi_dong`, Những kẻ mang hạt `vang_hoe`, Sự sống quay về `do_son`.
+- **Màu:** Học: Nơi được giữ gìn `cham`, Trồng cây `gi_dong`, Chim và dơi giúp `vang_hoe`, Sự sống quay về `do_son`.
 
 ## Ghi chú cho dev
 
@@ -604,7 +615,7 @@ image.alt.vi: Con đà điểu đầu mào có mào cao trong rừng mưa
   - Học: `explore_groups` (bốn nhóm, có `fact`), `word_list` (nature_reserve, replant, native).
   - Chơi: `arrange_board` `layout: row`, sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt, không nhãn mũi tên. `thinking_tool: causal_chain`. **Capstone bậc 4** (ở `_topic.md`, `capstone: true`). Số thẻ bé đặt năm, trong ngưỡng `arrange_card_count` ba tới sáu.
   - Khởi động: w1 `single_choice` (trỏ bài 5), w2 `true_false` Sai (trỏ *Hạt đi xa*).
-  - Quiz: `true_false` (q1 Đúng), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, **một** đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: lost_forest_forever`). DOK 1, 1, 2, 2, 2, 3.
+  - Quiz: `true_false` (q1 **Sai** từ SK-160, `version` 2), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, **một** đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: lost_forest_forever`). DOK 1, 1, 2, 2, 2, 3.
 - **Từ `nature_reserve`:** `term.en` có dấu cách ("nature reserve"); key có gạch dưới, như `food_web` (bài 1).
 - **Màn Chơi, ví dụ để kiểm:** đặt "Owls and foxes" ở ô hai → Kiểm tra → thẻ về kho, in `feedback` "Hunters need lots of prey. Is there enough yet?"; đặt đúng năm ô → `done`.
 - **Tên thẻ Chơi:** đã rút 04/12 (tester thấy cắt trên iPhone 16). Nhãn dài nhất nay là EN "Insects and birds" (mười bảy ký tự) và VI "Trồng cây bản địa" (mười bảy ký tự).

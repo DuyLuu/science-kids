@@ -24,14 +24,15 @@ vi: Em giải thích được con săn mồi và con mồi giữ cân bằng cho
 > Giọng: không cảnh săn, không con mồi bị bắt, không máu. Con săn mồi chụp chân dung; vòng thỏ và linh miêu vẽ giấy cắt, chỉ khác số con.
 
 ## Ý chính
-1.en: Predators hunt animals for food. Those animals are prey.
-1.vi: Con săn mồi săn con vật khác để ăn. Con vật bị săn là con mồi.
+1.en: A lynx hunts hares for food.
+1.vi: Linh miêu săn thỏ để ăn.
 2.en: More prey means more food, so predators grow in number.
 2.vi: Nhiều con mồi thì nhiều thức ăn, nên con săn mồi đông lên.
-3.en: With predators around, prey cannot eat every plant. That is balance.
-3.vi: Có con săn mồi, con mồi không ăn hết cây cỏ. Đó là sự cân bằng.
-> Từ cụ thể (ai săn ai) tới quan hệ số lượng, rồi tới cân bằng của cả nơi sống. Năm và bốn; mười; tám và ba từ.
+3.en: Predators keep prey from eating too many plants. That is balance.
+3.vi: Con săn mồi giữ cho con mồi không ăn quá nhiều cây cỏ. Đó là sự cân bằng.
+> Từ cụ thể (ai săn ai, tả trước rồi mới đặt tên) tới quan hệ số lượng, rồi tới cân bằng của cả nơi sống. Sáu; mười; tám và ba từ. SK-160 vòng 2: ý 1 chỉ tả ("A lynx hunts hares for food."), tên predator, prey chuyển xuống ví dụ 1 ô đầu (K1); ý 3 bỏ "every"; đã đổi nguyên câu ở ô tương ứng.
 > [CẦN KIỂM] Số thỏ tuyết và linh miêu Canada lên xuống theo chu kỳ khoảng mười năm (số liệu mua lông thú của công ty Vịnh Hudson); chu kỳ còn do thức ăn của thỏ, bài chỉ nói phần thú săn. Nguồn (chưa mở): Encyclopaedia Britannica, "Population ecology: predator-prey cycles"; U.S. National Park Service, "Canada lynx and snowshoe hare".
+> K1–K16 (SK-160, 10/12): bậc **viết lại chữ** (không đổi thứ tự, không thêm bớt ô; trước trượt K5 chưa có câu trục; K8 ô đầu dạng định nghĩa "Predators hunt… Those animals are prey" và q1 "…is called {1}"; K10 q3, q6 nói thỏ và cáo trong khi ô Học nói thỏ tuyết, linh miêu, sói, q2 giải thích đại bàng săn "thỏ" chưa có ở ô; K14 thẻ Chơi "Fewer hares", "Fewer lynx" thành thuật ngữ, `predator` về bài này; K16 "dozens", "every") → sau 0/16 (tự soát, chưa chạy máy). K14 dự kiến **2** (predator, prey; nhãn thẻ Chơi đổi sang "Hares go down", "Lynx go up", "Lynx go down" nên không còn thuật ngữ; `balance`, `hare`, `lynx` máy HEAD không đếm). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ; ví dụ ≤ 8; ≤ 3 ví dụ mỗi ô. Ví dụ: linh miêu, thỏ tuyết, nai sừng tấm, sói (Bắc Mỹ), đại bàng, bọ rùa (chung), ếch ruộng lúa (châu Á), ngựa vằn (châu Phi, q2 phía 01).
 
 ## Khởi động
 
@@ -112,7 +113,9 @@ feedback_false.vi: Cá voi mẹ đi tới đâu để sinh con?
 
 ## Học
 
-> Bốn ô: ai săn ai (ý một), số lượng lên xuống (ý hai), cân bằng cả nơi sống (ý ba), thợ săn tí hon trong vườn (ví dụ gần bé, đứng cạnh ví dụ Bắc Mỹ).
+> Câu hỏi trục: How do predators help nature? · Con săn mồi giúp thiên nhiên thế nào?
+
+> Ô cuối (Tiny hunters) trả lời câu trục bằng chuyện nhỏ trong vườn; câu hỏi dẫn ở ví dụ hai ô Predator and prey ("who else hunts?"). Bốn ô: ai săn ai (ý một), số lượng lên xuống (ý hai), cân bằng cả nơi sống (ý ba), thợ săn tí hon trong vườn (ví dụ gần bé, đứng cạnh ví dụ Bắc Mỹ).
 > Ghép ý chính với ô: ý một ghép ô Predator and prey; ý hai ghép ô Up and down; ý ba ghép ô Balance (đều nguyên câu). Nhờ dev chạy `validate --key-points`.
 
 ### explore
@@ -127,18 +130,19 @@ complete_when: all_seen
 label.en: Predator and prey
 label.vi: Con săn mồi và con mồi
 color: do_son
-sentence.en: Predators hunt animals for food. Those animals are prey.
-sentence.vi: Con săn mồi săn con vật khác để ăn. Con vật bị săn là con mồi.
+sentence.en: A lynx hunts hares for food.
+sentence.vi: Linh miêu săn thỏ để ăn.
 fact.en: A lynx's big, furry feet work like snowshoes.
 fact.vi: Bàn chân to, nhiều lông của linh miêu giúp nó đi trên tuyết không bị lún.
 > [CẦN KIỂM] Linh miêu Canada có bàn chân to, phủ lông, đi trên tuyết xốp. Nguồn (chưa mở): U.S. Fish and Wildlife Service, "Canada lynx"; National Park Service, "Canada lynx", https://www.nps.gov/. VI không dịch "snowshoes" (giày đi tuyết là vật lạ với bé), nói thẳng việc nó làm.
+> K1 (phiên chính 10/12, SK-160 tester vòng 2): câu chính đã chỉ tả một cảnh (con này săn con kia để ăn), predator/prey xuống ví dụ 1. Máy còn báo `rubric_lead_sentence` vì "hare" là từ của bài (chuỗi lên xuống ô sau); "hare" là tên một con vật cụ thể, không phải khái niệm, và ý chính một phải nói con gì săn con gì để ô Up and down nối tiếp. Nhận lệnh miễn, giữ câu chính nguyên chữ với ý chính một.
 image.brief: [ảnh] Một con linh miêu Canada đứng hay bước trên tuyết trong rừng thông, thấy rõ bàn chân to, chụp ngang; không con mồi, không người, không chuồng, không vòng cổ theo dõi, không chữ. Thẻ từ `q1_predator` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): Canada lynx walking in snow
 image.alt.en: A lynx walking on snow with big, furry feet
 image.alt.vi: Con linh miêu bước trên tuyết, bàn chân to nhiều lông
-examples.1.en: a lynx hunts snowshoe hares
-examples.1.vi: linh miêu săn thỏ tuyết
-examples.2.en: an owl hunts mice at night
-examples.2.vi: cú săn chuột ban đêm
+examples.1.en: a hunter is a predator; prey gets hunted
+examples.1.vi: con đi săn là con săn mồi, con bị săn là con mồi
+examples.2.en: who else hunts? eagles hunt snakes and fish
+examples.2.vi: còn ai đi săn? đại bàng săn rắn và cá
 examples.3.en: a heron hunts fish in a pond
 examples.3.vi: con diệc săn cá trong ao
 
@@ -158,27 +162,27 @@ examples.1.en: many hares mean lots of food for lynx
 examples.1.vi: nhiều thỏ là nhiều thức ăn cho linh miêu
 examples.2.en: then lynx have more babies
 examples.2.vi: rồi linh miêu đẻ nhiều con hơn
-examples.3.en: soon there are fewer hares again
+examples.3.en: soon the hares go down again
 examples.3.vi: ít lâu sau thỏ lại ít đi
 
 #### group explore_balance
 label.en: Balance
 label.vi: Cân bằng
 color: gi_dong
-sentence.en: With predators around, prey cannot eat every plant. That is balance.
-sentence.vi: Có con săn mồi, con mồi không ăn hết cây cỏ. Đó là sự cân bằng.
-fact.en: In Yellowstone, wolves helped young willow trees grow back.
-fact.vi: Ở Yellowstone, sói đã giúp những cây liễu non mọc lại.
-> [CẦN KIỂM] Sau khi sói về lại Yellowstone, nai sừng tấm ít đứng ăn lâu một chỗ, liễu và dương ven suối mọc lại ở nhiều nơi. **Nguồn đỡ một phần:** các nhà khoa học còn bàn mức tác động của sói (thêm hải ly, hạn hán). Nguồn (chưa mở): U.S. National Park Service, "Wolf restoration", https://www.nps.gov/yell/learn/nature/wolf-restoration.htm; Ripple và Beschta 2012, "Trophic cascades in Yellowstone", Biological Conservation. Nếu chuyên gia thấy chưa chắc, đổi `fact` thành "Wolves keep elk moving, so they do not eat in one spot."
+sentence.en: Predators keep prey from eating too many plants. That is balance.
+sentence.vi: Con săn mồi giữ cho con mồi không ăn quá nhiều cây cỏ. Đó là sự cân bằng.
+fact.en: Scientists think wolves helped Yellowstone's willows grow back.
+fact.vi: Các nhà khoa học cho rằng sói đã giúp cây liễu ở Yellowstone mọc lại.
+> [CẦN KIỂM] SK-160 vòng 2: fact và ví dụ 2, 3 làm nhẹ ("Scientists think", "may", "in some places"), vì giới khoa học còn bàn mức tác động. Sau khi sói về lại Yellowstone, nai sừng tấm ít đứng ăn lâu một chỗ, liễu và dương ven suối mọc lại ở nhiều nơi. **Nguồn đỡ một phần:** các nhà khoa học còn bàn mức tác động của sói (thêm hải ly, hạn hán). Nguồn (chưa mở): U.S. National Park Service, "Wolf restoration", https://www.nps.gov/yell/learn/nature/wolf-restoration.htm; Ripple và Beschta 2012, "Trophic cascades in Yellowstone", Biological Conservation. Nếu chuyên gia thấy chưa chắc, đổi `fact` thành "Wolves keep elk moving, so they do not eat in one spot."
 image.brief: [ảnh] Một con sói xám đi trên tuyết ở Yellowstone, chụp ngang từ xa (NPS phạm vi công cộng); không vòng cổ theo dõi (nếu khó tìm, vòng cổ nhỏ không rõ chữ cũng được, ghi ở file chọn ảnh), không con mồi, không người, không xe, không chữ. Khác ảnh sói đang tru `tray_wolf` của #13/1 và ảnh bầy sói ở thẻ `wolf_card`. Hình câu q5 và từ `balance` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): grey wolf walking snow Yellowstone NPS
 image.alt.en: A grey wolf walking through the snow
 image.alt.vi: Con sói xám đi trên tuyết
 examples.1.en: wolves came back to a big park
 examples.1.vi: sói trở về một công viên lớn
-examples.2.en: elk stopped eating every young tree
-examples.2.vi: nai sừng tấm thôi ăn hết cây non
-examples.3.en: trees grew, and birds and beavers returned
-examples.3.vi: cây mọc lên, chim và hải ly trở về
+examples.2.en: elk may eat young trees less often
+examples.2.vi: nai sừng tấm có thể ăn cây non ít hơn
+examples.3.en: in some places, willows grew back
+examples.3.vi: ở một số nơi, cây liễu mọc lại
 
 #### group explore_small
 label.en: Tiny hunters
@@ -186,9 +190,9 @@ label.vi: Thợ săn tí hon
 color: cham
 sentence.en: Ladybirds eat aphids, so garden plants stay healthy.
 sentence.vi: Bọ rùa ăn rệp, nên cây trong vườn khoẻ mạnh.
-fact.en: A ladybird can eat dozens of aphids in a day.
-fact.vi: Một con bọ rùa có thể ăn vài chục con rệp mỗi ngày.
-> [CẦN KIỂM] Bọ rùa trưởng thành ăn khoảng năm mươi con rệp mỗi ngày (con số chỉ ở ghi chú). Nguồn (chưa mở): Encyclopaedia Britannica, "Ladybird beetle"; Royal Horticultural Society, "Ladybirds".
+fact.en: A ladybird eats lots of tiny aphids.
+fact.vi: Một con bọ rùa ăn rất nhiều con rệp nhỏ.
+> [CẦN KIỂM] SK-160 (K16): bỏ "dozens… in a day", chữ bé đọc không nói số. Bọ rùa trưởng thành ăn khoảng năm mươi con rệp mỗi ngày (con số chỉ ở ghi chú). Nguồn (chưa mở): Encyclopaedia Britannica, "Ladybird beetle"; Royal Horticultural Society, "Ladybirds".
 image.brief: [ảnh] Một con bọ rùa đỏ đang ăn đám rệp xanh trên ngọn cây non hay thân hoa hồng, chụp macro; không tay, không bình xịt, không chữ. Khác ảnh bọ rùa `q3_ladybird` của bài 1. Hình câu q1 dùng lại (app ẩn) (hai chỗ). Từ khoá tìm ảnh (EN): ladybird eating aphids stem macro
 image.alt.en: A ladybird eating tiny green aphids on a stem
 image.alt.vi: Con bọ rùa ăn những con rệp xanh nhỏ trên thân cây
@@ -243,10 +247,10 @@ answer: arrange_fewer_hares
 answer: arrange_fewer_lynx
 
 #### card arrange_fewer_lynx
-label.en: Fewer lynx
+label.en: Lynx go down
 label.vi: Linh miêu ít đi
-feedback.en: Few hares are left. Can every lynx find food?
-feedback.vi: Chỉ còn ít thỏ. Con linh miêu nào cũng tìm được mồi sao?
+feedback.en: Few hares are left. Is there enough food for lynx?
+feedback.vi: Chỉ còn ít thỏ. Thức ăn cho linh miêu còn đủ không?
 image.brief: [hình vẽ] Giấy cắt style E (SK-098), thẻ vuông 1:1, cùng cảnh rừng thông tuyết: một con linh miêu nâu xám ngồi ở bìa rừng; hai con thỏ tuyết trắng; vài cành non xanh nhô lên khỏi tuyết. Không chữ, không mũi tên, không số.
 image.alt.en: One lynx, two hares and young plants
 image.alt.vi: Một con linh miêu, hai con thỏ và cây non
@@ -260,7 +264,7 @@ image.alt.vi: Nhiều thỏ trắng và một con linh miêu ở xa
 > Thẻ ô mốc, không cần `feedback`.
 
 #### card arrange_fewer_hares
-label.en: Fewer hares
+label.en: Hares go down
 label.vi: Thỏ ít đi
 feedback.en: Many lynx are hunting now. What happens to hares?
 feedback.vi: Giờ nhiều linh miêu đi săn. Số thỏ sẽ ra sao?
@@ -269,7 +273,7 @@ image.alt.en: Three lynx and only two hares hiding
 image.alt.vi: Ba con linh miêu và chỉ hai con thỏ đang nấp
 
 #### card arrange_more_lynx
-label.en: More lynx
+label.en: Lynx go up
 label.vi: Linh miêu đông lên
 feedback.en: Lots of hares means lots of food. Who gains?
 feedback.vi: Nhiều thỏ là nhiều thức ăn. Con nào được lợi?
@@ -281,7 +285,7 @@ image.alt.vi: Nhiều thỏ và ba con linh miêu ở bìa rừng
 ## Quiz
 
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `fill_blank_bank` (q1), `single_choice` (q2), `multi_choice` (q3, **một** đáp án đúng), `order_sequence` (q4, ba thẻ giấy cắt), `true_false` (q5 Đúng, q6 **Đúng** lời Na). Dãy q1 tới q4 khác bài 1 (bài 1 bắt đầu `single_choice`).
-> Ảnh hiện trong lượt không lặp: w1 ba ảnh bài 1; w2 `explore_humpback`; q1 ba thẻ; q2 ba ảnh; q3 ba ảnh; q4 ba thẻ giấy cắt; q5 `explore_balance`; q6 `q6` (bài 1, ảnh cáo đỏ).
+> Ảnh hiện trong lượt không lặp: w1 ba ảnh bài 1; w2 `explore_humpback`; q1 ba thẻ; q2 ba ảnh; q3 ba ảnh; q4 ba thẻ giấy cắt; q5 `explore_balance`; q6 `arrange_fewer_lynx` (SK-160 A3; trước là `explore_hunt`, trùng thẻ `q1_predator`).
 
 ### q1
 id: 5e14544f-f7d2-44d5-b904-e204aa132c70
@@ -293,16 +297,17 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_small`. Từ khoá tìm ảnh (EN): ladybird eating aphids stem macro
 image.alt.en: A ladybird eating tiny green aphids on a stem
 image.alt.vi: Con bọ rùa ăn những con rệp xanh nhỏ trên thân cây
-sentence.en: An animal that is hunted for food is called {1}.
-sentence.vi: Con vật bị săn để làm thức ăn được gọi là {1}.
+sentence.en: The lynx hunts the hare. The hare is its {1}.
+sentence.vi: Linh miêu săn thỏ tuyết. Thỏ tuyết là {1} của linh miêu.
 answers: q1_prey
-hint.en: Think of the snowshoe hare and the lynx.
-hint.vi: Em nghĩ tới thỏ tuyết và linh miêu.
-explanation_correct.en: Yes! The hare is prey. The lynx hunts it.
-explanation_correct.vi: Đúng rồi! Thỏ tuyết là con mồi. Linh miêu săn nó.
+hint.en: Think of who hunts and who is hunted.
+hint.vi: Em nghĩ xem ai đi săn và ai bị săn.
+explanation_correct.en: Yes! The lynx hunts the hare, so the hare is prey.
+explanation_correct.vi: Đúng rồi! Linh miêu săn thỏ tuyết, nên thỏ tuyết là con mồi.
 explanation_wrong.en: The answer is prey. Prey animals get hunted.
 explanation_wrong.vi: Đáp án là con mồi. Con mồi là con vật bị săn.
-> Câu Từ mới (SK-047): ô trống là từ core `prey`. Ba thẻ cùng là danh từ. Hình câu hỏi app ẩn. DOK 1, câu đầu Quiz.
+> Câu Từ mới (SK-047): ô trống là từ core `prey`. Ba thẻ cùng là danh từ. Hình câu hỏi app ẩn. DOK 1, câu đầu Quiz. SK-160 (K8, K12): câu hết dạng "…is called {1}", nay áp ý ô đầu vào cặp linh miêu và thỏ tuyết; cùng đáp án nên giữ `version`.
+> dựa trên ô Predator and prey (linh miêu săn thỏ tuyết).
 
 #### bank q1_prey
 label.en: prey
@@ -326,8 +331,8 @@ label.vi: sinh vật sản xuất
 feedback.en: A producer makes its own food. Nobody hunts it.
 feedback.vi: Sinh vật sản xuất tự làm ra thức ăn. Không ai săn nó.
 image.brief: Dùng lại hình `explore_producers` ở bài `bao-ve-thien-nhien/luoi-thuc-an`. Từ khoá tìm ảnh (EN): giant kelp forest underwater sunlight
-image.alt.en: Tall kelp under the sea with sunlight shining through
-image.alt.vi: Rừng tảo bẹ cao dưới biển, nắng rọi qua
+image.alt.en: Tall seaweed under the sea with sunlight shining through
+image.alt.vi: Rừng rong biển cao dưới biển, nắng rọi qua
 
 ### q2
 id: bb5fadcd-b70a-417c-8121-70f40dd78f01
@@ -341,11 +346,12 @@ image.alt.en: A zebra grazing on the savanna
 image.alt.vi: Con ngựa vằn gặm cỏ trên đồng cỏ
 hint.en: Think about what each one eats.
 hint.vi: Em nghĩ xem mỗi con ăn gì.
-explanation_correct.en: Yes! Eagles hunt fish, rabbits and snakes.
-explanation_correct.vi: Đúng rồi! Đại bàng săn cá, thỏ và rắn.
+explanation_correct.en: Yes! An eagle hunts snakes and fish.
+explanation_correct.vi: Đúng rồi! Đại bàng săn rắn và cá.
 explanation_wrong.en: The answer is the eagle. It hunts other animals.
 explanation_wrong.vi: Đáp án là đại bàng. Đại bàng săn con vật khác.
 > DOK 1: nhớ ý chính một. Hình câu hỏi app ẩn.
+> dựa trên ô Predator and prey (đại bàng săn rắn và cá; con săn mồi đi săn con vật khác). SK-160 (K10): giải thích đổi "thỏ" thành "rắn và cá" cho khớp ví dụ ô.
 
 #### option q2_eagle
 correct: true
@@ -378,23 +384,25 @@ image.alt.vi: Con ong mật đang bay, cánh nhòe đi
 ### q3
 id: 224c77b4-4e75-485f-9534-cc738d7dce8e
 format: multi_choice
-version: 1
+version: 2
+> `version` 1 → 2 (SK-160 vòng 1): đề đổi từ "thỏ và cáo" sang "thỏ rừng và linh miêu" để chỉ dùng con vật ô Học đã nói (K10); lựa chọn sai đổi chữ theo.
 dok: 2
-prompt.en: Too many rabbits and no foxes. What could happen?
-prompt.vi: Quá nhiều thỏ mà không có cáo. Chuyện gì có thể xảy ra?
+prompt.en: Too many hares and no lynx. What could happen?
+prompt.vi: Quá nhiều thỏ mà không có linh miêu. Chuyện gì có thể xảy ra?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-image.brief: Dùng lại hình `explore_recall` ở bài `bao-ve-thien-nhien/luoi-thuc-an`. Từ khoá tìm ảnh (EN): wild rabbit eating grass meadow
-image.alt.en: A wild rabbit nibbling grass in a field
-image.alt.vi: Con thỏ hoang gặm cỏ ngoài đồng
-hint.en: Think about what lots of hungry rabbits eat.
-hint.vi: Em nghĩ xem thật nhiều thỏ đói sẽ ăn gì.
-explanation_correct.en: Yes! With no foxes, rabbits can eat the grass bare.
-explanation_correct.vi: Đúng rồi! Không có cáo, thỏ có thể gặm trụi cỏ.
-explanation_wrong.en: The grass gets eaten down. Nothing keeps the rabbits balanced.
-explanation_wrong.vi: Cỏ bị gặm trụi. Không có gì giữ số thỏ cân bằng.
+image.brief: Dùng lại hình `arrange_many_hares` (thẻ Chơi, giấy cắt; hình câu hỏi app ẩn; trước là `explore_recall`). Từ khoá tìm ảnh (EN): [hình vẽ] many white hares in a snowy pine forest
+image.alt.en: Many white hares and one lynx far away
+image.alt.vi: Nhiều thỏ trắng và một con linh miêu ở xa
+hint.en: Think about what happens to the plants.
+hint.vi: Em nghĩ xem cây cỏ sẽ ra sao.
+explanation_correct.en: Yes! No lynx, so hares can eat the grass bare.
+explanation_correct.vi: Đúng rồi! Không có linh miêu, nên thỏ có thể gặm trụi cỏ.
+explanation_wrong.en: The grass gets eaten down. No lynx keep hares in balance.
+explanation_wrong.vi: Cỏ bị gặm trụi. Không có linh miêu giữ cho số thỏ cân bằng.
 > DOK 2: áp ý chính ba vào tình huống mới. **Một đáp án đúng.** Hình câu hỏi app ẩn.
-> [CẦN KIỂM] Ở nơi thỏ không có thú săn (ví dụ thỏ châu Âu ở Úc), thỏ gặm trụi cỏ và cây non. Nguồn (chưa mở): Australian Government, Department of Climate Change, Energy, the Environment and Water, "European rabbit"; CSIRO, "Rabbits".
+> dựa trên ô Balance (con săn mồi giữ cho con mồi không ăn quá nhiều cây) và ô Up and down (thỏ và linh miêu).
+> [CẦN KIỂM] SK-160: suy luận chung cho thỏ rừng không có thú săn; chưa có nguồn riêng cho thỏ tuyết (chu kỳ thỏ tuyết còn do thức ăn). Ở nơi thỏ không có thú săn (ví dụ thỏ châu Âu ở Úc), thỏ gặm trụi cỏ và cây non. Nguồn (chưa mở): Australian Government, Department of Climate Change, Energy, the Environment and Water, "European rabbit"; CSIRO, "Rabbits".
 
 #### option q3_bare
 correct: true
@@ -406,7 +414,7 @@ image.alt.vi: Bãi đất bị gặm trụi, có những lỗ hang thỏ
 
 #### option q3_grass
 correct: false
-feedback.en: More rabbits means more mouths eating the grass.
+feedback.en: More hares means more mouths eating the grass.
 feedback.vi: Nhiều thỏ hơn là nhiều miệng ăn cỏ hơn.
 label.en: The grass grows thicker
 label.vi: Cỏ mọc dày hơn
@@ -416,7 +424,7 @@ image.alt.vi: Cỏ xanh mọc dày dưới nắng
 
 #### option q3_flowers
 correct: false
-feedback.en: Hungry rabbits nibble flowers too.
+feedback.en: Hungry hares nibble flowers too.
 feedback.vi: Thỏ đói gặm cả hoa nữa.
 label.en: More wild flowers grow
 label.vi: Hoa dại mọc nhiều hơn
@@ -443,6 +451,7 @@ explanation_correct.vi: Đúng rồi! Bọ rùa ăn rệp, nên cây lớn tốt
 explanation_wrong.en: Aphids first, then ladybirds, then a healthy plant.
 explanation_wrong.vi: Rệp trước, rồi bọ rùa tới, rồi cây khoẻ lại.
 > DOK 2: áp ý chính một và ba vào chuyện nhỏ trong vườn. Ba thẻ giấy cắt cùng cảnh (một câu một kiểu hình). Thẻ xếp lẫn (app xáo).
+> dựa trên ô Tiny hunters (bọ rùa ăn rệp, nên cây trong vườn khoẻ mạnh).
 
 #### item q4_healthy
 label.en: Few aphids, new leaves
@@ -478,44 +487,47 @@ image.alt.vi: Con sói xám đi trên tuyết
 answer: true
 hint.en: Remember the wolves and the willow trees.
 hint.vi: Em nhớ chuyện sói và những cây liễu.
-explanation_correct.en: Yes! Wolves keep elk from eating every young tree.
-explanation_correct.vi: Đúng rồi! Sói giữ cho nai không ăn hết cây non.
-explanation_wrong.en: It is true. Wolves help young trees grow.
-explanation_wrong.vi: Câu này đúng. Sói giúp cây non lớn lên.
+explanation_correct.en: Yes! Wolves may keep elk from eating too many young trees.
+explanation_correct.vi: Đúng rồi! Sói có thể giữ cho nai không ăn quá nhiều cây non.
+explanation_wrong.en: It is true. Wolves may help young trees grow.
+explanation_wrong.vi: Câu này đúng. Sói có thể giúp cây non lớn lên.
 feedback_false.en: With no wolves near, what eats the young trees?
 feedback_false.vi: Không có sói ở gần, con gì ăn cây non?
 > DOK 2: áp ý chính ba vào một nơi thật. "Elk" là từ mới, có trong ví dụ ô Balance; bé nghe "nai sừng tấm" ở VI.
+> dựa trên ô Balance (sói về Yellowstone, nai thôi ăn quá nhiều cây non).
 
 ### q6
 id: 8b0abb65-878c-44e1-bcd5-a957e2eee942
 format: true_false
-version: 1
+version: 2
+> `version` 1 → 2 (SK-160 vòng 1): lời Na đổi từ cáo và thỏ sang linh miêu và thỏ rừng (con vật của ô Học bài này); đáp án vẫn Đúng.
 dok: 3
 misconception: predators_are_bad
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Without foxes, rabbits could eat too much grass.
-statement.vi: Không có cáo, thỏ có thể ăn quá nhiều cỏ.
+statement.en: Without lynx, hares could eat too much grass.
+statement.vi: Không có linh miêu, thỏ có thể ăn quá nhiều cỏ.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: true
-image.brief: Dùng lại hình `q6` ở bài `bao-ve-thien-nhien/luoi-thuc-an`. Từ khoá tìm ảnh (EN): red fox standing meadow
-image.alt.en: A red fox standing in a meadow
-image.alt.vi: Con cáo đỏ đứng giữa đồng cỏ
+image.brief: Dùng lại hình `arrange_fewer_lynx` (thẻ Chơi giấy cắt: một linh miêu, hai thỏ, cây non; SK-160 A3: trước là `explore_hunt`, đổi vì `explore_hunt` đã hiện ở thẻ `q1_predator` trong cùng lượt Quiz, luật 11).
+image.alt.en: One lynx, two hares and young plants
+image.alt.vi: Một con linh miêu, hai con thỏ và cây non
 hint.en: Think of the hares when lynx were few.
 hint.vi: Em nghĩ tới đàn thỏ khi linh miêu còn ít.
 explanation_correct.en: Predators help keep nature in balance.
 explanation_correct.vi: Con săn mồi giúp giữ thiên nhiên cân bằng.
-explanation_wrong.en: Na is right. Foxes keep rabbits from eating everything.
-explanation_wrong.vi: Na nói đúng. Cáo giữ cho thỏ không ăn hết mọi thứ.
-feedback_false.en: With no foxes, what stops rabbits eating all the grass?
-feedback_false.vi: Không có cáo, cái gì ngăn thỏ ăn hết cỏ?
+explanation_wrong.en: Na is right. Lynx keep hares from eating too much.
+explanation_wrong.vi: Na nói đúng. Linh miêu giữ cho thỏ không ăn quá nhiều.
+feedback_false.en: With no lynx, what stops hares eating the grass?
+feedback_false.vi: Không có linh miêu, cái gì ngăn thỏ ăn hết cỏ?
 > DOK 3: **Na nói đúng** (như bài 2 của #13). Bé còn giữ ý "con săn mồi có hại" sẽ chọn "Na chưa đúng". `explanation_correct` đúng chữ `correction` của `predators_are_bad`. Lời Na tám từ.
+> dựa trên ô Balance (con săn mồi giữ cho con mồi không ăn quá nhiều cây) và ô Up and down (thỏ và linh miêu lên xuống theo nhau).
 
 ## Từ vựng
 
@@ -562,7 +574,7 @@ example.vi: Thỏ rừng có tai dài và chân sau khoẻ.
 image.brief: Dùng lại hình `arrange_many_hares`.
 image.alt.en: Many white hares and one lynx far away
 image.alt.vi: Nhiều thỏ trắng và một con linh miêu ở xa
-> "predator" đã là thẻ sai ở câu q2 bài 1 (chưa là từ mới); bài này dạy làm từ `core`. Không lấy "hunt" (từ `core` Explorer *Con vật kiếm ăn thế nào?*) làm từ mới.
+> SK-160: bài 1 không còn dùng "predator"; bài này dạy làm từ `core` (từ mới thứ hai cùng `prey`). Không lấy "hunt" (từ `core` Explorer *Con vật kiếm ăn thế nào?*) làm từ mới.
 
 ## Thưởng
 
@@ -589,8 +601,8 @@ image.alt.vi: Một bầy sói xám đi trên tuyết
   - Câu q4, ba thẻ dọc khoảng 0,72:1 cùng cành hồng: nhiều rệp; bọ rùa tới; ít rệp, lá non và nụ.
   - **Không mũi tên, không chữ, không số.** Thỏ tuyết trắng, linh miêu nâu xám có chỏm lông tai đen để bé nhận ra.
 - **Ảnh mới cần tìm (tám):** ô Học `explore_hunt` (linh miêu trên tuyết), `explore_numbers` (thỏ tuyết lông trắng), `explore_balance` (sói xám Yellowstone), `explore_small` (bọ rùa ăn rệp); lựa chọn `q3_bare` (đất bị thỏ gặm trụi có hang), `q2_eagle` (đại bàng vàng lượn, cũng là từ `predator`); thẻ `wolf_card` (bầy sói).
-- **Ảnh mượn:** `tray_lily`, `tray_caterpillar`, `tray_heron`, `explore_producers`, `explore_consumers`, `explore_recall`, `q4_zebra`, `q6` (bài 1, cáo đỏ), `tray_grass` (bài 1, gốc chuyển từ *Sinh vật phù du* ở SK-117); `explore_humpback` (*Cá voi và rùa biển đi xa*); `explore_vibration` (#13/1); `explore_fewer` (*Ong bướm giúp hoa*).
-- **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_numbers` ba (ô Học, thẻ từ q1, từ prey); `explore_balance` ba (ô Học, hình câu q5, từ balance); `explore_hunt` hai (ô Học, thẻ từ q1); `explore_small` hai (ô Học, hình câu q1 ẩn); `q2_eagle` hai (lựa chọn q2, từ predator); `tray_grass` (mượn) hai (hình câu w1 ẩn, lựa chọn q3); `arrange_many_hares` hai (thẻ Chơi, từ hare).
+- **Ảnh mượn:** `tray_lily`, `tray_caterpillar`, `tray_heron`, `explore_producers`, `explore_consumers`, `q4_zebra`, `tray_grass` (bài 1, gốc chuyển từ *Sinh vật phù du* ở SK-117); `explore_humpback` (*Cá voi và rùa biển đi xa*); `explore_vibration` (#13/1); `explore_fewer` (*Ong bướm giúp hoa*).
+- **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_numbers` ba (ô Học, thẻ từ q1, từ prey); `explore_balance` ba (ô Học, hình câu q5, từ balance); `explore_hunt` hai (ô Học, thẻ từ q1; SK-160 A3 bỏ hình câu q6); `explore_small` hai (ô Học, hình câu q1 ẩn); `arrange_many_hares` ba (thẻ Chơi, từ hare, hình câu q3 ẩn); `q2_eagle` hai (lựa chọn q2, từ predator); `tray_grass` (mượn) hai (hình câu w1 ẩn, lựa chọn q3); `arrange_many_hares` hai (thẻ Chơi, từ hare).
 - **Đúng khoa học, giọng:** linh miêu đúng loài Canada (Lynx canadensis), thỏ đúng thỏ tuyết (Lepus americanus) lông trắng mùa đông; không ảnh con mồi bị bắt.
 - **Màu:** Học: Con săn mồi và con mồi `do_son`, Lên rồi xuống `vang_hoe`, Cân bằng `gi_dong`, Thợ săn tí hon `cham`.
 
@@ -600,7 +612,8 @@ image.alt.vi: Một bầy sói xám đi trên tuyết
   - Học: `explore_groups` (bốn nhóm, có `fact`), `word_list` (predator, prey, balance).
   - Chơi: `arrange_board` `layout: cycle`, bốn ô, `fixed: arrange_s1`, ba thẻ bé đặt, không `arrow.*`, có `background_image`. `thinking_tool: feedback_loop`.
   - Khởi động: w1 `single_choice` (trỏ bài 1), w2 `true_false` Đúng (trỏ *Cá voi và rùa biển đi xa*).
+  - SK-160: q3 và q6 `version` 2; 02 không còn mượn `explore_recall`, `q6` của bài 1 (q3 dùng `arrange_many_hares`, q6 dùng `arrange_fewer_lynx`, SK-160 A3).
   - Quiz: `fill_blank_bank` (q1), `single_choice` (q2, ba lựa chọn), `multi_choice` (q3, ba lựa chọn, **một** đúng), `order_sequence` (q4, ba thẻ giấy cắt), `true_false` (q5 Đúng; q6 **Đúng**, `speaker: na`, `misconception: predators_are_bad`). DOK 1, 1, 2, 2, 2, 3.
-- **Màn Chơi, ví dụ để kiểm:** đặt "Fewer lynx" ở ô hai → Kiểm tra → thẻ về kho, in `feedback` "Few hares are left. Can every lynx find food?"; đặt đúng ba ô → `done`.
+- **Màn Chơi, ví dụ để kiểm:** đặt "Lynx go down" ở ô hai → Kiểm tra → thẻ về kho, in `feedback` "Few hares are left. Is there enough food for lynx?"; đặt đúng ba ô → `done`. SK-160: nhãn EN ba thẻ đổi ("Fewer lynx" → "Lynx go down", "Fewer hares" → "Hares go down", "More lynx" → "Lynx go up"), nhãn VI và ảnh giữ; `SK116ArrangeLabelsUITests` nếu dò nhãn EN thì cập nhật.
 - **Giọng đọc:** nghe thử VI "linh miêu", "thỏ tuyết", "nai sừng tấm", "Yellowstone", "rệp"; EN "lynx", "snowshoe", "elk", "aphids", "Yellowstone".
 - **Từ EN có thể ngoài Starters/Movers:** predator, prey, balance, lynx, hare, snowshoe, elk, willow, aphid, ladybird, humpback, eagle, nectar.

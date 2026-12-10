@@ -32,6 +32,7 @@ vi: Em chỉ ra được các chuỗi thức ăn nối với nhau thành lưới
 3.vi: Nhiều chuỗi thức ăn nối với nhau thành một lưới thức ăn.
 > Từ cụ thể (ai làm ra thức ăn, ai ăn) tới khái niệm chung (lưới). Bảy và ba; sáu và ba; mười từ.
 > [CẦN KIỂM] Rong biển (tảo) không phải thực vật nhưng cũng quang hợp, là sinh vật sản xuất. Nguồn (chưa mở): National Geographic Education, "Food web"; NOAA Ocean Service, "What is kelp?".
+> K1–K16 (SK-160, 10/12): bậc **sửa tại chỗ** (trước trượt K5 chưa có câu trục; K14 máy 5 vì `kelp` ở fact và `predator` ở bank q2; K10 bank q2 `predator`, q1 feedback ếch và cú nói điều ô Học chưa nói, q5 "đại bàng" chưa có ở ô; K15 fact răng thỏ không nối ý ô; K16 tag thẻ "a whole sea"; "must/phải" ở q3) → sau 0/16 (tự soát, chưa chạy máy). K14 dự kiến **3** (food web, producers, consumers; `kelp` đổi "seaweed", bỏ `predator` khỏi bank). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ; ví dụ ≤ 8; ≤ 3 ví dụ mỗi ô. Ví dụ: hươu cao cổ, ngựa vằn, sư tử (châu Phi), krill (Nam Cực), rong biển (Thái Bình Dương), cây lúa (châu Á), thỏ, cáo, cú, sồi (châu Âu, Bắc Mỹ).
 
 ## Khởi động
 
@@ -135,7 +136,9 @@ feedback_false.vi: Cá voi xanh khổng lồ ăn gì?
 
 ## Học
 
-> Bốn ô, từ chuỗi quen tới lưới.
+> Câu hỏi trục: How are food chains joined together? · Các chuỗi thức ăn nối với nhau thế nào?
+
+> Bốn ô, từ chuỗi quen tới lưới. Ô cuối (Food web) trả lời câu trục. Câu hỏi dẫn ở ví dụ một ô Food web ("who hunts rabbits?").
 > - Ô nhắc lại (Explorer *Chuỗi thức ăn*, G5: bé có thể chưa học): chuỗi cho biết ai ăn gì.
 > - Sinh vật sản xuất (ý chính một): rừng tảo bẹ.
 > - Sinh vật tiêu thụ (ý chính hai): hươu cao cổ ăn lá.
@@ -156,9 +159,9 @@ label.vi: Ai ăn gì
 color: cham
 sentence.en: A food chain shows who eats what.
 sentence.vi: Chuỗi thức ăn cho biết ai ăn gì.
-fact.en: A rabbit's front teeth never stop growing.
-fact.vi: Răng cửa của thỏ mọc dài mãi không ngừng.
-> [CẦN KIỂM] Răng cửa của thỏ mọc suốt đời, mòn đi nhờ gặm cỏ, lá. Nguồn (chưa mở): RSPCA, "Rabbit teeth"; Encyclopaedia Britannica, "Lagomorph".
+fact.en: A rabbit nibbles grass many times a day.
+fact.vi: Một con thỏ gặm cỏ nhiều lần mỗi ngày.
+> [CẦN KIỂM] SK-160 (K15): fact đổi từ răng thỏ sang chuyện thỏ ăn cỏ để nối ý ô "ai ăn gì"; không số. Thỏ ăn cỏ là phần chính trong khẩu phần, gặm nhiều lần trong ngày. Nguồn (chưa mở): RSPCA, "Rabbit diet"; Encyclopaedia Britannica, "Rabbit".
 image.brief: [ảnh] Một con thỏ hoang (thỏ châu Âu) đang gặm cỏ ngoài đồng, chụp ngang tầm, thấy rõ miệng chạm cỏ; không chuồng, không người, không tay, không chữ. Hình câu q1 (app ẩn) và hình câu q5 dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): wild rabbit eating grass meadow
 image.alt.en: A wild rabbit nibbling grass in a field
 image.alt.vi: Con thỏ hoang gặm cỏ ngoài đồng
@@ -175,18 +178,18 @@ label.vi: Sinh vật sản xuất
 color: vang_hoe
 sentence.en: Plants and seaweeds make their own food. They are producers.
 sentence.vi: Cây và rong biển tự làm ra thức ăn. Chúng là sinh vật sản xuất.
-fact.en: Giant kelp is a seaweed as tall as trees.
-fact.vi: Tảo bẹ khổng lồ là một loại rong biển cao ngang cây gỗ lớn.
-> [CẦN KIỂM] Tảo bẹ khổng lồ (Macrocystis pyrifera) dài tới khoảng bốn mươi lăm mét. Nguồn (chưa mở): NOAA Ocean Service, "What is kelp?", https://oceanservice.noaa.gov/facts/kelp.html; Monterey Bay Aquarium, "Giant kelp".
+fact.en: Giant seaweed can grow as tall as trees.
+fact.vi: Rong biển khổng lồ có thể cao ngang cây gỗ lớn.
+> [CẦN KIỂM] SK-160 (K14): fact nói "seaweed" thay "kelp" (kelp là từ lõi bài 3). Rong biển khổng lồ (tảo bẹ khổng lồ, Macrocystis pyrifera) dài tới khoảng bốn mươi lăm mét. Nguồn (chưa mở): NOAA Ocean Service, "What is kelp?", https://oceanservice.noaa.gov/facts/kelp.html; Monterey Bay Aquarium, "Giant kelp".
 image.brief: [ảnh] Rừng tảo bẹ khổng lồ dưới biển, nắng rọi xuống qua các dải tảo vàng nâu đứng thẳng, chụp dưới nước, vài con cá nhỏ; không thợ lặn, không người, không chữ. Khác ảnh ô Học bài 3 (bài 3 là nhím biển giữa tảo). Giỏ `tray_producer` và thẻ từ `q2_producer` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): giant kelp forest underwater sunlight
-image.alt.en: Tall kelp under the sea with sunlight shining through
-image.alt.vi: Rừng tảo bẹ cao dưới biển, nắng rọi qua
+image.alt.en: Tall seaweed under the sea with sunlight shining through
+image.alt.vi: Rừng rong biển cao dưới biển, nắng rọi qua
 examples.1.en: grass makes food from sunlight
 examples.1.vi: cỏ làm ra thức ăn từ ánh nắng
 examples.2.en: trees and rice plants are producers
 examples.2.vi: cây gỗ và cây lúa là sinh vật sản xuất
-examples.3.en: kelp feeds many sea animals
-examples.3.vi: tảo bẹ nuôi nhiều con vật biển
+examples.3.en: seaweed feeds many sea animals
+examples.3.vi: rong biển nuôi nhiều con vật biển
 
 #### group explore_consumers
 label.en: Consumers
@@ -213,16 +216,16 @@ label.vi: Lưới thức ăn
 color: gi_dong
 sentence.en: Many food chains join together to make a food web.
 sentence.vi: Nhiều chuỗi thức ăn nối với nhau thành một lưới thức ăn.
-fact.en: In the Antarctic, whales, seals and penguins all eat krill.
-fact.vi: Ở Nam Cực, cá voi, hải cẩu và chim cánh cụt đều ăn tôm krill.
+fact.en: In the Antarctic, many whales, seals and penguins eat krill.
+fact.vi: Ở Nam Cực, nhiều loài cá voi, hải cẩu và chim cánh cụt ăn tôm krill.
 > [CẦN KIỂM] Tôm krill Nam Cực là thức ăn chính của cá voi tấm sừng, hải cẩu ăn cua, chim cánh cụt Adélie. Nguồn (chưa mở): Australian Antarctic Division, "Krill: the powerhouse of the Southern Ocean"; NOAA Fisheries, "Antarctic krill".
 image.brief: [hình vẽ] Giấy cắt style E (SK-098), khung Học dọc: một đồng cỏ có bìa rừng; ở dưới là cỏ, cây sồi, bụi quả mọng; ở giữa là thỏ, chuột, châu chấu, ếch; ở trên là cáo, cú. Các con vật nối với nhau bằng những dải giấy mảnh màu nhạt đan chéo như mạng nhện, **không đầu mũi tên**. Không chữ, không số, không cảnh đang ăn thịt. Từ `food_web` dùng lại (hai chỗ).
 image.alt.en: Plants and animals joined by many thin paper strips
 image.alt.vi: Cây và con vật nối với nhau bằng nhiều dải giấy mảnh
-examples.1.en: a fox eats rabbits, mice and beetles
-examples.1.vi: cáo ăn thỏ, chuột và bọ cánh cứng
-examples.2.en: an owl eats mice and frogs
-examples.2.vi: cú ăn chuột và ếch
+examples.1.en: who hunts rabbits? foxes, owls and eagles
+examples.1.vi: ai săn thỏ? cáo, cú và đại bàng
+examples.2.en: a fox eats mice and berries too
+examples.2.vi: cáo còn ăn cả chuột và quả mọng
 examples.3.en: the chains cross and make a web
 examples.3.vi: các chuỗi đan nhau thành lưới
 
@@ -257,8 +260,8 @@ label.en: Producer
 label.vi: Sinh vật sản xuất
 color: vang_hoe
 image.brief: Dùng lại hình `explore_producers`. Từ khoá tìm ảnh (EN): giant kelp forest underwater sunlight
-image.alt.en: Tall kelp under the sea with sunlight shining through
-image.alt.vi: Rừng tảo bẹ cao dưới biển, nắng rọi qua
+image.alt.en: Tall seaweed under the sea with sunlight shining through
+image.alt.vi: Rừng rong biển cao dưới biển, nắng rọi qua
 
 #### group tray_consumer
 label.en: Consumer
@@ -341,16 +344,17 @@ version: 1
 dok: 1
 prompt.en: Which one makes its own food?
 prompt.vi: Sinh vật nào tự làm ra thức ăn?
-image.brief: Dùng lại hình `explore_recall`. Từ khoá tìm ảnh (EN): wild rabbit eating grass meadow
-image.alt.en: A wild rabbit nibbling grass in a field
-image.alt.vi: Con thỏ hoang gặm cỏ ngoài đồng
-hint.en: Think of what needs only sunlight, water and air.
-hint.vi: Em nghĩ tới sinh vật chỉ cần nắng, nước và không khí.
+image.brief: Dùng lại hình `q1_sunflower` (hình câu hỏi ẩn; trước là `explore_recall`, đổi để `explore_recall` chỉ hiện một lần trong lượt Quiz, ở q5). Từ khoá tìm ảnh (EN): sunflower plant field blue sky
+image.alt.en: A tall sunflower under a blue sky
+image.alt.vi: Cây hướng dương cao dưới trời xanh
+hint.en: Think of grass in the sun.
+hint.vi: Em nghĩ tới cỏ dưới nắng.
 explanation_correct.en: Yes! Sunflowers use sunlight to make their own food.
 explanation_correct.vi: Đúng rồi! Hoa hướng dương dùng ánh nắng để tự làm thức ăn.
 explanation_wrong.en: The answer is the sunflower. Plants are producers.
 explanation_wrong.vi: Đáp án là cây hướng dương. Cây là sinh vật sản xuất.
 > DOK 1: nhớ ý chính một. Hình câu hỏi app ẩn.
+> dựa trên ô Producers (cây tự làm ra thức ăn) và ô Consumers (con vật ăn cây hay con vật khác).
 
 #### option q1_sunflower
 correct: true
@@ -362,8 +366,8 @@ image.alt.vi: Cây hướng dương cao dưới trời xanh
 
 #### option q1_frog
 correct: false
-feedback.en: A frog catches insects to eat.
-feedback.vi: Ếch bắt sâu bọ để ăn.
+feedback.en: A frog eats other animals for food.
+feedback.vi: Ếch ăn con vật khác để lấy thức ăn.
 label.en: a frog
 label.vi: con ếch
 image.brief: Dùng lại hình `explore_animal` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): marsh frog calling vocal sacs inflated
@@ -372,8 +376,8 @@ image.alt.vi: Con ếch đang kêu, túi kêu phồng to
 
 #### option q1_owl
 correct: false
-feedback.en: An owl hunts mice for its food.
-feedback.vi: Cú săn chuột để ăn.
+feedback.en: An owl eats other animals for food.
+feedback.vi: Cú ăn con vật khác để lấy thức ăn.
 label.en: an owl
 label.vi: con cú
 image.brief: Dùng lại hình `q3_owl` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): barn owl flying over bushes
@@ -383,7 +387,8 @@ image.alt.vi: Cú lợn bay thấp trên bụi cây
 ### q2
 id: 0d830a56-1009-4ba1-be14-70fc6ea2244b
 format: fill_blank_bank
-version: 1
+version: 2
+> `version` 1 → 2 (SK-160 vòng 1): thẻ sai `q2_predator` (con săn mồi, từ của bài 2, K10 và K14) thay bằng `q2_chain` (chuỗi thức ăn, ô Who eats what).
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -400,13 +405,14 @@ explanation_correct.vi: Đúng rồi! Cỏ là sinh vật sản xuất. Cỏ m�
 explanation_wrong.en: The answer is producer. Producers make their own food.
 explanation_wrong.vi: Đáp án là sinh vật sản xuất. Sinh vật sản xuất tự làm ra thức ăn.
 > Câu Từ mới (SK-047): ô trống là từ core `producer`. Câu không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ số ít. Hình câu hỏi app ẩn.
+> dựa trên ô Producers (cây tự làm ra thức ăn) và ô Who eats what (chuỗi thức ăn).
 
 #### bank q2_producer
 label.en: producer
 label.vi: sinh vật sản xuất
 image.brief: Dùng lại hình `explore_producers`. Từ khoá tìm ảnh (EN): giant kelp forest underwater sunlight
-image.alt.en: Tall kelp under the sea with sunlight shining through
-image.alt.vi: Rừng tảo bẹ cao dưới biển, nắng rọi qua
+image.alt.en: Tall seaweed under the sea with sunlight shining through
+image.alt.vi: Rừng rong biển cao dưới biển, nắng rọi qua
 
 #### bank q2_consumer
 label.en: consumer
@@ -417,14 +423,14 @@ image.brief: Dùng lại hình `explore_consumers`. Từ khoá tìm ảnh (EN): 
 image.alt.en: A giraffe eating leaves from a tall tree
 image.alt.vi: Hươu cao cổ ăn lá trên cây cao
 
-#### bank q2_predator
-label.en: predator
-label.vi: con săn mồi
-feedback.en: A predator hunts animals. Grass does not hunt.
-feedback.vi: Con săn mồi đi săn con vật khác. Cỏ không đi săn.
-image.brief: Dùng lại hình `tray_wolf` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): grey wolf howling side view
-image.alt.en: A grey wolf howling with its head up
-image.alt.vi: Con sói xám ngửa cổ tru
+#### bank q2_chain
+label.en: food chain
+label.vi: chuỗi thức ăn
+feedback.en: Grass is one part of a food chain.
+feedback.vi: Cỏ chỉ là một phần của chuỗi thức ăn.
+image.brief: Dùng lại hình `explore_web` (giấy cắt dải nối cây và thú). Thay hình sói `tray_wolf` mượn của #13/1; SK-160 A3: trước trỏ `explore_recall`, đổi vì `explore_recall` đã là hình câu q5 trong cùng lượt Quiz (luật 11).
+image.alt.en: Plants and animals joined by many thin paper strips
+image.alt.vi: Cây và con vật nối với nhau bằng nhiều dải giấy mảnh
 
 ### q3
 id: f1d1573b-d158-43cb-8ab8-50b6bbee8b08
@@ -438,13 +444,14 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `tray_heron`. Từ khoá tìm ảnh (EN): grey heron standing shallow water
 image.alt.en: A grey heron standing in shallow water
 image.alt.vi: Con diệc xám đứng trong nước nông
-hint.en: Look for living things that must find food.
-hint.vi: Em tìm những sinh vật phải đi tìm thức ăn.
+hint.en: Look for living things that need to find food.
+hint.vi: Em tìm những sinh vật cần đi tìm thức ăn.
 explanation_correct.en: Yes! Ladybirds and whale sharks eat other living things.
 explanation_correct.vi: Đúng rồi! Bọ rùa và cá mập voi ăn sinh vật khác.
 explanation_wrong.en: The ladybird and the whale shark. They eat to live.
-explanation_wrong.vi: Đáp án là bọ rùa và cá mập voi. Chúng phải ăn để sống.
+explanation_wrong.vi: Đáp án là bọ rùa và cá mập voi. Chúng cần ăn để sống.
 > DOK 2: áp ý chính hai vào sinh vật mới, ở đất liền và ở biển. **Hai đáp án đúng**, khác hẳn nhau (con bọ nhỏ trên lá, con cá khổng lồ dưới biển). Hình câu hỏi app ẩn.
+> dựa trên ô Consumers (con vật ăn cây hay ăn con vật khác).
 > [CẦN KIỂM] Cá mập voi lọc sinh vật phù du và cá nhỏ để ăn. Nguồn (chưa mở): NOAA Fisheries, "Whale shark"; Australian Institute of Marine Science, "Whale sharks".
 
 #### option q3_ladybird
@@ -501,6 +508,7 @@ explanation_correct.vi: Đúng rồi! Cỏ nuôi ngựa vằn. Ngựa vằn là 
 explanation_wrong.en: Grass first, then the zebra, then the lion.
 explanation_wrong.vi: Cỏ trước, rồi ngựa vằn, rồi sư tử.
 > DOK 2: dựng một chuỗi ở nơi mới, bắt đầu từ sinh vật sản xuất. Ba ảnh chụp đồng cỏ cùng kiểu. Thẻ trong file không theo thứ tự đúng (app xáo). Hình câu hỏi app ẩn. Kiểm trùng Chơi: Chơi phân giỏ, không xếp chuỗi.
+> dựa trên ô Who eats what (chuỗi cho biết ai ăn gì, chuỗi nào cũng bắt đầu từ cây) và ô Producers (cỏ là sinh vật sản xuất).
 
 #### item q4_lion
 label.en: Lion
@@ -534,8 +542,8 @@ image.brief: Dùng lại hình `explore_recall`. Từ khoá tìm ảnh (EN): wil
 image.alt.en: A wild rabbit nibbling grass in a field
 image.alt.vi: Con thỏ hoang gặm cỏ ngoài đồng
 answer: true
-hint.en: Think of all the animals that hunt rabbits.
-hint.vi: Em nghĩ tới tất cả những con vật săn thỏ.
+hint.en: Think of who comes near a rabbit.
+hint.vi: Em nghĩ xem ai đến gần con thỏ.
 explanation_correct.en: Yes! Foxes, owls and eagles all hunt rabbits.
 explanation_correct.vi: Đúng rồi! Cáo, cú và đại bàng đều săn thỏ.
 explanation_wrong.en: It is true. Many chains pass through the rabbit.
@@ -543,6 +551,7 @@ explanation_wrong.vi: Câu này đúng. Nhiều chuỗi thức ăn đi qua con t
 feedback_false.en: Who hunts rabbits? Is it only one animal?
 feedback_false.vi: Ai săn thỏ? Chỉ có một con vật thôi sao?
 > DOK 2: áp ý chính ba (một con vật ở chỗ nhiều chuỗi gặp nhau).
+> dựa trên ô Food web (ai săn thỏ: cáo, cú, đại bàng).
 
 ### q6
 id: 03fdd4d7-e330-4d0a-b7ff-c62d92ae7019
@@ -574,6 +583,7 @@ explanation_wrong.vi: Na nhầm rồi. Cáo còn ăn chuột và quả mọng.
 feedback_true.en: Could a hungry fox also find mice or berries?
 feedback_true.vi: Một con cáo đói có thể tìm chuột hay quả mọng không?
 > DOK 3: bắt lỗi "một con vật chỉ ăn một món". Lời Na hai câu, ba và bốn từ. `explanation_correct` đúng chữ `correction` của `one_food_only`.
+> dựa trên ô Food web (cáo còn ăn chuột và quả mọng).
 > [CẦN KIỂM] Cáo đỏ ăn tạp: thỏ, chuột, chim, côn trùng, quả mọng. Nguồn (chưa mở): Encyclopaedia Britannica, "Red fox"; The Wildlife Trusts, "Red fox".
 
 ## Từ vựng
@@ -631,8 +641,8 @@ set: nature_keepers
 rarity: common
 name.en: Krill
 name.vi: Tôm krill
-tag.en: Tiny food for a whole sea
-tag.vi: Món ăn nhỏ nuôi cả vùng biển
+tag.en: Tiny food for many sea animals
+tag.vi: Món ăn nhỏ nuôi nhiều con vật biển
 fact.en: Krill can glow with tiny lights on their bodies.
 fact.vi: Tôm krill có thể phát sáng nhờ những đốm sáng nhỏ trên thân.
 image.brief: [ảnh] Một con tôm krill Nam Cực chụp cận dưới nước, thân hồng trong suốt, thấy mắt đen và chân; ảnh NOAA, cơ quan Nam Cực Úc hay CC BY (loại CC BY-SA); không tay, không thước, không chữ. Thẻ vuông. Khác ảnh đàn tôm `q1_food` của *Cá voi và rùa biển đi xa*. Từ khoá tìm ảnh (EN): Antarctic krill close up underwater
@@ -644,8 +654,8 @@ image.alt.vi: Con tôm krill hồng trong suốt chụp gần
 
 - **Hình giấy cắt style E (một):** ô Học `explore_web`: đồng cỏ và bìa rừng, cây ở dưới, con ăn cây ở giữa, cáo và cú ở trên, nối bằng nhiều dải giấy mảnh đan chéo. **Không mũi tên, không chữ, không số**, không cảnh đang ăn thịt. Dải giấy không có đầu nhọn: lưới cho thấy "ai nối với ai", chiều ăn để bài 2, 3 nói bằng lời.
 - **Ảnh mới cần tìm (mười lăm):** ô Học `explore_recall` (thỏ gặm cỏ), `explore_producers` (rừng tảo bẹ), `explore_consumers` (hươu cao cổ ăn lá); thẻ Chơi `tray_lily`, `tray_oak`, `tray_anemone`, `tray_caterpillar`, `tray_heron`; lựa chọn `q1_sunflower`, `q3_ladybird`, `q3_whaleshark`; thẻ `q4_grass`, `q4_zebra`; hình câu `q6` (cáo đỏ); thẻ `krill_card`.
-- **Ảnh mượn:** `explore_soft` (#13/7); `explore_sun`, `explore_store` (*Lá làm thức ăn cho cây*); `w1_stone` (*Vì sao ta phải thở*); `q2_rain` (*Nóng lên, lạnh đi*); `explore_eaters` (*Sinh vật phù du*); `tray_grass` nay là ảnh gốc của bài này (SK-117, 05/12, chuyển từ *Sinh vật phù du*); `explore_animal`, `q3_owl`, `tray_wolf`, `tray_lion` (#13/1); `explore_moss` (*Rễ hút nước*); `arrange_stem` (*Nước đi trong thân cây*).
-- **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_recall` ba (ô Học, hình câu q1 ẩn, hình câu q5); `explore_producers` ba (ô Học, giỏ, thẻ từ q2); `explore_consumers` ba (ô Học, giỏ, thẻ từ q2); `tray_oak` ba (thẻ Chơi, hình câu q4 ẩn, từ producer); `tray_caterpillar` hai (thẻ Chơi, từ consumer); `tray_heron` hai (thẻ Chơi, hình câu q3 ẩn); `tray_grass` (mượn) hai (thẻ Chơi, hình câu q2 ẩn); `explore_web` hai (ô Học, từ food_web); `q4_grass` hai (thẻ q4, từ grassland).
+- **Ảnh mượn:** `explore_soft` (#13/7); `explore_sun`, `explore_store` (*Lá làm thức ăn cho cây*); `w1_stone` (*Vì sao ta phải thở*); `q2_rain` (*Nóng lên, lạnh đi*); `explore_eaters` (*Sinh vật phù du*); `tray_grass` nay là ảnh gốc của bài này (SK-117, 05/12, chuyển từ *Sinh vật phù du*); `explore_animal`, `q3_owl`, `tray_lion` (#13/1; SK-160: bỏ mượn `tray_wolf`); `explore_moss` (*Rễ hút nước*); `arrange_stem` (*Nước đi trong thân cây*).
+- **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_recall` hai (ô Học, hình câu q5 ẩn; SK-160: hình câu q1 ẩn đổi sang `q1_sunflower`, thẻ `q2_chain` đổi sang `explore_web`); `explore_producers` ba (ô Học, giỏ, thẻ từ q2); `explore_consumers` ba (ô Học, giỏ, thẻ từ q2); `tray_oak` ba (thẻ Chơi, hình câu q4 ẩn, từ producer); `tray_caterpillar` hai (thẻ Chơi, từ consumer); `tray_heron` hai (thẻ Chơi, hình câu q3 ẩn); `tray_grass` (mượn) hai (thẻ Chơi, hình câu q2 ẩn); `explore_web` ba (ô Học, từ food_web, thẻ `q2_chain`); `q4_grass` hai (thẻ q4, từ grassland).
 - **Ảnh giỏ khác loài với thẻ:** giỏ Sinh vật sản xuất là tảo bẹ, thẻ là cỏ, hoa súng, cây sồi; giỏ Sinh vật tiêu thụ là hươu cao cổ, thẻ là hải quỳ, sâu bướm, diệc.
 - **Đúng khoa học, giọng:** không ảnh con vật đang ăn thịt, không xác; diệc đứng rình, không ngậm cá; sư tử chỉ gầm; hải quỳ không có cá hề (để bé xét chính con hải quỳ).
 - **Màu:** Học: Ai ăn gì `cham`, Sinh vật sản xuất `vang_hoe`, Sinh vật tiêu thụ `do_son`, Lưới thức ăn `gi_dong`. Giỏ: Sinh vật sản xuất `vang_hoe`, Sinh vật tiêu thụ `do_son`.
@@ -656,6 +666,7 @@ image.alt.vi: Con tôm krill hồng trong suốt chụp gần
   - Học: `explore_groups` (bốn nhóm, có `fact`), `word_list` (food_web, producer, consumer).
   - Chơi: `sort_into_groups` (`tray`), hai giỏ, sáu thẻ (ba và ba). `thinking_tool: cluster`.
   - Khởi động: w1 `true_false` Đúng (trỏ #13/7), w2 `single_choice` (trỏ *Lá làm thức ăn cho cây*), w3 `true_false` Đúng (trỏ *Sinh vật phù du*).
+  - SK-160: q2 `version` 2, thẻ sai `q2_predator` thành `q2_chain` (khoá ảnh đổi, xem brief); `explore_producers` đổi chữ `alt` "kelp" thành "seaweed" (ba chỗ trong bài; 02 `q1_producer`, 03 `q5` chép theo).
   - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, **hai** đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: one_food_only`). DOK 1, 1, 2, 2, 2, 3.
 - **Key từ `food_web`** có gạch dưới; `term.en` là "food web".
 - **Thẻ thưởng:** bộ mới `nature_keepers` (khoá `collectible.set.nature_keepers`, xem `_topic.md`).
