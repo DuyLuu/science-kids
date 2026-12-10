@@ -141,10 +141,6 @@
       },
       "note": "SK-045 (designer 14/11): Cú vọ mặt trắng (Asian barred owlet, Glaucidium cuculoides), loài cú nhỏ phổ biến ở Việt Nam, ăn côn trùng lớn và chuột; đậu cành ngang, nhìn thẳng, ban ngày. Không có ảnh hợp lệ cú mèo dáng ngang đủ rõ. Crop cho khung c3."
     },
-    "q1.q1_goldfish": {
-      "same_as": "q5.q5_goldfish",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
-    },
     "q2": {
       "same_as": "learn.explore.explore_animals",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
@@ -163,13 +159,6 @@
     "q3.q3_egret": {
       "same_as": "q5.q5_egret",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q3.q3_owl": {
-      "same_as": "q1.q1_owl"
-    },
-    "q3.q3_goldfish": {
-      "same_as": "q5.q5_goldfish",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q4": {
       "source": "Wikimedia Commons",
@@ -285,6 +274,18 @@
     "tray.tray_croc": {
       "same_as": "q2",
       "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+    },
+    "q1.q1_dog": {
+      "same_as": "q1.q1_dog",
+      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
+    },
+    "q3.q3_zebra": {
+      "same_as": "q1.q1_zebra",
+      "lesson": "noi-song-tren-trai-dat/dong-co-xavan"
+    },
+    "q3.q3_hen": {
+      "same_as": "q1.q1_hen",
+      "lesson": "chuoi-thuc-an/moi-loai-mot-vai"
     }
   }
 }

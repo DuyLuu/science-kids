@@ -198,7 +198,7 @@ image.alt.vi: Con chim tu-căng đậu giữa rừng xanh
 examples.1.en: people keep places safe, plant trees, clean rivers
 examples.1.vi: người ta giữ gìn nơi hoang dã, trồng cây, làm sạch sông
 examples.2.en: old farms in Costa Rica became forest again
-examples.2.vi: ruộng cũ ở Cốt-xta Ri-ca đã thành rừng trở lại
+examples.2.vi: ruộng cũ ở Cô-xta Ri-ca đã thành rừng trở lại
 examples.3.en: We can enjoy nature and leave it be.
 examples.3.vi: Em có thể ngắm nhìn thiên nhiên và để cây cỏ, con vật được yên.
 > SK-160 (Quyết định pm 10/12): ví dụ 3 là câu mời duy nhất của chủ đề ("We can…" · "Em có thể…"): quý, ngắm, để yên; không trồng, nhặt, vào rừng. Nếu pm muốn đặt câu này chỗ khác (ví dụ lời `messages.done` của Chơi) thì ghi → pm.
@@ -619,5 +619,5 @@ image.alt.vi: Con đà điểu đầu mào có mào cao trong rừng mưa
 - **Từ `nature_reserve`:** `term.en` có dấu cách ("nature reserve"); key có gạch dưới, như `food_web` (bài 1).
 - **Màn Chơi, ví dụ để kiểm:** đặt "Owls and foxes" ở ô hai → Kiểm tra → thẻ về kho, in `feedback` "Hunters need lots of prey. Is there enough yet?"; đặt đúng năm ô → `done`.
 - **Tên thẻ Chơi:** đã rút 04/12 (tester thấy cắt trên iPhone 16). Nhãn dài nhất nay là EN "Insects and birds" (mười bảy ký tự) và VI "Trồng cây bản địa" (mười bảy ký tự).
-- **Giọng đọc:** nghe thử VI "tu-căng", "Cốt-xta Ri-ca", "đà điểu đầu mào", "cây ngập mặn", "hồng hoàng"; EN "reserve", "native", "replant", "mangrove", "cassowary", "toucan", "saguaro".
+- **Giọng đọc:** nghe thử VI "tu-căng", "Cô-xta Ri-ca", "đà điểu đầu mào", "cây ngập mặn", "hồng hoàng"; EN "reserve", "native", "replant", "mangrove", "cassowary", "toucan", "saguaro".
 - **Từ EN có thể ngoài Starters/Movers:** nature reserve, native, replant, mangrove, habitat, hornbill, toucan, cassowary, cactus, pine, fig, sprout, saplings.

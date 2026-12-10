@@ -19,7 +19,7 @@ vi: Vật sống nào cũng cử động
 ## Mục tiêu
 en: I can say how living things move.
 vi: Em kể được vật sống cử động thế nào.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi rubric Explorer lô E1 (SK-161, content-editor T, 10/12): bậc sửa tại chỗ; chưa có người duyệt.
 > Bài cặp đôi hai ý: vật sống nào cũng cử động (kể cả cây, chỉ là rất chậm), nhưng cử động chưa chắc đã sống. Sửa `moving_means_alive` ở ô Học "Not alive" và câu q6 (gắn key). Phần Chơi trước có món bẫy biết chạy, biết bay; SK-071 bước 2 (28–29/11) bỏ bẫy, giỏ chỉ còn ba cách di chuyển của con vật.
 > Không dùng ví dụ hoa hướng dương (sườn ghi `[CẦN KIỂM]`: chỉ cây non quay theo mặt trời). Ví dụ cây cử động: dây mướp leo giàn, cây non nghiêng về phía sáng, cây trinh nữ cụp lá.
 
@@ -30,6 +30,7 @@ vi: Em kể được vật sống cử động thế nào.
 2.vi: Cây cũng cử động, nhưng rất chậm.
 3.en: Some things move but are not alive.
 3.vi: Có những thứ cử động được nhưng không phải vật sống.
+> K1–K16 (SK-161, 10/12): bậc sửa tại chỗ. K14 dự kiến 0 (vine, sensitive plant là tên thấy được; move, alive chữ thường hoặc đã học ở bài một; dev đo lại). K8 ba ý một câu ≤ 8 từ. K16 0 số, "hours" ở `feedback` là thời gian chung. Ô 1 đổi câu chính thành "Animals walk, swim, fly and hop." (SK-161) để ý chính 1 ghép được ô (lỗi `no_shared_words`: trước chung 1 từ) và q1 có cơ sở "swim" trong ô. Ý chính → ô dự kiến: ý 1 → ô 1 Animals move (animal, walk, swim, fly, hop = 5), ý 2 → ô 2 Plants move slowly (plant, move, slowly = 3), ý 3 → ô 4 Not alive (move, alive, thing = 3) = [1,2,4]; bảng ios-dev hiện [1,2,4], không đổi.
 
 ## Khởi động
 
@@ -47,12 +48,13 @@ prompt.vi: Cái nào cần nước?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which one is alive?
-hint.vi: Em tìm vật sống nhé.
+hint.en: Water helps things grow.
+hint.vi: Có nước thì cây mới lớn lên được.
 explanation_correct.en: Yes! Young plants need water to grow.
 explanation_correct.vi: Đúng rồi! Cây non cần nước để lớn lên.
-explanation_wrong.en: The answer is the young plants. They are alive.
-explanation_wrong.vi: Đáp án là cây non. Cây non là vật sống.
+explanation_wrong.en: The answer is the young plants. They drink water.
+explanation_wrong.vi: Đáp án là cây non. Cây non hút nước.
+> ôn bài vat-song-hay-khong-song, ô Plants
 
 #### option w1_seedlings
 correct: true
@@ -90,6 +92,7 @@ explanation_correct.en: Yes! Long back legs help a frog jump.
 explanation_correct.vi: Đúng rồi! Đôi chân sau dài giúp ếch nhảy xa.
 explanation_wrong.en: The answer is the frog. It has long legs.
 explanation_wrong.vi: Đáp án là con ếch. Ếch có chân sau dài.
+> ôn bài co-the-cac-con-vat, ô Legs
 
 #### option w2_carp
 correct: false
@@ -111,6 +114,8 @@ image.alt.vi: Con ếch nhìn từ phía trước
 
 ## Học
 
+> Câu hỏi trục: Is everything that moves alive? · Vật nào cử động cũng là vật sống sao?
+> Trật tự ô (K5): mạch kể một nhịp: con vật cử động, cây cũng cử động nhưng chậm, một cây cử động nhanh, nhưng ô tô chạy được lại không sống. Ô cuối trả lời trục.
 > Bốn ô: con vật (cử động thấy rõ), cây cử động chậm, cây cử động nhanh (trinh nữ), vật cử động mà không sống.
 > SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý chính một (đi, bơi, bay, nhảy) trước chỉ ở ví dụ ô "Animals move" và kệ Chơi (SK-072 đã bỏ "đủ nhóm"): `fact` ô đó nói một con vừa lội nước vừa bay. Lời dặn an toàn "thân trinh nữ có gai" (`_topic.md` mục An toàn) trước ở ví dụ ba, nay ở `fact` ô "Sensitive plant". Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
@@ -126,8 +131,8 @@ complete_when: all_seen
 label.en: Animals move
 label.vi: Con vật cử động
 color: gi_dong
-sentence.en: Animals move to find food and hide.
-sentence.vi: Con vật di chuyển để tìm thức ăn và để trốn.
+sentence.en: Animals walk, swim, fly and hop.
+sentence.vi: Con vật đi, bơi, bay và nhảy.
 fact.en: Egrets can walk in water and fly.
 fact.vi: Cò vừa biết lội nước, vừa biết bay.
 > Đã kiểm SK-111 (Audubon) Cò lội chậm trong nước nông để kiếm ăn, rồi bay đi. Nguồn (đã mở 25/11): Audubon, "Great Egret", https://www.audubon.org/field-guide/bird/great-egret (trang nói "Forages mostly by standing or walking in shallow water."; mục hành vi ghi "Direct Flight").
@@ -150,8 +155,9 @@ label.vi: Cây cử động chậm
 color: vang_hoe
 sentence.en: Plants move, but very, very slowly.
 sentence.vi: Cây cũng cử động, nhưng rất, rất chậm.
-fact.en: Vine tips circle slowly to grab something.
-fact.vi: Ngọn dây leo xoay vòng thật chậm, tìm thứ gì đó để bám.
+fact.en: Vine tips circle, even slower than a snail.
+fact.vi: Ngọn dây leo xoay vòng, còn chậm hơn cả ốc sên.
+> T vòng 3 (SK-161, M4 tester): `fact` đổi để ô có chính ý "cây chậm hơn ốc sên" mà q4, q5 dựa vào (bản cũ chỉ có "very, very slowly"). Chữ in 7 + 7 = 14 từ. Ốc sên có ảnh riêng ở thẻ q4, nhưng ô này chưa có ảnh ốc sên: nếu `terms` tính `snail` thành thuật ngữ thứ ba thì báo T đổi chữ. [CẦN KIỂM] tua cuốn quay vòng chậm hơn ốc sên bò (xem dòng [CẦN KIỂM] ở q4); người kiểm xác nhận hoặc đổi sang "very slowly".
 > Đã kiểm SK-111 (Botany online, University of Hamburg) Ngọn tua cuốn của cây leo xoay vòng chậm để tìm chỗ bám. Nguồn (đã mở 25/11): Botany online, Đại học Hamburg, "Movement of tendrils", https://www-archiv.fdm.uni-hamburg.de/b-online/e32/32e.htm (trang nói "The tip starts with an autonomous circling movement described as circumnutation by C. DARWIN", và tua chỉ uốn quấn khi ngọn đã tìm được chỗ bám).
 > `fact` nối ảnh (tua cuốn quấn thanh tre) với câu q3 ("Which plant climbs up a stick?") mà không chép ví dụ một ("a vine climbs up a stick"). Đổi 25/11 theo tester lô 1 (Nên sửa 5): bản trước "Vine tips circle slowly to find sticks." · "…tìm thanh tre để bám." gần trùng câu ví dụ của từ `vine` ("A vine climbs up a stick.") và VI thêm "thanh tre" mà EN không có. Câu mới không nói "stick", sát nguồn ("found a support"). Chữ in mười ba từ. Câu q4, q5 (cây chậm hơn ốc sên) vẫn dựa vào câu chính "very, very slowly".
 image.brief: [ảnh] Ngọn một dây mướp (hoặc dây bầu, dây bí) có tua cuốn xoắn quanh thanh tre của giàn, ảnh ngang, chụp gần thấy rõ tua cuốn; nền lá xanh mờ; không có người, không có tay, không có chữ. Từ khoá tìm ảnh (EN): gourd vine tendril curling bamboo
@@ -320,6 +326,7 @@ explanation_correct.en: Yes! A carp swims by moving its tail.
 explanation_correct.vi: Đúng rồi! Cá chép quẫy đuôi để bơi.
 explanation_wrong.en: The answer is the carp. It has fins.
 explanation_wrong.vi: Đáp án là cá chép. Cá chép có vây.
+> dựa trên ô Animals move
 
 #### option q1_cat
 correct: false
@@ -361,14 +368,15 @@ image.brief: Dùng lại hình `explore_sensitive`. Từ khoá tìm ảnh (EN): 
 image.alt.en: A sensitive plant with pink flowers
 image.alt.vi: Cây trinh nữ có hoa màu hồng
 answer: true
-hint.en: Remember the Sensitive plant picture.
-hint.vi: Em nhớ lại ô Cây trinh nữ nhé.
+hint.en: Think of touching its leaves.
+hint.vi: Em nghĩ tới lúc chạm vào lá của nó nhé.
 explanation_correct.en: Yes! Later, its leaves open up again.
 explanation_correct.vi: Đúng rồi! Một lúc sau, lá lại xoè ra.
-explanation_wrong.en: This is true. The leaves fold up.
-explanation_wrong.vi: Câu này đúng. Lá trinh nữ cụp lại.
+explanation_wrong.en: This is true. Later, its leaves open again.
+explanation_wrong.vi: Câu này đúng. Một lúc sau, lá lại xoè ra.
 feedback_false.en: A sensitive plant folds its leaves up fast.
 feedback_false.vi: Lá trinh nữ cụp lại rất nhanh.
+> dựa trên ô Sensitive plant
 > Rà chữ tester 14/11 (n3): câu cũ "A sensitive plant stays still when touched." (Sai) là phủ định trá hình; nay viết thẳng ý đúng, đáp án Đúng. Ảnh trinh nữ lá đang xoè, không cho thấy lá cụp (không làm bằng chứng). Để bài vẫn có một câu Sai, câu q5 đổi sang câu so sánh (đáp án Sai).
 
 ### q3
@@ -385,8 +393,9 @@ hint.en: Look for a curly part that holds on.
 hint.vi: Em tìm cây có tua xoăn bám vào nhé.
 explanation_correct.en: Yes! A vine curls round a stick slowly.
 explanation_correct.vi: Đúng rồi! Dây mướp từ từ quấn quanh thanh tre.
-explanation_wrong.en: The answer is the vine. It climbs slowly.
-explanation_wrong.vi: Đáp án là dây mướp. Dây mướp leo chầm chậm.
+explanation_wrong.en: The answer is the vine. Its curly tips hold on.
+explanation_wrong.vi: Đáp án là dây mướp. Ngọn xoăn của nó bám vào thanh tre.
+> dựa trên ô Plants move slowly
 > Hai lựa chọn sai là hai cây bé đã gặp (hoa sen ở chủ đề trước và bài một; cây non ở bài một), nên đáp án không phải "cây lạ duy nhất"; cả ba đều là cây, bé phải nhìn tua cuốn.
 
 #### option q3_lotus
@@ -428,12 +437,14 @@ image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-n
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_vine, q4_snail, q4_egret
-hint.en: Which one moves too slowly to see?
-hint.vi: Em nghĩ xem cái nào chậm tới mức mắt không thấy?
+hint.en: Start with the plant.
+hint.vi: Em bắt đầu từ cái cây nhé.
 explanation_correct.en: Yes! The egret is the fastest one here.
 explanation_correct.vi: Đúng rồi! Con cò nhanh nhất ở đây.
 explanation_wrong.en: The order is vine, snail, then egret.
 explanation_wrong.vi: Thứ tự là dây mướp, ốc sên, rồi con cò.
+> dựa trên ô Plants move slowly (`fact`: ngọn dây leo chậm hơn cả ốc sên; câu chính "very, very slowly") và ô Animals move (cò bay)
+> Ảnh thẻ `q4_vine` đổi (SK-161): thẻ xếp thứ tự không dùng chung ảnh với lựa chọn `q3_vine` (`option_and_card`); xem brief mới ở thẻ.
 > DOK 2: so sánh tốc độ, có cây trong dãy để bé thấy cây cũng cử động. Thẻ trong file không theo thứ tự đúng. Ba thẻ cùng cỡ vật trong khung vuông, để bé dựa vào hiểu biết, không dựa vào cỡ hình.
 > [CẦN KIỂM] Tua cuốn của cây leo chậm hơn ốc sên bò (biên tập nhớ: tua cuốn quấn trong hàng giờ, ốc sên bò được vài centimet mỗi phút).
 
@@ -454,29 +465,31 @@ image.alt.vi: Con cò bay trên bãi cỏ
 #### item q4_vine
 label.en: vine
 label.vi: dây mướp
-image.brief: Dùng lại hình `explore_slow_plants`. Từ khoá tìm ảnh (EN): gourd vine tendril curling bamboo
-image.alt.en: A vine curling around a stick
-image.alt.vi: Ngọn dây leo quấn quanh thanh tre
+image.brief: [ảnh] Một dây leo (dưa chuột, bầu, bí hoặc mướp) leo lên giàn, thấy rõ thân dây và vài tua cuốn bám vào giàn, ảnh dọc khoảng 0,72:1, khác cảnh với ảnh `explore_slow_plants` (không cùng một ngọn dây); nền lá xanh; không có người, không có tay, không có chữ. Từ khoá tìm ảnh (EN): cucumber vine climbing trellis vertical
+image.alt.en: A vine climbing a trellis
+image.alt.vi: Dây leo bám trên giàn
 
 ### q5
 id: 5dcfed6a-f898-45b8-a176-19149a2da476
 format: true_false
-version: 1
+version: 2
+> `version` 1 → 2 (SK-161 tester vòng 3 N1, phiên chính 10/12): chủ thể đổi từ "a plant" (chung, dễ lẫn với cây trinh nữ cụp lá nhanh ở ô Sensitive plant) sang "a vine" (dây leo của ô Plants move slowly). Đáp án vẫn Sai.
 dok: 2
-prompt.en: A plant moves faster than a snail.
-prompt.vi: Cây cử động nhanh hơn ốc sên.
+prompt.en: A vine moves faster than a snail.
+prompt.vi: Dây leo cử động nhanh hơn ốc sên.
 image.brief: Dùng lại hình `explore_slow_plants`. Từ khoá tìm ảnh (EN): gourd vine tendril curling bamboo
 image.alt.en: A vine curling around a stick
 image.alt.vi: Ngọn dây leo quấn quanh thanh tre
 answer: false
-hint.en: Remember the Plants move slowly picture.
-hint.vi: Em nhớ lại ô Cây cử động chậm nhé.
-explanation_correct.en: Plants move even slower than a snail.
-explanation_correct.vi: Cây cử động còn chậm hơn cả ốc sên.
-explanation_wrong.en: This is false. Plants move very slowly.
-explanation_wrong.vi: Câu này sai. Cây cử động rất chậm.
+hint.en: Think of a snail on a leaf.
+hint.vi: Em nghĩ tới con ốc sên trên chiếc lá nhé.
+explanation_correct.en: A vine moves even slower than a snail.
+explanation_correct.vi: Dây leo cử động còn chậm hơn cả ốc sên.
+explanation_wrong.en: This is false. A snail moves faster than a vine.
+explanation_wrong.vi: Câu này sai. Ốc sên đi nhanh hơn dây mướp.
 feedback_true.en: A vine takes hours to curl up.
 feedback_true.vi: Dây mướp mất nhiều giờ mới quấn xong.
+> dựa trên ô Plants move slowly (`fact`: ngọn dây leo chậm hơn cả ốc sên)
 > Rà chữ tester 14/11 (n3): thay câu "A snail is slow, but it is alive." (Đúng) để bài vẫn có một câu Sai sau khi câu q2 đổi sang Đúng. DOK 2: so sánh tốc độ của cây với con vật chậm nhất bé biết. Câu khẳng định, đáp án Sai; giải thích khi đúng không mở đầu bằng "Yes!". Ảnh dây mướp là vật được nói tới, không cho thấy tốc độ. [CẦN KIỂM] như câu q4 (tua cuốn quấn trong hàng giờ).
 
 ### q6
@@ -490,12 +503,13 @@ prompt.vi: Cái nào là vật sống?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which one grows and needs water?
-hint.vi: Em tìm cái nào lớn lên và cần nước nhé.
+hint.en: Look for one that grows and drinks.
+hint.vi: Em tìm cái biết lớn lên và biết uống nước nhé.
 explanation_correct.en: Yes! A sensitive plant grows, so it is alive.
 explanation_correct.vi: Đúng rồi! Cây trinh nữ lớn lên, nên là vật sống.
 explanation_wrong.en: The answer is the sensitive plant. It grows.
 explanation_wrong.vi: Đáp án là cây trinh nữ. Cây trinh nữ lớn lên.
+> dựa trên ô Not alive (xe chạy được mà không sống) và ô Sensitive plant (tên cây trinh nữ)
 > Câu misconception (`moving_means_alive`), bằng hình: hai lựa chọn sai là đồ vật cử động rõ (ô tô chạy, bóng bay bay lên), đáp án là cây. Bé nghĩ "cử động là sống" sẽ chọn đồ vật.
 > DOK 2: phân loại bằng dấu hiệu "lớn lên, cần nước", không bằng dấu hiệu "cử động". Ba hình bé đều đã gặp (trinh nữ ở Học hôm nay, ô tô ở bài một và ô Học "Not alive", bóng bay ở câu q6 bài một). SK-071 bước 2 bỏ ô tô, bóng bay khỏi Chơi; đáp án vẫn không là hình lạ duy nhất.
 
@@ -595,7 +609,7 @@ image.alt.vi: Cây trinh nữ có hoa màu hồng
 - **Loại hình:** toàn ảnh chụp thật. Ảnh mới chọn ảnh ngang (thẻ ba lựa chọn khung 5:2).
 - **Ảnh cần tìm (hai):** ngọn dây mướp có tua cuốn quấn thanh tre; nhánh cây trinh nữ lá xoè có hoa.
 - **Ảnh khó:** trinh nữ đang xoè lá (nhiều ảnh chụp lúc lá đã cụp; câu q2 cần ảnh lá xoè). Dây mướp: chọn ảnh thấy rõ tua xoắn, không chỉ thấy lá.
-- **q4 (`order_sequence`):** dây mướp, ốc sên, con cò cùng cỡ trong khung vuông.
+- **q4 (`order_sequence`):** dây mướp, ốc sên, con cò cùng cỡ trong khung vuông. **SK-161:** thẻ `q4_vine` đổi sang ảnh mới (dây leo giàn tre, dọc 0,72:1, khác cảnh `explore_slow_plants`) để hết `option_and_card` (trước: q3_vine, q4_vine, q5 cùng một ảnh). Ảnh `explore_slow_plants` còn q3 và q5 (hai câu hỏi hai điều khác nhau).
 - **Dùng lại:** bài một (`explore_plants`, `tray_car`); chủ đề *Gọi tên và nhóm động vật* (`w1`, `w1_lotus`, `explore_pets`, `explore_fish`, `tray_snail`); *Khủng long* (`w3_cat`, `q4_frog`, `q6`); *Hô hấp* (`tray_egret`, `tray_sparrow`, `w1_balloon`); *Bề mặt Trái Đất* (`w1_ball`).
 - **Màu:** Học: con vật cử động `gi_dong`, cây cử động chậm `vang_hoe`, cây trinh nữ `cham`, không phải vật sống `nau_dat`. Giỏ: biết bơi `cham`, biết bay `vang_hoe`, biết đi `gi_dong`.
 - **Màn giỏ (SK-071 bước 2):** giỏ "Swims" là cá heo nhảy khỏi mặt biển (thẻ: cá chép); giỏ "Flies" là cò bay của ô Học (thẻ: chim sẻ); giỏ "Walks" là trâu gặm cỏ (thẻ: mèo, chó). Ảnh giỏ khung vuông `tray_item`; trâu phải thấy rõ bốn chân. Không ảnh mới.

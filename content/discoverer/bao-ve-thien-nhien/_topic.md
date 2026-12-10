@@ -211,7 +211,7 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 - Mọi câu, lựa chọn, thẻ từ, thẻ xếp thứ tự, giỏ, thẻ Chơi có `image.brief` + `alt.en` + `alt.vi`; ảnh có "Từ khoá tìm ảnh (EN)" ở cuối brief. Ảnh mượn chép đúng `alt` chỗ gốc.
 - Ý chính: câu chính của ô Học dùng đúng nguyên câu ý chính.
 - G1, G2: thiên nhiên trước (rừng, sông, biển, con vật, cây); không bài về nghề, không "an toàn"; việc con người làm chỉ ở bài 4, 5, 6.
-- G5: ví dụ khắp thế giới (sói Yellowstone, linh miêu Canada, rái cá biển và rừng tảo bẹ Thái Bình Dương, đười ươi Bóc-nê-ô, gấu trúc, đà điểu đầu mào, rừng Cốt-xta Ri-ca); ví dụ Việt Nam (rừng ngập mặn trồng lại, sao la, voọc Cát Bà, sếu đầu đỏ, rắn và chuột ở ruộng lúa) đứng cạnh, không là ví dụ duy nhất, không ở tên bài.
+- G5: ví dụ khắp thế giới (sói Yellowstone, linh miêu Canada, rái cá biển và rừng tảo bẹ Thái Bình Dương, đười ươi Bóc-nê-ô, gấu trúc, đà điểu đầu mào, rừng Cô-xta Ri-ca); ví dụ Việt Nam (rừng ngập mặn trồng lại, sao la, voọc Cát Bà, sếu đầu đỏ, rắn và chuột ở ruộng lúa) đứng cạnh, không là ví dụ duy nhất, không ở tên bài.
 
 ### Tên gọi thống nhất cả chủ đề
 

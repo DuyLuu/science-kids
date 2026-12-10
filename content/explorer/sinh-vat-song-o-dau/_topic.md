@@ -151,7 +151,8 @@ capstone: true
 
 ## Ghi chú
 
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Chủ đề Explorer thứ hai (Duy chọn 14/11). Chưa có ticket; PM tạo ticket (theo khuôn SK-041) và chép các dòng `[CẦN KIỂM]` sang đó.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Chủ đề Explorer thứ hai (Duy chọn 14/11). Soi rubric Explorer lô E1 (SK-161, content-editor T, 10/12): bảy bài sửa tại chỗ; chưa có người duyệt.
+> SK-161 (10/12), tóm tắt thay đổi của chủ đề: (1) chín `key_point_picture` ở bài 1, 2, 4, 5, 6 sửa chữ ý chính hay chữ ô Học để mỗi ý ghép một ô riêng; bảng ghép dự kiến (ios-dev sửa `KeyPointPicturesTests.table`): bài 1 [1,3,4], bài 4 [2,1,3] (hàng mới), bài 6 [1,4,2]; (2) mỗi bài có câu hỏi trục, mỗi câu Khởi động có `> ôn bài …`, mỗi câu Quiz có `> dựa trên ô …`; (3) hint, giải thích sửa theo K12, K13; (4) ảnh lặp trong lượt và ảnh vừa là lựa chọn vừa là thẻ sửa ở bài 1 (`q3_ball` → `q3_stone`, `q5_ball` → `q5_stone`), bài 2 (thẻ `q4_vine` ảnh dọc mới), bài 3 (`q3_dry_leaf` → `q3_stick`; thẻ `q4_dry`, `q4_green` ảnh dọc mới), bài 6 (thẻ `q5_sea`, `q5_stone` ảnh dọc mới); (5) bài 3 `q3` và bài 1 `q3`, `q5` lên version 2; (6) `sv/03` câu q6 giữ chữ "never" có dòng `> K11:`. Chơi giữ nguyên (nợ giỏ đã chấp nhận).
 > Mọi dòng `id:` để trống. Thứ tự chạy `ids`: file này trước, rồi bài 1 tới bài 7 theo đúng thứ tự (Khởi động bài sau trỏ bài trước; Khởi động bài 1, 2, 4, 6, 7 còn trỏ sang chủ đề *Gọi tên và nhóm động vật*, đã có id).
 > Trong mục Ghi chú, số bài viết bằng chữ số cho dễ tra (máy không đọc mục này). Mọi chữ trẻ đọc hay nghe vẫn viết số bằng chữ.
 
@@ -277,9 +278,9 @@ Chỉ liệt kê hình dùng từ hai chỗ trở lên trong chủ đề này (c
 | `ho-hap/vi-sao-ta-phai-tho` `q4`: rạn san hô dưới biển | — | 4 (`explore_sea`, q3_sea); 6 (q1_sea, q5_sea); 7 (w1_sea) |
 | `ho-hap/vi-sao-ta-phai-tho` `tray_egret`: cò bay trên bãi cỏ | — | 2 (`explore_animals_move`, tray_egret, q4_egret); 6 (q4_egret) |
 | `ho-hap/vi-sao-ta-phai-tho` `tray_sparrow`: chim sẻ đậu trên cành | — | 2 (tray_sparrow, q1_sparrow); 7 (q5_sparrow) |
-| `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `w1_ball`: quả bóng nhựa nhiều màu | — | 1 (`explore_things`, q1_ball, q2, q3_ball, q5_ball, từ `non_living`); 2 (w1_ball) |
+| `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `w1_ball`: quả bóng nhựa nhiều màu | — | 1 (`explore_things`, q1_ball, q2, từ `non_living`; SK-161 bỏ `q3_ball`, `q5_ball` thành `q3_stone`, `q5_stone`); 2 (w1_ball) |
 | `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `tray_forest`: rừng xanh nhìn từ trên cao | — | 4 (`explore_forest`, q3_forest, q4_forest, từ `forest`); 6 (q1_forest) |
-| `da-va-dat/hoa-thach-hinh-thanh-the-nao` `tray_dry_leaf`: lá khô vừa rụng | — | 3 (`explore_dead`, tray_dry_leaf, q1_dry_leaf, q2, q3_dry_leaf, q4_dry, từ `dead`); 4 (w1_dry_leaf) |
+| `da-va-dat/hoa-thach-hinh-thanh-the-nao` `tray_dry_leaf`: lá khô vừa rụng | — | 3 (`explore_dead`, tray_dry_leaf, q1_dry_leaf, q2, từ `dead`; SK-161 bỏ `q3_dry_leaf`, `q4_dry` có ảnh dọc mới); 4 (w1_dry_leaf) |
 | `da-va-dat/the-nao-la-dat-tot` `earthworm`: giun đất trên đất ẩm | — | 6 (tray_earthworm, q3_earthworm, q6, từ `earthworm`); 7 (q5_earthworm, `alt` rút gọn; q6_earthworm) |
 | `vat-song-hay-khong-song/explore_plants`: hàng cây rau non trên luống | 1 | 1 (tray_seedlings, q5_seedlings, từ `grow`); 2 (w1_seedlings, q3_seedlings); 3 (w2, tray_seedlings) |
 | `vat-song-hay-khong-song/tray_car`: ô tô đồ chơi đỏ | 1 | 1 (q5_car, q6_car); 2 (`explore_not_alive`, tray_car, q6_car); 3 (w1_car) |

@@ -85,8 +85,20 @@
       "note": "SK-045 (designer 14/11): ảnh tròn cùng cỡ trên nền giấy điệp, mũi tên giấy cắt màu chàm chỉ sang phải, không chữ. SK-047 16/11 (designer): đổi sang hình vuông 1024, chuỗi đặt giữa, rộng 856 px (vừa khung dọc 322×380 của trang Học). Bản 4:3 cũ bị cắt mất ảnh đầu (cây) và ảnh cuối ở mọi khung vuông hay dọc: thẻ ý chính Tổng kết (vuông 153), trang Học Explorer (322×380), thẻ Từ mới. Cùng ảnh nguồn, cùng mũi tên, chỉ thu nhỏ và đặt lại; khung ngang (câu q6, hàng từ 140×92) vẫn lấp đầy."
     },
     "learn.explore.explore_many": {
-      "same_as": "learn.explore.explore_start",
-      "lesson": "chuoi-thuc-an/moi-loai-mot-vai"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Tricolored_Munia_grabbing_paddy_off_the_harvest_(50590306796).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/A_Tricolored_Munia_grabbing_paddy_off_the_harvest_%2850590306796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A Tricolored Munia grabbing paddy off the harvest (50590306796)",
+      "author": "Hari Patibanda",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.19,
+        "top": 0,
+        "width": 0.587,
+        "height": 0.88
+      },
+      "note": "designer vòng 2 10/12, SK-161: ô Food for many: chim ăn thóc trên bông lúa chín (chim di ba màu, KHÔNG phải chim sẻ: không tìm được ảnh chim sẻ ăn lúa CC0/PD/CC BY đủ lớn). Crop vuông bỏ dòng tên tác giả in ở góc dưới phải ảnh. Trước đây `same_as` explore_start của moi-loai-mot-vai."
     },
     "learn.explore.explore_many_foods": {
       "same_as": "learn.explore.explore_amphibians",
@@ -216,16 +228,8 @@
       "title": "A yard in a village",
       "note": "Chép mục gốc `q3` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác)."
     },
-    "q5.q5_grasshopper": {
-      "same_as": "learn.explore.explore_insects",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
-    },
-    "q5.q5_hen": {
-      "same_as": "q4.q4_hen",
-      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
-    },
     "q5.q5_rice": {
-      "same_as": "tray.tray_rice",
+      "same_as": "q5.q5_rice",
       "lesson": "chuoi-thuc-an/moi-loai-mot-vai"
     },
     "q6": {
@@ -337,6 +341,14 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "designer 29/11 đêm (SK-082 E2b): chép mục `tray.tray_egret` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không qua nhóm tuổi; brief `tray_egret`)."
+    },
+    "q5.q5_mouse": {
+      "same_as": "tray.tray_mouse",
+      "lesson": "chuoi-thuc-an/moi-loai-mot-vai"
+    },
+    "q5.q5_owl": {
+      "same_as": "q5.q5_owl",
+      "lesson": "bau-troi-ngay-va-dem/tren-bau-troi-co-gi"
     }
   }
 }

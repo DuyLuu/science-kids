@@ -19,7 +19,7 @@ vi: Những nơi sống nhỏ xíu
 ## Mục tiêu
 en: I can find life in tiny habitats.
 vi: Em tìm được cây và con vật ở những nơi sống nhỏ xíu.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài năm.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi rubric Explorer lô E1 (SK-161, content-editor T, 10/12): bậc sửa tại chỗ; chưa có người duyệt.
 > Nơi sống nhỏ quen với trẻ Việt Nam: dưới hòn đá, trong đống lá khô, trên thân cây, trên bức tường cũ. Không dùng vũng nước trên đá ven biển và khúc gỗ mục làm ô Học (hai ví dụ chính của nguồn tham khảo), không coi cái ao là nơi sống nhỏ (sườn `[CẦN KIỂM]`: ranh giới mơ hồ; ở đây cái ao là nơi sống "vừa" trong câu q5).
 > Sửa `small_animals_are_insects` ở phần Chơi (giỏ "Côn trùng" và "Không phải côn trùng", SK-071 bước 2; trước là ba nhóm chân) và câu q6 (gắn key).
 > **An toàn:** lời cho bé chỉ rủ nhìn, không rủ lật đá hay bắt con vật; ảnh không có rết, bọ cạp, rắn. Lời dặn "đi cùng người lớn, xem xong đặt đá lại" ở bài bảy.
@@ -29,9 +29,10 @@ vi: Em tìm được cây và con vật ở những nơi sống nhỏ xíu.
 1.vi: Giun và kiến trốn dưới hòn đá.
 2.en: Moss grows on old, damp walls.
 2.vi: Rêu mọc trên bức tường cũ và ẩm.
-3.en: These small places are tiny habitats.
-3.vi: Những chỗ nhỏ như vậy là nơi sống nhỏ xíu.
+3.en: Dry leaves are a tiny habitat.
+3.vi: Đống lá khô là một nơi sống nhỏ xíu.
 > Từ cụ thể tới trừu tượng: con vật nhỏ ở một chỗ cụ thể, cây nhỏ ở một chỗ cụ thể, rồi tên chung của những chỗ đó.
+> K1–K16 (SK-161, 10/12): bậc sửa tại chỗ. K14 dự kiến 1 (microhabitat; earthworm, cricket, moss theo danh sách tên thấy được; insect đã học ở #1 bài 7; dev đo lại). K3 microhabitat: tên bốn ô là chỗ nhỏ cụ thể có ảnh (dưới hòn đá, trong lá khô, trên thân cây, trên tường cũ); từ "microhabitat" chỉ ở từ vựng và đi liền "a tiny habitat" ở q1, ý chính 3 đặt sau ví dụ; tester soi giúp. K8 ba ý ≤ 2 câu, mỗi câu ≤ 8 từ. K16 "six legs", "eight legs" ≤ 10, ảnh đếm được (người chọn ảnh kiểm; `[CẦN KIỂM]` ở w3). Ý chính 3 đổi (SK-161): bản cũ "These small places are tiny habitats." chung 1 từ với ô nào cũng (lỗi `key_point_picture`); nay "Dry leaves are a tiny habitat." bám ô 2. Ý chính → ô dự kiến: ý 1 → ô 1 Under a stone (worm, ant, hide, stone = 4), ý 2 → ô 4 On an old wall (moss, grow, old, wall = 4), ý 3 → ô 2 In dry leaves (dry, leaf = 2) = [1,4,2]; bảng ios-dev hiện [1,4,3] → **đổi thành [1,4,2]** nếu dev đo ra đúng vậy.
 
 ## Khởi động
 
@@ -55,6 +56,7 @@ explanation_correct.en: Yes! A cactus keeps water in its stem.
 explanation_correct.vi: Đúng rồi! Xương rồng giữ nước trong thân.
 explanation_wrong.en: The answer is the cactus. It needs little water.
 explanation_wrong.vi: Đáp án là cây xương rồng. Xương rồng cần ít nước.
+> ôn bài noi-song-cua-cay, ô On sand hills
 
 #### option w1_lotus
 correct: false
@@ -88,14 +90,15 @@ image.brief: Dùng lại hình `explore_spiny` ở bài `goi-ten-va-nhom-dong-va
 image.alt.en: A starfish on a rock
 image.alt.vi: Con sao biển trên tảng đá
 answer: false
-hint.en: Where did you see a starfish?
-hint.vi: Em đã thấy sao biển ở ô nào?
+hint.en: Look at the rock it holds on to.
+hint.vi: Em nhìn tảng đá mà nó đang bám vào nhé.
 explanation_correct.en: A starfish needs the salty sea.
 explanation_correct.vi: Sao biển cần nước biển mặn.
-explanation_wrong.en: This is false. A starfish lives in the sea.
-explanation_wrong.vi: Câu này sai. Sao biển sống ở biển.
+explanation_wrong.en: This is false. Starfish cling to sea rocks.
+explanation_wrong.vi: Câu này sai. Sao biển bám trên đá ở biển.
 feedback_true.en: Pond water is fresh, not salty.
 feedback_true.vi: Nước ao là nước ngọt, không mặn.
+> ôn bài noi-song-cua-con-vat, ô Sea
 
 ### w3
 id: 26f20c28-282e-4e4d-b148-3b014e5dd420
@@ -118,10 +121,13 @@ explanation_wrong.en: This is true. Insects have six legs.
 explanation_wrong.vi: Câu này đúng. Côn trùng có sáu chân.
 feedback_false.en: An ant has three legs on each side.
 feedback_false.vi: Mỗi bên thân kiến có ba chân.
+> ôn bài con-trung-va-con-vat-nhieu-chan, ô Insects
 > Câu đếm trên ảnh (DOK 1, quan sát), như câu q3 bài bảy chủ đề trước; chuẩn bị cho kệ Chơi và câu q6.
 
 ## Học
 
+> Câu hỏi trục: Where do tiny animals and plants live? · Con vật và cây nhỏ xíu sống ở đâu?
+> Trật tự ô (K5): khuôn song song "X hide / grow in a small place": dưới đá, trong lá khô, trên thân cây, trên tường cũ; các ô cùng trả lời trục.
 > Bốn ô, mỗi ô một nơi sống nhỏ quanh nhà và trường; mỗi ô có cả con vật lẫn cây nhỏ khi có thể (rêu, dương xỉ nhỏ).
 > SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Câu q2 ("A spider can live on an old wall.") trước dựa vào ví dụ hai ô "On an old wall"; nay `fact` ô đó nói nhện và thạch sùng trốn trong khe tường. Ô "In dry leaves" vẫn không nhắc con dế (câu q4 là suy luận). Ví dụ ba ô "On a tree trunk" ("a lizard in the sun", chuẩn bị câu q6 bài bảy) không chuyển: câu q6 bài bảy là DOK 2, bé suy từ da khô có vảy (gợi ý của câu đó). Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
@@ -158,10 +164,12 @@ examples.3.vi: con cuốn chiếu
 label.en: In dry leaves
 label.vi: Trong đống lá khô
 color: vang_hoe
-sentence.en: Millipedes hide in piles of dry leaves.
-sentence.vi: Cuốn chiếu trốn trong đống lá khô.
-fact.en: Millipedes curl up tight to stay safe.
-fact.vi: Cuốn chiếu cuộn tròn mình thật chặt để tự bảo vệ.
+sentence.en: Small bugs hide in dry leaves.
+sentence.vi: Những con bọ nhỏ trốn trong lá khô.
+fact.en: Some bugs curl up to stay safe.
+fact.vi: Có con bọ cuộn tròn mình để tự bảo vệ.
+> T vòng 3 (M7): rút còn 6 + 7 = 13 từ EN (bản vòng 2 là 16 > 15).
+> T vòng 2 (SK-161, L6): "Millipedes" → "Small bugs"/"Some bugs" (ảnh đống lá khô không hiện cuốn chiếu); ý `fact` giữ (cuốn chiếu cuộn tròn khi bị động, nguồn MDC ở trên). Cuốn chiếu vẫn có ảnh ở thẻ giỏ Chơi.
 > Đã kiểm SK-111 (Missouri Department of Conservation) Cuốn chiếu cuộn tròn mình khi bị động. Nguồn (đã mở 25/11): Missouri Department of Conservation, "Millipedes", https://mdc.mo.gov/discover-nature/field-guide/millipedes ("They often curl into a coil when disturbed…").
 > Câu không rủ bé chạm vào cuốn chiếu. Luật 7: ảnh đống lá khô, không thấy cuốn chiếu. *Gọi tên và nhóm động vật* bài bảy có ví dụ cùng ý ("a millipede curls up when scared"), nhưng ô đó (từ SK-070 lô 1) có `fact` khác, nên bé nghe ý này lần đầu ở đây.
 image.brief: [ảnh] Một đống lá khô nâu dưới gốc cây trong vườn, ảnh ngang, chụp tầm thấp; không có con vật lớn, không có người, không có rác, không có lửa, không có chữ. Từ khoá tìm ảnh (EN): pile of dry leaves under tree
@@ -318,12 +326,13 @@ prompt.vi: Đâu là một nơi sống nhỏ xíu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which place is the smallest?
-hint.vi: Nơi nào nhỏ nhất?
+hint.en: Look for the smallest place.
+hint.vi: Em tìm nơi nhỏ nhất nhé.
 explanation_correct.en: Yes! Many tiny animals live under stones.
 explanation_correct.vi: Đúng rồi! Nhiều con vật nhỏ sống dưới hòn đá.
 explanation_wrong.en: The answer is under a stone. It is tiny.
 explanation_wrong.vi: Đáp án là chỗ dưới hòn đá. Chỗ đó rất nhỏ.
+> dựa trên ô Under a stone (chỗ nhỏ có ảnh); biển, rừng là hai nơi lớn bé đã gặp ở bài noi-song-cua-con-vat
 > Hai lựa chọn sai là hai nơi sống lớn của bài bốn (biển, rừng), không phải sa mạc như câu của nguồn tham khảo.
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 6 · q1): thêm từ core `microhabitat` vào câu hỏi, đặt ngay cạnh nghĩa ("a tiny habitat") để bé nghe từ mới mà vẫn hiểu câu. Giữ ý ba, ô q1, `single_choice`, DOK 1, ba lựa chọn. VI giữ "nơi sống nhỏ xíu" (không có từ quen tiếng Việt, dòng `>` ở từ `microhabitat`). Câu EN bảy từ. Đổi chữ: `prompt.en`.
 
@@ -366,14 +375,15 @@ image.brief: Dùng lại hình `explore_wall`. Từ khoá tìm ảnh (EN): old b
 image.alt.en: Moss on an old wall
 image.alt.vi: Rêu trên bức tường cũ
 answer: true
-hint.en: Remember the On an old wall picture.
-hint.vi: Em nhớ lại ô Trên bức tường cũ nhé.
+hint.en: Remember the moss on the old wall.
+hint.vi: Em nhớ lại đám rêu trên bức tường cũ nhé.
 explanation_correct.en: Yes! Spiders hide in cracks in old walls.
 explanation_correct.vi: Đúng rồi! Nhện trốn trong khe tường cũ.
-explanation_wrong.en: This is true. Spiders live in wall cracks.
-explanation_wrong.vi: Câu này đúng. Nhện sống trong khe tường.
+explanation_wrong.en: This is true. A spider hides in tiny cracks.
+explanation_wrong.vi: Câu này đúng. Nhện trốn trong những khe nhỏ.
 feedback_false.en: Spiders make webs in cracks in walls.
 feedback_false.vi: Nhện giăng tơ trong khe tường.
+> dựa trên ô On an old wall (`fact`: nhện và thạch sùng trốn trong khe tường)
 > Ảnh bức tường không có nhện (không làm bằng chứng); là nơi được nói tới.
 
 ### q3
@@ -386,12 +396,13 @@ prompt.vi: Con nào sống dưới hòn đá?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which one is small enough to hide?
-hint.vi: Con nào đủ nhỏ để trốn dưới đá?
+hint.en: Look for the smallest animal.
+hint.vi: Em tìm con vật nhỏ nhất nhé.
 explanation_correct.en: Yes! Earthworms like dark, damp soil.
 explanation_correct.vi: Đúng rồi! Giun đất thích đất tối và ẩm.
 explanation_wrong.en: The answer is the earthworm. It is tiny.
 explanation_wrong.vi: Đáp án là con giun đất. Giun rất nhỏ.
+> dựa trên ô Under a stone (giun và kiến trốn dưới hòn đá); tên giun đất đã gặp ở ô Học và thẻ Chơi
 
 #### option q3_buffalo
 correct: false
@@ -437,6 +448,7 @@ explanation_correct.en: Yes! Crickets hide in leaves and grass.
 explanation_correct.vi: Đúng rồi! Dế trốn trong lá khô và bụi cỏ.
 explanation_wrong.en: The answer is the cricket. It is tiny.
 explanation_wrong.vi: Đáp án là con dế. Dế nhỏ xíu.
+> dựa trên ô In dry leaves (bọ nhỏ trốn trong đống lá khô); tên dế đã gặp ở thẻ Chơi của bài
 > DOK 2: hai điều kiện cùng lúc (nhỏ, sống trên cạn). Cá rô đồng nhỏ nhưng cần nước; cò sống trên cạn nhưng quá to. Ảnh dế đứng trên đất, không có lá khô (không làm bằng chứng). Ba con bé đều đã gặp (dế ở kệ Chơi hôm nay).
 
 #### option q4_cricket
@@ -478,27 +490,29 @@ image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-n
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: q5_stone, q5_pond, q5_sea
-hint.en: Which place could fit under your hand?
-hint.vi: Nơi nào nhỏ vừa bàn tay em?
+hint.en: Start with the soil under the stone.
+hint.vi: Em bắt đầu từ chỗ đất dưới hòn đá nhé.
 explanation_correct.en: Yes! The sea is the biggest habitat here.
 explanation_correct.vi: Đúng rồi! Biển là nơi sống lớn nhất ở đây.
 explanation_wrong.en: The order is stone, pond, then sea.
 explanation_wrong.vi: Thứ tự là hòn đá, cái ao, rồi biển.
+> dựa trên ô Under a stone (chỗ nhỏ nhất); ao và biển đã học ở bài noi-song-cua-con-vat, ô Pond và ô Sea
+> Ảnh thẻ `q5_sea` và `q5_stone` đổi (SK-161): thẻ xếp thứ tự không dùng chung ảnh với lựa chọn `q1_sea`, `q1_stone` (`option_and_card`); xem brief mới ở từng thẻ.
 > DOK 2: so sánh cỡ nơi sống; sửa quan niệm "nơi sống nào cũng là nơi sống nhỏ" (sườn). Thẻ trong file không theo thứ tự đúng. Ba cảnh cắt vuông; bé dựa vào hiểu biết, không dựa vào cỡ trong ảnh.
 
 #### item q5_sea
 label.en: sea
 label.vi: biển
-image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
-image.alt.en: A coral reef under the sea
-image.alt.vi: Rạn san hô dưới biển
+image.brief: [ảnh] Mặt biển xanh rộng nhìn ra xa, thấy chân trời, trời quang, thẻ dọc khoảng 0,72:1, khác ảnh rạn san hô `q4` của *Hô hấp* (không cùng cảnh); không có người, không có tàu, không có chữ. Từ khoá tìm ảnh (EN): open blue sea waves horizon vertical
+image.alt.en: Open blue sea and horizon
+image.alt.vi: Mặt biển xanh rộng có chân trời
 
 #### item q5_stone
 label.en: under a stone
 label.vi: dưới hòn đá
-image.brief: Dùng lại hình `explore_stone`. Từ khoá tìm ảnh (EN): under a rock soil insects worms
-image.alt.en: Damp soil under a stone
-image.alt.vi: Đất ẩm dưới hòn đá
+image.brief: [hình vẽ] Hình giấy cắt (style E, không nét viền): một hòn đá xám nằm trên đất ẩm, cỏ non ở mép, thẻ dọc khoảng 0,72:1, khác ảnh đất dưới đá `explore_stone` (không cùng cảnh); không có người, không có tay, không có chữ.
+image.alt.en: A grey stone on damp soil
+image.alt.vi: Hòn đá xám trên đất ẩm
 
 #### item q5_pond
 label.en: pond
@@ -519,12 +533,13 @@ image.brief: Dùng lại hình `earthworm` ở bài `da-va-dat/the-nao-la-dat-to
 image.alt.en: An earthworm on damp soil
 image.alt.vi: Con giun đất trên đất ẩm
 answer: false
-hint.en: How many legs does an insect have?
-hint.vi: Côn trùng có mấy chân?
+hint.en: Remember the ant with six legs.
+hint.vi: Em nhớ lại con kiến có sáu chân nhé.
 explanation_correct.en: Insects have six legs. An earthworm has none.
 explanation_correct.vi: Côn trùng có sáu chân. Giun đất không có chân nào.
-explanation_wrong.en: This is false. An earthworm is not an insect.
-explanation_wrong.vi: Câu này sai. Giun đất không phải côn trùng.
+explanation_wrong.en: This is false. Insects have six legs.
+explanation_wrong.vi: Câu này sai. Côn trùng có sáu chân.
+> dựa trên ô Under a stone (giun đất) và bài con-trung-va-con-vat-nhieu-chan, ô Insects (sáu chân); thẻ Chơi của bài (giun không chân)
 feedback_true.en: An earthworm has no legs at all.
 feedback_true.vi: Giun đất không có cái chân nào.
 > Câu misconception (`small_animals_are_insects`): bé gọi mọi con vật bé tí là "côn trùng, sâu bọ" sẽ chạm ngón cái lên. DOK 2: áp dấu hiệu "sáu chân" của bài bảy chủ đề trước vào một con vật nhỏ mới. Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
@@ -599,7 +614,7 @@ image.alt.vi: Con dế trên mặt đất
 - **Loại hình:** toàn ảnh chụp thật. Ảnh mới chọn ảnh ngang (thẻ ba lựa chọn 5:2), trừ món dế (ô kệ vuông, nhưng dế nằm ngang nên cắt được cả hai khung).
 - **Ảnh cần tìm (năm):** đất ẩm dưới hòn đá vừa nhấc (Học); đống lá khô dưới gốc cây; hàng kiến trên vỏ cây; tường gạch cũ có rêu, dương xỉ nhỏ; dế mèn trên đất.
 - **Ảnh khó:** đất dưới hòn đá có con vật nhỏ nhưng không có rết, bọ cạp; thấy mép đá để bé hiểu "dưới hòn đá". Nếu ảnh có tay người nhấc đá thì chỉ thấy bàn tay người lớn, không thấy mặt.
-- **q5 (`order_sequence`):** dưới hòn đá, ao, biển cắt vuông.
+- **q5 (`order_sequence`):** dưới hòn đá, ao, biển cắt vuông. **SK-161:** thẻ `q5_sea`, `q5_stone` đổi sang ảnh mới (biển rộng có chân trời; hòn đá trên đất ẩm; dọc 0,72:1, khác `q4` rạn san hô và `explore_stone`) để hết `option_and_card` (trước: `q1_sea`/`q5_sea`, `q1_stone`/`q5_stone` cùng ảnh). `q5_pond` (ảnh `q1` ao làng) giữ.
 - **Dùng lại:** bài bốn (cảnh ao, biển, rừng), bài năm (`explore_dry_plants`); chủ đề *Gọi tên và nhóm động vật* (`w1`, `w1_lotus`, `explore_spiny`, `tray_ant`, `explore_spiders`, `explore_plants` con trâu, `explore_big_small`, `explore_wild`, `explore_fish`, `tray_perch`, `q1` ao làng); *Đá và đất* (`earthworm`); *Hô hấp* (`tray_egret`, `q4` rạn san hô); *Bề mặt Trái Đất* (`tray_forest`).
 - **Màu:** Học: dưới hòn đá `nau_dat`, đống lá khô `vang_hoe`, thân cây `gi_dong`, tường cũ `cham`. Giỏ: côn trùng `vang_hoe`, không phải côn trùng `nau_dat`.
 - **Màn giỏ (SK-071 bước 2):** giỏ "Insect" là châu chấu trên lá (thẻ: kiến, dế); giỏ "Not an insect" là cuốn chiếu trên lá khô (thẻ: nhện, giun đất). Hai ảnh giỏ dùng lại của bài bảy *Gọi tên và nhóm động vật*, không ảnh mới. Ảnh giỏ khung vuông `tray_item`: châu chấu thấy rõ chân; cuốn chiếu thấy rõ nhiều chân (không giống con giun).

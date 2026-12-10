@@ -19,7 +19,7 @@ vi: Động vật có vú
 ## Mục tiêu
 en: I can name animals that are mammals.
 vi: Em gọi tên được những con vật là động vật có vú.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-041, ngày 12/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một (Khởi động trỏ về bài một).
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E1 Explorer, ticket SK-161, ngày 10/12/2026 (content-editor S; bậc ghi ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-041, ngày 12/11/2026.
 > Sửa `people_not_animals` ở ý chính ba, ô Học "People" và câu q6 (gắn key). Đặt nền cho `water_animals_are_fish` (bài bốn): cá heo ở ô "Big and small" (từ SK-070 lô 1 là `fact` "Baby dolphins drink milk under the water."; trước là ví dụ bốn), thẻ cá heo ở phần Chơi (từ SK-114 là ô thứ ba của trục nhỏ tới to).
 
 ## Ý chính
@@ -31,6 +31,7 @@ vi: Em gọi tên được những con vật là động vật có vú.
 3.vi: Con người cũng là động vật có vú.
 > Từ cụ thể tới trừu tượng: điều bé sờ, thấy được (lông), điều bé biết qua mèo, trâu ở nhà (bú sữa), rồi tự xếp mình vào nhóm (con người là động vật có vú).
 > Bỏ "máu nóng" và "có xương sống" của sườn (mục Lệch so với sườn ở `_topic.md`).
+> K1–K16 (SK-161, 10/12): bậc **sửa tại chỗ** (trước trượt K5 chưa có câu trục; K10 chưa có `> dựa trên ô`; K12 hint q3 nhắc đáp án ("a buffalo is a mammal"), hint w2, q5 chép lại hay có/không; K13 explanation_wrong q2, q6 chép câu hỏi, explanation_correct q5 chín từ (`age_words_en`), q1, q3, q4 kèm kết luận; K14 máy 5) → sau 0/16 (tự soát, chưa chạy máy). K14 dự kiến **1** (mammal). fur (ô Hair or fur có ảnh thỏ, thẻ từ vựng mèo), bat (từ vựng `bat` có ảnh dơi bay, thẻ Chơi), dolphin (thẻ Chơi có ảnh; ở `fact` ô "Big and small" ảnh là con voi: nếu tester không nhận là tên thấy được thì K14 = 2, vẫn ≤ 2), scales (feedback q1 chọn thằn lằn, ảnh thằn lằn hiện) là tên thấy được; human, milk chữ thường. K6: câu chính + `fact` 13, 13, 13, 13 từ; không câu EN > 8 từ (`gn/02:460` sửa). K5 mạch kể (lông, sữa, to nhỏ, con người), câu hỏi trục ở ô cuối trả lời. K15: 4 ô một ý. K16: 0 số (số đo ở ghi chú `>` không phải chữ bé nghe; "dài hơn người lớn" của thẻ cá heo giữ `[CẦN KIỂM]`). K10 q4: "mouse" bé nghe ở ví dụ ô "Big and small" (app không đọc khi có `fact`) và thấy ảnh chuột ở lựa chọn; điều cần chọn (có lông) ở ô Hair or fur. Giữ khoá `q6` (26 chỗ mượn), `tray_bat`, `tray_dolphin`, `explore_fur`, `explore_big_small`, `q4_elephant`; không đổi đáp án, lựa chọn, điều được hỏi nên không bump `version`.
 
 ## Khởi động
 
@@ -57,6 +58,7 @@ explanation_wrong.en: This is true. Pets can swim.
 explanation_wrong.vi: Câu này đúng. Thú cưng có con biết bơi.
 feedback_false.en: A goldfish lives in a tank at home.
 feedback_false.vi: Cá vàng sống được trong bể ở nhà.
+> ôn bài con-vat-nuoi-trong-nha, ô Pets (`fact` "Fish can be pets.").
 > Ôn `pets_have_four_legs` (câu q6 bài một), không gắn key.
 
 ### w2
@@ -71,13 +73,14 @@ prompt.vi: Con nào là vật nuôi trong chuồng?
 image.brief: [ảnh] Bầu trời chiều màu cam phía trên một rặng cây đen in bóng; không có con vật, không có chim, không có người, không có dây điện, không có chữ. Từ khoá tìm ảnh (EN): dusk sky bamboo silhouette
 image.alt.en: The evening sky over the trees
 image.alt.vi: Trời chiều trên rặng cây
-hint.en: Which one lives in a shed or yard?
-hint.vi: Con nào sống ở chuồng hay ngoài sân?
+hint.en: Remember the Animals in the yard picture.
+hint.vi: Em nhớ hình Vật nuôi trong chuồng nhé.
 explanation_correct.en: Yes! A buffalo helps on the farm.
 explanation_correct.vi: Đúng rồi! Trâu là vật nuôi, giúp nhà nông cày ruộng.
 explanation_wrong.en: The answer is the buffalo. It lives in a shed.
 explanation_wrong.vi: Đáp án là con trâu. Trâu sống ở chuồng.
-> Ôn ô Học "Farm animals" bài một (nhóm bài một không hỏi ở quiz). Ba lựa chọn đúng ba nhóm của bài một: động vật hoang dã, vật nuôi trong chuồng, thú cưng. Ba ảnh đều đã có ở bài một.
+> ôn bài con-vat-nuoi-trong-nha, ô Animals in the yard (nhãn cũ "Farm animals", đổi ở SK-161 vòng 2; sống ở chuồng hay ngoài sân).
+> Ôn ô Học "Animals in the yard" bài một (nhóm bài một không hỏi ở quiz). Ba lựa chọn đúng ba nhóm của bài một: động vật hoang dã, vật nuôi trong chuồng, thú cưng. Ba ảnh đều đã có ở bài một.
 > Hình câu hỏi là trời chiều trung tính; không dùng ruộng lúa hay sân nhà, vì hai cảnh đó gợi con trâu.
 > Hình gốc (trời chiều), dùng lại ở bài ba q3. Rà chữ tester 12/11 (N1, n13): `[ảnh]` chuyển từ câu q5 lên đây; q5 không dùng trời chiều nữa vì cảnh chạng vạng gợi con dơi.
 
@@ -112,6 +115,8 @@ image.alt.vi: Con vẹt yến phụng đậu trên thanh gỗ
 
 ## Học
 
+> Câu hỏi trục: Which animals are mammals? · Những con vật nào là động vật có vú?
+
 > Bốn ô, từ cụ thể tới trừu tượng: lông (sờ, thấy được), sữa, động vật có vú to nhỏ đủ kiểu (dơi biết bay, cá heo sống dưới biển), con người.
 > Ô "Big and small" có dơi và cá heo để bé thấy động vật có vú không chỉ là con bốn chân trên cạn (sườn: dùng thật nhiều loài, cả thú hoang). Hai con này có ảnh ở phần Chơi.
 > SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "phần lớn động vật có vú đẻ con, không đẻ trứng" (ví dụ ba ô "Milk", câu q3) nay ở `fact` ô "Milk". Cá heo (nền cho `water_animals_are_fish` bài bốn; câu w2 bài 5 *Những nơi sống trên Trái Đất*) nay ở `fact` ô "Big and small" (cá heo con bú sữa). Dơi chỉ còn ở kệ Chơi, câu q5 và thẻ thưởng; câu q5 là DOK 2 (bé nhìn lông). Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
@@ -137,6 +142,7 @@ fact.vi: Thỏ có một lớp lông dày ngay dưới bàn chân.
 image.brief: [ảnh] Một con thỏ lông trắng ngồi trên bãi cỏ, nhìn nghiêng, thấy rõ bộ lông mềm và cả con; không có chuồng, không có người, không có chữ. Từ khoá tìm ảnh (EN): white rabbit sitting grass
 image.alt.en: A white rabbit on the grass
 image.alt.vi: Con thỏ trắng trên cỏ
+> K1, K3: `explore_fur` cho thấy bộ lông mềm của thỏ; câu chính "Mammals have hair or fur." nói dấu hiệu ngay, tên ô "Hair or fur" là phần tả (K3 b). (Dòng chuyển từ đầu bài xuống ô đầu theo L1, S vòng 2.)
 examples.1.en: a rabbit's soft fur
 examples.1.vi: bộ lông mềm của con thỏ
 examples.2.en: a buffalo's short hair
@@ -316,10 +322,11 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Look for soft hair on its body.
 hint.vi: Em tìm con có lông mềm trên mình nhé.
-explanation_correct.en: Yes! A cat has fur. It is a mammal.
-explanation_correct.vi: Đúng rồi! Mèo có bộ lông mềm. Mèo là động vật có vú.
+explanation_correct.en: Yes! A cat has soft fur.
+explanation_correct.vi: Đúng rồi! Mèo có bộ lông mềm.
 explanation_wrong.en: The answer is the cat. It has fur.
 explanation_wrong.vi: Đáp án là con mèo. Mèo có lông.
+> dựa trên ô Hair or fur (động vật có vú có lông hoặc có tóc; thỏ có bộ lông mềm).
 > Không đặt con gà trong câu này: tiếng Việt gọi lông gà cũng là "lông", bé nghe VI dễ chọn gà. Ba lựa chọn: ếch (da trơn), thằn lằn (vảy), mèo (lông). VI câu hỏi viết "bộ lông mềm" để rõ nghĩa "fur".
 
 #### option q1_frog
@@ -365,8 +372,9 @@ hint.en: Remember the mother cat and her kittens.
 hint.vi: Em nhớ lại mèo mẹ và đàn mèo con nhé.
 explanation_correct.en: Yes! Kittens drink their mother's milk.
 explanation_correct.vi: Đúng rồi! Mèo con bú sữa của mèo mẹ.
-explanation_wrong.en: This is true. Kittens drink milk.
-explanation_wrong.vi: Câu này đúng. Mèo con bú sữa mẹ.
+explanation_wrong.en: This is true. Baby mammals drink milk.
+explanation_wrong.vi: Câu này đúng. Con non của động vật có vú bú sữa.
+> dựa trên ô Milk (mèo mẹ cho mèo con bú; con non bú sữa mẹ).
 feedback_false.en: A mother cat feeds her kittens milk.
 feedback_false.vi: Mèo mẹ cho mèo con bú sữa.
 > Hình câu hỏi là mèo con một mình, không phải ảnh mèo mẹ cho con bú của ô Học (bằng chứng của đáp án).
@@ -382,12 +390,13 @@ image.brief: [ảnh] Một con nghé (trâu con) đứng phía trước trên b�
 image.alt.en: A baby buffalo in a field
 image.alt.vi: Nghé con trên đồng
 answer: false
-hint.en: Remember: a buffalo is a mammal.
-hint.vi: Em nhớ nhé: trâu là động vật có vú.
-explanation_correct.en: A mother buffalo has a baby. No egg!
-explanation_correct.vi: Trâu mẹ đẻ ra nghé con, không đẻ trứng.
-explanation_wrong.en: This is false. Buffaloes have babies.
-explanation_wrong.vi: Câu này sai. Trâu đẻ con, không đẻ trứng.
+hint.en: Remember the Milk picture.
+hint.vi: Em nhớ hình Sữa nhé.
+explanation_correct.en: A buffalo has a calf, not an egg.
+explanation_correct.vi: Trâu đẻ ra nghé con, không đẻ trứng.
+explanation_wrong.en: This is false. A buffalo has a calf, not an egg.
+explanation_wrong.vi: Câu này sai. Trâu đẻ ra nghé con, không đẻ trứng.
+> dựa trên ô Milk (`fact`: chỉ có rất ít động vật có vú đẻ trứng; con non bú sữa mẹ). SK-161 (S): hint cũ "Remember: a buffalo is a mammal." nhắc đáp án (K12), đổi sang tên ô bé đã nghe.
 feedback_true.en: A mother buffalo has a baby calf.
 feedback_true.vi: Trâu mẹ đẻ ra một chú nghé con.
 > Câu nhớ lại `fact` ô "Milk" (từ SK-070 lô 1; trước là ví dụ ba, nay app không đọc). Đáp án Sai nên giải thích khi đúng không mở đầu bằng "Yes!". Gợi ý cho bé một mắt xích (trâu là động vật có vú), bé phải tự nối với "đẻ con".
@@ -405,10 +414,11 @@ image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
 hint.en: Small or big, a mammal has fur.
 hint.vi: Dù nhỏ hay to, động vật có vú đều có lông.
-explanation_correct.en: Yes! A tiny mouse is a mammal, too.
-explanation_correct.vi: Đúng rồi! Chú chuột nhỏ xíu cũng là động vật có vú.
+explanation_correct.en: Yes! A mouse has fur.
+explanation_correct.vi: Đúng rồi! Con chuột có bộ lông.
 explanation_wrong.en: The answer is the mouse. It has fur.
 explanation_wrong.vi: Đáp án là con chuột. Chuột có lông.
+> dựa trên ô Hair or fur (động vật có vú có lông) và ô Big and small (có con nhỏ, có con to).
 > SK-114 (content-editor 01/12, vòng 2, nháp AI; pm chốt 01/12 điểm 1, ngoại lệ có lý do với luật "lượt đổi Chơi không sửa Quiz"): câu cũ `order_sequence` "Tap from smallest to biggest." (mèo con, trâu, voi) làm đúng việc của bảng Chơi `axis` nhỏ tới to, nên đổi sang `single_choice` như bài bốn (SK-081). Giữ vai câu q4 (áp dụng) và DOK 2 (`syllabus-progression.md` mục 7, Explorer 3·3·0: q4 là câu DOK 2 đầu).
 > DOK 2: bé áp dấu hiệu "có lông" (ô "Hair or fur") vào một con vật chưa học là động vật có vú, và bỏ qua cỡ con vật (ô "Big and small": động vật có vú có con nhỏ). Ba con đều nhỏ, nên bé không chọn được theo "con to là thú". Câu không hỏi lại thứ tự to nhỏ của bảng Chơi.
 > Ba lựa chọn: chuột (đáp án, ảnh mới với bé), kiến (ảnh mới với bé, bài bảy), cá vàng (bé đã gặp ở bài một và câu w1 hôm nay). Đúng luật hình chủ đề (`_topic.md` mục Quy ước hình, luật 6): đáp án không là ảnh mới duy nhất, có một lựa chọn sai bé đã gặp. Không dùng thằn lằn, ếch (lựa chọn sai câu q1 cùng lý do "không có lông").
@@ -448,31 +458,34 @@ image.alt.vi: Cá vàng trong bể
 ### q5
 id: e948aba8-74db-48a3-a0df-0f2d3df72dc0
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: A bat can fly. What makes it a mammal?
-prompt.vi: Dơi biết bay. Điều gì làm dơi là động vật có vú?
+prompt.en: Which one do all mammals have?
+prompt.vi: Cái nào động vật có vú nào cũng có?
+> SK-161 vòng 2 (S, 10/12, L9): `version` 1 → 2. Câu cũ "A bat can fly. What makes it a mammal?" hai cách đọc (cánh cũng là điều dơi có; nhưng cánh không làm dơi là động vật có vú). Câu mới hỏi thẳng điều mọi động vật có vú có; đáp án vẫn "fur" (dơi, ảnh `q5_bat`), lựa chọn giữ. Cần clip EN+VI mới cho prompt, hint, giải thích khi sai.
 image.brief: Dùng lại hình `q3` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): village house yard Vietnam morning
 image.alt.en: A yard in a village
 image.alt.vi: Sân nhà ở làng quê
-hint.en: Do birds have this, too?
-hint.vi: Chim có cái này không nhỉ?
-explanation_correct.en: Yes! A bat has fur, so it is a mammal.
-explanation_correct.vi: Đúng rồi! Dơi có bộ lông mềm, nên dơi là động vật có vú.
-explanation_wrong.en: The answer is fur. Birds have wings, too.
-explanation_wrong.vi: Đáp án là bộ lông mềm. Chim cũng có cánh mà.
+hint.en: Think how a cat feels to touch.
+hint.vi: Em nghĩ xem sờ vào con mèo thấy thế nào nhé.
+explanation_correct.en: Yes! A rabbit has soft fur.
+explanation_correct.vi: Đúng rồi! Con thỏ có bộ lông mềm.
+> dựa trên ô Hair or fur (câu chính "Mammals have hair or fur."; ảnh thỏ thấy bộ lông). Dơi bé đã gặp ở thẻ Chơi. SK-161 (S): hint cũ "Do birds have this, too?" là câu có/không (SK-047, K12); hint vòng 1 "Remember the Hair or fur picture." trùng đáp án (`hint_reveals_answer`), vòng 2 trỏ hình con thỏ.
+explanation_wrong.en: The answer is fur. Mammals have hair or fur.
+explanation_wrong.vi: Đáp án là bộ lông mềm. Động vật có vú có lông hoặc tóc.
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 2 · q5): câu cũ "Which one is a mammal?" (dơi, chim sẻ, cò) đổi thành câu hỏi đặc điểm, để từ core `fur` là nhãn đáp án và `mammal` ở câu hỏi. Giữ ô q5, `single_choice`, DOK 2 (lộ trình từ SK-111 ghi câu 5 `single_choice`, nên khi Chơi đổi sang `axis` ở SK-114 câu này giữ nguyên). DOK 2: dơi có cả lông lẫn cánh; bé phải chọn đặc điểm của nhóm động vật có vú, bỏ qua việc biết bay (cò cũng có cánh). Hai lựa chọn: cả hai ảnh bé đã gặp (dơi ở Chơi, cò ở bài một).
 > Khoá `q5_bat` giữ (từ `bat` và mục chọn ảnh dùng ảnh dơi thứ hai này). Bỏ lựa chọn chim sẻ (`q5_sparrow`, dùng lại ảnh *Hô hấp*, không chỗ nào trỏ khoá này).
 > Rà chữ tester 12/11 (N1): hình câu hỏi đổi từ trời chiều (gợi con dơi bay đêm) sang sân nhà làng quê (hình vẽ của *Hô hấp*, chỉ làm hình câu hỏi).
 
-#### option q5_bat
+#### option q5_rabbit
 correct: true
 label.en: fur
 label.vi: bộ lông mềm
-image.brief: [ảnh] Một con dơi quả đang bay, dang rộng đôi cánh da, thấy cả thân và đầu; nền trời hoặc tán cây đơn giản; không chữ, không người. Ảnh ngang có khoảng trống (khung ba lựa chọn 5:2, thẻ Từ mới 2:1). Từ khoá tìm ảnh (EN): fruit bat flying open wings
-image.alt.en: A bat flying with open wings
-image.alt.vi: Con dơi đang bay, dang rộng cánh
-> SK-114 vòng 3 (content-editor 01/12, nháp AI): brief và `alt` sửa theo ảnh thật. Từ SK-043 (13/11) mục chọn ảnh `q5.q5_bat` là ảnh dơi quả Seychelles đang bay (designer đổi vì ảnh dơi treo sai hướng khung), không còn là ảnh dơi treo `tray_bat`. Đây là hình gốc của ảnh dơi bay: từ `bat` bài này, q4_bat bài năm dùng lại; q6_bat bài ba và w2 bài bảy chép cùng ảnh.
+image.brief: Dùng lại hình `explore_fur` (thỏ trắng ngồi trên cỏ, thấy rõ bộ lông mềm); crop khung ba lựa chọn 5:2 lấy thân thỏ. Từ khoá tìm ảnh (EN): white rabbit sitting grass
+image.alt.en: A white rabbit on the grass
+image.alt.vi: Con thỏ trắng trên cỏ
+> SK-161 vòng 3 (S, 10/12, M2): lựa chọn "fur" trước là ảnh dơi dang cánh (`q5_bat`), cạnh ảnh cò bay của "wings": bé nhìn hình thấy cả hai đều có cánh nên không phân biệt được. Nay "fur" là ảnh thỏ của ô Hair or fur, "wings" vẫn là cò bay: hai hình khác hẳn nhau. Điều được hỏi, đáp án (nhãn "fur"), nhãn không đổi; q5 đã bump 2 ở vòng 2 nên không bump thêm. → designer: thêm khoá `q5.q5_rabbit` `same_as` `explore_fur` (crop 5:2); KHÔNG xoá `q5.q5_bat` (gốc `same_as` của từ `bat` bài này, `q4_bat` bài năm, `q6_bat` bài ba, w2 bài bảy), chỉ là q5 không còn dùng. Ảnh thỏ nay thêm một chỗ dùng (ô Học, từ `mammal`, bài ba q3, bài sáu, lựa chọn này): designer kiểm trần ba chỗ.
+> (Lịch sử) lựa chọn cũ `q5_bat`: ảnh dơi quả đang bay dang cánh da. SK-114 vòng 3 (content-editor 01/12, nháp AI): brief và `alt` sửa theo ảnh thật. Từ SK-043 (13/11) mục chọn ảnh `q5.q5_bat` là ảnh dơi quả Seychelles đang bay (designer đổi vì ảnh dơi treo sai hướng khung), không còn là ảnh dơi treo `tray_bat`. Đây là hình gốc của ảnh dơi bay: từ `bat` bài này, q4_bat bài năm dùng lại; q6_bat bài ba và w2 bài bảy chép cùng ảnh.
 
 #### option q5_egret
 correct: false
@@ -496,12 +509,13 @@ image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-n
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: true
-hint.en: What did you drink as a baby?
-hint.vi: Hồi còn nhỏ xíu, em bú gì?
-explanation_correct.en: Yes! You are a mammal, like a cat.
-explanation_correct.vi: Đúng rồi! Em là động vật có vú, giống con mèo.
-explanation_wrong.en: This is true. People are mammals, too.
-explanation_wrong.vi: Câu này đúng. Con người cũng là động vật có vú.
+hint.en: Remember the People picture.
+hint.vi: Em nhớ hình Con người nhé.
+explanation_correct.en: Yes! You have hair, like a cat.
+explanation_correct.vi: Đúng rồi! Em có tóc, giống con mèo có lông.
+explanation_wrong.en: This is true. A baby drinks milk, like a kitten.
+explanation_wrong.vi: Câu này đúng. Em bé bú sữa mẹ, giống mèo con.
+> dựa trên ô People (con người cũng là động vật có vú; lông tơ phủ khắp người) và ô Milk (em bé bú sữa).
 feedback_false.en: People have hair and drink milk as babies.
 feedback_false.vi: Người có tóc, hồi bé cũng bú sữa mẹ.
 > Câu misconception (`people_not_animals`): bé nghe câu nói về chính mình và áp ý "có lông hoặc tóc". Bé nghĩ "người không phải động vật" sẽ chạm ngón cái xuống.
@@ -551,7 +565,7 @@ term.en: bat
 term.vi: con dơi
 example.en: A bat is a mammal that flies.
 example.vi: Dơi là động vật có vú biết bay.
-image.brief: Dùng lại hình `q5_bat`. Từ khoá tìm ảnh (EN): fruit bat flying open wings
+image.brief: Ảnh dơi quả đang bay dang cánh (mục chọn ảnh `vocab.bat`, cùng ảnh `q5.q5_bat` giữ trong JSON; SK-161 vòng 3: lựa chọn q5 nay là `q5_rabbit`). Từ khoá tìm ảnh (EN): fruit bat flying open wings
 image.alt.en: A bat flying with open wings
 image.alt.vi: Con dơi đang bay, dang rộng cánh
 > SK-114 vòng 3 (01/12): brief trỏ `q5_bat` (ảnh dơi bay, mục chọn ảnh `vocab.bat` cùng ảnh từ SK-043), không còn trỏ `tray_bat` dơi treo. Ảnh dơi đang bay khớp câu ví dụ "a mammal that flies".

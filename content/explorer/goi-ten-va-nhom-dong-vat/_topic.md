@@ -45,7 +45,7 @@ statement.en: People are not animals.
 statement.vi: Con người không phải là động vật.
 correction.en: People are animals. We are mammals, too.
 correction.vi: Con người là động vật. Con người cũng là động vật có vú.
-note: Theo sườn bài 2. Câu "Em nghĩ sao?" của bài 1 (Ghi chú cho dev bài 1). Dạy ở bài 2: ý chính 3, ô Học "People", câu q6 gắn key này ("You have hair, so you are a mammal.", Đúng). Bài 6 hỏi lại ở Khởi động w3 ("People are animals, too.", Đúng) và dùng mâm cơm ở ô Học "Eat both" (con người ăn tạp). Nháp AI 12/11/2026.
+note: Theo sườn bài 2. Câu "Em nghĩ sao?" của bài 1 (Ghi chú cho dev bài 1). Dạy ở bài 2: ý chính 3, ô Học "People", câu q6 gắn key này ("You have hair, so you are a mammal.", Đúng). Bài 6 hỏi lại ở Khởi động w3 ("People are animals, too.", Đúng) và dùng mâm cơm ở ô Học "Eat both" (con người ăn cả thực vật lẫn thịt; từ "omnivore" bỏ ở SK-161). Nháp AI 12/11/2026.
 
 ### all_birds_fly
 id: 6fd01886-ec07-45b4-9391-2447cf98a5df
@@ -239,7 +239,7 @@ capstone: true
 | --- | --- | --- | --- |
 | động vật, con vật | animal | con vật; động vật (khi gọi nhóm) | Câu cho bé dùng "con vật"; tên nhóm dùng "động vật" ("động vật hoang dã", "động vật có vú"). |
 | thú cưng | pet | thú cưng | Con vật sống cùng nhà, được người chăm sóc, nuôi để làm bạn. |
-| vật nuôi trong chuồng | farm animal | vật nuôi trong chuồng | Trâu, gà, vịt, lợn nuôi ở chuồng, ở sân. Không gọi là "thú cưng". Không dùng "vật nuôi" trơn, vì "vật nuôi" cũng gồm cả thú cưng. |
+| vật nuôi trong chuồng | ~~farm animal~~ (SK-161 vòng 2: bỏ khỏi từ vựng gn/01; nhãn ô bài 1 nay "Animals in the yard"; câu chính vẫn nói "Farm animals live in a shed or yard.") | vật nuôi trong chuồng | Trâu, gà, vịt, lợn nuôi ở chuồng, ở sân. Không gọi là "thú cưng". Không dùng "vật nuôi" trơn, vì "vật nuôi" cũng gồm cả thú cưng. |
 | động vật hoang dã | wild animal | động vật hoang dã | Sống tự do, tự tìm thức ăn, nước, chỗ ở. |
 | động vật có vú | mammal | động vật có vú | Không dùng "thú" trơn trong chữ cho bé (dễ hiểu thành "thú dữ"). |
 | lông (của động vật có vú) · tóc | fur · hair | lông · tóc | "Lông" cho thú, "lông vũ" cho chim. Không dùng "lông mao". |
@@ -255,7 +255,7 @@ capstone: true
 | vòi (voi) | trunk | vòi | |
 | ăn thực vật | herbivore; plant-eater (nhãn) | ăn thực vật | Không dùng "ăn cỏ" làm tên nhóm (hẹp: voi ăn mía, thỏ ăn lá). "Ăn cỏ" chỉ dùng khi nói trâu ăn cỏ. |
 | ăn thịt | carnivore; meat-eater (nhãn) | ăn thịt | Cá cũng là thịt (bài 6 q5). |
-| ăn tạp | omnivore; eats both (nhãn) | ăn tạp | "Ăn cả thực vật lẫn thịt". |
+| ăn tạp | ~~omnivore~~ (bỏ khỏi từ vựng, SK-161 10/12); nhãn ô "Eat both" giữ | ăn cả thực vật lẫn thịt | Bài 6 chỉ còn herbivore, carnivore là từ vựng (K14 Explorer ≤ 2). Ô "Eat both" nói "Some animals eat plants and meat." Bài 7, 8 không dùng chữ "omnivore" trong giải thích. |
 | xương sống | backbone | xương sống | Bài 7, 8. Không dùng "vertebrate", "cột sống" trong chữ cho bé. |
 | côn trùng | insect | côn trùng | "Sáu chân". |
 | chân khớp | arthropod (từ `extra`) | động vật chân khớp | [CẦN KIỂM] Duy viết "chân đốt"; sách cũ viết "ngành Chân khớp". Chữ cho bé nói "chân gập ở nhiều khớp nhỏ". |
@@ -266,7 +266,7 @@ capstone: true
 | con mực | squid | con mực | Không viết "cá mực". |
 | con vật cụ thể | buffalo · hen · duck · cat · dog · goldfish · parakeet · red-shanked douc · crocodile · bat · dolphin · rabbit · elephant · sparrow · egret · penguin · gecko · lizard · snake · turtle · carp · climbing perch · frog · toad · dragonfly · kingfisher | con trâu · con gà mái · con vịt · con mèo · con chó · cá vàng · vẹt yến phụng · voọc chà vá chân nâu · cá sấu · con dơi · cá heo · con thỏ · con voi · chim sẻ · con cò · chim cánh cụt · thạch sùng · thằn lằn · con rắn · con rùa · cá chép · cá rô đồng · ếch đồng · con cóc · chuồn chuồn · chim bói cá | Nhãn EN số ít, không mạo từ; nhãn VI có "con" khi tự nhiên. |
 
-- **Đọc bằng máy:** nghe thử giọng EN đọc "douc", "parakeet", "amphibian", "herbivore", "carnivore", "omnivore", "kingfisher". VI không có ký hiệu, không chữ số.
+- **Đọc bằng máy:** nghe thử giọng EN đọc "douc", "parakeet", "amphibian", "herbivore", "carnivore", "kingfisher". VI không có ký hiệu, không chữ số.
 - **Chuỗi `.en` không có dấu tiếng Việt.** Tên riêng Việt Nam trong EN viết không dấu ("Vietnam").
 
 ### Quy ước hình cả chủ đề (theo TEMPLATE mục A "Hình", SK-033)
@@ -317,7 +317,7 @@ Hình gốc ở chủ đề khác (đã có ảnh) ghi "Dùng lại hình `key` 
 | `con-vat-nuoi-trong-nha/q4_fish`, `q4_grass`, `q4_banana`: đàn cá nhỏ bơi, bó cỏ, nải chuối | 1 | 6 (q1_fish, q1_grass, q6_fish, q6_grass, q6_banana, từ `plant`). `q4_fish` thay `q4_rice_fish` và nhận vai hình gốc của `con-vat-an-gi/q1_fish` (rà chữ tester 12/11 N3) |
 | `dong-vat-co-vu/explore_fur`: thỏ trắng trên cỏ | 2 | 2 (từ `mammal`); 3 (q3_rabbit); 6 (tray_rabbit, q2, q4_rabbit); 7 (w1_rabbit) |
 | `dong-vat-co-vu/explore_milk`: mèo mẹ cho con bú | 2 | 2 (từ `milk`) |
-| `dong-vat-co-vu/explore_people`: tay em bé nắm ngón tay người lớn | 2 | 6 (w3, từ `omnivore`) |
+| `dong-vat-co-vu/explore_people`: tay em bé nắm ngón tay người lớn | 2 | 6 (w3; từ `omnivore` đã bỏ ở SK-161, khoá ảnh `vocab.omnivore` mồ côi: dev, designer xử lý) |
 | `dong-vat-co-vu/tray_bat`: dơi quả treo trên cành (từ SK-114 là thẻ Chơi `arrange_board` của bài 2, khoá giữ) | 2 | 2 (thẻ Chơi, thẻ thưởng `bat_card`); chủ đề *Bầu trời ngày và đêm* bài 2 |
 | `dong-vat-co-vu/q5_bat`: dơi quả đang bay, dang rộng cánh da (ảnh dơi thứ hai, designer chọn SK-043 vì ảnh dơi treo là ảnh dọc; SK-114 vòng 3 sửa brief, `alt`) | 2 | 2 (q5_bat, từ `bat`); 3 (q6_bat); 5 (q4_bat); 7 (w2) |
 | `dong-vat-co-vu/tray_dolphin`: cá heo nhảy khỏi mặt biển (từ SK-114 là thẻ Chơi `arrange_board` của bài 2, khoá giữ) | 2 | 1 (giỏ "Swims"); 4 (q6); 8 (q4_dolphin); chủ đề khác. Bài 5 giỏ "No legs" bỏ ở SK-114 |

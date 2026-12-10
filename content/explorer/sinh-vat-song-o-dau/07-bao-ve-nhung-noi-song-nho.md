@@ -20,7 +20,7 @@ vi: Con vật nhỏ cần gì
 ## Mục tiêu
 en: I can say what tiny animals need.
 vi: Em nói được con vật nhỏ cần gì.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài sáu.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi rubric Explorer lô E1 (SK-161, content-editor T, 10/12): bậc sửa tại chỗ; chưa có người duyệt.
 > Bài cuối (`review`): Khởi động ôn trộn bài sáu, bài ba và chủ đề *Gọi tên và nhóm động vật* (mốc giãn cách dài); câu q5, q6 dùng lại con vật của bài sáu. Bài cũng có ý mới (mối đe doạ, việc bé làm được); nếu PM muốn tính là `apply` thì đổi, không cần đổi chữ.
 > Sửa `tiny_animals_same_place` ở ý chính ba, hai ô Học "Look gently" (đất ẩm, tối) và "Flowers and water" (nắng), câu q5 và câu q6 (gắn key).
 > **Đúng khoa học, không đổ lỗi:** mối đe doạ trong bài chỉ là việc của con người mà bé thấy được và tránh được (vứt rác, đốt lá, phun thuốc sâu). **Không nói lũ lụt** là mối đe doạ do con người (sườn `[CẦN KIỂM]`: lũ phần lớn là thiên tai; trẻ miền Trung có thể vừa trải qua lũ). Không ảnh thiên tai, không ảnh con vật chết. Lời cho bé nhấn vào việc bé làm được, cùng người lớn.
@@ -34,6 +34,7 @@ vi: Em nói được con vật nhỏ cần gì.
 3.en: Worms like damp places. Butterflies like sunny flowers.
 3.vi: Giun thích chỗ ẩm. Bướm thích hoa đầy nắng.
 > SK-075 (27/11): ý chính hai cũ "We can keep tiny habitats safe." · "Mình có thể giữ an toàn cho nơi sống nhỏ." (hành vi, G3); ý chính ba cũ "Tiny animals need different kinds of places." · "Mỗi con vật nhỏ cần một kiểu chỗ ở khác nhau." Máy báo 27/11: ý một và ý ba cùng nhắm ô "Rubbish" (`same_best_group`), ý hai không chung đủ hai từ với ô nào (`no_shared_words`). Ý ba mới nói cụ thể điều sửa `tiny_animals_same_place` bằng hai con bé gặp ở Học (giun ở ô "Look gently", bướm ở ô "Flowers and water"). Mỗi câu tối đa tám từ EN.
+> K1–K16 (SK-161, 10/12): bậc sửa tại chỗ. K14 dự kiến 0 (rubbish, harm, gently, protect là chữ thường theo pm 10/12; habitat, microhabitat đã học ở bài 4, 6; dev đo lại). K1 ô đầu Rubbish: ảnh rác nhựa trên cỏ, câu chính không là định nghĩa. K8 ba ý ≤ 2 câu, mỗi câu ≤ 8 từ. K16 0 số. Ý chính không đổi: `--key-points` không báo bài này, ghép [1,3,4] khớp bảng ios-dev. Sửa SK-161: câu chính ô Look gently tách hai câu (hết "grown-up" làm câu 9 từ theo script), `hint_too_long`/`age_words_en` ở `q5_water_dish` feedback, gợi ý câu hỏi chép `prompt` hoặc có/không (w2, q1), giải thích restate (q4, q6).
 > Ghép ý chính (dự kiến, tính theo `KeyPointPictures`; bảng thật lấy từ `validate --key-points`): ý một → Rubbish (`rubbish`, `tiny`), ý hai → Wild corner (`stick`, `leav`, `hid`), ý ba → Flowers and water (`butterfly`, `sunny`, `flower`). Ô "Look gently" (ô "Cùng người lớn") không có ý chính.
 
 ## Khởi động
@@ -58,6 +59,7 @@ explanation_correct.en: Yes! It is dark and damp under a stone.
 explanation_correct.vi: Đúng rồi! Dưới hòn đá tối và ẩm.
 explanation_wrong.en: The answer is under a stone. It is damp there.
 explanation_wrong.vi: Đáp án là dưới hòn đá. Chỗ đó ẩm.
+> ôn bài nhung-noi-song-nho-xiu, ô Under a stone
 
 #### option w1_stone
 correct: true
@@ -90,14 +92,15 @@ image.brief: Dùng lại hình `q4_bottle` ở bài `ho-hap/vi-sao-ta-phai-tho`.
 image.alt.en: A bottle of water
 image.alt.vi: Chai nước
 answer: true
-hint.en: Did the bottle ever grow?
-hint.vi: Cái chai đã bao giờ lớn lên chưa?
-explanation_correct.en: Yes! A plastic bottle was never alive.
-explanation_correct.vi: Đúng rồi! Chai nhựa chưa từng sống.
-explanation_wrong.en: This is true. People make bottles from plastic.
-explanation_wrong.vi: Câu này đúng. Người ta làm chai bằng nhựa.
+hint.en: Remember who made the bottle.
+hint.vi: Em nhớ lại ai đã làm ra cái chai nhé.
+explanation_correct.en: Yes! People make bottles from plastic.
+explanation_correct.vi: Đúng rồi! Người ta làm chai bằng nhựa.
+explanation_wrong.en: This is true. A factory makes plastic bottles.
+explanation_wrong.vi: Câu này đúng. Nhà máy làm ra chai nhựa.
 feedback_false.en: A bottle never grew like a plant.
 feedback_false.vi: Cái chai chưa bao giờ lớn lên như cái cây.
+> ôn bài dang-song-da-chet-chua-tung-song, ô Never alive
 > Rà chữ tester 14/11 (n11): câu cũ "People make plastic bottles." đổi để nối thẳng với câu q3 bài ba ("People made this bottle in a factory."). Ôn bài ba (vật chưa từng sống do người làm ra) bằng câu khẳng định, không dùng "never" · "chưa từng" trong câu hỏi (luật Explorer số năm). Chai nhựa nối sang ô Học "Rubbish" của bài này (chai nhựa vứt bừa là rác).
 
 ### w3
@@ -121,10 +124,13 @@ explanation_wrong.en: This is false. Insects have six legs.
 explanation_wrong.vi: Câu này sai. Côn trùng có sáu chân.
 feedback_true.en: A spider has eight legs, not six.
 feedback_true.vi: Nhện có tám chân, không phải sáu.
+> ôn bài con-trung-va-con-vat-nhieu-chan, ô Spiders
 > Ôn câu q3 bài bảy chủ đề trước ("A spider has six legs.", Sai) bằng một câu khác. Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
 
 ## Học
 
+> Câu hỏi trục: What helps and what harms tiny animals? · Điều gì giúp và điều gì làm hại con vật nhỏ?
+> Trật tự ô (K5): các ô cùng trả lời trục: rác làm hại; góc vườn tự nhiên, hoa và nước giúp; ô "Look gently" là ô "Cùng người lớn" (G3, lời dặn nhìn nhẹ rồi đặt đá lại), không lạc trục vì nói cách nhìn chỗ ở của con vật nhỏ mà không làm hại nó.
 > SK-075 (27/11, G3): bốn ô nay là một điều làm hại (rác), một ô "Cùng người lớn" (nhìn nhẹ nhàng rồi đặt đá lại), hai điều con vật nhỏ cần (chỗ trốn trong cành lá; hoa nắng và nước). Câu chính ô "Wild corner" và "Flowers and water" đổi từ lời rủ làm sang câu tả tự nhiên; ô "Rubbish", "Look gently" giữ chữ. Dòng dưới giữ làm lịch sử.
 > Bốn ô (trước SK-075): một mối đe doạ (rác), ba việc bé làm được (nhìn nhẹ nhàng rồi đặt lại, để một góc vườn tự nhiên, trồng hoa và đặt nước). Ô "Look gently" (chỗ tối, ẩm) và ô "Flowers and water" (chỗ nắng) cho thấy con vật nhỏ cần những chỗ khác nhau.
 > SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "giun cần chỗ ẩm" (ví dụ ba ô "Look gently", ý chính ba, câu q5) nay ở `fact` ô đó, nói bằng lý do (giun thở qua da ẩm), không chép chữ câu q5. Ví dụ hai ô "Rubbish" ("pick it up with a grown-up") là lời mời nhặt rác kèm lời dặn an toàn; ví dụ không còn được đọc thì lời mời cũng không còn, và không `fact` nào rủ bé nhặt rác, nên không cần chuyển lời dặn. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
@@ -162,8 +168,8 @@ examples.3.vi: dùng ít túi ni lông hơn
 label.en: Look gently
 label.vi: Nhìn nhẹ nhàng
 color: cham
-sentence.en: Look with a grown-up, then put it back.
-sentence.vi: Em nhìn cùng người lớn, rồi đặt hòn đá lại chỗ cũ.
+sentence.en: Look with a grown-up. Then put it back.
+sentence.vi: Em nhìn cùng người lớn. Rồi đặt hòn đá lại chỗ cũ.
 fact.en: Worms breathe through their skin.
 fact.vi: Giun thở qua lớp da của mình.
 > Đã kiểm SK-111 (Illinois Extension, Woodland Trust) Giun đất thở qua da (da phải ẩm thì giun mới thở được; ý "ẩm" để ở giải thích câu q5). Nguồn (đã mở 25/11): University of Illinois Extension, "Adventures with Earthworms: Anatomy", https://web.extension.illinois.edu/worms/anatomy/anatomy10.html ("Worms do not have lungs but I breathe through my skin." · "My skin must stay wet in order for the oxygen to pass through it…"); Woodland Trust, https://www.woodlandtrust.org.uk/blog/2019/04/do-worms-have-eyes/ ("Through their skin – but only if it's kept moist.").
@@ -355,12 +361,13 @@ prompt.vi: Cái nào làm hại con vật nhỏ?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which one could trap a tiny animal?
-hint.vi: Cái nào có thể làm con vật nhỏ mắc kẹt?
-explanation_correct.en: Yes! Put rubbish in the bin.
-explanation_correct.vi: Đúng rồi! Em bỏ rác vào thùng nhé.
-explanation_wrong.en: The answer is the rubbish. It can hurt animals.
-explanation_wrong.vi: Đáp án là rác. Rác có thể làm hại con vật.
+hint.en: Think of what could trap a tiny animal.
+hint.vi: Em nghĩ xem cái nào làm con vật nhỏ mắc kẹt được nhé.
+explanation_correct.en: Yes! Rubbish can trap tiny animals.
+explanation_correct.vi: Đúng rồi! Rác có thể làm con vật nhỏ mắc kẹt.
+explanation_wrong.en: Look at the plastic on the grass.
+explanation_wrong.vi: Em nhìn đồ nhựa vứt trên cỏ nhé.
+> dựa trên ô Rubbish
 
 #### option q1_flowers
 correct: false
@@ -403,14 +410,15 @@ image.brief: Dùng lại hình `explore_stone` ở bài `sinh-vat-song-o-dau/nhu
 image.alt.en: Damp soil under a stone
 image.alt.vi: Đất ẩm dưới hòn đá
 answer: true
-hint.en: Remember the Look gently picture.
-hint.vi: Em nhớ lại ô Nhìn nhẹ nhàng nhé.
+hint.en: Think of the animals under the stone.
+hint.vi: Em nghĩ tới những con vật ở dưới hòn đá nhé.
 explanation_correct.en: Yes! Tiny animals need their stone back.
 explanation_correct.vi: Đúng rồi! Con vật nhỏ cần hòn đá để trốn.
-explanation_wrong.en: This is true. Put the stone back gently.
-explanation_wrong.vi: Câu này đúng. Em nhẹ nhàng đặt hòn đá lại.
+explanation_wrong.en: This is true. The stone hides them.
+explanation_wrong.vi: Câu này đúng. Hòn đá che chỗ cho chúng.
 feedback_false.en: Animals under the stone need it back.
 feedback_false.vi: Con vật dưới hòn đá cần hòn đá che cho chúng.
+> dựa trên ô Look gently
 
 ### q3
 id: 80994dda-1a11-43a7-8335-e8557a21600c
@@ -422,12 +430,13 @@ prompt.vi: Cái gì giúp bướm?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Where do butterflies like to land?
-hint.vi: Bướm thích đậu ở đâu?
+hint.en: Remember the butterfly in the sun.
+hint.vi: Em nhớ lại con bướm ở chỗ nắng nhé.
 explanation_correct.en: Yes! Butterflies drink sweet juice from flowers.
 explanation_correct.vi: Đúng rồi! Bướm hút mật ngọt từ hoa.
 explanation_wrong.en: The answer is the flower bed. Butterflies visit flowers.
 explanation_wrong.vi: Đáp án là luống hoa. Bướm hay bay tới hoa.
+> dựa trên ô Flowers and water
 
 #### option q3_tubes
 correct: false
@@ -470,12 +479,13 @@ image.brief: Dùng lại hình `explore_leaves` ở bài `sinh-vat-song-o-dau/nh
 image.alt.en: A pile of dry leaves
 image.alt.vi: Đống lá khô dưới gốc cây
 answer: false
-hint.en: Who lives in piles of dry leaves?
-hint.vi: Ai sống trong đống lá khô?
+hint.en: Think of who hides in dry leaves.
+hint.vi: Em nghĩ xem ai trốn trong đống lá khô nhé.
 explanation_correct.en: Fire burns the places where tiny animals hide.
 explanation_correct.vi: Lửa đốt mất chỗ trốn của con vật nhỏ.
-explanation_wrong.en: This is false. Fire harms tiny animals.
-explanation_wrong.vi: Câu này sai. Lửa làm hại con vật nhỏ.
+explanation_wrong.en: This is false. Fire burns their hiding place.
+explanation_wrong.vi: Câu này sai. Lửa đốt mất chỗ trốn của chúng.
+> dựa trên ô Wild corner (lá khô và cành là chỗ trốn) và bài nhung-noi-song-nho-xiu, ô In dry leaves
 feedback_true.en: Millipedes and snails hide in dry leaves.
 feedback_true.vi: Cuốn chiếu và ốc sên trốn trong lá khô.
 > DOK 2: nối hai bài (đống lá khô là nơi sống nhỏ ở bài sáu) để đánh giá một việc quen ở làng quê. Hình là đống lá chưa đốt (không có lửa, không làm bằng chứng). Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
@@ -483,19 +493,21 @@ feedback_true.vi: Cuốn chiếu và ốc sên trốn trong lá khô.
 ### q5
 id: 9af07053-08f8-492f-928c-f0d8d9651000
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: What can we make to protect tiny animals?
-prompt.vi: Mình làm gì để che chở cho con vật nhỏ?
+prompt.en: Which one is a place to hide?
+prompt.vi: Cái nào là chỗ để con vật nhỏ trốn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Where can tiny animals hide?
-hint.vi: Con vật nhỏ trốn ở đâu được nhỉ?
+hint.en: Picture a quiet corner of the garden.
+hint.vi: Em hình dung một góc yên tĩnh trong vườn nhé.
 explanation_correct.en: Yes! A pile of sticks is a hiding place.
 explanation_correct.vi: Đúng rồi! Đống cành khô là chỗ trốn cho con vật nhỏ.
 explanation_wrong.en: The answer is the pile of sticks. Tiny animals hide there.
 explanation_wrong.vi: Đáp án là đống cành khô. Con vật nhỏ trốn ở đó.
+> dựa trên ô Wild corner
+> T vòng 2 (SK-161, L9 tester): q5 lên version 2. Câu cũ "What can we make to protect tiny animals?" đọc được hai cách (đĩa nước cũng là việc tốt, "protect" mơ hồ); câu mới "Which one is a place to hide?" chỉ có một đáp án (đống cành, theo câu chính ô Wild corner: "Bugs hide in leaves and sticks."). Từ `protect` vẫn ở Từ vựng, `explanation` và tiêu đề ô; K14 không đổi. Hai lựa chọn giữ.
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 7 · q5): câu cũ "Which one needs a dark, damp place?" (bướm, giun đất, chim sẻ; ý ba, còn câu q3, q6) đổi sang ý hai (đống cành lá là chỗ trốn), ý chỉ hỏi ở DOK 1; thêm từ core `protect` vào câu hỏi. Giữ ô q5, `single_choice`, DOK 2 (khớp Lộ trình câu 5). DOK 2: cả hai lựa chọn đều là việc tốt bé làm được cho con vật; bé phải chọn việc cho con vật chỗ trốn (gợi ý), không chọn theo "việc nào trông tốt". Hai lựa chọn: đống cành (ô Học, lựa chọn sai ở câu q3 về bướm) và đĩa nước (lựa chọn sai câu q1); mỗi ảnh hai lần trong lượt, hỏi hai điều khác nhau. Không lấy luống hoa (đã hai lần trong lượt: q1, q3). Câu EN tám từ. Đổi cả câu; khoá mới `q5_sticks`, `q5_water_dish`; bỏ `q5_butterfly`, `q5_earthworm` (mục ảnh có `crop` riêng thành khoá lạ, designer bỏ), `q5_sparrow`.
 > Cờ kiểm của câu cũ ("giun đất thở qua da ẩm") hết chỗ dùng: câu mới không nói ý đó (ý còn ở câu q6, `feedback` giun).
 
@@ -509,7 +521,7 @@ image.alt.vi: Đống cành khô trong góc vườn
 
 #### option q5_water_dish
 correct: false
-feedback.en: A dish of water helps them drink, not hide.
+feedback.en: Water helps them drink, not hide.
 feedback.vi: Đĩa nước giúp con vật uống, không cho chỗ trốn.
 label.en: dish of water
 label.vi: đĩa nước
@@ -520,31 +532,32 @@ image.alt.vi: Đĩa nước trong vườn
 ### q6
 id: ead12d8a-095d-45fc-bb0c-4ab1afa61c3b
 format: single_choice
-version: 1
+version: 2
 dok: 2
 misconception: tiny_animals_same_place
-prompt.en: Which one likes to sit in the sun?
-prompt.vi: Con nào thích nằm phơi nắng?
+prompt.en: Which one likes the sun?
+prompt.vi: Con nào thích nắng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for dry, scaly skin.
-hint.vi: Em tìm con có da khô, có vảy nhé.
-explanation_correct.en: Yes! A lizard warms up in the sun.
-explanation_correct.vi: Đúng rồi! Thằn lằn phơi nắng cho ấm người.
-explanation_wrong.en: The answer is the lizard. It likes sun.
-explanation_wrong.vi: Đáp án là thằn lằn. Thằn lằn thích nắng.
+hint.en: Think of a bright, warm garden.
+hint.vi: Em nghĩ tới một khu vườn sáng và ấm nhé.
+explanation_correct.en: Yes! Butterflies visit sunny flowers.
+explanation_correct.vi: Đúng rồi! Bướm hay đến những bông hoa dưới nắng.
+explanation_wrong.en: Butterflies visit sunny flowers.
+explanation_wrong.vi: Bướm hay đến những bông hoa dưới nắng.
+> dựa trên ô Flowers and water (câu chính "Butterflies visit sunny flowers."; ảnh ô là con bướm trên hoa)
+> T vòng 3 (SK-161, M8 tester): đáp án thằn lằn đổi sang bướm vì dấu hiệu "bướm thích nắng" nằm ở câu chính ô Flowers; dấu hiệu thằn lằn phơi nắng không ở ô Học nào. `q6_lizard` → `q6_butterfly`, ảnh `q4_butterfly` (cũng là ảnh ô Flowers: ô + lựa chọn, hai lần). **version 1 → 2.** Hai lựa chọn sai (giun đất, cuốn chiếu) giữ; giải thích câu sai của chúng nằm ở feedback từng lựa chọn. Ý misconception giữ: bé nghĩ con vật nhỏ nào cũng thích chỗ tối, ẩm.
 > Câu misconception (`tiny_animals_same_place`), bằng hình: hai lựa chọn sai là con vật nhỏ thích chỗ tối, ẩm (giun, cuốn chiếu); bé nghĩ "con vật nhỏ nào cũng thích chỗ tối, ẩm" sẽ lúng túng, không chọn được con thích nắng. Không dùng con bướm làm đáp án vì ảnh bướm đậu trên hoa gần như nói thẳng chữ "hoa, nắng".
-> DOK 2: so nhu cầu của ba con vật nhỏ. Ba con bé đều đã gặp (thằn lằn và cuốn chiếu ở chủ đề trước, giun ở bài sáu); ô "On a tree trunk" bài sáu có ví dụ "a lizard in the sun" (từ SK-070 app không đọc ví dụ này; bé suy từ da khô có vảy theo gợi ý, giải thích dạy lại ý thằn lằn phơi nắng).
-> [CẦN KIỂM] Thằn lằn bóng phơi nắng để cơ thể ấm lên (bò sát).
+> DOK 2: so nhu cầu của ba con vật nhỏ (bướm thích nắng; giun, cuốn chiếu thích chỗ ẩm, râm).
 
-#### option q6_lizard
+#### option q6_butterfly
 correct: true
-label.en: lizard
-label.vi: thằn lằn
-image.brief: Dùng lại hình `w3_lizard` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common sun skink Eutropis multifasciata on rock
-image.alt.en: A lizard on a rock
-image.alt.vi: Con thằn lằn trên hòn đá
+label.en: butterfly
+label.vi: con bướm
+image.brief: Dùng lại hình `q4_butterfly` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): butterfly on flower wings open
+image.alt.en: A butterfly on a flower
+image.alt.vi: Con bướm đậu trên bông hoa
 
 #### option q6_earthworm
 correct: false

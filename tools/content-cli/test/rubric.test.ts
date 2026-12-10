@@ -1,4 +1,5 @@
 // SK-128: the rubric warnings of `validate` (K1, K5, K6, K14, K16): one failing and one passing case each.
+// SK-161: Explorer runs K1, K5, K8, K16 too, and rubric_basis_missing (K10) is Explorer only.
 import assert from "node:assert/strict";
 import { cpSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -36,7 +37,8 @@ function discoverer(first: string, opts: { axis?: boolean; second?: string; voca
 }
 function run(text: string, group: "scientist" | "discoverer" | "explorer", seen = new SeenText(), exempt?: (code: string, line: number) => void) {
   const doc = parseMarkdown("lesson", "/x/01-a.md", "content/x/01-a.md", text);
-  return checkRubric({ doc, group, terms: analyzeLesson(doc, seen, lists), ...(exempt ? { exempt } : {}) });
+  const forGroup = group === "explorer" ? { ...lists, pictureNames: lists.explorerPictureNames } : lists; // as analyzeGroup does (SK-161)
+  return checkRubric({ doc, group, terms: analyzeLesson(doc, seen, forGroup), ...(exempt ? { exempt } : {}) });
 }
 /** A lesson text with a `## Ý chính` section (points as [en, vi]) and optional `>` lines under it, before ## Đọc / ## Học. */
 function withPoints(text: string, points: [string, string][], notes: string[] = []): string {
@@ -48,7 +50,7 @@ const codes = (issues: { code: string }[]) => issues.map((issue) => issue.code);
 describe("mã rubric: mọi mã là warning", () => {
   test("RUBRIC_CODES chỉ có warning", () => {
     assert.ok(Object.values(RUBRIC_CODES).every((level) => level === "warning"));
-    assert.deepEqual(Object.keys(RUBRIC_CODES).sort(), ["rubric_axis_question", "rubric_key_point_name", "rubric_lead_sentence", "rubric_number_density", "rubric_sentence_length", "rubric_term_ceiling"]);
+    assert.deepEqual(Object.keys(RUBRIC_CODES).sort(), ["rubric_axis_question", "rubric_basis_missing", "rubric_key_point_name", "rubric_lead_sentence", "rubric_number_density", "rubric_sentence_length", "rubric_term_ceiling"]);
   });
 });
 
@@ -144,10 +146,13 @@ describe("rubric_axis_question (K5)", () => {
     assert.match(sci[0]!.message, /## Đọc/);
     assert.equal(run(discoverer("We walk.", { axis: false }), "discoverer").filter((i) => i.code === "rubric_axis_question").length, 1);
   });
-  test("có dòng (không phân biệt hoa thường, dấu): đạt; Explorer không áp", () => {
+  test("có dòng (không phân biệt hoa thường, dấu): đạt", () => {
     assert.ok(!codes(run(scientist([{ en: "Stars shine." }]), "scientist")).includes("rubric_axis_question"));
     assert.ok(!codes(run(discoverer("We walk."), "discoverer")).includes("rubric_axis_question"));
-    assert.ok(!codes(run(discoverer("We walk.", { axis: false }), "explorer")).includes("rubric_axis_question"));
+    assert.ok(!codes(run(discoverer("We walk."), "explorer")).includes("rubric_axis_question"));
+  });
+  test("SK-161: Explorer cũng bị báo khi thiếu dòng (trước đây không áp, số 0 là giả)", () => {
+    assert.equal(run(discoverer("We walk.", { axis: false }), "explorer").filter((i) => i.code === "rubric_axis_question").length, 1);
   });
 });
 
@@ -251,13 +256,80 @@ describe("rubric_key_point_name (K8)", () => {
       assert.equal(run(good, group).filter((i) => i.code === "rubric_key_point_name").length, 0, group);
     }
   });
-  test("miễn bằng '> K8:' hoặc tên mã dưới ## Ý chính, có đếm; dòng tự chấm K1–K16 không miễn; Explorer không áp", () => {
+  test("miễn bằng '> K8:' hoặc tên mã dưới ## Ý chính, có đếm; dòng tự chấm K1–K16 không miễn; Explorer áp như Discoverer (SK-161)", () => {
     const exempted: string[] = [];
     assert.equal(run(doc(oldEn, oldVi, ["K8: tên là chính ý này, bé cần nghe tên."]), "discoverer", new SeenText(), (code) => exempted.push(code)).filter((i) => i.code === "rubric_key_point_name").length, 0);
     assert.deepEqual(exempted, ["rubric_key_point_name"]);
     assert.equal(run(doc(oldEn, oldVi, ["rubric_key_point_name: giữ."]), "discoverer").filter((i) => i.code === "rubric_key_point_name").length, 0);
     assert.equal(run(doc(oldEn, oldVi, ["K1–K16 (SK-131): K8 đạt."]), "discoverer").filter((i) => i.code === "rubric_key_point_name").length, 1);
-    assert.equal(run(doc(oldEn, oldVi), "explorer").filter((i) => i.code === "rubric_key_point_name").length, 0);
+    assert.equal(run(doc(oldEn, oldVi), "explorer").filter((i) => i.code === "rubric_key_point_name").length, 1);
+    assert.equal(run(doc(newEn, newVi), "explorer").filter((i) => i.code === "rubric_key_point_name").length, 0);
+  });
+});
+
+/** SK-161: an Explorer lesson: ## Học with explore_groups (sentence, optional fact), ## Khởi động and ## Quiz blocks with optional basis lines. */
+function explorer(opts: { first?: string; fact?: string; examples?: string[]; axis?: boolean; warmup?: (string | undefined)[]; quiz?: (string | undefined)[]; vocab?: string[]; label?: string } = {}): string {
+  const lines = [...base, "## Khởi động"];
+  (opts.warmup ?? ["> ôn bài gn-01, ô Hen"]).forEach((note, i) => lines.push("", `### w${i + 1}`, "type: single_choice", `prompt.en: Which one?`, "prompt.vi: Cái nào?", ...(note ? [note] : []), "", "#### option a", "label.en: Hen", "label.vi: Gà", "correct: true"));
+  lines.push("", "## Học", ...(opts.axis === false ? [] : ["> Câu hỏi trục: What has feathers? · Con gì có lông vũ?"]), "", "### explore", "type: explore_groups", "", "#### group g1", `label.en: ${opts.label ?? "Feathers"}`, "label.vi: Gà", `sentence.en: ${opts.first ?? "A hen has soft feathers."}`, "sentence.vi: Câu");
+  if (opts.fact) lines.push(`fact.en: ${opts.fact}`, "fact.vi: Chuyện");
+  (opts.examples ?? []).forEach((example, i) => lines.push(`examples.${i + 1}.en: ${example}`, `examples.${i + 1}.vi: ví dụ`));
+  lines.push("", "## Quiz");
+  (opts.quiz ?? ["> dựa trên ô Hen"]).forEach((note, i) => lines.push("", `### q${i + 1}`, "type: single_choice", "prompt.en: Which one?", "prompt.vi: Cái nào?", "", "#### option a", "label.en: Hen", "label.vi: Gà", "correct: true", ...(note ? ["", note] : [])));
+  lines.push("", "## Từ vựng");
+  for (const term of opts.vocab ?? []) lines.push("", `### ${term}`, "tier: core", `term.en: ${term}`, "term.vi: từ");
+  return `${lines.join("\n")}\n`;
+}
+
+describe("SK-161 Explorer: rubric_basis_missing (K10)", () => {
+  const basis = (text: string) => run(text, "explorer").filter((i) => i.code === "rubric_basis_missing");
+  test("mỗi câu Khởi động và Quiz có dòng '> ôn bài …' / '> dựa trên ô …' (dòng đặt sau tiêu đề hay sau lựa chọn): đạt", () => {
+    assert.equal(basis(explorer()).length, 0);
+    assert.equal(basis(explorer({ warmup: ["> ôn bài gn-01, ô Hen", "> ôn bài gn-01, ô Hen"], quiz: ["> dựa trên ô Hen", "> dựa trên ô Hen", "> dựa trên ô Hen"] })).length, 0);
+    assert.equal(basis(explorer({ warmup: ["> Ôn bài gn-01, ô Hen"], quiz: ["> Dựa trên ô Hen"] })).length, 0, "không phân biệt hoa thường");
+  });
+  test("câu thiếu dòng: một cảnh báo ở dòng `###` của câu, nêu khuôn dòng theo mục", () => {
+    const text = explorer({ warmup: [undefined, "> ôn bài gn-01, ô Hen"], quiz: ["> dựa trên ô Hen", undefined, "> K10: không phải dòng cơ sở"] });
+    const issues = basis(text);
+    assert.deepEqual(issues.map((i) => text.split("\n")[i.line - 1]), ["### w1", "### q2", "### q3"]);
+    assert.match(issues[0]!.message, /> ôn bài <slug>, ô <nhãn>/);
+    assert.match(issues[1]!.message, /> dựa trên ô <nhãn>/);
+    assert.equal(issues[0]!.severity, "warning");
+  });
+  test("ghi chú văn xuôi mở đầu 'Ôn bài bảy của chủ đề…' không phải dòng cơ sở (cần ', ô <nhãn>'); bài mở đầu nhóm ghi 'ôn bài kiến thức nền …, ô <nhãn>' được", () => {
+    assert.equal(basis(explorer({ warmup: ["> Ôn bài bảy của chủ đề số một, côn trùng sáu chân."] })).length, 1);
+    assert.equal(basis(explorer({ warmup: ["> ôn bài gn-07, ô Six legs"] })).length, 0);
+    assert.equal(basis(explorer({ warmup: ["> ôn bài kiến thức nền (bài mở đầu, không có bài trước), ô Animals ở bài này."] })).length, 0);
+  });
+  test("dòng ở khối câu kế không tính; dòng rỗng sau tiền tố không tính", () => {
+    assert.equal(basis(explorer({ quiz: [undefined, "> dựa trên ô Hen"] })).length, 1, "q1 trống, dòng của q2 không cứu q1");
+    assert.equal(basis(explorer({ quiz: ["> dựa trên ô"] })).length, 1);
+  });
+  test("chỉ Explorer: Discoverer, Scientist không có mã này", () => {
+    for (const group of ["discoverer", "scientist"] as const) assert.equal(run(explorer({ warmup: [undefined], quiz: [undefined] }), group).filter((i) => i.code === "rubric_basis_missing").length, 0, group);
+  });
+});
+
+describe("SK-161 Explorer: K1, K3 (câu chính ô đầu) và K16 (ô có fact)", () => {
+  test("K1: câu chính ô đầu là định nghĩa thì báo; câu tả bé thấy thì không; '> K1, K3:' miễn và có đếm", () => {
+    const def = run(explorer({ first: "A habitat is a place where it lives." }), "explorer").filter((i) => i.code === "rubric_lead_sentence");
+    assert.equal(def.length, 1);
+    assert.match(def[0]!.message, /dạng định nghĩa/);
+    assert.equal(run(explorer(), "explorer").filter((i) => i.code === "rubric_lead_sentence").length, 0);
+    const exempted: string[] = [];
+    const text = explorer({ first: "A habitat is a place where it lives." }).replace("sentence.vi: Câu", "sentence.vi: Câu\n> K1, K3: q1_nest cho thấy ổ và con chim.");
+    assert.equal(run(text, "explorer", new SeenText(), (code) => exempted.push(code)).filter((i) => i.code === "rubric_lead_sentence").length, 0);
+    assert.deepEqual(exempted, ["rubric_lead_sentence"]);
+  });
+  test("K1: tên thấy được (danh sách Explorer) không là thuật ngữ mới của bài; cùng chữ in đậm vẫn bị báo (từ in đậm)", () => {
+    const plain = run(explorer({ first: "A kitten has soft fur.", vocab: ["kitten", "fur"] }), "explorer").filter((i) => i.code === "rubric_lead_sentence");
+    assert.equal(plain.length, 0);
+  });
+  test("K16: ô có fact đếm câu chính + fact, không đếm ví dụ (app không đọc); ô không fact đếm cả ví dụ", () => {
+    const count = (text: string) => run(text, "explorer").filter((i) => i.code === "rubric_number_density").length;
+    assert.equal(count(explorer({ first: "A crab has ten legs.", examples: ["A snail has 100 teeth."] })), 1, "không fact: ví dụ đếm (10 và 100)");
+    assert.equal(count(explorer({ first: "A crab has ten legs.", fact: "A crab hides in the sand.", examples: ["A snail has 100 teeth."] })), 0, "có fact: ví dụ bỏ qua");
+    assert.equal(count(explorer({ first: "A crab has ten legs.", fact: "A big crab can live 20 years." })), 1, "fact đếm");
   });
 });
 
@@ -324,10 +396,10 @@ describe("rubric_key_point_name (K8, SK-141): X is/are <thuật ngữ> không m�
     assert.equal(hits(withTerm("Plants make their own food. They are producers.", ["producer"])).length, 0, "tả trước, tên sau là đúng K8");
     assert.equal(hits(withTerm("Many animals have a backbone. Most fish are vertebrates.", ["vertebrate"])).length, 0, "chỉ đọc câu đầu của ý");
   });
-  test("Scientist áp dụng; miễn bằng '> K8:' như cũ; Explorer không áp", () => {
+  test("Scientist áp dụng; miễn bằng '> K8:' như cũ; Explorer áp (SK-161)", () => {
     const sci = (notes: string[] = []) => withPoints(scientist([{ en: "Stars shine." }], { vocab: ["clue"] }), [["Teeth and footprints are clues to how they lived.", "Ý."]], notes);
     assert.equal(hits(sci(), "scientist").length, 1);
     assert.equal(hits(sci(["K8: tên là chính ý này."]), "scientist").length, 0);
-    assert.equal(run(sci(), "explorer").filter((i) => i.code === "rubric_key_point_name").length, 0);
+    assert.equal(run(sci(), "explorer").filter((i) => i.code === "rubric_key_point_name").length, 1);
   });
 });

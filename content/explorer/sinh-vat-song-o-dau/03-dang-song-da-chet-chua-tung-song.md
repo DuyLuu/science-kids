@@ -19,7 +19,7 @@ vi: Đang sống, đã chết, chưa từng sống
 ## Mục tiêu
 en: I can tell alive, dead and never alive.
 vi: Em phân biệt được vật đang sống, đã chết và chưa từng sống.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài hai.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi rubric Explorer lô E1 (SK-161, content-editor T, 10/12): bậc sửa tại chỗ; chưa có người duyệt.
 > Sửa `non_living_means_dead` ở ô Học "Never alive", phần Chơi (giỏ "Đã chết" từ chối vật chưa từng sống; SK-071 bước 2) và câu q6 (gắn key).
 > **Nói về cái chết nhẹ nhàng** (sườn ghi nội dung nhạy cảm: bé có thể vừa mất người thân hay thú cưng). Vật "đã chết" trong bài chỉ là lá khô, cành khô, vỏ sò rỗng (ví dụ chữ, không có ảnh). Không có con vật chết, bộ xương, xương cá, thú cưng; không nói vì sao vật chết. Cờ `sensitive` để `false` vì cờ này dành cho nội dung dậy thì (app ẩn bài); xem `_topic.md`, mục An toàn.
 > **Đúng khoa học:** lá rụng là "đã chết" (từng sống), không phải "không sống" như một câu quiz của nguồn tham khảo. Vật "chưa từng sống" chỉ lấy nhựa, thuỷ tinh, đá. Không đưa đồ gỗ, giấy, vải bông, đồ da vào nhóm "chưa từng sống": các thứ đó làm từ cây hay con vật từng sống.
@@ -32,6 +32,8 @@ vi: Em phân biệt được vật đang sống, đã chết và chưa từng s�
 3.en: A stone was never alive.
 3.vi: Hòn đá chưa bao giờ sống.
 > Từ cụ thể tới trừu tượng: cùng một chiếc lá lúc sống và lúc đã chết, rồi một vật chưa bao giờ sống.
+> K1–K16 (SK-161, 10/12): bậc sửa tại chỗ. K14 dự kiến 0 (dead, never alive: máy đếm theo từ vựng và nhãn, dev đo lại; mốc 10/12 là 0). K8 ba ý ≤ 2 câu, mỗi câu ≤ 8 từ. K4: "đã từng sống" bé không thấy trực tiếp, nên dắt bằng cặp lá xanh (ô Alive) rồi chính chiếc lá đó khô (ô Dead); không so sánh mới, không `[CẦN KIỂM]` thêm. K16 0 số. Ý chính → ô dự kiến: ý 1 → ô 1 Alive (green, leaf, alive = 3), ý 2 → ô 2 Dead (dead, leaf, alive, once, now = 5), ý 3 → ô 3 Never alive (stone, never, alive = 3) = [1,2,3], khớp mặc định, không đổi bảng ios-dev.
+> K11: ý chính 3 và `prompt` q3 "Which one was never alive?" có "never": cụm là nhãn nhóm Học (ô "Never alive") và giỏ Chơi "Never alive" của chính bài (pm nhận 10/12); true_false 0 phủ định.
 
 ## Khởi động
 
@@ -49,12 +51,13 @@ prompt.vi: Cái nào là vật sống?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which one grows?
-hint.vi: Em tìm cái nào lớn lên được nhé.
+hint.en: Look for one that grows.
+hint.vi: Em tìm cái biết lớn lên nhé.
 explanation_correct.en: Yes! A vine grows and climbs slowly.
 explanation_correct.vi: Đúng rồi! Dây mướp lớn lên và leo chầm chậm.
-explanation_wrong.en: The answer is the vine. Plants are alive.
-explanation_wrong.vi: Đáp án là dây mướp. Cây là vật sống.
+explanation_wrong.en: The answer is the vine. It grows and climbs.
+explanation_wrong.vi: Đáp án là dây mướp. Dây mướp lớn lên và leo cao.
+> ôn bài vat-song-nao-cung-cu-dong, ô Plants move slowly
 
 #### option w1_car
 correct: false
@@ -91,14 +94,17 @@ hint.en: Think of a plant on a hot day.
 hint.vi: Em nghĩ tới cái cây trong ngày nắng nóng nhé.
 explanation_correct.en: Yes! Plants and animals all need water.
 explanation_correct.vi: Đúng rồi! Cây và con vật đều cần nước.
-explanation_wrong.en: This is true. Living things need water.
-explanation_wrong.vi: Câu này đúng. Vật sống cần nước.
+explanation_wrong.en: This is true. Plants and animals drink water.
+explanation_wrong.vi: Câu này đúng. Cây và con vật đều uống nước.
 feedback_false.en: Young plants dry up with no water.
 feedback_false.vi: Cây non thiếu nước sẽ héo khô.
+> ôn bài vat-song-hay-khong-song, ô Plants
 > Ảnh cây non trên đất ẩm, không có bình tưới, không có giọt nước (không làm bằng chứng).
 
 ## Học
 
+> Câu hỏi trục: Was it ever alive? · Nó đã từng sống chưa?
+> Trật tự ô (K5): mạch kể một chiếc lá: lá xanh đang sống, chính chiếc lá đó khô và đã chết, rồi hòn đá chưa từng sống. Ô cuối trả lời trục bằng ví dụ đối chiếu.
 > Ba ô: đang sống, đã chết, chưa từng sống. Ô "Alive" và ô "Dead" cùng nói về chiếc lá, để bé thấy "đã chết" là "đã từng sống".
 > Ô "Never alive" sửa `non_living_means_dead`: vật chưa từng sống thì không chết được.
 > SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Theo brief PM, ba `fact` không nói về cái chết: ô "Dead" nói giun kéo lá khô xuống đất (lá khô có ích cho vật đang sống), không nói vì sao lá chết. Câu q5 (cành khô đã chết) trước dựa vào ví dụ hai ô "Dead" ("a dry stick"); nay là câu suy luận DOK 2 từ câu chính ô "Dead" (từng sống, nay không) và gợi ý "grew once, but not now"; giải thích của câu q5 dạy lại ý này. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
@@ -300,8 +306,9 @@ hint.en: Look at the colour of each leaf.
 hint.vi: Em nhìn màu của từng chiếc lá nhé.
 explanation_correct.en: Yes! A green leaf on a tree is alive.
 explanation_correct.vi: Đúng rồi! Lá xanh còn trên cây là đang sống.
-explanation_wrong.en: The answer is the green leaf. It is alive.
-explanation_wrong.vi: Đáp án là chiếc lá xanh. Lá đang sống.
+explanation_wrong.en: The answer is the green leaf. It still grows.
+explanation_wrong.vi: Đáp án là chiếc lá xanh. Lá vẫn đang lớn.
+> dựa trên ô Alive (lá xanh) và ô Dead (lá khô)
 > Hai lá khác nhau rõ bằng mắt (xanh trên cành, nâu khô dưới đất); đó chính là điều bé cần nhìn.
 
 #### option q1_green
@@ -333,31 +340,34 @@ image.brief: Dùng lại hình `explore_dead`. Từ khoá tìm ảnh (EN): dry f
 image.alt.en: A dry fallen leaf
 image.alt.vi: Chiếc lá khô vừa rụng
 answer: true
-hint.en: Where did the leaf grow?
-hint.vi: Chiếc lá này đã mọc ở đâu?
+hint.en: Look for the tree it fell from.
+hint.vi: Em tìm cái cây mà chiếc lá đã rụng xuống nhé.
 explanation_correct.en: Yes! It grew on a tree, then fell.
 explanation_correct.vi: Đúng rồi! Lá mọc trên cây, rồi rụng xuống.
 explanation_wrong.en: This is true. The leaf grew on a tree.
 explanation_wrong.vi: Câu này đúng. Chiếc lá đã mọc trên cây.
 feedback_false.en: This leaf grew on a tree before.
 feedback_false.vi: Chiếc lá này từng mọc trên cây.
+> dựa trên ô Dead
 
 ### q3
 id: 0d65868c-3906-4f95-bf86-835085a15c81
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: Which one was never alive?
 prompt.vi: Cái nào chưa từng sống?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Remember the Never alive picture.
-hint.vi: Em nhớ lại ô Chưa từng sống nhé.
+hint.en: Remember the smooth stone.
+hint.vi: Em nhớ lại hòn đá nhẵn nhé.
 explanation_correct.en: Yes! People made this bottle in a factory.
 explanation_correct.vi: Đúng rồi! Chai nhựa do người làm ra trong nhà máy.
-explanation_wrong.en: The answer is the bottle. It was never alive.
-explanation_wrong.vi: Đáp án là chai nhựa. Chai chưa từng sống.
+explanation_wrong.en: The answer is the bottle. People made it.
+explanation_wrong.vi: Đáp án là chai nhựa. Do người làm ra.
+> dựa trên ô Never alive (hòn đá); tên chai nhựa, ốc sên, cành khô đã gặp ở thẻ Chơi của bài
+> Version 2 (SK-161): đổi lựa chọn `q3_dry_leaf` thành `q3_stick` để ảnh lá khô chỉ hiện hai lần trong lượt (q1, q2). Gợi ý đổi từ "Remember the Never alive picture." (tên ô là nhóm của đáp án) sang vật trong ảnh ô: hòn đá.
 > Gợi ý nhắc ô Học có ảnh hòn đá, không phải ảnh của đáp án. Chai nhựa, ốc sên là hai thẻ bé vừa xếp ở Chơi; lá khô là ảnh giỏ "Dead" và ảnh ô Học (SK-071 bước 2).
 
 #### option q3_bottle
@@ -378,15 +388,15 @@ image.brief: Dùng lại hình `tray_snail` ở bài `goi-ten-va-nhom-dong-vat/o
 image.alt.en: A snail on a leaf
 image.alt.vi: Con ốc sên trên lá
 
-#### option q3_dry_leaf
+#### option q3_stick
 correct: false
-feedback.en: A dry leaf grew on a tree once.
-feedback.vi: Lá khô đã từng mọc trên cây.
-label.en: dry leaf
-label.vi: lá khô
-image.brief: Dùng lại hình `explore_dead`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
-image.alt.en: A dry fallen leaf
-image.alt.vi: Chiếc lá khô vừa rụng
+feedback.en: A dry stick grew on a tree once.
+feedback.vi: Cành khô đã từng mọc trên cây.
+label.en: dry stick
+label.vi: cành khô
+image.brief: Dùng lại hình `tray_stick`. Từ khoá tìm ảnh (EN): dry fallen branch stick ground
+image.alt.en: A dry stick on the ground
+image.alt.vi: Cành cây khô trên mặt đất
 
 ### q4
 id: a6cdfd6b-5432-4c67-8382-9402ba81cf13
@@ -405,6 +415,8 @@ explanation_correct.en: Yes! Old leaves turn yellow, then fall.
 explanation_correct.vi: Đúng rồi! Lá già vàng đi, rồi rụng xuống.
 explanation_wrong.en: The order is green, yellow, then dry.
 explanation_wrong.vi: Thứ tự là lá xanh, lá vàng, rồi lá khô.
+> dựa trên ô Alive (lá xanh) và ô Dead (lá khô)
+> Ảnh thẻ `q4_green` và `q4_dry` đổi (SK-161): thẻ xếp thứ tự không dùng chung ảnh với lựa chọn của q1, q3 (`option_and_card`); xem brief mới ở từng thẻ.
 > DOK 2: sắp thứ tự một vật từ đang sống tới đã chết. Thẻ trong file không theo thứ tự đúng. Ba thẻ cùng cỡ lá trong khung vuông; khác nhau rõ bằng màu.
 > [CẦN KIỂM] Nhiều loài cây có lá già chuyển vàng (hay đỏ, như lá bàng) trước khi rụng. Chủ đề *Thời tiết và các mùa* (Explorer số năm) dạy lá đổi màu theo mùa ở bài 3 (có cây lá vàng mùa thu, lá bàng đỏ mùa đông); câu này chỉ dùng ý "lá từ sống tới chết", không nói chuyện mùa.
 
@@ -418,16 +430,16 @@ image.alt.vi: Chiếc lá vàng trên cành
 #### item q4_dry
 label.en: dry leaf
 label.vi: lá khô
-image.brief: Dùng lại hình `explore_dead`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
-image.alt.en: A dry fallen leaf
-image.alt.vi: Chiếc lá khô vừa rụng
+image.brief: [ảnh] Một chiếc lá khô màu nâu nằm trên cỏ, thẻ dọc khoảng 0,72:1, khác ảnh `explore_dead` (không cùng một chiếc lá, không cùng nền); không có người, không có tay, không có chữ. Từ khoá tìm ảnh (EN): single brown dry leaf ground vertical
+image.alt.en: A brown dry leaf on the grass
+image.alt.vi: Chiếc lá khô màu nâu trên cỏ
 
 #### item q4_green
 label.en: green leaves
 label.vi: lá xanh
-image.brief: Dùng lại hình `explore_alive`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
-image.alt.en: Green leaves on a branch
-image.alt.vi: Lá xanh trên cành cây
+image.brief: [ảnh] Một hai chiếc lá xanh tươi còn dính trên cành, chụp gần, thẻ dọc khoảng 0,72:1, khác ảnh `explore_alive` (không cùng cành bàng); nền lá mờ; không có người, không có tay, không có chữ. Từ khoá tìm ảnh (EN): fresh green leaf branch close up vertical
+image.alt.en: Fresh green leaves on a branch
+image.alt.vi: Lá xanh tươi trên cành
 
 ### q5
 id: 7b15d98f-ff0a-476b-853e-0e2b451ea816
@@ -439,12 +451,13 @@ prompt.vi: Cả hai đều từ cây mà ra. Cái nào đang sống?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which one can still grow?
-hint.vi: Cái nào còn lớn lên được?
+hint.en: Look for one that still grows.
+hint.vi: Em tìm cái vẫn còn lớn lên nhé.
 explanation_correct.en: Yes! Young plants grow, so they are alive.
 explanation_correct.vi: Đúng rồi! Cây non còn lớn lên, nên cây đang sống.
 explanation_wrong.en: The answer is the young plants. They still grow.
 explanation_wrong.vi: Đáp án là cây non. Cây non vẫn đang lớn.
+> dựa trên ô Alive (lớn lên được) và ô Dead (từng sống, nay không); tên cây non, cành khô đã gặp ở thẻ Chơi của bài
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 3 · q5): câu cũ "Which one is dead now?" (ốc sên, cành khô, viên bi; ý hai, đã hỏi năm lần) đổi sang ý một (vật đang sống), ý chỉ hỏi ở DOK 1. Giữ ô q5, `single_choice`, DOK 2 (khớp Lộ trình câu 5). DOK 2: cả hai đều là phần của cây; bé không chọn được theo "cây hay đồ vật", phải nghĩ cái nào còn lớn lên. Hai lựa chọn (cây non, cành khô) đều là thẻ Chơi bé vừa xếp; không thêm lá khô vì ảnh lá khô đã nhiều chỗ trong bài. Đổi cả câu: `prompt`, `hint`, hai `explanation`; lựa chọn mới `q5_plants`, `q5_stick` thành lựa chọn sai (có `feedback`); bỏ `q5_snail`, `q5_marble` (dùng lại ảnh, không chỗ nào trỏ).
 
 #### option q5_plants
@@ -477,12 +490,13 @@ image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. 
 image.alt.en: A smooth stone
 image.alt.vi: Hòn đá cuội
 answer: false
-hint.en: Was a stone ever alive?
-hint.vi: Hòn đá đã bao giờ sống chưa?
-explanation_correct.en: A stone was never alive. It cannot die.
-explanation_correct.vi: Hòn đá chưa bao giờ sống, nên không thể chết.
-explanation_wrong.en: This is false. A stone was never alive.
-explanation_wrong.vi: Câu này sai. Hòn đá chưa từng sống.
+hint.en: Look closely at the stone.
+hint.vi: Em nhìn kỹ hòn đá nhé.
+explanation_correct.en: Dead things once grew. A stone never did.
+explanation_correct.vi: Vật đã chết từng lớn lên. Hòn đá thì chưa.
+explanation_wrong.en: This is false. Only living things can die.
+explanation_wrong.vi: Câu này sai. Chỉ vật sống mới chết được.
+> dựa trên ô Never alive (hòn đá) và ô Dead (đã chết là đã từng sống)
 feedback_true.en: A stone never grew, ate or drank.
 feedback_true.vi: Hòn đá chưa bao giờ lớn lên, ăn hay uống.
 > Câu misconception (`non_living_means_dead`): bé nghĩ "vật không sống là vật đã chết" sẽ chạm ngón cái lên. DOK 2: áp định nghĩa "đã chết là đã từng sống" vào một vật bé thấy hằng ngày. Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
@@ -565,11 +579,12 @@ image.alt.vi: Lá bàng chuyển màu đỏ
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
   | --- | --- | --- |
   | `explore_people` bàn tay em bé (chủ đề trước) | giỏ "Alive" | 1 |
-  | `explore_dead` lá khô (gốc từ 29/11; trước là `da-va-dat/tray_dry_leaf`) | ô Học, giỏ "Dead", q1, q2, q3, q4, từ `dead` | 7 (trước khi đổi cũng 7: thẻ thành giỏ; quá luật 7 từ trước, SK-077) |
+  | `explore_dead` lá khô (gốc từ 29/11; trước là `da-va-dat/tray_dry_leaf`) | ô Học, giỏ "Dead", q1, q2, từ `dead` | 5 (SK-161: q3, q4 đổi ảnh; trong lượt hiện hai lần: q1, q2) |
+  | `q4_dry`, `q4_green` ảnh mới (SK-161) | thẻ q4 | 1 mỗi ảnh (dọc 0,72:1, khác `explore_dead`, `explore_alive`) |
   | `ho-hap/w1_stone` hòn đá | ô Học, giỏ "Never alive", q6, từ `never_alive` | 4 (trước khi đổi cũng 4; SK-077) |
   | `tray_snail` ốc sên | thẻ, q3_snail, q5_snail | 3 |
   | `explore_plants` cây non (bài một) | w2, thẻ | 2 |
-  | `tray_stick` cành khô | thẻ, q5_stick | 2 |
+  | `tray_stick` cành khô | thẻ, q3_stick, q5_stick | 3 (SK-161: q3_stick thay q3_dry_leaf; lượt: q3, q5 = hai lần, hai điều khác nhau) |
   | `q4_bottle` chai nhựa | thẻ, q3_bottle, từ `plastic` | 3 |
   | `tray_marble` bi thuỷ tinh | thẻ, q5_marble | 2 |
 

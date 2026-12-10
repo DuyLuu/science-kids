@@ -469,3 +469,60 @@ describe("CLI terms", () => {
     }
   });
 });
+
+describe("SK-161: tên thấy được của Explorer (data/explorer-picture-names-en.txt)", () => {
+  const row = (group: string, o: Parameters<typeof lessonMd>[0], order = 1) => ({ group, topicSlug: "t", topicOrder: 1, topicRank: 1, lessonOrder: order, file: `/x/0${order}-a.md`, doc: parse(lessonMd(o), `0${order}-a.md`) });
+  const names = { read: ["A **dolphin** has smooth skin. A **kitten** has soft **fur**. A **mammal** feeds milk."], vocab: ["dolphin", "kitten", "fur", "mammal"], cards: ["Sea sponge", "Tadpoles"] };
+  test("danh sách có nguồn ở đầu file và đủ tên pm duyệt; không có tên nhóm, quá trình, bộ phận không thấy", () => {
+    const text = readFileSync(path.join(CLI_ROOT, "data", "explorer-picture-names-en.txt"), "utf8");
+    assert.match(text, /Source and licence/);
+    for (const word of ["dolphin", "sea sponge", "sensitive plant", "fur", "feathers", "roots", "bark", "mudskipper"]) assert.ok(lists.explorerPictureNames!.has(phraseKeys(word, lists.sameRoot).join(" ")), word);
+    for (const word of ["mammal", "reptile", "amphibian", "insect", "arthropod", "mollusc", "pets", "gills", "backbone", "brain", "habitat", "graze", "hunt", "food chain", "arrow", "role"]) assert.equal(lists.explorerPictureNames!.has(phraseKeys(word, lists.sameRoot).join(" ")), false, word);
+  });
+  test("Explorer: tên thấy được không tính, in riêng ở pictureNames (cả cụm và số nhiều); tên nhóm vẫn tính", () => {
+    const terms = analyzeGroup([row("explorer", names)], lists)[0]!.terms;
+    assert.deepEqual(terms.candidates.map((c) => c.term), ["mammal"]);
+    assert.deepEqual(terms.pictureNames.map((c) => c.term).sort(), ["dolphin", "fur", "kitten", "sea sponge", "tadpoles"]);
+  });
+  test("nhóm khác: danh sách không áp, các từ ấy vẫn là ứng viên và pictureNames rỗng", () => {
+    for (const group of ["discoverer", "scientist"]) {
+      const terms = analyzeGroup([row(group, names)], lists)[0]!.terms;
+      assert.deepEqual(terms.pictureNames, [], group);
+      for (const word of ["dolphin", "kitten", "fur", "mammal", "sponge", "tadpoles"]) assert.ok(terms.candidates.some((c) => c.term === word), `${group} ${word}`);
+    }
+  });
+  test("analyzeLesson một mình (không qua nhóm) không áp danh sách", () => {
+    assert.deepEqual(analyzeLesson(parse(lessonMd(names)), new SeenText(), lists).pictureNames, []);
+  });
+  test("bảng, text và JSON của `terms` có cột / dòng tên thấy được cho Explorer; đã học thì không tính tên nữa vào bài sau", () => {
+    const reports = analyzeGroup([row("explorer", names), row("explorer", { read: ["A **dolphin** swims."], vocab: ["dolphin"] }, 2)], lists);
+    const text = renderTerms({ reports, display: (file) => file, unknownLimit: 5 });
+    assert.match(text, /tên thấy được, không tính/);
+    assert.match(text, /\| Tên thấy được \(không tính\) \|/);
+    assert.deepEqual(reports[1]!.terms.pictureNames.map((c) => c.term), ["dolphin"], "tên thấy được không rơi vào 'đã gặp' hay ứng viên");
+    assert.deepEqual(reports[1]!.terms.candidates, []);
+  });
+  test("nhóm Discoverer: bảng không thêm cột", () => {
+    const text = renderTerms({ reports: analyzeGroup([row("discoverer", names)], lists), display: (file) => file, unknownLimit: 5 });
+    assert.ok(!text.includes("Tên thấy được"));
+  });
+});
+
+describe("SK-161: từ thường chỉ cho Explorer (explorer-common-words-en.txt)", () => {
+  const row = (group: string, o: Parameters<typeof lessonMd>[0]) => ({ group, topicSlug: "t", topicOrder: 1, topicRank: 1, lessonOrder: 1, file: "/x/01-a.md", doc: parse(lessonMd(o), "01-a.md") });
+  test("19 từ nằm ở danh sách Explorer, không ở danh sách chung", () => {
+    for (const word of ["plant", "rubbish", "harm", "gently", "protect", "plastic", "compare", "feed", "mud", "pond", "branch", "air", "light", "sounds", "rocks", "flows", "shade", "soil", "human"]) {
+      assert.ok(lists.explorerCommon!.has(stem(word)), word);
+      assert.equal(lists.common.has(stem(word)), false, `${word} không vào danh sách chung`);
+    }
+  });
+  test("Explorer không đếm các từ ấy; Discoverer, Scientist vẫn đếm (từ khái niệm của họ)", () => {
+    const md = { read: ["The **light** is bright. The **soil** is wet."], vocab: ["light", "soil"] };
+    assert.deepEqual(analyzeGroup([row("explorer", md)], lists)[0]!.terms.candidates, []);
+    for (const group of ["discoverer", "scientist"]) assert.deepEqual(analyzeGroup([row(group, md)], lists)[0]!.terms.candidates.map((c) => c.term), ["light", "soil"], group);
+  });
+  test("nhãn 'Plant eaters' vẫn bị bỏ qua (mục cụm hoặc từ `eater`); 'Meat eaters' không còn là 'eaters'", () => {
+    const terms = analyzeLesson(parse(lessonMd({ read: ["Cows eat grass."], cards: ["Plant eaters", "Meat eaters"] })), new SeenText(lists.sameRoot), lists);
+    assert.deepEqual(terms.candidates, []);
+  });
+});

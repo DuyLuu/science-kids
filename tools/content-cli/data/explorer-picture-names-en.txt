@@ -1,0 +1,59 @@
+# explorer-picture-names-en.txt (SK-161, D0.1): names a child of 5-7 can see in the picture shown while the name is
+# said: an animal, a plant, a thing, or an outer body part. Explorer ONLY (docs/learning-philosophy.md section 6,
+# Explorer table, "tên thấy được"); the K14 report (content-cli terms, rubric_term_ceiling) does not count them as
+# new terms, and prints them on their own line ("tên thấy được, không tính").
+# One name per line, base form, a phrase may have several words; the report stems both sides (plural -s/-es/-ies),
+# so "tadpole" also covers "tadpoles".
+#
+# What is NOT here (stays counted): group names (mammal, reptile, amphibian, insect, arthropod, mollusc, pets, farm
+# animal), processes, relations (food chain, arrow, role, graze, hunt), places in general (habitat, microhabitat) and
+# parts you cannot see (gills, backbone, brain, heart).
+# The condition "the picture of the name is on screen when it is said" is not machine-checkable: the tester checks it
+# for >= 10 names per batch (SK-161, tiêu chí "K14, K3 cho tên thấy được"). pm approves every word (SK-161 Thảo luận).
+#
+# Source and licence: written for this repo by the dev agent (10/12/2026) from the list pm approved in SK-161; no
+# third-party file. Released with the repository under its own licence.
+#
+# --- animals and plants (a thing the child sees) ---
+dolphin
+bat
+shrimp
+crab
+millipede
+centipede
+octopus
+starfish
+jellyfish
+sea sponge
+tadpole
+caterpillar
+grasshopper
+mudskipper
+earthworm
+cricket
+penguin
+gecko
+kitten
+puppy
+chick
+owl
+zebra
+mangrove
+cactus
+moss
+vine
+sensitive plant
+fern
+# --- outer body parts ---
+fur
+feathers
+scales
+fins
+shell
+beak
+wings
+trunk
+tail
+stem
+roots
+bark

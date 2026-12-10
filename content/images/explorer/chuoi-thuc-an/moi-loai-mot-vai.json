@@ -113,10 +113,6 @@
       "same_as": "q1",
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
-    "q1.q1_owl": {
-      "same_as": "q1.q1_owl",
-      "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao"
-    },
     "q1.q1_rice": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Rice_Plants_(IRRI).jpg",
@@ -133,7 +129,21 @@
       },
       "note": "SK-045 (designer 14/11): Bông lúa chín vàng trên ruộng thí nghiệm IRRI. Crop cho khung c3."
     },
-    "q1.q1_mouse": {
+    "q2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WIND_SWEPT_PADDIES,SATYAVEDU_AP_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/WIND_SWEPT_PADDIES%2CSATYAVEDU_AP_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "WIND SWEPT PADDIES,SATYAVEDU AP - panoramio",
+      "author": "rajaraman sundaram",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "Chép mục gốc `w1` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, giấy phép. · designer 10/12, SK-161: ảnh câu q2 đổi từ chuột sang cánh đồng lúa."
+    },
+    "q3": {
+      "same_as": "q1",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "q3.q3_mouse": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Striped_field_mouse_(51554361125).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Striped_field_mouse_%2851554361125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -147,21 +157,7 @@
         "width": 0.7667,
         "height": 0.46
       },
-      "note": "SK-045 (designer 14/11): Chuột đồng sọc (Apodemus agrarius) sống, ngoài bãi lá khô; không bẫy, không lồng, không tay người. Crop cho khung c3."
-    },
-    "q2": {
-      "same_as": "w2",
-      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
-    },
-    "q3": {
-      "same_as": "q1",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
-    },
-    "q3.q3_mouse": {
-      "same_as": "q1.q1_mouse"
-    },
-    "q3.q3_rice": {
-      "same_as": "q1.q1_rice"
+      "note": "SK-045 (designer 14/11): Chuột đồng sọc (Apodemus agrarius) sống, ngoài bãi lá khô; không bẫy, không lồng, không tay người. Crop cho khung c3. · designer 10/12, SK-161: khoá chuyển từ q1_mouse sang q3_mouse (q1 không còn chuột); q4_mouse và gn/dong-vat-co-vu q4_mouse trỏ vào đây."
     },
     "q3.q3_grass": {
       "same_as": "q3.q3_grass",
@@ -183,7 +179,7 @@
       "same_as": "q1.q1_rice"
     },
     "q4.q4_mouse": {
-      "same_as": "q1.q1_mouse"
+      "same_as": "q3.q3_mouse"
     },
     "q5": {
       "own": {
@@ -198,7 +194,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q5.q5_rice": {
-      "same_as": "tray.tray_rice"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_paddy_in_promise.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Young_paddy_in_promise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Young paddy in promise",
+      "author": "Aerospectra",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.02,
+        "top": 0,
+        "width": 0.96,
+        "height": 1
+      },
+      "note": "designer 10/12, SK-161: thẻ dọc order_sequence, ảnh riêng (trước dùng cùng ảnh lúa chín q1_rice, q4_rice, explore_start): khóm lúa xanh non đẻ nhánh ngoài ruộng, không bông chín, không người, không con vật."
     },
     "q5.q5_grasshopper": {
       "same_as": "learn.explore.explore_insects",
@@ -209,7 +218,23 @@
       "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
     },
     "vocab.role": {
-      "same_as": "learn.explore.explore_whole"
+      "composed": {
+        "file": "content/images/composed/chuoi-thuc-an/moi-loai-mot-vai.vocab.role.jpg",
+        "parts": [
+          {
+            "same_as": "tray.tray_rice"
+          },
+          {
+            "same_as": "tray.tray_mouse"
+          },
+          {
+            "same_as": "tray.tray_owl",
+            "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao"
+          }
+        ]
+      },
+      "title": "Rice, a mouse, then an owl",
+      "note": "designer 10/12, SK-161: bản khung 2:1 của thẻ từ vựng (trước dùng chung hình vuông 1:1, lệch ×2): cắt dải giữa của hình ghép gốc và phóng 1,11 lần, cùng ảnh nguồn, cùng mũi tên; hình gốc giữ nguyên cho ô Học."
     },
     "vocab.mouse": {
       "source": "Wikimedia Commons",
@@ -286,6 +311,54 @@
       "same_as": "learn.explore.explore_hunt",
       "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao",
       "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "q1.q1_buffalo": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Water_buffalo._(9391143988).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Water_buffalo._%289391143988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Water buffalo drinking at a stream",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.14,
+        "top": 0.48,
+        "width": 0.58,
+        "height": 0.333
+      },
+      "note": "Chép mục gốc `w1.w1_buffalo` ở discoverer/khung-long/trai-dat-rat-lau-ve-truoc (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, giấy phép, crop 5:2. · designer 10/12, SK-161: thêm cho q1 (thay owl, mouse)."
+    },
+    "q1.q1_hen": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chicken_Posing_(209225885).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Chicken_Posing_%28209225885%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chicken Posing",
+      "author": "Aleksei Belta",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.5
+      },
+      "note": "Chép mục gốc `w3.w3_hen` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, giấy phép; crop 5:2. · designer 10/12, SK-161: thêm cho q1."
+    },
+    "q3.q3_cabbage": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cabbage_plant_picture_and_images.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Cabbage_plant_picture_and_images.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cabbage plant picture and images",
+      "author": "Bharmitha Selvaraj",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0527,
+        "top": 0.35,
+        "width": 0.9346,
+        "height": 0.5
+      },
+      "note": "Cùng ảnh tray_cabbage/q1_cabbage của chuoi-thuc-an-la-gi (cây cải bắp non, CC0), crop 5:2 như q1_cabbage. · designer 10/12, SK-161: thay q3_rice."
     }
   }
 }

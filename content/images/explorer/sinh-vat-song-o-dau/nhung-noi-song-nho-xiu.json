@@ -223,30 +223,29 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q5.q5_sea": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Sea_fans_coral_reef_Pagan_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sea fans on a coral reef",
-      "author": "NOAA Fisheries/Andrew Gray",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png",
-      "note": "Chép mục gốc `q4` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
+      "source": "Openverse/StockSnap",
+      "openverse_id": "d76b36bb-55fa-4413-af6b-349a629b4adc",
+      "source_url": "https://stocksnap.io/photo/water-horizon-D9ZHOKOSQ5",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/D9ZHOKOSQ5.jpg",
+      "title": "Water Horizon",
+      "author": "Free Nature Stock",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.04,
+        "width": 1,
+        "height": 0.926
+      },
+      "note": "designer 10/12, SK-161: thẻ dọc order_sequence, ảnh riêng (trước dùng cùng ảnh rạn san hô q1_sea). Mặt biển rộng, chân trời, trời quang; không người, không tàu, không chữ."
     },
     "q5.q5_stone": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Common_Rough_Woodlice_(Porcellio_scaber)_(22890622110).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Common_Rough_Woodlice_%28Porcellio_scaber%29_%2822890622110%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Common Rough Woodlice (Porcellio scaber) (22890622110)",
-      "author": "Martin Cooper from Ipswich, UK",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.191,
-        "top": 0.0,
-        "width": 0.618,
-        "height": 1.0
+      "own": {
+        "file": "content/images/own/sinh-vat-song-o-dau/nhung-noi-song-nho-xiu.q5.q5_stone.jpg",
+        "method": "drawn"
       },
-      "note": "SK-046 (designer 14/11): Mọt ẩm (bọ ba đuôi đất) trên đất ẩm, nơi thường thấy khi nhấc hòn đá; không thấy mép đá. Crop cho khung sq."
+      "title": "A grey stone on damp soil",
+      "note": "designer 10/12, SK-161: hình giấy cắt tự vẽ (design/illustrations/explorer-e1/sinh-vat-song-o-dau.mjs): một hòn đá xám trên đất ẩm sẫm, vài cọng cỏ non ở mép; ảnh thật CC0/PD/CC BY của một hòn đá đơn trên đất ẩm không tìm được. Thẻ dọc 0,75. Khác ảnh đất dưới đá explore_stone."
     },
     "q5.q5_pond": {
       "same_as": "q1",

@@ -515,27 +515,14 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_animals vì khung khác tỉ lệ."
     },
+    "vocab.chick": {
+      "same_as": "vocab.animal"
+    },
     "vocab.pet": {
       "same_as": "q5.q5_parakeet"
     },
     "vocab.wild_animal": {
       "same_as": "q6.q6_croc"
-    },
-    "vocab.farm_animal": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Water_buffalo._(9391143988).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Water_buffalo._%289391143988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Water buffalo drinking at a stream",
-      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0862,
-        "top": 0.1318,
-        "width": 0.7476,
-        "height": 0.5364
-      },
-      "note": "Chép mục gốc `w1_buffalo` ở discoverer/khung-long/trai-dat-rat-lau-ve-truoc (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung."
     },
     "reward.douc_card": {
       "source": "Wikimedia Commons",

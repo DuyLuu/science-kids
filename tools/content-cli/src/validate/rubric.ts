@@ -5,8 +5,9 @@
 //   rubric_term_ceiling     K14  new terms (terms/analyze.ts, learning order) over the group ceiling 2 · 3 · 4
 //   rubric_lead_sentence    K1,K3 first sentence of a paragraph (Scientist) / main sentence of the first group (Discoverer)
 //                                has a bold word, a new term, or the shape of a definition
-//   rubric_axis_question    K5   Discoverer, Scientist: no `> Câu hỏi trục:` line under ## Học / ## Đọc
-//   rubric_number_density   K16  more than one number in a paragraph (Scientist) or in a group (Discoverer)
+//   rubric_axis_question    K5   Discoverer, Scientist, Explorer (SK-161): no `> Câu hỏi trục:` line under ## Học / ## Đọc
+//   rubric_number_density   K16  more than one number in a paragraph (Scientist) or in a group (Discoverer, Explorer)
+//   rubric_basis_missing    K10  Explorer only (SK-161): a Khởi động / Quiz question with no `> dựa trên ô <nhãn>` / `> ôn bài <slug>, ô <nhãn>` line
 // Pure: no I/O (the caller passes the K14 analysis).
 import type { LessonTerms } from "../terms/analyze.ts";
 import { boldPhrases, plainText, termMentions } from "../terms/collect.ts";
@@ -24,6 +25,7 @@ export const RUBRIC_CODES = {
   rubric_axis_question: "warning",
   rubric_number_density: "warning",
   rubric_key_point_name: "warning",
+  rubric_basis_missing: "warning",
 } as const satisfies Record<string, "warning">;
 export type RubricCode = keyof typeof RUBRIC_CODES;
 
@@ -44,6 +46,24 @@ function blockLines(doc: ParsedMd, from: number): { line: number; text: string }
   }
   return out;
 }
+
+/** The lines of a `###` block with its `####` children: from `from` (1-based, exclusive) to the next `##` or `###` heading. */
+function blockSpanNotes(doc: ParsedMd, from: number): string[] {
+  const out: string[] = [];
+  for (let i = from; i < doc.source.lines.length; i++) {
+    const text = doc.source.lines[i]!.normalize("NFC");
+    if (/^#{1,3}(\s|$)/.test(text)) break;
+    if (/^\s*>/.test(text)) out.push(text.replace(/^\s*>\s?/, ""));
+  }
+  return out;
+}
+
+/**
+ * SK-161 K10 (Explorer): "> dựa trên ô <nhãn>" (Quiz) or "> ôn bài <slug>, ô <nhãn>" (Khởi động); either shape is taken in either
+ * section. The "ôn bài" shape needs a ", ô <nhãn>" after the lesson (a slug, or "kiến thức nền" for the first lesson of a group, which has no lesson before it): a prose note that merely starts "Ôn bài bảy của chủ đề…" is not a basis line.
+ */
+const BASIS_LINE = /^(?:dua tren o\s+\S|on bai\s+\S.*,\s*o\s+\S)/;
+export const hasBasisLine = (notes: readonly string[]): boolean => notes.some((note) => BASIS_LINE.test(foldName(note)));
 
 const noteTexts = (doc: ParsedMd, from: number) => blockLines(doc, from).filter((entry) => /^\s*>/.test(entry.text)).map((entry) => entry.text.replace(/^\s*>\s?/, ""));
 
@@ -219,8 +239,19 @@ export function checkRubric({ doc, group, terms, exempt }: RubricOptions): MdIss
     push(terms.candidates[ceiling]!.line, "rubric_term_ceiling", `K14 máy ${terms.candidates.length} thuật ngữ mới, nhóm ${group} tối đa ${ceiling}: ${list}. Đếm theo thứ tự học trong nhóm (bài trước đã có thì không tính); in bảng bằng "content-cli terms"`);
   }
 
+  // K10 (Explorer, SK-161 D0.4): each Khởi động / Quiz question says which Học group it rests on.
+  if (group === "explorer") {
+    for (const section of doc.sections.filter((entry) => entry.spec.kind === "quiz")) {
+      const shape = section.spec.name === "Khởi động" ? "> ôn bài <slug>, ô <nhãn>" : "> dựa trên ô <nhãn>";
+      for (const block of section.blocks) {
+        if (!hasBasisLine(blockSpanNotes(doc, block.line))) push(block.line, "rubric_basis_missing", `câu ${block.key} (${section.heading}) thiếu dòng "${shape}" trong khối của nó (K10: điều bé cần để chọn đã nói ở ô Học hay thấy trong hình ô đó)`);
+      }
+    }
+  }
+
   const learn = doc.sections.find((section) => section.spec.kind === "learn");
-  if (!learn || (group !== "scientist" && group !== "discoverer")) return issues;
+  // SK-161 (D0.3): Explorer takes the Discoverer branch (K8, K5, K1/K3, K16); its thresholds are in learning-philosophy.md section 6, Explorer table.
+  if (!learn || (group !== "scientist" && group !== "discoverer" && group !== "explorer")) return issues;
 
   // K8: the key points (## Ý chính); `> K8:` under the heading exempts the section.
   const points = doc.sections.find((section) => section.spec.kind === "numbered" && section.spec.json === "key_points");
@@ -281,7 +312,9 @@ export function checkRubric({ doc, group, terms, exempt }: RubricOptions): MdIss
       for (const child of block.children.filter((entry) => entry.type === "group")) {
         const main = field(child.fields, "sentence.en");
         if (!main) continue;
-        const examples = child.fields.filter((entry) => /^examples\.\d+\.en$/.test(entry.name)).map((entry) => entry.value);
+        // Explorer (SK-161): a group with a `fact` is heard as label + sentence + fact; the examples are not read, so not counted.
+        const fact = field(child.fields, "fact.en");
+        const examples = group === "explorer" && fact ? [fact.value] : child.fields.filter((entry) => /^examples\.\d+\.en$/.test(entry.name)).map((entry) => entry.value);
         const numbers = countedNumbers([main.value, ...examples].map(plainText).join(" . "));
         if (numbers.length > 1) pushUnlessExempt(child.line, ["K16"], main.line, "rubric_number_density", `ô ${child.key} có ${numbers.length} con số (${numbers.map((number) => number.text).join(", ")}); mỗi ô tối đa một, kèm mốc bé hình dung được (K16)`);
       }

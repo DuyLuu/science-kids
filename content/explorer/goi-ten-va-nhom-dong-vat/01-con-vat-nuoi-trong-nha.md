@@ -19,7 +19,7 @@ vi: Những con vật quen thuộc
 ## Mục tiêu
 en: I can sort pets and wild animals.
 vi: Em xếp nhóm được thú cưng và động vật hoang dã.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-041, ngày 12/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` cho `_topic.md` rồi bài này, trước năm bài sau (Khởi động bài hai, ba trỏ về bài này).
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E1 Explorer, ticket SK-161, ngày 10/12/2026 (content-editor S, bậc ghi ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-041, ngày 12/11/2026.
 > Bài mở màn (`opener`) của chủ đề Explorer đầu tiên. Sửa `pets_have_four_legs` ở ô Học "Pets", phần Chơi và câu q6 (gắn key).
 
 ## Ý chính
@@ -30,6 +30,7 @@ vi: Em xếp nhóm được thú cưng và động vật hoang dã.
 3.en: All animals move and eat to live.
 3.vi: Con vật nào cũng tự di chuyển và ăn để sống.
 > Từ cụ thể tới trừu tượng: thú cưng bé thấy ở nhà, rồi con vật sống xa người, rồi ý chung "con vật là gì".
+> K1–K16 (SK-161, 10/12): bậc **sửa tại chỗ** (trước trượt K5 chưa có câu trục, K10 chưa có dòng `> dựa trên ô`, K12 ba gợi ý là câu hỏi diễn lại câu hỏi (q2, q3, q5), K13 vài giải thích chép câu hỏi hay hai câu lý do (w2, q1, q4, q5, q6), K14 "wings" ở w2 nói khi ảnh trâu không có cánh) → sau 0/16 (tự soát, chưa chạy máy). **Vòng 2 (10/12): K14 = 2 (pets, wild animals; tester tính tay "wild animal"; nhãn ô "Farm animals" đổi thành "Animals in the yard" và bỏ từ vựng `farm_animal`); K10 q4 đổi `fact` ô Pets.** (Vòng 1: wings, fins là tên thấy được có hình: wings ở thẻ vẹt, fins ở thẻ cá vàng). K1 đạt: ô đầu là gà mẹ và gà con quen mắt, câu chính nói điều bé thấy (đi, tìm ăn), không giải nghĩa thuật ngữ. K5 mạch kể từ con vật chung tới ba nhóm, ba ô nhóm cùng khuôn "sống ... (cùng nhà, trong chuồng, tự do)". K6: câu chính + `fact` 13, 14, 15, 15 từ; K15 "Animals move and find food." là một ý (cách con vật sống). K16 0 số. Không đổi khoá ảnh (`w1` 151 chỗ mượn, `w1_lotus`, `w1_hat`, `q4`, `q2_douc`, `explore_*`, `tray_*` bị chủ đề khác mượn), không đổi đáp án hay lựa chọn nên không bump `version`.
 
 ## Khởi động
 
@@ -55,6 +56,7 @@ explanation_correct.en: Yes! A duck walks, swims and eats.
 explanation_correct.vi: Đúng rồi! Vịt biết đi, biết bơi và tự kiếm ăn.
 explanation_wrong.en: The answer is the duck. It can walk.
 explanation_wrong.vi: Đáp án là con vịt. Vịt tự đi được.
+> ôn bài kiến thức nền (bài mở đầu, không có bài trước), ô Animals ở bài này (con vật tự đi và tự tìm ăn).
 > Hình câu hỏi là hình gốc của chủ đề (vườn trung tính), dùng lại ở nhiều câu bài sau (bảng Hình dùng chung ở `_topic.md`).
 > Hoa sen là vật sống nhưng không phải con vật; bé có thể phân vân. Gợi ý chỉ vào điều nhìn thấy (chân, mắt), không gọi tên lựa chọn.
 
@@ -105,16 +107,20 @@ image.alt.vi: Con trâu uống nước bên suối
 answer: false
 hint.en: Look at its legs and back.
 hint.vi: Em nhìn chân và lưng con trâu nhé.
-explanation_correct.en: A buffalo has no wings. It walks.
-explanation_correct.vi: Trâu không có cánh. Trâu đi bằng bốn chân.
-explanation_wrong.en: This is false. A buffalo cannot fly.
-explanation_wrong.vi: Câu này sai. Trâu không biết bay.
-feedback_true.en: A buffalo has no wings to fly.
-feedback_true.vi: Con trâu không có cánh để bay.
+explanation_correct.en: A buffalo walks on its legs.
+explanation_correct.vi: Trâu đi bằng chân của nó.
+explanation_wrong.en: This is false. A buffalo walks on its legs.
+explanation_wrong.vi: Câu này sai. Trâu đi bằng chân của nó.
+feedback_true.en: A buffalo walks. It stays on the ground.
+feedback_true.vi: Con trâu đi trên mặt đất.
+> ôn bài kiến thức nền (bài mở đầu, không có bài trước), ô Animals ở bài này (con vật tự đi lại).
+> SK-161 (S, 10/12): bỏ "wings" ở giải thích và `feedback_true` (ảnh trâu không có cánh, K14 tên thấy được phải có hình) và bỏ "cannot fly" lặp câu hỏi (K13); lý do nay là dấu hiệu thấy được (chân). Chỉ đổi chữ giải thích, không bump `version`.
 > Câu dễ có chủ ý, để bé làm quen hai biểu tượng ngón cái chỉ lên, ngón cái chỉ xuống ngay ở bài đầu. Đáp án Sai, nên giải thích khi đúng không mở đầu bằng "Yes!". `alt` dùng bản "A buffalo drinking at a stream" · "Con trâu uống nước bên suối" như mọi chỗ dùng lại hình này trong chủ đề (SK-054 đợt 4: bản cũ "A water buffalo" · "Con trâu" có `alt.vi` trùng nhãn "con trâu" ở bài hai w2, bài sáu q3; đổi cả chủ đề cho đồng bộ).
 > Không có `labels`: Explorer hiện hai biểu tượng, không có chữ (luật Explorer số 5).
 
 ## Học
+
+> Câu hỏi trục: Which animals live with us, and which live free? · Con vật nào sống cùng mình, con vật nào sống tự do?
 
 > Bốn ô, từ cụ thể tới trừu tượng hơn: con vật nói chung (ý chính ba, bé thấy hằng ngày), thú cưng (ý chính một), vật nuôi trong chuồng (bản địa hoá: trâu, gà không phải thú cưng), động vật hoang dã (ý chính hai). Ô "Pets" có cá vàng và vẹt để sửa `pets_have_four_legs`.
 > Ô "Farm animals" là phần thêm so với sườn: bé Việt Nam thấy trâu, gà, vịt quanh nhà, dễ gộp vào thú cưng hoặc thấy không thuộc nhóm nào. Quiz không hỏi nhóm này để khỏi rối; bài hai ôn ở Khởi động w2.
@@ -157,8 +163,9 @@ label.vi: Thú cưng
 color: vang_hoe
 sentence.en: A pet lives with us at home.
 sentence.vi: Thú cưng sống cùng nhà với mình.
-fact.en: We feed pet fish and birds, too.
-fact.vi: Mình cũng cho cá cảnh và chim cảnh ăn nữa.
+fact.en: We feed kittens fish. Fish can be pets.
+fact.vi: Mình cho mèo con ăn cá. Cá cũng có thể là thú cưng.
+> SK-161 vòng 2 (S, 10/12): `fact` cũ "We feed pet fish and birds, too." · "Mình cũng cho cá cảnh và chim cảnh ăn nữa." đổi để câu q4 (mèo con ăn được gì; đáp án cá nhỏ) có dấu hiệu ngay trong chữ ô (K10, L4: trước "mèo thích ăn cá" không nằm ở ô nào). Vẫn đỡ câu q3 ("Pets find their own food.": mình cho ăn) và q6 (cá có thể là thú cưng; thẻ Chơi cá vàng, vẹt cũng ở đây). Mất ý "chim cảnh" ở `fact`: ý đó còn ở thẻ Chơi vẹt yến phụng và từ `pet` (ví dụ vẹt). "Mèo ăn cá" là kiến thức phổ thông, không số liệu. Chữ in mười bốn từ (câu chính bảy, `fact` bảy).
 > [CẦN KIỂM] Cá cảnh, chim cảnh là thú cưng; người nuôi cho chúng ăn. **Nguồn đỡ một phần** (đã mở 25/11): RSPCA, "Fish", https://www.rspca.org.uk/adviceandwelfare/pets/fish ("Fish need feeding regularly…"); RSPCA, "Birds" và "Bird diet", https://www.rspca.org.uk/adviceandwelfare/pets/birds · https://www.rspca.org.uk/adviceandwelfare/pets/birds/diet (chỉ có mục "the right food for your bird", nói về vẹt, không có câu nói thẳng người cho chim ăn). Câu nói việc chăm sóc thú cưng, phần chim là suy ra từ mục thức ăn. SK-111 giữ cờ: nguồn đỡ một phần (phần chim cảnh chỉ suy ra).
 > `fact` mang ý của ví dụ hai, ba, bốn (cá vàng, vẹt; "we feed them"): câu q6 (`pets_have_four_legs`, cá vàng là thú cưng), câu q3 ("Pets find their own food.", Sai), câu w1 bài hai ("A goldfish can be a pet.") và câu w2 bài một *Chuỗi thức ăn* ("People feed a pet goldfish.") cần (ngoại lệ luật 4). Câu nói "cá cảnh", không nói "cá vàng", để câu q6 vẫn phải nối cá vàng với cá cảnh. Luật 7: ảnh con chó, không thấy cá, chim.
 image.brief: [ảnh] Một con chó lông trắng đốm nâu nằm trên sàn gạch trong nhà, nhìn ngang, thấy cả con; không có vòng cổ có chữ hay thẻ đeo, không có người, không có chữ. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
@@ -176,8 +183,9 @@ examples.4.vi: mình cho chúng ăn và giữ chúng sạch sẽ
 > Hình gốc, dùng lại ở thẻ Chơi `tray_dog`, lựa chọn q5_dog, và bài năm (q1_dog; giỏ "Four legs" 28/11 tới 01/12, bỏ ở SK-114). Từ 27/11 (SK-077 phần C) câu q3 dùng ảnh mèo con, từ `pet` dùng ảnh vẹt: ảnh này còn ba chỗ trong bài.
 
 #### group explore_farm
-label.en: Farm animals
+label.en: Animals in the yard
 label.vi: Vật nuôi trong chuồng
+> SK-161 vòng 2 (S, 10/12, L7): nhãn cũ "Farm animals" (hai từ, máy tính là thẻ từ) cộng "pets", "wild animals" làm K14 gn/01 thành 3 (tester, pm chốt). Nhãn nay bốn từ (thẻ câu, không phải thuật ngữ); bỏ khối Từ vựng `farm_animal`. Câu chính ô vẫn nói "Farm animals live in a shed or yard." (chữ thường, không in đậm). Nhãn VI giữ. Chỗ khác gọi ô này bằng nhãn cũ đã đổi theo (gn/02 w2); thẻ Chơi, nhóm của bài khác tên "Farm animal" là nhãn riêng của họ, không đụng.
 color: nau_dat
 sentence.en: Farm animals live in a shed or yard.
 sentence.vi: Vật nuôi trong chuồng sống ở chuồng hay ngoài sân.
@@ -340,10 +348,11 @@ hint.en: Look where this cat is resting.
 hint.vi: Em nhìn xem con mèo đang nằm ở đâu nhé.
 explanation_correct.en: Yes! People feed and care for pet cats.
 explanation_correct.vi: Đúng rồi! Người cho mèo ăn và chăm sóc mèo.
-explanation_wrong.en: This is true. A cat can be a pet.
-explanation_wrong.vi: Câu này đúng. Mèo có thể là thú cưng.
+explanation_wrong.en: This is true. People feed and care for cats.
+explanation_wrong.vi: Câu này đúng. Người cho mèo ăn và chăm sóc mèo.
 feedback_false.en: Many cats live in homes with people.
 feedback_false.vi: Nhiều chú mèo sống trong nhà cùng người.
+> dựa trên ô Pets (thú cưng sống cùng nhà với mình; chó và cá cảnh).
 > Câu nhớ lại ý chính một. Gợi ý chỉ vào điều thấy trong hình (bậc thềm nhà).
 
 ### q2
@@ -356,12 +365,13 @@ prompt.vi: Con nào là động vật hoang dã?
 image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
 image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
-hint.en: Which one lives far from people?
-hint.vi: Em nghĩ xem con nào sống xa con người?
+hint.en: Look for an animal far from homes.
+hint.vi: Em tìm con vật sống xa nhà của người nhé.
 explanation_correct.en: Yes! The douc lives free in the forest.
 explanation_correct.vi: Đúng rồi! Con voọc sống tự do trong rừng.
 explanation_wrong.en: The answer is the douc. It lives free.
 explanation_wrong.vi: Đáp án là con voọc. Voọc sống tự do trong rừng.
+> dựa trên ô Wild animals (sống tự do, xa nhà của người; con voọc trên cây).
 > Đáp án là ảnh ô Học "Wild animals"; mèo là món Chơi, gà mái bé đã gặp ở nhà, nên đáp án không là hình duy nhất bé đã thấy hôm nay.
 > Hình câu hỏi là cánh đồng trống, không có rừng (tránh gợi đáp án).
 
@@ -405,14 +415,15 @@ image.alt.en: A kitten looking up
 image.alt.vi: Mèo con ngẩng đầu nhìn lên
 > SK-077 phần C (đợt 4): hình đổi từ ảnh chó của ô "Pets" (ảnh đó dùng năm chỗ trong bài, tối đa ba) sang ảnh mèo con của câu q4. Mèo con cũng là thú cưng, không có bát ăn trong hình, nên không lộ đáp án. Ảnh mèo con hiện một lần trong lượt (hình câu q4 bị ẩn vì mọi lựa chọn có hình).
 answer: false
-hint.en: Who fills the bowl for a pet?
-hint.vi: Em nghĩ xem ai đổ thức ăn vào bát cho thú cưng?
+hint.en: Remember the dog from the Pets picture.
+hint.vi: Em nhớ chú chó ở hình Thú cưng nhé.
 explanation_correct.en: We feed our pets every day.
 explanation_correct.vi: Mình cho thú cưng ăn mỗi ngày.
 explanation_wrong.en: This is false. People feed their pets.
 explanation_wrong.vi: Câu này sai. Người cho thú cưng ăn.
 feedback_true.en: People put food in a pet's bowl.
 feedback_true.vi: Người đổ thức ăn vào bát cho thú cưng.
+> dựa trên ô Pets (`fact` "We feed kittens fish.": mình cho thú cưng ăn) và ô Wild animals (voọc tự tìm thức ăn).
 > Câu khẳng định, đáp án Sai (không viết câu phủ định, luật Explorer số 5). Hình là ảnh mèo con (đổi 27/11, ghi ở trên). Nối ví dụ bốn của ô "Pets" và ý chính hai (động vật hoang dã thì tự tìm thức ăn). Từ SK-070 lô 1 app không đọc ví dụ: hai ý này bé nghe ở `fact` ô "Pets" và ô "Wild animals".
 
 ### q4
@@ -425,12 +436,13 @@ prompt.vi: Mèo con đang đói. Mèo con ăn được gì?
 image.brief: [ảnh] Một con mèo con lông vằn ngồi trên khúc gỗ, nền cây xanh, ngẩng đầu nhìn lên, thấy cả con; không có bát, không có thức ăn trong hình, không có người, không có chữ. Từ khoá tìm ảnh (EN): kitten sitting floor looking up
 image.alt.en: A kitten looking up
 image.alt.vi: Mèo con ngẩng đầu nhìn lên
-hint.en: Think what cats like to catch.
-hint.vi: Em nghĩ xem mèo thích bắt con gì nhé.
-explanation_correct.en: Yes! Cats like fish. Give fresh water, too.
-explanation_correct.vi: Đúng rồi! Mèo thích ăn cá. Nhớ cho mèo uống nước sạch nữa.
-explanation_wrong.en: The answer is the small fish.
+hint.en: Remember what we feed kittens.
+hint.vi: Em nhớ mình cho mèo con ăn gì nhé.
+explanation_correct.en: Yes! Cats like to eat fish.
+explanation_correct.vi: Đúng rồi! Mèo thích ăn cá.
+explanation_wrong.en: The answer is the small fish. Cats like to eat fish.
 explanation_wrong.vi: Đáp án là cá nhỏ. Mèo thích ăn cá.
+> dựa trên ô Pets (`fact` "We feed kittens fish."; vòng 2 SK-161 đổi `fact` để dấu hiệu nằm trong ô). Tên đáp án "cá nhỏ" nói ngay ở `fact` đó.
 > DOK 2: áp dụng "mình chăm sóc thú cưng" vào việc chọn thức ăn. Hai câu EN bốn từ và bốn từ; cả màn dưới mười lăm từ.
 > Bó cỏ và nải chuối là đồ ăn của con vật khác và của người, chuẩn bị cho bài sáu (con vật ăn khác nhau).
 > Rà chữ tester 12/11 (N3, n4, n11): đáp án đổi từ "cơm trộn cá" sang "cá nhỏ". Mèo là loài ăn thịt; cơm trộn cá là thói quen nuôi, không phải lời khuyên nên dạy; gợi ý "mèo thích bắt con gì" nay khớp đáp án; ba nhãn cùng dạng. Bỏ dòng `[CẦN KIỂM]` về cơm trộn cá.
@@ -478,12 +490,13 @@ prompt.vi: Con nào tự đi tìm thức ăn?
 image.brief: Dùng lại hình `q3` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): village house yard Vietnam morning
 image.alt.en: A yard in a village
 image.alt.vi: Sân nhà ở làng quê
-hint.en: Think: who feeds a pet?
-hint.vi: Em nghĩ xem: ai cho thú cưng ăn?
-explanation_correct.en: Yes! An egret is wild. It catches food.
-explanation_correct.vi: Đúng rồi! Cò là động vật hoang dã. Cò tự bắt mồi.
-explanation_wrong.en: The answer is the egret. It is wild.
-explanation_wrong.vi: Đáp án là con cò. Cò là động vật hoang dã.
+hint.en: Remember the douc from the Wild animals picture.
+hint.vi: Em nhớ con voọc ở hình Động vật hoang dã nhé.
+explanation_correct.en: Yes! An egret finds its own food.
+explanation_correct.vi: Đúng rồi! Cò tự tìm thức ăn.
+explanation_wrong.en: The answer is the egret. It finds its own food.
+explanation_wrong.vi: Đáp án là con cò. Cò tự tìm thức ăn.
+> dựa trên ô Wild animals (con voọc tự tìm lấy mọi thức ăn) và ô Pets (mình cho mèo con ăn cá). Tên "cò" bé đã gặp ở giỏ Chơi "Flies".
 > DOK 2: dùng ý "động vật hoang dã tự tìm thức ăn" để phân loại. Cả ba ảnh bé đã gặp ở phần Chơi, không ảnh nào mới hay nổi bật.
 > Hình câu hỏi là hình vẽ (sân nhà), lựa chọn là ảnh chụp: luật "một loại hình" áp cho các lựa chọn với nhau, như *Hô hấp* bài một q1.
 
@@ -528,10 +541,11 @@ image.alt.en: A living room
 image.alt.vi: Phòng khách trong nhà
 hint.en: Think about the pets in the lesson.
 hint.vi: Em nhớ lại những con thú cưng trong bài nhé.
-explanation_correct.en: Yes! A goldfish is a pet. It has no legs.
-explanation_correct.vi: Đúng rồi! Cá vàng là thú cưng. Cá vàng không có chân.
+explanation_correct.en: Yes! A pet fish swims in a tank.
+explanation_correct.vi: Đúng rồi! Cá cảnh bơi trong bể.
 explanation_wrong.en: The answer is the goldfish. Pets can swim.
 explanation_wrong.vi: Đáp án là cá vàng. Thú cưng có con biết bơi.
+> dựa trên ô Pets (`fact` "Fish can be pets.") và thẻ Chơi cá vàng (giỏ "Swims"); voọc ở ô Wild animals, cá sấu ở từ vựng `wild_animal`.
 > Câu misconception (`pets_have_four_legs`), bằng hình: đáp án là con duy nhất không có chân; hai lựa chọn sai đều có bốn chân và đều là động vật hoang dã. Bé còn giữ quan niệm "thú cưng có bốn chân" sẽ chọn voọc hoặc cá sấu.
 > DOK 2: phân loại, phải bỏ qua một đặc điểm gây nhiễu (số chân). Giải thích khi đúng có ba câu ngắn, mỗi câu tối đa năm từ.
 > Hình câu hỏi là phòng khách trống: gợi "sống trong nhà" mà không cho thấy con nào. Không có bể cá trong hình (bằng chứng của đáp án).
@@ -546,8 +560,8 @@ image.alt.vi: Cá vàng trong bể
 
 #### option q6_croc
 correct: false
-feedback.en: A crocodile is wild and lives by rivers.
-feedback.vi: Cá sấu là động vật hoang dã, sống bên sông.
+feedback.en: A crocodile lives wild by a river.
+feedback.vi: Cá sấu sống hoang dã bên sông.
 label.en: crocodile
 label.vi: cá sấu
 image.brief: Dùng lại hình `q1_reptiles` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): Siamese crocodile basking riverbank side view
@@ -601,16 +615,17 @@ image.alt.en: A crocodile on a riverbank
 image.alt.vi: Con cá sấu trên bờ sông
 > SK-077 phần C (đợt 4): ảnh voọc (ô "Wild animals") dùng sáu chỗ trong bài. Từ `wild_animal` đổi sang ảnh cá sấu (trước là món bẫy ở khay, nay khay bỏ bẫy), câu ví dụ đổi theo ảnh. Không dùng ảnh cò: câu q5 có đáp án là cò.
 
-### farm_animal
-id: 8a0a6443-c03a-410d-892a-664b61c18de1
-tier: extra
-term.en: farm animal
-term.vi: vật nuôi trong chuồng
-example.en: A buffalo is a farm animal.
-example.vi: Con trâu là vật nuôi trong chuồng.
-image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A buffalo drinking at a stream
-image.alt.vi: Con trâu uống nước bên suối
+### chick
+id: a39ed658-4675-4a9e-b7a5-e6594c123939
+tier: core
+term.en: chick
+term.vi: gà con
+example.en: A chick is a baby hen.
+example.vi: Gà con là con của gà mái.
+image.brief: Dùng lại hình `explore_animals`. Từ khoá tìm ảnh (EN): hen with chicks pecking yard
+image.alt.en: A hen and chicks looking for food
+image.alt.vi: Gà mẹ và gà con tìm thức ăn
+> SK-161 vòng 2 (S, 10/12): bỏ khối `farm_animal` (id cũ `8a0a6443-c03a-410d-892a-664b61c18de1`, `tier: extra`, ví dụ "A buffalo is a farm animal.") để K14 gn/01 còn 2 (pets, wild animals); schema cần đủ bốn từ vựng nên thêm `chick`: tên thấy được (có trong `explorer-picture-names-en.txt`), ảnh gà mẹ và gà con của ô Animals đang hiện, nên không tăng K14. `id` để trống cho dev cấp. → designer: khoá ảnh `vocab.chick` trỏ `explore_animals` (ảnh này thêm một chỗ dùng: ô Học, từ `animal`, từ `chick`); khoá `vocab.farm_animal` mồ côi; KHÔNG đổi `w1_buffalo`. Từ vựng `animal` đã dùng cùng ảnh: nếu tester thấy trùng hai từ một ảnh (luật 11), đổi `chick` sang ảnh khác, báo S.
 
 ## Thưởng
 

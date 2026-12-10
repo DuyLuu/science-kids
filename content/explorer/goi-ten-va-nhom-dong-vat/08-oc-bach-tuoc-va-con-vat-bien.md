@@ -18,7 +18,7 @@ vi: Ốc, bạch tuộc và những con vật ở biển
 ## Mục tiêu
 en: I can name more animals with no backbone.
 vi: Em gọi tên được thêm những con vật không có xương sống.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-041, ngày 13/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một đến bảy.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E1 Explorer, ticket SK-161, ngày 10/12/2026 (content-editor S; bậc ghi ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-041, ngày 13/11/2026.
 > Bài cuối của chủ đề (`review`): Khởi động ôn bài bảy, năm, sáu; quiz q5 hỏi lại "có xương sống" với một con cá trông lạ (cá ngựa). Rà chữ tester 13/11 (n5) đề xuất `core` hoặc `apply` vì bài có nhiều ý mới; biên tập giữ `review` vì chủ đề cần một bài tổng kết ở cuối (syllabus-progression mục 6) và bài sáu đã đổi sang `core`. PM chốt. Nhóm của bài: thân mềm (ốc, bạch tuộc, mực), da gai (sao biển, nhím biển, hải sâm), thân lỗ (bọt biển); sứa để riêng một ô.
 > Không bắt bé nhớ tên ngành. Chữ cho bé dùng điều nhìn thấy: "thân mềm", "da có gai", "thân đầy lỗ nhỏ". "Mollusc" · "thân mềm" là từ `extra` để nghe; "da gai", "thân lỗ" không thành từ vựng (quá khó cho năm đến bảy tuổi).
 > Sửa `starfish_is_fish` ở câu q6 (gắn key).
@@ -32,6 +32,7 @@ vi: Em gọi tên được thêm những con vật không có xương sống.
 3.vi: Bọt biển là một con vật, thân đầy lỗ nhỏ.
 > Từ cụ thể tới trừu tượng: con bé thấy ở chợ, ở vườn (ốc, mực), con ở biển bé có thể thấy khi đi chơi (sao biển), rồi một con vật không giống con vật chút nào (bọt biển).
 > Đã kiểm E2 (kiến thức phổ thông): Ý hai: sao biển, nhím biển thuộc ngành da gai, da có gai nhỏ; ý ba: bọt biển (ngành thân lỗ) là động vật, sống bám một chỗ, lọc thức ăn từ nước.
+> K1–K16 (SK-161, 10/12): bậc **sửa tại chỗ** (trước trượt K5 chưa có câu trục; K10 chưa có `> dựa trên ô`; K11 hai lời hỏi phủ định ở q4 "no backbone", q5 "None of them can walk"; K12 hint q4, q6 là câu có/không; K13 giải thích q2, q3, q6 chép kết luận hay câu hỏi; w3 `explanation_wrong` nhắc "omnivore" (gn/06 đã bỏ từ này) và `feedback_false` chín từ) → sau 0/16 (tự soát, chưa chạy máy). K1: câu chính ô đầu "Snails and octopuses have soft bodies." không có từ mới; K3 không cần. K5 câu trục "Which sea animals look unusual?" và ô cuối (sứa) chưa trả lời hẳn: bốn ô song song (tên nhóm ở nhãn ô, K5 kiểu song song). K6: câu chính + `fact` 11, 15, 15, 15 từ (không tính nhãn ô). K11: không giữ "no backbone" làm nhãn nhóm vì bài không có ô nhóm tên đó; q4, q5 viết khẳng định. **Đổi điều được hỏi nên bump `version` 1 → 2: q4 và q5** (xem từng câu). K14 dự kiến **2–3** (spiny skin, mollusc; brain ở `fact` bọt biển nếu máy tính là khái niệm: khi đó bỏ khối từ vựng `mollusc` `extra`, ví dụ ở ô Học không dùng; dev chạy `terms` rồi báo). starfish, octopus, jellyfish, sea sponge là tên thấy được. "Backbone" không còn ở bài này (K14 nhẹ hơn). K16: "three hearts" ba ≤ 10, tim không thấy trong ảnh: nói ở `fact`, không hỏi lại, đã ghi từ SK-070.
 
 ## Khởi động
 
@@ -51,10 +52,11 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Count the legs on each one.
 hint.vi: Em đếm chân của từng con nhé.
-explanation_correct.en: Yes! Spiders and scorpions have eight legs.
-explanation_correct.vi: Đúng rồi! Nhện và bọ cạp đều có tám chân.
+explanation_correct.en: Yes! A spider has eight legs.
+explanation_correct.vi: Đúng rồi! Con nhện có tám chân.
 explanation_wrong.en: The answer is the spider. It has eight legs.
 explanation_wrong.vi: Đáp án là con nhện. Nhện có tám chân.
+> ôn bài con-trung-va-con-vat-nhieu-chan, ô Spiders (con nhện có tám chân; ảnh nhện thấy tám chân). SK-161 (S): bỏ "bọ cạp" khỏi giải thích (không có ảnh ở bài này).
 
 #### option w1_spider
 correct: true
@@ -95,6 +97,7 @@ explanation_wrong.en: This is false. Fish swim with fins.
 explanation_wrong.vi: Câu này sai. Cá bơi bằng vây.
 feedback_true.en: A fish swims with fins, not legs.
 feedback_true.vi: Cá bơi bằng vây, không bằng chân.
+> ôn bài co-the-cac-con-vat, ô Fins (cá bơi bằng vây; ảnh cá vàng thấy vây).
 > Rà chữ tester 13/11 (n12): câu cũ "Wings help birds fly." · "Cánh giúp chim bay." bỏ, vì chữ "cánh" của chim trùng chữ "cánh" của sao biển trong cùng bài, bé nghe dễ hình dung sao biển bay. Câu mới ôn bài năm, đúng chữ câu q2 bài năm (lặp có chủ ý ở bài tổng kết). Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
 
 ### w3
@@ -114,14 +117,18 @@ hint.en: Remember the Eat both picture.
 hint.vi: Em nhớ lại ô Ăn tạp nhé.
 explanation_correct.en: Yes! A hen eats plants and meat.
 explanation_correct.vi: Đúng rồi! Gà ăn cả thực vật lẫn thịt.
-explanation_wrong.en: This is true. A hen is an omnivore.
-explanation_wrong.vi: Câu này đúng. Gà là con vật ăn tạp.
-feedback_false.en: A hen pecks seeds and worms in the yard.
-feedback_false.vi: Gà mổ thóc và giun ngoài sân.
+explanation_wrong.en: This is true. A hen eats seeds and worms.
+explanation_wrong.vi: Câu này đúng. Gà ăn thóc và ăn giun.
+feedback_false.en: A hen pecks seeds and worms.
+feedback_false.vi: Gà mổ thóc và mổ giun.
+> ôn bài con-vat-an-gi, ô Eat both ("Some animals eat plants and meat."; thẻ Chơi gà vào giỏ Eat both, nay cùng ô). SK-161 (S): `explanation_wrong` bỏ "omnivore" (gn/06 đã bỏ từ này, tránh dựng lại K14); `feedback_false` còn sáu từ (cũ chín, vượt tám).
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 8 · w3): câu cũ "A buffalo eats meat." (Sai; ôn ý hai bài sáu, ý hỏi quá nhiều) đổi sang ôn ý ba bài sáu (ăn tạp). Giữ ô w3, `true_false`, DOK 1, `recall_from` bài sáu. Gà ăn thóc và giun là ví dụ hai ô "Eat both" và đáp án câu q4 bài sáu; bài bảy w1 ôn ăn tạp bằng con vịt, nên ở đây dùng con gà. Đáp án Đúng (câu cũ Sai), nên dùng `feedback_false`. Hình là gà mái đứng trong sân (không thấy thức ăn), không phải ảnh mâm cơm của ô Học. Đổi cả câu.
 > Ghi chú câu cũ: rà chữ tester 13/11 (n14) đã bỏ "A cat eats grass."; câu trâu thay vào, nay thay tiếp.
 
 ## Học
+
+> Câu hỏi trục: Which sea animals look unusual? · Những con vật ở biển nào trông lạ?
+> Vòng 2 (S, 10/12): K14 = 2 (spiny skin, mollusc): bỏ "hearts" (`fact` bạch tuộc) và "brain" (`fact` bọt biển) khỏi chữ Học theo pm (bộ phận không thấy, tính K14).
 
 > Bốn ô: thân mềm, da có gai, thân đầy lỗ nhỏ, sứa. Sứa để một ô riêng, không xếp vào thân mềm (Duy lưu ý 13/11).
 > Ô "Jellyfish" bản VI không dùng chữ "thân mềm" để tả sứa (nghe trùng tên nhóm thân mềm); dùng "trong như thạch".
@@ -141,10 +148,9 @@ label.vi: Thân mềm
 color: vang_hoe
 sentence.en: Snails and octopuses have soft bodies.
 sentence.vi: Ốc và bạch tuộc có thân mềm.
-fact.en: An octopus has three hearts.
-fact.vi: Bạch tuộc có ba quả tim.
-> Đã kiểm E2 (nguồn đã dẫn; kiến thức phổ thông): Bạch tuộc có ba quả tim. Nguồn (đã mở 25/11): Monterey Bay Aquarium, "Day octopus", https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/day-octopus ("It has three hearts—one pumps blood through the body and the other two pump blood through the gills."); NOAA Ocean Service, https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html ("They boast an unusual three hearts…").
-> Ảnh bạch tuộc dưới biển: câu nói về con trong ảnh (tim không thấy). Một con số (ba). Không trùng `fact` thẻ bạch tuộc ("An octopus can change colour to hide.") và giải thích câu q1 (chui qua khe hẹp).
+fact.en: An octopus has eight soft arms.
+fact.vi: Bạch tuộc có tám cánh tay mềm.
+> SK-161 vòng 2 (S, 10/12, L6): `fact` cũ "An octopus has three hearts." · "Bạch tuộc có ba quả tim." bỏ (bộ phận không thấy trong ảnh, tính K14 theo pm; nguồn Monterey Bay Aquarium "Day octopus", NOAA Ocean Service đã mở 25/11, chép lại nếu cần). `fact` mới nói điều đếm được trên ảnh: tám cánh tay mềm (kiến thức phổ thông; một con số, tám ≤ mười; ví dụ hai ô cũng nói tám xúc tu, từ `octopus` có câu "An octopus has eight arms."). Không trùng `fact` thẻ bạch tuộc ("An octopus can change colour to hide.").
 image.brief: [ảnh] Một con bạch tuộc đang bò trên đáy biển hoặc trên rạn đá dưới nước, ảnh ngang, thấy rõ thân mềm và các xúc tu; không có thợ lặn, không có tay người, không có chữ; không phải bạch tuộc ở chợ hay trên đĩa. Ưu tiên ảnh NOAA trên Commons, không kèm logo. Từ khoá tìm ảnh (EN): octopus on sea floor underwater
 image.alt.en: An octopus under the sea
 image.alt.vi: Con bạch tuộc dưới biển
@@ -189,8 +195,9 @@ label.vi: Thân đầy lỗ
 color: cham
 sentence.en: A sponge is an animal full of holes.
 sentence.vi: Bọt biển là một con vật, thân đầy lỗ nhỏ.
-fact.en: Sponges have no mouth and no brain.
-fact.vi: Bọt biển không có miệng, cũng không có não.
+fact.en: A sponge stays in one place.
+fact.vi: Bọt biển ở yên một chỗ.
+> SK-161 vòng 2 (S, 10/12, L6): `fact` cũ "Sponges have no mouth and no brain." · "Bọt biển không có miệng, cũng không có não." bỏ (bộ phận không thấy, "brain" tính K14; nguồn NOAA Ocean Exploration, National Geographic đã mở 25/11 ghi ở dòng dưới, chép lại nếu cần). `fact` mới là ví dụ một cũ ("it stays in one place"): bọt biển trưởng thành bám một chỗ trên rạn (kiến thức phổ thông, ý chính ba đã ghi); ảnh bọt biển trên rạn khớp. Chữ in mười bốn từ.
 > Đã kiểm SK-111 (NOAA Ocean Exploration, National Geographic) Bọt biển là động vật không có miệng, không có não. Nguồn (đã mở 25/11): NOAA Ocean Exploration, "What is a carnivorous sponge?", https://oceanexplorer.noaa.gov/ocean-fact/what-is-a-carnivorous-sponge/ ("Because sponges have no mouths or stomachs…" · "They have no nerves, blood, or internal organs of any kind."); National Geographic, "Simple sponges provide clues to origin of nervous system", https://www.nationalgeographic.com/science/article/simple-sponges-provide-clues-to-origin-of-nervous-system ("They have no brains or, for that matter, any neurons…").
 > `fact` đổi 25/11 (chốt nguồn): bản trước "Sponges have no mouth, eyes or brain." · "Bọt biển không có miệng, không có mắt, cũng không có não." có vế "mắt" không trang nào nói thẳng. Câu mới bỏ "mắt", sát hai trang trên. Chữ in mười lăm từ.
 > Thay ví dụ một, hai, ba (ở yên một chỗ, nước chảy qua lỗ, ăn mẩu nhỏ) bằng một điều bất ngờ hơn. Câu q3 (con nào đầy lỗ nhỏ) nhìn được trong ảnh; giải thích câu q3 dạy "nước chảy qua lỗ". Ví dụ bốn (miếng mút rửa bát không phải vật sống) không câu nào cần. Ảnh bọt biển trên rạn san hô: câu không trái ảnh. Chữ in mười lăm từ.
@@ -371,8 +378,9 @@ prompt.vi: Con nào có thân mềm?
 image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
 image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
-hint.en: Look for one with no hard shell.
-hint.vi: Em tìm con không có vỏ cứng nhé.
+> dựa trên ô Soft bodies (câu chính: ốc và bạch tuộc có thân mềm; ảnh bạch tuộc thấy thân mềm, xúc tu). Hai con sai bé đã thấy cứng: cua ở bài bảy, nhím biển ở ô Spiny skin.
+hint.en: Look for the body that can bend.
+hint.vi: Em tìm thân mềm, uốn cong được nhé.
 explanation_correct.en: Yes! An octopus can squeeze into small gaps.
 explanation_correct.vi: Đúng rồi! Thân bạch tuộc mềm, chui lọt cả khe nhỏ.
 explanation_wrong.en: The answer is the octopus. Its body is soft.
@@ -424,8 +432,9 @@ hint.en: Look at the part out of the shell.
 hint.vi: Em nhìn phần thân thò ra khỏi vỏ nhé.
 explanation_correct.en: Yes! The shell is hard. The body is soft.
 explanation_correct.vi: Đúng rồi! Vỏ ốc cứng, nhưng thân ốc mềm.
-explanation_wrong.en: This is true. A snail's body is soft.
-explanation_wrong.vi: Câu này đúng. Thân con ốc mềm.
+explanation_wrong.en: This is true. A snail's body comes out wet.
+explanation_wrong.vi: Câu này đúng. Thân ốc thò ra khỏi vỏ, ướt và mềm.
+> dựa trên ô Soft bodies (ốc có thân mềm, mang vỏ trên lưng; ảnh ốc sên thấy phần thân thò ra).
 feedback_false.en: A snail's body comes out soft and wet.
 feedback_false.vi: Thân ốc thò ra khỏi vỏ, mềm và ướt.
 
@@ -439,12 +448,13 @@ prompt.vi: Con nào có thân đầy lỗ nhỏ?
 image.brief: [ảnh] Mặt biển xanh và một bãi cát vắng, ảnh ngang, chụp rộng; không có con vật, không có người, không có thuyền, không có chữ. Từ khoá tìm ảnh (EN): empty beach blue sea
 image.alt.en: A beach by the sea
 image.alt.vi: Bãi biển vắng
-hint.en: Look closely at each body.
-hint.vi: Em nhìn thật kỹ thân của từng con nhé.
-explanation_correct.en: Yes! Water flows through a sponge's holes.
-explanation_correct.vi: Đúng rồi! Nước chảy qua những lỗ nhỏ trên thân bọt biển.
-explanation_wrong.en: The answer is the sponge. It is full of holes.
-explanation_wrong.vi: Đáp án là bọt biển. Thân bọt biển đầy lỗ nhỏ.
+hint.en: Remember the Full of holes picture.
+hint.vi: Em nhớ hình Thân đầy lỗ nhé.
+explanation_correct.en: Yes! A sponge has holes all over.
+explanation_correct.vi: Đúng rồi! Thân bọt biển có lỗ khắp nơi.
+explanation_wrong.en: The answer is the sponge. See its holes.
+explanation_wrong.vi: Đáp án là bọt biển. Em nhìn những lỗ trên thân nó.
+> dựa trên ô Full of holes (câu chính: bọt biển đầy lỗ; ảnh bọt biển thấy rõ lỗ). SK-161 (S): giải thích cũ chép câu hỏi hay nói "nước chảy qua lỗ" (ý ở ví dụ, app không đọc khi ô có `fact`).
 > Hình gốc của câu hỏi (bãi biển trung tính), dùng lại ở câu q4.
 
 #### option q3_sponge
@@ -479,26 +489,28 @@ image.alt.vi: Con cua trên bùn
 ### q4
 id: c96a07a1-c26a-43f2-9a9e-86f5f233ac10
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Which animal has no backbone?
-prompt.vi: Con nào không có xương sống?
+prompt.en: Which animal has spiny skin, like a starfish?
+prompt.vi: Con nào có da gai, giống sao biển?
+> dựa trên ô Spiny skin (câu chính "A starfish has spiny skin and arms."; `fact` "Like starfish, sea urchins walk on tiny feet."; ảnh sao biển thấy da sần có gai).
+> SK-161 (S, 10/12): `version` 1 → 2 vì đổi điều được hỏi (K11: "no backbone" không phải nhãn nhóm của bài, phải viết khẳng định; pm 10/12). Đáp án vẫn nhím biển. Cần clip EN+VI mới cho prompt, hint, giải thích, hai `feedback`. K10: dựa trên ô Spiny skin (ảnh sao biển, nhím biển thấy gai; `fact` "Like starfish, sea urchins…"). DOK 2 giữ: bé nối nhím biển với sao biển qua da gai, không chọn theo chỗ sống (cá heo cũng ở biển). Ý "không có xương sống" bài không còn hỏi, vẫn ở bài bảy.
 image.brief: Dùng lại hình `q3`. Từ khoá tìm ảnh (EN): empty beach blue sea
 image.alt.en: A beach by the sea
 image.alt.vi: Bãi biển vắng
-hint.en: Which ones have bones inside?
-hint.vi: Em nghĩ xem con nào có xương bên trong?
-explanation_correct.en: Yes! A sea urchin has spines, not bones.
-explanation_correct.vi: Đúng rồi! Nhím biển có gai, không có xương sống.
-explanation_wrong.en: The answer is the sea urchin. It has no backbone.
-explanation_wrong.vi: Đáp án là nhím biển. Nhím biển không có xương sống.
+hint.en: Remember the Spiny skin picture.
+hint.vi: Em nhớ hình Da có gai nhé.
+explanation_correct.en: Yes! A sea urchin has spines on its skin.
+explanation_correct.vi: Đúng rồi! Nhím biển có gai trên da.
+explanation_wrong.en: The answer is the sea urchin. Look at its spines.
+explanation_wrong.vi: Đáp án là nhím biển. Em nhìn những chiếc gai của nó.
 > DOK 2: phân loại. Cá heo sống dưới biển như nhím biển nhưng có xương sống; cá vàng là cá, có xương sống. Bé phải nghĩ về xương bên trong, không chọn theo chỗ sống. Rà chữ tester 13/11 (N5): thay ếch (con quen) bằng cá ngựa, dọn đường cho câu q5. 28/11 (tester đợt 4 SK-071, luật ảnh 11): cá ngựa đổi sang cá vàng, lý do ở dòng `>` dưới lựa chọn `q4_goldfish`. Nay hai con biển (cá heo, nhím biển), một con nuôi trong bể (cá vàng).
 > Rà chữ tester 13/11 (n13): q4 "không có xương sống" và q5 "có xương sống" chỉ khác chữ "không"; không viết được dạng khẳng định giữ ý. Giữ q4 trước q5; đề xuất ios-dev ở Ghi chú cho dev.
 
 #### option q4_dolphin
 correct: false
-feedback.en: A dolphin has a backbone, like us.
-feedback.vi: Cá heo có xương sống, giống mình.
+feedback.en: A dolphin has smooth skin.
+feedback.vi: Cá heo có da nhẵn.
 label.en: dolphin
 label.vi: cá heo
 image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
@@ -515,8 +527,8 @@ image.alt.vi: Con nhím biển trên đá
 
 #### option q4_goldfish
 correct: false
-feedback.en: A goldfish has a backbone, like all fish.
-feedback.vi: Cá vàng có xương sống, như mọi loài cá.
+feedback.en: A goldfish has scales, not spines.
+feedback.vi: Cá vàng có vảy, không có gai.
 label.en: goldfish
 label.vi: cá vàng
 image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
@@ -529,19 +541,21 @@ image.alt.vi: Cá vàng trong bể
 ### q5
 id: b4bcbbdd-53e2-4526-9293-d023badfcc93
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: None of them can walk. Which one is an animal?
-prompt.vi: Không cái nào biết đi. Cái nào là một con vật?
+prompt.en: Which one is an animal?
+prompt.vi: Cái nào là một con vật?
+> dựa trên ô Full of holes (câu chính "A sponge is an animal full of holes."; ảnh bọt biển thấy lỗ trên thân).
+> SK-161 (S, 10/12): `version` 1 → 2 vì bỏ câu mở "None of them can walk." (K11, pm 10/12); đáp án, ba lựa chọn giữ. Cần clip EN+VI mới cho prompt, hint, giải thích. K10: dựa trên ô Full of holes (câu chính "A sponge is an animal full of holes."). DOK 2 giữ: bọt biển ở yên, trông như cây hay đá, bé phải nhận nó là con vật giữa dương xỉ và hòn đá; câu mở cũ chỉ để chặn lối "chọn theo việc đi", nay bỏ vì dương xỉ, hòn đá cũng không đi, tester xem có còn đủ DOK 2.
 image.brief: Dùng lại hình `q3` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): village house yard Vietnam morning
 image.alt.en: A yard in a village
 image.alt.vi: Sân nhà ở làng quê
-hint.en: Remember the sea animals of today.
-hint.vi: Em nhớ lại những con vật biển hôm nay nhé.
-explanation_correct.en: Yes! A sea sponge is an animal.
-explanation_correct.vi: Đúng rồi! Bọt biển là một con vật.
-explanation_wrong.en: The answer is the sea sponge. It is an animal.
-explanation_wrong.vi: Đáp án là bọt biển. Bọt biển là một con vật.
+hint.en: Remember the Full of holes picture.
+hint.vi: Em nhớ hình Thân đầy lỗ nhé.
+explanation_correct.en: Yes! It is an animal full of holes.
+explanation_correct.vi: Đúng rồi! Đó là con vật có thân đầy lỗ.
+explanation_wrong.en: The answer is the sea sponge. It has holes.
+explanation_wrong.vi: Đáp án là bọt biển. Thân nó có nhiều lỗ.
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 8 · q5): câu cũ "Which one has a backbone?" (bạch tuộc, sao biển, cá ngựa; ôn ý một bài bảy) đổi sang ý ba của bài (bọt biển là con vật), ý chỉ được hỏi ở DOK 1 (câu q3). Giữ ô q5, `single_choice`, DOK 2, ba lựa chọn (Lộ trình: câu 5 đổi sang hàng 4 thẻ khi SK-080 có `row`; tới lúc đó giữ `single_choice`). DOK 2: bọt biển không đi, không bơi, trông như cây hay như đá; bé phải xếp nó vào nhóm con vật, cạnh một cây (dương xỉ) và một vật không sống (hòn đá cuội). Câu đầu "None of them can walk." để bé không chọn theo việc đi lại. Đáp án dùng lại ảnh bọt biển ô Học (lý do ở lựa chọn). Dương xỉ, đá cuội bé đã gặp ở *Sinh vật sống ở đâu?*; cả ba đều là ảnh chụp.
 > Bỏ ba lựa chọn cũ: `q5_octopus`, `q5_starfish` (dùng lại ảnh thứ hai của q1, q3) và `q5_seahorse` (**hình gốc**, chỉ dùng ở câu này: mục chọn ảnh `q5.q5_seahorse` thành khoá lạ, designer bỏ hoặc giữ cho bài sau). Ý "cá ngựa là cá, nên có xương sống" mất khỏi bài; ý "không có xương sống" vẫn ở câu q4.
 > Ghi chú câu cũ: DOK 2, ôn cả chủ đề: cá ngựa không giống cá chép, nhưng là cá (bài bốn), nên có xương sống (bài bảy). Gợi ý cho bé một mắt xích, bé phải tự nhận ra cá ngựa là cá. Từ SK-071 đợt 4 cá ngựa không còn ở kệ Chơi (bỏ bẫy); từ 28/11 cũng không còn ở câu q4 (đổi sang cá vàng, luật ảnh 11), nên câu này là lần đầu bé gặp cá ngựa. Câu vẫn giữ DOK 2: bé nhìn vây trên ảnh, nhận ra cá ngựa là cá, rồi nối với "cá có xương sống" (gợi ý, và `feedback` cá vàng ở q4 nếu bé chọn nhầm). Hai lựa chọn sai (bạch tuộc, sao biển) là hai con bé đã học hôm nay không có xương sống.
@@ -588,14 +602,15 @@ image.brief: Dùng lại hình `explore_spiny`. Từ khoá tìm ảnh (EN): star
 image.alt.en: A starfish on a rock
 image.alt.vi: Con sao biển trên tảng đá
 answer: false
-hint.en: Does it have fins and a backbone?
-hint.vi: Sao biển có vây và xương sống không?
-explanation_correct.en: A starfish has no backbone. It is not a fish.
-explanation_correct.vi: Sao biển không có xương sống. Sao biển không phải là cá.
-explanation_wrong.en: This is false. A starfish is not a fish.
-explanation_wrong.vi: Câu này sai. Sao biển không phải là cá.
-feedback_true.en: A starfish has no fins and no backbone.
-feedback_true.vi: Sao biển không có vây, không có xương sống.
+hint.en: Look for fins on the starfish.
+hint.vi: Em tìm vây trên người sao biển nhé.
+explanation_correct.en: A starfish has arms, not fins.
+explanation_correct.vi: Sao biển có cánh, không có vây.
+explanation_wrong.en: This is false. A starfish has arms, not fins.
+explanation_wrong.vi: Câu này sai. Sao biển có cánh, không có vây.
+feedback_true.en: A starfish has arms, not fins.
+feedback_true.vi: Sao biển có cánh, không có vây.
+> dựa trên ô Spiny skin (ảnh sao biển thấy các cánh và da sần; không thấy vây). SK-161 (S): hint cũ là câu có/không (K12); giải thích cũ chép kết luận.
 > Câu misconception (`starfish_is_fish`): tên tiếng Anh "starfish", "jellyfish" có chữ "fish"; tiếng Việt có "cá mực". Bé nghe tên hoặc thấy con vật sống dưới biển là nghĩ "cá", sẽ chạm ngón cái lên.
 > DOK 2: áp đặc điểm của cá (vây, mang, xương sống; bài bốn, bảy) vào một con vật biển. Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
 

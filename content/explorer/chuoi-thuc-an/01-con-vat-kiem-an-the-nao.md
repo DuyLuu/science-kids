@@ -19,16 +19,17 @@ vi: Con vật kiếm ăn thế nào?
 ## Mục tiêu
 en: I can tell how animals get their food.
 vi: Em kể được các con vật kiếm thức ăn bằng cách nào.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi rubric Explorer lô E1 (SK-161, content-editor T, 10/12): bậc sửa tại chỗ; chưa có người duyệt.
 > Bài mở chủ đề. Chưa có chuỗi thức ăn; bé học ba cách kiếm ăn (gặm cỏ, săn mồi, được người cho ăn) để bài hai nối chúng thành chuỗi. Sửa `people_feed_all_animals` ở ý chính hai và ba, ba ô Học, phần Chơi, câu q5 và câu q6 (gắn key).
 
 ## Ý chính
 1.en: Animals need food to live and grow.
 1.vi: Con vật cần thức ăn để sống và lớn lên.
-2.en: Some animals graze. Some animals hunt.
-2.vi: Có con gặm cỏ. Có con săn mồi.
+2.en: A buffalo grazes. An owl hunts.
+2.vi: Trâu gặm cỏ. Cú săn mồi.
 3.en: People feed pets and farm animals.
 3.vi: Người cho thú cưng và vật nuôi trong chuồng ăn.
+> K1–K16 (SK-161, 10/12): bậc sửa tại chỗ. Ý 2 đổi từ "Some animals graze. Some animals hunt." (chỉ chung một từ `graze` hay `hunt` với mỗi ô, `key_point_picture`) sang hai con bé thấy ở hai ô: "buffalo", "graze" khớp ô Graze; "owl", "hunt" khớp ô Hunt; hoà thì về ô trước (Graze). Ý 1 → ô Need food, ý 2 → ô Graze, ý 3 → ô Fed by people; bảng ios-dev `KeyPointPicturesTests.table` cho bài này: [1,2,4] (ô Hunt không có ý chính riêng, được phép). K14 dự kiến 2 (`graze`, `hunt`; `food` là chữ thường; tên con vật là tên nhìn thấy). K8 ba ý ≤ 2 câu, mỗi câu ≤ 8 từ. K16 không số. Hai ô khác (Need, Fed) có ≤ 15 từ chữ in kèm `fact`. Ý 3 VI giữ.
 > Từ cụ thể tới trừu tượng: con vật bé thấy đang ăn, hai cách tự kiếm ăn, rồi cách thứ ba (người cho ăn) để so với con vật hoang dã. Vế "dùng mắt, tai, mũi" của sườn nằm ở ô Học "Hunt".
 
 ## Khởi động
@@ -47,13 +48,14 @@ prompt.vi: Con nào chỉ ăn thực vật?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Remember the Plant-eaters picture.
-hint.vi: Em nhớ lại ô Ăn thực vật nhé.
+hint.en: Look at the grass in the picture.
+hint.vi: Em nhìn đám cỏ trong hình nhé.
 explanation_correct.en: Yes! A rabbit eats grass and leaves.
 explanation_correct.vi: Đúng rồi! Thỏ ăn cỏ và lá rau.
-explanation_wrong.en: The answer is the rabbit. It eats plants.
-explanation_wrong.vi: Đáp án là con thỏ. Thỏ ăn thực vật.
-> Gợi ý nhắc tên ô Học của chủ đề số một, bài sáu ("Plant-eaters" · "Ăn thực vật").
+explanation_wrong.en: A rabbit nibbles grass and leaves.
+explanation_wrong.vi: Thỏ gặm cỏ và lá rau.
+> ôn bài con-vat-an-gi, ô Plant-eaters
+> SK-161 (K12): gợi ý cũ nhắc tên ô ("Plant-eaters"), lặp lại đề; gợi ý mới chỉ vào vật nhìn thấy (cỏ quanh con thỏ).
 
 #### option w1_croc
 correct: false
@@ -86,14 +88,15 @@ image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-va
 image.alt.en: A goldfish in a tank
 image.alt.vi: Cá vàng trong bể
 answer: true
-hint.en: Can a goldfish leave its tank?
-hint.vi: Cá vàng có tự ra khỏi bể được không?
+hint.en: Look at the goldfish in its tank.
+hint.vi: Em nhìn con cá vàng trong bể nhé.
 explanation_correct.en: Yes! We drop food into its tank.
 explanation_correct.vi: Đúng rồi! Mình thả thức ăn vào bể cho cá.
-explanation_wrong.en: This is true. People feed pet goldfish.
-explanation_wrong.vi: Câu này đúng. Người cho cá vàng ăn.
+explanation_wrong.en: We drop food into its tank.
+explanation_wrong.vi: Mình thả thức ăn vào bể cho cá.
 feedback_false.en: A goldfish in a tank waits for food.
 feedback_false.vi: Cá vàng trong bể chờ người cho ăn.
+> ôn bài con-vat-nuoi-trong-nha, ô Pets
 > Ôn ý "thú cưng được người chăm sóc" của chủ đề số một bài một; mở đường cho ô Học "Fed by people".
 
 ### w3
@@ -117,11 +120,14 @@ explanation_wrong.en: This is false. A grasshopper has six legs.
 explanation_wrong.vi: Câu này sai. Châu chấu có sáu chân.
 feedback_true.en: Spiders have eight legs, grasshoppers six.
 feedback_true.vi: Nhện có tám chân, châu chấu có sáu.
+> ôn bài con-trung-va-con-vat-nhieu-chan, ô Insects
 > Ôn bài bảy của chủ đề số một (côn trùng sáu chân, nhện tám chân). Châu chấu là con vật chính của chuỗi ở bài hai. Hình là chính con châu chấu, đếm được chân (DOK 1 quan sát, như bài bảy q3 của chủ đề số một).
 > Đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!".
 
 ## Học
 
+> Câu hỏi trục: How do animals get food? · Con vật kiếm ăn bằng cách nào?
+> Trật tự ô (K5): chuỗi kể: con vật nào cũng cần ăn (Need food), rồi ba cách kiếm ăn: tự gặm cỏ (Graze), tự săn mồi (Hunt), được người cho ăn (Fed by people).
 > Bốn ô: cần thức ăn, gặm cỏ, săn mồi, được người cho ăn. Ô "Hunt" nói cả giác quan (cú lắng nghe tiếng chuột; ví dụ ba: mắt, tai, mũi).
 > Tên ô là chữ dễ; câu của ô có từ mới (graze, hunt, feed) ngay cạnh hình.
 > SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "con vật cần thức ăn để lớn" (ý chính một, trước ở ví dụ một ô "Need food") nay ở `fact` ô đó, kèm ý "chim sẻ non ăn côn trùng" giúp câu q4 bài hai (từ chốt nguồn 26/11 câu nói "insects", không nói "caterpillars"). Ví dụ ba ô "Hunt" (mắt, tai, mũi) không chuyển: câu chính đã có "lắng nghe", `fact` nói thêm về tai cú. Câu q4 (cò kiếm ăn giống cú, DOK 2) và câu q5 (gà vừa tự bới giun vừa được cho thóc, DOK 2) không dựa vào ví dụ nữa: q4 bé suy từ `fact` "Crocodiles and egrets like to eat fish." của *Gọi tên và nhóm động vật* bài sáu; q5 bé thấy bàn tay rải thóc cho gà trong ảnh ô "Fed by people". Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
@@ -334,19 +340,21 @@ feedback.vi: Ai đổ thức ăn vào bát cho nó mỗi ngày?
 ### q1
 id: ba94c6a4-48cb-4e57-9f6f-b29fad517d06
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: Which animal grazes on grass?
 prompt.vi: Con nào gặm cỏ?
 image.brief: Dùng lại hình `q3` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): village house yard Vietnam morning
 image.alt.en: A yard in a village
 image.alt.vi: Sân nhà ở làng quê
-hint.en: Remember the Graze picture.
-hint.vi: Em nhớ lại ô Gặm cỏ nhé.
-explanation_correct.en: Yes! A buffalo chews grass with big, flat teeth.
-explanation_correct.vi: Đúng rồi! Trâu nhai cỏ bằng những chiếc răng to, phẳng.
-explanation_wrong.en: The answer is the buffalo. It eats grass.
-explanation_wrong.vi: Đáp án là con trâu. Trâu gặm cỏ.
+hint.en: Look for an animal in a field.
+hint.vi: Em tìm con vật đang ở ngoài đồng nhé.
+explanation_correct.en: Yes! Buffalo chew grass with flat teeth.
+explanation_correct.vi: Đúng rồi! Trâu nhai cỏ bằng những chiếc răng phẳng.
+explanation_wrong.en: A buffalo chews grass in the field.
+explanation_wrong.vi: Trâu nhai cỏ ngoài đồng.
+> dựa trên ô Graze
+> SK-161: q1 lên version 2 (lựa chọn `q1_goldfish` đổi thành `q1_dog` để cá vàng không xuất hiện ba lần trong lượt Khởi động + Quiz: w2, q1, q3). Gợi ý cũ nhắc tên ô ("Graze"), nay chỉ vào vật nhìn thấy.
 > Lựa chọn đúng là ảnh trâu bên suối, không phải ảnh trâu gặm cỏ của ô Học (bằng chứng). Ba con khác nhau rõ: trâu, cú, cá vàng.
 > [CẦN KIỂM] Răng hàm của trâu to và phẳng để nghiền cỏ (biên tập nhớ; trâu không có răng cửa hàm trên). Câu EN tám từ, tính "big, flat" là hai từ.
 
@@ -368,15 +376,16 @@ image.brief: Dùng lại hình `explore_hunt`. Từ khoá tìm ảnh (EN): owl p
 image.alt.en: An owl on a branch
 image.alt.vi: Con cú đậu trên cành
 
-#### option q1_goldfish
+#### option q1_dog
 correct: false
-feedback.en: A goldfish eats food from people.
-feedback.vi: Cá vàng ăn thức ăn người cho.
-label.en: goldfish
-label.vi: cá vàng
-image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
-image.alt.en: A goldfish in a tank
-image.alt.vi: Cá vàng trong bể
+feedback.en: A pet dog eats food from people.
+feedback.vi: Chó nhà ăn thức ăn người cho.
+label.en: dog
+label.vi: con chó
+image.brief: Dùng lại hình `explore_pets` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
+image.alt.en: A dog lying on the floor
+image.alt.vi: Chú chó nằm trên sàn nhà
+> SK-161: thay `q1_goldfish` (cá vàng ba lần trong lượt). Ảnh có sẵn (cùng ảnh thẻ `tray_dog`, lựa chọn `q4_dog`); chó chỉ hai lần trong lượt (q1, q4, hai câu hỏi khác nhau). Designer: bỏ mục ảnh `q1_goldfish` nếu chỉ còn bài này dùng.
 
 ### q2
 id: 93b00572-78dc-4e30-8389-2f18e24ff34b
@@ -389,12 +398,13 @@ image.brief: Dùng lại hình `explore_animals` ở bài `goi-ten-va-nhom-dong-
 image.alt.en: A hen and chicks looking for food
 image.alt.vi: Gà mẹ và gà con tìm thức ăn
 answer: true
-hint.en: Remember the Need food picture.
-hint.vi: Em nhớ lại ô Cần thức ăn nhé.
-explanation_correct.en: Yes! Food helps baby animals grow.
-explanation_correct.vi: Đúng rồi! Thức ăn giúp con vật non lớn lên.
-explanation_wrong.en: This is true. All animals need food.
-explanation_wrong.vi: Câu này đúng. Con vật nào cũng cần thức ăn.
+hint.en: Remember the baby sparrows.
+hint.vi: Em nhớ lại những con chim sẻ non nhé.
+explanation_correct.en: Yes! Chicks peck food every day.
+explanation_correct.vi: Đúng rồi! Gà con mổ thức ăn mỗi ngày.
+explanation_wrong.en: Baby sparrows eat insects to grow.
+explanation_wrong.vi: Chim sẻ non ăn côn trùng để lớn lên.
+> dựa trên ô Need food (`fact`: chim sẻ non ăn côn trùng để lớn lên)
 feedback_false.en: Chicks peck for food every day to grow.
 feedback_false.vi: Gà con mổ thức ăn mỗi ngày để lớn.
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #3 bài 1 · q2): câu cũ "An owl hunts for its food." (ý hai, đã hỏi năm lần) đổi sang ý một (con vật cần thức ăn để sống và lớn lên), ý duy nhất của chủ đề chưa có câu nào hỏi. Giữ ô q2, `true_false`, DOK 1, đáp án Đúng (nhớ lại câu chính và `fact` ô "Need food": chim sẻ non ăn côn trùng để lớn). Hình là gà mẹ và gà con tìm ăn (chủ đề *Gọi tên và nhóm động vật*), không phải ảnh chim sẻ mổ thóc của ô Học. Đổi cả câu. Ý "cú săn mồi" còn ở ô Học "Hunt", giỏ "Hunts", câu q4. Cờ cũ của câu ("cú bay êm, quắp mồi bằng chân") hết chỗ dùng.
@@ -402,21 +412,23 @@ feedback_false.vi: Gà con mổ thức ăn mỗi ngày để lớn.
 ### q3
 id: 33f6d9d4-d711-4aea-bdb5-bcd687b7b9f2
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: Which one do people feed?
 prompt.vi: Con nào được người cho ăn?
 image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
 image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
-hint.en: Think of an animal kept at home.
-hint.vi: Em nghĩ tới con vật nuôi trong nhà nhé.
-explanation_correct.en: Yes! Give a goldfish just a little food.
-explanation_correct.vi: Đúng rồi! Cho cá vàng ăn ít thôi nhé.
-explanation_wrong.en: The answer is the goldfish. People feed it.
-explanation_wrong.vi: Đáp án là cá vàng. Người cho cá vàng ăn.
-> Hình câu hỏi là ruộng lúa, không phải ao hay sân nhà (hai cảnh đó đẩy bé về phía cá vàng). Hai lựa chọn sai là hai con tự săn mồi, bé vừa gặp ở Học và Chơi.
-> [CẦN KIỂM] Lời khuyên chăm cá: cho cá vàng ăn ít, cá ăn quá nhiều dễ chết, nước bẩn (biên tập nhớ).
+hint.en: Think of a yard in the village.
+hint.vi: Em nghĩ tới cái sân trong làng nhé.
+explanation_correct.en: Yes! Hens eat the rice people give.
+explanation_correct.vi: Đúng rồi! Gà ăn thóc mà người rải cho.
+explanation_wrong.en: Farm animals eat what people give.
+explanation_wrong.vi: Vật nuôi trong chuồng ăn thứ người cho.
+> dựa trên ô Fed by people (hình bàn tay rải thóc cho gà; câu chính "People feed farm animals and pets.")
+> T vòng 2 (SK-161, L4/K10, K13 tester): đáp án đổi từ cá vàng sang gà mái (con bé thấy ngay ở ảnh ô Fed by people); `q3_goldfish` → `q3_hen`. q3 đã version 2 ở vòng 1 nên không bump thêm. Giải thích cũ "Give a goldfish just a little food." là lời dặn, không phải lý do (K13). Dòng [CẦN KIỂM] về cho cá vàng ăn ít bỏ vì hết chỗ dùng. → designer: `q3_hen` `same_as` `moi-loai-mot-vai/q1.q1_hen` (gà mái, crop 5:2), bỏ `q3.q3_goldfish`; cá vàng còn ở w2 và thẻ Chơi.
+> SK-161: q3 lên version 2: lựa chọn `q3_owl` đổi thành `q3_zebra` (cú xuất hiện ba lần trong lượt: q1_owl, q3_owl, ảnh câu q4). Ngựa vằn là con tự gặm cỏ, ảnh `tray_zebra` có sẵn ở giỏ Chơi (không phải ảnh của lựa chọn nào trong Quiz).
+> Hình câu hỏi là ruộng lúa, không phải ao hay sân nhà (hai cảnh đó đẩy bé về phía đáp án). Hai lựa chọn sai là hai con tự kiếm ăn (cò tự bắt cá, ngựa vằn tự tìm cỏ), bé vừa gặp ở Học và Chơi.
 
 #### option q3_egret
 correct: false
@@ -428,23 +440,23 @@ image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`
 image.alt.en: An egret flying over the grass
 image.alt.vi: Con cò bay trên bãi cỏ
 
-#### option q3_owl
+#### option q3_zebra
 correct: false
-feedback.en: An owl catches its own mice.
-feedback.vi: Cú tự bắt chuột để ăn.
-label.en: owl
-label.vi: con cú
-image.brief: Dùng lại hình `explore_hunt`. Từ khoá tìm ảnh (EN): owl perched branch wild
-image.alt.en: An owl on a branch
-image.alt.vi: Con cú đậu trên cành
+feedback.en: A zebra finds its own grass.
+feedback.vi: Ngựa vằn tự tìm cỏ để ăn.
+label.en: zebra
+label.vi: ngựa vằn
+image.brief: Dùng lại hình `tray_zebra` ở bài `noi-song-tren-trai-dat/dong-co-xavan`. Từ khoá tìm ảnh (EN): zebra Serengeti
+image.alt.en: A zebra on the plain
+image.alt.vi: Ngựa vằn trên đồng rộng
 
-#### option q3_goldfish
+#### option q3_hen
 correct: true
-label.en: goldfish
-label.vi: cá vàng
-image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
-image.alt.en: A goldfish in a tank
-image.alt.vi: Cá vàng trong bể
+label.en: hen
+label.vi: con gà mái
+image.brief: Dùng lại hình `q1_hen` ở bài `chuoi-thuc-an/moi-loai-mot-vai` (gà mái, crop ngang 5:2; cùng ảnh `w3_hen` của `khung-long/khung-long-la-gi`). Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
+image.alt.en: A hen in a yard
+image.alt.vi: Con gà mái trong sân
 
 ### q4
 id: f9a8e394-e1bd-4f69-8ff2-f44fef179224
@@ -456,12 +468,13 @@ prompt.vi: Con nào kiếm ăn giống con cú?
 image.brief: Dùng lại hình `explore_hunt`. Từ khoá tìm ảnh (EN): owl perched branch wild
 image.alt.en: An owl on a branch
 image.alt.vi: Con cú đậu trên cành
-hint.en: How does an owl get mice?
-hint.vi: Em nghĩ xem cú kiếm chuột bằng cách nào?
+hint.en: Remember how the owl listens.
+hint.vi: Em nhớ lại cách con cú lắng nghe nhé.
 explanation_correct.en: Yes! An egret hunts fish and frogs.
 explanation_correct.vi: Đúng rồi! Cò săn cá và ếch nhái.
-explanation_wrong.en: The answer is the egret. It hunts, too.
-explanation_wrong.vi: Đáp án là con cò. Cò cũng săn mồi.
+explanation_wrong.en: An egret catches fish in the field.
+explanation_wrong.vi: Cò bắt cá ngoài đồng.
+> dựa trên ô Hunt (cú săn mồi) và bài con-vat-an-gi, ô Meat-eaters (cò ăn cá)
 > DOK 2: so sánh cách kiếm ăn của hai con vật khác nhau (cú và cò không giống nhau về hình dáng). Ba lựa chọn là ba cách kiếm ăn của bài: thỏ gặm cỏ, cò săn mồi, chó được cho ăn. Cả ba ảnh bé đã gặp (thỏ ở Khởi động, cò và chó ở phần Chơi).
 > SK-070 lô 2: ví dụ hai ô "Hunt" ("an egret looks for fish") không còn được đọc. Bé suy "cò tự bắt cá" từ `fact` "Crocodiles and egrets like to eat fish." (*Gọi tên và nhóm động vật* bài sáu) và "Egrets can walk in water and fly." (*Sinh vật sống ở đâu?* bài hai); câu vẫn là DOK 2. Không đưa ý cò vào `fact` bài này.
 > Hình câu hỏi là con cú của câu hỏi, không phải đáp án.
@@ -505,12 +518,13 @@ image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. 
 image.alt.en: A hen in a yard
 image.alt.vi: Con gà mái trong sân
 answer: true
-hint.en: Remember the Fed by people picture.
-hint.vi: Em nhớ lại ô Được người cho ăn nhé.
+hint.en: Think of the hand with rice.
+hint.vi: Em nghĩ tới bàn tay đang rải thóc nhé.
 explanation_correct.en: Yes! Some animals get food two ways.
 explanation_correct.vi: Đúng rồi! Có con kiếm ăn bằng hai cách.
-explanation_wrong.en: This is true. A hen does both.
-explanation_wrong.vi: Câu này đúng. Gà vừa tự kiếm ăn, vừa được cho ăn.
+explanation_wrong.en: A hen scratches worms and eats rice.
+explanation_wrong.vi: Gà bới giun và ăn thóc người rải.
+> dựa trên ô Fed by people
 feedback_false.en: A hen scratches the ground for worms.
 feedback_false.vi: Gà bới đất tìm giun.
 > DOK 2: ghép hai cách kiếm ăn ở một con vật quen. Hai câu EN bốn và năm từ, cả màn chín từ. Bé thấy bàn tay rải thóc cho gà ở ảnh ô "Fed by people" (từ SK-070 lô 2 ví dụ một "hens eat the rice we give" không còn được đọc); ý gà tự bới giun là hiểu biết đời thường của bé, gợi ý và giải thích dạy lại.
@@ -528,12 +542,14 @@ image.brief: Dùng lại hình `explore_wild` ở bài `goi-ten-va-nhom-dong-vat
 image.alt.en: A douc in a tree
 image.alt.vi: Con voọc trên cây
 answer: false
-hint.en: Is the douc a pet or wild?
-hint.vi: Con voọc là thú cưng hay động vật hoang dã?
+hint.en: Look at where the douc lives.
+hint.vi: Em nhìn xem con voọc đang ở đâu nhé.
 explanation_correct.en: A wild douc finds its own leaves.
 explanation_correct.vi: Voọc hoang dã tự tìm lá cây để ăn.
-explanation_wrong.en: This is false. Wild animals find their own food.
-explanation_wrong.vi: Câu này sai. Động vật hoang dã tự tìm thức ăn.
+explanation_wrong.en: A douc picks leaves from the trees.
+explanation_wrong.vi: Voọc tự hái lá trên cây.
+> dựa trên ô Wild animals của bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha (`fact`: con voọc tự tìm hết thức ăn; ảnh ô là con voọc trên cây); đối lại ô Fed by people của bài này (con vật nuôi mới được người cho ăn)
+> T vòng 3 (G1 tester): trỏ đúng ô; trâu ở ô Graze là vật nuôi nên bỏ khỏi căn cứ.
 feedback_true.en: Wild animals in the forest feed themselves.
 feedback_true.vi: Động vật hoang dã trong rừng tự kiếm ăn.
 > Câu misconception (`people_feed_all_animals`), bằng hình: bé còn nghĩ "con nào cũng được người cho ăn" sẽ chạm ngón cái lên. DOK 2: áp ý "động vật hoang dã tự kiếm ăn" (chủ đề số một bài một) vào một con vật bé đã gặp.
@@ -609,6 +625,7 @@ image.alt.vi: Con cú đậu trên cành
 - **Ảnh cần tìm (ba):**
   - Học (ba): chim sẻ mổ thóc; con cú đậu trên cành ngang (hình gốc của cả chủ đề); bàn tay rải thóc cho gà.
 - **Ảnh khó:** cú dáng ngang cho thẻ 5:2 (q1, q3; bài 2 q5; bài 3 q1, q4; bài 4 q3), xem ghi chú ở ô `explore_hunt`; bàn tay rải thóc không thấy mặt (phương án thay ghi ở ô `explore_fed`).
+- **SK-161 (10/12) cho designer:** mục ảnh `q1.q1_goldfish` thành `q1.q1_dog` (`same_as` `tray.tray_dog` hoặc `explore_pets`); `q3.q3_owl` thành `q3.q3_zebra` (`same_as` `tray.tray_zebra`). Không ảnh mới.
 - **q1, q3, q4:** ba lựa chọn mỗi câu là ba con khác hẳn nhau, cùng cỡ con vật trong khung, cùng kiểu nền thật.
 - **Màu:** Học: cần thức ăn `nau_dat`, gặm cỏ `gi_dong`, săn mồi `vang_hoe`, được người cho ăn `cham`. Giỏ: gặm cỏ `gi_dong`, săn mồi `vang_hoe`, được người cho ăn `cham` (cùng màu ô Học).
 - **Màn giỏ (SK-071 bước 2):** ba ảnh giỏ là ba ảnh ô Học, không có con nào của thẻ: "Fed by people" là bàn tay rải thóc cho gà (thẻ: cá vàng, chó); "Grazes" là trâu gặm cỏ (thẻ: ngựa vằn, từ 29/11 thay thỏ); "Hunts" là cú đậu cành (thẻ: cò, cá sấu). Việc designer 29/11: thêm mục `tray.tray_zebra` (cùng ảnh `noi-song-tren-trai-dat/dong-co-xavan` `tray.tray_zebra`, chép mục; crop vuông kệ), bỏ mục `tray.tray_rabbit`. Ảnh giỏ khung gần 4:3 (~93×74), trỏ thẳng ảnh 4:3 của ô Học; trâu phải thấy đang cúi gặm cỏ. Không ảnh mới. Ảnh bàn tay rải thóc có hai bàn tay làm chủ thể (TEMPLATE luật hình 9 ra sau ảnh này): nếu SK-077 thay ảnh ô Học "Fed by people", giỏ đổi theo, không cần sửa chữ. Thẻ mới thỏ, cá sấu dùng lại ảnh đã có trong bài (w1); mục ảnh `tray.tray_rabbit`, `tray.tray_croc`, ba mục giỏ là mục mới designer thêm (`same_as`). Giữ mục `tray.tray_owl` (thẻ thưởng, bài ba, bài bốn trỏ tới); bỏ `tray.tray_kite`, `tray.tray_rubber_duck`, `tray.tray_buffalo` nếu không chỗ nào khác trỏ tới.
@@ -618,13 +635,13 @@ image.alt.vi: Con cú đậu trên cành
   | --- | --- | --- |
   | `explore_graze` trâu gặm cỏ | ô Học "Graze", giỏ "Grazes", từ `graze` | 3 |
   | `explore_fed` bàn tay rải thóc | ô Học "Fed by people", giỏ "Fed by people", từ `feed` | 3 |
-  | `explore_hunt` cú | ô Học "Hunt", giỏ "Hunts", q1_owl, q2, q3_owl, q4, từ `hunt`, thẻ thưởng | 8 (quá luật 7 từ trước; thẻ cú cũ đổi thành giỏ, không tăng; SK-077) |
+  | `explore_hunt` cú | ô Học "Hunt", giỏ "Hunts", q1_owl, q2, q4, từ `hunt`, thẻ thưởng | 7 (SK-161: bỏ `q3_owl`; trong lượt Khởi động + Quiz còn hai lần: q1_owl, ảnh câu q4) |
   | `explore_fur` thỏ | w1_rabbit, q4_rabbit (thẻ thỏ bỏ 29/11) | 2 |
-  | `dong-co-xavan/tray_zebra` ngựa vằn | thẻ | 1 |
+  | `dong-co-xavan/tray_zebra` ngựa vằn | thẻ, q3_zebra (SK-161) | 2 |
   | `tray_egret` cò | thẻ, q3_egret, q4_egret | 3 |
   | `q1_reptiles` cá sấu | thẻ, w1_croc | 2 |
-  | `explore_pets` chó | thẻ, q4_dog | 2 |
-  | `tray_goldfish` cá vàng | thẻ, w2, q1_goldfish, q3_goldfish | 4 (quá luật 7 từ trước; SK-077) |
+  | `explore_pets` chó | thẻ, q1_dog, q4_dog (SK-161) | 3 |
+  | `tray_goldfish` cá vàng | thẻ, w2, q3_goldfish | 3 (SK-161: bỏ `q1_goldfish`; trong lượt còn hai lần: w2, q3) |
   | `w1_buffalo` trâu bên suối | q1_buffalo (thẻ trâu bỏ) | 1 |
 
 ## Ghi chú cho dev

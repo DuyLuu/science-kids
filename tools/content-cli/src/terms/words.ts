@@ -7,6 +7,10 @@ import { keyPointStem } from "../validate/key-points.ts";
 
 export const COMMON_WORDS_FILE = path.join(CLI_ROOT, "data", "common-words-en.txt");
 export const NON_CONCEPT_WORDS_FILE = path.join(CLI_ROOT, "data", "non-concept-words-en.txt");
+/** SK-161: names a 5–7 year old sees in the picture (animals, plants, outer body parts); Explorer only, K14 does not count them. */
+export const EXPLORER_PICTURE_NAMES_FILE = path.join(CLI_ROOT, "data", "explorer-picture-names-en.txt");
+/** SK-161: plain words for Explorer lessons only (added to `common` by analyzeGroup for an Explorer lesson). */
+export const EXPLORER_COMMON_WORDS_FILE = path.join(CLI_ROOT, "data", "explorer-common-words-en.txt");
 /** SK-150: words of one root written with different endings ("migrate migration"), one group per line. */
 export const SAME_ROOT_WORDS_FILE = path.join(CLI_ROOT, "data", "same-root-en.txt");
 
@@ -71,6 +75,12 @@ export type WordLists = {
   nonConceptPhrases?: ReadonlySet<string>;
   /** SK-150: same-root-en.txt as an alias map; absent = no merging of endings. */
   sameRoot?: RootAlias;
+  /** SK-161: explorer-picture-names-en.txt, phrases as stem keys joined by " " ("sea sponge" -> "sea spong"). Always loaded; NOT applied by itself. */
+  explorerPictureNames?: ReadonlySet<string>;
+  /** SK-161: explorer-common-words-en.txt as stem keys. Always loaded; analyzeGroup adds it to `common` for Explorer lessons only. */
+  explorerCommon?: ReadonlySet<string>;
+  /** SK-161: the picture names analyzeLesson leaves out of the count. Set per lesson by analyzeGroup (= explorerPictureNames for an Explorer lesson, absent otherwise). */
+  pictureNames?: ReadonlySet<string>;
   /**
    * SK-150: terms a lesson may use without bold and still teach (bold or Từ vựng term elsewhere; the scope is lexicon.ts
    * UnboldScope), as stem keys joined by " " (alias applied). Absent = words used without bold are never candidates.
@@ -104,13 +114,25 @@ function readList(file: string, alias: RootAlias, phrases?: Set<string>): Set<st
   return keys;
 }
 
+/** Lines of explorer-picture-names-en.txt as whole-phrase keys (one-word lines too), same stemming as the other lists. */
+function readPhraseList(file: string, alias: RootAlias): Set<string> {
+  const phrases = new Set<string>();
+  for (const raw of readFileSync(file, "utf8").split(/\r?\n/)) {
+    const line = raw.trim();
+    if (line === "" || line.startsWith("#")) continue;
+    const keys = phraseKeys(line, alias);
+    if (keys.length > 0) phrases.add(keys.join(" "));
+  }
+  return phrases;
+}
+
 let cached: WordLists | undefined;
-/** The two word lists, read once per process. */
+/** The word lists, read once per process. */
 export function loadWordLists(): WordLists {
   if (!cached) {
     const nonConceptPhrases = new Set<string>();
     const sameRoot = readSameRoot(SAME_ROOT_WORDS_FILE);
-    cached = { common: readList(COMMON_WORDS_FILE, sameRoot), nonConcept: readList(NON_CONCEPT_WORDS_FILE, sameRoot, nonConceptPhrases), nonConceptPhrases, sameRoot };
+    cached = { common: readList(COMMON_WORDS_FILE, sameRoot), nonConcept: readList(NON_CONCEPT_WORDS_FILE, sameRoot, nonConceptPhrases), nonConceptPhrases, sameRoot, explorerCommon: readList(EXPLORER_COMMON_WORDS_FILE, sameRoot), explorerPictureNames: readPhraseList(EXPLORER_PICTURE_NAMES_FILE, sameRoot) };
   }
   return cached;
 }

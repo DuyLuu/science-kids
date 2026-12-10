@@ -19,9 +19,13 @@ export function analyzeGroup(lessons: readonly GroupLesson[], lists: WordLists =
   const seen = new SeenText(lists.sameRoot);
   for (const lesson of below) seen.add(textItems(lesson.doc));
   const reports: LessonReport[] = [];
+  // SK-161: Explorer lessons read the common words plus explorer-common-words-en.txt; other groups only the shared list.
+  const explorerCommon = lists.explorerCommon && lists.explorerCommon.size > 0 ? new Set([...lists.common, ...lists.explorerCommon]) : lists.common;
   for (const lesson of lessons) {
     const known = lists.knownBy?.(lesson.group, lesson.topicSlug) ?? lists.known;
-    const terms = analyzeLesson(lesson.doc, seen, known === lists.known ? lists : { ...lists, known });
+    // SK-161: the picture names are an Explorer rule only; the other groups count those words as before.
+    const forLesson: WordLists = { ...lists, ...(known === lists.known ? {} : { known }), ...(lesson.group === "explorer" ? { common: explorerCommon } : {}), pictureNames: lesson.group === "explorer" ? lists.explorerPictureNames : undefined };
+    const terms = analyzeLesson(lesson.doc, seen, forLesson);
     reports.push({ lesson, terms });
     seen.add(terms.items);
   }
@@ -48,7 +52,9 @@ export type TermsView = { reports: LessonReport[]; display: (file: string) => st
 /** Plain text, one block per lesson, topics headed; ends with a markdown table of the K14 counts. */
 export function renderTerms(view: TermsView): string {
   const out: string[] = [];
-  const rows: string[] = ["| Nhóm | Chủ đề | Bài | K14 máy | Trần | Thuật ngữ mới |", "| --- | --- | --- | --- | --- | --- |"];
+  // SK-161: the Explorer rows add the names that were not counted (they are only in the Explorer rows).
+  const withPictures = view.reports.some(({ lesson }) => lesson.group === "explorer");
+  const rows: string[] = [`| Nhóm | Chủ đề | Bài | K14 máy | Trần | Thuật ngữ mới |${withPictures ? " Tên thấy được (không tính) |" : ""}`, `| --- | --- | --- | --- | --- | --- |${withPictures ? " --- |" : ""}`];
   let heading = "";
   for (const { lesson, terms } of view.reports) {
     const here = `${lesson.group} #${lesson.topicOrder} ${lesson.topicSlug}`;
@@ -63,13 +69,14 @@ export function renderTerms(view: TermsView): string {
     out.push("", `${file} · K14 máy ${count} (trần ${ceiling})${flag}`);
     out.push(`  thuật ngữ mới: ${count === 0 ? "(không)" : terms.candidates.map((candidate) => candidateLine(candidate, file)).join(", ")}`);
     if (terms.alreadySeen.length > 0) out.push(`  đã gặp ở bài trước (không tính): ${terms.alreadySeen.map((candidate) => candidate.term).join(", ")}`);
+    if (terms.pictureNames.length > 0) out.push(`  tên thấy được, không tính (Explorer; tester kiểm có hình lúc nói): ${terms.pictureNames.map((candidate) => candidateLine(candidate, file)).join(", ")}`);
     if (terms.compoundSeen.length > 0) out.push(`  cụm từ đã gặp, không tính: ${terms.compoundSeen.map((candidate) => candidate.term).join(", ")}`);
     if (terms.proper.length > 0) out.push(`  tên riêng (không tính; chỉ tính nếu Quiz hỏi tới): ${terms.proper.join(", ")}`);
     if (terms.ignored.length > 0) out.push(`  bỏ qua (từ thường): ${terms.ignored.join(", ")}`);
     const shown = terms.strange.slice(0, view.unknownLimit);
     const more = terms.strange.length - shown.length;
     out.push(`  từ lạ khác (${terms.strange.length}): ${shown.length === 0 ? "(không)" : shown.map((word) => `${word.word} (${place(file, word.line)})`).join(", ")}${more > 0 ? `, … +${more}` : ""}`);
-    rows.push(`| ${lesson.group} | #${lesson.topicOrder} ${lesson.topicSlug} | ${String(lesson.lessonOrder).padStart(2, "0")} | ${count}${flag ? " (!)" : ""} | ${ceiling} | ${terms.candidates.map((candidate) => candidate.term).join(", ")} |`);
+    rows.push(`| ${lesson.group} | #${lesson.topicOrder} ${lesson.topicSlug} | ${String(lesson.lessonOrder).padStart(2, "0")} | ${count}${flag ? " (!)" : ""} | ${ceiling} | ${terms.candidates.map((candidate) => candidate.term).join(", ")} |${withPictures ? ` ${terms.pictureNames.map((candidate) => candidate.term).join(", ")} |` : ""}`);
   }
   out.push("", ...rows);
   const over = view.reports.filter(({ lesson, terms }) => terms.candidates.length > (K14_CEILING[lesson.group] ?? Infinity)).length;
@@ -90,6 +97,7 @@ export function termsJson(view: TermsView): unknown {
     terms: terms.candidates.map((candidate) => ({ term: candidate.term, line: candidate.line, sources: candidate.sources })),
     already_seen: terms.alreadySeen.map((candidate) => candidate.term),
     compound_seen: terms.compoundSeen.map((candidate) => candidate.term),
+    picture_names: terms.pictureNames.map((candidate) => ({ term: candidate.term, line: candidate.line })),
     proper_names: terms.proper,
     ignored: terms.ignored,
     strange: terms.strange.map((word) => ({ word: word.word, line: word.line })),

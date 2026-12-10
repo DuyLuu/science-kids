@@ -211,16 +211,6 @@
       "same_as": "vocab.mollusc",
       "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
     },
-    "q3.q3_dry_leaf": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:170927-FS-Superior-SAR-leaves_on_ground_(37325046602).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/170927-FS-Superior-SAR-leaves_on_ground_%2837325046602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Fallen leaves on the ground",
-      "author": "Superior National Forest",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:170927-FS-Superior-SAR-leaves_on_ground_(37325046602).jpg",
-      "note": "Chép mục gốc `tray.tray_dry_leaf` ở discoverer/da-va-dat/hoa-thach-hinh-thanh-the-nao (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
-    },
     "q4": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
@@ -243,29 +233,35 @@
     },
     "q4.q4_dry": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:170927-FS-Superior-SAR-leaves_on_ground_(37325046602).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/170927-FS-Superior-SAR-leaves_on_ground_%2837325046602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Fallen leaves on the ground",
-      "author": "Superior National Forest",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:170927-FS-Superior-SAR-leaves_on_ground_(37325046602).jpg",
-      "note": "Chép mục gốc `tray.tray_dry_leaf` ở discoverer/da-va-dat/hoa-thach-hinh-thanh-the-nao (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dry_leaf_that_fell_from_a_tree_on_the_grass.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Dry_leaf_that_fell_from_a_tree_on_the_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dry leaf that fell from a tree on the grass",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.927
+      },
+      "note": "designer 10/12, SK-161: thẻ dọc order_sequence, ảnh riêng (trước dùng cùng ảnh lá rụng với explore_dead, q1_dry_leaf, q2, vocab.dead): một chiếc lá khô màu nâu nằm trên cỏ, không người, không tay, không chữ. Ảnh gốc Commons 4016×6016."
     },
     "q4.q4_green": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Terminalia_catappa_near_Calibishie_(3).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Terminalia_catappa_near_Calibishie_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Terminalia catappa near Calibishie (3)",
-      "author": "Tournasol7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vibrant_Green_of_Moringa_leaf_at_Songhai_Farm_Rivers_State.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Vibrant_Green_of_Moringa_leaf_at_Songhai_Farm_Rivers_State.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Vibrant Green of Moringa leaf at Songhai Farm Rivers State",
+      "author": "Officialbernard1",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.1929,
-        "top": 0.0,
-        "width": 0.5743,
-        "height": 1.0
+        "left": 0.02,
+        "top": 0,
+        "width": 0.96,
+        "height": 1
       },
-      "note": "SK-046 (designer 14/11): Cành bàng lá xanh to. Crop cho khung sq."
+      "note": "designer 10/12, SK-161: thẻ dọc order_sequence, ảnh riêng (trước dùng cùng ảnh lá bàng với explore_alive, q1_green, vocab.leaf). Cành chùm lá xanh tươi (lá cây chùm ngây), không người, không chữ."
     },
     "q5": {
       "same_as": "w1",
@@ -373,6 +369,9 @@
       "same_as": "learn.explore.explore_plants",
       "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song",
       "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_plants` (sinh-vat-song-o-dau/vat-song-hay-khong-song) → ảnh gốc sinh-vat-song-o-dau/vat-song-hay-khong-song learn.explore.explore_plants"
+    },
+    "q3.q3_stick": {
+      "same_as": "q5.q5_stick"
     }
   }
 }

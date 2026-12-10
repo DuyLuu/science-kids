@@ -19,6 +19,7 @@
     "quiz": "node src/cli.ts quiz",
     "terms": "node src/cli.ts terms",
     "make-age-fixtures": "node scripts/make-age-fixtures.ts",
+    "measure-explorer": "node scripts/measure-explorer.ts",
     "fetch-model": "node src/cli.ts fetch-model",
     "test": "node --test \"test/*.test.ts\"",
     "typecheck": "tsc -p tsconfig.json"

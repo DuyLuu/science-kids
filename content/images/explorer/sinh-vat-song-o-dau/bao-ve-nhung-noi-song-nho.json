@@ -320,10 +320,6 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q6.q6_lizard": {
-      "same_as": "q5.q5_lizard",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
-    },
     "q6.q6_earthworm": {
       "same_as": "q1.q1_worm",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
@@ -450,6 +446,10 @@
     "q5.q5_water_dish": {
       "same_as": "q1.q1_water_dish",
       "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q1.q1_water_dish`"
+    },
+    "q6.q6_butterfly": {
+      "same_as": "q4.q4_butterfly",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
     }
   }
 }

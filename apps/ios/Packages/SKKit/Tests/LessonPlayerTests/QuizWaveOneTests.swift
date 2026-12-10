@@ -555,7 +555,9 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         #expect(sea.recap.myth?.image != nil)
         let food = try packSession(EmbeddedPack.lesson(animals, "con-vat-an-gi", in: library), presentation: .explorer, directory: directory)
         #expect(food.recap.myth == nil)
-        #expect(food.recap.words.count == 3)
+        // SK-161 (S, 10/12): `omnivore` left the words (K14 Explorer ≤ 2); the third group keeps
+        // its label "Eat both". Before: herbivore, carnivore, omnivore.
+        #expect(food.recap.words.map(\.key) == ["herbivore", "carnivore"])
         let insects = try packSession(EmbeddedPack.lesson(animals, "con-trung-va-con-vat-nhieu-chan", in: library), presentation: .explorer, directory: directory)
         #expect(insects.recap.myth == nil)
         #expect(!insects.spokenShown(on: .recap).isEmpty)
@@ -630,10 +632,18 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // SK-074 đợt 4 (27/11, content-editor #1): `validate --key-points` gives the same rows.
         "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat": [4, 3, 1],
         "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan": [1, 2, 5],
-        "goi-ten-va-nhom-dong-vat/con-vat-an-gi": [1, 2, 4],
-        "sinh-vat-song-o-dau/vat-song-hay-khong-song": [1, 2, 4],
+        // SK-161 (ios-dev 10/12, lô E1, pack not built yet): Explorer #1–#3 reviewed to the K1–K16
+        // rubric at the Explorer threshold. Rows from dev's "dev pha A2" table of `validate
+        // --key-points` (19 lessons, 15 as before, 0 `key_point_picture`). Four rows change:
+        // `con-vat-an-gi` [1, 2, 4] → [1, 3, 4] (rebuilt: `omnivore` left), `vat-song-hay-khong-song`
+        // [1, 2, 4] → [1, 3, 4], `noi-song-cua-con-vat` joins with [2, 1, 3], `nhung-noi-song-nho-xiu`
+        // [1, 4, 3] → [1, 4, 2]. Content-editor T vòng 3 reworded the "In dry leaves" group of
+        // `nhung-noi-song-nho-xiu` after A2; dev A3 measures it again, and this row follows if it moves.
+        "goi-ten-va-nhom-dong-vat/con-vat-an-gi": [1, 3, 4],
+        "sinh-vat-song-o-dau/vat-song-hay-khong-song": [1, 3, 4],
         "sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong": [1, 2, 4],
-        "sinh-vat-song-o-dau/nhung-noi-song-nho-xiu": [1, 4, 3],
+        "sinh-vat-song-o-dau/noi-song-cua-con-vat": [2, 1, 3],
+        "sinh-vat-song-o-dau/nhung-noi-song-nho-xiu": [1, 4, 2],
         // Added by the tester 19/11 (SK-053 lượt 2); each one read against its Học groups.
         "noi-song-tren-trai-dat/moi-con-vat-mot-noi-song": [2, 1, 3],
         "noi-song-tren-trai-dat/bien-va-dai-duong": [1, 2, 4],

@@ -426,7 +426,7 @@
       }
     },
     "q4.q4_mouse": {
-      "same_as": "q1.q1_mouse",
+      "same_as": "q3.q3_mouse",
       "lesson": "chuoi-thuc-an/moi-loai-mot-vai",
       "note": "SK-114 vòng 2 (designer 01/12): chuột đồng sọc (cùng ảnh w2 của chuoi-thuc-an/chuoi-thuc-an-la-gi), crop 5:2 có sẵn."
     },
@@ -439,6 +439,10 @@
       "same_as": "q6.q6_goldfish",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
       "note": "SK-114 vòng 2 (designer 01/12): cá vàng (cùng ảnh tray_goldfish), crop 5:2 có sẵn."
+    },
+    "q5.q5_rabbit": {
+      "same_as": "q3.q3_rabbit",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
     }
   }
 }

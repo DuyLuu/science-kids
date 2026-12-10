@@ -19,19 +19,20 @@ vi: Nơi sống của cây
 ## Mục tiêu
 en: I can match plants to where they grow.
 vi: Em ghép được cây với nơi cây mọc.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài bốn.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi rubric Explorer lô E1 (SK-161, content-editor T, 10/12): bậc sửa tại chỗ; chưa có người duyệt.
 > Bài vận dụng (`apply`): dùng ý "nơi sống" của bài bốn cho cây. Bốn nơi sống khác nhau theo nước và ánh sáng (ao, đồi cát, bùn nước mặn, chỗ râm), để sửa quan niệm "nơi sống chỉ có nóng và lạnh" mà không cần một câu riêng.
 > Sửa `plants_grow_anywhere` ở bốn ô Học, phần Chơi và câu q6 (gắn key).
 > Không dùng các cây trong quiz của nguồn tham khảo (thường xuân, thuỷ tiên vàng, tảo bẹ, anh túc, xương rồng saguaro, cây vân sam, cây thông) và không ghép cây với "Bắc Cực" (sườn `[CẦN KIỂM]`: thông, vân sam không mọc ở Bắc Cực thật). Xương rồng ở đây là xương rồng trên đồi cát miền Trung, không nói tên loài.
 
 ## Ý chính
-1.en: A lotus grows in a pond. A cactus grows in sand.
-1.vi: Sen mọc ở ao. Xương rồng mọc trên cát.
-2.en: Plants need water, light and air.
-2.vi: Cây cần nước, ánh sáng và không khí.
-3.en: Different plants need different habitats.
-3.vi: Mỗi loài cây cần một nơi sống khác nhau.
+1.en: A lotus grows in a pond.
+1.vi: Hoa sen mọc ở ao.
+2.en: A cactus keeps water inside. It grows in dry sand.
+2.vi: Xương rồng giữ nước trong thân. Nó mọc trên cát khô.
+3.en: Mangrove trees grow in salty mud. Each plant needs its own habitat.
+3.vi: Cây đước mọc trong bùn nước mặn. Mỗi loài cây cần một nơi sống riêng.
 > Ý hai không nói "cây cần đất" (sen, bèo, lục bình sống trong nước) và không nói "cây lấy thức ăn từ đất".
+> K1–K16 (SK-161, 10/12): bậc sửa tại chỗ. K14 dự kiến 0 (cactus, mangrove, fern theo danh sách tên thấy được; dry, wet, habitat chữ thường hoặc đã học ở bài bốn; dev đo lại). K8 ba ý ≤ 2 câu, mỗi câu ≤ 8 từ. K16 0 số. Ý chính đổi cả ba (SK-161): bản cũ chung ≤ 1 từ với mọi ô (ý 2 "need water, light and air" không có ở ô Học nào; ý 3 chung chung) và ý 1 hoà 3-3; nay mỗi ý bám một ô bằng từ của ô, ý "mỗi cây một nơi sống riêng" giữ ở ý 3. Ý "cây cần nước, ánh sáng, không khí" đã học ở bài `vat-song-hay-khong-song` (ô Plants), q3 dựa vào đó. Ý chính → ô dự kiến: ý 1 → ô 1 In a pond (lotus, grow, pond = 3), ý 2 → ô 2 On sand hills (cactus, grow, dry, sand = 4), ý 3 → ô 3 In salty mud (mangrove, tree, grow, salty, mud = 5) = [1,2,3], khớp mặc định, không đổi bảng ios-dev.
 
 ## Khởi động
 
@@ -49,12 +50,13 @@ prompt.vi: Con nào sống trong rừng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which one climbs trees?
-hint.vi: Con nào biết leo cây?
+hint.en: Think of tall trees.
+hint.vi: Em nghĩ tới những cây cao nhé.
 explanation_correct.en: Yes! A douc climbs tall forest trees.
 explanation_correct.vi: Đúng rồi! Voọc leo trên cây rừng cao.
-explanation_wrong.en: The answer is the douc. It lives in trees.
-explanation_wrong.vi: Đáp án là con voọc. Voọc sống trên cây.
+explanation_wrong.en: The answer is the douc. It climbs tall trees.
+explanation_wrong.vi: Đáp án là con voọc. Voọc leo lên cây cao.
+> ôn bài noi-song-cua-con-vat, ô Forest
 
 #### option w1_douc
 correct: true
@@ -87,18 +89,21 @@ image.brief: Dùng lại hình `tray_stick` ở bài `sinh-vat-song-o-dau/dang-s
 image.alt.en: A dry stick on the ground
 image.alt.vi: Cành cây khô trên mặt đất
 answer: true
-hint.en: Where did the stick grow?
-hint.vi: Cành cây này đã mọc ở đâu?
+hint.en: Look for the tree it came from.
+hint.vi: Em tìm cái cây mà cành này đã rơi xuống từ đó nhé.
 explanation_correct.en: Yes! It grew on a tree, then dried.
 explanation_correct.vi: Đúng rồi! Cành mọc trên cây, rồi khô đi.
 explanation_wrong.en: This is true. The stick grew on a tree.
 explanation_wrong.vi: Câu này đúng. Cành cây đã mọc trên cây.
 feedback_false.en: This stick grew on a tree before.
 feedback_false.vi: Cành này từng mọc trên cây.
+> ôn bài dang-song-da-chet-chua-tung-song, ô Dead
 > Câu khẳng định, không dùng "never" · "chưa từng" trong câu hỏi (luật Explorer số năm).
 
 ## Học
 
+> Câu hỏi trục: Where does each plant grow? · Mỗi loài cây mọc ở đâu?
+> Trật tự ô (K5): khuôn song song "X grows in Y" qua bốn nơi (ao, cát khô, bùn mặn, chỗ râm); các ô cùng trả lời trục.
 > Bốn ô, mỗi ô một nơi sống của cây và điều nơi đó có (nhiều nước, ít nước, nước mặn, ít nắng). Từ gần nhà (ao) tới xa hơn.
 > SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "nước biển lên rồi rút" (ví dụ một ô "In salty mud") mà câu w2 bài 4 *Những nơi sống trên Trái Đất* cần, nay ở `fact` ô đó. Ý "xương rồng giữ nước bên trong" (câu q2, giải thích) ở `fact` ô "On sand hills". Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
@@ -116,8 +121,9 @@ label.vi: Ở ao
 color: cham
 sentence.en: A lotus grows in a muddy pond.
 sentence.vi: Hoa sen mọc trong ao bùn.
-fact.en: A lotus flower opens in the morning sun.
-fact.vi: Hoa sen nở ra trong nắng buổi sáng.
+fact.en: A lotus needs sun to grow and bloom.
+fact.vi: Hoa sen cần nắng để lớn và nở hoa.
+> [CẦN KIỂM] T vòng 2 (SK-161, L4 tester, q3): `fact` cũ "A lotus flower opens in the morning sun." đổi để ô Pond có dấu hiệu "cây cần nắng để lớn" mà q3 hỏi. Sen mọc tốt nhất ở chỗ nhiều nắng (kiến thức phổ thông; người kiểm xác nhận nguồn). Chữ in 6 + 8 = 14 từ; dòng NParks ở trên (sen nở buổi sáng) hết chỗ dùng.
 > [CẦN KIỂM] Hoa sen (Nelumbo nucifera) khép lại ban đêm, nở lại vào buổi sáng, trong khoảng ba ngày hoa còn tươi. Nguồn (đã mở 25/11): National Parks Board Singapore, Flora and Fauna Web, "Nelumbo nucifera", https://www.nparks.gov.sg/florafaunaweb/flora/8/4/8471 (hoa "last for about 3 days, closing at night and re-opening the following morning"). SK-111 giữ cờ: dòng số liệu (số ngày); nguồn đỡ, chờ người kiểm.
 > Không trùng `fact` thẻ hoa sen ("Water rolls off a lotus leaf in drops."). Ảnh bông sen nở trên mặt ao: khớp. Câu q1 (gợi ý "leaves that float") nhìn được trong ảnh, không cần ví dụ hai.
 image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
@@ -296,8 +302,9 @@ hint.en: Look for leaves that float.
 hint.vi: Em tìm cây có lá nổi trên mặt nước nhé.
 explanation_correct.en: Yes! Lotus roots grow in the pond mud.
 explanation_correct.vi: Đúng rồi! Rễ sen cắm sâu trong bùn ao.
-explanation_wrong.en: The answer is the lotus. It needs a pond.
-explanation_wrong.vi: Đáp án là hoa sen. Sen cần ao nước.
+explanation_wrong.en: The answer is the lotus. Its leaves float.
+explanation_wrong.vi: Đáp án là hoa sen. Lá sen nổi trên mặt nước.
+> dựa trên ô In a pond
 
 #### option q1_cactus
 correct: false
@@ -339,14 +346,15 @@ image.brief: [ảnh] Cận cảnh một cây xương rồng nhỏ trồng trong 
 image.alt.en: A small cactus in a pot
 image.alt.vi: Cây xương rồng nhỏ trong chậu
 answer: false
-hint.en: Remember the On sand hills picture.
-hint.vi: Em nhớ lại ô Trên đồi cát nhé.
+hint.en: Remember the cactus on the sand.
+hint.vi: Em nhớ lại cây xương rồng trên cát nhé.
 explanation_correct.en: A cactus keeps water inside. It needs little.
 explanation_correct.vi: Xương rồng giữ nước trong thân. Xương rồng cần ít nước.
-explanation_wrong.en: This is false. A cactus needs little water.
-explanation_wrong.vi: Câu này sai. Xương rồng cần rất ít nước.
+explanation_wrong.en: This is false. A cactus keeps water inside.
+explanation_wrong.vi: Câu này sai. Xương rồng giữ nước trong thân.
 feedback_true.en: A cactus grows where it rarely rains.
 feedback_true.vi: Xương rồng mọc ở nơi rất ít mưa.
+> dựa trên ô On sand hills
 > Hình câu hỏi là xương rồng trong chậu, không phải ảnh xương rồng trên đồi cát của ô Học (cát khô là bằng chứng của đáp án).
 
 ### q3
@@ -359,12 +367,14 @@ prompt.vi: Cây cần gì để lớn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Plants need water, light and air.
-hint.vi: Cây cần nước, ánh sáng và không khí.
+hint.en: Remember what young plants need.
+hint.vi: Em nhớ lại cây non cần gì nhé.
 explanation_correct.en: Yes! Plants need sunlight to grow.
 explanation_correct.vi: Đúng rồi! Cây cần ánh nắng để lớn.
-explanation_wrong.en: The answer is sunlight. Plants need light.
-explanation_wrong.vi: Đáp án là ánh nắng. Cây cần ánh sáng.
+explanation_wrong.en: The answer is sunlight. Plants use it to grow.
+explanation_wrong.vi: Đáp án là ánh nắng. Cây dùng ánh sáng để lớn lên.
+> dựa trên ô In a pond (`fact`: hoa sen cần nắng để lớn) và ô On sand hills ("sunny sand"); ý "cây cần nước, ánh sáng, không khí" đã học ở bài vat-song-hay-khong-song, ô Plants
+> Gợi ý đổi (SK-161): bản cũ liệt kê cả ba thứ cây cần, gần như nói đáp án.
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 5 · q3): câu cũ "Which plant grows in salty mud?" (cây đước; ý một, đã hỏi năm lần) đổi sang ý hai (cây cần nước, ánh sáng, không khí), ý duy nhất của chủ đề chưa có câu nào hỏi. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại ý chính hai), hai lựa chọn. Gợi ý nhắc ba thứ cây cần, không nói thứ nào trong hình; bé vẫn phải nối "ánh sáng" với ảnh Mặt Trời. Lựa chọn sai là chai nhựa (vật không sống, bé đã gặp ở bài ba). Ý "đước mọc trong bùn mặn" còn ở ô Học "Salty mud" và ở câu q4 *Những nơi sống trên Trái Đất* bài bốn. Đổi cả câu; khoá mới `q3_sun`, `q3_bottle`; bỏ `q3_mangrove`, `q3_bamboo`, `q3_lotus` (dùng lại ảnh, không chỗ nào trỏ khoá của bài này).
 
 #### option q3_sun
@@ -396,12 +406,13 @@ image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-n
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_dunes, q4_ferns, q4_pond
-hint.en: Which place has the least water?
-hint.vi: Nơi nào ít nước nhất?
+hint.en: Start with the dry sand.
+hint.vi: Em bắt đầu từ đồi cát khô nhé.
 explanation_correct.en: Yes! Plants grow in dry and wet places.
 explanation_correct.vi: Đúng rồi! Cây mọc được ở cả nơi khô lẫn nơi ướt.
 explanation_wrong.en: The order is sand, shady forest, then pond.
 explanation_wrong.vi: Thứ tự là đồi cát, rừng râm mát, rồi cái ao.
+> dựa trên ô On sand hills, ô In the shade và ô In a pond
 > DOK 2: so sánh ba nơi sống theo lượng nước, không theo nóng lạnh. Thẻ trong file không theo thứ tự đúng. Ba cảnh cùng cắt vuông, cùng cỡ.
 
 #### item q4_pond
@@ -439,8 +450,9 @@ hint.en: Think of the cool forest floor.
 hint.vi: Em nghĩ tới nền rừng mát rượi nhé.
 explanation_correct.en: Yes! Ferns grow well in cool, damp shade.
 explanation_correct.vi: Đúng rồi! Dương xỉ mọc tốt ở chỗ râm, mát và ẩm.
-explanation_wrong.en: The answer is the fern. It likes shade.
-explanation_wrong.vi: Đáp án là cây dương xỉ. Dương xỉ thích chỗ râm.
+explanation_wrong.en: The answer is the fern. It grows under tall trees.
+explanation_wrong.vi: Đáp án là cây dương xỉ. Dương xỉ mọc dưới tán cây cao.
+> dựa trên ô In the shade
 > DOK 2: phân loại ba cây theo nhu cầu ánh sáng. Lúa và xương rồng đều cần nắng; bé phải nhớ cây nào thích bóng râm.
 
 #### option q5_rice
@@ -483,14 +495,15 @@ image.brief: Dùng lại hình `q4_dunes` ở bài `sinh-vat-song-o-dau/noi-song
 image.alt.en: Sand hills on a sunny day
 image.alt.vi: Đồi cát dưới nắng
 answer: false
-hint.en: What does a lotus need lots of?
-hint.vi: Hoa sen cần thật nhiều thứ gì?
+hint.en: Remember the lotus on the pond.
+hint.vi: Em nhớ lại hoa sen ở trên ao nhé.
 explanation_correct.en: A lotus needs a pond. Sand is too dry.
 explanation_correct.vi: Sen cần ao nước. Cát thì quá khô.
-explanation_wrong.en: This is false. A lotus needs pond water.
-explanation_wrong.vi: Câu này sai. Hoa sen cần nước ao.
+explanation_wrong.en: This is false. A lotus roots in pond mud.
+explanation_wrong.vi: Câu này sai. Rễ sen cắm trong bùn ao.
 feedback_true.en: A lotus needs water and mud to grow.
 feedback_true.vi: Sen cần nước và bùn để lớn lên.
+> dựa trên ô In a pond và ô On sand hills (cát khô)
 > Câu misconception (`plants_grow_anywhere`): bé nghĩ "cây nào cũng mọc được ở mọi nơi" sẽ chạm ngón cái lên. DOK 2: áp nhu cầu của sen vào một nơi sống khác hẳn. Hình là đồi cát (nơi được nói tới), không phải ảnh sen trên ao (bằng chứng của đáp án). Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
 
 ## Từ vựng

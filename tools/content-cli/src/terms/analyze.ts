@@ -1,6 +1,7 @@
 // SK-128: the K14 analysis of one lesson against what the group has shown before it (pure).
 //   term candidates ("K14 máy"): bold words, Từ vựng terms, card / group labels, not yet seen in an
-//     earlier lesson of the group, and not made only of common or non-concept words.
+//     earlier lesson of the group, and not made only of common or non-concept words, and (Explorer, SK-161) not a
+//     name the child sees in the picture (data/explorer-picture-names-en.txt).
 //   other strange words: EN words of any child-facing text that are not common, not candidates,
 //     not proper names, and not seen before.
 // "Seen" = the word (same stem) appeared anywhere in the EN text of an earlier lesson, not only as a term.
@@ -70,6 +71,11 @@ export type LessonTerms = {
    * earlier lesson (SK-149: taught, not merely seen), and the lesson neither lists the phrase under Từ vựng nor writes it in bold.
    */
   compoundSeen: Candidate[];
+  /**
+   * SK-161 (Explorer only, lists.pictureNames): names the child sees in the picture (a dolphin, fur, a shell). Not counted;
+   * listed so the reader sees which words the K14 count skipped. Empty for any other group.
+   */
+  pictureNames: Candidate[];
   /** Words dropped from the count because every word is common or non-concept. */
   ignored: string[];
   strange: StrangeWord[];
@@ -183,7 +189,9 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
   const ignored: string[] = [];
   for (const mention of termMentions(doc)) {
     // A label ("More continents", "Old volcanoes") is title case and often carries plain words around the term.
-    const trimmed = mention.source === "label" ? trimCommon(mention.phrase, lists) : undefined;
+    // SK-161: a label that is a picture name as written ("Sea sponge") is kept whole, not trimmed to "sponge".
+    const asWritten = mention.source === "label" && lists.pictureNames?.has(phraseKeys(mention.phrase, alias).join(" "));
+    const trimmed = mention.source === "label" && !asWritten ? trimCommon(mention.phrase, lists) : undefined;
     const keys = trimmed ? trimmed.keys : phraseKeys(mention.phrase, alias);
     if (keys.length === 0) {
       ignored.push(mention.phrase);
@@ -226,6 +234,7 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
   const candidates: Candidate[] = [];
   const alreadySeen: Candidate[] = [];
   const compoundSeen: Candidate[] = [];
+  const pictureNames: Candidate[] = [];
   const proper: string[] = [];
   for (const [id, { mention, sources }] of merged) {
     const keys = id.split(" ");
@@ -238,7 +247,8 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
       continue;
     }
     const candidate: Candidate = { term: mention.phrase.toLowerCase(), keys, line: firstLine(keys, itemKeys, mention.line), sources: [...sources] };
-    if (seen.has(keys)) alreadySeen.push(candidate);
+    if (lists.pictureNames?.has(id)) pictureNames.push(candidate);
+    else if (seen.has(keys)) alreadySeen.push(candidate);
     else if (isSeenCompound(keys, sources, seen, lists)) compoundSeen.push(candidate);
     else candidates.push(candidate);
   }
@@ -246,9 +256,10 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
   candidates.sort(byLine);
   alreadySeen.sort(byLine);
   compoundSeen.sort(byLine);
+  pictureNames.sort(byLine);
 
   // Words that belong to a candidate phrase are not "other strange words".
-  const termWords = new Set([...candidates, ...alreadySeen, ...compoundSeen].flatMap((candidate) => candidate.keys));
+  const termWords = new Set([...candidates, ...alreadySeen, ...compoundSeen, ...pictureNames].flatMap((candidate) => candidate.keys));
   const strangeByKey = new Map<string, StrangeWord>();
   for (const item of items) {
     for (const token of tokenize(item.text)) {
@@ -258,5 +269,5 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
       strangeByKey.set(key, { word: token.word.toLowerCase(), line: item.line });
     }
   }
-  return { proper, candidates, alreadySeen, compoundSeen, ignored, strange: [...strangeByKey.values()].sort(byLine), items };
+  return { proper, candidates, alreadySeen, compoundSeen, pictureNames, ignored, strange: [...strangeByKey.values()].sort(byLine), items };
 }

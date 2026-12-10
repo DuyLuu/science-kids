@@ -19,7 +19,7 @@ vi: Cơ thể các con vật
 ## Mục tiêu
 en: I can compare the body parts of animals.
 vi: Em so sánh được bộ phận cơ thể của các con vật.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-041, ngày 12/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một đến bốn.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E1 Explorer, ticket SK-161, ngày 10/12/2026 (content-editor S; bậc ghi ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-041, ngày 12/11/2026.
 > Bài vận dụng (`apply`): dùng những con vật và nhóm của bài hai đến bốn để so sánh bộ phận cơ thể. Sửa `all_animals_four_legs` ở ô Học "Legs", phần Chơi (trục không chân, hai chân, bốn chân; trước SK-114 là ba giỏ) và câu q6 (gắn key). Câu q4 (từ SK-114 vòng 2) so cánh của dơi và chim, không còn đếm chân.
 
 ## Ý chính
@@ -30,6 +30,7 @@ vi: Em so sánh được bộ phận cơ thể của các con vật.
 3.en: We can group animals by counting legs.
 3.vi: Mình đếm chân để xếp nhóm các con vật.
 > Từ cụ thể tới trừu tượng: bộ phận nhìn thấy, việc bộ phận đó làm, rồi dùng bộ phận để xếp nhóm.
+> K1–K16 (SK-161, 10/12): bậc **sửa tại chỗ** (trước trượt K5 chưa có câu trục; K10 chưa có `> dựa trên ô`; K11 q4 `prompt` có "not" ("…is not a bird?"); K12 hint w1, w2, q5 là câu hỏi hay chép `prompt`; K13 explanation q2, w1, w2 thừa câu hay chép kết luận; `hint_too_long` q3 hint chín từ nay bảy từ) → sau 0/16 (tự soát, chưa chạy máy). K14 dự kiến **0–1** (body part nếu máy tính; wing, fin, trunk, puppy là tên thấy được: wings ở ô Wings có ảnh cò, fins ở ô Fins and tail có ảnh cá chép, trunk ở ô Special parts có ảnh voi). K1 đạt: ô đầu là chân của con gà mái, câu chính nói việc chân làm. K5 câu trục, ô cuối ("Each part helps the animal do a job.") trả lời, bốn ô cùng khuôn "X help …". K6: câu chính + `fact` 15, 15, 15, 15 từ (sát trần, không vượt). K15: `fact` ô Fins and tail có hai vế tương phản (có vây mà vẫn là thú có vú) là điểm chính của bài, giữ. K16: "two legs" ≤ 10, ảnh vịt, chim sẻ đếm được hai chân. **q4 `version` 1 → 2** (đổi điều được hỏi để bỏ phủ định: "Which animal with wings is a mammal?", đáp án vẫn con dơi). Không đổi khoá ảnh.
 > Ghép ý chính (SK-071 đợt 4, sửa `same_best_group`; TEMPLATE luật 4): trước 27/11 cả ba ý cùng nhắm ô "Special parts" (chung "animal", "part", "help"). Ý một giữ chữ, ghép ô "Special parts" (con voi). Ý hai thêm ví dụ vây cá, ghép ô "Fins and tail" (con cá chép). Ý ba nói cụ thể cách xếp nhóm của phần Chơi (đếm chân), ghép ô "Legs" (con gà mái). Ý của ba ý chính không đổi. Tính tay theo `key-points.ts`; phiên chính in `validate --key-points` để chốt.
 
 ## Khởi động
@@ -48,12 +49,13 @@ prompt.vi: Con nào thở bằng mang?
 image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
 image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
-hint.en: Which one lives in water?
-hint.vi: Em nghĩ xem con nào sống dưới nước?
+hint.en: Remember the Gills picture.
+hint.vi: Em nhớ hình Mang nhé.
 explanation_correct.en: Yes! A goldfish breathes in water with gills.
 explanation_correct.vi: Đúng rồi! Cá vàng thở dưới nước bằng mang.
-explanation_wrong.en: The answer is the goldfish. It is a fish.
-explanation_wrong.vi: Đáp án là cá vàng. Cá thở bằng mang.
+explanation_wrong.en: The answer is the goldfish. Water goes out through its gills.
+explanation_wrong.vi: Đáp án là cá vàng. Nước đi ra qua mang của nó.
+> ôn bài ca-va-luong-cu, ô Gills (cá thở dưới nước bằng mang; nước vào miệng, ra qua mang).
 
 #### option w1_cat
 correct: false
@@ -97,17 +99,20 @@ image.alt.en: A kitten looking up
 image.alt.vi: Mèo con ngẩng đầu nhìn lên
 > SK-077 phần C (đợt 4): hình đổi từ ảnh mèo (dùng bốn chỗ trong bài, hiện ba lần trong lượt: w1, câu này, q6) sang ảnh mèo con một mình. Mèo con không bú trong ảnh, nên không đưa bằng chứng.
 answer: true
-hint.en: Is a cat a mammal?
-hint.vi: Em nghĩ xem mèo có phải động vật có vú không?
-explanation_correct.en: Yes! Cats are mammals.
-explanation_correct.vi: Đúng rồi! Mèo là động vật có vú.
-explanation_wrong.en: This is true. Kittens drink milk.
-explanation_wrong.vi: Câu này đúng. Mèo con bú sữa mẹ.
+hint.en: Remember the Milk picture.
+hint.vi: Em nhớ hình Sữa nhé.
+explanation_correct.en: Yes! Kittens drink their mother's milk.
+explanation_correct.vi: Đúng rồi! Mèo con bú sữa của mèo mẹ.
+explanation_wrong.en: This is true. Baby mammals drink milk.
+explanation_wrong.vi: Câu này đúng. Con non của động vật có vú bú sữa.
+> ôn bài dong-vat-co-vu, ô Milk (con non của động vật có vú bú sữa mẹ; mèo mẹ cho mèo con bú). SK-161 (S): hint cũ "Is a cat a mammal?" là câu có/không (SK-047, K12).
 feedback_false.en: Kittens drink milk from their mother cat.
 feedback_false.vi: Mèo con bú sữa của mèo mẹ.
 > Hình là mèo con một mình, không phải ảnh mèo mẹ cho con bú của bài hai (bằng chứng của đáp án).
 
 ## Học
+
+> Câu hỏi trục: What do animals' body parts do? · Bộ phận cơ thể của con vật làm gì?
 
 > Bốn ô, mỗi ô một bộ phận và việc nó giúp con vật làm: chân, cánh, vây và đuôi, bộ phận đặc biệt (vòi, mai, mỏ, sừng). Từ cụ thể (chân, ai cũng có) tới ít gặp hơn.
 > Ô "Legs" có ví dụ "a snake has no legs", "a hen has two legs" để sửa `all_animals_four_legs`.
@@ -299,12 +304,14 @@ prompt.vi: Bộ phận nào giúp chim bay?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of a bird up in the sky.
-hint.vi: Em nghĩ tới con chim bay trên trời nhé.
-explanation_correct.en: Yes! Birds flap their wings to fly.
-explanation_correct.vi: Đúng rồi! Chim vỗ cánh để bay.
-explanation_wrong.en: The answer is wings. Wings help birds fly.
-explanation_wrong.vi: Đáp án là đôi cánh. Cánh giúp chim bay.
+hint.en: Remember the egret in the sky.
+hint.vi: Em nhớ con cò bay trên trời nhé.
+explanation_correct.en: Yes! An egret spreads its wings wide.
+explanation_correct.vi: Đúng rồi! Con cò dang rộng đôi cánh.
+explanation_wrong.en: The answer is wings. See the egret's wings.
+explanation_wrong.vi: Đáp án là đôi cánh. Em nhìn đôi cánh của con cò.
+> SK-161 vòng 2 (S, 10/12): hint cũ "Remember the Wings picture." trùng đáp án "wings" (`hint_reveals_answer`); giải thích cũ chép câu hỏi (L10). Đọc lại q1: một cách đọc duy nhất (chỉ cánh giúp chim bay; vỏ, chân không), không đổi câu.
+> dựa trên ô Wings (cánh giúp chim và dơi bay; ảnh cò bay). Hình vịt ở lựa chọn "wings" bé đã gặp ở bài một.
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 5 · q1): câu cũ "Which animal has wings?" (vịt, cóc, chó) đổi sang hỏi bộ phận, để từ core `wing` là nhãn đáp án và `body part` ở câu hỏi. Giữ ô q1, `single_choice`, DOK 1 (nhớ lại ô "Wings"). Như luật của bài, mỗi lựa chọn là ảnh cả con; nhãn là bộ phận bé nhìn thấy trên con đó. Bỏ hai lựa chọn vịt, cóc (đều dùng lại ảnh, không chỗ nào trỏ khoá `q1_duck`, `q1_toad` của bài này).
 
 #### option q1_wings
@@ -349,10 +356,11 @@ image.alt.vi: Cá vàng trong bể
 answer: false
 hint.en: Look closely at the fish's body.
 hint.vi: Em nhìn kỹ thân con cá nhé.
-explanation_correct.en: A fish has no legs. It swims with fins.
-explanation_correct.vi: Cá không có chân. Cá bơi bằng vây và đuôi.
-explanation_wrong.en: This is false. Fish swim with fins.
-explanation_wrong.vi: Câu này sai. Cá bơi bằng vây.
+explanation_correct.en: A goldfish has fins and a tail.
+explanation_correct.vi: Cá vàng có vây và có đuôi.
+explanation_wrong.en: This is false. This goldfish has fins.
+explanation_wrong.vi: Câu này sai. Con cá vàng này có vây.
+> dựa trên ô Fins and tail (vây và đuôi giúp cá bơi; ảnh cá chép).
 feedback_true.en: A fish swims with fins, not legs.
 feedback_true.vi: Cá bơi bằng vây, không bằng chân.
 
@@ -361,17 +369,19 @@ id: cd7d9540-f6b6-4d0b-8d35-71ae6a88facb
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Fish swim fast. What do they use?
-prompt.vi: Cá bơi nhanh lắm. Cá bơi bằng gì?
+prompt.en: Which body part do fish use to swim?
+prompt.vi: Cá dùng bộ phận nào để bơi?
+> SK-161 vòng 2 (S, 10/12, L9): câu cũ "Fish swim fast. What do they use?" hai cách đọc ("they" là cá, hay con vật trong hình lựa chọn: ếch cũng bơi bằng chân, cánh chim cánh cụt giúp bơi). Câu mới nói rõ cá và bộ phận. Đáp án, lựa chọn, điều được hỏi (cá bơi bằng gì) không đổi nên không bump `version`; cần clip EN+VI mới cho prompt.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look at the sides and back of a fish.
+hint.en: Look at the fish's sides and back.
 hint.vi: Em nhìn hai bên và trên lưng con cá nhé.
-explanation_correct.en: Yes! Fins help fish swim.
-explanation_correct.vi: Đúng rồi! Vây giúp cá bơi.
-explanation_wrong.en: The answer is fins. Fish swim with fins.
-explanation_wrong.vi: Đáp án là vây. Cá bơi bằng vây.
+explanation_correct.en: Yes! A fish has fins on its sides.
+explanation_correct.vi: Đúng rồi! Con cá có vây ở hai bên thân.
+explanation_wrong.en: The answer is fins. Look at the fish's sides.
+explanation_wrong.vi: Đáp án là vây. Em nhìn hai bên thân con cá.
+> dựa trên ô Fins and tail (vây và đuôi giúp cá bơi; ảnh cá chép). Ếch bơi bằng chân: lựa chọn "legs" đúng với ếch (ô Legs: chân giúp con vật đi, chạy, nhảy), sai với cá.
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 5 · q3): câu cũ "Which animal has a hard shell?" (thằn lằn, rùa, gà mái; ý một) đổi sang ý hai (mỗi bộ phận một việc), để từ core `fin` là nhãn đáp án. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại ô "Fins and tail"). Mỗi lựa chọn là ảnh cả con, nhãn là bộ phận con đó dùng để di chuyển. Ếch bơi bằng chân thật, nên lựa chọn "chân" đúng với con ếch mà sai với cá (`feedback` nói rõ). Câu q2 cùng ý ("A fish uses legs to swim.", Sai) hỏi theo chiều ngược, ở dạng Đúng/Sai; câu này bé phải chọn tên bộ phận. Mai rùa chuyển sang lựa chọn sai của câu q1. Bỏ ba lựa chọn cũ (đều dùng lại ảnh, không chỗ nào trỏ khoá `q3_*` của bài này).
 
 #### option q3_fins
@@ -407,19 +417,21 @@ image.alt.vi: Chim sẻ đậu trên cành
 ### q4
 id: 0729c27b-d45b-4417-951a-9c0eb336a819
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Which animal with wings is not a bird?
-prompt.vi: Con vật nào có cánh mà không phải là chim?
+prompt.en: Which animal with wings is a mammal?
+prompt.vi: Con vật nào có cánh và là động vật có vú?
 image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
 image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
 hint.en: Look for feathers on each one.
 hint.vi: Em tìm xem con nào có lông vũ nhé.
-explanation_correct.en: Yes! A bat has wings. It is a mammal.
-explanation_correct.vi: Đúng rồi! Dơi có cánh. Dơi là động vật có vú.
+explanation_correct.en: Yes! A bat has wings of thin skin.
+explanation_correct.vi: Đúng rồi! Cánh dơi là lớp da mỏng.
 explanation_wrong.en: The answer is the bat. Its wings are thin skin, not feathers.
 explanation_wrong.vi: Đáp án là con dơi. Cánh dơi là lớp da mỏng, không có lông vũ.
+> dựa trên ô Wings (cánh giúp chim và dơi bay; dơi bay bằng đôi bàn tay) và ô Hair or fur, ô Milk của bài dong-vat-co-vu (dơi là động vật có vú).
+> SK-161 (S, 10/12): `prompt` cũ "Which animal with wings is not a bird?" có "not" (K11, phủ định trong câu hỏi). Câu mới hỏi dương tính cùng ý, đáp án vẫn con dơi, ba lựa chọn và ảnh giữ; đổi `prompt` (EN và VI), `explanation_correct`; `version` 1 → 2. Clip EN + VI mới.
 > SK-115 (content-editor 02/12, nháp AI): `explanation_wrong` cũ "It has fur." · "Dơi có lông…" nói điều không thấy trong ảnh (dơi bay ngược sáng, thân tối). Câu mới nói điều thấy được (cánh da mỏng) và khớp `hint` (tìm lông vũ). Chữ Spoken đổi: cần clip EN + VI mới.
 > SK-114 (content-editor 01/12, vòng 2, nháp AI; pm chốt 01/12 điểm 1, ngoại lệ có lý do với luật "lượt đổi Chơi không sửa Quiz"): câu cũ `order_sequence` "Tap from no legs to four legs." (cá rô đồng, chim cánh cụt, trâu) làm đúng việc của bảng Chơi `axis` không chân, hai chân, bốn chân, nên đổi sang `single_choice` như bài bốn (SK-081). Giữ vai câu q4 (so sánh) và DOK 2 (`syllabus-progression.md` mục 7).
 > DOK 2: so sánh cùng một bộ phận (cánh) trên ba con thuộc hai nhóm, đúng ý chính một ("Animals have different body parts") và câu chính ô "Wings" ("Wings help birds and bats fly."). Bé phải nhớ dơi là động vật có vú (bài hai) và chim cánh cụt vẫn là chim dù không bay (bài ba, `all_birds_fly`, không gắn key ở đây). Câu này song song với `fact` ô "Fins and tail" (cá heo có vây nhưng là động vật có vú): cùng bộ phận không có nghĩa là cùng nhóm. Câu không hỏi số chân, nên không lặp bảng Chơi hay câu q6.
@@ -431,7 +443,7 @@ explanation_wrong.vi: Đáp án là con dơi. Cánh dơi là lớp da mỏng, kh
 correct: true
 label.en: bat
 label.vi: con dơi
-image.brief: Dùng lại hình `q5_bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`.
+image.brief: Dùng lại hình `bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` (từ vựng `bat`: ảnh dơi quả đang bay, cùng ảnh mục `q5_bat` cũ; SK-161 vòng 3: q5 bài đó nay là `q5_rabbit`).
 image.alt.en: A bat flying with open wings
 image.alt.vi: Con dơi đang bay, dang rộng cánh
 > SK-114 vòng 3 (content-editor 01/12, nháp AI): designer thay ảnh dơi treo (`tray_bat`, ảnh dọc, cánh khép, cắt 5:2 không thấy cánh) bằng ảnh dơi quả đang bay dang cánh da (`q5_bat` bài hai); brief và `alt` sửa theo. Ảnh dơi bay cạnh cò bay: cả hai đều đang bay nên tư thế không báo đáp án; bé phải nhìn cánh da và lông vũ. SK-115 (02/12): giữ ảnh (designer không tìm được ảnh dơi bay thấy rõ lông, hợp lệ); lời giải thích nói cánh da thay vì lông.
@@ -467,12 +479,13 @@ prompt.vi: Con nào bơi bằng vây?
 image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
 image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
-hint.en: Look at what each one swims with.
-hint.vi: Em nhìn xem mỗi con bơi bằng bộ phận nào nhé.
+hint.en: Remember the Fins and tail picture.
+hint.vi: Em nhớ hình Vây và đuôi nhé.
 explanation_correct.en: Yes! A carp swims with fins and a tail.
 explanation_correct.vi: Đúng rồi! Cá chép bơi bằng vây và đuôi.
 explanation_wrong.en: The answer is the carp. Ducks and frogs use feet.
 explanation_wrong.vi: Đáp án là cá chép. Vịt và ếch bơi bằng chân.
+> dựa trên ô Fins and tail (vây và đuôi giúp cá bơi; ảnh cá chép) và ô Legs (chân giúp con vật đi, chạy, nhảy); vịt bé đã gặp ở bài một, ếch ở bài bốn.
 > DOK 2: cả ba con đều biết bơi ở ao làng; bé phải so bộ phận dùng để bơi. Ếch và vịt là hai con bé hay nghĩ "bơi như cá".
 
 #### option q5_frog
@@ -522,6 +535,7 @@ explanation_correct.en: Yes! Birds have two legs, like you.
 explanation_correct.vi: Đúng rồi! Chim có hai chân, giống em.
 explanation_wrong.en: The answer is the sparrow. It has two legs.
 explanation_wrong.vi: Đáp án là chim sẻ. Chim sẻ có hai chân.
+> dựa trên ô Legs (gà mái hai chân; rắn không có chân) và thẻ Chơi vịt (hai chân), chó con (bốn chân).
 > Câu misconception (`all_animals_four_legs`), bằng hình: hai lựa chọn sai bốn chân, đáp án hai chân. Câu nối chính bé với con vật (bài hai: con người là động vật), nên bé so số chân của mình với con vật.
 > DOK 2: so sánh. Chim sẻ không có ở bảng Chơi (con hai chân ở bảng là vịt), để câu không lặp đúng món vừa chọn.
 > Hình câu hỏi là bàn chân của bé (phía "like you" của câu), không phải con vật nào trong lựa chọn.

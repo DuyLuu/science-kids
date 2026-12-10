@@ -1,0 +1,24 @@
+# explorer-common-words-en.txt (SK-161, D0.2, pm approved 10/12/2026): plain words the Explorer K14 report counted as terms.
+# Explorer ONLY (same mechanism as explorer-picture-names-en.txt): these are added to the common words of an Explorer lesson,
+# never of Discoverer or Scientist, because light, sound, rock, air, plant, soil are concept words in their topics.
+# One word per line, base form (stemmed like common-words-en.txt). It can only lower an Explorer K14 count.
+# Source and licence: written for this repo by the dev agent (10/12/2026) from the list pm approved in SK-161; no third-party file.
+plant
+rubbish
+harm
+gently
+protect
+plastic
+compare
+feed
+mud
+pond
+branch
+air
+light
+sound
+rock
+flow
+shade
+soil
+human

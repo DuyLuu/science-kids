@@ -103,7 +103,8 @@ capstone: true
 
 ## Ghi chú
 
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Chủ đề Explorer số ba (Duy chọn 14/11 đặt sau *Sinh vật sống ở đâu?*). Mọi dòng `id:` để trống; phiên chính chạy `ids` cho file này trước, rồi bài 1 tới bài 4 theo thứ tự (Khởi động bài sau trỏ bài trước của chủ đề này).
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Chủ đề Explorer số ba (Duy chọn 14/11 đặt sau *Sinh vật sống ở đâu?*). Soi rubric Explorer lô E1 (SK-161, content-editor T, 10/12): bốn bài sửa tại chỗ; chưa có người duyệt.
+> SK-161 (10/12), tóm tắt thay đổi của chủ đề: (1) ý chính hai bài 4 đổi để ghép ô Học (`key_point_picture`); ý chính bài 1 hai đổi chữ cho ghép được ô Graze và Hunt; (2) mọi câu Khởi động, Quiz có dòng `> ôn bài …` hay `> dựa trên ô …`; mỗi bài có câu hỏi trục; (3) hint không nhắc tên ô hay nhóm của đáp án (K12), giải thích ≤ 8 từ EN không chép đề (K13); (4) ảnh lặp trong lượt Khởi động + Quiz và ảnh vừa là lựa chọn vừa là thẻ xếp thứ tự đã sửa (bài 1: `q1_goldfish` → `q1_dog`, `q3_owl` → `q3_zebra`; bài 2: ảnh thẻ `q4_cabbage` mới; bài 3: `q1_owl`, `q1_mouse` → `q1_buffalo`, `q1_hen`, `q3_rice` → `q3_cabbage`, thẻ `q5_rice` mới, ảnh câu q2 đổi; bài 4: thẻ `q5_grasshopper` mới, thẻ `q5_rice` mượn ảnh bài 3); (5) bài 2 w2 bỏ chữ "mammal". Chơi giữ nguyên: nợ `topic_play_variety`, `topic_play_repeat` là nợ đã chấp nhận (mục Lộ trình).
 > Trong mục Ghi chú, số bài viết bằng chữ số cho dễ tra (máy không đọc mục này). Mọi chữ trẻ đọc hay nghe vẫn viết số bằng chữ.
 
 ### Nguồn
@@ -222,33 +223,33 @@ Hình gốc ở chủ đề khác (đã có ảnh) ghi "Dùng lại hình `key` 
 
 | Hình gốc | Bài phụ trách | Dùng lại ở |
 | --- | --- | --- |
-| `con-vat-kiem-an-the-nao/explore_hunt`: cú đậu trên cành ngang | 1 | 1 (tray_owl, q1_owl, q2, q3_owl, q4, từ `hunt`, thẻ); 2 (q5_owl); 3 (w3, `explore_end`, tray_owl, q1_owl, q4_owl, ghép `explore_whole`); 4 (w1_owl, w3, tray_owl, q3_owl, từ `compare`, ghép `explore_compare`) |
+| `con-vat-kiem-an-the-nao/explore_hunt`: cú đậu trên cành ngang | 1 | 1 (tray_owl, q1_owl, q2, q4, từ `hunt`, thẻ; SK-161 bỏ `q3_owl`); 2 (q5_owl); 3 (w3, `explore_end`, tray_owl, q4_owl, ghép `explore_whole`; SK-161 bỏ `q1_owl`); 4 (w1_owl, w3, tray_owl, từ `compare`, ghép `explore_compare`; `q3_owl` đã bỏ từ 29/11 tối) |
 | `con-vat-kiem-an-the-nao/explore_need`: chim sẻ mổ thóc | 1 | 1 (từ `food`) |
 | `con-vat-kiem-an-the-nao/explore_fed`: bàn tay rải thóc cho gà | 1 | 1 (từ `feed`) |
-| `chuoi-thuc-an-la-gi/w2`: chuột đồng trên mặt đất | 2 | 3 (`explore_middle`, tray_mouse, q1_mouse, q2, q3_mouse, q4_mouse, từ `mouse`, thẻ, ghép `explore_whole`); 4 (tray_mouse, từ `both`, ghép `explore_compare`) |
+| `chuoi-thuc-an-la-gi/w2`: chuột đồng trên mặt đất | 2 | 3 (`explore_middle`, tray_mouse, q3_mouse, q4_mouse, từ `mouse`, thẻ, ghép `explore_whole`; SK-161 bỏ `q1_mouse` và ảnh câu q2); 4 (tray_mouse, từ `both`, ghép `explore_compare`) |
 | `chuoi-thuc-an-la-gi/explore_plant_food`: sâu trên lá cải | 2 | 2 (q4_caterpillar, từ `caterpillar`, thẻ); 4 (ghép `explore_same`) |
-| `chuoi-thuc-an-la-gi/tray_cabbage`: lá cải | 2 | 2 (q1_cabbage, q3_cabbage, q4_cabbage); 4 (q1_cabbage, ghép `explore_same`) |
+| `chuoi-thuc-an-la-gi/tray_cabbage`: lá cải | 2 | 2 (q1_cabbage, q3_cabbage; SK-161: thẻ `q4_cabbage` có ảnh riêng); 3 (q3_cabbage, SK-161); 4 (q1_cabbage, ghép `explore_same`) |
 | `chuoi-thuc-an-la-gi/explore_arrow`: ghép cỏ → châu chấu | 2 | 2 (từ `arrow`) |
 | `chuoi-thuc-an-la-gi/explore_chain`: ghép cỏ → châu chấu → ếch | 2 | 2 (từ `food_chain`); 3 (q6); 4 (q6, ghép `explore_same`) |
-| `moi-loai-mot-vai/explore_start`: bông lúa chín | 3 | 3 (tray_rice, q1_rice, q3_rice, q4_rice, q5_rice, từ `rice`, ghép `explore_whole`); 4 (w1_rice, `explore_many`, q5_rice, từ `same`, ghép `explore_compare`) |
+| `moi-loai-mot-vai/explore_start`: bông lúa chín | 3 | 3 (tray_rice, q1_rice, q4_rice, từ `rice`, ghép `explore_whole`; SK-161 bỏ `q3_rice`; thẻ `q5_rice` có ảnh khóm lúa xanh mới); 4 (w1_rice, `explore_many`, từ `same`, ghép `explore_compare`; SK-161: thẻ `q5_rice` mượn ảnh khóm lúa xanh của bài 3) |
 | `moi-loai-mot-vai/explore_whole`: ghép lúa → chuột → cú | 3 | 3 (từ `role`) |
-| `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` `explore_insects`: châu chấu trên lá | — | 1 (w3); 2 (`explore_arrow`, `explore_chain`, q6 ghép, tray_grasshopper, q3_grasshopper, q5_grasshopper, từ `grasshopper`); 3 (tray_grasshopper, q5_grasshopper); 4 (w2, tray_grasshopper, q4_grasshopper, q5_grasshopper) |
+| `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` `explore_insects`: châu chấu trên lá | — | 1 (w3); 2 (`explore_arrow`, `explore_chain`, q6 ghép, tray_grasshopper, q3_grasshopper, q5_grasshopper, từ `grasshopper`); 3 (tray_grasshopper, q5_grasshopper); 4 (w2, tray_grasshopper, q4_grasshopper; SK-161: thẻ `q5_grasshopper` có ảnh dọc mới) |
 | `khung-long/khung-long-la-gi` `q4_frog`: ếch đồng nhìn thẳng | — | 2 (`explore_animal_food`, ghép `explore_chain`); 3 (q5_frog); 4 (`explore_many_foods`, q1_frog) |
 | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `q4_grass`: cỏ tươi | — | 2 (ghép `explore_arrow`, `explore_chain`, q6; tray_grass, q3_grass); 3 (w1_grass, tray_grass, q3_grass) |
 | `ho-hap/vi-sao-ta-phai-tho` `tray_egret`: cò bay trên bãi cỏ | — | 1 (tray_egret, q3_egret, q4_egret); 2 (w1_egret); 4 (tray_egret, q2, q3_egret) |
 | `ho-hap/vi-sao-ta-phai-tho` `tray_sparrow`: chim sẻ đậu trên cành | — | 2 (q4_sparrow); 4 (tray_sparrow, q1_sparrow, q3_sparrow, ghép `explore_same`) |
-| `khung-long/trai-dat-rat-lau-ve-truoc` `w1_buffalo`: trâu bên suối | — | 1 (tray_buffalo, q1_buffalo); 2 (q5_buffalo); 3 (w2); 4 (q4_buffalo). `alt` như chủ đề số một: "A water buffalo" · "Con trâu" |
+| `khung-long/trai-dat-rat-lau-ve-truoc` `w1_buffalo`: trâu bên suối | — | 1 (tray_buffalo, q1_buffalo); 2 (q5_buffalo); 3 (w2, q1_buffalo SK-161); 4 (q4_buffalo). `alt` như chủ đề số một: "A water buffalo" · "Con trâu" |
 | `goi-ten-va-nhom-dong-vat/con-vat-an-gi` `explore_plants`: trâu gặm cỏ | — | 1 (`explore_graze`, từ `graze`) |
-| `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `tray_goldfish`: cá vàng trong bể | — | 1 (w2, tray_goldfish, q1_goldfish, q3_goldfish) |
-| `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `explore_pets`: chó nằm trên sàn | — | 1 (tray_dog, q4_dog) |
+| `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `tray_goldfish`: cá vàng trong bể | — | 1 (w2, tray_goldfish, q3_goldfish; SK-161 bỏ `q1_goldfish`) |
+| `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `explore_pets`: chó nằm trên sàn | — | 1 (tray_dog, q1_dog SK-161, q4_dog) |
 | `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` `explore_fur`: thỏ trắng trên cỏ | — | 1 (w1_rabbit, q4_rabbit); 2 (w1_rabbit) |
-| `khung-long/khung-long-la-gi` `w3_hen`: gà mái trong sân | — | 1 (q5); 4 (tray_hen, q5_hen) |
+| `khung-long/khung-long-la-gi` `w3_hen`: gà mái trong sân | — | 1 (q5); 3 (q1_hen, SK-161); 4 (tray_hen, q5_hen) |
 | `khung-long/khung-long-la-gi` `w3_cat`: mèo trên bậc thềm | — | 4 (q4_cat, từ `different`, ghép `explore_compare`) |
 | `goi-ten-va-nhom-dong-vat/con-vat-an-gi` `q1_worm`: giun trên đất | — | 2 (tray_worm, q1_worm) |
 | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `q4_fish`: đàn cá nhỏ | — | 2 (q1_fish); 3 (w1_fish) |
 | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1`: hàng rào tre trước khu vườn | — | 1 (w1); 2 (w1, q1, q4); 3 (w1); 4 (w1) |
 | `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` `q1`: ao làng có bèo | — | 2 (q2, q3); 3 (q1, q3) |
-| `ho-hap/vi-sao-ta-phai-tho` `w1`: lúa nghiêng theo gió | — | 1 (q3); 2 (q5); 3 (từ `field`). Bài 4 w1 ("chuột ăn gì", đáp án lúa) không dùng ảnh ruộng lúa |
+| `ho-hap/vi-sao-ta-phai-tho` `w1`: lúa nghiêng theo gió | — | 1 (q3); 2 (q5); 3 (từ `field`, ảnh câu q2 SK-161). Bài 4 w1 ("chuột ăn gì", đáp án lúa) không dùng ảnh ruộng lúa |
 | `ho-hap/vi-sao-ta-phai-tho` `q3`: sân nhà làng quê (hình vẽ) | — | 1 (q1); 3 (q4, q5); 4 (q1, q3, q4, q5). Chỉ làm hình câu hỏi (Explorer ẩn ở câu có thẻ), không làm lựa chọn |
 
 - *(29/11, SK-071 bước 2)* Bảng trên tả chỗ dùng trước khi đổi giỏ; chỗ dùng mới và số chỗ mỗi ảnh ở bảng "Số chỗ dùng mỗi ảnh" trong Ghi chú cho hoạ sĩ bài 1, 2, 4. Thay đổi chính: bài 1 thẻ cú, thẻ trâu bỏ, thêm thẻ ngựa vằn (`noi-song-tren-trai-dat/dong-co-xavan` `tray_zebra`; trước đó là thỏ `explore_fur`, đổi 29/11 theo tester), cá sấu (`q1_reptiles`), ba ảnh ô Học (trâu gặm cỏ, cú, bàn tay rải thóc) thành ảnh giỏ; bài 2 `q4_frog`, `w1_buffalo` thêm chỗ ảnh giỏ, một ảnh sâu mới cho giỏ; bài 4 thẻ gà, vịt bỏ, ruộng lúa `ho-hap/w1` và `q4_frog` thành ảnh giỏ. Mục ảnh `tray.tray_owl` (bài 1), `tray.tray_hat` (bài 2) giữ vì nơi khác trỏ tới.
@@ -265,7 +266,7 @@ Hình gốc ở chủ đề khác (đã có ảnh) ghi "Dùng lại hình `key` 
 | 1 | q2 "An owl hunts for its food." | Đúng |
 | 1 | q5 "A hen finds worms. We give it rice, too." | Đúng |
 | 1 | q6 `people_feed_all_animals` "People feed the douc in the forest." | Sai |
-| 2 | w2 "A mouse is a mammal." | Đúng |
+| 2 | w2 "A mouse has fur." (SK-161, 10/12; trước "A mouse is a mammal.") | Đúng |
 | 2 | q2 "A food chain starts with a plant." | Đúng |
 | 2 | q6 `arrow_means_eats` "This arrow starts at the food." (hình đặt ngược; E2 29/11 tối thêm "This") | Sai |
 | 3 | w2 "A buffalo grazes on grass." | Đúng |
@@ -298,7 +299,7 @@ Thứ tự đúng của các câu `order_sequence` (để tra, không liên quan
 | Bài | w1 | w2 | w3 |
 | --- | --- | --- | --- |
 | 1 | chủ đề 1 bài 6, `single_choice`: con nào chỉ ăn thực vật (cá sấu, thỏ) | chủ đề 1 bài 1, `true_false`: "People feed a pet goldfish." (Đúng) | chủ đề 1 bài 7, `true_false`: "A grasshopper has eight legs." (Sai) |
-| 2 | bài 1, `single_choice`: con nào tự săn mồi (thỏ, cò) | chủ đề 1 bài 2, `true_false`: "A mouse is a mammal." (Đúng) | — |
+| 2 | bài 1, `single_choice`: con nào tự săn mồi (thỏ, cò) | chủ đề 1 bài 2, `true_false`: "A mouse has fur." (Đúng; SK-161, trước "A mouse is a mammal.") | — |
 | 3 | bài 2, `single_choice`: đâu là thức ăn của châu chấu (cỏ, cá nhỏ) | bài 1, `true_false`: "A buffalo grazes on grass." (Đúng) | chủ đề 1 bài 3, `true_false`: "An owl has fur, like a cat." (Sai) |
 | 4 | bài 3, `single_choice`: chuột ăn gì (cú, lúa) | bài 2, `true_false`: "Grass is food for a grasshopper." (Đúng) | chủ đề 1 bài 6, `true_false`: "An owl eats grass." (Sai) |
 

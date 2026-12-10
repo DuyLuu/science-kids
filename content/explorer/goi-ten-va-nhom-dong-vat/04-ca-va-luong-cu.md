@@ -19,7 +19,7 @@ vi: Cá và lưỡng cư
 ## Mục tiêu
 en: I can name fish and amphibians.
 vi: Em gọi tên được các loài cá và lưỡng cư.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-041, ngày 12/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một, hai, ba.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E1 Explorer, ticket SK-161, ngày 10/12/2026 (content-editor S; bậc ghi ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-041, ngày 12/11/2026.
 > Sửa `water_animals_are_fish` ở câu q6 (gắn key). Trước SK-071 đợt 4 còn ở phần Chơi (cá heo là món bẫy); giỏ bỏ bẫy, xem mục Chơi. Ý "cá không thở được dưới nước" của sườn sửa ở ý chính hai và ô Học "Gills".
 
 ## Ý chính
@@ -31,6 +31,7 @@ vi: Em gọi tên được các loài cá và lưỡng cư.
 3.vi: Lưỡng cư sống được cả dưới nước và trên cạn.
 > Đã kiểm E2 (kiến thức phổ thông): Ý hai: cá lấy khí ô-xi hoà tan trong nước qua mang (như *Hô hấp* bài một). Chữ cho bé không nói "ô-xi".
 > Từ cụ thể tới trừu tượng: điều thấy được (vây), điều thấy được khi nhìn kỹ (mang), rồi một nhóm mới định nghĩa bằng chỗ sống (lưỡng cư).
+> K1–K16 (SK-161, 10/12): bậc **sửa tại chỗ** (trước trượt K5 chưa có câu trục; K10 chưa có `> dựa trên ô`; K12 hint w1 nói tên nhóm của đáp án ("bird"), w3 "Is a buffalo a mammal?" và q4 là câu hỏi, w2 gần nhắc đáp án; K13 explanation_wrong w2, w3, q2 chép câu hỏi hay phủ định, explanation_correct w3, q1, q3, q5, q6 chỉ nhắc kết luận hay hai câu) → sau 0/16 (tự soát, chưa chạy máy). K14 dự kiến **2** (amphibians, gills: pm đếm gills là bộ phận không thấy; ô Gills có ảnh cận mang nhưng giữ cách đếm của pm). fish chữ thường; tadpole, frog là tên thấy được (ô Baby frogs có ảnh nòng nọc, thẻ Chơi có ảnh). K1 đạt: ô đầu là cá chép bơi (quen mắt), câu chính nói chỗ sống và vây. K3 đạt: ô Gills ảnh cận mang cá + "breathe in water with gills" cùng câu; ô Amphibians ảnh con ếch + "live in water and on land". K5 câu trục, các ô kể nhóm cá rồi lưỡng cư, không ô nào lạc trục. K6: câu chính + `fact` 14, 15, 14, 13 từ. K15: mỗi ô một ý. K16: 0 số. Không đổi đáp án, lựa chọn, điều được hỏi nên không bump `version`. Giữ khoá bị chủ đề khác mượn: `explore_fish`, `explore_tadpoles` (6 chỗ), `q1`, `q3_kitten`, `q4_hen_eggs`, `q6`, `tray_*`, `w1_cat`, `arrange_eggs`.
 
 ## Khởi động
 
@@ -48,12 +49,13 @@ prompt.vi: Con nào đẻ trứng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which one is a bird?
-hint.vi: Em nghĩ xem con nào là chim?
+hint.en: Remember the Eggs picture.
+hint.vi: Em nhớ hình Trứng nhé.
 explanation_correct.en: Yes! Hens and other birds lay eggs.
 explanation_correct.vi: Đúng rồi! Gà mái và các loài chim đều đẻ trứng.
 explanation_wrong.en: The answer is the hen. Birds lay eggs.
 explanation_wrong.vi: Đáp án là con gà mái. Chim đẻ trứng.
+> ôn bài chim-va-bo-sat, ô Eggs (chim đẻ trứng; gà con mổ vỏ trứng chui ra). SK-161 (S): hint cũ "Which one is a bird?" nói tên nhóm của đáp án (K12).
 
 #### option w1_cat
 correct: false
@@ -86,12 +88,13 @@ image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-th
 image.alt.en: A sparrow on a branch
 image.alt.vi: Chim sẻ đậu trên cành
 answer: false
-hint.en: Think of a bird that swims.
-hint.vi: Em nhớ lại con chim biết bơi nhé.
-explanation_correct.en: Penguins are birds, but they swim.
-explanation_correct.vi: Chim cánh cụt là chim, nhưng chúng bơi, không bay.
-explanation_wrong.en: This is false. Penguins cannot fly.
-explanation_wrong.vi: Câu này sai. Chim cánh cụt không biết bay.
+hint.en: Remember the penguin swimming.
+hint.vi: Em nhớ con chim cánh cụt đang bơi nhé.
+explanation_correct.en: A penguin is a bird that swims.
+explanation_correct.vi: Chim cánh cụt là loài chim biết bơi.
+explanation_wrong.en: This is false. A penguin is a bird that swims.
+explanation_wrong.vi: Câu này sai. Chim cánh cụt là loài chim biết bơi.
+> ôn bài chim-va-bo-sat, ô Some birds cannot fly (chim cánh cụt là loài chim biết bơi; ảnh đang bơi).
 feedback_true.en: A penguin is a bird that cannot fly.
 feedback_true.vi: Chim cánh cụt là chim nhưng không biết bay.
 > Ôn `all_birds_fly` (bài ba q6), không gắn key. Rà chữ tester 12/11 (N5): hình đổi từ con cò đang bay (đẩy bé chạm ngón cái lên) sang chim sẻ đang đậu, trung tính về chuyện bay. Không dùng chim cánh cụt (bằng chứng của đáp án), cũng không dùng gà hay vịt (gợi sẵn "chim không bay").
@@ -109,17 +112,20 @@ image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-
 image.alt.en: A baby buffalo in a field
 image.alt.vi: Nghé con trên đồng
 answer: true
-hint.en: Is a buffalo a mammal?
-hint.vi: Em nghĩ xem trâu có phải động vật có vú không?
-explanation_correct.en: Yes! Buffaloes are mammals.
-explanation_correct.vi: Đúng rồi! Trâu là động vật có vú.
-explanation_wrong.en: This is true. Baby buffaloes drink milk.
-explanation_wrong.vi: Câu này đúng. Nghé con bú sữa mẹ.
+hint.en: Remember the Milk picture.
+hint.vi: Em nhớ hình Sữa nhé.
+explanation_correct.en: Yes! Baby mammals drink milk.
+explanation_correct.vi: Đúng rồi! Con non của động vật có vú bú sữa.
+explanation_wrong.en: This is true. Baby mammals drink milk.
+explanation_wrong.vi: Câu này đúng. Con non của động vật có vú bú sữa.
+> ôn bài dong-vat-co-vu, ô Milk (con non của động vật có vú bú sữa mẹ; mèo mẹ cho mèo con bú). SK-161 (S): hint cũ "Is a buffalo a mammal?" là câu có/không (SK-047, K12).
 feedback_false.en: Baby buffaloes drink their mother's milk.
 feedback_false.vi: Nghé con bú sữa của trâu mẹ.
 > Chuẩn bị câu q6 (cá heo là động vật có vú, con non bú sữa).
 
 ## Học
+
+> Câu hỏi trục: How do fish and amphibians live? · Cá và lưỡng cư sống thế nào?
 
 > Bốn ô, từ cụ thể tới trừu tượng: cá (vây, đuôi, vảy), mang, lưỡng cư (ếch, cóc), ếch con. Ô "Baby frogs" xử lý `[CẦN KIỂM]` của sườn: nòng nọc là ếch con, không xếp như một loài lưỡng cư riêng.
 > SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "ếch đẻ trứng dưới nước" (ví dụ bốn ô "Amphibians"; câu q4, câu w3 bài bảy, câu w1 bài bốn *Lớn lên*) nay ở `fact` ô đó. Cóc (ví dụ hai) không đưa vào `fact`, để câu q5 (cóc là lưỡng cư) vẫn là DOK 2. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
@@ -319,10 +325,11 @@ image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
 hint.en: Look for fins and a tail.
 hint.vi: Em tìm con có vây và có đuôi nhé.
-explanation_correct.en: Yes! A climbing perch is a fish.
-explanation_correct.vi: Đúng rồi! Cá rô đồng là cá.
+explanation_correct.en: Yes! A climbing perch has fins.
+explanation_correct.vi: Đúng rồi! Cá rô đồng có vây.
 explanation_wrong.en: The answer is the perch. It has fins.
 explanation_wrong.vi: Đáp án là cá rô đồng. Cá rô có vây.
+> dựa trên ô Fish (cá sống dưới nước và có vây; ảnh cá chép, ví dụ cá rô ngoài ruộng).
 > Ba con đều sống ở ao làng (cá rô, vịt, ếch), nên chỗ sống không giúp chọn; bé phải nhìn vây và đuôi. Khớp ví dụ Đạt ở luật Explorer số 7 của TEMPLATE.
 > Hình gốc của câu hỏi (ao làng), dùng lại ở câu q4 và các bài năm, sáu.
 
@@ -371,8 +378,9 @@ hint.en: Look just behind the fish's eye.
 hint.vi: Em nhìn ngay phía sau mắt con cá nhé.
 explanation_correct.en: Yes! Gills help fish breathe in water.
 explanation_correct.vi: Đúng rồi! Mang giúp cá thở dưới nước.
-explanation_wrong.en: This is true. Fish breathe with gills.
-explanation_wrong.vi: Câu này đúng. Cá thở bằng mang.
+explanation_wrong.en: This is true. Gills help fish breathe in water.
+explanation_wrong.vi: Câu này đúng. Mang giúp cá thở dưới nước.
+> dựa trên ô Gills (cá thở dưới nước bằng mang; nước vào miệng, ra qua mang).
 feedback_false.en: Fish breathe in water with gills.
 feedback_false.vi: Cá thở dưới nước bằng mang.
 > Hình là cá vàng cả con (không phải ảnh cận mang của ô Học). Gợi ý chỉ chỗ nhìn trong hình.
@@ -389,10 +397,11 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Look for a tail in the water.
 hint.vi: Em tìm con có đuôi, bơi dưới nước nhé.
-explanation_correct.en: Yes! A tadpole is a baby frog.
-explanation_correct.vi: Đúng rồi! Nòng nọc là ếch con.
+explanation_correct.en: Yes! A tadpole grows into a frog.
+explanation_correct.vi: Đúng rồi! Nòng nọc lớn lên thành ếch.
 explanation_wrong.en: The answer is the tadpole. It grows into a frog.
 explanation_wrong.vi: Đáp án là nòng nọc. Nòng nọc lớn lên thành ếch.
+> dựa trên ô Baby frogs (nòng nọc là ếch con; mọc chân rồi mất đuôi). Gà con, mèo con là hai con non bé đã gặp ở bài ba, bài hai.
 > Ba con non: gà con (bài ba), mèo con (bài một, hai), nòng nọc (ô Học hôm nay). Hai lựa chọn sai bé đã gặp, nên đáp án không là hình duy nhất bé đã thấy. Bé chưa nhớ chữ "nòng nọc" vẫn chọn được: con non duy nhất sống dưới nước.
 
 #### option q3_chick
@@ -434,12 +443,13 @@ prompt.vi: Cái nào sẽ lớn lên thành con ếch?
 image.brief: Dùng lại hình `q1`. Từ khoá tìm ảnh (EN): village pond duckweed bank
 image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
-hint.en: Where do frogs lay their eggs?
-hint.vi: Ếch đẻ trứng ở đâu nhỉ?
+hint.en: Remember the Amphibians picture.
+hint.vi: Em nhớ hình Lưỡng cư nhé.
 explanation_correct.en: Yes! Frog eggs hatch into tadpoles.
 explanation_correct.vi: Đúng rồi! Trứng ếch nở thành nòng nọc.
 explanation_wrong.en: The answer is the frog eggs. They are soft, in water.
 explanation_wrong.vi: Đáp án là trứng ếch. Trứng ếch mềm, nằm dưới nước.
+> dựa trên ô Amphibians (`fact`: ếch đẻ trứng mềm như thạch dưới nước) và ô Baby frogs (nòng nọc là ếch con); trứng gà bé đã gặp ở ô Eggs bài ba, cá chép ở ô Fish.
 > SK-081 (29/11 tối, nháp AI): câu mới thay câu `order_sequence` cũ (trứng ếch → nòng nọc → ếch), vì bảng Chơi nay là đúng vòng đó. Vai câu q4 (áp dụng) và DOK 2 giữ: bé so hai loại trứng, trứng ếch mềm như thạch, nằm dưới nước (`fact` ô "Amphibians") với trứng gà vỏ cứng trong ổ rơm (bài ba), rồi chọn cái sẽ thành ếch. Ô mốc của bảng Chơi là trứng ếch, nên đáp án không là ảnh mới; lựa chọn sai trứng gà bé đã gặp ở bài ba (ô Học "Eggs"), cá chép ở ô Học "Fish" hôm nay.
 > Khoá `q4_eggs` giữ (hình gốc; *Lớn lên* bài 4 trỏ `q4_eggs` ở bài này).
 
@@ -483,12 +493,13 @@ prompt.vi: Con nào là lưỡng cư?
 image.brief: Dùng lại hình `q3` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): village house yard Vietnam morning
 image.alt.en: A yard in a village
 image.alt.vi: Sân nhà ở làng quê
-hint.en: Look for skin with no scales.
-hint.vi: Em tìm con có da không có vảy nhé.
-explanation_correct.en: Yes! A toad is an amphibian, like a frog.
-explanation_correct.vi: Đúng rồi! Cóc là lưỡng cư, giống con ếch.
-explanation_wrong.en: The answer is the toad. It has no scales.
-explanation_wrong.vi: Đáp án là con cóc. Da cóc không có vảy.
+hint.en: Remember the Amphibians picture.
+hint.vi: Em nhớ hình Lưỡng cư nhé.
+explanation_correct.en: Yes! A toad lives like a frog.
+explanation_correct.vi: Đúng rồi! Con cóc sống giống con ếch.
+explanation_wrong.en: The answer is the toad. It lives like a frog.
+explanation_wrong.vi: Đáp án là con cóc. Con cóc sống giống con ếch.
+> dựa trên ô Amphibians (lưỡng cư sống dưới nước và trên cạn; ảnh ếch). Thằn lằn bé đã gặp ở ô Reptiles bài ba, cá vàng ở bài một. SK-161 (S): bỏ ý "không có vảy" ở hint và giải thích vì ý đó chỉ có ở ví dụ ô Amphibians (app không đọc khi ô có `fact`), bé chưa nghe (K10).
 > DOK 2: phân loại một con lưỡng cư không phải con ếch của ô Học. Thằn lằn trông gần giống cóc (bốn chân, sống trên cạn) nhưng là bò sát (bài ba); cá vàng sống dưới nước nhưng là cá. Câu này gặp lại ý "lưỡng cư và bò sát là một" của sườn bài ba.
 
 #### option q5_lizard
@@ -534,10 +545,11 @@ image.alt.vi: Cá heo nhảy lên khỏi mặt biển
 answer: false
 hint.en: Remember the mammals lesson.
 hint.vi: Em nhớ lại bài động vật có vú nhé.
-explanation_correct.en: A dolphin is a mammal. Its babies drink milk.
-explanation_correct.vi: Cá heo là động vật có vú. Cá heo con bú sữa mẹ.
-explanation_wrong.en: This is false. A dolphin is a mammal.
-explanation_wrong.vi: Câu này sai. Cá heo là động vật có vú.
+explanation_correct.en: A baby dolphin drinks its mother's milk.
+explanation_correct.vi: Cá heo con bú sữa của cá heo mẹ.
+explanation_wrong.en: This is false. A baby dolphin drinks milk.
+explanation_wrong.vi: Câu này sai. Cá heo con bú sữa mẹ.
+> dựa trên ô Big and small của bài dong-vat-co-vu (`fact`: cá heo con bú sữa dưới nước) và ô Milk của bài đó (con non của động vật có vú bú sữa).
 feedback_true.en: A dolphin breathes air and drinks milk.
 feedback_true.vi: Cá heo thở bằng không khí và bú sữa mẹ.
 > Câu misconception (`water_animals_are_fish`), bằng hình: cá heo sống dưới biển, có vây, tên tiếng Việt có chữ "cá". Bé còn nghĩ "sống dưới nước là cá" sẽ chạm ngón cái lên.

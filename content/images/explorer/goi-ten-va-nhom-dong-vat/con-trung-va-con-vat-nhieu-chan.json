@@ -353,9 +353,6 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung."
     },
-    "vocab.arthropod": {
-      "same_as": "q1.q1_shrimp"
-    },
     "reward.weaver_ant_card": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:%E0%B4%A8%E0%B5%80%E0%B4%B1%E0%B5%8D_Asian_Weaver_Ant,_imported_from_iNaturalist_photo_657960028.jpg",

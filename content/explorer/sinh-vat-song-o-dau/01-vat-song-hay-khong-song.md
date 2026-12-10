@@ -19,19 +19,21 @@ vi: Vật sống hay không sống?
 ## Mục tiêu
 en: I can sort living and non-living things.
 vi: Em xếp được vật sống và vật không sống.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi rubric Explorer lô E1 (SK-161, content-editor T, 10/12): bậc sửa tại chỗ; chưa có người duyệt.
 > Bài mở màn: chia hai nhóm sống, không sống. Theo `[CẦN KIỂM]` của sườn, bài này **không** đưa vật đã chết (lá rụng, cành khô, vỏ sò) vào câu hỏi nào; để dành bài ba. Mọi vật không sống trong bài là nhựa, thuỷ tinh, đá (không gỗ, giấy, vải bông, vì các thứ đó làm từ vật từng sống).
 > Sửa `plants_not_alive` ở ô Học "Plants", phần Chơi (giỏ "Vật sống" có hai cây; SK-071 bước 2) và câu q6 (gắn key).
 
 ## Ý chính
 1.en: People, animals and plants are alive.
 1.vi: Con người, con vật và cây đều là vật sống.
-2.en: Living things grow and need water and air.
-2.vi: Vật sống lớn lên, cần nước và không khí.
+2.en: Animals and plants grow and need water.
+2.vi: Con vật và cây lớn lên và cần nước.
 3.en: Non-living things do not grow.
 3.vi: Vật không sống không lớn lên.
 > Từ cụ thể tới trừu tượng: những vật sống bé biết, dấu hiệu chung của vật sống, rồi nhóm ngược lại.
+> K11: "non-living" (ý chính 3 "Non-living things do not grow.", `prompt` q4 "Which one is non-living?") có tiền tố phủ định: đó là nhãn nhóm Học (ô "Non-living things"), giỏ Chơi và từ vựng `non-living` của chính bài (pm nhận 10/12, như sv/03); các câu true_false 0 phủ định. Ý chính 3 "do not grow" là mô tả của chính nhóm, không phải đề.
 > Ý hai không nói "cây cần thức ăn" để khỏi gieo quan niệm sai "cây lấy thức ăn từ đất"; ô Học "Plants" nói cây cần nước và ánh sáng.
+> K1–K16 (SK-161, 10/12): bậc sửa tại chỗ. K14 dự kiến 1 (non-living; living thing, plastic máy không tính theo danh sách mới; dev đo lại). K8 ba ý một câu ≤ 8 từ. K16 0 số đo. Ý chính 2 đổi (SK-161): bỏ "Living things" vì cụm này chung ba từ với ô "Non-living things" (lỗi `same_best_group`); `air` vẫn ở `fact` ô People. Ý chính → ô dự kiến: ý 1 → ô 1 People (hoà 2-2-2, ô đầu thắng), ý 2 → ô 3 Plants (plant, grow; 2-1), ý 3 → ô 4 Non-living things (4-1) = [1,3,4]; bảng ios-dev hiện [1,2,4] → **đổi thành [1,3,4]** nếu dev đo ra đúng vậy.
 
 ## Khởi động
 
@@ -53,8 +55,9 @@ hint.en: Look for one with legs.
 hint.vi: Em tìm con có chân nhé.
 explanation_correct.en: Yes! A frog swims and hops on land.
 explanation_correct.vi: Đúng rồi! Ếch bơi dưới nước và nhảy trên bờ.
-explanation_wrong.en: The answer is the frog. It is an amphibian.
-explanation_wrong.vi: Đáp án là con ếch. Ếch là lưỡng cư.
+explanation_wrong.en: The answer is the frog. It swims and hops.
+explanation_wrong.vi: Đáp án là con ếch. Ếch biết bơi và biết nhảy.
+> ôn bài ca-va-luong-cu, ô Amphibians
 > Câu nối sang chủ đề này: lưỡng cư sống được ở hai nơi (bài bốn sẽ nói về nơi sống). Hình câu hỏi là góc vườn, không phải ao (ao gợi cả hai con).
 
 #### option w1_goldfish
@@ -88,18 +91,21 @@ image.brief: Dùng lại hình `explore_wild` ở bài `goi-ten-va-nhom-dong-vat
 image.alt.en: A douc in a tree
 image.alt.vi: Con voọc trên cây
 answer: true
-hint.en: Remember the Wild animals picture.
-hint.vi: Em nhớ lại ô Động vật hoang dã nhé.
+hint.en: Think of a monkey in the forest.
+hint.vi: Em nghĩ tới con khỉ trong rừng nhé.
 explanation_correct.en: Yes! Nobody feeds a douc in the forest.
 explanation_correct.vi: Đúng rồi! Trong rừng, không ai cho voọc ăn cả.
-explanation_wrong.en: This is true. Wild animals live free.
-explanation_wrong.vi: Câu này đúng. Động vật hoang dã sống tự do.
+explanation_wrong.en: This is true. A douc picks its own leaves.
+explanation_wrong.vi: Câu này đúng. Voọc tự hái lá cây để ăn.
 feedback_false.en: A douc finds leaves to eat by itself.
 feedback_false.vi: Voọc tự tìm lá cây để ăn.
+> ôn bài con-vat-nuoi-trong-nha, ô Wild animals
 > Ôn câu q3 bài một chủ đề trước ("Pets find their own food.", Sai) theo chiều ngược lại. Ảnh voọc ngồi trên cây là chính vật được nói tới, không cho thấy cảnh kiếm ăn.
 
 ## Học
 
+> Câu hỏi trục: Which things are alive? · Những vật nào là vật sống?
+> Trật tự ô (K5): khuôn song song "X is alive" ở ba ô đầu (em, con vật, cây), ô cuối đối chiếu "A ball is not alive. It never grows." Cả bốn ô cùng trả lời trục.
 > Bốn ô, từ gần bé nhất tới khó nhất: em, con vật, cây (dễ bị coi là không sống vì đứng yên), vật không sống.
 > Ô "Plants" sửa `plants_not_alive`: cây lớn lên, cần nước, ánh sáng.
 > SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app đọc tên ô, câu chính, rồi `fact`, không đọc `examples` nữa (vẫn giữ trong dữ liệu). Ý chính hai (cần nước và không khí) trước chỉ có ở `examples`: "không khí" nay ở `fact` ô "People", "cần nước" ở `fact` ô "Plants" (câu q3, câu q6, bài hai w1, bài ba w2 cần). Bảng hệ quả ở SK-070 mục "Content-editor lô 1". Nguồn của `fact` do agent có web mở 25/11 (`docs/backlog/SK-070-lo1-nguon.md`).
@@ -320,12 +326,13 @@ prompt.vi: Cái nào là vật sống?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which one grows bigger each day?
-hint.vi: Em tìm cái nào mỗi ngày một lớn nhé.
+hint.en: Look for one that eats and drinks.
+hint.vi: Em tìm cái biết ăn và biết uống nhé.
 explanation_correct.en: Yes! A cat eats, drinks and grows.
 explanation_correct.vi: Đúng rồi! Mèo biết ăn, biết uống và lớn lên.
-explanation_wrong.en: The answer is the cat. It is an animal.
-explanation_wrong.vi: Đáp án là con mèo. Mèo là con vật.
+explanation_wrong.en: The answer is the cat. It eats and grows.
+explanation_wrong.vi: Đáp án là con mèo. Mèo biết ăn và lớn lên.
+> dựa trên ô Animals
 
 #### option q1_ball
 correct: false
@@ -367,41 +374,44 @@ image.brief: Dùng lại hình `w1_ball` ở bài `be-mat-trai-dat/dat-va-nuoc-t
 image.alt.en: A round ball
 image.alt.vi: Quả bóng tròn
 answer: false
-hint.en: Remember the Non-living things picture.
-hint.vi: Em nhớ lại ô Vật không sống nhé.
+hint.en: Think of a ball on the floor.
+hint.vi: Em nghĩ tới quả bóng nằm trên sàn nhé.
 explanation_correct.en: A ball is non-living. It needs no food.
 explanation_correct.vi: Quả bóng là vật không sống. Quả bóng không cần ăn.
-explanation_wrong.en: This is false. A ball is not alive.
-explanation_wrong.vi: Câu này sai. Quả bóng không phải vật sống.
+explanation_wrong.en: This is false. A ball never eats.
+explanation_wrong.vi: Câu này sai. Quả bóng không bao giờ ăn.
 feedback_true.en: A ball never eats or drinks.
 feedback_true.vi: Quả bóng không bao giờ ăn, uống.
+> dựa trên ô Non-living things
 
 ### q3
 id: 04e5adb3-8133-4df9-8b8e-100d8af23956
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: What does a living thing need?
 prompt.vi: Vật sống cần gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: What do plants and animals both need?
-hint.vi: Em nghĩ xem cây và con vật cùng cần gì?
+hint.en: Think of a thirsty plant.
+hint.vi: Em nghĩ tới cây đang khát nước nhé.
 explanation_correct.en: Yes! Every living thing needs water.
 explanation_correct.vi: Đúng rồi! Mọi vật sống đều cần nước.
-explanation_wrong.en: The answer is water. Living things need it.
-explanation_wrong.vi: Đáp án là nước. Vật sống cần nước.
+explanation_wrong.en: The answer is water. Plants and animals drink it.
+explanation_wrong.vi: Đáp án là nước. Cây và con vật đều uống nước.
+> dựa trên ô Plants
+> Version 2 (SK-161): đổi lựa chọn `q3_ball` thành `q3_stone` để ảnh quả bóng chỉ hiện hai lần trong lượt (`twice_in_run`: q1, q2).
 
-#### option q3_ball
+#### option q3_stone
 correct: false
-feedback.en: A ball is fun, but not needed.
-feedback.vi: Quả bóng để chơi, vật sống không cần nó.
-label.en: ball
-label.vi: quả bóng
-image.brief: Dùng lại hình `w1_ball` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): ball plastic toy colorful
-image.alt.en: A round ball
-image.alt.vi: Quả bóng tròn
+feedback.en: A stone does not eat or drink.
+feedback.vi: Hòn đá không ăn, không uống.
+label.en: stone
+label.vi: hòn đá
+image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho` (hòn cuội vàng nâu trên cát). Từ khoá tìm ảnh (EN): smooth pebble stone sand
+image.alt.en: A pebble on the sand
+image.alt.vi: Hòn cuội trên cát
 
 #### option q3_sandals
 correct: false
@@ -432,12 +442,13 @@ prompt.vi: Cái nào là vật không sống?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Can it eat, drink and grow?
-hint.vi: Em nghĩ xem nó có ăn, uống, lớn lên không?
+hint.en: Animals and plants eat, drink and grow.
+hint.vi: Con vật và cây có ăn, có uống, có lớn lên.
 explanation_correct.en: Yes! A toy dinosaur never eats or grows.
 explanation_correct.vi: Đúng rồi! Khủng long đồ chơi không ăn, không lớn lên.
-explanation_wrong.en: The answer is the toy dinosaur. It is plastic.
-explanation_wrong.vi: Đáp án là khủng long đồ chơi. Nó làm bằng nhựa.
+explanation_wrong.en: The answer is the toy dinosaur. It never eats.
+explanation_wrong.vi: Đáp án là khủng long đồ chơi. Nó không bao giờ ăn.
+> dựa trên ô Non-living things (tên khủng long đồ chơi đã gặp ở thẻ Chơi của bài)
 > DOK 2: món đồ chơi trông như con vật; bé phải dùng dấu hiệu "ăn, lớn lên", không dùng dáng. Hai lựa chọn sai là hai vật sống bé vừa gặp hôm nay (hoa sen ở giỏ Chơi, ếch ở câu w1; SK-071 bước 2 bỏ thẻ ếch).
 
 #### option q4_dinosaur
@@ -471,19 +482,21 @@ image.alt.vi: Bông hoa sen trên mặt ao
 ### q5
 id: ec1f9bea-d875-4326-93ba-f5069193435d
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which one will grow bigger?
 prompt.vi: Cái nào sẽ lớn lên?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which one is alive?
-hint.vi: Em tìm vật sống nhé.
+hint.en: Think of a seed in wet soil.
+hint.vi: Em nghĩ tới hạt giống trong đất ẩm nhé.
 explanation_correct.en: Yes! Young plants grow big and tall.
 explanation_correct.vi: Đúng rồi! Cây non sẽ lớn lên, cao dần.
-explanation_wrong.en: The answer is the young plants. They are alive.
-explanation_wrong.vi: Đáp án là cây non. Cây non là vật sống.
+explanation_wrong.en: The answer is the young plants. They grow taller.
+explanation_wrong.vi: Đáp án là cây non. Cây non cao dần lên.
+> dựa trên ô Plants
+> Version 2 (SK-161): đổi lựa chọn `q5_ball` thành `q5_stone` (ảnh quả bóng chỉ còn q1, q2).
 > DOK 2: áp dấu hiệu "lớn lên" vào cây (cây đứng yên nhưng lớn lên). Ba hình bé đều đã gặp hôm nay.
 
 #### option q5_car
@@ -504,15 +517,15 @@ image.brief: Dùng lại hình `explore_plants`. Từ khoá tìm ảnh (EN): you
 image.alt.en: Young plants in the soil
 image.alt.vi: Cây non mọc trên đất
 
-#### option q5_ball
+#### option q5_stone
 correct: false
-feedback.en: A ball stays the same size.
-feedback.vi: Quả bóng lúc nào cũng to như thế.
-label.en: ball
-label.vi: quả bóng
-image.brief: Dùng lại hình `w1_ball` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): ball plastic toy colorful
-image.alt.en: A round ball
-image.alt.vi: Quả bóng tròn
+feedback.en: A stone stays the same size.
+feedback.vi: Hòn đá lúc nào cũng to như thế.
+label.en: stone
+label.vi: hòn đá
+image.brief: Dùng lại hình `q3_stone` (hòn cuội vàng nâu trên cát). Từ khoá tìm ảnh (EN): smooth pebble stone sand
+image.alt.en: A pebble on the sand
+image.alt.vi: Hòn cuội trên cát
 
 ### q6
 id: 507ea072-ad34-4ab9-b740-019290e4979e
@@ -525,12 +538,13 @@ prompt.vi: Cái nào là vật sống, giống em?
 image.brief: Dùng lại hình `explore_people` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): baby hand holding adult finger
 image.alt.en: A baby's hand holding a finger
 image.alt.vi: Bàn tay em bé nắm ngón tay người lớn
-hint.en: Which one grows and needs water?
-hint.vi: Em tìm cái nào lớn lên và cần nước nhé.
+hint.en: Look for one that grows and drinks.
+hint.vi: Em tìm cái biết lớn lên và biết uống nước nhé.
 explanation_correct.en: Yes! A lotus grows, so it is alive.
 explanation_correct.vi: Đúng rồi! Hoa sen lớn lên, nên là vật sống.
-explanation_wrong.en: The answer is the lotus. Plants are alive.
-explanation_wrong.vi: Đáp án là hoa sen. Cây cũng là vật sống.
+explanation_wrong.en: The answer is the lotus. It grows and drinks.
+explanation_wrong.vi: Đáp án là hoa sen. Sen lớn lên và hút nước.
+> dựa trên ô Plants (tên hoa sen đã gặp ở thẻ Chơi của bài)
 > Câu misconception (`plants_not_alive`), bằng hình: hai lựa chọn sai là hai vật **cử động** được (bóng bay bay lên, ô tô chạy), đáp án là cây đứng yên. Bé nghĩ "cây không sống vì không cử động" sẽ chọn vật cử động.
 > DOK 2: áp dấu hiệu "lớn lên, cần nước" vào một cây, bỏ qua dấu hiệu "cử động". Hình câu hỏi là bàn tay em bé (phía "like you" của câu), không phải vật nào trong lựa chọn.
 
@@ -647,7 +661,8 @@ image.alt.vi: Bụi tre xanh
   | `q6` khủng long đồ chơi | thẻ, q4_dinosaur | 2 |
   | `tray_car` ô tô đồ chơi | thẻ, q5_car, q6_car | 3 |
   | `tray_can` bình tưới cây | thẻ | 1 |
-  | `w1_ball` quả bóng (không dùng ở giỏ) | ô Học, q1, q2, q3, q5, từ `non_living` | 6 (quá luật 7 từ trước; SK-077) |
+  | `w1_ball` quả bóng (không dùng ở giỏ) | ô Học, q1, q2, từ `non_living` | 4 (SK-161: q3, q5 đổi sang hòn đá; trong lượt hiện hai lần: q1, q2, hết `twice_in_run`) |
+  | `ho-hap/w1_stone` hòn đá cuội | giỏ "Not alive", `q3_stone`, `q5_stone` | 3 (SK-161; lượt: q3, q5 = hai lần, hai điều khác nhau) |
 
 ## Ghi chú cho dev
 

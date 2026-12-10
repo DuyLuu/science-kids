@@ -18,7 +18,7 @@ vi: Chim và bò sát
 ## Mục tiêu
 en: I can name birds and reptiles.
 vi: Em gọi tên được các loài chim và bò sát.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-041, ngày 12/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một và bài hai.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E1 Explorer, ticket SK-161, ngày 10/12/2026 (content-editor S; bậc ghi ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-041, ngày 12/11/2026.
 > Sửa `all_birds_fly` ở ô Học "Some birds cannot fly", phần Chơi (chim cánh cụt vào giỏ "Bird", SK-071 đợt 4) và câu q6 (gắn key). Ý "lưỡng cư và bò sát là một" của sườn: con ếch là lựa chọn sai ở câu q5 (trước còn là món bẫy ở khay; giỏ bỏ bẫy).
 
 ## Ý chính
@@ -30,6 +30,8 @@ vi: Em gọi tên được các loài chim và bò sát.
 3.vi: Chim đẻ trứng. Phần lớn bò sát cũng đẻ trứng.
 > [CẦN KIỂM] Ý ba viết "phần lớn bò sát" theo ghi chú của sườn: một số loài rắn, thằn lằn đẻ con. Câu hỏi của bài chỉ hỏi cá sấu đẻ trứng (đúng với mọi loài cá sấu).
 > Từ cụ thể tới trừu tượng: bộ phận nhìn thấy của chim, da của bò sát, rồi điều chung không thấy ngay (đẻ trứng).
+> K1, K3: `explore_birds` (vịt đứng trên cỏ) cho thấy lông vũ, cánh và mỏ; câu chính "Birds have feathers, wings and a beak." nói đúng ba dấu hiệu đó.
+> K1–K16 (SK-161, 10/12): bậc **sửa tại chỗ** (trước trượt K5 chưa có câu trục; K10 chưa có `> dựa trên ô`; K12 hint w1 nói tên nhóm của đáp án ("mammal"), q2 "Is a crocodile a reptile?" là câu có/không (SK-047), q3, q5 chép gần nguyên câu chính ô Reptiles; K13 explanation_wrong q1, q2, q5 chép kết luận hay câu hỏi, explanation_correct w1, q5, q6 kèm câu thừa; K15 câu chính ô chim cánh cụt hai câu) → sau 0/16 (tự soát, chưa chạy máy). K14 dự kiến **1** (reptile). bird, egg chữ thường; feathers (ô Birds có ảnh vịt, từ vựng có ảnh chim sẻ), scales (từ vựng có ảnh rắn), shell (chỉ ở ví dụ ô Reptiles không đọc, thẻ Chơi rùa có ảnh), penguin, gecko, beak là tên thấy được. K5 câu trục, ô cuối ("Birds lay eggs. Most reptiles do, too.") trả lời, ô 1, 3 cùng khuôn "X have …". K6: câu chính + `fact` 14, 14, 14, 11 từ (ô Birds 15). K9: ý một ba bộ phận, 0 thuật ngữ khái niệm (bird chữ thường); ý hai "Reptiles" đứng sau không phần tả? (ý hai nói "Reptiles have dry skin with scales", tên nhóm ở đầu câu, dấu hiệu cùng câu; 1 thuật ngữ, đạt ≤ 1). K10: gecko (q3), turtle (q5) bé đã gặp ở thẻ Chơi. K16: 0 số. Không đổi đáp án, lựa chọn, điều được hỏi: không bump `version`. Giữ khoá `tray_*`, `explore_eggs`, `q5`, `w1_chick`, `q3_turtle` bị chủ đề khác mượn.
 
 ## Khởi động
 
@@ -47,12 +49,13 @@ prompt.vi: Con non nào bú sữa mẹ?
 image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
 image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
-hint.en: Which one is a mammal?
-hint.vi: Em nghĩ xem con nào là động vật có vú?
-explanation_correct.en: Yes! Kittens drink milk. Chicks eat seeds.
-explanation_correct.vi: Đúng rồi! Mèo con bú sữa. Gà con ăn thóc.
-explanation_wrong.en: The answer is the kitten. It drinks milk.
-explanation_wrong.vi: Đáp án là mèo con. Mèo con bú sữa mẹ.
+hint.en: Remember the Milk picture.
+hint.vi: Em nhớ hình Sữa nhé.
+explanation_correct.en: Yes! Kittens drink their mother's milk.
+explanation_correct.vi: Đúng rồi! Mèo con bú sữa của mèo mẹ.
+explanation_wrong.en: The answer is the kitten. A kitten drinks its mother's milk.
+explanation_wrong.vi: Đáp án là mèo con. Mèo con bú sữa của mèo mẹ.
+> ôn bài dong-vat-co-vu, ô Milk (con non của động vật có vú bú sữa mẹ). SK-161 (S): hint cũ "Which one is a mammal?" nói tên nhóm của đáp án (K12).
 > Hai lựa chọn (Explorer cho phép hai đến ba). Gà con bé gặp lại ở câu q4: gà con nở từ trứng, không bú sữa. Gợi ý không dùng "tìm con có lông": lông tơ gà con trông cũng mềm.
 
 #### option w1_kitten
@@ -91,13 +94,16 @@ hint.en: Look where the douc lives.
 hint.vi: Em nhìn xem con voọc sống ở đâu nhé.
 explanation_correct.en: A douc is wild. It lives free.
 explanation_correct.vi: Voọc là động vật hoang dã. Voọc sống tự do.
-explanation_wrong.en: This is false. A douc is a wild animal.
-explanation_wrong.vi: Câu này sai. Voọc là động vật hoang dã.
+explanation_wrong.en: This is false. A douc lives free in the forest.
+explanation_wrong.vi: Câu này sai. Voọc sống tự do trong rừng.
+> ôn bài con-vat-nuoi-trong-nha, ô Wild animals (sống tự do, xa nhà của người; con voọc trên cây).
 feedback_true.en: A douc lives free, far from homes.
 feedback_true.vi: Voọc sống tự do, xa nhà của người.
 > Đáp án Sai, nên giải thích khi đúng không mở đầu bằng "Yes!". Hình là chính con vật được nói tới (luật Explorer số 5).
 
 ## Học
+
+> Câu hỏi trục: What do birds and reptiles have? · Chim và bò sát có những gì?
 
 > Bốn ô, từ cụ thể tới trừu tượng: chim (lông vũ, cánh, mỏ), chim không biết bay (`all_birds_fly`), bò sát (da khô, vảy), trứng.
 > SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển: "cánh giúp chim cánh cụt bơi" (câu w2 bài 2 *Những nơi sống trên Trái Đất*, câu w2 bài một *Thời tiết và các mùa*) vào `fact` ô "Some birds cannot fly"; "cá sấu là bò sát" (câu q2; câu w2 bài sáu đến 27/11, nay w2 bài sáu hỏi thằn lằn) vào `fact` ô "Reptiles"; "gà con chui ra từ trứng" (câu q4) vào `fact` ô "Eggs". Câu q5 (rùa là bò sát) vẫn là DOK 2: bé nhìn da có vảy. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
@@ -136,8 +142,8 @@ examples.4.vi: con cò ngoài ruộng
 label.en: Some birds cannot fly
 label.vi: Có chim không biết bay
 color: cham
-sentence.en: A penguin is a bird. It swims.
-sentence.vi: Chim cánh cụt là chim. Chim cánh cụt bơi rất giỏi.
+sentence.en: A penguin is a bird that swims.
+sentence.vi: Chim cánh cụt là loài chim biết bơi rất giỏi.
 fact.en: Its wings work like paddles in water.
 fact.vi: Cánh chim cánh cụt như mái chèo dưới nước.
 > Đã kiểm SK-111 (NOAA Ocean Service, Australian Antarctic Division) Chim cánh cụt dùng đôi cánh cứng, dẹt như mái chèo để bơi. Nguồn (đã mở 25/11): SeaWorld Parks, "Penguin: Physical characteristics", https://seaworld.org/animals/all-about/penguin/physical-characteristics/ ("Wings are modified into paddle-like flippers."); NOAA Ocean Service, "Can penguins fly?", https://oceanservice.noaa.gov/facts/penguinsfly.html ("…the wing structures of penguins are evolved for swimming…"); phụ: Australian Antarctic Division, "Penguins", https://www.antarctica.gov.au/about-antarctica/animals/penguins/ ("propel themselves with their flippers").
@@ -323,8 +329,9 @@ hint.en: Look for wings and a beak.
 hint.vi: Em tìm con có cánh và có mỏ nhé.
 explanation_correct.en: Yes! A sparrow has feathers and a beak.
 explanation_correct.vi: Đúng rồi! Chim sẻ có lông vũ và có mỏ.
-explanation_wrong.en: The answer is the sparrow. It is a bird.
-explanation_wrong.vi: Đáp án là chim sẻ. Chim sẻ là chim.
+explanation_wrong.en: The answer is the sparrow. It has feathers and a beak.
+explanation_wrong.vi: Đáp án là chim sẻ. Chim sẻ có lông vũ và có mỏ.
+> dựa trên ô Birds (chim có lông vũ, có cánh và có mỏ; ảnh vịt).
 
 #### option q1_cat
 correct: false
@@ -365,12 +372,13 @@ image.brief: Dùng lại hình `q1_reptiles` ở bài `khung-long/khung-long-la-
 image.alt.en: A crocodile on a riverbank
 image.alt.vi: Con cá sấu trên bờ sông
 answer: true
-hint.en: Is a crocodile a reptile?
-hint.vi: Em nghĩ xem cá sấu có phải bò sát không?
+hint.en: Remember the Eggs picture.
+hint.vi: Em nhớ hình Trứng nhé.
 explanation_correct.en: Yes! Crocodiles lay eggs, like birds.
 explanation_correct.vi: Đúng rồi! Cá sấu đẻ trứng, giống loài chim.
-explanation_wrong.en: This is true. Crocodiles lay eggs.
-explanation_wrong.vi: Câu này đúng. Cá sấu đẻ trứng.
+explanation_wrong.en: This is true. Most reptiles lay eggs, too.
+explanation_wrong.vi: Câu này đúng. Phần lớn bò sát cũng đẻ trứng.
+> dựa trên ô Eggs (chim đẻ trứng, phần lớn bò sát cũng đẻ trứng) và ô Reptiles (`fact`: cá sấu là bò sát). SK-161 (S): hint cũ "Is a crocodile a reptile?" là câu có/không quyết định đáp án (SK-047, K12).
 feedback_false.en: A mother crocodile lays eggs on land.
 feedback_false.vi: Cá sấu mẹ đẻ trứng trên bờ.
 > Đã kiểm E2 (kiến thức phổ thông): Mọi loài cá sấu đều đẻ trứng (biên tập nhớ). Câu hỏi chọn cá sấu để khỏi vướng "phần lớn bò sát".
@@ -386,12 +394,13 @@ prompt.vi: Con nào là bò sát?
 image.brief: Dùng lại hình `w2` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dusk sky bamboo silhouette
 image.alt.en: The evening sky over the trees
 image.alt.vi: Trời chiều trên rặng cây
-hint.en: Look for dry skin with scales.
-hint.vi: Em tìm con có da khô phủ vảy nhé.
+hint.en: Look for scales on the skin.
+hint.vi: Em tìm con có vảy trên da nhé.
 explanation_correct.en: Yes! A gecko has dry, scaly skin.
 explanation_correct.vi: Đúng rồi! Thạch sùng có da khô phủ vảy nhỏ.
 explanation_wrong.en: The answer is the gecko. It has scales.
 explanation_wrong.vi: Đáp án là thạch sùng. Thạch sùng có vảy.
+> dựa trên ô Reptiles (bò sát có da khô phủ vảy; ảnh thằn lằn). Tên "thạch sùng" bé đã gặp ở thẻ Chơi bài này. SK-161 (S): hint đổi để không chép nguyên câu chính (K12).
 > Rà chữ tester 12/11 (N4): đáp án đổi từ con rắn (ảnh mới duy nhất của câu, hút mắt) sang thạch sùng, món Chơi bé vừa chạm. Cả ba ảnh bé đã gặp: thạch sùng (phần Chơi), gà mái (bài một), thỏ (bài hai). Ba con khác hẳn nhau bằng mắt. Ảnh rắn chuyển sang làm hình gốc ở câu q5.
 > [CẦN KIỂM] Da thạch sùng phủ vảy rất nhỏ, nhìn gần mới thấy; người chọn ảnh chọn ảnh đủ nét để thấy da sần.
 
@@ -438,8 +447,9 @@ hint.en: Remember the nest with eggs.
 hint.vi: Em nhớ lại ổ trứng ở phần Học nhé.
 explanation_correct.en: Yes! Egg, then chick, then hen.
 explanation_correct.vi: Đúng rồi! Quả trứng, rồi gà con, rồi gà mái.
-explanation_wrong.en: The order is egg, chick, hen.
-explanation_wrong.vi: Thứ tự là quả trứng, gà con, gà mái.
+explanation_wrong.en: The order is egg, chick, hen. A chick comes out of an egg.
+explanation_wrong.vi: Thứ tự là quả trứng, gà con, gà mái. Gà con chui ra từ quả trứng.
+> dựa trên ô Eggs (`fact`: gà con mổ vỏ trứng để chui ra; chim đẻ trứng).
 > DOK 2: sắp xếp theo ý "chim đẻ trứng" (ý chính ba; `fact` ô "Eggs" "Chicks peck their way out of eggs." từ SK-070 lô 1, trước là ví dụ ba). Không dạy vòng đời đầy đủ (để dành *Lớn lên*, Explorer số 8 trong danh mục). Thẻ trong file không theo thứ tự đúng.
 > Hình câu hỏi là sân nhà trống, không dùng ảnh gà mẹ và gà con của bài một (có sẵn hai trong ba thẻ).
 
@@ -476,12 +486,13 @@ image.brief: [ảnh] Một con rắn roi đồng sọc vàng nâu (*Dendrelaphis
 image.alt.en: A snake on the leaves
 image.alt.vi: Con rắn nằm trên lá
 > Hình gốc (chuyển từ lựa chọn `q3_snake` cũ, rà chữ tester 12/11 N4), dùng lại ở từ `scales`, bài năm (món Chơi), bài sáu (câu w1). Chọn ảnh không đáng sợ: rắn nằm yên, không há miệng, không thè lưỡi dài. [CẦN KIỂM] Người chọn ảnh ghi tên loài để chuyên môn xác nhận không độc.
-hint.en: Look for dry skin with scales.
-hint.vi: Em tìm con có da khô phủ vảy nhé.
-explanation_correct.en: Yes! Turtles and snakes are both reptiles.
-explanation_correct.vi: Đúng rồi! Rùa và rắn đều là bò sát.
-explanation_wrong.en: The answer is the turtle. It is a reptile.
-explanation_wrong.vi: Đáp án là con rùa. Rùa cũng là bò sát.
+hint.en: Look for scales on the skin.
+hint.vi: Em tìm con có vảy trên da nhé.
+explanation_correct.en: Yes! A turtle has scales on its legs.
+explanation_correct.vi: Đúng rồi! Rùa có vảy trên chân.
+explanation_wrong.en: The answer is the turtle. It has scales on its legs.
+explanation_wrong.vi: Đáp án là con rùa. Rùa có vảy trên chân.
+> dựa trên ô Reptiles (bò sát có da khô phủ vảy; ảnh thằn lằn và `fact` cá sấu). Tên "rùa" bé đã gặp ở thẻ Chơi bài này; rắn là hình câu hỏi, cũng ở từ vựng `scales`.
 > DOK 2: phân loại theo nhóm, không theo dáng. Rùa trông khác hẳn rắn (có mai, có chân), còn ếch trông giống thằn lằn hơn; bé phải dựa vào da và vảy. Câu hỏi bảy từ. Khác câu q3: ở q3 đáp án là con trông "bò sát" nhất; ở đây đáp án trông khác hẳn con được so.
 > Hình câu hỏi là con rắn: đó là vật được so, không phải đáp án.
 > Gợi ý giống câu q3 có chủ ý: cùng một dấu hiệu, áp vào con vật trông khác hẳn.
@@ -528,8 +539,9 @@ image.alt.en: An empty branch under the sky
 image.alt.vi: Cành cây trống dưới bầu trời
 hint.en: Look for feathers and a beak.
 hint.vi: Em tìm con có lông vũ và có mỏ nhé.
-explanation_correct.en: Yes! A penguin is a bird. It swims.
-explanation_correct.vi: Đúng rồi! Chim cánh cụt là chim. Nó bơi, không bay.
+explanation_correct.en: Yes! A penguin has feathers and a beak.
+explanation_correct.vi: Đúng rồi! Chim cánh cụt có lông vũ và có mỏ.
+> dựa trên ô Birds (chim có lông vũ, cánh và mỏ) và ô Some birds cannot fly (chim cánh cụt là chim biết bơi).
 explanation_wrong.en: The answer is the penguin. It has feathers.
 explanation_wrong.vi: Đáp án là chim cánh cụt. Chim cánh cụt có lông vũ.
 > Câu misconception (`all_birds_fly`), bằng hình: hai lựa chọn sai đều biết bay (dơi, chuồn chuồn), đáp án là con chim không biết bay. Bé còn nghĩ "chim là con biết bay" sẽ chọn dơi hoặc chuồn chuồn.
@@ -542,7 +554,7 @@ feedback.en: A bat has fur, not feathers.
 feedback.vi: Con dơi có lông, không có lông vũ.
 label.en: bat
 label.vi: con dơi
-image.brief: Dùng lại hình `q5_bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`.
+image.brief: Dùng lại hình `bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` (từ vựng `bat`: ảnh dơi quả đang bay, cùng ảnh mục `q5_bat` cũ; SK-161 vòng 3: q5 bài đó nay là `q5_rabbit`).
 image.alt.en: A bat flying with open wings
 image.alt.vi: Con dơi đang bay, dang rộng cánh
 > SK-114 vòng 3 (content-editor 01/12, nháp AI): mục chọn ảnh `q6.q6_bat` từ SK-043 (13/11) là ảnh dơi quả Seychelles đang bay, dang cánh (cùng ảnh `q5_bat` bài hai), không phải dơi treo; brief và `alt` sửa theo ảnh thật. Dơi đang bay làm lựa chọn sai này hút bé còn nghĩ "chim là con biết bay" hơn, đúng việc của câu misconception; đáp án (chim cánh cụt đứng) không lộ qua tư thế.

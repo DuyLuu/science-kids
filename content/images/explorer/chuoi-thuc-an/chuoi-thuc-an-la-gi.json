@@ -253,7 +253,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
     },
     "q4.q4_cabbage": {
-      "same_as": "tray.tray_cabbage"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Freshly_grown_Cabbage.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Freshly_grown_Cabbage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Freshly grown Cabbage",
+      "author": "Depressedlymotivated",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.02,
+        "top": 0,
+        "width": 0.955,
+        "height": 1
+      },
+      "note": "designer 10/12, SK-161: thẻ dọc order_sequence, ảnh riêng (trước dùng cùng ảnh tray_cabbage): cả cây cải bắp xanh nguyên cây trên ruộng, thấy cụm lá; không sâu, không người, không chữ. Ảnh gốc Commons 3072×4080."
     },
     "q4.q4_caterpillar": {
       "source": "Wikimedia Commons",
@@ -310,7 +323,29 @@
       "note": "SK-045 (designer 14/11): ảnh tròn cùng cỡ trên nền giấy điệp, mũi tên giấy cắt màu chàm chỉ sang phải, không chữ. Chuỗi đặt ngược để bé kiểm; không dấu báo đúng sai."
     },
     "vocab.food_chain": {
-      "same_as": "learn.explore.explore_chain"
+      "composed": {
+        "file": "content/images/composed/chuoi-thuc-an/chuoi-thuc-an-la-gi.vocab.food_chain.jpg",
+        "parts": [
+          {
+            "same_as": "tray.tray_grass"
+          },
+          {
+            "same_as": "learn.explore.explore_insects",
+            "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
+            "author": "Thomas Brown",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          }
+        ]
+      },
+      "title": "Grass, a grasshopper, then a frog",
+      "note": "designer 10/12, SK-161: bản khung 2:1 của thẻ từ vựng (trước dùng chung hình vuông 1:1, lệch ×2): cắt dải giữa của hình ghép gốc và phóng 1,11 lần, cùng ảnh nguồn, cùng mũi tên; hình gốc giữ nguyên cho ô Học."
     },
     "vocab.arrow": {
       "same_as": "learn.explore.explore_arrow"

@@ -40,7 +40,9 @@ validate: đọc bài markdown (thư mục: mọi thư mục chủ đề có _to
      Không ghi gì. Không trộn .md với .json trong một lần gọi (exit 2); file .json thì kiểm như cũ.
      Cảnh báo rubric K1–K16 (SK-128, chỉ markdown, mọi mã chỉ là cảnh báo): rubric_sentence_length (Scientist, câu 13–15 từ không có dòng > lý do),
      rubric_term_ceiling (K14 máy vượt trần 2 · 3 · 4, theo thứ tự học; xem lệnh terms), rubric_lead_sentence (câu đầu đoạn có từ in đậm,
-     thuật ngữ mới, dạng định nghĩa), rubric_axis_question (thiếu "> Câu hỏi trục:"), rubric_number_density (hơn một con số mỗi đoạn).
+     thuật ngữ mới, dạng định nghĩa), rubric_axis_question (thiếu "> Câu hỏi trục:"), rubric_number_density (hơn một con số mỗi đoạn),
+     rubric_key_point_name (ý chính chủ yếu đặt tên), rubric_basis_missing (SK-161, chỉ Explorer: câu Khởi động/Quiz thiếu "> dựa trên ô" / "> ôn bài").
+     Explorer (SK-161) chạy cả K1, K5, K8, K16 như Discoverer; terms Explorer không tính tên thấy được (data/explorer-picture-names-en.txt).
 import: như validate; không có lỗi thì ghi JSON schema v1 vào --out (mặc định content/.build/json),
      <age_group>/<topic_slug>/topic.json và <nn>-<slug>.json; thư mục của mỗi chủ đề bị thay cả. Có lỗi thì không ghi gì.
   --key-points          (SK-069) in thêm bảng ghép ý chính → ô Học của mỗi bài, như app ghép ảnh thẻ Tổng kết

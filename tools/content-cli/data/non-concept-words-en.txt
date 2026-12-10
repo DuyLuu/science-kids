@@ -71,3 +71,6 @@ running race
 shooting star
 coal
 wild
+# SK-161 (10/12/2026): "Plant eaters" / "Meat eaters" labels; once `plant` and `meat` are common words the label is trimmed to
+# "eaters", which would count as a term (the concept is herbivore / carnivore). Proposed by dev, pm to confirm.
+eater

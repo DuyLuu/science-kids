@@ -227,19 +227,19 @@
     },
     "q4.q4_vine": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Passiflora_edulis_(Passion_fruit)_tendril.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Passiflora_edulis_%28Passion_fruit%29_tendril.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Passiflora edulis (Passion fruit) tendril",
-      "author": "Obsidian Soul",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starr-220604-0502-Cucumis_sativus-Marketmore_vine_on_trellis-Hawea_Pl_Olinda-Maui_(52449316933).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Starr-220604-0502-Cucumis_sativus-Marketmore_vine_on_trellis-Hawea_Pl_Olinda-Maui_%2852449316933%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starr-220604-0502-Cucumis sativus-Marketmore vine on trellis-Hawea Pl Olinda-Maui (52449316933)",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.1985,
-        "top": 0.0,
-        "width": 0.563,
-        "height": 1.0
+        "left": 0.02,
+        "top": 0,
+        "width": 0.96,
+        "height": 1
       },
-      "note": "SK-046 (designer 14/11): Tua cuốn của dây chanh leo quấn quanh sợi dây giàn. Crop cho khung sq."
+      "note": "designer 10/12, SK-161: thẻ dọc order_sequence, ảnh riêng (trước dùng cùng ảnh dây lạc tiên với q3_vine, vine). Dây dưa chuột leo giàn lưới kim loại, thấy thân dây, tua cuốn bám; không người, không chữ. Giàn là lưới sắt không phải giàn tre (brief nói giàn tre: S/T sửa brief/alt thành \"giàn\")."
     },
     "q5": {
       "same_as": "learn.explore.explore_slow_plants"

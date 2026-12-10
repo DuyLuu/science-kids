@@ -409,22 +409,6 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_meat vì khung khác tỉ lệ."
     },
-    "vocab.omnivore": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Adult-baby-bed-225744.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Adult-baby-bed-225744.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A baby's hand holding a finger",
-      "author": "Wayne Evans",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.2,
-        "top": 0.42,
-        "width": 0.56,
-        "height": 0.42
-      },
-      "note": "SK-071 đợt 4 (designer 27/11): chép mục learn.explore.explore_people của goi-ten-va-nhom-dong-vat/dong-vat-co-vu, crop 2:1 dưới cằm em bé: chỉ còn bàn tay em bé nắm ngón tay người lớn, không thấy mặt."
-    },
     "vocab.plant": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Fresh_cut_grass_in_a_glass_container_as_a_decoration_at_a_party.JPG",
