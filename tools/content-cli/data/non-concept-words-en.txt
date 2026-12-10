@@ -69,3 +69,5 @@ plant eater
 space rock
 running race
 shooting star
+coal
+wild

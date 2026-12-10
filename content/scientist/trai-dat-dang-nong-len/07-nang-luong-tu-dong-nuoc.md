@@ -27,14 +27,16 @@ vi: Em giải thích được năng lượng của dòng nước đến từ đ�
 > G5: ghềnh suối, thác, sóng đại dương, vịnh hẹp, cá hồi (nhiều châu lục); không ví dụ chỉ của Việt Nam.
 
 ## Ý chính
-1.en: Moving water carries energy, and faster water carries more.
-1.vi: Nước chuyển động mang năng lượng, và nước càng nhanh càng mang nhiều năng lượng.
-2.en: The Sun lifts water up high, and gravity pulls it back down.
-2.vi: Mặt Trời nâng nước lên cao, rồi trọng lực kéo nước xuống.
-3.en: Moving water is renewable, because the water cycle never stops.
-3.vi: Nước chuyển động là năng lượng tái tạo, vì vòng tuần hoàn của nước không bao giờ dừng.
-> Từ cụ thể tới trừu tượng: điều em thấy nước làm → năng lượng ấy từ đâu (nắng nâng, trọng lực kéo) → nguồn không cạn. Câu EN chín, mười hai, mười từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points` và dán bảng): ý một ↔ đoạn một, ý hai ↔ đoạn hai, ý ba ↔ đoạn năm (đều trùng nguyên câu, bỏ `**`). Đoạn ba (sóng do gió), đoạn bốn (thuỷ triều) là ví dụ.
+1.en: Faster water carries more energy, so it pushes bigger things.
+1.vi: Nước càng nhanh càng mang nhiều năng lượng, nên đẩy được vật càng to.
+2.en: Sunshine lifts water into the sky, and gravity pulls it down.
+2.vi: Nắng nâng nước lên trời, và trọng lực kéo nước xuống.
+3.en: Rain refills rivers, because the water cycle never stops.
+3.vi: Mưa làm đầy sông, vì vòng tuần hoàn của nước không bao giờ dừng.
+> Từ cụ thể tới trừu tượng: điều em thấy nước làm → năng lượng ấy từ đâu (nắng nâng, trọng lực kéo) → nước cứ được làm đầy lại. Câu EN mười, mười một, chín từ; không thuật ngữ trong ý chính (K8; bản cũ "Moving water is renewable" bỏ vì dạng "X is <thuật ngữ>").
+> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points` và dán bảng): ý một ↔ đoạn một, ý hai ↔ đoạn hai, ý ba ↔ đoạn năm (đoạn một câu đầu là "Slow water rolls sand, but faster water pushes bigger things", chung "faster water … pushes bigger things" với ý một; đoạn hai và ba trùng nguyên câu ý, bỏ `**`). Đoạn ba (sóng do gió), đoạn bốn (thuỷ triều) là ví dụ. Ô ghép `[1,2,5]` không đổi; dev chạy lại `--key-points`.
+> K1–K16 (SK-156, 10/12): bậc viết lại chữ; trước trượt khoảng 6/16 (K1, K5, K6, K15, K16, ký tự đoạn) → sau 0/16 (tự chấm); K14 = 4 (rapids, swell, tidal, dam; máy trước đếm 3 vì `swell`, `tidal` được tính đã học ở nơi khác).
+> Soát K3, K5, K8, K10, K13: K3 `rapids` sau "stream rushes over rocks", `swell` sau "travel very far", `tidal` sau "raises and lowers the sea", `dam` sau "a wall … that makes a lake"; K5 đoạn năm đáp lại câu trục; K8 ba ý không có thuật ngữ; K10 xem dòng `> dựa trên`; K13 có "so", "because".
 
 ## Khởi động
 
@@ -146,7 +148,8 @@ image.alt.vi: Những đám mây trắng lớn trên cánh đồng và mặt h�
 
 ## Đọc
 
-> Năm đoạn, khoảng hai trăm hai mươi lăm từ EN (đếm tay 05/12: bốn mươi bốn, bốn mươi lăm, bốn mươi chín, bốn mươi lăm, bốn mươi hai), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 263 · 240 · 260 · 255 · 245. VI khoảng 245 · 205 · 215 · 245 · 255. Dưới mức soạn 290 / 270 (máy đếm lại).
+> Câu hỏi trục: Where does the energy of moving water come from? · Năng lượng của dòng nước đến từ đâu?
+> (J, 10/12, SK-156) Viết lại chữ cả năm đoạn. Câu EN ≤ 12 từ (dài nhất 12). Ký tự EN/VI (đếm tay, bỏ `**`): p1 198/~215 · p2 205/~205 · p3 227/~230 · p4 180/~210 · p5 215/~215; đều ≤ 245; p3 EN 227 ≤ 235 nên đạt cả khi VI ≥ 235. Câu hỏi dẫn: `stop.question` (đoạn hai) và đoạn ba trả lời. Số: đoạn ba bỏ "thousands of kilometres" (K16, không mốc); không đoạn nào còn số.
 > Mạch: nước làm được việc, càng nhanh càng mạnh, rơi càng cao càng đập mạnh → năng lượng ấy từ đâu: nắng nâng nước lên núi, trọng lực kéo xuống → sóng biển do gió, nên cũng từ nắng → thuỷ triều thì khác: từ Mặt Trăng → dòng nước không cạn, đập nước là một ví dụ.
 > Dừng lại nghĩ sau đoạn hai: sóng ở bãi biển xa sông do đâu; đoạn ba trả lời. Lựa chọn "The Moon" là ý sai `waves_made_by_moon`, câu q6 bắt lại. Không chấm (D6).
 > Từ in đậm: rapids (đoạn một); swell (đoạn ba); tidal (đoạn bốn); dam (đoạn năm).
@@ -161,17 +164,17 @@ stop.question.en: Waves crash on a beach far from any river. What made those wav
 stop.question.vi: Sóng vỗ vào một bãi biển xa mọi con sông. Cái gì tạo ra những con sóng ấy?
 
 #### paragraph read_p1
-text.en: Moving water carries energy, and faster water carries more. A slow stream only rolls grains of sand. Fast **rapids** tumble pebbles and even big stones. A river in flood can sweep away fallen trees. Water that falls further, like at a waterfall, hits harder.
-text.vi: Nước chuyển động mang năng lượng, và nước càng nhanh càng mang nhiều năng lượng. Dòng suối chậm chỉ lăn được hạt cát. Ghềnh nước chảy xiết cuốn được sỏi, cả đá to. Sông mùa lũ cuốn trôi được cả cây đổ. Nước rơi càng cao, như ở thác, càng đập mạnh.
+text.en: Slow water rolls sand, but faster water pushes bigger things. Where a stream rushes over rocks, it makes **rapids**. They tumble pebbles and even big stones. Water that falls from higher up hits harder.
+text.vi: Nước chậm chỉ lăn được cát, nhưng nước nhanh đẩy được vật to hơn. Nơi suối chảy xiết qua đá, nước tạo ra ghềnh. Ghềnh làm sỏi lăn lộn, cả đá to cũng bị đẩy đi. Nước rơi từ cao hơn thì đập mạnh hơn.
 image.brief: [ảnh] Một ghềnh suối nước trắng xoá chảy xiết qua những tảng đá to giữa rừng, chụp ngang tầm, thấy rõ nước tung bọt; không người, không thuyền, không cầu, không biển báo, không chữ. Commons CC0 hay CC BY. Cắt khung 3:2 (khung `read_paragraph`). Từ khoá tìm ảnh (EN): mountain stream rapids boulders forest
 image.alt.en: White water rushing over big rocks in a stream
 image.alt.vi: Nước trắng xoá chảy xiết qua đá to trên suối
-> "A river in flood" chỉ nói sức nước, không cảnh thiệt hại (giọng không doạ). Câu năm nối thẳng thí nghiệm (nước rơi từ cao hơn).
+> Bản cũ có "A river in flood can sweep away fallen trees": bỏ (không cảnh lũ, luật nhạy cảm). Câu cuối đoạn nối thẳng thí nghiệm (nước rơi từ cao hơn).
 > [CẦN KIỂM] Nước chảy càng nhanh càng cuốn được hạt to hơn; nước rơi từ cao xuống có tốc độ lớn hơn khi chạm đáy. Nguồn (chưa mở): USGS Water Science School, "Sediment and suspended sediment"; National Geographic Education, "Erosion"; BBC Bitesize KS2, "Rivers".
 
 #### paragraph read_p2
-text.en: The Sun lifts water up high, and gravity pulls it back down. Sunshine evaporates water from seas and lakes. The vapour rises, cools and falls as rain or snow on mountains. From up there, gravity pulls the water downhill to the sea.
-text.vi: Mặt Trời nâng nước lên cao, rồi trọng lực kéo nước xuống. Nắng làm nước ở biển và hồ bay hơi. Hơi nước bay lên, nguội đi, rồi rơi thành mưa hay tuyết trên núi. Từ trên cao, trọng lực kéo nước chảy xuống dốc về biển.
+text.en: Sunshine lifts water from the sea into the sky. The vapour rises, cools and falls as rain or snow on mountains. From up there, gravity pulls the water downhill to the sea. Steeper slopes make it rush faster.
+text.vi: Nắng nâng nước từ biển lên trời. Hơi nước bay lên, nguội đi, rồi rơi thành mưa hay tuyết trên núi. Từ trên cao, trọng lực kéo nước chảy xuống dốc về biển. Dốc càng đứng thì nước chảy càng nhanh.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `liftAndFall` khung 3:2 (khung `read_paragraph`) nền kem: bên phải mặt biển xanh dưới Mặt Trời vàng hoe, vài dải hơi nước kem mờ bốc lên; trên cao một đám mây xám trôi về phía ngọn núi bên trái; mưa và tuyết rơi trên đỉnh núi; một dòng suối xanh chảy từ đỉnh núi xuống, thành sông chảy về biển (có bản mờ chỉ chiều chảy). Khác hình vòng tuần hoàn của Discoverer *Sông hồ* bài 6 (bố cục ngang, núi bên trái, không hồ). Không mũi tên, không chữ, không số.
 image.alt.en: Sea water lifted into clouds, then flowing down a mountain
 image.alt.vi: Nước biển được nâng thành mây, rồi chảy xuống núi
@@ -201,16 +204,16 @@ image.alt.vi: Sóng lớn ở bãi biển, bên dưới có cá
 > Ba hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi hai câu, chín và năm từ; lựa chọn dài nhất ba từ.
 
 #### paragraph read_p3
-text.en: Most ocean waves are made by the wind. Wind blowing over the sea pushes the water into ripples, then waves. Waves can travel thousands of kilometres as a **swell**. When they reach the shore, they crash and wear away rock. So wave energy also comes from the Sun.
-text.vi: Phần lớn sóng biển do gió tạo ra. Gió thổi trên mặt biển đẩy nước thành gợn, rồi thành sóng. Sóng có thể đi hàng nghìn ki-lô-mét thành sóng lừng. Tới bờ, sóng vỗ mạnh và bào mòn đá. Vậy năng lượng của sóng cũng đến từ Mặt Trời.
+text.en: Most ocean waves are made by the wind. Wind blowing over the sea pushes the water into ripples, then waves. Waves can travel very far across the ocean. Long, even waves are called a **swell**. So wave energy also comes from the Sun.
+text.vi: Phần lớn sóng biển do gió tạo ra. Gió thổi trên mặt biển đẩy nước thành gợn, rồi thành sóng. Sóng có thể đi rất xa qua đại dương. Những dải sóng dài, đều như thế gọi là sóng lừng. Vậy năng lượng của sóng cũng đến từ Mặt Trời.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung 3:2, vẽ thay vì ảnh sóng lừng hợp giấy phép đều xám phẳng, không thấy dải sóng: biển khơi không bờ, bảy dải sóng lừng dài, đều nhau; không tàu, không người lướt sóng, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): ocean swell long waves open sea illustration
 image.alt.en: Long, even lines of swell on the open ocean
 image.alt.vi: Những dải sóng lừng dài, đều trên đại dương
-> [CẦN KIỂM] Phần lớn sóng biển do gió tạo ra; sóng lừng có thể đi hàng nghìn ki-lô-mét qua đại dương. Nguồn (chưa mở): NOAA Ocean Service, "What causes ocean waves?"; NOAA National Weather Service, "Swell". Thuật ngữ VI "sóng lừng" [CẦN KIỂM].
+> [CẦN KIỂM] Phần lớn sóng biển do gió tạo ra; sóng lừng có thể đi rất xa qua đại dương (chữ không nêu số km; bản cũ "hàng nghìn ki-lô-mét" đã bỏ). Nguồn (chưa mở): NOAA Ocean Service, "What causes ocean waves?"; NOAA National Weather Service, "Swell". Thuật ngữ VI "sóng lừng" [CẦN KIỂM]. Câu "crash and wear away rock" bỏ khỏi chữ (hết chỗ; không câu Quiz nào dùng).
 
 #### paragraph read_p4
-text.en: Tides are different. At most beaches, the Moon's pull raises and lowers the sea twice a day. In narrow bays, **tidal** water rushes in and out like a river. This energy comes from the Moon, not the Sun. Tides are renewable too.
-text.vi: Thuỷ triều thì khác. Ở phần lớn bờ biển, lực hút của Mặt Trăng làm nước biển lên xuống hai lần mỗi ngày. Ở vịnh hẹp, nước triều ùa vào rồi rút ra như một dòng sông. Năng lượng này đến từ Mặt Trăng, không phải Mặt Trời. Thuỷ triều cũng là năng lượng tái tạo.
+text.en: Tides are different. The Moon's pull raises and lowers the sea twice a day. In narrow bays, **tidal** water rushes in and out like a river. This energy comes from the Moon, not the Sun.
+text.vi: Thuỷ triều thì khác. Lực hút của Mặt Trăng làm nước biển lên xuống hai lần mỗi ngày. Ở vịnh hẹp, nước triều ùa vào rồi rút ra như một dòng sông. Năng lượng này đến từ Mặt Trăng, không phải Mặt Trời.
 image.brief: [ảnh] Nước triều chảy xiết qua một eo biển hẹp giữa hai bờ đá, mặt nước gợn xoáy như dòng sông; không thuyền, không cầu, không người, không chữ. Commons CC0 hay CC BY. Cắt khung 3:2. Từ khoá tìm ảnh (EN): tidal current rushing narrow channel rocks
 image.alt.en: Tidal water rushing through a narrow rocky channel
 image.alt.vi: Nước triều chảy xiết qua eo đá hẹp
@@ -218,13 +221,14 @@ image.alt.vi: Nước triều chảy xiết qua eo đá hẹp
 > [CẦN KIỂM] Thuỷ triều do lực hấp dẫn của Mặt Trăng (và một phần Mặt Trời); ở eo, vịnh hẹp dòng triều có thể rất mạnh. Năng lượng thuỷ triều được xếp vào năng lượng tái tạo. Nguồn (chưa mở): NOAA Ocean Service, "Tidal currents"; U.S. EIA Energy Kids, "Tidal power". Chữ cho trẻ nói "comes from the Moon, not the Sun", đơn giản hoá.
 
 #### paragraph read_p5
-text.en: Moving water is renewable, because the water cycle never stops. Rain refills rivers year after year. Some rivers have a **dam**, a wall that holds back a deep lake. Water rushing through it spins machines that make electricity. The new lake covers the valley, and the river below changes.
-text.vi: Nước chuyển động là năng lượng tái tạo, vì vòng tuần hoàn nước không ngừng. Năm nào mưa cũng làm đầy sông. Một số sông có đập, một bức tường chặn nước thành hồ sâu. Nước lao qua đập làm quay máy phát điện. Hồ mới phủ kín thung lũng, dòng sông phía dưới cũng đổi khác.
+text.en: Rain refills rivers, because the water cycle never stops. Some rivers have a wall, called a **dam**, that makes a lake. Water rushing through it makes electricity. The lake covers a valley, and the river below changes.
+text.vi: Mưa làm đầy sông, vì vòng tuần hoàn của nước không bao giờ dừng. Một số sông có bức tường, gọi là đập, chặn nước thành hồ. Nước lao qua đập làm ra điện. Hồ phủ kín một thung lũng, và dòng sông phía dưới cũng đổi khác.
 image.brief: [ảnh] Một hồ chứa nước xanh nằm giữa núi rừng, ở đầu hồ là một bức tường đập bê tông xám cong nhỏ ở xa; chụp từ trên đồi, thấy hồ và rừng nhiều hơn đập; không chữ, không logo, không biển báo, không người, không nhà máy. Commons CC0 hay CC BY. Cắt khung 3:2. Từ khoá tìm ảnh (EN): reservoir lake dam wall mountains forest
 image.alt.en: A lake held back by a dam among mountains
 image.alt.vi: Hồ nước sau con đập giữa núi rừng
 > Một ví dụ máy duy nhất của bài (một câu, một ảnh), không tả cấu tạo đập hay máy phát (ngoài phạm vi SK-110). Không nói tên đập, sông, nước nào (G2).
-> [CẦN KIỂM] Thuỷ điện dùng nước từ hồ chứa chảy qua tua-bin để làm ra điện, không đốt nhiên liệu. Nguồn (chưa mở): USGS Water Science School, "Hydroelectric power: How it works"; U.S. EIA Energy Kids, "Hydropower". Câu cuối là mặt trái của đập, viết trung tính theo quyết định pm lượt 9 (hồ phủ thung lũng, khúc sông dưới đập đổi dòng chảy); không doạ, không câu hỏi nào hỏi về nó. Bỏ "with no smoke" để giữ giới hạn ký tự đoạn (không câu hỏi nào dùng ý này). Đoạn còn bốn mươi tám từ, câu dài nhất mười hai; EN khoảng 286 ký tự, VI khoảng 267 (đếm tay, máy đếm lại). [CẦN KIỂM] Hồ chứa làm ngập phần thung lũng phía trên đập và thay đổi dòng chảy, phù sa, đường di cư của cá ở hạ lưu. Nguồn (chưa mở): USGS Water Science School, "Hydroelectric power"; National Geographic Education, "Dams".
+> (J, 10/12) Câu cuối là mặt trái của đập, viết trung tính theo quyết định pm lượt 9 (hồ phủ một thung lũng, khúc sông dưới đập đổi dòng chảy); không doạ, không so "tốt / xấu", không câu hỏi nào hỏi về nó. Đoạn có bốn câu, mười hai từ là dài nhất ("Some rivers have a wall, called a dam, that makes a lake"); EN 215 ký tự (đếm tay), đã bỏ "year after year", "deep", "machines that spin".
+> [CẦN KIỂM] Thuỷ điện dùng nước từ hồ chứa chảy qua tua-bin để làm ra điện, không đốt nhiên liệu. Hồ chứa làm ngập phần thung lũng phía trên đập và thay đổi dòng chảy, phù sa, đường di cư của cá ở hạ lưu. Không có số trong đoạn. Nguồn (chưa mở): USGS Water Science School, "Hydroelectric power: How it works"; hiện chưa có nguồn thuộc IPCC/NASA/NOAA/Met Office cho ý này vì không phải số khí hậu, pm xác nhận được giữ USGS.
 
 ### new_words
 id: cbd94941-9f4c-490e-88b6-377568eedc98
@@ -466,6 +470,8 @@ explanation_wrong.vi: Câu này đúng. Nước nhanh hơn có nhiều năng lư
 feedback_false.en: Calm water leaves stones in place. Rushing water rolls them along.
 feedback_false.vi: Nước lặng để đá nằm yên. Nước chảy xiết lăn đá đi.
 
+> q1 dựa trên đoạn 1 (nước nhanh đẩy vật to hơn; ghềnh làm sỏi lăn).
+
 ### q2
 id: e4343057-b668-4b89-9c84-c4f14945c7f5
 format: order_sequence
@@ -514,6 +520,8 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng thẻ: một dòn
 image.alt.en: A foamy stream rushing down a rocky slope
 image.alt.vi: Dòng suối sủi bọt lao xuống sườn đá
 
+> q2 dựa trên đoạn 2 (nắng nâng nước, hơi nước nguội thành mưa trên núi, nước chảy xuống).
+
 ### q3
 id: 76363473-46fb-4312-8868-7dd05161fe97
 format: fill_blank_bank
@@ -527,8 +535,8 @@ image.alt.vi: Những con sóng dài, đều chạy vào bãi biển lặng gió
 sentence.en: Waves made by a far-off storm can reach a calm beach as a {1}.
 sentence.vi: Sóng do một cơn bão ở rất xa tạo ra có thể tới bãi biển lặng gió thành {1}.
 answers: q3_swell
-hint.en: Think about the long waves that travel thousands of kilometres.
-hint.vi: Em nghĩ tới những con sóng dài đi hàng nghìn ki-lô-mét.
+hint.en: Think about the long, even waves that travel far across the ocean.
+hint.vi: Em nghĩ tới những dải sóng dài, đều, đi rất xa qua đại dương.
 explanation_correct.en: Yes. A swell carries wind energy from far away, even on a still day.
 explanation_correct.vi: Đúng rồi. Sóng lừng mang năng lượng gió từ rất xa, cả vào ngày lặng gió.
 explanation_wrong.en: The word is swell. Wind-made waves can travel very far before they arrive.
@@ -568,6 +576,8 @@ feedback.vi: Vũng nước là chỗ nước nhỏ đọng trên đất. Nó kh�
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung: một vũng nước nhỏ trên lối đi đất, phản chiếu trời xanh. Không mũi tên, không chữ.
 image.alt.en: A small puddle on a dirt path
 image.alt.vi: Vũng nước nhỏ trên lối đất
+
+> q3 dựa trên đoạn 3 (sóng đi rất xa; sóng lừng; gió tạo sóng).
 
 ### q4
 id: 9ff1c461-1dde-4cbe-bb3d-b0e603163ce6
@@ -623,6 +633,8 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: nư�
 image.alt.en: High sea water around a rock under the Moon
 image.alt.vi: Nước biển dâng cao quanh mỏm đá dưới trăng
 > [CẦN KIỂM] Mặt Trời cũng góp một phần nhỏ vào thuỷ triều (triều cường khi Mặt Trời, Mặt Trăng thẳng hàng, đã học ở *Hệ Mặt Trời và trọng lực* bài 5); câu này xét nguồn chính. Feedback nói "not because of sunshine" (nắng sưởi), không nói Mặt Trời không có lực hút, để không mâu thuẫn bài đã học.
+
+> q4 dựa trên đoạn 2, 3, 4 (sông, sóng, mây mưa do nắng; thuỷ triều do Mặt Trăng).
 
 ### q5
 id: ea02fa8d-8402-4e6c-9830-f8dadc0b0199
@@ -680,6 +692,8 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: cùn
 image.alt.en: Both streams on the hill lit up the same
 image.alt.vi: Cả hai dòng suối trên đồi sáng như nhau
 
+> q5 dựa trên đoạn 1, 2 (nước nhanh mang nhiều năng lượng; dốc càng đứng nước càng nhanh).
+
 ### q6
 id: 8e4a9a78-168f-44a0-9beb-2b6f0784136c
 format: true_false
@@ -712,6 +726,8 @@ feedback_true.vi: Ngày lặng gió mặt biển phẳng lì, mà Mặt Trăng v
 > DOK 3: bắt lỗi lời Na (ý sai `waves_made_by_moon`), bằng chứng: ngày lặng gió biển phẳng dù Mặt Trăng vẫn kéo. `explanation_correct` đứng một mình (thẻ ôn), hai câu tám và sáu từ. Lời Na mười từ.
 > [CẦN KIỂM] Phần lớn sóng mặt biển do gió; sóng thần do động đất (không nói ở đây). Nguồn (chưa mở): NOAA Ocean Service, "What causes ocean waves?". Ngày lặng gió vẫn có thể có sóng lừng từ xa (câu q3); câu `feedback_true` nói "the sea is flat" ở một bãi kín gió, người duyệt xem có cần "near the shore" không.
 
+> q6 dựa trên đoạn 3, 4 (sóng do gió; triều do Mặt Trăng).
+
 ## Câu hỏi mở
 
 > Câu "vì sao" nối ba ý: Mặt Trời nâng nước lên (đoạn hai), trọng lực kéo nước xuống (đoạn hai), vòng nước không dừng (đoạn năm). Bé nói to với người lớn; không chấm, không nhập chữ (D6).
@@ -721,7 +737,7 @@ id: 61320088-adba-41e9-aa42-99d766705615
 type: open_response
 version: 1
 dok: 3
-prompt.en: Why will rivers keep flowing with energy, year after year?
+prompt.en: Why do rivers keep flowing with energy, year after year?
 prompt.vi: Vì sao năm này qua năm khác, sông vẫn chảy và vẫn có năng lượng?
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: White water rushing over big rocks in a stream

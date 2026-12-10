@@ -25,14 +25,16 @@ vi: Em kể được Trái Đất nóng lên làm đổi nơi sống và thời 
 > Điều tích cực của bài (luật riêng SK-110): sinh vật xoay xở tốt hơn khi có chỗ để đi; dải rừng nối các vùng hoang dã và nơi được bảo vệ cho chúng chỗ sống an toàn; nhiều san hô bị tẩy trắng hồi phục khi nước mát lại. Giọng sự thật, không doạ: không "tuyệt chủng", không con vật chết, không gấu Bắc Cực gầy.
 
 ## Ý chính
-1.en: In an ocean heatwave, corals can bleach and turn white.
-1.vi: Trong đợt nóng trên biển, san hô có thể bị tẩy trắng và chuyển màu trắng.
+1.en: When the sea stays too hot, corals can turn white.
+1.vi: Khi biển nóng quá lâu, san hô có thể chuyển sang màu trắng.
 2.en: Many plants and animals are moving to cooler places.
 2.vi: Nhiều loài cây và con vật đang dời tới những nơi mát hơn.
-3.en: Warmer springs change the timing of flowers, birds and insects.
-3.vi: Mùa xuân ấm hơn làm đổi thời điểm của hoa, chim và côn trùng.
-> Từ cụ thể tới trừu tượng: một hiện tượng thấy tận mắt (san hô trắng) → cả vùng sống dời đi → thời điểm lệch nhau giữa các loài (khó thấy nhất). Câu EN mười, chín, mười từ.
-> Ghép ý chính với đoạn đọc (đếm tay; máy chạy `--key-points` lại): ý một ↔ đoạn hai (trùng nguyên câu đầu; chung với đoạn một không từ nào ngoài "can"); ý hai ↔ đoạn ba (trùng nguyên câu đầu; chung với đoạn hai không từ nào); ý ba ↔ đoạn bốn (trùng nguyên câu đầu; chung với đoạn ba một từ "warms").
+3.en: Warmer springs make flowers and insects come out earlier.
+3.vi: Mùa xuân ấm hơn làm hoa và côn trùng xuất hiện sớm hơn.
+> Từ cụ thể tới trừu tượng: một hiện tượng thấy tận mắt (san hô trắng) → cả vùng sống dời đi → thời điểm lệch nhau giữa các loài (khó thấy nhất). Câu EN chín, chín, chín từ. Không ý nào chứa thuật ngữ mới (K8): `bleach`, `range` chỉ ở đoạn đọc, sau câu tả. SK-156 đổi ý một và ba để trùng nguyên câu đầu đoạn (K1) và bỏ `heatwave`, `timing`.
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay 10/12; máy chạy `--key-points` lại): ý một ↔ đoạn hai (trùng nguyên câu đầu "When the sea stays too hot, corals can turn white."; đoạn một chung "the" "a" không từ nội dung nào); ý hai ↔ đoạn ba (trùng nguyên câu đầu; đoạn hai không từ nào); ý ba ↔ đoạn bốn (trùng nguyên câu đầu "Warmer springs make flowers and insects come out earlier."; câu đầu đoạn ba không chung từ nội dung nào).
+> Soát K3, K5, K8, K10, K13: K3 `bleach` sau "corals can turn white … push out the tiny algae", `range` sau "The area where a living thing is found is its"; K5 câu hỏi trục dưới `## Đọc`, câu hỏi dẫn ở đoạn một, đoạn năm trả lời, từ nối So (đoạn bốn), But; K8 xem dòng trên; K10 mọi câu Khởi động, Quiz có `> dựa trên`; K13 giải thích, gợi ý, phản hồi ≤ 15 từ, có "so/because" hay so sánh.
+> K1–K16 (SK-156, 10/12): bậc **viết lại chữ**; trước trượt khoảng 6/16 (K1 đoạn mở bằng định nghĩa `heatwave`, `bleach`, `range`; K8 đoạn hai có hai thuật ngữ; K15 đoạn hai, ba, năm quá dài; K16 "just over one degree" không mốc so sánh; K10 q4, q5 dùng chữ ngoài đoạn; thiếu câu hỏi trục; ký tự đoạn bốn, năm > 245) → sau 0/16 tự chấm. K14 tay = 2 (bleach, range); `heatwave`, `timing` bỏ khỏi in đậm và khỏi từ vựng.
 
 ## Khởi động
 
@@ -121,10 +123,12 @@ feedback_false.vi: Càng lên cao, không khí càng lạnh. Gần đỉnh chỉ
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười bảy từ EN (đếm tay 05/12: bốn mươi ba, bốn mươi hai, bốn mươi mốt, bốn mươi bảy, bốn mươi bốn), mỗi câu tối đa mười ba từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 231 · 236 · 247 · 262 · 254. VI khoảng 245 · 236 · 247 · 262 · 268. Dưới mức 290 / 270; sát nhất là đoạn năm VI, nhờ máy đếm lại.
-> Mạch: Trái Đất ấm hơn một độ, sinh vật cảm nhận → san hô bị tẩy trắng (cụ thể nhất) → vùng sống dời về nơi mát → thời điểm mùa xuân đổi, các loài lệch nhịp → điều tích cực: có chỗ để đi, nơi được bảo vệ, san hô hồi phục.
+> Câu hỏi trục: How do living things cope when their home gets warmer? · Sinh vật xoay xở thế nào khi nơi ở của chúng ấm lên?
+> Năm đoạn, đếm tay 10/12 (bỏ `**`, `{key}`): EN 200 · 183 · 204 · 215 · 232 ký tự; VI khoảng 210 · 200 · 215 · 225 · 235. Không đoạn nào > 245; đoạn năm EN ≤ 235 vì VI sát 235. Câu dài nhất mười hai từ (đoạn một câu ba, đoạn hai câu hai). Nhờ máy đếm lại.
+> Mạch: mỗi loài sống tốt trong một mức ấm, nơi ở ấm lên thì phải xoay xở (đoạn một, câu hỏi dẫn) → san hô trắng khi biển nóng quá lâu (cụ thể nhất) → vùng sống dời về nơi mát → mùa xuân sớm, các loài lệch nhịp → trả lời câu trục: có chỗ để đi, nơi được bảo vệ, san hô hồi phục.
 > Dừng lại nghĩ sau đoạn ba: mùa xuân ấm sớm thì hoa thế nào; đoạn bốn trả lời.
-> Từ in đậm: heatwave, bleach (đoạn hai), range (đoạn ba), timing (đoạn bốn). Không in đậm `coral`, `reef`, `algae`, `habitat`, `migrate`, `bloom` (Discoverer), `climate`, `average` (Scientist *Khí hậu trên Trái Đất*), `adapt`, `adaptation` (*Di truyền và thích nghi*), `global_warming` (bài 2).
+> Từ in đậm: bleach (đoạn hai), range (đoạn ba), mỗi từ đứng sau câu tả (K3). **Bỏ `heatwave`, `timing`** (từ thường; K8 đoạn hai có hai thuật ngữ; khối từ vựng của hai từ bị xoá). Không in đậm `coral`, `reef`, `algae`, `habitat`, `migrate`, `bloom` (Discoverer), `climate`, `average` (Scientist *Khí hậu trên Trái Đất*), `adapt`, `adaptation` (*Di truyền và thích nghi*), `global_warming` (bài 2).
+> K16: không con số nào trong đoạn đọc (bỏ "just over one degree"); số nằm trong dòng `[CẦN KIỂM]` ở dưới. Ranh giới với bài *Di truyền và thích nghi*: đoạn một nói "cope, move or change habits" (không nói tiến hoá, không "muốn/cố").
 
 ### read
 id: 42023553-8bc8-446e-babb-2656ce31521b
@@ -135,30 +139,30 @@ stop.question.en: Spring warms up earlier than before. What might flowers do?
 stop.question.vi: Mùa xuân ấm lên sớm hơn trước. Hoa có thể sẽ thế nào?
 
 #### paragraph read_p1
-text.en: Earth has warmed by just over one degree. That sounds small, but living things notice it. Each kind of plant or animal lives best within a certain warmth. When its home warms up, it must cope, move or change its habits.
-text.vi: Trái Đất đã ấm thêm hơn một độ một chút. Nghe thì nhỏ, nhưng sinh vật cảm nhận được. Mỗi loài cây hay con vật sống tốt nhất trong một mức ấm nhất định. Khi nơi ở ấm lên, chúng phải chịu đựng, dời đi hoặc đổi thói quen.
+text.en: Each kind of plant or animal lives best in a certain warmth. Earth has warmed a little, and living things notice it. When their home warms up, they can cope, move or change habits. How do they do it?
+text.vi: Mỗi loài cây hay con vật sống tốt nhất trong một mức ấm nhất định. Trái Đất đã ấm lên một chút, và sinh vật cảm nhận được. Khi nơi ở ấm lên, chúng có thể chịu đựng, dời đi hoặc đổi thói quen. Chúng làm thế nào?
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `warmWorld`, khung ngang 3:2: một cảnh thiên nhiên ba tầng nhìn ngang dưới một mặt trời vàng cam: biển có rạn san hô bên trái, đồng cỏ có hoa và bướm ở giữa, sườn núi có rừng thông bên phải. Không người, không mũi tên, không chữ, không vạch số, không nhiệt kế. Từ khoá tìm ảnh (EN): nature scene coral sea meadow butterflies pine slope warm sun illustration
 image.alt.en: A reef, meadow and mountain under a warm sun
 image.alt.vi: Rạn san hô, đồng cỏ và sườn núi dưới nắng ấm
-> Bốn mươi ba từ; câu dài nhất mười hai từ (câu ba). Câu một nối bài 2 (đồ thị đường, "more than one degree").
-> [CẦN KIỂM] Nhiệt độ trung bình toàn cầu đã tăng khoảng một phẩy một tới một phẩy hai độ C so với cuối thế kỷ mười chín. Nguồn (chưa mở): IPCC AR6 WG1, "Summary for Policymakers" A.1.2; WMO, "State of the Global Climate" bản gần nhất.
+> Ba mươi chín từ; câu dài nhất mười hai từ (câu ba). Câu một mở bằng ý chính của đoạn (mỗi loài sống tốt trong một mức ấm; K1); câu bốn là câu hỏi dẫn (K5), đoạn năm trả lời. Sự kiện mới: mỗi loài sống tốt trong một mức ấm; Trái Đất đã ấm lên; nơi ở ấm thì phải chịu đựng, dời đi hay đổi thói quen = ba; câu đỡ: câu hỏi dẫn. Không "muốn", "cố" (ranh giới bài *Di truyền và thích nghi*).
+> [CẦN KIỂM] Nhiệt độ trung bình toàn cầu đã tăng khoảng một phẩy một tới một phẩy hai độ C so với cuối thế kỷ mười chín (số này không còn trong chữ cho bé, chỉ còn "a little"). Nguồn (chưa mở): IPCC AR6 WG1, "Summary for Policymakers" A.1.2; NASA, "Global temperature" (climate.nasa.gov/vital-signs).
 
 #### paragraph read_p2
-text.en: In an ocean **heatwave**, corals can **bleach** and turn white. Tiny algae live inside corals and feed them. When the sea stays too hot for weeks, corals push the algae out. Without them, the coral is pale and hungry, but still alive.
-text.vi: Trong đợt nóng trên biển, san hô có thể bị tẩy trắng và chuyển màu trắng. Tảo tí hon sống bên trong san hô và nuôi chúng. Khi biển nóng quá nhiều tuần liền, san hô đẩy tảo ra ngoài. Không có tảo, san hô nhợt nhạt và đói, nhưng vẫn còn sống.
+text.en: When the sea stays too hot, corals can turn white. They push out the tiny algae that live inside and feed them. We call this **bleaching**{bleach}. A bleached coral is hungry, but still alive.
+text.vi: Khi biển nóng quá lâu, san hô có thể chuyển sang màu trắng. Chúng đẩy ra những tảo tí hon sống bên trong và nuôi sống chúng. Ta gọi đây là tẩy trắng. San hô bị tẩy trắng bị đói, nhưng vẫn còn sống.
 image.brief: [ảnh] Một khúc rạn san hô có cả san hô trắng bệch bị tẩy trắng lẫn san hô còn màu nâu, cam bên cạnh, nước trong (Commons CC0, CC BY, hoặc NOAA phạm vi công cộng). Không người lặn, không chữ. Từ khoá tìm ảnh (EN): partly bleached coral reef white and brown corals
 image.alt.en: White, bleached corals beside corals still full of colour
 image.alt.vi: San hô bị tẩy trắng bên cạnh san hô còn màu
-> Bốn mươi hai từ; câu dài nhất mười ba từ (câu ba). Câu bốn bác trước ý sai `bleached_coral_dead` (q6 kiểm lại).
+> Ba mươi bảy từ; câu dài nhất mười hai từ (câu hai). Câu một là ý chính, không thuật ngữ (K1, K8); `bleach` đứng sau câu tả, một thuật ngữ trong đoạn. Sự kiện mới: biển nóng quá lâu thì san hô chuyển trắng; san hô đẩy tảo ra; san hô tẩy trắng đói nhưng còn sống = ba; câu đỡ: câu đặt tên. Câu cuối bác trước ý sai `bleached_coral_dead` (q6 kiểm lại). Không nói "đợt nóng", "tuần liền" (bỏ `heatwave`).
 > [CẦN KIỂM] Khi nước biển nóng hơn mức cao nhất bình thường khoảng một độ C trong nhiều tuần, san hô đẩy tảo cộng sinh (zooxanthellae) ra, thành trắng; san hô bị tẩy trắng chưa chết nhưng đói, dễ bệnh; nếu nước mát lại kịp, tảo quay về. Nguồn (chưa mở): NOAA Ocean Service, "What is coral bleaching?"; NOAA Coral Reef Watch, "Coral bleaching".
 
 #### paragraph read_p3
-text.en: Many plants and animals are moving to cooler places. Some fish now swim further towards the poles. On mountains, plants and butterflies are creeping uphill. The area where a living thing is found is its **range**. As Earth warms, many ranges shift.
-text.vi: Nhiều loài cây và con vật đang dời tới những nơi mát hơn. Có loài cá giờ bơi xa hơn về phía hai cực. Trên núi, cây và bướm đang nhích dần lên cao. Khu vực một loài sinh sống gọi là vùng sống của nó. Khi Trái Đất ấm lên, nhiều vùng sống dời chỗ.
+text.en: Many plants and animals are moving to cooler places. Some fish now swim further towards the poles. On mountains, plants and butterflies creep uphill. The area where a living thing is found is its **range**{range}.
+text.vi: Nhiều loài cây và con vật đang dời tới những nơi mát hơn. Có loài cá giờ bơi xa hơn về phía hai cực. Trên núi, cây và bướm nhích dần lên cao. Khu vực một loài sinh sống gọi là vùng sống của nó.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `mountainBands`, khung ngang 3:2: cùng ngọn núi như w2, có những bông hoa nhỏ và vài con bướm cam đang ở dải cỏ cao, gần sát dải tuyết; dải tuyết trên đỉnh nhỏ hơn hình w2. Không người, không mũi tên, không chữ, không vạch số. Từ khoá tìm ảnh (EN): mountain bands flowers butterflies high near snow line illustration
 image.alt.en: Flowers and butterflies high on a mountain, near the snow
 image.alt.vi: Hoa và bướm ở cao trên núi, gần dải tuyết
-> Bốn mươi mốt từ; câu dài nhất mười một từ (câu bốn). Câu hai, ba nối *Khí hậu trên Trái Đất* bài 7 (về phía cực, lên cao đều là nơi mát hơn).
+> Ba mươi bảy từ; câu dài nhất mười một từ (câu bốn). Câu một là ý chính, không thuật ngữ (K1, K8); `range` đứng sau câu tả. Sự kiện mới: cá bơi về phía cực; bướm, cây nhích lên núi; vùng sống = ba; câu đỡ: câu đặt tên. Bỏ câu "Many ranges shift" (lặp câu một, vượt trần ký tự). Câu hai, ba nối *Khí hậu trên Trái Đất* bài 7 (về phía cực, lên cao đều là nơi mát hơn).
 > [CẦN KIỂM] Nhiều loài trên cạn và dưới biển đã dời vùng sống về phía hai cực và lên cao; dưới biển dời nhanh hơn trên cạn. Nguồn (chưa mở): IPCC AR6 WG2, "Summary for Policymakers" B.1.2; Chen và cộng sự 2011, *Science* 333:1024.
 
 #### think read_think_earlier
@@ -184,30 +188,30 @@ image.alt.vi: Cùng cành, trơ trụi, không nụ
 > Câu hỏi mười từ (hai câu, sáu và bốn); lựa chọn dài nhất hai từ. Không chấm; đoạn bốn trả lời.
 
 #### paragraph read_p4
-text.en: Warmer springs change the **timing** of flowers, birds and insects. In many places, flowers now open earlier than before. Many insects also come out sooner. Each living thing reacts to warmth in its own way. So partners that once met on time can now miss each other.
-text.vi: Mùa xuân ấm hơn làm đổi thời điểm của hoa, chim và côn trùng. Ở nhiều nơi, hoa giờ nở sớm hơn trước. Nhiều loài côn trùng cũng ra sớm hơn. Mỗi loài phản ứng với hơi ấm theo cách riêng. Nên những bạn đồng hành từng gặp nhau đúng lúc giờ có thể lỡ nhau.
+text.en: Warmer springs make flowers and insects come out earlier. Each kind reacts to warmth in its own way. So partners that once met on time can now miss each other. A bee may arrive when the blossoms are already falling.
+text.vi: Mùa xuân ấm hơn làm hoa và côn trùng xuất hiện sớm hơn. Mỗi loài phản ứng với hơi ấm theo cách riêng. Nên những bạn đồng hành từng gặp nhau đúng lúc giờ có thể lỡ nhau. Một chú ong có thể đến khi hoa đã bắt đầu rụng.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `springBranch`, khung ngang 3:2: cùng cành cây xuân hoa hồng phấn đã nở rộ, vài cánh hoa đã rụng; một con ong nhỏ đang bay tới từ xa, còn cách cành một quãng. Không người, không mũi tên, không chữ, không lịch, không đồng hồ. Từ khoá tìm ảnh (EN): spring branch full bloom petals falling bee far away illustration
 image.alt.en: A branch in full bloom, a bee still far away
 image.alt.vi: Cành hoa nở rộ, chú ong còn ở xa
-> Bốn mươi bảy từ; câu dài nhất mười hai từ (câu năm). Đoạn không nói chuyện sâu non và chim con, để q5 (DOK 3) bé tự suy ra.
+> Bốn mươi tám từ; câu dài nhất mười hai từ (câu ba). Câu một là ý chính, không thuật ngữ (K1, K8); bỏ `timing`. Sự kiện mới: hoa, côn trùng ra sớm; mỗi loài phản ứng theo cách riêng; bạn đồng hành có thể lỡ nhau = ba; câu đỡ: ví dụ chú ong. Từ nối So (K5). Đoạn không nói chuyện sâu non và chim con, để q5 (DOK 3) bé tự suy ra.
 > [CẦN KIỂM] Ở nhiều vùng ôn đới, cây ra lá, ra hoa sớm hơn vài ngày mỗi mười năm; nhiều côn trùng xuất hiện sớm hơn; chim thường đổi thời điểm chậm hơn nên có lệch nhịp. Nguồn (chưa mở): IPCC AR6 WG2 chương 2; Parmesan và Yohe 2003, *Nature* 421:37; Visser và cộng sự (chim bạc má lớn và sâu non), *Proceedings of the Royal Society B* 1998.
 
 #### paragraph read_p5
-text.en: Living things cope better when they have room to move. Strips of forest that join wild places let animals travel to cooler spots. Protected reefs and forests give them safe homes. When the water cools again, many bleached corals recover. Their colour slowly comes back.
-text.vi: Sinh vật xoay xở tốt hơn khi có chỗ để đi. Những dải rừng nối các vùng hoang dã giúp con vật đi tới nơi mát hơn. Rạn san hô và rừng được bảo vệ cho chúng nơi ở an toàn. Khi nước mát lại, nhiều san hô bị tẩy trắng hồi phục. Màu sắc của chúng dần trở lại.
+text.en: Living things cope better when they have room to move. Strips of forest joining wild places let animals reach cooler spots. Protected reefs and forests give them safe homes. When the water cools again, many bleached corals recover.
+text.vi: Sinh vật xoay xở tốt hơn khi có chỗ để đi. Những dải rừng nối các vùng hoang dã giúp con vật tới được nơi mát hơn. Rạn san hô và rừng được bảo vệ cho chúng nơi ở an toàn. Khi nước mát lại, nhiều san hô bị tẩy trắng hồi phục.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang 3:2 (vẽ thay vì không có ảnh hợp giấy phép): một dải rừng xanh chạy dài nối hai khu rừng lớn qua đồng cỏ có suối, nhìn từ trên cao; không phải ảnh vệ tinh. Không người, không đường, không nhà, không xe, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): forest corridor linking two forests aerial illustration
 image.alt.en: A strip of forest linking two big forests
 image.alt.vi: Dải rừng nối hai khu rừng lớn
-> Bốn mươi bốn từ; câu dài nhất mười ba từ (câu hai). Điều tích cực của bài; không viết "em hãy bảo vệ" (G3), không tên khu bảo tồn, nước nào.
+> Ba mươi sáu từ; câu dài nhất mười một từ (câu hai). **Trả lời câu hỏi trục** (có chỗ để đi, nơi được bảo vệ, san hô hồi phục). Sự kiện mới: dải rừng giúp con vật tới nơi mát; rạn và rừng được bảo vệ là nơi ở an toàn; san hô hồi phục khi nước mát = ba; câu đỡ: câu một. Bỏ câu "Their colour slowly comes back" để vừa trần. Điều tích cực của bài; không viết "em hãy bảo vệ" (G3), không tên khu bảo tồn, nước nào.
 > [CẦN KIỂM] Hành lang sinh thái giúp loài dời vùng sống; khu bảo tồn giảm áp lực khác (đánh bắt, ô nhiễm) giúp hệ sinh thái chống chịu tốt hơn; san hô bị tẩy trắng có thể hồi phục trong vài tuần tới vài tháng nếu nước mát lại, rạn có thể phục hồi trong khoảng mười năm. Nguồn (chưa mở): NOAA Ocean Service, "What is coral bleaching?"; IPCC AR6 WG2, "Summary for Policymakers" C.2; Hughes và cộng sự 2018, *Science* 359:80. Ảnh hành lang rừng khó tìm, xem Ghi chú cho hoạ sĩ.
 
 ### new_words
 id: bc1a9670-1c6b-4e45-a890-7e4f9255d653
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ vựng
-term_keys: heatwave, bleach, range, timing
+term_keys: bleach, range, coral, habitat
 
 ## Chơi
 
@@ -293,8 +297,8 @@ label.vi: Tảo quay trở lại
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng cụm san hô, nước xanh mát: chấm tảo xanh đang trôi vào lại san hô, san hô ửng nâu nhẹ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): green dots drifting into pale coral cool water illustration
 image.alt.en: Green algae drifting back into pale coral
 image.alt.vi: Tảo xanh trôi trở lại vào san hô nhạt màu
-feedback.en: Algae come back only when the sea is cool. Is it cool yet?
-feedback.vi: Tảo chỉ quay về khi biển đã mát. Biển đã mát chưa?
+feedback.en: Algae come back when the sea is cool. Is it cool yet?
+feedback.vi: Tảo quay về khi biển đã mát. Biển đã mát chưa?
 
 #### card arrange_colour
 label.en: Coral full of colour
@@ -316,8 +320,8 @@ id: 32a1effa-8e11-458e-ab86-d622708ca634
 format: single_choice
 version: 1
 dok: 1
-prompt.en: In an ocean heatwave, what can happen to corals?
-prompt.vi: Trong đợt nóng trên biển, điều gì có thể xảy ra với san hô?
+prompt.en: When the sea stays too hot, what can happen to corals?
+prompt.vi: Khi biển nóng quá lâu, điều gì có thể xảy ra với san hô?
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `coralStory`, khung ngang 4:3: cụm san hô cành nâu cam trong nước ửng cam, mặt trời to trên mặt biển. Khác thẻ Chơi `arrange_hot` (khung ngang, thêm vài con cá nhỏ). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): branching coral warm sea big sun small fish illustration
 image.alt.en: Coral in a warm sea under a big sun
 image.alt.vi: San hô trong biển ấm dưới mặt trời to
@@ -325,8 +329,9 @@ hint.en: Remember what happens when corals push out their algae.
 hint.vi: Em nhớ lại điều xảy ra khi san hô đẩy tảo ra ngoài.
 explanation_correct.en: Yes. Corals push out their algae and turn white. This is called bleaching.
 explanation_correct.vi: Đúng rồi. San hô đẩy tảo ra và chuyển trắng. Hiện tượng này gọi là tẩy trắng.
-explanation_wrong.en: The answer is that they turn white. Corals bleach in a heatwave.
-explanation_wrong.vi: Đáp án là san hô chuyển màu trắng. San hô bị tẩy trắng trong đợt nóng.
+explanation_wrong.en: The answer is that they turn white. Corals push out their algae when the sea is too hot.
+explanation_wrong.vi: Đáp án là san hô chuyển màu trắng. San hô đẩy tảo ra khi biển nóng quá lâu.
+> q1: dựa trên đoạn 2 (biển nóng quá lâu thì san hô chuyển trắng; đẩy tảo ra; gọi là tẩy trắng). Bỏ chữ `heatwave` khỏi câu hỏi (SK-156).
 > Bốn lựa chọn giấy cắt cùng mẫu `coralStory`, khung dọc 4:5, cùng nền nước, cùng cụm san hô. Hình câu hỏi giấy cắt (app ẩn). Ba lựa chọn sai là ý trẻ hay nghĩ, không phải ý vô lý.
 
 #### option q1_white
@@ -386,7 +391,7 @@ explanation_wrong.en: It is true. Cooler air is higher up, so cold-loving plants
 explanation_wrong.vi: Câu này đúng. Không khí mát hơn ở trên cao, nên cây ưa lạnh dời lên.
 feedback_false.en: Lower down gets warmer still. The cool air this flower needs is higher up.
 feedback_false.vi: Phía dưới còn ấm hơn nữa. Không khí mát mà hoa cần ở trên cao.
-> DOK 2: áp ý chính hai vào cảnh mới (hoa trên núi), nối w2. App hiện hình câu `true_false`.
+> q2: dựa trên đoạn 3 (cây và bướm nhích lên núi; vùng sống). DOK 2: áp ý chính hai vào cảnh mới (hoa trên núi), nối w2. App hiện hình câu `true_false`.
 > [CẦN KIỂM] Nguồn như đoạn ba; ví dụ thực: hoa núi châu Âu dời lên cao (Steinbauer và cộng sự 2018, *Nature* 556:231).
 
 ### q3
@@ -408,7 +413,8 @@ explanation_correct.en: Yes. Its range is the area where it is found, and it has
 explanation_correct.vi: Đúng rồi. Vùng sống là khu vực loài ấy sinh sống, và nó đã rộng ra.
 explanation_wrong.en: The word is range: the area where a living thing is found.
 explanation_wrong.vi: Từ cần điền là vùng sống: khu vực một loài sinh sống.
-> Câu Từ mới (SK-047), DOK 2: dùng từ core `range` trong cảnh mới. Câu không chứa gốc từ ("range", "ranges"). Bốn thẻ giấy cắt vuông 1:1, nền kem. Ba thẻ sai gồm hai từ core cùng bài (`timing`, `heatwave`) để bé phân biệt nghĩa.
+> q3: dựa trên đoạn 3 (khu vực một loài sinh sống gọi là range; loài dời tới nơi mát hơn).
+> Câu Từ mới (SK-047), DOK 2: dùng từ core `range` trong cảnh mới. Câu không chứa gốc từ ("range", "ranges"). Bốn thẻ giấy cắt vuông 1:1, nền kem. **SK-156:** hai thẻ sai `timing`, `heatwave` đổi thành `algae`, `forest` (từ đã có trong đoạn đọc) vì hai từ kia không còn là từ core.
 > Câu VI không để ô trống đứng đầu câu (tránh lỗi viết hoa nhãn), nên nói "Nó đã mở rộng vùng sống của mình"; nghĩa giữ như câu EN.
 
 #### bank q3_range
@@ -418,23 +424,23 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-110), vuông 1:1, nền kem: 
 image.alt.en: A green patch where many butterflies live
 image.alt.vi: Vùng cỏ xanh nơi nhiều bướm sinh sống
 
-#### bank q3_timing
-label.en: timing
-label.vi: thời điểm
-feedback.en: Timing is when something happens. The butterfly's place has changed.
-feedback.vi: Thời điểm là lúc một việc xảy ra. Ở đây nơi sống của bướm đã đổi.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một nụ hoa đang bung nở cạnh một đồng hồ cát nhỏ. Không mũi tên, không chữ, không chữ số. Từ khoá tìm ảnh (EN): opening bud beside small hourglass illustration
-image.alt.en: An opening bud beside a small hourglass
-image.alt.vi: Nụ hoa đang nở cạnh đồng hồ cát nhỏ
+#### bank q3_algae
+label.en: algae
+label.vi: tảo
+feedback.en: Algae are tiny living things in corals. They are not an area.
+feedback.vi: Tảo là những sinh vật tí hon trong san hô. Tảo không phải một khu vực.
+image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: vài chấm tảo xanh tí hon trôi trong nước trong. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): tiny green algae dots in clear water illustration
+image.alt.en: Tiny green algae floating in water
+image.alt.vi: Tảo xanh tí hon trôi trong nước
 
-#### bank q3_heatwave
-label.en: heatwave
-label.vi: đợt nóng
-feedback.en: A heatwave is a spell of hot weather, not a place where animals live.
-feedback.vi: Đợt nóng là những ngày trời nóng, không phải nơi con vật sinh sống.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: mặt trời cam to trên mặt đất nứt khô. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): big orange sun over dry cracked ground illustration
-image.alt.en: A big orange sun over dry ground
-image.alt.vi: Mặt trời cam to trên đất khô
+#### bank q3_forest
+label.en: forest
+label.vi: rừng
+feedback.en: A forest is one kind of place. The area a butterfly lives in is wider.
+feedback.vi: Rừng là một kiểu nơi chốn. Khu vực bướm sinh sống thì rộng hơn.
+image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một mảng rừng xanh có vài cây thông nhỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small patch of green forest pines illustration
+image.alt.en: A small patch of green forest
+image.alt.vi: Một mảng rừng xanh nhỏ
 
 #### bank q3_wing
 label.en: wing
@@ -459,10 +465,11 @@ image.alt.en: A sea, meadow and slope under a warm sun
 image.alt.vi: Biển, đồng cỏ và sườn núi dưới nắng ấm
 hint.en: Think about where living things are moving, and when spring arrives.
 hint.vi: Em nghĩ xem sinh vật đang dời đi đâu, và mùa xuân tới lúc nào.
-explanation_correct.en: Yes. Flowers open earlier, and fish move towards the cooler poles.
-explanation_correct.vi: Đúng rồi. Hoa nở sớm hơn, và cá dời về phía hai cực mát hơn.
-explanation_wrong.en: Two are right: flowers opening earlier, and fish moving towards the poles.
-explanation_wrong.vi: Hai đáp án đúng: hoa nở sớm hơn, và cá dời về phía hai cực.
+explanation_correct.en: Yes. Flowers come out earlier, and fish move towards the cooler poles.
+explanation_correct.vi: Đúng rồi. Hoa ra sớm hơn, và cá dời về phía hai cực mát hơn.
+explanation_wrong.en: Two are right: flowers coming out earlier, and fish moving towards the poles.
+explanation_wrong.vi: Hai đáp án đúng: hoa ra sớm hơn, và cá dời về phía hai cực.
+> q4: dựa trên đoạn 3 (cá bơi về phía cực; cây, bướm lên núi) và đoạn 4 (hoa, côn trùng ra sớm).
 > DOK 2: phân loại bốn cảnh theo ý chính hai, ba. `multi_choice` **hai** đáp án đúng (`_topic.md`). Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem. Hình câu hỏi giấy cắt (app ẩn).
 
 #### option q4_flowers
@@ -493,8 +500,8 @@ image.alt.vi: Hoa núi ở thấp, gần chân sườn núi
 
 #### option q4_fur
 correct: false
-feedback.en: Thick fur keeps animals warm. In a warmer world, it would not help.
-feedback.vi: Bộ lông dày giữ ấm cho con vật. Trời ấm hơn thì lông dày không giúp gì.
+feedback.en: Warmer places do not need thicker fur. Animals move to cooler places instead.
+feedback.vi: Nơi ấm hơn không cần lông dày hơn. Con vật dời tới nơi mát hơn.
 label.en: Every animal growing thicker fur
 label.vi: Con vật nào cũng mọc lông dày hơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một con cáo bông xù lông rất dày. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): fox with very thick fluffy fur illustration
@@ -514,10 +521,11 @@ image.alt.en: Caterpillars on oak leaves beside a nest of eggs
 image.alt.vi: Sâu non trên lá sồi cạnh tổ có trứng
 hint.en: Chicks need lots of caterpillars. When will the caterpillars be around?
 hint.vi: Chim non cần thật nhiều sâu. Khi nào thì sâu còn nhiều?
-explanation_correct.en: Yes. The chicks hatch late, after most caterpillars have gone.
-explanation_correct.vi: Đúng rồi. Chim non nở muộn, khi phần lớn sâu non đã hết.
-explanation_wrong.en: The best answer: the chicks hatch after most caterpillars have gone.
-explanation_wrong.vi: Đáp án hợp nhất: chim non nở khi phần lớn sâu non đã hết.
+explanation_correct.en: Yes. Partners can miss each other, so chicks hatch after most caterpillars go.
+explanation_correct.vi: Đúng rồi. Bạn đồng hành có thể lỡ nhau, nên chim non nở khi sâu đã hết.
+explanation_wrong.en: The best answer: partners miss each other, so chicks have few caterpillars.
+explanation_wrong.vi: Đáp án hợp nhất: hai bên lỡ nhau, nên chim non còn ít sâu.
+> q5: dựa trên đoạn 4 (mỗi loài phản ứng với hơi ấm theo cách riêng; bạn đồng hành từng gặp nhau đúng lúc có thể lỡ nhau). Cặp sâu và chim là tình huống mới, đề bài tự cho dữ kiện.
 > DOK 3: suy ra hệ quả từ hai dữ kiện (sâu sớm, chim đúng giờ cũ), áp câu cuối đoạn bốn ("partners… miss each other") vào một cặp loài cụ thể; đoạn không nói trước cặp này. Câu hỏi hai câu, mười ba và bốn từ. Bốn lựa chọn giấy cắt cùng mẫu `nestTree` khung dọc 4:5. Hình câu hỏi giấy cắt (app ẩn).
 > [CẦN KIỂM] Ví dụ thực: chim bạc má lớn ở châu Âu và sâu non trên cây sồi (Visser và cộng sự 1998; Both và cộng sự 2006, *Nature* 441:81 với chim đớp ruồi). Chữ cho trẻ không gọi tên loài, không nói chim chết.
 
@@ -551,8 +559,8 @@ image.alt.vi: Sâu non xếp hàng cạnh tổ còn trứng
 
 #### option q5_same
 correct: false
-feedback.en: The caterpillars changed their timing. That changes things for the chicks.
-feedback.vi: Sâu non đã đổi thời điểm. Điều đó làm đổi mọi thứ với chim non.
+feedback.en: The caterpillars came out earlier. That changes things for the chicks.
+feedback.vi: Sâu non đã ra sớm hơn. Điều đó làm đổi mọi thứ với chim non.
 label.en: Nothing changes for the chicks
 label.vi: Chim non không bị ảnh hưởng gì
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng cành: tổ có ba quả trứng, lá xanh vừa, không sâu, không chim. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): nest three eggs green oak leaves illustration
@@ -588,6 +596,7 @@ explanation_wrong.en: It is false. White coral has lost its algae, but it is sti
 explanation_wrong.vi: Câu này sai. San hô trắng đã mất tảo, nhưng vẫn còn sống.
 feedback_true.en: White means the algae left. The coral itself is pale and hungry, not dead.
 feedback_true.vi: Màu trắng nghĩa là tảo đã rời đi. San hô nhợt nhạt và đói, chứ chưa chết.
+> q6: dựa trên đoạn 2 (san hô tẩy trắng đói nhưng còn sống) và đoạn 5 (nước mát lại thì nhiều san hô hồi phục).
 > DOK 3: bắt lỗi lời Na (ý sai `bleached_coral_dead`). Câu `statement` chín từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu, sáu và chín từ. Giữ sự thật: nếu nóng quá lâu, san hô có thể chết; đó là lý do câu ghi "if the sea cools in time".
 
 ## Câu hỏi mở
@@ -599,17 +608,17 @@ id: 312d299e-2718-4245-8bef-764aba2a1e1f
 type: open_response
 version: 1
 dok: 3
-prompt.en: Why do safe forests, rivers and reefs help living things in a warming world?
-prompt.vi: Vì sao những khu rừng, dòng sông và rạn san hô được bảo vệ giúp sinh vật khi Trái Đất nóng lên?
+prompt.en: Why do safe forests and reefs help living things in a warming world?
+prompt.vi: Vì sao những khu rừng và rạn san hô được bảo vệ giúp sinh vật khi Trái Đất nóng lên?
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang 5:2: một dải rừng xanh nối liền từ thung lũng thấp lên sườn núi mát, một con sông chảy dọc dải rừng ra biển, ngoài khơi có rạn san hô nhiều màu; vài con hươu nhỏ đi trong dải rừng. Không người, không mũi tên, không chữ, không bản đồ. Từ khoá tìm ảnh (EN): forest strip valley to mountain river to sea reef deer illustration
 image.alt.en: Forest from valley to mountain, a river and a reef
 image.alt.vi: Dải rừng từ thung lũng lên núi, dòng sông và rạn san hô
-hints.1.en: Where must living things go when their home warms up?
-hints.1.vi: Khi nơi ở ấm lên, sinh vật phải đi đâu?
+hints.1.en: Where can living things go when their home warms up?
+hints.1.vi: Khi nơi ở ấm lên, sinh vật có thể đi đâu?
 hints.2.en: What helps a bleached coral get its colour back?
 hints.2.vi: Điều gì giúp san hô bị tẩy trắng lấy lại màu?
-sample.en: When their home warms, living things need to move to cooler places. Safe forests and rivers give them a path and a home. Healthy reefs have a better chance to recover.
-sample.vi: Khi nơi ở ấm lên, sinh vật cần dời tới nơi mát hơn. Rừng và sông được bảo vệ cho chúng đường đi và chỗ ở. Rạn san hô khoẻ mạnh có nhiều cơ hội hồi phục hơn.
+sample.en: When their home warms, living things need to move to cooler places. Safe forests give them a path and a home. Healthy reefs have a better chance to recover.
+sample.vi: Khi nơi ở ấm lên, sinh vật cần dời tới nơi mát hơn. Rừng được bảo vệ cho chúng đường đi và chỗ ở. Rạn san hô khoẻ mạnh có nhiều cơ hội hồi phục hơn.
 > Câu hỏi mười bốn từ; câu mẫu ba mươi hai từ, câu dài nhất mười hai từ (giới hạn câu mẫu bốn mươi). Ý chấm năm, năm, bốn từ.
 > Câu mẫu dùng "healthy reefs have a better chance": nói vừa phải, không hứa rạn nào cũng hồi phục.
 
@@ -627,18 +636,7 @@ text.vi: Rạn khoẻ hồi phục tốt hơn
 
 ## Từ vựng
 
-> Bốn từ core (heatwave, bleach, range, timing), cả bốn in đậm một lần ở phần Đọc. Không lặp từ core đã học (`coral`, `reef`, `algae`, `habitat`, `migrate`, `bloom` của Discoverer; `climate`, `average`, `biome`, `altitude` của *Khí hậu trên Trái Đất*; `adapt`, `adaptation` của *Di truyền và thích nghi*; `global_warming` bài 2).
-
-### heatwave
-id: e1300338-8030-47fd-a07f-0c39e6f1e18c
-tier: core
-term.en: heatwave
-term.vi: đợt nóng
-example.en: During the heatwave, the sea stayed warm for many weeks.
-example.vi: Trong đợt nóng, nước biển ấm suốt nhiều tuần liền.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung thẻ từ 4:3: mặt trời cam to trên mặt biển phẳng lặng ửng cam, không gợn sóng. Không người, không thuyền, không mũi tên, không chữ, không nhiệt kế. Từ khoá tìm ảnh (EN): big orange sun over flat calm orange sea illustration
-image.alt.en: A big orange sun over a calm, warm sea
-image.alt.vi: Mặt trời cam to trên mặt biển ấm phẳng lặng
+> Hai từ core (bleach, range), cả hai in đậm một lần ở phần Đọc. **SK-156: bỏ `heatwave` (id `e1300338-8030-47fd-a07f-0c39e6f1e18c`) và `timing` (id `beb73af0-d37f-4142-bb7c-049da2537764`)**: từ thường, K8, K14 giảm; hai khối từ vựng bị xoá. Không lặp từ core đã học (`coral`, `reef`, `algae`, `habitat`, `migrate`, `bloom` của Discoverer; `climate`, `average`, `biome`, `altitude` của *Khí hậu trên Trái Đất*; `adapt`, `adaptation` của *Di truyền và thích nghi*; `global_warming` bài 2).
 
 ### bleach
 id: 35e68fca-8c70-488b-b8eb-33538388abf2
@@ -662,17 +660,29 @@ image.brief: Dùng lại hình `read_p3`.
 image.alt.en: Flowers and butterflies high on a mountain, near the snow
 image.alt.vi: Hoa và bướm ở cao trên núi, gần dải tuyết
 
-### timing
-id: beb73af0-d37f-4142-bb7c-049da2537764
-tier: core
-term.en: timing
-term.vi: thời điểm
-example.en: Warm weather changes the timing of when buds open.
-example.vi: Thời tiết ấm làm đổi thời điểm nụ hoa nở.
-image.brief: Dùng lại hình `read_p4`.
-image.alt.en: A branch in full bloom, a bee still far away
-image.alt.vi: Cành hoa nở rộ, chú ong còn ở xa
-> [CẦN KIỂM] Thuật ngữ VI "đợt nóng" (heatwave; "đợt nóng trên biển" cho marine heatwave), "bị tẩy trắng" (bleach; báo chí Việt Nam hay dùng "san hô bị tẩy trắng"), "vùng sống" (range; sách sinh học có thể dùng "vùng phân bố") chờ người chuyên môn chốt. Chọn "vùng sống" vì dễ hiểu với trẻ chín tới mười một tuổi.
+### coral
+id: c1516d43-0f24-45b7-8a8a-bd99acb921ba
+tier: extra
+term.en: coral
+term.vi: san hô
+example.en: Coral is a tiny animal that lives in a reef.
+example.vi: San hô là con vật tí hon sống trong rạn.
+image.brief: Dùng lại hình `read_p2`.
+image.alt.en: White, bleached corals beside corals still full of colour
+image.alt.vi: San hô bị tẩy trắng bên cạnh san hô còn màu
+
+### habitat
+id: ed0f30ab-2a28-4484-9033-2871ca7a6dc8
+tier: extra
+term.en: habitat
+term.vi: nơi sống
+example.en: A reef is a habitat for fish and corals.
+example.vi: Rạn san hô là nơi sống của cá và san hô.
+image.brief: Dùng lại hình `read_p5`.
+image.alt.en: A strip of forest linking two big forests
+image.alt.vi: Dải rừng nối hai khu rừng lớn
+> SK-156 vòng 1b: hai khối `extra` ôn từ đã học (không tính K14): `coral` (Discoverer *Đại dương* bài 4, `ran-san-ho`), `habitat` (Discoverer *Bảo vệ thiên nhiên* bài 4, `con-nguoi-thay-doi-noi-song`). Để đủ bốn từ.
+> [CẦN KIỂM] Thuật ngữ VI "bị tẩy trắng" (bleach; báo chí Việt Nam hay dùng "san hô bị tẩy trắng"), "vùng sống" (range; sách sinh học có thể dùng "vùng phân bố") chờ người chuyên môn chốt. Chọn "vùng sống" vì dễ hiểu với trẻ chín tới mười một tuổi.
 
 ## Thưởng
 
@@ -694,7 +704,7 @@ image.alt.vi: Thỏ rừng chân tuyết lông trắng ngồi trên tuyết
 ## Ghi chú cho hoạ sĩ
 
 - **Ảnh thật (tám):** hình câu w1 rạn san hô nhiều màu; ba lựa chọn w1 (pô-líp cận cảnh, cỏ biển *Zostera*, vỏ ốc); `read_p2` rạn có san hô trắng lẫn san hô màu (cũng là từ `bleach`); q2 hoa núi vàng giữa đá cạnh tuyết; q6 cận cảnh san hô trắng; thẻ `snowshoe_hare`. Lựa chọn w1 `w1_stones` (sỏi) và `read_p5` (dải rừng nối hai khu rừng nhìn từ trên cao) nay là giấy cắt (vẽ thay, không có ảnh hợp giấy phép).
-- **Giấy cắt style E (SK-110), khoảng ba mươi chín hình mới:** w2 và `read_p3` (mẫu `mountainBands`); `read_p1` và hình câu q4 (mẫu `warmWorld`); ba `think` và `read_p4` (mẫu `springBranch`); hình nền Chơi (mẫu `coralRing`, 5:6, vòng sáu chỗ trống), sáu thẻ Chơi, hình câu q1 và bốn lựa chọn q1 (mẫu `coralStory`); hình câu q3 (mẫu `butterflySpread`) và bốn thẻ q3; bốn lựa chọn q4; hình câu q5 và bốn lựa chọn q5 (mẫu `nestTree`); câu hỏi mở 5:2; từ `heatwave`.
+- **Giấy cắt style E (SK-110), khoảng ba mươi chín hình mới:** w2 và `read_p3` (mẫu `mountainBands`); `read_p1` và hình câu q4 (mẫu `warmWorld`); ba `think` và `read_p4` (mẫu `springBranch`); hình nền Chơi (mẫu `coralRing`, 5:6, vòng sáu chỗ trống), sáu thẻ Chơi, hình câu q1 và bốn lựa chọn q1 (mẫu `coralStory`); hình câu q3 (mẫu `butterflySpread`) và bốn thẻ q3; bốn lựa chọn q4; hình câu q5 và bốn lựa chọn q5 (mẫu `nestTree`); câu hỏi mở 5:2. SK-156: bỏ hình từ `heatwave`; thêm hai thẻ q3 mới `algae`, `forest` (thay `timing`, `heatwave`); hình câu hỏi mở còn có dòng sông (chữ hỏi không còn nhắc sông; hoạ sĩ có thể giữ hoặc bỏ sông).
 - **Chuỗi cùng cảnh:** `coralStory` giữ cùng cụm san hô cành, chỉ đổi màu nước, màu san hô, chấm tảo (sáu thẻ Chơi, q1); `mountainBands` cùng ngọn núi (w2, `read_p3`); `springBranch` cùng cành (ba `think`, `read_p4`); `nestTree` cùng cành sồi và tổ (q5).
 - **Giọng không doạ:** không san hô vụn nát, không cá chết, không con vật gầy yếu, không chim non chết; lựa chọn q5 đúng chỉ vẽ chim non há mỏ cạnh một con sâu. Không bản đồ (q4 "về phía cực" vẽ bằng nước ấm → nước lạnh có băng).
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; trong lượt mỗi ảnh hiện một lần):
@@ -703,7 +713,7 @@ image.alt.vi: Thỏ rừng chân tuyết lông trắng ngồi trên tuyết
 | --- | --- | --- |
 | `read_p2` | đoạn hai, từ `bleach` | 2 |
 | `read_p3` | đoạn ba, từ `range` | 2 |
-| `read_p4` | đoạn bốn, từ `timing` | 2 |
+| `read_p4` | đoạn bốn | 1 |
 | còn lại | một chỗ | 1 |
 
 - Trong lượt, ảnh hiện: bốn lựa chọn w1, hình w2, bốn lựa chọn q1, ảnh hoa núi q2, bốn thẻ q3, bốn lựa chọn q4, bốn lựa chọn q5, ảnh san hô trắng q6. Không ảnh nào hiện hai lần. Thẻ Chơi `coralStory` khác các lựa chọn q1 (khung dọc 4:5, không có mặt trời), hoạ sĩ giữ khác nhau rõ.
@@ -714,9 +724,10 @@ image.alt.vi: Thỏ rừng chân tuyết lông trắng ngồi trên tuyết
 
 - **Block và format:** Khởi động `single_choice` (w1 ôn `dai-duong/ran-san-ho`), `true_false` (w2 ôn `khi-hau-tren-trai-dat/khi-hau-va-su-song`); cả hai đích đã có `id`. Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `cycle` (sáu ô, `fixed: arrange_s1`, có `background_image`, năm thẻ bé đặt). Không thí nghiệm. Quiz: `single_choice` ×2, `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `multi_choice` (bốn lựa chọn, **hai** đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `snowshoe_hare` (common, bộ `green_planet`).
 - **Tham chiếu:** `misconception: bleached_coral_dead` (q6) → `_topic.md`. Chạy `ids` sau bài 3.
-- **Bold:** `**heatwave**`, `**bleach**`, `**range**`, `**timing**` đều đúng dạng key, không cần `{key}`.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 43 · 42 · 41 · 47 · 44 = 217; câu Dừng lại nghĩ mười; câu hỏi mở mười bốn; câu mẫu ba mươi hai; ý dài nhất năm từ. Câu EN dài nhất mười ba từ (đoạn); câu hỏi q5 câu một mười ba từ. Mục tiêu mười hai từ.
+- **Bold (SK-156):** `**bleaching**{bleach}` (dạng khác key), `**range**{range}`. Hết bold `heatwave`, `timing`.
+- **SK-156:** `new_words` version 2 (còn `bleach`, `range`); xoá khối từ vựng `heatwave`, `timing`; q3 đổi hai thẻ sai (`algae`, `forest`, id trống); thêm `> qN: dựa trên`.
+- **Số từ (đếm tay 10/12, máy đếm lại):** năm đoạn 38 · 37 · 37 · 48 · 36 = 196; câu Dừng lại nghĩ mười; câu hỏi mở mười bốn; câu mẫu ba mươi hai; ý dài nhất năm từ. Câu EN dài nhất mười ba từ (đoạn); câu hỏi q5 câu một mười ba từ. Mục tiêu mười hai từ.
 - **Nhãn Chơi (SK-116):** `arrange_push` "Coral pushes algae out" hai mươi hai ký tự, đúng giới hạn; nhờ quét `fit85`, nếu cắt thì đổi "Algae get pushed out". VI dài nhất mười tám. Lời Chơi dài nhất EN bảy mươi bốn (`arrange_cool` feedback), VI bảy mươi ba (`done`).
 - **Nhãn lựa chọn dài:** `q5_late` EN bốn mươi chín ký tự, tám từ, là lựa chọn ảnh khung dọc; nhờ xem nhãn có vừa ô lựa chọn trên iPhone 16 không (Scientist đã có nhãn dài cỡ này ở SK-108).
-- **Giọng đọc:** VI nghe thử "pô-líp", "tẩy trắng", "thỏ rừng chân tuyết"; EN nghe thử "heatwave", "bleach", "snowshoe hare".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** heatwave, bleach, coral, algae, polyp, range, timing, cope, habits, creeping, uphill, partners, protected, recover, strips, caterpillars, hatch, seagrass, snowshoe hare, pebbles.
+- **Giọng đọc:** VI nghe thử "pô-líp", "tẩy trắng", "thỏ rừng chân tuyết"; EN nghe thử "bleaching", "snowshoe hare".
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** bleach, coral, algae, polyp, range, cope, habits, creeping, uphill, partners, protected, recover, strips, caterpillars, hatch, seagrass, snowshoe hare, pebbles.

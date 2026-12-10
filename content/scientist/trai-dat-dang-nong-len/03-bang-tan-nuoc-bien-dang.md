@@ -20,19 +20,22 @@ vi: Băng tan, nước biển dâng
 ## Mục tiêu
 en: I can explain which melting ice raises the sea, and which does not.
 vi: Em giải thích được băng nào tan thì làm nước biển dâng, băng nào thì không.
-> Mười ba từ EN. G1: hiện tượng tự nhiên đúng ở mọi nơi. G2: tên bài, Mục tiêu, ý chính không có tên nước, tên vùng. G5: châu thổ Mê Kông đứng cạnh Băng-la-đét, Hà Lan và các đảo Thái Bình Dương trong một câu (đoạn bốn), không là ví dụ duy nhất.
+> Mười ba từ EN. G1: hiện tượng tự nhiên đúng ở mọi nơi. G2: tên bài, Mục tiêu, ý chính không có tên nước, tên vùng. G5: châu thổ Mê Kông đứng cạnh các đảo Thái Bình Dương trong một câu (đoạn bốn), không là ví dụ duy nhất; SK-156 bỏ tên nước (Băng-la-đét, Hà Lan).
 > Ranh giới (G4): Discoverer *Nước đổi dạng* bài 7 dạy sông băng, tảng băng trôi, băng nổi; Scientist *Lịch sử Trái Đất* bài 5 dạy lớp băng phủ, mực nước biển hạ thời băng hà và thí nghiệm "Melting land ice" (băng trên đất tan làm nước dâng). Bài này không lặp thí nghiệm đó; phần mới là **băng nổi tan thì hầu như không đổi mực nước** (thí nghiệm "Melting floating ice"), so ba loại băng trên đất, nước ấm chiếm chỗ hơn, bờ thấp và thiên nhiên che chắn bờ.
 > Điều tích cực của bài (luật riêng SK-110): rừng ngập mặn, bãi lầy mặn, rạn san hô che chắn bờ, có nơi bờ bồi cao dần; vệ tinh giúp thấy thay đổi sớm. Giọng sự thật, không doạ: không cảnh nhà ngập, người lội nước, không "sẽ biến mất".
 
 ## Ý chính
 1.en: When ice on land melts, the sea level rises.
 1.vi: Khi băng trên đất liền tan, mực nước biển dâng lên.
-2.en: Melting sea ice hardly changes the sea level, because it already floats.
-2.vi: Băng biển tan hầu như không làm đổi mực nước biển, vì nó vốn đã nổi.
-3.en: Low-lying coasts and islands feel rising seas first.
-3.vi: Bờ biển và đảo thấp chịu nước biển dâng trước tiên.
-> Từ cụ thể tới trừu tượng: băng trên đất tan thì thêm nước → băng nổi tan thì không (bác ý sai `all_melting_ice_raises_sea`) → nơi nào chịu trước. Câu EN chín, mười hai, tám từ.
-> Ghép ý chính với đoạn đọc (đếm tay; máy chạy `--key-points` lại): ý một ↔ đoạn hai (trùng nguyên câu đầu; chung với đoạn một ba từ "ice", "land", "sea"); ý hai ↔ đoạn ba (trùng nguyên câu đầu; chung với đoạn hai bốn từ); ý ba ↔ đoạn bốn (trùng nguyên câu đầu; chung với đoạn ba không từ nào).
+2.en: When floating ice melts, the water level hardly changes.
+2.vi: Khi băng nổi tan ra, mực nước hầu như không đổi.
+3.en: Coasts and islands just above the sea feel rising seas first.
+3.vi: Bờ biển và đảo chỉ cao hơn mặt biển một chút chịu nước biển dâng trước.
+> Từ cụ thể tới trừu tượng: băng trên đất tan thì thêm nước → băng nổi tan thì không (bác ý sai `all_melting_ice_raises_sea`) → nơi nào chịu trước. Câu EN chín, chín, mười một từ. Soạn ý chính sau câu đầu đoạn.
+> K8: không ý nào có thuật ngữ mới (`sea level` đã học ở *Lịch sử Trái Đất* bài 5; `sea ice`, `low-lying` chỉ ở đoạn đọc, sau câu tả).
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay 10/12): ý một ↔ đoạn hai (câu đầu "When ice on land melts, the water runs into the sea.": chung when, ice, on, land, melts, the, sea = 5 đến 7; đoạn ba chung when, ice, level = 3). Ý hai ↔ đoạn ba (câu đầu "When floating ice cubes melt, the water level stays put.": chung when, floating, ice, water, level = 5; đoạn hai chung when, ice, water = 3). Ý ba ↔ đoạn bốn (câu đầu "Some coasts and islands sit just above the sea.": chung coasts, islands, just, above, sea = 5; đoạn hai chung sea = 1). Ô ghép vẫn [2,3,4]; gap ý hai thấp nhất (2): cần `--key-points` máy xác nhận.
+> K1–K16 (SK-156, 10/12): bậc **viết lại chữ**; trước trượt khoảng 7/16 (K1 mọi đoạn mở bằng ý chính; K3 `sea ice`, `meltwater`, `low-lying`, `salt marshes` đứng trước câu tả; K4 "đẩy sang bên một lượng nước nặng bằng nó" không so sánh mới; K5 thiếu câu hỏi trục; K8 ý ba mở bằng `low-lying`; K10 q2 "pond", "frost", q5 "fish", "waves" ngoài đoạn đọc; K13 giải thích chép; K14 = 5; K16 "twenty", "1900") → sau 0/16 tự chấm. K14 tay = 4 (sea ice, glaciers, low-lying, salt marshes). **Bỏ `meltwater`** (nói "the water" · "water from land ice"; xem Quyết định SK-156) nên K14 từ 5 về 4.
+> Soát K3, K5, K8, K10, K13: K3 `sea ice` sau "Some of Earth's ice floats on the sea near the poles", `low-lying` sau "Some coasts and islands sit just above the sea", `salt marsh` sau "Grassy land flooded by the tide is a"; K5 câu hỏi trục dưới `## Đọc`, câu hỏi dẫn ở đoạn năm, đoạn năm trả lời, từ nối So (đoạn hai, ba), As (đoạn bốn); K8 xem dòng trên; K10 mọi câu Khởi động, Quiz có `> dựa trên`; K13 giải thích, gợi ý, phản hồi ≤ 15 từ, có "so/because" hay so sánh (đá viên trong ly).
 
 ## Khởi động
 
@@ -59,6 +62,7 @@ explanation_wrong.en: It is true. Ice is lighter than the same amount of water, 
 explanation_wrong.vi: Câu này đúng. Băng nhẹ hơn cùng một lượng nước, nên băng nổi.
 feedback_false.en: Icebergs drift on the sea. Ice is lighter than water.
 feedback_false.vi: Tảng băng trôi lênh đênh trên biển. Băng nhẹ hơn nước.
+> dựa trên bài được trỏ `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao` (ý ba: các mảng băng lớn nổi, phần lớn chìm dưới nước; còn nguyên sau lô 7, đã đối chiếu 10/12). Nền cho đoạn ba.
 
 ### w2
 id: d721256e-79f9-4675-a8dc-844e3b879909
@@ -72,12 +76,13 @@ prompt.vi: Vào thời kỳ băng hà gần nhất, mực nước biển đã th
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `coastLevel`, khung ngang 4:3: mặt cắt một bờ biển dốc thoai thoải nhìn ngang, đất liền bên trái có tuyết và băng phủ, biển bên phải; mặt nước ở mức vừa. Không mũi tên, không chữ, không vạch số. Từ khoá tìm ảnh (EN): sloping coast cutaway icy land sea illustration
 image.alt.en: A sloping coast with icy land beside the sea
 image.alt.vi: Bờ biển thoai thoải, đất liền phủ băng cạnh biển
-hint.en: Remember where the water that made the huge ice sheets came from.
-hint.vi: Em nhớ lại nước làm nên những lớp băng phủ khổng lồ đã đến từ đâu.
+hint.en: Remember where the water for all that thick ice came from.
+hint.vi: Em nhớ lại nước làm nên tất cả lớp băng dày ấy đã đến từ đâu.
 explanation_correct.en: Yes. So much water froze on land that the sea level dropped.
 explanation_correct.vi: Đúng rồi. Rất nhiều nước đóng băng trên đất liền, nên mực nước biển hạ xuống.
 explanation_wrong.en: The answer is that it dropped. Water was locked up as ice on land.
 explanation_wrong.vi: Đáp án là mực nước hạ xuống. Nước bị giữ lại thành băng trên đất liền.
+> dựa trên bài được trỏ `lich-su-trai-dat-va-su-song/thoi-ky-bang-ha` đoạn hai (nước rời biển, rơi thành tuyết và đóng băng trên đất liền, mực nước biển hạ như nước múc ra khỏi xô; còn nguyên sau lô 2, đã đối chiếu 10/12). Nền cho đoạn hai.
 > Bốn lựa chọn giấy cắt cùng mẫu `coastLevel` khung dọc 4:5 (cùng bờ biển, khác mức nước). Hình câu hỏi giấy cắt (app ẩn), mặt nước ở mức vừa, không lộ đáp án.
 
 #### option w2_dropped
@@ -120,10 +125,13 @@ image.alt.vi: Cùng bờ biển, đáy biển khô nứt nẻ
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười bốn từ EN (đếm tay 05/12: bốn mươi ba, bốn mươi lăm, bốn mươi ba, ba mươi tám, bốn mươi lăm), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 224 · 250 · 240 · 225 · 263. VI khoảng 231 · 255 · 228 · 244 · 262. Dưới mức 290 / 270; sát nhất là đoạn năm, nhờ máy đếm lại.
-> Mạch: băng nằm ở hai kiểu nơi (trên biển, trên đất) → băng trên đất tan thì nước biển dâng (ngược với thời băng hà) → băng nổi tan thì hầu như không đổi → bờ thấp chịu trước, nước ấm cũng chiếm chỗ hơn; ví dụ bốn nơi ở bốn châu → thiên nhiên che chắn bờ, vệ tinh theo dõi băng.
+> Câu hỏi trục: How does melting ice change the sea, and what helps coasts? · Băng tan làm biển đổi thế nào, và điều gì giúp che chắn bờ biển?
+> Năm đoạn, đếm tay 10/12 (bỏ `**`, `{key}`): EN 231 · 182 · 216 · 218 · 206 ký tự; VI khoảng 233 · 191 · 234 · 242 · 209. Đoạn một, ba, bốn có VI ≥ 235 hoặc sát 235 nên EN giữ ≤ 235 (231, 216, 218). Không đoạn nào > 245. Số từ mỗi đoạn EN: 43 · 35 · 39 · 40 · 37 (cả bài 194); câu dài nhất mười một từ (đoạn một, câu bốn; đoạn hai, câu một). Nhờ máy đếm lại.
+> Mạch: đá viên nổi trong ly; băng nằm ở hai kiểu nơi: nổi trên biển, nằm trên đất (đoạn một) → băng trên đất tan thì nước chảy ra biển, nước biển dâng; thời băng hà thì ngược lại (đoạn hai) → băng nổi tan thì mực nước hầu như không đổi, như đá viên trong ly (đoạn ba) → bờ và đảo chỉ cao hơn mặt biển một chút chịu trước, nước ấm cũng chiếm chỗ hơn (đoạn bốn) → trả lời câu trục: thiên nhiên che chắn bờ; bùn bồi lên, bờ cao dần (đoạn năm).
 > Dừng lại nghĩ sau đoạn hai: băng nổi tan thì mực nước thế nào; đoạn ba trả lời, thí nghiệm kiểm lại.
-> Từ in đậm: sea ice (đoạn một), meltwater (đoạn hai), low-lying (đoạn bốn), salt marshes (đoạn năm). Không in đậm `glacier`, `iceberg`, `float` (Discoverer *Nước đổi dạng* bài 7), `ice sheet`, `sea level`, `ice age` (*Lịch sử Trái Đất* bài 5), `delta`, `flood` (Discoverer), `mangrove`, `coral`, `reef` (Discoverer), `trap` (bài 2), `melt`, `expand`.
+> Từ in đậm: sea ice (đoạn một), low-lying (đoạn bốn), salt marsh (đoạn năm); mỗi từ đứng sau câu tả (K3). `glaciers` không in đậm, không có khối từ vựng (đứng sau "The rest sits on land" và là nhãn thẻ Chơi, K14 tính). **Bỏ `meltwater`** (đoạn hai nói "the water runs into the sea"; vocab, bold, alt đổi). Không in đậm `iceberg`, `float` (Discoverer *Nước đổi dạng* bài 7), `ice sheet`, `sea level`, `ice age` (*Lịch sử Trái Đất* bài 5), `flood`, `mangrove`, `coral`, `reef` (Discoverer), `melt`.
+> So sánh mới (K4): "đá viên nổi trong ly nước, tan ra mà mực nước không đổi" (đoạn ba, mở đoạn); giữ "đẩy sang bên một lượng nước nặng bằng nó" ngay sau ví dụ. [CẦN KIỂM] Đá nổi trong ly: đúng nguyên lý Ác-si-mét, chỉ khác chút ít với băng biển (mặn, ngọt). Nguồn (chưa mở): NASA Climate Kids, "Sea level rise"; NOAA, "Is sea level rising?".
+> K16: không con số nào trong đoạn đọc (bỏ "twenty centimetres", "1900"); số mực nước dâng chỉ ở dòng `> [CẦN KIỂM]` bên dưới, kèm nguồn.
 
 ### read
 id: 26243d2d-9fa4-44f1-872f-0790d3aca2ea
@@ -134,22 +142,22 @@ stop.question.en: Ice floating on the sea melts. What happens to the sea level?
 stop.question.vi: Băng nổi trên biển tan ra. Mực nước biển sẽ thế nào?
 
 #### paragraph read_p1
-text.en: Earth's ice is found in two kinds of places. Some floats on the sea near the poles, as **sea ice**. The rest sits on land, in glaciers and huge ice sheets. The two biggest sheets cover Greenland and, biggest of all, Antarctica.
-text.vi: Băng trên Trái Đất nằm ở hai kiểu nơi. Một phần nổi trên biển gần hai cực, gọi là băng biển. Phần còn lại nằm trên đất liền, trong sông băng và những lớp băng phủ khổng lồ. Hai lớp băng phủ lớn nhất ở đảo Grin-len và, lớn nhất là ở Nam Cực.
+text.en: Ice cubes float in a cold drink. Some of Earth's ice floats on the sea near the poles. We call it **sea ice**. The rest sits on land, in glaciers and huge ice sheets. Huge sheets cover Greenland and Antarctica. Antarctica's is biggest.
+text.vi: Đá viên nổi trong ly nước lạnh. Một phần băng của Trái Đất nổi trên biển gần hai cực. Ta gọi nó là băng biển. Phần còn lại nằm trên đất liền, trong sông băng và các lớp băng phủ. Lớp băng phủ rộng lớn ở Grin-len và Nam Cực. Nam Cực lớn nhất.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `iceTwoPlaces`, khung ngang 3:2: mặt cắt một vùng cực nhìn ngang; bên trái là đất liền đá xám có một lớp băng phủ trắng rất dày, rìa băng chảy ra tới biển; bên phải là biển xanh lam sẫm có những mảng băng biển mỏng, phẳng nổi trên mặt. Không bản đồ, không đường viền lục địa thật, không người, không con vật, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): polar cutaway thick ice sheet on land thin sea ice on ocean illustration
 image.alt.en: A thick ice sheet on land, thin sea ice offshore
 image.alt.vi: Lớp băng phủ dày trên đất, băng biển mỏng ngoài khơi
-> Bốn mươi ba từ; câu dài nhất mười hai từ (câu hai). Hình không vẽ bản đồ Grin-len, Nam Cực (luật bản đồ; Quy ước hình của `_topic.md`).
+> Bốn mươi ba từ; câu dài nhất mười một từ (câu bốn). Câu một mở bằng điều bé biết (đá viên nổi trong nước; K1), nối đoạn ba. `sea ice` đứng sau câu tả "Some of Earth's ice floats on the sea" (K3). Sự kiện mới: một phần băng nổi trên biển gần hai cực; phần còn lại nằm trên đất liền; hai lớp băng phủ ở Grin-len và Nam Cực, Nam Cực lớn nhất = ba; câu đỡ: đá viên, câu đặt tên. "Ice sheets" là lời thường ("huge sheets of ice on land"); `glaciers` K14 tính (xem dòng K14). Tên vùng chỉ là địa lý (đảo, lục địa), không tên nước. Hình không vẽ bản đồ Grin-len, Nam Cực (luật bản đồ; Quy ước hình của `_topic.md`).
 > [CẦN KIỂM] Gần như toàn bộ băng trên đất liền nằm ở hai lớp băng phủ Nam Cực và Grin-len; Nam Cực lớn hơn nhiều. Nguồn (chưa mở): NSIDC, "Quick facts on ice sheets"; NSIDC, "Quick facts on Arctic sea ice". Phiên âm VI "Grin-len" chờ nghe thử.
 
 #### paragraph read_p2
-text.en: When ice on land melts, the sea level rises. **Meltwater**{meltwater} pours off glaciers and ice sheets into rivers and the sea. In an ice age, the opposite happened: sea water ended up frozen on land. Today, land ice is shrinking, so that water is returning.
-text.vi: Khi băng trên đất liền tan, mực nước biển dâng lên. Nước băng tan chảy từ sông băng và lớp băng phủ ra sông, ra biển. Thời băng hà thì ngược lại: nước biển bị giữ thành băng trên đất liền. Ngày nay, băng trên đất liền đang nhỏ lại, nên nước ấy đang quay về.
-image.brief: [ảnh] Một dòng nước băng tan màu xanh lam chảy thành suối trên mặt sông băng hoặc từ chân sông băng ra, có đá và băng hai bên, ban ngày (Commons CC0, CC BY, hoặc NASA, USGS, NPS phạm vi công cộng). Không người, không lều, không chữ. Từ khoá tìm ảnh (EN): meltwater stream on glacier surface
-image.alt.en: A blue stream of meltwater running across a glacier
-image.alt.vi: Dòng nước băng tan xanh lam chảy trên sông băng
-> Bốn mươi lăm từ; câu dài nhất mười bốn từ (câu ba). Câu ba nối *Lịch sử Trái Đất* bài 5 (bé đã làm thí nghiệm "Melting land ice"), không dạy lại.
-> [CẦN KIỂM] Hai lớp băng phủ Grin-len, Nam Cực và các sông băng đang mất khối lượng, góp phần làm mực nước biển dâng. Nguồn (chưa mở): NASA, "Ice sheets" (climate.nasa.gov/vital-signs); NSIDC, "Ice sheets".
+text.en: When ice on land melts, the water runs into the sea. So the sea level rises. In an ice age, sea water froze on land instead. Today, land ice is shrinking, so that water is returning.
+text.vi: Khi băng trên đất liền tan, nước chảy ra biển. Vì vậy mực nước biển dâng lên. Trong thời băng hà, nước biển lại đóng băng trên đất liền. Ngày nay băng trên đất liền đang nhỏ lại, nên nước ấy đang quay về.
+image.brief: [ảnh] Một dòng nước băng tan màu xanh lam chảy thành suối trên mặt sông băng hoặc từ chân sông băng ra, có đá và băng hai bên, ban ngày (Commons CC0, CC BY, hoặc NASA, USGS, NPS phạm vi công cộng). Không người, không lều, không chữ. Từ khoá tìm ảnh (EN): stream of melted water on glacier surface
+image.alt.en: A blue stream of water running across a glacier
+image.alt.vi: Dòng nước xanh lam chảy trên sông băng
+> Ba mươi lăm từ; câu dài nhất mười một từ (câu một). Câu một mở bằng điều bé biết (băng tan thì nước chảy đi; K1), không thuật ngữ; từ nối "So" (K5). **Bỏ `meltwater`** (K14): nói "the water". Sự kiện mới: nước từ băng trên đất chảy ra biển nên mực nước biển dâng; thời băng hà thì ngược lại; ngày nay băng trên đất nhỏ lại, nước quay về = ba; câu đỡ: "So the sea level rises." Câu ba nối *Lịch sử Trái Đất* bài 5 (bé đã làm thí nghiệm "Melting land ice"), không dạy lại. Chủ ngữ là băng, nước, không "bé", không "nhà em"; không dự báo (thì hiện tại).
+> [CẦN KIỂM] Hai lớp băng phủ Grin-len, Nam Cực và các sông băng đang mất khối lượng, góp phần làm mực nước biển dâng. Nguồn (chưa mở): NASA, "Ice sheets" (climate.nasa.gov/vital-signs); IPCC AR6 WG1, chương 9. (Bỏ NSIDC: không thuộc bốn nguồn của luật số liệu SK-156.)
 
 #### think read_think_rises
 label.en: It rises a lot
@@ -173,39 +181,40 @@ image.alt.vi: Cùng bờ, mặt biển hạ thấp
 > Câu hỏi mười hai từ (hai câu, sáu và sáu); lựa chọn dài nhất ba từ. Không chấm; đoạn ba trả lời, thí nghiệm cho bé tự thấy.
 
 #### paragraph read_p3
-text.en: Melting sea ice hardly changes the sea level, because it already floats. Floating ice pushes aside its own weight of water. When it melts, the water fills almost exactly that space. Ice cubes melting in a glass of water show the same thing.
-text.vi: Băng biển tan hầu như không làm đổi mực nước biển, vì nó vốn đã nổi. Băng nổi đẩy sang bên một lượng nước nặng bằng chính nó. Khi tan, nước băng lấp gần đúng chỗ trống ấy. Đá viên tan trong cốc nước cũng cho thấy điều này.
+text.en: When floating ice cubes melt, the water level stays put. Floating ice already pushes aside its own weight of water. When it melts, the new water fills that same space. So melting sea ice hardly changes the sea level.
+text.vi: Khi những viên đá nổi tan ra, mực nước trong ly vẫn giữ nguyên. Băng nổi vốn đã đẩy sang bên một lượng nước nặng bằng chính nó. Khi tan, nước mới lấp đúng chỗ ấy. Vì vậy băng biển tan hầu như không làm đổi mực nước biển.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `floatCup`, khung ngang 3:2, hai khung cạnh nhau cùng một cốc nhựa trong trên bàn gỗ: khung trái có ba viên đá nổi trong nước, một dải băng dính trắng ngang mặt nước ở ngoài cốc; khung phải đá đã tan hết, mặt nước vẫn ngang dải băng dính. Không tay, không nhãn cốc, không mũi tên, không chữ, không vạch số. Từ khoá tìm ảnh (EN): clear cup floating ice then melted same water line tape illustration
 image.alt.en: Floating ice in a cup, then melted, same water line
 image.alt.vi: Đá nổi trong cốc, rồi tan hết, mặt nước vẫn như cũ
-> Bốn mươi ba từ; câu dài nhất mười hai từ (câu một). Đoạn bác ý sai `all_melting_ice_raises_sea`; thí nghiệm và câu q6 kiểm lại. Hình đoạn này là mẫu `floatCup` của thí nghiệm, nhưng là hình riêng (hai khung), không trùng hình bước nào.
+> Ba mươi chín từ; câu dài nhất mười từ (câu một, hai, ba). Câu một mở bằng điều bé từng thấy (đá viên nổi trong ly; K1, K4), ghép với ý chính hai. Từ nối "So" (K5). Sự kiện mới: băng nổi đã đẩy sang bên một lượng nước nặng bằng nó; khi tan nước mới lấp đúng chỗ ấy; băng biển tan hầu như không đổi mực nước biển = ba; câu đỡ: ví dụ ly nước. Đoạn bác ý sai `all_melting_ice_raises_sea`; thí nghiệm và câu q6 kiểm lại. Hình đoạn này là mẫu `floatCup` của thí nghiệm, nhưng là hình riêng (hai khung), không trùng hình bước nào.
 > [CẦN KIỂM] Nguyên lý Ác-si-mét: băng nổi chiếm chỗ một lượng nước nặng bằng nó; tan ra thì lấp gần đúng thể tích ấy. Băng biển là nước ngọt hơn nước biển nên tan có làm mực nước biển nhích lên rất ít (khoảng vài xăng-ti-mét nếu mọi băng nổi tan), nên chữ cho trẻ nói "hardly" · "hầu như không". Nguồn (chưa mở): NSIDC, "Quick facts on Arctic sea ice"; NASA Climate Kids, "Sea level rise".
 
 #### paragraph read_p4
-text.en: **Low-lying**{low_lying} coasts and islands feel rising seas first. Sea level has risen about twenty centimetres since 1900. Warmer water also takes up a little more space. Examples include the Mekong Delta, Bangladesh, the Netherlands and many Pacific islands.
-text.vi: Bờ biển và đảo thấp chịu nước biển dâng trước tiên. Từ năm một nghìn chín trăm, nước biển đã dâng khoảng hai mươi xăng-ti-mét. Nước ấm hơn cũng chiếm chỗ hơn một chút. Ví dụ như châu thổ Mê Kông, Băng-la-đét, Hà Lan và nhiều đảo Thái Bình Dương.
+text.en: Some coasts and islands sit just above the sea. We call such land **low-lying**{low_lying}. As the sea rises, such land feels it first. Warm water also takes up more room. In a thermometer, warm liquid rises the same way.
+text.vi: Có những bờ biển và đảo chỉ cao hơn mặt biển một chút. Ta gọi vùng đất ấy là vùng đất thấp. Khi biển dâng, vùng đất ấy chịu trước. Nước ấm cũng chiếm nhiều chỗ hơn. Trong nhiệt kế, chất lỏng ấm cũng dâng lên như vậy.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `lowCoast`, khung ngang 3:2: mặt cắt nhìn ngang một bờ biển rất thấp, phẳng: ruộng lúa xanh và vườn dừa ở ngay sát mặt biển, bên phải xa là một hòn đảo san hô thấp có vài cây dừa; mặt biển chỉ thấp hơn đất một chút. Không nhà ngập, không người, không bản đồ, không mũi tên, không chữ, không vạch số. Từ khoá tìm ảnh (EN): very low flat coast rice fields palms low island cutaway illustration
 image.alt.en: Flat fields and a low island, just above the sea
 image.alt.vi: Ruộng phẳng và đảo thấp, chỉ cao hơn mặt biển một chút
-> Ba mươi tám từ; câu dài nhất mười hai từ (câu bốn). G5: châu thổ Mê Kông đứng cạnh Băng-la-đét (châu Á), Hà Lan (châu Âu) và các đảo Thái Bình Dương; chỉ là ví dụ nơi thấp, không đổ lỗi, không nói nơi nào "sẽ chìm" (luật riêng SK-110). Hình là cảnh chung, không bản đồ, không vẽ nơi cụ thể.
-> [CẦN KIỂM] Mực nước biển trung bình toàn cầu dâng khoảng hai mươi tới hai mươi bốn xăng-ti-mét từ khoảng năm một nghìn chín trăm; khoảng một phần ba tới một nửa do nước biển ấm lên nở ra, phần còn lại do băng trên đất tan. Châu thổ Mê Kông, Băng-la-đét, Hà Lan, các đảo san hô Thái Bình Dương là vùng thấp, phần lớn chỉ cao vài mét trên mặt biển. Nguồn (chưa mở): NOAA Climate.gov, "Climate change: global sea level"; NASA, "Sea level" (climate.nasa.gov/vital-signs); IPCC AR6 WG1 chương 9.
+> **Vòng 2 (10/12):** viết lại p4 để nói thẳng ý nước ấm chiếm nhiều chỗ hơn (cho q5, K10) kèm so sánh quen thuộc "chất lỏng trong nhiệt kế" (K4); bỏ câu ví dụ châu thổ Mê Kông, đảo Thái Bình Dương để vừa trần (EN khoảng 207, VI khoảng 215 ký tự; nhờ máy đếm lại). Hình `lowCoast` (ruộng, đảo thấp) vẫn khớp chữ "coasts and islands"; designer không cần đổi. Ba mươi bảy từ; câu dài nhất chín từ. Sự kiện mới: nơi chỉ cao hơn biển một chút; biển dâng thì chịu trước; nước ấm chiếm nhiều chỗ hơn = ba; câu đỡ: câu đặt tên, nhiệt kế. [CẦN KIỂM] chất lỏng trong nhiệt kế nở khi ấm (nguyên lý giãn nở nhiệt); nước biển ấm nở ra là một nguyên nhân chính nước biển dâng, nguồn NOAA, NASA, IPCC AR6 WG1 chương 9 (chưa mở).
+> (Ghi chú cũ, trước vòng 2) Bốn mươi từ; câu dài nhất chín từ (câu một, hai). Câu một mở bằng cảnh quen, không thuật ngữ, ghép với ý chính ba (K1). `low-lying` đứng sau câu tả "sit just above the sea" (K3). Sự kiện mới: nơi cao hơn mặt biển một chút, ví dụ châu thổ Mê Kông và đảo Thái Bình Dương; khi biển dâng, chúng chịu trước; nước ấm cũng chiếm chỗ hơn = ba; câu đỡ: câu đặt tên. G5: châu thổ Mê Kông đứng cạnh các đảo Thái Bình Dương; **bỏ tên nước** (Băng-la-đét, Hà Lan) theo luật SK-156; chỉ là ví dụ nơi thấp, không đổ lỗi, không nói nơi nào "sẽ chìm". K16: không số trong chữ (bỏ "twenty centimetres", "1900"). Hình là cảnh chung, không bản đồ, không vẽ nơi cụ thể.
+> [CẦN KIỂM] Mực nước biển trung bình toàn cầu dâng khoảng hai mươi xăng-ti-mét từ năm một nghìn chín trăm tới nay (số này không còn trong chữ cho bé); nước biển ấm lên nở ra là một nguyên nhân chính, cùng với băng trên đất tan. Châu thổ Mê Kông và các đảo san hô Thái Bình Dương là vùng thấp, phần lớn chỉ cao vài mét trên mặt biển. Nguồn (chưa mở): NOAA Climate.gov, "Climate change: global sea level"; NASA, "Sea level" (climate.nasa.gov/vital-signs); IPCC AR6 WG1 chương 9.
 
 #### paragraph read_p5
-text.en: Nature helps protect many coasts. Mangrove roots slow down waves and trap mud. **Salt marshes**{salt_marsh} and coral reefs also calm the sea. As mud builds up, some marshes and mangrove shores grow higher. Satellites watch the ice closely, so scientists spot changes early.
-text.vi: Thiên nhiên giúp che chắn nhiều vùng bờ biển. Rễ cây ngập mặn làm sóng chậm lại và giữ bùn. Bãi lầy mặn và rạn san hô cũng làm biển dịu đi. Khi bùn bồi lên, có những bãi lầy và bờ rừng ngập mặn cao dần. Vệ tinh dõi theo băng, nên các nhà khoa học sớm thấy thay đổi.
+text.en: What helps a coast face the waves? Mangrove roots slow waves and trap mud. Grassy land flooded by the tide is a **salt marsh**{salt_marsh}. Marshes and coral reefs calm waves too. Mud builds up, so some shores grow higher.
+text.vi: Điều gì giúp bờ biển đối mặt với sóng? Rễ cây ngập mặn làm sóng chậm lại và giữ bùn. Vùng đất cỏ bị thuỷ triều ngập là bãi lầy mặn. Bãi lầy và rạn san hô cũng làm dịu sóng. Bùn bồi lên nên có bờ cao dần.
 image.brief: [ảnh] Một bờ rừng ngập mặn lúc nước lên, thấy rõ rễ chống cong chằng chịt trên mặt nước nông, sóng nhỏ vỡ trước rừng (Commons CC0, CC BY, hoặc NOAA phạm vi công cộng). Không người, không thuyền, không cọc, không biển chữ. Từ khoá tìm ảnh (EN): mangrove prop roots shoreline small waves
 image.alt.en: Mangrove roots standing in shallow water by the shore
 image.alt.vi: Rễ cây ngập mặn đứng trong nước nông ven bờ
-> Bốn mươi lăm từ; câu dài nhất mười một từ (câu bốn). Điều tích cực của bài. Không viết "em hãy trồng rừng" (G3); không tên khu bảo tồn, nước nào.
-> [CẦN KIỂM] Rừng ngập mặn, bãi lầy mặn, rạn san hô làm giảm năng lượng sóng; nhiều bãi lầy mặn và rừng ngập mặn tích bùn nên mặt đất cao dần, có nơi theo kịp nước biển dâng chậm. Vệ tinh (ví dụ GRACE, ICESat) đo khối lượng và độ dày băng. Nguồn (chưa mở): NOAA Ocean Service, "How do coastal wetlands protect coasts?"; USGS, "Coastal wetlands and sea-level rise"; NASA, "Ice sheets". Không nêu tên vệ tinh trong chữ cho trẻ (G2).
+> Ba mươi bảy từ; câu dài nhất chín từ (câu ba). **Đoạn cuối trả lời câu hỏi trục** (điều gì giúp che chắn bờ: rễ ngập mặn, bãi lầy mặn, rạn san hô; bùn bồi lên, bờ cao dần). Câu một là câu hỏi dẫn (K5). `salt marsh` đứng sau câu tả "Grassy land flooded by the tide is a" (K3). Sự kiện mới: rễ ngập mặn làm sóng chậm và giữ bùn; bãi lầy mặn, rạn san hô cũng làm dịu sóng; bùn bồi lên nên bờ cao dần = ba; câu đỡ: câu hỏi dẫn, câu đặt tên. **Điều tích cực của bài** (thiên nhiên che chắn bờ, bờ cao dần). Bỏ câu vệ tinh để vừa trần ký tự; điều tích cực vẫn đủ. Không viết "em hãy trồng rừng" (G3); không tên khu bảo tồn, nước nào.
+> [CẦN KIỂM] Rừng ngập mặn, bãi lầy mặn, rạn san hô làm giảm năng lượng sóng; nhiều bãi lầy mặn và rừng ngập mặn tích bùn nên mặt đất cao dần, có nơi theo kịp nước biển dâng chậm. Nguồn (chưa mở): NOAA Ocean Service, "How do coastal wetlands protect coasts?"; NOAA, "Coral reefs protect coasts"; IPCC AR6 WG2, chương 3 (hệ sinh thái ven bờ).
 
 ### new_words
 id: 50409084-a849-4506-960e-f32ee21e992c
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ vựng
-term_keys: sea_ice, meltwater, low_lying, salt_marsh
+term_keys: sea_ice, low_lying, salt_marsh, sea_level, ice_age
 
 ## Chơi
 
@@ -219,8 +228,8 @@ id: 8756baae-96eb-4c40-91ce-462619dd059c
 type: arrange_board
 version: 1
 layout: axis
-prompt.en: If each kind of ice melted, how much water would the sea gain?
-prompt.vi: Nếu mỗi loại băng tan hết, biển sẽ có thêm bao nhiêu nước?
+prompt.en: Which ice holds more water that could reach the sea?
+prompt.vi: Loại băng nào chứa nhiều nước có thể chảy ra biển hơn?
 axis.low.en: Adds almost no water
 axis.low.vi: Hầu như không thêm
 axis.high.en: Adds the most water
@@ -419,18 +428,18 @@ dok: 1
 prompt.en: When ice on land melts, the sea level rises.
 prompt.vi: Khi băng trên đất liền tan, mực nước biển dâng lên.
 image.brief: Dùng lại hình `read_p2`.
-image.alt.en: A blue stream of meltwater running across a glacier
-image.alt.vi: Dòng nước băng tan xanh lam chảy trên sông băng
+image.alt.en: A blue stream of water running across a glacier
+image.alt.vi: Dòng nước xanh lam chảy trên sông băng
 answer: true
-hint.en: Follow the meltwater: where does it flow in the end?
-hint.vi: Em dõi theo nước băng tan: cuối cùng nó chảy về đâu?
-explanation_correct.en: Yes. Meltwater from land flows into the sea and adds new water.
-explanation_correct.vi: Đúng rồi. Nước băng tan từ đất liền chảy ra biển và thêm nước mới.
-explanation_wrong.en: It is true. Land ice was not in the sea, so its water is new.
+hint.en: Follow the water from melting land ice: where does it flow?
+hint.vi: Em dõi theo nước từ băng trên đất tan ra: nó chảy về đâu?
+explanation_correct.en: Yes. Water from land ice flows into the sea, so the sea rises.
+explanation_correct.vi: Đúng rồi. Nước từ băng trên đất chảy ra biển, nên mực nước biển dâng.
+explanation_wrong.en: It is true. Land ice is not in the sea, so its water is new.
 explanation_wrong.vi: Câu này đúng. Băng trên đất liền chưa ở trong biển, nên nước của nó là nước mới.
 feedback_false.en: Land ice is not in the sea yet. When it melts, the water flows in.
 feedback_false.vi: Băng trên đất liền chưa ở trong biển. Khi tan, nước chảy vào biển.
-> Ảnh dòng nước băng tan tả vật được nói tới. App hiện hình câu `true_false`; đây là lần hiện duy nhất của ảnh `read_p2` trong lượt.
+> q1: dựa trên đoạn 2 (băng trên đất tan, nước chảy ra biển, mực nước biển dâng). Ảnh dòng nước tả vật được nói tới. App hiện hình câu `true_false`; đây là lần hiện duy nhất của ảnh `read_p2` trong lượt. Alt đổi theo `read_p2` (bỏ `meltwater`).
 
 ### q2
 id: e2899263-12d0-402f-ab17-b0c8031447f8
@@ -444,10 +453,11 @@ image.alt.en: A cold, calm sea below snowy mountains
 image.alt.vi: Biển lạnh phẳng lặng dưới núi tuyết
 hint.en: Ask whether each ice is already in the sea, or still on land.
 hint.vi: Em tự hỏi mỗi khối băng đã ở trong biển chưa, hay còn trên đất liền.
-explanation_correct.en: Yes. A glacier sits on land, so its meltwater is new water for the sea.
-explanation_correct.vi: Đúng rồi. Sông băng nằm trên đất liền, nên nước tan của nó là nước mới cho biển.
-explanation_wrong.en: The answer is the mountain glacier. It is ice on land.
-explanation_wrong.vi: Đáp án là sông băng trên núi. Đó là băng trên đất liền.
+explanation_correct.en: Yes. A glacier sits on land, so its water is new for the sea.
+explanation_correct.vi: Đúng rồi. Sông băng nằm trên đất liền, nên nước của nó là nước mới cho biển.
+explanation_wrong.en: The answer is the glacier. It is ice on land, so it adds water.
+explanation_wrong.vi: Đáp án là sông băng. Đó là băng trên đất liền, nên nó thêm nước.
+> q2: dựa trên đoạn 1 (sông băng nằm trên đất liền) và đoạn 2, 3 (băng trên đất tan thêm nước; băng nổi thì không).
 > DOK 2: phân loại bốn khối băng theo ý chính một, hai. Bốn lựa chọn ảnh chụp màu ngoài trời. Hình câu hỏi ảnh (app ẩn), `alt` không gọi tên đáp án.
 
 #### option q2_glacier
@@ -470,8 +480,8 @@ image.alt.vi: Tảng băng trôi trắng nổi trên biển sẫm
 
 #### option q2_pond
 correct: false
-feedback.en: Pond ice melts back into the pond. It does not reach the sea.
-feedback.vi: Băng trên ao tan lại vào chính cái ao. Nó không chảy ra biển.
+feedback.en: Pond ice melts into its own pond. Its water does not reach the sea.
+feedback.vi: Băng trên ao tan vào chính cái ao. Nước của nó không chảy ra biển.
 label.en: Ice on a frozen pond
 label.vi: Băng trên mặt ao đóng băng
 image.brief: [ảnh] Một cái ao nhỏ mặt đóng băng trắng xám giữa bãi cỏ khô và cây trụi lá mùa đông (Commons CC0, CC BY). Không người, không giày trượt, không chữ. Từ khoá tìm ảnh (EN): small frozen pond winter grass
@@ -480,8 +490,8 @@ image.alt.vi: Cái ao nhỏ đóng băng giữa cỏ mùa đông
 
 #### option q2_frost
 correct: false
-feedback.en: Frost is a thin coat of ice from damp air. It melts where it sits.
-feedback.vi: Sương giá là lớp băng mỏng từ hơi ẩm trong không khí. Nó tan ngay tại chỗ.
+feedback.en: Frost is a thin coat of ice. It melts where it sits, so no water reaches the sea.
+feedback.vi: Sương giá là lớp băng mỏng. Nó tan ngay tại chỗ, nên không có nước nào ra biển.
 label.en: Frost on leaves
 label.vi: Sương giá trên lá
 image.brief: [ảnh] Cận cảnh vài chiếc lá phủ sương giá trắng li ti buổi sáng lạnh (Commons CC0, CC BY). Không tay, không chữ. Từ khoá tìm ảnh (EN): frost on leaves close up
@@ -503,10 +513,11 @@ sentence.vi: Vùng đất chỉ cao hơn mặt biển một chút gọi là vùn
 answers: q3_low_lying
 hint.en: Which word tells you how high the land is?
 hint.vi: Từ nào cho biết vùng đất nằm cao bao nhiêu?
-explanation_correct.en: Yes. Low-lying land is the first to meet a rising sea.
-explanation_correct.vi: Đúng rồi. Vùng đất thấp là nơi đầu tiên gặp nước biển dâng.
-explanation_wrong.en: The word is low-lying. It means close to sea level.
-explanation_wrong.vi: Từ cần điền là thấp. Nghĩa là gần ngang mực nước biển.
+explanation_correct.en: Yes. Low-lying land is just above the sea, so it feels a rising sea first.
+explanation_correct.vi: Đúng rồi. Vùng đất thấp chỉ cao hơn biển một chút, nên chịu nước biển dâng trước.
+explanation_wrong.en: The word is low-lying. It means just above the sea.
+explanation_wrong.vi: Từ cần điền là thấp. Nghĩa là chỉ cao hơn mặt biển một chút.
+> q3: dựa trên đoạn 4 (đất chỉ cao hơn biển một chút gọi là low-lying; biển dâng thì chịu trước).
 > Câu Từ mới (SK-047), DOK 2: dùng từ core `low_lying` cho một định nghĩa áp vào cảnh mới. Câu không chứa gốc từ ("low", "lying"). Bốn thẻ tính từ, giấy cắt vuông 1:1, nền kem, cùng một khúc bờ biển chỉ khác dáng đất. Hình câu hỏi là hình đoạn bốn (giấy cắt, app ẩn).
 > `term.vi` của `low_lying` là "thấp, trũng"; câu VI dùng "thấp" cho gọn và nghe tự nhiên.
 
@@ -558,8 +569,9 @@ image.alt.en: Waves rolling in towards a low, empty shore
 image.alt.vi: Sóng đổ vào một bờ biển thấp còn trống
 hint.en: Think about what living things grow along the edge of the sea.
 hint.vi: Em nghĩ xem sinh vật nào mọc dọc mép biển.
-explanation_correct.en: Yes. Mangroves, salt marshes and coral reefs all slow down waves.
-explanation_correct.vi: Đúng rồi. Rừng ngập mặn, bãi lầy mặn và rạn san hô đều làm sóng chậm lại.
+explanation_correct.en: Yes. Mangrove roots, salt marshes and coral reefs calm the waves.
+explanation_correct.vi: Đúng rồi. Rễ cây ngập mặn, bãi lầy mặn và rạn san hô làm dịu sóng.
+> q4: dựa trên đoạn 5 (rễ ngập mặn làm sóng chậm; bãi lầy và rạn san hô làm dịu sóng).
 explanation_wrong.en: Three are right: mangroves, salt marshes and coral reefs.
 explanation_wrong.vi: Ba đáp án đúng: rừng ngập mặn, bãi lầy mặn và rạn san hô.
 > DOK 2: áp đoạn năm. `multi_choice` **ba** đáp án đúng (`_topic.md`). Ba đáp án đúng khác hẳn nhau về hình (rễ cây trong nước; cỏ lầy có lạch; san hô dưới sóng ngoài khơi). Bốn lựa chọn giấy cắt cùng mẫu `coastShield` khung dọc 4:5. Hình câu hỏi giấy cắt (app ẩn).
@@ -602,7 +614,7 @@ image.alt.vi: Bãi bùn trống chỉ còn vài gốc cây
 ### q5
 id: 0f2c4ad6-c4a7-4c75-97bb-75e0e608cd32
 format: single_choice
-version: 1
+version: 2
 dok: 3
 prompt.en: One year the sea rose, though little land ice melted. What is the best explanation?
 prompt.vi: Có một năm mực nước biển dâng, dù băng trên đất liền tan rất ít. Cách giải thích nào hợp nhất?
@@ -611,17 +623,19 @@ image.alt.en: A rocky shore with the sea a little higher
 image.alt.vi: Bờ đá với mặt biển cao hơn một chút
 hint.en: Think about what happens to sea water itself when it warms up.
 hint.vi: Em nghĩ xem chính nước biển thì sao khi nó ấm lên.
-explanation_correct.en: Yes. Warmer water takes up a little more space, so the sea rises.
-explanation_correct.vi: Đúng rồi. Nước ấm hơn chiếm chỗ hơn một chút, nên mực nước biển dâng.
-explanation_wrong.en: The answer is that warmer sea water took up more space.
-explanation_wrong.vi: Đáp án là nước biển ấm hơn đã chiếm chỗ hơn.
-> DOK 3 "chọn lý do đúng nhất": bằng chứng (nước dâng mà băng đất tan ít) loại ý đã học ở ý chính hai (băng nổi), chọn ý nước ấm nở ra (đoạn bốn câu ba). Câu hỏi hai câu, mười và năm từ. Hình câu hỏi giấy cắt (app ẩn). Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem.
+explanation_correct.en: Yes. Warm water takes up more room, so the sea rises.
+explanation_correct.vi: Đúng rồi. Nước ấm chiếm nhiều chỗ hơn, nên mực nước biển dâng.
+explanation_wrong.en: The answer is that warm sea water took up more room.
+explanation_wrong.vi: Đáp án là nước biển ấm đã chiếm nhiều chỗ hơn.
+> q5 `version` 2 (vòng 2, 10/12): đổi chữ lựa chọn đúng "space" → "room" cho khớp đoạn bốn mới; đáp án không đổi, hình giữ.
+> q5: dựa trên đoạn 3 (băng biển tan hầu như không đổi mực nước) và đoạn 4 (nước ấm chiếm nhiều chỗ hơn, như chất lỏng trong nhiệt kế).
+> DOK 3 "chọn lý do đúng nhất": bằng chứng (nước dâng mà băng đất tan ít) loại ý đã học ở ý chính hai (băng nổi), chọn ý nước ấm nở ra (đoạn bốn câu cuối). Câu hỏi hai câu, mười và năm từ. Hình câu hỏi giấy cắt (app ẩn). Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem.
 > [CẦN KIỂM] Nước biển ấm lên nở ra là một trong hai nguyên nhân chính của mực nước biển dâng. Nguồn như đoạn bốn.
 
 #### option q5_warm
 correct: true
-label.en: Warmer sea water took up more space
-label.vi: Nước biển ấm hơn chiếm chỗ hơn
+label.en: Warm sea water took up more room
+label.vi: Nước biển ấm chiếm nhiều chỗ hơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung dọc 4:5, nền kem: hai cốc nhựa trong giống hệt nhau, cốc trái nước xanh lạnh, cốc phải nước ửng cam ấm và mặt nước cao hơn một chút. Bốn lựa chọn cùng nền. Không tay, không mũi tên, không chữ, không vạch số. Từ khoá tìm ảnh (EN): two cups cool blue water warm orange water slightly higher illustration
 image.alt.en: Two cups: the warm one's water sits a little higher
 image.alt.vi: Hai cốc: cốc nước ấm có mặt nước cao hơn chút
@@ -666,8 +680,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: When the floating sea ice melts, the sea will rise a lot.
-statement.vi: Khi băng biển đang nổi tan ra, nước biển sẽ dâng lên nhiều.
+statement.en: When floating sea ice melts, the sea level rises a lot.
+statement.vi: Khi băng biển đang nổi tan ra, mực nước biển dâng lên nhiều.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -683,8 +697,9 @@ explanation_correct.en: Sea ice already floats, so melting it hardly changes the
 explanation_correct.vi: Băng biển vốn đã nổi, nên nó tan hầu như không làm đổi mực nước biển.
 explanation_wrong.en: It is false. Floating ice already pushes aside its weight of water.
 explanation_wrong.vi: Câu này sai. Băng nổi vốn đã đẩy sang bên một lượng nước nặng bằng nó.
-feedback_true.en: Remember the cup: the water stayed at the tape when the floating ice melted.
-feedback_true.vi: Em nhớ lại cái cốc: đá nổi tan rồi mà mặt nước vẫn ngang băng dính.
+feedback_true.en: Think of ice cubes in a drink: the water level stays put when they melt.
+feedback_true.vi: Em nghĩ tới đá viên trong ly: đá tan mà mực nước vẫn giữ nguyên.
+> q6: dựa trên đoạn 3 (đá nổi tan thì mực nước giữ nguyên; băng biển tan hầu như không đổi mực nước).
 > DOK 3: bắt lỗi lời Na (ý sai `all_melting_ice_raises_sea`). Câu `statement` mười một từ. `explanation_correct` đứng một mình (thẻ ôn): một câu mười một từ. `feedback_true` nối thí nghiệm (bé có thể đã bỏ qua; câu vẫn hiểu được nhờ đoạn ba).
 
 ## Câu hỏi mở
@@ -723,7 +738,7 @@ text.vi: Tan ra thêm nước mới
 
 ## Từ vựng
 
-> Bốn từ core (sea ice, meltwater, low-lying, salt marsh), cả bốn in đậm một lần ở phần Đọc. Không lặp từ core đã học (`glacier`, `iceberg`, `float`, `pole` của Discoverer *Nước đổi dạng* bài 7; `ice_sheet`, `sea_level`, `ice_age` của *Lịch sử Trái Đất* bài 5; `delta`, `flood`, `mangrove`, `coral`, `reef`, `melt`, `island` của Discoverer, Explorer; `trap` bài 2; `expand` của *Các vì sao và vũ trụ*).
+> Ba từ core (sea ice, low-lying, salt marsh), cả ba in đậm một lần ở phần Đọc. **SK-156: bỏ `meltwater`** (K14: 5 → 4; khối `meltwater`, id `752eb917-1487-4e8e-b0a7-b9957e6e1e6f`, bị xoá; đoạn hai nói "the water"). K14 tay = 4: sea ice, glaciers, low-lying, salt marsh (`glaciers` không có khối từ vựng). Không lặp từ core đã học (`glacier`, `iceberg`, `float`, `pole` của Discoverer *Nước đổi dạng* bài 7; `ice_sheet`, `sea_level`, `ice_age` của *Lịch sử Trái Đất* bài 5; `delta`, `flood`, `mangrove`, `coral`, `reef`, `melt`, `island` của Discoverer, Explorer; `trap` bài 2; `expand` của *Các vì sao và vũ trụ*).
 
 ### sea_ice
 id: f1478992-c80f-464f-8cfa-2212f09b5ee6
@@ -736,24 +751,13 @@ image.brief: Dùng lại hình `q6`.
 image.alt.en: Flat pieces of sea ice on a dark polar sea
 image.alt.vi: Những mảng băng biển phẳng trên biển cực sẫm màu
 
-### meltwater
-id: 752eb917-1487-4e8e-b0a7-b9957e6e1e6f
-tier: core
-term.en: meltwater
-term.vi: nước băng tan
-example.en: In summer, meltwater rushes down from the glacier.
-example.vi: Vào mùa hè, nước băng tan đổ ào xuống từ sông băng.
-image.brief: Dùng lại hình `read_p2`.
-image.alt.en: A blue stream of meltwater running across a glacier
-image.alt.vi: Dòng nước băng tan xanh lam chảy trên sông băng
-
 ### low_lying
 id: 40a733a8-321f-486d-8734-bed667479e04
 tier: core
 term.en: low-lying
 term.vi: thấp, trũng
-example.en: Many low-lying islands rise only a few metres above the sea.
-example.vi: Nhiều hòn đảo thấp chỉ cao hơn mặt biển vài mét.
+example.en: Many low-lying islands sit just above the sea.
+example.vi: Nhiều hòn đảo thấp chỉ cao hơn mặt biển một chút.
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: Flat fields and a low island, just above the sea
 image.alt.vi: Ruộng phẳng và đảo thấp, chỉ cao hơn mặt biển một chút
@@ -768,7 +772,30 @@ example.vi: Khi triều lên, nước biển tràn vào bãi lầy mặn.
 image.brief: [ảnh] Một bãi lầy mặn ven biển nhìn từ trên cao vừa, cỏ thấp xanh vàng, nhiều lạch nước ngoằn ngoèo (Commons CC0, CC BY, hoặc NOAA, USFWS phạm vi công cộng); khung thẻ từ 4:3. Không người, không cầu gỗ, không biển chữ. Từ khoá tìm ảnh (EN): salt marsh winding tidal creeks aerial
 image.alt.en: A salt marsh with winding creeks of sea water
 image.alt.vi: Bãi lầy mặn có lạch nước biển ngoằn ngoèo
-> [CẦN KIỂM] Thuật ngữ VI "bãi lầy mặn" (salt marsh), "thấp, trũng" (low-lying), "nước băng tan" (meltwater) chờ người chuyên môn chốt.
+
+### sea_level
+id: 06cb47bc-dc52-46e3-bbc8-7f88a5e6c5fd
+tier: extra
+term.en: sea level
+term.vi: mực nước biển
+example.en: When ice on land melts, the sea level rises.
+example.vi: Khi băng trên đất liền tan, mực nước biển dâng lên.
+image.brief: Dùng lại hình `read_think_same`.
+image.alt.en: The same shore with the sea at its usual level
+image.alt.vi: Cùng bờ, mặt biển ở mức thường
+
+### ice_age
+id: e068c572-6659-481e-8bc1-436b68aea091
+tier: extra
+term.en: ice age
+term.vi: thời kỳ băng hà
+example.en: In an ice age, thick ice covers the cold lands.
+example.vi: Trong thời kỳ băng hà, băng dày phủ những vùng đất lạnh.
+image.brief: Dùng lại hình `read_p1`.
+image.alt.en: A thick ice sheet on land, thin sea ice offshore
+image.alt.vi: Lớp băng phủ dày trên đất, băng biển mỏng ngoài khơi
+> SK-156 vòng 1b: hai khối `extra` ôn từ đã học ở Scientist *Lịch sử Trái Đất* bài 5 (`thoi-ky-bang-ha`, `sea_level` `fe9f1222`, `ice_age` `d01e8210`); không tính K14. Để đủ bốn từ.
+> [CẦN KIỂM] Thuật ngữ VI "bãi lầy mặn" (salt marsh), "thấp, trũng" (low-lying) chờ người chuyên môn chốt.
 
 ## Thưởng
 
@@ -785,20 +812,20 @@ fact.vi: Hổ ở đó bơi qua lại giữa các đảo, qua dòng nước sôn
 image.brief: [ảnh] Rừng ngập mặn Xun-đa-ban: bờ sông mặn rộng, rừng ngập mặn xanh rậm hai bên, rễ thở nhô lên trên bùn lúc triều xuống (Commons CC0, CC BY, **không** CC BY-SA). Không người, không thuyền, không biển chữ. Cắt vuông. Từ khoá tìm ảnh (EN): Sundarbans mangrove forest river bank
 image.alt.en: A wide river edged by thick mangrove forest
 image.alt.vi: Dòng sông rộng viền rừng ngập mặn rậm
-> [CẦN KIỂM] Xun-đa-ban (Băng-la-đét và Ấn Độ) là rừng ngập mặn liền khối lớn nhất thế giới; hổ Bengal ở đây bơi giỏi, qua lại giữa các đảo. Nguồn (chưa mở): UNESCO World Heritage, "The Sundarbans"; WWF, "Sundarbans". Thẻ common. G5: ví dụ thế giới về rừng ngập mặn che chắn bờ; không ảnh hổ (tránh cảnh săn), chỉ ảnh rừng. Phiên âm VI "Xun-đa-ban" chờ nghe thử.
+> [CẦN KIỂM] Xun-đa-ban (vùng châu thổ sông Hằng; tên nước chỉ ở dòng ghi chú này, không vào chữ trẻ đọc) là rừng ngập mặn liền khối lớn nhất thế giới; hổ Bengal ở đây bơi giỏi, qua lại giữa các đảo. Nguồn (chưa mở): UNESCO World Heritage, "The Sundarbans"; WWF, "Sundarbans". Thẻ common. G5: ví dụ thế giới về rừng ngập mặn che chắn bờ; không ảnh hổ (tránh cảnh săn), chỉ ảnh rừng. Phiên âm VI "Xun-đa-ban" chờ nghe thử.
 
 ## Ghi chú cho hoạ sĩ
 
-- **Ảnh thật (chín):** `read_p2` dòng nước băng tan trên sông băng (cũng là q1, từ `meltwater`); `read_p5` rễ rừng ngập mặn ven bờ; hình câu q2 biển lạnh dưới núi tuyết; bốn lựa chọn q2 (sông băng trong thung lũng núi, tảng băng trôi, ao đóng băng, sương giá trên lá); q6 mảng băng biển (cũng là từ `sea_ice`); từ `salt_marsh` bãi lầy mặn; thẻ `sundarbans`.
+- **Ảnh thật (chín):** `read_p2` dòng nước xanh lam trên sông băng (cũng là q1; chỉ đổi alt, ảnh giữ); `read_p5` rễ rừng ngập mặn ven bờ; hình câu q2 biển lạnh dưới núi tuyết; bốn lựa chọn q2 (sông băng trong thung lũng núi, tảng băng trôi, ao đóng băng, sương giá trên lá); q6 mảng băng biển (cũng là từ `sea_ice`); từ `salt_marsh` bãi lầy mặn; thẻ `sundarbans`.
 - **Giấy cắt style E (SK-110), khoảng bốn mươi mốt hình mới:** w1; hình câu hỏi và bốn lựa chọn w2 (mẫu `coastLevel`); `read_p1` (mẫu `iceTwoPlaces`), `read_p3` (mẫu `floatCup`, hai khung), `read_p4` (mẫu `lowCoast`); ba `think` (mẫu `coastLevel`); bốn thẻ Chơi (mẫu `iceKinds`); ba Dự đoán và năm bước thí nghiệm (mẫu `floatCup`); bốn thẻ q3; hình câu hỏi và bốn lựa chọn q4 (mẫu `coastShield`); hình câu hỏi và bốn lựa chọn q5; câu hỏi mở 5:2.
 - **Chuỗi cùng cảnh:** `floatCup` giữ cùng cốc nhựa trong, cùng bàn gỗ, cùng vị trí băng dính qua `read_p3`, ba Dự đoán, năm bước; `coastLevel` giữ cùng bờ, chỉ khác mức nước (w2, ba `think`, hình câu q5); `iceKinds` cùng khung, cỡ băng tăng rõ; `coastShield` cùng bờ, cùng sóng qua hình câu q4 và bốn lựa chọn.
-- **Luật bản đồ (cứng):** không bản đồ, không quả địa cầu, không đường viền Grin-len, Nam Cực, châu thổ Mê Kông, Băng-la-đét, Hà Lan hay đảo thật nào. `read_p4` là cảnh chung (ruộng phẳng, đảo san hô thấp). Thẻ `arrange_greenland`, `arrange_antarctic` chỉ khác cỡ và độ dày băng.
+- **Luật bản đồ (cứng):** không bản đồ, không quả địa cầu, không đường viền Grin-len, Nam Cực, châu thổ Mê Kông hay đảo thật nào. `read_p4` là cảnh chung (ruộng phẳng, đảo san hô thấp). Thẻ `arrange_greenland`, `arrange_antarctic` chỉ khác cỡ và độ dày băng.
 - **Giọng không doạ:** không nhà ngập, không người lội nước, không con vật mắc kẹt, không gấu Bắc Cực gầy; mảng băng tan vẽ trung tính.
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; trong lượt mỗi ảnh hiện một lần):
 
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
-| `read_p2` | đoạn hai, hình câu q1 (app hiện), từ `meltwater` | 3 |
+| `read_p2` | đoạn hai, hình câu q1 (app hiện) | 2 |
 | `read_p4` | đoạn bốn, hình câu q3 (ẩn), từ `low_lying` | 3 |
 | `q6` | hình câu q6 (app hiện), từ `sea_ice` | 2 |
 | `exp_pred_*` | Dự đoán, Quan sát (mỗi hình hai chỗ) | 2 |
@@ -811,11 +838,12 @@ image.alt.vi: Dòng sông rộng viền rừng ngập mặn rậm
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` (w1 ôn `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`), `single_choice` (w2 ôn `lich-su-trai-dat-va-su-song/thoi-ky-bang-ha`); cả hai đích đã có `id`. Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `axis` (bốn ô, **không** `fixed`, hai nhãn trục, không `tick`). Thí nghiệm: `home_experiment` (bốn đồ dùng `cup`, `ice`, `water`, `sticky_tape`; ba Dự đoán, năm bước, ba Quan sát; `minutes: 30`; không bước nào cần `adult`). Quiz: `true_false` ×2 (q6 lời Na), `single_choice` ×2, `fill_blank_bank` (bốn thẻ), `multi_choice` (bốn lựa chọn, **ba** đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `sundarbans` (common, bộ `green_planet`).
+- **Block và format:** Khởi động `true_false` (w1 ôn `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`), `single_choice` (w2 ôn `lich-su-trai-dat-va-su-song/thoi-ky-bang-ha`); cả hai đích đã có `id`. Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, không `fact`, bốn từ in đậm), `word_list` (ba từ core: sea_ice, low_lying, salt_marsh). Chơi: `arrange_board` `axis` (bốn ô, **không** `fixed`, hai nhãn trục, không `tick`). Thí nghiệm: `home_experiment` (bốn đồ dùng `cup`, `ice`, `water`, `sticky_tape`; ba Dự đoán, năm bước, ba Quan sát; `minutes: 30`; không bước nào cần `adult`). Quiz: `true_false` ×2 (q6 lời Na), `single_choice` ×2, `fill_blank_bank` (bốn thẻ), `multi_choice` (bốn lựa chọn, **ba** đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `sundarbans` (common, bộ `green_planet`).
 - **Tham chiếu:** `misconception: all_melting_ice_raises_sea` (q6) → `_topic.md`. Chạy `ids` sau bài 2. Từ `sea_ice` dùng lại hình câu q6 (key `q6`).
-- **Bold khác dạng từ:** `**Meltwater**{meltwater}` (viết hoa đầu câu, ghi key cho chắc), `**Low-lying**{low_lying}` (gạch nối, viết hoa), `**Salt marshes**{salt_marsh}` (số nhiều, viết hoa), `**sea ice**` (cụm).
+- **Bold khác dạng từ (SK-156):** `**low-lying**{low_lying}` (gạch nối), `**salt marsh**{salt_marsh}`, `**sea ice**` (cụm). Không còn bold `meltwater`.
 - **Thí nghiệm:** không chữ cấm (đã rà: không "knife", "boiling", "hot water", "hoá chất"…). `cup` không có luật nhãn, vẫn ghi "plastic" · "nhựa".
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 43 · 45 · 43 · 38 · 45 = 214; câu Dừng lại nghĩ mười hai; câu hỏi mở mười bốn; câu mẫu hai mươi chín; ý dài nhất sáu ("Land ice is not in sea"). Bước dài nhất mười bốn từ (bước bốn); giải thích bốn mươi mốt. Câu EN dài nhất mười bốn từ. Mục tiêu mười ba từ.
+- **Số từ (đếm tay 10/12, máy đếm lại):** năm đoạn 43 · 35 · 39 · 40 · 37 = 194; câu Dừng lại nghĩ mười hai; câu hỏi mở mười bốn; câu mẫu hai mươi chín; ý dài nhất sáu ("Land ice is not in sea"). Bước dài nhất mười bốn từ (bước bốn); giải thích bốn mươi mốt. Câu EN dài nhất mười bốn từ. Mục tiêu mười ba từ.
 - **Nhãn Chơi (SK-116):** EN dài nhất mười chín ký tự, từ EN dài nhất chín; VI dài nhất mười tám. Lời Chơi dài nhất: EN bảy mươi ba ký tự (`done`), VI chín mươi tư (`done`). Nhờ máy đếm lại và quét `fit85`.
-- **Giọng đọc:** VI nghe thử "Grin-len", "Băng-la-đét", "Mê Kông", "Thái Bình Dương", "Xun-đa-ban", "xăng-ti-mét", "năm một nghìn chín trăm". EN nghe thử "Sundarbans", "meltwater", "low-lying".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** sea ice, meltwater, low-lying, salt marsh, glacier, ice sheet, Greenland, Antarctica, shrinking, centimetres, Mekong Delta, Bangladesh, Netherlands, Pacific, mangrove, coral reef, satellites, iceberg, frost, rim, Sundarbans.
+- **Giọng đọc:** VI nghe thử "Grin-len", "Mê Kông", "Thái Bình Dương", "Xun-đa-ban", "thuỷ triều". EN nghe thử "Sundarbans", "low-lying", "mangrove". Không còn số trong chữ đọc.
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** sea ice, low-lying, salt marsh, glacier, ice sheet, Greenland, Antarctica, shrinking, Mekong Delta, Pacific, mangrove, coral reef, iceberg, frost, Sundarbans.
+- **SK-156:** xoá khối từ vựng `meltwater` (id `752eb917`); thêm `> qN: dựa trên` cho q1–q6; Khởi động giữ nguyên.

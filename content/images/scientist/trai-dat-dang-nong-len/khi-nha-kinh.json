@@ -10,9 +10,9 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "crop": {
         "left": 0.056,
-        "top": 0.0,
+        "top": 0,
         "width": 0.889,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 3.0, cắt theo khung."
     },
@@ -26,9 +26,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
         "left": 0.3,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung."
     },
@@ -42,9 +42,9 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.183,
-        "top": 0.0,
+        "top": 0,
         "width": 0.534,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung."
     },
@@ -74,9 +74,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Alvord_Desert_(22608689215).jpg",
       "crop": {
         "left": 0.233,
-        "top": 0.0,
+        "top": 0,
         "width": 0.535,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
     },
@@ -117,8 +117,8 @@
         "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.learn.read.read_p4.jpg",
         "method": "drawn"
       },
-      "title": "Two air samples: one with two balls, one with three",
-      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+      "title": "Two air samples: one with few balls, one with many",
+      "note": "SK-156 (designer 10/12, lô 9): vẽ lại cho khớp chữ đoạn bốn 'much more … than long ago': hộp trái hai bóng, hộp phải bảy bóng, nền ửng cam nhạt; không số, không chữ; mã design/illustrations/trai-dat-dang-nong-len/lo9.mjs (mảnh ở kit14.mjs)."
     },
     "learn.read.read_p5": {
       "own": {
@@ -344,8 +344,8 @@
         "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q5.q5_ozone.jpg",
         "method": "drawn"
       },
-      "title": "A pale sky layer with a round hole",
-      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+      "title": "A sunny dirt path with still air above it",
+      "note": "SK-156 (designer 10/12, lô 9): vẽ lại cho lựa chọn mới 'The ground stopped giving off heat': đường đất phẳng dưới nắng, trời trong, không có gì bốc lên; mã design/illustrations/trai-dat-dang-nong-len/lo9.mjs (mảnh ở kit14.mjs)."
     },
     "q5.q5_volcano": {
       "own": {
@@ -411,9 +411,9 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.117,
-        "top": 0.0,
+        "top": 0,
         "width": 0.667,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung."
     }

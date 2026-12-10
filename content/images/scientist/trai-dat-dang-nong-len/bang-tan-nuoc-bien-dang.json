@@ -65,9 +65,9 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Greenlandic_melt_water_stream_(7638364560).jpg",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.002,
-        "width": 1.0,
+        "width": 1,
         "height": 0.995
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
@@ -97,9 +97,9 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.007,
-        "width": 1.0,
+        "width": 1,
         "height": 0.986
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung."
@@ -262,9 +262,9 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.195,
-        "top": 0.0,
+        "top": 0,
         "width": 0.45,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung."
     },
@@ -278,9 +278,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.284,
-        "top": 0.0,
+        "top": 0,
         "width": 0.532,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
     },
@@ -294,9 +294,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
         "left": 0,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung."
     },
@@ -310,9 +310,9 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.133,
-        "top": 0.0,
+        "top": 0,
         "width": 0.533,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung."
     },
@@ -441,9 +441,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.056,
-        "top": 0.0,
+        "top": 0,
         "width": 0.889,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
     },
@@ -458,9 +458,6 @@
     "vocab.sea_ice": {
       "same_as": "q6"
     },
-    "vocab.meltwater": {
-      "same_as": "learn.read.read_p2"
-    },
     "vocab.low_lying": {
       "same_as": "learn.read.read_p4"
     },
@@ -474,9 +471,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.125,
-        "top": 0.0,
+        "top": 0,
         "width": 0.749,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
     },
@@ -490,11 +487,17 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.167,
-        "top": 0.0,
+        "top": 0,
         "width": 0.667,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung."
+    },
+    "vocab.sea_level": {
+      "same_as": "learn.read.read_think_same"
+    },
+    "vocab.ice_age": {
+      "same_as": "learn.read.read_p1"
     }
   }
 }

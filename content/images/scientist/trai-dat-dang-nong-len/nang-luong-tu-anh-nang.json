@@ -224,13 +224,13 @@
       "title": "A crocodile's snout poking out of a muddy hole",
       "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
     },
-    "q3.q3_sleep": {
+    "q3.q3_swim": {
       "own": {
-        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q3.q3_sleep.jpg",
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q3.q3_swim.jpg",
         "method": "drawn"
       },
-      "title": "A crocodile with closed eyes in water at night",
-      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+      "title": "A crocodile swimming in cool water under clouds",
+      "note": "SK-156 (designer 10/12, lô 9 vòng 2): giấy cắt style E, thay q3_sleep; cùng con cá sấu, đang bơi dưới nước mát, trời nhiều mây, không nắng chiếu lên lưng; mã design/illustrations/trai-dat-dang-nong-len/lo9b.mjs."
     },
     "q4": {
       "own": {
@@ -346,14 +346,6 @@
     },
     "vocab.bask": {
       "same_as": "q3.q3_bask"
-    },
-    "vocab.run_out": {
-      "own": {
-        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.vocab.run_out.jpg",
-        "method": "drawn"
-      },
-      "title": "A shiny black lump of coal",
-      "note": "SK-110 (designer 2, 06/12 lượt 9): giấy cắt style E, cùng cục than q4_coal trên mặt kem, khung 4:3 riêng cho thẻ từ; mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/. Thay same_as q4.q4_coal vì lệch khung (4:5 vs 4:3)."
     },
     "vocab.renewable": {
       "same_as": "learn.read.read_p1"

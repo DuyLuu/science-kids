@@ -322,9 +322,6 @@
       "title": "Warm air rising over a field as cool air flows in",
       "note": "SK-110 (designer 2, 06/12 lượt 9): giấy cắt style E, cùng cảnh đoạn ba vẽ lại khung 5:2 cho câu hỏi mở; mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/. Thay same_as learn.read.read_p3 vì lệch khung (3:2 vs 5:2)."
     },
-    "vocab.gust": {
-      "same_as": "q6"
-    },
     "vocab.soar": {
       "same_as": "learn.read.read_p2"
     },

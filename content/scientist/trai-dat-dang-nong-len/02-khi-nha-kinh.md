@@ -24,14 +24,17 @@ vi: Em giải thích được khí nhà kính giữ ấm Trái Đất thế nào
 > Điều tích cực của bài (luật riêng SK-110): không có khí nhà kính thì Trái Đất quá lạnh, nên chúng giữ cho sự sống; rừng và biển hút bớt khoảng một nửa lượng khí thêm vào (cầu sang bài 8).
 
 ## Ý chính
-1.en: Greenhouse gases in the air trap some of Earth's heat.
-1.vi: Khí nhà kính trong không khí giữ lại một phần hơi nóng của Trái Đất.
-2.en: Without greenhouse gases, Earth would be too cold for most life.
-2.vi: Không có khí nhà kính, Trái Đất sẽ quá lạnh với hầu hết sự sống.
-3.en: Burning fossil fuels adds carbon dioxide, and Earth slowly warms.
-3.vi: Đốt nhiên liệu hoá thạch thêm khí các-bô-níc, và Trái Đất ấm dần lên.
-> Từ cụ thể tới trừu tượng: khí giữ nhiệt như tấm chăn → khí nhà kính có ích, không có thì quá lạnh (bác ý sai `greenhouse_gases_all_bad`) → thêm khí thì ấm dần lên, đọc trên đồ thị đường. Câu EN mười, mười, mười từ.
-> Ghép ý chính với đoạn đọc (đếm tay; máy chạy `--key-points` lại): ý một ↔ đoạn hai (trùng nguyên câu đầu; chung với đoạn một chỉ "air", "heat"); ý hai ↔ đoạn ba (trùng nguyên câu đầu; chung với đoạn hai ba từ); ý ba ↔ đoạn bốn (trùng nguyên câu đầu; chung với đoạn ba một từ, đoạn hai ba từ).
+1.en: Gases in the air keep some of Earth's heat, like a blanket.
+1.vi: Các khí trong không khí giữ lại một phần hơi nóng của Trái Đất, như tấm chăn.
+2.en: Without its gas blanket, Earth would be too cold for most life.
+2.vi: Nếu không có tấm chăn khí, Trái Đất sẽ quá lạnh với hầu hết sự sống.
+3.en: Burning fossil fuels adds carbon dioxide, so Earth slowly warms.
+3.vi: Đốt nhiên liệu hoá thạch thêm khí các-bô-níc, nên Trái Đất ấm dần lên.
+> Từ cụ thể tới trừu tượng: khí giữ nhiệt như tấm chăn → không có tấm chăn thì quá lạnh, nên khí nhà kính không chỉ có hại (bác ý sai `greenhouse_gases_all_bad`) → thêm khí thì ấm dần lên. Câu EN mười hai, mười hai, mười từ. Soạn ý chính sau câu đầu đoạn.
+> K8: không ý nào có thuật ngữ mới (`greenhouse gases`, `global warming`, `line graph` chỉ ở đoạn đọc, sau câu tả; `carbon dioxide`, `fossil fuels` đã học ở bài 1).
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay 10/12): ý một ↔ đoạn hai (câu đầu "Some gases in the air work like a blanket for Earth.": chung gases, air, like, blanket, some = 5; đoạn một chung air = 1). Ý hai ↔ đoạn ba (câu đầu "Without its gas blanket, Earth would be as cold as a freezer.": chung without, its, gas, blanket, would, be, cold = 7; đoạn hai chung gas?, blanket = 1 đến 2). Ý ba ↔ đoạn bốn (câu đầu "Burning coal, oil and gas adds carbon dioxide to the air.": chung burning, adds, carbon, dioxide = 4; đoạn năm chung Earth = 1). Ô ghép vẫn [2,3,4]. Cần `--key-points` máy xác nhận.
+> K1–K16 (SK-156, 10/12): bậc **viết lại chữ**; trước trượt 11/16 (bản rà mẫu B6: K1, K2, K3, K5, K6, K7, K11, K12, K13, K15, K16) → sau 0/16 tự chấm. Giữ so sánh "tấm chăn" và câu nối "So these gases are not simply bad". K14 tay = 3 (greenhouse gases, line graph, global warming). Đã bỏ hai số âm mười tám và mười lăm độ (thay bằng mốc "tủ đá"), bỏ "hai thành ba phần", "năm một nghìn tám trăm", "hơn một độ" khỏi đoạn đọc (K16).
+> Soát K3, K5, K8, K10, K13: K3 `greenhouse gases` sau "work like a blanket… A blanket does not make heat…", `global warming` sau "More gas traps more heat, so Earth slowly warms", `line graph` sau "One line can show each year's warmth"; K5 câu hỏi trục dưới `## Đọc`, câu hỏi dẫn đoạn năm ("How can we see Earth warming?"), đoạn năm trả lời, từ nối So (đoạn ba), But, Luckily (đoạn năm); K8 xem dòng trên; K10 mọi câu có `> dựa trên`; K13 giải thích, gợi ý, phản hồi ≤ 15 từ (đếm tay), có "so/because" hay so sánh (tấm chăn, tủ đá).
 
 ## Khởi động
 
@@ -40,21 +43,22 @@ vi: Em giải thích được khí nhà kính giữ ấm Trái Đất thế nào
 ### w1
 id: ea340d42-4062-4eb2-b453-474a56bf76ff
 format: single_choice
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: khi-hau-tren-trai-dat/vi-sao-xich-dao-nong
-prompt.en: On a sunny day, which surface absorbs the most sunlight?
-prompt.vi: Vào ngày nắng, bề mặt nào hấp thụ nhiều ánh nắng nhất?
+prompt.en: On a sunny day, which surface bounces back the least sunlight?
+prompt.vi: Vào ngày nắng, bề mặt nào hắt lại ít ánh nắng nhất?
 image.brief: [ảnh] Một vùng quê nhìn từ xa dưới trời nắng, có ruộng, đồi, bãi đất (Commons CC0, CC BY). Không người, không nhà có chữ, không xe. Từ khoá tìm ảnh (EN): sunny countryside fields hills
 image.alt.en: Sunny countryside with fields and hills
 image.alt.vi: Vùng quê có ruộng và đồi dưới nắng
-hint.en: Remember why polar ice stays cold even in bright sunshine.
-hint.vi: Em nhớ lại vì sao băng ở hai cực vẫn lạnh dù nắng chói.
-explanation_correct.en: Yes. Dark ground absorbs more sunlight, so it warms up more.
-explanation_correct.vi: Đúng rồi. Đất sẫm màu hấp thụ nhiều nắng hơn, nên ấm lên nhiều hơn.
-explanation_wrong.en: The answer is the dark soil. Pale surfaces reflect much of the light.
-explanation_wrong.vi: Đáp án là đất sẫm màu. Bề mặt màu nhạt phản chiếu đi nhiều ánh sáng.
+hint.en: Remember how snow and ice bounce sunlight back at the poles.
+hint.vi: Em nhớ lại băng và tuyết hắt ánh nắng trở lại ở hai cực thế nào.
+explanation_correct.en: Yes. Dark soil is not bright like snow, so it bounces back little light.
+explanation_correct.vi: Đúng rồi. Đất sẫm không sáng như tuyết, nên nó hắt lại ít ánh sáng.
+explanation_wrong.en: The answer is the dark soil. Bright surfaces bounce back more light, so soil bounces the least.
+explanation_wrong.vi: Đáp án là đất sẫm màu. Bề mặt sáng hắt lại nhiều ánh sáng hơn, nên đất hắt lại ít nhất.
+> dựa trên bài được trỏ `khi-hau-tren-trai-dat/vi-sao-xich-dao-nong` đoạn bốn (tuyết và băng trắng hắt lại phần lớn nắng, gọi là `reflect`). **Đổi so với HEAD:** bài kia không còn dạy `absorb` (K14, lô 2), nên câu hỏi "hấp thụ nhiều nhất" đổi thành "hắt lại ít nhất"; đáp án vẫn là đất sẫm, bốn lựa chọn và ảnh giữ; `version` 1 → 2.
 > Bốn lựa chọn ảnh chụp màu ngoài trời, cùng trời nắng. Hình câu hỏi ảnh (app ẩn), `alt` không gọi tên đáp án.
 
 #### option w1_soil
@@ -67,8 +71,8 @@ image.alt.vi: Ruộng đất nâu sẫm vừa cày dưới nắng
 
 #### option w1_snow
 correct: false
-feedback.en: White snow reflects most of the sunlight back up.
-feedback.vi: Tuyết trắng phản chiếu phần lớn ánh nắng ngược lên.
+feedback.en: White snow bounces most of the sunlight back up.
+feedback.vi: Tuyết trắng hắt phần lớn ánh nắng ngược lên.
 label.en: Fresh white snow
 label.vi: Tuyết trắng mới rơi
 image.brief: [ảnh] Một cánh đồng phủ tuyết trắng mịn dưới trời xanh nắng (Commons CC0, CC BY). Không người, không dấu xe, không chữ. Từ khoá tìm ảnh (EN): snow covered field blue sky sunny
@@ -77,8 +81,8 @@ image.alt.vi: Cánh đồng tuyết trắng dưới trời xanh
 
 #### option w1_sand
 correct: false
-feedback.en: Pale sand reflects quite a lot of light. Darker ground absorbs more.
-feedback.vi: Cát màu nhạt phản chiếu khá nhiều ánh sáng. Đất sẫm hơn hấp thụ nhiều hơn.
+feedback.en: Pale sand bounces back quite a lot of light. Darker ground bounces back less.
+feedback.vi: Cát màu nhạt hắt lại khá nhiều ánh sáng. Đất sẫm hắt lại ít hơn.
 label.en: Pale beach sand
 label.vi: Cát biển màu nhạt
 image.brief: [ảnh] Một bãi cát trắng ngà phẳng dưới nắng, xa xa có biển (Commons CC0, CC BY). Không người, không ô dù, không chữ. Từ khoá tìm ảnh (EN): pale white sand beach sunny
@@ -87,8 +91,8 @@ image.alt.vi: Bãi cát màu nhạt dưới nắng
 
 #### option w1_salt
 correct: false
-feedback.en: A white salt flat shines brightly. It reflects most of the light.
-feedback.vi: Cánh đồng muối trắng sáng loá. Nó phản chiếu phần lớn ánh sáng.
+feedback.en: A white salt flat shines brightly. It bounces back most of the light.
+feedback.vi: Cánh đồng muối trắng sáng loá. Nó hắt lại phần lớn ánh sáng.
 label.en: A white salt flat
 label.vi: Cánh đồng muối trắng
 image.brief: [ảnh] Một cánh đồng muối khô tự nhiên trắng xoá, mặt nứt thành ô, dưới trời nắng (Commons CC0, CC BY). Không người, không xe, không chữ. Từ khoá tìm ảnh (EN): white salt flat cracked surface sunny
@@ -108,21 +112,26 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang 4:3: một 
 image.alt.en: A lump of coal, half of it glowing
 image.alt.vi: Cục than một nửa đang cháy hồng
 answer: true
-hint.en: Think about where the carbon in coal came from, long ago.
-hint.vi: Em nghĩ xem các-bon trong than đá đã đến từ đâu, từ rất lâu.
-explanation_correct.en: Yes. Burning sends the old carbon in coal back into the air.
-explanation_correct.vi: Đúng rồi. Đốt cháy trả các-bon xưa trong than về lại không khí.
-explanation_wrong.en: It is true. Burning any fossil fuel gives out carbon dioxide.
-explanation_wrong.vi: Câu này đúng. Đốt bất kỳ nhiên liệu hoá thạch nào cũng sinh ra khí các-bô-níc.
-feedback_false.en: Ancient plants took carbon from the air. Burning gives it back.
-feedback_false.vi: Cây xưa lấy các-bon từ không khí. Đốt cháy trả nó lại.
+hint.en: Remember the invisible gas that burning lets out.
+hint.vi: Em nhớ lại chất khí không nhìn thấy mà việc đốt cháy thải ra.
+explanation_correct.en: Yes. Ancient living things took this gas in, so burning sends it back.
+explanation_correct.vi: Đúng rồi. Sinh vật xưa đã lấy khí này vào, nên đốt cháy thải nó trở lại.
+explanation_wrong.en: It is true. Burning coal lets out carbon dioxide, the gas living things once took in.
+explanation_wrong.vi: Câu này đúng. Đốt than thải ra khí các-bô-níc, chất khí mà sinh vật xưa từng lấy vào.
+feedback_false.en: Ancient living things took this gas from the air, so burning gives it back.
+feedback_false.vi: Sinh vật xưa đã lấy khí này từ không khí, nên đốt cháy trả nó lại.
+> dựa trên bài được trỏ `trai-dat-dang-nong-len/nhien-lieu-hoa-thach` đoạn bốn (đốt than, dầu, khí thì thải khí các-bô-níc không nhìn thấy; sinh vật xưa lấy khí này từ không khí). Chữ bài 01 đã viết lại 10/12 (không còn "old carbon", "carbon" đứng riêng); câu này đối chiếu chữ mới. Nền cho đoạn bốn.
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười chín từ EN (đếm tay 05/12: ba mươi tám, bốn mươi lăm, bốn mươi lăm, bốn mươi ba, bốn mươi tám), mỗi câu tối đa mười ba từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 192 · 224 · 257 · 237 · 252. VI khoảng 205 · 230 · 225 · 245 · 265. Dưới mức 290 / 270; sát nhất là đoạn năm VI, nhờ máy đếm lại.
-> Mạch: nắng sưởi ấm mặt đất, mặt đất toả hơi nóng → khí nhà kính giữ lại một phần, như tấm chăn → không có chúng thì quá lạnh, nên chúng không chỉ có hại → đốt nhiên liệu hoá thạch thêm khí, Trái Đất ấm dần (số mốc lớn) → đọc đồ thị đường; rừng và biển hút bớt một nửa lượng khí thêm vào.
+> Câu hỏi trục: How do gases in the air change how warm Earth is, and how can we see it? · Các khí trong không khí làm đổi độ ấm của Trái Đất thế nào, và làm sao ta thấy được?
+> Vòng 2 (10/12): thêm vế "how can we see it?" để đoạn năm (câu hỏi dẫn "How can we see Earth warming?", đồ thị đường) trả lời được câu trục; vế đầu đã trả lời ở đoạn hai, ba, bốn. Ý chính và ghép đoạn không đổi.
+> Năm đoạn, đếm tay 10/12 (bỏ `**`, `{key}`): EN 171 · 218 · 182 · 184 · 234 ký tự; VI khoảng 165 · 238 · 195 · 221 · 235. Đoạn hai VI 238 và đoạn năm VI 235 (≥ 235) nên EN hai đoạn đó giữ ≤ 235 (218, 234). Không đoạn nào > 245. Số từ mỗi đoạn EN: 32 · 40 · 36 · 35 · 40 (cả bài 183); câu dài nhất mười hai từ (đoạn ba, câu một). Nhờ máy đếm lại.
+> Mạch: nắng sưởi ấm mặt đất, mặt đất toả hơi nóng (đoạn một) → vài khí trong không khí như tấm chăn, giữ lại một phần hơi nóng (đoạn hai) → không có tấm chăn thì lạnh như tủ đá, nên khí nhà kính không chỉ có hại (đoạn ba) → đốt than, dầu, khí thêm khí các-bô-níc, giữ thêm hơi nóng, Trái Đất ấm dần (đoạn bốn) → thấy điều đó trên đồ thị đường; rừng và biển hút bớt một nửa khí thêm vào (đoạn năm).
 > Dừng lại nghĩ sau đoạn ba: thêm khí nhà kính thì sao; đoạn bốn trả lời.
-> Từ in đậm: greenhouse gases, trap (đoạn hai), global warming (đoạn bốn), line graph (đoạn năm). Không in đậm `carbon dioxide`, `fossil fuel` (bài 1), `absorb`, `climate`, `average`, `climate graph` (*Khí hậu trên Trái Đất*), `atmosphere` (*Hệ Mặt Trời và trọng lực*), `heat`, `temperature`, `gas` (Discoverer).
+> Từ in đậm: greenhouse gases, trap (đoạn hai), global warming (đoạn bốn), line graph (đoạn năm); mỗi từ đứng sau câu tả (K3). Không in đậm `carbon dioxide`, `fossil fuel` (bài 1), `climate`, `average`, `reflect` (*Khí hậu trên Trái Đất*), `heat`, `temperature`, `gas` (Discoverer). `absorb` không dùng (bài *Khí hậu* 02 đã bỏ).
+> K16: đoạn đọc chỉ còn một số duy nhất, "about half" ở đoạn năm (mốc: một nửa). Hai số âm mười tám và mười lăm độ thay bằng mốc "như tủ đá" (tủ đá thường ở khoảng âm mười tám độ). Số khác ("nhiều hơn so với ngày xưa") nói bằng lời; tỉ lệ hai trên ba chỉ còn ở hình `airJars` (hai quả bóng, ba quả bóng).
+> So sánh mới (K4): "như một cái tủ đá" cho Trái Đất không có khí nhà kính (đoạn ba); giữ "tấm chăn" (đoạn hai, có câu nói rõ chăn không tự làm ra hơi ấm). [CẦN KIỂM] Không có hiệu ứng nhà kính tự nhiên, nhiệt độ trung bình bề mặt Trái Đất khoảng âm mười tám độ C, gần mức nhiệt tủ đá gia đình thường đặt; Trái Đất thật có hơi nước và mây nên không đóng băng đồng đều: "as cold as a freezer" là so sánh nhiệt độ trung bình, không nói Trái Đất thành khối băng. Nguồn (chưa mở): NASA Climate Kids, "What is the greenhouse effect?"; Met Office, "What is the greenhouse effect?".
 > Ranh giới với *Khí hậu trên Trái Đất*: chủ đề đó không dùng "global warming", "climate change"; bài này dạy lần đầu. Không dùng "climate change" làm từ core (chỉ cần một khái niệm). Không nói tầng ô-dôn trong đoạn đọc; ý sai "lỗ thủng ô-dôn làm Trái Đất nóng" chỉ bác ở `feedback` câu q5.
 
 ### read
@@ -134,30 +143,30 @@ stop.question.en: What do you think happens if the air gets more greenhouse gas?
 stop.question.vi: Em đoán điều gì xảy ra nếu không khí có thêm khí nhà kính?
 
 #### paragraph read_p1
-text.en: Sunlight passes through the air and warms the ground. You can feel this on a sunny path at noon. The warm ground then gives off heat. We cannot see this heat, and it travels back up towards space.
-text.vi: Ánh nắng đi qua không khí và sưởi ấm mặt đất. Em cảm nhận được điều này trên con đường đầy nắng lúc giữa trưa. Mặt đất ấm sau đó toả hơi nóng. Ta không nhìn thấy hơi nóng này, và nó đi ngược lên phía vũ trụ.
+text.en: Sunlight passes through the air and warms the ground. A sunny path feels hot at noon. The warm ground then gives off heat. We cannot see this heat. It rises towards space.
+text.vi: Ánh nắng đi qua không khí và sưởi ấm mặt đất. Con đường nắng giữa trưa nóng ran. Mặt đất ấm rồi toả hơi nóng. Ta không nhìn thấy hơi nóng ấy. Nó bay lên phía vũ trụ.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang 3:2 (vẽ thay vì Commons không có ảnh hợp lệ đúng cảnh): một con đường đất nhỏ chạy giữa đồng cỏ dưới nắng trưa gắt, bóng cây ngắn, mặt đường sáng. Không người, không xe, không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): sunny dirt path through meadow midday illustration
 image.alt.en: A sunny dirt path through a meadow at noon
 image.alt.vi: Con đường đất giữa đồng cỏ lúc trưa nắng
-> Ba mươi tám từ; câu dài nhất mười hai từ (câu bốn). Đoạn nhắc lại: mặt đất hấp thụ nắng rồi ấm lên (*Khí hậu trên Trái Đất* bài 2). "Heat… travels back up" là cách nói đơn giản cho bức xạ hồng ngoại; chữ cho trẻ không nói "hồng ngoại".
+> Ba mươi hai từ; câu dài nhất chín từ (câu một). Câu một mở bằng điều bé biết, không thuật ngữ (K1); không "you", không đổ lỗi (luật nhạy cảm 2). Sự kiện mới: nắng sưởi ấm mặt đất; mặt đất ấm toả hơi nóng; hơi nóng bay lên phía vũ trụ = ba; câu đỡ: con đường nắng giữa trưa, "we cannot see this heat". "Heat… rises towards space" là cách nói đơn giản cho bức xạ hồng ngoại; chữ cho trẻ không nói "hồng ngoại".
 
 #### paragraph read_p2
-text.en: **Greenhouse gases**{greenhouse_gas} in the air **trap** some of Earth's heat. Carbon dioxide is one of them, and water vapour is another. They work a little like a blanket on a cool night. A blanket does not make heat. It keeps heat in for longer.
-text.vi: Khí nhà kính trong không khí giữ lại một phần hơi nóng của Trái Đất. Khí các-bô-níc là một loại, hơi nước là một loại khác. Chúng giống như tấm chăn trong một đêm mát. Tấm chăn không tự làm ra hơi ấm. Nó giữ hơi ấm ở lại lâu hơn.
+text.en: Some gases in the air work like a blanket for Earth. A blanket does not make heat. It keeps heat in for longer. These **greenhouse gases**{greenhouse_gas} **trap** some of the ground's heat. Carbon dioxide is one, and water vapour is another.
+text.vi: Một số khí trong không khí như tấm chăn của Trái Đất. Tấm chăn không tự làm ra hơi ấm. Nó giữ hơi ấm lại lâu hơn. Những khí này gọi là khí nhà kính, giữ lại một phần hơi nóng của mặt đất. Khí các-bô-níc là một loại, hơi nước là loại khác.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `heatBlanket`, khung ngang 3:2: mặt cắt một vùng đồng cỏ nhìn ngang; trên cao là một dải màn mỏng màu xanh nhạt trong mờ trải ngang bầu trời (lớp khí); dải nắng vàng thuôn đi xuyên qua màn xuống đất; từ mặt đất bốc lên những dải đỏ cam lượn sóng, một số xuyên qua màn ra ngoài, một số dội ngược xuống. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): greenhouse effect sunlight in heat trapped by sky layer illustration
 image.alt.en: Sunlight comes in; some heat bounces back from the sky
 image.alt.vi: Nắng đi vào; một phần hơi nóng dội lại từ bầu trời
-> Bốn mươi lăm từ; câu dài nhất mười một từ (câu hai, ba). So sánh "tấm chăn" là so sánh đơn giản, câu bốn, năm nói rõ giới hạn của so sánh (chăn không làm ra hơi ấm). Không dùng so sánh "nhà kính trồng cây" (cơ chế khác, dễ thành ý sai).
+> Bốn mươi từ; câu dài nhất mười một từ (câu một). Câu một mở bằng so sánh quen, không thuật ngữ (K1). Câu hai, ba nói rõ giới hạn của so sánh "tấm chăn" (chăn không làm ra hơi ấm; K4). `greenhouse gases` và `trap` đứng sau ba câu tả (K3); "trap" nghĩa trong bài là giữ lại. Sự kiện mới: khí như tấm chăn; khí nhà kính giữ lại một phần hơi nóng của mặt đất; khí các-bô-níc và hơi nước là hai loại = ba; câu đỡ: giới hạn của chăn. Không dùng so sánh "nhà kính trồng cây" (cơ chế khác, dễ thành ý sai).
 > [CẦN KIỂM] Khí nhà kính (hơi nước, khí các-bô-níc, mê-tan…) hấp thụ và phát lại bức xạ hồng ngoại từ mặt đất, làm bề mặt ấm hơn. Nguồn (chưa mở): NASA Climate Kids, "What is the greenhouse effect?"; Met Office, "What is the greenhouse effect?".
 
 #### paragraph read_p3
-text.en: Without greenhouse gases, Earth would be too cold for most life. Its average temperature would be about eighteen degrees below zero. Today it is about fifteen degrees above zero. So these gases are not simply bad. The trouble comes when the air holds too much.
-text.vi: Không có khí nhà kính, Trái Đất sẽ quá lạnh với hầu hết sự sống. Nhiệt độ trung bình sẽ vào khoảng âm mười tám độ. Ngày nay, nó vào khoảng mười lăm độ. Vậy những khí này không chỉ có hại. Rắc rối đến khi không khí chứa quá nhiều.
+text.en: Without its gas blanket, Earth would be as cold as a freezer. Most life could not live in such cold. So these gases are not simply bad. The trouble comes when the air holds too much.
+text.vi: Nếu không có tấm chăn khí, Trái Đất sẽ lạnh như trong tủ đá. Hầu hết sự sống không thể sống trong cái lạnh ấy. Vậy những khí này không chỉ có hại. Rắc rối đến khi không khí chứa quá nhiều.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `twoValleys`, khung ngang 3:2, hai khung cạnh nhau cùng một thung lũng có sông: khung trái phủ băng trắng xanh, sông đóng băng, cây trụi; khung phải cỏ cây xanh tươi, sông chảy, vài con chim bay. Cùng dáng đồi, cùng góc nhìn. Không người, không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): same valley frozen and green side by side illustration
 image.alt.en: One valley, frozen on one side, green on the other
 image.alt.vi: Cùng một thung lũng, một bên đóng băng, một bên xanh tươi
-> Bốn mươi lăm từ; câu dài nhất mười một từ (câu hai). Đoạn bác ý sai `greenhouse_gases_all_bad`; câu q6 kiểm lại. "Degrees" là độ C; chữ cho trẻ không viết "Celsius" cho gọn.
-> [CẦN KIỂM] Không có hiệu ứng nhà kính, nhiệt độ trung bình bề mặt Trái Đất khoảng âm mười tám độ C; hiện nay khoảng mười lăm độ C. Nguồn (chưa mở): NASA Earth Observatory, "Climate and Earth's energy budget"; Met Office, "What is the greenhouse effect?".
+> Ba mươi sáu từ; câu dài nhất mười hai từ (câu một). Câu một mở bằng mốc quen (tủ đá), nói thẳng ý hai và ghép với ý chính hai (K1, K4, K16: bỏ hai số độ). Đoạn bác ý sai `greenhouse_gases_all_bad`; câu q6 kiểm lại. Từ nối "So" (K5). Sự kiện mới: Trái Đất sẽ lạnh như tủ đá nếu không có khí; hầu hết sự sống không sống được; rắc rối là khi quá nhiều = ba; câu đỡ: "So these gases are not simply bad". Câu một dài mười hai từ (≤ 12). Số liệu ở dòng `> [CẦN KIỂM]` bên dưới, không trong chữ cho bé.
+> [CẦN KIỂM] Không có hiệu ứng nhà kính tự nhiên, nhiệt độ trung bình bề mặt Trái Đất khoảng âm mười tám độ C (nay khoảng mười lăm độ C); mức này gần nhiệt độ tủ đá gia đình. Nguồn (chưa mở): NASA Earth Observatory, "Climate and Earth's energy budget"; Met Office, "What is the greenhouse effect?".
 
 #### think read_think_warmer
 label.en: Earth warms up
@@ -182,22 +191,22 @@ image.alt.vi: Thung lũng xanh như thường ngày
 > Câu hỏi mười hai từ; lựa chọn dài nhất ba từ. Không chấm; đoạn bốn trả lời.
 
 #### paragraph read_p4
-text.en: Burning fossil fuels adds carbon dioxide, and Earth slowly warms. More of the gas traps more heat. This is called **global warming**. For every two parts of carbon dioxide in 1800, there are now three. Earth has warmed by more than one degree.
-text.vi: Đốt nhiên liệu hoá thạch thêm khí các-bô-níc, và Trái Đất ấm dần lên. Thêm khí thì giữ thêm hơi nóng. Đó là sự nóng lên toàn cầu. Cứ hai phần khí các-bô-níc năm một nghìn tám trăm, nay đã thành ba phần. Trái Đất đã ấm thêm hơn một độ.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, khung ngang 3:2: hai hộp trong suốt giống hệt nhau đứng cạnh nhau trên nền kem, mỗi hộp là một "mẫu không khí": hộp trái có hai quả bóng nhỏ màu xám xanh, hộp phải có ba quả bóng như vậy; phía sau hộp phải nền ửng cam nhạt. Không chữ, không số, không mũi tên, không nhãn hộp. Từ khoá tìm ảnh (EN): two clear boxes two and three grey balls illustration
-image.alt.en: Two air samples: one with two balls, one with three
-image.alt.vi: Hai mẫu không khí: một có hai quả bóng, một có ba
-> Bốn mươi ba từ; câu dài nhất mười ba từ (câu bốn). Số mốc lớn, không phần trăm (bé chín tới mười một tuổi chưa chắc quen); "cứ hai thành ba" vẽ được bằng hai và ba quả bóng.
-> [CẦN KIỂM] Khí các-bô-níc trong không khí khoảng hai trăm tám mươi phần triệu trước thời công nghiệp (khoảng năm một nghìn tám trăm), nay hơn bốn trăm hai mươi phần triệu (tỉ lệ khoảng hai trên ba). Nhiệt độ trung bình toàn cầu đã tăng khoảng một phẩy hai độ C so với cuối thế kỷ mười chín. Nguồn (chưa mở): NOAA Climate.gov, "Climate change: atmospheric carbon dioxide"; NASA, "Global temperature" (climate.nasa.gov/vital-signs); IPCC AR6 tóm tắt cho nhà hoạch định chính sách. Không nêu tên nước, ngành, công ty nào thải nhiều (luật riêng).
+text.en: Burning coal, oil and gas adds carbon dioxide to the air. The air now holds much more of it than long ago. More gas traps more heat, so Earth slowly warms. We call this **global warming**.
+text.vi: Đốt than, dầu và khí đốt thêm khí các-bô-níc vào không khí. Giờ không khí chứa nhiều khí này hơn rất nhiều so với ngày xưa. Thêm khí thì giữ thêm hơi nóng, nên Trái Đất ấm dần lên. Ta gọi đó là sự nóng lên toàn cầu.
+image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, khung ngang 3:2: hai hộp trong suốt giống hệt nhau đứng cạnh nhau trên nền kem, mỗi hộp là một "mẫu không khí": hộp trái có hai quả bóng nhỏ màu xám xanh (ngày xưa), hộp phải có bảy quả bóng như vậy (nay, nhiều hơn hẳn; SK-156 designer 10/12: vẽ lại cho khớp "much more … than long ago"); phía sau hộp phải nền ửng cam nhạt. Không chữ, không số, không mũi tên, không nhãn hộp. Từ khoá tìm ảnh (EN): two clear boxes few and many grey balls illustration
+image.alt.en: Two air samples: one with few balls, one with many
+image.alt.vi: Hai mẫu không khí: một có ít bóng, một có nhiều bóng
+> Ba mươi lăm từ; câu dài nhất mười một từ (câu hai). Câu một mở bằng điều bé đã học ở bài 1 (đốt than, dầu, khí; K1), ghép với ý chính ba. `global warming` đứng sau câu tả nguyên nhân (K3). Không số trong chữ cho bé (K16): "much more … than long ago" thay hai trên ba; hình `airJars` (hai quả bóng, ba quả bóng) cho bé mốc. Sự kiện mới: đốt thêm khí vào không khí; không khí nay chứa nhiều hơn; thêm khí giữ thêm nhiệt nên ấm dần = ba; câu đỡ: câu đặt tên. Chủ ngữ là quá trình ("burning"), không nước, ngành, công ty nào (luật nhạy cảm 2, 3). Không dự báo.
+> [CẦN KIỂM] Khí các-bô-níc trong không khí khoảng hai trăm tám mươi phần triệu trước thời công nghiệp, nay hơn bốn trăm hai mươi phần triệu (tỉ lệ khoảng hai trên ba, vẽ bằng hai quả bóng và ba quả bóng ở hình). Nhiệt độ trung bình toàn cầu đã tăng khoảng một phẩy một độ C so với trước thời công nghiệp. Nguồn (chưa mở): NOAA Climate.gov, "Climate change: atmospheric carbon dioxide"; NASA, "Global temperature" (climate.nasa.gov/vital-signs); IPCC AR6 WG1, Summary for Policymakers A.2, A.1.2.
 
 #### paragraph read_p5
-text.en: A **line graph** shows how something changes over time. Years run along the bottom, from long ago to now. Higher up means warmer. Earth's line wobbles from year to year, but overall it climbs. Luckily, forests and oceans soak up about half the extra gas.
-text.vi: Đồ thị đường cho thấy một điều thay đổi thế nào theo thời gian. Các năm chạy dọc cạnh dưới, từ xa xưa tới bây giờ. Càng lên cao là càng ấm. Đường của Trái Đất lên xuống theo từng năm, nhưng nhìn chung đi lên. May mắn là rừng và biển hút bớt khoảng một nửa lượng khí thêm vào.
+text.en: How can we see Earth warming? One line can show each year's warmth: a **line graph**. Years run along the bottom; higher means warmer. The line wobbles. But overall it climbs. Luckily, forests and oceans soak up about half the extra gas.
+text.vi: Làm sao ta thấy Trái Đất ấm lên? Một đường kẻ cho thấy độ ấm từng năm: đó là đồ thị đường. Năm chạy dọc cạnh dưới; càng cao càng ấm. Đường kẻ lên xuống. Nhưng nhìn chung nó đi lên. May là rừng và biển hút khoảng một nửa khí thêm vào.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `warmLine`, khung ngang 3:2, nền kem: hai dải giấy mảnh màu nâu đặt vuông góc làm trục (một dải nằm ngang ở dưới, một dải đứng bên trái), không vạch, không số; một dải giấy đỏ cam mảnh chạy từ trái sang phải, lượn lên xuống nhỏ liên tục, nửa trái gần như đi ngang, nửa phải đi lên rõ; trong đường có vài chỗ trũng nhỏ thấy được. Góc trên bên phải có một chiếc lá xanh nhỏ và một con sóng xanh lam nhỏ (rừng và biển). Không chữ, không số, không mũi tên, không lưới. Từ khoá tìm ảnh (EN): paper cut line graph wobbly rising line no numbers illustration
 image.alt.en: A wobbly line that climbs from left to right
 image.alt.vi: Đường kẻ lên xuống, đi lên từ trái sang phải
-> Bốn mươi tám từ; câu dài nhất mười hai từ (câu bốn). Đồ thị đường lần đầu: đoạn dạy cách đọc (trục ngang là năm, lên cao là ấm hơn), câu q2 chọn loại đồ thị, câu q3 đọc chỗ trũng. Hình đúng dáng chuỗi nhiệt độ thật nhưng không số (designer theo dáng đường NASA GISTEMP, ghi nguồn tham khảo ở ticket).
-> [CẦN KIỂM] Rừng, đất và đại dương hấp thụ khoảng một nửa lượng khí các-bô-níc con người thải thêm mỗi năm. Nguồn (chưa mở): Global Carbon Project, "Global Carbon Budget"; NASA Earth Observatory, "The carbon cycle". Đường nhiệt độ toàn cầu đi gần ngang tới khoảng năm một nghìn chín trăm ba mươi rồi tăng rõ từ khoảng năm một nghìn chín trăm tám mươi: nguồn NASA GISTEMP.
+> Bốn mươi từ; câu dài nhất chín từ (câu hai). **Đoạn cuối trả lời câu hỏi trục** (đường nhiệt độ lên xuống nhưng nhìn chung đi lên: thêm khí, Trái Đất ấm dần). Câu một là câu hỏi dẫn; từ nối "But", "Luckily" (K5). `line graph` đứng sau câu tả "One line can show each year's warmth" (K3). Đồ thị đường lần đầu: đoạn dạy cách đọc (năm chạy dọc cạnh dưới, lên cao là ấm hơn), câu q2 chọn loại đồ thị, câu q3 đọc chỗ trũng. Sự kiện mới: một đường cho thấy độ ấm từng năm; cách đọc; đường lên xuống nhưng đi lên = ba (ghép cách đọc làm một); câu đỡ: câu hỏi dẫn, câu đặt tên. Điều tích cực: rừng và biển hút khoảng một nửa khí thêm vào; một số duy nhất "about half" (K16). Hình đúng dáng chuỗi nhiệt độ thật nhưng không số (designer theo dáng đường NASA GISTEMP, ghi nguồn tham khảo ở ticket).
+> [CẦN KIỂM] Rừng, đất và đại dương hấp thụ khoảng một nửa lượng khí các-bô-níc con người thải thêm mỗi năm. Nguồn (chưa mở): IPCC AR6 WG1, chương 5 (ngân sách các-bon); NASA Earth Observatory, "The carbon cycle". Đường nhiệt độ toàn cầu đi gần ngang tới khoảng năm một nghìn chín trăm ba mươi rồi tăng rõ từ khoảng năm một nghìn chín trăm tám mươi: nguồn NASA GISTEMP. (Đã bỏ Global Carbon Project: không thuộc bốn nguồn của luật số liệu SK-156.)
 
 ### new_words
 id: 80c98465-8dd5-4d1b-92fd-fa601acd213d
@@ -306,10 +315,11 @@ image.alt.en: A meadow under a faint layer high in the sky
 image.alt.vi: Đồng cỏ dưới một màn mờ trên cao
 hint.en: Remember the blanket on a cool night.
 hint.vi: Em nhớ lại tấm chăn trong đêm mát.
-explanation_correct.en: Yes. They keep some heat near the ground for longer.
-explanation_correct.vi: Đúng rồi. Chúng giữ một phần hơi nóng ở gần mặt đất lâu hơn.
-explanation_wrong.en: The answer is that they trap some of Earth's heat.
-explanation_wrong.vi: Đáp án là chúng giữ lại một phần hơi nóng của Trái Đất.
+explanation_correct.en: Yes. Like a blanket, they keep some heat near the ground for longer.
+explanation_correct.vi: Đúng rồi. Như tấm chăn, chúng giữ một phần hơi nóng ở gần mặt đất lâu hơn.
+explanation_wrong.en: The answer is to trap heat. Like a blanket, they hold in heat that rises up.
+explanation_wrong.vi: Đáp án là giữ lại hơi nóng. Như tấm chăn, chúng giữ hơi nóng đang bay lên.
+> q1: dựa trên đoạn 2 (khí như tấm chăn, giữ lại một phần hơi nóng của mặt đất; chăn không tự làm ra hơi ấm); đoạn 1 (nắng đi xuyên qua không khí xuống mặt đất).
 > Bốn lựa chọn giấy cắt cùng mẫu `heatBlanket` khung dọc 4:5, khác nhau ở điều màn khí làm. Hình câu hỏi giấy cắt (app ẩn), không dải nhiệt để khỏi lộ đáp án.
 
 #### option q1_trap
@@ -342,8 +352,8 @@ image.alt.vi: Màn dày sẫm chặn ánh nắng lại
 
 #### option q1_rain
 correct: false
-feedback.en: Rain falls from clouds of water drops, not from these gases.
-feedback.vi: Mưa rơi từ đám mây gồm những giọt nước, không phải từ những khí này.
+feedback.en: These gases hold in heat, like a blanket. They do not make rain.
+feedback.vi: Những khí này giữ hơi nóng lại, như tấm chăn. Chúng không làm ra mưa.
 label.en: Make rain fall
 label.vi: Làm mưa rơi
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng cảnh: dưới màn khí là những đám mây xám, mưa rơi thành vệt xuống đồng cỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): grey clouds rain over meadow illustration
@@ -360,15 +370,16 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang 4:3: một tờ giấy trắng trống và một cây bút chì đặt trên bàn gỗ sáng. Không tay, không chữ, không hình vẽ trên giấy. Từ khoá tìm ảnh (EN): blank paper and pencil on wooden table illustration
 image.alt.en: A blank sheet of paper and a pencil
 image.alt.vi: Một tờ giấy trắng và cây bút chì
-sentence.en: To show how warm each year was, from 1900 until now, draw a {1}.
-sentence.vi: Để cho thấy mỗi năm ấm thế nào, từ năm một nghìn chín trăm tới nay, em vẽ một {1}.
+sentence.en: To show how warm each year was, draw a {1}.
+sentence.vi: Để cho thấy mỗi năm ấm thế nào, em vẽ một {1}.
 answers: q2_line_graph
 hint.en: Which drawing can show one thing changing over many years?
 hint.vi: Hình vẽ nào cho thấy một điều thay đổi qua nhiều năm?
-explanation_correct.en: Yes. A line graph joins each year's point, so you see the change.
-explanation_correct.vi: Đúng rồi. Đồ thị đường nối điểm của từng năm, nên em thấy được sự thay đổi.
-explanation_wrong.en: The word is line graph. It shows change over time.
-explanation_wrong.vi: Từ cần điền là đồ thị đường. Nó cho thấy sự thay đổi theo thời gian.
+explanation_correct.en: Yes. One line joins each year's warmth, so you can see the change.
+explanation_correct.vi: Đúng rồi. Một đường nối độ ấm từng năm, nên em thấy được sự thay đổi.
+explanation_wrong.en: The word is line graph. Its one line shows how each year's warmth changes.
+explanation_wrong.vi: Từ cần điền là đồ thị đường. Một đường kẻ của nó cho thấy độ ấm từng năm đổi thế nào.
+> q2: dựa trên đoạn 5 (một đường kẻ cho thấy độ ấm từng năm: đồ thị đường). Bỏ "from 1900 until now" (K16: số năm không mốc).
 > Câu Từ mới (SK-047), DOK 2: dùng từ core `line_graph` cho một việc mới (chọn loại hình vẽ). Câu không chứa gốc từ. Bốn thẻ là bốn loại sơ đồ bé đã học (lưới thức ăn: Discoverer *Bảo vệ thiên nhiên* bài 1; cây gia đình: *Di truyền và thích nghi* bài 1; biểu đồ khí hậu: *Khí hậu trên Trái Đất* bài 1), cùng là danh từ số ít. Bốn thẻ giấy cắt vuông 1:1, nền kem, không chữ. Câu mười bốn từ kể `{1}`.
 
 #### bank q2_line_graph
@@ -410,20 +421,21 @@ id: edb76c69-2233-429d-a26b-30c405468619
 format: true_false
 version: 1
 dok: 2
-prompt.en: This graph shows Earth got warmer every single year.
-prompt.vi: Đồ thị này cho thấy năm nào Trái Đất cũng ấm hơn năm trước.
+prompt.en: On this graph, each year is warmer than the year before.
+prompt.vi: Trên đồ thị này, mỗi năm đều ấm hơn năm trước đó.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: A wobbly line that climbs from left to right
 image.alt.vi: Đường kẻ lên xuống, đi lên từ trái sang phải
 answer: false
-hint.en: Follow the line from left to right. Does it ever dip a little?
-hint.vi: Em dò theo đường kẻ từ trái sang phải. Có chỗ nào nó trũng xuống một chút không?
-explanation_correct.en: The line dips in some years, but overall it climbs.
-explanation_correct.vi: Đường kẻ trũng xuống ở vài năm, nhưng nhìn chung là đi lên.
-explanation_wrong.en: It is false. Some years were a little cooler, though the line climbs overall.
-explanation_wrong.vi: Câu này sai. Có những năm hơi mát hơn, dù nhìn chung đường kẻ đi lên.
-feedback_true.en: Look for the small dips. Some years were cooler than the year before.
-feedback_true.vi: Em tìm những chỗ trũng nhỏ. Có năm mát hơn năm trước đó.
+hint.en: Follow the line from left to right, one year at a time.
+hint.vi: Em dò theo đường kẻ từ trái sang phải, từng năm một.
+explanation_correct.en: The line dips in some years, so not each year is warmer.
+explanation_correct.vi: Đường kẻ trũng xuống ở vài năm, nên không phải năm nào cũng ấm hơn.
+explanation_wrong.en: It is false. The line dips in some years, so those years were cooler.
+explanation_wrong.vi: Câu này sai. Đường kẻ trũng xuống ở vài năm, nên những năm đó mát hơn.
+feedback_true.en: Look at each small dip. A dip is a year cooler than the one before.
+feedback_true.vi: Em nhìn từng chỗ trũng nhỏ. Mỗi chỗ trũng là một năm mát hơn năm trước đó.
+> q3: dựa trên đoạn 5 (năm chạy dọc cạnh dưới, càng cao càng ấm; đường lên xuống nhưng nhìn chung đi lên). Bỏ "every single year" (K11: chữ tuyệt đối báo trước đáp án); đáp án vẫn Sai, `version` giữ.
 > DOK 2: đọc đồ thị đường (phân biệt "xu hướng chung" với "năm nào cũng"). App hiện hình câu `true_false`, bé đọc được đồ thị. `explanation_correct` đứng một mình (thẻ ôn): một câu mười từ.
 
 ### q4
@@ -433,17 +445,18 @@ version: 1
 dok: 2
 prompt.en: Which change would trap more heat near the ground?
 prompt.vi: Thay đổi nào sẽ giữ thêm hơi nóng ở gần mặt đất?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer.
+instruction.vi: Chọn đáp án đúng.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, khung ngang 4:3: một hộp trong suốt có hai quả bóng xám xanh đứng một mình trên nền kem. Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one clear box two grey balls illustration
 image.alt.en: One air sample with two grey balls
 image.alt.vi: Một mẫu không khí có hai quả bóng xám
 hint.en: Ask which change puts more greenhouse gas into the air.
 hint.vi: Em tự hỏi thay đổi nào đưa thêm khí nhà kính vào không khí.
-explanation_correct.en: Yes. Only adding carbon dioxide thickens the blanket of gas.
-explanation_correct.vi: Đúng rồi. Chỉ có thêm khí các-bô-níc mới làm "tấm chăn" khí dày thêm.
-explanation_wrong.en: Only one is right: adding more carbon dioxide to the air.
-explanation_wrong.vi: Chỉ một đáp án đúng: thêm khí các-bô-níc vào không khí.
+explanation_correct.en: Yes. More carbon dioxide makes the gas blanket thicker, so it traps more heat.
+explanation_correct.vi: Đúng rồi. Thêm khí các-bô-níc làm tấm chăn khí dày hơn, nên giữ thêm hơi nóng.
+explanation_wrong.en: One answer is right. More carbon dioxide traps more heat, so Earth warms.
+explanation_wrong.vi: Đáp án đúng là câu này. Thêm khí các-bô-níc thì giữ thêm hơi nóng, nên Trái Đất ấm lên.
+> q4: dựa trên đoạn 4 (đốt thêm khí các-bô-níc; thêm khí thì giữ thêm hơi nóng) và đoạn 5 (rừng và biển hút bớt khí thêm vào).
 > DOK 2: áp ý chính một, ba vào bốn thay đổi. `multi_choice` **một** đáp án đúng (`_topic.md`; vẫn giữ `instruction` chung, SK-047). Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem. Hình câu hỏi giấy cắt (app ẩn), khác hình `read_p4` (một hộp, không nền cam).
 
 #### option q4_add
@@ -488,10 +501,10 @@ image.alt.vi: Nắng chiếu cánh đồng hướng dương, cạnh đống than
 ### q5
 id: ec90c45d-1028-459d-9427-1bc98ec531b8
 format: single_choice
-version: 1
+version: 2
 dok: 3
-prompt.en: Since 1800, carbon dioxide and Earth's temperature have both climbed. What is the best explanation?
-prompt.vi: Từ năm một nghìn tám trăm, khí các-bô-níc và nhiệt độ Trái Đất cùng tăng. Cách giải thích nào hợp nhất?
+prompt.en: Over many years, carbon dioxide and Earth's warmth have both climbed. What is the best explanation?
+prompt.vi: Qua nhiều năm, khí các-bô-níc và độ ấm của Trái Đất cùng tăng. Cách giải thích nào hợp nhất?
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `warmLine`, khung ngang 4:3: hai dải giấy mảnh trên cùng một khung trục, một dải xám xanh và một dải đỏ cam, cả hai cùng đi lên về phía phải. Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): two rising lines grey and orange paper graph illustration
 image.alt.en: Two lines, grey and orange, both rising
 image.alt.vi: Hai đường xám và cam cùng đi lên
@@ -499,9 +512,11 @@ hint.en: Which answer links the extra gas to the extra warmth?
 hint.vi: Đáp án nào nối lượng khí thêm vào với độ ấm tăng thêm?
 explanation_correct.en: Yes. More carbon dioxide traps more heat, so Earth warms.
 explanation_correct.vi: Đúng rồi. Thêm khí các-bô-níc thì giữ thêm hơi nóng, nên Trái Đất ấm lên.
-explanation_wrong.en: The answer is that more carbon dioxide traps more heat.
-explanation_wrong.vi: Đáp án là thêm khí các-bô-níc thì giữ thêm hơi nóng.
-> DOK 3 "chọn lý do đúng nhất": hai đường cùng tăng, chọn cơ chế đã học, loại ba ý sai thường gặp (Mặt Trời sáng hơn; lỗ thủng tầng ô-dôn, ý sai ghi ở `_topic.md`; núi lửa). Câu hỏi hai câu, mười và năm từ. Hình câu hỏi giấy cắt (app ẩn). Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem.
+explanation_wrong.en: The answer is more gas. Extra carbon dioxide traps extra heat, so Earth warms.
+explanation_wrong.vi: Đáp án là thêm khí. Khí các-bô-níc thêm vào giữ thêm hơi nóng, nên Trái Đất ấm lên.
+> q5: dựa trên đoạn 4 (đốt thêm khí các-bô-níc; thêm khí thì giữ thêm hơi nóng, nên ấm dần) và đoạn 1 (nắng sưởi ấm mặt đất mỗi ngày). Ba lựa chọn sai là ý sai thường gặp; `feedback` của chúng **chỉ nhắc điều đoạn bốn, đoạn một đã nói** (chuyện mới là hơi nóng bị giữ lại, không phải nắng thêm hay núi lửa). SK-156 (phiên chính 10/12): lựa chọn sai "lỗ thủng ô-dôn" bỏ vì ngoài đoạn đọc (K10); thay bằng "mặt đất thôi không toả nhiệt" (đoạn một nói đất ấm toả nhiệt). Hình mới (→ designer); `version` q5 tăng 1 → 2; `_topic.md` không còn bác ý ô-dôn.
+> q5 `version` 2: đổi lựa chọn ozone → "mặt đất ngừng toả nhiệt" (đoạn một), hình mới.
+> DOK 3 "chọn lý do đúng nhất": hai đường cùng tăng, chọn cơ chế đã học, loại ba ý sai thường gặp (Mặt Trời sáng hơn; mặt đất ngừng toả nhiệt; núi lửa). Câu hỏi hai câu, mười và năm từ. Hình câu hỏi giấy cắt (app ẩn). Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem.
 > [CẦN KIỂM] Đo bằng vệ tinh cho thấy độ sáng Mặt Trời gần như không đổi từ khoảng năm một nghìn chín trăm bảy mươi tám; lỗ thủng tầng ô-dôn là vấn đề khác (do khí CFC, nay đang hồi phục), không phải nguyên nhân chính của nóng lên; tro bụi núi lửa lớn làm Trái Đất mát đi vài năm, núi lửa thải ít khí các-bô-níc hơn con người rất nhiều. Nguồn (chưa mở): NASA, "Is the Sun causing global warming?"; NOAA Climate.gov, "Are the ozone hole and global warming related?"; USGS, "Volcanoes can affect climate".
 
 #### option q5_gas
@@ -514,8 +529,8 @@ image.alt.vi: Màn khí dày hơn dội lại nhiều hơi nóng hơn
 
 #### option q5_sun
 correct: false
-feedback.en: Satellites show the Sun's brightness has hardly changed in that time.
-feedback.vi: Vệ tinh cho thấy độ sáng của Mặt Trời gần như không đổi trong thời gian đó.
+feedback.en: Sunlight warms the ground each day. What changed is how much heat the air traps.
+feedback.vi: Ánh nắng sưởi ấm mặt đất mỗi ngày. Điều đổi là không khí giữ lại bao nhiêu hơi nóng.
 label.en: The Sun has grown much brighter
 label.vi: Mặt Trời đã sáng hơn nhiều
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một Mặt Trời rất to, chói, nhiều tia vàng toả ra. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): huge very bright sun illustration
@@ -524,24 +539,24 @@ image.alt.vi: Mặt Trời rất to và chói
 
 #### option q5_ozone
 correct: false
-feedback.en: The ozone hole is a different problem. It is not what traps the extra heat.
-feedback.vi: Lỗ thủng tầng ô-dôn là một vấn đề khác. Nó không phải thứ giữ thêm hơi nóng.
-label.en: A hole in the ozone layer lets heat in
-label.vi: Lỗ thủng tầng ô-dôn cho hơi nóng lọt vào
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một dải màn xanh nhạt trên bầu trời có một lỗ tròn thủng ở giữa. Không bản đồ, không quả địa cầu, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sky layer with round hole illustration
-image.alt.en: A pale sky layer with a round hole
-image.alt.vi: Màn trời xanh nhạt có một lỗ tròn
+feedback.en: The warm ground still gives off heat. Extra gas keeps more of it in.
+feedback.vi: Mặt đất ấm vẫn toả nhiệt. Khí thêm vào giữ lại nhiều nhiệt hơn.
+label.en: The ground stopped giving off heat
+label.vi: Mặt đất thôi không toả nhiệt nữa
+image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một con đường đất phẳng dưới nắng, mặt đất sẫm ấm, không có gì bốc lên, trời trong. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sunny bare ground path still air illustration
+image.alt.en: A sunny dirt path with still air above it
+image.alt.vi: Con đường đất dưới nắng, không khí lặng
 
 #### option q5_volcano
 correct: false
-feedback.en: Volcanoes have not erupted much more. Their dust can even cool Earth for a while.
-feedback.vi: Núi lửa không phun nhiều hơn. Tro bụi núi lửa còn có thể làm Trái Đất mát đi một thời gian.
+feedback.en: Burning adds the extra carbon dioxide, so more heat stays trapped.
+feedback.vi: Việc đốt thêm vào khí các-bô-níc, nên có thêm hơi nóng bị giữ lại.
 label.en: Volcanoes have erupted much more
 label.vi: Núi lửa phun nhiều hơn hẳn
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: hai ngọn núi lửa phun cột tro xám. Không người, không làng, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two volcanoes erupting ash illustration
 image.alt.en: Two volcanoes sending up grey ash
 image.alt.vi: Hai ngọn núi lửa phun tro xám
-> `q5_volcano` `feedback` hai câu, chín và mười từ.
+> `q5_volcano` `feedback` một câu, mười một từ (K10: bỏ ý núi lửa làm mát, ngoài đoạn đọc).
 
 ### q6
 id: 0f9f9816-f981-4c76-8fac-0eb0a3e270b2
@@ -564,14 +579,15 @@ answer: false
 image.brief: [ảnh] Một thung lũng xanh tươi có sông uốn khúc, đồi cỏ và rừng; khung cắt không cần trời (Commons CC0, CC BY). Không người, không nhà, không đường, không chữ. Từ khoá tìm ảnh (EN): green valley winding river forest
 image.alt.en: A green valley with a winding river
 image.alt.vi: Một thung lũng xanh có dòng sông uốn khúc
-hint.en: Imagine a cold night with no blanket at all. Would that be better?
-hint.vi: Em thử nghĩ tới một đêm lạnh không có chăn. Như vậy có tốt hơn không?
-explanation_correct.en: Without greenhouse gases, Earth would be too cold for most life. Too much is the problem.
-explanation_correct.vi: Không có khí nhà kính, Trái Đất sẽ quá lạnh với hầu hết sự sống. Quá nhiều mới là vấn đề.
-explanation_wrong.en: It is false. Some greenhouse gas keeps Earth warm enough for life.
-explanation_wrong.vi: Câu này sai. Một lượng khí nhà kính giữ cho Trái Đất đủ ấm cho sự sống.
-feedback_true.en: Without them, Earth's average would be about eighteen degrees below zero.
-feedback_true.vi: Không có chúng, nhiệt độ trung bình của Trái Đất vào khoảng âm mười tám độ.
+hint.en: Think about a cold night with no blanket at all.
+hint.vi: Em nghĩ tới một đêm lạnh mà không có chăn nào.
+explanation_correct.en: Earth would be freezer-cold without them, so some gas is helpful.
+explanation_correct.vi: Không có chúng, Trái Đất sẽ lạnh như tủ đá, nên một ít khí là có ích.
+explanation_wrong.en: It is false. Some gas keeps Earth warm enough, so life can live here.
+explanation_wrong.vi: Câu này sai. Một ít khí giữ Trái Đất đủ ấm, nên sự sống có thể sống ở đây.
+feedback_true.en: Without them, Earth would be as cold as a freezer, too cold for most life.
+feedback_true.vi: Không có chúng, Trái Đất sẽ lạnh như tủ đá, quá lạnh với hầu hết sự sống.
+> q6: dựa trên đoạn 3 (không có tấm chăn khí thì lạnh như tủ đá, hầu hết sự sống không sống được; rắc rối khi quá nhiều). Câu `statement` giữ "always" vì chính chữ tuyệt đối là quan niệm sai (K11); `explanation_correct` đứng một mình (thẻ ôn): một câu mười một từ.
 > DOK 3: bắt lỗi lời Na (ý sai `greenhouse_gases_all_bad`). Câu `statement` bảy từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu mười và năm từ. Ảnh thung lũng xanh tả "Trái Đất đủ ấm cho sự sống", không lộ đáp án bằng chữ.
 
 ## Câu hỏi mở
@@ -651,8 +667,8 @@ id: 97ecd44a-73bd-4c7a-ba83-4a0bc526ccc7
 tier: core
 term.en: line graph
 term.vi: đồ thị đường
-example.en: The line graph shows the river rising after each storm.
-example.vi: Đồ thị đường cho thấy mực nước sông dâng lên sau mỗi cơn bão.
+example.en: The line graph shows how tall the bean plant grew each week.
+example.vi: Đồ thị đường cho thấy cây đậu cao thêm bao nhiêu mỗi tuần.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: A wobbly line that climbs from left to right
 image.alt.vi: Đường kẻ lên xuống, đi lên từ trái sang phải
@@ -667,12 +683,12 @@ name.en: Ice core
 name.vi: Lõi băng
 tag.en: A tube of very old ice
 tag.vi: Một ống băng rất cổ
-fact.en: Bubbles in Antarctic ice hold air from eight hundred thousand years ago!
-fact.vi: Bọt khí trong băng Nam Cực giữ không khí từ tám trăm nghìn năm trước!
+fact.en: Bubbles in Antarctic ice hold air from long before modern people!
+fact.vi: Bọt khí trong băng Nam Cực giữ không khí từ rất lâu trước con người hiện đại!
 image.brief: [ảnh] Một đoạn lõi băng hình trụ vừa cắt từ sâu trong lớp băng phủ, đặt nằm, chụp cận (NOAA, NSF, USGS, NASA phạm vi công cộng, hoặc Commons CC0, CC BY). Không người, không găng tay, không nhãn, không chữ, không thước. Cắt vuông. Bọt khí không cần thấy ở cỡ thẻ. Từ khoá tìm ảnh (EN): ice core section close up
 image.alt.en: A freshly cut tube of ice from an ice sheet
 image.alt.vi: Một đoạn lõi băng vừa cắt từ sâu trong lớp băng
-> [CẦN KIỂM] Lõi băng Nam Cực (dự án EPICA Dome C) chứa bọt khí từ khoảng tám trăm nghìn năm trước, cho biết lượng khí các-bô-níc thời xưa. Nguồn (chưa mở): NOAA NCEI, "Ice cores"; British Antarctic Survey, "Ice cores and climate change". Thẻ `rare` (một trong hai thẻ rare của chủ đề; người B giữ thẻ rare còn lại). `fact` không trùng câu đoạn đọc.
+> [CẦN KIỂM] Lõi băng Nam Cực (dự án EPICA Dome C) chứa bọt khí từ khoảng tám trăm nghìn năm trước, cho biết lượng khí các-bô-níc thời xưa; loài người hiện đại xuất hiện khoảng ba trăm nghìn năm trước, nên "trước khi có con người" đúng với những bọt khí cổ nhất (SK-156 bỏ số khỏi `fact` theo K16, thay bằng mốc). Nguồn (chưa mở): NOAA NCEI, "Ice cores"; IPCC AR6 WG1, chương 2 (bằng chứng lõi băng). Thẻ `rare` (một trong hai thẻ rare của chủ đề; người B giữ thẻ rare còn lại). `fact` không trùng câu đoạn đọc.
 
 ## Ghi chú cho hoạ sĩ
 
@@ -699,7 +715,8 @@ image.alt.vi: Một đoạn lõi băng vừa cắt từ sâu trong lớp băng
 - **Tham chiếu:** `misconception: greenhouse_gases_all_bad` (q6) → `_topic.md`. Chạy `ids` sau bài 1.
 - **Bold khác dạng từ:** `**Greenhouse gases**{greenhouse_gas}` (viết hoa đầu câu, số nhiều), `**trap**`, `**global warming**`, `**line graph**` (cụm, key có `_`).
 - **Số từ (đếm tay, máy đếm lại):** năm đoạn 38 · 45 · 45 · 43 · 48 = 219; câu Dừng lại nghĩ mười hai; câu hỏi mở mười một; câu mẫu mười chín; ý dài nhất năm. Câu EN dài nhất mười bốn từ (q2 `sentence` kể `{1}`). Mục tiêu mười bốn từ. Câu q5 `prompt` câu một mười từ.
-- **Ký tự sát mức:** đoạn năm VI khoảng 265 (mức 270); nếu máy báo quá, bỏ "từng" trong câu bốn VI.
+- **Ký tự (SK-156, đếm tay 10/12):** EN 171 · 218 · 182 · 184 · 234; VI khoảng 165 · 238 · 195 · 212 · 235. Đoạn hai, năm có VI ≥ 235 nên EN ≤ 235. Nhờ máy đếm lại trước TTS.
 - **Nhãn Chơi (SK-116):** EN dài nhất hai mươi mốt ký tự ("Ground gives off heat"), từ EN dài nhất tám ("Sunshine"); VI dài nhất hai mươi ("Khí giữ lại hơi nóng"). Lời Chơi dài nhất: EN bảy mươi ba ký tự, VI sáu mươi chín. Nhờ máy đếm lại và quét `fit85`.
-- **Số trong chữ VI:** "năm một nghìn tám trăm", "năm một nghìn chín trăm", "âm mười tám độ", "mười lăm độ", "tám trăm nghìn năm" đều viết bằng chữ; EN giữ "1800", "1900" dạng số năm (như các bài Scientist trước). Nghe thử VI "âm mười tám độ", "khí các-bô-níc", "tầng ô-dôn".
+- **Số trong chữ bé đọc (SK-156):** đoạn đọc chỉ còn "about half" · "một nửa"; không còn "1800", "1900", "âm mười tám độ", "mười lăm độ", "tám trăm nghìn năm". Nghe thử VI "tủ đá", "khí các-bô-níc", "tầng ô-dôn", "tấm chăn khí".
+- **SK-156 dev/ios-dev:** Khởi động w1 `version` 1 → 2 (hỏi "hắt lại ít nhất", đáp án vẫn đất sẫm; lựa chọn và ảnh giữ). `read_p4`, `read_p5` đổi chữ; hình `read_p4` (hai hộp hai, ba quả bóng) giữ.
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** greenhouse gas, trap, global warming, line graph, absorb, vapour, temperature, degrees, overall, wobbles, ozone, satellites, volcanoes, erupted, Antarctic.

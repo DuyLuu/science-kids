@@ -32,7 +32,7 @@ vi: Vì sao Trái Đất đang nóng lên, và điều đó ảnh hưởng gì t
 ## Misconceptions
 
 > Key nháp AI, `id` trống cho dev chạy `ids` (SK-110). Bốn key bài 1–4 (người A, 05/12); người B thêm key bài 5–8 ở cuối mục này. Mỗi bài có đúng một câu q6 lời Na bắt ý sai.
-> Ý sai "Trái Đất nóng lên vì lỗ thủng tầng ô-dôn" (ứng viên SK-100) không thành key: chỉ bác ở `feedback` một lựa chọn sai của bài 2 câu q5, để khỏi dạy thêm khái niệm ô-dôn (ngoài phạm vi). Không nội dung dậy thì; `sensitive: false`.
+> Ý sai "Trái Đất nóng lên vì lỗ thủng tầng ô-dôn" (ứng viên SK-100) không thành key và không còn lựa chọn nào bác nó (SK-156, phiên chính 10/12: ngoài đoạn đọc, K10), để khỏi dạy thêm khái niệm ô-dôn (ngoài phạm vi). Không nội dung dậy thì; `sensitive: false`.
 
 ### fossil_fuels_from_dinosaurs
 id: 7008be80-09c8-48e0-817f-4a9b7ff34d72
@@ -40,7 +40,7 @@ statement.en: Oil is made from dead dinosaurs.
 statement.vi: Dầu được làm ra từ xác khủng long.
 correction.en: Most oil formed from tiny sea life called plankton. Coal formed from ancient swamp plants.
 correction.vi: Phần lớn dầu hình thành từ sinh vật phù du tí hon dưới biển. Than hình thành từ cây đầm lầy cổ.
-> [CẦN KIỂM] Dầu, khí chủ yếu từ sinh vật phù du và tảo biển bị chôn dưới bùn, bị nén và nung qua hàng triệu năm; than từ thực vật đầm lầy, nhiều nhất thời kỳ Than đá, trước khủng long. Nguồn (chưa mở): US Energy Information Administration, "Oil and petroleum products explained"; Natural History Museum (London), "Fossil fuels". Ý sai sinh ra từ phim hoạt hình, đồ chơi, và vì trẻ chỉ biết khủng long là sinh vật cổ.
+> [CẦN KIỂM] Dầu, khí chủ yếu từ sinh vật phù du và tảo biển bị chôn dưới bùn, bị nén và nung qua hàng triệu năm; than từ thực vật đầm lầy, nhiều nhất thời kỳ Than đá, trước khủng long. Nguồn (chưa mở): NASA, "Fossil fuels" (climate.nasa.gov); Met Office, "Climate change causes" (SK-156: bỏ EIA, ngoài bốn nguồn của luật số liệu). Ý sai sinh ra từ phim hoạt hình, đồ chơi, và vì trẻ chỉ biết khủng long là sinh vật cổ.
 note: Bài 1 (đoạn hai, ba bác; câu q3 xếp chuỗi dầu hình thành; câu q6 lời Na). Thêm 05/12 cho SK-110 (người A), nháp AI.
 
 ### greenhouse_gases_all_bad
@@ -58,7 +58,7 @@ statement.en: Any ice that melts makes the sea level rise.
 statement.vi: Băng ở đâu tan cũng làm mực nước biển dâng.
 correction.en: Melting land ice raises the sea. Sea ice already floats, so melting it hardly changes the sea level.
 correction.vi: Băng trên đất liền tan làm nước biển dâng. Băng biển vốn đã nổi, nên tan ra hầu như không làm đổi mực nước biển.
-> [CẦN KIỂM] Nguyên lý Ác-si-mét; băng biển tan làm mực nước nhích rất ít do khác độ mặn. Nguồn (chưa mở): NSIDC, "Quick facts on Arctic sea ice"; NASA Climate Kids, "Sea level rise". Ý sai sinh ra vì tin tức hay đặt ảnh băng biển tan cạnh câu "nước biển dâng".
+> [CẦN KIỂM] Nguyên lý Ác-si-mét; băng biển tan làm mực nước nhích rất ít do khác độ mặn. Nguồn (chưa mở): NASA Climate Kids, "Sea level rise"; NOAA, "Is sea level rising?" (SK-156: bỏ NSIDC, ngoài bốn nguồn của luật số liệu). Ý sai sinh ra vì tin tức hay đặt ảnh băng biển tan cạnh câu "nước biển dâng".
 note: Bài 3 (đoạn ba bác; thí nghiệm "Melting floating ice"; Chơi `axis`; câu q6 lời Na). Thêm 05/12 cho SK-110 (người A), nháp AI.
 
 ### bleached_coral_dead
@@ -111,7 +111,7 @@ note: Bài 8 (đoạn hai, ba bác; câu q4 không lựa chọn nào là cây; c
 > Nháp content-editor 05/12 (SK-110; người A soạn `_topic.md` và bài 1–4, người B bài 5–8). Khối 01–04 khớp bài thật (người A); khối 05–08 khớp bài thật (người B sửa 05/12 sau khi soạn xong). Luật giữ: hai bài liền nhau không cùng dạng Chơi, dãy format sáu câu không lặp y hệt bài liền trước, bậc không giảm, bài 8 bậc 4 `capstone: true`.
 > Mạch ý: khí thêm vào từ đâu (bài 1) → vì sao thêm khí thì ấm lên, đọc đồ thị đường (bài 2) → băng và biển thay đổi (bài 3) → sinh vật thay đổi (bài 4) → nắng, gió, dòng nước mang năng lượng không cạn, góc tự nhiên, máy móc chỉ là một ví dụ mỗi bài (bài 5 tới 7, quyết định pm 05/12) → tổng kết: rừng, biển, đất giữ khí các-bon, vòng các-bon nối cả chủ đề (bài 8, capstone).
 > Stage: bài 1 opener; bài 2 tới 7 core; bài 8 review, capstone.
-> **Điều tích cực mỗi bài** (luật riêng SK-110): bài 1 than là ánh nắng cổ được cất giữ, nắng thì không cạn; bài 2 không có khí nhà kính thì Trái Đất quá lạnh, rừng và biển hút bớt khoảng một nửa khí thêm vào; bài 3 rừng ngập mặn, bãi lầy mặn, rạn san hô che chắn bờ, vệ tinh giúp thấy sớm; bài 4 sinh vật có chỗ để đi thì xoay xở được, san hô hồi phục khi nước mát lại; bài 5 tới 8 do B (năng lượng không cạn, rừng và biển giữ các-bon).
+> **Điều tích cực mỗi bài** (luật riêng SK-110): bài 1 than là ánh nắng cổ được cất giữ, nắng thì không cạn; bài 2 không có khí nhà kính thì Trái Đất lạnh như tủ đá, rừng và biển hút bớt khoảng một nửa khí thêm vào; bài 3 rừng ngập mặn, bãi lầy mặn, rạn san hô che chắn bờ, bùn bồi lên thì bờ cao dần (bỏ vệ tinh, hết chỗ ký tự); bài 4 sinh vật có chỗ để đi thì xoay xở được, san hô hồi phục khi nước mát lại; bài 5 tới 8 do B (năng lượng không cạn, rừng và biển giữ các-bon).
 > **Kỹ năng Scientist:** đọc đồ thị đường lần đầu (bài 2 đoạn năm, câu q2, q3; đồ thị là hình giấy cắt, không số trục); chọn bằng chứng (bài 1 câu q5 dấu lá dương xỉ trong than); xếp thang so sánh (bài 1, bài 3 Chơi); dự đoán, kiểm bằng thí nghiệm (bài 3); chuỗi nhân quả, vòng (bài 2, bài 4 Chơi; bài 4 câu q5).
 > **Dạng Chơi** (hai bài liền nhau không trùng; cả chủ đề ít nhất ba dạng): axis · row · axis · cycle · row · cycle · axis · cycle. Ba dạng. Không có `stack`: chủ đề không có cảnh nhiều lớp tự nhiên để xếp (lớp than, đá đã dạy ở *Lịch sử Trái Đất* bài 3).
 > **Bậc** (cột Scientist bảng bậc SK-081): bài 1, 2 bậc 1 (`axis`/`row` có ô mốc); bài 3 tới 7 bậc 2 (bài 3 `axis` không mốc; bài 4 `cycle` có mốc; bài 5 `row` không mốc; bài 6 `cycle` có mốc; bài 7 `axis` không mốc); bài 8 bậc 4, `capstone: true`. Bậc không giảm.
@@ -126,7 +126,7 @@ play: arrange_board/axis
 q5: single_choice
 q6: true_false
 tier: 1
-> Bậc 1 (người A soạn 05/12): Chơi `axis` năm ô "ít → nhiều sức nóng và sức ép" (cây đầm lầy tươi làm ô mốc → than bùn nâu xốp → than non nâu mềm → than đá đen → than đá cứng bóng), bé đặt bốn thẻ, hai nhãn đầu trục, không số đo. Than từ cây đầm lầy cổ; dầu, khí từ sinh vật phù du bị chôn dưới bùn; đốt thì toả năng lượng, khói và khí các-bô-níc; nhiên liệu hoá thạch không tái tạo được. Khởi động w1 ôn *Lịch sử Trái Đất* bài 3 (lớp dưới cổ hơn), w2 ôn Discoverer *Cây sống thế nào?* (lá dùng nắng làm thức ăn). Từ core fossil fuel, peat, carbon dioxide, non-renewable. Misconception `fossil_fuels_from_dinosaurs`; `multi_choice` hai đáp án đúng. Không thí nghiệm. Thẻ thưởng `scale_tree` (common). Khớp bài thật.
+> Bậc 1 (người A soạn 05/12; I viết lại chữ 10/12, SK-156): Chơi `axis` năm ô "ít → nhiều sức nóng và sức ép" (cây đầm lầy tươi làm ô mốc → than bùn nâu xốp → than non nâu mềm → than đá đen → than đá cứng bóng), bé đặt bốn thẻ, hai nhãn đầu trục, không số đo. Than từ cây đầm lầy cổ; dầu, khí từ sinh vật phù du bị chôn dưới bùn; đốt thì toả nhiệt, khói và khí các-bô-níc; câu cuối nói nhiên liệu hoá thạch bị đốt nhanh hơn lúc hình thành (không còn thuật ngữ `non-renewable`; bài 5 của J dạy `renewable`). Khởi động w1 ôn *Lịch sử Trái Đất* bài 3 (lớp dưới cổ hơn), w2 ôn Discoverer *Cây sống thế nào?* (lá dùng nắng làm thức ăn). Từ core fossil fuel, peat, carbon dioxide (+ `swamp`, `plankton` tier extra). K14 tay = 4 (fossil fuels, coal, carbon dioxide, peat). Misconception `fossil_fuels_from_dinosaurs`; `multi_choice` hai đáp án đúng. Không thí nghiệm. Thẻ thưởng `scale_tree` (common). Khớp bài thật.
 
 ### 02-khi-nha-kinh
 thinking_tool: causal_chain
@@ -134,7 +134,7 @@ play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 1
-> Bậc 1 (người A soạn 05/12): Chơi `row` năm ô "nắng tới → không khí ấm" (nắng chiếu xuống làm ô mốc → mặt đất ấm lên → mặt đất toả nhiệt → khí giữ lại một phần nhiệt → không khí vẫn ấm), bé đặt bốn thẻ. Khí nhà kính giữ nhiệt như tấm chăn; không có chúng thì quá lạnh; thêm khí các-bô-níc thì ấm dần; **đồ thị đường lần đầu** (đường đi lên dù có năm tụt xuống). Khởi động w1 ôn *Khí hậu trên Trái Đất* bài 2 (mặt sẫm hấp thụ nhiều nắng), w2 ôn bài 1. Từ core greenhouse gas, trap, global warming, line graph. Misconception `greenhouse_gases_all_bad`; `multi_choice` một đáp án đúng. Không thí nghiệm. Thẻ thưởng `ice_core` (`rare`). Khớp bài thật.
+> Bậc 1 (người A soạn 05/12): Chơi `row` năm ô "nắng tới → không khí ấm" (nắng chiếu xuống làm ô mốc → mặt đất ấm lên → mặt đất toả nhiệt → khí giữ lại một phần nhiệt → không khí vẫn ấm), bé đặt bốn thẻ. Khí nhà kính giữ nhiệt như tấm chăn; không có chúng thì lạnh như tủ đá (SK-156: bỏ số âm mười tám, mười lăm độ khỏi chữ bé); thêm khí các-bô-níc thì ấm dần; **đồ thị đường lần đầu** (đường đi lên dù có năm tụt xuống; không số trục). Khởi động w1 ôn *Khí hậu trên Trái Đất* bài 2 (mặt sẫm hắt lại ít nắng nhất; hỏi "hắt lại", không "hấp thụ"), w2 ôn bài 1. Từ core greenhouse gas, trap, global warming, line graph. Misconception `greenhouse_gases_all_bad`; `multi_choice` một đáp án đúng. Không thí nghiệm. Thẻ thưởng `ice_core` (`rare`). Khớp bài thật.
 
 ### 03-bang-tan-nuoc-bien-dang
 thinking_tool: spectrum
@@ -142,7 +142,7 @@ play: arrange_board/axis
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (người A soạn 05/12): Chơi `axis` bốn ô **không ô mốc** "hầu như không thêm nước → thêm nhiều nước nhất" (băng nổi trên biển → sông băng trên núi → băng phủ Grin-len → băng phủ Nam Cực), hai nhãn đầu trục, không số đo, không bản đồ. Băng trên đất tan thì nước biển dâng; băng biển tan hầu như không; nước ấm chiếm chỗ hơn; bờ và đảo thấp chịu trước (châu thổ Mê Kông cạnh Băng-la-đét, Hà Lan, đảo Thái Bình Dương); thiên nhiên che chắn bờ. Khởi động w1 ôn Discoverer *Nước đổi dạng* bài 7 (băng nổi), w2 ôn *Lịch sử Trái Đất* bài 5 (thời băng hà nước biển hạ). Từ core sea ice, meltwater, low-lying, salt marsh. Misconception `all_melting_ice_raises_sea`; `multi_choice` ba đáp án đúng. **Thí nghiệm** "Melting floating ice". Thẻ thưởng `sundarbans` (common). Khớp bài thật.
+> Bậc 2 (người A soạn 05/12): Chơi `axis` bốn ô **không ô mốc** "hầu như không thêm nước → thêm nhiều nước nhất" (băng nổi trên biển → sông băng trên núi → băng phủ Grin-len → băng phủ Nam Cực), hai nhãn đầu trục, không số đo, không bản đồ. Băng trên đất tan thì nước biển dâng; băng biển tan hầu như không; nước ấm chiếm chỗ hơn; bờ và đảo chỉ cao hơn mặt biển một chút chịu trước (châu thổ Mê Kông cạnh các đảo Thái Bình Dương; không tên nước); thiên nhiên che chắn bờ, bùn bồi lên thì bờ cao dần. Khởi động w1 ôn Discoverer *Nước đổi dạng* bài 7 (băng nổi), w2 ôn *Lịch sử Trái Đất* bài 5 (thời băng hà nước biển hạ). Từ core sea ice, low-lying, salt marsh (SK-156: bỏ `meltwater`). K14 tay = 4 (sea ice, glaciers, low-lying, salt marsh). Misconception `all_melting_ice_raises_sea`; `multi_choice` ba đáp án đúng. **Thí nghiệm** "Melting floating ice". Thẻ thưởng `sundarbans` (common). Khớp bài thật.
 
 ### 04-sinh-vat-khi-trai-dat-nong-len
 thinking_tool: feedback_loop
@@ -150,7 +150,7 @@ play: arrange_board/cycle
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (người A soạn 05/12): Chơi `cycle` sáu ô, ô một đặt sẵn (san hô đầy màu sắc), bé đặt năm thẻ (biển nóng quá lâu → san hô đẩy tảo ra → san hô trắng bệch → nước biển mát lại → tảo quay trở lại → về ô một), có hình nền, không nhãn mũi tên. Đổi từ `row` sang `cycle` theo đề nghị của B (bài 5 là `row`). San hô bị tẩy trắng trong đợt nóng trên biển; vùng sống dời về phía cực và lên cao; mùa xuân sớm làm lệch nhịp giữa các loài (câu q5 sâu non và chim non). Khởi động w1 ôn Discoverer *Đại dương* bài 4 (san hô là con vật nhỏ), w2 ôn *Khí hậu trên Trái Đất* bài 7 (leo núi như đi về phía cực). Từ core heatwave, bleach, range, timing. Misconception `bleached_coral_dead`; `multi_choice` hai đáp án đúng. Không thí nghiệm. Thẻ thưởng `snowshoe_hare` (common). Khớp bài thật.
+> Bậc 2 (người A soạn 05/12): Chơi `cycle` sáu ô, ô một đặt sẵn (san hô đầy màu sắc), bé đặt năm thẻ (biển nóng quá lâu → san hô đẩy tảo ra → san hô trắng bệch → nước biển mát lại → tảo quay trở lại → về ô một), có hình nền, không nhãn mũi tên. Đổi từ `row` sang `cycle` theo đề nghị của B (bài 5 là `row`). San hô chuyển trắng khi biển nóng quá lâu (tẩy trắng); vùng sống dời về phía cực và lên cao; mùa xuân sớm làm lệch nhịp giữa các loài (câu q5 sâu non và chim non). Khởi động w1 ôn Discoverer *Đại dương* bài 4 (san hô là con vật nhỏ), w2 ôn *Khí hậu trên Trái Đất* bài 7 (leo núi như đi về phía cực). Từ core bleach, range (SK-156: bỏ `heatwave`, `timing`). K14 tay = 2. Misconception `bleached_coral_dead`; `multi_choice` hai đáp án đúng. Không thí nghiệm. Thẻ thưởng `snowshoe_hare` (common). Khớp bài thật.
 
 ### 05-nang-luong-tu-anh-nang
 thinking_tool: causal_chain
@@ -158,7 +158,7 @@ play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (người B soạn 05/12): Chơi `row` năm ô **không ô mốc**, chuỗi năng lượng nắng tới chú thỏ (Mặt Trời chiếu sáng → cỏ hấp thụ ánh nắng → cỏ làm ra đường → thỏ ăn cỏ → thỏ nhảy đi). Nắng mang năng lượng; cây hứng nắng cất trong đường; năng lượng đi theo chuỗi thức ăn; bò sát, bướm phơi nắng; nắng không cạn, tấm pin mặt trời là một ví dụ. Khởi động w1 ôn bài 1 (năng lượng trong than vốn là nắng), w2 ôn *Khí hậu trên Trái Đất* bài 2. Từ core bask, renewable, run out, solar (+ `solar panel` extra). Misconception `plants_get_food_from_soil`; `multi_choice` hai đáp án đúng. Không thí nghiệm. Thẻ thưởng `giant_sequoia` (common). Khớp bài thật.
+> Bậc 2 (người B soạn 05/12): Chơi `row` năm ô **không ô mốc**, chuỗi năng lượng nắng tới chú thỏ (Mặt Trời chiếu sáng → cỏ hấp thụ ánh nắng → cỏ làm ra đường → thỏ ăn cỏ → thỏ nhảy đi). Nắng mang năng lượng; cây hứng nắng cất trong đường; năng lượng đi theo chuỗi thức ăn; bò sát, bướm phơi nắng; nắng không cạn, tấm pin mặt trời là một ví dụ. Khởi động w1 ôn bài 1 (năng lượng trong than vốn là nắng), w2 ôn *Khí hậu trên Trái Đất* bài 2. Từ core bask, renewable, solar, solar panel (SK-156: bỏ `run out`). Misconception `plants_get_food_from_soil`; `multi_choice` hai đáp án đúng. Không thí nghiệm. Thẻ thưởng `giant_sequoia` (common). Khớp bài thật.
 
 ### 06-nang-luong-tu-gio
 thinking_tool: feedback_loop
@@ -166,7 +166,7 @@ play: arrange_board/cycle
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (người B soạn 05/12): Chơi `cycle` năm ô, ô một đặt sẵn (nắng sưởi ấm mặt đất), bé đặt bốn thẻ (khí ấm bốc lên → lên cao khí nguội đi → khí mát chìm xuống → gió thổi sát mặt đất), có hình nền. Gió là không khí chuyển động, mang năng lượng; chim, hạt cây đi nhờ gió; gió sinh ra từ nắng sưởi không đều; gió mậu dịch; tua-bin gió là một ví dụ. Khởi động w1 ôn *Khí hậu trên Trái Đất* bài 4 (gió mùa), w2 ôn bài 5. Từ core gust, soar, uneven, trade wind (+ `wind turbine` extra). Misconception `trees_make_wind`; `multi_choice` một đáp án đúng. Không thí nghiệm. Thẻ thưởng `wandering_albatross` (common). Khớp bài thật.
+> Bậc 2 (người B soạn 05/12): Chơi `cycle` năm ô, ô một đặt sẵn (nắng sưởi ấm mặt đất), bé đặt bốn thẻ (khí ấm bốc lên → lên cao khí nguội đi → khí mát chìm xuống → gió thổi sát mặt đất), có hình nền. Gió là không khí chuyển động, mang năng lượng; chim, hạt cây đi nhờ gió; gió sinh ra từ nắng sưởi không đều; gió mậu dịch; tua-bin gió là một ví dụ. Khởi động w1 ôn *Khí hậu trên Trái Đất* bài 4 (gió mùa), w2 ôn bài 5. Từ core soar, uneven, trade wind, wind turbine (SK-156: bỏ `gust`). Misconception `trees_make_wind`; `multi_choice` một đáp án đúng. Không thí nghiệm. Thẻ thưởng `wandering_albatross` (common). Khớp bài thật.
 
 ### 07-nang-luong-tu-dong-nuoc
 thinking_tool: spectrum
@@ -210,14 +210,37 @@ capstone: true
 - **Discoverer *Đại dương*:** `coral`, `reef`, `algae` (bài 4), `plankton` (bài 8). **Discoverer *Bảo vệ thiên nhiên*:** `habitat`, lưới thức ăn, loài gặp nguy hiểm, giữ thiên nhiên. **Discoverer khác:** `energy`, `gas`, `smoke`, `melt`, `heat`, `flood`, `delta`, `migrate`, `mangrove`, `bloom`, `wetland`, `oxygen`, `sunlight`. Dùng không in đậm.
 - **Scientist *Khí hậu trên Trái Đất*:** `climate`, `average`, `climate graph`, `absorb`, `biome`, `altitude`; leo núi như đi về phía cực (bài 7). **Scientist *Lịch sử Trái Đất và sự sống*:** `ice age`, `ice sheet`, `sea level`, `bury`, `ancient`; thí nghiệm "Melting land ice" (bài 5). **Scientist *Các vì sao và vũ trụ*, *Đa dạng sự sống*:** `atmosphere`, `expand`, `evidence`. Dùng không in đậm; không lặp thí nghiệm băng trên đất.
 - **Scientist *Di truyền và thích nghi* (học trước):** thích nghi qua nhiều thế hệ. Bài 4 không dạy lại; chỉ nói sinh vật dời chỗ, đổi thời điểm trong một đời người.
-- **Trong chủ đề:** `fossil fuel`, `peat`, `carbon dioxide`, `non-renewable` bài 1; `greenhouse gas`, `trap`, `global warming`, `line graph` bài 2; `sea ice`, `meltwater`, `low-lying`, `salt marsh` bài 3; `heatwave`, `bleach`, `range`, `timing` bài 4; `bask`, `run out`, `renewable`, `solar` bài 5; `gust`, `soar`, `uneven`, `trade wind` bài 6; `rapids`, `swell`, `tidal`, `dam` bài 7; `carbon sink`, `seagrass`, `release`, `restore` bài 8. Bài sau dùng không in đậm.
+- **Trong chủ đề:** `fossil fuel`, `peat`, `carbon dioxide` bài 1 (+ `swamp`, `plankton` tier extra; SK-156 bỏ `non-renewable`); `greenhouse gas`, `trap`, `global warming`, `line graph` bài 2; `sea ice`, `low-lying`, `salt marsh` bài 3 (SK-156 bỏ `meltwater`); `bleach`, `range` bài 4 (SK-156 bỏ `heatwave`, `timing`); `bask`, `renewable`, `solar`, `solar panel` bài 5; `soar`, `uneven`, `trade wind`, `wind turbine` bài 6; `rapids`, `swell`, `tidal`, `dam` bài 7; `carbon sink`, `seagrass`, `release`, `restore` bài 8. Bài sau dùng không in đậm.
+
+### Tên gọi thống nhất (SK-156; mọi bài dùng một tên)
+
+| Khái niệm | EN | VI (một tên) | Không dùng | Chữ ASR dễ nghe sai |
+| --- | --- | --- | --- | --- |
+| Khí CO2 | carbon dioxide | khí các-bô-níc | "khí CO hai", "các-bon đi-ô-xít" | "các-bô-níc" nghe thành "carbon"; giữ "các-bon" chỉ cho nguyên tố (bài 8: giữ các-bon) |
+| Nguyên tố carbon (bài 8) | carbon | các-bon | | "các-bon" / "các-bô-níc" lẫn nhau |
+| Than, dầu, khí | fossil fuels | nhiên liệu hoá thạch | "nhiên liệu cổ", "năng lượng bẩn" | "hoá thạch" nghe thành "hoa thạch" |
+| Khí giữ nhiệt | greenhouse gases | khí nhà kính | "khí thải nhà kính" | "nhà kính" ổn |
+| Băng trên biển | sea ice | băng biển | "băng trôi" (iceberg khác) | |
+| Băng trên đất | land ice, ice sheets, glaciers | băng trên đất liền, lớp băng phủ, sông băng | | "sông băng" nghe thành "sống băng" |
+| San hô mất tảo | bleach, bleaching | bị tẩy trắng, tẩy trắng | "chết trắng", "bạc màu" | |
+| Nắng, gió, nước | renewable (bài 5 của J) | năng lượng không cạn (ở bài 5 gọi "tái tạo" khi dạy `renewable`) | không lẫn "tái tạo" với "sạch" | "ghềnh" nghe thành "gành"; "sóng" nghe thành "sống" |
+
+> Một khái niệm một tên trong cả tám bài; VI đổi đồng nghĩa nếu máy đọc vẫn nghe sai sau khi sinh lại. Bài 1 đã bỏ `non-renewable` (nói "đốt nhanh hơn lúc hình thành") nên `renewable` chỉ được dạy ở bài 5.
+
+### Chữ cấm trong chữ bé nghe (chép từ SK-156 "Luật nội dung nhạy cảm", mục 7)
+
+> Áp cho chữ bé đọc, nghe (đoạn, câu hỏi, lựa chọn, giải thích, câu hỏi mở, `fact` thẻ); trừ dòng `>`, `image.brief`, `note`, mục Ghi chú. Chỗ còn lại đọc từng chỗ; chỉ giữ ở câu phủ định hoặc lời Na sai, có lý do, pm nhận.
+- **EN:** catastrophe, disaster, crisis, emergency, doom, too late, die out, extinct, drown, blame, fault, guilty, your family, government, politician, Paris, Bangladesh, Netherlands, China, America, United States, India.
+- **VI:** thảm hoạ, thảm họa, khủng hoảng, tận thế, quá muộn, tuyệt chủng, chết đuối, đổ lỗi, lỗi của, gia đình em, bố mẹ em, chính phủ, chính trị, đảng, hiệp định, Băng-la-đét, Hà Lan, Trung Quốc, Mỹ, Ấn Độ.
+- Cũng không: "you", "nhà em" làm nguồn khí; dự báo tương lai ("sẽ chìm", "sẽ biến mất"); số quá một mỗi đoạn.
 
 ### An toàn
 
 - **Giọng không doạ (ticket SK-110 Luật riêng):** nói sự thật khoa học bằng mốc lớn; không "thảm hoạ", "sẽ chìm", "sẽ biến mất", "tuyệt chủng" cho ngày nay; không cảnh nhà ngập, người lội nước, con vật chết, gầy yếu, mắc kẹt. Mỗi bài có ít nhất một điều tích cực (mục Lộ trình).
-- **Không đổ lỗi:** không tên công ty, nhãn hiệu, chính trị gia; không nước nào bị đổ lỗi. Nơi thấp (châu thổ Mê Kông, Băng-la-đét, Hà Lan, đảo Thái Bình Dương) chỉ là ví dụ vùng thấp, luôn đứng cùng nhau (G5).
+- **Không đổ lỗi, không chính trị (SK-156):** không tên công ty, nhãn hiệu, chính trị gia, **không tên nước** trong chữ bé đọc, nghe. Nơi thấp nói theo địa lý: châu thổ sông lớn, đảo san hô thấp, bờ biển thấp; tên vùng tự nhiên được giữ (Grin-len, Nam Cực, châu thổ Mê Kông, đảo Thái Bình Dương); châu thổ Mê Kông luôn đứng cạnh nơi khác (G5). Chủ ngữ là con người nói chung hoặc chính quá trình; không "you", "nhà em".
+- **Không dự báo, không doạ:** thì hiện tại hoặc quá khứ; mỗi đoạn nói điều xấu có câu đỡ; Quiz, Câu hỏi mở không hỏi bé lo gì, sợ gì.
 - **Không bài lối sống (G3):** không "em phải tắt đèn, đi xe đạp" là ý chính; chỉ một ô cuối bài 8.
-- **Số liệu:** chỉ mốc lớn (hơn một độ; khoảng hai mươi xăng-ti-mét từ năm một nghìn chín trăm; cứ hai phần khí các-bô-níc năm một nghìn tám trăm thì nay có ba), mọi số ghi [CẦN KIỂM] kèm nguồn ở bài; VI viết số bằng chữ. Không dự báo tương lai bằng số.
+- **Số liệu (SK-156):** chữ bé đọc, nghe hầu như không còn số (tối đa một số mỗi đoạn, có mốc so sánh: "tủ đá", "khoảng một nửa"). Các số gốc (hơn một độ; khoảng hai mươi xăng-ti-mét từ năm một nghìn chín trăm; khí các-bô-níc tăng khoảng một phần ba so với năm một nghìn tám trăm) chỉ nằm ở dòng `> [CẦN KIỂM]` của bài, nguồn một trong IPCC AR6, NASA, NOAA, Met Office; VI viết số bằng chữ. Không dự báo bằng số.
 - **Thí nghiệm:** cốc nhựa trong (không thuỷ tinh); không lửa, nến, nước nóng, hoá chất, dao, điện; không ăn, không ngậm đá; lau ngay nước đổ.
 
 ### Quy ước hình
@@ -225,7 +248,7 @@ capstone: true
 - **Giấy cắt style E (SK-110)** cho mọi cảnh không chụp được hay dễ lẫn nhãn hiệu: mặt cắt khí quyển, đầm lầy cổ, chuỗi than, đồ thị đường, mặt cắt băng và biển, vòng san hô. Không mũi tên, không chữ, không số, không vạch đo.
 - **Đồ thị đường** (bài 2, mẫu `warmLine`): một đường gấp khúc màu cam đi lên trên nền kem, có vài chỗ tụt; trục là hai dải giấy trơn, **không số, không nhãn**. Ticket SK-110 yêu cầu.
 - **Mẫu dùng chung** (designer dựng một lần): `heatBlanket`, `twoValleys`, `airJars`, `warmLine` (bài 2); `coastLevel` (bài 3, cùng tên mẫu SK-108 nhưng bờ khác, designer dùng lại khung nếu hợp), `iceTwoPlaces`, `floatCup`, `lowCoast`, `iceKinds`, `coastShield` (bài 3); `warmWorld`, `mountainBands`, `springBranch`, `coralStory`, `coralRing`, `butterflySpread`, `nestTree` (bài 4). Bài 1 xem Ghi chú cho hoạ sĩ của bài.
-- **Không bản đồ, không quả địa cầu có châu lục thật** ở cả tám bài (luật cứng của repo: bản đồ Việt Nam phải từ nguồn nhà nước, có Hoàng Sa, Trường Sa; chủ đề này tránh hẳn). Grin-len, Nam Cực, châu thổ Mê Kông, Băng-la-đét, Hà Lan chỉ có trong chữ.
+- **Không bản đồ, không quả địa cầu có châu lục thật** ở cả tám bài (luật cứng của repo: bản đồ Việt Nam phải từ nguồn nhà nước, có Hoàng Sa, Trường Sa; chủ đề này tránh hẳn). Grin-len, Nam Cực, châu thổ Mê Kông chỉ có trong chữ (SK-156: không còn tên nước nào).
 - **Ảnh thật:** Commons CC0, CC BY (không CC BY-SA), NASA, NOAA, USGS, NPS, USFWS phạm vi công cộng. Không ảnh AI, không rawpixel. Không logo, chữ, nhãn hiệu trên tua-bin, tấm pin, nhà máy, tàu, ống khói (ticket SK-110). Không người, không tay.
 - Một kệ Chơi, một câu quiz: một kiểu hình (cùng ảnh chụp hay cùng giấy cắt), kể cả hình câu hỏi bị ẩn. Mỗi ảnh tối đa ba chỗ trong bài; trong một lượt mỗi ảnh hiện một lần.
 
@@ -245,4 +268,4 @@ capstone: true
 
 ### Chấm Mức (tạm)
 
-A3 · B3 · C3 · D3 · E3 = mười lăm điểm, Mức 5. A3: khí vô hình giữ nhiệt, vòng các-bon. B3: cần *Khí hậu trên Trái Đất*, *Lịch sử Trái Đất*, *Nước đổi dạng*, *Đại dương*, *Bảo vệ thiên nhiên*. C3: tám ý sai, nhiều ý đến từ tin tức. D3: fossil fuel, greenhouse gas, global warming, meltwater, renewable, carbon. E3: đọc đồ thị đường, chọn bằng chứng, dự đoán và kiểm bằng thí nghiệm.
+A3 · B3 · C3 · D3 · E3 = mười lăm điểm, Mức 5. A3: khí vô hình giữ nhiệt, vòng các-bon. B3: cần *Khí hậu trên Trái Đất*, *Lịch sử Trái Đất*, *Nước đổi dạng*, *Đại dương*, *Bảo vệ thiên nhiên*. C3: tám ý sai, nhiều ý đến từ tin tức. D3: fossil fuel, greenhouse gas, global warming, sea ice, renewable, carbon (SK-156: `meltwater`, `non-renewable`, `heatwave`, `timing` đã bỏ; tải từ giảm nhưng giữ D3). E3: đọc đồ thị đường, chọn bằng chứng, dự đoán và kiểm bằng thí nghiệm.

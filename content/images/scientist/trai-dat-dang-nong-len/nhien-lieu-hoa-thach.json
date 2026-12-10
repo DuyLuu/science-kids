@@ -50,9 +50,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.056,
-        "top": 0.0,
+        "top": 0,
         "width": 0.889,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
     },
@@ -172,9 +172,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.157,
-        "top": 0.0,
+        "top": 0,
         "width": 0.686,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
     },
@@ -183,8 +183,8 @@
         "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q2.jpg",
         "method": "drawn"
       },
-      "title": "A cold, mossy bog with a thick brown layer",
-      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+      "title": "A wet swamp with a thick brown layer below",
+      "note": "SK-156 (designer 10/12, lô 9): vẽ lại cho câu đổi sang đầm lầy ướt: vài thân cây chết, lá nằm trong nước nông, lớp bùn nâu dày bên dưới; không rêu; mã design/illustrations/trai-dat-dang-nong-len/lo9.mjs (mảnh ở kit14.mjs)."
     },
     "q2.q2_peat": {
       "own": {
@@ -380,14 +380,11 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Soda_bubbles_macro.jpg",
       "crop": {
         "left": 0.056,
-        "top": 0.0,
+        "top": 0,
         "width": 0.889,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
-    },
-    "vocab.non_renewable": {
-      "same_as": "learn.read.read_p5"
     },
     "reward.scale_tree": {
       "source": "Wikimedia Commons",
@@ -404,6 +401,9 @@
         "height": 0.382
       },
       "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung. Cắt sát vân vỏ, bỏ kẹp giá trưng bày ở mép trái."
+    },
+    "vocab.swamp": {
+      "same_as": "learn.read.read_p2"
     }
   }
 }

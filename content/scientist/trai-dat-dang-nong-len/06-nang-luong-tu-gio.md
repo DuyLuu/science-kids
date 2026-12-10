@@ -26,14 +26,16 @@ vi: Em giải thích được nắng tạo ra gió thế nào, và gió mang nă
 > G5: bồ công anh, cỏ, lúa, thông, đại bàng, cò (khắp thế giới), đại dương; không ví dụ chỉ của Việt Nam.
 
 ## Ý chính
-1.en: Wind is moving air, and moving air carries energy.
-1.vi: Gió là không khí chuyển động, và không khí chuyển động mang năng lượng.
-2.en: The Sun warms Earth unevenly, so warm air rises and cool air rushes in.
-2.vi: Mặt Trời sưởi ấm Trái Đất không đều, nên khí ấm bốc lên và khí mát ùa vào.
-3.en: Wind is renewable, because the Sun keeps making it.
-3.vi: Gió là năng lượng tái tạo, vì Mặt Trời luôn tạo ra gió.
-> Từ cụ thể tới trừu tượng: điều em thấy gió làm → vì sao có gió → gió là nguồn không cạn. Câu EN chín, mười bốn, chín từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points` và dán bảng): ý một ↔ đoạn một, ý hai ↔ đoạn ba, ý ba ↔ đoạn năm (đều trùng nguyên câu, bỏ `**`, `{…}`). Đoạn hai (sinh vật dùng gió), đoạn bốn (gió trên cả hành tinh) là ví dụ.
+1.en: A breeze rocks branches, because moving air carries energy.
+1.vi: Làn gió nhẹ lay cành cây, vì không khí chuyển động mang năng lượng.
+2.en: Bare ground warms faster than water, so warm air rises.
+2.vi: Đất trống nóng lên nhanh hơn nước, nên khí ấm bốc lên.
+3.en: The Sun keeps making wind, so wind does not run out.
+3.vi: Mặt Trời cứ tạo ra gió, nên gió không cạn.
+> Từ cụ thể tới trừu tượng: điều em thấy gió làm → vì sao có gió → gió không cạn. Câu EN chín, mười, mười một từ; không thuật ngữ nào trong ý chính (K8). Câu đầu mỗi đoạn là câu ý chính (đoạn một, ba, năm) hoặc điều quen (đoạn hai, bốn).
+> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points` và dán bảng): ý một ↔ đoạn một, ý hai ↔ đoạn ba, ý ba ↔ đoạn năm (câu đầu đoạn trùng nguyên câu ý, bỏ `**`). Đoạn một đổi câu đầu thành "A breeze rocks branches and ripples a pond" (ý một nối bằng "because…"); ý hai không còn nói "cool air rushes in": đoạn ba có câu ấy ở câu ba. Đoạn hai (sinh vật dùng gió), đoạn bốn (gió trên cả hành tinh) là ví dụ. Ô ghép `[1,3,5]` không đổi; dev chạy lại `--key-points` vì chữ ý đổi. → ios-dev nếu gap đổi.
+> K1–K16 (SK-156, 10/12): bậc viết lại chữ; trước trượt khoảng 6/16 (K1, K5, K6, K14 = 6, K15, ký tự đoạn) → sau 0/16 (tự chấm); K14 = 4 (uneven, soar, trade wind, wind turbine; bỏ `gust`, và đoạn ba in đậm `uneven` thay cho `unevenly`).
+> Soát K3, K5, K8, K10, K13: K3 `soar` sau câu tả, `uneven` sau "Bare ground warms faster than water", `wind turbines` sau "Big blades spin in the wind…"; K5 đoạn năm đáp lại câu trục; K8 ba ý không có thuật ngữ; K10 xem dòng `> dựa trên` ở Quiz; K13 có "because", "so".
 
 ## Khởi động
 
@@ -69,28 +71,29 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: trai-dat-dang-nong-len/nang-luong-tu-anh-nang
-prompt.en: Sunlight will run out in a few hundred years.
-prompt.vi: Ánh nắng sẽ cạn kiệt trong vài trăm năm nữa.
+prompt.en: Sunlight can run out in a few hundred years.
+prompt.vi: Ánh nắng có thể cạn kiệt chỉ sau vài trăm năm.
 image.brief: Dùng lại hình `read_p1` ở bài `trai-dat-dang-nong-len/nang-luong-tu-anh-nang`. Từ khoá tìm ảnh (EN): morning sunlight meadow dew sunrise
 image.alt.en: Morning sunlight shining across a dewy meadow
 image.alt.vi: Nắng sớm chiếu qua đồng cỏ đọng sương
 answer: false
 hint.en: Think about how long the Sun will keep shining.
 hint.vi: Em nghĩ xem Mặt Trời còn chiếu sáng bao lâu nữa.
-explanation_correct.en: The Sun will shine for billions of years, so sunlight is renewable.
-explanation_correct.vi: Mặt Trời còn chiếu sáng hàng tỉ năm, nên ánh nắng là năng lượng tái tạo.
-explanation_wrong.en: It is false. Sunlight is renewable: the Sun keeps shining for billions of years.
-explanation_wrong.vi: Câu này sai. Ánh nắng là năng lượng tái tạo: Mặt Trời còn chiếu sáng hàng tỉ năm.
-feedback_true.en: It is coal, oil and gas that will run out. The Sun keeps shining.
-feedback_true.vi: Than, dầu mỏ và khí đốt mới là thứ sẽ cạn. Mặt Trời vẫn tiếp tục chiếu sáng.
+explanation_correct.en: Sunlight does not run out, because the Sun keeps shining every day.
+explanation_correct.vi: Ánh nắng không cạn, vì ngày nào Mặt Trời cũng chiếu sáng.
+explanation_wrong.en: It is false. Sunlight is renewable: the Sun keeps shining every day.
+explanation_wrong.vi: Câu này sai. Ánh nắng là năng lượng tái tạo: ngày nào Mặt Trời cũng chiếu sáng.
+feedback_true.en: Coal, oil and gas can run out. The Sun keeps shining.
+feedback_true.vi: Than, dầu mỏ và khí đốt thì có thể cạn. Mặt Trời vẫn cứ chiếu sáng.
 > `explanation_correct` đứng một mình (thẻ ôn, câu đáp án Sai), mười hai từ. Ảnh mượn thành ba chỗ tính theo bài 5 (đoạn một, từ `renewable`) cộng một chỗ ở bài này; luật 7 đếm trong một bài.
 
 ## Đọc
 
-> Năm đoạn, khoảng hai trăm mười chín từ EN (đếm tay 05/12: bốn mươi mốt, ba mươi sáu, năm mươi mốt, bốn mươi bảy, bốn mươi bốn), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{…}`, đếm tay): khoảng 210 · 200 · 272 · 274 · 235. VI khoảng 215 · 200 · 265 · 266 · 225. Dưới mức soạn 290 / 270 (đoạn ba, bốn sát; máy đếm lại).
+> Câu hỏi trục: Can the wind run out? · Gió có thể cạn không?
+> (J, 10/12, SK-156) Viết lại chữ cả năm đoạn. Câu EN ≤ 12 từ (dài nhất 12). Ký tự EN/VI (đếm tay, bỏ `**`, `{…}`): p1 181/~205 · p2 171/~170 · p3 214/~215 · p4 214/~215 · p5 192/~190; đều ≤ 245, không đoạn nào EN > 235 khi VI ≥ 235. Câu hỏi dẫn: `stop.question` (đoạn hai) và đoạn ba trả lời. Số trong đoạn: đoạn một không có số, đoạn năm không có số (K16).
 > Mạch: gió làm được việc (cỏ, sóng, cát) → sinh vật dùng gió (hạt, phấn hoa, chim lượn trên khí ấm) → vì sao có gió: nắng sưởi không đều, khí ấm bốc lên, khí mát ùa vào → gió trên cả hành tinh: gió mậu dịch → gió không cạn, tua-bin là một ví dụ.
 > Dừng lại nghĩ sau đoạn hai: vì sao khí ấm bốc lên; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: gust (đoạn một; `breeze` không in đậm vì là từ core của Discoverer *Nước đổi dạng* bài 2); soar (đoạn hai, `**soar**`); uneven (đoạn ba, `**unevenly**{uneven}`); trade wind (đoạn bốn, `**trade winds**{trade_wind}`); wind turbine (`extra`, đoạn năm, `**wind turbines**{wind_turbine}`).
+> Từ in đậm: soar (đoạn hai, `**soar**`); uneven (đoạn ba, `**uneven**` đúng dạng từ vựng, không còn `unevenly`); trade wind (đoạn bốn, `**trade winds**{trade_wind}`); wind turbine (`extra`, đoạn năm, `**wind turbines**{wind_turbine}`). `gust` bỏ (K14: từ không cần cho ý chính; `breeze` không in đậm vì là từ core của Discoverer *Nước đổi dạng* bài 2).
 > Hình: ba ảnh thật (lau sậy rạp theo gió; cò trắng sải cánh lượn; tua-bin gió trên đồi cỏ, không logo) và hai hình giấy cắt (cánh đồng và hồ với dải khí; vành đai gió quanh xích đạo không bản đồ).
 
 ### read
@@ -102,16 +105,16 @@ stop.question.en: Storks soar on air rising from sunny ground. Why does that air
 stop.question.vi: Cò lượn trên luồng khí bốc lên từ mặt đất đầy nắng. Vì sao luồng khí ấy bốc lên?
 
 #### paragraph read_p1
-text.en: Wind is moving air, and moving air carries energy. You cannot see it, but you can see what it does. A gentle breeze rocks branches and ripples a pond. A sudden **gust** can bend trees and lift sand into the sky.
-text.vi: Gió là không khí chuyển động, và không khí chuyển động mang năng lượng. Em không nhìn thấy gió, nhưng thấy được việc gió làm. Làn gió nhẹ lay cành cây và làm mặt ao gợn sóng. Một cơn gió giật có thể làm cây nghiêng và cuốn cát lên trời.
+text.en: A breeze rocks branches and ripples a pond. Wind is invisible, but people see its work. Wind is moving air, and that air carries energy. A strong wind can bend trees and lift sand.
+text.vi: Làn gió nhẹ lay cành cây và làm mặt ao gợn sóng. Gió vô hình, nhưng người ta thấy được việc gió làm. Gió là không khí chuyển động, và không khí ấy mang năng lượng. Gió mạnh có thể làm cây nghiêng và cuốn cát lên.
 image.brief: [ảnh] Một bãi lau sậy hay cỏ cao bông trắng rạp nghiêng về một phía theo gió, trời xanh có mây trắng trôi; không người, không đường, không cột điện, không chữ. Commons CC0 hay CC BY. Cắt khung 3:2 (khung `read_paragraph`). Từ khoá tìm ảnh (EN): tall grass reeds bending wind
 image.alt.en: Tall reeds bending over in the wind
 image.alt.vi: Lau sậy cao rạp nghiêng theo gió
 > [CẦN KIỂM] Gió mạnh nâng được cát, bụi lên cao (bão cát). Nguồn (chưa mở): Met Office, "What is wind?"; NOAA SciJinks, "What causes wind?".
 
 #### paragraph read_p2
-text.en: Plants and animals use wind energy too. Dandelion seeds ride the wind to new places. Wind carries pollen from grasses, rice and pine trees. Eagles and storks **soar** on rising warm air, hardly flapping their wings.
-text.vi: Cây cối và con vật cũng dùng năng lượng của gió. Hạt bồ công anh cưỡi gió tới nơi mới. Gió mang phấn hoa của cỏ, lúa và cây thông. Đại bàng và cò bay lượn trên luồng khí ấm bốc lên, gần như không vỗ cánh.
+text.en: Dandelion seeds ride the wind to new places. Wind carries pollen from grasses, rice and pine trees. Eagles and storks ride rising warm air without flapping. They **soar**.
+text.vi: Hạt bồ công anh cưỡi gió tới nơi mới. Gió mang phấn hoa của cỏ, lúa và cây thông. Đại bàng và cò cưỡi luồng khí ấm bốc lên mà không vỗ cánh. Chúng bay lượn.
 image.brief: [ảnh] Một con cò trắng sải rộng hai cánh lượn trên trời xanh, chụp từ dưới lên, thấy rõ cánh duỗi thẳng; không người, không dây điện, không vòng chân có chữ, không chữ. Commons CC0 hay CC BY. Cắt khung 3:2. Từ khoá tìm ảnh (EN): white stork soaring wings spread blue sky
 image.alt.en: A white stork soaring with its wings spread wide
 image.alt.vi: Con cò trắng sải rộng cánh bay lượn
@@ -140,30 +143,30 @@ image.alt.vi: Hai con chim vỗ cánh phía trên những dải khí
 > Ba hình là kết quả, không chấm; đoạn ba trả lời ("becomes lighter"). Lựa chọn "Trees push it up" gợi ý sai `trees_make_wind` để câu q6 bắt lại. Câu hỏi hai câu, tám và năm từ; lựa chọn dài nhất bốn từ.
 
 #### paragraph read_p3
-text.en: The Sun warms Earth **unevenly**{uneven}, so warm air rises and cool air rushes in. Bare fields and sand heat up faster than forests, lakes and seas. Air above hot ground warms, spreads out and becomes lighter. It rises, and cooler air flows in to take its place. That flow is wind.
-text.vi: Mặt Trời sưởi ấm Trái Đất không đều, nên khí ấm bốc lên và khí mát ùa vào. Ruộng trống và cát nóng lên nhanh hơn rừng, hồ và biển. Không khí trên mặt đất nóng ấm lên, nở ra và nhẹ đi. Nó bốc lên, và không khí mát hơn tràn vào thế chỗ. Dòng không khí ấy là gió.
+text.en: Bare ground warms faster than water, so warm air rises. Warm air is lighter, and high up it cools and sinks. Cooler air flows in to take its place. Because the Sun's warming is **uneven**, air keeps moving. That flow of air is wind.
+text.vi: Đất trống nóng lên nhanh hơn nước, nên khí ấm bốc lên. Khí ấm nhẹ hơn, và trên cao nó nguội đi rồi chìm xuống. Khí mát hơn tràn vào thế chỗ. Vì nắng sưởi không đều, nên không khí cứ chuyển động. Dòng không khí ấy là gió.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `fieldLake` khung 3:2 (khung `read_paragraph`) nền kem: bên trái một cánh đồng trống màu nâu vàng dưới Mặt Trời vàng hoe; bên phải một mặt hồ xanh thẫm và một dải rừng xanh; phía trên cánh đồng vài dải khí kem cam cong lên trời (có bản mờ chỉ chiều); sát mặt đất vài dải khí xanh nhạt đi từ phía hồ sang phía cánh đồng (có bản mờ chỉ chiều); một con cò nhỏ lượn tròn trên cao. Khác sơ đồ đất–biển của *Khí hậu* bài 4 (hồ và rừng, không biển, không mưa). Không mũi tên, không chữ, không số.
 image.alt.en: Warm air rising over a field, cool air flowing in
 image.alt.vi: Khí ấm bốc lên trên cánh đồng, khí mát tràn vào
 > [CẦN KIỂM] Gió sinh ra do chênh lệch áp suất, mà chênh lệch áp suất phần lớn do Mặt Trời sưởi bề mặt không đều; khí ấm nở ra, nhẹ hơn (khối lượng riêng nhỏ hơn), bốc lên; khí mát nặng hơn tràn vào. Đất trống, cát nóng nhanh hơn nước và rừng. Nguồn (chưa mở): NOAA SciJinks, "What causes wind?"; Met Office, "What is wind?"; National Geographic Education, "Wind". Chữ cho trẻ nói "lighter", không nói "áp suất".
 
 #### paragraph read_p4
-text.en: The same thing happens across the whole planet. Near the equator, strong sunshine heats the air, and it rises. Cooler air flows in from the north and south. As Earth spins, these flows become steady **trade winds**{trade_wind} over the oceans. Sailing ships once crossed oceans on them.
-text.vi: Điều ấy cũng diễn ra trên khắp hành tinh. Gần xích đạo, nắng mạnh làm không khí nóng lên và bốc lên. Khí mát hơn tràn tới từ phía bắc và phía nam. Vì Trái Đất tự quay, các dòng khí ấy thành gió mậu dịch thổi đều trên đại dương. Xưa kia, thuyền buồm nhờ gió ấy vượt biển.
+text.en: The same thing happens across the whole planet. Near the equator, strong sunshine heats the air, and it rises. Cooler air flows in from the north and south. These flows become steady **trade winds**{trade_wind}, like rivers of air.
+text.vi: Điều ấy cũng diễn ra trên khắp hành tinh. Gần xích đạo, nắng mạnh làm không khí nóng lên và bốc lên. Khí mát hơn tràn tới từ phía bắc và phía nam. Các dòng khí ấy thành gió mậu dịch thổi đều, như những dòng sông không khí.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `tradeBelt` khung 3:2 (khung `read_paragraph`) nền chàm sẫm: quả cầu Trái Đất bằng bộ mảnh chung của Discoverer #7 (biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng), một dải mây trắng dày quanh giữa quả cầu (xích đạo); hai bên dải mây, vài dải gió kem mảnh hơi cong, đi từ phía trên và phía dưới chéo về dải giữa (có bản mờ phía sau chỉ chiều); một chiếc thuyền buồm nhỏ xíu trên biển. Không châu lục thật, không bản đồ, không bờ biển thật, không mũi tên, không chữ.
 image.alt.en: Steady winds blowing towards the cloudy middle of Earth
 image.alt.vi: Gió thổi đều về phía dải mây giữa Trái Đất
 > Sơ đồ Trái Đất từ vũ trụ: theo ngoại lệ Discoverer #7 (TEMPLATE mục Hình ở bài Scientist); người A ghi vào Quy ước hình của `_topic.md` và hỏi PM nếu chưa có. Phương án dự phòng nếu PM không cho: mặt biển nhìn ngang, thuyền buồm căng gió dưới dải mây xa (không quả cầu).
-> [CẦN KIỂM] Gió mậu dịch: khí ở vùng xích đạo nóng bốc lên, khí từ khoảng ba mươi độ vĩ bắc và nam tràn về, lệch hướng do Trái Đất quay (hiệu ứng Coriolis), thành gió đông bắc ở nửa bắc và đông nam ở nửa nam; thuyền buồm từ thế kỷ mười lăm dùng gió này vượt Đại Tây Dương. Nguồn (chưa mở): NOAA Ocean Service, "What are the trade winds?"; Met Office, "Global circulation patterns". Không nói tên nhà thám hiểm (G2).
+> [CẦN KIỂM] Gió mậu dịch: khí ở vùng xích đạo nóng bốc lên, khí từ khoảng ba mươi độ vĩ bắc và nam tràn về, lệch hướng do Trái Đất quay (hiệu ứng Coriolis), thành gió đông bắc ở nửa bắc và đông nam ở nửa nam; thuyền buồm từ thế kỷ mười lăm dùng gió này vượt Đại Tây Dương. Nguồn (chưa mở): NOAA Ocean Service, "What are the trade winds?"; Met Office, "Global circulation patterns". Không nói tên nhà thám hiểm (G2). (J vòng 2) Đoạn bốn bỏ "As Earth spins" (K4: ý trừu tượng) và thêm so sánh quen "like rivers of air" (gió thổi đều thành dòng, như dòng sông). [CẦN KIỂM] so sánh đơn giản hoá, không nói lực Cô-ri-ô-lít; nguồn NOAA Ocean Service, Met Office (chưa mở).
 
 #### paragraph read_p5
-text.en: Wind is renewable, because the Sun keeps making it. As long as the Sun shines, the air will keep moving. Today, tall **wind turbines**{wind_turbine} turn on breezy hills and out at sea. Their blades spin to make electricity, with no smoke at all.
-text.vi: Gió là năng lượng tái tạo, vì Mặt Trời luôn tạo ra gió. Còn nắng thì không khí còn chuyển động. Ngày nay, những tua-bin gió cao quay trên đồi lộng gió và ngoài biển. Cánh quạt quay để làm ra điện, không hề có khói.
+text.en: The Sun keeps making wind, so wind does not run out. As long as the Sun shines, the air keeps moving. Big blades spin in the wind to make electricity. People call these machines **wind turbines**{wind_turbine}.
+text.vi: Mặt Trời cứ tạo ra gió, nên gió không cạn. Còn nắng thì không khí còn chuyển động. Những cánh quạt lớn quay trong gió để làm ra điện. Người ta gọi các máy ấy là tua-bin gió.
 image.brief: [ảnh] Ba hay bốn tua-bin gió trắng đứng trên đỉnh một dải đồi cỏ khô vàng nâu, trời có mây, chụp từ xa để tua-bin nhỏ và không đọc được chữ hay logo nào trên thân; không người, không xe, không đường lớn, không nhà máy, không chữ. Commons CC0 hay CC BY. Cắt khung 3:2. Từ khoá tìm ảnh (EN): wind turbines hilltops distant
 image.alt.en: White wind turbines on the tops of hills
 image.alt.vi: Những tua-bin gió trắng trên đỉnh đồi
-> Một ví dụ máy duy nhất của bài (một câu, một ảnh), không tả cấu tạo tua-bin (ngoài phạm vi SK-110). Ảnh chụp xa để không lộ logo (tiêu chí nghiệm thu SK-110).
-> [CẦN KIỂM] Gió có nhờ nắng nên còn Mặt Trời là còn gió; tua-bin gió có ở trên đất liền và ngoài khơi. Nguồn (chưa mở): U.S. Department of Energy, Wind Energy Technologies Office, "How do wind turbines work?"; National Geographic Education, "Wind energy".
+> Một ví dụ máy duy nhất của bài (một câu, một ảnh), không tả cấu tạo tua-bin (ngoài phạm vi SK-110). Ảnh chụp xa để không lộ logo (tiêu chí nghiệm thu SK-110). Bản cũ có "Today… on breezy hills and out at sea… no smoke at all" bỏ để giữ ký tự; ý "không khói" không còn ở chữ nào.
+> [CẦN KIỂM] Gió có nhờ nắng nên còn Mặt Trời là còn gió; cánh quạt quay trong gió để làm ra điện. Không có số trong đoạn. Nguồn (chưa mở): Met Office, "What is wind?"; NOAA SciJinks, "What causes wind?".
 
 ### new_words
 id: 578df3ed-e291-4074-b233-0eaad0cd2636
@@ -171,7 +174,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: gust, soar, uneven, trade_wind
+term_keys: soar, uneven, trade_wind
 
 ## Chơi
 
@@ -217,8 +220,8 @@ label.vi: Khí mát chìm xuống
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), thẻ vuông nền trời xanh nhạt và cánh đồng mẫu `airCards`: vài dải khí xanh nhạt đi xuống từ trên cao, có bản mờ phía trên chỉ chiều. Năm thẻ cùng nền, cùng khung, cùng màu dải khí (kem cam là ấm, xanh nhạt là mát). Không mũi tên, không chữ.
 image.alt.en: Pale blue ribbons of air coming down
 image.alt.vi: Những dải khí xanh nhạt đi xuống
-feedback.en: Cool air is heavier. Where did this air become cool?
-feedback.vi: Khí mát nặng hơn. Khí này đã nguội đi ở đâu?
+feedback.en: Air that cools up high sinks. Where did this air cool?
+feedback.vi: Khí nguội trên cao thì chìm xuống. Khí này đã nguội ở đâu?
 
 #### card arrange_wind
 label.en: Wind blows in low
@@ -242,8 +245,8 @@ label.vi: Khí ấm bốc lên
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng thẻ: vài dải khí kem cam cong lên từ mặt đất ấm, có bản mờ phía dưới chỉ chiều. Không mũi tên, không chữ.
 image.alt.en: Orange ribbons of warm air curling upwards
 image.alt.vi: Dải khí ấm màu cam uốn lên trên
-feedback.en: Air above hot ground spreads out and gets lighter. Which way does it go?
-feedback.vi: Không khí trên đất nóng nở ra và nhẹ đi. Nó đi về phía nào?
+feedback.en: Warm air gets lighter. Which way does it go?
+feedback.vi: Khí ấm nhẹ đi. Nó đi về phía nào?
 
 #### card arrange_cool
 label.en: Air cools up high
@@ -251,8 +254,8 @@ label.vi: Lên cao khí nguội đi
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng thẻ: trên cao, vài dải khí đổi màu dần từ kem cam sang xanh nhạt, đi ngang dưới một đám mây trắng nhỏ. Không mũi tên, không chữ.
 image.alt.en: High air ribbons turning from orange to blue
 image.alt.vi: Dải khí trên cao đổi từ màu cam sang xanh
-feedback.en: Air high in the sky is cold. What happens to warm air up there?
-feedback.vi: Không khí trên cao rất lạnh. Khí ấm lên tới đó thì sao?
+feedback.en: Warm air rises. What happens to it up high?
+feedback.vi: Khí ấm bốc lên. Lên tới trên cao thì nó thế nào?
 > Thẻ trong file không theo thứ tự đúng. Thẻ ô mốc `arrange_warm` không có `feedback`. `feedback` nói ý của chính thẻ, không nói ô số mấy. `prompt` mười từ; `start` mười từ (năm mươi ký tự); `done` mười hai từ (sáu mươi bốn ký tự EN, khoảng sáu mươi ba VI); `feedback` dài nhất `arrange_rise` (bảy mươi hai ký tự EN), `arrange_wind` (bảy mươi mốt). Dưới bảy mươi tám EN, một trăm VI.
 > [CẦN KIỂM] Vòng đối lưu: khí ấm bốc lên, lên cao giãn nở và nguội đi, chìm xuống ở chỗ khác, thổi sát mặt đất về chỗ nóng (như gió đất–biển, gió hồ). Nguồn như đoạn ba. Vòng giản lược, không nói áp suất.
 
@@ -319,6 +322,8 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: cùn
 image.alt.en: A haze of brown dust near the ground
 image.alt.vi: Làn bụi nâu lơ lửng sát mặt đất
 
+> q1 dựa trên đoạn 1 (gió là không khí chuyển động).
+
 ### q2
 id: 4c7e2a05-a161-487d-9f19-d3e9b756669f
 format: true_false
@@ -339,6 +344,8 @@ explanation_wrong.vi: Câu này đúng. Đất trống nóng nhanh hơn nước,
 feedback_false.en: A lake takes a long time to warm. The bare soil heats up much faster.
 feedback_false.vi: Mặt hồ cần rất lâu mới ấm lên. Đất trống nóng lên nhanh hơn nhiều.
 > DOK 2: áp đoạn ba (và w1 về cát và biển) vào cảnh mới (ruộng và hồ). `explanation_correct` thêm ý gió hồ (một ý mới nhỏ, đúng khoa học).
+
+> q2 dựa trên đoạn 3 (đất trống nóng nhanh hơn nước; khí ấm bốc lên, khí mát tràn vào).
 
 ### q3
 id: cb069cec-b91c-4c70-84fb-4bfcd8e2861f
@@ -395,6 +402,8 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung: một mặ
 image.alt.en: A blue lake with small ripples
 image.alt.vi: Mặt hồ xanh gợn sóng nhỏ
 
+> q3 dựa trên đoạn 2 (đại bàng cưỡi luồng khí ấm, không vỗ cánh; "soar").
+
 ### q4
 id: 5b5814c2-4d65-4500-8497-d1a2edc1ddad
 format: multi_choice
@@ -407,8 +416,8 @@ instruction.vi: Chọn tất cả đáp án đúng.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang nền kem: một bãi cỏ mở có vài khóm cây non mới mọc rải rác, không hạt, không con vật. Không mũi tên, không chữ.
 image.alt.en: An open meadow with a few young plants
 image.alt.vi: Bãi cỏ trống có vài cây non mới mọc
-hint.en: Think about which seed is light and fluffy enough for air to lift.
-hint.vi: Em nghĩ xem hạt nào đủ nhẹ và bông để không khí nâng lên được.
+hint.en: Think about which seed is light enough for moving air to lift.
+hint.vi: Em nghĩ xem hạt nào đủ nhẹ để không khí chuyển động nâng lên được.
 explanation_correct.en: Yes. Only the dandelion seeds ride the moving air.
 explanation_correct.vi: Đúng rồi. Chỉ hạt bồ công anh cưỡi trên không khí chuyển động.
 explanation_wrong.en: Only one is right: dandelion seeds. Their fluffy tops catch the wind.
@@ -425,8 +434,8 @@ image.alt.vi: Những hạt có lông trắng bay trên trời
 
 #### option q4_burr
 correct: false
-feedback.en: Burrs hook onto fur. A walking animal moves them, not the wind.
-feedback.vi: Quả ké móc vào lông. Con vật đi lại mang chúng đi, không phải gió.
+feedback.en: Burrs hook onto fur. They do not ride the wind like dandelion seeds.
+feedback.vi: Quả ké móc vào lông. Chúng không cưỡi gió như hạt bồ công anh.
 label.en: Burrs stuck on a dog's fur
 label.vi: Quả ké dính trên lông chó
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: lưng một con chó nâu, trên lông có vài quả ké tròn đầy gai móc. Không mũi tên, không chữ.
@@ -435,8 +444,8 @@ image.alt.vi: Quả ké đầy gai mắc trong lông chó nâu
 
 #### option q4_mango
 correct: false
-feedback.en: A ripe mango is heavy. It simply drops from the branch to the ground.
-feedback.vi: Quả xoài chín rất nặng. Nó chỉ rơi từ cành xuống đất.
+feedback.en: A ripe mango is heavy. Wind does not carry it like a dandelion seed.
+feedback.vi: Quả xoài chín rất nặng. Gió không mang nó đi như hạt bồ công anh.
 label.en: A ripe mango dropping
 label.vi: Quả xoài chín rơi
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: một quả xoài vàng đang rơi dưới cành lá, có hai bản mờ phía trên chỉ chiều rơi. Khác cây xoài của bài 5 q2 (một quả, cận cảnh). Không mũi tên, không chữ.
@@ -445,14 +454,16 @@ image.alt.vi: Quả xoài vàng rơi khỏi cành
 
 #### option q4_pea
 correct: false
-feedback.en: A dry pea pod twists and pops open. It flings its own seeds.
-feedback.vi: Vỏ đậu khô xoắn lại rồi bung ra. Nó tự bắn hạt đi.
+feedback.en: A dry pea pod flings its own seeds. The wind is not needed.
+feedback.vi: Vỏ đậu khô tự bắn hạt đi. Không cần đến gió.
 label.en: A pea pod popping open
 label.vi: Vỏ đậu bung ra
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: một vỏ đậu khô nâu nhạt tách đôi, xoắn lại, vài hạt đậu tròn văng ra hai bên. Không mũi tên, không chữ.
 image.alt.en: A dry pea pod splitting and flinging seeds
 image.alt.vi: Vỏ đậu khô tách đôi, hạt văng ra
 > [CẦN KIỂM] Quả ké (*Xanthium*, *Arctium*) móc vào lông thú; vỏ một số loài đậu khô tự nứt xoắn bắn hạt. Nguồn (chưa mở): Royal Botanic Gardens, Kew, "Seed dispersal"; Encyclopaedia Britannica, "Seed dispersal".
+
+> q4 dựa trên đoạn 2 (hạt bồ công anh cưỡi gió).
 
 ### q5
 id: 524c3979-08d1-434a-9f39-c57163d6de86
@@ -466,17 +477,17 @@ image.alt.en: An empty beach under the Sun
 image.alt.vi: Bãi biển vắng dưới Mặt Trời
 hint.en: Think about which clue links the wind to how much the Sun is shining.
 hint.vi: Em nghĩ xem dấu hiệu nào nối gió với lượng nắng Mặt Trời chiếu.
-explanation_correct.en: Yes. More sun means more uneven warming, so the breeze grows stronger.
-explanation_correct.vi: Đúng rồi. Nắng càng nhiều thì sưởi càng không đều, nên gió càng mạnh.
-explanation_wrong.en: The best clue is beach breezes growing stronger on sunny afternoons.
-explanation_wrong.vi: Dấu hiệu rõ nhất là gió biển mạnh dần vào những buổi chiều nắng.
+explanation_correct.en: Yes. Sunshine heats the ground, warm air rises, and cooler air rushes in.
+explanation_correct.vi: Đúng rồi. Nắng sưởi nóng đất, khí ấm bốc lên, và khí mát hơn ùa vào.
+explanation_wrong.en: The best clue is wind starting where the Sun heats the ground.
+explanation_wrong.vi: Dấu hiệu rõ nhất là gió bắt đầu ở nơi Mặt Trời sưởi nóng đất.
 > DOK 3 "bằng chứng nào": chọn dấu hiệu nối nguyên nhân (nắng) với kết quả (gió). Ba lựa chọn sai đều đúng về gió nhưng không chứng minh nguồn năng lượng: gió có sức (đoạn một), gió vô hình, gió vẫn thổi ngày âm u. Câu hỏi mười hai từ. Bốn lựa chọn giấy cắt khung tròn nền kem, cùng bãi biển. Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Gió biển thường mạnh nhất vào giữa buổi chiều, khi đất nóng nhất so với biển. Nguồn (chưa mở): NOAA National Weather Service, "The sea breeze"; Met Office, "Sea breezes".
 
 #### option q5_afternoon
 correct: true
-label.en: Beach breezes grow strongest on sunny afternoons
-label.vi: Gió biển mạnh nhất vào chiều nắng
+label.en: Wind starts where the Sun heats the ground
+label.vi: Gió bắt đầu ở nơi Mặt Trời sưởi nóng đất
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `beachClues` khung tròn nền kem: cùng bãi biển lúc chiều nắng gắt, Mặt Trời hơi chếch, cỏ biển rạp mạnh, vài dải gió kem lướt từ biển vào. Bốn lựa chọn cùng khung tròn, cùng bãi biển. Không mũi tên, không chữ.
 image.alt.en: Beach grass bent hard on a sunny afternoon
 image.alt.vi: Cỏ biển rạp mạnh trong buổi chiều nắng
@@ -503,13 +514,15 @@ image.alt.vi: Bãi biển vắng lặng, trời trong
 
 #### option q5_cloudy
 correct: false
-feedback.en: Wind on a cloudy day was often warmed up far away. It is weak proof.
-feedback.vi: Gió ngày âm u thường được sưởi ở nơi rất xa. Đó là bằng chứng yếu.
+feedback.en: Cloudy skies do not show warm ground making air rise. It is weak proof.
+feedback.vi: Trời âm u không cho thấy đất ấm làm khí bốc lên. Đó là bằng chứng yếu.
 label.en: Wind blows on cloudy days too
 label.vi: Ngày âm u vẫn có gió
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: cùng bãi biển dưới trời mây xám dày, cỏ biển hơi nghiêng. Không mũi tên, không chữ.
 image.alt.en: A grey, cloudy beach with grass leaning
 image.alt.vi: Bãi biển trời mây xám, cỏ hơi nghiêng
+
+> q5 dựa trên đoạn 3 (đất nóng, khí ấm bốc lên, khí mát tràn vào thành gió).
 
 ### q6
 id: 3de433ba-fecf-4aa5-8a9f-5eb6baafaea8
@@ -541,6 +554,8 @@ explanation_wrong.vi: Na chưa đúng. Nắng sưởi không đều tạo ra gi�
 feedback_true.en: Strong winds blow over open oceans and deserts, where there are no trees.
 feedback_true.vi: Gió mạnh vẫn thổi trên đại dương và sa mạc, nơi không có cây nào.
 > DOK 3: bắt lỗi lời Na (ý sai `trees_make_wind`), dùng bằng chứng gió trên biển, sa mạc. `explanation_correct` đứng một mình (thẻ ôn), hai câu chín và năm từ. Lời Na tám từ.
+
+> q6 dựa trên đoạn 1, 3 (cây chỉ lay theo gió; nắng sưởi không đều tạo gió).
 
 ## Câu hỏi mở
 
@@ -576,18 +591,7 @@ text.vi: Khí mát ùa vào
 
 ## Từ vựng
 
-> Bốn từ core (gust, soar, uneven, trade wind) và một từ `extra` (wind turbine). Cả năm in đậm một lần ở phần Đọc: `**gust**` (đoạn một), `**soar**` (đoạn hai), `**unevenly**{uneven}` (đoạn ba), `**trade winds**{trade_wind}` (đoạn bốn), `**wind turbines**{wind_turbine}` (đoạn năm). `renewable` (bài 5) không in đậm lại. `monsoon`, `moist`, `reverse` (Scientist *Khí hậu* bài 4), `breeze` (Discoverer *Nước đổi dạng* bài 2), `pollen`, `seed` (Discoverer) không lặp.
-
-### gust
-id: 30cd8975-d1c1-4f29-b0dd-d1ec75fa72fd
-tier: core
-term.en: gust
-term.vi: cơn gió giật
-example.en: A sudden gust of wind shook the trees.
-example.vi: Một cơn gió giật bất chợt làm hàng cây rung lên.
-image.brief: Dùng lại hình `q6`.
-image.alt.en: A row of trees bending in a strong wind
-image.alt.vi: Hàng cây nghiêng mình trong cơn gió mạnh
+> Ba từ core (soar, uneven, trade wind) và một từ `extra` (wind turbine). Cả bốn in đậm một lần ở phần Đọc: `**soar**` (đoạn hai), `**uneven**` (đoạn ba), `**trade winds**{trade_wind}` (đoạn bốn), `**wind turbines**{wind_turbine}` (đoạn năm). Khối `gust` bỏ (SK-156, J, 10/12; K14 6 → 4). `renewable` (bài 5) không in đậm lại. `monsoon`, `moist`, `reverse` (Scientist *Khí hậu* bài 4), `breeze` (Discoverer *Nước đổi dạng* bài 2), `pollen`, `seed` (Discoverer) không lặp.
 
 ### soar
 id: a1a7d92b-af29-4487-a714-ae9c745fd7f2

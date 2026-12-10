@@ -13,6 +13,28 @@ import XCTest
 /// - `testLesson8CapstoneCycleToReward`: lesson 8 *Rừng và biển giữ khí các-bon* (capstone, `cycle`
 ///   board, no experiment) to Thưởng.
 ///
+/// SK-156 (10/12): the topic rewritten to the K1–K16 rubric (SK-125 lô 9; every lesson "viết lại
+/// chữ"). The tests read every key, answer and card from the pack, so the changed keys need no
+/// change here (lesson 1 word `non_renewable` left, `swamp` new; lesson 2 q5 choice `q5_ozone`
+/// keeps its key, now "The ground stopped giving off heat" with a new picture; lesson 3 word
+/// `meltwater` left, `sea_level`, `ice_age` new; lesson 4 words `heatwave`, `timing` left, `coral`,
+/// `habitat` new, q3 `q3_algae`, `q3_forest` for `q3_heatwave`, `q3_timing`; lesson 5 word
+/// `run_out` left, q3 `q3_swim` for `q3_sleep`; lesson 6 word `gust` left; "plankton" is no word
+/// key). The two experiments (lesson 3 the same four materials on an `axis`
+/// board, lesson 7 "Water from higher up") are kept, and lesson 8 still plays a `cycle` board, so
+/// the three tests above hold as they are. The card set `green_planet` and the keys of its eight
+/// reward cards are unchanged.
+///
+/// - `testLesson2RewrittenToReward`: lesson 2 *Khí nhà kính giữ nhiệt* (the sample lesson B6 that
+///   failed 11 K before the rewrite; `row` board, q5 with a new choice) from Khởi động to Thưởng,
+///   Tổng kết read against the pack (`checkRecap`: one card per key point with its words, the new
+///   words and no word the rewrite left, the objective).
+/// - `testEveryParagraphWithVIFits`: SK-129 on the device for this topic: every paragraph of the
+///   8 lessons with the VI subtitle on (40), one `SK102 fit` line each, then a summary tightest
+///   first (`sk156-fit-summary`); fails for a paragraph that needs a scroll at the default text
+///   size (the card must end above the bottom row). `TEST_RUNNER_SK_FIT_LESSONS` narrows it
+///   (`PackPlay.expectEveryParagraphFits`).
+///
 /// Every lesson decodes: `ContentPackTests.builtPackEveryLessonDecodes` (SKKit) opens the whole
 /// pack and counts this topic's 8 lessons. The card set `green_planet` has its name:
 /// `InfoPlistTests.collectibleSetNamesScientistLate`. Lessons, answers and keys are read from the
@@ -57,6 +79,23 @@ final class SK110ScientistTopic9UITests: XCTestCase {
         XCTAssertEqual(lesson.playLayout, "cycle", "lesson 8 plays a cycle board")
         XCTAssertFalse(lesson.arrangePlaces.isEmpty, "lesson 8 has free places on the board")
         PackPlay.scientistToReward(lesson, test: self, shotPrefix: "sk110-l8")
+    }
+
+    // MARK: - SK-156
+
+    func testLesson2RewrittenToReward() throws {
+        let lesson = try lesson(2)
+        XCTAssertFalse(lesson.hasExperiment, "lesson 2 has no home experiment")
+        XCTAssertEqual(lesson.playLayout, "row", "lesson 2 plays a row board")
+        XCTAssertFalse(lesson.words.isEmpty, "lesson 2 has new words")
+        XCTAssertEqual(lesson.paragraphCount, 5, "lesson 2 reads five paragraphs")
+        PackPlay.scientistToReward(lesson, test: self, shotPrefix: "sk156-l2", checkRecap: true)
+    }
+
+    func testEveryParagraphWithVIFits() throws {
+        let paragraphs = pack.lessons(ofTopic: Self.topicKey).map { $0.lesson.paragraphCount }
+        XCTAssertEqual(paragraphs, Array(repeating: 5, count: 8), "five paragraphs in each of the 8 lessons (40)")
+        PackPlay.expectEveryParagraphFits(pack, defaultTopic: Self.topicKey, test: self, shotPrefix: "sk156-fit")
     }
 
     private func experimentTitle(_ lesson: Pack.Lesson) -> String? {

@@ -24,14 +24,17 @@ vi: Em giải thích được than, dầu và khí đốt đã hình thành từ
 > Điều tích cực của bài (luật riêng SK-110): năng lượng trong than vốn là ánh nắng mà cây xưa hứng lấy; ánh nắng, gió và dòng nước thì ngày nào cũng quay lại (cầu sang bài 5 tới 7).
 
 ## Ý chính
-1.en: Coal formed from plants that grew in swamps millions of years ago.
-1.vi: Than đá hình thành từ cây mọc trong đầm lầy cách đây hàng triệu năm.
-2.en: Oil and gas formed from tiny sea living things buried under mud.
-2.vi: Dầu và khí đốt hình thành từ sinh vật biển tí hon bị bùn vùi lấp.
-3.en: Burning fossil fuels releases energy, smoke and carbon dioxide.
-3.vi: Đốt nhiên liệu hoá thạch giải phóng năng lượng, khói và khí các-bô-níc.
-> Từ cụ thể tới trừu tượng: than từ cây → dầu, khí từ sinh vật phù du (bác ý sai `fossil_fuels_from_dinosaurs`) → đốt thì trả các-bon xưa về không khí (nền cho bài 2). Câu EN mười hai, mười hai, tám từ.
-> Ghép ý chính với đoạn đọc (đếm tay; máy chạy `--key-points` lại): ý một ↔ đoạn hai (trùng nguyên câu đầu; chung với đoạn một chỉ "coal", "form", "ago"); ý hai ↔ đoạn ba (trùng nguyên câu đầu; chung với đoạn một năm từ, đoạn ba chín từ); ý ba ↔ đoạn bốn (trùng nguyên câu đầu; chung với đoạn một bốn từ).
+1.en: Coal formed from swamp plants that mud buried long ago.
+1.vi: Than đá hình thành từ cây đầm lầy mà bùn đã vùi lấp từ rất lâu.
+2.en: Tiny sea life sank, was buried, and became oil and gas.
+2.vi: Sinh vật biển tí hon chìm xuống, bị vùi lấp, rồi thành dầu và khí đốt.
+3.en: Burning coal, oil or gas gives out heat, smoke and invisible gas.
+3.vi: Đốt than, dầu hay khí đốt toả nhiệt, khói và một chất khí không nhìn thấy.
+> Từ cụ thể tới trừu tượng: than từ cây → dầu, khí từ sinh vật phù du (bác ý sai `fossil_fuels_from_dinosaurs`) → đốt thì ra nhiệt, khói và một chất khí không nhìn thấy (nền cho bài 2). Câu EN mười, mười một, mười hai từ. Soạn ý chính sau câu đầu đoạn.
+> K8: không ý nào có thuật ngữ mới (`carbon dioxide` chỉ ở đoạn bốn, sau câu tả; `plankton` đã học ở Discoverer *Đại dương* bài 8).
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay 10/12, bỏ từ nối): ý một ↔ đoạn hai (câu đầu "Long ago, giant ferns and trees fell into swamp mud.": chung long, ago, swamp, mud = 4; đoạn một chung coal = 1; đoạn năm chung coal = 1). Ý hai ↔ đoạn ba (câu đầu "Tiny sea life drifted in the water, then sank to the seabed.": chung tiny, sea, life, sank = 4; đoạn một chung oil, gas = 2). Ý ba ↔ đoạn bốn (câu đầu "Burning coal, oil or gas gives out heat and smoke.": chung burning, coal, oil, gas, gives, out, heat, smoke = 8; đoạn một chung coal, oil, gas = 3). Ô ghép vẫn [2,3,4]. Cần `--key-points` máy xác nhận.
+> K1–K16 (SK-156, 10/12): bậc **viết lại chữ**; trước trượt khoảng 8/16 (K1 mọi đoạn mở bằng định nghĩa hay tên; K3 `fossil fuels` ở câu đầu; K4 năng lượng "cất trong" sinh vật không so sánh; K5 thiếu câu hỏi trục; K8 ý ba có `carbon dioxide`; K10 q2 "bog, moss", q4 "oxygen" ngoài đoạn đọc; K13 giải thích chép đoạn; K14 = 5; K16 "millions of years" ở ba đoạn) → sau 0/16 tự chấm. K14 tay = 4 (fossil fuels, coal, carbon dioxide, peat). **Bỏ `non-renewable`** (nói "burn faster than they form"; xem Quyết định). Nếu pm nhận `coal` là từ thường thì còn 3.
+> Soát K3, K5, K8, K10, K13: K3 `fossil fuels` đứng sau "Coal, oil and gas all burn to give us energy. These fuels came from living things…", `peat` sau "spongy, brown", `carbon dioxide` sau "an invisible gas"; K5 câu hỏi trục dưới `## Đọc`, câu hỏi dẫn ở đoạn một và đoạn năm, đoạn năm trả lời, từ nối "So", "But"; K8 xem dòng trên; K10 mọi câu Khởi động, Quiz có `> dựa trên`; K13 giải thích, gợi ý, phản hồi ≤ 15 từ, có "because/so" hay so sánh (cục pin).
 
 ## Khởi động
 
@@ -53,8 +56,9 @@ hint.en: Think about which layer had to be there before the others landed on it.
 hint.vi: Em nghĩ xem lớp nào phải có trước thì các lớp khác mới chồng lên được.
 explanation_correct.en: Yes. The bottom layer was buried first, so its plants are the oldest.
 explanation_correct.vi: Đúng rồi. Lớp dưới cùng bị vùi trước tiên, nên cây trong đó cổ nhất.
-explanation_wrong.en: The answer is the bottom layer. New layers always settle on top.
-explanation_wrong.vi: Đáp án là lớp dưới cùng. Lớp mới luôn lắng lên phía trên.
+explanation_wrong.en: The answer is the bottom layer. New mud settles on top, so it came first.
+explanation_wrong.vi: Đáp án là lớp dưới cùng. Bùn mới lắng lên trên, nên lớp dưới có trước.
+> dựa trên bài được trỏ `lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da` (ý một: lớp dưới thường cổ hơn; còn đúng sau lô 8, đã đối chiếu 10/12; nền cho đoạn hai: cây bị bùn vùi lớp này trên lớp kia).
 > Bốn lựa chọn giấy cắt cùng mẫu `swampLayers` khung dọc 4:5, khác nhau ở lớp sáng lên (tô màu ấm hơn, các lớp khác nhạt). Hình câu hỏi giấy cắt (app ẩn), `alt` không gọi tên đáp án. Câu hỏi hai câu, bảy và sáu từ.
 
 #### option w1_bottom
@@ -112,17 +116,21 @@ hint.en: Think about why plants grow towards a sunny window.
 hint.vi: Em nghĩ xem vì sao cây hay vươn về phía cửa sổ có nắng.
 explanation_correct.en: Yes. Leaves catch the Sun's energy and store it in the food they make.
 explanation_correct.vi: Đúng rồi. Lá hứng năng lượng của Mặt Trời và cất nó trong thức ăn lá làm ra.
-explanation_wrong.en: It is true. Leaves use sunlight, water and air to make sugar.
-explanation_wrong.vi: Câu này đúng. Lá dùng ánh nắng, nước và không khí để làm ra đường.
+explanation_wrong.en: It is true. Leaves need sunlight to make sugar, so they spread out wide.
+explanation_wrong.vi: Câu này đúng. Lá cần ánh nắng để làm ra đường, nên lá xoè rộng ra.
+> dựa trên bài được trỏ `cay-song-the-nao/la-lam-thuc-an-cho-cay` (ý một: lá xoè rộng để hứng nắng; ý hai: lá dùng nắng, nước, không khí làm thức ăn). Đã đối chiếu chữ SK-157 hiện tại (10/12): ý một và hai còn nguyên; nền cho đoạn năm.
 feedback_false.en: Leaves need sunlight to make food. That is why they spread out wide.
 feedback_false.vi: Lá cần ánh nắng để làm thức ăn. Vì vậy lá xoè rộng ra.
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười từ EN (đếm tay 05/12: ba mươi sáu, bốn mươi ba, bốn mươi lăm, bốn mươi bốn, bốn mươi hai), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 192 · 246 · 242 · 267 · 233. VI khoảng 200 · 249 · 237 · 253 · 254. Dưới mức 290 / 270; sát nhất là đoạn bốn EN, nhờ máy đếm lại.
-> Mạch: tên gọi "nhiên liệu hoá thạch" và vì sao → than từ cây đầm lầy, qua than bùn → dầu, khí từ sinh vật phù du → đốt thì ra năng lượng (vốn là ánh nắng xưa), khói, khí các-bô-níc → hàng triệu năm mới thành nên không tái tạo; nắng, gió, nước thì quay lại mỗi ngày.
+> Câu hỏi trục: Where did the energy in coal, oil and gas first come from? · Năng lượng trong than, dầu và khí đốt ban đầu từ đâu mà có?
+> Năm đoạn, đếm tay 10/12 (bỏ `**`, `{key}`): EN 185 · 212 · 208 · 183 · 230 ký tự; VI khoảng 189 · 205 · 214 · 180 · 242. Đoạn năm VI 242 (≥ 235) nên EN đoạn năm giữ 230 (≤ 235). Không đoạn nào > 245. Số từ mỗi đoạn EN: 34 · 37 · 40 · 34 · 41; câu dài nhất mười hai từ (đoạn ba, câu một). Nhờ máy đếm lại.
+> Mạch: nhiên liệu cháy cho năng lượng, đến từ sinh vật chết từ rất lâu, tên "fossil fuels"; năng lượng ấy từ đâu? (đoạn một) → than từ cây đầm lầy, qua than bùn (đoạn hai) → dầu, khí từ sinh vật biển tí hon (đoạn ba) → đốt thì ra nhiệt, khói, khí không nhìn thấy (đoạn bốn) → trả lời câu trục: năng lượng ấy vốn là ánh nắng cây xưa hứng lấy, than như cục pin Mặt Trời đã sạc; nắng, gió, dòng nước quay lại mỗi ngày (đoạn năm).
 > Dừng lại nghĩ sau đoạn hai: dầu, khí đến từ sinh vật nào; đoạn ba trả lời.
-> Từ in đậm: fossil fuels (đoạn một), peat (đoạn hai), carbon dioxide (đoạn bốn), non-renewable (đoạn năm). Không in đậm `pressure`, `decay` (Discoverer *Đá và đất*), `plankton` (Discoverer *Đại dương* bài 8), `energy` (Discoverer), `swamp` (Explorer), `bury`, `ancient` (Scientist *Lịch sử Trái Đất*).
+> Từ in đậm: fossil fuels (đoạn một), peat (đoạn hai), carbon dioxide (đoạn bốn); mỗi từ đứng sau câu tả (K3). **Bỏ `non-renewable`** (đoạn năm nói "burn faster than they form", không in đậm, không khối từ vựng). Không in đậm `pressure`, `decay` (Discoverer *Đá và đất*), `plankton` (Discoverer *Đại dương* bài 8), `energy` (Discoverer), `swamp` (Explorer), `bury`, `ancient` (Scientist *Lịch sử Trái Đất*).
+> So sánh mới (K4): "than như một viên pin Mặt Trời đã sạc từ lâu" (đoạn năm). [CẦN KIỂM] Than chứa năng lượng hoá học vốn là ánh nắng cây xưa hứng lấy, đốt thì thả ra: giống pin ở chỗ cất năng lượng rồi thả khi dùng; khác pin ở chỗ không sạc lại được trong thời người. Câu "far longer than people have lived" bỏ khỏi đoạn để khỏi thêm số. Nguồn (chưa mở): NASA Climate Kids, "What is the greenhouse effect?"; Met Office, "Fossil fuels".
+> K16: không con số nào trong đoạn đọc (bỏ "millions of years"). Không dự báo: "burn faster than they form" ở thì hiện tại.
 
 ### read
 id: 5243cd16-6e4d-4632-ad51-df70283fb95b
@@ -133,20 +141,20 @@ stop.question.en: Oil and gas formed from ancient living things too. Which ones,
 stop.question.vi: Dầu và khí đốt cũng hình thành từ sinh vật xưa. Em đoán là sinh vật nào?
 
 #### paragraph read_p1
-text.en: Coal, oil and gas are called **fossil fuels**{fossil_fuel}. A fuel is something we burn to get energy. These fuels formed from living things that died long, long ago. That is why they are named after fossils.
-text.vi: Than, dầu và khí đốt được gọi là nhiên liệu hoá thạch. Nhiên liệu là thứ ta đốt để lấy năng lượng. Những nhiên liệu này hình thành từ sinh vật đã chết từ rất, rất lâu. Vì vậy chúng mang tên hoá thạch.
+text.en: Coal, oil and gas all burn to give us energy. These fuels came from living things that died long, long ago. Because of this, we call them **fossil fuels**{fossil_fuel}. Where did their energy come from?
+text.vi: Than, dầu và khí đốt đều cháy để cho ta năng lượng. Những nhiên liệu này đến từ sinh vật đã chết từ rất, rất lâu. Vì vậy ta gọi chúng là nhiên liệu hoá thạch. Năng lượng của chúng từ đâu mà có?
 image.brief: [ảnh] Một cục than đá đen bóng nằm trên nền trơn, chụp cận cảnh ban ngày (Commons CC0, CC BY, hoặc USGS phạm vi công cộng). Không người, không tay, không xẻng, không bao bì, không chữ. Từ khoá tìm ảnh (EN): lump of black coal close up
 image.alt.en: A shiny black lump of coal
 image.alt.vi: Một cục than đá đen bóng
-> Ba mươi sáu từ; câu dài nhất mười một từ (câu ba). Đoạn nhắc lại: bé đã biết hoá thạch (Discoverer *Khủng long*, *Đá và đất*), đã biết năng lượng (Discoverer). Không ảnh nhà máy, ống khói, cây xăng (luật riêng: không nhãn hiệu, không đổ lỗi).
+> Ba mươi bốn từ; câu dài nhất mười một từ (câu hai). Câu một mở bằng điều bé biết (than, dầu, khí cháy cho năng lượng; K1). `fossil fuels` đứng sau hai câu tả (K3). Câu hỏi dẫn cuối đoạn là câu hỏi trục (K5). Sự kiện mới: nhiên liệu đến từ sinh vật chết từ rất lâu = một; câu đỡ: câu tả, câu đặt tên, câu hỏi. Không ảnh nhà máy, ống khói, cây xăng (luật riêng: không nhãn hiệu, không đổ lỗi).
 
 #### paragraph read_p2
-text.en: Coal formed from plants that grew in swamps millions of years ago. Giant ferns and trees fell into the wet mud, which kept them from rotting. First they became spongy, brown **peat**. Buried deeper, heat and pressure slowly turned the peat into coal.
-text.vi: Than đá hình thành từ cây mọc trong đầm lầy cách đây hàng triệu năm. Dương xỉ và cây khổng lồ đổ xuống bùn ướt, bùn giữ cho chúng không bị mục. Trước tiên, chúng thành than bùn nâu, xốp. Bị vùi sâu hơn, nhiệt và sức ép dần biến than bùn thành than đá.
+text.en: Long ago, giant ferns and trees fell into wet mud. It kept them from rotting, so they piled up in a swamp. First they became spongy, brown **peat**. Buried deeper, heat and pressure turned peat into harder, blacker coal.
+text.vi: Ngày xưa, dương xỉ và cây khổng lồ đổ xuống bùn ướt. Bùn giữ cho chúng không bị mục, nên chúng chồng lên nhau trong đầm lầy. Trước hết chúng thành than bùn nâu, xốp. Bị vùi sâu hơn, nhiệt và sức ép biến than bùn thành than đá cứng hơn, đen hơn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `coalSwamp`, khung ngang 3:2: một khu rừng đầm lầy xưa, dương xỉ khổng lồ và cây vảy (thân thẳng có vân vảy, ngọn xoè lá dài) mọc trong nước nông; dưới mặt nước có hai dải: một dải nâu xốp có mẩu cây (than bùn), sâu hơn là một dải đen mỏng (than) kẹp giữa các lớp đá xám. Không con vật, không người, không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): coal swamp forest giant ferns cutaway peat coal layer illustration
 image.alt.en: An ancient swamp forest, with peat and coal below
 image.alt.vi: Rừng đầm lầy xưa, bên dưới có than bùn và than đá
-> Bốn mươi ba từ; câu dài nhất mười bốn từ (câu hai). Ý "bùn giữ cho cây không mục" là đơn giản hoá: nước đầm lầy ít ô-xi nên vi sinh vật phân huỷ chậm.
+> Ba mươi tám từ; câu dài nhất mười một từ (câu bốn). Câu một mở bằng cảnh quen (cây đổ xuống bùn ướt, K1; không từ mới ở câu đầu: `swamp` dời xuống câu hai, SK-156 vòng 1b; không số, K16). Sự kiện mới: cây bị bùn vùi và chồng lên nhau, thành than bùn, thành than đá cứng hơn, đen hơn = ba; câu đỡ: "so they piled up" (vì sao), câu đặt tên. "Harder, blacker" là cầu cho thang Chơi (than bùn → than non → than đen → than cứng bóng). Ý "bùn giữ cho cây không mục" là đơn giản hoá: nước đầm lầy ít ô-xi nên vi sinh vật phân huỷ chậm.
 > [CẦN KIỂM] Phần lớn than đá hình thành từ rừng đầm lầy, nhiều nhất ở kỷ Than đá (khoảng ba trăm năm mươi chín tới hai trăm chín mươi chín triệu năm trước); xác cây trong nước ít ô-xi thành than bùn, bị vùi sâu, nhiệt và sức ép biến thành than non rồi than đá. Nguồn (chưa mở): USGS, "What is coal?"; British Geological Survey, "Coal". Thuật ngữ VI "than bùn", "than non" chờ người chuyên môn chốt.
 
 #### think read_think_dinosaurs
@@ -172,38 +180,38 @@ image.alt.vi: Ba cây rừng khổng lồ
 > Câu hỏi mười ba từ (hai câu, chín và bốn); lựa chọn dài nhất ba từ. Không chấm; đoạn ba trả lời. Lựa chọn "Dinosaurs" để bé tự gặp ý sai trước khi đọc đoạn ba; câu q6 bắt lại ý này.
 
 #### paragraph read_p3
-text.en: Oil and gas formed from tiny sea living things buried under mud. Most were plankton, drifting life smaller than a grain of sand. They sank to the seabed in huge numbers. Over millions of years, heat and pressure changed them into oil and gas.
-text.vi: Dầu và khí đốt hình thành từ sinh vật biển tí hon bị bùn vùi lấp. Phần lớn là sinh vật phù du, trôi nổi, nhỏ hơn hạt cát. Chúng chìm xuống đáy biển với số lượng khổng lồ. Qua hàng triệu năm, nhiệt và sức ép biến chúng thành dầu và khí đốt.
+text.en: Tiny sea life drifted in the water, then sank to the seabed. Most of it was plankton, smaller than a grain of sand. Mud buried the dead plankton in layers. Heat and pressure slowly turned it into oil and gas.
+text.vi: Sinh vật biển tí hon trôi trong nước, rồi chìm xuống đáy biển. Phần lớn là sinh vật phù du, nhỏ hơn hạt cát. Bùn vùi lấp xác sinh vật phù du thành từng lớp. Nhiệt và sức ép dần biến chúng thành dầu và khí đốt.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `oilSea`, khung ngang 3:2: mặt cắt biển xưa; gần mặt nước có nhiều chấm phù du xanh lục, vàng; những chấm nhỏ rơi dần xuống đáy; dưới đáy là các lớp bùn và đá xám, sâu nhất có một túi đen nâu nằm trong đá (dầu). Không giàn khoan, không ống, không con vật lớn, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): ancient sea cutaway plankton sinking oil pocket in rock illustration
 image.alt.en: Tiny sea life sinking, with oil deep in rock
 image.alt.vi: Sinh vật tí hon chìm xuống, dầu nằm sâu trong đá
-> Bốn mươi lăm từ; câu dài nhất mười bốn từ (câu bốn). Đoạn bác ý sai `fossil_fuels_from_dinosaurs`; không nói thẳng "không phải khủng long" để câu q6 còn là thử thách.
+> Bốn mươi từ; câu dài nhất mười hai từ (câu một). Câu một mở bằng cảnh quen (sinh vật nhỏ trôi trong nước, rồi chìm; K1), không thuật ngữ; "plankton" đã học ở Discoverer *Đại dương* bài 8 nên không in đậm. Không số (K16). Sự kiện mới: phần lớn là sinh vật phù du, bùn vùi lấp, nhiệt và sức ép biến thành dầu, khí = ba; câu đỡ: câu một (cảnh), "smaller than a grain of sand" (so sánh với hạt cát). Đoạn bác ý sai `fossil_fuels_from_dinosaurs`; không nói thẳng "không phải khủng long" để câu q6 còn là thử thách. Hình đoạn này giữ (mẫu `oilSea`).
 > [CẦN KIỂM] Dầu mỏ và khí tự nhiên hình thành chủ yếu từ xác sinh vật phù du (tảo, động vật phù du) lắng dưới đáy biển, bị vùi và nung nóng qua hàng triệu năm; không phải từ khủng long. Nguồn (chưa mở): USGS, "How are oil and gas formed?"; Smithsonian Ocean, "Where does oil come from?". "Smaller than a grain of sand" đúng với phần lớn sinh vật phù du làm ra dầu.
 
 #### paragraph read_p4
-text.en: Burning fossil fuels releases energy, smoke and **carbon dioxide**. The energy first came from sunlight caught by ancient living things. Carbon dioxide is an invisible gas. Those living things took it from the air long ago. Burning sends that old carbon back into the air.
-text.vi: Đốt nhiên liệu hoá thạch giải phóng năng lượng, khói và khí các-bô-níc. Năng lượng ấy vốn là ánh nắng mà sinh vật xưa đã hứng lấy. Khí các-bô-níc là chất khí không nhìn thấy. Sinh vật xưa ấy đã lấy nó từ không khí. Khi đốt, các-bon xưa lại trở về không khí.
+text.en: Burning coal, oil or gas gives out heat and smoke. It also lets out an invisible gas, **carbon dioxide**. Ancient living things took this gas from the air long ago. Burning sends it back.
+text.vi: Đốt than, dầu hay khí đốt thì toả nhiệt và khói. Chúng còn thải ra một chất khí không nhìn thấy, gọi là khí các-bô-níc. Sinh vật xưa đã lấy khí này từ không khí. Khi đốt, khí ấy quay về.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang 3:2: một đống than đá đang cháy đỏ trong một lò sưởi bằng đá thô ngoài trời, phía trên có dải khói xám cuộn lên và vài dải mờ trong suốt bay lên (tượng trưng khí không màu); trên trời có Mặt Trời nhỏ. Không người, không nhà máy, không ống khói có chữ, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): coal glowing in stone hearth smoke rising illustration
 image.alt.en: Glowing coal giving off grey smoke
 image.alt.vi: Than cháy đỏ toả khói xám
-> Bốn mươi bốn từ; câu dài nhất mười một từ (câu hai). Hình than cháy là giấy cắt (không ảnh lửa thật), không nhà máy, không thương hiệu.
+> Ba mươi bốn từ; câu dài nhất mười một từ (câu ba). Câu một mở bằng điều bé biết (đốt thì nóng và có khói; K1). `carbon dioxide` đứng sau "an invisible gas" (K3). Sự kiện mới: ra nhiệt và khói; ra một chất khí không nhìn thấy; sinh vật xưa lấy khí này từ không khí = ba; câu đỡ: "Burning sends it back." (nối về ý chính). Chủ ngữ là quá trình ("burning"), không "we/you" (luật nhạy cảm 2). Hình than cháy là giấy cắt (không ảnh lửa thật), không nhà máy, không thương hiệu. So sánh cho "khí không nhìn thấy": ảnh thẻ `carbon_dioxide` (bọt trong nước có ga).
 > [CẦN KIỂM] Đốt than, dầu, khí sinh ra khí các-bô-níc (cùng hơi nước, và khói bụi tuỳ loại nhiên liệu); các-bon trong nhiên liệu vốn do cây và sinh vật phù du lấy từ khí các-bô-níc trong không khí xưa. Nguồn (chưa mở): NASA Climate Kids, "What is the greenhouse effect?"; U.S. EIA Energy Kids, "Fossil fuels". Thuật ngữ VI "khí các-bô-níc" (carbon dioxide) và "các-bon" (carbon) dùng thống nhất cả chủ đề; chờ người chuyên môn chốt.
 
 #### paragraph read_p5
-text.en: Fossil fuels took millions of years to form. We use them far faster than new ones can form. So they are **non-renewable**{non_renewable}: one day they will run low. Sunlight, wind and moving water are different. They keep coming back, every single day.
-text.vi: Nhiên liệu hoá thạch cần hàng triệu năm để hình thành. Ta dùng chúng nhanh hơn rất nhiều so với lúc cái mới kịp hình thành. Vì vậy chúng là nguồn không tái tạo: một ngày nào đó sẽ cạn dần. Ánh nắng, gió và dòng nước thì khác. Ngày nào chúng cũng quay lại.
+text.en: So where did the energy in coal first come from? Ancient plants caught sunlight. So coal is like a battery the Sun charged. People burn fossil fuels far faster than they form. But sunlight, wind and moving water come back daily.
+text.vi: Vậy năng lượng trong than ban đầu từ đâu? Cây xưa hứng ánh nắng. Vì vậy, than giống một viên pin Mặt Trời đã sạc từ lâu. Con người đốt nhiên liệu hoá thạch nhanh hơn lúc chúng hình thành. Nhưng nắng, gió và dòng nước ngày nào cũng quay lại.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang 3:2, hai nửa cùng một vùng đồi: nửa trái là mặt cắt đồi có một vỉa than đen mỏng nằm sâu giữa nhiều lớp đá; nửa phải là cảnh trên mặt đất: Mặt Trời toả nắng, cỏ nghiêng theo gió, một dòng suối chảy xuống đồi. Không người, không máy, không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): thin coal seam deep in hill beside sun wind stream landscape illustration
 image.alt.en: A thin coal layer deep underground, and sun, wind, stream
 image.alt.vi: Vỉa than mỏng sâu dưới đất, cạnh nắng, gió và suối
-> Bốn mươi hai từ; câu dài nhất mười một từ (câu ba). Điều tích cực: nắng, gió, dòng nước quay lại mỗi ngày (cầu sang bài 5 tới 7, không dạy máy móc ở đây). Không viết "em phải tiết kiệm" (G3).
+> Bốn mươi mốt từ; câu dài nhất mười từ (câu một). **Đoạn cuối trả lời câu hỏi trục** (năng lượng trong than vốn là ánh nắng cây xưa hứng lấy). Câu một là câu hỏi dẫn, từ nối "So", "But" (K5). Sự kiện mới: cây xưa hứng nắng; người đốt nhanh hơn lúc hình thành; nắng, gió, nước quay lại mỗi ngày = ba; câu đỡ: so sánh cục pin. Điều tích cực: nắng, gió, dòng nước quay lại mỗi ngày (cầu sang bài 5 tới 7, không dạy máy móc ở đây). Chủ ngữ "people" nói chung, không đổ lỗi cho bé hay nhà em (luật nhạy cảm 2). Không viết "em phải tiết kiệm" (G3). Không dự báo ("will run low" đã bỏ).
 
 ### new_words
 id: fd362041-f16b-477f-a0cf-e4651ce6f235
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ vựng
-term_keys: fossil_fuel, peat, carbon_dioxide, non_renewable
+term_keys: fossil_fuel, peat, carbon_dioxide, swamp
 
 ## Chơi
 
@@ -226,8 +234,9 @@ axis.high.en: More heat and pressure
 axis.high.vi: Nhiều nhiệt và sức ép
 messages.start.en: The fresh plants are set. Which stage has changed the least?
 messages.start.vi: Cây tươi đã đặt sẵn. Chặng nào thay đổi ít nhất?
-messages.done.en: Yes! More time, heat and pressure make harder, blacker coal.
-messages.done.vi: Đúng rồi! Càng lâu, càng nóng, càng bị ép thì than càng cứng, càng đen.
+messages.done.en: Yes! Buried deeper, more heat and pressure make harder, blacker coal.
+messages.done.vi: Đúng rồi! Bị vùi sâu hơn, nhiều nhiệt và sức ép hơn thì than càng cứng, càng đen.
+> dựa trên đoạn 2 (than bùn nâu xốp → than đá cứng hơn, đen hơn khi bị vùi sâu; nhiệt và sức ép). Bốn thẻ giữa là các chặng của thang "harder, blacker": giữ nguyên thẻ và ảnh. `done` EN sáu mươi tám ký tự, VI tám mươi mốt (luật bảy mươi tám EN, một trăm VI).
 
 #### slot arrange_s1
 answer: arrange_plants
@@ -309,12 +318,13 @@ image.alt.vi: Vỉa than đen nằm giữa các lớp đá xám
 answer: true
 hint.en: Remember what fell into the wet mud of the old swamps.
 hint.vi: Em nhớ lại thứ gì đã đổ xuống bùn ướt của đầm lầy xưa.
-explanation_correct.en: Yes. Giant ferns and trees were buried, then pressed into coal.
-explanation_correct.vi: Đúng rồi. Dương xỉ và cây khổng lồ bị vùi, rồi bị ép thành than đá.
-explanation_wrong.en: It is true. Coal began as swamp plants buried under mud.
-explanation_wrong.vi: Câu này đúng. Than đá bắt đầu từ cây đầm lầy bị bùn vùi lấp.
-feedback_false.en: Coal began as plants. Mud buried them before they could rot.
-feedback_false.vi: Than đá bắt đầu từ cây. Bùn vùi lấp cây trước khi cây kịp mục.
+explanation_correct.en: Yes. Mud buried swamp plants, so heat and pressure could turn them to coal.
+explanation_correct.vi: Đúng rồi. Bùn vùi lấp cây đầm lầy, nên nhiệt và sức ép mới biến chúng thành than đá.
+explanation_wrong.en: It is true. Mud stopped the plants rotting, so they could become coal.
+explanation_wrong.vi: Câu này đúng. Bùn giữ cho cây không mục, nên chúng có thể thành than đá.
+feedback_false.en: Coal began as plants, because mud buried them before they could rot.
+feedback_false.vi: Than đá bắt đầu từ cây, vì bùn vùi lấp cây trước khi cây kịp mục.
+> q1: dựa trên đoạn 2 (cây đổ xuống bùn đầm lầy, bùn giữ không cho mục, nhiệt và sức ép tạo than).
 > Ảnh vỉa than tả vật được nói tới, không lộ đáp án (không thấy cây). Khác ảnh `read_p1` (cục than) và khác hình giấy cắt `read_p2`.
 
 ### q2
@@ -324,20 +334,21 @@ version: 1
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang 4:3: một bãi lầy lạnh phủ rêu xanh vàng, vài vũng nước sẫm, mặt cắt bên dưới thấy một lớp dày màu nâu. Không người, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cold moss bog cutaway thick brown layer illustration
-image.alt.en: A cold, mossy bog with a thick brown layer
-image.alt.vi: Bãi lầy lạnh phủ rêu, bên dưới có lớp nâu dày
-sentence.en: In a cold bog, dead moss piles up for thousands of years. It becomes soft, brown {1}.
-sentence.vi: Ở một bãi lầy lạnh, rêu chết chồng lên nhau suốt hàng nghìn năm. Nó thành {1} mềm, màu nâu.
+image.brief: [hình vẽ] Giấy cắt style E (SK-156, thay hình SK-110 vì câu đổi sang đầm lầy ướt), khung ngang 4:3: một đầm lầy ướt có vài thân cây chết và lá nằm trong nước nông, mặt cắt bên dưới thấy một lớp bùn nâu dày lẫn mẩu cây. Không rêu, không người, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): wet swamp cutaway dead plants in mud thick brown layer illustration
+image.alt.en: A wet swamp with a thick brown layer below
+image.alt.vi: Đầm lầy ướt, bên dưới có lớp nâu dày
+sentence.en: In a wet swamp, dead plants pile up in the mud. They become soft, brown {1}.
+sentence.vi: Ở một đầm lầy ướt, cây chết chồng lên nhau trong bùn. Chúng thành {1} mềm, màu nâu.
 answers: q2_peat
 hint.en: Think about the first stage plants reach on their way to becoming coal.
 hint.vi: Em nghĩ tới chặng đầu tiên của cây trên đường thành than đá.
-explanation_correct.en: Yes. Peat forms where wet ground stops dead plants from rotting.
-explanation_correct.vi: Đúng rồi. Than bùn hình thành ở nơi đất ướt giữ cho cây chết không bị mục.
-explanation_wrong.en: The word is peat. It is the first stage on the way to coal.
-explanation_wrong.vi: Từ cần điền là than bùn. Đó là chặng đầu trên đường thành than đá.
-> Câu Từ mới (SK-047), DOK 2: dùng từ core `peat` trong một cảnh mới (bãi lầy rêu lạnh, không phải rừng đầm lầy xưa). Câu không chứa gốc từ. Bốn thẻ danh từ không đếm được, giấy cắt vuông 1:1, cùng nền kem. Hình câu hỏi giấy cắt (app ẩn), `alt` không gọi tên đáp án.
-> [CẦN KIỂM] Than bùn hình thành ở bãi lầy (bog) từ rêu than bùn và cây chết, tích khoảng một mi-li-mét mỗi năm, qua hàng nghìn năm. Nguồn (chưa mở): British Geological Survey, "Peat"; IUCN, "Peatlands and climate change".
+explanation_correct.en: Yes. Wet mud stops plants rotting, so they turn into peat.
+explanation_correct.vi: Đúng rồi. Bùn ướt giữ cho cây không mục, nên chúng thành than bùn.
+explanation_wrong.en: The word is peat. It is soft and brown because it has not been squeezed yet.
+explanation_wrong.vi: Từ cần điền là than bùn. Nó mềm và nâu vì chưa bị ép chặt.
+> q2: dựa trên đoạn 2 (cây chồng lên nhau trong bùn đầm lầy, thành than bùn nâu, xốp; sau đó bị vùi sâu mới thành than đá).
+> Câu Từ mới (SK-047), DOK 2: dùng từ core `peat` trong một cảnh mới (đầm lầy ướt hôm nay, không phải rừng đầm lầy xưa). Câu không chứa gốc từ. Bốn thẻ danh từ không đếm được, giấy cắt vuông 1:1, cùng nền kem. Hình câu hỏi giấy cắt (app ẩn), `alt` không gọi tên đáp án. **Hình câu hỏi cần vẽ lại** (bỏ rêu, bãi lầy lạnh; xem `image.brief` mới và Thảo luận SK-156 → designer).
+> [CẦN KIỂM] Than bùn hình thành ở đầm lầy, bãi lầy từ cây chết ngập nước, nơi ít ô-xi nên cây mục rất chậm. Nguồn (chưa mở): British Geological Survey, "Peat"; IUCN, "Peatlands and climate change".
 
 #### bank q2_peat
 label.en: peat
@@ -349,8 +360,8 @@ image.alt.vi: Khối nâu có rêu ở trên
 #### bank q2_sand
 label.en: sand
 label.vi: cát
-feedback.en: Sand comes from broken rock, not from dead moss.
-feedback.vi: Cát đến từ đá vỡ vụn, không phải từ rêu chết.
+feedback.en: Sand does not start as dead plants, so it cannot become peat.
+feedback.vi: Cát không bắt đầu từ cây chết, nên không thể thành than bùn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một đống cát vàng nhạt hạt nhỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small pile of yellow sand illustration
 image.alt.en: A small pile of yellow sand
 image.alt.vi: Một đống cát vàng nhỏ
@@ -358,8 +369,8 @@ image.alt.vi: Một đống cát vàng nhỏ
 #### bank q2_clay
 label.en: clay
 label.vi: đất sét
-feedback.en: Clay is made of tiny bits of rock. It is smooth and sticky.
-feedback.vi: Đất sét gồm những mẩu đá tí hon. Nó mịn và dính.
+feedback.en: Clay is not a plant. Only dead plants become peat.
+feedback.vi: Đất sét không phải cây. Chỉ cây chết mới thành than bùn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một tảng đất sét xám nâu mịn, mặt trơn láng. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): smooth lump of grey clay illustration
 image.alt.en: A smooth lump of grey clay
 image.alt.vi: Một tảng đất sét xám mịn
@@ -367,8 +378,8 @@ image.alt.vi: Một tảng đất sét xám mịn
 #### bank q2_ash
 label.en: ash
 label.vi: tro
-feedback.en: Ash is what is left after burning. Nothing burned in this bog.
-feedback.vi: Tro là thứ còn lại sau khi đốt. Ở bãi lầy này không có gì bị đốt.
+feedback.en: Ash is left after burning. Nothing burned in this swamp.
+feedback.vi: Tro là thứ còn lại sau khi đốt. Ở đầm lầy này không có gì bị đốt.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một đống tro xám nhạt mịn, đã nguội, không có lửa. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small pile of cold grey ash illustration
 image.alt.en: A small pile of cold grey ash
 image.alt.vi: Một đống tro xám đã nguội
@@ -386,10 +397,11 @@ image.alt.vi: Mặt biển xưa yên lặng có nắng
 answer: q3_live, q3_sink, q3_bury, q3_squeeze, q3_oil
 hint.en: Start with the plankton alive, then follow them down to the seabed.
 hint.vi: Em bắt đầu từ lúc sinh vật phù du còn sống, rồi theo chúng xuống đáy biển.
-explanation_correct.en: Yes. Plankton sank, mud buried them, and heat slowly made oil.
-explanation_correct.vi: Đúng rồi. Sinh vật phù du chìm xuống, bùn vùi lấp, rồi nhiệt dần biến chúng thành dầu.
-explanation_wrong.en: The order is: live, sink, get buried, get squeezed and heated, become oil.
-explanation_wrong.vi: Thứ tự là: sống, chìm xuống, bị vùi, bị ép và nung nóng, thành dầu.
+explanation_correct.en: Yes. They had to sink and be buried first, so heat and pressure could work.
+explanation_correct.vi: Đúng rồi. Chúng phải chìm và bị vùi trước, nên nhiệt và sức ép mới tác động được.
+explanation_wrong.en: Each step needs the one before: live, sink, be buried, be heated, become oil.
+explanation_wrong.vi: Mỗi bước cần bước trước: sống, chìm xuống, bị vùi, bị nung nóng, thành dầu.
+> q3: dựa trên đoạn 3 (sinh vật biển tí hon trôi trong nước, chìm xuống đáy, bùn vùi lấp, nhiệt và sức ép biến thành dầu và khí).
 > DOK 2: áp đoạn ba vào một chuỗi năm bước (format bắt buộc của chủ đề). Năm thẻ giấy cắt cùng mẫu `oilSea` (chuỗi khung cùng cảnh), thẻ dọc khoảng 0,72 trên 1. Khác thang Chơi (than từ cây).
 
 #### item q3_live
@@ -441,10 +453,11 @@ image.alt.en: Glowing coal giving off grey smoke
 image.alt.vi: Than cháy đỏ toả khói xám
 hint.en: Think about what you feel near a fire, and what goes into the air.
 hint.vi: Em nghĩ xem đứng gần đống than cháy thì cảm thấy gì, và thứ gì bay vào không khí.
-explanation_correct.en: Yes. Burning gives out heat energy and carbon dioxide gas.
-explanation_correct.vi: Đúng rồi. Đốt cháy sinh ra năng lượng nhiệt và khí các-bô-níc.
-explanation_wrong.en: Two are right: heat energy and carbon dioxide gas.
-explanation_wrong.vi: Hai đáp án đúng: năng lượng nhiệt và khí các-bô-níc.
+explanation_correct.en: Yes. Coal gets hot when it burns, and it lets out carbon dioxide.
+explanation_correct.vi: Đúng rồi. Than nóng lên khi cháy, và còn thải ra khí các-bô-níc.
+explanation_wrong.en: Two are right: burning gives out heat and the invisible gas, carbon dioxide.
+explanation_wrong.vi: Hai đáp án đúng: đốt cháy toả nhiệt và thải ra khí không nhìn thấy, là khí các-bô-níc.
+> q4: dựa trên đoạn 4 (đốt than, dầu, khí thì toả nhiệt, khói và khí các-bô-níc không nhìn thấy). Lựa chọn sai "oxygen", "new fossil fuel" chỉ bác bằng điều đoạn bốn, năm đã nói (khí thải ra là các-bô-níc; nhiên liệu dùng nhanh hơn lúc hình thành).
 > DOK 2: áp ý chính ba. `multi_choice` **hai** đáp án đúng (`_topic.md`). Hai đáp án đúng khác hẳn nhau về hình (than hồng toả hơi ấm; các bọt khí trong suốt bay lên). Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem. Hình câu hỏi là hình đoạn bốn (app ẩn), `alt` không gọi tên đáp án.
 
 #### option q4_heat
@@ -465,8 +478,8 @@ image.alt.vi: Những bọt khí trong suốt bay lên trời
 
 #### option q4_oxygen
 correct: false
-feedback.en: Burning uses up oxygen from the air. It does not make fresh oxygen.
-feedback.vi: Đốt cháy lấy bớt khí ô-xi trong không khí. Nó không tạo ra ô-xi mới.
+feedback.en: The gas that burning lets out is carbon dioxide, not oxygen.
+feedback.vi: Chất khí do đốt cháy thải ra là khí các-bô-níc, không phải ô-xi.
 label.en: Fresh oxygen
 label.vi: Khí ô-xi mới
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một chiếc lá xanh dưới nước, từ lá nổi lên vài bọt nhỏ (lá nhả ô-xi). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): green leaf underwater giving off bubbles illustration
@@ -475,8 +488,8 @@ image.alt.vi: Chiếc lá xanh nhả ra bọt nhỏ
 
 #### option q4_newfuel
 correct: false
-feedback.en: Burning uses fuel up. New coal takes millions of years to form.
-feedback.vi: Đốt cháy làm nhiên liệu hết đi. Than mới cần hàng triệu năm để hình thành.
+feedback.en: Burning uses fuel up, and new fuel forms far more slowly.
+feedback.vi: Đốt cháy làm nhiên liệu hết đi, và nhiên liệu mới hình thành chậm hơn nhiều.
 label.en: New fossil fuel
 label.vi: Nhiên liệu hoá thạch mới
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một đống cục than đen mới, còn nguyên, chất cao gọn gàng. Không lửa, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): neat pile of fresh coal lumps illustration
@@ -496,10 +509,11 @@ image.alt.en: A split lump of coal with a fern print
 image.alt.vi: Cục than tách đôi có dấu in lá dương xỉ
 hint.en: Ask how a leaf shape could get inside rock that formed underground.
 hint.vi: Em tự hỏi: làm sao hình chiếc lá lại nằm trong đá hình thành dưới đất?
-explanation_correct.en: Yes. The print is evidence that coal formed from ancient swamp plants.
-explanation_correct.vi: Đúng rồi. Dấu in là bằng chứng than đá hình thành từ cây đầm lầy xưa.
-explanation_wrong.en: The answer is that coal formed from ancient plants. The print is their trace.
-explanation_wrong.vi: Đáp án là than đá hình thành từ cây xưa. Dấu in là dấu vết của chúng.
+explanation_correct.en: Yes. Only a plant leaves a leaf print, so coal began as plants.
+explanation_correct.vi: Đúng rồi. Chỉ cây mới để lại dấu lá, nên than đá bắt đầu từ cây.
+explanation_wrong.en: The answer is plants. Mud buried them, so their leaf shapes stayed in the coal.
+explanation_wrong.vi: Đáp án là cây xưa. Bùn vùi lấp chúng, nên hình lá còn nằm lại trong than.
+> q5: dựa trên đoạn 2 (dương xỉ và cây khổng lồ bị bùn vùi, thành than bùn rồi than đá); đoạn 3 (dầu, khí từ sinh vật biển, không phải than). Lựa chọn "dinosaur bones" chỉ bác bằng ý "than bắt đầu từ cây".
 > DOK 3 "chọn lý do đúng nhất" từ một bằng chứng (dấu in hoá thạch trong than), nối ý chính một với điều bé đã biết về hoá thạch (*Lịch sử Trái Đất* bài 3). Câu hỏi hai câu, mười bốn và sáu từ. Hình câu hỏi giấy cắt riêng; các lựa chọn có hình nên app ẩn. Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem.
 > [CẦN KIỂM] Hoá thạch dương xỉ, cây vảy thường gặp trong than đá và đá phiến kèm vỉa than. Nguồn (chưa mở): Natural History Museum (London), "Carboniferous coal forests"; Smithsonian, "Fossil plants of the Carboniferous".
 
@@ -513,8 +527,8 @@ image.alt.vi: Dương xỉ khổng lồ mọc trong đầm lầy xưa
 
 #### option q5_growing
 correct: false
-feedback.en: Coal is rock, with no soil or light. Ferns cannot grow inside it.
-feedback.vi: Than đá là đá, không có đất, không có ánh sáng. Dương xỉ không mọc được trong đó.
+feedback.en: Coal is buried deep, with no light, so ferns cannot grow in it.
+feedback.vi: Than đá nằm sâu dưới đất, không có ánh sáng, nên dương xỉ không mọc trong đó được.
 label.en: Ferns grow inside coal today
 label.vi: Ngày nay dương xỉ mọc trong than
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một cây dương xỉ nhỏ xanh tươi mọc lên từ một cục than đen. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small fern sprouting from coal lump illustration
@@ -533,8 +547,8 @@ image.alt.vi: Cục than có hình lá vẽ, cạnh cây bút chì
 
 #### option q5_bones
 correct: false
-feedback.en: The print shows leaves, not bones. Coal comes from plant parts.
-feedback.vi: Dấu in là hình lá, không phải xương. Than đá đến từ các phần của cây.
+feedback.en: The print shows leaves, not bones, so coal began as plants.
+feedback.vi: Dấu in là hình lá, không phải xương, nên than đá bắt đầu từ cây.
 label.en: Coal is made from dinosaur bones
 label.vi: Than đá làm từ xương khủng long
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một chiếc xương khủng long hoá thạch to nằm trong đá. Không xác, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dinosaur bone fossil in rock illustration
@@ -562,15 +576,16 @@ answer: false
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang 4:3: một giọt dầu đen bóng lớn nằm trên một phiến đá xám phẳng, nền kem. Không khủng long, không sinh vật, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): big shiny drop of black oil on flat rock illustration
 image.alt.en: A big shiny drop of black oil on rock
 image.alt.vi: Một giọt dầu đen bóng lớn trên đá
-hint.en: Think about where most oil formed: on land, or under the sea?
-hint.vi: Em nghĩ xem phần lớn dầu đã hình thành ở đâu: trên cạn hay dưới biển?
-explanation_correct.en: Most oil formed from tiny sea life called plankton, not from dinosaurs.
-explanation_correct.vi: Phần lớn dầu hình thành từ sinh vật biển tí hon gọi là phù du, không phải từ khủng long.
-explanation_wrong.en: It is false. Oil came mostly from plankton buried on the seabed.
-explanation_wrong.vi: Câu này sai. Dầu chủ yếu đến từ sinh vật phù du bị vùi dưới đáy biển.
-feedback_true.en: Most oil formed under the sea, from life smaller than a grain of sand.
-feedback_true.vi: Phần lớn dầu hình thành dưới biển, từ sinh vật nhỏ hơn hạt cát.
-> DOK 3: bắt lỗi lời Na (ý sai `fossil_fuels_from_dinosaurs`). Câu `statement` sáu từ. `explanation_correct` đứng một mình (thẻ ôn): một câu mười hai từ. Hình chỉ là giọt dầu, không lộ đáp án.
+hint.en: Remember what drifted in the water, then sank and got buried.
+hint.vi: Em nhớ lại thứ gì trôi trong nước, rồi chìm xuống và bị vùi lấp.
+explanation_correct.en: Oil began as tiny sea life, not dinosaurs, because plankton sank and was buried.
+explanation_correct.vi: Dầu bắt đầu từ sinh vật biển tí hon, không phải khủng long, vì sinh vật phù du chìm xuống và bị vùi lấp.
+explanation_wrong.en: It is false. Plankton sank to the seabed, so oil began in the sea.
+explanation_wrong.vi: Câu này sai. Sinh vật phù du chìm xuống đáy biển, nên dầu bắt đầu từ biển.
+feedback_true.en: Oil began under the sea, from life smaller than a grain of sand.
+feedback_true.vi: Dầu bắt đầu dưới biển, từ sinh vật nhỏ hơn hạt cát.
+> q6: dựa trên đoạn 3 (sinh vật biển tí hon, phù du, chìm xuống, bùn vùi lấp, thành dầu và khí). Lời Na là ý sai `fossil_fuels_from_dinosaurs`; đoạn không nhắc khủng long (bé gặp ý sai ở câu Dừng lại nghĩ).
+> DOK 3: bắt lỗi lời Na. Câu `statement` sáu từ. `explanation_correct` đứng một mình (thẻ ôn): một câu mười bốn từ. Hình chỉ là giọt dầu, không lộ đáp án.
 
 ## Câu hỏi mở
 
@@ -581,8 +596,8 @@ id: 67d461ff-eea0-4a94-9f42-d4c1fa6ab146
 type: open_response
 version: 1
 dok: 3
-prompt.en: Why are fossil fuels non-renewable, while sunlight is not?
-prompt.vi: Vì sao nhiên liệu hoá thạch là nguồn không tái tạo, còn ánh nắng thì không?
+prompt.en: Why do fossil fuels get used up, while sunlight comes back?
+prompt.vi: Vì sao nhiên liệu hoá thạch bị dùng hết dần, còn ánh nắng thì quay lại?
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung 5:2 riêng, vẽ lại cùng cảnh `read_p5` (không dùng lại hình 3:2 vì lệch khung): vỉa than mỏng sâu dưới đất, bên trên có nắng, gió và suối. Không mũi tên, không chữ, không số.
 image.alt.en: A thin coal layer deep underground, and sun, wind, stream
 image.alt.vi: Vỉa than mỏng sâu dưới đất, cạnh nắng, gió và suối
@@ -590,13 +605,13 @@ hints.1.en: Think about how long a fossil fuel takes to form.
 hints.1.vi: Em nghĩ xem nhiên liệu hoá thạch cần bao lâu để hình thành.
 hints.2.en: Does the Sun stop shining when we use its light?
 hints.2.vi: Mặt Trời có thôi chiếu sáng khi ta dùng ánh nắng không?
-sample.en: Fossil fuels take millions of years to form, and we burn them much faster. Sunlight arrives again every day, however much we use.
-sample.vi: Nhiên liệu hoá thạch cần hàng triệu năm để hình thành, mà ta đốt nhanh hơn rất nhiều. Ánh nắng ngày nào cũng tới, dù ta dùng bao nhiêu.
-> Câu hỏi chín từ; câu mẫu hai mươi bốn từ, câu dài nhất mười lăm từ (giới hạn câu mẫu bốn mươi). Ý chấm năm, bốn, bốn từ.
+sample.en: Fossil fuels took very long to form, and people burn them much faster. Sunlight comes back every day.
+sample.vi: Nhiên liệu hoá thạch cần rất lâu để hình thành, mà con người đốt nhanh hơn nhiều. Ánh nắng thì ngày nào cũng quay lại.
+> dựa trên đoạn 5 (đốt nhanh hơn lúc hình thành; nắng, gió, nước quay lại mỗi ngày) và đoạn 2, 3 (hình thành từ cây, sinh vật biển bị vùi). Câu hỏi mười một từ; câu mẫu mười chín từ, câu dài nhất mười ba từ (giới hạn câu mẫu bốn mươi). Ý chấm bốn, bốn, bốn từ. Bỏ "non-renewable" và "millions of years" (K14, K16).
 
 #### point open_slow
-text.en: Millions of years to form
-text.vi: Hàng triệu năm mới hình thành
+text.en: Very long to form
+text.vi: Cần rất lâu để hình thành
 
 #### point open_fast
 text.en: We burn them faster
@@ -608,7 +623,7 @@ text.vi: Ánh nắng tới mỗi ngày
 
 ## Từ vựng
 
-> Bốn từ core (fossil fuel, peat, carbon dioxide, non-renewable), cả bốn in đậm một lần ở phần Đọc. Không lặp từ core đã học (`energy`, `pressure`, `decay`, `plankton`, `swamp`, `fossil`, `bury`, `ancient`, `oxygen`, `sunlight`).
+> Ba từ core (fossil fuel, peat, carbon dioxide), cả ba in đậm một lần ở phần Đọc; một từ `extra` đã học (`swamp` Explorer) để đủ bốn từ. **SK-156 vòng 1b: bỏ khối `plankton`** (id `2523f73a-e3ab-4d0f-a071-f447341e27b5`), vì nó làm Scientist *Đa dạng sự sống* 02 vượt trần K14; trong bài `plankton` là chữ thường. **Bỏ khối `non_renewable` (id `435e1d02`)**: bài này nói "burn faster than they form" bằng lời thường để K14 về 4 (xem Quyết định SK-156); `renewable` vẫn là từ core của bài 5. Không lặp từ core đã học (`energy`, `pressure`, `decay`, `fossil`, `bury`, `ancient`, `oxygen`, `sunlight`).
 
 ### fossil_fuel
 id: fb19d723-21ad-4625-8610-00f7b39fca4e
@@ -644,16 +659,16 @@ image.alt.en: Tiny gas bubbles rising in fizzy water
 image.alt.vi: Bọt khí li ti nổi lên trong nước có ga
 > [CẦN KIỂM] Bọt trong nước có ga là khí các-bô-níc. Ảnh chỉ để bé thấy "một chất khí không màu"; câu ví dụ nói về cây (nối bài 8). Nguồn (chưa mở): Royal Society of Chemistry, "Carbon dioxide".
 
-### non_renewable
-id: 435e1d02-8403-4b3f-bac6-b701de20e1dc
-tier: core
-term.en: non-renewable
-term.vi: không tái tạo
-example.en: Oil is non-renewable, because new oil forms far too slowly.
-example.vi: Dầu là nguồn không tái tạo, vì dầu mới hình thành quá chậm.
-image.brief: Dùng lại hình `read_p5`.
-image.alt.en: A thin coal layer deep underground, and sun, wind, stream
-image.alt.vi: Vỉa than mỏng sâu dưới đất, cạnh nắng, gió và suối
+### swamp
+id: 003dfb02-b580-4485-a69d-efbe865adecd
+tier: extra
+term.en: swamp
+term.vi: đầm lầy
+example.en: Frogs and ferns live in a warm, wet swamp.
+example.vi: Ếch và dương xỉ sống trong một đầm lầy ấm và ướt.
+image.brief: Dùng lại hình `read_p2` (rừng đầm lầy xưa).
+image.alt.en: An ancient swamp forest, with peat and coal below
+image.alt.vi: Rừng đầm lầy xưa, bên dưới có than bùn và than đá
 
 ## Thưởng
 
@@ -685,7 +700,8 @@ image.alt.vi: Hoá thạch vỏ cây có vân hình thoi như vảy rắn
 | --- | --- | --- |
 | `read_p1` | đoạn một, từ `fossil_fuel` | 2 |
 | `read_p4` | đoạn bốn, hình câu q4 (ẩn) | 2 |
-| `read_p5` | đoạn năm, từ `non_renewable` (câu hỏi mở là hình vẽ 5:2 riêng cùng cảnh) | 2 |
+| `read_p5` | đoạn năm (SK-156: bỏ từ `non_renewable`; câu hỏi mở là hình vẽ 5:2 riêng cùng cảnh) | 1 |
+| `read_p2`, `read_p3` | đoạn hai, đoạn ba; thêm hình khối từ `extra` `swamp`, `plankton` (dùng lại, SK-156) | 2 |
 | còn lại | một chỗ | 1 |
 
 - Trong lượt, ảnh hiện: bốn lựa chọn w1, ảnh lá w2, ảnh vỉa than q1, bốn thẻ q2, năm thẻ q3, bốn lựa chọn q4, bốn lựa chọn q5, hình giọt dầu q6. Không ảnh nào hiện hai lần; không ảnh nào vừa là lựa chọn vừa là thẻ. `q2_peat` khác thẻ Chơi `arrange_peat` (bố cục khác); `q5_plants` khác `read_p2` (không mặt cắt).
@@ -696,8 +712,8 @@ image.alt.vi: Hoá thạch vỏ cây có vân hình thoi như vảy rắn
 
 - **Block và format:** Khởi động `single_choice` (w1 ôn `lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da`), `true_false` (w2 ôn `cay-song-the-nao/la-lam-thuc-an-cho-cay`); cả hai đích đã có `id`. Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `axis` (năm ô, `fixed: arrange_s1`, hai nhãn trục, không `tick`). Không thí nghiệm. Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `order_sequence` (năm thẻ), `multi_choice` (bốn lựa chọn, **hai** đúng), `single_choice` (q5). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `scale_tree` (common, bộ mới `green_planet`).
 - **Tham chiếu:** `misconception: fossil_fuels_from_dinosaurs` (q6) → `_topic.md`. Chạy `ids` sau `_topic.md`; bài 2 w2 ôn bài này.
-- **Bold khác dạng từ:** `**fossil fuels**{fossil_fuel}` (cụm số nhiều), `**non-renewable**{non_renewable}` (gạch nối), `**carbon dioxide**` (cụm, key `carbon_dioxide`), `**peat**` đúng dạng.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 36 · 43 · 45 · 44 · 42 = 210; câu Dừng lại nghĩ mười ba; câu hỏi mở chín; câu mẫu hai mươi bốn; ý dài nhất năm. Câu EN dài nhất mười lăm từ (câu mẫu câu một; câu q2 `sentence` câu một mười một). Mục tiêu mười ba từ.
+- **SK-156:** bỏ khối từ vựng `non_renewable` (id `435e1d02`, mục Từ vựng; kiểm `content/images/scientist/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.json` còn con trỏ chết), thêm khối `extra` `swamp` (đã có id; `plankton` bỏ ở vòng 1b). Ba từ in đậm: `**fossil fuels**{fossil_fuel}`, `**carbon dioxide**` (key `carbon_dioxide`), `**peat**`. Câu `fill_blank_bank` q2 đổi cảnh (đầm lầy ướt), hình câu q2 cần vẽ lại.
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 34 · 37 · 40 · 34 · 41 = 186; câu Dừng lại nghĩ mười ba; câu hỏi mở mười một; câu mẫu mười chín; ý dài nhất bốn. Câu EN dài nhất mười hai từ. Mục tiêu mười ba từ.
 - **Nhãn Chơi (SK-116):** EN dài nhất mười tám ký tự ("Fresh swamp plants"), từ EN dài nhất sáu; VI dài nhất mười tám ("Than đá cứng, bóng"). Nhãn trục "Less heat and pressure", "More heat and pressure" hai mươi hai ký tự EN; "Nhiều nhiệt và sức ép" hai mươi mốt VI (nếu luật SK-116 áp cho nhãn trục). Lời Chơi dài nhất: EN bảy mươi lăm ký tự, VI bảy mươi tư. Nhờ máy đếm lại và quét `fit85`.
 - **Giọng đọc:** VI nghe thử "khí các-bô-níc", "các-bon", "than bùn", "than non", "lân mộc", "sinh vật phù du". EN nghe thử "plankton", "non-renewable", "Lepidodendron" (không đọc; tên thẻ là "Scale tree").
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** fossil fuel, peat, carbon dioxide, non-renewable, swamp, fern, rotting, spongy, pressure, plankton, seabed, invisible, bog, moss, clay, ash, oxygen, storey.

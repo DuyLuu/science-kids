@@ -26,14 +26,16 @@ vi: Em giải thích được sinh vật dùng năng lượng từ ánh nắng t
 > G5: ví dụ chung thế giới (đồng cỏ, sâu, chim, thằn lằn, cá sấu, bướm, thỏ, cây xoài, dê, nấm). Không ví dụ chỉ của Việt Nam.
 
 ## Ý chính
-1.en: Sunlight carries energy from the Sun to Earth.
-1.vi: Ánh nắng mang năng lượng từ Mặt Trời tới Trái Đất.
-2.en: Plants catch sunlight energy and store it in the food they make.
-2.vi: Cây hứng năng lượng của nắng và cất nó trong thức ăn cây tự làm ra.
-3.en: Sunlight is renewable: it will not run out.
-3.vi: Ánh nắng là năng lượng tái tạo: nó sẽ không cạn kiệt.
-> Từ cụ thể tới trừu tượng: điều em cảm thấy trên da (nắng ấm) → cây cất năng lượng → nguồn năng lượng không cạn. Câu EN tám, mười hai, bảy từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points` và dán bảng): ý một ↔ đoạn một, ý hai ↔ đoạn hai, ý ba ↔ đoạn năm (đều trùng nguyên câu, bỏ `**`). Đoạn ba (chuỗi thức ăn), đoạn bốn (con vật phơi nắng) là ví dụ.
+1.en: Sunshine feels warm because sunlight carries energy.
+1.vi: Nắng thấy ấm vì ánh nắng mang năng lượng.
+2.en: Plants catch sunlight and store its energy in sugar.
+2.vi: Cây hứng ánh nắng và cất năng lượng của nó trong đường.
+3.en: Sunlight keeps coming, because the Sun keeps shining.
+3.vi: Ánh nắng cứ đến mãi, vì Mặt Trời cứ chiếu sáng.
+> Từ cụ thể tới trừu tượng: điều em cảm thấy trên da (nắng ấm) → cây cất năng lượng → nắng đến mãi. Câu EN bảy, chín, tám từ; không thuật ngữ nào trong ý chính (K8).
+> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points` và dán bảng): ý một ↔ đoạn một, ý hai ↔ đoạn hai, ý ba ↔ đoạn năm (đều trùng nguyên câu, bỏ `**`). Đoạn ba (chuỗi thức ăn), đoạn bốn (con vật phơi nắng) là ví dụ. Ô ghép `[1,2,5]` không đổi.
+> K1–K16 (SK-156, 10/12): bậc viết lại chữ; trước trượt khoảng 6/16 (K1, K5, K6, K15, K16, ký tự đoạn) → sau 0/16 (tự chấm); K14 = 4 (bask, renewable, solar, solar panel; bỏ `run out`).
+> Soát K3, K5, K8, K10, K13: K3 `bask`, `renewable`, `solar`, `solar panels` đứng sau câu tả ý; K5 đoạn năm trả lời câu trục; K8 ba ý không có thuật ngữ; K10 mọi câu Quiz, thẻ Chơi dùng điều đoạn hai, ba, bốn (xem dòng `> dựa trên`); K13 có "vì", "nên".
 
 ## Khởi động
 
@@ -87,10 +89,12 @@ feedback_true.vi: Mặt Trời thấp cho nắng xiên, yếu. Xích đạo nh�
 
 ## Đọc
 
-> Năm đoạn, khoảng hai trăm mười bảy từ EN (đếm tay 05/12: bốn mươi mốt, bốn mươi lăm, bốn mươi lăm, bốn mươi ba, bốn mươi hai), mỗi câu tối đa mười lăm từ. Ký tự EN (bỏ `**`, `{…}`, đếm tay): khoảng 235 · 263 · 264 · 235 · 255. VI khoảng 215 · 230 · 240 · 225 · 268. Dưới mức soạn 290 / 270 (đoạn năm VI sát; máy đếm lại).
-> Mạch: nắng ấm trên da là năng lượng → cây hứng nắng, cất trong đường → năng lượng truyền theo chuỗi thức ăn → có con vật dùng thẳng hơi nóng của nắng (phơi nắng) → nắng không cạn, tấm pin là một ví dụ.
+> Câu hỏi trục: Can living things keep using the Sun's energy? · Sinh vật có thể dùng mãi năng lượng của Mặt Trời không?
+> (J, 10/12, SK-156) Viết lại chữ cả năm đoạn. Câu EN ≤ 12 từ (dài nhất 12). Ký tự EN/VI (đếm tay, bỏ `**`, `{…}`): p1 201/~190 · p2 197/~195 · p3 215/~205 · p4 212/~200 · p5 191/~200; đều ≤ 245, không đoạn nào EN > 235 khi VI ≥ 235. Có câu hỏi dẫn: `stop.question` và p3 trả lời; mạch kể nắng → cây → con vật → nắng không cạn.
+> Mạch: nắng ấm trên da là năng lượng → cây hứng nắng, cất trong đường → năng lượng truyền theo chuỗi thức ăn → có con vật dùng thẳng hơi nóng của nắng (phơi nắng) → nắng đến mãi, sinh vật dùng mãi được; tấm pin là một ví dụ. Điều tích cực: nắng đến mỗi ngày, không cạn.
 > Dừng lại nghĩ sau đoạn hai: năng lượng của con sâu ban đầu từ đâu; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: bask (đoạn bốn, `**bask**`); renewable, run out, solar, solar panel (`extra`, `**solar panels**{solar_panel}`) (đoạn năm). `absorb` (đoạn hai) không in đậm: từ core của Scientist *Khí hậu* bài 2.
+> Từ in đậm: bask (đoạn bốn); renewable, run out (chỉ còn là chữ thường ở đoạn năm, khối `run_out` bỏ), solar, solar panel (`extra`, `**solar panels**{solar_panel}`) (đoạn năm). `absorb` (đoạn hai) không in đậm: từ core của Scientist *Khí hậu* bài 2.
+> Đã bỏ khỏi đoạn năm số "chín mươi phút" và "hàng tỉ năm" (K16: số lớn không mốc; luật nội dung nhạy cảm: không dự báo). Câu "Almost every food chain starts with sunlight" bỏ khỏi đoạn ba (hết chỗ; ngoại lệ miệng phun thuỷ nhiệt không còn cần nêu).
 > Hình: ba ảnh thật (đồng cỏ buổi sáng; thằn lằn phơi nắng trên đá; tấm pin giữa đồng cỏ có cừu) và hai hình giấy cắt (cây non hứng nắng; sâu và chim).
 
 ### read
@@ -102,16 +106,16 @@ stop.question.en: A caterpillar eats only leaves. Where did its energy first com
 stop.question.vi: Con sâu chỉ ăn lá. Năng lượng của nó ban đầu đến từ đâu?
 
 #### paragraph read_p1
-text.en: Sunlight carries energy from the Sun to Earth. Stand in the sunshine, and your skin soon feels warm. That warmth is energy. Light from the Sun takes about eight minutes to reach us. Without it, Earth would be dark and frozen.
-text.vi: Ánh nắng mang năng lượng từ Mặt Trời tới Trái Đất. Đứng dưới nắng, da em chẳng mấy chốc thấy ấm. Hơi ấm ấy là năng lượng. Ánh sáng Mặt Trời đi khoảng tám phút mới tới chỗ ta. Không có nắng, Trái Đất sẽ tối om và lạnh cóng.
+text.en: Sunshine feels warm because sunlight carries energy. Stand outside, and your skin soon warms up. Light from the Sun takes about eight minutes to reach us. Without it, Earth would be dark and very cold.
+text.vi: Nắng thấy ấm vì ánh nắng mang năng lượng. Em đứng ngoài trời, da chẳng mấy chốc ấm lên. Ánh sáng Mặt Trời đi khoảng tám phút mới tới chỗ ta. Không có nắng, Trái Đất sẽ tối và rất lạnh.
 image.brief: [ảnh] Nắng sớm chiếu xiên qua một đồng cỏ xanh có sương, Mặt Trời thấp ở chân trời nhưng không chói loá hết khung, vài cây xa; không người, không nhà, không cột điện, không chữ. Commons CC0 hay CC BY (không CC BY-SA). Cắt khung 3:2 (khung `read_paragraph`). Từ khoá tìm ảnh (EN): morning sunlight meadow dew sunrise
 image.alt.en: Morning sunlight shining across a dewy meadow
 image.alt.vi: Nắng sớm chiếu qua đồng cỏ đọng sương
 > [CẦN KIỂM] Ánh sáng đi từ Mặt Trời tới Trái Đất mất khoảng tám phút hai mươi giây (khoảng cách trung bình khoảng một trăm năm mươi triệu ki-lô-mét). Nguồn (chưa mở): NASA Space Place, "How long does it take sunlight to reach Earth?"; NASA, "Sun: Facts". Câu "Earth would be dark and frozen" là cách nói đơn giản: không có Mặt Trời, bề mặt Trái Đất lạnh dần xuống rất sâu dưới không độ.
 
 #### paragraph read_p2
-text.en: Plants catch sunlight energy and store it in the food they make. Their green leaves absorb sunlight. Inside each leaf, that energy joins water and air to make sugar. Sugar stores the energy, ready for later. Plants use it to grow roots, leaves, flowers and fruit.
-text.vi: Cây hứng năng lượng của nắng và cất nó trong thức ăn cây tự làm ra. Lá xanh hấp thụ ánh nắng. Trong lá, năng lượng ấy cùng nước và không khí làm ra đường. Đường cất giữ năng lượng để dùng sau. Cây dùng nó để mọc rễ, lá, hoa và quả.
+text.en: Plants catch sunlight and store its energy in sugar. Green leaves absorb the light. In a leaf, that energy joins water and air to make sugar. Plants use it to grow roots, leaves, flowers and fruit.
+text.vi: Cây hứng ánh nắng và cất năng lượng của nó trong đường. Lá xanh hấp thụ ánh sáng. Trong lá, năng lượng ấy cùng nước và không khí làm ra đường. Cây dùng đường để mọc rễ, lá, hoa và quả.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `sunPlant` khung 3:2 (khung `read_paragraph`) nền kem: một cây non có tán lá xanh đứng trên dải đất nâu; vài dải giấy mảnh vàng hoe chiếu xiên xuống lá (ánh nắng, không đầu mũi tên); vài chấm nước xanh ở rễ; vài hạt tròn trong suốt nhỏ quanh lá (không khí); trong thân và một quả tròn trên cành có vài hạt trắng nhỏ như hạt đường. Khác hình lá của Discoverer *Cây sống thế nào?* bài 3 (cả cây, không phải một lá). Không mũi tên, không chữ, không số.
 image.alt.en: A young tree catching sunlight, with sugar inside
 image.alt.vi: Cây non hứng nắng, bên trong có đường
@@ -140,16 +144,16 @@ image.alt.vi: Con sâu trên lá dưới đám mây mưa
 > Ba hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi hai câu, sáu và chín từ; lựa chọn dài nhất ba từ.
 
 #### paragraph read_p3
-text.en: Animals cannot make food from sunlight. A caterpillar munches leaves and gets their stored energy. A bird eats the caterpillar, and the energy passes on again. So the energy for a bird's flight first came from the Sun. Almost every food chain starts with sunlight.
-text.vi: Con vật không tự làm thức ăn từ ánh nắng được. Sâu gặm lá và nhận năng lượng cất trong lá. Chim ăn sâu, thế là năng lượng lại được truyền tiếp. Vậy năng lượng cho chim bay ban đầu đến từ Mặt Trời. Gần như mọi chuỗi thức ăn đều bắt đầu từ ánh nắng.
+text.en: Animals cannot make food from sunlight, so a caterpillar eats leaves. It gets the energy that the leaves stored. A bird eats the caterpillar, and the energy passes on. So a bird's flight runs on energy from the Sun.
+text.vi: Con vật không tự làm thức ăn từ ánh nắng được, nên con sâu ăn lá. Nó nhận năng lượng mà lá đã cất. Chim ăn sâu, thế là năng lượng được truyền tiếp. Vậy chim bay được nhờ năng lượng từ Mặt Trời.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `energyChain` khung 3:2 (khung `read_paragraph`) nền kem: ba khung rời ngang hàng, cùng cỡ, đọc trái sang phải, không nối, không mũi tên: trái một cây non dưới nắng; giữa một con sâu xanh gặm mép lá; phải một con chim nhỏ đang bay, mỏ ngậm nhẹ một con sâu (không máu, không cảnh xé). Không mũi tên, không chữ, không số.
 image.alt.en: A sunlit plant, a caterpillar and a flying bird
 image.alt.vi: Cây dưới nắng, con sâu và con chim đang bay
-> [CẦN KIỂM] Gần như mọi chuỗi thức ăn bắt đầu từ sinh vật quang hợp; ngoại lệ là hệ sinh thái quanh miệng phun thuỷ nhiệt dưới đáy biển sâu (vi khuẩn hoá tổng hợp), nên chữ nói "Almost every". Nguồn (chưa mở): National Geographic Education, "Food chain"; NOAA Ocean Exploration, "Hydrothermal vents". Chuỗi thức ăn đã học ở Explorer *Chuỗi thức ăn*, Discoverer *Bảo vệ thiên nhiên* bài 1; đoạn này chỉ thêm góc năng lượng.
+> Chuỗi thức ăn đã học ở Explorer *Chuỗi thức ăn*, Discoverer *Bảo vệ thiên nhiên* bài 1; đoạn này chỉ thêm góc năng lượng. Câu "Animals cannot make food from sunlight" là nền cho q2 (dê, bướm) và q5 (dơi).
 
 #### paragraph read_p4
-text.en: Some animals use the Sun's heat directly. Lizards and crocodiles **bask** on warm rocks in the morning. Their bodies warm up, so they can move quickly. Butterflies spread their wings in the sunshine before they fly. On cold, cloudy days, they stay slow.
-text.vi: Một số con vật dùng thẳng hơi nóng của Mặt Trời. Thằn lằn và cá sấu phơi nắng trên đá ấm vào buổi sáng. Cơ thể chúng ấm lên, nên chúng cử động nhanh được. Bướm xoè cánh dưới nắng rồi mới bay. Ngày lạnh, âm u, chúng chậm chạp.
+text.en: Some animals use the Sun's heat directly. Lizards and crocodiles lie on warm rocks in the morning. They **bask**, so their bodies warm up and move fast. Butterflies spread their wings in the sunshine before they fly.
+text.vi: Một số con vật dùng thẳng hơi nóng của Mặt Trời. Thằn lằn và cá sấu nằm trên đá ấm vào buổi sáng. Chúng phơi nắng, nên cơ thể ấm lên và cử động nhanh. Bướm xoè cánh dưới nắng rồi mới bay.
 image.brief: [ảnh] Một con thằn lằn nằm phơi nắng trên một tảng đá sáng màu, thân áp sát đá, nắng chiếu rõ; thấy cả con, nhìn nghiêng; không người, không tay, không lồng kính, không chữ. Commons CC0 hay CC BY. Cắt khung 3:2 (khung `read_paragraph`). Từ khoá tìm ảnh (EN): lizard basking sun rock
 image.alt.en: A lizard basking on a sunny rock
 image.alt.vi: Con thằn lằn phơi nắng trên tảng đá
@@ -157,13 +161,13 @@ image.alt.vi: Con thằn lằn phơi nắng trên tảng đá
 > [CẦN KIỂM] Bò sát (thằn lằn, cá sấu) điều hoà thân nhiệt bằng cách phơi nắng; thân ấm thì cơ hoạt động nhanh hơn. Nhiều loài bướm xoè cánh phơi nắng để làm ấm cơ bay trước khi bay. Nguồn (chưa mở): Smithsonian's National Zoo, "Reptiles"; Butterfly Conservation (UK), "Basking"; Encyclopaedia Britannica, "Thermoregulation".
 
 #### paragraph read_p5
-text.en: Sunlight is **renewable**: it will not **run out**. The Sun will keep shining for billions of years. In about ninety minutes, sunlight brings more energy than all people use in a year. People catch this **solar** energy with **solar panels**{solar_panel}, without burning anything.
-text.vi: Ánh nắng là năng lượng tái tạo: nó sẽ không cạn kiệt. Mặt Trời còn chiếu sáng hàng tỉ năm nữa. Chỉ khoảng chín mươi phút, nắng mang tới nhiều năng lượng hơn mọi người dùng trong một năm. Người ta hứng năng lượng mặt trời này bằng tấm pin mặt trời, không cần đốt gì.
+text.en: Sunlight keeps coming, because the Sun keeps shining. It does not run out, so we call it **renewable**. Living things can keep using its energy. People catch this **solar** energy with **solar panels**{solar_panel}.
+text.vi: Ánh nắng cứ đến mãi, vì Mặt Trời cứ chiếu sáng. Nắng không cạn kiệt, nên ta gọi là năng lượng tái tạo. Sinh vật có thể dùng mãi năng lượng ấy. Người ta cũng hứng năng lượng mặt trời bằng tấm pin mặt trời.
 image.brief: [ảnh] Mấy hàng tấm pin mặt trời thấp đặt giữa đồng cỏ xanh, vài con cừu đang gặm cỏ giữa các hàng, trời nắng xanh; chụp từ xa, ngang tầm mắt, thấy cỏ và cừu nhiều hơn chi tiết máy. Không logo, không chữ, không biển báo, không hàng rào có chữ, không người. Commons CC0 hay CC BY. Cắt khung 3:2. Từ khoá tìm ảnh (EN): sheep grazing solar panels meadow
 image.alt.en: Sheep grazing between rows of solar panels
 image.alt.vi: Đàn cừu gặm cỏ giữa những hàng tấm pin mặt trời
-> Một ví dụ máy duy nhất của bài (một câu, một ảnh), không tả cấu tạo tấm pin (ngoài phạm vi SK-110). Cuối câu "without burning anything" nối về bài 1 của người A (đốt thì thải khí các-bô-níc). Câu cuối mười một từ. `renewable` là mặt kia của `non-renewable` (từ core bài 1 của người A).
-> [CẦN KIỂM] Mặt Trời còn khoảng năm tỉ năm nữa ở giai đoạn hiện nay. Lượng nắng tới bề mặt Trái Đất trong khoảng một tiếng rưỡi đủ cho nhu cầu năng lượng của cả thế giới trong một năm. Nguồn (chưa mở): U.S. Department of Energy, Solar Energy Technologies Office, "How does solar work?"; NASA, "Sun: Facts". Số liệu mức lớn, giữ "about".
+> Một ví dụ máy duy nhất của bài (một câu, một ảnh), không tả cấu tạo tấm pin (ngoài phạm vi SK-110). `renewable` là mặt kia của `non-renewable` (từ core bài 1). Câu dài nhất mười hai từ (câu ba đoạn năm: bảy từ; câu hai mười từ). Đoạn năm không còn số nào (K16). Chữ "does not run out" nói ở thì hiện tại, không dự báo.
+> [CẦN KIỂM] Mặt Trời chiếu sáng đều đặn mỗi ngày; chữ không nêu tuổi hay tương lai của Mặt Trời. Nguồn (chưa mở): NASA, "Sun: Facts". Số "chín mươi phút" của bản cũ đã bỏ, nên cũng bỏ nguồn U.S. Department of Energy (ngoài bốn nguồn cho phép) khỏi đoạn này.
 
 ### new_words
 id: c88b5b4b-aa05-4646-962f-fc570882431b
@@ -171,7 +175,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: bask, renewable, run_out, solar
+term_keys: bask, renewable, solar
 
 ## Chơi
 
@@ -280,6 +284,8 @@ explanation_wrong.vi: Câu này đúng. Nắng giúp ta nhìn thấy, và sưở
 feedback_false.en: Rocks and sand get warm in the sun. That warmth comes from sunlight.
 feedback_false.vi: Đá và cát ấm lên dưới nắng. Hơi ấm ấy đến từ ánh nắng.
 
+> q1 dựa trên đoạn 1 (nắng ấm, ánh sáng Mặt Trời).
+
 ### q2
 id: 1087ef13-2f2c-48c4-b2dd-a0700099770a
 format: single_choice
@@ -310,8 +316,8 @@ image.alt.vi: Cây xoài lá xanh có quả vàng
 
 #### option q2_mushroom
 correct: false
-feedback.en: A mushroom has no green leaves. It feeds on dead wood and leaves.
-feedback.vi: Nấm không có lá xanh. Nấm ăn gỗ mục và lá rụng.
+feedback.en: A mushroom has no green leaves to absorb the light.
+feedback.vi: Nấm không có lá xanh để hấp thụ ánh sáng.
 label.en: A mushroom
 label.vi: Cây nấm
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: hai cây nấm mũ nâu mọc trên một khúc gỗ mục. Không mũi tên, không chữ.
@@ -320,8 +326,8 @@ image.alt.vi: Hai cây nấm nâu trên khúc gỗ mục
 
 #### option q2_goat
 correct: false
-feedback.en: A goat eats plants to get the energy they stored.
-feedback.vi: Con dê ăn cây cỏ để lấy năng lượng cây đã cất.
+feedback.en: A goat is an animal. Animals cannot make food from sunlight.
+feedback.vi: Con dê là con vật. Con vật không tự làm thức ăn từ ánh nắng được.
 label.en: A goat
 label.vi: Con dê
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: một con dê trắng đứng trên cỏ. Không mũi tên, không chữ.
@@ -330,18 +336,20 @@ image.alt.vi: Con dê trắng đứng trên cỏ
 
 #### option q2_butterfly
 correct: false
-feedback.en: A butterfly sips sugary nectar that a plant has made.
-feedback.vi: Con bướm hút mật hoa ngọt do cây làm ra.
+feedback.en: A butterfly is an animal. Animals cannot make food from sunlight.
+feedback.vi: Con bướm là con vật. Con vật không tự làm thức ăn từ ánh nắng được.
 label.en: A butterfly
 label.vi: Con bướm
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: một con bướm cam đậu trên bông hoa. Không mũi tên, không chữ.
 image.alt.en: An orange butterfly resting on a flower
 image.alt.vi: Con bướm cam đậu trên bông hoa
 
+> q2 dựa trên đoạn 2, 3 (lá xanh làm đường; con vật không tự làm thức ăn).
+
 ### q3
 id: e6161194-b164-4516-b28d-c2d5c5c516b6
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -369,8 +377,8 @@ image.alt.vi: Con cá sấu nằm phơi nắng trên cát
 #### bank q3_hide
 label.en: hide
 label.vi: trốn
-feedback.en: Hiding in the shade keeps the body cool, not warm.
-feedback.vi: Trốn vào bóng râm thì cơ thể mát đi, không ấm lên.
+feedback.en: A crocodile in the shade does not get the Sun's heat.
+feedback.vi: Cá sấu nằm trong bóng râm thì không nhận được hơi nóng Mặt Trời.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung: cùng con cá sấu nằm dưới bóng râm của bụi cây ven sông, chỉ thấy nửa thân. Không mũi tên, không chữ.
 image.alt.en: A crocodile resting in the shade of bushes
 image.alt.vi: Con cá sấu nằm trong bóng râm bụi cây
@@ -378,20 +386,23 @@ image.alt.vi: Con cá sấu nằm trong bóng râm bụi cây
 #### bank q3_dig
 label.en: dig
 label.vi: đào
-feedback.en: Digging into cool mud does not soak up the Sun's heat.
-feedback.vi: Đào xuống bùn mát thì không hứng được hơi nóng Mặt Trời.
+feedback.en: A crocodile in a hole does not get the Sun's heat.
+feedback.vi: Cá sấu nằm trong hố thì không nhận được hơi nóng Mặt Trời.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung: cùng bờ sông, một cái hố bùn ướt sẫm màu, chóp mõm cá sấu nhô lên ở mép hố. Không mũi tên, không chữ.
 image.alt.en: A crocodile's snout poking out of a muddy hole
 image.alt.vi: Mõm cá sấu nhô lên từ hố bùn
 
-#### bank q3_sleep
-label.en: sleep
-label.vi: ngủ
-feedback.en: Sleeping does not warm a cold crocodile. It needs heat from outside.
-feedback.vi: Ngủ không làm cá sấu đang lạnh ấm lên. Nó cần hơi nóng từ bên ngoài.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung: cùng con cá sấu nhắm mắt nằm dưới nước nông, trời đêm chàm có trăng. Không mũi tên, không chữ.
-image.alt.en: A crocodile with closed eyes in water at night
-image.alt.vi: Cá sấu nhắm mắt nằm dưới nước lúc đêm
+#### bank q3_swim
+label.en: swim
+label.vi: bơi
+feedback.en: Swimming in cool water does not use the Sun's heat directly.
+feedback.vi: Bơi trong nước mát thì không dùng thẳng hơi nóng của Mặt Trời.
+> (J vòng 2, 10/12) "sleep" bị bỏ vì cá sấu ngủ dưới nắng cũng ấm lên (tester `05:359`); đổi thành "swim"; `version` q3 1 → 2. → designer: ảnh của thẻ này (dòng `image.*` bên dưới, còn là cá sấu nhắm mắt ngủ dưới nước đêm) cần vẽ lại: cùng con cá sấu đang bơi dưới nước mát, trời mây, không nắng chiếu lên lưng. Feedback hide, dig đổi chỉ dùng chữ đoạn bốn ("the Sun's heat").
+image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung: cùng con cá sấu đang bơi dưới nước mát, trời nhiều mây xám, không nắng chiếu lên lưng (SK-156 designer 10/12: đã vẽ lại). Không mũi tên, không chữ.
+image.alt.en: A crocodile swimming in cool water under clouds
+image.alt.vi: Cá sấu bơi dưới nước mát, trời nhiều mây
+
+> q3 dựa trên đoạn 4 (phơi nắng, cơ thể ấm lên, cử động nhanh).
 
 ### q4
 id: d8694302-8a39-4877-9ede-0806360f5467
@@ -431,8 +442,8 @@ image.alt.vi: Cục than đen bóng
 
 #### option q4_pebble
 correct: false
-feedback.en: A pebble is rock. It was never alive, so it stored no sunlight.
-feedback.vi: Hòn cuội là đá. Nó chưa từng sống, nên không cất năng lượng của nắng.
+feedback.en: A pebble is not a plant, so it cannot store sunlight energy.
+feedback.vi: Hòn cuội không phải thực vật, nên không cất được năng lượng của nắng.
 label.en: A river pebble
 label.vi: Hòn cuội sông
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: một hòn cuội xám tròn nhẵn. Không mũi tên, không chữ.
@@ -441,13 +452,15 @@ image.alt.vi: Hòn cuội xám nhẵn
 
 #### option q4_nail
 correct: false
-feedback.en: An iron nail is made from metal in rocks, not from living things.
-feedback.vi: Cây đinh sắt làm từ kim loại trong đá, không phải từ sinh vật.
+feedback.en: An iron nail is not a plant, so it holds no sunlight energy.
+feedback.vi: Chiếc đinh sắt không phải thực vật, nên không chứa năng lượng của nắng.
 label.en: An iron nail
 label.vi: Cây đinh sắt
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: một cây đinh sắt xám nằm ngang. Không mũi tên, không chữ.
 image.alt.en: A grey iron nail
 image.alt.vi: Cây đinh sắt xám
+
+> q4 dựa trên đoạn 2, 3 (cây cất năng lượng; chuỗi thức ăn); than: bài 01 qua w1.
 
 ### q5
 id: da6a27e3-c0cb-4e55-875a-5644fd6d82ba
@@ -498,13 +511,15 @@ image.alt.vi: Con dơi treo một mình trong bóng tối
 
 #### option q5_none
 correct: false
-feedback.en: Even sleeping bats use energy to breathe and stay alive.
-feedback.vi: Ngay cả khi ngủ, dơi vẫn tốn năng lượng để thở và sống.
+feedback.en: A bat is an animal. It gets energy from the food it eats.
+feedback.vi: Dơi là con vật. Nó lấy năng lượng từ thức ăn nó ăn.
 label.en: They need no energy while asleep
 label.vi: Khi ngủ dơi không cần năng lượng
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: ba con dơi treo ngược ngủ sát nhau, cánh bọc quanh mình. Không mũi tên, không chữ.
 image.alt.en: Three bats asleep, wrapped in their wings
 image.alt.vi: Ba con dơi ngủ, cánh bọc quanh mình
+
+> q5 dựa trên đoạn 3 (chuỗi sâu, chim; con vật không tự làm thức ăn).
 
 ### q6
 id: 8334d54f-ddf6-4b02-81aa-2fd86450e454
@@ -531,12 +546,14 @@ hint.en: Think about what a plant needs sunlight for.
 hint.vi: Em nghĩ xem cây cần ánh nắng để làm gì.
 explanation_correct.en: A tree makes its own food in its leaves, from sunlight, air and water.
 explanation_correct.vi: Cây tự làm ra thức ăn trong lá, từ ánh nắng, không khí và nước.
-explanation_wrong.en: Na is not right. Roots take in water, but leaves make the food.
-explanation_wrong.vi: Na chưa đúng. Rễ hút nước, còn lá mới làm ra thức ăn.
-feedback_true.en: Roots take in water and a few minerals. The food is made in the leaves.
-feedback_true.vi: Rễ hút nước và một ít chất khoáng. Thức ăn được làm ra trong lá.
+explanation_wrong.en: Na is not right. Leaves make the food, using sunlight.
+explanation_wrong.vi: Na chưa đúng. Lá mới làm ra thức ăn, nhờ ánh nắng.
+feedback_true.en: The food is made in the leaves, from sunlight, water and air.
+feedback_true.vi: Thức ăn được làm ra trong lá, từ ánh nắng, nước và không khí.
 > DOK 3: bắt lỗi lời Na (ý sai `plants_get_food_from_soil`), áp cho cây trong ảnh. `explanation_correct` đứng một mình (thẻ ôn), mười bốn từ. Lời Na mười một từ.
 > [CẦN KIỂM] Cây lấy nước và chất khoáng từ đất; phần lớn khối lượng khô của cây đến từ khí các-bô-níc trong không khí (thí nghiệm cây liễu của van Helmont là ví dụ kinh điển; không nêu tên trong bài, G2). Nguồn (chưa mở): Royal Society of Chemistry, "Photosynthesis misconceptions"; AAAS Project 2061, "Students' ideas about plant food".
+
+> q6 dựa trên đoạn 2 (lá làm thức ăn từ ánh nắng, nước, không khí).
 
 ## Câu hỏi mở
 
@@ -572,7 +589,7 @@ text.vi: Cây đã cất năng lượng của nắng
 
 ## Từ vựng
 
-> Bốn từ core (bask, renewable, run out, solar) và một từ `extra` (solar panel). Cả năm in đậm một lần ở phần Đọc: `**bask**` (đoạn bốn), `**renewable**`, `**run out**`, `**solar**`, `**solar panels**{solar_panel}` (đoạn năm). `energy`, `food chain`, `photosynthesis` (Explorer, Discoverer), `absorb` (Scientist *Khí hậu* bài 2) không lặp. `fossil fuel`, `carbon dioxide`, `non-renewable` là từ core bài 1 của người A; bài này dạy mặt kia (`renewable`).
+> Ba từ core (bask, renewable, solar) và một từ `extra` (solar panel). Cả bốn in đậm một lần ở phần Đọc: `**bask**` (đoạn bốn), `**renewable**`, `**solar**`, `**solar panels**{solar_panel}` (đoạn năm). Khối `run_out` bỏ (SK-156, J, 10/12): ví dụ cũ nói "sẽ cạn" là dự báo, và bỏ để K14 còn bốn; `run out` giờ là chữ thường ở đoạn năm. `energy`, `food chain`, `photosynthesis` (Explorer, Discoverer), `absorb` (Scientist *Khí hậu* bài 2) không lặp. `fossil fuel`, `carbon dioxide`, `non-renewable` là từ core bài 1 của người A; bài này dạy mặt kia (`renewable`).
 
 ### bask
 id: b18f4d82-b4f6-4122-9c1e-3394d461279b
@@ -585,18 +602,6 @@ image.brief: Dùng lại hình `q3_bask`.
 image.alt.en: A crocodile lying in the sun on sand
 image.alt.vi: Con cá sấu nằm phơi nắng trên cát
 > Câu ví dụ nói thằn lằn, hình là cá sấu (thẻ q3): cả hai đều phơi nắng; đổi sang `read_p4` thì `read_p4` thành ba chỗ, vẫn hợp luật nếu designer thích.
-
-### run_out
-id: f723b51e-86c9-408a-a1cb-f6ad454f2da6
-tier: core
-term.en: run out
-term.vi: cạn kiệt
-example.en: Coal, oil and gas will run out one day.
-example.vi: Than, dầu mỏ và khí đốt rồi sẽ có ngày cạn kiệt.
-image.brief: [hình vẽ] Giấy cắt cùng cục than đen bóng như `q4_coal`, đặt trên mặt kem, khung 4:3 (hình riêng, không dùng lại `q4_coal`).
-image.alt.en: A shiny black lump of coal
-image.alt.vi: Cục than đen bóng
-> Key `run_out` (cụm hai từ, máy khớp `**run out**`; dev xác nhận như `pass on` của SK-109).
 
 ### renewable
 id: 9cb4f481-4db0-478f-8fc9-43435e9896f0
@@ -643,12 +648,13 @@ name.en: Giant sequoia
 name.vi: Cây cự sam khổng lồ
 tag.en: Built from air and sunlight
 tag.vi: Lớn lên từ không khí và nắng
-fact.en: The biggest giant sequoia is heavier than ten blue whales. Most of its wood was built from air!
-fact.vi: Cây cự sam to nhất nặng hơn mười con cá voi xanh. Phần lớn gỗ của nó được làm từ không khí!
+fact.en: Giant sequoias are among the biggest living things on Earth. Most of their wood was built from air!
+fact.vi: Cây cự sam là một trong những sinh vật lớn nhất trên Trái Đất. Phần lớn gỗ của chúng được làm từ không khí!
 image.brief: [ảnh] Thân cây cự sam khổng lồ (*Sequoiadendron giganteum*) vỏ nâu đỏ, chụp từ gốc nhìn lên, thấy thân to và tán xanh trên cao, giữa rừng; không người, không hàng rào, không biển tên, không chữ. Commons CC0 hay CC BY, hoặc ảnh NPS phạm vi công cộng. Thẻ vuông: thân cây giữa khung. Từ khoá tìm ảnh (EN): giant sequoia trunk looking up NPS
 image.alt.en: A giant sequoia's red-brown trunk rising into green branches
 image.alt.vi: Thân cây cự sam nâu đỏ vươn lên tán xanh
-> [CẦN KIỂM] Cây General Sherman ước tính khoảng một nghìn chín trăm tấn (khối lượng tươi, ước tính cũ); cá voi xanh lớn nhất khoảng một trăm năm mươi tới một trăm tám mươi tấn. Phần lớn khối lượng khô của gỗ là các-bon và ô-xi lấy từ khí các-bô-níc. Nguồn (chưa mở): National Park Service, Sequoia and Kings Canyon, "The General Sherman Tree"; NOAA Fisheries, "Blue whale". `fact` nối q6 (cây không ăn đất) và bài 8 (rừng giữ các-bon); không trùng chữ đoạn đọc. Bộ thẻ `green_planet` theo bài 1 của người A. Thẻ `common`. Alt EN chín từ ("red-brown" tính một).
+> (J vòng 2) `fact` đã bỏ số "mười cá voi xanh" (ước tính cũ ~1.900 tấn không chắc); còn ý "một trong những sinh vật lớn nhất", không số. Ghi chú số cũ giữ để tham khảo, không còn trong chữ: cây General Sherman ước tính khoảng một nghìn chín trăm tấn, cá voi xanh lớn nhất khoảng một trăm năm mươi tới một trăm tám mươi tấn.
+> [CẦN KIỂM] Giữ ý "lớn nhất" và "gỗ làm từ khí các-bô-níc". Phần lớn khối lượng khô của gỗ là các-bon và ô-xi lấy từ khí các-bô-níc. Nguồn (chưa mở): National Park Service, Sequoia and Kings Canyon, "The General Sherman Tree"; NOAA Fisheries, "Blue whale". `fact` nối q6 (cây không ăn đất) và bài 8 (rừng giữ các-bon); không trùng chữ đoạn đọc. Bộ thẻ `green_planet` theo bài 1 của người A. Thẻ `common`. Alt EN chín từ ("red-brown" tính một).
 
 ## Ghi chú cho hoạ sĩ
 
