@@ -212,8 +212,20 @@
       "lesson": "noi-song-tren-trai-dat/sa-mac"
     },
     "vocab.cold": {
-      "same_as": "learn.explore.explore_ice",
-      "lesson": "noi-song-tren-trai-dat/bac-cuc"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_down_to_shore_of_frozen_Hooker_Glacier_Lake_in_winter.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/View_down_to_shore_of_frozen_Hooker_Glacier_Lake_in_winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "View down to shore of frozen Hooker Glacier Lake in winter",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:View_down_to_shore_of_frozen_Hooker_Glacier_Lake_in_winter.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-164 (designer 11/12): đổi khỏi ảnh băng nổi của vocab.arctic/vocab.ice (ba thẻ cùng một ảnh). Hồ đóng băng và núi tuyết, nắng, thấy rõ lạnh; vài bóng người rất nhỏ ở xa, không chữ; crop 2:1."
     },
     "vocab.habitat": {
       "same_as": "vocab.swamp",

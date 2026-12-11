@@ -310,8 +310,9 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of a sunny morning outside.
 hint.vi: Em nghĩ tới buổi sáng có nắng ngoài trời nhé.
-explanation_correct.en: Yes! Sunlight reaches every field and street.
-explanation_correct.vi: Đúng rồi! Nắng chiếu khắp đồng ruộng, phố phường.
+explanation_correct.en: Yes! Its light reaches the whole sky.
+explanation_correct.vi: Đúng rồi! Ánh sáng của nó chiếu khắp bầu trời.
+> version giữ 1 (SK-164): K13, giải thích cũ thêm ý khác (đồng ruộng, phố phường); nay nói lý do đáp án (ánh sáng chiếu khắp bầu trời).
 explanation_wrong.en: The answer is the Sun. It lights the day.
 explanation_wrong.vi: Đáp án là Mặt Trời. Mặt Trời làm ban ngày sáng.
 > DOK 1: nhớ lại ô Light. Hai lựa chọn (đèn bàn là món bẫy kệ Chơi, bé đã gặp).
@@ -350,8 +351,9 @@ image.alt.vi: Quần áo phơi trên dây
 answer: true
 hint.en: Think of washing hung out to dry.
 hint.vi: Em nghĩ tới quần áo giặt xong đem phơi nhé.
-explanation_correct.en: Yes! Sunshine also keeps us warm.
-explanation_correct.vi: Đúng rồi! Nắng còn sưởi ấm cho mình nữa.
+explanation_correct.en: Yes! Warm sun dries wet clothes.
+explanation_correct.vi: Đúng rồi! Nắng ấm làm khô quần áo ướt.
+> version giữ 1 (SK-164): K13, giải thích cũ nói việc khác ("keeps us warm"); nay nói đúng việc được hỏi (nắng ấm làm khô).
 explanation_wrong.en: This is true. Clothes dry in the sun.
 explanation_wrong.vi: Câu này đúng. Quần áo phơi nắng sẽ khô.
 feedback_false.en: These clothes hang out in bright sunshine.
@@ -459,28 +461,30 @@ image.alt.vi: Căn phòng nhỏ lát gạch, tối mờ
 ### q5
 id: 2f99e606-5735-4274-8fb7-ee32be4c00c4
 format: true_false
-version: 1
+version: 2
 dok: 2
-> dựa trên ô Light (câu chính "The Sun lights up the day."; hình tia nắng xuyên mây, ôn bài thoi-tiet-va-cac-mua/thoi-tiet-hom-nay)
-prompt.en: On cloudy days, the Sun still shines.
-prompt.vi: Những ngày nhiều mây, Mặt Trời vẫn chiếu sáng.
-image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): sun behind clouds
-image.alt.en: Sunbeams through the clouds
-image.alt.vi: Tia nắng xuyên qua mây
-answer: true
-hint.en: Look at the light around the clouds.
-hint.vi: Em nhìn ánh sáng quanh những đám mây nhé.
-> version giữ 1 (SK-163): chỉ đổi lời gợi ý (bỏ câu hỏi có/không, K12) và rút prompt còn 7 từ (vòng 2, Z2; điều hỏi, đáp án không đổi; cần clip TTS mới).
-explanation_correct.en: Yes! Daylight comes through the clouds.
-explanation_correct.vi: Đúng rồi! Ánh sáng ban ngày vẫn xuyên qua mây.
-explanation_wrong.en: This is true. Sunlight still comes through the clouds.
-explanation_wrong.vi: Câu này đúng. Ánh nắng vẫn xuyên qua mây.
-feedback_false.en: Look! Light shines through the clouds.
-feedback_false.vi: Em nhìn kìa, ánh sáng chiếu qua mây.
+> dựa trên ô Plants need sun (câu chính "Plants grow well in the sunshine."; hình ruộng ngô xanh trong nắng)
+> SK-164 (R vòng 2, 11/12): dựng lại vì q5 cũ ("On cloudy days, the Sun still shines.") trùng w1 ("The Sun is behind the clouds.") về ý, ảnh `explore_cloudy`, hint, đáp án Đúng, và trượt K10 (ô Light không nói gì về mây). Câu mới hỏi ô khác: Plants need sun, `true_false` Sai, DOK 2 (bé áp câu chính vào một chỗ không có nắng, tủ tối, và nhìn hình để bác). Đổi điều được hỏi và đáp án (Đúng → Sai) nên `version` 1 thành 2. Giữ `id`. Câu này là câu cũ trước E2 29/11 ("Plants grow well in a dark cupboard.") nay có hình đối chứng khác, hint khác hẳn w1.
+prompt.en: Plants grow well in a dark cupboard.
+prompt.vi: Cây lớn tốt trong tủ tối.
+image.brief: [ảnh] Khoá riêng `q5.q5_sunny_plants` (designer, Jernej Furman, CC BY 2.0): ruộng ngô xanh mọc dưới nắng, trời có mây; ảnh nói điều ngược lại với câu, bé nhìn để bác. Từ khoá tìm ảnh (EN): green corn field sunshine
+image.alt.en: Green corn growing in the sunshine
+image.alt.vi: Cây ngô xanh mọc dưới nắng
+answer: false
+hint.en: Look at where these plants stand.
+hint.vi: Em nhìn xem những cây này đứng ở đâu nhé.
+explanation_correct.en: These plants grow out in the sun.
+explanation_correct.vi: Những cây này lớn ngoài nắng.
+explanation_wrong.en: This is false. Plants need sunshine to grow.
+explanation_wrong.vi: Câu này sai. Cây cần nắng để lớn.
+feedback_true.en: Look! These plants stand in bright sunshine.
+feedback_true.vi: Em nhìn kìa! Những cây này đứng giữa nắng sáng.
+> DOK 2: áp câu chính ô Plants vào một chỗ mới (tủ tối) và nhìn hình để bác. K10: điều cần để chọn ở câu chính ô Plants need sun và thấy ở hình ruộng ngô trong nắng. K11 (TF): một ý. K12: hint trỏ chỗ nhìn, không nói Đúng/Sai. K13: lý do thấy được (cây ngoài nắng). Không câu nào khác của bài hỏi tủ tối (câu q4 là ba chỗ phơi dép).
+> Lịch sử (đã bỏ ở SK-164): q5 "On cloudy days, the Sun still shines." (Đúng; dựa ô Light, hình `explore_cloudy`, hint "Look at the light around the clouds."), khớp w1 nên trùng.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #10 1·q5):** câu cũ "Plants grow well in a dark cupboard." (ngoài chữ ý chính, ghi 1.2; ý "cây cần nắng" đã hỏi sáu lần) thay bằng câu hỏi ý chính một (1.1, trước chỉ có câu DOK 1). Cùng ô, `true_false` (đúng khoá câu 5 ở `## Lộ trình`), DOK 2; đáp án đổi Sai → Đúng. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, `feedback_false`.
-> DOK 2: áp ý "Mặt Trời cho ánh sáng ban ngày" vào ngày nhiều mây (bé dễ nghĩ mây che thì không còn ánh sáng Mặt Trời). Hình tia nắng xuyên mây là bằng chứng (cũng là hình câu w1, ôn *Thời tiết và các mùa*). Mọi câu EN tối đa tám từ.
-> Đúng khoa học (kiến thức phổ thông, không cần cờ): ngày nhiều mây vẫn sáng vì ánh sáng Mặt Trời xuyên và tán qua lớp mây. Câu không giải thích vì sao.
-> Chưa chắc (29/11 đêm, PM xem): câu này cùng ảnh `explore_cloudy` và gần ý câu w1 ("The Sun is behind the clouds.") cùng bài; w1 hỏi Mặt Trời ở đâu (nhớ lại *Thời tiết*), q5 hỏi trời có còn sáng không (áp ý chính một), nên giữ. Ảnh `explore_cloudy` hai chỗ trong bài (w1, q5).
+> Lịch sử (q5 cũ, đã bỏ ở SK-164): DOK 2: áp ý "Mặt Trời cho ánh sáng ban ngày" vào ngày nhiều mây (bé dễ nghĩ mây che thì không còn ánh sáng Mặt Trời). Hình tia nắng xuyên mây là bằng chứng (cũng là hình câu w1, ôn *Thời tiết và các mùa*). Mọi câu EN tối đa tám từ.
+> Lịch sử (q5 cũ): đúng khoa học (kiến thức phổ thông, không cần cờ): ngày nhiều mây vẫn sáng vì ánh sáng Mặt Trời xuyên và tán qua lớp mây. Câu không giải thích vì sao.
+> Lịch sử (q5 cũ, 29/11 đêm; SK-164 đã giải bằng cách đổi câu): câu này cùng ảnh `explore_cloudy` và gần ý câu w1 ("The Sun is behind the clouds.") cùng bài; w1 hỏi Mặt Trời ở đâu (nhớ lại *Thời tiết*), q5 hỏi trời có còn sáng không (áp ý chính một), nên giữ. Ảnh `explore_cloudy` hai chỗ trong bài (w1, q5).
 
 ### q6
 id: ec31dc41-42cc-41c5-91db-cc934107f186

@@ -95,21 +95,21 @@
       "same_as": "tray.tray_jasmine",
       "lesson": "co-the-cua-em/nam-giac-quan-cua-em"
     },
-    "tray.tray_red_light": {
+    "tray.tray_lightning": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:BIRD_RESTS_IN_TRAFFIC_LIGHT_AT_ROOSEVELT_AND_23RD_STREET_-_NARA_-_544065.tif",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/BIRD_RESTS_IN_TRAFFIC_LIGHT_AT_ROOSEVELT_AND_23RD_STREET_-_NARA_-_544065.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "BIRD RESTS IN TRAFFIC LIGHT AT ROOSEVELT AND 23RD STREET",
-      "author": "Cornelius M. Keyes",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:BIRD_RESTS_IN_TRAFFIC_LIGHT_AT_ROOSEVELT_AND_23RD_STREET_-_NARA_-_544065.tif",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lightning_Ground_Storm_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Lightning_Ground_Storm_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lightning Ground Storm (Unsplash)",
+      "author": "Brandon Morgan littleppl85",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.1633,
-        "top": 0,
-        "width": 0.6734,
-        "height": 1
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.6625
       },
-      "note": "Chép mục gốc discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao q3 (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · Đèn đỏ đang sáng, nền trời, không số đếm ngược, không chữ."
+      "note": "SK-164 (designer 11/12): thay thẻ Red light (đèn giao thông, G1). Một tia chớp trắng xanh lớn trên mây tối, không người, không chữ; crop vuông cho thẻ giỏ Danger."
     },
     "tray.tray_rooster": {
       "same_as": "tray.tray_rooster",

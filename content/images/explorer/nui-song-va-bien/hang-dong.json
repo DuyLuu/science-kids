@@ -196,8 +196,21 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q5.q5_cave": {
-      "same_as": "learn.explore.explore_cave"
+    "q5.q5_stalactites": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Speleothems_in_Lehman_Cave_(GeoDIL_number_-_531).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Speleothems_in_Lehman_Cave_%28GeoDIL_number_-_531%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Speleothems in Lehman Cave",
+      "author": "Dexter Perkins",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.892
+      },
+      "note": "SK-164 (designer 11/12): nhũ đá thứ hai, khác explore_rock_icicles (Rawhiti): rất nhiều nhũ đá mảnh, đầu nhọn rủ xuống từ trần hang tối, thấy rõ; không người, không chữ; crop 17:10 cho lựa chọn q5. Thay q5_cave (bỏ sau grep: không chỗ nào trỏ)."
     },
     "q5.q5_cliff": {
       "source": "Wikimedia Commons",

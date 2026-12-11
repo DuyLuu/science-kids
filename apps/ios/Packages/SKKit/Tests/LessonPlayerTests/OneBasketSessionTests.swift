@@ -190,4 +190,40 @@ struct OneBasketSessionTests {
         #expect(pad.columns == 3 && pad.cell == PlayShelfLayout.regularCellBig)
         #expect(OneBasketLayout.of(height: nil, itemCount: 5, isRegular: false).open == OneBasketLayout.sheet)
     }
+
+    /// SK-164 (đề xuất A, designer 11/12): the message row is never lower than its longest line
+    /// (`messageNeed`); the open basket gives the room, never under `openLeast`; the shelf's cells
+    /// keep their touch size (≥ 72). A need under the row changes nothing (SK-071 sizes).
+    @Test(arguments: [4, 6])
+    func messageRowFitsItsLongestLine(_ itemCount: Int) {
+        // iPhone 16 page about 740 (above); iPhone 16e (844 − 47 − 34 − insets) about 745.
+        for page in [CGFloat(740), 745] {
+            let before = OneBasketLayout.of(height: page, itemCount: itemCount, isRegular: false)
+            #expect(OneBasketLayout.of(height: page, itemCount: itemCount, isRegular: false, messageNeed: 100) == before,
+                    "a short line keeps the sizes")
+            #expect(OneBasketLayout.of(height: page, itemCount: itemCount, isRegular: false, messageNeed: nil) == before)
+            for need in [CGFloat(109), 125.4, 144, 160] {
+                let layout = OneBasketLayout.of(height: page, itemCount: itemCount, isRegular: false, messageNeed: need)
+                let name = "\(page) \(itemCount) cards, need \(need)"
+                #expect(layout.messageRow == need.rounded(.up), "\(name): row \(layout.messageRow)")
+                let total = OneBasketLayout.header + layout.messageRow + layout.stage + layout.shelfHeight(itemCount: itemCount)
+                    + 3 * OneBasketLayout.gap
+                #expect(total <= page + 0.5, "\(name): \(total)")
+                #expect(layout.open.height >= OneBasketLayout.openLeast, "\(name): basket \(layout.open.height)")
+                #expect(layout.open.height < before.open.height, "\(name): the basket gives the room")
+                #expect(abs(layout.open.width / layout.open.height - 190.0 / 300.0) < 0.001)
+                #expect(layout.cell == before.cell && layout.cell >= 72, "\(name): cells \(layout.cell)")
+            }
+        }
+        // The canvas page: room for a taller row without shrinking anything else first.
+        let canvas = OneBasketLayout.of(height: 804, itemCount: 4, isRegular: false, messageNeed: 130)
+        #expect(canvas.messageRow == 130 && canvas.cell == OneBasketLayout.cellMost)
+        // iPad: nothing shrinks; the row only grows.
+        let pad = OneBasketLayout.of(height: 700, itemCount: 6, isRegular: true, messageNeed: 150)
+        #expect(pad.messageRow == 150 && pad.open == CGSize(width: 240, height: 360))
+        #expect(OneBasketLayout.of(height: 700, itemCount: 6, isRegular: true, messageNeed: 90).messageRow == OneBasketLayout.messageRowMost)
+        let zones = OneBasketLayout.ipad(sideGap: 24, cellWidth: 190, finishedWidth: 120, finishedGap: 18, messageNeed: 140)
+        #expect(zones.messageRow == 140)
+        #expect(OneBasketLayout.ipad(sideGap: 24, cellWidth: 190, finishedWidth: 120, finishedGap: 18).messageRow == OneBasketLayout.messageRowMost)
+    }
 }

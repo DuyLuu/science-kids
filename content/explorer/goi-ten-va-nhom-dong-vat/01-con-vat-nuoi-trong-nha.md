@@ -213,8 +213,9 @@ label.vi: Động vật hoang dã
 color: cham
 sentence.en: Wild animals live free, far from homes.
 sentence.vi: Động vật hoang dã sống tự do, xa nhà của người.
-fact.en: A douc finds all its food by itself.
-fact.vi: Voọc tự tìm lấy mọi thức ăn của mình.
+fact.en: Wild animals, like doucs, find their own food.
+fact.vi: Con vật hoang dã, như voọc, tự tìm lấy thức ăn.
+> SK-164 (P, 11/12): `fact` cũ "A douc finds all its food by itself." chỉ nói voọc; cò (đáp án q5) không có dấu hiệu "tự tìm thức ăn, sống tự do" ở ô Học nào (K10). Vòng 2 (K3 tester): bản vòng 1 nói "egrets" trên ảnh voọc (tên không có hình); nay `fact` nói điều chung thấy được qua con voọc trong ảnh: "Wild animals, like doucs, find their own food." (tám từ EN; phiên chính rút từ chín từ sau dev A2). Cò ở q5 là chỗ áp dụng: bé tự nhận cò là con vật hoang dã (câu chính "live free, far from homes"), loại hai thú cưng được người cho ăn (ô Pets) — DOK 2. version giữ 1 (SK-164): ô Học đổi lời, không đổi điều hỏi q5.
 > Đã kiểm SK-111 (Animal Diversity Web) Voọc hoang dã tự kiếm lá trên cây; không ai cho ăn. Nguồn (đã mở 25/11): Animal Diversity Web, "Pygathrix nemaeus", https://animaldiversity.org/accounts/Pygathrix_nemaeus/ ("Douc langurs eat mainly leaves…" · "Doucs are very particular when foraging for food."). "By itself" là cách nói cho bé của ý tự kiếm ăn (foraging).
 > `fact` mang ý chính hai ("Wild animals live free and find food.", trước chỉ ở ví dụ ba "they find their own food") nói cụ thể bằng con voọc trong ảnh (ngoại lệ hai của luật 4). Câu w2 bài một *Sinh vật sống ở đâu?* ("Wild animals find their own food.") và câu w2 bài một *Những nơi sống trên Trái Đất* cần. Câu q5 (cò tự tìm thức ăn) vẫn là DOK 2: bé loại hai thú cưng được người cho ăn (`fact` ô "Pets") và nhận ra cò là con vật hoang dã. Không trùng `fact` thẻ voọc (chân như đôi tất đỏ).
 image.brief: [ảnh] Một con voọc chà vá chân nâu ngồi trên cành cây trong rừng, thấy cả con, rõ mặt xám, chân nâu đỏ; không có người, không có biển, không có chữ, không thấy chuồng. Ưu tiên ảnh chụp ở Sơn Trà, Đà Nẵng. Từ khoá tìm ảnh (EN): red-shanked douc langur tree
@@ -496,7 +497,8 @@ explanation_correct.en: Yes! An egret finds its own food.
 explanation_correct.vi: Đúng rồi! Cò tự tìm thức ăn.
 explanation_wrong.en: The answer is the egret. It finds its own food.
 explanation_wrong.vi: Đáp án là con cò. Cò tự tìm thức ăn.
-> dựa trên ô Wild animals (con voọc tự tìm lấy mọi thức ăn) và ô Pets (mình cho mèo con ăn cá). Tên "cò" bé đã gặp ở giỏ Chơi "Flies".
+> dựa trên ô Wild animals (`fact` "Wild animals, like doucs, find their own food.", câu chính "Wild animals live free, far from homes.") và ô Pets (mình cho mèo con ăn cá). Cò là chỗ áp dụng; tên "cò" bé đã gặp ở giỏ Chơi "Flies" và thẻ Chơi `tray_egret`.
+> version giữ 1 (SK-164): chỉ đổi chỗ dựa ở ô Học; cùng điều hỏi, đáp án, lựa chọn.
 > DOK 2: dùng ý "động vật hoang dã tự tìm thức ăn" để phân loại. Cả ba ảnh bé đã gặp ở phần Chơi, không ảnh nào mới hay nổi bật.
 > Hình câu hỏi là hình vẽ (sân nhà), lựa chọn là ảnh chụp: luật "một loại hình" áp cho các lựa chọn với nhau, như *Hô hấp* bài một q1.
 

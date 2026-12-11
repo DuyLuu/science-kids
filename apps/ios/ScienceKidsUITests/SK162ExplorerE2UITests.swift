@@ -132,10 +132,10 @@ final class SK162ExplorerE2UITests: XCTestCase {
         XCTAssertFalse(bends.optionKeys.contains("q5_foot"), "ct/02 q5: `q5_foot` left \(rebuilt)")
         XCTAssertEqual(bends.rightKeys, ["q5_elbow"], "ct/02 q5: right answer the elbow")
 
-        // ct/03: three new key points.
+        // ct/03: three new key points; SK-164 (Q, key point 2 joins a Học box) "Your heart pumps blood.".
         let inside = try lesson(Self.bodyKey, 3)
-        XCTAssertEqual(inside.keyPoints, ["Some parts are hidden inside you.", "You can feel your heart beat.", "Each part does its own job."],
-                       "ct/03 key points \(rebuilt)")
+        XCTAssertEqual(inside.keyPoints, ["Some parts are hidden inside you.", "Your heart pumps blood.", "Each part does its own job."],
+                       "ct/03 key points (pack not rebuilt after SK-164?)")
 
         // ct/05 q3 (version 2): the ripe mango, not the red light.
         let senses = try lesson(Self.bodyKey, 5)

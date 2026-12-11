@@ -268,7 +268,20 @@
       "same_as": "learn.explore.explore_herd"
     },
     "vocab.zebra": {
-      "same_as": "tray.tray_zebra"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zebra_in_the_Serengeti_(28596410006).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Zebra_in_the_Serengeti_%2828596410006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Zebra in the Serengeti (28596410006)",
+      "author": "Richard Mortel from Riyadh, Saudi Arabia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.22,
+        "top": 0.22,
+        "width": 0.6,
+        "height": 0.45
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc dong-co-xavan tray.tray_zebra (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung). Vòng 2 (11/12): dời crop sang trái, thấy cả mõm, tai, thân trên; chân cắt."
     },
     "vocab.giraffe": {
       "source": "Wikimedia Commons",
@@ -287,7 +300,20 @@
       "note": "SK-048 (designer 16/11): chép mục gốc `tray.tray_africa` ở discoverer/be-mat-trai-dat/cac-chau-luc-va-dai-duong; hươu cao cổ ở vườn quốc gia Nairobi (CC BY 2.0, giữ tên gốc). Crop 2:1 cho thẻ từ (thẻ từ Explorer trên máy là khung ngang 2:1). Giữ đầu và cổ, mất phần chân."
     },
     "vocab.dry_season": {
-      "same_as": "learn.explore.explore_dry"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Savanna_Grasslands_(199168845).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Savanna_Grasslands_%28199168845%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Savanna Grasslands",
+      "author": "Javier Puig Ochoa",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.48,
+        "top": 0.3625,
+        "width": 0.4781,
+        "height": 0.425
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc dong-co-xavan learn.explore.explore_dry (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung)."
     },
     "reward.giraffe_card": {
       "same_as": "learn.explore.explore_giraffe"

@@ -351,7 +351,7 @@
         "width": 0.66,
         "height": 0.6573
       },
-      "note": "Chép mục gốc discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao learn.explore.explore_taste (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · Bát phở bò viên và đĩa rau trên bàn gỗ, không người; cắt bỏ giấy gói đũa có chữ ở bên phải."
+      "note": "Chép mục gốc discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao learn.explore.explore_taste (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · Bát mì nước bò viên và đĩa rau trên bàn gỗ, không người; cắt bỏ giấy gói đũa có chữ ở bên phải."
     },
     "vocab.taste": {
       "source": "Wikimedia Commons",
@@ -438,7 +438,7 @@
       "lesson": "co-the-cua-em/nam-giac-quan-cua-em"
     },
     "tray.tray_sweet": {
-      "same_as": "q2",
+      "same_as": "reward.sugarcane_card",
       "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
     },
     "tray.tray_salty": {

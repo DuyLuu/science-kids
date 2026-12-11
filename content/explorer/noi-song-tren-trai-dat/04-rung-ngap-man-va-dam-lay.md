@@ -25,12 +25,13 @@ vi: Em kể được tên con vật sống ở nơi đất ngập nước.
 > Sửa `swamps_have_no_life` ở ý chính ba, ô Học "Swamp" (`fact` ếch kêu ban đêm, từ SK-070 25/11; trước là ví dụ ba, nay app không đọc `examples`), "Fiddler crab", "Crane", phần Chơi và câu q6 (gắn key).
 
 ## Ý chính
-1.en: Mangroves and swamps are wet places.
-1.vi: Rừng ngập mặn và đầm lầy là nơi ngập nước.
-2.en: Mangrove water is salty. Swamp water is fresh.
-2.vi: Nước rừng ngập mặn thì mặn. Nước đầm lầy thì ngọt.
+1.en: Mangrove water is salty.
+1.vi: Nước rừng ngập mặn thì mặn.
+2.en: Swamp water is fresh, like a pond.
+2.vi: Nước đầm lầy thì ngọt, giống nước ao.
 3.en: Cranes find food. Crabs dig holes.
 3.vi: Sếu kiếm ăn. Còng đào hang.
+> Ghép ý chính (SK-164, P 11/12): ý một ghép ô Mangrove (`mangrove`, `water`, `salty`), ý hai ghép ô Swamp (`swamp`, `water`, `fresh`, `like`, `pond`), ý ba ghép ô Fiddler crab (ý ba nói cả sếu lẫn còng nên hoà ô Crane 3/3; app lấy ô Fiddler crab, dòng này sửa theo app, SK-164 A1; chữ ý ba giữ). Trước: ý một "Mangroves and swamps are wet places." chung chưa đủ hai từ với ô nào (`key_point_picture`), ý hai gộp hai nơi. Nay mỗi ý một ô, so sánh mặn / ngọt vẫn đủ ở hai ý. Ý "nơi ngập nước" còn ở Mục tiêu và câu hỏi trục. Dev chạy `--key-points` xác nhận.
 > SK-162 vòng 2 (L6): ý một và ba viết lại dùng chữ câu chính ô Học ("Cranes find food in shallow water.", "Fiddler crabs dig holes in the mud.") để ghép ảnh; ý một nêu hai nơi (ô Mangrove, Swamp) thay "wet and muddy". Dev A1 đo lại.
 > SK-162 (K8, K9): ý chính ba cũ nói "birds, fish and crabs" mà ô Học chỉ dạy sếu và còng (cá chỉ ở kệ Chơi); nay ghép đúng hai ô Crane, Fiddler crab. Giỏ Chơi ba nhóm chim, cá, cua và `done` ("Birds, fish and crabs live in muddy places.") giữ: bé gom thêm cá ở Chơi.
 > K1–K16 (SK-162, 10/12): K1 ô đầu bãi đước có bùn thấy được; K2 mỗi ô một ý; K3 tên `swamp`, `crane`, `fiddler crab` cùng ảnh của nó; K4 nước đầm lầy ngọt "like a pond" (so với ao bé biết); K5 mạch từ hai nơi tới hai con vật; K6 câu ≤ 8 từ; K8, K9 ý một → ô Mangrove/Swamp, ý hai → hai ô nước, ý ba → ô Crane, Fiddler crab; K10 mọi câu có dòng dựa trên; K11 không phủ định; K12 hint không "?", không nêu đáp án; K13 một lý do ngắn; K14 = 2 (swamp, mud; `mangrove` là tên ô đã học ở bài khác, nằm trong danh sách tên thấy được); K15 `fact` một ý; K16 không số.

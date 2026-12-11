@@ -144,10 +144,11 @@ label.vi: Cá
 color: cham
 sentence.en: Fish live in water and have fins.
 sentence.vi: Cá sống dưới nước và có vây.
-fact.en: Most fish have no eyelids to close.
-fact.vi: Phần lớn loài cá không có mí mắt để nhắm lại.
-> Đã kiểm E2 (nguồn đã dẫn): Phần lớn loài cá không có mí mắt (trừ cá mập). Nguồn (đã mở 25/11): NOAA Fisheries, "Fun facts about fascinating fish", https://www.fisheries.noaa.gov/national/outreach-and-education/fun-facts-about-fascinating-fish ("Most fish don't have eyelids (except for sharks).").
-> `fact` đổi 25/11 (chốt nguồn): bản trước "Most fish sleep with their eyes open." · "Phần lớn loài cá ngủ mà mắt vẫn mở." chỉ đỡ một phần (NOAA nói cá "nghỉ", không ngủ như thú; vế "mắt mở" phải suy). Câu mới sát nguyên văn NOAA. Ảnh cá chép đang bơi, mắt tròn không mí: khớp. Chữ in mười bốn từ.
+fact.en: A dolphin comes up to breathe air.
+fact.vi: Cá heo ngoi lên mặt nước để thở bằng không khí.
+> SK-164 (P, 11/12): `fact` cũ "Most fish have no eyelids to close." (không câu Quiz nào dựa vào) bỏ; thay bằng điều bé đối chiếu với câu chính ô Gills ("Fish breathe in water with gills.") để q6 (cá heo không phải cá) có dấu hiệu ngay trong bài (K10; góp ý G5 tester E1). Không nói thẳng đáp án: bé tự nối "cá thở bằng mang" với "cá heo thở không khí" (q6 giữ DOK 2). K2: `fact` nói một con dễ nhầm với cá, không phải cá chép của ô; chấp nhận (phiên chính 11/12). Ý "ngoi lên thở" cùng ý `fact` ô Open sea của `noi-song-tren-trai-dat/05` ("Whales come up to breathe air."). Bảy từ EN. Tên "dolphin" bé đã gặp ở thẻ Chơi bài hai và chính q6.
+> version giữ 1 (SK-164): ô Học đổi lời `fact`, không đổi điều hỏi, đáp án, lựa chọn của câu nào.
+> K3 (nhận, SK-164): tên "dolphin" ở `fact` đứng trên ảnh cá chép (tên không có hình lúc nói). Nhận vì q6 cần dấu hiệu "cá heo thở không khí" ngay trong bài; cá heo có hình ở q6 (ảnh cá heo nhảy khỏi mặt biển) và ở thẻ Chơi bài `dong-vat-co-vu`; `fact` chỉ nói điều bé đã thấy ở bài hai (cá heo ngoi lên thở).
 image.brief: [ảnh] Một con cá chép bơi trong nước trong, nhìn ngang, thấy cả con, rõ vây, đuôi và vảy; nền nước xanh, không phải cá nằm trên nền trắng; không có người, không có chữ. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
 image.alt.en: A carp swimming
 image.alt.vi: Con cá chép đang bơi
@@ -543,13 +544,15 @@ image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat
 image.alt.en: A dolphin jumping out of the sea
 image.alt.vi: Cá heo nhảy lên khỏi mặt biển
 answer: false
-hint.en: Remember the mammals lesson.
-hint.vi: Em nhớ lại bài động vật có vú nhé.
-explanation_correct.en: A baby dolphin drinks its mother's milk.
-explanation_correct.vi: Cá heo con bú sữa của cá heo mẹ.
-explanation_wrong.en: This is false. A baby dolphin drinks milk.
-explanation_wrong.vi: Câu này sai. Cá heo con bú sữa mẹ.
-> dựa trên ô Big and small của bài dong-vat-co-vu (`fact`: cá heo con bú sữa dưới nước) và ô Milk của bài đó (con non của động vật có vú bú sữa).
+hint.en: Remember how fish breathe.
+hint.vi: Em nhớ cá thở bằng gì nhé.
+explanation_correct.en: A dolphin breathes air, not water.
+explanation_correct.vi: Cá heo thở bằng không khí, không thở dưới nước.
+explanation_wrong.en: This is false. A dolphin breathes air.
+explanation_wrong.vi: Câu này sai. Cá heo thở bằng không khí.
+> SK-164 vòng 2 (P, 11/12): giải thích dùng dấu hiệu "thở không khí" (cùng `fact` ô Fish và câu chính ô Gills), thay "bú sữa" (dấu hiệu chỉ ở bài `dong-vat-co-vu`). `feedback_true` giữ. K3 (nhận, SK-164): tên "dolphin" ở `fact` ô Fish đứng trên ảnh cá chép, nhưng cá heo có hình ngay ở q6 (ảnh cá heo nhảy khỏi mặt biển) và ở thẻ Chơi bài hai; q6 là chỗ bé gặp tên cùng hình. version giữ 1 (SK-164): chỉ đổi lời giải thích, cùng điều hỏi, đáp án Sai.
+> dựa trên ô Fish (`fact` "A dolphin comes up to breathe air.") và ô Gills (câu chính "Fish breathe in water with gills."); ôn thêm ô Big and small, Milk của bài dong-vat-co-vu (cá heo con bú sữa).
+> version giữ 1 (SK-164): chỉ đổi lời hint, chỗ dựa ở ô Học; cùng điều hỏi, đáp án Sai.
 feedback_true.en: A dolphin breathes air and drinks milk.
 feedback_true.vi: Cá heo thở bằng không khí và bú sữa mẹ.
 > Câu misconception (`water_animals_are_fish`), bằng hình: cá heo sống dưới biển, có vây, tên tiếng Việt có chữ "cá". Bé còn nghĩ "sống dưới nước là cá" sẽ chạm ngón cái lên.

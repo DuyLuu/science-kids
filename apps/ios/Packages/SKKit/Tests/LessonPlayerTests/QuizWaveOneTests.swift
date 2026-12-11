@@ -676,9 +676,9 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // (key point 3 takes "Tiny leaves"), `hoa-nhieu-mau-nhieu-hinh` [1, 3, 2] → [4, 3, 1],
         // `vong-doi-cua-cay` [1, 2, 4] → [1, 3, 4] (key point 2 takes "Fruit and seeds").
         "cay-quanh-em/cay-co-hoa-re-than-la-hoa": [1, 3, 4],
-        // Weak but not wrong (`key_point_picture` accepted by phiên chính 11/12, SK-163): key
-        // point 3 ("do not pick them") shares no word with a group and takes the leftover one,
-        // "Petals"; 1 takes "No flowers", 2 takes "Colours".
+        // 1 takes "No flowers", 2 takes "Colours", 3 takes "Petals". SK-164 (R): key point 3 is
+        // "Petals are big and soft." now, sharing its words with the Petals group (it was "do not
+        // pick them", no shared word, `key_point_picture` accepted at SK-163); same row (dev A1).
         "cay-quanh-em/hoa-nhieu-mau-nhieu-hinh": [4, 3, 1],
         "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay": [2, 1, 4],
         "cay-quanh-em/la-cay-nhieu-hinh-nhieu-co": [1, 2, 4],

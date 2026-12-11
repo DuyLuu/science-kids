@@ -5,8 +5,8 @@ import XCTest
 /// cards dog, cat, parakeet, goldfish. Keys, words and right baskets are read from the pack, never
 /// copied here. Criteria "Chơi trên iPhone 16", "Sai không vào giỏ", "Kéo" (SK-074 đợt 4 bước 7),
 /// plus SK-078 (lessons without Chơi: `thoi-tiet-va-cac-mua/05` and `song-ho-va-vong-tuan-hoan-nuoc/01`
-/// go Học → Quiz), the shots of lesson 2 ("In water") and
-/// lesson 5 ("Two legs"), and the round-3 checks (topic #9 lesson 3 title, `thoi-tiet-va-cac-mua/02`).
+/// go Học → Quiz), the shots of two more basket lessons of the topic (picked from the pack:
+/// SK-164), and the round-3 checks (topic #9 lesson 3 title, `thoi-tiet-va-cac-mua/02`).
 ///
 /// SK-071 step 2: these are step 1's screen (every basket at once, the big view's small baskets),
 /// pinned with `-SKPlayMode all_at_once` whatever the pack's rules say; one basket at a time is
@@ -234,11 +234,21 @@ final class SK071RealLessonUITests: XCTestCase {
 
     // MARK: - Other lessons
 
-    /// Shots for the designer: lesson 2 ("In water", the duckweed pond) and lesson 5 ("Two
-    /// legs"), the basket screen and the big view's small baskets.
-    func testShotsLesson2And5() throws {
-        for (slug, name) in [("dong-vat-co-vu", "lesson2"), ("co-the-cac-con-vat", "lesson5")] {
-            let other = try pack.lesson(slug)
+    /// Shots for the designer: two more lessons of *Naming and grouping animals* that play
+    /// baskets, the basket screen and the big view's small baskets. SK-164: was lessons 2 and 5
+    /// by slug (`testShotsLesson2And5`); both play `arrange_board` now (the board has its own
+    /// sweep, `SK116ArrangeLabelsUITests.testEveryExplorerBoard`), so the lessons are picked from
+    /// the pack: the first two `sort_into_groups` of the topic after lesson 1 (pack of 11/12:
+    /// `chim-va-bo-sat`, `con-vat-an-gi`).
+    func testShotsTwoMoreBasketLessons() throws {
+        let topic = SK161ExplorerE1UITests.animalsKey
+        let others = pack.lessons(ofTopic: topic).map(\.lesson)
+            .filter { $0.slug != lesson.slug && ($0.raw["play"] as? [String: Any])?["type"] as? String == "sort_into_groups" }
+            .prefix(2)
+        XCTAssertEqual(others.count, 2, "\(topic): two more lessons play baskets")
+        for other in others {
+            let slug = other.slug
+            let name = slug
             let otherSort = try Sort(other)
             let app = try openPlay(other, reduceMotion: true)
             for group in otherSort.groups {

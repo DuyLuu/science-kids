@@ -12572,6 +12572,27 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.953Z"
         },
+        "Con vật hoang dã, như voọc, tự tìm lấy thức ăn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "con vật hoang dã như vọc tự tìm lấy thức ăn",
+            "con vật hoang dã như vọc tự tìm lấy thức ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T23:58:10.714Z"
+        },
         "Con vật khác của rạn": {
           "variant": 3,
           "flags_before": [
@@ -13676,6 +13697,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.865Z"
+        },
+        "Cá heo ngoi lên mặt nước để thở bằng không khí.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cá heo ngoi lên mặt nước để thở bằng không khí",
+            "cá heo ngôi lên mặt nước để thở bằng không khí"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-10T23:58:10.716Z"
         },
         "Cá heo, cá voi trắng và chim yến kêu lách cách. Cú thì không.": {
           "variant": 1,
@@ -32194,6 +32236,25 @@
             4
           ],
           "chosen_at": "2026-12-10T01:25:28.506Z"
+        },
+        "Em nghĩ tới thứ quả vắt vào cốc nước nhé.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ tới thứ quả vắt vào cốc nước nhé",
+            "em nghĩ tới thứ quả vắt vào cốc nước nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T00:00:06.180Z"
         },
         "Em nghĩ tới thức ăn, nước và chỗ nấp.": {
           "variant": 2,
@@ -57475,6 +57536,25 @@
             4
           ],
           "chosen_at": "2026-11-17T19:16:41.932Z"
+        },
+        "Mũi em ngửi được mùi của bát mì nước khi em ăn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mũi em ngửi được mùi của bát mì nước khi em ăn",
+            "mũi em ngửi được mùi của bát mì nước khi em ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T00:00:06.186Z"
         },
         "Mũi em nhận ra rất nhiều mùi.": {
           "variant": 0,
@@ -106572,6 +106652,25 @@
           ],
           "chosen_at": "2026-12-10T05:57:29.557Z"
         },
+        "hoa dâm bụt": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hoa dâm bụt",
+            "hoa dâm bụt"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T00:01:40.259Z"
+        },
         "hoa dại giúp ong quay trở lại": {
           "variant": 0,
           "flags_before": [
@@ -132166,6 +132265,25 @@
             4
           ],
           "chosen_at": "2026-11-12T06:30:07.174Z"
+        },
+        "Đúng rồi! Ánh sáng của nó chiếu khắp bầu trời.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi ánh sáng của nó chiếu khắp bầu trời",
+            "đúng rồi ánh sáng của nó chiếu khắp bầu trời"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T00:03:07.848Z"
         },
         "Đúng rồi! Ánh sáng không tới được hang sâu, nên mắt không thấy gì.": {
           "variant": 1,

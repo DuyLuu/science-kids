@@ -148,7 +148,9 @@ public enum SortAppLine {
 /// SK-071 step 2 (designer 28–29/11, `Explorer-Play-OneBasket`): the sizes of the one-basket
 /// screen, from the height the page has, so it fits one screen without scrolling (the canvas is
 /// 804 high; an iPhone 16 page has less). The canvas sizes are the most: shelf cells shrink
-/// first (120 → 104), then the message row (122 → 108), then the basket stage.
+/// first (120 → 104), then the message row (122 → 108), then the basket stage. SK-164: a row
+/// taller than that for its longest line takes the room from the open basket (down to
+/// `openLeast`), never from the shelf.
 ///
 /// iPhone: header 72 · 12 · message row 122 · 12 · stage 322 (open basket 190 × 300 at the
 /// bottom, 22 above it; small baskets × 0.368 in a column each side) · 12 · shelf (4 cards: 2
@@ -186,6 +188,9 @@ public struct OneBasketLayout: Equatable, Sendable {
     /// The open basket is never smaller than this (the name and photo stay readable).
     public static let openLeast: CGFloat = 200
 
+    /// The measured need, rounded up (`0` before it is measured).
+    static func measured(_ messageNeed: CGFloat?) -> CGFloat { (messageNeed ?? 0).rounded(.up) }
+
     public func rows(itemCount: Int) -> Int { max(1, Int((Double(itemCount) / Double(columns)).rounded(.up))) }
 
     public func shelfHeight(itemCount: Int) -> CGFloat {
@@ -196,12 +201,14 @@ public struct OneBasketLayout: Equatable, Sendable {
     /// SK-112 C (canvas `iPad-Play-OneBasket-*`, `layout.ipad.basket_*_explorer`): the canvas
     /// sizes, nothing shrinks (the iPad has the room). Open basket `240 × 379`, small `88 × 139`,
     /// shelf three columns of `cellWidth × 180`.
-    public static func ipad(sideGap: CGFloat, cellWidth: CGFloat, finishedWidth: CGFloat, finishedGap: CGFloat) -> OneBasketLayout {
+    /// SK-164: `messageNeed` (the longest line's height) only ever makes the message row taller.
+    public static func ipad(sideGap: CGFloat, cellWidth: CGFloat, finishedWidth: CGFloat, finishedGap: CGFloat,
+                            messageNeed: CGFloat? = nil) -> OneBasketLayout {
         let open = Tokens.Layout.Ipad.basketOpenExplorer
         let mini = Tokens.Layout.Ipad.basketMiniExplorer
         let ratio = sheet.height / sheet.width
         var layout = OneBasketLayout(
-            messageRow: messageRowMost, stage: (open * ratio).rounded() + openTop,
+            messageRow: max(messageRowMost, measured(messageNeed)), stage: (open * ratio).rounded() + openTop,
             open: CGSize(width: open, height: (open * ratio).rounded()), mini: CGSize(width: mini, height: (mini * ratio).rounded()),
             columns: Tokens.Layout.Ipad.Grid.shelfExplorer.columns, cell: Tokens.Layout.Ipad.Grid.shelfExplorer.cellHeight, sideGap: sideGap
         )
@@ -213,24 +220,40 @@ public struct OneBasketLayout: Equatable, Sendable {
     }
 
     /// `height`: the page's height for the content (`nil` before it is measured: canvas sizes).
-    public static func of(height: CGFloat?, itemCount: Int, isRegular: Bool) -> OneBasketLayout {
+    /// SK-164 (đề xuất A, designer 11/12): `messageNeed`, the height of the longest line the
+    /// bubble can show on the screen; the message row is never lower (no line is cut), the open
+    /// basket gives the room (down to `openLeast`). The shelf's cells still shrink first.
+    public static func of(height: CGFloat?, itemCount: Int, isRegular: Bool, messageNeed: CGFloat? = nil) -> OneBasketLayout {
+        let need = measured(messageNeed)
         if isRegular {
-            return OneBasketLayout(messageRow: messageRowMost, stage: 360 + openTop, open: CGSize(width: 240, height: 360),
+            return OneBasketLayout(messageRow: max(messageRowMost, need), stage: 360 + openTop, open: CGSize(width: 240, height: 360),
                                    mini: CGSize(width: 88, height: 138), columns: 3, cell: PlayShelfLayout.regularCellBig, sideGap: 24)
         }
         let columns = itemCount <= 4 ? 2 : 3
         var layout = OneBasketLayout(messageRow: messageRowMost, stage: sheet.height + openTop, open: sheet,
                                      mini: CGSize(width: sheet.width * miniScale, height: sheet.height * miniScale),
                                      columns: columns, cell: cellMost, sideGap: 10)
-        guard let height, height > 0 else { return layout }
+        guard let height, height > 0 else {
+            layout.messageRow = max(messageRowMost, need)
+            return layout
+        }
         func stageRoom() -> CGFloat {
             height - header - layout.messageRow - 3 * gap - layout.shelfHeight(itemCount: itemCount)
         }
         let wanted = sheet.height + openTop
         let rows = CGFloat(layout.rows(itemCount: itemCount))
+        // SK-071 order, sized as if every line were short: cells (120 → 104), then the row (→ 108).
         if stageRoom() < wanted { layout.cell = max(cellLeast, cellMost - (wanted - stageRoom()) / rows) }
-        if stageRoom() < wanted { layout.messageRow = max(messageRowLeast, messageRowMost - (wanted - stageRoom())) }
-        let stage = min(wanted, max(openLeast + openTop, stageRoom()))
+        if stageRoom() < wanted { layout.messageRow = max(messageRowLeast, layout.messageRow - (wanted - stageRoom())) }
+        // SK-164 (đề xuất A; tester lượt máy 11/12 #4): what a long line needs above that comes
+        // from the open basket, not the shelf: the cells keep their size. Only if the basket would
+        // go under `openLeast` do the cells give the rest (never under `cellLeast`).
+        layout.messageRow = max(layout.messageRow, need)
+        let least = openLeast + openTop
+        if stageRoom() < least, layout.cell > cellLeast {
+            layout.cell = max(cellLeast, layout.cell - (least - stageRoom()) / rows)
+        }
+        let stage = min(wanted, max(least, stageRoom()))
         let scale = (stage - openTop) / sheet.height
         layout.stage = stage
         layout.open = CGSize(width: sheet.width * scale, height: sheet.height * scale)

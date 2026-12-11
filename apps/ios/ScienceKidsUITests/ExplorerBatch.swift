@@ -69,7 +69,47 @@ enum ExplorerBatch {
         }
         usleep(PlayDrag.settle)
         PackPlay.shot(test, shot)
+        if type == "sort_into_groups" {
+            let cut = bubbleCut(app, name: name)
+            XCTAssertTrue(cut.isEmpty, cut.joined(separator: "; "))
+        }
         return true
+    }
+
+    /// SK-164: the one-basket bubble prints its lines whole (probe `lesson.play.message.first` /
+    /// `.second`, `-SKPlayProbe YES`: each line as drawn against its whole height at full size;
+    /// `whole`, not shrunk, not cut "…"), and so does every other line the screen can show
+    /// (`lesson.play.message.longest`: every basket's name, card names, `feedback`, `group_done`,
+    /// `messages.done`, the hints, measured hidden; the row at least the longest; `moves=0`: the
+    /// row did not change height once shown). Empty when whole; else one problem per probe.
+    static func bubbleCut(_ app: XCUIApplication, name: String) -> [String] {
+        let first = A2Lesson.element(app, "lesson.play.message.first")
+        guard first.waitForExistence(timeout: 5) else { return ["\(name): no bubble probe (is -SKPlayProbe on?)"] }
+        var problems: [String] = []
+        let longest = A2Lesson.element(app, "lesson.play.message.longest")
+        let longestValue = longest.exists ? (longest.value as? String ?? "") : "none"
+        if !longestValue.hasPrefix("whole") { problems.append("\(name): bubble longest line \(longestValue)") }
+        if !longestValue.contains(";moves=0;") { problems.append("\(name): message row moved once shown \(longestValue)") }
+        if let lines = Self.probeNumber(longestValue, "lines"), let measured = Self.probeNumber(longestValue, "measured"),
+           measured < lines {
+            problems.append("\(name): \(measured) bubble lines measured for \(lines) lines \(longestValue)")
+        }
+        let firstValue = first.value as? String ?? ""
+        if !firstValue.hasPrefix("whole") { problems.append("\(name): bubble first line \(firstValue)") }
+        if firstValue.contains("second=true") {
+            let second = A2Lesson.element(app, "lesson.play.message.second")
+            if !second.waitForExistence(timeout: 2) {
+                problems.append("\(name): no bubble second-line probe")
+            } else if let value = second.value as? String, !value.hasPrefix("whole") {
+                problems.append("\(name): bubble second line \(value)")
+            }
+        }
+        return problems
+    }
+
+    /// The number after `name=` in a probe value (`…;name=12;…`).
+    static func probeNumber(_ value: String, _ name: String) -> Int? {
+        value.split(separator: ";").first { $0.hasPrefix("\(name)=") }.flatMap { Int($0.dropFirst(name.count + 1)) }
     }
 
     /// One of the baskets `groups` shows (one basket at a time opens the first of the content's).

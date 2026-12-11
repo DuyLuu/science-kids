@@ -108,20 +108,8 @@
       "note": "Designer (agent) 18/11, SK-051: bốn củ cải trắng dài còn cuống lá trên mặt gỗ; cắt bỏ mép dưới. Hình gốc của chủ đề."
     },
     "q2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Starr-160912-0586-Saccharum_officinarum-Hawaiian_variety_Honuaula_dark_red_stems-Maui_Nui_Botanical_Garden_Kahului-Maui_(29587391121).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Starr-160912-0586-Saccharum_officinarum-Hawaiian_variety_Honuaula_dark_red_stems-Maui_Nui_Botanical_Garden_Kahului-Maui_%2829587391121%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Starr-160912-0586-Saccharum officinarum-Hawaiian variety Honuaula dark red stems-Maui Nui Botanical Garden Kahului-Maui (29587391121)",
-      "author": "Forest and Kim Starr",
-      "license": "CC BY 3.0 us",
-      "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
-      "note": "Designer (agent) 18/11, SK-051: thân mía tím (cây đứng, không phải bó đã chặt).",
-      "crop": {
-        "left": 0,
-        "top": 0.219,
-        "width": 1,
-        "height": 0.562
-      }
+      "same_as": "learn.explore.explore_eat_leaves",
+      "note": "SK-164 (designer 11/12): q2 mới hỏi rau muống ('We eat water spinach stems and leaves.'), dùng bó rau muống 4:3; ảnh mía chỉ còn ở reward.sugarcane_card (đã có khoá riêng, cùng ảnh, crop reward)."
     },
     "q3.q3_mustard": {
       "source": "Wikimedia Commons",

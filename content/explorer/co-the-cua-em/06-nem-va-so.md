@@ -20,7 +20,7 @@ vi: Nếm và sờ
 en: I can tell things by taste and touch.
 vi: Em nhận ra mọi thứ nhờ nếm và sờ.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E2 Explorer, ticket SK-162, ngày 10/12/2026 (content-editor V2; bậc ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-049, ngày 17/11/2026.
-> Sườn: lesson 6 `more-about-taste-and-touch` (`docs/oak/human-body-parts.md`). Dùng ý, viết lại. Không dùng ví dụ cánh tay chạm kim loại lạnh làm bằng chứng "nhiều giác quan cùng lúc" (chỉ một giác quan); dùng ăn xoài, ăn phở. Hộp sờ của sườn thay bằng mít, gối bông, đá viên. Ý "chỉ sờ bằng bàn tay" đã gắn key ở bài 4; bài này chỉ ôn ở câu q5, không gắn key.
+> Sườn: lesson 6 `more-about-taste-and-touch` (`docs/oak/human-body-parts.md`). Dùng ý, viết lại. Không dùng ví dụ cánh tay chạm kim loại lạnh làm bằng chứng "nhiều giác quan cùng lúc" (chỉ một giác quan); dùng ăn xoài, ăn súp (SK-164: trước là "ăn phở", G5). Hộp sờ của sườn thay bằng mít, gối bông, đá viên. Ý "chỉ sờ bằng bàn tay" đã gắn key ở bài 4; bài này chỉ ôn ở câu q5, không gắn key.
 > Bài `review`: Khởi động ba câu ôn bài 5, bài 3 và *Chuỗi thức ăn*. Sửa `one_sense_at_a_time` ở ý chính ba, ô "Many senses" và câu q6 (gắn key).
 > An toàn: chỉ nếm thứ người lớn đưa cho (ô "Ask first"; từ SK-071 bước 2 kệ Chơi không còn món bẫy bi thuỷ tinh, xà phòng); không câu nào rủ bé nếm, ngửi, sờ đồ lạ; không "nóng" trong ví dụ sờ. Không bản đồ lưỡi, không "mũi giúp nếm" (`taste_only_tongue` thuộc Discoverer *Não bộ và giác quan*).
 
@@ -130,7 +130,7 @@ feedback_false.vi: Đàn gà này đang ăn thóc.
 > Câu hỏi trục: How do we taste and touch things? · Em nếm và sờ mọi thứ bằng cách nào?
 > Bốn ô: các vị (lưỡi), các cảm giác khi chạm (da), một lúc dùng nhiều giác quan (ăn xoài), và lời dặn hỏi người lớn trước khi nếm.
 > Ô "Tastes" chỉ nói vị, không vẽ, không nói vùng lưỡi. Ô "Many senses" nói mũi ngửi thấy mùi thơm, không nói mũi giúp nếm.
-> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Bốn ví dụ bắt buộc ô "Many senses" (nhìn, ngửi, nếm, sờ khi ăn xoài; câu q6 `one_sense_at_a_time`) nay gộp thành `fact` ô đó ("You see, smell, taste and feel it."); câu q6 vẫn là áp dụng sang bát phở (DOK 2). Lời dặn "chỉ nếm thứ người lớn đưa cho" (ví dụ một ô "Ask first") đã ở câu chính ô đó; `fact` thêm lý do (luật 5). Câu q1 (chanh chua) dựa vào ảnh chanh ô "Tastes" (câu chính có "sour"), món quả chanh ở nhóm "Sour" của kệ Chơi (từ SK-071 bước 2: ảnh chanh là ảnh giỏ "Sour") và gợi ý (app không đọc câu ví dụ từ vựng; `sour` không ở `term_keys`; tester lô 2 Nên sửa 1); câu q2 (đường không mặn) là hiểu biết đời thường; câu q3 (mít có gai) dựa vào câu chính ô "Touch" ("prickly") và ảnh quả mít. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Bốn ví dụ bắt buộc ô "Many senses" (nhìn, ngửi, nếm, sờ khi ăn xoài; câu q6 `one_sense_at_a_time`) nay gộp thành `fact` ô đó ("You see, smell, taste and feel it."); câu q6 vẫn là áp dụng sang bát súp (DOK 2). Lời dặn "chỉ nếm thứ người lớn đưa cho" (ví dụ một ô "Ask first") đã ở câu chính ô đó; `fact` thêm lý do (luật 5). Câu q1 (chanh chua) dựa vào ảnh chanh ô "Tastes" (câu chính có "sour"), món quả chanh ở nhóm "Sour" của kệ Chơi (từ SK-071 bước 2: ảnh chanh là ảnh giỏ "Sour") và gợi ý (app không đọc câu ví dụ từ vựng; `sour` không ở `term_keys`; tester lô 2 Nên sửa 1); câu q2 (đường không mặn) là hiểu biết đời thường; câu q3 (mít có gai) dựa vào câu chính ô "Touch" ("prickly") và ảnh quả mít. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: 8c524c35-ecdd-4de5-be4b-c68a5c83b298
@@ -196,7 +196,7 @@ sentence.vi: Khi ăn xoài, em dùng nhiều giác quan.
 fact.en: You see, smell, taste and feel it.
 fact.vi: Em nhìn, ngửi, nếm và sờ được quả xoài.
 > Đã kiểm SK-111 (Penn State Extension, NIDCD) Khi ăn, mình dùng cùng lúc nhiều giác quan: mắt nhìn, mũi ngửi, lưỡi nếm, da cảm nhận. Nguồn (đã mở 26/11): Penn State Extension, Better Kid Care, lesson eat3, https://extension.psu.edu/programs/betterkidcare/lessons/eat3 (khám phá thức ăn bằng "the five basic senses of sight, touch, taste, smell and hearing"); US National Institute on Deafness and Other Communication Disorders, "Taste Disorders", https://www.nidcd.nih.gov/health/taste-disorders ("the sensations of heat, cold, and texture, combine with a food's aroma to produce a perception of flavor."). Ghép hai trang. Câu không nói mũi giúp nếm.
-> `fact` gộp bốn ví dụ bắt buộc (ngoại lệ một luật 4): câu q6 (`one_sense_at_a_time`) cần. Bốn việc, mỗi việc một giác quan, không nói mũi giúp nếm. Không có chi tiết bất ngờ ngoài việc kể đủ bốn giác quan trong một miếng ăn (lệch Quyết định 21, ghi ở bảng `fact`). Câu q6 áp sang bát phở, chữ khác ("one sense at a time"), nên vẫn là DOK 2. "it" là quả xoài (câu chính vừa đọc); bản VI gọi tên.
+> `fact` gộp bốn ví dụ bắt buộc (ngoại lệ một luật 4): câu q6 (`one_sense_at_a_time`) cần. Bốn việc, mỗi việc một giác quan, không nói mũi giúp nếm. Không có chi tiết bất ngờ ngoài việc kể đủ bốn giác quan trong một miếng ăn (lệch Quyết định 21, ghi ở bảng `fact`). Câu q6 áp sang bát súp (ảnh bát phở), chữ khác ("one sense at a time"), nên vẫn là DOK 2. "it" là quả xoài (câu chính vừa đọc); bản VI gọi tên.
 image.brief: Dùng lại hình `explore_join` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): ripe yellow mango whole plain background
 image.alt.en: A ripe yellow mango
 image.alt.vi: Quả xoài chín vàng
@@ -246,7 +246,7 @@ term_keys: taste, touch
 > Ráp lại phần giác quan của chủ đề (bài bốn: năm giác quan; bài năm: nghe, ngửi để biết điều gì xảy ra; bài sáu: nếm). Ý chính một của bài này (lưỡi nếm vị) ở giỏ cuối; ý "nhiều giác quan cùng lúc" (ý chính ba) ở câu q6. Giống Chơi bài bốn ở ba giỏ và ba thẻ (gà trống, mưa, hoa nhài), có chủ ý: bài ráp hình lớn gọi lại hình của bài trước; phần mới là mùi khét (bài năm) và hai vị của bài này.
 > *(Lịch sử, giỏ SK-071 bước 2, 29/11 sáng tới 29/11 tối: ba giỏ theo vị "Sweet" (xoài chín, nải chuối), "Sour" (xoài xanh), "Salty" (muối), bốn thẻ. Đổi sang ba giỏ bộ phận để thành bài ráp hình lớn. Bỏ thẻ xoài chín, nải chuối (ảnh "Dùng lại hình"; grep 29/11 tối không bài nào trỏ `tray_ripe_mango`, `tray_banana` của bài này). Giữ `tray_green_mango` (hình gốc, *Cây quanh em* bài bốn, năm và *Lớn lên* bài năm trỏ khoá này) và `tray_salt` (hình gốc). Ý ba vị ngọt, chua, mặn còn ở ô Học "Tastes", câu q1 (chua), q2 (đường không mặn), q4 (ngọt). Bỏ ba ảnh giỏ mía, chanh, cánh đồng muối khỏi Chơi.)*
 > Thứ tự giỏ: "Hear" trước (tiếng gà gáy, tiếng mưa: bé nghĩ ra tiếng ngay khi nhìn ảnh), "Smell" thứ hai, "Taste" là giỏ cuối (phần của bài này). Thẻ bánh mì cháy là "mùi khét" (nhãn), không phải món để nếm.
-> Ảnh giỏ là ba ảnh chụp giỏ của bài bốn (trống trường, bó sả, bát phở), khác mọi thẻ; không dùng hình vẽ tai, mũi, lưỡi để kệ chỉ có một loại hình (ảnh chụp). Bát phở cũng là hình câu q6 (hai chỗ trong bài).
+> Ảnh giỏ là ba ảnh chụp giỏ của bài bốn (trống trường, bó sả, bát mì nước), khác mọi thẻ; không dùng hình vẽ tai, mũi, lưỡi để kệ chỉ có một loại hình (ảnh chụp). Bát mì nước cũng là hình câu q6 (hai chỗ trong bài).
 
 ### tray
 id: f21a84a2-f66a-4a7e-8d46-9c3d48ce178f
@@ -258,7 +258,7 @@ messages.start.en: Hear it, smell it, or taste it?
 messages.start.vi: Em nghe, ngửi hay nếm thấy nó?
 messages.done.en: Great! Your senses tell you so much.
 messages.done.vi: Tuyệt! Các giác quan cho em biết thật nhiều điều.
-> **E2 29/11 tối:** `messages.start.en` rút từ chín từ (đếm "Do you hear it, smell it, or taste it?" là chín, vượt trần tám) còn sáu từ, cùng dạng bài bốn; VI giữ. Cần `tts` `messages.start.en`. Ảnh giỏ cùng vật với thẻ (tester E1e mục 4, `tray_salty` cánh đồng muối với thẻ muối): **đã hết** từ khi E1a đổi Chơi sang ba giỏ giác quan; giỏ "Taste" là bát phở, thẻ là muối hột và xoài xanh.
+> **E2 29/11 tối:** `messages.start.en` rút từ chín từ (đếm "Do you hear it, smell it, or taste it?" là chín, vượt trần tám) còn sáu từ, cùng dạng bài bốn; VI giữ. Cần `tts` `messages.start.en`. Ảnh giỏ cùng vật với thẻ (tester E1e mục 4, `tray_salty` cánh đồng muối với thẻ muối): **đã hết** từ khi E1a đổi Chơi sang ba giỏ giác quan; giỏ "Taste" là bát mì nước, thẻ là muối hột và xoài xanh.
 > `prompt` sáu từ, `start` sáu từ, `done` bảy từ EN. Chữ mới **cần clip** EN và VI: `prompt`, `start`, `done`, ba nhãn giỏ (cùng chữ bài bốn, khoá khác thì sinh lại), bốn thẻ mới (nhãn và `feedback`).
 
 #### group tray_hear
@@ -282,9 +282,9 @@ label.en: Taste
 label.vi: Nếm
 color: cham
 image.brief: Dùng lại hình `explore_taste` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): pho bowl steaming Vietnamese noodle soup
-image.alt.en: A bowl of pho
-image.alt.vi: Bát phở
-> Ba tên giỏ đúng chữ giỏ bài bốn (một ý một nhãn). `alt` bát phở theo `alt` riêng của chủ đề (bỏ chữ "hot" · "nóng", như câu q6).
+image.alt.en: A bowl of noodle soup
+image.alt.vi: Bát mì nước
+> Ba tên giỏ đúng chữ giỏ bài bốn (một ý một nhãn). `alt` bát mì nước theo `alt` riêng của chủ đề (bỏ chữ "hot" · "nóng", như câu q6). SK-164 (11/12, version giữ 1): `alt` đổi từ "A bowl of pho" · "Bát phở" cho nhất quán G5 với q6; ảnh vẫn là `explore_taste`.
 
 #### item tray_rooster
 label.en: Rooster crowing
@@ -366,8 +366,8 @@ prompt.vi: Thứ nào có vị chua?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of a fruit you squeeze on pho.
-hint.vi: Em nghĩ tới thứ quả vắt vào bát phở nhé.
+hint.en: Think of a fruit you squeeze into water.
+hint.vi: Em nghĩ tới thứ quả vắt vào cốc nước nhé.
 explanation_correct.en: Yes! Green mangoes taste sour, too.
 explanation_correct.vi: Đúng rồi! Xoài xanh cũng có vị chua.
 explanation_wrong.en: The answer is the lime. Limes taste sour.
@@ -553,21 +553,22 @@ misconception: one_sense_at_a_time
 prompt.en: You use one sense at a time.
 prompt.vi: Mỗi lúc em chỉ dùng được một giác quan.
 image.brief: Dùng lại hình `explore_taste` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): pho bowl steaming Vietnamese noodle soup
-image.alt.en: A bowl of pho
-image.alt.vi: Bát phở
+image.alt.en: A bowl of noodle soup
+image.alt.vi: Bát mì nước
 answer: false
 hint.en: Think about lunch with your family.
 hint.vi: Em nghĩ tới bữa cơm cùng cả nhà nhé.
-explanation_correct.en: Eating pho, you see, smell and taste it.
-explanation_correct.vi: Khi ăn phở, em vừa nhìn, vừa ngửi, vừa nếm.
+explanation_correct.en: Eating soup, you see, smell and taste it.
+explanation_correct.vi: Khi ăn bát mì nước, em vừa nhìn, vừa ngửi, vừa nếm.
 explanation_wrong.en: This is false. You use many senses at once.
 explanation_wrong.vi: Câu này sai. Em dùng nhiều giác quan cùng một lúc.
-feedback_true.en: Your nose smells the pho as you eat.
-feedback_true.vi: Mũi em ngửi thấy mùi phở khi em ăn.
+feedback_true.en: Your nose smells the soup as you eat.
+feedback_true.vi: Mũi em ngửi được mùi của bát mì nước khi em ăn.
 > `alt` riêng của chủ đề (bảng "alt riêng" ở `_topic.md`): bỏ chữ "hot" · "nóng" của `alt` gốc (quy ước không nhấn đồ nóng). Từ khoá chép đúng truy vấn đầu của hình gốc.
-> Câu misconception (`one_sense_at_a_time`), bằng hình, DOK 2: bé còn nghĩ "mỗi lúc một giác quan" sẽ chạm Đúng. Bé áp ô "Many senses" (ăn xoài) vào một món mới (bát phở). Câu chỉ kiểm một việc: một lúc có dùng được nhiều giác quan không.
-> Hình là bát phở (đúng vật bé ăn), không có người, không đẩy về phía nào. Gợi ý là cảnh quen (bữa cơm cả nhà), không trỏ tới ô Học. Phản hồi nói mũi ngửi thấy mùi khi ăn, không nói mũi giúp nếm.
-> `explanation_correct` đứng một mình cho thẻ "Ý sai → Ý đúng": "You use one sense at a time." → "Eating pho, you see, smell and taste it.".
+> SK-164 (11/12, version giữ 1; G5): chữ bé nghe đổi từ "phở" sang "súp": hint q1 "Think of a fruit you squeeze on pho." · "…vắt vào bát phở nhé." → "…into water." · "…vắt vào cốc nước nhé."; `explanation_correct` "Eating pho, …" → "Eating soup, …" · "Khi ăn bát súp, …"; `feedback_true` "…the pho…" → "…the soup…" · "…mùi món súp…". Ảnh vẫn là bát phở (một bát súp mì); ô Many senses (xoài) đứng cạnh nên G5 đạt. `alt` q6 đổi "A bowl of pho" · "Bát phở" → "A bowl of noodle soup" · "Bát mì nước" (→ designer: sửa `alt` q6 trong JSON `nem-va-so.json`, giỏ Taste `:284` cùng ảnh sẽ sửa sau khi pm chốt; `alt` chỉ là nhãn VoiceOver). Câu vẫn DOK 2 (áp ô Many senses sang món khác); K10: `> dựa trên ô Many senses`; K12: hint q1 không nói tên đáp án.
+> Câu misconception (`one_sense_at_a_time`), bằng hình, DOK 2: bé còn nghĩ "mỗi lúc một giác quan" sẽ chạm Đúng. Bé áp ô "Many senses" (ăn xoài) vào một món mới (bát mì nước, câu nói "súp"). Câu chỉ kiểm một việc: một lúc có dùng được nhiều giác quan không.
+> Hình là bát mì nước (đúng vật bé ăn), không có người, không đẩy về phía nào. Gợi ý là cảnh quen (bữa cơm cả nhà), không trỏ tới ô Học. Phản hồi nói mũi ngửi thấy mùi khi ăn, không nói mũi giúp nếm.
+> `explanation_correct` đứng một mình cho thẻ "Ý sai → Ý đúng": "You use one sense at a time." → "Eating soup, you see, smell and taste it.".
 
 ## Từ vựng
 
@@ -650,17 +651,17 @@ image.alt.vi: Đôi bàn chân trần trên bãi cỏ
 - **Hình vẽ mới:** không có.
 - **Hình dùng lại:**
   - Trong chủ đề: `tray_burnt`, `explore_bread` ở bài `co-the-cua-em/nhin-ngui-va-nghe` (w1, q1); `tray_sugar`, `explore_touch` ở bài `co-the-cua-em/nam-giac-quan-cua-em` (q1, q2, q5, thẻ).
-  - *Não bộ và giác quan* bài 3 `giac-quan-gui-tin-ve-nao`: `q1` chanh (ô Tastes, kệ, q1, q4, từ `sour`), `explore_join` xoài chín (ô Many senses, kệ, từ `taste`), `q5` sạp hoa quả (ô Ask first), `explore_taste` bát phở (q6, `alt` riêng).
+  - *Não bộ và giác quan* bài 3 `giac-quan-gui-tin-ve-nao`: `q1` chanh (ô Tastes, kệ, q1, q4, từ `sour`), `explore_join` xoài chín (ô Many senses, kệ, từ `taste`), `q5` sạp hoa quả (ô Ask first), `explore_taste` bát mì nước (q6, giỏ Taste, `alt` riêng).
   - *Não bộ và giác quan* bài 1 `nao-dieu-khien-co-the`: `q5_pillow` (q3, từ `touch`).
   - *Hô hấp* `tho-khi-chay-nhay/heart`, `duong-di-cua-khong-khi/stomach` (w2, hình vẽ).
   - *Gọi tên và nhóm động vật* bài 1: `w1` hàng rào tre (hình câu w2, q1, q3, q4), `q4_banana` nải chuối (kệ, q4).
   - *Sinh vật sống ở đâu?*: `tray_marble` bi thuỷ tinh (kệ).
   - *Chuỗi thức ăn* bài 1: `explore_fed` (w3).
-- **Crop riêng:** `explore_feel` ở khung vuông, thẻ năm hai (q3), thẻ từ hai một; `q4_bitter_melon` ở thẻ năm hai và thẻ từ hai một; `tray_sugar` ở thẻ năm hai (q1) và khung bốn ba (q2); `explore_touch` ở khung bốn ba (q5) và sticker vuông (thẻ); `explore_taste` bát phở ở khung bốn ba (q6). Hình vẽ `tray_heart`, `tray_stomach` ở thẻ hai lựa chọn mười bảy mười: đệm nền kem hai bên.
+- **Crop riêng:** `explore_feel` ở khung vuông, thẻ năm hai (q3), thẻ từ hai một; `q4_bitter_melon` ở thẻ năm hai và thẻ từ hai một; `tray_sugar` ở thẻ năm hai (q1) và khung bốn ba (q2); `explore_touch` ở khung bốn ba (q5) và sticker vuông (thẻ); `explore_taste` bát mì nước ở khung bốn ba (q6). Hình vẽ `tray_heart`, `tray_stomach` ở thẻ hai lựa chọn mười bảy mười: đệm nền kem hai bên.
 - **Không đặt cạnh nhau:** bát đường và bát muối không cùng một câu hay một kệ (q1 có đường, kệ có muối, không câu nào có cả hai).
-- **An toàn:** không đồ nóng đang dùng (bát phở là ảnh gốc, chỉ đổi `alt`; designer kiểm ảnh không có nồi sôi, bếp lửa); không dao cạnh quả mít.
+- **An toàn:** không đồ nóng đang dùng (bát mì nước là ảnh gốc, chỉ đổi `alt`; designer kiểm ảnh không có nồi sôi, bếp lửa); không dao cạnh quả mít.
 - **Màu:** Học: Tastes `vang_hoe`, Touch `gi_dong`, Many senses `cham`, Ask first `nau_dat`. Chơi (giỏ, SK-071): Ngọt `vang_hoe`, Chua `gi_dong`, Mặn `cham`.
-- **Chơi từ SK-081 (29/11 tối, bài ráp hình lớn), không ảnh mới:** ba giỏ "Hear" (trống trường `explore_send` của *Não bộ và giác quan* bài ba), "Smell" (bó sả `tray_smell` của bài bốn), "Taste" (bát phở `explore_taste`, cùng ảnh câu q6, `alt` riêng); sáu thẻ: gà trống gáy (`w1` *Não bộ* bài một), mưa trên mái (`tray_rain_roof`), hoa nhài (`w2` *Não bộ* bài một), bánh mì cháy (`tray_burnt` bài năm), xoài xanh (`tray_green_mango`, gốc), muối (`tray_salt`, gốc). Crop vuông. Designer: bỏ mục `tray.tray_sweet`, `tray.tray_sour`, `tray.tray_salty`, `tray.tray_ripe_mango`, `tray.tray_banana`; thêm `tray.tray_hear`, `tray.tray_smell`, `tray.tray_taste`, `tray.tray_rooster`, `tray.tray_jasmine`, `tray.tray_rain`, `tray.tray_burnt` (ảnh có sẵn, `same_as` như bài bốn, năm); giữ `tray.tray_green_mango`, `tray.tray_salt`. Bảng số chỗ dưới là trước 29/11 tối: `explore_join` nay hai chỗ (ô Học, từ `taste`), `q4_banana` một (q4), `q1` chanh bốn (ô Tastes, q1, q4, từ `sour`), `tray_burnt` hai (w1, thẻ), `explore_taste` hai (giỏ, q6).
+- **Chơi từ SK-081 (29/11 tối, bài ráp hình lớn), không ảnh mới:** ba giỏ "Hear" (trống trường `explore_send` của *Não bộ và giác quan* bài ba), "Smell" (bó sả `tray_smell` của bài bốn), "Taste" (bát mì nước `explore_taste`, cùng ảnh câu q6, `alt` riêng); sáu thẻ: gà trống gáy (`w1` *Não bộ* bài một), mưa trên mái (`tray_rain_roof`), hoa nhài (`w2` *Não bộ* bài một), bánh mì cháy (`tray_burnt` bài năm), xoài xanh (`tray_green_mango`, gốc), muối (`tray_salt`, gốc). Crop vuông. Designer: bỏ mục `tray.tray_sweet`, `tray.tray_sour`, `tray.tray_salty`, `tray.tray_ripe_mango`, `tray.tray_banana`; thêm `tray.tray_hear`, `tray.tray_smell`, `tray.tray_taste`, `tray.tray_rooster`, `tray.tray_jasmine`, `tray.tray_rain`, `tray.tray_burnt` (ảnh có sẵn, `same_as` như bài bốn, năm); giữ `tray.tray_green_mango`, `tray.tray_salt`. Bảng số chỗ dưới là trước 29/11 tối: `explore_join` nay hai chỗ (ô Học, từ `taste`), `q4_banana` một (q4), `q1` chanh bốn (ô Tastes, q1, q4, từ `sour`), `tray_burnt` hai (w1, thẻ), `explore_taste` hai (giỏ, q6).
 - *(Lịch sử)* **Chơi từ SK-071 bước 2 (29/11, nháp AI):** ba giỏ. "Sweet" là bó mía tím (`q2` của `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay`), "Sour" là quả chanh cắt đôi (`q1` của *Não bộ và giác quan* bài ba; thẻ cũ thành ảnh giỏ), "Salty" là cánh đồng muối (`salty` của `be-mat-trai-dat/cac-chau-luc-va-dai-duong`, Discoverer). Thẻ: xoài chín, nải chuối; xoài xanh; muối (bốn ảnh chụp). Bỏ thẻ bi thuỷ tinh, xà phòng (ảnh xà phòng nếu đã chọn thì để kho, không chỗ nào trỏ). Không cần ảnh mới. Mục chọn ảnh (designer): `tray.tray_lime` → `tray.tray_sour` (cùng ảnh, crop vuông); thêm `tray.tray_sweet` (`same_as` `q2` của bài mía), `tray.tray_salty` (`same_as` `salty` của bài Discoverer; nếu `same_as` không sang được nhóm tuổi khác thì chép mục), crop vuông; bỏ `tray.tray_marbles`, `tray.tray_soap` nếu không còn chỗ trỏ. Ảnh giỏ "Salty" phải thấy rõ đống muối trắng, không thấy mặt người.
 - **Không đặt cạnh nhau (SK-071):** bát đường không làm ảnh giỏ "Sweet" vì thẻ muối hột trông giống.
 - **Số chỗ dùng mỗi ảnh (luật 7, sau SK-071; chốt sau `images check`):** `explore_join` (ô Many senses, thẻ, từ `taste`) ba; `q4_banana` (thẻ, q4) hai; `tray_green_mango`, `tray_salt`, mía, cánh đồng muối mỗi ảnh một; `q1` chanh (ô Tastes, giỏ, q1, q4, từ `sour`) năm, có từ trước, thẻ thành ảnh giỏ nên không tăng (SK-077).
@@ -671,4 +672,4 @@ image.alt.vi: Đôi bàn chân trần trên bãi cỏ
 - **Thứ tự trong file** (app xáo, SK-047): w2 đáp án chỗ một, q1 chỗ một, q3 chỗ hai, q4 chỗ ba.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** giỏ "Hear" mở trước. Chạm Hoa nhài → thẻ lắc, về kệ, đọc "Can you hear a flower? Try a sniff.". Chạm Gà trống gáy, Mưa trên mái nhà → giỏ đóng, giỏ "Smell" mở. Chạm Muối → về kệ, đọc "Think of a tiny pinch in soup.". Chạm Hoa nhài, Bánh mì cháy → giỏ "Taste" mở. Chạm Xoài xanh, Muối → `messages.done` "Great! Your senses tell you so much.", mũi tên sang Quiz.
 - **Khởi động trỏ bài khác:** w1 → `co-the-cua-em/nhin-ngui-va-nghe`, w2 → `co-the-cua-em/bo-phan-ben-trong-co-the` (bài 3 do biên tập viên khác viết song song), w3 → `chuoi-thuc-an/con-vat-kiem-an-the-nao` (đã có id). Chạy `ids` cho bài 1 đến 5 trước bài này.
-- **Từ EN có thể ngoài Starters/Movers:** sense, senses, tongue, skin, sour, salty, bitter, bitter melon, prickly, jackfruit, pebble, pillow, fluffy, squeeze, bumps, grown-up, pho, burnt, stomach, tummy, chest, marbles, soap, lime. Nghe thử giọng EN đọc "bitter melon", "jackfruit", "prickly", "pho"; VI "mướp đắng", "sần sùi", "mùi khét".
+- **Từ EN có thể ngoài Starters/Movers:** sense, senses, tongue, skin, sour, salty, bitter, bitter melon, prickly, jackfruit, pebble, pillow, fluffy, squeeze, bumps, grown-up, burnt, stomach, tummy, chest, marbles, soap, lime. Nghe thử giọng EN đọc "bitter melon", "jackfruit", "prickly"; VI "mướp đắng", "sần sùi", "mùi khét".

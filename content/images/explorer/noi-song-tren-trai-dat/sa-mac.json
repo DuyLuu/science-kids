@@ -308,10 +308,36 @@
       "same_as": "vocab.camel"
     },
     "vocab.oasis": {
-      "same_as": "learn.explore.explore_oasis"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oasis_in_Libya.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Oasis_in_Libya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Oasis in Libya",
+      "author": "Sfivat",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Oasis_in_Libya.jpg",
+      "crop": {
+        "left": 0.15,
+        "top": 0.25,
+        "width": 0.75,
+        "height": 0.5
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc sa-mac learn.explore.explore_oasis (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung)."
     },
     "vocab.fennec_fox": {
-      "same_as": "learn.explore.explore_fennec"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vulpes_zerda_615513692.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Vulpes_zerda_615513692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Vulpes zerda 615513692",
+      "author": "Horatiu Stefanie",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.29,
+        "top": 0.2501,
+        "width": 0.5051,
+        "height": 0.4999
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc sa-mac learn.explore.explore_fennec (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung)."
     },
     "reward.fennec_card": {
       "same_as": "learn.explore.explore_fennec"

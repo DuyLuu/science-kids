@@ -21,8 +21,8 @@ en: I can compare flowers by colour and shape.
 vi: Em so sánh được hoa theo màu và hình.
 > Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E3 (SK-163, content-editor W, 11/12): viết lại chữ (w3 bump vì ô `recall_from` đã đổi ở E2; bỏ `bloom`, `moss`; bỏ số ở `fact` ô Petals; K13 q4). Ticket gốc SK-051 (18/11/2026). Mọi dòng `id:` để trống; chạy `ids` sau bài 6 (Khởi động trỏ bài 6 và bài 3).
 > Sườn: Oak Y1 L6 `common-flowering-plants` (`docs/oak/identifying-plants-and-their-basic-parts.md`). Hoa của sườn (anh túc, lưu ly, cúc) thay bằng sen, hướng dương, hoa giấy, hoa mai, hoa phượng. Không app nhận diện cây (sườn có): gọi tên hoa bằng chọn hình.
-> Bài `review`: Khởi động ôn trộn bài 6, bài 3 và *Thời tiết và các mùa* (mốc khoảng một tháng); câu q5 nối bài 1, 4, 5 (hạt có từ hoa).
-> Ví dụ cây không có hoa chỉ là dương xỉ, rêu; không cỏ, lúa, xoài. Chỉ nói "hoa giấy", không "cánh hoa giấy" (phần màu là lá bắc). Có câu ngắm hoa, không hái (ý chính ba, ô Colours, câu q3).
+> Bài `review`: Khởi động ôn trộn bài 6, bài 3 và *Thời tiết và các mùa* (mốc khoảng một tháng). (SK-164: q5 nay là câu hình nhiều màu, ô Colours; không còn câu nối bài 4.)
+> Ví dụ cây không có hoa chỉ là dương xỉ, rêu; không cỏ, lúa, xoài. Chỉ nói "hoa giấy", không "cánh hoa giấy" (phần màu là lá bắc). (SK-164: lời dặn ngắm hoa, không hái đã bỏ khỏi bài.)
 > Sửa `all_plants_have_flowers` ở ý chính một, ô No flowers, phần Chơi (nhóm `limit`) và câu q6 (gắn key). *(SK-071 bước 2, 29/11: phần Chơi nay là giỏ "No flowers", không còn nhóm `limit`; 29/11 chiều giỏ này chuyển xuống mở cuối.)*
 
 ## Ý chính
@@ -30,14 +30,15 @@ vi: Em so sánh được hoa theo màu và hình.
 1.vi: Có cây có hoa, có cây không có hoa.
 2.en: Flowers come in many colours and shapes.
 2.vi: Hoa có nhiều màu, nhiều hình.
-3.en: Look at flowers, but do not pick them.
-3.vi: Mình ngắm hoa, không hái hoa.
-> K1–K16 (SK-163, 11/12): K1 Đạt (ô đầu bông sen); K2 Đạt; K3 sửa (bỏ `moss`, không có hình); K4 Đạt; K5 Đạt (khuôn song song: cánh, hình, màu, cây không hoa); K6 sửa ô Petals (16 thành 15 từ); K7 Đạt; K8–K9 Đạt (ý 3 ghép `fact` ô Colours); K10 sửa w3, thêm dòng `>`; q5 miễn `> K10:` (câu ôn nối bài 4); K11 Đạt; K12 Đạt; K13 sửa q4; K14 ≤ 2 (bỏ `bloom`, `moss`; `petal`, `fern` là tên thấy được); K15 Đạt; K16 sửa (bỏ "three days" ở `fact`). G5: sen, hoa giấy, phượng đứng cạnh hướng dương, dương xỉ.
+3.en: Petals are big and soft.
+3.vi: Cánh hoa to và mềm.
+> SK-164 (R vòng 1, 11/12, phiên chính chốt phương án 1; R vòng 2: "bright" đổi "big" vì "bright" chưa được nói ở ô Học nào, tester K9): ý 3 cũ "Look at flowers, but do not pick them." là lời dặn, không thấy được trong hình (G1) và chỉ ghép ô Petals bằng tay. Ý 3 mới là điều thấy ở ảnh sen hồng: cánh hoa to, mềm. 5 từ, không phủ định, chung `petals`, `big`, `soft` với câu chính ô Petals "A lotus has big, soft pink petals." (cả ba chữ bé đã nghe) nên máy ghép ô Petals. K8 ≤ 8 từ; 0 thuật ngữ mới (`petal` đã là tên thấy được ở ô Petals). Lời dặn ngắm hoa, không hái bỏ khỏi bài (không câu Quiz nào còn dựa).
+> Lịch sử, K1–K16 (SK-163, 11/12; ý 3, q3, q5 đã đổi ở SK-164, đọc theo ghi chú SK-164): K1 Đạt (ô đầu bông sen); K2 Đạt; K3 sửa (bỏ `moss`, không có hình); K4 Đạt; K5 Đạt (khuôn song song: cánh, hình, màu, cây không hoa); K6 sửa ô Petals (16 thành 15 từ); K7 Đạt; K8–K9 Đạt (ý 3 ghép `fact` ô Colours); K10 sửa w3, thêm dòng `>`; q5 miễn `> K10:` (câu ôn nối bài 4); K11 Đạt; K12 Đạt; K13 sửa q4; K14 ≤ 2 (bỏ `bloom`, `moss`; `petal`, `fern` là tên thấy được); K15 Đạt; K16 sửa (bỏ "three days" ở `fact`). G5: sen, hoa giấy, phượng đứng cạnh hướng dương, dương xỉ.
 > version: w3 bump 1 thành 2 (đổi điều được hỏi: hoa sen thành hoa phượng, theo ô `recall_from` còn lại ở E2). Các câu khác `> version giữ 1 (SK-163): chỉ đổi lời` (câu chính ô No flowers, `fact` ô Petals, giải thích q4, q6; từ vựng `bloom` thành `sunflower`).
-> K4 (SK-163 vòng 2): ý 1 nay chung hai gốc từ (`plant`, `flower`) với câu chính ô No flowers ("Ferns are plants with no flowers.") nên ghép ô đó. Ý 3 là lời dặn ứng xử, không có ô nào tả điều đó bằng chữ trùng; app lấy ô Petals cho ý 3 (0 từ chung, ô còn lại; ô Colours thuộc ý 2; khớp bảng `KeyPointPicturesTests` [4,3,1]). Miễn K4 cho ý 3.
-> ghép tay (SK-163 vòng 3): ý 3 → ô Petals (app thực ghép như vậy); pm đã nhận cảnh báo `key_point_picture` 11/12.
-> Vòng 2: câu chính ô No flowers thêm "plants" (6 từ, ô 13 từ), q5 `explanation_correct` nêu lý do (hoa có thể thành quả), dòng `> ôn bài` q5 đứng ngay trước `prompt.en`. Chỉ đổi lời: `> version giữ 1 (SK-163)`.
-> Ý ba đổi từ "We look at flowers, we do not pick them." ở "Bảng soạn" (chín từ) cho đủ tám từ; bản VI giữ đúng câu ticket.
+> Lịch sử, K4 (SK-163 vòng 2; ý 3 cũ, đã thay ở SK-164): ý 1 nay chung hai gốc từ (`plant`, `flower`) với câu chính ô No flowers ("Ferns are plants with no flowers.") nên ghép ô đó. Ý 3 là lời dặn ứng xử, không có ô nào tả điều đó bằng chữ trùng; app lấy ô Petals cho ý 3 (0 từ chung, ô còn lại; ô Colours thuộc ý 2; khớp bảng `KeyPointPicturesTests` [4,3,1]). Miễn K4 cho ý 3.
+> Lịch sử (SK-163 vòng 3, đã bỏ ở SK-164): ghép tay ý 3 cũ → ô Petals, pm nhận cảnh báo `key_point_picture`. Nay ý 3 mới chung từ với ô Petals nên máy tự ghép (`[4,3,1]` giữ).
+> Vòng 2: câu chính ô No flowers thêm "plants" (6 từ, ô 13 từ). (q5 cũ, lịch sử: đã dựng lại ở SK-164.) Chỉ đổi lời: `> version giữ 1 (SK-163)`.
+> Lịch sử: ý ba cũ đổi từ "We look at flowers, we do not pick them." (SK-051); bỏ ở SK-164.
 > Thứ tự ô Học đi từ cụ thể (cánh hoa sen, hình hoa hướng dương, màu hoa giấy) tới ý phân loại (cây không có hoa).
 
 ## Khởi động
@@ -136,9 +137,9 @@ feedback_false.vi: Em nhìn những bông hoa đỏ trên cây này.
 ## Học
 
 > Câu hỏi trục: Hoa khác nhau thế nào, và cây nào không có hoa? (ô cuối "No flowers" cùng các ô cánh, hình, màu trả lời)
-> Bốn ô: cánh hoa (sen), hình hoa (hướng dương), màu hoa (hoa giấy), cây không có hoa (dương xỉ, rêu). Ô Colours có lời dặn ngắm, không hái và cành có gai.
-> Ô Shapes không nói hạt hướng dương ở đâu, để câu q5 là bé tự nối từ bài 4, 5 (hoa thành quả, trong quả có hạt).
-> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lý do của ý chính ba "ngắm hoa, không hái" (ví dụ hai ô Colours; câu q3) chuyển vào `fact` ô Colours bằng một sự thật khoa học ("Picked flowers lose water and soon wilt."); ngoại lệ hai luật 4 (một phần). Lời dặn "cành hoa giấy có gai nhọn" (ví dụ ba ô Colours) **không còn được đọc**: PM chốt bỏ 26/11, Quyết định 35. Câu q4 (hoa nào hồng như hoa đào) dựa vào chữ câu hỏi ("pink") và câu chính ô Petals (sen hồng), không cần ví dụ hoa đào. Gợi ý câu q6 ("Think of a damp, shady forest floor.") trước dựa vào ví dụ một ô No flowers (dương xỉ ưa râm, ẩm), nay dựa vào ảnh dương xỉ ở nền rừng; câu q6 dựa vào câu chính ô No flowers. `fact` ô Shapes không nói hạt hướng dương (câu q5). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
+> Bốn ô: cánh hoa (sen), hình hoa (hướng dương), màu hoa (hoa giấy), cây không có hoa (dương xỉ, rêu). (SK-164: ô Colours không còn lời dặn ngắm, không hái; `fact` nói hoa giấy mọc thành chùm lớn, thấy trong ảnh.)
+> Ô Shapes không nói hạt hướng dương ở đâu (ý hạt ở bài 4, 5; câu q5 cũ nối ý đó, đã thay ở SK-164).
+> Lịch sử (SK-164: ý chính ba "ngắm hoa, không hái", `fact` "Picked flowers lose water and soon wilt." và câu q3 cũ đã bỏ; ô Colours nay có `fact` về giàn hoa giấy): SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lý do của ý chính ba "ngắm hoa, không hái" (ví dụ hai ô Colours; câu q3) chuyển vào `fact` ô Colours bằng một sự thật khoa học ("Picked flowers lose water and soon wilt."); ngoại lệ hai luật 4 (một phần). Lời dặn "cành hoa giấy có gai nhọn" (ví dụ ba ô Colours) **không còn được đọc**: PM chốt bỏ 26/11, Quyết định 35. Câu q4 (hoa nào hồng như hoa đào) dựa vào chữ câu hỏi ("pink") và câu chính ô Petals (sen hồng), không cần ví dụ hoa đào. Gợi ý câu q6 ("Think of a damp, shady forest floor.") trước dựa vào ví dụ một ô No flowers (dương xỉ ưa râm, ẩm), nay dựa vào ảnh dương xỉ ở nền rừng; câu q6 dựa vào câu chính ô No flowers. `fact` ô Shapes không nói hạt hướng dương (câu q5). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
 ### explore
 id: 4a6338ac-2ee3-4831-8ed5-a948db8797de
@@ -159,7 +160,7 @@ fact.vi: Mỗi bông sen chỉ nở được vài ngày.
 > K1, K3: `w1_lotus` cho thấy một bông sen hồng, cánh to, mềm; câu chính nói "petals" khi bé đang nhìn đúng những cánh đó (tên thấy được `petal`).
 > SK-163 (11/12): `fact` bỏ số "three days" (K16: ảnh không đếm được ba ngày) và rút 8 thành 7 từ để ô ≤ 15 từ (8 + 7). "A few days" vẫn là điều thú vị, giữ `[CẦN KIỂM]` bên dưới (nguồn nói ba ngày).
 > [CẦN KIỂM] Mỗi bông sen (*Nelumbo nucifera*) nở khoảng ba ngày rồi cánh rụng. Nguồn (đã mở 26/11): NC State Extension, Plant Toolbox, "Nelumbo nucifera", https://plants.ces.ncsu.edu/plants/nelumbo-nucifera/ ("Each blossom lasts for three days."); National Parks Board Singapore, Flora & Fauna Web, "Nelumbo nucifera", https://www.nparks.gov.sg/florafaunaweb/flora/8/4/8471 ("The flowers last for about 3 days, closing at night and re-opening the following morning."). SK-111 giữ cờ: dòng số liệu (số ngày hoa nở); nguồn đỡ đúng số, chờ người kiểm.
-> Một con số (ba), không quá mười. Không trùng `fact` lô 1 về sen (#2 bài 5: "A lotus flower opens in the morning sun.", "Water rolls off a lotus leaf in drops.") và lô 2 (#5 bài 2: "Lotus flowers open in summer, too."). Không nói hạt (câu q5). Nối ý chính ba (ngắm hoa vì hoa chỉ nở ít ngày). Hợp ảnh bông sen trên ao.
+> Một con số (ba), không quá mười. Không trùng `fact` lô 1 về sen (#2 bài 5: "A lotus flower opens in the morning sun.", "Water rolls off a lotus leaf in drops.") và lô 2 (#5 bài 2: "Lotus flowers open in summer, too."). Không nói hạt (câu q5). (Ý chính ba cũ "ngắm hoa" đã bỏ ở SK-164; `fact` này giữ như điều thú vị.) Hợp ảnh bông sen trên ao.
 image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
 image.alt.en: A lotus flower on a pond
 image.alt.vi: Bông hoa sen trên mặt ao
@@ -200,21 +201,22 @@ label.vi: Nhiều màu
 color: nau_dat
 sentence.en: Bougainvillea flowers come in many colours.
 sentence.vi: Hoa giấy có rất nhiều màu.
-fact.en: Picked flowers lose water and soon wilt.
-fact.vi: Hoa bị hái mất nước nên mau héo.
-> Đã kiểm SK-111 (Oklahoma State Extension, McGill OSS) Hoa bị ngắt khỏi cây mất nước nhanh nên héo. Nguồn (đã mở 26/11): Oklahoma State University Extension, "The Care and Handling of Cut Flowers", https://extension.okstate.edu/fact-sheets/the-care-and-handling-of-cut-flowers ("Water loss in cut flowers can occur rapidly leading to wilting."); McGill University, Office for Science and Society, "How to keep cut flowers looking fresh", https://www.mcgill.ca/oss/article/you-asked-general-science/how-keep-cut-flowers-looking-fresh-science ("If plants can't suck in enough water, their hydrostatic pressures fall, and you get wilting, floppy stems, leaves, and petals."). Đổi 26/11 (chốt nguồn): bản đầu "Picked flowers wilt fast, so leave them growing." có vế lời khuyên không nguồn nào đỡ.
-> **Ngoại lệ ghi ở TEMPLATE** (ngoại lệ hai luật 4, một phần): mang **lý do** của ý chính ba ("Look at flowers, but do not pick them."), mà câu q3 ("We pick the flowers we see in parks.", DOK 1) cần; câu chính ô này phải giữ ý "nhiều màu" (câu q1 cần). Bé nghe "hái thì hoa héo" rồi bác câu q3; gợi ý q3 ("Think of others who want to see them.") đỡ thêm. Không khuôn "look, but never touch", không chép chữ ý chính ba. Dùng chữ "wilt" bài 2 đã dạy. Lời dặn "cành có gai" (ví dụ ba) bỏ, PM chốt 26/11, Quyết định 35.
-image.brief: [ảnh] Một giàn hoa giấy màu hồng tím (một màu) phủ trên cổng hay bờ tường, chụp ngang, nhiều chùm hoa; không người, không biển, không chữ trên cổng hay tường. Đúng loài *Bougainvillea*. Một màu để món Chơi chỉ vào nhóm Màu hồng. Ảnh ngang (khung vuông ô Học, món Chơi, thẻ ba lựa chọn 5:2 câu q1, thẻ từ 2:1). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): Bougainvillea; pink bougainvillea gate; magenta bougainvillea wall
-image.alt.en: Pink bougainvillea over a gate
-image.alt.vi: Giàn hoa giấy hồng trên cổng
+fact.en: The flowers grow in big bunches.
+fact.vi: Hoa mọc thành từng chùm lớn.
+> version giữ 1 (SK-164): R vòng 1b. `fact` cũ ("Picked flowers lose water and soon wilt.") là lý do của ý chính ba cũ, đã bỏ. Vòng 1 viết "Bougainvillea climbs over walls and gates."; ảnh designer là bụi hoa trắng, hồng nhạt, tím giữa lá, không có tường, nên đổi sang điều thấy trong ảnh (hoa mọc thành chùm). Câu chính 6 từ, `fact` 6 từ (12). Không số, không so sánh, không lời dặn; không câu Quiz nào dựa vào `fact` này (q1 dựa ô Shapes và câu chính ô này, q5 mới dựa câu chính ô này).
+> Lịch sử (SK-111, đã bỏ ở SK-164; `fact` cũ nói hoa hái thì héo): Đã kiểm Hoa bị ngắt khỏi cây mất nước nhanh nên héo. Nguồn (đã mở 26/11): Oklahoma State University Extension, "The Care and Handling of Cut Flowers", https://extension.okstate.edu/fact-sheets/the-care-and-handling-of-cut-flowers ("Water loss in cut flowers can occur rapidly leading to wilting."); McGill University, Office for Science and Society, "How to keep cut flowers looking fresh", https://www.mcgill.ca/oss/article/you-asked-general-science/how-keep-cut-flowers-looking-fresh-science ("If plants can't suck in enough water, their hydrostatic pressures fall, and you get wilting, floppy stems, leaves, and petals."). Đổi 26/11 (chốt nguồn): bản đầu "Picked flowers wilt fast, so leave them growing." có vế lời khuyên không nguồn nào đỡ.
+> Lịch sử (đã bỏ ở SK-164): ngoại lệ TEMPLATE "`fact` mang lý do của ý chính ba cũ" không còn; ý chính ba nay là "Petals are big and soft.".
+image.brief: [ảnh] **Ảnh mới (SK-164, K3): một bụi hoa giấy hai màu hồng đậm và trắng giữa lá xanh, không tường, không cổng** (không cam, không vàng để câu q1 "yellow petals" còn một đáp án), chụp ngang, nhiều chùm hoa; không người, không biển, không chữ. Đúng loài *Bougainvillea*. Ảnh một màu cũ thay (lý do "một màu cho món Chơi giỏ màu" hết từ SK-081). Ảnh ngang (khung vuông ô Học, món Chơi, thẻ ba lựa chọn 5:2 câu q1, thẻ từ 2:1). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): multicolor bougainvillea wall; pink white bougainvillea gate; bougainvillea two colours fence
+image.alt.en: Pink and white flowers among green leaves
+image.alt.vi: Hoa hồng và trắng giữa những lá xanh
 examples.1.en: pink, purple, white or orange
 examples.1.vi: hồng, tím, trắng hay cam
-examples.2.en: look, but do not pick
-examples.2.vi: ngắm thôi, đừng hái nhé
-examples.3.en: its stems have sharp thorns
-examples.3.vi: cành hoa giấy có gai nhọn
-> Chỉ nói "hoa giấy" · "bougainvillea flowers", không "cánh hoa giấy" (phần màu là lá bắc; SK-051). Ví dụ hai là ý chính ba; ví dụ ba là lời dặn an toàn (từ SK-070 lô 3: lý do của ý chính ba ở `fact` ô này; lời dặn gai bỏ, Quyết định 35).
-> [CẦN KIỂM] Hoa giấy có nhiều màu (hồng, tím, trắng, cam); phần có màu là lá bắc (bài không nói); cành có gai.
+examples.2.en: bunches of flowers on a green bush
+examples.2.vi: từng chùm hoa trên bụi cây xanh
+examples.3.en: one bush can have many colours
+examples.3.vi: một bụi hoa có thể có nhiều màu
+> Chỉ nói "hoa giấy" · "bougainvillea flowers", không "cánh hoa giấy" (phần màu là lá bắc; SK-051). Ví dụ không còn lời dặn hái hoa hay gai (SK-164; app không đọc `examples` khi ô có `fact`). `alt` mới theo ảnh nhiều màu; khi designer chốt ảnh, sửa `alt` khớp màu thật.
+> [CẦN KIỂM] Hoa giấy có nhiều màu (hồng, tím, trắng, cam); phần có màu là lá bắc (bài không nói); cây leo (ví dụ hai ô, app không đọc).
 
 #### group explore_no_flowers
 label.en: No flowers
@@ -342,11 +344,11 @@ feedback.vi: Bên trong nó có gì? Một cái hột to!
 label.en: Bougainvillea
 label.vi: Hoa giấy
 group: tray_flowers
-image.brief: Dùng lại hình `explore_bougainvillea`. Từ khoá tìm ảnh (EN): Bougainvillea
-image.alt.en: Pink bougainvillea over a gate
-image.alt.vi: Giàn hoa giấy hồng trên cổng
-feedback.en: Look at the bright bunches on the gate.
-feedback.vi: Em nhìn những chùm rực rỡ trên cổng nhé.
+image.brief: Dùng lại hình `explore_bougainvillea` (ảnh nhiều màu mới, SK-164). Từ khoá tìm ảnh (EN): multicolor bougainvillea wall
+image.alt.en: Pink and white flowers among green leaves
+image.alt.vi: Hoa hồng và trắng giữa những lá xanh
+feedback.en: Look at the bright bunches of colour.
+feedback.vi: Em nhìn những chùm màu rực rỡ nhé.
 
 #### item tray_beans
 label.en: Mung beans
@@ -408,13 +410,15 @@ image.alt.vi: Bông hướng dương to, tròn
 
 #### option q1_bougainvillea
 correct: false
-feedback.en: These bougainvillea flowers are pink.
-feedback.vi: Hoa giấy này màu hồng.
+feedback.en: These flowers are pink and white.
+feedback.vi: Những bông hoa này màu hồng và trắng.
+> version giữ 1 (SK-164, R vòng 2): bỏ "tím · purple" (ảnh chốt hồng đậm và trắng, tester mở ảnh không thấy tím).
 label.en: bougainvillea
 label.vi: hoa giấy
-image.brief: Dùng lại hình `explore_bougainvillea`. Từ khoá tìm ảnh (EN): Bougainvillea
-image.alt.en: Pink bougainvillea over a gate
-image.alt.vi: Giàn hoa giấy hồng trên cổng
+image.brief: Dùng lại hình `explore_bougainvillea` (ảnh nhiều màu mới, SK-164). Từ khoá tìm ảnh (EN): multicolor bougainvillea wall
+image.alt.en: Pink and white flowers among green leaves
+image.alt.vi: Hoa hồng và trắng giữa những lá xanh
+> SK-164 (R vòng 1): `feedback` đổi lời theo ảnh nhiều màu ("pink" một màu không còn đúng); designer sửa màu trong `feedback` nếu ảnh chốt khác (hồng, trắng, tím). `version` câu q1 giữ 1.
 
 ### q2
 id: f96ded7a-6ba3-4434-ba3c-5bfd0db22fdb
@@ -441,24 +445,26 @@ feedback_false.vi: Bông hướng dương này có hình tròn.
 ### q3
 id: 5cd7f243-c3ac-40e2-8f08-e507d04f9f2c
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Colours (`fact` "Picked flowers lose water and soon wilt."; hình giàn hoa giấy)
-prompt.en: We pick the flowers we see in parks.
-prompt.vi: Thấy hoa trong công viên, mình hái hoa.
-image.brief: Dùng lại hình `q1_flowers` ở bài `sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho`. Từ khoá tìm ảnh (EN): colorful flower bed sunny garden
-image.alt.en: A sunny flower bed
-image.alt.vi: Luống hoa đầy nắng
+> dựa trên ô Petals (câu chính "A lotus has big, soft pink petals."; ý chính 3 "Petals are big and soft."; hình sen hồng)
+> SK-164 (R vòng 1, 11/12): dựng lại theo ý chính ba mới. Câu cũ "We pick the flowers we see in parks." (Sai, dựa `fact` hoa héo) bỏ cùng ý chính ba cũ. Câu mới vẫn `true_false` DOK 1 đáp án Sai; đổi điều được hỏi nên `version` 1 thành 2. Giữ `id`.
+prompt.en: These petals are hard and grey.
+prompt.vi: Những cánh hoa này cứng và màu xám.
+image.brief: Dùng lại hình `explore_look` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa` (hoa mười giờ hồng, cánh mềm, thấy rõ ở ảnh; không dùng ảnh sen vì sen đã nhiều chỗ). Từ khoá tìm ảnh (EN): Portulaca grandiflora. Thay `q3` cũ (luống hoa) trong JSON; luống hoa chuyển sang đáp án q5.
+image.alt.en: A pink and white flower with thin green leaves
+image.alt.vi: Bông hoa hồng và trắng với lá xanh mảnh
 answer: false
-hint.en: Think of others who want to see them.
-hint.vi: Em nghĩ tới những bạn khác cũng muốn ngắm hoa nhé.
-explanation_correct.en: We look at flowers and leave them growing.
-explanation_correct.vi: Mình ngắm hoa và để hoa ở lại trên cây.
-explanation_wrong.en: This is false. We just look at them.
-explanation_wrong.vi: Câu này sai. Mình chỉ ngắm hoa thôi.
-feedback_true.en: Flowers stay pretty when we leave them.
-feedback_true.vi: Để hoa trên cây, hoa mới tươi lâu.
-> DOK 1: nhớ lại `fact` ô Colours ("Picked flowers lose water and soon wilt.": hái thì hoa héo, nên không hái) và gợi ý; từ SK-070 lô 3 ví dụ hai không còn được đọc; ý chính ba chỉ đọc ở Tổng kết. Câu khẳng định, đáp án Sai: bé bác một việc không nên làm. `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng").
+hint.en: Look at the colour of the petals.
+hint.vi: Em nhìn màu của các cánh hoa nhé.
+explanation_correct.en: These petals are soft and pink.
+explanation_correct.vi: Những cánh hoa này mềm và màu hồng.
+explanation_wrong.en: This is false. These petals are soft.
+explanation_wrong.vi: Câu này sai. Những cánh hoa này mềm.
+feedback_true.en: Look! The petals are pink and white.
+feedback_true.vi: Em nhìn kìa! Cánh hoa màu hồng và trắng.
+> SK-164 vòng 1b (11/12, theo ảnh designer: hoa mười giờ hồng pha trắng, cánh nếp mềm, lá mảnh như kim): `alt` bỏ "thick leaves", "bright"; `feedback_true` bỏ "bright, not grey" (ảnh không tươi chói), nói màu thấy được. Chỉ đổi lời, `version` giữ 2 (đã bump vòng 1). TF Sai "hard and grey" vẫn rõ: cánh hồng, trắng, mềm, không xám. Câu chính ô Petals "soft pink" khớp ảnh (hồng nhạt); `explanation_correct` "soft and pink" giữ.
+> DOK 1: nhớ lại ý ô Petals (cánh hoa tươi, mềm) và nhìn hình. Câu có hai vế sai ("hard", "grey"); hình cho thấy cả màu hồng lẫn cánh mềm. K10: điều cần để bác (mềm, màu tươi) ở câu chính ô Petals ("soft pink") và thấy ở hình. K13: `explanation_correct` nói dấu hiệu thấy được (mềm, hồng). K12: hint trỏ màu, không nói đáp án. Hình hoa mười giờ có thể là hồng đậm: nếu designer chọn ảnh hoa khác thì sửa "pink" cho khớp.
 
 ### q4
 id: 7eb4208c-b8d2-4d06-ab3d-e615be25cfe5
@@ -510,52 +516,51 @@ image.alt.vi: Bông hướng dương vàng to
 ### q5
 id: 79eacef2-5f6f-4ca6-a9a9-c0a1088cb3ee
 format: single_choice
-version: 1
+version: 2
 dok: 2
-> K10: miễn có lý do (SK-163, xin pm nhận): q5 là câu ôn nối bài 4 theo thiết kế bài `review` (hoa thành quả); ý "hoa thành quả" không có ở ô Học của bài 7 mà ở bài 4, và lời Chơi `messages.done` của chính bài này ("Flowers become fruits."); thẻ Chơi `tray_pumpkin` `feedback` "It grew where a flower was."
-> ôn bài cay-quanh-em/cay-co-hoa-re-than-la-hoa, ô Bud, flower, fruit (câu chính "A plant changes: bud, flower, then fruit."; nối ô Colours của bài này, `fact` hoa hái thì héo)
-prompt.en: Leave a flower on its plant. What can it become?
-prompt.vi: Để bông hoa ở lại trên cây. Hoa có thể thành gì?
+> dựa trên ô Colours (câu chính "Bougainvillea flowers come in many colours."; hình giàn hoa giấy nhiều màu)
+> SK-164 (R vòng 1, 11/12): dựng lại. Câu cũ "Leave a flower on its plant. What can it become?" (hoa thành quả, miễn K10, gắn ý chính ba cũ "ngắm hoa, không hái") bỏ cùng ý chính ba cũ. Câu mới nối ý chính hai ("nhiều màu"), ô Colours: bé chọn hình có nhiều màu trong ba hình, đáp án quyết định bằng dấu hiệu thấy được (một màu hay nhiều màu). `single_choice` ba lựa chọn, DOK 2, giữ `id`; đổi điều được hỏi và lựa chọn nên `version` 1 thành 2. Đáp án đúng ở chỗ một trong file. Ý "hoa thành quả" vẫn ở bài 4 và Chơi bài này (`messages.done`), không còn gánh bằng câu Quiz.
+prompt.en: Which picture shows flowers of many colours?
+prompt.vi: Hình nào có hoa nhiều màu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of the pumpkin flower.
-hint.vi: Em nhớ lại bông hoa bí nhé.
-explanation_correct.en: Yes! A flower can become fruit.
-explanation_correct.vi: Đúng rồi! Hoa có thể thành quả.
-explanation_wrong.en: The answer is fruit. A flower can become fruit.
-explanation_wrong.vi: Đáp án là quả. Hoa có thể thành quả.
-> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 7·q5):** câu cũ "Where do sunflower seeds grow?" (ôn ý 4.3, không gắn ý bài 7) thay bằng câu hỏi ý chính ba (7.3 ngắm hoa, không hái; trước chỉ có câu q3 DOK 1). `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, không đổi khoá format; không chuyển sang q4 (q4 là câu DOK 2 duy nhất của ý 7.2). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
-> DOK 2: nối ý 7.3 với ý "hoa thành quả" của bài 4 (ô "Bud, flower, fruit", Chơi bài 4): hoa để lại trên cây thì có thể thành quả, đó là một lý do không hái. Ba lựa chọn là ba bộ phận cây; ảnh quả bí non bé đã gặp ở bài 4 (câu q4, Chơi) và ở Chơi bài này. Đáp án đúng vẫn ở chỗ ba trong file. Nhãn là danh từ (quả, lá, rễ), không còn dạng "in the …".
-> [CẦN KIỂM] Hoa để lại trên cây có thể thành quả (cần thụ phấn; câu nói "can", không nói hoa nào cũng thành quả). Hoa bí (hoa cái) thành quả bí.
+hint.en: Look for more than one colour.
+hint.vi: Em tìm hình có nhiều hơn một màu nhé.
+explanation_correct.en: Yes! This bed has many colours.
+explanation_correct.vi: Đúng rồi! Luống hoa này có nhiều màu.
+explanation_wrong.en: The answer is the flower bed. It has many colours.
+explanation_wrong.vi: Đáp án là luống hoa. Luống hoa có nhiều màu.
+> Lịch sử (thay ở SK-164): **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 7·q5):** câu cũ "Where do sunflower seeds grow?" (ôn ý 4.3, không gắn ý bài 7) thay bằng câu hỏi ý chính ba (7.3 ngắm hoa, không hái; trước chỉ có câu q3 DOK 1). `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, không đổi khoá format; không chuyển sang q4 (q4 là câu DOK 2 duy nhất của ý 7.2). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
+> DOK 2: so ba hình theo một dấu hiệu thấy được: hình nào có nhiều màu, hình nào chỉ một màu. Câu chính ô Colours nói hoa giấy nhiều màu và ảnh ô cho thấy (ảnh mới nhiều màu, SK-164). K11: ba hình khác nhau rõ (luống hoa nhiều màu; một hoa bí vàng; một hoa dâm bụt đỏ), không hai hình cùng mang dấu hiệu "nhiều màu"; không phủ định ở `prompt`, nhãn; không đếm quá ba. K12: hint trỏ dấu hiệu "hơn một màu", không nói tên đáp án. K13: giải thích một câu ≤ 8 từ, lý do thấy được. Ba hình chưa dùng ở câu nào khác của Quiz (q1 hoa giấy, hướng dương, sen; q3 hoa mười giờ; q4 phượng, sen, hướng dương): designer kiểm `twice_in_run`.
 
-#### option q5_leaves
+#### option q5_pumpkin_flower
 correct: false
-feedback.en: A flower does not turn into a leaf.
-feedback.vi: Hoa không biến thành lá.
-label.en: a leaf
-label.vi: chiếc lá
-image.brief: Dùng lại hình `explore_alive` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
-image.alt.en: Green leaves on a branch
-image.alt.vi: Lá xanh trên cành cây
+feedback.en: This flower is yellow.
+feedback.vi: Bông hoa này màu vàng.
+label.en: pumpkin flower
+label.vi: hoa bí
+image.brief: Dùng lại hình `tray_pumpkin_flower` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa` (bông hoa bí vàng đã nở). Từ khoá tìm ảnh (EN): pumpkin flower
+image.alt.en: An open yellow flower on a vine
+image.alt.vi: Bông hoa vàng đã nở trên dây
 
-#### option q5_roots
+#### option q5_hibiscus
 correct: false
-feedback.en: Roots grow down in the soil.
-feedback.vi: Rễ mọc xuống dưới đất.
-label.en: roots
-label.vi: rễ cây
-image.brief: Dùng lại hình `explore_roots` ở bài `cay-quanh-em/cay-to-re-than-canh-la`. Từ khoá tìm ảnh (EN): tree roots exposed
-image.alt.en: Big roots at the bottom of a tree
-image.alt.vi: Rễ to ở gốc cây
+feedback.en: This flower is all red.
+feedback.vi: Bông hoa này màu đỏ cả bông.
+label.en: hibiscus
+label.vi: hoa dâm bụt
+image.brief: [ảnh] **Ảnh mới (SK-164):** một bông hoa dâm bụt đỏ tươi, một màu, chụp gần ở bụi cây ngoài trời, nền lá xanh; không người, không chữ; không có bông hoa màu khác trong khung (CC0, PD hay CC BY, không AI). Khung thẻ ba lựa chọn 5:2. Từ khoá tìm ảnh (EN): red hibiscus flower close up; Hibiscus rosa-sinensis red
+image.alt.en: A big red flower on a bush
+image.alt.vi: Bông hoa đỏ to trên bụi cây
 
-#### option q5_fruit
+#### option q5_bed
 correct: true
-label.en: fruit
-label.vi: quả
-image.brief: Dùng lại hình `q4_pumpkin` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa`. Từ khoá tìm ảnh (EN): young pumpkin on vine
-image.alt.en: A small pumpkin on the vine
-image.alt.vi: Quả bí non trên dây
+label.en: flower bed
+label.vi: luống hoa
+image.brief: Dùng lại hình `q1_flowers` ở bài `sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho` (chính là ảnh `q3` cũ của bài này: luống hoa nhiều màu). Từ khoá tìm ảnh (EN): colorful flower bed sunny garden
+image.alt.en: A sunny flower bed
+image.alt.vi: Luống hoa đầy nắng
 
 ### q6
 id: b7bb65a8-e71d-4035-898b-e7bcf02b9757
@@ -601,9 +606,9 @@ term.en: colour
 term.vi: màu sắc
 example.en: Flowers come in many colours.
 example.vi: Hoa có nhiều màu sắc.
-image.brief: Dùng lại hình `explore_bougainvillea`. Từ khoá tìm ảnh (EN): Bougainvillea
-image.alt.en: Pink bougainvillea over a gate
-image.alt.vi: Giàn hoa giấy hồng trên cổng
+image.brief: Dùng lại hình `explore_bougainvillea` (ảnh nhiều màu mới, SK-164). Từ khoá tìm ảnh (EN): multicolor bougainvillea wall
+image.alt.en: Pink and white flowers among green leaves
+image.alt.vi: Hoa hồng và trắng giữa những lá xanh
 > Chính tả Anh "colour" (như tên bài).
 
 ### fern
@@ -650,10 +655,11 @@ image.alt.vi: Cây dương xỉ
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-164 (R vòng 1, việc designer):** (1) ảnh hoa giấy nhiều màu mới thay `explore_bougainvillea` (4 khoá: `learn.explore.explore_bougainvillea`, `tray.tray_bougainvillea`, `q1.q1_bougainvillea`, `vocab.colour`; hồng, trắng, tím, không cam, không vàng; thấy giàn phủ tường hay cổng; `alt` mới đã ghi ở các khối, sửa khớp ảnh thật); (2) q3 dùng ảnh `explore_look` (cay/04) thay `q3` luống hoa; (3) q5: `q5_bed` dùng lại ảnh luống hoa (chuyển từ `q3` cũ, `q1_flowers` của `sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho`), `q5_pumpkin_flower` dùng lại `tray_pumpkin_flower`, `q5_hibiscus` ảnh mới (hoa dâm bụt đỏ một màu); bỏ khoá `q5_leaves`, `q5_roots`, `q5_fruit` (grep trước khi bỏ); (4) kiểm `twice_in_run` q1, q3, q4, q5 và luật 7. Bảng "khoá · ảnh · alt · chữ bé nghe tả ảnh cũ": hoa giấy cũ tả "hồng, một màu, trên cổng" ở `alt` ô, thẻ, q1, từ `colour`, `feedback` q1; ảnh `q3` cũ tả "luống hoa đầy nắng" ở `alt` và nay là đáp án q5.
 - **Loại hình:** toàn ảnh chụp thật. Không người hái hoa, không trẻ cầm hoa; không biển, không chữ trên cổng, tường.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** bông hướng dương (`explore_sunflower`), giàn hoa giấy hồng (`explore_bougainvillea`).
 - **Ảnh dùng lại:** bài 3 `explore_roots` (w2, q5); bài 6 `explore_banana_leaf`, `explore_flame_leaf` (w1, `alt` riêng); *Sinh vật sống ở đâu?* bài 1 `explore_plants` (q6), bài 3 `explore_alive` (q5), bài 6 `explore_wall` (món Chơi), bài 7 `tray_flower_bed` (q3); *Thời tiết và các mùa* bài 2 `explore_summer` (món Chơi, q4), bài 5 `explore_tet` (món Chơi); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre), `w1_lotus` (w3, ô Petals, món Chơi, q1, q4, từ `petal`; từ `petal` trỏ thẳng về `w1_lotus`, không qua `explore_petals`, sửa 18/11 tester C1); Discoverer *Khủng long* bài 1 `tray_fern` (chép mục: ô No flowers, món Chơi, từ `fern`, thẻ).
-- **`alt` riêng:** w1 `w1_flame` ("Feathery green leaves" · "Lá xanh như lông chim"); q1 `q1_sunflower` ("A big, round sunflower" · "Bông hướng dương to, tròn"); q5 `q5_flower` ("A big, round yellow flower" · "Bông hoa vàng to, tròn").
+- **`alt` riêng:** w1 `w1_flame` ("Feathery green leaves" · "Lá xanh như lông chim"); q1 `q1_sunflower` ("A big, round sunflower" · "Bông hướng dương to, tròn"). (Lịch sử: q5 `q5_flower` cũ đã bỏ trước SK-164.)
 - **Ảnh khó:** hoa giấy một màu hồng tím (ảnh nhiều màu sẽ nước đôi ở kệ Chơi); hướng dương chụp chính diện thấy rõ cánh và phần giữa (câu q5); loài hoa giấy, hoa mai, hoa phượng khớp trang gốc.
 - **Màu:** Học: cánh hoa `cham`, nhiều hình `vang_hoe`, nhiều màu `nau_dat`, không có hoa `gi_dong`. Giỏ: không có hoa `gi_dong`, hoa màu hồng `cham`, hoa màu vàng `vang_hoe` (nhóm "Red" `nau_dat` và nhóm `limit` `do_son` cũ đã bỏ).
 - **Màn giỏ SK-081 (29/11 tối, bài ráp hình lớn), không ảnh mới:** giỏ "Flowers" (hoa bí `tray_pumpkin_flower` bài bốn; mục `tray.tray_yellow` đổi khoá thành `tray.tray_flowers`, cùng ảnh, cùng crop), "Fruits" (cà chua `explore_eat_fruits` bài năm, mục mới `tray.tray_fruits`), "Seeds" (hạt sen `tray_lotus_seeds` bài năm, mục mới `tray.tray_seeds`); thẻ hoa sen, hoa giấy giữ; thẻ mới bí non (`q4_pumpkin` bài bốn), xoài xanh (`tray_green_mango` của *Cơ thể của em* bài sáu), lạc (`tray_peanuts` bài năm), đậu xanh (`explore_seeds` bài một), crop vuông. Bỏ `tray.tray_pink`, `tray.tray_no_flowers`, `tray.tray_moss`, `tray.tray_sunflower`. Số chỗ dùng ảnh: hoa sen sáu, hoa giấy bốn (không đổi, quá luật 7 từ trước; SK-077); `explore_sunflower` còn sáu (bỏ thẻ); `explore_no_flowers` còn ba (bỏ giỏ); bốn ảnh thẻ mới và ba ảnh giỏ mỗi ảnh một chỗ.

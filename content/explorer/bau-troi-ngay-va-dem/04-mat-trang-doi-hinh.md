@@ -434,10 +434,11 @@ image.alt.vi: Nửa đĩa giấy trên nền xanh than
 ### q5
 id: 7907e948-f673-4fa0-8149-be8904d9a08e
 format: single_choice
-version: 2
+version: 3
 dok: 2
-> dựa trên ô Full Moon ("A full Moon is big and round."; hình trăng tròn trên trời đêm); quả bóng lăn dưới đất, quả chuối cong
-> version 2 (SK-163): prompt bỏ "far up high" (xa dạy ở bài 5, 6), nay "in the night sky"; đáp án giữ. Vòng 2 (Z2): lựa chọn sai đèn lồng đổi thành quả bóng (hình phân biệt được với trăng); **không bump thêm** vì câu đã bump 2 ở vòng 1 (HEAD là 1).
+> dựa trên ô Full Moon ("A full Moon is big and round."; hình trăng tròn trên trời đêm); quả cam trên cây giữa lá xanh ban ngày, quả chuối cong
+> version 3 (SK-164, R vòng 1): lựa chọn sai `q5_ball` (quả bóng) đổi thành quả cam trên cỏ (ảnh bóng có hình in nhỏ trên thân, lỗi K3 nhẹ); đổi lựa chọn nên bump 2 thành 3 (HEAD sau SK-163 là 2). Giữ `id`, đáp án, điều được hỏi.
+> Lịch sử, version 2 (SK-163): prompt bỏ "far up high" (xa dạy ở bài 5, 6), nay "in the night sky"; đáp án giữ. Vòng 2 (Z2): lựa chọn sai đèn lồng đổi thành quả bóng.
 prompt.en: It is round and in the night sky. Which one?
 prompt.vi: Nó tròn và ở trên trời đêm. Đó là gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -457,14 +458,16 @@ explanation_wrong.vi: Đáp án là trăng tròn.
 
 #### option q5_ball
 correct: false
-feedback.en: A ball rolls on the ground.
-feedback.vi: Quả bóng lăn trên mặt đất.
-label.en: round ball
-label.vi: quả bóng tròn
-image.brief: [ảnh] Ảnh thật: một quả bóng đỏ một màu nằm trên bãi cỏ xanh nắng ban ngày, có sân chơi mờ ở xa; không người, không chữ, không logo hãng ("A cherry utility ball in a field", CC BY 2.0, David Morris; crop 5:2). Khác hẳn `q5_full` (trăng vàng giữa trời tối): ở đây nền sáng, màu tươi, nằm dưới đất. Từ khoá tìm ảnh (EN): red ball on green grass; single red ball lawn daytime
-image.alt.en: A red ball on green grass
-image.alt.vi: Quả bóng đỏ trên bãi cỏ xanh
-> Vòng 2 Z2 (SK-163, 11/12): thay lựa chọn sai `q5_lantern` (đèn lồng giấy vàng, nền đen, cùng "tròn, vàng, tối" với trăng, tester K11) bằng quả bóng trên cỏ ban ngày (khác hẳn bằng mắt: sáng, xanh, dưới đất). **Việc designer:** tìm ảnh CC0/PD/CC BY, khoá mới `q5.q5_ball` thay `q5.q5_lantern` trong `mat-trang-doi-hinh.json` (khung 5:2); bỏ ảnh đèn lồng khỏi q5 (ảnh `q1_lantern` giữ ở q1, giảm một chỗ dùng ảnh đèn lồng trong bài). Bỏ khoá `q5.q5_lantern` sau khi có khoá mới.
+feedback.en: An orange grows on a tree.
+feedback.vi: Quả cam mọc trên cây.
+label.en: round orange
+label.vi: quả cam tròn
+image.brief: [ảnh] **Ảnh mới (SK-164):** một quả cam tròn nguyên quả trên cây giữa lá xanh, nắng ban ngày (ảnh designer chốt `Orange_on_the_tree`, PD), một quả, không bổ, không bóc; không người, không tem, không chữ, không bao bì, không hình in. Khung 5:2. Khác hẳn `q5_full` (trăng vàng giữa trời tối): nền lá xanh, ban ngày, trên cây. Từ khoá tìm ảnh (EN): single orange fruit on grass daytime; whole orange on wooden table
+image.alt.en: An orange fruit among green leaves
+image.alt.vi: Quả cam giữa những lá xanh
+> SK-164 vòng 1b (11/12, theo ảnh designer `Orange_on_the_tree`): ảnh là một quả cam trên cây giữa lá xanh, ban ngày; `feedback` và `alt` đổi cho khớp (chỉ đổi lời, `version` giữ 3). K11: cam sáng, xanh lá, trên cây khác hẳn trăng vàng giữa trời tối; K10 không đổi. Brief cũ "trên cỏ hay bàn gỗ" bên dưới thay bằng ảnh cam trên cây.
+> SK-164 (R vòng 1, 11/12): khoá `q5_ball` giữ để khỏi đổi id khối nếu designer đặt `q5.q5_ball` mới; nếu đổi khoá thành `q5.q5_orange` thì editor đổi tên khối theo. **Việc designer:** ảnh quả cam CC0/PD/CC BY thay ảnh bóng đỏ ở `q5.q5_ball` trong `mat-trang-doi-hinh.json` (nguồn cũ "A cherry utility ball in a field" có hình in trên thân; bỏ). Bảng: khoá `q5.q5_ball` · quả cam · `alt` "An orange fruit on the grass" · "Quả cam trên bãi cỏ" · chữ bé nghe tả ảnh cũ: `feedback` "A ball rolls on the ground." / "Quả bóng lăn trên mặt đất.", nhãn "round ball" / "quả bóng tròn" (đã đổi). `alt` không có chữ "round", "night", "sky". Ghi chú K11: cam cũng tròn, nhưng nằm dưới đất, ban ngày; không "tối".
+> Lịch sử, vòng 2 Z2 (SK-163, 11/12): thay lựa chọn sai `q5_lantern` (đèn lồng giấy vàng, nền đen, cùng "tròn, vàng, tối" với trăng, tester K11) bằng quả bóng trên cỏ ban ngày (khác hẳn bằng mắt: sáng, xanh, dưới đất). **Việc designer:** tìm ảnh CC0/PD/CC BY, khoá mới `q5.q5_ball` thay `q5.q5_lantern` trong `mat-trang-doi-hinh.json` (khung 5:2); bỏ ảnh đèn lồng khỏi q5 (ảnh `q1_lantern` giữ ở q1, giảm một chỗ dùng ảnh đèn lồng trong bài). Bỏ khoá `q5.q5_lantern` sau khi có khoá mới.
 
 #### option q5_full
 correct: true

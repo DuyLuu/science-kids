@@ -1,6 +1,6 @@
 # SK-121 · Tách gói nội dung tải theo chủ đề (epic)
 
-Trạng thái: in_progress · Ngày: 2026-12-06 · Phụ trách: dev (SK-123) + ios-dev, designer, content-editor (SK-124) → tester · Tester: tester
+Trạng thái: done (pm 11/12, đóng cùng commit SK-164 `<chờ>`) · Ngày: 2026-12-06 · Phụ trách: dev (SK-123) + ios-dev, designer, content-editor (SK-124) → tester · Tester: tester
 Nguồn: lệnh Duy 06/12; `technical-plan.md` B4.3, B6, B8.0; [SK-119](SK-119-audio-opus-trim-silence.md), [SK-120](SK-120-shrink-images-heic.md); `cho-duy.md` mục 1c.
 
 ## Mục tiêu
@@ -24,9 +24,9 @@ Mỗi ticket con một commit sau khi tester đạt, không push. Epic done khi 
 - Gói Premium / URL ký (SK-088, đang tạm tắt).
 
 ## Tiêu chí nghiệm thu (epic)
-- [ ] SK-123 và SK-124 done.
-- [ ] `.app` Debug đo cùng một cách trước/sau, sau ≤ 200 MB.
-- [ ] Không gửi dữ liệu trẻ khi tải: chỉ `GET` file tĩnh theo đường dẫn nội dung, không query, không header định danh.
+- [x] SK-123 và SK-124 done. *(`a91cdcc`, `28ca674`.)*
+- [x] `.app` Debug đo cùng một cách trước/sau, sau ≤ 200 MB. *(SK-164 tester lượt máy 1, 11/12: `du -sh` 153M, tổng byte 147.464.489 B (~140,6 MiB), `pack/` 84M; trước (SK-120) 657 MiB / 577.976.788 B; giảm ~76%.)*
+- [x] Không gửi dữ liệu trẻ khi tải: chỉ `GET` file tĩnh theo đường dẫn nội dung, không query, không header định danh. *(SK-164 tester, `SK124DownloadUITests.testDownloadThenOpen` với máy chủ tĩnh cục bộ trên `content/.build/r2-dryrun`: 1 142 yêu cầu, 0 không phải `GET`, 0 có query; header chỉ `accept`, `accept-encoding`, `accept-language`, `connection`, `host`, `user-agent`; unit `requestsAreBareGets`, `manifestRequestIsBareConditionalGet` đạt.)*
 
 ## Phụ thuộc
 SK-119, SK-120 done. Hosting: **Duy chốt 06/12: Cloudflare R2**.
@@ -37,6 +37,7 @@ SK-119, SK-120 done. Hosting: **Duy chốt 06/12: Cloudflare R2**.
 - (pm 06/12) Secret R2 chỉ ở `tools/content-cli/.env` trên máy Duy (gitignore), không vào app, không vào git. App chỉ cần URL đọc công khai (`SK_CONTENT_BASE_URL`).
 - (pm 06/12) Không khoá bài (`syllabus.md` mục 6), nên "mở khoá" nghĩa là bé chạm chủ đề chưa có trên máy. Premium tạm tắt; khi bật lại thì cổng trả phí đứng trước bước tải.
 - (pm 06/12) Tách thành SK-123 (pipeline) và SK-124 (app + UI) để dev và ios-dev làm song song theo hợp đồng manifest ghi ở SK-123.
+- (pm 11/12) **Đóng epic.** Ba tiêu chí đạt (số đo ở lượt máy SK-164, xem SK-164 Quyết định (f)). Upload R2 thật nằm ngoài phạm vi epic và vẫn chờ Duy ở `cho-duy.md` mục 1c; khi Duy xác nhận, upload lần đầu làm theo một ticket riêng (dev `publish --confirm`, ios-dev thử trên máy thật).
 
 ## Thảo luận
 

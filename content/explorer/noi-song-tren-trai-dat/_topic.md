@@ -249,7 +249,8 @@ capstone: true
 
 **Bài 4 · Rừng ngập mặn và đầm lầy · Mangroves and swamps (`core`)**
 - Mục tiêu: "I can name animals of wet, muddy places." · "Em kể được tên con vật sống ở nơi đất ngập nước."
-- Ý chính: "Mangroves and swamps are wet places." · "Rừng ngập mặn và đầm lầy là nơi ngập nước." / "Mangrove water is salty. Swamp water is fresh." · "Nước rừng ngập mặn thì mặn. Nước đầm lầy thì ngọt." / "Cranes find food. Crabs dig holes." · "Sếu kiếm ăn. Còng đào hang." (SK-162 vòng 2 11/12: ý một, ba viết lại dùng chữ câu chính ô Học để ghép ảnh; cũ "Some places are wet and muddy." và "Cranes and crabs live in muddy places."; giỏ Chơi chim, cá, cua và `done` giữ)
+- Ý chính: "Mangrove water is salty." · "Nước rừng ngập mặn thì mặn." / "Swamp water is fresh, like a pond." · "Nước đầm lầy thì ngọt, giống nước ao." / "Cranes find food. Crabs dig holes." · "Sếu kiếm ăn. Còng đào hang." (SK-164 P 11/12: ý một, hai tách theo ô Mangrove, Swamp để ghép ảnh (`key_point_picture`); trước "Mangroves and swamps are wet places." và "Mangrove water is salty. Swamp water is fresh."; SK-162 vòng 2: ý ba viết lại dùng chữ câu chính ô Học; giỏ Chơi chim, cá, cua và `done` giữ)
+- Ghép ý chính (máy `validate --key-points`, SK-164 A1): ý một → ô 1 Mangrove (3 từ chung), ý hai → ô 2 Swamp (4), ý ba → ô 3 Fiddler crab (3, hoà ô 4 Crane; app lấy ô 3; ý ba nói cả hai con). `KeyPointPicturesTests` hàng `noi/04` `[1, 2, 3]`.
 - Học (bốn ô): `explore_mangrove` Mangrove · Rừng ngập mặn (dùng lại `explore_mangrove` của *Sinh vật sống ở đâu?* bài 4; câu "Sea water makes mangrove water salty." (16/11 thay "Mangrove water is salty, like the sea.", vì nước rừng ngập mặn phần lớn là nước lợ); ví dụ không chép ví dụ của chủ đề trước); `explore_swamp` Swamp · Đầm lầy (ảnh mới, đầm lầy nước ngọt có sen, cỏ năng; câu "Swamp water is fresh, like a pond."); `explore_crab` Fiddler crab · Con còng (ảnh mới; câu "Fiddler crabs dig holes in the mud."); `explore_crane` Crane · Con sếu (ảnh mới, sếu đầu đỏ; câu "Cranes find food in shallow water.").
 - Con vật: cá thòi lòi, cá rô đồng (dùng lại), con còng, sếu đầu đỏ, con cò (dùng lại); cá sấu bỏ khỏi bài (SK-162: q5 nay so nước rừng ngập mặn với nước đầm lầy). Không dùng khỉ đuôi dài (xem Lệch).
 - Misconception: `swamps_have_no_life`. Không dạy lại rễ đước giữ bùn, cá thòi lòi nhảy trên bùn (đã có ở #2).
@@ -316,7 +317,7 @@ Nơi sống và ý chung:
 | biển · đại dương | sea · ocean | biển · đại dương | Tên bài 5 VI "Biển và đại dương". |
 | biển nông · rạn san hô · biển khơi · biển sâu | shallow water · coral reef · open sea · deep sea | biển nông · rạn san hô · biển khơi · biển sâu | |
 | đồng cỏ xavan | savanna | đồng cỏ xavan | Luôn đủ bốn chữ VI. |
-| đàn (thú) | herd | đàn thú; đàn | |
+| đàn (thú) | ~~herd~~ (đã bỏ khỏi bài 6, SK-162; chữ cho bé: group, "big groups") | đàn thú; đàn | |
 | mùa mưa · mùa khô | rainy season · dry season | mùa mưa · mùa khô | Chỉ bài 6. |
 | châu Phi | Africa | châu Phi | Tên một nơi, không dạy châu lục. |
 | sa mạc · Xa-ha-ra · ốc đảo · đồi cát | desert · the Sahara · oasis · sand hills | sa mạc · sa mạc Xa-ha-ra · ốc đảo · đồi cát | "Đồi cát" là đồi cát Việt Nam (#2), không bao giờ gọi là sa mạc. |
@@ -375,7 +376,7 @@ Con vật (nhãn EN số ít, không mạo từ; nhãn món Chơi viết hoa ch�
 | 3 | `rainforest` rainforest · rừng mưa nhiệt đới; `treetop` treetop · ngọn cây | `sloth` sloth · con lười; `hornbill` hornbill · chim hồng hoàng; `gibbon` gibbon · con vượn |
 | 4 | `swamp` swamp · đầm lầy; `mud` mud · bùn | `fiddler_crab` fiddler crab · con còng; `crane` crane · con sếu |
 | 5 | `ocean` ocean · đại dương; `coral_reef` coral reef · rạn san hô | `deep_sea` deep sea · biển sâu; `whale` whale · cá voi; `sea_turtle` sea turtle · rùa biển |
-| 6 | `savanna` savanna · đồng cỏ xavan; `herd` herd · đàn thú | `zebra` zebra · ngựa vằn; `giraffe` giraffe · hươu cao cổ; `dry_season` dry season · mùa khô |
+| 6 | `savanna` savanna · đồng cỏ xavan; `dry_season` dry season · mùa khô (SK-162: thay `herd`, đã bỏ) | `wildebeest` wildebeest · linh dương đầu bò; `zebra` zebra · ngựa vằn; `giraffe` giraffe · hươu cao cổ |
 | 7 | `desert` desert · sa mạc; `camel` camel · lạc đà | `hump` hump · bướu; `oasis` oasis · ốc đảo; `fennec_fox` fennec fox · cáo fennec |
 | 8 | `earth` Earth · Trái Đất; `hot` hot · nóng; `cold` cold · lạnh | `habitat` habitat · nơi sống (cố ý ôn #2 bài 4, từ khoá của tên chủ đề) |
 
@@ -618,7 +619,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w2 | TF · 1 · ôn #1 bài 6 | A crocodile eats grass and leaves. · Cá sấu ăn cỏ và lá cây. | Sai · `tray_croc` (bài 1) |
 | q1 | SC · 1 | Which animal lives on the savanna? · Con nào sống ở đồng cỏ xavan? | chim cánh cụt hoàng đế; ngựa vằn ✓; con lười |
 | q2 | TF · 1 | A savanna has tall grass and few trees. · Đồng cỏ xavan có cỏ cao và ít cây. | Đúng · `explore_dry` |
-| q3 | SC · 1 | Which ones walk far in big herds? · Con nào đi rất xa thành đàn lớn? | con lười; con còng; đàn linh dương đầu bò ✓ |
+| q3 | TF · 1 | Wildebeest walk far in big groups. · Linh dương đầu bò đi rất xa thành đàn lớn. | Đúng · `explore_herd` (SK-162 vòng 2: trước dạng Chọn "big herds"; SK-164 P đồng bộ) |
 | q4 | OS · 2 | Order from shortest to tallest. · Xếp từ thấp nhất tới cao nhất. | ngựa vằn → voi → hươu cao cổ |
 | q5 | SC · 2 | Which place is hot, with tall grass? · Nơi nào nóng và có cỏ cao? | đồng cỏ xavan ✓; rừng mưa; băng biển |
 | q6 | TF · 2 · `lions_live_in_jungle` | Lions live in the thick rainforest. · Sư tử sống trong rừng mưa nhiệt đới rậm rạp. | Sai · `tray_lion` (cắt sát, nền mờ) |

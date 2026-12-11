@@ -234,7 +234,7 @@ term_keys: sense, tongue, skin
 
 > Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ theo giác quan, "Hear" · "Nghe" (gà trống gáy, mưa trên mái nhà), "Taste" · "Nếm" (quả chanh, đường), "Smell" · "Ngửi" (hoa nhài). Năm thẻ, hai, hai, một. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
 > **Lấy lại ý chính hai (SK-072 làm yếu):** ba nhóm `required` cũ thành ba giỏ; mỗi thứ vào đúng giác quan của nó. Nhóm `limit` "Only see it" (cầu vồng, mây trắng) không phải ý chính, bỏ; ý "nhìn bằng mắt" có ở ô See và câu q1.
-> Ảnh giỏ không lấy hình tai, mũi, lưỡi của ô Học: ba hình đó đã dùng ba chỗ trở lên trong bài (ô Học, câu q1, q3, q4, q5, từ `tongue`). Ảnh giỏ là một thứ của giác quan đó, khác mọi thẻ: trống trường (`explore_send` của *Não bộ và giác quan* bài ba) cho "Hear"; bát phở nóng (`explore_taste` cùng bài) cho "Taste"; bó sả tươi (ảnh gốc của bài này, thẻ cũ thành ảnh giỏ) cho "Smell". Hai ảnh Discoverer là ảnh ô Học, không phải món kệ (không mồ côi khi SK-079 đổi khay).
+> Ảnh giỏ không lấy hình tai, mũi, lưỡi của ô Học: ba hình đó đã dùng ba chỗ trở lên trong bài (ô Học, câu q1, q3, q4, q5, từ `tongue`). Ảnh giỏ là một thứ của giác quan đó, khác mọi thẻ: trống trường (`explore_send` của *Não bộ và giác quan* bài ba) cho "Hear"; bát mì nước nóng (`explore_taste` cùng bài; ảnh gốc bát phở) cho "Taste"; bó sả tươi (ảnh gốc của bài này, thẻ cũ thành ảnh giỏ) cho "Smell". Hai ảnh Discoverer là ảnh ô Học, không phải món kệ (không mồ côi khi SK-079 đổi khay).
 > Thứ tự giỏ: "Hear" trước (tiếng kêu khác hẳn mùi và vị); "Taste" thứ hai; "Smell" là giỏ cuối. Lý do: quả chanh cũng có mùi, nên nếu giỏ "Smell" mở trước giỏ "Taste", bé chạm quả chanh sẽ bị từ chối dù nghĩ có lý. Hoa nhài không nếm, nên bị từ chối ở giỏ "Taste" là đúng.
 > Thẻ sả bỏ (thành ảnh giỏ; sả cũng nếm được trong món ăn). Nhãn thẻ chỉ còn tên vật ("Lime", "Jasmine"), không còn chữ "smell", "sour", "sweet": app chấm theo giỏ, nhãn không cần nói giác quan.
 
@@ -264,8 +264,9 @@ label.en: Taste
 label.vi: Nếm
 color: nau_dat
 image.brief: Dùng lại hình `explore_taste` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): pho bowl steaming Vietnamese noodle soup
-image.alt.en: A hot bowl of pho
-image.alt.vi: Bát phở nóng
+image.alt.en: A hot bowl of noodle soup
+image.alt.vi: Bát mì nước nóng
+> version giữ 1 (SK-164): `alt` giỏ Taste đổi từ "A hot bowl of pho" · "Bát phở nóng" (G5; nhất quán với `ct/06`); chỉ đổi nhãn VoiceOver, không đổi điều hỏi, đáp án, lựa chọn, thẻ của khối `tray`.
 
 #### group tray_smell
 label.en: Smell

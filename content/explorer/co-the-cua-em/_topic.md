@@ -69,7 +69,7 @@ statement.en: Senses are only for fun, not for safety.
 statement.vi: Giác quan chỉ để cảm nhận cho vui, không giúp giữ an toàn.
 correction.en: Senses warn you about danger.
 correction.vi: Giác quan báo cho em biết có nguy hiểm.
-note: Misconception Oak lesson 5 more-about-sight-smell-and-sound (trẻ không biết người dùng giác quan để giữ an toàn). Dạy ở bài 5: ý chính 2 và 3, ô Keep safe (khói, mùi khét, còi xe cứu thương, đèn đỏ), phần Chơi (từ SK-071: giỏ "Danger" và "Safe", mỗi giác quan một thẻ ở mỗi giỏ), câu q3, q4, q5, câu q6 gắn key ("Senses are only for nice things.", Sai). Chỉ khói, mùi khét, còi, đèn đỏ; không cháy nhà, tai nạn, người bị thương. Nháp AI 17/11/2026.
+note: Misconception Oak lesson 5 more-about-sight-smell-and-sound (trẻ không biết người dùng giác quan để giữ an toàn). Dạy ở bài 5: ý chính 2 và 3, ô Keep safe (khói, mùi khét, còi xe cứu thương, tia chớp (SK-164; trước là đèn đỏ)), phần Chơi (từ SK-071: giỏ "Danger" và "Safe", mỗi giác quan một thẻ ở mỗi giỏ), câu q3, q4, q5, câu q6 gắn key ("Senses are only for nice things.", Sai). Chỉ khói, mùi khét, còi, tia chớp (SK-164, thay đèn đỏ); không cháy nhà, tai nạn, người bị thương. Nháp AI 17/11/2026.
 
 ### one_sense_at_a_time
 id: 3ae71676-b542-4d09-ab32-7e84472d12b9
@@ -77,7 +77,7 @@ statement.en: You can use only one sense at a time.
 statement.vi: Mỗi lúc em chỉ dùng được một giác quan.
 correction.en: You use many senses at once, like eating.
 correction.vi: Em dùng nhiều giác quan cùng lúc, như khi ăn.
-note: Ý thứ hai trong misconception Oak lesson 6 more-about-taste-and-touch (ý thứ nhất "chỉ sờ bằng bàn tay" đã là touch_only_hands ở bài 4). Không dùng ví dụ của Oak (cánh tay chạm kim loại lạnh, chỉ một giác quan). Dạy ở bài 6: ý chính 3, ô Many senses (ăn xoài: nhìn, ngửi, nếm, sờ; từ SK-070 lô 2 bốn việc này ở `fact` "You see, smell, taste and feel it.", ví dụ không còn được đọc), câu q6 gắn key ("You use one sense at a time.", Sai, hình bát phở). Không nói mũi giúp nếm (taste_only_tongue thuộc Discoverer Não bộ và giác quan). Nháp AI 17/11/2026.
+note: Ý thứ hai trong misconception Oak lesson 6 more-about-taste-and-touch (ý thứ nhất "chỉ sờ bằng bàn tay" đã là touch_only_hands ở bài 4). Không dùng ví dụ của Oak (cánh tay chạm kim loại lạnh, chỉ một giác quan). Dạy ở bài 6: ý chính 3, ô Many senses (ăn xoài: nhìn, ngửi, nếm, sờ; từ SK-070 lô 2 bốn việc này ở `fact` "You see, smell, taste and feel it.", ví dụ không còn được đọc), câu q6 gắn key ("You use one sense at a time.", Sai, hình bát mì nước). Không nói mũi giúp nếm (taste_only_tongue thuộc Discoverer Não bộ và giác quan). Nháp AI 17/11/2026.
 
 ## Lộ trình
 
@@ -124,7 +124,7 @@ play: sort_into_groups/one_group
 q5: single_choice
 q6: true_false
 tier: 3
-> 2 giỏ Nguy hiểm · An toàn, 6 thẻ gần nhau (còi xe cứu thương, đèn đỏ, mùi khét; bánh mì, gà trống, cầu vồng); câu 5 SC. Theo bảng 2 giỏ là bậc 2; ghi 3 vì 6 thẻ, bé phải nghĩ "báo điều gì" chứ không chỉ nhìn hình.
+> 2 giỏ Nguy hiểm · An toàn, 6 thẻ gần nhau (còi xe cứu thương, tia chớp, mùi khét; bánh mì, gà trống, cầu vồng); câu 5 SC. Theo bảng 2 giỏ là bậc 2; ghi 3 vì 6 thẻ, bé phải nghĩ "báo điều gì" chứ không chỉ nhìn hình.
 
 ### 06-nem-va-so
 thinking_tool: cluster
@@ -148,7 +148,7 @@ capstone: true
 > - **Bài 3 (`bo-phan-ben-trong-co-the`):** pm nhận K14 = 3 (heart, lungs, brain) ở mức bài theo (c), 5 điều kiện (ngoại lệ chủ đề cơ thể người, không là tiền lệ cho bài khác). Ô Heart dùng hình **mới `explore_heart`** (không còn `blood`; thân người không mặt, quả tim tô đỏ); `blood` chỉ còn ở câu chính ô Heart và giải thích q3. Bỏ "skull" (ô Brain `fact` "Touch your head. Your brain is inside."; q6 `feedback_true` "inside your head"). Ô Stomach `fact` "Food goes from your mouth to it.". Ý chính 1–3 đổi (một tên mỗi ý). Các dòng bảng 259, 264, 372–375, 492, 501, 583, 868 cũ.
 > - **Bài 2:** q2 (bump 1 → 2) hỏi ngón cái chạm từng ngón tay (hết hỏi mắt, tai trên đầu); q5 (bump 1 → 2) lựa chọn `q5_foot` thay `q5_eye`; `fact` ô Hands "each finger" (bỏ fingertips), ô Legs "Your feet carry you all day." (bỏ bone).
 > - **Bài 4:** `fact` ô Taste "Your tongue helps you eat and talk." (lời dặn người lớn chỉ còn ở `examples` ô đó và ô "Ask first" bài 6: **lệch Luật 5, Quyết định 22, chờ pm**); "cheeks" → "face" ở q6.
-> - **Bài 5 (G1: không giao thông):** ô See `fact` "Eyes tell you when a mango is ripe."; q3 (bump 1 → 2) hỏi xoài chín (`q3_green` xoài xanh · `q3_ripe` xoài vàng), bỏ đèn xanh, đèn đỏ khỏi Quiz; ô Smell `fact` "A burning smell is a warning.", ô Hear `fact` "A siren is a loud warning sound."; Ý chính 2 "Your senses can warn us."; thẻ Nose "many smells" (bỏ "thousands"). **Còn giữ:** ô Keep safe, Chơi (giỏ Danger/Safe, thẻ đèn đỏ), q4–q6, ý chính 3 (SK-049, PM chốt 26/11): pm cân nhắc có bỏ nốt theo G1 không. Dòng bảng 282, 394, 456, 608, 636, 719, 811 cũ.
+> - **Bài 5 (G1: không giao thông):** ô See `fact` "Eyes tell you when a mango is ripe."; q3 (bump 1 → 2) hỏi xoài chín (`q3_green` xoài xanh · `q3_ripe` xoài vàng), bỏ đèn xanh, đèn đỏ khỏi Quiz; ô Smell `fact` "A burning smell is a warning.", ô Hear `fact` "A siren is a loud warning sound."; Ý chính 2 "Your senses can warn us."; thẻ Nose "many smells" (bỏ "thousands"). **Còn giữ:** ô Keep safe, Chơi (giỏ Danger/Safe, thẻ đèn đỏ [đã thay bằng tia chớp, SK-164]), q4–q6, ý chính 3 (SK-049, PM chốt 26/11): pm cân nhắc có bỏ nốt theo G1 không. Dòng bảng 282, 394, 456, 608, 636, 719, 811 cũ.
 > - **Bài 6:** Ý chính 1 "Your tongue tastes sweet and sour." (một tên, bỏ liệt kê ba vị).
 > - **Bài 1:** `fact` ô Groups "Only birds have feathers today." (bỏ chữ `feature`); hint, giải thích q2, q4, q5 đổi chữ.
 > - **Chữ thường Explorer (phiên chính 10/12):** sour, salty, bitter, prickly, clothes, tummy.
@@ -197,28 +197,40 @@ capstone: true
 
 **Bài 2 · Bộ phận bên ngoài cơ thể · Body parts on the outside (`core`)**
 - Mục tiêu: "I can name outside parts and their jobs." · "Em gọi tên được bộ phận bên ngoài và việc của chúng."
-- Ý chính: "Your body has many parts." · "Cơ thể em có rất nhiều bộ phận." / "Each part has its own job." · "Mỗi bộ phận làm một việc riêng." / "The parts work together all day." · "Các bộ phận cùng làm việc suốt ngày."
+- Ý chính: "Hands and fingers are body parts." · "Bàn tay và ngón tay là bộ phận cơ thể." / "Elbows and knees help you bend." · "Khuỷu tay và đầu gối giúp em co duỗi." / "Many parts work together." · "Nhiều bộ phận cùng làm việc." (SK-164: chép đúng `ct/02`.)
 - Bộ phận dạy theo việc (cầm, co, đi), không liệt kê hết; đầu, cổ, vai, lưng, bụng, mắt cá chân chỉ ở ví dụ, câu hỏi hay hình khuôn người.
 
 **Bài 3 · Bộ phận bên trong cơ thể · Body parts on the inside (`core`)**
 - Mục tiêu: "I can name some parts inside my body." · "Em gọi tên được vài bộ phận bên trong cơ thể."
-- Ý chính: "Some body parts are inside your body." · "Có những bộ phận nằm bên trong cơ thể em." / "Your heart, lungs, stomach and brain are inside." · "Tim, phổi, dạ dày và bộ não nằm bên trong." / "Each inside part has its own job." · "Mỗi bộ phận bên trong làm một việc riêng."
+- Ý chính: "Some parts are hidden inside you." · "Có những bộ phận nằm khuất bên trong em." / "Your heart pumps blood." · "Tim em bơm máu đi khắp cơ thể." / "Each part does its own job." · "Mỗi bộ phận bên trong làm một việc riêng." (SK-164: chép đúng `ct/03`; ý ba nhận lại `key_point_picture`, ảnh Tổng kết là ô Lungs.)
 - Mỗi bộ phận chỉ "tên + một việc". Phổi chỉ "giúp em thở". Não chỉ "giúp em suy nghĩ" (ví dụ thêm "ghi nhớ"). Không dây thần kinh, không "não điều khiển", không đường đi của không khí.
 
 **Bài 4 · Năm giác quan của em · Body parts for our senses (`core`)**
 - Mục tiêu: "I can match senses to body parts." · "Em ghép được mỗi giác quan với một bộ phận cơ thể."
-- Ý chính: "We have five main senses." · "Em có năm giác quan chính." / "Each sense uses a body part." · "Mỗi giác quan dùng một bộ phận cơ thể." / "Skin all over your body can feel." · "Da khắp cơ thể em đều cảm nhận được."
+- Ý chính: "Eyes see and ears hear." · "Mắt nhìn và tai nghe." / "Your nose smells and your tongue tastes." · "Mũi em ngửi và lưỡi em nếm." / "Skin all over your body can feel." · "Da khắp cơ thể em đều cảm nhận được." (SK-164: chép đúng `ct/04`.)
 > [CẦN KIỂM] "Năm giác quan chính" là cách dạy lớp một (Oak Year 1, Tự nhiên và Xã hội lớp một). Khoa học kể thêm cảm giác thăng bằng, nóng lạnh, đau. Bài nói "chính", không nói "người chỉ có năm giác quan".
 
 **Bài 5 · Nhìn, ngửi và nghe · More about sight, smell and sound (`apply`)**
 - Mục tiêu: "I know things with eyes, nose and ears." · "Em nhận ra mọi thứ bằng mắt, mũi và tai."
-- Ý chính: "Eyes, noses and ears help us know things." · "Mắt, mũi và tai giúp em nhận ra mọi thứ." / "Senses warn us about danger." · "Giác quan báo cho em biết có nguy hiểm." / "Stay away and tell a grown-up." · "Em tránh xa và báo ngay cho người lớn."
+- Ý chính: "Eyes, noses and ears help us know things." · "Mắt, mũi và tai giúp em nhận ra mọi thứ." / "Your senses can warn us." · "Giác quan của em có thể báo cho mình biết." / "Keep safe and tell a grown-up." · "Em giữ an toàn và báo ngay cho người lớn." (SK-164: chép đúng `ct/05`; ý hai, ba cùng ô Keep safe, nhận lại `same_best_group`.)
 - Bài `apply`: dùng ghép giác quan của bài 4 để nhận ra vật và nhận ra nguy hiểm.
 
 **Bài 6 · Nếm và sờ · More about taste and touch (`review`)**
 - Mục tiêu: "I can tell things by taste and touch." · "Em nhận ra mọi thứ nhờ nếm và sờ."
-- Ý chính: "Your tongue tastes sweet, sour, salty and bitter." · "Lưỡi em nếm được vị ngọt, chua, mặn và đắng." / "Your skin feels soft, hard, prickly or cold." · "Da em cảm nhận được mềm, cứng, có gai hay lạnh." / "You use many senses at the same time." · "Em dùng nhiều giác quan cùng một lúc."
+- Ý chính: "Your tongue tastes sweet and sour." · "Lưỡi em nếm được vị ngọt và vị chua." / "Your skin feels soft, hard, prickly or cold." · "Da em cảm nhận được mềm, cứng, có gai hay lạnh." / "You use many senses at the same time." · "Em dùng nhiều giác quan cùng một lúc." (SK-164: chép đúng `ct/06`.)
 - Bài `review`: Khởi động ba câu ôn bài 5, bài 3 và *Chuỗi thức ăn*; câu q5 ôn ý `touch_only_hands` của bài 4.
+
+### Ghép ý chính với ô Học (`validate --key-points`, SK-164)
+
+> Bảng chép theo số máy của dev A1 (11/12): ô = số thứ tự ô Học, điểm trong ngoặc là số từ chung. Bài 1 không có hàng (app lấy ô 1, 2, 3 theo thứ tự). Hai chỗ hoà không báo cảnh báo: `ct/05` ý một hoà ô Smell và Hear (app lấy Smell); `ct/04` ý một hoà ô See và Hear (lấy See), ý hai hoà Smell và Taste (lấy Smell); nếu đổi chữ ý chính thì kiểm lại.
+
+| Bài | Ô Học | Ý một → ô | Ý hai → ô | Ý ba → ô |
+| --- | --- | --- | --- | --- |
+| 2 | Hands · Elbows and knees · Legs and feet · Working together | 1 Hands (2) | 2 Elbows and knees (4) | 4 Working together (3) |
+| 3 | Inside you · Heart · Lungs · Stomach · Brain | 1 Inside you (2) | 2 Heart (3) | 3 Lungs (0 từ chung; nhận lại `no_shared_words`) |
+| 4 | See · Hear · Smell · Taste · Touch | 1 See (2) | 3 Smell (2) | 5 Touch (2) |
+| 5 | See · Smell · Hear · Keep safe | 2 Smell (2) | 1 See (0 từ chung; ô còn lại) | 4 Keep safe (2); nhận lại `same_best_group` ý hai, ba |
+| 6 | Tastes · Touch · Many senses · Ask first | 1 Tastes (3) | 2 Touch (6) | 3 Many senses (2) |
 
 ### Khuôn chung mỗi bài
 
@@ -290,7 +302,7 @@ Giác quan (bài 4 đến 6):
 | nguy hiểm · an toàn · báo | danger · safe · warn | nguy hiểm · an toàn · báo cho em biết | |
 | khói · mùi khét | smoke · burning smell | khói · mùi khét | |
 | còi xe cứu thương | siren; ambulance siren (nhãn) | còi xe cứu thương | |
-| đèn đỏ · đèn xanh | red light · green light | đèn đỏ · đèn xanh | |
+| đèn đỏ · đèn xanh | red light · green light | đèn đỏ · đèn xanh | [Đã bỏ khỏi Explorer, SK-162, SK-164: bài 5 không còn đèn giao thông; thẻ Chơi là tia chớp (lightning · tia chớp).] |
 | tránh đường | move out of the way | tránh đường; tránh sang lề | |
 
 Đồ vật, thức ăn, con vật (nhãn EN số ít, không mạo từ; nhãn món Chơi viết hoa chữ đầu; VI có "con", "quả" khi tự nhiên):
@@ -301,7 +313,7 @@ Giác quan (bài 4 đến 6):
 | lime · sugar · salt · bitter melon | quả chanh · đường · muối · mướp đắng | [CẦN KIỂM] "mướp đắng" (Bắc) hay "khổ qua" (Nam). |
 | ripe mango · green mango · bananas | xoài chín · xoài xanh · nải chuối | |
 | jackfruit · pillow · ice cubes | quả mít · cái gối · đá viên | |
-| pho | phở | EN "pho" không dấu, như Discoverer. |
+| pho | phở | EN "pho" không dấu, như Discoverer. Explorer không dùng từ này trong chữ bé nghe từ SK-164 (G5): chữ là "soup" · "súp", `alt` "noodle soup" · "mì nước". |
 | soap · glass marbles | xà phòng · bi thuỷ tinh | [CẦN KIỂM] "xà phòng" (Bắc) hay "xà bông" (Nam). |
 | glove · sandals | găng tay · đôi dép | |
 | rooster · rain on the roof · school drum · rainbow · clouds | gà trống (tiếng gà gáy) · mưa trên mái nhà · trống trường · cầu vồng · mây | |
@@ -323,7 +335,7 @@ Giác quan (bài 4 đến 6):
 5. **Không chữ, không nhãn, không logo, không mũi tên** trong mọi hình (chỉ hình gốc của Discoverer đã có thì giữ như gốc). Không "dán nhãn" chữ lên hình (quyết định 7): bé chỉ hình, chọn hình, xếp hình.
 6. **Không lộ đáp án:**
    - hình câu `single_choice`, `order_sequence` là hàng rào tre trung tính (app ẩn);
-   - hình câu `true_false` là đúng vật được nói tới, không đẩy bé về phía misconception (bài 1 q6 bàn tay em bé; bài 2 q6 các bạn nhỏ chơi đùa; bài 3 q6 khuôn người không tô; bài 4 q6 bàn tay xoè; bài 5 q6 năm bộ phận giác quan; bài 6 q6 bát phở);
+   - hình câu `true_false` là đúng vật được nói tới, không đẩy bé về phía misconception (bài 1 q6 bàn tay em bé; bài 2 q6 các bạn nhỏ chơi đùa; bài 3 q6 khuôn người không tô; bài 4 q6 bàn tay xoè; bài 5 q6 năm bộ phận giác quan; bài 6 q6 bát mì nước);
    - `alt` lựa chọn đúng không có chữ của câu hỏi (bảng `alt` ở mục Hình dùng chung đã kiểm);
    - đáp án đúng không là ảnh mới duy nhất giữa các ảnh quen, và ngược lại.
 7. **Hai hình trong một câu khác nhau rõ bằng mắt** (luật Explorer số bảy): không đặt đường cạnh muối trong một câu hay một kệ (hai bát trắng giống nhau; bài 4 kệ có đường, không có muối; bài 6 kệ có muối, không có đường); xoài chín vàng và xoài xanh khác màu rõ.
@@ -399,10 +411,10 @@ Câu chính (`sentence`) và nhãn là bản chốt. "Ví dụ bắt buộc" ph�
 
 | Key ô · màu | Nhãn EN · VI | Câu chính EN · VI | Hình | Ví dụ bắt buộc |
 | --- | --- | --- | --- | --- |
-| `explore_look` · `cham` | See · Nhìn | Your eyes see colour, size and shape. · Mắt giúp em thấy màu sắc, to nhỏ và hình dạng. | dùng lại `explore_join` (xoài chín) | "a ripe mango is yellow" · "xoài chín có màu vàng" |
+| `explore_look` · `cham` | See · Nhìn | Your eyes see colour and shape. · Mắt giúp em thấy màu sắc và hình dạng. (SK-164: rút còn sáu từ) | dùng lại `explore_join` (xoài chín) | "a ripe mango is yellow" · "xoài chín có màu vàng" |
 | `explore_bread` · `gi_dong` | Smell · Ngửi | Your nose knows smells, like fresh bread. · Mũi giúp em nhận ra mùi, như mùi bánh mì mới nướng. | ảnh mới `explore_bread` | "eyes closed, you still know it" · "nhắm mắt, em vẫn nhận ra mùi"; "ask a friend what they smell" · "hỏi bạn xem bạn ngửi thấy mùi gì" (ý so sánh với người khác của Oak) |
 | `explore_listen` · `vang_hoe` | Hear · Nghe | Your ears know sounds, like a rooster. · Tai giúp em nhận ra tiếng, như tiếng gà gáy. | dùng lại `w1` (gà trống) | "you know a friend's voice" · "em nhận ra giọng bạn" |
-| `explore_warn` · `nau_dat` | Keep safe · Giữ an toàn | Senses warn you about danger. · Giác quan báo cho em biết có nguy hiểm. | dùng lại `explore_smoke` (*Hô hấp* bài 4) | "smell smoke or burning, tell a grown-up" · "ngửi thấy khói hay mùi khét, em báo người lớn"; "hear a siren, move out of the way" · "nghe còi xe cứu thương, em tránh đường"; "see a red light, stop and wait" · "thấy đèn đỏ, em dừng lại chờ" |
+| `explore_warn` · `nau_dat` | Keep safe · Giữ an toàn | Senses warn you about danger. · Giác quan báo cho em biết có nguy hiểm. | dùng lại `explore_smoke` (*Hô hấp* bài 4) | "smell smoke or burning, tell a grown-up" · "ngửi thấy khói hay mùi khét, em báo người lớn"; "hear a siren, move out of the way" · "nghe còi xe cứu thương, em tránh đường"; "see lightning, go inside" · "thấy tia chớp, em vào trong nhà" (SK-164; trước là "see a red light, stop and wait") |
 
 **Bài 6** (bốn ô; `word_list`: `taste`, `touch`)
 
@@ -464,7 +476,7 @@ Key ảnh gốc là **bắt buộc**: người viết bài phụ trách đặt �
 | `tray_glove` · 2 | [hình vẽ] Một chiếc găng tay len màu trơn đặt phẳng, cùng nét, nền kem, cùng cỡ với `q5_hand`; không nhãn, không chữ | — | A glove · Chiếc găng tay |
 | `tray_sandals` · 2 | [hình vẽ] Một đôi dép quai hậu màu trơn đặt cạnh nhau, nhìn từ trên xuống, cùng nét, nền kem, cùng cỡ với `q5_toe`; không nhãn hiệu, không chữ | — | A pair of sandals · Đôi dép |
 | `tray_lemongrass` · 4 | [ảnh] Một bó sả tươi (thân trắng xanh, lá dài) trên mặt bàn hay rổ tre, chụp gần, ảnh ngang; không người, không nhãn, không chữ | lemongrass stalks bundle | Fresh lemongrass · Bó sả tươi |
-| `q3_green` · 5 | [ảnh] Một cột đèn giao thông đang sáng đèn xanh, chụp gần, nền trời; cùng góc, cùng cỡ đèn với ảnh đèn đỏ `q3` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` (ưu tiên cùng bộ ảnh); không số đếm ngược, không biển chữ, không người | traffic light green close up | A green traffic light · Đèn giao thông màu xanh |
+| `q3_green` · 5 | [Từ SK-162: ảnh xoài xanh, nhãn "green mango"; bản cũ là đèn giao thông xanh, đã bỏ] Quả xoài xanh, crop 17:10 của `tray_green_mango` ở bài `nem-va-so` | green mango | A green mango · Quả xoài xanh |
 | `q3_ice` · 6 | [ảnh] Mấy viên đá lạnh trong suốt trong bát hay trên đĩa, chụp gần, nền trơn; không đồ uống có nhãn, không chữ | ice cubes close up | Ice cubes · Đá viên |
 | `tray_green_mango` · 6 | [ảnh] Một quả xoài xanh nguyên quả, vỏ xanh đậm, nền trơn; khác rõ màu xoài chín vàng `explore_join`; không tem, không chữ | green mango whole unripe | A green mango · Quả xoài xanh |
 | `tray_salt` · 6 | [ảnh] Một bát nhỏ đựng muối hạt to (muối hột) trắng, vài hạt rơi ra mặt bàn, chụp gần; không bao bì, không nhãn, không chữ | coarse sea salt bowl | A bowl of salt · Bát muối |
@@ -525,12 +537,12 @@ Key ảnh gốc là **bắt buộc**: người viết bài phụ trách đặt �
 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `q1_tongue` | hình vẽ · lưỡi thè giữa hai môi, không chia vùng | — | A tongue · Cái lưỡi | 4 (`explore_taste`, q3_tongue, q4_tongue, q5_tongue, từ `tongue`) |
 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `explore_five` | hình ghép · mắt, tai, mũi, lưỡi, bàn tay | — | An eye, an ear, a nose, a tongue and a hand · Mắt, tai, mũi, lưỡi và bàn tay | 4 (từ `sense`); 5 (q6) |
 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `q1` | ảnh · chanh cắt đôi (CC0) | lime cut in half wooden board | A lime cut in half · Quả chanh cắt đôi | 4 (tray_lime); 6 (`explore_tastes`, q1_lime, q4_lime, tray_lime, từ `sour`) |
-| `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `q3` | ảnh · đèn giao thông đỏ (PD) | traffic light red close up sky | A red traffic light · Đèn giao thông màu đỏ | 5 (q3_red, tray_red_light) |
+| `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `q3` | ảnh · đèn giao thông đỏ (PD) | traffic light red close up sky | A red traffic light · Đèn giao thông màu đỏ | [SK-162, SK-164: hết dùng ở `nhin-ngui-va-nghe`: q3 đổi sang xoài, thẻ đổi sang `tray_lightning`; còn ở bài gốc *Não bộ và giác quan* bài 3] |
 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `tray_rainbow` | ảnh · cầu vồng trên cánh đồng (PD) | rainbow over green rice field | A rainbow over green fields · Cầu vồng trên cánh đồng xanh | 4 (tray_rainbow); 5 (q1_rainbow, tray_rainbow) |
 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `tray_rain_roof` | ảnh · mưa trên mái nhà (CC0) | rain on corrugated metal roof close up | Rain on a roof · Mưa rơi trên mái nhà | 4 (tray_rain); 5 (q1_rain, q5_rain) |
 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `tray_water` | ảnh · đôi tay hứng nước | hands under running water close up | Hands under running water · Đôi tay hứng dòng nước | 4 (từ `feel`) |
 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `explore_join` | ảnh · xoài chín vàng (CC0) | ripe yellow mango whole plain background | A ripe yellow mango · Quả xoài chín vàng | 5 (`explore_look`, q1_mango); 6 (`explore_mango`, tray_ripe_mango, từ `taste`) |
-| `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `explore_taste` | ảnh · bát phở (CC0) | pho bowl steaming Vietnamese noodle soup | A bowl of pho · Bát phở (`alt` riêng) | 6 (q6) |
+| `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `explore_taste` | ảnh · bát mì nước (CC0; ảnh gốc bát phở) | pho bowl steaming Vietnamese noodle soup | A bowl of noodle soup · Bát mì nước (`alt` riêng, SK-164) | 6 (q6, giỏ Taste) |
 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `q5` | ảnh · sạp hoa quả ở chợ (CC BY 4.0) | Vietnam market fruit stall baskets | A fruit stall at a market · Sạp hoa quả ở chợ | 6 (`explore_ask`) |
 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `q5_banana` | hình vẽ · một quả chuối chín | single ripe banana plain background | A ripe banana · Quả chuối chín | 3 (q4_banana) |
 
@@ -540,7 +552,7 @@ Key ảnh gốc là **bắt buộc**: người viết bài phụ trách đặt �
 | --- | --- | --- | --- |
 | `khung-long/trai-dat-rat-lau-ve-truoc` `w1_buffalo` | A water buffalo · Con trâu | bài 1 `explore_needs`, w2_buffalo, tray_buffalo | `alt` gốc "An animal with two curved horns" tả lựa chọn của câu bài khủng long; các chủ đề Explorer đều dùng `alt` này |
 | `ho-hap/giu-phoi-khoe` `q2` | White clouds in a blue sky · Mây trắng trên bầu trời xanh | bài 4 tray_clouds | Món bẫy "Only see it": designer làm `crop` riêng chỉ lấy bầu trời và mây, bỏ ngọn cây (cây sờ được) |
-| `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `explore_taste` | A bowl of pho · Bát phở | bài 6 q6 | Bỏ chữ "hot" · "nóng" (quy ước không nhấn đồ nóng) |
+| `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `explore_taste` | A bowl of noodle soup · Bát mì nước (SK-164; trước "A bowl of pho" · "Bát phở") | bài 6 q6, giỏ Taste | Bỏ chữ "hot" · "nóng" (quy ước không nhấn đồ nóng) |
 
 **Ảnh mới theo bài** (đếm theo brief `[ảnh]` và `[hình vẽ]` không phải "Dùng lại"): bài 1 ảnh hai (`explore_humans`, `explore_mammals`), hình vẽ một (`hair`); bài 2 hình vẽ năm (`tray_elbow`, `tray_knee`, `explore_bend`, `tray_glove`, `tray_sandals`); bài 3 hình vẽ hai (`explore_inside`, `explore_food`); bài 4 ảnh ba (`explore_touch`, `tray_sugar`, `tray_lemongrass`); bài 5 ảnh bốn (`explore_bread`, `tray_burnt`, `tray_siren`, `q3_green`); bài 6 ảnh sáu (`explore_feel`, `q4_bitter_melon`, `q3_ice`, `tray_green_mango`, `tray_salt`, `tray_soap`). **Tổng mười lăm ảnh mới, tám hình vẽ mới**; còn lại là hình dùng lại (mười lăm hình của *Hô hấp* và *Não bộ và giác quan* là hình vẽ, phần lớn bộ phận cơ thể).
 
@@ -616,7 +628,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w2 | TF · 1 · ôn `co-the-cua-em/bo-phan-ben-ngoai-co-the` | Your elbows help you bend your arms. · Khuỷu tay giúp em co cánh tay. | **Đúng** · `tray_elbow` |
 | q1 | SC · 1 | Which one can you hear? · Em nghe thấy được thứ nào? | `q1_rainbow` rainbow · cầu vồng (`tray_rainbow`); `q1_mango` mango · quả xoài (`explore_join`); `q1_rain` rain on the roof · mưa trên mái nhà (`tray_rain_roof`) ✓ |
 | q2 | TF · 1 | You know fresh bread by its smell. · Em nhận ra bánh mì mới nướng nhờ mùi thơm. | **Đúng** · `explore_bread` |
-| q3 | SC · 1 | Which light means danger, so you stop? · Đèn nào báo nguy hiểm, em phải dừng lại? (E2 29/11 tối thêm "danger") | `q3_green` green light · đèn xanh (ảnh mới); `q3_red` red light · đèn đỏ (`q3` Discoverer) ✓ |
+| q3 | SC · 1 | Which mango is ripe? · Quả xoài nào đã chín? (SK-162, bump 2; câu cũ về đèn giao thông bỏ, G1) | `q3_green` green mango · xoài xanh; `q3_ripe` yellow mango · xoài vàng ✓ |
 | q4 | SC · 2 | Which smell means you need a grown-up? · Mùi nào báo em phải đi tìm người lớn? | `q4_burnt` burnt bread · bánh mì cháy (`tray_burnt`) ✓; `q4_bread` fresh bread · bánh mì mới nướng (`explore_bread`); `q4_jasmine` jasmine · hoa nhài (`w2`) |
 | q5 | SC · 2 | Which sound means move out of the way? · Tiếng nào báo em phải tránh đường? | `q5_rooster` rooster · gà trống (`w1`); `q5_siren` siren · còi xe cứu thương (`tray_siren`) ✓; `q5_rain` rain on the roof · mưa trên mái nhà (`tray_rain_roof`) |
 | q6 | TF · 2 · `senses_not_for_safety` | Senses are only for nice things. · Giác quan chỉ để cảm nhận những điều dễ chịu. | **Sai** · `explore_five` (năm bộ phận giác quan) |
@@ -635,16 +647,16 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | q3 | SC · 1 | Which one feels prickly when you touch it? · Thứ nào sờ vào thấy sần sùi, có gai? (E2 29/11 tối thêm "touch") | `q3_pillow` pillow · cái gối (`q5_pillow`); `q3_jackfruit` jackfruit · quả mít (`explore_feel`) ✓; `q3_ice` ice cubes · đá viên (ảnh mới) |
 | q4 | SC · 2 | Which one tastes sweet, like sugar? · Thứ nào có vị ngọt, giống đường? | `q4_bitter_melon` bitter melon · mướp đắng (ảnh mới); `q4_lime` lime · quả chanh (`q1`); `q4_banana` bananas · nải chuối (`q4_banana` của *Gọi tên và nhóm động vật* bài 1) ✓ |
 | q5 | TF · 2 | Your feet can feel cold, wet grass. · Bàn chân em cảm nhận được cỏ ướt và lạnh. | **Đúng** · `explore_touch` |
-| q6 | TF · 2 · `one_sense_at_a_time` | You use one sense at a time. · Mỗi lúc em chỉ dùng được một giác quan. | **Sai** · `explore_taste` (bát phở, `alt` riêng) |
+| q6 | TF · 2 · `one_sense_at_a_time` | You use one sense at a time. · Mỗi lúc em chỉ dùng được một giác quan. | **Sai** · `explore_taste` (bát mì nước, `alt` riêng) |
 
-- q4 DOK 2: chuối không có trong ô Học (có ở kệ Chơi nhóm Sweet); bé xếp ba thứ theo vị. q5 DOK 2: áp ý "da khắp cơ thể cảm nhận được" của bài 4 vào tình huống mới (ôn `touch_only_hands`, không gắn key). q2 `explanation_correct` đứng một mình: "Sugar tastes sweet, not salty." · "Đường có vị ngọt, không mặn." q6 `explanation_correct` gắn với hình, ví dụ "Eating pho, you see, smell and taste it." · "Khi ăn phở, em vừa nhìn, vừa ngửi, vừa nếm."
+- q4 DOK 2: chuối không có trong ô Học (có ở kệ Chơi nhóm Sweet); bé xếp ba thứ theo vị. q5 DOK 2: áp ý "da khắp cơ thể cảm nhận được" của bài 4 vào tình huống mới (ôn `touch_only_hands`, không gắn key). q2 `explanation_correct` đứng một mình: "Sugar tastes sweet, not salty." · "Đường có vị ngọt, không mặn." q6 `explanation_correct` gắn với hình, ví dụ "Eating soup, you see, smell and taste it." · "Khi ăn bát mì nước, em vừa nhìn, vừa ngửi, vừa nếm." (SK-164, G5; trước là "pho" · "phở")
 
 **Chữ cần dạy trước khi hỏi** (luật "câu hỏi chỉ dùng chữ đã dạy"; ví dụ bắt buộc ở mục Ô Học):
 - Bài 1: q1 "need to live" (ô Needs); q3 "hair or fur" (ô Mammals: "a cat has soft fur", "you have hair on your head"); q4, q6 "mammal", "group" (ô Groups, ô Mammals; từ `feature`); q5 "kittens and babies drink milk" (ô Mammals).
 - Bài 2: q1 "hold a spoon" (ô Hands); q3 "stand on" (ô Legs); q4 "toe" (ô Legs, từ `toe`); q5 "bend", "elbow" (ô Elbows and knees, từ `elbow`).
 - Bài 3: q1 "think" (ô Brain); q2 "inside your tummy" (ô Stomach); q3 "breathe" (ô Lungs); q4 "food goes down from your mouth" (ô Stomach); q5 "feel it beat" (ô Heart, ô Inside you).
 - Bài 4: q2 "jasmine flowers" (ô Smell); q3 "the school drum" (ô Hear); q4 "sweet" (ô Taste); q6 "feel" (ô Touch).
-- Bài 5: q2 "fresh bread" (ô Smell); q3 "red light, stop" (ô Keep safe); q4 "grown-up", "burning" (ô Keep safe: "smell smoke or burning, tell a grown-up"); q5 "siren, move out of the way" (ô Keep safe).
+- Bài 5: q2 "fresh bread" (ô Smell); q3 "ripe mango" (ô See, `fact`; SK-162 thay "red light, stop"); q4 "grown-up", "burning" (ô Keep safe: "smell smoke or burning, tell a grown-up"); q5 "siren, move out of the way" (ô Keep safe).
 - Bài 6: q1 "sour" (ô Tastes); q2 "salty" (ô Tastes); q3 "prickly" (ô Touch); q5 "cold" (ô Touch); q6 "many senses" (ô Many senses).
 
 ### Đáp án Đúng/Sai
@@ -671,7 +683,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | 6 | w3 "People and animals both need food." | Đúng | `explore_fed` |
 | 6 | q2 "Sugar tastes salty." | Sai | `tray_sugar` |
 | 6 | q5 "Your feet can feel cold, wet grass." | Đúng | `explore_touch` |
-| 6 | q6 `one_sense_at_a_time` "You use one sense at a time." | Sai | bát phở |
+| 6 | q6 `one_sense_at_a_time` "You use one sense at a time." | Sai | bát mì nước |
 
 - Hai mươi mốt câu: mười ba Đúng, tám Sai; bài nào cũng có cả hai. Không câu nào có "not", "no", "never", "chưa", hay "không" đứng làm phủ định (riêng "không khí" ở bài 1 câu q2 là từ ghép); "only", "just", "different", "all" là câu khẳng định. Không câu nào có `labels`.
 - Câu đáp án Sai: `explanation_correct` không mở đầu "Yes!" · "Đúng rồi!", đứng một mình được; `explanation_wrong` mở đầu "This is false." · "Câu này sai."; phản hồi ở `feedback_true`. Câu đáp án Đúng: `explanation_wrong` mở đầu "This is true." · "Câu này đúng."; phản hồi ở `feedback_false`.
@@ -726,8 +738,8 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 | 1 | `tray_hair` · Hair or fur · Có lông hay tóc · `vang_hoe` · chó `explore_pets`; `tray_no_hair` · No hair · Không có lông (29/11 chiều rút gọn) · `cham` · cá vàng `tray_goldfish` | con người, mèo, trâu; ếch, thằn lằn (5) | nhóm `limit` thành giỏ, ba nhóm gộp; lấy lại `humans_not_animals` |
 | 2 | `tray_hold` · For holding · Để cầm nắm · `vang_hoe` · `explore_think`; `tray_bend` · For bending · Để co duỗi · `cham` · `explore_bend`; `tray_walk` · For walking · Để đi lại · `gi_dong` · `explore_move` | bàn tay, ngón tay; khuỷu tay, đầu gối; bàn chân (5) | theo luật; bỏ găng tay, đôi dép, đôi chân |
 | 3 | `tray_outside` · Outside · Bên ngoài · `vang_hoe` · mắt `w1_eye`; `tray_inside` · Inside · Bên trong · `nau_dat` · `explore_inside` | tai, mũi, bàn tay; bộ não, trái tim, dạ dày (6) | nhóm `limit` thành giỏ, ba nhóm gộp; bỏ phổi |
-| 4 | `tray_hear` · Hear · Nghe · `vang_hoe` · trống trường `explore_send`; `tray_taste` · Taste · Nếm · `nau_dat` · bát phở `explore_taste`; `tray_smell` · Smell · Ngửi · `gi_dong` · bó sả (thẻ cũ) | gà trống gáy, mưa trên mái nhà; quả chanh, đường; hoa nhài (5) | theo luật; bỏ cầu vồng, mây trắng; "Taste" mở trước "Smell" (chanh cũng có mùi) |
-| 5 | `tray_danger` · Danger · Nguy hiểm · `cham` · khói `explore_smoke`; `tray_safe` · Safe · An toàn · `vang_hoe` · xoài chín `explore_join` | đèn đỏ, mùi khét, còi xe cứu thương; bánh mì mới nướng, gà gáy, cầu vồng (6) | nhóm `limit` thành giỏ, ba nhóm gộp; bỏ hoa nhài |
+| 4 | `tray_hear` · Hear · Nghe · `vang_hoe` · trống trường `explore_send`; `tray_taste` · Taste · Nếm · `nau_dat` · bát mì nước `explore_taste`; `tray_smell` · Smell · Ngửi · `gi_dong` · bó sả (thẻ cũ) | gà trống gáy, mưa trên mái nhà; quả chanh, đường; hoa nhài (5) | theo luật; bỏ cầu vồng, mây trắng; "Taste" mở trước "Smell" (chanh cũng có mùi) |
+| 5 | `tray_danger` · Danger · Nguy hiểm · `cham` · khói `explore_smoke`; `tray_safe` · Safe · An toàn · `vang_hoe` · xoài chín `explore_join` | tia chớp (SK-164; trước là đèn đỏ), mùi khét, còi xe cứu thương; bánh mì mới nướng, gà gáy, cầu vồng (6) | nhóm `limit` thành giỏ, ba nhóm gộp; bỏ hoa nhài |
 | 6 | `tray_sweet` · Sweet · Ngọt · `vang_hoe` · mía (`cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay` `q2`); `tray_sour` · Sour · Chua · `gi_dong` · chanh (thẻ cũ); `tray_salty` · Salty · Mặn · `cham` · cánh đồng muối (`be-mat-trai-dat/cac-chau-luc-va-dai-duong` `salty`) | xoài chín, nải chuối; xoài xanh; muối (4) | theo luật; bỏ bi thuỷ tinh, xà phòng |
 
 - **Lệch luật "mỗi nhóm `required` một giỏ" ở bài 1, 3, 5 (PM chốt qua đêm, Duy xem lại):** nhóm `limit` cũ chính là ý chính hay misconception của bài (động vật có vú; trong hay ngoài; nguy hiểm hay không), nên thành giỏ thật; ba nhóm `required` gộp thành giỏ còn lại. Bài 2, 4, 6: ba nhóm `required` thành ba giỏ, nhóm `limit` bỏ (không phải ý chính).
@@ -789,13 +801,13 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 
 | Nhóm | Món |
 | --- | --- |
-| `tray_see` · See · Nhìn · `cham` · required | `tray_red_light` Red light · Đèn đỏ (`q3` của *Não bộ và giác quan* bài 3) |
+| `tray_see` · See · Nhìn · `cham` · required | `tray_lightning` Lightning · Tia chớp (SK-164; trước là `tray_red_light` Red light · Đèn đỏ, G1) |
 | `tray_smell` · Smell · Ngửi · `gi_dong` · required | `tray_burnt` Burning smell · Mùi khét (ảnh mới) |
 | `tray_hear` · Hear · Nghe · `vang_hoe` · required | `tray_siren` Ambulance siren · Còi xe cứu thương (ảnh mới) |
 | `tray_safe` · Not a danger · Không nguy hiểm · `do_son` · limit | `tray_bread` Fresh bread · Bánh mì mới nướng (`explore_bread`); `tray_jasmine` Jasmine · Hoa nhài (`w2`); `tray_rooster` Rooster crowing · Gà gáy (`w1`); `tray_rainbow` Rainbow · Cầu vồng (`tray_rainbow`) |
 
 - Mỗi bẫy cùng giác quan với một nhóm bắt buộc nhưng vô hại (bánh mì thơm cạnh bánh mì cháy; hoa nhài; gà gáy cạnh còi; cầu vồng cạnh đèn đỏ). Bảy món, cả kệ ảnh chụp. Sửa `senses_not_for_safety`.
-- Kệ này cố ý mỗi giác quan đúng một dấu hiệu nguy hiểm (ba món đúng trên bảy): ranh giới an toàn của SK-049 chỉ cho khói, mùi khét, còi, đèn đỏ, nên không thêm dấu hiệu mới; thêm khói rơm rạ làm món Ngửi thứ hai thì hai món Ngửi đều đúng, không thêm lựa chọn thật cho bé. Phần khó của màn là bốn bẫy vô hại cùng giác quan (tester 17/11 mục n2, giữ).
+- Kệ này cố ý mỗi giác quan đúng một dấu hiệu nguy hiểm (ba món đúng trên bảy): ranh giới an toàn của SK-049 chỉ cho khói, mùi khét, còi, tia chớp (trước là đèn đỏ), nên không thêm dấu hiệu mới; thêm khói rơm rạ làm món Ngửi thứ hai thì hai món Ngửi đều đúng, không thêm lựa chọn thật cho bé. Phần khó của màn là bốn bẫy vô hại cùng giác quan (tester 17/11 mục n2, giữ).
 
 **Bài 6** · "Pick three foods" · "Chọn ba món ăn" · start "Which ones are food?" · "Thứ nào là đồ ăn nhỉ?" · has_limited "That is not food. Never taste it." · "Thứ này không phải đồ ăn. Em đừng cho vào miệng."
 
@@ -830,7 +842,7 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 - **Cơ thể:** chỉ bộ phận ngoài trong danh sách SK-049 quyết định 6. Không vùng kín (cả chữ lẫn hình), không người cởi trần, không đồ bơi, không dậy thì. Hình vẽ cả người là khuôn trơn mặc áo và quần soóc nhạt. Không ảnh mặt trẻ nhận ra được.
 - **Bộ phận bên trong:** hình vẽ màu dịu; không ảnh thật, mổ, X-quang, máu chảy; nói "máu" chỉ ở ô Heart (câu chính và ví dụ "blood goes to your arms and legs"), không nói vết thương, chảy máu, bệnh tim.
 - **Nếm, ngửi, sờ:** chỉ nếm thứ người lớn đưa cho (ô Taste bài 4, ô Ask first bài 6); không câu nào rủ bé nếm, ngửi, sờ đồ lạ, cây lạ, quả lạ, thuốc, hoá chất, đồ trong bình lạ; bẫy kệ bài 6 dạy "không phải đồ ăn thì không cho vào miệng". Không ví dụ "nóng" khi sờ; không ảnh nồi sôi, bàn là, bếp, lửa. Gai mít chỉ là cảm giác sần, câu không rủ bé bóp mạnh. Không nhắc dị ứng, không bảo bé tự thử nếm ở nhà.
-- **Nguy hiểm ở bài 5:** chỉ khói (rơm rạ ở xa), mùi khét (bánh mì cháy), còi xe cứu thương, đèn đỏ. Hành động luôn là "tránh xa", "báo người lớn", "tránh đường", "dừng lại chờ", và "qua đường cùng người lớn" (chỉ ở phản hồi đèn xanh `q3_green`, tester 17/11 mục N1); không bảo bé đi xem, tự dập lửa, tự xử lý. Không cháy nhà, tai nạn, người bị thương, bệnh viện; xe cứu thương chỉ cận dàn đèn, không biểu tượng chữ thập đỏ (biểu tượng được pháp luật bảo vệ).
+- **Nguy hiểm ở bài 5:** chỉ khói (rơm rạ ở xa), mùi khét (bánh mì cháy), còi xe cứu thương, tia chớp (SK-164; đèn đỏ và câu đèn xanh `q3_green` đã bỏ, G1). Hành động luôn là "tránh xa", "báo người lớn", "tránh đường", "vào trong nhà"; không bảo bé đi xem, tự dập lửa, tự xử lý. Không cháy nhà, tai nạn, người bị thương, bệnh viện; xe cứu thương chỉ cận dàn đèn, không biểu tượng chữ thập đỏ (biểu tượng được pháp luật bảo vệ).
 - **Khác biệt cơ thể:** không hỏi đếm ngón tay, ngón chân; không câu "ai cũng có…", "ai cũng nhìn thấy, nghe thấy"; không nói về người khiếm thị, khiếm thính, khuyết tật theo kiểu "thiếu", "hỏng". Không bình luận dáng người, màu da, béo gầy.
 - **Con người là động vật:** nói như sách khoa học lớp một ("con người cũng là động vật, thuộc nhóm động vật có vú"); không "con người là con thú", không so người với con vật theo kiểu chê.
 - **Giấc ngủ, sức khoẻ:** không lời khuyên y tế; bụng sôi chỉ là "khi đói", không nói bệnh.
@@ -853,7 +865,7 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 - **Bài 3:** không "organs"; dạ dày "chứa và trộn đều" thay "nghiền nhỏ"; việc của tim lấy từ starter quiz lesson 4 của Oak; mẹo "app nhìn vào bên trong" thành hình vẽ cơ thể trong suốt. Key misconception lấy từ ý exit quiz (trang lesson ghi trùng misconception lesson 2). Thêm ô tổng "Inside you" (năm ô).
 - **Bài 4:** mẹo "cho trẻ nếm, ngửi thật, làm bánh" không vào app (an toàn, dị ứng); thay bằng hình và dặn "chỉ nếm thứ người lớn đưa cho". Một ô cho mỗi giác quan (năm ô).
 - **Bài 5:** hũ ngửi của Oak (lá thông, giấm, oải hương, phô mai) thay bằng mùi quen ở Việt Nam (hoa nhài, sả, bánh mì). Ý "so sánh với người khác" chỉ còn một ví dụ ở ô Smell (app một người chơi). Trò "I spy", đi dạo lắng nghe không vào app.
-- **Bài 6:** không dùng ví dụ cánh tay chạm chân bàn kim loại lạnh làm bằng chứng "nhiều giác quan cùng lúc" (chỉ một giác quan); dùng ăn xoài, ăn phở. Hộp sờ (vỏ sò, quả thông, lông chim) thay bằng mít, gối bông, đá viên. Misconception ý thứ nhất (chỉ sờ bằng tay) không gắn key lần hai, chỉ ôn ở q5.
+- **Bài 6:** không dùng ví dụ cánh tay chạm chân bàn kim loại lạnh làm bằng chứng "nhiều giác quan cùng lúc" (chỉ một giác quan); dùng ăn xoài, ăn súp (SK-164: trước là "ăn phở", G5). Hộp sờ (vỏ sò, quả thông, lông chim) thay bằng mít, gối bông, đá viên. Misconception ý thứ nhất (chỉ sờ bằng tay) không gắn key lần hai, chỉ ôn ở q5.
 - **Cả chủ đề:** không câu lời Na (Explorer). Không chép câu và lựa chọn quiz Oak (không hỏi "chọn ảnh có người", "cánh tay hay cánh hay vây", "mắt cá chân có phải bộ phận", "bàn tay giúp vẽ", "nghe chim hót, nhìn tranh, ăn táo, sờ đá trơn, ngửi hoa", "bịt mắt cho tay vào hộp").
 
 ### Đúng khoa học
@@ -891,8 +903,8 @@ Mọi ý chưa chắc có dòng `> [CẦN KIỂM]` ngay dưới; người viết
 
 **Bài 5**
 - Mũi nhận ra mùi bánh mì, hoa nhài, sả; tai nhận ra tiếng gà gáy, giọng bạn; mắt nhận ra màu, to nhỏ, hình dạng.
-- Mùi khói, mùi khét báo có thứ đang cháy, phải báo người lớn; còi xe cứu thương báo tránh đường; đèn đỏ báo dừng lại.
-> [CẦN KIỂM] Cách nói cho trẻ đi bộ khi nghe còi xe cứu thương ("tránh đường", "đứng sát vào lề"); đèn đỏ cho xe và đèn hình người đỏ cho người đi bộ đều nghĩa là dừng, bài chỉ nói "đèn đỏ, dừng lại chờ".
+- Mùi khói, mùi khét báo có thứ đang cháy, phải báo người lớn; còi xe cứu thương báo tránh đường; tia chớp báo vào trong nhà (SK-164, thay "đèn đỏ báo dừng lại").
+> [CẦN KIỂM] Cách nói cho trẻ khi nghe còi xe cứu thương ("tránh đường", "đứng sát vào lề"); thấy tia chớp thì vào trong nhà. [Đã bỏ, SK-164: đèn đỏ cho xe và đèn hình người đỏ.]
 - Đèn xanh: phản hồi lựa chọn `q3_green` chỉ nói "em qua đường cùng người lớn" (sửa 18/11 theo tester mục N1; bản cũ "đèn xanh báo em được đi" là lời khuyên qua đường không kèm người lớn).
 > [CẦN KIỂM] Bài không dạy luật qua đường; phản hồi chỉ nói em qua đường cùng người lớn khi đèn xanh.
 - Mũi người nhận ra hàng nghìn mùi (thẻ `nose_card`).
@@ -919,7 +931,7 @@ Mọi ý chưa chắc có dòng `> [CẦN KIỂM]` ngay dưới; người viết
   5. Chép danh sách `[CẦN KIỂM]` của mục Đúng khoa học vào SK-049.
 - **designer:**
   1. Mười lăm ảnh mới và tám hình vẽ mới (mục Hình dùng chung, "Ảnh mới theo bài"). Hình vẽ mới vẽ cùng nét, cùng nền kem với bộ giác quan, bộ cơ quan, bộ khuôn người của *Hô hấp* và *Não bộ và giác quan*; `explore_food` là một bản tô nữa của sơ đồ gốc `explore_lungs`; `explore_bend` là một bản của khuôn `q1`.
-  2. Ảnh khó: đôi bàn tay bạn nhỏ bưng bát cơm không lộ mặt; bàn tay vuốt mèo; bàn chân trẻ em trên cỏ; dàn đèn xe cứu thương không chữ, không chữ thập đỏ; bánh mì Việt Nam không túi in chữ; bánh mì cháy không lò nướng; xà phòng không chữ khắc; đèn xanh cùng bộ với đèn đỏ đã có. Không có ảnh hợp lệ thì báo phiên chính để đổi món, không tự vẽ lẻ một hình giữa các ảnh của một kệ.
+  2. Ảnh khó: đôi bàn tay bạn nhỏ bưng bát cơm không lộ mặt; bàn tay vuốt mèo; bàn chân trẻ em trên cỏ; dàn đèn xe cứu thương không chữ, không chữ thập đỏ; bánh mì Việt Nam không túi in chữ; bánh mì cháy không lò nướng; xà phòng không chữ khắc; [đèn xanh cùng bộ với đèn đỏ: đã bỏ, SK-162, SK-164]. Không có ảnh hợp lệ thì báo phiên chính để đổi món, không tự vẽ lẻ một hình giữa các ảnh của một kệ.
   3. Hình vẽ của Discoverer (1024×768, nền kem) dùng ở thẻ 5:2, 17:10, thẻ từ 2:1: làm mục riêng đệm nền kem, không cắt mất bộ phận. `q2` của *Hô hấp* bài 4 làm `crop` riêng chỉ lấy trời và mây.
   4. Kiểm ảnh `w1_buffalo` có cảnh trâu uống nước không (ví dụ bắt buộc ô Needs bài 1).
 - **ios-dev:** không cần khoá mới (`set: body` đã có). Biểu tượng chủ đề cho bản đồ Hành trình theo SK-034 nếu chưa có.

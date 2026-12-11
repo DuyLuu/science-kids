@@ -180,11 +180,11 @@ capstone: true
 
 | Bài · file | `stage` | Ý chính (EN · VI) | Key q6 · format · đáp án | Từ `core` · `extra` | Thẻ thưởng |
 | --- | --- | --- | --- | --- | --- |
-| 1 · `01-thoi-tiet-hom-nay.md` | `opener` | The weather can be sunny, cloudy or rainy. · Trời có thể nắng, nhiều mây hoặc mưa. / Some days are hot. Some days are cold. · Có ngày trời nóng, có ngày trời lạnh. / We dress for the weather. · Mình mặc quần áo hợp với thời tiết. | `sun_gone_when_cloudy` · TF · Sai | weather, sunny, rainy · cloudy, raincoat | `rainbow_card` Cầu vồng |
-| 2 · `02-mua-xuan-va-mua-he.md` | `core` | Some places have four seasons a year. · Có nơi một năm có bốn mùa. / Spring gets warmer. Many trees bloom. · Mùa xuân trời ấm dần. Nhiều cây nở hoa. / Summer is hot. Summer days are long. · Mùa hè trời nóng. Ngày mùa hè dài. | `flowers_only_in_spring` · TF · Sai | season, spring, summer · flower, cicada | `flame_tree_card` Cây phượng |
-| 3 · `03-mua-thu-va-mua-dong.md` | `core` | Autumn is cool. Some leaves turn yellow. · Mùa thu trời mát. Có cây lá chuyển vàng. / Winter is cold. We wear warm clothes. · Mùa đông trời lạnh. Mình mặc áo ấm. / Winter days are short. It gets dark early. · Mùa đông ngày ngắn. Trời tối sớm. | `winter_means_snow` · TF · Sai | autumn, winter · cool, coat, scarf | `blackboard_tree_card` Cây hoa sữa |
+| 1 · `01-thoi-tiet-hom-nay.md` | `opener` | Sunny days are bright and hot. · Ngày nắng trời sáng và nóng. / Rain falls. Everything gets wet. · Trời mưa. Mọi thứ đều ướt. / On cold days, we wear warm clothes. · Ngày lạnh, mình mặc quần áo ấm. | `sun_gone_when_cloudy` · TF · Sai | weather, sunny, rainy · cloudy, raincoat | `rainbow_card` Cầu vồng |
+| 2 · `02-mua-xuan-va-mua-he.md` | `core` | Some places have four seasons a year. · Có nơi một năm có bốn mùa. / Spring gets warmer. Many trees have flowers. · Mùa xuân trời ấm dần. Nhiều cây có hoa. / Summer is hot. Summer days are long. · Mùa hè trời nóng. Ngày mùa hè dài. | `flowers_only_in_spring` · TF · Sai | season, spring, summer · flower, cicada | `flame_tree_card` Cây phượng |
+| 3 · `03-mua-thu-va-mua-dong.md` | `core` | Cool days with blue skies come in autumn. · Mùa thu có những ngày mát, trời xanh. / Winter is cold. We wear warm clothes. · Mùa đông trời lạnh. Mình mặc áo ấm. / Winter days are short. It gets dark early. · Mùa đông ngày ngắn. Trời tối sớm. | `winter_means_snow` · TF · Sai | autumn, winter · cool, coat, scarf | `blackboard_tree_card` Cây hoa sữa |
 | 4 · `04-mua-mua-va-mua-kho.md` | `core` | Some warm places have rainy and dry seasons. · Có nơi ấm áp một năm có mùa mưa và mùa khô. / Dark clouds often bring rain in the afternoon. · Chiều chiều, mây đen thường mang mưa tới. / The dry season is sunny, with little rain. · Mùa khô nắng nhiều, ít mưa. | `four_seasons_everywhere` · TF · Sai | rainy season, dry season · puddle, dark cloud | `mango_card` Quả xoài |
-| 5 · `05-muoi-hai-thang.md` | `apply` | A year has twelve months. · Một năm có mười hai tháng. / After December, the year starts again. · Hết tháng Mười Hai, một năm lại bắt đầu. / Special times, like summer holidays, come every year. · Năm nào cũng có những dịp đặc biệt, như nghỉ hè. | `months_stop_after_december` · TF · Sai | month, year · holiday, festival | `banh_chung_card` Bánh chưng |
+| 5 · `05-muoi-hai-thang.md` | `apply` | A year has twelve months. · Một năm có mười hai tháng. / After December, the year starts again. · Hết tháng Mười Hai, một năm lại bắt đầu. / Special times, like summer holidays, come every year. · Năm nào cũng có những dịp đặc biệt, như nghỉ hè. | `months_stop_after_december` · TF · Sai | month, year · holiday, cold | `banh_chung_card` Bánh chưng |
 | 6 · `06-mua-lai-ve.md` | `review` | The weather changes with the seasons. · Thời tiết thay đổi theo mùa. / The seasons come back every year. · Năm nào các mùa cũng quay lại. / We dress for hot days and cold days. · Ngày nóng, ngày lạnh, mình mặc khác nhau. | `same_weather_all_year` · TF · Sai | change, warm · clothes, T-shirt | `star_lantern_card` Đèn ông sao |
 
 - Tên bài EN/VI khớp `content/syllabus.json` từng chữ: Weather today · Thời tiết hôm nay (`thoi-tiet-hom-nay`); Spring and summer · Mùa xuân và mùa hè (`mua-xuan-va-mua-he`); Autumn and winter · Mùa thu và mùa đông (`mua-thu-va-mua-dong`); Rainy and dry seasons · Mùa mưa và mùa khô (`mua-mua-va-mua-kho`); Twelve months · Mười hai tháng (`muoi-hai-thang`); Seasons come back · Mùa lại về (`mua-lai-ve`).
@@ -257,12 +257,13 @@ capstone: true
 
 ### Ghép ý chính với ô Học (`validate --key-points`)
 
-> SK-075: bảng dưới theo `validate --key-points` 28/11 (bài 2 đến 6; tester đợt 3 đối chiếu bảng máy trùng từng ô, 0 cảnh báo ghép ý chính). Bài 1 chưa sửa (máy báo `no_shared_words` ý một, ý ba; để đợt 10 SK-071 bước 2).
+> SK-075: bảng dưới theo `validate --key-points` 28/11 (bài 2 đến 6; tester đợt 3 đối chiếu bảng máy trùng từng ô, 0 cảnh báo ghép ý chính). Bài 1 chưa sửa (máy báo `no_shared_words` ý một, ý ba; để đợt 10 SK-071 bước 2). **SK-164 (11/12):** ý chính bài 1, 2, 3 đã đổi ở SK-162 (bài 1 theo ô Sunny → Rainy → Cold; bài 2 ý hai "Many trees have flowers."; bài 3 ý một "Cool days with blue skies come in autumn."), các hàng bài 1, 2, 3 dưới đây chép theo số máy `validate --key-points` của dev A1 (11/12; điểm trong ngoặc là số từ chung).
 
 | Bài | Ý một → ô | Ý hai → ô | Ý ba → ô |
 | --- | --- | --- | --- |
-| 2 | Four seasons (`season`, `plac`) | Spring (`spr`, `tre`, `bloom`) | Summer (`summer`, `hot`) |
-| 3 | Autumn (`autumn`, `cool`) | Winter (`winter`, `cold`) | Short days (sáu từ) |
+| 1 | Sunny (4) | Rainy (5) | Cold (4) |
+| 2 | Four seasons (2) | Spring (3) | Summer (2) |
+| 3 | Autumn (5) | Winter (2) | Short days (6) |
 | 4 | Rainy season (`warm`, `plac`, `rainy`, `season`) | Dark clouds (`dark`, `cloud`, `often`, `afternoon`) | Dry season (năm từ) |
 | 5 | Twelve months (`twelve`, `month`, `year`) | Tet (`year`, `start`) | Summer holiday (`summer`, `holiday`) |
 | 6 | Four seasons (`weather`, `season`) | Again and again (`com`, `back`, `year`) | Clothes (`hot`, `day`, `cold`) |
@@ -323,7 +324,7 @@ capstone: true
 | 2 | `season` season · mùa; `spring` spring · mùa xuân; `summer` summer · mùa hè | `flower` flower · bông hoa; `cicada` cicada · con ve | season `explore_seasons`; spring `explore_spring`; summer `explore_summer`; flower `w1_lotus` (#1); cicada `tray_cicada` |
 | 3 | `autumn` autumn · mùa thu; `winter` winter · mùa đông | `cool` cool · mát; `coat` coat · áo khoác; `scarf` scarf · khăn quàng | autumn, cool `explore_autumn`; winter `explore_winter`; coat `explore_cold` (bài 1); scarf `tray_scarf` (bài 1) |
 | 4 | `rainy_season` rainy season · mùa mưa; `dry_season` dry season · mùa khô | `puddle` puddle · vũng nước; `dark_cloud` dark cloud · mây đen | `explore_rainy_season`; `explore_dry_season`; `q4_puddle`; `explore_dark_clouds` |
-| 5 | `month` month · tháng; `year` year · năm | `holiday` holiday · kỳ nghỉ; `festival` festival · ngày hội | month `explore_months`; year `explore_seasons` (bài 2); holiday `explore_holiday`; festival `explore_tet` |
+| 5 | `month` month · tháng; `year` year · năm | `holiday` holiday · kỳ nghỉ; `cold` cold · lạnh (SK-162 thay `festival` · ngày hội, đã bỏ; SK-164 dọn ghi chú) | month `explore_months`; year `explore_seasons` (bài 2); holiday `explore_holiday`; cold `explore_cold` (bài 1) |
 | 6 | `change` change · thay đổi; `warm` warm · ấm | `clothes` clothes · quần áo; `t_shirt` T-shirt · áo cộc tay | change `explore_south`; warm `explore_spring` (bài 2); clothes `explore_clothes`; t_shirt `tray_tshirt` (bài 1) |
 
 - **`dry_season` trùng có chủ ý** với `extra` của *Những nơi sống trên Trái Đất* bài 6, nâng lên `core` ở bài 4. Người viết bài 4 thêm dòng `>` ngay dưới từ này ghi điều đó.
@@ -384,7 +385,7 @@ Hình gốc trong chủ đề này:
 | `explore_dry_season` · 4 | con đường đất đỏ khô dưới hàng cây, nắng xuyên tán, không đất nứt | 4 (`explore_dry_season`, q2, q3_dry, từ `dry_season`, ghép `explore_south`) |
 | `tray_watering_can` · 4 | bình tưới cây bằng nhựa hoặc tôn, nền trơn | 4 (tray_watering_can, q1_can, q5); 5 (w1_can) |
 | `explore_months` · 5 | `[hình vẽ]` mười hai hạt tròn cùng màu nối thành vòng, không chữ số | 5 (`explore_months`, q2, q6, từ `month`) |
-| `explore_tet` · 5 | cành hoa mai vàng nở | 5 (`explore_tet`, tray_mai, q3_mai, từ `festival`) |
+| `explore_tet` · 5 | cành hoa mai vàng nở | 3 toàn Explorer (SK-164, designer vòng 2): `tt/05` ô Học và `q3_tet`; `cay-quanh-em/07` `tray_apricot`. Từ `festival` đã bỏ (SK-162), số 5 cũ hết hiệu lực |
 | `explore_school` · 5 | cặp đeo lưng màu đen treo bên bàn trong lớp học, không nhãn hiệu, không chữ | 5 (`explore_school`, tray_bag, q4_school, q5_school) |
 | `tray_bucket` · 5 | xô và xẻng nhựa xúc cát trên bãi cát | 5 (tray_bucket, q1_bucket) |
 | `explore_south` · 6 | `[sơ đồ ghép ảnh]` hai ô cạnh nhau: `explore_rainy_season`, `explore_dry_season` bài 4 | 6 (`explore_south`, từ `change`) |
@@ -678,7 +679,7 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 - **Bài 2:** ý chính ba VI viết sát EN ("Mùa hè trời nóng. Ngày mùa hè dài."); "trời tối muộn" thành ví dụ bắt buộc ô Summer. Kệ Chơi: nhóm Hoa, Con vật, Món ngày Tết thay "Tết, ngày hè nóng, lộc non" (lộc non một món khó thành nhóm; thêm hoa sen ở nhóm Hoa cho khớp q6). Khởi động w2 ôn #2 bài 5 bằng hoa sen (nối với lựa chọn hoa sen ở q1 và nhóm Hoa).
 - **Bài 3:** không dùng hoa đào làm lựa chọn sai cho "dấu hiệu mùa đông" (hoa đào nở cuối đông, đầu xuân, nước đôi); dùng hoa phượng, con ve. Thẻ là cây hoa sữa (không chọn sương mù: sương mù đã là ảnh câu q5).
 - **Bài 4:** ô thứ tư là "Rice fields" một ý ("Rain makes the rice fields green."), bỏ cặp "ruộng xanh mùa mưa, ruộng đã gặt mùa khô" và ảnh `rice stubble field`: đồng bằng sông Cửu Long cấy nhiều vụ quanh năm, nói ruộng khô vào mùa khô dễ sai [CẦN KIỂM]. Từ `extra` `shower` đổi thành `dark_cloud` ("shower" cũng là vòi sen tắm, và Discoverer #5 có hình vòi sen). Kệ Chơi: nhóm Che mưa, Che nắng, Tưới cây thay "mùa mưa, mùa khô, ruộng"; bẫy thêm chăn bông. Câu q4 lúc soạn là `order_sequence` (mây đen → mưa to → vũng nước); 18/11 đổi sang `single_choice` "What comes after heavy rain?" vì không có ba ảnh cùng cảnh.
-- **Bài 5:** mục tiêu EN rút còn bảy từ ("I know a year has twelve months."). Từ `extra` `calendar` đổi thành `festival`: không có ảnh lịch hợp luật (lịch có chữ số), mà tự vẽ phải xin PM. Không dùng trống trường làm ảnh (hiếm ảnh mở), chỉ nói ở ví dụ. Bẫy Chơi là đồ dùng hằng ngày (bàn chải, bát cơm).
+- **Bài 5:** mục tiêu EN rút còn bảy từ ("I know a year has twelve months."). [Lịch sử; `festival` đã bỏ ở SK-162, nay là `cold`] Từ `extra` `calendar` đổi thành `festival`: không có ảnh lịch hợp luật (lịch có chữ số), mà tự vẽ phải xin PM. Không dùng trống trường làm ảnh (hiếm ảnh mở), chỉ nói ở ví dụ. Bẫy Chơi là đồ dùng hằng ngày (bàn chải, bát cơm).
 - **Bài 6:** mục tiêu EN "I can tell how a year's weather changes." (tám từ). Ô thứ tư "Again and again" dùng ảnh hoa đào thay "vòng mùa" (không có ảnh thật cho vòng mùa, và tự vẽ chưa được duyệt). Từ `extra` `clothes`, `t_shirt`. Khởi động w3 ôn #1 bài 6 (theo ghi chú `goi-ten-va-nhom-dong-vat/_topic.md:339`, "bài 1 và bài cuối").
 - **Thẻ thưởng:** bài 4 xoài (gợi ý của proposal), bài 6 đèn ông sao (thứ chưa có thẻ).
 
@@ -739,7 +740,7 @@ Mọi ý chưa chắc có dòng `> [CẦN KIỂM]` ngay dưới; người viết
   2. Nón lá `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1_hat` là ảnh "Nón lá đồ chơi": kiểm trên kệ Chơi (1:1) có trông như nón thật không.
   3. Ảnh khó: phố mùa đông Hà Nội không tuyết, người ở xa (`explore_winter`); phố mưa miền Nam (`explore_rainy_season`); bánh chưng không bao bì; hoa mai đúng loài *Ochna integerrima*, không lẫn hoa đào, không lẫn mai chiếu thuỷ; đèn ông sao không trẻ nhìn rõ mặt; mây đen không sét; con ve trên thân cây.
   4. Một hình vẽ (`explore_months`), ba hình ghép (`explore_seasons`, `explore_south`, `explore_clothes`), ghi mục `composed` đủ ghi công từng phần.
-- **PM:** (1) xác nhận các chỗ lệch ở mục "Lệch so với đề xuất PM" (đổi ý chính một bài 1, bỏ ô gió; đổi `calendar` → `festival`, `shower` → `dark_cloud`; bỏ cặp ruộng xanh, ruộng gặt); (2) chép danh sách `[CẦN KIỂM]` mục "Đúng khoa học" vào SK-050 (**đã chép 17/11**, content-editor, mục "content-editor 17/11 · sửa sau rà chữ" của ticket); (3) xác nhận bài 2 q5 (Tết là mùa xuân) chấp nhận được khi Tết ở Hà Nội thường còn lạnh.
+- **PM:** (1) xác nhận các chỗ lệch ở mục "Lệch so với đề xuất PM" (đổi ý chính một bài 1, bỏ ô gió; đổi `calendar` → `festival` [đã bỏ, SK-162; nay `cold`], `shower` → `dark_cloud`; bỏ cặp ruộng xanh, ruộng gặt); (2) chép danh sách `[CẦN KIỂM]` mục "Đúng khoa học" vào SK-050 (**đã chép 17/11**, content-editor, mục "content-editor 17/11 · sửa sau rà chữ" của ticket); (3) xác nhận bài 2 q5 (Tết là mùa xuân) chấp nhận được khi Tết ở Hà Nội thường còn lạnh.
 - **ios-dev:** không khoá mới (`set: weather` đã có).
 
 ### Còn mở (chờ PM hoặc Duy)
@@ -748,7 +749,7 @@ Mọi ý chưa chắc có dòng `> [CẦN KIỂM]` ngay dưới; người viết
 2. Bài 2 q5 "It is Tet. Which season is it?" (đáp án mùa xuân): người chuyên môn xác nhận cách nói "Tết là mùa xuân" cho trẻ khi Tết ở miền Bắc thường còn rét. Từ 17/11 `feedback` của lựa chọn mùa đông là "Tet can be cold, but winter is over." · "Tết có thể còn rét, nhưng mùa đông đã qua." (rà chữ g2); nếu chuyên môn đổi đáp án hay bỏ câu thì sửa cả `feedback` này.
 3. ~~Bài 4 q4 `order_sequence` ba ảnh từ ba nơi: giữ hay đổi thành `single_choice`.~~ **Đã đóng 18/11:** phiên chính chọn `single_choice` (vũng nước ✓, mây đen).
 4. Bài 4 ô "Rice fields" và cách nói "mưa làm ruộng lúa xanh tốt": người chuyên môn kiểm.
-5. Bài 5 từ `festival` thay `calendar`: PM xác nhận, hay cho tự vẽ một tờ lịch không chữ số.
+5. [Lịch sử; `festival` đã bỏ ở SK-162, nay `cold`] Bài 5 từ `festival` thay `calendar`: PM xác nhận, hay cho tự vẽ một tờ lịch không chữ số.
 6. ~~Ảnh `q4_yellow` (gốc có tuyết): giữ hay thay.~~ **Đã đóng 18/11:** thay bằng ảnh lá vàng mới, gốc ở bài 3 `q4_yellow`.
 7. Tên EN cần người chuyên môn chốt: flame tree, yellow apricot blossom, blackboard tree, Tet, banh chung.
 8. *(SK-075, 27/11)* Ô "Tet" bài 5 (câu chính, `fact` hoa mai, câu q1, q3, q4, q5, kệ Chơi) vẫn là ví dụ Việt Nam, đứng cạnh nghỉ hè, khai giảng (có ở nhiều nước). Ý chính ba đã thôi nói Tết. Nếu PM muốn đi xa hơn theo G5 (ví dụ ô "New Year" nói chung, Tết là một ví dụ) thì cần đổi nhiều câu và nguồn `fact` mới; content-editor đề xuất **chưa làm** ở SK-075, xem lại ở SK-071 bước 2 khi đổi khay bài 5. *(SK-071 bước 2, 29/11: Chơi bài 5 chờ SK-080 `arrange_board/cycle`, không đổi sang giỏ; câu hỏi G5 của ô "Tet" vẫn mở, PM quyết khi soạn lại Chơi bài 5.)*

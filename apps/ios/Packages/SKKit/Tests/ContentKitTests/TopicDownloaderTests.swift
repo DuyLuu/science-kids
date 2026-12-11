@@ -276,6 +276,34 @@ import Testing
         #expect(last.value(forHTTPHeaderField: "If-None-Match") == "\"v1\"")
     }
 
+    /// SK-164 (kèm SK-121, privacy): the manifest, too, is a bare `GET` of its static path under
+    /// the base, no query, no cookie; the only headers added are the two conditional ones, whose
+    /// values are what the server sent for the manifest itself (nothing about the child or the
+    /// device). `requestsAreBareGets` covers the topic files.
+    @Test func manifestRequestIsBareConditionalGet() async throws {
+        let fixture = try Fixture()
+        defer { fixture.remove() }
+        fixture.server.headers[PackManifest.path] = ["ETag": "\"v1\"", "Last-Modified": "Sat, 06 Dec 2026 00:00:00 GMT"]
+        _ = try await ManifestFetcher.fetch(baseURL: fixture.server.baseURL, store: fixture.store, session: fixture.server.session)
+        _ = try await ManifestFetcher.fetch(baseURL: fixture.server.baseURL, store: fixture.store, session: fixture.server.session)
+        let requests = fixture.server.requests
+        #expect(requests.count == 2)
+        #expect(fixture.server.requested == [PackManifest.path, PackManifest.path])
+        let allowed: Set<String> = ["accept", "accept-encoding", "accept-language", "user-agent", "if-none-match", "if-modified-since"]
+        for request in requests {
+            #expect(request.httpMethod == "GET")
+            #expect(request.url?.query == nil)
+            #expect(request.url?.path.hasPrefix("/content/") == true)
+            #expect(request.httpBody == nil)
+            let headers = Set((request.allHTTPHeaderFields ?? [:]).keys.map { $0.lowercased() })
+            #expect(headers.isSubset(of: allowed), "\(headers)")
+            #expect(!headers.contains("cookie") && !headers.contains("authorization"))
+        }
+        let second = try #require(requests.last)
+        #expect(second.value(forHTTPHeaderField: "If-None-Match") == "\"v1\"")
+        #expect(second.value(forHTTPHeaderField: "If-Modified-Since") == "Sat, 06 Dec 2026 00:00:00 GMT")
+    }
+
     // MARK: Journey
 
     /// A remote manifest entry (not on the device), `bundled: false`.

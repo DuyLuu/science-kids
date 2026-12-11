@@ -200,19 +200,19 @@
     },
     "q4.q4_deep": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Marinesnow-splash.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Marinesnow-splash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Marinesnow-splash",
-      "author": "NOAA National Ocean Service",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peniagone.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Peniagone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Peniagone",
+      "author": "NOAA Ocean Exploration (Voyage to the Ridge 2022), David Shale",
       "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Marinesnow-splash.jpg",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Peniagone.jpg",
       "crop": {
-        "left": 0.2,
+        "left": 0.24,
         "top": 0,
-        "width": 0.5625,
+        "width": 0.6654,
         "height": 1
       },
-      "note": "SK-162 (designer 11/12): nước sâu tối có tuyết biển (NOAA, phạm vi công cộng), crop vuông cho thẻ xếp thứ tự q4; không sinh vật."
+      "note": "SK-164 (designer 11/12): thay Marinesnow-splash (tuyết biển dễ đọc là tuyết/sao). Hải sâm biển sâu (Peniagone) trong suốt cam nhạt trên nền đen, NOAA, phạm vi công cộng; không máy móc, không chữ; crop vuông cho thẻ xếp thứ tự q4, con vật nằm trọn. Không trùng sứa explore_deep hay bạch tuộc tray_deep."
     },
     "q4.q4_beach": {
       "same_as": "learn.explore.explore_beach"
@@ -282,24 +282,75 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.2,
-        "top": 0,
+        "top": 0.25,
         "width": 0.5656,
-        "height": 1
+        "height": 0.5
       },
-      "note": "SK-048 (designer 16/11): chép mục gốc `tray.tray_atlantic` ở discoverer/be-mat-trai-dat/cac-chau-luc-va-dai-duong (same_as không sang được nhóm tuổi khác); sóng lớn giữa đại dương, không tàu. Crop vuông (từ, thẻ xếp)."
+      "note": "SK-048 (designer 16/11): chép mục gốc `tray.tray_atlantic` ở discoverer/be-mat-trai-dat/cac-chau-luc-va-dai-duong (same_as không sang được nhóm tuổi khác); sóng lớn giữa đại dương, không tàu. Crop vuông (từ, thẻ xếp). SK-164 (designer 11/12): crop lại 2:1 cho thẻ từ vựng Explorer."
     },
     "vocab.coral_reef": {
-      "same_as": "learn.explore.explore_reef"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Sea_fans_coral_reef_Pagan_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea fans on a coral reef",
+      "author": "NOAA Fisheries/Andrew Gray",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png",
+      "crop": {
+        "left": 0.08,
+        "top": 0.25,
+        "width": 0.6571,
+        "height": 0.5
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc bien-va-dai-duong learn.explore.explore_reef (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung)."
     },
     "vocab.deep_sea": {
-      "same_as": "learn.explore.explore_deep"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bathykorus_bouilloni.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bathykorus_bouilloni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bathykorus bouilloni",
+      "author": "Kevin Raskoff",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bathykorus_bouilloni.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.5
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc bien-va-dai-duong learn.explore.explore_deep (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung). Tua sứa cắt ở mép dưới, thân sứa trọn khung: giữ."
     },
     "vocab.whale": {
-      "same_as": "tray.tray_whale",
-      "lesson": "noi-song-tren-trai-dat/nam-cuc"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HIHWNMS_-_Humpback_Whale_Breach_(33154058312).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/HIHWNMS_-_Humpback_Whale_Breach_%2833154058312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "HIHWNMS - Humpback Whale Breach (33154058312)",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:HIHWNMS_-_Humpback_Whale_Breach_(33154058312).jpg",
+      "crop": {
+        "left": 0.15,
+        "top": 0.25,
+        "width": 0.6667,
+        "height": 0.5
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc nam-cuc tray.tray_whale (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung). Mõm cá voi sát mép phải, đầu và vây trọn: giữ."
     },
     "vocab.sea_turtle": {
-      "same_as": "tray.tray_sea_turtle"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_Turtle_in_Apo_Island.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Sea_Turtle_in_Apo_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea Turtle in Apo Island",
+      "author": "Anna Varona",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.32,
+        "top": 0.205,
+        "width": 0.567,
+        "height": 0.4252
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc bien-va-dai-duong tray.tray_sea_turtle (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung)."
     },
     "reward.sea_turtle_card": {
       "same_as": "tray.tray_sea_turtle"

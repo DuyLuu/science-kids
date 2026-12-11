@@ -189,10 +189,12 @@ label.vi: Con người
 color: gi_dong
 sentence.en: We are animals, just like cats.
 sentence.vi: Chúng mình cũng là động vật, như con mèo.
-fact.en: Bats and whales are mammals, like you!
-fact.vi: Con dơi và cá voi cũng là động vật có vú, giống em!
-> Đã kiểm SK-111 (National Park Service, NOAA) Dơi và cá voi đều là động vật có vú. Nguồn (đã mở 26/11): National Park Service, "How Bats Fly", https://www.nps.gov/subjects/bats/how-bats-fly.htm ("Bats are the only mammals capable of true flight."); NOAA, "Marine Mammals", https://www.noaa.gov/resource-collections/marine-mammals ("cetaceans (whales, dolphins, and porpoises)" là một nhóm thú biển).
-> Ý bất ngờ: một con biết bay, một con sống dưới biển, cùng nhóm với em. Không chép chữ câu q6 ("different groups"); câu chính đã nói "We are animals". Dơi bé đã gặp ở *Gọi tên và nhóm động vật* (bài hai, bài năm). Luật 7: ảnh bạn nhỏ nhìn từ sau, không thấy dơi, cá voi.
+fact.en: Your hair is like a cat's fur.
+fact.vi: Tóc em giống bộ lông của con mèo.
+> SK-164 (11/12, version giữ 1): `fact` cũ "Bats and whales are mammals, like you!" · "Con dơi và cá voi cũng là động vật có vú, giống em!" bỏ (K3: nói hai tên không có hình; ảnh ô là bạn nhỏ nhìn từ sau). `fact` mới nói điều thấy được trong hình (đầu, tóc bạn nhỏ), nối với ô Hair or fur (mèo có lông, em có tóc); không câu Quiz nào dựa vào dơi, cá voi (đã grep). Khác `fact` thẻ tóc Chơi ("tóc dài ra mỗi ngày").
+> [CẦN KIỂM] Tóc người và lông mèo cùng là lông của động vật có vú (so sánh cho trẻ: tóc giống lông ở chỗ cùng mọc từ da). Nguồn dự kiến: Britannica Kids hay NIH; chưa mở trang trong phiên này.
+> [Đã bỏ, SK-164; nguồn để lưu] Đã kiểm SK-111 (National Park Service, NOAA) Dơi và cá voi đều là động vật có vú. Nguồn (đã mở 26/11): National Park Service, "How Bats Fly", https://www.nps.gov/subjects/bats/how-bats-fly.htm ("Bats are the only mammals capable of true flight."); NOAA, "Marine Mammals", https://www.noaa.gov/resource-collections/marine-mammals ("cetaceans (whales, dolphins, and porpoises)" là một nhóm thú biển).
+> Ý bất ngờ (SK-164): tóc của em giống lông con mèo. Không chép chữ câu q6 ("different groups"); câu chính đã nói "We are animals". Luật 7: ảnh bạn nhỏ nhìn từ sau, thấy tóc, không thấy mèo; ô Hair or fur ngay trước có ảnh mèo.
 image.brief: [ảnh] Một bạn nhỏ nhìn từ phía sau, thấy rõ đầu, tóc, vai và áo; không thấy mặt; nền thiên nhiên đơn giản; không chữ, không logo. Ảnh ngang, người ở giữa (dùng ở ô Học 1:1, món Chơi vuông và ô tròn, hình câu q2 khung 4:3, thẻ từ 2:1). Từ khoá tìm ảnh (EN): child seen from behind; boy back view hair
 image.alt.en: A child seen from behind
 image.alt.vi: Một bạn nhỏ nhìn từ phía sau

@@ -249,14 +249,52 @@
       "note": "SK-048 (designer 16/11): đầm lầy nước ngọt xanh tốt phủ đầy lá sen và hoa sen, hàng cây phía sau (Monopoly Marsh, Mingo National Wildlife Refuge, Missouri, Mỹ; USFWS). Ảnh gốc có một con vịt nhỏ giữa ảnh (x 0,47–0,58, y 0,64–0,73): mọi crop tránh vùng này. Không người, không thuyền. Hình gốc của chủ đề. Crop 2:1 cho thẻ từ (thẻ từ Explorer trên máy là khung ngang 2:1). Hàng cây, lá sen, hoa sen; tránh con vịt."
     },
     "vocab.mud": {
-      "same_as": "tray.tray_mangrove",
-      "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tangled_Mangrove_Roots.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Tangled_Mangrove_Roots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tangled Mangrove Roots",
+      "author": "Vinno Christopan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.1667,
+        "top": 0.25,
+        "width": 0.6667,
+        "height": 0.5
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc noi-song-cua-cay tray.tray_mangrove (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung). Rễ đước (ảnh gốc tray_mangrove); ảnh không thấy bùn rõ, lệch nghĩa từ có từ trước, không đổi ở lượt này."
     },
     "vocab.fiddler_crab": {
-      "same_as": "learn.explore.explore_crab"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Male_fiddler_crab_displaying_an_enlarged_claw_on_wet_mud,_Margarita_Island,_Venezuela.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Male_fiddler_crab_displaying_an_enlarged_claw_on_wet_mud%2C_Margarita_Island%2C_Venezuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fiddler crab on wet mud",
+      "author": "Wilfredor",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.255,
+        "top": 0.35,
+        "width": 0.5312,
+        "height": 0.4
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc rung-ngap-man-va-dam-lay learn.explore.explore_crab (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung)."
     },
     "vocab.crane": {
-      "same_as": "learn.explore.explore_crane"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sarus_Crane_(7148529151).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sarus_Crane_%287148529151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sarus Crane (7148529151)",
+      "author": "Koshy Koshy from Faridabad, Haryana, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.06,
+        "top": 0.1637,
+        "width": 0.567,
+        "height": 0.425
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc rung-ngap-man-va-dam-lay learn.explore.explore_crane (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung). Hai đầu sếu trọn, thân cắt ở ngang bụng: giữ."
     },
     "reward.sarus_crane_card": {
       "same_as": "learn.explore.explore_crane"

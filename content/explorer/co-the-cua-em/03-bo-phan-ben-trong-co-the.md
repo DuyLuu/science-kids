@@ -27,10 +27,13 @@ vi: Em gọi tên được vài bộ phận bên trong cơ thể.
 ## Ý chính
 1.en: Some parts are hidden inside you.
 1.vi: Có những bộ phận nằm khuất bên trong em.
-2.en: You can feel your heart beat.
-2.vi: Em cảm thấy tim mình đập.
+2.en: Your heart pumps blood.
+2.vi: Tim em bơm máu đi khắp cơ thể.
 3.en: Each part does its own job.
 3.vi: Mỗi bộ phận bên trong làm một việc riêng.
+> SK-164 (11/12): ý 2 đổi từ "You can feel your heart beat." · "Em cảm thấy tim mình đập." sang "Your heart pumps blood." (chung `heart`, `pump`, `blood` với câu chính ô Heart: hết `no_shared_words`). Ý "cảm thấy tim đập" vẫn ở `fact` ô Heart ("Feel your heart beat with your hand.", K4) và câu q5. Ý chính không có `version`.
+> Ghép ý chính: ý một ghép ô Inside you, ý hai ghép ô Heart, ý ba ghép ô Lungs.
+> K8, K9 (nhận, SK-164): ý ba "Each part does its own job." là câu khái quát bốn ô, không ô nào đứng riêng cho nó nên không chung đủ hai từ với ô nào (`key_point_picture` còn một dòng); app lấy ảnh ô Lungs (ô còn lại) cho thẻ Tổng kết. Đã thử bốn cách: ghép ô Inside you (tranh ô với ý một), ghép một ô bộ phận (mất ý "mỗi bộ phận một việc"), nêu hai bộ phận (K9), thêm ô thứ sáu (đổi cấu trúc bài). Quyết định (c) K14 3 của SK-162 giữ nguyên.
 > SK-162 (10/12): Ý chính đổi theo điều kiện (c) của phiên chính: ý 1 không tên, ý 2 một tên (tim; 6 từ, vòng 2 bỏ "in your chest" cho ≤ 8 từ và chung "heart" với ô Heart), ý 3 không tên, bỏ "inside" để khác ý 1 khi ghép ô (K8, K9; vòng 2, 11/12). Ý "ngực" nay chỉ ở hình ô Inside you và q5. Ý 1, 3 chung chữ "inside" với ô Inside you; ý 2 chung "heart" với ô Heart (K9). Ios-dev cập nhật `KeyPointPicturesTests` dòng `ct/03`.
 > Từ cụ thể tới trừu tượng: điều cảm nhận được (tim đập, bụng sôi), chỗ của tim trong lồng ngực, rồi ý mỗi bộ phận có một việc riêng (nối ý chính hai của bài 2).
 > K1–K16 (SK-162, 10/12): bậc **sửa tại chỗ theo (c)** (phiên chính nhận K14 = 3: heart, lungs, brain; stomach là chữ thường; `rubric_term_ceiling` còn cảnh báo, đã nhận). Trước: K4 trượt (ô Heart, Brain không có so sánh bé cảm được), K8 trượt (ý 2 bốn tên), K10 trượt (q4, q5 dựa `examples`), K5 chưa có câu trục; nay 0/16 (tự soát, chưa chạy máy). K1 ô Inside you mở bằng "Some body parts are inside you." (không từ mới). K3 mỗi bộ phận có hình riêng lúc nói tên: Heart `explore_heart` (mới), Lungs `explore_lungs`, Stomach `explore_food`, Brain `explore_head`. K4: Heart "Feel your heart beat with your hand."; Lungs "spongy, like a kitchen sponge"; Stomach "Food goes from your mouth to it."; Brain "Touch your head. Your brain is inside." (bé sờ được). K6: mỗi việc ≤ 8 từ (7, 6, 7, 6 từ). K14: bỏ "skull" (đã hết ở chữ bé nghe, kể cả q6 `feedback_true`); "blood" chỉ ở ô Heart và giải thích q3. K10: q4 nay dựa `fact` ô Stomach, q5 dựa `fact` ô Heart và hình ô Inside you. K16 đạt (không số).

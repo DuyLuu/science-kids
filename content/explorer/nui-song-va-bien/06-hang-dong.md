@@ -134,7 +134,7 @@ image.alt.vi: Ruộng đồng trải dài tít tắp
 > Câu hỏi trục: What is a cave like inside? · Bên trong hang trông thế nào?
 > Bốn ô: cửa hang (hang là gì), bên trong hang (tối, mát), nhũ đá (điều bé thấy trong hang), hang rất rộng (sửa `caves_are_small`).
 > SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu an toàn ô Cave (ví dụ ba) nay ở `fact` kèm lý do (tối); lời nhắc "look, but do not touch" ô Stalactites bỏ (không bắt buộc, không câu nào rủ bé chạm; PM xác nhận bỏ 27/11, Quyết định 46). Câu q1, q5 dựa vào câu chính ô Cave ("a big space inside rock") và ảnh cửa hang đá; câu q2 vào câu chính ô Dark and cool; câu q3 vào câu chính ô Stalactites. Câu q6 (`caves_are_small`) dựa vào câu chính ô Huge caves ("Some caves are huge, like a big hall.") và ảnh người bé xíu; gợi ý q6 (thuyền đi vào hang) là cảnh bé nghe trong gợi ý, không cần ví dụ ba. Câu q4 (đi từ núi xuống biển) ôn bài 1–5. Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
-> Chữ cần dạy trước khi hỏi (trước SK-070): "cave mouth", "rocky mountains" (q1, q5) ở ô Cave; "dark", "cool" (q2; SK-163: bỏ "torch") ở ô Dark and cool; "stalactites", "hang down" (q3) ở ô Stalactites; "boats can go into some caves" (q6 gợi ý) ở ô Huge caves.
+> Chữ cần dạy trước khi hỏi (trước SK-070): "cave mouth", "rocky mountains" (q1; q5 cũ, SK-164: q5 nay ở ô Stalactites) ở ô Cave; "dark", "cool" (q2; SK-163: bỏ "torch") ở ô Dark and cool; "stalactites", "hang down" (q3) ở ô Stalactites; "boats can go into some caves" (q6 gợi ý) ở ô Huge caves.
 > **Câu an toàn** (khuyến nghị 7): ví dụ ba ô Cave "go into caves with a grown-up" · "chỉ vào hang cùng người lớn". Lời nhắc giữ hang: ví dụ ba ô Stalactites "look, but do not touch" · "chỉ nhìn, không chạm vào". Không thành câu Khởi động, Quiz.
 
 ### explore
@@ -154,6 +154,7 @@ sentence.en: A cave is a big space inside rock.
 sentence.vi: Hang là khoảng trống lớn trong núi đá.
 fact.en: In dark caves, stay with a grown-up.
 fact.vi: Trong hang tối, em nhớ ở cạnh người lớn nhé.
+> G1: nhận lại (SK-164, phiên chính chốt 11/12): `fact` là lời dặn an toàn, không thấy được trong hình. Giữ theo SK-061 quyết định 3 và Quyết định 22, 29, 46 (lý do "hang tối"); không câu Quiz nào dựa vào `fact` này. Không đổi chữ; không clip mới.
 > [CẦN KIỂM] Hang tối, đường đi gồ ghề, dễ lạc; trẻ em chỉ vào hang cùng người lớn, theo lối đi có đèn. Nguồn (đã mở 27/11): National Park Service, Ozark National Scenic Riverways, "Safety", https://www.nps.gov/ozar/learn/education/safety.htm ("Never, ever, go in a cave alone." · "The minimum is four people."); National Speleological Society, "Safety", https://legacy.caves.org/safety/safety.shtml (mở bằng trình duyệt: "NEVER Cave Alone" · "The smallest size group recommend is four people."). Nguồn nói "không vào hang một mình, đi theo nhóm", không nói riêng "người lớn"; với trẻ năm tới bảy tuổi, "đi cùng người lớn" là cách nói của lời dặn (nới, chấp nhận). NPS `subjects/caves/safety.htm` trả 404, caves.org mới 403. Nguồn là tổ chức về hang, an toàn. Khớp, không đổi câu. SK-111 giữ cờ: dòng an toàn; nguồn đỡ một phần (nói đi theo nhóm, không nói người lớn).
 > **Lời dặn an toàn bắt buộc** (`_topic.md` An toàn: một câu an toàn ở ô Cave, SK-061 quyết định 3 giữ), trước là ví dụ ba ("go into caves with a grown-up"); đưa vào `fact` kèm lý do (tối), Quyết định 22, 29; một câu mỗi bài. **PM giữ câu 27/11 (Quyết định 46):** lý do nằm ở chữ "dark"; mỗi bài #9 một lý do (bài 4 sông sâu, bài 5 đá ướt trơn, bài 6 hang tối). Lời nhắc nhẹ "look, but do not touch" ở ô Stalactites không bắt buộc (không câu nào rủ bé chạm nhũ đá), bỏ như Quyết định 34, 37. Không nói lạc, ngã (gây sợ). Không chép ví dụ một, hai. Câu chính tám từ, `fact` bảy từ (chữ in mười lăm). Từ ngoài: không.
 image.brief: [ảnh] Cửa một hang lớn trong vách núi đá vôi, chụp từ ngoài nhìn vào: miệng hang tối hình vòm, vách đá xám gồ ghề, cây cỏ, dây leo quanh cửa; thấy rõ là hang tự nhiên (không bê tông, không đường nhựa, không cửa sắt, không bậc xây); không thác, không nước chảy mạnh; không người, hay người rất nhỏ ở xa, không nhận ra mặt; không biển tên, chữ, đèn màu. Ưu tiên hang miền Trung, miền Bắc Việt Nam; `alt` không nêu tên nơi. Ảnh ngang có khoảng trống (khung vuông Học, kệ; thẻ ba lựa chọn 5:2 q1; thẻ hai lựa chọn 17:10 q5; khung 4:3 q6; thẻ từ 2:1). Từ khoá tìm ảnh (EN): cave entrance limestone; cave mouth jungle; limestone cave entrance Vietnam
@@ -444,8 +445,9 @@ prompt.vi: Thứ gì rủ xuống từ trần hang?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for rocks that point down.
-hint.vi: Em tìm những khối đá chĩa xuống dưới nhé.
+hint.en: Look up at the roof.
+hint.vi: Em nhìn lên trần hang nhé.
+> version giữ 1 (SK-164, R vòng 2): hint cũ "Look for rocks that point down." gần như chép `prompt` q5 mới ("long rocks pointing down"), lộ q5; đổi thành "Look up at the roof." (trỏ chỗ nhìn, không nói tên đáp án).
 explanation_correct.en: Yes! They point down, like long drips.
 explanation_correct.vi: Đúng rồi! Nhũ đá chĩa xuống như những giọt dài.
 explanation_wrong.en: The answer is the stalactites. They hang down.
@@ -516,36 +518,38 @@ image.alt.vi: Ngọn núi cao, sườn dốc đứng
 ### q5
 id: 91014189-11ae-406c-bcd0-70b8902f86da
 format: single_choice
-version: 2
+version: 3
 dok: 2
-> dựa trên ô Cave (câu chính "A cave is a big space inside rock."; ảnh miệng hang tối).
-prompt.en: Which one has space inside rock?
-prompt.vi: Hình nào có khoảng trống trong đá?
-> SK-163 (11/12, dựng lại): câu cũ "…did nature make?" quyết đáp án bằng "tự nhiên hay người làm" (bé không thấy, chưa dạy) và hai lựa chọn cùng là lối tối vào núi (K10, K11). Đổi sang đúng câu chính ô Cave; lựa chọn sai `q5_tunnel` bỏ (pm chốt: bỏ "tunnel" khỏi #9), thay `q5_cliff` (vách đá đặc, không miệng hang). Điều được hỏi và lựa chọn đổi nên `version` 1 → 2.
+> dựa trên ô Stalactites (câu chính "Stalactites hang down from the cave roof."; ảnh nhũ đá rủ xuống)
+> SK-164 (R vòng 1, 11/12, K5): q5 cũ ("Which one has space inside rock?", ô Cave) lặp q1 ("Which one is a cave?", cùng ô Cave, cùng đáp án ảnh hang). Chuyển sang ô Stalactites (không dùng bởi q1, q2; q3 cũng hỏi ô này ở DOK 1 nhận ra nhũ đá giữa ba hình; q5 DOK 2 áp dụng dấu hiệu "chĩa xuống" vào một ảnh nhũ đá thứ hai và một vách đá đứng). Lựa chọn phân biệt bằng hình: một bên đá dài, nhọn chĩa xuống; một bên vách đá đứng thẳng. Điều được hỏi và lựa chọn đổi nên `version` 2 thành 3. Giữ `id`.
+prompt.en: Which picture shows long rocks pointing down?
+prompt.vi: Hình nào có những khối đá dài chĩa xuống?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for an opening in the rock.
-hint.vi: Em tìm chỗ có lối mở vào trong đá nhé.
-explanation_correct.en: Yes! A dark opening leads inside.
-explanation_correct.vi: Đúng rồi! Cửa tối dẫn vào bên trong.
-explanation_wrong.en: The answer is the cave. This rock is solid.
-explanation_wrong.vi: Đáp án là hang động. Vách đá này đặc.
+hint.en: Look for rocks that hang from above.
+hint.vi: Em tìm những khối đá rủ từ phía trên xuống nhé.
+explanation_correct.en: Yes! Stalactites hang down from the roof.
+explanation_correct.vi: Đúng rồi! Nhũ đá rủ xuống từ trần hang.
+explanation_wrong.en: The answer is the stalactites. They hang from the roof.
+explanation_wrong.vi: Đáp án là nhũ đá. Chúng rủ xuống từ trần hang.
+> SK-164 vòng 1b (11/12): ảnh designer (`Lehman` 531) có cả măng đá dưới đất; lựa chọn là cả ảnh nên được, nhưng giải thích nói rõ nhũ đá rủ từ trần hang để bé không chỉ vào cột đá dưới đất. Chỉ đổi lời, `version` giữ 3.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #9 6·q5):** câu cũ "Which one did people make?" (không gắn ý chính, `—`) thay bằng câu hỏi ý chính một (6.1, trước chỉ có câu DOK 1), có từ `core` "rock". `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, giữ hai lựa chọn (hang, đường hầm), đáp án đổi sang hang. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, giải thích, `feedback` (hang nay đúng, không cần `feedback`; đường hầm cần `feedback` mới). Đáp án đúng nay ở chỗ một trong file.
-> DOK 2: cả hai là khoảng trống trong đá; bé phải nhìn vách, nền (đá gồ ghề tự nhiên hay vòm bê tông nhẵn, đường nhựa) để chọn cái tự nhiên tạo ra, đúng ý chính một. Gợi ý chỉ chỗ nhìn, không nói "bê tông", "đường".
+> Lịch sử (trước SK-164, q5 ô Cave): DOK 2 bé nhìn vách, nền để chọn cái có khoảng trống trong đá.
+> DOK 2 (SK-164): áp dụng câu chính ô Stalactites vào hai ảnh mới với bé, quyết bằng dấu hiệu thấy được (đá dài chĩa xuống hay vách đá đứng thẳng). K10: điều cần để chọn có ở câu chính ô ("hang down from the cave roof") và ảnh ô. K11: hai hình khác nhau rõ; không phủ định ở `prompt`, nhãn; `feedback` nói dấu hiệu. K12: hint trỏ "rủ từ phía trên", không nói tên đáp án. K13: lý do ≤ 8 từ. Tên "stalactites" đã gặp ở ô Học, kệ Chơi, q3. Đáp án đúng ở chỗ một trong file.
 
-#### option q5_cave
+#### option q5_stalactites
 correct: true
-label.en: cave
-label.vi: hang động
-image.brief: Dùng lại hình `explore_cave`. Từ khoá tìm ảnh (EN): cave entrance limestone
-image.alt.en: A dark opening in a rocky hill
-image.alt.vi: Cửa tối trong vách núi đá
+label.en: stalactites
+label.vi: nhũ đá
+image.brief: [ảnh] **Ảnh mới (SK-164):** nhũ đá thứ hai, **khác `explore_rock_icicles`** (để q3 và q5 không dùng một ảnh): nhiều khối nhũ đá dài, nhọn rủ từ trần hang, thấy rõ đầu nhọn chĩa xuống, chụp trong hang; không người, không tay, không chữ; CC0, PD hoặc CC BY, không AI. Thẻ hai lựa chọn 17:10. `alt` không có chữ "long", "rocks", "pointing", "down" · "dài", "chĩa", "xuống". Từ khoá tìm ảnh (EN): stalactites cave ceiling; hanging stalactites close up
+image.alt.en: Thin, sharp shapes high in a dark cave
+image.alt.vi: Những khối mảnh, nhọn trên cao trong hang tối
 
 #### option q5_cliff
 correct: false
-feedback.en: This rock wall has no opening.
-feedback.vi: Vách đá này không có cửa nào.
+feedback.en: This rock wall stands straight up.
+feedback.vi: Vách đá này đứng thẳng, không rủ xuống.
 label.en: rock wall
 label.vi: vách đá
 image.brief: [ảnh] **Ảnh mới (designer chọn: CC0, PD, PDM hoặc CC BY có ghi công; không AI).** Một vách đá dựng đứng, đặc, màu xám nâu, có vài vết nứt nhỏ và rêu thưa; **không có miệng hang, hốc tối, đường, cây lớn che vách**; không thác, không người, không chữ; khung rõ là một mảng đá liền, không lối vào. Ảnh ngang có khoảng trống (thẻ hai lựa chọn 17:10). Khác rõ `explore_cave` bằng mắt (cave có miệng tối vào trong). Từ khoá tìm ảnh (EN): rock cliff face wall; solid rock wall limestone cliff

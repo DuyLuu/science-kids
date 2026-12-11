@@ -210,10 +210,21 @@
       "title": "A small, dim room with tiles",
       "note": "Designer (agent) 19/11 vẽ bằng SVG theo style E giấy cắt (Duy cho phép ở SK-058, SK-061 khuyến nghị designer 2): lớp giấy phẳng, không nét viền, không gradient, không chữ, không người; bóng giấy nướng sẵn. Cả ba lựa chọn câu q4 cùng là hình vẽ (một câu một kiểu hình): không có ảnh CC0/PD/CC BY hợp lệ cho tủ tối, bậc thềm nắng, phòng tắm tối (ảnh tìm được có nhãn hiệu, người, hoặc nguồn không phù hợp). JPEG 1024×768. Góc phòng tắm gạch xám tối, xô chàm, gáo đỏ, vệt nước trên sàn, cửa sổ nhỏ mờ."
     },
-    "q5": {
-      "same_as": "learn.explore.explore_cloudy",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_cloudy` (thoi-tiet-va-cac-mua/thoi-tiet-hom-nay) → ảnh gốc thoi-tiet-va-cac-mua/thoi-tiet-hom-nay learn.explore.explore_cloudy"
+    "q5.q5_sunny_plants": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Green_corn_field_and_blue_sky_(52340727769).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Green_corn_field_and_blue_sky_%2852340727769%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Green corn field and blue sky (52340727769)",
+      "author": "Jernej Furman from Slovenia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.03,
+        "top": 0,
+        "width": 0.9365,
+        "height": 1
+      },
+      "note": "SK-164 (designer 11/12, vòng 2): ruộng ngô xanh tươi ngoài trời nắng, trời xanh có mây trắng; không người, không chữ, không tên nơi. Ảnh riêng cho q5 (TF Sai 'Plants grow well in a dark cupboard.'), khác explore_plants và q3_veg; crop 4:3. Thay q5 same_as explore_cloudy."
     },
     "q6": {
       "same_as": "learn.explore.explore_light"

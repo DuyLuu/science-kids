@@ -80,9 +80,13 @@ final class SK163ExplorerE3UITests: XCTestCase {
             (Self.landKey, 1, "nui/01", "w1"), (Self.landKey, 5, "nui/05", "q4"), (Self.landKey, 6, "nui/06", "q5"),
             (Self.skyKey, 3, "bau/03", "q2"), (Self.skyKey, 3, "bau/03", "q5"), (Self.skyKey, 4, "bau/04", "q5"),
         ]
+        // SK-164 bumped two of them again (nui/06 q5 rebuilt on the stalactites; bau/04 q5 the
+        // orange for the ball): version 3.
+        let againInSK164: Set<String> = ["nui/06 q5", "bau/04 q5"]
         for (topic, number, name, key) in bumped {
             let item = try XCTUnwrap(try lesson(topic, number).item(key), "\(name): \(key)")
-            XCTAssertEqual(item.raw["version"] as? Int, 2, "\(name) \(key): version 2 \(rebuilt)")
+            let version = againInSK164.contains("\(name) \(key)") ? 3 : 2
+            XCTAssertEqual(item.raw["version"] as? Int, version, "\(name) \(key): version \(version) \(rebuilt)")
         }
 
         // cay/07: `bloom` left the words for `sunflower`; w3 asks about the flame tree now.
@@ -122,12 +126,13 @@ final class SK163ExplorerE3UITests: XCTestCase {
         XCTAssertEqual(rewardKey(beaches), "rock_islands_card", "nui/05 card \(rebuilt)")
         XCTAssertEqual(lines(beaches, "Ha Long"), [], "nui/05: no English line the child hears says Ha Long \(rebuilt)")
 
-        // nui/06 (rebuilt): q5 cave or rock wall; `torch` left the words; no torch, no tunnel.
+        // nui/06 (rebuilt): `torch` left the words; no torch, no tunnel. q5: SK-163 asked cave or
+        // rock wall; SK-164 (R, K5: it repeated q1) asks for the stalactites or the rock wall.
         let caves = try lesson(Self.landKey, 6)
         let inside = try XCTUnwrap(caves.item("q5"), "nui/06: q5")
-        XCTAssertEqual(inside.prompt, "Which one has space inside rock?", "nui/06 q5 \(rebuilt)")
-        XCTAssertEqual(Set(inside.optionKeys), ["q5_cave", "q5_cliff"], "nui/06 q5 options \(rebuilt)")
-        XCTAssertEqual(inside.rightKeys, ["q5_cave"], "nui/06 q5: right answer the cave")
+        XCTAssertEqual(inside.prompt, "Which picture shows long rocks pointing down?", "nui/06 q5 (pack not rebuilt after SK-164?)")
+        XCTAssertEqual(Set(inside.optionKeys), ["q5_stalactites", "q5_cliff"], "nui/06 q5 options (pack not rebuilt after SK-164?)")
+        XCTAssertEqual(inside.rightKeys, ["q5_stalactites"], "nui/06 q5: right answer the stalactites")
         XCTAssertEqual(Set(ExplorerBatch.vocabKeys(caves)), ["cave", "rock", "stalactite", "dark"], "nui/06 words: `torch` left \(rebuilt)")
         XCTAssertEqual(lines(caves, "torch(es)?|tunnels?"), [], "nui/06: no English line says torch or tunnel \(rebuilt)")
 
@@ -157,7 +162,7 @@ final class SK163ExplorerE3UITests: XCTestCase {
     func testCaveBasketsToReward() throws {
         let caves = try lesson(Self.landKey, 6)
         XCTAssertEqual(caves.words, ["cave", "rock"], "nui/06 word_list (pack not rebuilt after SK-163?)")
-        XCTAssertEqual(caves.item("q5")?.raw["version"] as? Int, 2, "nui/06 q5 rebuilt (pack not rebuilt after SK-163?)")
+        XCTAssertEqual(caves.item("q5")?.raw["version"] as? Int, 3, "nui/06 q5 rebuilt again (pack not rebuilt after SK-164?)")
         XCTAssertNotNil(ExplorerBatch.mythItem(caves), "nui/06: q6 gives the myth card (true_false, false, misconception)")
         ExplorerBatch.playToReward(caves, test: self, shots: "sk163-n6", name: "nui/06")
     }

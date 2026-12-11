@@ -75,6 +75,72 @@ struct OneBasketSortStep<Header: View>: View {
     @State private var touchGeneration = 0
     @GestureState private var movedTouch = false
     @AccessibilityFocusState private var openFocused: Bool
+    /// SK-164: the height of each possible line's row (bubble and paddings), measured once per
+    /// `messageKey`. Kept with the key it was measured for (tester vòng 1 #2): a view reused
+    /// for another lesson or mode starts from nothing, and no reset can clear a fresh number.
+    @State private var measuredNeed: MeasuredNeed?
+    /// SK-164 (tester vòng 1 #3): the screen shows once the sizes are final (the row measured and,
+    /// on the phone, the page's height), so the basket never jumps on entry; or after
+    /// `settleWait`, whatever happens (never a blank screen).
+    @State private var waitedToSettle = false
+    /// SK-164 (tester lượt máy 2 #1): the sizes stood still for `stableWait` once known; latched.
+    @State private var sizesStable = false
+    @State private var sizeGeneration = 0
+    #if DEBUG
+    /// SK-164 probe: the bubble's lines as drawn against their whole height.
+    @State private var firstMeasure: OneBasketLineMeasure?
+    @State private var secondMeasure: OneBasketLineMeasure?
+    /// SK-164 probe: every possible line measured (`index.first|second`) and those cut.
+    @State private var longestMeasured: Set<String> = []
+    @State private var longestCut: Set<String> = []
+    /// SK-164 probe: how many times the message row's height changed after the screen showed,
+    /// against the height it had on the first frame shown (`shownRow`).
+    @State private var rowMovesShown = 0
+    @State private var shownRow: CGFloat?
+    /// SK-164 probe (self-diagnosis): what made the screen show (`need`: sizes stood still;
+    /// `wait`: the 300 ms fallback) and the page heights seen, `<pt>@<ms since appear>`.
+    @State private var shownVia: String?
+    @State private var pageLog: [String] = []
+    @State private var appearedAt: TimeInterval?
+    #endif
+
+    /// Each possible line's row height (by its index in `SortLine.all`), for `key`.
+    private struct MeasuredNeed {
+        var key: String
+        var heights: [Int: CGFloat] = [:]
+    }
+
+    /// The tallest row, once **every** possible line has reported (tester lượt máy 11/12 #1:
+    /// the first report alone made the screen show, the taller ones then moved the row).
+    private var messageNeed: CGFloat? {
+        guard let measuredNeed, measuredNeed.key == messageKey,
+              measuredNeed.heights.count >= sortLines.count else { return nil }
+        return measuredNeed.heights.values.max()
+    }
+    /// Every line the bubble can show on this screen.
+    private var sortLines: [LessonSession.SortLine] { LessonSession.SortLine.all(in: sort) }
+    static var settleWait: Duration { .milliseconds(300) }
+    /// How long the sizes must stand still before the screen shows.
+    static var stableWait: Duration { .milliseconds(120) }
+    /// Every size the layout reads is known: the row's need and, on the phone, the page height.
+    private var sizesKnown: Bool { messageNeed != nil && (metrics.ipadZones != nil || height != nil) }
+    /// SK-164 (tester lượt máy 2 #1): the screen shows once the sizes are known **and** stood
+    /// still for `stableWait` (the page height can be reported again after the first pass; with
+    /// a need between 108 and 122, as `vi_first`, the row follows the page: 122 → 112), or after
+    /// `settleWait`. Latched: once shown it stays shown.
+    private var settled: Bool { waitedToSettle || sizesStable }
+
+    /// A size the layout reads changed: wait `stableWait`; no further change → show.
+    private func sizesChanged() {
+        guard !sizesStable else { return }
+        sizeGeneration += 1
+        let generation = sizeGeneration
+        guard sizesKnown else { return }
+        Task { @MainActor in
+            try? await Task.sleep(for: Self.stableWait)
+            if generation == sizeGeneration, sizesKnown { sizesStable = true }
+        }
+    }
 
     private static var log: Logger { Logger(subsystem: "vn.sciencekids.app", category: "lesson") }
     private static var now: TimeInterval { ProcessInfo.processInfo.systemUptime }
@@ -99,10 +165,12 @@ struct OneBasketSortStep<Header: View>: View {
         if let zones = metrics.ipadZones {
             return OneBasketLayout.ipad(
                 sideGap: IPadMetrics.oneBasketSideGap(zones), cellWidth: IPadMetrics.oneBasketCellWidth(zones),
-                finishedWidth: IPadMetrics.oneBasketFinished(zones), finishedGap: IPadMetrics.oneBasketFinishedGap
+                finishedWidth: IPadMetrics.oneBasketFinished(zones), finishedGap: IPadMetrics.oneBasketFinishedGap,
+                messageNeed: messageNeed
             )
         }
-        return OneBasketLayout.of(height: height, itemCount: session.sortShelfItems.count, isRegular: metrics.isRegular)
+        return OneBasketLayout.of(height: height, itemCount: session.sortShelfItems.count, isRegular: metrics.isRegular,
+                                  messageNeed: messageNeed)
     }
     /// The basket drawn big: the engine's open basket, except while a full one closes.
     private var shownOpen: String? { heldOpen ?? state?.currentGroup }
@@ -150,6 +218,13 @@ struct OneBasketSortStep<Header: View>: View {
             appearOnScreen()
             appear()
         }
+        .task {
+            try? await Task.sleep(for: Self.settleWait)
+            waitedToSettle = true
+        }
+        .onChange(of: height) { sizesChanged() }
+        .onChange(of: messageNeed) { sizesChanged() }
+        .onChange(of: metrics.ipadZones != nil) { sizesChanged() }
         .onDisappear {
             onScreen = false
             idleGeneration += 1
@@ -192,6 +267,7 @@ struct OneBasketSortStep<Header: View>: View {
             // it would grow with the content and the sizes would never shrink to fit).
             .frame(minHeight: 0, maxHeight: .infinity, alignment: .top)
             .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { height = $0 }
+            .opacity(settled ? 1 : 0)
             .coordinateSpace(.named(PlayDragMetrics.space))
             .overlay(alignment: .topLeading) { floating }
             .overlay(alignment: .topLeading) { hintHand }
@@ -233,6 +309,7 @@ struct OneBasketSortStep<Header: View>: View {
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: landscape ? .center : .top)
                     .ipadPlay(.content, play)
                 }
+                .opacity(settled ? 1 : 0)
                 .coordinateSpace(.named(PlayDragMetrics.space))
                 .overlay(alignment: .topLeading) { floating }
                 .overlay(alignment: .topLeading) { hintHand }
@@ -270,6 +347,51 @@ struct OneBasketSortStep<Header: View>: View {
         }
     }
 
+    /// SK-164 (đề xuất A, designer 11/12): hidden rows, one per line the bubble can show on this
+    /// screen (`SortLine.all`), laid out as the message row at its width; the tallest sets
+    /// `messageNeed` once for the screen (only ever grows, so the row settles in the first layout
+    /// pass, before the reveal): no line is cut and the row never moves while the child plays.
+    private var messageMeasures: some View {
+        let ipad = metrics.ipadZones != nil
+        let key = messageKey
+        return ZStack(alignment: .topLeading) {
+            ForEach(Array(sortLines.enumerated()), id: \.offset) { index, line in
+                measuredRow(line, index: index, ipad: ipad)
+                    .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { noteMessage($0, index: index, key: key) }
+            }
+        }
+        .frame(maxWidth: .infinity, maxHeight: 1, alignment: .topLeading)
+        .hidden()
+        .accessibilityHidden(true)
+        .allowsHitTesting(false)
+    }
+
+    @ViewBuilder private func measuredRow(_ line: LessonSession.SortLine, index: Int, ipad: Bool) -> some View {
+        #if DEBUG
+        OneBasketMeasuredRow(line: line, mode: mode, showsSecond: showsSecond, ipad: ipad, probes: PlayProbe.isOn) { which, measure in
+            let id = "\(index).\(which == .first ? "first" : "second")"
+            longestMeasured.insert(id)
+            if measure.fits { longestCut.remove(id) } else { longestCut.insert(id) }
+        }
+        #else
+        OneBasketMeasuredRow(line: line, mode: mode, showsSecond: showsSecond, ipad: ipad)
+        #endif
+    }
+
+    /// Line `index`'s row for `key` (the key the rows were built for; numbers for another key
+    /// start over). Each line's number only grows.
+    private func noteMessage(_ height: CGFloat, index: Int, key: String) {
+        let rounded = height.rounded(.up)
+        if measuredNeed?.key != key { measuredNeed = MeasuredNeed(key: key) }
+        if rounded > (measuredNeed?.heights[index] ?? 0) { measuredNeed?.heights[index] = rounded }
+    }
+
+    /// `messageNeed` only grows within one lesson, one language mode and one form (phone, iPad);
+    /// a view reused for another measures again from nothing (as `ArrangeStep`, SK-116).
+    private var messageKey: String {
+        "\(session.lesson.id)|\(mode.rawValue)|\(showsSecond)|\(metrics.ipadZones != nil)"
+    }
+
     /// SK-112 T8: on iPad the speaker sits inside the bubble, on its right and centred in its
     /// height (canvas `say_row`); on the phone it pokes out of the top right corner (designer §1).
     private var messageRow: some View {
@@ -285,8 +407,7 @@ struct OneBasketSortStep<Header: View>: View {
                 speech?.play(lineUtterance)
             } label: {
                 bubbleText
-                    .padding(EdgeInsets(top: 10, leading: 14, bottom: 10,
-                                        trailing: ipad ? OneBasketMetrics.badge + 2 * Tokens.Space.s12 : 30))
+                    .padding(OneBasketMetrics.bubbleInsets(ipad: ipad))
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
                     .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, in: UnevenRoundedRectangle(
                         topLeadingRadius: OneBasketMetrics.bubbleRadius, bottomLeadingRadius: OneBasketMetrics.bubbleTailRadius,
@@ -304,50 +425,69 @@ struct OneBasketSortStep<Header: View>: View {
             .accessibilityIdentifier(hint == nil ? "lesson.play.message" : "lesson.play.hint")
         }
         .frame(height: layout.messageRow)
-    }
-
-    @ViewBuilder private var bubbleText: some View {
-        switch line {
-        case .pickGroup(let group)?:
-            bubbleLines(SortAppLine.pickGroup(), name: group)
-        case .line(let spoken)?:
-            bubbleLines(spoken)
-        case nil:
-            EmptyView()
-        }
-    }
-
-    /// The bubble's lines: EN 18 bold (up to 3 lines), VI 14 under it in "Cả hai". With `name`
-    /// (the open basket), the name stands first on a slip in the basket's colour, in the same
-    /// flow as the line (canvas: inline slip), and the VI line starts with the VI name.
-    private func bubbleLines(_ spoken: Spoken, name group: SortGroup? = nil) -> some View {
-        VStack(alignment: .leading, spacing: Tokens.Space.s2) {
-            Text(firstLine(spoken, name: group))
-                .typography(OneBasketMetrics.firstLine)
-                .foregroundStyle(Tokens.Role.textPrimary)
-                .lineLimit(3)
-                .minimumScaleFactor(PlayLayout.minimumScale)
-                .layoutPriority(1)
-            if showsSecond {
-                Text(verbatim: [group.map { "\(mode.secondSentence($0.label))." }, mode.secondSentence(spoken)].compactMap { $0 }.joined(separator: " "))
-                    .typography(OneBasketMetrics.secondLine)
-                    .foregroundStyle(Tokens.Role.textSecondary)
-                    .lineLimit(3)
-                    .minimumScaleFactor(PlayLayout.minimumScale)
+        .background(alignment: .topLeading) { messageMeasures.id(messageKey) }
+        #if DEBUG
+        // The frame where `settled` turns true is already drawn at its final row height (the
+        // content was at opacity 0 before): that height is the one shown; only a later change
+        // is a move, whichever of the two changes SwiftUI reports first.
+        .onChange(of: settled, initial: true) { _, now in
+            if now, shownRow == nil {
+                shownRow = layout.messageRow
+                shownVia = sizesStable ? "need" : "wait"
             }
         }
-        .multilineTextAlignment(.leading)
+        .onChange(of: height, initial: true) { _, page in
+            if appearedAt == nil { appearedAt = Self.now }
+            guard let page, pageLog.count < 6 else { return }
+            let ms = Int(((Self.now - (appearedAt ?? Self.now)) * 1000).rounded())
+            pageLog.append("\(Int(page.rounded()))@\(ms)")
+        }
+        .onChange(of: layout.messageRow) { _, row in
+            if let shown = shownRow, row != shown {
+                rowMovesShown += 1
+                shownRow = row
+            }
+        }
+        .overlay(alignment: .topLeading) {
+            if PlayProbe.isOn {
+                VStack(spacing: 0) {
+                    ProbeMarker(identifier: "lesson.play.message.longest", value: longestValue)
+                    if let firstMeasure {
+                        ProbeMarker(identifier: "lesson.play.message.first", value: firstMeasure.value(second: showsSecond))
+                    }
+                    if showsSecond, let secondMeasure {
+                        ProbeMarker(identifier: "lesson.play.message.second", value: secondMeasure.value(second: true))
+                    }
+                }
+            }
+        }
+        #endif
     }
 
-    private func firstLine(_ spoken: Spoken, name group: SortGroup?) -> AttributedString {
-        var line = AttributedString(mode.sentence(spoken))
-        guard let group else { return line }
-        var slip = AttributedString("\u{2009}\(mode.sentence(group.label))\u{2009}")
-        slip.font = SKFont.font(OneBasketMetrics.chip)
-        slip.foregroundColor = group.color.textColor
-        slip.backgroundColor = group.color.color
-        line = slip + AttributedString(" ") + line
-        return line
+    #if DEBUG
+    /// `whole|cut;lines=<possible lines>;measured=<lines measured>;row=<pt>;need=<pt>;moves=<n>;cut=<ids>`:
+    /// `whole` when every possible line prints whole (no shrink) in its row and the row is at
+    /// least the longest line; `moves`: row height changes after the screen showed (0 expected).
+    private var longestValue: String {
+        let need = messageNeed ?? 0
+        let whole = longestCut.isEmpty && messageNeed != nil && layout.messageRow + 0.5 >= need
+        return "\(whole ? "whole" : "cut");lines=\(sortLines.count);measured=\(longestMeasured.count)"
+            + ";row=\(Int(layout.messageRow.rounded()));need=\(Int(need));moves=\(rowMovesShown)"
+            + ";shown=\(shownRow.map { String(Int($0.rounded())) } ?? "-");via=\(shownVia ?? "-");pages=\(pageLog.joined(separator: ">"))"
+            + ";cut=\(longestCut.sorted().joined(separator: ","))"
+    }
+    #endif
+
+    @ViewBuilder private var bubbleText: some View {
+        if let line {
+            #if DEBUG
+            OneBasketBubbleText(line: line, mode: mode, showsSecond: showsSecond, probes: PlayProbe.isOn) { which, measure in
+                if which == .first { firstMeasure = measure } else { secondMeasure = measure }
+            }
+            #else
+            OneBasketBubbleText(line: line, mode: mode, showsSecond: showsSecond)
+            #endif
+        }
     }
 
     private var bubbleAccessibility: String {
@@ -1020,6 +1160,11 @@ enum OneBasketMetrics {
     static let badge: CGFloat = 48
     static let badgeGlyph: CGFloat = 26
     static let badgeOffset = CGSize(width: 10, height: -14)
+    /// The bubble's paddings around its lines: on the phone the speaker pokes out of the top
+    /// right corner (30 on the right), on iPad it sits inside on the right (SK-112 T8).
+    static func bubbleInsets(ipad: Bool) -> EdgeInsets {
+        EdgeInsets(top: 10, leading: 14, bottom: 10, trailing: ipad ? badge + 2 * Tokens.Space.s12 : 30)
+    }
     /// EN 18/22 bold; VI 14/18.5 (designer §1).
     static let firstLine = Tokens.Typography(
         family: Tokens.FontFamily.text, size: 18, weight: Tokens.FontWeight.textBold, lineHeight: 22.0 / 18.0, letterSpacing: 0, textCase: nil

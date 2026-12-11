@@ -331,7 +331,20 @@
       "note": "SK-048 (designer 16/11, lượt bài 2–8): cùng ảnh gấu trắng mới, crop 4:3 cho hình câu đúng/sai (q5, q6). · designer 29/11 đêm (SK-082 E2b): mục ảnh chuyển từ khoá q5 (khoá đó nay trỏ hình khác theo brief E2) sang q6; ảnh không đổi."
     },
     "vocab.arctic": {
-      "same_as": "learn.explore.explore_ice"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arctic_ice.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Arctic_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Arctic ice",
+      "author": "Patrick Kelley",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0.385,
+        "width": 0.5445,
+        "height": 0.41
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc bac-cuc learn.explore.explore_ice (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung)."
     },
     "vocab.ice": {
       "source": "Wikimedia Commons",
@@ -343,14 +356,27 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.28,
-        "top": 0.05,
+        "top": 0.2877,
         "width": 0.6313,
-        "height": 0.95
+        "height": 0.4746
       },
-      "note": "Chép mục gốc `learn.explore.explore_more_oceans` ở discoverer/be-mat-trai-dat/cac-chau-luc-va-dai-duong (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. Crop vuông cho thẻ từ: cả khối băng trôi và bóng dưới nước (vịnh hẹp Fohn, Greenland, 70 độ bắc)."
+      "note": "Chép mục gốc `learn.explore.explore_more_oceans` ở discoverer/be-mat-trai-dat/cac-chau-luc-va-dai-duong (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. Crop vuông cho thẻ từ: cả khối băng trôi và bóng dưới nước (vịnh hẹp Fohn, Greenland, 70 độ bắc). SK-164 (designer 11/12): crop lại 2:1 cho thẻ từ vựng Explorer."
     },
     "vocab.polar_bear": {
-      "same_as": "learn.explore.explore_bear"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Male_Polar_Bear_on_Pack_Ice_(5165200832).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Male_Polar_Bear_on_Pack_Ice_%285165200832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Polar bear walking on sea ice",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Male_Polar_Bear_on_Pack_Ice_(5165200832).jpg",
+      "crop": {
+        "left": 0.13,
+        "top": 0.36,
+        "width": 0.48,
+        "height": 0.32
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc bac-cuc learn.explore.explore_bear (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung)."
     },
     "vocab.walrus": {
       "source": "Wikimedia Commons",
@@ -369,7 +395,20 @@
       "note": "SK-048 (designer 16/11, sau chạy thử): cùng ảnh hải mã của `learn.explore.explore_walrus`, crop 2:1 cho thẻ từ (thẻ từ Explorer trên máy là khung ngang 2:1; crop vuông bị app cắt mất đầu)."
     },
     "vocab.arctic_fox": {
-      "same_as": "learn.explore.explore_fox"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Vulpes_lagopus_in_Iceland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Vulpes lagopus in Iceland",
+      "author": "Jonatan Pie ( unsplash.com/@r3dmax )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.06,
+        "top": 0.3599,
+        "width": 0.534,
+        "height": 0.4002
+      },
+      "note": "SK-164 (designer 11/12): chép mục gốc bac-cuc learn.explore.explore_fox (same_as cũ), crop 2:1 riêng cho thẻ từ vựng Explorer (đo trên ảnh gốc, chủ thể trọn khung)."
     },
     "reward.polar_bear_card": {
       "same_as": "learn.explore.explore_bear"

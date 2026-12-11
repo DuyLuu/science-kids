@@ -35,7 +35,7 @@ vi: Em nói được mình ăn bộ phận nào của cây.
 > SK-163 (11/12): ý 2, 3 trước gộp ba bộ phận mỗi ý (K8, K9: ghép nhiều ô). Mỗi ý nay một việc, ghép đúng một ô (Roots; Fruits and seeds). Thân, lá, hoa vẫn dạy ở ô Stems and leaves, Flowers, giỏ Chơi và Quiz. Giữ nghĩa bài Oak (ăn các bộ phận của cây). `_topic.md` mục bảng bài 5 đổi cùng vòng.
 > K1–K16 (SK-163, 11/12): K1 Đạt (cà rốt còn lá, thấy hằng ngày); K2 Đạt; K3 Đạt; K4 Đạt; K5 Đạt (từ rễ lên hoa, quả, hạt); K6 Đạt (ô nhiều nhất 15 từ); K7 sửa VI q1; K8–K9 sửa ý 2, 3 (mỗi ý ghép một ô); K10 thêm dòng `>`; K11 Đạt; K12 Đạt; K13 sửa q2, q4 (lý do thấy được); K14 ≤ 2 (`vegetable`, `plant part`; `fruit`, `seed` là tên thấy được); K15 Đạt; K16 Đạt. G5: cà rốt, súp lơ, mía, cà chua, củ cải đứng cạnh rau muống, hạt sen.
 > version giữ 1 (SK-163): chỉ đổi lời (ý chính, giải thích q2, q4, VI q1; vòng 2: hint q1 không nhắc gà, câu chính ô Stems and leaves); đáp án, lựa chọn, điều được hỏi không đổi. w2: `image.brief` khớp JSON ảnh (`tray_lime` của `nam-giac-quan-cua-em`, quả chanh cắt đôi); `recall_from` giữ `nem-va-so`, ô Tastes.
-> SK-163 vòng 2, K9 (nhận có điều kiện, phiên chính 11/12): ý 2 (rễ), ý 3 (quả và hạt) giữ nghĩa "ăn một số phần của cây"; thân, lá có ở ô Stems and leaves và ở Quiz (q2 mía là thân, q3, q5 rau cải là lá). Ý 1 chung hai gốc từ (vegetable, plant) với câu chính ô Stems and leaves "Some vegetables are plant stems and leaves." nên ghép ô đó (máy `[2,1,4]`).
+> SK-163 vòng 2, K9 (nhận có điều kiện, phiên chính 11/12): ý 2 (rễ), ý 3 (quả và hạt) giữ nghĩa "ăn một số phần của cây"; thân, lá có ở ô Stems and leaves và ở Quiz (q2 ăn thân và lá rau muống từ SK-164, q3, q5 rau cải là lá). Ý 1 chung hai gốc từ (vegetable, plant) với câu chính ô Stems and leaves "Some vegetables are plant stems and leaves." nên ghép ô đó (máy `[2,1,4]`).
 > Ý một đổi từ "The food we eat comes from plants." ở "Bảng soạn" (sai khoa học: thịt, trứng, cá không từ cây; phần Chơi dùng chính ý này làm bẫy). Bản VI giữ ý câu Duy chốt ("rau quả ta ăn đều từ cây mà ra").
 > SK-071 bước 2 (29/11): Chơi đổi sang giỏ theo bộ phận (rễ, hoa, hạt); món bẫy trứng, cá đã bỏ. Ý chính không đổi.
 > Từ cụ thể tới trừu tượng: mâm cơm quen, rồi xếp từng món vào bộ phận cây, từ dưới đất (rễ) lên tới hoa, quả, hạt.
@@ -150,10 +150,12 @@ label.vi: Thân và lá
 color: gi_dong
 sentence.en: Some vegetables are plant stems and leaves.
 sentence.vi: Có rau là thân và lá của cây.
-fact.en: Sugarcane stems come from a giant grass.
-fact.vi: Thân mía là thân của một loài cỏ khổng lồ.
-> Đã kiểm SK-111 (USDA ERS, UF IFAS) Mía (*Saccharum officinarum*) thuộc họ Lúa (họ cỏ), cây cao, phần ta ăn là thân. Nguồn (đã mở 26/11): USDA Economic Research Service, "Sugar and Sweeteners: Background", https://www.ers.usda.gov/topics/crops/sugar-and-sweeteners/background ("Sugarcane, a tall perennial grass, is grown in tropical and semitropical climates."); University of Florida IFAS, Gardening Solutions, "Sugarcane", https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/sugarcane/ ("This perennial grass from the genus Saccharum" · "Sugarcane is only grown from stalk cuttings"). "Giant" ≈ "tall" của nguồn.
-> Mang ý ví dụ hai ("sugarcane is a sweet stem"; câu q2 "Sugarcane is a stem.", DOK 1) kèm chi tiết bất ngờ (mía là cỏ khổng lồ). Không nói "ngọt", "đường" để khỏi lộ `fact` thẻ mía ("Sugar is made from sugarcane stems."). Luật 7: ảnh bó rau muống, không có mía (mía ở hình câu q2 và thẻ). Hai ô liền nhau không nói vật của ảnh ô kia (mía không phải ảnh ô nào).
+fact.en: Water spinach stems are hollow inside.
+fact.vi: Thân rau muống rỗng ở bên trong.
+> version giữ 1 (SK-164): K3, `fact` cũ nói mía mà hình ô là bó rau muống, và q2 cũ dựa vào chính `fact` đó. Câu mới nói về đúng cây trong ảnh (rau muống), thân dài thấy trong hình; ruột rỗng là điều bé thêm biết. Câu chính 7 từ, `fact` 6 từ (13). Q2 dựng lại theo ô này (xem q2). Không trùng `fact` thẻ mía ở phần Thưởng.
+> [CẦN KIỂM] Thân rau muống (*Ipomoea aquatica*) rỗng bên trong (thân ống, có đốt). Nguồn đề xuất, chưa mở trong phiên này: tài liệu thực vật học hay trang rau ăn lá về rau muống; người có chuyên môn kiểm.
+> Lịch sử (`fact` cũ về mía, SK-111, đã bỏ ở SK-164): Mía (*Saccharum officinarum*) thuộc họ Lúa (họ cỏ), cây cao, phần ta ăn là thân. Nguồn (đã mở 26/11): USDA Economic Research Service, "Sugar and Sweeteners: Background", https://www.ers.usda.gov/topics/crops/sugar-and-sweeteners/background ("Sugarcane, a tall perennial grass, is grown in tropical and semitropical climates."); University of Florida IFAS, Gardening Solutions, "Sugarcane", https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/sugarcane/ ("This perennial grass from the genus Saccharum" · "Sugarcane is only grown from stalk cuttings"). "Giant" ≈ "tall" của nguồn.
+> Lịch sử (trước SK-164): `fact` mía mang ý ví dụ hai và câu q2 cũ "Sugarcane is a stem."; mía không phải ảnh ô nào. Luật 7: ảnh ô là bó rau muống. Nay mía chỉ còn ở thẻ thưởng `sugarcane_card`.
 image.brief: [ảnh] Một bó rau muống tươi, thân xanh dài và lá nhọn, đặt trên nền tre hay nền trơn, chụp ngang; không dây buộc có chữ, không tem, không chữ, không người. Ảnh ngang (khung vuông ô Học, thẻ từ 2:1). Từ khoá tìm ảnh (EN): water spinach; Ipomoea aquatica bunch; morning glory vegetable
 image.alt.en: A bunch of water spinach
 image.alt.vi: Bó rau muống
@@ -358,25 +360,25 @@ feedback_true.vi: Em nhìn xem, trứng nằm trong ổ rơm đấy.
 ### q2
 id: a384a448-5d66-4c26-a733-27522708fa74
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Stems and leaves (`fact` "Sugarcane stems come from a giant grass.")
-prompt.en: Sugarcane is a stem.
-prompt.vi: Cây mía là thân cây.
-image.brief: [ảnh] Một bó cây mía tím đã chặt ngọn, dựng đứng hoặc nằm ngang, thấy rõ các đốt; chụp ngang; không người, không dao, không chữ. Ảnh ngang (khung 4:3 câu q2, thẻ thưởng vuông). Hình gốc của bài (thẻ thưởng dùng lại). Từ khoá tìm ảnh (EN): sugarcane stalks; purple sugarcane bundle
-image.alt.en: Purple sugarcane stalks
-image.alt.vi: Những cây mía tím
+> dựa trên ô Stems and leaves (câu chính "Some vegetables are plant stems and leaves."; hình bó rau muống, thấy thân dài và lá)
+> SK-164 (R vòng 1, 11/12): dựng lại vì `fact` ô đổi từ mía sang rau muống (câu cũ "Sugarcane is a stem." dựa vào `fact` cũ). Câu mới `true_false` Đúng, cùng DOK 1, đổi điều được hỏi nên `version` 1 thành 2. Giữ `id`. Mía chỉ còn ở thẻ thưởng.
+prompt.en: We eat water spinach stems and leaves.
+prompt.vi: Mình ăn thân và lá của rau muống.
+image.brief: Dùng lại hình `explore_eat_leaves` (bó rau muống), crop khung 4:3 câu q2; hoặc một ảnh bó rau muống/rau cải thứ hai nếu `twice_in_run` hay luật 7 (tối đa ba chỗ) không cho dùng lại. Từ khoá tìm ảnh (EN): water spinach; Ipomoea aquatica bunch
+image.alt.en: A fresh green bunch
+image.alt.vi: Một bó rau xanh tươi
 answer: true
-hint.en: Look at its long, tall shape.
-hint.vi: Em nhìn dáng dài, thẳng của cây mía nhé.
-explanation_correct.en: Yes! It is the tall stem of a grass.
-explanation_correct.vi: Đúng rồi! Đó là thân cao của một loài cỏ.
-explanation_wrong.en: This is true. We eat the sugarcane stem.
-explanation_wrong.vi: Câu này đúng. Mình ăn thân cây mía.
-feedback_false.en: This tall stalk is the stem.
-feedback_false.vi: Cây mía dài này chính là thân.
-> DOK 1: nhớ lại `fact` ô Stems and leaves ("Sugarcane stems come from a giant grass."; từ SK-070 lô 3 ví dụ hai không còn được đọc). Hình là bó mía (vật được nói tới).
-> [CẦN KIỂM] Mía là thân cây.
+hint.en: Look at the long green stems.
+hint.vi: Em nhìn những thân xanh dài nhé.
+explanation_correct.en: Yes! You can see stems and leaves.
+explanation_correct.vi: Đúng rồi! Em thấy cả thân lẫn lá.
+explanation_wrong.en: This is true. We eat the stems and leaves.
+explanation_wrong.vi: Câu này đúng. Mình ăn cả thân lẫn lá.
+feedback_false.en: These stems and leaves are good food.
+feedback_false.vi: Thân và lá xanh này là món ăn đấy.
+> DOK 1: nhớ lại câu chính ô Stems and leaves; hình là bó rau muống (vật được nói tới). `alt` cố ý không có chữ "stem", "leaves", "thân", "lá" của câu hỏi. K13: lý do thấy được trong hình (thân và lá). Ý "ăn thân và lá non rau muống" đã có cờ `[CẦN KIỂM]` ở ô Stems and leaves.
 
 ### q3
 id: 89c518b4-be07-4dff-8563-80d8d52fad7c
@@ -605,7 +607,7 @@ tag.en: A sweet stem
 tag.vi: Thân cây ngọt
 fact.en: Sugar is made from sugarcane stems.
 fact.vi: Đường được làm từ thân cây mía.
-image.brief: Dùng lại hình `q2`. Từ khoá tìm ảnh (EN): sugarcane stalks
+image.brief: Hình bó mía tím (trước SK-164 dùng lại hình câu `q2`; q2 nay là ảnh rau muống, **designer chuyển ảnh mía sang khoá của thẻ này, ví dụ `reward.sugarcane_card`, cùng ảnh, cùng crop vuông**). Từ khoá tìm ảnh (EN): sugarcane stalks; purple sugarcane bundle
 image.alt.en: Purple sugarcane stalks
 image.alt.vi: Những cây mía tím
 > [CẦN KIỂM] Đường ở Việt Nam chủ yếu làm từ mía (nơi khác còn làm từ củ cải đường).

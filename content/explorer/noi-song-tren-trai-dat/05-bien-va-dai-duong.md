@@ -33,7 +33,7 @@ vi: Em kể được tên con vật ở rạn san hô và biển sâu.
 3.vi: Biển sâu tối và lạnh.
 > Từ cụ thể tới trừu tượng: cả đại dương (rộng, mặn), rồi hai vùng đối nhau mà bé so được bằng mắt (rạn san hô sáng, ấm; biển sâu tối, lạnh). Ý "biển chỗ nào cũng khác" là kết luận bé tự rút ở câu q6.
 > [CẦN KIỂM] Biển sâu tối và lạnh; rạn san hô (loại bé thấy trong ảnh) ở vùng nước nông, ấm. Có san hô nước lạnh ở biển sâu, nhưng bài không nói tới.
-> K1–K16 (SK-162, 10/12): K1 ô đầu `explore_beach` bãi biển bé quen, câu chính nói "shallow" thấy được; K2 mỗi ô một ý; K3 tên `coral reef` đi cùng hình rạn, `whale` cùng hình cá voi; K4 biển sâu tối so với ban đêm (`> [CẦN KIỂM]`); K5 mạch từ nông tới sâu (bốn ô theo thứ tự q4); K6 câu ≤ 8 từ; K8, K9 Ý chính một ghép ô Shallow water (đã đổi, trước nói "ocean huge and salty" mà không ô nào nói); K10 mọi câu có dòng dựa trên; K11 không phủ định; K12 hint không "?", bỏ "Remember: a dolphin is a mammal." (nói nhóm đáp án) và "boat leaving the beach" (nêu thẻ đầu); K13 q4 giải thích sai có câu quan hệ; K14 = 2 (ocean, coral reef; ocean chỉ ở khối Từ vựng, câu hỏi dùng "sea"); K15 `fact` một ý; K16 không số.
+> K1–K16 (SK-162, 10/12): K1 ô đầu `explore_beach` bãi biển bé quen, câu chính nói "shallow" thấy được; K2 mỗi ô một ý; K3 tên `coral reef` đi cùng hình rạn, `whale` cùng hình cá voi; K4 (SK-164: bỏ so sánh "like night"; "tối và lạnh" gộp một `[CẦN KIỂM]` ở ô Deep sea); K5 mạch từ nông tới sâu (bốn ô theo thứ tự q4); K6 câu ≤ 8 từ; K8, K9 Ý chính một ghép ô Shallow water (đã đổi, trước nói "ocean huge and salty" mà không ô nào nói); K10 mọi câu có dòng dựa trên; K11 không phủ định; K12 hint không "?", bỏ "Remember: a dolphin is a mammal." (nói nhóm đáp án) và "boat leaving the beach" (nêu thẻ đầu); K13 q4 giải thích sai có câu quan hệ; K14 = 2 (ocean, coral reef; ocean chỉ ở khối Từ vựng, câu hỏi dùng "sea"); K15 `fact` một ý; K16 không số.
 
 ## Khởi động
 
@@ -181,11 +181,11 @@ examples.3.vi: cá voi ngoi lên mặt nước để thở
 label.en: Deep sea
 label.vi: Biển sâu
 color: cham
-sentence.en: The deep sea is dark, like night. It is cold.
-sentence.vi: Biển sâu tối như ban đêm. Ở đó rất lạnh.
+sentence.en: The deep sea is dark and cold.
+sentence.vi: Biển sâu tối và lạnh.
 fact.en: Some jellyfish glow like lamps.
 fact.vi: Có loài sứa phát sáng như những ngọn đèn.
-> [CẦN KIỂM] SK-162 (K4): so sánh "dark, like night" · "tối như ban đêm": biển sâu gần như không có ánh nắng nên tối như đêm không trăng; đúng ở điểm được so (không có ánh sáng). Không nói "lạnh như…" (không có so sánh an toàn cho độ lạnh; ghi theo lối thoát K4). Ô 10 + 5 = 15 từ.
+> SK-164 (P, 11/12): câu chính cũ "The deep sea is dark, like night. It is cold." hai câu hai ý (K15). Nay một câu "dark and cold", y nguyên ý chính ba và câu q2. Bỏ so sánh "like night" (và `[CẦN KIỂM]` K4 của SK-162): không còn so sánh mới. Ô 6 + 7 = 13 từ. version giữ 1 (SK-164): đổi lời ô Học; q2, q4, q5, q6 cùng điều hỏi, đáp án, lựa chọn (chỉ sửa dòng `> dựa trên`).
 > [CẦN KIỂM] Nhiều loài sứa biển sâu tự phát sáng (phát quang sinh học). Nguồn: NOAA Ocean Exploration, "What is bioluminescence?", https://oceanexplorer.noaa.gov/facts/bioluminescence.html · SK-111 giữ cờ: nguồn chỉ có tên trang, không câu trích hay lời trang.
 > `fact` mang ý của ví dụ ba và gọi tên con sứa trên ô "Deep sea": câu q5 ("Which animal lives in the dark deep sea?") và món sứa ở nhóm "Deep sea" cần nối sứa với biển sâu, mà câu chính không nhắc sứa (SK-070 B4). "Some" vì chưa chắc con sứa trong ảnh NOAA phát sáng.
 image.brief: [ảnh] Một con sứa biển sâu trong suốt trôi giữa làn nước tối gần như đen, ảnh NOAA (phạm vi công cộng), trang gốc ghi độ sâu hoặc ghi là sứa biển sâu; thấy rõ thân sứa và tua, sứa sáng lên trên nền tối; ảnh ngang, sứa ở giữa có khoảng trống xung quanh (dùng cả khung vuông ở Học, kệ Chơi, thẻ sắp thứ tự câu q4 và thẻ ba lựa chọn rất ngang câu q3, q5); không có máy móc, dây cáp, thước đo, chữ, logo, rác. Không dùng sứa ở vùng nước nông, sứa dạt bãi biển, sứa trong bể kính; không dùng cá lồng đèn; không đặt cạnh ảnh sứa `explore_jelly` của chủ đề số một. Từ khoá tìm ảnh (EN): deep sea jellyfish NOAA; Okeanos Explorer jellyfish
@@ -198,7 +198,7 @@ examples.2.vi: dưới này gần như không có ánh nắng
 examples.3.en: some jellyfish glow in the dark
 examples.3.vi: có loài sứa phát sáng trong bóng tối
 > Hình gốc của cả chủ đề: giữ đúng key, `alt` và truy vấn đầu. `alt` không có chữ "dark" (ảnh là đáp án câu q5 "the dark deep sea").
-> [CẦN KIỂM] Biển sâu gần như không có ánh nắng và rất lạnh; nhiều loài sứa biển sâu phát sáng; con sứa trong ảnh NOAA chọn được sống ở tầng sâu (designer ghi độ sâu từ trang gốc).
+> [CẦN KIỂM] Biển sâu tối và lạnh (gần như không có ánh nắng, nước rất lạnh); nhiều loài sứa biển sâu phát sáng; con sứa trong ảnh NOAA chọn được sống ở tầng sâu (designer ghi độ sâu từ trang gốc). SK-164: cùng ý với dòng `[CẦN KIỂM]` ở Ý chính (dòng 35, giữ vì thêm ý rạn ấm); đã bỏ dòng so sánh "like night" (đã bỏ); nguồn đề xuất NOAA Ocean Exploration (trang ánh sáng và nhiệt độ vùng nước sâu), chưa mở trang.
 > `brief` sửa 16/11 theo ảnh thật (designer): bỏ "do tàu lặn không người lái chụp" và tên chương trình Okeanos Explorer. Ảnh đã chọn là sứa *Bathykorus bouilloni* trong suốt trên nền đen, NOAA Hidden Ocean 2005; trang gốc ghi "deep-sea" nhưng không nói chụp tại chỗ dưới biển hay trong bể trên tàu (PM quyết có đổi sang ảnh chắc chắn chụp dưới biển hay không; phương án của designer là sứa màu hồng, khi đó `alt` phải bỏ "see-through"). `alt` giữ.
 
 ### new_words
@@ -373,7 +373,7 @@ explanation_wrong.en: This is true. Deep water is very cold.
 explanation_wrong.vi: Câu này đúng. Nước biển sâu rất lạnh.
 feedback_false.en: Far below the waves, the water is dark.
 feedback_false.vi: Tít dưới những con sóng, nước biển tối om.
-> dựa trên ô Deep sea (câu chính "The deep sea is dark, like night. It is cold.").
+> dựa trên ô Deep sea (câu chính "The deep sea is dark and cold.").
 > DOK 1: nhớ lại ý chính ba (câu chính ô "Deep sea"). Hình là mặt đại dương có sóng, không phải ảnh biển sâu, nên không làm bằng chứng cho phía nào. Phản hồi nói "tối", giải thích khi sai nói "lạnh": hai câu app đọc liền không lặp ý.
 
 ### q3
@@ -444,7 +444,7 @@ explanation_correct.vi: Đúng rồi! Nước càng lúc càng sâu, càng tối
 explanation_wrong.en: The order is shallow, open, then deep. The water gets deeper.
 explanation_wrong.vi: Thứ tự là nông, khơi, rồi sâu. Nước càng lúc càng sâu.
 > **SK-162 (10/12): q4 đổi ba thẻ (bump 1 → 2; pm chốt (c)).** Bản cũ xếp "shallow water, coral reef, deep sea": không ô nào nói độ sâu của rạn san hô, mà rạn nằm ở nước nông như vùng gần bờ, nên vị trí hai thẻ đầu không có căn cứ (K10, khoa học). Nay xếp biển nông (ô Shallow water: "the water is shallow"), biển khơi (ô Open sea: "Far from land, the open sea is deep"), biển sâu (ô Deep sea: "dark, like night"). DOK 2: so ba vùng theo độ sâu. Hint chỉ nói "đi xa đất liền", không nêu thẻ đầu (bản cũ "boat leaving the beach" nêu bãi biển).
-> dựa trên ô Shallow water (câu chính "Near the beach, the water is shallow."), ô Open sea (câu chính "Far from land, the open sea is deep.") và ô Deep sea (nhãn "Deep sea", câu chính "dark, like night").
+> dựa trên ô Shallow water (câu chính "Near the beach, the water is shallow."), ô Open sea (câu chính "Far from land, the open sea is deep.") và ô Deep sea (nhãn "Deep sea", câu chính "The deep sea is dark and cold.").
 > Đúng một thứ tự đúng; thẻ trong file không theo thứ tự đúng. Ba thẻ cắt vuông cùng cỡ cảnh (Ghi chú cho hoạ sĩ). Câu `order_sequence` chưa có `feedback` (SK-044); dùng `hint`.
 > [CẦN KIỂM] Vùng nước xa bờ (biển khơi) thường sâu hơn vùng nước gần bờ, và biển sâu còn sâu hơn; lớp nước mặt biển khơi vẫn có nắng. Bài chỉ nói thứ tự, không nói độ sâu cụ thể.
 
@@ -458,9 +458,9 @@ image.alt.vi: Sóng sẫm màu xa bờ
 #### item q4_deep
 label.en: deep sea
 label.vi: biển sâu
-image.brief: [ảnh] Nước biển sâu tối có những hạt trắng nhỏ trôi (tuyết biển), không có con sứa (con sứa đã dùng ở ô Học và câu q5), không máy móc, dây cáp, thước đo, người hay chữ; cắt 5:2 cùng cỡ hai thẻ còn lại. Ảnh đã chọn: File:Marinesnow-splash.jpg (NOAA, phạm vi công cộng). Từ khoá tìm ảnh (EN): deep sea dark water marine snow NOAA
-image.alt.en: Dark water deep under the sea
-image.alt.vi: Làn nước tối sâu dưới biển
+image.brief: [ảnh] Một con hải sâm biển sâu trong suốt (chi Peniagone) trôi giữa nền nước tối gần như đen, thấy rõ thân và các tua; không phải con sứa (sứa đã dùng ở ô Học và câu q5), không máy móc, dây cáp, thước đo, người hay chữ; cắt 5:2 cùng cỡ hai thẻ còn lại (designer chọn, NOAA, phạm vi công cộng; thay ảnh tuyết biển `Marinesnow-splash.jpg` trông như "tuyết"/"sao bay", SK-164). Từ khoá tìm ảnh (EN): Peniagone sea cucumber deep sea NOAA
+image.alt.en: A see-through sea cucumber in dark water
+image.alt.vi: Con hải sâm trong suốt trong làn nước tối
 
 #### item q4_beach
 label.en: shallow water
@@ -487,7 +487,7 @@ explanation_wrong.en: The answer is the jellyfish. It lives far down.
 explanation_wrong.vi: Đáp án là con sứa. Sứa sống ở tít dưới sâu.
 > DOK 2: xếp ba con vật biển vào đúng vùng (rạn san hô sáng hay biển sâu tối), dựa vào ô Học và phần Chơi; bé so nền nước trong ảnh với điều đã học. Ba con khác nhau rõ bằng mắt. Không có ảnh sứa nào khác trong câu.
 > [CẦN KIỂM] Rùa biển phải ngoi lên mặt nước để thở; rùa biển xanh sống ở vùng nước nông, ven bờ (một số loài rùa biển khác lặn sâu, nhưng không sống ở biển sâu).
-> dựa trên ô Deep sea (nhãn "Deep sea", câu chính "dark, like night", `fact` "Some jellyfish glow like lamps.").
+> dựa trên ô Deep sea (nhãn "Deep sea", câu chính "The deep sea is dark and cold.", `fact` "Some jellyfish glow like lamps.").
 
 #### option q5_jellyfish
 correct: true
@@ -539,7 +539,7 @@ feedback_true.en: The deep sea is darker than a reef.
 feedback_true.vi: Biển sâu tối hơn rạn san hô.
 > Câu misconception (`sea_same_everywhere`), bằng hình, DOK 2: bé chỉ thấy mặt biển xanh ngoài bãi tắm sẽ nghĩ biển chỗ nào cũng thế và chạm ngón cái lên. Bé áp điều đã học (bốn ô Học, ba giỏ vùng biển ở Chơi, câu q4) để bác câu nói. Câu khẳng định, không chữ phủ định; chỉ kiểm một việc.
 > Hình là mặt đại dương có sóng: không thấy đáy, không thấy rạn san hô hay nước tối, nên không làm bằng chứng cho phía nào. Gợi ý trỏ tới cả bốn ô, không gọi tên ô nào.
-> dựa trên ô Coral reef (câu chính "warm and full of fish") và ô Deep sea (câu chính "dark, like night"); K13: giải thích đúng nói hai điều thấy được ("Reefs are bright. The deep sea is dark.").
+> dựa trên ô Coral reef (câu chính "warm and full of fish") và ô Deep sea (câu chính "The deep sea is dark and cold."); K13: giải thích đúng nói hai điều thấy được ("Reefs are bright. The deep sea is dark.").
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "The sea is the same everywhere." → "Reefs are bright. The deep sea is dark." Chữ sửa của key ở `_topic.md` ("Reefs are bright, but the deep sea is dark.") có chín từ, quá giới hạn tám từ, nên ở đây tách hai câu.
 
 ## Từ vựng

@@ -205,8 +205,9 @@ capstone: true
 | 4 · `04-cay-co-hoa-re-than-la-hoa.md` | `core` | Flowering plants have roots, stems, leaves and flowers. · Cây có hoa có rễ, thân, lá và hoa. / Look closely to see each part. · Nhìn kỹ để thấy từng bộ phận. / A plant changes: bud, flower, then fruit. · Cây đổi dần: nụ, rồi hoa, rồi quả. | `plant_same_all_year` · TF · Sai | stem, flower · bud, flowering plant | `portulaca_card` Hoa mười giờ |
 | 5 · `05-rau-qua-ta-an-la-phan-nao-cua-cay.md` | `apply` | Vegetables and fruit come from plants. · Rau và quả đều từ cây mà ra. / We eat some roots, like carrots. · Ta ăn rễ của một số cây, như cà rốt. / We eat fruit and seeds, too. · Ta còn ăn quả và hạt. (SK-163: mỗi ý một việc; thân, lá, hoa dạy ở ô, giỏ, Quiz) | `food_not_from_plants` · TF · Sai | vegetable, fruit · plant part, carrot | `sugarcane_card` Cây mía |
 | 6 · `06-la-cay-nhieu-hinh-nhieu-co.md` | `core` | Leaves come in many shapes and sizes. · Lá cây có nhiều hình, nhiều cỡ. / Some leaves are very long. Some are round. · Có lá rất dài, có lá tròn. / Some leaves have many tiny leaves. · Có lá gồm nhiều lá nhỏ li ti. (SK-163: mỗi ý ghép một ô; nghĩa "nhìn lá để biết tên cây" giữ ở tên ô, giỏ, q4, q5) | `all_leaves_look_same` · TF · Sai | leaf, shape · long, round | `coconut_card` Cây dừa |
-| 7 · `07-hoa-nhieu-mau-nhieu-hinh.md` | `review` | Some plants have flowers. Some do not. · Có cây có hoa, có cây không có hoa. / Flowers come in many colours and shapes. · Hoa có nhiều màu, nhiều hình. / Look at flowers, but do not pick them. · Mình ngắm hoa, không hái hoa. | `all_plants_have_flowers` · TF · Sai | petal, colour · fern, sunflower (SK-163: bỏ `bloom`) | `fern_card` Dương xỉ (rare) |
+| 7 · `07-hoa-nhieu-mau-nhieu-hinh.md` | `review` | Some plants have flowers. Some do not. · Có cây có hoa, có cây không có hoa. / Flowers come in many colours and shapes. · Hoa có nhiều màu, nhiều hình. / Petals are big and soft. · Cánh hoa to và mềm. (SK-164, R vòng 2 đổi "bright" thành "big": thay "Look at flowers, but do not pick them.", G1; ghép ô Petals) | `all_plants_have_flowers` · TF · Sai | petal, colour · fern, sunflower (SK-163: bỏ `bloom`) | `fern_card` Dương xỉ (rare) |
 
+- **Ghép ý chính với ô Học, bài 7 (máy `validate --key-points`, dev A1 11/12, SK-164):** ô Học = Petals · Shapes · Colours · No flowers; ý 1 → ô 4 No flowers (2 từ chung), ý 2 → ô 3 Colours (3), ý 3 → ô 1 Petals (3 sau R vòng 2: `petal`, `big`, `soft`; trước 2); khớp `KeyPointPicturesTests` `[4, 3, 1]`; `key_point_picture` của bài 0.
 - Tên bài EN · VI khớp `content/syllabus.json` từng chữ (dev đã đổi 18/11): Plants from seeds · Cây mọc lên từ hạt; What plants need to grow · Cây cần gì để lớn?; Parts of a tree · Cây to: rễ, thân, cành, lá; Parts of a flowering plant · Cây có hoa: rễ, thân, lá, hoa; Plant parts we eat · Rau quả ta ăn là phần nào của cây?; Leaves of many shapes · Lá cây nhiều hình, nhiều cỡ; Flowers of many colours · Hoa nhiều màu, nhiều hình.
 - Slug bài do content-editor đặt (danh mục không có slug bài): `cay-moc-len-tu-hat`, `cay-can-gi-de-lon`, `cay-to-re-than-canh-la`, `cay-co-hoa-re-than-la-hoa`, `rau-qua-ta-an-la-phan-nao-cua-cay`, `la-cay-nhieu-hinh-nhieu-co`, `hoa-nhieu-mau-nhieu-hinh`.
 - **Lệch chữ ý chính so với "Bảng soạn":** bài 4 ý một rút từ mười từ ("A flowering plant has roots, a stem, leaves and flowers.") còn tám từ ("Flowering plants have roots, stems, leaves and flowers."); bài 5 ý một "The food we eat comes from plants." sai khoa học (thịt, trứng, cá không từ cây) nên đổi thành "Vegetables and fruit come from plants." · "Rau và quả đều từ cây mà ra."; bài 7 ý ba "We look at flowers, we do not pick them." (chín từ) đổi thành "Look at flowers, but do not pick them." (tám từ); bài 6 ý ba và mục tiêu nói "plant" thay "tree" (lá chuối, lá dừa không phải lá cây to).
@@ -319,7 +320,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | `explore_eat_fruits` · 5 | cây cà chua có chùm quả đỏ và xanh | tomato plant fruit | Tomatoes on the plant · Quả cà chua trên cây | 5 (Học, q1, từ `fruit`) |
 | `tray_peanuts` · 5 | một nắm lạc còn vỏ | peanuts in shell | Peanuts in their shells · Lạc còn nguyên vỏ | 5 (tray, q3) |
 | `tray_radish` · 5 | củ cải trắng dài còn lá | daikon radish | A long white radish · Củ cải trắng dài | 5 (tray, q4) |
-| `q2` (hình câu) · 5 | một bó cây mía tím đã chặt | sugarcane stalks | Purple sugarcane stalks · Những cây mía tím | 5 (q2, thẻ `sugarcane_card`) |
+| `q2` (hình câu) · 5 | một bó cây mía tím đã chặt | sugarcane stalks | Purple sugarcane stalks · Những cây mía tím | SK-164: q2 nay là ảnh rau muống (`alt` "A fresh green bunch"); ảnh mía chuyển sang khoá của thẻ `sugarcane_card` (designer), chỉ còn thẻ thưởng |
 | `explore_banana_leaf` · 6 | một tàu lá chuối to, dài, xanh tươi trên cây | banana leaf | A big, long banana leaf · Tàu lá chuối to và dài | 6 (Học, tray, q3, q5, từ `long`); 7 (w1) |
 | `explore_coconut_leaf` · 6 | một tàu lá dừa xẻ thành nhiều lá nhỏ dài | coconut palm frond | A coconut leaf with many strips · Tàu lá dừa xẻ nhiều lá nhỏ | 6 (Học, q1, từ `shape`, thẻ) |
 | `explore_flame_leaf` · 6 | lá phượng chụp gần, thấy rất nhiều lá li ti | Delonix regia leaves | A leaf made of tiny leaves · Chiếc lá gồm nhiều lá li ti | 6 (Học, tray, q1, q2); 7 (w1 `alt` riêng) |
@@ -393,7 +394,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | 4 | q6 `plant_same_all_year` "A plant looks the same all year." | Sai |
 | 5 | w2 "A lime tastes sweet." | Sai |
 | 5 | q1 "Eggs come from plants." (29/11 chiều, thay câu chọn rễ `single_choice`) | Sai |
-| 5 | q2 "Sugarcane is a stem." | Đúng |
+| 5 | q2 "We eat water spinach stems and leaves." (SK-164; cũ "Sugarcane is a stem.") | Đúng |
 | 5 | q6 `food_not_from_plants` "Carrots are made in a factory." | Sai |
 | 6 | w2 "An Indian almond tree is a plant." | Đúng |
 | 6 | q2 "Flame tree leaves are made of tiny leaves." | Đúng |
@@ -403,7 +404,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | 7 | w2 "Roots grow at the top of a tree." | Sai |
 | 7 | w3 "Flame trees have red flowers in summer." (SK-163, bump; cũ "Lotus flowers bloom in summer.") | Đúng |
 | 7 | q2 "A sunflower is round, like the Sun." | Đúng |
-| 7 | q3 "We pick the flowers we see in parks." | Sai |
+| 7 | q3 "These petals are hard and grey." (SK-164; cũ "We pick the flowers we see in parks.") | Sai |
 | 7 | q6 `all_plants_have_flowers` "Every plant has flowers." | Sai |
 
 - Hai mươi chín câu: mười Đúng, mười chín Sai. Không tính bảy câu q6: mười Đúng, mười hai Sai. Bài nào cũng có cả hai.
@@ -501,7 +502,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | 2 | `bean_sprout_card` Bean sprouts · Giá đỗ | common | Grown in the dark · Ủ trong bóng tối | Bean sprouts grow from mung bean seeds. · Giá đỗ mọc lên từ hạt đậu xanh. | `explore_dark` | Giá đỗ ủ từ đậu xanh (cũng có giá đậu nành) |
 | 3 | `kapok_card` Kapok tree · Cây gạo | rare | A tall tree by the village · Cây cao đầu làng | Its red flowers open on bare branches. · Hoa gạo đỏ nở trên cành trơ lá. | ảnh mới: cây gạo nở hoa đỏ, cành trụi lá (truy vấn chỉ `Bombax ceiba`, `red silk cotton tree`; bỏ "kapok tree" vì dễ ra cây gòn *Ceiba pentandra*, tester N3) | Cây gạo ra hoa khi rụng hết lá (khoảng tháng Ba ở miền Bắc); tên EN thẻ chờ PM, người chuyên môn chốt: "Kapok tree" hay "Red silk cotton tree" |
 | 4 | `portulaca_card` Ten o'clock flower · Hoa mười giờ | common | Opens in the morning sun · Nở khi nắng lên | It opens wide when the Sun is bright. · Trời nắng to, hoa mười giờ nở xoè. | `explore_look` | Hoa mười giờ nở khi nắng lên, khép chiều; tên EN |
-| 5 | `sugarcane_card` Sugarcane · Cây mía | common | A sweet stem · Thân cây ngọt | Sugar is made from sugarcane stems. · Đường được làm từ thân cây mía. | hình câu `q2` | Đường ở Việt Nam chủ yếu làm từ mía |
+| 5 | `sugarcane_card` Sugarcane · Cây mía | common | A sweet stem · Thân cây ngọt | Sugar is made from sugarcane stems. · Đường được làm từ thân cây mía. | ảnh mía (trước SK-164 là hình câu `q2`; designer chuyển khoá) | Đường ở Việt Nam chủ yếu làm từ mía |
 | 6 | `coconut_card` Coconut palm · Cây dừa | common | Long leaves in the wind · Lá dài đung đưa trong gió | Its leaves can be longer than a bed. · Tàu lá dừa có thể dài hơn cái giường. | `explore_coconut_leaf` | Tàu lá dừa dài khoảng bốn tới sáu mét |
 | 7 | `fern_card` Fern · Dương xỉ | rare | A plant with no flowers · Cây không có hoa | Ferns lived before the dinosaurs. · Dương xỉ đã có từ trước thời khủng long. | `tray_fern` (chép mục từ Discoverer) | Dương xỉ xuất hiện trước khủng long |
 
@@ -512,7 +513,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 - **Ăn, nếm:** không câu nào rủ bé nếm, ăn lá, hoa, quả, hạt lạ; rau quả ở bài 5 luôn là món người lớn nấu, người lớn đưa ("a grown-up cooks them" · "người lớn nấu chín cho em"). Câu "A lime tastes sweet." (bài 5 w2) chỉ là câu nói về vị đã học ở #6.
 - **Hạt:** bài 1 ô Seeds có ví dụ "keep seeds out of nose and ears" · "đừng nhét hạt vào mũi, vào tai". Không ảnh trẻ cầm hạt gần miệng. *(SK-070 lô 3, 26/11: ô có `fact` nên ví dụ không còn được đọc; không chuyển vào `fact` vì SK-051 chỉ buộc "không rủ"; PM chốt bỏ 26/11, Quyết định 34.)*
 - **Đất:** bài 3 ô Roots có ví dụ "wash your hands after touching soil" · "sờ đất xong, em rửa tay nhé" (một lần trong chủ đề). *(SK-070 lô 3: chuyển vào `fact` ô Roots, nói kèm lý do: "Soil can have germs, so wash your hands.")*
-- **Hái hoa:** bài 7 ý chính ba, ô Colours và câu q3 dạy ngắm hoa, không hái. Ô Colours nói "cành hoa giấy có gai nhọn". *(SK-070 lô 3: lý do không hái ở `fact` ô Colours, "Picked flowers lose water and soon wilt."; lời dặn gai không còn được đọc, PM chốt bỏ 26/11, Quyết định 35; không câu nào rủ bé chạm hoa giấy.)*
+- **Hái hoa (SK-164, G1: đã bỏ khỏi bài 7):** ý chính ba nay là "Petals are big and soft."; ô Colours không còn lời dặn; q3, q5 đổi. Mục này giữ làm lịch sử. *(Trước SK-164: bài 7 ý chính ba, ô Colours và câu q3 dạy ngắm hoa, không hái. Ô Colours nói "cành hoa giấy có gai nhọn". SK-070 lô 3: lý do không hái ở `fact` ô Colours, "Picked flowers lose water and soon wilt."; lời dặn gai không còn được đọc, PM chốt bỏ 26/11, Quyết định 35; không câu nào rủ bé chạm hoa giấy.)*
 - **Ăn hoa (bài 5):** *(SK-070 lô 3)* ví dụ "người lớn nấu, em chỉ ăn món người lớn đưa" ô Flowers chuyển thành `fact` có lý do: "Not all flowers are safe to eat." (Quyết định 37: giữ).
 - **Cây độc, gai:** không nhắc cây độc cụ thể; trinh nữ (thân có gai nhỏ) và hoa giấy chỉ để nhìn.
 - **Không gửi ảnh ra ngoài:** không app nhận diện cây; việc gọi tên làm bằng chọn hình.
