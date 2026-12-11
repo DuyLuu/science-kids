@@ -424,8 +424,9 @@ version: 1
 dok: 2
 prompt.en: Which of these is a mineral?
 prompt.vi: Thứ nào trong số này là một khoáng vật?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ 1 (SK-167): chỉ đổi `instruction` (câu có một đáp án đúng, không báo trước số đáp án); lựa chọn, đáp án, điều hỏi giữ nguyên.
 image.brief: Dùng lại hình `arrange_grains`.
 image.alt.en: Pink, white, grey and black grains fitted together
 image.alt.vi: Hạt hồng, trắng, xám và đen ghép khít nhau

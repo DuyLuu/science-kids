@@ -164,8 +164,9 @@ stop.question.en: Waves crash on a beach far from any river. What made those wav
 stop.question.vi: Sóng vỗ vào một bãi biển xa mọi con sông. Cái gì tạo ra những con sóng ấy?
 
 #### paragraph read_p1
-text.en: Slow water rolls sand, but faster water pushes bigger things. Where a stream rushes over rocks, it makes **rapids**. They tumble pebbles and even big stones. Water that falls from higher up hits harder.
-text.vi: Nước chậm chỉ lăn được cát, nhưng nước nhanh đẩy được vật to hơn. Nơi suối chảy xiết qua đá, nước tạo ra ghềnh. Ghềnh làm sỏi lăn lộn, cả đá to cũng bị đẩy đi. Nước rơi từ cao hơn thì đập mạnh hơn.
+text.en: Slow water rolls sand, but faster water pushes bigger things. Where a stream rushes over rocks, it makes **rapids**. They tumble pebbles and even big stones. Water that falls from higher up hits harder. Where does that push come from?
+text.vi: Nước chậm chỉ lăn được cát, nhưng nước nhanh đẩy được vật to hơn. Nơi suối chảy xiết qua đá, nước tạo ra ghềnh. Ghềnh làm sỏi lăn lộn, cả đá to cũng bị đẩy đi. Nước rơi từ cao hơn thì đập mạnh hơn. Sức đẩy ấy từ đâu mà có?
+> K5 (SK-167 vòng 2, I, 11/12): thêm câu hỏi dẫn cuối đoạn một, "Where does that push come from?", đoạn hai trả lời (nắng nâng nước, trọng lực kéo xuống). EN khoảng 228 ký tự, VI khoảng 232. Chỉ thêm lời, `version` giữ 1.
 image.brief: [ảnh] Một ghềnh suối nước trắng xoá chảy xiết qua những tảng đá to giữa rừng, chụp ngang tầm, thấy rõ nước tung bọt; không người, không thuyền, không cầu, không biển báo, không chữ. Commons CC0 hay CC BY. Cắt khung 3:2 (khung `read_paragraph`). Từ khoá tìm ảnh (EN): mountain stream rapids boulders forest
 image.alt.en: White water rushing over big rocks in a stream
 image.alt.vi: Nước trắng xoá chảy xiết qua đá to trên suối
@@ -221,13 +222,14 @@ image.alt.vi: Nước triều chảy xiết qua eo đá hẹp
 > [CẦN KIỂM] Thuỷ triều do lực hấp dẫn của Mặt Trăng (và một phần Mặt Trời); ở eo, vịnh hẹp dòng triều có thể rất mạnh. Năng lượng thuỷ triều được xếp vào năng lượng tái tạo. Nguồn (chưa mở): NOAA Ocean Service, "Tidal currents"; U.S. EIA Energy Kids, "Tidal power". Chữ cho trẻ nói "comes from the Moon, not the Sun", đơn giản hoá.
 
 #### paragraph read_p5
-text.en: Rain refills rivers, because the water cycle never stops. Some rivers have a wall, called a **dam**, that makes a lake. Water rushing through it makes electricity. The lake covers a valley, and the river below changes.
-text.vi: Mưa làm đầy sông, vì vòng tuần hoàn của nước không bao giờ dừng. Một số sông có bức tường, gọi là đập, chặn nước thành hồ. Nước lao qua đập làm ra điện. Hồ phủ kín một thung lũng, và dòng sông phía dưới cũng đổi khác.
+text.en: Rain refills rivers, because the water cycle never stops. Some rivers have a wall, called a **dam**, that makes a lake. Water rushing through it makes electricity. The lake covers a valley, but rain fills it up again.
+text.vi: Mưa làm đầy sông, vì vòng tuần hoàn của nước không bao giờ dừng. Một số sông có bức tường, gọi là đập, chặn nước thành hồ. Nước lao qua đập làm ra điện. Hồ phủ kín một thung lũng, nhưng mưa lại làm đầy hồ.
 image.brief: [ảnh] Một hồ chứa nước xanh nằm giữa núi rừng, ở đầu hồ là một bức tường đập bê tông xám cong nhỏ ở xa; chụp từ trên đồi, thấy hồ và rừng nhiều hơn đập; không chữ, không logo, không biển báo, không người, không nhà máy. Commons CC0 hay CC BY. Cắt khung 3:2. Từ khoá tìm ảnh (EN): reservoir lake dam wall mountains forest
 image.alt.en: A lake held back by a dam among mountains
 image.alt.vi: Hồ nước sau con đập giữa núi rừng
 > Một ví dụ máy duy nhất của bài (một câu, một ảnh), không tả cấu tạo đập hay máy phát (ngoài phạm vi SK-110). Không nói tên đập, sông, nước nào (G2).
 > (J, 10/12) Câu cuối là mặt trái của đập, viết trung tính theo quyết định pm lượt 9 (hồ phủ một thung lũng, khúc sông dưới đập đổi dòng chảy); không doạ, không so "tốt / xấu", không câu hỏi nào hỏi về nó. Đoạn có bốn câu, mười hai từ là dài nhất ("Some rivers have a wall, called a dam, that makes a lake"); EN 215 ký tự (đếm tay), đã bỏ "year after year", "deep", "machines that spin".
+> SK-167 (I, 11/12): câu cuối đổi từ "…and the river below changes" (mặt trái của đập) sang "…but rain fills it up again" (vòng 2: làm mềm, bỏ "keeps it full") để đoạn kết bằng ý chính (mưa làm đầy, vòng nước không dừng; K2) và khớp ý chính ba; mặt trái của đập vẫn còn ở vế đầu ("covers a valley"). Chỉ đổi lời, `version` giữ 1 (SK-167). EN khoảng 210 ký tự; câu đầu giữ nên ghép ý chính ba không đổi.
 > [CẦN KIỂM] Thuỷ điện dùng nước từ hồ chứa chảy qua tua-bin để làm ra điện, không đốt nhiên liệu. Hồ chứa làm ngập phần thung lũng phía trên đập và thay đổi dòng chảy, phù sa, đường di cư của cá ở hạ lưu. Không có số trong đoạn. Nguồn (chưa mở): USGS Water Science School, "Hydroelectric power: How it works"; hiện chưa có nguồn thuộc IPCC/NASA/NOAA/Met Office cho ý này vì không phải số khí hậu, pm xác nhận được giữ USGS.
 
 ### new_words
@@ -315,12 +317,12 @@ feedback.vi: Nước chậm lăn được hạt cát li ti, nhưng sỏi vẫn n
 > Thí nghiệm "Water from higher up" · "Nước rơi từ cao hơn": rót cùng một cốc nước từ thấp và từ cao xuống đống gạo trên khay, so gạo văng xa bao nhiêu. Nối thẳng đoạn một (câu năm), đoạn hai (trọng lực kéo nước xuống), câu q5 (suối dốc và suối thoải).
 > Đồ dùng năm món, đều trong `material_ids`: `cup` (cốc nhựa), `water`, `rice`, `tray`, `ruler`. Nước máy để nguội, không nước nóng; không lửa, dao, điện, hoá chất. Nguy hiểm riêng: nước đổ ra sàn trơn trượt; không ăn gạo ướt.
 > `minutes: 10`. Không bước nào chụp ảnh, ghi âm hay gõ chữ vào app.
-> Năm món (trên mức nên bốn): `ruler` cần để đo hai độ cao; người duyệt thấy dư thì bỏ `ruler`, đổi bước hai, năm thành "just above the heap" và "as high as your shoulder".
+> SK-167 (I, 11/12): bỏ `ruler` (và dòng `material` `exp_ruler`) theo đúng ghi chú cũ: bước hai "just above the heap", bước năm "as high as your shoulder", lời người lớn "hold the tray steady"; còn bốn món (`cup`, `water`, `rice`, `tray`) nên `experiment_material_count` = 0. Đổi đồ dùng và bước nên `exp` `version` 1 → 2. Hai độ cao vẫn khác rõ (ngay trên đống gạo, và ngang vai).
 
 ### exp
 id: 927bac6b-da6d-421e-b1ba-270a08769e53
 type: home_experiment
-version: 1
+version: 2
 minutes: 10
 title.en: Water from higher up
 title.vi: Nước rơi từ cao hơn
@@ -358,10 +360,6 @@ material_id: tray
 label.en: a large tray
 label.vi: một cái khay lớn
 
-#### material exp_ruler
-material_id: ruler
-label.en: a ruler
-label.vi: một cây thước kẻ
 
 #### predict exp_pred_more
 label.en: More rice moves
@@ -392,9 +390,9 @@ image.alt.en: A small rice heap in the middle of a tray
 image.alt.vi: Đống gạo nhỏ ở giữa khay
 
 #### step exp_s2
-text.en: Fill the cup with water. Hold it ten centimetres above the heap.
-text.vi: Rót đầy nước vào cốc. Cầm cốc cao hơn đống gạo mười xăng-ti-mét.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khay: cái cốc nhựa đầy nước "treo" thấp ngay trên đống gạo, cây thước dựng đứng bên cạnh. Không tay, không mũi tên, không chữ, không vạch số.
+text.en: Fill the cup with water. Hold it just above the heap.
+text.vi: Rót đầy nước vào cốc. Cầm cốc ngay phía trên đống gạo.
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), cùng khay: cái cốc nhựa đầy nước "treo" thấp ngay trên đống gạo; không thước. Không tay, không mũi tên, không chữ, không vạch số.
 image.alt.en: A full cup held just above the rice heap
 image.alt.vi: Cốc nước đầy ở ngay trên đống gạo
 
@@ -413,14 +411,14 @@ image.alt.en: A fresh heap of rice and a full cup
 image.alt.vi: Đống gạo mới và cốc nước đầy
 
 #### step exp_s5
-text.en: Now pour from forty centimetres up. Compare how far the rice spreads.
-text.vi: Lần này rót từ độ cao bốn mươi xăng-ti-mét. So xem gạo dạt ra xa tới đâu.
-adult.en: A grown-up can hold the ruler while you pour.
-adult.vi: Người lớn giữ thước trong lúc em rót.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khay: cái cốc "treo" cao phía trên, dòng nước dài rơi xuống đống gạo; cây thước dựng đứng bên cạnh, cao gấp mấy lần lúc trước. Kết quả để mờ, không lộ gạo văng xa hay gần. Không tay, không mũi tên, không chữ, không vạch số.
+text.en: Now pour from as high as your shoulder. Compare how far the rice spreads.
+text.vi: Lần này rót từ cao ngang vai em. So xem gạo dạt ra xa tới đâu.
+adult.en: A grown-up can hold the tray steady while you pour.
+adult.vi: Người lớn giữ khay cho vững trong lúc em rót.
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), cùng khay: cái cốc "treo" cao phía trên, dòng nước dài rơi xuống đống gạo, cao gấp mấy lần lúc trước; không thước. Kết quả để mờ, không lộ gạo văng xa hay gần. Không tay, không mũi tên, không chữ, không vạch số.
 image.alt.en: Water falling from high up onto the rice
 image.alt.vi: Nước rơi từ trên cao xuống đống gạo
-> Bước năm hai mươi từ (cả `adult`). Đo bằng chữ ("ten centimetres", "forty centimetres"), không viết tắt. Không bảo bé ăn gạo; gạo ướt bỏ đi hay phơi khô cho chim (người lớn quyết, không viết trong bước).
+> Bước năm hai mươi từ (cả `adult`). SK-167: bỏ thước, độ cao nói bằng "just above the heap" và "as high as your shoulder". Không bảo bé ăn gạo; gạo ướt bỏ đi hay phơi khô cho chim (người lớn quyết, không viết trong bước).
 
 #### observe exp_obs_more
 label.en: More rice moved
@@ -525,7 +523,7 @@ image.alt.vi: Dòng suối sủi bọt lao xuống sườn đá
 ### q3
 id: 76363473-46fb-4312-8868-7dd05161fe97
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -560,24 +558,25 @@ image.alt.en: Rocky shore with the sea below the high-water line
 image.alt.vi: Bờ đá, mực nước biển thấp dưới vạch nước cao
 
 #### bank q3_current
-label.en: current
-label.vi: dòng chảy
-feedback.en: A current is a steady flow of water, not a line of waves.
-feedback.vi: Dòng chảy là nước chảy đều một hướng, không phải những dải sóng.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung: mặt biển phẳng, một dải nước xanh đậm hơn uốn mềm chảy qua (bản mờ chỉ chiều), không sóng. Không mũi tên, không chữ.
-image.alt.en: A darker band of water flowing through a flat sea
-image.alt.vi: Dải nước sẫm hơn chảy qua mặt biển phẳng
+label.en: stream
+label.vi: dòng suối
+feedback.en: A stream runs downhill on land. It is not a line of ocean waves.
+feedback.vi: Dòng suối chảy xuống dốc trên đất liền. Nó không phải những dải sóng biển.
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), cùng khung: một dòng suối nhỏ trong chảy giữa hai bờ cỏ, vài hòn đá nhỏ, không thấy biển. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small clear stream between grassy banks illustration
+image.alt.en: A small stream between grassy banks
+image.alt.vi: Dòng suối nhỏ giữa hai bờ cỏ
 
 #### bank q3_puddle
-label.en: puddle
-label.vi: vũng nước
-feedback.en: A puddle is a little pool on land. It cannot travel across the sea.
-feedback.vi: Vũng nước là chỗ nước nhỏ đọng trên đất. Nó không đi qua biển được.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung: một vũng nước nhỏ trên lối đi đất, phản chiếu trời xanh. Không mũi tên, không chữ.
-image.alt.en: A small puddle on a dirt path
-image.alt.vi: Vũng nước nhỏ trên lối đất
+label.en: ripple
+label.vi: gợn sóng
+feedback.en: A ripple is a tiny wave. A far-off storm makes long, even waves.
+feedback.vi: Gợn sóng là sóng tí hon. Cơn bão ở xa tạo ra những dải sóng dài, đều.
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), cùng khung: mặt nước phẳng có vài vòng gợn tròn nhỏ lan ra từ một điểm. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small ripples spreading on flat water illustration
+image.alt.en: Small ripples spreading on flat water
+image.alt.vi: Những gợn nhỏ lan trên mặt nước phẳng
 
 > q3 dựa trên đoạn 3 (sóng đi rất xa; sóng lừng; gió tạo sóng).
+> q3 `version` 2 (SK-167, I, 11/12): hai thẻ sai `current`, `puddle` (K11: ngoài đoạn, vô lý) đổi thành `stream` (đoạn một: "a stream rushes over rocks") và `ripple` (đoạn ba: "ripples, then waves"); khoá `q3_current`, `q3_puddle` giữ, hình mới.
 
 ### q4
 id: 9ff1c461-1dde-4cbe-bb3d-b0e603163ce6
@@ -639,7 +638,7 @@ image.alt.vi: Nước biển dâng cao quanh mỏm đá dưới trăng
 ### q5
 id: ea02fa8d-8402-4e6c-9830-f8dadc0b0199
 format: single_choice
-version: 1
+version: 2
 dok: 3
 prompt.en: Two streams run down one hill. One is steep, one is gentle. Which can move bigger stones?
 prompt.vi: Hai dòng suối chảy xuống một quả đồi. Một dòng dốc, một dòng thoải. Dòng nào đẩy được đá to hơn?
@@ -684,15 +683,16 @@ image.alt.vi: Đường uốn lượn dài của dòng suối thoải
 
 #### option q5_same
 correct: false
-feedback.en: Water is the same, but its speed is not. Speed changes the energy.
-feedback.vi: Nước thì như nhau, nhưng tốc độ thì không. Tốc độ làm năng lượng khác đi.
-label.en: Both the same, because water is water
-label.vi: Như nhau, vì nước nào cũng là nước
+feedback.en: Both are on one hill, but a steeper slope makes water rush faster.
+feedback.vi: Cả hai cùng một đồi, nhưng sườn dốc hơn làm nước chảy nhanh hơn.
+label.en: Both the same, because it is one hill
+label.vi: Như nhau, vì cùng một quả đồi
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: cùng quả đồi, cả hai dòng suối cùng tô sáng như nhau. Không mũi tên, không chữ.
 image.alt.en: Both streams on the hill lit up the same
 image.alt.vi: Cả hai dòng suối trên đồi sáng như nhau
 
 > q5 dựa trên đoạn 1, 2 (nước nhanh mang nhiều năng lượng; dốc càng đứng nước càng nhanh).
+> q5 `version` 2 (SK-167, I, 11/12): lựa chọn sai `q5_same` đổi từ "Both the same, because water is water" (vô lý, K11) sang "…because it is one hill" (ý bé có thể nghĩ thật: cùng đồi thì như nhau; đoạn hai: "Steeper slopes make it rush faster"). Khoá, hình và `alt` giữ (cả hai dòng sáng như nhau vẫn đúng).
 
 ### q6
 id: 8e4a9a78-168f-44a0-9beb-2b6f0784136c
@@ -842,7 +842,7 @@ image.alt.vi: Cá hồi bạc nhảy vọt lên thác nhỏ
 - **Không vẽ** mũi tên, chữ, số, lũ cuốn nhà, người gặp nạn, máy phát, nhà máy. Chuyển động bằng bản mờ phía sau.
 - **Khung:** mọi ô `read_paragraph` 3:2; bốn thẻ q2 (`order_item`), bốn thẻ q3 (`bank`), bốn thẻ Chơi vuông 1:1.
 - **Chuỗi cùng cảnh (luật khung 8):** ba `think` cùng bãi biển; bốn thẻ Chơi cùng lòng suối; ba Dự đoán cùng khay; năm bước cùng khay; bốn lựa chọn q5 cùng quả đồi.
-- **Đồ dùng thí nghiệm** không vẽ: icon chung theo `material_id` (`cup`, `water`, `rice`, `tray`, `ruler`).
+- **Đồ dùng thí nghiệm** không vẽ: icon chung theo `material_id` (`cup`, `water`, `rice`, `tray`; SK-167 bỏ `ruler`).
 - **Số hình cần làm:** ảnh thật mới bảy; hình giấy cắt mới khoảng bốn mươi (đoạn hai; ba `think`; bốn thẻ Chơi; ba Dự đoán, năm bước; bốn thẻ q2; hình câu và bốn thẻ q3; hình câu và bốn lựa chọn q4; hình câu và bốn lựa chọn q5). Mượn: w1 (*Sông hồ* bài 6 `explore_evaporate`), w2 (*Hệ Mặt Trời và trọng lực* bài 5 `read_p1`), w3 (bài 6 `read_p1`).
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; trong lượt mỗi ảnh hiện một lần):
 

@@ -149,12 +149,15 @@ image.alt.vi: Một cục than đá đen bóng
 > Ba mươi bốn từ; câu dài nhất mười một từ (câu hai). Câu một mở bằng điều bé biết (than, dầu, khí cháy cho năng lượng; K1). `fossil fuels` đứng sau hai câu tả (K3). Câu hỏi dẫn cuối đoạn là câu hỏi trục (K5). Sự kiện mới: nhiên liệu đến từ sinh vật chết từ rất lâu = một; câu đỡ: câu tả, câu đặt tên, câu hỏi. Không ảnh nhà máy, ống khói, cây xăng (luật riêng: không nhãn hiệu, không đổ lỗi).
 
 #### paragraph read_p2
-text.en: Long ago, giant ferns and trees fell into wet mud. It kept them from rotting, so they piled up in a swamp. First they became spongy, brown **peat**. Buried deeper, heat and pressure turned peat into harder, blacker coal.
-text.vi: Ngày xưa, dương xỉ và cây khổng lồ đổ xuống bùn ướt. Bùn giữ cho chúng không bị mục, nên chúng chồng lên nhau trong đầm lầy. Trước hết chúng thành than bùn nâu, xốp. Bị vùi sâu hơn, nhiệt và sức ép biến than bùn thành than đá cứng hơn, đen hơn.
+text.en: Long ago, giant ferns and trees fell into wet mud. It kept them from rotting, so they piled up in a swamp. First they became spongy, brown **peat**. Buried deeper, heat and pressure made soft brown coal, then black coal, then shiny coal.
+text.vi: Ngày xưa, dương xỉ và cây khổng lồ đổ xuống bùn ướt. Bùn giữ cho chúng không bị mục, nên chúng chồng lên nhau trong đầm lầy. Trước hết chúng thành than bùn nâu, xốp. Bị vùi sâu hơn, nhiệt và sức ép tạo than non nâu, than đen, rồi than bóng.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `coalSwamp`, khung ngang 3:2: một khu rừng đầm lầy xưa, dương xỉ khổng lồ và cây vảy (thân thẳng có vân vảy, ngọn xoè lá dài) mọc trong nước nông; dưới mặt nước có hai dải: một dải nâu xốp có mẩu cây (than bùn), sâu hơn là một dải đen mỏng (than) kẹp giữa các lớp đá xám. Không con vật, không người, không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): coal swamp forest giant ferns cutaway peat coal layer illustration
 image.alt.en: An ancient swamp forest, with peat and coal below
 image.alt.vi: Rừng đầm lầy xưa, bên dưới có than bùn và than đá
 > Ba mươi tám từ; câu dài nhất mười một từ (câu bốn). Câu một mở bằng cảnh quen (cây đổ xuống bùn ướt, K1; không từ mới ở câu đầu: `swamp` dời xuống câu hai, SK-156 vòng 1b; không số, K16). Sự kiện mới: cây bị bùn vùi và chồng lên nhau, thành than bùn, thành than đá cứng hơn, đen hơn = ba; câu đỡ: "so they piled up" (vì sao), câu đặt tên. "Harder, blacker" là cầu cho thang Chơi (than bùn → than non → than đen → than cứng bóng). Ý "bùn giữ cho cây không mục" là đơn giản hoá: nước đầm lầy ít ô-xi nên vi sinh vật phân huỷ chậm.
+> SK-167 (I, 11/12): câu cuối đổi từ "harder, blacker coal" sang ba chặng "soft brown coal, then black coal, then shiny coal" để thẻ Chơi "Soft brown coal", "Black coal", "Hard shiny coal" có trong đoạn (K10; nợ SK-156 tester vòng 1). Ý "càng sâu càng nhiều nhiệt và sức ép" giữ. Chỉ đổi lời: `version` giữ 1 (SK-167). EN khoảng 233 ký tự, VI khoảng 238.
+> K6 (lý do câu mười lăm từ): "Buried deeper, heat and pressure made soft brown coal, then black coal, then shiny coal." là một câu liệt kê ba chặng theo khuôn "then … then", mỗi chặng hai tới ba từ quen; tách thành hai câu thì đoạn thành năm câu sự kiện (K15).
+> [CẦN KIỂM] Ba bậc than trong câu cuối ("soft brown coal, then black coal, then shiny coal"): than non (lignit, nâu, bở) → than bitum (đen, xỉn) → than antraxit (đen, bóng); bậc càng cao càng nhiều các-bon, nhiệt và sức ép lớn hơn; than á bitum gộp vào "than đen". Nguồn (chưa mở): USGS, "Coal rank"; Kentucky Geological Survey, "Coal rank".
 > [CẦN KIỂM] Phần lớn than đá hình thành từ rừng đầm lầy, nhiều nhất ở kỷ Than đá (khoảng ba trăm năm mươi chín tới hai trăm chín mươi chín triệu năm trước); xác cây trong nước ít ô-xi thành than bùn, bị vùi sâu, nhiệt và sức ép biến thành than non rồi than đá. Nguồn (chưa mở): USGS, "What is coal?"; British Geological Survey, "Coal". Thuật ngữ VI "than bùn", "than non" chờ người chuyên môn chốt.
 
 #### think read_think_dinosaurs
@@ -500,7 +503,7 @@ image.alt.vi: Một đống than đá mới gọn gàng
 ### q5
 id: 37657483-623f-43da-9dd7-c228ff18d651
 format: single_choice
-version: 1
+version: 2
 dok: 3
 prompt.en: A lump of coal has prints of fern leaves inside. What does this tell us?
 prompt.vi: Một cục than đá có dấu in lá dương xỉ bên trong. Điều này cho ta biết gì?
@@ -527,23 +530,23 @@ image.alt.vi: Dương xỉ khổng lồ mọc trong đầm lầy xưa
 
 #### option q5_growing
 correct: false
-feedback.en: Coal is buried deep, with no light, so ferns cannot grow in it.
-feedback.vi: Than đá nằm sâu dưới đất, không có ánh sáng, nên dương xỉ không mọc trong đó được.
-label.en: Ferns grow inside coal today
-label.vi: Ngày nay dương xỉ mọc trong than
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một cây dương xỉ nhỏ xanh tươi mọc lên từ một cục than đen. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small fern sprouting from coal lump illustration
-image.alt.en: A small fern sprouting from a lump of coal
-image.alt.vi: Cây dương xỉ nhỏ mọc từ cục than
+feedback.en: Plain rock has no leaves in it. A leaf print needs a leaf.
+feedback.vi: Đá thường không có lá bên trong. Muốn có dấu lá phải có lá.
+label.en: Coal is made from crushed rock
+label.vi: Than đá làm từ đá nghiền vụn
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), cùng nền kem: một đống đá xám vụn có góc cạnh, bên cạnh là một cục than đen. Không tay, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): pile of grey crushed rock beside black coal lump illustration
+image.alt.en: Crushed grey rock beside a lump of coal
+image.alt.vi: Đống đá xám vụn cạnh một cục than
 
 #### option q5_drawn
 correct: false
-feedback.en: The print is inside the rock, where nobody could draw it.
-feedback.vi: Dấu in nằm bên trong đá, nơi không ai vẽ vào được.
-label.en: Someone drew leaves on it
-label.vi: Có người vẽ lá lên đó
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một cục than nằm cạnh một cây bút chì, trên mặt than có hình chiếc lá vẽ nét trắng đơn giản. Không người, không tay, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): coal lump with drawn leaf and pencil illustration
-image.alt.en: A coal lump with a drawn leaf, beside a pencil
-image.alt.vi: Cục than có hình lá vẽ, cạnh cây bút chì
+feedback.en: Tiny sea life made oil and gas. A leaf print points to plants.
+feedback.vi: Sinh vật biển tí hon tạo ra dầu và khí đốt. Dấu lá cho thấy than từ cây.
+label.en: Coal formed from tiny sea life
+label.vi: Than đá hình thành từ sinh vật biển tí hon
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), cùng nền kem: nước biển xanh lam, nhiều chấm sinh vật phù du xanh lục, vàng đang chìm xuống một lớp bùn nâu ở đáy; khác `read_think_plankton` (có đáy bùn, nhìn rộng hơn). Không con vật lớn, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): tiny plankton sinking onto muddy seabed illustration
+image.alt.en: Tiny sea life sinking onto a muddy seabed
+image.alt.vi: Sinh vật biển tí hon chìm xuống đáy biển có bùn
 
 #### option q5_bones
 correct: false

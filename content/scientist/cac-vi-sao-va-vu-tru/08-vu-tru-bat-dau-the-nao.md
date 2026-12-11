@@ -418,8 +418,9 @@ version: 1
 dok: 2
 prompt.en: Which describes the universe soon after the Big Bang?
 prompt.vi: Điều nào tả đúng vũ trụ ngay sau Vụ Nổ Lớn?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ 1 (SK-167): chỉ đổi `instruction` (câu có một đáp án đúng, không báo trước số đáp án); lựa chọn, đáp án, điều hỏi giữ nguyên.
 image.brief: Dùng lại hình `read_think_hotter`.
 image.alt.en: An even brighter, whiter glow
 image.alt.vi: Vùng sáng còn trắng và chói hơn

@@ -123,7 +123,7 @@
       "misconception_items": [1, 2],
       "min_formats": 3,
       "max_words_en": 15,
-      "arrange_label_max_chars": { "en": 22, "vi": 21 },
+      "arrange_label_max_chars": { "en": 44, "vi": 48 },
       "arrange_label_max_word_chars_en": 10,
       "play_message_max_chars": { "en": 78, "vi": 100 },
       "multi_choice_correct_spread": 0.5,

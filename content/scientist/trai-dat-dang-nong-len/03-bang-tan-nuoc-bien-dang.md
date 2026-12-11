@@ -614,7 +614,7 @@ image.alt.vi: Bãi bùn trống chỉ còn vài gốc cây
 ### q5
 id: 0f2c4ad6-c4a7-4c75-97bb-75e0e608cd32
 format: single_choice
-version: 2
+version: 3
 dok: 3
 prompt.en: One year the sea rose, though little land ice melted. What is the best explanation?
 prompt.vi: Có một năm mực nước biển dâng, dù băng trên đất liền tan rất ít. Cách giải thích nào hợp nhất?
@@ -628,6 +628,8 @@ explanation_correct.vi: Đúng rồi. Nước ấm chiếm nhiều chỗ hơn, n
 explanation_wrong.en: The answer is that warm sea water took up more room.
 explanation_wrong.vi: Đáp án là nước biển ấm đã chiếm nhiều chỗ hơn.
 > q5 `version` 2 (vòng 2, 10/12): đổi chữ lựa chọn đúng "space" → "room" cho khớp đoạn bốn mới; đáp án không đổi, hình giữ.
+> q5 `version` 3 (SK-167, I, 11/12): lựa chọn sai `q5_fish` ("More fish swam in the sea", vô lý, K11) đổi sang "The Moon pulled the sea higher" (ý bé có thể nghĩ thật; đã học ở *Hệ Mặt Trời và trọng lực* bài 5: Mặt Trăng kéo nước biển thành thuỷ triều). Khoá `q5_fish` giữ; hình mới.
+> [CẦN KIỂM] Thuỷ triều do lực hấp dẫn Mặt Trăng (và Mặt Trời) lên xuống theo ngày, không đổi mực nước biển trung bình cả năm. Nguồn (chưa mở): NOAA Ocean Service, "What causes tides?".
 > q5: dựa trên đoạn 3 (băng biển tan hầu như không đổi mực nước) và đoạn 4 (nước ấm chiếm nhiều chỗ hơn, như chất lỏng trong nhiệt kế).
 > DOK 3 "chọn lý do đúng nhất": bằng chứng (nước dâng mà băng đất tan ít) loại ý đã học ở ý chính hai (băng nổi), chọn ý nước ấm nở ra (đoạn bốn câu cuối). Câu hỏi hai câu, mười và năm từ. Hình câu hỏi giấy cắt (app ẩn). Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem.
 > [CẦN KIỂM] Nước biển ấm lên nở ra là một trong hai nguyên nhân chính của mực nước biển dâng. Nguồn như đoạn bốn.
@@ -652,13 +654,13 @@ image.alt.vi: Những mảng băng biển mỏng nhỏ dần
 
 #### option q5_fish
 correct: false
-feedback.en: Fish are part of the sea already. They do not add water.
-feedback.vi: Cá vốn đã ở trong biển. Chúng không thêm nước.
-label.en: More fish swam in the sea
-label.vi: Có thêm nhiều cá bơi trong biển
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một đàn cá bạc đông đúc bơi dưới mặt biển. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): large school of silver fish illustration
-image.alt.en: A big school of silver fish
-image.alt.vi: Một đàn cá bạc đông đúc
+feedback.en: The Moon makes tides that rise and fall each day. It does not raise the sea for a year.
+feedback.vi: Mặt Trăng tạo thuỷ triều lên xuống mỗi ngày. Nó không làm biển dâng cả một năm.
+label.en: The Moon pulled the sea higher
+label.vi: Mặt Trăng kéo nước biển cao hơn
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), cùng nền: một Mặt Trăng tròn to màu kem sáng treo thấp trên bờ biển xanh, mặt nước phía dưới hơi nhô cao. Không người, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): large full moon over sea rising water illustration
+image.alt.en: A big full moon over the sea
+image.alt.vi: Mặt Trăng tròn to trên biển
 
 #### option q5_waves
 correct: false

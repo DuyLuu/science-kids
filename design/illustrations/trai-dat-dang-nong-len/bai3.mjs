@@ -159,9 +159,18 @@ function q5opt(kind) {
     return doc(W, H, t, { bg: "#D3DEE2" });
   }
   if (kind === "fish") {
-    let t = rect(-5, -5, W + 10, H + 10, K.sky) + g(band(-20, W + 20, 150, H + 20, K.sea.face, 3, 4), "paperFlat") + g(band(-20, W + 20, 520, H + 20, K.sea.deep, 5, 3), "paperCut");
-    t += fishSchool(410, 560, 560, 520, 22, { seed: 4, s: 95 });
-    return doc(W, H, t, { bg: K.sky });
+    // SK-167: "Mặt Trăng kéo nước biển cao hơn": trăng tròn to treo thấp, mặt nước phía dưới nhô thành gò
+    const sky = "#7C93AC", moon = "#F4ECD2";
+    let t = rect(-5, -5, W + 10, H + 10, sky);
+    t += g(circ(414, 332, 232, "#E9DFC0", ' opacity="0.45"'), "paperCut");
+    t += g(circ(416, 338, 190, "#BFB594") + circ(410, 330, 190, moon), "paperE");
+    t += g(ell(340, 270, 46, 34, "#E2D8B8") + ell(470, 360, 56, 40, "#E2D8B8") + ell(360, 420, 30, 22, "#E2D8B8") + ell(500, 250, 24, 18, "#E2D8B8"), "paperCut");
+    t += g(band(-20, W + 20, 640, H + 20, K.seaDeep.deep, 3, 3), "paperFlat");
+    const dome = `M-20 ${H + 20} L-20 640 Q200 640 300 590 Q410 545 520 590 Q620 640 ${W + 20} 640 L${W + 20} ${H + 20} Z`;
+    t += g(P(dome, K.seaDeep.face), "paperCut");
+    t += g(P(`M250 610 Q410 540 570 610 Q410 585 250 610 Z`, K.sea.light, ' opacity="0.8"'), "paperCut");
+    t += g(band(-20, W + 20, 800, H + 20, K.seaDeep.deep, 6, 3), "paperCut");
+    return doc(W, H, t, { bg: sky });
   }
   // waves
   let t = rect(-5, -5, W + 10, H + 10, "#C9D6DA") + g(band(-20, W + 20, 420, H + 20, K.sea.deep, 3, 4) + band(-20, W + 20, 430, H + 20, K.sea.face, 4, 4), "paperFlat");

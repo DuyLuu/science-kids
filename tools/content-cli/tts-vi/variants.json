@@ -908,6 +908,27 @@
           ],
           "chosen_at": "2026-12-05T23:52:49.087Z"
         },
+        "Biển hút khí các-bô-níc từ không khí. Một phần khí hoà vào nước biển lạnh, giống khí trong nước có ga. Sinh vật phù du tí hon dùng khí ấy cùng ánh nắng, giống như cây. Có loại phù du chết đi và chìm xuống, mang các-bon xuống đáy biển sâu.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "biển hút khí carbonic từ không khí một phần khí hòa vào nước biển lạnh giống khí trong nước có ga sinh vật phù du tí hon dùng khí ấy cùng ánh nắng giống như cây có loại phù du chết đi và chìm xuống mang các bon xuống đáy biển sâu",
+            "biển hút khí carbonic từ không khí một phần khí hòa vào nước biển lạnh giống khí trong nước có ga sinh vật phù du tí hon dùng khí ấy cùng ánh nắng giống như cây có loại phù du chết đi và chìm xuống mang các bon xuống đáy biển sâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.657Z"
+        },
         "Biển hút khí các-bô-níc từ không khí. Một phần khí hoà vào nước biển lạnh. Sinh vật phù du tí hon dùng khí ấy cùng ánh nắng, giống như cây. Có loại phù du chết đi và chìm xuống, mang các-bon xuống đáy biển sâu.": {
           "variant": 0,
           "flags_before": [
@@ -2516,6 +2537,25 @@
             4
           ],
           "chosen_at": "2026-12-04T07:38:35.690Z"
+        },
+        "Bùn ẩm có rất ít không khí, nên cây chết mục chậm.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bùng ẩm có rất ít không khí nên cây chết mục chậm",
+            "bùng ẩm có rất ít không khí nên cây chết mục chậm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.664Z"
         },
         "Băng biển này rất lạnh.": {
           "variant": 2,
@@ -16361,6 +16401,25 @@
           ],
           "chosen_at": "2026-12-10T01:13:02.937Z"
         },
+        "Các-bon không phải nước. Nó không chảy đi thành nước được.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các bon không phải nước nó không chảy đi thành nước được",
+            "các bon không phải nước nó không chảy đi thành nước được"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.669Z"
+        },
         "Các-bon đang ở trong không khí. Tiếp theo nó đi đâu?": {
           "variant": 2,
           "flags_before": [
@@ -16400,6 +16459,25 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:49.079Z"
+        },
+        "Các-bon ở lại trong bùn. Có rất ít không khí, nên cây mục rất chậm.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các bon ở lại trong bùng có rất ít không khí nên cây mục rất chậm",
+            "các bon ở lại trong bùng có rất ít không khí nên cây mục rất chậm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.663Z"
         },
         "Cách tự vệ": {
           "variant": 1,
@@ -20731,6 +20809,27 @@
             4
           ],
           "chosen_at": "2026-12-10T01:13:02.934Z"
+        },
+        "Cây giữ các-bon trong gỗ, lá và rễ. Lá hút khí các-bô-níc. Nhờ ánh nắng, cây biến các-bon ấy thành đường, rồi thành gỗ. Nơi giữ lại nhiều các-bon hơn lượng thải ra gọi là bể chứa các-bon. Còn nơi nào giữ các-bon nữa?": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cây giữ carbon trong gỗ lá và rễ lá hút khí các bô ní xê nhờ ánh nắng cây biến carbon ấy thành đường rồi thành gỗ nơi giữ lại nhiều carbon hơn lượng thải ra gọi là bể chứa carbon còn nơi nào giữ carbon nữa",
+            "cây giữ carbon trong gỗ lá và rễ lá hút khí các bô ní xê nhờ ánh nắng cây biến carbon ấy thành đường rồi thành gỗ nơi giữ lại nhiều carbon hơn lượng thải ra gọi là bể chứa carbon còn nơi nào giữ carbon nữa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T11:35:16.357Z"
         },
         "Cây gỗ đỏ ven biển là loài cây cao nhất trên Trái Đất.": {
           "variant": 1,
@@ -27072,6 +27171,25 @@
             4
           ],
           "chosen_at": "2026-12-04T06:18:38.552Z"
+        },
+        "Dòng suối chảy xuống dốc trên đất liền. Nó không phải những dải sóng biển.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "dòng suối chảy xuống dốc trên đất liền nó không phải những dải sóng biển",
+            "dòng suối chảy xuống dốc trên đất liền nó không phải những dải sóng biển"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.654Z"
         },
         "Dòng sông chảy dưới đáy hẻm núi.": {
           "variant": 2,
@@ -42045,6 +42163,27 @@
           ],
           "chosen_at": "2026-11-19T03:35:52.084Z"
         },
+        "Gợn sóng là sóng tí hon. Cơn bão ở xa tạo ra những dải sóng dài, đều.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "gần sóng là sóng tí hon cơn bão ở xa tạo ra những dải sóng dài đều",
+            "gần sóng là sóng tí hon cơn bão ở xa tạo ra những dải sóng dài đều"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.655Z"
+        },
         "Ha-lu-xi-gê-ni-a": {
           "variant": 7,
           "flags_before": [
@@ -47601,6 +47740,28 @@
             4
           ],
           "chosen_at": "2026-11-23T04:58:17.884Z"
+        },
+        "Kho các-bon của thiên nhiên có thể lớn lại. Người ta phục hồi chúng bằng cách trồng lại rừng và rừng ngập mặn. Cỏ biển mọc lại khi nước được giữ sạch. Em cũng có thể giúp bằng những việc nhỏ. Em có thể gieo một hạt giống và chăm cây quanh mình.": {
+          "variant": 1,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "kho carbon của thiên nhiên có thể lớn lại người ta phục hồi chúng bằng cách trồng lại rừng và rừng ngập mặn cỏ biển mọc lại khi nước được giữ sạch em cũng có thể giúp bằng những việc nhỏ em có thể gieo một hạt giống và chăm cây quanh mình",
+            "kho carbon của thiên nhiên có thể lớn lại người ta phục hồi chúng bằng cách trồng lại rừng và rừng ngập mặn cỏ biển mọc lại khi nước được giữ sạch em cũng có thể giúp bằng những việc nhỏ em có thể gieo một hạt giống và chăm cây quanh mình"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.659Z"
         },
         "Khoa học kiểm tra một ý tưởng thế nào? Em ráp cho kín vòng nhé.": {
           "variant": 1,
@@ -62058,6 +62219,27 @@
           ],
           "chosen_at": "2026-11-16T11:17:45.015Z"
         },
+        "Một đầm lầy than bùn luôn ẩm ướt quanh năm. Các-bon trong đó sẽ ra sao?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "một đầm lầy thang bùng luôn ẩm ướt quanh năm carbon trong đó sẽ ra sao",
+            "một đầm lầy thang bùng luôn ẩm ướt quanh năm các bon trong đó sẽ ra sao"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.659Z"
+        },
         "Một đợt hạn hán dài làm chết nhiều voi": {
           "variant": 0,
           "flags_before": [
@@ -64619,6 +64801,27 @@
           ],
           "chosen_at": "2026-12-10T01:13:02.801Z"
         },
+        "Ngày xưa, dương xỉ và cây khổng lồ đổ xuống bùn ướt. Bùn giữ cho chúng không bị mục, nên chúng chồng lên nhau trong đầm lầy. Trước hết chúng thành than bùn nâu, xốp. Bị vùi sâu hơn, nhiệt và sức ép tạo than non nâu, than đen, rồi than bóng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ngày xưa dương sĩ và cây khổng lồ đổ xuống bùng ướt bùng giữ cho chúng không bị mục nên chúng trồng lên nhau trong đầm lầy trước hết chúng thành thang bùng nâu sớp bị vùi sâu hơn nhiệt và sức ép tạo thang non nâu thang đen rồi thang bóng",
+            "ngày xưa dương sĩ và cây khổng lồ đổ xuống bùng ướt bùng giữ cho chúng không bị mục nên chúng trồng lên nhau trong đầm lầy trước hết chúng thành thang bùng nâu xốp bị vùi sâu hơn nhiệt và sức ép tạo thang non nâu thang đen rồi thang bóng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.648Z"
+        },
         "Ngày xưa, nhà khoa học Sác-lơ Đác-uyn thu thập vài con chim này. Rất lâu sau, các nhà khoa học khác ghi chép mọi chim sẻ trên một đảo nhỏ. Năm nào họ cũng đo từng chiếc mỏ. Nhờ vậy, khi thời tiết đổi, họ thấy chuyện gì xảy ra.": {
           "variant": 0,
           "flags_before": [
@@ -65139,6 +65342,25 @@
             4
           ],
           "chosen_at": "2026-12-08T12:28:45.287Z"
+        },
+        "Người lớn giữ khay cho vững trong lúc em rót.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "người lớn giữ khay cho vững trong lúc em rót",
+            "người lớn giữ khay cho vững trong lúc em rót"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.654Z"
         },
         "Người lớn lại xem chỗ chạm sàn.": {
           "variant": 1,
@@ -70676,6 +70898,27 @@
           ],
           "chosen_at": "2026-12-10T01:13:02.925Z"
         },
+        "Nước chậm chỉ lăn được cát, nhưng nước nhanh đẩy được vật to hơn. Nơi suối chảy xiết qua đá, nước tạo ra ghềnh. Ghềnh làm sỏi lăn lộn, cả đá to cũng bị đẩy đi. Nước rơi từ cao hơn thì đập mạnh hơn. Sức đẩy ấy từ đâu mà có?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nước chậm chỉ lăng được cát nhưng nước nhanh đẩy được vật to hơn nơi suối chảy xiết qua đá nước tạo ra gền gền làm sỏi lăng lộn cả đá to cũng bị đẩy đi nước rơi từ cao hơn thì đập mạnh hơn sức đẩy ấy từ đâu mà có",
+            "nước chậm chỉ lăng được cát nhưng nước nhanh đẩy được vật to hơn nơi suối chảy xiết qua đá nước tạo ra gền gền làm sỏi lăng lộn cả đá to cũng bị đẩy đi nước rơi từ cao hơn thì đập mạnh hơn sức đẩy ấy từ đâu mà có"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T11:35:16.352Z"
+        },
         "Nước chậm lăn được hạt cát li ti, nhưng sỏi vẫn nằm yên.": {
           "variant": 0,
           "flags_before": [
@@ -72489,6 +72732,25 @@
             4
           ],
           "chosen_at": "2026-11-19T23:12:23.958Z"
+        },
+        "Nằm yên trong bùn rất lâu": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nằm yên trong bùng rất lâu",
+            "nằm yên trong bùng rất lâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.666Z"
         },
         "Nếm": {
           "variant": 2,
@@ -77867,6 +78129,25 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.333Z"
         },
+        "San hô bám chặt vào rạn. Chúng không bơi đi được.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sang hô bám chặt vào rạng chúng không bơi đi được",
+            "sang hô bám chặt vào rạng chúng không bơi đi được"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.652Z"
+        },
         "San hô gồm những con vật tí hon biết bắt thức ăn.": {
           "variant": 1,
           "flags_before": [
@@ -82990,6 +83271,25 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:48.907Z"
+        },
+        "Than đá làm từ đá nghiền vụn": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "thang đá làm từ đá nghiền vụng",
+            "thang đá làm từ đá nghiền vụng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.649Z"
         },
         "Than, dầu và khí đốt được gọi là nhiên liệu hoá thạch. Nhiên liệu là thứ ta đốt để lấy năng lượng. Những nhiên liệu này hình thành từ sinh vật đã chết từ rất, rất lâu. Vì vậy chúng mang tên hoá thạch.": {
           "variant": 1,
@@ -106741,6 +107041,25 @@
           ],
           "chosen_at": "2026-12-05T08:35:22.875Z"
         },
+        "gợn sóng": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gợn sóng",
+            "gợn sóng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.655Z"
+        },
         "gợn sóng cho thấy nước đang chảy": {
           "variant": 1,
           "flags_before": [
@@ -122453,6 +122772,25 @@
           ],
           "chosen_at": "2026-12-05T06:40:33.127Z"
         },
+        "Đá thường không có lá bên trong. Muốn có dấu lá phải có lá.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đá thường không có lá bên trong muốn có dấu lá phải có lá",
+            "đá thường không có lá bên trong muốn có dấu lá phải có lá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.651Z"
+        },
         "Đá trơ trụi trên cạn không có cỏ, không có cây, không có con vật.": {
           "variant": 2,
           "flags_before": [
@@ -122663,6 +123001,25 @@
             4
           ],
           "chosen_at": "2026-12-03T06:57:27.292Z"
+        },
+        "Đá ở những nơi xa nhau thường giữ hoá thạch theo cùng một thứ tự.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đá ở những nơi xa nhau thường giữ hóa thạch theo cùng một thứ tự",
+            "đá ở những nơi xa nhau thường giữ hóa thạch theo cùng một thứ tự"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:01:22.741Z"
         },
         "Đám Mây Ma-gien-lăng Lớn": {
           "variant": 1,
@@ -132893,6 +133250,25 @@
             4
           ],
           "chosen_at": "2026-12-08T22:24:20.466Z"
+        },
+        "Đúng rồi. Bùn ẩm giữ không khí ở ngoài, nên cây chết mục chậm và các-bon ở lại.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi bùng ẩm giữ không khí ở ngoài nên cây chết mục chậm và các bon ở lại",
+            "đúng rồi bùng ẩm giữ không khí ở ngoài nên cây chết mục chậm và các bon ở lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T10:00:26.661Z"
         },
         "Đúng rồi. Bướm nhạt khó bị thấy, nên nhiều con sống sót hơn.": {
           "variant": 0,

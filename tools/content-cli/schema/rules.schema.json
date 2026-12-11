@@ -187,7 +187,7 @@
           "$ref": "#/$defs/Range"
         },
         "arrange_label_max_chars": {
-          "description": "SK-116 (designer spec S2, 04/12): số ký tự tối đa tên thẻ (card.label) của arrange_board ở Chơi và Quiz, EN và VI riêng (ký tự Unicode sau NFC, kể cả dấu cách, dấu câu; mọi bố cục, 3–6 thẻ, kể cả thẻ ô mốc). Vượt thì cảnh báo arrange_label_long (pm đổi thành lỗi khi danh sách S10 về 0). Thiếu khoá = không kiểm (Explorer: thẻ không in tên). Discoverer, Scientist { en: 22, vi: 21 }",
+          "description": "SK-116 (designer spec S2, 04/12): số ký tự tối đa tên thẻ (card.label) của arrange_board ở Chơi và Quiz, EN và VI riêng (ký tự Unicode sau NFC, kể cả dấu cách, dấu câu; mọi bố cục, 3–6 thẻ, kể cả thẻ ô mốc). Vượt thì cảnh báo arrange_label_long (pm đổi thành lỗi khi danh sách S10 về 0). Thiếu khoá = không kiểm (Explorer: thẻ không in tên). Discoverer { en: 22, vi: 21 }; Scientist { en: 44, vi: 48 } (SK-167: đo thật trên iPhone 16, nhãn dài nhất hiện trọn EN 42 / VI 46, đệm ~5%)",
           "type": "object",
           "required": ["en", "vi"],
           "additionalProperties": false,

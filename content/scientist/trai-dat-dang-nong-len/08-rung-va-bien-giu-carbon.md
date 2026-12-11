@@ -52,8 +52,9 @@ recall_from.lesson: trai-dat-dang-nong-len/khi-nha-kinh
 prompt.en: How much carbon dioxide does the air hold now, compared with long ago?
 prompt.vi: So với ngày xưa, không khí bây giờ chứa khí các-bô-níc thế nào?
 image.brief: Dùng lại hình `read_p4` ở bài `trai-dat-dang-nong-len/khi-nha-kinh`.
-image.alt.en: Two air samples: one with two balls, one with three
-image.alt.vi: Hai mẫu không khí: một có hai quả bóng, một có ba
+image.alt.en: Two air samples: one with few balls, one with many
+image.alt.vi: Hai mẫu không khí: một có ít bóng, một có nhiều bóng
+> SK-167 (I, 11/12): `alt` chép lại từ `read_p4` bài 02 sau khi hình vẽ lại (4 → 6 quả); chữ cũ "two balls … three" không còn đúng. Bốn lựa chọn w1 vòng 2 vẽ lại 6 · 2 · 4 · 0 quả (more, less, same, gone) cho khớp `read_p4` 4 → 6; chữ w1 không nhắc số quả.
 hint.en: Think about what burning coal, oil and gas adds to the air.
 hint.vi: Em nghĩ xem đốt than, dầu và khí đốt thêm gì vào không khí.
 explanation_correct.en: Yes. Burning coal, oil and gas has added carbon dioxide to the air.
@@ -67,9 +68,9 @@ explanation_wrong.vi: Đáp án là nay nhiều hơn. Đốt nhiên liệu hoá 
 correct: true
 label.en: There is more now
 label.vi: Nay nhiều hơn
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, khung dọc 4:5, nền kem: một hộp trong suốt có ba quả bóng xám xanh, nền sau hộp ửng cam nhạt. Bốn lựa chọn cùng hộp, cùng nền, chỉ khác số bóng. Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one clear box three grey balls illustration
-image.alt.en: A clear box with three grey balls
-image.alt.vi: Hộp trong suốt có ba quả bóng xám
+image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, khung dọc 4:5, nền kem: một hộp trong suốt có sáu quả bóng xám xanh, nền sau hộp ửng cam nhạt. Bốn lựa chọn cùng hộp, cùng nền, chỉ khác số bóng. Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one clear box six grey balls illustration
+image.alt.en: A clear box with six grey balls
+image.alt.vi: Hộp trong suốt có sáu quả bóng xám
 
 #### option w1_less
 correct: false
@@ -77,9 +78,9 @@ feedback.en: Burning fossil fuels added this gas. It did not take it away.
 feedback.vi: Đốt nhiên liệu hoá thạch đã thêm khí này, chứ không lấy bớt đi.
 label.en: There is less now
 label.vi: Nay ít hơn
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, cùng khung: một hộp trong suốt có một quả bóng xám xanh. Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one clear box one grey ball illustration
-image.alt.en: A clear box with one grey ball
-image.alt.vi: Hộp trong suốt có một quả bóng xám
+image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, cùng khung: một hộp trong suốt có hai quả bóng xám xanh. Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one clear box two grey balls illustration
+image.alt.en: A clear box with two grey balls
+image.alt.vi: Hộp trong suốt có hai quả bóng xám
 
 #### option w1_same
 correct: false
@@ -87,9 +88,9 @@ feedback.en: People have burned lots of coal, oil and gas. That added more gas.
 feedback.vi: Con người đã đốt rất nhiều than, dầu và khí đốt. Việc đó thêm khí vào không khí.
 label.en: It has stayed the same
 label.vi: Vẫn như cũ
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, cùng khung: một hộp trong suốt có hai quả bóng xám xanh. Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one clear box two grey balls illustration
-image.alt.en: A clear box with two grey balls
-image.alt.vi: Hộp trong suốt có hai quả bóng xám
+image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, cùng khung: một hộp trong suốt có bốn quả bóng xám xanh (bằng hộp ngày xưa của `read_p4`). Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one clear box four grey balls illustration
+image.alt.en: A clear box with four grey balls
+image.alt.vi: Hộp trong suốt có bốn quả bóng xám
 
 #### option w1_gone
 correct: false
@@ -165,8 +166,9 @@ stop.question.en: An old tree falls and rots on the forest floor. Where does its
 stop.question.vi: Một cây già đổ xuống và mục đi trên nền rừng. Các-bon của nó đi đâu?
 
 #### paragraph read_p1
-text.en: Trees store carbon in their wood, leaves and roots. A tree takes in carbon dioxide through its leaves. With sunlight, it turns that carbon into sugar, then wood. Places that hold more carbon than they let out are **carbon sinks**{carbon_sink}.
-text.vi: Cây giữ các-bon trong gỗ, lá và rễ. Cây hút khí các-bô-níc vào qua lá. Nhờ ánh nắng, cây biến các-bon ấy thành đường, rồi thành gỗ. Nơi giữ lại nhiều các-bon hơn lượng thải ra gọi là bể chứa các-bon.
+text.en: Trees store carbon in their wood, leaves and roots. Leaves take in carbon dioxide. With sunlight, a tree turns that carbon into sugar, then wood. Places that hold more carbon than they let out are **carbon sinks**{carbon_sink}. Where else is carbon kept?
+text.vi: Cây giữ các-bon trong gỗ, lá và rễ. Lá hút khí các-bô-níc. Nhờ ánh nắng, cây biến các-bon ấy thành đường, rồi thành gỗ. Nơi giữ lại nhiều các-bon hơn lượng thải ra gọi là bể chứa các-bon. Còn nơi nào giữ các-bon nữa?
+> K5 (SK-167 vòng 2, I, 11/12): thêm câu hỏi dẫn cuối đoạn một, "Where else is carbon kept?", đoạn hai (biển), ba (đất, đầm lầy, cỏ biển) trả lời; để vừa chữ, câu hai rút từ "A tree takes in carbon dioxide through its leaves" xuống "Leaves take in carbon dioxide." và câu ba đổi chủ ngữ "it" thành "a tree". EN khoảng 237 ký tự, VI khoảng 215. Chỉ đổi lời, `version` giữ 1; câu đầu giữ nên ghép ý chính một không đổi.
 image.brief: [ảnh] Một khu rừng già ẩm, những thân cây to phủ rêu xanh, nắng xuyên qua tán lá, chụp ngang tầm thấy cả thân và tán; không người, không lối đi có biển, không chữ. Commons CC0 hay CC BY. Cắt khung 3:2 (khung `read_paragraph`). Từ khoá tìm ảnh (EN): old growth forest mossy trunks sunlight
 image.alt.en: Tall old trees with mossy trunks in sunlight
 image.alt.vi: Những cây già cao, thân phủ rêu dưới nắng
@@ -174,12 +176,14 @@ image.alt.vi: Những cây già cao, thân phủ rêu dưới nắng
 > [CẦN KIỂM] Cây hấp thụ khí các-bô-níc khi quang hợp và cất các-bon trong sinh khối (thân, cành, lá, rễ); "bể chứa các-bon" (carbon sink) là nơi hấp thụ nhiều các-bon hơn thải ra. Nguồn (chưa mở): NASA Earth Observatory, "The carbon cycle"; UK Met Office hay BBC Bitesize KS3, "The carbon cycle". Thuật ngữ VI "bể chứa các-bon" (có nơi gọi "bể hấp thụ các-bon") [CẦN KIỂM].
 
 #### paragraph read_p2
-text.en: Oceans take in carbon dioxide from the air. Some of the gas mixes into cold seawater. Tiny plankton use it with sunlight, like plants. Some plankton die and sink, taking their carbon to the deep seabed.
-text.vi: Biển hút khí các-bô-níc từ không khí. Một phần khí hoà vào nước biển lạnh. Sinh vật phù du tí hon dùng khí ấy cùng ánh nắng, giống như cây. Có loại phù du chết đi và chìm xuống, mang các-bon xuống đáy biển sâu.
+text.en: Oceans take in carbon dioxide from the air. Some gas mixes into cold seawater, like gas in a fizzy drink. Tiny plankton use it with sunlight, like plants. Some plankton die and sink, taking their carbon to the deep seabed.
+text.vi: Biển hút khí các-bô-níc từ không khí. Một phần khí hoà vào nước biển lạnh, giống khí trong nước có ga. Sinh vật phù du tí hon dùng khí ấy cùng ánh nắng, giống như cây. Có loại phù du chết đi và chìm xuống, mang các-bon xuống đáy biển sâu.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `oceanPump` khung 3:2 (khung `read_paragraph`) nền kem: mặt cắt biển từ trên xuống: trên cùng dải trời có vài quả bóng nhỏ xám xanh (khí các-bô-níc, cùng kiểu bóng `airJars` của bài 2) lơ lửng sát mặt nước, vài quả đã chìm vào lớp nước xanh nhạt trên cùng; lớp nước ấy có những chấm xanh lục tí hon (phù du) dưới nắng; giữa khung nước xanh thẫm dần, vài chấm phù du nâu nhạt đang rơi chậm (bản mờ chỉ chiều rơi); đáy là dải bùn xám nâu có một lớp mỏng chấm nâu. Không mũi tên, không chữ, không số, không cá.
 image.alt.en: Air meeting the sea, with plankton sinking to the seabed
 image.alt.vi: Không khí gặp mặt biển, phù du chìm xuống đáy
 > Câu hai, ba bác ý sai "chỉ cây mới giữ các-bon" (q6). Không đưa số lượng các-bon trong biển vào chữ (số khó hình dung).
+> SK-167 (I, 11/12): câu hai thêm so sánh K4 "like gas in a fizzy drink" (nước có ga) cho ý "khí hoà vào nước"; 11 từ, EN khoảng 223 ký tự. Chỉ đổi lời, `version` giữ 1 (SK-167). Không dạy lại rằng nước có ga đổi theo nhiệt độ.
+> [CẦN KIỂM] So sánh nước có ga: khí các-bô-níc hoà tan trong nước, như trong nước biển; nước lạnh giữ khí hoà tan nhiều hơn nước ấm, đúng cả với nước biển lẫn nước có ga. Nguồn (chưa mở): NOAA Ocean Service, "Ocean acidification"; NASA Earth Observatory, "The ocean's carbon balance".
 > [CẦN KIỂM] Đại dương hấp thụ một phần khí các-bô-níc con người thải ra (khoảng một phần tư; chữ không nêu số); khí hoà tan nhiều hơn trong nước lạnh; thực vật phù du quang hợp, xác sinh vật phù du chìm xuống đưa các-bon xuống sâu (bơm sinh học). Bản cũ nói "hàng nghìn năm" đã bỏ khỏi chữ (K16). Nguồn (chưa mở): NOAA, "Ocean-atmosphere CO2 exchange"; NASA Earth Observatory, "The ocean's carbon balance"; IPCC AR6 WG1, chương 5. Bỏ Woods Hole (ngoài bốn nguồn).
 
 #### think read_think_air
@@ -208,7 +212,7 @@ text.vi: Lá rụng mục đi, và một phần các-bon của lá vào trong đ
 image.brief: [ảnh] Một đồng cỏ biển xanh dưới nước nông, những lá cỏ dài mảnh đung đưa trên đáy cát bùn, nắng chiếu xuống mặt nước; không người, không thợ lặn, không chữ. NOAA phạm vi công cộng hay Commons CC0, CC BY. Cắt khung 3:2. Từ khoá tìm ảnh (EN): seagrass meadow underwater shallow NOAA
 image.alt.en: A green seagrass meadow on a sandy seabed
 image.alt.vi: Đồng cỏ biển xanh trên đáy cát
-> Câu ba, bốn giải thích vì sao đầm lầy giữ các-bon lâu (ít không khí, mục chậm); nối bài 1 (than bùn) và câu q5 (đầm lầy bị tháo nước).
+> Câu ba, bốn giải thích vì sao đầm lầy giữ các-bon lâu (ít không khí, mục chậm); nối bài 1 (than bùn) và câu q5 (SK-167: đầm lầy luôn ẩm thì các-bon ở lại).
 > [CẦN KIỂM] Đầm lầy than bùn và đồng cỏ biển ngập nước, thiếu ô-xi, nên xác thực vật phân huỷ rất chậm và các-bon tích lại trong bùn, than bùn qua hàng nghìn năm. Nguồn (chưa mở): IUCN Issues Brief, "Peatlands and climate change"; NOAA Ocean Service, "What is blue carbon?"; Smithsonian Ocean, "Seagrass and seagrass beds".
 
 #### paragraph read_p4
@@ -221,11 +225,12 @@ image.alt.vi: Không khí, cây, thỏ, lá mục và than đá bên dưới
 > [CẦN KIỂM] Vòng các-bon: thực vật hấp thụ khí các-bô-níc; hô hấp của động vật và vi sinh vật phân giải thải khí ra; một phần nhỏ xác thực vật bị chôn vùi thành than qua hàng triệu năm; đốt nhiên liệu hoá thạch trả các-bon đó về khí quyển nhanh hơn nhiều; đất liền và đại dương hấp thụ khoảng một nửa lượng thải thêm (số duy nhất của đoạn; "about half"). Nguồn (chưa mở): NASA Earth Observatory, "The carbon cycle"; IPCC AR6 WG1, chương 5 ("Global carbon and other biogeochemical cycles"); bỏ Global Carbon Project (ngoài bốn nguồn cho phép; pm xác nhận số với người có chuyên môn). Chữ "Animals breathe it out" bản cũ bỏ để giữ ký tự; ý này không còn câu Quiz nào dùng.
 
 #### paragraph read_p5
-text.en: Carbon sinks can grow again. People **restore** them by replanting forests and mangroves. Seagrass comes back when the water stays clean. We can help in small ways, too. We can plant a seed and care for the plants near us.
-text.vi: Bể chứa các-bon có thể lớn lại. Người ta phục hồi chúng bằng cách trồng lại rừng và rừng ngập mặn. Cỏ biển mọc lại khi nước được giữ sạch. Em cũng có thể giúp bằng những việc nhỏ. Em có thể gieo một hạt giống và chăm cây quanh mình.
+text.en: Nature's carbon stores can grow again. People **restore** them by replanting forests and mangroves. Seagrass comes back when the water stays clean. We can help in small ways, too. We can plant a seed and care for the plants near us.
+text.vi: Kho các-bon của thiên nhiên có thể lớn lại. Người ta phục hồi chúng bằng cách trồng lại rừng và rừng ngập mặn. Cỏ biển mọc lại khi nước được giữ sạch. Em cũng có thể giúp bằng những việc nhỏ. Em có thể gieo một hạt giống và chăm cây quanh mình.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung 3:2, vẽ thay vì không có ảnh CC0/PD/CC BY đúng cảnh: một sườn đồi, phía trên là rừng già xanh thẫm, phía dưới cây non xanh nhạt mọc thưa; nhìn từ xa, ngang tầm; không người, không đường, không nhà, không biển báo, không mũi tên, không chữ. Khác ảnh cây ngập mặn non của *Bảo vệ thiên nhiên* bài 6 (w3 đã dùng). Từ khoá tìm ảnh (EN): forest regrowth young trees hillside secondary forest
 image.alt.en: Young trees growing back on a hillside below old forest
 image.alt.vi: Cây non mọc lại trên sườn đồi, phía trên là rừng già
+> SK-167 (I, 11/12): câu đầu "Carbon sinks can grow again." đổi thành "Nature's carbon stores can grow again." (cùng chữ với câu hỏi trục; bỏ thuật ngữ mới `carbon sinks` khỏi câu đầu đoạn, `rubric_lead_sentence` 08:224 về 0). Chỉ đổi lời, `version` giữ 1 (SK-167).
 > **Ô cuối (G3, J 10/12):** hai câu cuối ("We can help in small ways, too. We can plant a seed and care for the plants near us.") là việc bé làm được, dạng mời "We can…", việc nhỏ gắn với tự nhiên, không có chữ "phải", không gắn lỗi cho bé, không đo dấu chân các-bon; không là ý chính, không câu Quiz, câu hỏi mở nào hỏi về nó. Đây là **chỗ duy nhất của cả chủ đề** có hành động trong tầm tay trẻ. Ba câu đầu là điều tích cực của bài (thiên nhiên hồi phục) và đáp câu trục. `replant` (Discoverer *Bảo vệ thiên nhiên* bài 6) không in đậm. Câu dài nhất mười hai từ.
 > [CẦN KIỂM] Rừng ngập mặn, rừng và đồng cỏ biển được phục hồi ở nhiều nơi; cỏ biển cần nước trong để hồi phục. Không có số. Nguồn (chưa mở): NOAA Ocean Service, "What is blue carbon?"; IPCC AR6 WG2 (chương hệ sinh thái ven biển, phục hồi); không còn dẫn UNEP, Global Mangrove Alliance vì ngoài bốn nguồn cho phép (chữ đã bỏ tên tổ chức).
 
@@ -564,61 +569,62 @@ image.alt.vi: Lớp đất đen dày dưới cây xanh
 ### q5
 id: 9e095616-ff37-4848-b614-3ac19c398ff2
 format: single_choice
-version: 1
+version: 2
 dok: 3
-prompt.en: People drain a peat bog, and the peat dries out. What happens to its carbon?
-prompt.vi: Người ta tháo nước một đầm lầy than bùn, và than bùn khô đi. Các-bon trong đó sẽ ra sao?
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang nền kem: một đầm lầy chia hai nửa: nửa trái rêu xanh ẩm có vũng nước; nửa phải có một con mương thẳng, đất than bùn nâu khô nứt nẻ. Không người, không máy, không mũi tên, không chữ.
-image.alt.en: A wet bog beside a dry, cracked, drained bog
-image.alt.vi: Đầm lầy ẩm bên cạnh đầm lầy cạn nước, khô nứt
-hint.en: Remember why dead plants in wet bogs rot so slowly.
-hint.vi: Em nhớ lại vì sao cây chết trong đầm lầy ẩm mục rất chậm.
-explanation_correct.en: Yes. Wet mud kept air out. Once air gets in, the peat rots and releases carbon.
-explanation_correct.vi: Đúng rồi. Bùn ẩm giữ không khí ở ngoài. Khi không khí lọt vào, than bùn mục đi và nhả các-bon ra.
-explanation_wrong.en: It goes back into the air. Air lets the dry peat rot much faster.
-explanation_wrong.vi: Các-bon trở lại không khí. Không khí làm than bùn khô mục nhanh hơn nhiều.
-> DOK 3 "suy ra hệ quả": nối đoạn ba (ít không khí nên mục chậm), đoạn bốn (mục thì nhả các-bon) và bài 1 (than bùn). Ba lựa chọn sai bắt ba ý sai (than bùn giữ mãi; khô thì thành than nhanh; các-bon thành nước). Câu hỏi hai câu, mười và năm từ. Bốn lựa chọn giấy cắt khung tròn nền kem, cùng đầm lầy cạn. Hình câu hỏi app ẩn.
-> [CẦN KIỂM] Đầm lầy than bùn bị tháo nước, khô đi thì than bùn bị ô-xi hoá, phân huỷ và thải khí các-bô-níc. Nguồn (chưa mở): IUCN Issues Brief, "Peatlands and climate change"; UNEP, "Global Peatlands Assessment" (2022).
+prompt.en: A peat bog stays wet all year. What happens to its carbon?
+prompt.vi: Một đầm lầy than bùn luôn ẩm ướt quanh năm. Các-bon trong đó sẽ ra sao?
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), khung ngang nền kem: một đầm lầy than bùn ẩm, rêu xanh và nâu đỏ phủ kín, vài vũng nước sẫm, không mương, không đất nứt. Không người, không máy, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): wet peat bog moss dark pools illustration
+image.alt.en: A wet, mossy peat bog with dark pools
+image.alt.vi: Đầm lầy than bùn ẩm phủ rêu, có vũng nước sẫm
+hint.en: Think about how much air gets into wet mud.
+hint.vi: Em nghĩ xem bao nhiêu không khí lọt vào bùn ẩm.
+explanation_correct.en: Yes. Wet mud keeps air out, so dead plants rot slowly and the carbon stays.
+explanation_correct.vi: Đúng rồi. Bùn ẩm giữ không khí ở ngoài, nên cây chết mục chậm và các-bon ở lại.
+explanation_wrong.en: It stays locked in the mud. With little air, the plants rot very slowly.
+explanation_wrong.vi: Các-bon ở lại trong bùn. Có rất ít không khí, nên cây mục rất chậm.
+> SK-167 (I, 11/12): **viết lại theo chiều tích cực** (giữ đầm lầy ẩm thì các-bon ở lại); bản cũ "People drain a peat bog…" là kịch bản phá thiên nhiên (trái luật `_topic.md`: không hỏi điều tồi tệ, không đổ lỗi). Đáp án đúng đổi từ `q5_air` sang `q5_locked`; `q5_air` thành lựa chọn sai (ý bé hay nghĩ: cây chết thì mục nhanh, bay vào không khí). `version` 1 → 2. Khoá giữ; năm hình lựa chọn và hình câu hỏi đổi (không còn mương, không đất khô nứt).
+> DOK 3 "suy ra hệ quả": nối đoạn ba (ít không khí nên mục chậm, các-bon bị khoá trong bùn) với đoạn một, bốn (mục thì nhả các-bon). Ba lựa chọn sai bắt ba ý sai (mục nhanh rồi bay đi; thành than nhanh; các-bon thành nước). Câu hỏi hai câu, mười và bảy từ. Bốn lựa chọn giấy cắt khung tròn nền kem, cùng đầm lầy ẩm. Hình câu hỏi app ẩn.
+> [CẦN KIỂM] Đầm lầy than bùn ngập nước, thiếu ô-xi, nên xác thực vật phân huỷ rất chậm và các-bon được giữ trong than bùn. Nguồn (chưa mở): IUCN Issues Brief, "Peatlands and climate change"; UNEP, "Global Peatlands Assessment" (2022).
 
 #### option q5_air
-correct: true
-label.en: It rots faster and goes back into the air
-label.vi: Mục nhanh hơn và trở lại không khí
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `drainedBog` khung tròn nền kem: cùng đất than bùn khô nứt, vài quả bóng xám xanh bay lên từ khe nứt. Bốn lựa chọn cùng khung tròn, cùng mảnh đất. Không mũi tên, không chữ.
-image.alt.en: Grey-blue gas balls rising from cracked dry peat
-image.alt.vi: Bóng khí xám xanh bay lên từ than bùn khô nứt
+correct: false
+feedback.en: Wet mud has little air, so dead plants rot slowly.
+feedback.vi: Bùn ẩm có rất ít không khí, nên cây chết mục chậm.
+label.en: It rots fast and goes into the air
+label.vi: Mục nhanh và bay vào không khí
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), mẫu `wetBog` khung tròn nền kem: cùng đầm lầy ẩm có rêu, vài quả bóng xám xanh bay lên khỏi mặt đầm lầy, một khúc cây mục nhỏ nằm trên rêu. Bốn lựa chọn cùng khung tròn, cùng đầm lầy. Không mương, không đất nứt, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): wet bog moss grey balls rising rotting log illustration
+image.alt.en: Grey-blue gas balls rising from a wet bog
+image.alt.vi: Bóng khí xám xanh bay lên từ đầm lầy ẩm
 
 #### option q5_locked
-correct: false
-feedback.en: Dry peat has air in it now. Air lets dead plants rot.
-feedback.vi: Than bùn khô giờ có không khí lọt vào. Không khí làm cây chết mục đi.
-label.en: It stays locked away for ever
-label.vi: Nằm yên trong đó mãi mãi
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: cùng đất khô nứt, bên dưới vài quả bóng xám xanh nằm yên trong lớp than bùn. Không mũi tên, không chữ.
-image.alt.en: Grey-blue balls lying still inside the dry peat
-image.alt.vi: Bóng khí xám xanh nằm yên trong than bùn khô
+correct: true
+label.en: It stays locked in the mud for ages
+label.vi: Nằm yên trong bùn rất lâu
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), mẫu `wetBog`, cùng khung tròn: mặt cắt đầm lầy ẩm, rêu xanh bên trên, bên dưới trong lớp than bùn nâu vài quả bóng xám xanh nằm yên, không quả nào bay lên. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): peat bog cutaway grey balls resting inside mud illustration
+image.alt.en: Grey-blue balls lying still inside wet peat
+image.alt.vi: Bóng khí xám xanh nằm yên trong than bùn ẩm
 
 #### option q5_coal
 correct: false
-feedback.en: Coal needs deep burial and millions of years, not drying out.
-feedback.vi: Than đá cần bị vùi sâu hàng triệu năm, không phải phơi khô.
+feedback.en: Coal needs deep burial and millions of years, not just a wet bog.
+feedback.vi: Than đá cần bị vùi sâu hàng triệu năm, không chỉ cần một đầm lầy ẩm.
 label.en: It turns into coal much faster
 label.vi: Thành than đá nhanh hơn nhiều
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: cùng đất khô nứt, một mảng đen bóng như than ở giữa. Không mũi tên, không chữ.
-image.alt.en: A shiny black patch in the dry peat
-image.alt.vi: Mảng đen bóng giữa than bùn khô
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), cùng khung tròn: cùng đầm lầy ẩm, một mảng đen bóng như than nằm giữa lớp rêu. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): shiny black patch in wet moss illustration
+image.alt.en: A shiny black patch in the wet moss
+image.alt.vi: Mảng đen bóng giữa lớp rêu ẩm
 
 #### option q5_water
 correct: false
-feedback.en: Draining takes water away, but carbon does not turn into water.
-feedback.vi: Tháo nước làm nước chảy đi, nhưng các-bon không biến thành nước.
-label.en: It turns into water and drains away
+feedback.en: Carbon is not water. It cannot flow away as water.
+feedback.vi: Các-bon không phải nước. Nó không chảy đi thành nước được.
+label.en: It turns into water and flows away
 label.vi: Biến thành nước rồi chảy đi
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: cùng mảnh đất, con mương có dòng nước xanh nhỏ chảy ra xa. Không mũi tên, không chữ.
-image.alt.en: A thin stream of water flowing out along the ditch
-image.alt.vi: Dòng nước nhỏ chảy theo con mương ra xa
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), cùng khung tròn: cùng đầm lầy ẩm, một dòng nước nhỏ trong chảy ra khỏi đầm lầy qua cỏ. Không mương thẳng, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): thin clear stream flowing out of wet bog illustration
+image.alt.en: A thin stream of water flowing out of the bog
+image.alt.vi: Dòng nước nhỏ chảy ra khỏi đầm lầy
 
-> q5 dựa trên đoạn 3 (ít không khí thì cây chết mục chậm) và đoạn 4 (lá mục nhả các-bon).
+> q5 dựa trên đoạn 3 (ít không khí thì cây chết mục chậm, các-bon bị khoá trong bùn) và đoạn 4 (lá mục nhả các-bon).
 
 ### q6
 id: 1c43fdd9-133a-42e1-b098-1922a3802e15
@@ -764,7 +770,7 @@ image.alt.vi: Cận cảnh rêu than bùn xanh đỏ đọng giọt nước
   - `treeCircles`: hình câu q1 và bốn lựa chọn cùng cây.
   - `shallowWords`: hình câu q2 và bốn thẻ (cỏ biển; san hô; tảo bẹ; gò cát).
   - `oceanSteps`: bốn thẻ q3 (`order_item` vuông).
-  - `drainedBog`: hình câu q5 và bốn lựa chọn.
+  - `drainedBog` đổi tên thành `wetBog` (SK-167): hình câu q5 và bốn lựa chọn, cùng đầm lầy ẩm (không mương, không đất nứt).
 - **Quả bóng xám xanh** là khí các-bô-níc, dùng chung kiểu với `airJars` của bài 2 (người A), không viết "CO2".
 - **Không vẽ** mũi tên, chữ, số, ngọn lửa cao, ống khói, nhà máy, máy hút các-bon, người, tay. Thẻ `arrange_burn` chỉ là than ửng cam âm ỉ.
 - **Khung:** mọi ô `read_paragraph` 3:2; nền Chơi 5:6; sáu thẻ Chơi, bốn thẻ q2 (`bank`), bốn thẻ q3 (`order_item`) vuông 1:1.

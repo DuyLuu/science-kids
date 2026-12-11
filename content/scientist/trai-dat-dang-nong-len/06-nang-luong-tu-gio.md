@@ -411,8 +411,8 @@ version: 1
 dok: 2
 prompt.en: Which of these seeds travel using wind energy?
 prompt.vi: Những hạt nào đi xa nhờ năng lượng của gió?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang nền kem: một bãi cỏ mở có vài khóm cây non mới mọc rải rác, không hạt, không con vật. Không mũi tên, không chữ.
 image.alt.en: An open meadow with a few young plants
 image.alt.vi: Bãi cỏ trống có vài cây non mới mọc
@@ -422,6 +422,7 @@ explanation_correct.en: Yes. Only the dandelion seeds ride the moving air.
 explanation_correct.vi: Đúng rồi. Chỉ hạt bồ công anh cưỡi trên không khí chuyển động.
 explanation_wrong.en: Only one is right: dandelion seeds. Their fluffy tops catch the wind.
 explanation_wrong.vi: Chỉ có một đáp án đúng: hạt bồ công anh. Chùm lông của hạt hứng được gió.
+> version giữ 1 (SK-167): chỉ đổi `instruction` thành "Pick the right answer or answers." / "Em chọn đáp án đúng (có thể nhiều hơn một)." vì dạng `multi_choice` một đáp án là cố ý (`_topic.md` Lộ trình: bài 2 và bài 6 một đáp án, để bé không đoán số đáp án); luật `multi_choice_single_correct` về 0.
 > DOK 2: phân loại cách hạt đi xa theo nguồn năng lượng (gió, con vật, trọng lực, quả tự bung). `multi_choice` bốn lựa chọn, **một** đáp án đúng (giữ `instruction` "Pick all the right answers.", SK-047). Bốn lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn. Phát tán hạt đã học ở Discoverer *Cây sống thế nào?* bài 7; câu này hỏi góc năng lượng.
 
 #### option q4_dandelion

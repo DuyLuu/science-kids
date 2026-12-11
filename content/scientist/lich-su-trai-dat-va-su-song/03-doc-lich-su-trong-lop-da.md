@@ -28,8 +28,9 @@ vi: Em dùng được các lớp đá và hoá thạch để biết cái nào c�
 1.vi: Trong các lớp đá, những lớp ở dưới cùng thường cổ hơn.
 2.en: A fossil is as old as the layer it sits in.
 2.vi: Hoá thạch cổ bằng lớp đá chứa nó.
-3.en: In rocks all over the world, fossils usually lie in the same order.
-3.vi: Ở khắp nơi trên thế giới, hoá thạch trong đá thường nằm theo cùng một thứ tự.
+3.en: Rocks in faraway places usually hold fossils in the same order.
+3.vi: Đá ở những nơi xa nhau thường giữ hoá thạch theo cùng một thứ tự.
+> SK-167 (content-editor J, 11/12): ý ba đổi "In rocks all over the world" → "Rocks in faraway places usually hold" (phiên chính sửa lời, "faraway rocks" nghe gượng) để thêm từ chung "faraway", "hold" với câu đầu đoạn năm ("Faraway shelves can hold the same books in the same order."): chung faraway, same, order = 3 (trước 2), nới khoảng cách với ô kế. Mười từ EN. Chưa chạy `validate --key-points` (phiên không có shell): phiên chính in lại bảng "Ghép ý chính" và dán đè. Đoạn năm vẫn nói Á, Phi, Mỹ nên ý "khắp nơi" còn trong lời đọc. Ý chính đổi chữ thì clip TTS ý chính cần sinh lại; `_topic.md` không chép ý chính nên không sửa.
 > Từ cụ thể tới trừu tượng: lớp dưới cổ hơn → hoá thạch mang tuổi của lớp → thứ tự chung trên cả hành tinh. Câu EN mười, mười một, mười một từ. Không thuật ngữ mới trong ý chính (K8).
 > Ghép ý chính với câu đầu đoạn (đếm tay; dev chạy `--key-points`): ý một ↔ đoạn hai (câu đầu "Make a cake with layers, and the bottom layer goes in first.": chung layer, bottom = 2; đoạn ba chung layer = 1; đoạn bốn "Each layer keeps its own bones and shells." chung layer = 1); ý hai ↔ đoạn ba ("A footprint in mud is as old as its layer.": chung old, layer = 2; đoạn hai, bốn chung layer = 1); ý ba ↔ đoạn năm ("Faraway shelves can hold the same books in the same order.": chung same, order = 2; đoạn khác 0). Đoạn một, bốn không ghép ý chính. Dev kiểm hoà điểm khi chạy `--key-points`.
 > K1–K16 (SK-151, 09/12): bậc viết lại chữ; trước trượt 8/16 (K1, K3, K4, K5, K8, K10, K14 sát, K16) → sau 0/16; K14 tay = 3 (trilobite, fossil record, dinosaur nếu pm tính từ Discoverer; `bury` là động từ thường, `ammonite` đã bỏ khỏi bài; `fossil`, `layer`, `mammal`, `plates` đã học). Không số năm trong chữ bé đọc (đã bỏ "millions of years" cả đoạn một và q6); `[CẦN KIỂM]` số năm chỉ ở dòng `>`.

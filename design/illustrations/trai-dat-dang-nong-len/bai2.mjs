@@ -33,8 +33,10 @@ function p4() {
   let s = rect(-5, -5, W + 10, H + 10, K.cream);
   s += g(rect(560, 90, 420, 560, "#F4D4A8", ' rx="60" opacity="0.7"'), "paperCut");
   s += g(ell(512, 600, 460, 30, T.giay_lom), "paperCut");
-  s += airJar(300, 590, 300, 420, [[-0.18, 0.3], [0.2, 0.62]]);
-  s += airJar(770, 590, 300, 420, [[-0.2, 0.28], [0.18, 0.55], [-0.08, 0.78]]);
+  // SK-167 (designer 11/12): 4 → 6 quả (tỉ lệ 2 : 3 thật), hai cột bóng so le; bên phải thêm một hàng nên cao hơn rõ
+  const r4 = 33;
+  s += airJar(300, 590, 300, 420, [[-0.19, 0.17], [0.2, 0.19], [-0.1, 0.4], [0.17, 0.43]], { r: r4 });
+  s += airJar(770, 590, 300, 420, [[-0.19, 0.17], [0.2, 0.19], [-0.1, 0.4], [0.17, 0.43], [-0.2, 0.64], [0.11, 0.67]], { r: r4 });
   return doc(W, H, s, { bg: K.cream });
 }
 // warmLine
@@ -116,13 +118,13 @@ function bank(kind) {
 // q4: hộp mẫu không khí
 function q4() {
   const { W, H } = Q43;
-  return card(W, H, g(ell(512, 690, 260, 26, T.giay_lom), "paperCut") + airJar(512, 680, 360, 520, [[-0.16, 0.3], [0.18, 0.62]]));
+  return card(W, H, g(ell(512, 690, 260, 26, T.giay_lom), "paperCut") + airJar(512, 680, 360, 520, [[-0.2, 0.18], [0.2, 0.25], [-0.1, 0.5], [0.22, 0.62]]));
 }
 function q4opt(kind) {
   const { W, H } = R45;
   let s = g(ell(410, 900, 280, 26, T.giay_lom), "paperCut");
   if (kind === "add") { s += airJar(410, 890, 340, 560, [[-0.2, 0.18], [0.2, 0.25], [-0.1, 0.5], [0.22, 0.62]]) + co2Ball(470, 170, 40); return card(W, H, s); }
-  if (kind === "remove") { s += airJar(410, 890, 340, 560, [[0, 0.25]]) + co2Ball(470, 170, 40); return card(W, H, s); }
+  if (kind === "remove") { s += airJar(410, 890, 340, 560, [[-0.2, 0.18], [0.2, 0.25], [-0.1, 0.5]]) + co2Ball(470, 170, 40); return card(W, H, s); }
   if (kind === "forest") {
     let t = rect(-5, -5, W + 10, H + 10, K.sky);
     const hillD = `M-20 ${H + 20} L-20 520 Q300 300 840 420 L840 ${H + 20} Z`;

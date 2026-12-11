@@ -60,6 +60,8 @@ const WARMUP_FORMATS = ["single_choice", "multi_choice", "true_false", "fill_bla
 const SK047 = { multi_choice_correct_spread: 0.5, vocab_item_uses_lesson_word: true };
 /** SK-116 (designer spec S2, pm 05/12): card names and Chơi bubble, Discoverer and Scientist alike. */
 const SK116 = { arrange_label_max_chars: { en: 22, vi: 21 }, arrange_label_max_word_chars_en: 10, play_message_max_chars: { en: 78, vi: 100 } };
+/** SK-167 (dev 11/12): Scientist card names are two-line cards on iPhone 16; the SK116 scan showed 87 names over 22/21 all fit, longest EN 42 / VI 46; ceiling 44 / 48 (about 5% padding, 2 chars). */
+const SK116_SCIENTIST = { ...SK116, arrange_label_max_chars: { en: 44, vi: 48 } };
 /** SK-033 (Duy 9/11): every question, option and bank word should have a picture; a warning until Duy approves the pilot lesson. SK-078: tray_item left with the tray. */
 const IMAGE_EXPECTED = ["question", "choice_option", "sequence_item", "bank_word"];
 /** SK-101: the three Scientist block rules as rules.json has them (their values are pinned in test/scientist.test.ts). */
@@ -124,7 +126,7 @@ const AUTHORING = {
     misconception_items: [1, 2],
     min_formats: 3,
     max_words_en: 15,
-    ...SK116,
+    ...SK116_SCIENTIST,
     ...SK047,
     // SK-101 (pm chốt 02/12, D3): Đọc, Thí nghiệm, Câu hỏi mở; values pinned in test/scientist.test.ts.
     ...SK101,

@@ -187,20 +187,33 @@ function q5opt(kind) {
   if (kind === "plants") return doc(W, H, coalSwamp(W, H, { under: false }) + swampWater(W, H * 0.76, H * 0.3, 4), { bg: K.skyWarm });
   let s = "";
   if (kind === "growing") {
-    s += g(ell(410, 820, 300, 30, T.giay_lom), "paperCut") + coalLump(410, 700, 220, "coal", { seed: 5 });
-    let fr = "";
-    for (let i = 0; i < 5; i++) fr += frondP(420, 520, 240, -150 + i * 30, i % 2 ? K.fern.light : K.fern.face);
-    s += g(P(taperRibbon([[410, 560], [420, 500]], 8, 6, 3), K.fern.deep) + fr, "paperFlat");
+    // SK-167: "Than làm từ đá nghiền vụn": đống đá xám vụn có góc cạnh cạnh một cục than
+    s += g(ell(410, 770, 370, 30, T.giay_lom), "paperCut") + coalLump(185, 630, 140, "coal", { seed: 5 });
+    const cols = K.rockLayers, rr = rng(21);
+    let pile = "", lit = "";
+    for (let i = 0; i < 16; i++) {
+      const row = i < 6 ? 0 : i < 11 ? 1 : i < 14 ? 2 : 3, n = [6, 5, 3, 2][row];
+      const idx = i - [0, 6, 11, 14][row];
+      const x = 540 + (idx - (n - 1) / 2) * 84 + (rr() - 0.5) * 16, y = 740 - row * 76 + (rr() - 0.5) * 10, w = 52 + rr() * 22;
+      const d = poly([[x - w, y], [x - w * 0.6, y - w * 0.8], [x + w * 0.2, y - w], [x + w, y - w * 0.3], [x + w * 0.8, y]]);
+      pile += P(d, mix(cols[i % cols.length], "#4A4038", 0.22), ' transform="translate(4 5)"') + P(d, cols[(i + 1) % cols.length]);
+      lit += P(poly([[x - w * 0.5, y - w * 0.7], [x + w * 0.1, y - w * 0.92], [x - w * 0.1, y - w * 0.5]]), "#D8CDB6", ' opacity="0.7"');
+    }
+    s += g(pile, "paperE") + g(lit, "paperCut");
     return card(W, H, s);
   }
   if (kind === "drawn") {
-    s += g(ell(400, 800, 300, 30, T.giay_lom), "paperCut") + coalLump(380, 560, 250, "black", { seed: 6 });
-    // lá vẽ nét trắng đơn giản (dải giấy mảnh tô đặc)
-    const leafPts = [[270, 600], [340, 470], [460, 450], [400, 580], [270, 600]];
-    s += g(P(taperRibbon(leafPts, 7, 7, 10), "#F4F2EC") + P(taperRibbon([[285, 590], [430, 470]], 5, 3, 4), "#F4F2EC"), "paperCut");
-    // bút chì
-    s += g(tf(600, 820, rect(-200, -18, 340, 36, T.vang_hoe) + rect(-200, -18, 340, 12, T.vang_hoe_light) + P(poly([[140, -18], [200, 0], [140, 18]]), "#E8CFA0") + P(poly([[182, -6], [200, 0], [182, 6]]), K.graphite) + rect(-232, -18, 32, 36, "#D9998A"), { rot: -12 }), "paperE");
-    return card(W, H, s);
+    // SK-167: "Than từ sinh vật biển tí hon": nước biển, chấm tròn phù du (không hình lá) chìm xuống đáy bùn
+    const wH = H, fy = H * 0.78;
+    let t = oilSea(W, wH, "calm") + g(band(-20, W + 20, fy, H + 20, "#8A7A5E", 26, 6) + band(-20, W + 20, fy + 6, H + 20, "#A08E6C", 27, 6), "paperFlat");
+    const rd = rng(14); let dots = "";
+    const cols = ["#7E9A5A", "#A9B86A", "#C9C27A", "#8FA868"];
+    for (let i = 0; i < 46; i++) {
+      const u = rd(), y = H * 0.17 + u * (fy - H * 0.2) , x = 50 + rd() * (W - 100);
+      dots += circ(x, y, 9 + rd() * 6, cols[i % 4]);
+    }
+    for (let i = 0; i < 26; i++) dots += circ(30 + (i / 25) * (W - 60) + (rd() - 0.5) * 16, fy + 4 + rd() * 16, 8 + rd() * 5, cols[i % 4]);
+    return doc(W, H, t + g(dots, "paperCut"), { bg: K.skyWarm });
   }
   // bones: xương khủng long hoá thạch trong đá
   s += g(rect(40, 160, 740, 720, K.stone.deep, ' rx="40"'), "paperE") + g(rect(50, 168, 720, 700, K.stone.face, ' rx="36"'), "paperCut");

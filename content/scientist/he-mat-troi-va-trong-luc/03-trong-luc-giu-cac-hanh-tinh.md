@@ -382,8 +382,9 @@ version: 1
 dok: 2
 prompt.en: Which of these does Earth's gravity hold in orbit around Earth?
 prompt.vi: Trọng lực Trái Đất giữ vật nào trên quỹ đạo quanh Trái Đất?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ 1 (SK-167): chỉ đổi `instruction` (câu có một đáp án đúng, không báo trước số đáp án); lựa chọn, đáp án, điều hỏi giữ nguyên.
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: Earth on its path around the Sun
 image.alt.vi: Trái Đất trên đường đi quanh Mặt Trời

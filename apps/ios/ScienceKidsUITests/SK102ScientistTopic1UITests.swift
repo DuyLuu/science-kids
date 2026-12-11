@@ -308,8 +308,10 @@ enum PackPlay {
     /// A Scientist lesson from Khởi động to Thưởng (SK-102, SK-103): Đọc with the VI subtitle,
     /// Chơi `arrange_board`, the whole experiment when there is one, the quiz right, Câu hỏi mở,
     /// Tổng kết. SK-136: `checkRecap` reads Tổng kết against the pack on the way
-    /// (`recapToRewardCheckingPack`).
-    static func scientistToReward(_ lesson: Pack.Lesson, test: XCTestCase, shotPrefix: String, checkRecap: Bool = false) {
+    /// (`recapToRewardCheckingPack`). SK-167: `quizShots` names quiz questions (by key) shot before
+    /// they are answered, `<shotPrefix>-04-quiz-<key>`, once their first choice is on screen.
+    static func scientistToReward(_ lesson: Pack.Lesson, test: XCTestCase, shotPrefix: String, checkRecap: Bool = false,
+                                  quizShots: Set<String> = []) {
         func element(_ app: XCUIApplication, _ identifier: String) -> XCUIElement { A2Lesson.element(app, identifier) }
         let app = launch(openLesson: lesson.id)
         warmup(lesson, in: app)
@@ -363,6 +365,12 @@ enum PackPlay {
         // Quiz, every question right on the first try.
         A2Lesson.waitQuiz(app)
         for (index, item) in lesson.quiz.enumerated() {
+            if quizShots.contains(item.key) {
+                let first = item.optionKeys.first.map { A2Lesson.answerID(item.format, $0) } ?? "lesson.prompt"
+                XCTAssertTrue(element(app, first).waitForExistence(timeout: 10), "\(item.key) on screen; \(A2Lesson.screenNow(app))")
+                usleep(800_000) // the choice pictures load
+                shot(test, "\(shotPrefix)-04-quiz-\(item.key)")
+            }
             answerRight(item, in: app)
             if item.format == "order_sequence" { shot(test, "\(shotPrefix)-04-quiz-order-q\(index + 1)") }
             A2Lesson.next(app)

@@ -190,10 +190,10 @@ function stepScene({ heap = 1, scatter = 0, cup = null, ruler = null, cupSide = 
   return card(W, H, s);
 }
 const s1 = () => stepScene({ heap: 1 });
-const s2 = () => stepScene({ heap: 1, cup: { y: 370 }, ruler: 340 });
-const s3 = () => stepScene({ heap: 0.9, scatter: 0.25, cup: { y: 360, tilt: 60, pour: true }, ruler: 330 });
+const s2 = () => stepScene({ heap: 1, cup: { y: 370 } });
+const s3 = () => stepScene({ heap: 0.9, scatter: 0.25, cup: { y: 360, tilt: 60, pour: true } });
 const s4 = () => stepScene({ heap: 1, cupSide: true });
-const s5 = () => stepScene({ heap: 0.9, cup: { y: 150, tilt: 60, pour: true }, ruler: 90, haze: true });
+const s5 = () => stepScene({ heap: 0.9, cup: { y: 150, tilt: 60, pour: true }, haze: true });
 
 // ---------------------------------------------------------------------------
 // Quiz
@@ -233,17 +233,23 @@ const q3Tide = () => wCard((x, y, w, h) => {
   s += gD(pD(poly([[x - 10, y + h * 0.5], [x + w * 0.58, y + h * 0.56], [x + w * 0.62, y + h + 10], [x - 10, y + h + 10]]), K.rockDark.face), "paperCut");
   return s + band(x - 20, x + w + 20, y + h * 0.78, y + h + 20, K.sea, 4, 3);
 });
+// SK-167: `stream` = dòng suối nhỏ giữa hai bờ cỏ; `ripple` = gợn tròn lan trên mặt nước phẳng
 const q3Current = () => wCard((x, y, w, h) => {
-  let s = rect(x - 5, y - 5, w + 10, h + 10, K.sea.light);
-  const pts = qpts([x - 20, y + h * 0.7], [x + w * 0.5, y + h * 0.2], [x + w + 20, y + h * 0.5], 16);
-  s += gD(pD(ribbon(pts, h * 0.2, h * 0.2), K.sea.face), "paperFlat");
-  s += gD(pD(ribbon(pts.map(([a, b]) => [a - 50, b + 16]), h * 0.1, h * 0.1), K.sea.face, ' opacity="0.35"'), "paperCut");
+  let s = rect(x - 5, y - 5, w + 10, h + 10, "#9CB86A");
+  s += gD(rect(x - 5, y - 5, w + 10, h * 0.12, "#7E9A4E"), "paperFlat");
+  const pts = qpts([x + w * 0.3, y - 20], [x + w * 0.62, y + h * 0.5], [x + w * 0.4, y + h + 20], 18);
+  s += gD(pD(ribbon(pts.map(([a, b]) => [a + 10, b + 6]), h * 0.095, h * 0.095), "#7C9455"), "paperFlat");
+  s += gD(pD(ribbon(pts, h * 0.07, h * 0.07), K.sea.face), "paperCut");
+  s += gD(pD(ribbon(pts.map(([a, b]) => [a - 14, b]), h * 0.016, h * 0.016), "#FFFFFF", ' opacity="0.55"'), "paperCut");
+  for (const [u, v] of [[0.1, 0.35], [0.82, 0.25], [0.15, 0.78], [0.85, 0.8]]) s += gD(ell(x + w * u, y + h * v, w * 0.05, h * 0.025, "#7E9A4E"), "paperFlat");
   return s;
 });
 const q3Puddle = () => wCard((x, y, w, h) => {
-  let s = rect(x - 5, y - 5, w + 10, h + 10, "#A88658") + gD(rect(x - 5, y - 5, w + 10, h * 0.2, "#7E9A4E"), "paperFlat");
-  s += gD(ell(x + w * 0.5, y + h * 0.6, w * 0.32, h * 0.14, "#7A5E3E"), "paperE") + gD(ell(x + w * 0.5, y + h * 0.6, w * 0.29, h * 0.12, "#BFD8E2"), "paperCut");
-  return s + gD(ell(x + w * 0.42, y + h * 0.58, w * 0.08, h * 0.03, "#FFFFFF", ' opacity="0.8"'), "paperCut");
+  const cx = x + w * 0.5, cy = y + h * 0.5;
+  let s = rect(x - 5, y - 5, w + 10, h + 10, K.sea.face);
+  s += gD(ell(cx, cy, w * 0.42, h * 0.3, K.sea.light), "paperFlat") + gD(ell(cx, cy, w * 0.34, h * 0.24, K.sea.face), "paperCut");
+  s += gD(ell(cx, cy, w * 0.26, h * 0.18, K.sea.light), "paperCut") + gD(ell(cx, cy, w * 0.18, h * 0.12, K.sea.face), "paperCut");
+  return s + gD(ell(cx, cy, w * 0.09, h * 0.06, K.sea.light), "paperCut");
 });
 /** q4 (ẩn): vùng ven biển nhìn ngang: núi, sông, biển, trời có Mặt Trời và Mặt Trăng mờ. */
 const q4 = () => full(Q43, (x, y, w, h) => {

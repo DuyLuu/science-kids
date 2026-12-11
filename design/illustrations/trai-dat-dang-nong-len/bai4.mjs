@@ -5,7 +5,7 @@
 import {
   K, T, V, g, P, circ, ell, rect, r2, rng, at, poly, mix, blob, taperRibbon, doc, card, roundWin, dim, band, tf, clipRect,
   SQ, Q43, R45, R32, R52, BG56, mountainBands, springBranch, coralClump, reefWater, fishSchool, flower5, sunDisc,
-  bflyTop, bee, caterpillar, nestWithEggs, chicksInNest, fox, pine, roundTree, cloudP, coralBranch, silverFish, wavy, run,
+  bflyTop, bee, meadow, caterpillar, nestWithEggs, chicksInNest, fox, pine, roundTree, cloudP, coralBranch, silverFish, wavy, run,
 } from "./kit14.mjs";
 import { hind } from "../vong-doi-va-sinh-san/kit58.mjs";
 import { crackedGround } from "../di-truyen-va-thich-nghi/kit46.mjs";
@@ -72,7 +72,11 @@ function q1opt(k) {
   let s = reefWater(W, H, { warm: 1, sunK: 1.2, gy: H * 0.88 });
   if (k === "white") s += coralClump(W / 2, H * 0.9, H * 0.42, { state: "white", algae: "none" });
   if (k === "bigger") s += coralClump(W / 2, H * 0.9, H * 0.42, { state: "colour", algae: "in", big: 1.7, col: { face: "#B8683A", deep: "#8C4A24", light: "#D88E5E" } });
-  if (k === "float") s += coralClump(W / 2, H * 0.48, H * 0.32, { state: "colour", algae: "in" });
+  if (k === "float") {
+    // SK-167: hai cụm san hô, trái nước ấm cam, phải nước mát xanh, cách nhau quãng nước trống (cụm đã dời sang)
+    const half = (x0, warm, cx) => clipRect(reefWater(W, H, { warm, sunK: warm ? 1.2 : 0, gy: H * 0.88 }) + coralClump(cx, H * 0.9, H * 0.34, { state: "colour", algae: "in" }), x0, 0, W / 2, H);
+    return doc(W, H, half(0, 1, W * 0.24) + half(W / 2, 0, W * 0.76), { bg: K.sky });
+  }
   if (k === "red") s += coralClump(W / 2, H * 0.9, H * 0.42, { state: "colour", algae: "none", col: K.coralRed });
   return doc(W, H, s, { bg: K.sky });
 }
@@ -132,6 +136,13 @@ function bank(k) {
     for (let i = 0; i < 9; i++) { const x = 160 + i * 85, y = 660 + rr() * 180; cr += P(taperRibbon([[x, y], [x + 30, y + 30 + rr() * 20], [x + 10, y + 70], [x + 50, y + 100]], 7, 3, 6), "#7A5A3A"); }
     s += g(cr, "paperCut");
     s += sunDisc(512, 330, 150, { rays: 14, k: 1.2 });
+  } else if (k === "climate") {
+    // SK-167: "khí hậu": đồng cỏ dưới nắng, mây, mưa nhẹ, không bướm
+    s += meadow(W, H, { gy: H * 0.68, sky: "#F4EBD6", tufts: 5 });
+    s += sunDisc(250, 230, 110, { rays: 12 }) + cloudP(640, 250, 340);
+    let rain = "";
+    for (let i = 0; i < 7; i++) { const x = 540 + i * 46, y = 360 + (i % 3) * 50; rain += P(taperRibbon([[x, y], [x - 8, y + 56]], 9, 2, 4), K.sea.face); }
+    s += g(rain, "paperCut");
   } else {
     // một cánh bướm cam đốm đen
     const d = `M300 820 Q220 520 320 300 Q520 150 820 240 Q860 380 700 520 Q600 640 300 820 Z`;
@@ -140,6 +151,65 @@ function bank(k) {
     s += g(circ(600, 330, 34, "#2A221C") + circ(500, 460, 28, "#2A221C") + circ(760, 290, 18, K.paper) + circ(700, 380, 16, K.paper) + circ(640, 500, 14, K.paper), "paperCut");
   }
   return card(W, H, s);
+}
+// SK-167 vòng 3: hai thẻ cá khác bố cục và màu chủ đạo.
+// q4_fish: mặt cắt đứng, lạnh chiếm ~72% phía trên (băng mặt nước), dải nước ấm hẹp ở đáy; đàn cá dồn lên vùng lạnh, đầu hướng lên.
+// q4_fur: mặt cắt ngang, trời kem + mặt trời lớn bên phải, nước ngọc ấm chiếm ~70% phía phải; đàn cá dồn sang phải, băng nhỏ ở mép trái.
+// Cả hai: vệt bọt/sóng sau đuôi chỉ hướng bơi; mũi tên giấy cắt nhỏ làm dấu thứ hai (cá ở cỡ ~150 pt nhỏ, vệt bọt dễ mất).
+const WARM = { face: "#4FB3A6", deep: "#3C9488", light: "#8FD3C0", glow: "#F3DC8E" };
+function wake(x, y, rot, len, col = "#F4F8F4") {
+  // vệt bọt sau đuôi: hai dải thuôn mảnh và vài chấm bọt, trong toạ độ cá (cá nhìn về +x)
+  const inner = P(taperRibbon([[-30, -6], [-30 - len * 0.5, -10], [-30 - len, -4]], 7, 1, 3), col, ' opacity="0.85"') +
+    P(taperRibbon([[-30, 7], [-30 - len * 0.55, 12], [-30 - len * 1.05, 5]], 7, 1, 3), col, ' opacity="0.85"') +
+    circ(-30 - len * 1.15, -2, 5, col, ' opacity="0.8"') + circ(-30 - len * 0.7, 18, 4, col, ' opacity="0.8"');
+  return tf(x, y, inner, { rot });
+}
+function arrowPaper(x, y, rot, len, col) {
+  const h = len * 0.34;
+  return tf(x, y, g(P(poly([[-len / 2, -h * 0.4], [len * 0.1, -h * 0.4], [len * 0.1, -h], [len / 2, 0], [len * 0.1, h], [len * 0.1, h * 0.4], [-len / 2, h * 0.4]]), col), "paperE"), { rot });
+}
+function q4Fish(W, H) {
+  let s = rect(-5, -5, W + 10, H + 10, "#F1E6CC");
+  const top = 96, split = 750;
+  // nước lạnh: ba bậc xanh lam
+  s += g(band(-20, W + 20, top, H + 20, K.sea.light, 3, 4), "paperFlat") + g(band(-20, W + 20, 330, H + 20, "#5E93B4", 4, 8), "paperFlat") + g(band(-20, W + 20, 560, H + 20, K.sea.face, 5, 8), "paperFlat");
+  // nước ấm hẹp ở đáy: ngọc ấm + ánh nắng
+  s += g(band(-20, W + 20, split, H + 20, WARM.light, 6, 9), "paperCut") + g(band(-20, W + 20, split + 70, H + 20, WARM.face, 7, 8), "paperFlat");
+  for (const [x, w] of [[130, 70], [420, 90], [690, 60]]) s += g(P(poly([[x, split + 20], [x + w, split + 20], [x + w * 0.4, H + 10], [x - w * 0.3, H + 10]]), WARM.glow, ' opacity="0.45"'), "paperFlat");
+  // băng nổi trên mặt và khối băng dưới mặt
+  for (const [x, w, h] of [[150, 150, 20], [450, 190, 24], [720, 120, 18]]) {
+    s += g(P(poly([[x - w * 0.5, top + 6], [x + w * 0.5, top + 6], [x + w * 0.32, top + 6 + h * 3.2], [x - w * 0.18, top + 6 + h * 4.4], [x - w * 0.4, top + 6 + h * 2]]), K.ice.deep, ""), "paperFlat");
+    s += g(ell(x, top - 4, w * 0.55, h, K.ice.face) + ell(x - w * 0.1, top - h * 0.7, w * 0.3, h * 0.5, K.ice.light), "paperCut");
+  }
+  // đàn cá dồn về vùng lạnh (đầu hướng lên), vài con còn ở vùng ấm
+  const F = [[200, 300], [330, 250], [470, 330], [610, 270], [260, 450], [400, 420], [540, 470], [680, 410], [330, 590], [500, 610], [190, 600], [620, 640], [430, 740], [270, 820], [560, 850]];
+  let f = "", wk = "";
+  for (const [x, y] of F) { wk += wake(x, y + 20, -90, y > 700 ? 90 : 60); f += tf(x, y, silverFish(0, 0, 84, { dir: 1 }), { rot: -90 }); }
+  s += g(wk, "paperFlat") + f;
+  s += arrowPaper(760, 640, -90, 120, K.paper);
+  return doc(W, H, s, { bg: "#F1E6CC" });
+}
+function q4Fur(W, H) {
+  let s = rect(-5, -5, W + 10, H + 10, "#F1E6CC");
+  const top = 330, edge = 300;
+  s += sunDisc(600, 150, 78, { rays: 12 });
+  // nước lạnh nền, rồi nước ấm phủ bên phải (mép rách thẳng đứng)
+  s += g(band(-20, W + 20, top, H + 20, K.sea.light, 3, 4), "paperFlat") + g(band(-20, W + 20, top + 240, H + 20, K.sea.face, 4, 8), "paperFlat");
+  const wd = (x0, col, sd) => P(`M${x0} ${top} ` + Array.from({ length: 9 }, (_, i) => `L${r2(x0 + Math.sin(i * 1.7 + sd) * 14)} ${r2(top + (i + 1) * (H - top + 20) / 9)}`).join(" ") + ` L${W + 20} ${H + 20} L${W + 20} ${top} Z`, col);
+  s += g(wd(edge, WARM.light, 0), "paperCut") + g(wd(edge + 40, WARM.face, 2), "paperFlat");
+  s += g(band(edge + 40, W + 20, top + 330, H + 20, WARM.deep, 5, 8), "paperFlat");
+  // tia nắng xuống nước ấm
+  for (const [a, b] of [[480, 380], [610, 640], [740, 800]]) s += g(P(poly([[a - 20, top + 6], [a + 20, top + 6], [b + 60, H + 10], [b - 30, H + 10]]), WARM.glow, ' opacity="0.4"'), "paperFlat");
+  // băng ở mép trái
+  s += g(P(poly([[-20, top + 4], [250, top + 4], [215, top + 90], [150, top + 150], [60, top + 110], [-20, top + 130]]), K.ice.deep), "paperFlat");
+  s += g(ell(110, top - 8, 140, 26, K.ice.face) + ell(80, top - 22, 60, 14, K.ice.light) + ell(190, top - 4, 50, 14, K.ice.face), "paperCut");
+  // đàn cá dồn sang phải (đầu hướng phải), vài con còn ở vùng lạnh
+  const F = [[130, 560], [240, 700], [190, 840], [420, 480], [560, 560], [690, 500], [480, 700], [640, 690], [380, 830], [590, 850], [730, 790], [740, 620]];
+  let f = "", wk = "";
+  for (const [x, y] of F) { const r = ((x * 7 + y) % 12) - 6; wk += wake(x, y, r, x < 330 ? 110 : 70); f += tf(x, y, silverFish(0, 0, 84, { dir: 1 }), { rot: r }); }
+  s += g(wk, "paperFlat") + f;
+  s += arrowPaper(250, 450, 0, 110, K.paper);
+  return doc(W, H, s, { bg: "#F1E6CC" });
 }
 // q4 options
 function q4opt(k) {
@@ -153,29 +223,14 @@ function q4opt(k) {
     s += springBranch(380, H * 0.36, 760, H * 0.2, "open", { white: true, s: 1.1 }) + springBranch(400, H * 0.46, 60, H * 0.26, "open", { white: true, s: 1, seed: 7 });
     return doc(W, H, s, { bg: K.skyCold });
   }
-  if (k === "fish") {
-    s += rect(-5, -5, W + 10, H + 10, "#DCE6E8");
-    s += g(band(-20, W + 20, 100, H + 20, K.sea.face, 3, 4), "paperFlat") + g(band(-20, W + 20, H * 0.56, H + 20, "#D9A27A", 4, 6), "paperFlat") + g(band(-20, W + 20, H * 0.74, H + 20, "#C98A62", 5, 6), "paperCut");
-    for (const [x, w] of [[180, 90], [520, 120], [720, 70]]) s += g(ell(x, 104, w, 14, K.ice.face), "paperFlat");
-    let f = "";
-    for (let i = 0; i < 9; i++) { const x = 220 + (i % 3) * 150 + (i * 23) % 40, y = 360 + Math.floor(i / 3) * 170 + (i % 2) * 30; f += tf(x, y, silverFish(0, 0, 90, { dir: 1 }), { rot: -60 }); }
-    return doc(W, H, s + f, { bg: "#DCE6E8" });
-  }
+  if (k === "fish") return q4Fish(W, H);
   if (k === "downhill") {
     let t = mountainBands(W, H, { snow: 0.18, x0: -W * 0.2, x1: W * 1.2, base: H * 0.98, peak: H * 0.1 });
     let fl = "";
     for (let i = 0; i < 10; i++) fl += flower5(W * (0.1 + i * 0.085), H * (0.9 + (i % 2) * 0.03), 13, i % 2 ? K.blossom : { face: "#B9A6D9", deep: "#9886BC", light: "#D2C4EA" });
     return doc(W, H, t + g(fl, "paperFlat"), { bg: K.sky });
   }
-  // fur: cáo lông rất dày (lớp lông xù phía sau thân)
-  s += g(ell(410, 820, 300, 26, T.giay_lom), "paperCut");
-  let fluff = "";
-  const rand = rng(5);
-  for (let i = 0; i < 30; i++) { const a = i * 12, x = 400 + Math.cos((a * Math.PI) / 180) * 190, y = 655 + Math.sin((a * Math.PI) / 180) * 70; if (y > 700) continue; fluff += circ(x, y, 38 + rand() * 14, i % 2 ? "#C8682E" : "#E08A52"); }
-  for (let i = 0; i < 9; i++) fluff += circ(560 + (i % 3) * 30, 560 + Math.floor(i / 3) * 40, 34, i % 2 ? "#C8682E" : "#F2E6D6");
-  s += g(fluff, "paperE");
-  s += fox(410, 810, 0.95);
-  return card(W, H, s);
+  return q4Fur(W, H);
 }
 // nestTree: cành sồi, sâu xanh, tổ chim
 function oakBranch(W, H, { old = false, cats = 3, nest = "eggs", line = false } = {}) {
@@ -307,7 +362,7 @@ export const jobs = [
   [`${L}.q3.q3_range`, () => bank("range")],
   [`${L}.q3.q3_timing`, () => bank("timing")],
   [`${L}.q3.q3_heatwave`, () => bank("heatwave")],
-  [`${L}.q3.q3_wing`, () => bank("wing")],
+  [`${L}.q3.q3_wing`, () => bank("climate")],
   [`${L}.q4`, () => doc(Q43.W, Q43.H, warmWorld(Q43.W, Q43.H, { life: false }), { bg: K.sky })],
   [`${L}.q4.q4_flowers`, () => q4opt("flowers")],
   [`${L}.q4.q4_fish`, () => q4opt("fish")],

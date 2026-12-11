@@ -363,8 +363,9 @@ version: 1
 dok: 2
 prompt.en: Which picture shows subduction?
 prompt.vi: Hình nào cho thấy sự hút chìm?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ 1 (SK-167): chỉ đổi `instruction` (câu có một đáp án đúng, không báo trước số đáp án); lựa chọn, đáp án, điều hỏi giữ nguyên.
 image.brief: Dùng lại hình `read_think_ocean`.
 image.alt.en: The dark ocean plate bending down under the land
 image.alt.vi: Mảng đại dương sẫm màu uốn xuống dưới đất liền

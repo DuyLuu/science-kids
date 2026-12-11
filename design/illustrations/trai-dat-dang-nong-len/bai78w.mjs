@@ -61,12 +61,13 @@ const windClouds = () => opt(lit((x, y, w, h) => lakeScene(x, y, w, h), (x, y, w
 // Bài 8: hộp trong suốt, nền sau ửng cam nhạt, chỉ khác số bóng
 const jarCard = (balls) => opt((x, y, w, h) => {
   let s = rect(x - 5, y - 5, w + 10, h + 10, "#F6E2C4");
-  s += airJar(x + w / 2, y + h * 0.9, w * 0.62, h * 0.72, balls, { r: w * 0.085 });
+  s += airJar(x + w / 2, y + h * 0.9, w * 0.62, h * 0.72, balls, { r: w * 0.068 });
   return s;
 });
-const B3 = [[-0.22, 0.28], [0.18, 0.5], [-0.04, 0.74]];
-const B1 = [[0.08, 0.5]];
-const B2 = [[-0.2, 0.34], [0.2, 0.64]];
+// SK-167 (11/12): khớp `read_p4` bài 2 (4 → 6): nay nhiều hơn = 6, vẫn như cũ = 4, ít hơn = 2, hết = 0
+const B6 = [[-0.19, 0.17], [0.2, 0.19], [-0.1, 0.4], [0.17, 0.43], [-0.2, 0.64], [0.11, 0.67]];
+const B4 = B6.slice(0, 4);
+const B2 = B6.slice(0, 2);
 
 const N7 = (k) => `${L7}.${k}`, N8 = (k) => `${L8}.${k}`;
 await run([
@@ -74,8 +75,8 @@ await run([
   [N7("w3.w3_trees"), windTrees],
   [N7("w3.w3_moon"), windMoon],
   [N7("w3.w3_clouds"), windClouds],
-  [N8("w1.w1_more"), () => jarCard(B3)],
-  [N8("w1.w1_less"), () => jarCard(B1)],
-  [N8("w1.w1_same"), () => jarCard(B2)],
+  [N8("w1.w1_more"), () => jarCard(B6)],
+  [N8("w1.w1_less"), () => jarCard(B2)],
+  [N8("w1.w1_same"), () => jarCard(B4)],
   [N8("w1.w1_gone"), () => jarCard([])],
 ], "sk110w");

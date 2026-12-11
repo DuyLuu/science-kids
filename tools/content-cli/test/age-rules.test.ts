@@ -1149,12 +1149,31 @@ describe("SK-116: độ dài tên thẻ arrange_board và lời màn Chơi", () 
     assert.deepEqual(brief(sk116(nfd)), [{ pointer: "/play/cards/0/label", code: "arrange_label_long", severity: "warning" }]);
     const fitsNfc = docsOf("play-arrange-board.json", (lesson) => (lesson.play.cards[0].label = { en: "Seeds", vi: "Hạt giống nảy mầm".normalize("NFD") })); // 17 after NFC
     assert.deepEqual(sk116(fitsNfc), []);
-    // Quiz item (Scientist too), and build does not stop on it.
-    const quiz = docsOf("quiz-arrange-board-axis.json", (lesson, topic) => {
-      topic.age_group = "scientist";
+    // Quiz item, and build does not stop on it (Discoverer: 22 / 21).
+    const quiz = docsOf("quiz-arrange-board-axis.json", (lesson) => {
       lesson.quiz[4].cards[0].label = { en: "Water from the tap at home", vi: "Nước" };
     });
     assert.deepEqual(brief(sk116(quiz, "build")), [{ pointer: "/quiz/4/cards/0/label", code: "arrange_label_long", severity: "warning" }]);
+  });
+
+  test("SK-167: Scientist arrange_label_max_chars EN 44 / VI 48 (đo thật: dài nhất hiện trọn EN 42 / VI 46); Discoverer vẫn 22 / 21", () => {
+    const fill = (n: number, ch: string) => (ch.repeat(4) + " ").repeat(n).slice(0, n - 1) + ch; // words of 4, exactly n characters, no long word
+    const label = (group: string, en: string, vi: string) =>
+      docsOf("quiz-arrange-board-axis.json", (lesson, topic) => {
+        topic.age_group = group;
+        lesson.quiz[4].cards[0].label = { en, vi };
+      });
+    // The longest names the SK116 scan showed whole on iPhone 16 are fine, and so is the ceiling itself.
+    assert.deepEqual(sk116(label("scientist", fill(42, "a"), fill(46, "ă")), "build"), []);
+    assert.deepEqual(sk116(label("scientist", fill(44, "a"), fill(48, "ă")), "build"), []);
+    // One character over, either language.
+    const over = sk116(label("scientist", fill(45, "a"), fill(48, "ă")), "build");
+    assert.deepEqual(brief(over), [{ pointer: "/quiz/4/cards/0/label", code: "arrange_label_long", severity: "warning" }]);
+    assert.match(over[0]!.message, /^q5_water: label\.en 45 > 44 ký tự .*nhóm scientist/);
+    assert.match(sk116(label("scientist", fill(44, "a"), fill(49, "ă")), "build")[0]!.message, /label\.vi 49 > 48 ký tự/);
+    // A 26-character name was over the old Scientist limit (22), now fits; Discoverer still flags it.
+    assert.deepEqual(sk116(label("scientist", "Water from the tap at home", "Nước"), "build"), []);
+    assert.equal(sk116(label("discoverer", "Water from the tap at home", "Nước"), "build").length, 1);
   });
 
   test("arrange_word_long: từ EN > 10 ký tự (tách theo dấu cách và sau gạch nối; dấu câu dính từ tính vào)", () => {

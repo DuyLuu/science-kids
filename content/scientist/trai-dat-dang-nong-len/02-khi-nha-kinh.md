@@ -130,7 +130,7 @@ feedback_false.vi: Sinh vật xưa đã lấy khí này từ không khí, nên �
 > Mạch: nắng sưởi ấm mặt đất, mặt đất toả hơi nóng (đoạn một) → vài khí trong không khí như tấm chăn, giữ lại một phần hơi nóng (đoạn hai) → không có tấm chăn thì lạnh như tủ đá, nên khí nhà kính không chỉ có hại (đoạn ba) → đốt than, dầu, khí thêm khí các-bô-níc, giữ thêm hơi nóng, Trái Đất ấm dần (đoạn bốn) → thấy điều đó trên đồ thị đường; rừng và biển hút bớt một nửa khí thêm vào (đoạn năm).
 > Dừng lại nghĩ sau đoạn ba: thêm khí nhà kính thì sao; đoạn bốn trả lời.
 > Từ in đậm: greenhouse gases, trap (đoạn hai), global warming (đoạn bốn), line graph (đoạn năm); mỗi từ đứng sau câu tả (K3). Không in đậm `carbon dioxide`, `fossil fuel` (bài 1), `climate`, `average`, `reflect` (*Khí hậu trên Trái Đất*), `heat`, `temperature`, `gas` (Discoverer). `absorb` không dùng (bài *Khí hậu* 02 đã bỏ).
-> K16: đoạn đọc chỉ còn một số duy nhất, "about half" ở đoạn năm (mốc: một nửa). Hai số âm mười tám và mười lăm độ thay bằng mốc "như tủ đá" (tủ đá thường ở khoảng âm mười tám độ). Số khác ("nhiều hơn so với ngày xưa") nói bằng lời; tỉ lệ hai trên ba chỉ còn ở hình `airJars` (hai quả bóng, ba quả bóng).
+> K16: đoạn đọc chỉ còn một số duy nhất, "about half" ở đoạn năm (mốc: một nửa). Hai số âm mười tám và mười lăm độ thay bằng mốc "như tủ đá" (tủ đá thường ở khoảng âm mười tám độ). Số khác ("nhiều hơn so với ngày xưa") nói bằng lời; tỉ lệ hai trên ba chỉ còn ở hình `airJars` (bốn quả bóng, sáu quả bóng; SK-167).
 > So sánh mới (K4): "như một cái tủ đá" cho Trái Đất không có khí nhà kính (đoạn ba); giữ "tấm chăn" (đoạn hai, có câu nói rõ chăn không tự làm ra hơi ấm). [CẦN KIỂM] Không có hiệu ứng nhà kính tự nhiên, nhiệt độ trung bình bề mặt Trái Đất khoảng âm mười tám độ C, gần mức nhiệt tủ đá gia đình thường đặt; Trái Đất thật có hơi nước và mây nên không đóng băng đồng đều: "as cold as a freezer" là so sánh nhiệt độ trung bình, không nói Trái Đất thành khối băng. Nguồn (chưa mở): NASA Climate Kids, "What is the greenhouse effect?"; Met Office, "What is the greenhouse effect?".
 > Ranh giới với *Khí hậu trên Trái Đất*: chủ đề đó không dùng "global warming", "climate change"; bài này dạy lần đầu. Không dùng "climate change" làm từ core (chỉ cần một khái niệm). Không nói tầng ô-dôn trong đoạn đọc; ý sai "lỗ thủng ô-dôn làm Trái Đất nóng" chỉ bác ở `feedback` câu q5.
 
@@ -193,11 +193,11 @@ image.alt.vi: Thung lũng xanh như thường ngày
 #### paragraph read_p4
 text.en: Burning coal, oil and gas adds carbon dioxide to the air. The air now holds much more of it than long ago. More gas traps more heat, so Earth slowly warms. We call this **global warming**.
 text.vi: Đốt than, dầu và khí đốt thêm khí các-bô-níc vào không khí. Giờ không khí chứa nhiều khí này hơn rất nhiều so với ngày xưa. Thêm khí thì giữ thêm hơi nóng, nên Trái Đất ấm dần lên. Ta gọi đó là sự nóng lên toàn cầu.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, khung ngang 3:2: hai hộp trong suốt giống hệt nhau đứng cạnh nhau trên nền kem, mỗi hộp là một "mẫu không khí": hộp trái có hai quả bóng nhỏ màu xám xanh (ngày xưa), hộp phải có bảy quả bóng như vậy (nay, nhiều hơn hẳn; SK-156 designer 10/12: vẽ lại cho khớp "much more … than long ago"); phía sau hộp phải nền ửng cam nhạt. Không chữ, không số, không mũi tên, không nhãn hộp. Từ khoá tìm ảnh (EN): two clear boxes few and many grey balls illustration
+image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, khung ngang 3:2: hai hộp trong suốt giống hệt nhau đứng cạnh nhau trên nền kem, mỗi hộp là một "mẫu không khí": hộp trái có bốn quả bóng nhỏ màu xám xanh (ngày xưa), hộp phải có sáu quả bóng như vậy (nay, nhiều hơn rõ, tỉ lệ hai trên ba; SK-167 designer 11/12: vẽ 4 → 6 cho khớp "much more … than long ago" mà vẫn đúng số liệu khoảng hai trên ba); phía sau hộp phải nền ửng cam nhạt. Không chữ, không số, không mũi tên, không nhãn hộp. Từ khoá tìm ảnh (EN): two clear boxes few and many grey balls illustration
 image.alt.en: Two air samples: one with few balls, one with many
 image.alt.vi: Hai mẫu không khí: một có ít bóng, một có nhiều bóng
-> Ba mươi lăm từ; câu dài nhất mười một từ (câu hai). Câu một mở bằng điều bé đã học ở bài 1 (đốt than, dầu, khí; K1), ghép với ý chính ba. `global warming` đứng sau câu tả nguyên nhân (K3). Không số trong chữ cho bé (K16): "much more … than long ago" thay hai trên ba; hình `airJars` (hai quả bóng, ba quả bóng) cho bé mốc. Sự kiện mới: đốt thêm khí vào không khí; không khí nay chứa nhiều hơn; thêm khí giữ thêm nhiệt nên ấm dần = ba; câu đỡ: câu đặt tên. Chủ ngữ là quá trình ("burning"), không nước, ngành, công ty nào (luật nhạy cảm 2, 3). Không dự báo.
-> [CẦN KIỂM] Khí các-bô-níc trong không khí khoảng hai trăm tám mươi phần triệu trước thời công nghiệp, nay hơn bốn trăm hai mươi phần triệu (tỉ lệ khoảng hai trên ba, vẽ bằng hai quả bóng và ba quả bóng ở hình). Nhiệt độ trung bình toàn cầu đã tăng khoảng một phẩy một độ C so với trước thời công nghiệp. Nguồn (chưa mở): NOAA Climate.gov, "Climate change: atmospheric carbon dioxide"; NASA, "Global temperature" (climate.nasa.gov/vital-signs); IPCC AR6 WG1, Summary for Policymakers A.2, A.1.2.
+> Ba mươi lăm từ; câu dài nhất mười một từ (câu hai). Câu một mở bằng điều bé đã học ở bài 1 (đốt than, dầu, khí; K1), ghép với ý chính ba. `global warming` đứng sau câu tả nguyên nhân (K3). Không số trong chữ cho bé (K16): "much more … than long ago" thay hai trên ba; hình `airJars` (bốn quả bóng, sáu quả bóng) cho bé mốc. Sự kiện mới: đốt thêm khí vào không khí; không khí nay chứa nhiều hơn; thêm khí giữ thêm nhiệt nên ấm dần = ba; câu đỡ: câu đặt tên. Chủ ngữ là quá trình ("burning"), không nước, ngành, công ty nào (luật nhạy cảm 2, 3). Không dự báo.
+> [CẦN KIỂM] Khí các-bô-níc trong không khí khoảng hai trăm tám mươi phần triệu trước thời công nghiệp, nay hơn bốn trăm hai mươi phần triệu (tỉ lệ khoảng hai trên ba, vẽ bằng bốn quả bóng và sáu quả bóng ở hình). Nhiệt độ trung bình toàn cầu đã tăng khoảng một phẩy một độ C so với trước thời công nghiệp. Nguồn (chưa mở): NOAA Climate.gov, "Climate change: atmospheric carbon dioxide"; NASA, "Global temperature" (climate.nasa.gov/vital-signs); IPCC AR6 WG1, Summary for Policymakers A.2, A.1.2.
 
 #### paragraph read_p5
 text.en: How can we see Earth warming? One line can show each year's warmth: a **line graph**. Years run along the bottom; higher means warmer. The line wobbles. But overall it climbs. Luckily, forests and oceans soak up about half the extra gas.
@@ -447,9 +447,9 @@ prompt.en: Which change would trap more heat near the ground?
 prompt.vi: Thay đổi nào sẽ giữ thêm hơi nóng ở gần mặt đất?
 instruction.en: Pick the right answer.
 instruction.vi: Chọn đáp án đúng.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, khung ngang 4:3: một hộp trong suốt có hai quả bóng xám xanh đứng một mình trên nền kem. Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one clear box two grey balls illustration
-image.alt.en: One air sample with two grey balls
-image.alt.vi: Một mẫu không khí có hai quả bóng xám
+image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, khung ngang 4:3: một hộp trong suốt có bốn quả bóng xám xanh đứng một mình trên nền kem (SK-167). Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one clear box four grey balls illustration
+image.alt.en: One air sample with four grey balls
+image.alt.vi: Một mẫu không khí có bốn quả bóng xám
 hint.en: Ask which change puts more greenhouse gas into the air.
 hint.vi: Em tự hỏi thay đổi nào đưa thêm khí nhà kính vào không khí.
 explanation_correct.en: Yes. More carbon dioxide makes the gas blanket thicker, so it traps more heat.
@@ -483,7 +483,7 @@ feedback.en: Taking the gas out makes the blanket thinner, not thicker.
 feedback.vi: Lấy bớt khí ra làm "tấm chăn" mỏng đi, không dày thêm.
 label.en: Taking carbon dioxide out of the air
 label.vi: Lấy bớt khí các-bô-níc khỏi không khí
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, cùng nền: một hộp trong suốt chỉ còn một quả bóng xám, một quả đang bay ra ngoài phía trên. Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): clear box one grey ball leaving illustration
+image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, cùng nền: một hộp trong suốt còn ba quả bóng xám, một quả đang bay ra ngoài phía trên (SK-167). Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): clear box one grey ball leaving illustration
 image.alt.en: A grey ball leaving an air sample
 image.alt.vi: Một quả bóng xám ra khỏi mẫu không khí
 
@@ -718,5 +718,5 @@ image.alt.vi: Một đoạn lõi băng vừa cắt từ sâu trong lớp băng
 - **Ký tự (SK-156, đếm tay 10/12):** EN 171 · 218 · 182 · 184 · 234; VI khoảng 165 · 238 · 195 · 212 · 235. Đoạn hai, năm có VI ≥ 235 nên EN ≤ 235. Nhờ máy đếm lại trước TTS.
 - **Nhãn Chơi (SK-116):** EN dài nhất hai mươi mốt ký tự ("Ground gives off heat"), từ EN dài nhất tám ("Sunshine"); VI dài nhất hai mươi ("Khí giữ lại hơi nóng"). Lời Chơi dài nhất: EN bảy mươi ba ký tự, VI sáu mươi chín. Nhờ máy đếm lại và quét `fit85`.
 - **Số trong chữ bé đọc (SK-156):** đoạn đọc chỉ còn "about half" · "một nửa"; không còn "1800", "1900", "âm mười tám độ", "mười lăm độ", "tám trăm nghìn năm". Nghe thử VI "tủ đá", "khí các-bô-níc", "tầng ô-dôn", "tấm chăn khí".
-- **SK-156 dev/ios-dev:** Khởi động w1 `version` 1 → 2 (hỏi "hắt lại ít nhất", đáp án vẫn đất sẫm; lựa chọn và ảnh giữ). `read_p4`, `read_p5` đổi chữ; hình `read_p4` (hai hộp hai, ba quả bóng) giữ.
+- **SK-156 dev/ios-dev:** Khởi động w1 `version` 1 → 2 (hỏi "hắt lại ít nhất", đáp án vẫn đất sẫm; lựa chọn và ảnh giữ). `read_p4`, `read_p5` đổi chữ; hình `read_p4` (hai hộp bốn, sáu quả bóng; SK-167 vẽ lại 11/12, cũ 2 → 3) đổi; bài 08 w1 mượn hình này qua `same_as`.
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** greenhouse gas, trap, global warming, line graph, absorb, vapour, temperature, degrees, overall, wobbles, ozone, satellites, volcanoes, erupted, Antarctic.

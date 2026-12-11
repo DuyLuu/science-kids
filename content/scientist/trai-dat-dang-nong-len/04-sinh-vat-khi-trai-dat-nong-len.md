@@ -154,6 +154,7 @@ image.brief: [ảnh] Một khúc rạn san hô có cả san hô trắng bệch b
 image.alt.en: White, bleached corals beside corals still full of colour
 image.alt.vi: San hô bị tẩy trắng bên cạnh san hô còn màu
 > Ba mươi bảy từ; câu dài nhất mười hai từ (câu hai). Câu một là ý chính, không thuật ngữ (K1, K8); `bleach` đứng sau câu tả, một thuật ngữ trong đoạn. Sự kiện mới: biển nóng quá lâu thì san hô chuyển trắng; san hô đẩy tảo ra; san hô tẩy trắng đói nhưng còn sống = ba; câu đỡ: câu đặt tên. Câu cuối bác trước ý sai `bleached_coral_dead` (q6 kiểm lại). Không nói "đợt nóng", "tuần liền" (bỏ `heatwave`).
+> K4: nhận, không thêm so sánh (SK-167 vòng 2, I, 11/12). Ý "tảo sống bên trong nuôi san hô" đã được câu sau cụ thể hoá bằng điều bé hình dung được ("A bleached coral is hungry, but still alive": mất tảo thì đói), và Chơi, hình đoạn hai cho thấy chấm tảo rời san hô. Thêm một so sánh (ví dụ đầu bếp trong bếp) sẽ thành câu thứ năm, vượt K15 và trần ký tự đoạn; "vùng sống" (đoạn ba) đã có ví dụ cá, cây, bướm và hình dải núi.
 > [CẦN KIỂM] Khi nước biển nóng hơn mức cao nhất bình thường khoảng một độ C trong nhiều tuần, san hô đẩy tảo cộng sinh (zooxanthellae) ra, thành trắng; san hô bị tẩy trắng chưa chết nhưng đói, dễ bệnh; nếu nước mát lại kịp, tảo quay về. Nguồn (chưa mở): NOAA Ocean Service, "What is coral bleaching?"; NOAA Coral Reef Watch, "Coral bleaching".
 
 #### paragraph read_p3
@@ -197,8 +198,9 @@ image.alt.vi: Cành hoa nở rộ, chú ong còn ở xa
 > [CẦN KIỂM] Ở nhiều vùng ôn đới, cây ra lá, ra hoa sớm hơn vài ngày mỗi mười năm; nhiều côn trùng xuất hiện sớm hơn; chim thường đổi thời điểm chậm hơn nên có lệch nhịp. Nguồn (chưa mở): IPCC AR6 WG2 chương 2; Parmesan và Yohe 2003, *Nature* 421:37; Visser và cộng sự (chim bạc má lớn và sâu non), *Proceedings of the Royal Society B* 1998.
 
 #### paragraph read_p5
-text.en: Living things cope better when they have room to move. Strips of forest joining wild places let animals reach cooler spots. Protected reefs and forests give them safe homes. When the water cools again, many bleached corals recover.
-text.vi: Sinh vật xoay xở tốt hơn khi có chỗ để đi. Những dải rừng nối các vùng hoang dã giúp con vật tới được nơi mát hơn. Rạn san hô và rừng được bảo vệ cho chúng nơi ở an toàn. Khi nước mát lại, nhiều san hô bị tẩy trắng hồi phục.
+text.en: Living things cope better when they have room to move. Strips of forest joining wild places let animals reach cooler spots. Protected reefs and forests give them safe homes. When the water cools, the algae return and many corals recover.
+text.vi: Sinh vật xoay xở tốt hơn khi có chỗ để đi. Những dải rừng nối các vùng hoang dã giúp con vật tới được nơi mát hơn. Rạn san hô và rừng được bảo vệ cho chúng nơi ở an toàn. Khi nước mát lại, tảo quay về và nhiều san hô hồi phục.
+> SK-167 (I, 11/12): câu cuối thêm "the algae return" để thẻ Chơi "Algae move back in" có trong đoạn (K10, nợ SK-156 tester vòng 1); `version` giữ 1 (chỉ đổi lời, không đổi đáp án hay điều được hỏi). EN còn khoảng 238 ký tự, VI khoảng 232.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang 3:2 (vẽ thay vì không có ảnh hợp giấy phép): một dải rừng xanh chạy dài nối hai khu rừng lớn qua đồng cỏ có suối, nhìn từ trên cao; không phải ảnh vệ tinh. Không người, không đường, không nhà, không xe, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): forest corridor linking two forests aerial illustration
 image.alt.en: A strip of forest linking two big forests
 image.alt.vi: Dải rừng nối hai khu rừng lớn
@@ -318,7 +320,7 @@ image.alt.vi: San hô đầy màu trong nước mát
 ### q1
 id: 32a1effa-8e11-458e-ab86-d622708ca634
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: When the sea stays too hot, what can happen to corals?
 prompt.vi: Khi biển nóng quá lâu, điều gì có thể xảy ra với san hô?
@@ -354,13 +356,13 @@ image.alt.vi: Cụm san hô to gấp đôi
 
 #### option q1_float
 correct: false
-feedback.en: Corals are fixed to the reef. They cannot float away.
-feedback.vi: San hô bám chặt vào rạn. Chúng không trôi đi được.
-label.en: They float to the top
-label.vi: San hô nổi lên mặt nước
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: cụm san hô lơ lửng gần mặt nước, đáy trống. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): coral floating near surface empty seabed illustration
-image.alt.en: The coral floating near the surface
-image.alt.vi: Cụm san hô lơ lửng gần mặt nước
+feedback.en: Corals are fixed to the reef. They cannot swim away.
+feedback.vi: San hô bám chặt vào rạn. Chúng không bơi đi được.
+label.en: They swim away to cooler water
+label.vi: San hô bơi đi tới nước mát hơn
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), cùng nền và cùng cụm san hô: bên trái cụm san hô cành nâu cam trong nước ửng cam, bên phải một cụm san hô cành thứ hai trong nước xanh lam mát, hai cụm cách nhau một quãng nước trống (như cụm san hô đã dời sang). Không mũi tên, không chữ, không con cá. Từ khoá tìm ảnh (EN): two coral clusters warm orange water and cool blue water illustration
+image.alt.en: One coral in warm water and one in cool water
+image.alt.vi: Một cụm san hô trong nước ấm và một cụm trong nước mát
 
 #### option q1_red
 correct: false
@@ -397,7 +399,7 @@ feedback_false.vi: Phía dưới còn ấm hơn nữa. Không khí mát mà hoa 
 ### q3
 id: 442c067b-c204-4c41-9f86-e220ccc785e1
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -443,18 +445,18 @@ image.alt.en: A small patch of green forest
 image.alt.vi: Một mảng rừng xanh nhỏ
 
 #### bank q3_wing
-label.en: wing
-label.vi: cánh
-feedback.en: A wing is part of the butterfly's body. It cannot spread to new places.
-feedback.vi: Cánh là một phần cơ thể bướm. Cánh không lan tới nơi mới được.
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: cận cảnh một cánh bướm cam có đốm đen. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): single orange butterfly wing close up illustration
-image.alt.en: One orange butterfly wing
-image.alt.vi: Một cánh bướm màu cam
+label.en: climate
+label.vi: khí hậu
+feedback.en: Climate is a place's usual weather. It is not where a butterfly lives.
+feedback.vi: Khí hậu là thời tiết thường có của một nơi. Nó không phải khu vực bướm sinh sống.
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), cùng nền kem: một đồng cỏ có một đám mây nhỏ, một mặt trời vàng và vài giọt mưa mảnh phía trên. Không bướm, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): meadow with sun cloud and rain illustration
+image.alt.en: A meadow under sun, cloud and light rain
+image.alt.vi: Đồng cỏ dưới nắng, mây và mưa nhẹ
 
 ### q4
 id: 47f105bf-a1ee-4080-9765-35a6ed6c3060
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which of these show living things reacting to a warmer world?
 prompt.vi: Những điều nào cho thấy sinh vật phản ứng với Trái Đất ấm hơn?
@@ -484,7 +486,7 @@ image.alt.vi: Hoa đã nở khi dưới gốc còn tuyết mỏng
 correct: true
 label.en: Fish moving towards the poles
 label.vi: Cá dời về phía hai cực
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một đàn cá bạc bơi từ vùng nước ấm cam (dưới) lên vùng nước lạnh xanh lam có vài mảng băng nổi (trên). Không bản đồ, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): school of fish swimming from warm water to cold icy water illustration
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167 vòng 3), cùng nền: mặt cắt dọc, phần lớn khung là nước lạnh xanh lam có ba tảng băng nổi (trên), dải nước ấm xanh ngọc có tia nắng ở đáy; đàn cá bạc đầu hướng lên, đa số đã ở vùng lạnh, vài con còn ở dải ấm, vệt bọt sau đuôi, một mũi tên giấy kem nhỏ chỉ lên. Không bản đồ, không chữ. Từ khoá tìm ảnh (EN): school of fish swimming from warm water to cold icy water illustration
 image.alt.en: Fish swimming from warm water into cold water
 image.alt.vi: Đàn cá bơi từ nước ấm sang nước lạnh
 
@@ -500,14 +502,14 @@ image.alt.vi: Hoa núi ở thấp, gần chân sườn núi
 
 #### option q4_fur
 correct: false
-feedback.en: Warmer places do not need thicker fur. Animals move to cooler places instead.
-feedback.vi: Nơi ấm hơn không cần lông dày hơn. Con vật dời tới nơi mát hơn.
-label.en: Every animal growing thicker fur
-label.vi: Con vật nào cũng mọc lông dày hơn
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng nền: một con cáo bông xù lông rất dày. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): fox with very thick fluffy fur illustration
-image.alt.en: A fox with very thick, fluffy fur
-image.alt.vi: Con cáo lông dày bông xù
-> [CẦN KIỂM] Nguồn như đoạn ba, đoạn bốn.
+feedback.en: Fish move to cooler water, towards the poles.
+feedback.vi: Cá dời tới vùng nước mát hơn, về phía hai cực.
+label.en: Fish moving into warmer water
+label.vi: Cá dời tới vùng nước ấm hơn
+image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167 vòng 3), cùng nền kem, khác hẳn bố cục `q4_fish`: mặt cắt ngang, mảng băng nhỏ và nước lạnh xanh lam ở mép trái, phần lớn khung là nước ấm xanh ngọc có tia nắng, mặt trời lớn trên trời; đàn cá bạc đầu hướng phải, đa số đã ở vùng ấm, vệt bọt sau đuôi, một mũi tên giấy kem nhỏ chỉ phải. Không bản đồ, không chữ. Từ khoá tìm ảnh (EN): school of fish swimming from cold icy water to warm orange water illustration
+image.alt.en: Fish swimming from cold, icy water into warm water
+image.alt.vi: Đàn cá bơi từ nước lạnh sang nước ấm
+> SK-167 vòng 2 (I, 11/12): thay hẳn `q4_fur` (bản vòng 1 "Over years, more are born with thick fur" dễ bị chọn vì bé vừa học thích nghi qua nhiều thế hệ; bản gốc "Every animal growing thicker fur" nghe như Lamarck). Bỏ chủ đề lông. Lựa chọn mới bắt ý ngược với đoạn ba: cá dời về phía cực mát, không về nơi ấm. Đáp án vẫn sai; khoá `q4_fur` và `id` giữ, `version` giữ 2. Hình mới ngược chiều `q4_fish`; designer thay file cáo.
 
 ### q5
 id: c1112905-ec03-44eb-85c8-4327ed7a1782
@@ -617,8 +619,8 @@ hints.1.en: Where can living things go when their home warms up?
 hints.1.vi: Khi nơi ở ấm lên, sinh vật có thể đi đâu?
 hints.2.en: What helps a bleached coral get its colour back?
 hints.2.vi: Điều gì giúp san hô bị tẩy trắng lấy lại màu?
-sample.en: When their home warms, living things need to move to cooler places. Safe forests give them a path and a home. Healthy reefs have a better chance to recover.
-sample.vi: Khi nơi ở ấm lên, sinh vật cần dời tới nơi mát hơn. Rừng được bảo vệ cho chúng đường đi và chỗ ở. Rạn san hô khoẻ mạnh có nhiều cơ hội hồi phục hơn.
+sample.en: When their home warms, living things can move to cooler places. Safe forests give them a path and a home. Healthy reefs have a better chance to recover.
+sample.vi: Khi nơi ở ấm lên, sinh vật có thể dời tới nơi mát hơn. Rừng được bảo vệ cho chúng đường đi và chỗ ở. Rạn san hô khoẻ mạnh có nhiều cơ hội hồi phục hơn.
 > Câu hỏi mười bốn từ; câu mẫu ba mươi hai từ, câu dài nhất mười hai từ (giới hạn câu mẫu bốn mươi). Ý chấm năm, năm, bốn từ.
 > Câu mẫu dùng "healthy reefs have a better chance": nói vừa phải, không hứa rạn nào cũng hồi phục.
 

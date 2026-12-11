@@ -190,13 +190,31 @@ function bog(x, y, w, h, { half = "both" } = {}) {
   }
   return s;
 }
-const q5 = () => full(Q43, (x, y, w, h) => bog(x, y, w, h));
-const dCircle = (inner) => opt((x, y, w, h) => bog(x, y, w, h, { half: "dry" }) + inner(x, y, w, h));
-const q5Air = () => dCircle((x, y, w, h) => gasBalls([[x + w * 0.3, y + h * 0.42], [x + w * 0.66, y + h * 0.36], [x + w * 0.44, y + h * 0.28], [x + w * 0.76, y + h * 0.46]], w * 0.04));
-const q5Locked = () => dCircle((x, y, w, h) => gasBalls([[x + w * 0.26, y + h * 0.72], [x + w * 0.4, y + h * 0.84], [x + w * 0.68, y + h * 0.74], [x + w * 0.78, y + h * 0.86]], w * 0.035));
-const q5Coal = () => dCircle((x, y, w, h) => gD(pD(`M${r2(x + w * 0.2)} ${r2(y + h * 0.72)} C${r2(x + w * 0.24)} ${r2(y + h * 0.62)} ${r2(x + w * 0.4)} ${r2(y + h * 0.6)} ${r2(x + w * 0.44)} ${r2(y + h * 0.68)} C${r2(x + w * 0.46)} ${r2(y + h * 0.78)} ${r2(x + w * 0.3)} ${r2(y + h * 0.82)} ${r2(x + w * 0.2)} ${r2(y + h * 0.72)} Z`, K.coal.face), "paperE") + gD(ell(x + w * 0.29, y + h * 0.66, w * 0.05, h * 0.012, "#8A8784"), "paperCut"));
-const q5Water = () => dCircle((x, y, w, h) => gD(pD(ribbon(smooth([[x + w * 0.5, y + h * 0.52], [x + w * 0.51, y + h * 0.72], [x + w * 0.5, y + h + 10]]), w * 0.02, w * 0.07), K.water.face), "paperFlat") + gD(ell(x + w * 0.5, y + h * 0.8, w * 0.02, h * 0.01, K.water.light), "paperCut"));
-
+// SK-167 (designer 11/12): `wetBog` thay `drainedBog`: đầm lầy ẩm phủ kín rêu xanh, nâu đỏ, vài vũng nước sẫm; không mương, không đất nứt.
+function wetBog(x, y, w, h, { peat = false } = {}) {
+  let s = rect(x - 5, y - 5, w + 10, h + 10, "#DCE4DA");
+  s += band(x - 20, x + w + 20, y + h * 0.5, y + h + 20, K.bogMoss, 3, 4);
+  const rand = rng(5);
+  let m = "";
+  for (let i = 0; i < 22; i++) m += ell(x + rand() * w, y + h * (0.54 + rand() * 0.44), w * 0.04, h * 0.02, i % 2 ? K.bogRed.face : K.bogMoss.light);
+  s += gD(m, "paperCut");
+  const pools = (ys) => ys.map(([u, v, a, b]) => ell(x + w * u, y + h * v, w * a, h * b, "#3E5A62")).join("");
+  if (peat) {
+    // cùng đầm lầy ẩm: mặt rêu, vũng nước sẫm trên mặt; phía dưới là lớp than bùn ẩm (nâu sẫm, vệt nước, mép lõm) chứa bóng khí
+    s += gD(pools([[0.22, 0.6, 0.12, 0.04], [0.74, 0.6, 0.1, 0.035]]), "paperFlat");
+    s += gD(band(x - 20, x + w + 20, y + h * 0.7, y + h + 20, K.peat, 7, 4), "paperFlat");
+    s += gD(ell(x + w * 0.3, y + h * 0.73, w * 0.1, h * 0.012, K.peat.light) + ell(x + w * 0.7, y + h * 0.75, w * 0.12, h * 0.012, K.peat.light), "paperCut", ' opacity="0.8"');
+    s += gD(ell(x + w * 0.5, y + h * 0.81, w * 0.28, h * 0.02, "#3E5A62") + ell(x + w * 0.5, y + h * 0.92, w * 0.2, h * 0.014, "#3E5A62"), "paperCut", ' opacity="0.45"');
+  } else s += gD(pools([[0.22, 0.74, 0.12, 0.045], [0.68, 0.88, 0.1, 0.035], [0.5, 0.62, 0.07, 0.025]]), "paperFlat");
+  return s;
+}
+const q5 = () => full(Q43, (x, y, w, h) => wetBog(x, y, w, h));
+const dCircle = (inner, peat = false) => opt((x, y, w, h) => wetBog(x, y, w, h, { peat }) + inner(x, y, w, h));
+const q5Air = () => dCircle((x, y, w, h) => gasBalls([[x + w * 0.3, y + h * 0.4], [x + w * 0.66, y + h * 0.34], [x + w * 0.46, y + h * 0.24], [x + w * 0.78, y + h * 0.44]], w * 0.04)
+  + gD(rect(x + w * 0.2, y + h * 0.56, w * 0.3, h * 0.05, K.peat.face, ` rx="${r2(h * 0.025)}" transform="rotate(-6 ${r2(x + w * 0.35)} ${r2(y + h * 0.58)})"`), "paperE"));
+const q5Locked = () => dCircle((x, y, w, h) => gasBalls([[x + w * 0.28, y + h * 0.76], [x + w * 0.46, y + h * 0.84], [x + w * 0.66, y + h * 0.75], [x + w * 0.58, y + h * 0.89]], w * 0.04), true);
+const q5Coal = () => dCircle((x, y, w, h) => `<g transform="translate(${r2(w * 0.3)} ${r2(h * 0.02)})">` + gD(pD(`M${r2(x + w * 0.2)} ${r2(y + h * 0.72)} C${r2(x + w * 0.24)} ${r2(y + h * 0.62)} ${r2(x + w * 0.4)} ${r2(y + h * 0.6)} ${r2(x + w * 0.44)} ${r2(y + h * 0.68)} C${r2(x + w * 0.46)} ${r2(y + h * 0.78)} ${r2(x + w * 0.3)} ${r2(y + h * 0.82)} ${r2(x + w * 0.2)} ${r2(y + h * 0.72)} Z`, K.coal.face), "paperE") + gD(ell(x + w * 0.29, y + h * 0.66, w * 0.05, h * 0.012, "#8A8784"), "paperCut") + "</g>");
+const q5Water = () => dCircle((x, y, w, h) => gD(pD(ribbon(smooth([[x + w * 0.3, y + h * 0.62], [x + w * 0.56, y + h * 0.74], [x + w + 10, y + h * 0.82]]), w * 0.02, w * 0.05), K.water.face), "paperFlat") + gD(ell(x + w * 0.62, y + h * 0.77, w * 0.05, h * 0.008, K.water.light), "paperCut"));
 
 /** read_p5 (designer 2, 05/12: không có ảnh hợp giấy phép đúng cảnh rừng non mọc lại dưới rừng già nên vẽ): sườn đồi, nửa
  *  trên rừng già tán to xanh thẫm, nửa dưới cây non nhỏ xanh nhạt thưa trên cỏ. */

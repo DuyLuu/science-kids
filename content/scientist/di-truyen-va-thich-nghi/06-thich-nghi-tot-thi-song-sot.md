@@ -173,7 +173,7 @@ image.brief: [ảnh, ĐỔI SK-154 vòng 2: rùa biển → ếch] Nhiều ếch
 image.alt.en: Many tiny young frogs on wet mud by a pond
 image.alt.vi: Nhiều ếch con nhỏ xíu ngồi trên bùn ẩm bên ao
 > SK-154 vòng 2: đổi rùa biển → ếch (rùa biển con chết chủ yếu vì kẻ săn mồi, không vì tranh thức ăn và chỗ ở; ếch đúng với câu "not enough food or space"). Ếch cũng là ví dụ w3 (*Vòng đời* bài 8): ôn lại, không mới.
-> [CẦN KIỂM] (1) Ếch đẻ một đám trứng rất lớn (có loài hàng trăm tới hàng nghìn trứng), rất ít con sống tới trưởng thành. (2) Một bông bồ công anh có khoảng một trăm năm mươi tới hai trăm hạt; một cây cho hàng trăm tới hàng nghìn hạt. Nguồn (chưa mở): NOAA Fisheries, "Sea turtles"; U.S. Fish and Wildlife Service, "Green sea turtle"; Encyclopaedia Britannica, "Dandelion". Không nhắc chuyện con non bị ăn (luật riêng SK-109).
+> [CẦN KIỂM] (1) Ếch đẻ một đám trứng rất lớn (có loài hàng trăm tới hàng nghìn trứng), rất ít con sống tới trưởng thành. (2) Một bông bồ công anh có khoảng một trăm năm mươi tới hai trăm hạt; một cây cho hàng trăm tới hàng nghìn hạt. Nguồn (chưa mở): ếch: Encyclopaedia Britannica, "Frog"; Animal Diversity Web (University of Michigan), "Rana temporaria"; Froglife, "Common frog"; bồ công anh: Encyclopaedia Britannica, "Dandelion"; Royal Botanic Gardens Kew, "Taraxacum officinale". Không nhắc chuyện con non bị ăn (luật riêng SK-109).
 
 #### paragraph read_p2
 text.en: Imagine beetles living on brown soil. Some are brown and some are green. Which are harder for a bird to spot? Brown ones blend in. Green ones stand out. So more brown beetles survive to have young.
