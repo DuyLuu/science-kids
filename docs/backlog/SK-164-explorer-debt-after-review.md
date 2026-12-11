@@ -1,6 +1,6 @@
 # SK-164 · Nợ Explorer sau ba lô soi E1–E3 (A5 phần Explorer)
 
-Trạng thái: done (pm nghiệm thu 11/12 sau tester lượt máy 3; commit `<chờ>`) · Ngày: 2026-12-11 · Phụ trách: pm (bước 0, chốt từng dòng nợ) → dev số trước ∥ content-editor ba phiên (P #1 + #4, Q #5 + #6, R #7–#10) ∥ designer ∥ ios-dev → dev (pipeline) → tester · Tester: tester
+Trạng thái: done (pm nghiệm thu 11/12 sau tester lượt máy 3; commit `4bb7895`) · Ngày: 2026-12-11 · Phụ trách: pm (bước 0, chốt từng dòng nợ) → dev số trước ∥ content-editor ba phiên (P #1 + #4, Q #5 + #6, R #7–#10) ∥ designer ∥ ios-dev → dev (pipeline) → tester · Tester: tester
 
 Nguồn:
 - `docs/autopilot.md` dòng A5 (nợ chất lượng; phần "Thêm 10/12 lô E1", "Thêm 11/12 lô E2", "Thêm 11/12 lô E3") và dòng A5a.
@@ -1117,7 +1117,7 @@ Một lượt, iPhone 16 (3E0435D8…), build lại `build exit 0`, `test exit 0
 - Kết luận: lỗi `moves=1` ở `vi_first` đã hết (trang báo 812 rồi 719 trong 44 ms, màn hiện sau khi đứng yên). SK-164 phần app đạt trong phạm vi các lớp đã chạy lượt này; SK162/SK163 sweep và SK071 không chạy lại ở lượt 3 (đạt ở lượt 2, ios-dev chỉ đổi thời điểm hiện màn trong `OneBasketSortStep`; nên pm cân nhắc có cần một lượt SK162/SK163 trước khi đóng).
 
 ### pm nghiệm thu (11/12)
-Đối chiếu từng tiêu chí với dev số trước, dev A1/A2/A3, tester vòng 1, 2 và ba lượt máy. **Done**, commit `<chờ>` (phiên chính). Tick 19/23 ô; để trống: ô commit (chờ), ô K1–K16 (`noi/04`, `ct/03` chưa lưới 16 cột), ô `images check` (`option_and_card` 2 và `tt/02` nhận lại ở bước 0), ô ảnh (`q2_calf` chưa xem trong app). Không ô nào có lỗi phát hiện; lý do và nơi chuyển nợ ở Quyết định (c), (d). Tên test đổi `testShotsLesson2And5` → `testShotsTwoMoreBasketLessons` ở tiêu chí App và iPhone 16. Không chạy lại `SK162`/`SK163` (Quyết định (b)); ba lượt quét chạy lại ở SK-165.
+Đối chiếu từng tiêu chí với dev số trước, dev A1/A2/A3, tester vòng 1, 2 và ba lượt máy. **Done**, commit `4bb7895` (phiên chính). Tick 19/23 ô; để trống: ô commit (chờ), ô K1–K16 (`noi/04`, `ct/03` chưa lưới 16 cột), ô `images check` (`option_and_card` 2 và `tt/02` nhận lại ở bước 0), ô ảnh (`q2_calf` chưa xem trong app). Không ô nào có lỗi phát hiện; lý do và nơi chuyển nợ ở Quyết định (c), (d). Tên test đổi `testShotsLesson2And5` → `testShotsTwoMoreBasketLessons` ở tiêu chí App và iPhone 16. Không chạy lại `SK162`/`SK163` (Quyết định (b)); ba lượt quét chạy lại ở SK-165.
 
 **Bảng dòng đỏ theo cột (pm chép từ dev, cột A3 lấy từ `### dev A3` và tester vòng 2):**
 | Mục | Trước (HEAD `40903f4`) | A1 | A2 | A3 (trước TTS, sau sửa `gn/01:216`) |

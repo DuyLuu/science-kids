@@ -1,6 +1,6 @@
 # SK-121 · Tách gói nội dung tải theo chủ đề (epic)
 
-Trạng thái: done (pm 11/12, đóng cùng commit SK-164 `<chờ>`) · Ngày: 2026-12-06 · Phụ trách: dev (SK-123) + ios-dev, designer, content-editor (SK-124) → tester · Tester: tester
+Trạng thái: done (pm 11/12, đóng cùng commit SK-164 `4bb7895`) · Ngày: 2026-12-06 · Phụ trách: dev (SK-123) + ios-dev, designer, content-editor (SK-124) → tester · Tester: tester
 Nguồn: lệnh Duy 06/12; `technical-plan.md` B4.3, B6, B8.0; [SK-119](SK-119-audio-opus-trim-silence.md), [SK-120](SK-120-shrink-images-heic.md); `cho-duy.md` mục 1c.
 
 ## Mục tiêu
