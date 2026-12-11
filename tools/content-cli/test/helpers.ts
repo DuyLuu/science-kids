@@ -50,6 +50,20 @@ export function rulesFileWithoutLaterWarnings(): string {
   return laterWarningsRulesFile;
 }
 
+let rubricOffRulesFile: string | undefined;
+/** SK-166: content/rules.json with only `rubric_warnings: false` (rubric_* are errors now; copies of lesson 1 have no "Câu hỏi trục" line). */
+export function rulesFileWithoutRubric(): string {
+  if (!rubricOffRulesFile) {
+    const dir = mkdtempSync(path.join(tmpdir(), "content-cli-rules-norubric-"));
+    rubricOffRulesFile = path.join(dir, "rules.json");
+    const rules = JSON.parse(readFileSync(path.resolve(CLI_ROOT, "../../content/rules.json"), "utf8"));
+    for (const group of Object.values<any>(rules)) if (group?.authoring) group.authoring.rubric_warnings = false;
+    writeFileSync(rubricOffRulesFile, JSON.stringify(rules, null, 2));
+    process.on("exit", () => rmSync(dir, { recursive: true, force: true }));
+  }
+  return rubricOffRulesFile;
+}
+
 export function readJson(file: string): Record<string, unknown> & { kind: "topic" | "lesson" } {
   return JSON.parse(readFileSync(file, "utf8"));
 }

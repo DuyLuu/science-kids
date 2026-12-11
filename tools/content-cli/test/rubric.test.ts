@@ -47,9 +47,17 @@ function withPoints(text: string, points: [string, string][], notes: string[] = 
 }
 const codes = (issues: { code: string }[]) => issues.map((issue) => issue.code);
 
-describe("mã rubric: mọi mã là warning", () => {
-  test("RUBRIC_CODES chỉ có warning", () => {
-    assert.ok(Object.values(RUBRIC_CODES).every((level) => level === "warning"));
+describe("mã rubric: mức của từng mã", () => {
+  test("SK-166: năm mã 0 toàn kho là error, hai mã còn dòng là warning", () => {
+    assert.deepEqual(RUBRIC_CODES, {
+      rubric_sentence_length: "error",
+      rubric_term_ceiling: "warning",
+      rubric_lead_sentence: "warning",
+      rubric_axis_question: "error",
+      rubric_number_density: "error",
+      rubric_key_point_name: "error",
+      rubric_basis_missing: "error",
+    });
     assert.deepEqual(Object.keys(RUBRIC_CODES).sort(), ["rubric_axis_question", "rubric_basis_missing", "rubric_key_point_name", "rubric_lead_sentence", "rubric_number_density", "rubric_sentence_length", "rubric_term_ceiling"]);
   });
 });
@@ -62,7 +70,7 @@ describe("rubric_sentence_length (K6, Scientist)", () => {
     assert.equal(issues.length, 1);
     assert.match(issues[0]!.message, /15 từ/);
     assert.ok(issues[0]!.message.includes(fifteen));
-    assert.equal(issues[0]!.severity, "warning");
+    assert.equal(issues[0]!.severity, "error");
     assert.equal(issues[0]!.line, 16, "dòng text.en của đoạn");
   });
   test("câu ≤ 12 từ: không cảnh báo", () => {
@@ -177,6 +185,7 @@ describe("rubric_number_density (K16)", () => {
   test("hơn một con số trong đoạn: cảnh báo; một số: đạt; số nhỏ đếm thường (two, three) không tính; số lặp là một", () => {
     const two = run(scientist([{ en: "Stars live for about 10 billion years. Some live only 3 million years." }]), "scientist").filter((i) => i.code === "rubric_number_density");
     assert.equal(two.length, 1);
+    assert.equal(two[0]!.severity, "error"); // SK-166
     assert.match(two[0]!.message, /2 con số/);
     assert.ok(!codes(run(scientist([{ en: "Stars live for about 10 billion years." }]), "scientist")).includes("rubric_number_density"));
     assert.deepEqual(countedNumbers("There are two ways and three kinds.").length, 0);
@@ -266,7 +275,7 @@ describe("rubric_key_point_name (K8)", () => {
       const text = group === "discoverer" ? doc(oldEn, oldVi) : withPoints(scientist([{ en: "Stars shine." }]), [[oldEn, oldVi]]);
       const bad = run(text, group).filter((i) => i.code === "rubric_key_point_name");
       assert.equal(bad.length, 1, group);
-      assert.equal(bad[0]!.severity, "warning");
+      assert.equal(bad[0]!.severity, "error");
       assert.match(bad[0]!.message, /^ý 1:/);
       assert.equal(bad[0]!.line, text.split("\n").findIndex((line) => line.startsWith("1.en:")) + 1);
       const good = group === "discoverer" ? doc(newEn, newVi) : withPoints(scientist([{ en: "Stars shine." }]), [[newEn, newVi]]);
@@ -311,7 +320,7 @@ describe("SK-161 Explorer: rubric_basis_missing (K10)", () => {
     assert.deepEqual(issues.map((i) => text.split("\n")[i.line - 1]), ["### w1", "### q2", "### q3"]);
     assert.match(issues[0]!.message, /> ôn bài <slug>, ô <nhãn>/);
     assert.match(issues[1]!.message, /> dựa trên ô <nhãn>/);
-    assert.equal(issues[0]!.severity, "warning");
+    assert.equal(issues[0]!.severity, "error");
   });
   test("ghi chú văn xuôi mở đầu 'Ôn bài bảy của chủ đề…' không phải dòng cơ sở (cần ', ô <nhãn>'); bài mở đầu nhóm ghi 'ôn bài kiến thức nền …, ô <nhãn>' được", () => {
     assert.equal(basis(explorer({ warmup: ["> Ôn bài bảy của chủ đề số một, côn trùng sáu chân."] })).length, 1);
@@ -350,8 +359,8 @@ describe("SK-161 Explorer: K1, K3 (câu chính ô đầu) và K16 (ô có fact)"
   });
 });
 
-describe("validate trên markdown: rubric ở mức cảnh báo, exit 0", () => {
-  test("bản chép chủ đề Discoverer bỏ mọi dòng 'Câu hỏi trục': mỗi bài một cảnh báo rubric_axis_question, 0 lỗi mới, exit 0", () => {
+describe("validate trên markdown: rubric_axis_question là lỗi (SK-166), exit 1", () => {
+  test("bản chép chủ đề Discoverer bỏ mọi dòng 'Câu hỏi trục': mỗi bài một lỗi rubric_axis_question, exit 1", () => {
     const root = mkdtempSync(path.join(tmpdir(), "rubric-validate-"));
     try {
       // The topic points at others (prerequisites, recall_from): copy every markdown file of content/, no pictures.
@@ -369,11 +378,12 @@ describe("validate trên markdown: rubric ở mức cảnh báo, exit 0", () => 
       assert.ok(lessons >= 3, "chủ đề mẫu còn bài chưa lưu kho");
       const lines = first.stdout.split("\n").filter((line) => line.includes("[rubric_axis_question]"));
       assert.equal(lines.length, lessons, first.stdout.slice(-1500));
-      assert.ok(lines.every((line) => line.includes("cảnh báo:")));
+      assert.ok(lines.every((line) => !line.includes("cảnh báo:")), lines.join("\n"));
       const errors = /· (\d+) lỗi ·/.exec(first.stdout);
       const baseline = spawnSync("node", ["src/cli.ts", "validate", source], { cwd: CLI_ROOT, encoding: "utf8" });
-      assert.equal(errors?.[1], /· (\d+) lỗi ·/.exec(baseline.stdout)?.[1], "số lỗi không đổi vì rubric");
-      assert.equal(first.status, baseline.status);
+      assert.equal(Number(errors?.[1]), Number(/· (\d+) lỗi ·/.exec(baseline.stdout)?.[1]) + lessons, "thêm đúng một lỗi mỗi bài");
+      assert.equal(baseline.status, 0);
+      assert.equal(first.status, 1);
     } finally {
       rmSync(root, { recursive: true, force: true });
     }

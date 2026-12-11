@@ -383,9 +383,17 @@ struct ArrangeBoardView: View {
     /// its hole, the strip never closes up. Nothing scrolls by itself when a card goes in or comes
     /// out, except a card sent back by a check that is off screen (no animation under Reduce
     /// Motion). The system drag starts with a long press, so it does not fight the swipe.
+    ///
+    /// SK-166 (`sk151-l6-02-play`): the strip rests on card edges (view aligned) and its trailing
+    /// room makes the end stop a card stop (`ArrangeFit.stripTrailingRoom`), so the first card in
+    /// view always starts at the page margin; the card before it (its last `gap` points sat on the
+    /// screen's left edge) is masked from half a gap left of the margin. The mask stays wide on
+    /// the other three sides, so a lifted card's shadow is not clipped.
     private var stripView: some View {
         let extra = metrics.gridTrailingInset + metrics.contentInsets.trailing
         let gap = Tokens.Space.s10
+        let room = ArrangeFit.stripTrailingRoom(view: width + extra, count: bank.count, gap: gap, least: Tokens.Space.s20)
+        let bleed = Tokens.Space.s20 * 3
         return ScrollViewReader { proxy in
             ScrollView(.horizontal) {
                 HStack(spacing: gap) {
@@ -396,20 +404,27 @@ struct ArrangeBoardView: View {
                             .reveal(order: 3 + order, step: Tokens.Motion.Stagger.stepDense)
                     }
                 }
+                .scrollTargetLayout()
             }
             .scrollIndicators(.hidden)
-            .contentMargins(.trailing, Tokens.Space.s20, for: .scrollContent)
+            .scrollTargetBehavior(.viewAligned(limitBehavior: .never))
+            .contentMargins(.trailing, room, for: .scrollContent)
             .scrollClipDisabled()
             .frame(width: width + extra, height: cardHeight, alignment: .leading)
+            .mask {
+                Rectangle()
+                    .padding(.leading, -gap / 2)
+                    .padding([.top, .bottom, .trailing], -bleed)
+            }
             .padding(.trailing, -extra)
             .onChange(of: state) { old, new in
                 guard new.tries > old.tries else { return }
                 let back = old.placed.map(\.card).filter { new.slot(of: $0) == nil }
                 guard let first = bank.first(where: { back.contains($0.key) }) else { return }
                 if reduced {
-                    proxy.scrollTo(first.key)
+                    proxy.scrollTo(first.key, anchor: .leading)
                 } else {
-                    withAnimation(.easeOut(duration: 0.25)) { proxy.scrollTo(first.key) }
+                    withAnimation(.easeOut(duration: 0.25)) { proxy.scrollTo(first.key, anchor: .leading) }
                 }
             }
         }
@@ -443,7 +458,8 @@ struct ArrangeBoardView: View {
             // A placed card leaves a sunken hole (the bank does not close up).
             shape.fill(Tokens.Role.surfaceSunken)
                 .paperShadow(Tokens.Shadow.sunken, in: shape)
-                .accessibilityHidden(true)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .modifier(ArrangeHoleProbe(identifier: "lesson.arrange.hole.\(card.key)"))
         } else {
             let hint: ChoiceHintLevel = state.hinted.contains(card.key) ? .strong : .off
             let isSelected = selected == card.key
@@ -623,6 +639,39 @@ struct ArrangeCardFace: View {
             .lineLimit(Self.nameLines)
             .minimumScaleFactor(PlayLayout.minimumScale)
             .fixedSize(horizontal: false, vertical: true)
+    }
+}
+
+/// SK-166: a bank hole (a placed card's sunken cell) is hidden from VoiceOver; under
+/// `-SKPlayProbe YES` (debug builds) it is an element `lesson.arrange.hole.<key>` instead, so a UI
+/// test reads its frame (the strip's cells stay inside the page).
+///
+/// SK-166 (tester lượt máy 11/12): the element is an invisible overlay filling the cell's layout
+/// frame, not the sunken shape itself, whose accessibility frame took in its shadow (110 wide for
+/// a 96 cell). The hole stays hidden; the overlay's frame is exactly the cell.
+struct ArrangeHoleProbe: ViewModifier {
+    let identifier: String
+
+    func body(content: Content) -> some View {
+        #if DEBUG
+        if PlayProbe.isOn {
+            content.accessibilityHidden(true).overlay {
+                // A filled shape: its accessibility frame is its path, i.e. the whole cell (a
+                // `Text` in a wide frame kept the 1 pt glyph's frame, tester lượt máy 2).
+                Rectangle()
+                    .fill(Tokens.Role.surfaceSunken.opacity(0.01))
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel(Text(verbatim: "probe"))
+                    .accessibilityIdentifier(identifier)
+                    .allowsHitTesting(false)
+            }
+        } else {
+            content.accessibilityHidden(true)
+        }
+        #else
+        content.accessibilityHidden(true)
+        #endif
     }
 }
 

@@ -14,11 +14,11 @@
       "lesson": "be-mat-trai-dat/nui-lua"
     },
     "w3.w3_island": {
-      "same_as": "q3.q3_island",
+      "same_as": "tray.tray_island",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "w3.w3_mountain": {
-      "same_as": "q1.q1_mountain",
+      "same_as": "tray.tray_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "w3.w3_forest": {
@@ -217,7 +217,7 @@
       "lesson": "be-mat-trai-dat/nui-lua"
     },
     "q4": {
-      "same_as": "q1.q1_mountain",
+      "same_as": "tray.tray_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q4.q4_river": {

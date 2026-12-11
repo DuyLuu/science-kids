@@ -58,6 +58,8 @@ describe("bảng mã và bảng format → bản app", () => {
       image_reuse_target_missing: "warning",
       // SK-047: a warning while content-editor reworked the 40 Discoverer lessons, an error since 15/11.
       multi_choice_correct_spread: "error",
+      // SK-166: one right answer, an instruction that promises several.
+      multi_choice_single_correct: "warning",
       vocab_item_uses_lesson_word: "warning",
       // SK-070: fact of an explore_groups group.
       fact_words_en: "error",
@@ -369,6 +371,27 @@ describe("SK-047: luật phân bố đáp án MC và câu Từ mới", () => {
     checkAgeRules(docs, withRules, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "content/rules.json" }).filter((issue) => issue.code === "multi_choice_correct_spread");
   const vocabIssues = (docs: AgeDoc[], withRules = rules!) =>
     checkAgeRules(docs, withRules, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "content/rules.json" }).filter((issue) => issue.code === "vocab_item_uses_lesson_word");
+
+  // SK-166: multi_choice_single_correct, a warning of the lesson.
+  const single = (docs: AgeDoc[]) =>
+    checkAgeRules(docs, rules!, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "content/rules.json" }).filter((issue) => issue.code === "multi_choice_single_correct");
+  test("SK-166: multi_choice_single_correct bắt 1 đáp án đúng + instruction hứa nhiều; không bắt 'right answer or answers' hay 2 đáp án đúng", () => {
+    const withInstruction = (right: number, en: string) => topicWith([right], (lessons) => void (lessons[0].quiz[4].instruction = { en, vi: "Em chọn." }));
+    for (const en of ["Pick all the right answers.", "Pick all of them.", "Tick all the correct answers."]) {
+      const hit = single(withInstruction(1, en));
+      assert.equal(hit.length, 1, en);
+      assert.equal(hit[0]!.severity, "warning");
+      assert.equal(hit[0]!.pointer, "/quiz/4/instruction");
+    }
+    for (const en of ["Pick the right answer or answers.", "Pick the right answer.", "Pick the answer that is true."]) assert.deepEqual(single(withInstruction(1, en)), [], en);
+    assert.deepEqual(single(withInstruction(2, "Pick all the right answers.")), [], "hai đáp án đúng thì lời hứa đúng");
+    // Only multi_choice: the same words on a single_choice are not this rule's business.
+    const asSingle = topicWith([1], (lessons) => {
+      lessons[0].quiz[4].format = "single_choice";
+      lessons[0].quiz[4].instruction = { en: "Pick all the right answers.", vi: "Em chọn." };
+    });
+    assert.deepEqual(single(asSingle), []);
+  });
 
   test("giới hạn max(1, floor(tỉ lệ × n))", () => {
     const table = [1, 2, 3, 4, 5, 15, 40].map((n) => [n, correctSpreadLimit(n, 0.5)]);
@@ -1157,10 +1180,19 @@ describe("SK-116: độ dài tên thẻ arrange_board và lời màn Chơi", () 
     });
     assert.deepEqual(brief(sk116(docs)), [
       { pointer: "/play/messages/done/en", code: "play_message_long", severity: "warning" },
-      { pointer: "/play/cards/2/feedback/vi", code: "play_message_long", severity: "warning" },
     ]);
     assert.equal(sk116(docs)[0]!.message, "messages.done.en 79 > 78 ký tự (bong bóng lời màn Chơi; nhóm discoverer, play_message_max_chars, SK-116)");
-    assert.equal(sk116(docs)[1]!.message, "arrange_grain feedback.vi 101 > 100 ký tự (bong bóng lời màn Chơi; nhóm discoverer, play_message_max_chars, SK-116)");
+    // SK-166 (âm): Discoverer/Scientist chơi arrange_board kiểu check_all, feedback thẻ chỉ phát loa, không tính (kể cả khi rules thiếu khoá arrange_mode).
+    const feedbackOnly = (group: string) => docsOf("play-arrange-board.json", (lesson, topic) => {
+      topic.age_group = group;
+      lesson.play.cards[2].feedback = { en: "Short.", vi: long(101) };
+    });
+    assert.deepEqual(sk116(feedbackOnly("discoverer")), []);
+    assert.deepEqual(sk116(feedbackOnly("scientist")), []);
+    // SK-166 (dương): Explorer chơi one_slot_at_a_time, feedback thẻ hiện trong bong bóng nên vẫn tính.
+    const explorerFeedback = sk116(feedbackOnly("explorer"));
+    assert.deepEqual(brief(explorerFeedback), [{ pointer: "/play/cards/2/feedback/vi", code: "play_message_long", severity: "warning" }]);
+    assert.equal(explorerFeedback[0]!.message, "arrange_grain feedback.vi 101 > 80 ký tự (bong bóng lời màn Chơi; nhóm explorer, play_message_max_chars, SK-116)");
     // Explorer: tighter bubble (66 / 80); card names are not checked (Explorer cards show no name).
     const explorer = docsOf("play-arrange-board.json", (lesson, topic) => {
       topic.age_group = "explorer";

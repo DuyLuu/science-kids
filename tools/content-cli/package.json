@@ -21,7 +21,9 @@
     "make-age-fixtures": "node scripts/make-age-fixtures.ts",
     "measure-explorer": "node scripts/measure-explorer.ts",
     "fetch-model": "node src/cli.ts fetch-model",
-    "test": "node --test \"test/*.test.ts\"",
+    "//test": "audio-opus.test.ts runs alone, after the parallel suite: its PCM MD5 against Duy's samples differs when the machine is heavily loaded (green alone, in groups and with --test-concurrency=1; afconvert/ffmpeg in parallel did not reproduce it; cause unknown, SK-166 debt)",
+    "test": "node --test $(ls test/*.test.ts | grep -v audio-opus) && npm run test:audio",
+    "test:audio": "node --test test/audio-opus.test.ts",
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {

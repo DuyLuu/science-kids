@@ -17,19 +17,19 @@
     },
     "w1.w1_mammoths": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Woolly_mammoth_(Mammuthus_primigenius)_-_Mauricio_Ant%C3%B3n.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Woolly_mammoth_%28Mammuthus_primigenius%29_-_Mauricio_Ant%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Woolly mammoth (Mammuthus primigenius) - Mauricio Antón",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ice_age_fauna_of_northern_Spain_-_Mauricio_Ant%C3%B3n.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ice_age_fauna_of_northern_Spain_-_Mauricio_Ant%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ice age fauna of northern Spain - Mauricio Antón",
       "author": "Mauricio Antón",
       "license": "CC BY 2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5",
       "crop": {
-        "left": 0.05,
-        "top": 0.362,
-        "width": 0.34,
-        "height": 0.224
+        "left": 0.2469,
+        "top": 0.2398,
+        "width": 0.5,
+        "height": 0.4092
       },
-      "note": "A2 14/11 (designer, SK-043): cùng ảnh với khung-long/khung-long-la-gi tray.tray_mammoth, cắt riêng cho khung 5:2 (trước: same_as tray.tray_mammoth)."
+      "note": "A2 14/11 (designer, SK-043): cùng tranh của Mauricio Antón với tray.tray_mammoth, cắt riêng cho khung 5:2. SK-166 (designer 11/12): đổi sang bản gốc 2584×1263 của chính bức tranh đó (bản 1320 px cũ chỉ cho 449×179), cắt dải bốn con voi ma mút; cùng nội dung, cùng hoạ sĩ, cùng giấy phép."
     },
     "w1.w1_people": {
       "source": "Wikimedia Commons",
@@ -435,12 +435,12 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
-        "left": 0.45,
-        "top": 0.5,
-        "width": 0.55,
-        "height": 0.5
+        "left": 0.41,
+        "top": 0.46,
+        "width": 0.59,
+        "height": 0.5366
       },
-      "note": "Openverse/Flickr: đã mở trang gốc 10/11, Flickr ghi CC BY 2.0 (license id 4). Cắt vùng thân có vảy. Khác ý brief. Alt đề xuất: EN «Monitor lizard scales up close» · VI «Vảy kỳ đà nhìn gần». Không bắt buộc: alt hiện tại «Lizard scales up close» vẫn đúng."
+      "note": "SK-166 (designer 11/12): crop rộng thêm 4% sang trái (0,55 × 0,5 → 0,59 × 0,5366, cùng tỉ lệ) để ảnh 1024×683 cho 604×367, qua ngưỡng 600. Openverse/Flickr: đã mở trang gốc 10/11, Flickr ghi CC BY 2.0 (license id 4). Cắt vùng thân có vảy. Khác ý brief. Alt đề xuất: EN «Monitor lizard scales up close» · VI «Vảy kỳ đà nhìn gần». Không bắt buộc: alt hiện tại «Lizard scales up close» vẫn đúng."
     },
     "vocab.pterosaur": {
       "same_as": "tray.tray_pterosaur"

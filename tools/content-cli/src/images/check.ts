@@ -2,10 +2,12 @@
 // report of `images fetch` without fetching anything (no network, writes nothing): picture shape
 // vs slot (SK-043) and image_small / image_reused (SK-069) for the lessons of the selection files,
 // from the pictures already in the image cache. Pictures not fetched yet are left out.
-// Exit 0 (warnings only), 1 when a path is missing or the --rules file does not load.
+// SK-166: a dead same_as is an error, a same_as of a same_as (same_as_chain) a warning.
+// Exit 0 (warnings only), 1 when a path is missing, the --rules file does not load or a same_as is dead.
 import path from "node:path";
 import { rulesFileProblems, selectionShapeWarnings, usageCountsText } from "./aspect-report.ts";
 import { ImageCache } from "./cache.ts";
+import { sameAsReport } from "./same-as.ts";
 import { selectionFilesOf } from "./selection.ts";
 
 /** rulesFile: `--rules` (SK-069 mục 10), content/rules.json when absent. */
@@ -28,9 +30,19 @@ export function runImagesCheck(options: CheckOptions): number {
     for (const line of report.usage.lines) console.log(`  ${line}`);
   }
   if (report.skipped.length > 0) console.log(`Chưa kiểm (markdown bài chưa hợp lệ hoặc không tìm thấy): ${report.skipped.join(", ")}`);
+  const sameAs = sameAsReport(files, options.display);
+  if (sameAs.errors.length > 0) {
+    console.log(`same_as chết (lỗi, build sẽ không resolve được): ${sameAs.errors.length}`);
+    for (const line of sameAs.errors) console.log(`  ${line}`);
+  }
+  if (sameAs.chains.length > 0) {
+    console.log(`same_as_chain (cảnh báo, trỏ thẳng về gốc): ${sameAs.chains.length}`);
+    for (const line of sameAs.chains) console.log(`  ${line}`);
+  }
   const count = (code: string) => [...report.usage.byTopic.values()].reduce((n, counts) => n + (counts.get(code) ?? 0), 0);
   console.log(
     `\nimages check: ${files.length} file chọn ảnh · lệch khung ${report.lines.length} · image_small ${count("image_small")} · image_reused ${count("image_reused")} (${[...report.usage.byReason].map(([reason, n]) => `${reason} ${n}`).join(", ")}) · cache ${options.display(path.resolve(options.cacheDir))} (không tải, không ghi)`,
   );
-  return 0;
+  console.log(`same_as chết ${sameAs.errors.length} · same_as_chain ${sameAs.chains.length}`);
+  return sameAs.errors.length > 0 ? 1 : 0;
 }

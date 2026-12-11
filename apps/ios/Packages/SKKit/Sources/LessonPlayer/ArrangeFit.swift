@@ -77,6 +77,20 @@ public struct ArrangeFit: Equatable, Sendable {
     /// SK-116 S6: a card of the strip (its height is `bankCell`, 104 → 96).
     public static let stripCardWidth: CGFloat = 96
 
+    /// SK-166: the strip's trailing room so that its last scroll stop is a card stop. The strip
+    /// rests on card edges (view aligned); with a fixed trailing room of 20 its end stop fell
+    /// between two cards and the first card in view was cut by the screen's left edge
+    /// (`sk151-l6-02-play`, 5 cards in 373 pt). The room is what is left of the view after the
+    /// cards that fit whole, so the end stop shows the last of them whole from the page margin.
+    /// A strip that does not scroll keeps `least`.
+    public static func stripTrailingRoom(view: CGFloat, count: Int, gap: CGFloat,
+                                         card: CGFloat = stripCardWidth, least: CGFloat) -> CGFloat {
+        let pitch = card + gap
+        let fit = max(Int(((view + gap) / pitch).rounded(.down)), 1)
+        guard count > fit else { return least }
+        return max(view - (CGFloat(fit) * card + CGFloat(fit - 1) * gap), 0)
+    }
+
     /// The bank's columns: Explorer one row up to 4 cards, else 3; Discoverer one row up to 5.
     public static func bankColumns(count: Int, isExplorer: Bool) -> Int {
         if isExplorer { return count <= 4 ? max(count, 1) : 3 }

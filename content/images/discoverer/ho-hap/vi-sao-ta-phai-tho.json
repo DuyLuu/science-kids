@@ -294,18 +294,18 @@
     },
     "q4.q4_tank": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Diving_cylinder_twin_7s.JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Diving_cylinder_twin_7s.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Two diving air tanks",
-      "author": "Mark.murphy at English Wikipedia",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Diving_cylinder_twin_7s.JPG",
-      "note": "hai bình khí lặn trên sàn gỗ, không thấy chữ A2 14/11 (designer, SK-043): crop đổi cho khung 5:2 (crop cũ null).",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1970s_diving_cylinders_2_7_litres_200_bar_AB_Dykmateriel_Gothenburg_Sweden.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/1970s_diving_cylinders_2_7_litres_200_bar_AB_Dykmateriel_Gothenburg_Sweden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "1970s diving cylinders 2 7 litres 200 bar AB Dykmateriel Gothenburg Sweden",
+      "author": "R. Henrik Nilsson",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-166 (designer 11/12): thay ảnh 500×667 (Diving_cylinder_twin_7s, PD) bằng ảnh 1904×3892: hai bình khí lặn vàng đứng cạnh nhau, có van; cắt dải 5:2 phần đầu bình (hai van và vai bình), bỏ phần thân có nhãn chữ và logo. Vẫn là hai bình khí lặn, alt «Air tanks for diving» vẫn đúng.",
       "crop": {
-        "left": 0,
-        "top": 0.2,
-        "width": 1.0,
-        "height": 0.3
+        "left": 0.0525,
+        "top": 0.0283,
+        "width": 0.8929,
+        "height": 0.1747
       }
     },
     "q5": {

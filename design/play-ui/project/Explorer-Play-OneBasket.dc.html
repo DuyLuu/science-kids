@@ -218,8 +218,8 @@ a{color:#A93A27}a:hover{color:#1E1B18}
       </button>
     </div>
 
-    <!-- Sân giỏ 350 × 322: giỏ đã đủ bên trái, giỏ đang mở ở giữa, giỏ chờ bên phải -->
-    <div class="e-lay" style="--d: 120ms; position: relative; height: 322px; flex-shrink: 0">
+    <!-- Sân giỏ 350 × 308 (openTop 8: SK-166): giỏ đã đủ bên trái, giỏ đang mở ở giữa, giỏ chờ bên phải -->
+    <div class="e-lay" style="--d: 120ms; position: relative; height: 308px; flex-shrink: 0">
       <sc-for list="{{baskets}}" as="b">
         <div class="{{b.cls}}" style="position: absolute; {{b.pos}}">
           <sc-if value="{{b.isOpen}}">
@@ -373,7 +373,7 @@ class Component extends DCLogic {
     if (s.done) {
       G.forEach((g, gi) => baskets.push({
         isOpen: false, isMini: true, closed: true, cls: '',
-        pos: 'left: ' + (gi * 120) + 'px; top: 140px; width: 110px; height: 174px;',
+        pos: 'left: ' + (gi * 120) + 'px; top: 126px; width: 110px; height: 174px;',
         color: g.color, deep: g.deep, pic: g.pic, opacity: 1,
         label: 'Giỏ ' + (gi + 1) + ' trên 3: ' + g.vi + ', đã đủ',
         lidCls: '', sealCls: '', sealR: '-6px', sealT: '46px', sealW: '38px',
@@ -384,12 +384,12 @@ class Component extends DCLogic {
       const left = []; for (let i = 0; i < s.g; i++) left.push(i);
       const right = []; for (let i = s.g + 1; i < G.length; i++) right.push(i);
       left.forEach((gi, n) => {
-        const top = left.length === 1 ? 212 : (n === 0 ? 90 : 212);
+        const top = left.length === 1 ? 198 : (n === 0 ? 76 : 198);
         const justClosed = s.enter && !reduced && gi === s.g - 1;
-        // Từ chỗ giỏ lớn (đáy giữa 175, 322) về đáy giữa của giỏ nhỏ.
-        mini(gi, top, 0, true, justClosed ? ' --fx: 140px; --fy: ' + (322 - (top + 110)) + 'px; --fs: 2.71;' : '');
+        // Từ chỗ giỏ lớn (đáy giữa 175, 308) về đáy giữa của giỏ nhỏ.
+        mini(gi, top, 0, true, justClosed ? ' --fx: 140px; --fy: ' + (308 - (top + 110)) + 'px; --fs: 2.71;' : '');
       });
-      right.forEach((gi, n) => mini(gi, right.length === 1 ? 212 : (n === 0 ? 90 : 212), 280, false, ''));
+      right.forEach((gi, n) => mini(gi, right.length === 1 ? 198 : (n === 0 ? 76 : 198), 280, false, ''));
       const inBasket = ofGroup(cur.key).filter((k) => s.placed[k]);
       const n = inBasket.length;
       const discs = inBasket.map((k, i) => ({
@@ -399,9 +399,9 @@ class Component extends DCLogic {
       }));
       baskets.push({
         isOpen: true, isMini: false, closed: s.closing,
-        // Giỏ kế: lớn lên từ chỗ giỏ nhỏ trên cùng bên phải (đáy giữa 315, 200).
+        // Giỏ kế: lớn lên từ chỗ giỏ nhỏ trên cùng bên phải (đáy giữa 315, 186).
         cls: s.enter && !reduced ? 'e-move' : '',
-        pos: 'left: 80px; top: 22px; width: 190px; height: 300px;' + (s.enter && !reduced ? ' --fx: 140px; --fy: -122px; --fs: 0.37; --fo: 0.45;' : ''),
+        pos: 'left: 80px; top: 8px; width: 190px; height: 300px;' + (s.enter && !reduced ? ' --fx: 140px; --fy: -122px; --fs: 0.37; --fo: 0.45;' : ''),
         // Nắp đậy lên thì đĩa nằm dưới nắp (mờ đi 120 ms lúc nắp chạm miệng giỏ).
         color: cur.color, deep: cur.deep, text: cur.text, pic: cur.pic, discs: s.closing ? [] : discs,
         nameTop: cur.en, nameSub: this.props.showVi === false ? '' : cur.vi,

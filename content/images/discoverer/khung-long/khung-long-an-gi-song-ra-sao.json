@@ -85,7 +85,7 @@
         ]
       },
       "title": "A fossil jaw with many flat teeth",
-      "note": "Ảnh trong bài báo khoa học (Xing và cộng sự), cắt ô A. Dự phòng: «Trachodon-teeth» (public domain, đen trắng, rõ mặt nghiền hơn nhưng lệch kiểu màu với hai lựa chọn kia của q2). A2 14/11 (designer, SK-043): hình ghép một phần (đệm khung, không cắt vật chính). Lấy 60% bên trái dải răng (ô A của hình gốc, không chữ), đặt giữa ô vuông nền trắng. Ảnh nhỏ (346 px): nên thay ảnh hàm răng phẳng chụp gần khi có mạng."
+      "note": "Ảnh trong bài báo khoa học (Xing và cộng sự), cắt ô A. Dự phòng: «Trachodon-teeth» (public domain, đen trắng, rõ mặt nghiền hơn nhưng lệch kiểu màu với hai lựa chọn kia của q2). A2 14/11 (designer, SK-043): hình ghép một phần (đệm khung, không cắt vật chính). Lấy 60% bên trái dải răng (ô A của hình gốc, không chữ), đặt giữa ô vuông nền trắng. SK-166 (designer 11/12): dựng lại từ bản 896 px của cùng ảnh (70% bên trái dải răng, đệm trắng vuông 630×630, trước 346×346); không đổi nội dung."
     },
     "tray.tray_fern": {
       "same_as": "vocab.fern",
@@ -239,10 +239,10 @@
       "crop": {
         "left": 0.06,
         "top": 0.07,
-        "width": 0.3,
-        "height": 0.25
+        "width": 0.31,
+        "height": 0.2585
       },
-      "note": "Dùng lại ảnh của tray.tray_flat_teeth, cắt riêng."
+      "note": "Dùng lại ảnh của tray.tray_flat_teeth, cắt riêng. SK-166 (designer 11/12): crop rộng thêm 1% (0,3 → 0,31) để ảnh gốc 1991 px cho 617×267, qua ngưỡng 600."
     },
     "q2.q2_pencil": {
       "source": "Wikimedia Commons",

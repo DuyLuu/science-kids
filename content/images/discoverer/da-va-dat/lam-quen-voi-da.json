@@ -54,12 +54,12 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "openverse_id": "44e22d02-12ff-4533-8507-50ebc371a86b",
       "crop": {
-        "left": 0.12,
-        "top": 0.0,
-        "width": 0.45,
-        "height": 0.6
+        "left": 0.1,
+        "top": 0.02,
+        "width": 0.7,
+        "height": 0.93
       },
-      "note": "Mấy viên gạch nung xếp chồng (Openverse/Flickr, đã kiểm trang gốc); không có ảnh một viên gạch đơn hợp lệ, cắt một chồng gạch (đề xuất đổi alt thành số nhiều)."
+      "note": "SK-166 (designer 11/12): crop rộng thêm (0,45 × 0,6 → 0,7 × 0,93, cùng tỉ lệ) để ảnh 1024×680 cho 717×632, qua ngưỡng 600; vẫn là các chồng gạch nung. Mấy viên gạch nung xếp chồng (Openverse/Flickr, đã kiểm trang gốc); không có ảnh một viên gạch đơn hợp lệ, cắt một chồng gạch (đề xuất đổi alt thành số nhiều)."
     },
     "tray.tray_concrete": {
       "source": "Wikimedia Commons",
@@ -86,7 +86,7 @@
       "note": "Mặt đường nhựa xám lấm tấm đá dăm, chụp thẳng từ trên xuống."
     },
     "q1": {
-      "same_as": "q1.q1_mountain",
+      "same_as": "tray.tray_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q2": {

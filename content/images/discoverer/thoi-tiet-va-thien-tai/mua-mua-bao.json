@@ -62,7 +62,7 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "tray.tray_mountains": {
-      "same_as": "q1.q1_mountain",
+      "same_as": "tray.tray_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "tray.tray_cloud_tower": {
@@ -139,7 +139,7 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q1.q1_mountain": {
-      "same_as": "q1.q1_mountain",
+      "same_as": "tray.tray_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q1.q1_forest": {

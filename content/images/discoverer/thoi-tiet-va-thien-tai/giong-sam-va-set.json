@@ -243,7 +243,7 @@
       "note": "SK-063 (designer 22/11): tháp ăng-ten thép trên đỉnh đồi phủ rừng, trời xanh; cắt lấy ngọn tháp cao nhất bên phải (bỏ ba tháp bên trái); không biển, không chữ."
     },
     "q3.q3_peak": {
-      "same_as": "q1.q1_mountain",
+      "same_as": "tray.tray_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q3.q3_bush": {

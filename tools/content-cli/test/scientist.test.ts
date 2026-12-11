@@ -45,6 +45,8 @@ function sciRules(): Record<string, any> {
   const copy = JSON.parse(readFileSync(path.join(REPO, "content", "rules.json"), "utf8"));
   copy.scientist.authoring.dok_mix = [2, 3, 1];
   copy.scientist.authoring.option_count.single_choice = [3, 4];
+  // SK-166: rubric_* are errors now and the fixture lesson is not written to the rubric; these tests are about the SK-101 codes.
+  for (const group of Object.values<any>(copy)) if (group?.authoring) group.authoring.rubric_warnings = false;
   return copy;
 }
 

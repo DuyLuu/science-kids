@@ -197,6 +197,7 @@ struct OneBasketSessionTests {
     @Test(arguments: [4, 6])
     func messageRowFitsItsLongestLine(_ itemCount: Int) {
         // iPhone 16 page about 740 (above); iPhone 16e (844 − 47 − 34 − insets) about 745.
+        var keptRow = 0
         for page in [CGFloat(740), 745] {
             let before = OneBasketLayout.of(height: page, itemCount: itemCount, isRegular: false)
             #expect(OneBasketLayout.of(height: page, itemCount: itemCount, isRegular: false, messageNeed: 100) == before,
@@ -210,11 +211,25 @@ struct OneBasketSessionTests {
                     + 3 * OneBasketLayout.gap
                 #expect(total <= page + 0.5, "\(name): \(total)")
                 #expect(layout.open.height >= OneBasketLayout.openLeast, "\(name): basket \(layout.open.height)")
-                #expect(layout.open.height < before.open.height, "\(name): the basket gives the room")
+                // SK-166 (openTop 22 → 8): on the 16e page the row is already 109 before any need
+                // (it shrank only to 109, the stage got its whole 308), so a need of 109 changes
+                // nothing; the basket gives room only for a need over the row the page had.
+                if need.rounded(.up) > before.messageRow {
+                    #expect(layout.open.height < before.open.height, "\(name): the basket gives the room")
+                } else {
+                    // Only the exact case above (the need equals the row the page had): the whole
+                    // layout is the one before, not just the basket. A need under the row would
+                    // already fail `messageRow == need` above, so nothing else lands here.
+                    #expect(need.rounded(.up) == before.messageRow, "\(name): row before \(before.messageRow)")
+                    #expect(layout == before, "\(name): the row was already as high, nothing moves")
+                    keptRow += 1
+                }
                 #expect(abs(layout.open.width / layout.open.height - 190.0 / 300.0) < 0.001)
                 #expect(layout.cell == before.cell && layout.cell >= 72, "\(name): cells \(layout.cell)")
             }
         }
+        // SK-166: the "row already as high" branch is the one case (a page, a need of 109), at most.
+        #expect(keptRow <= 1, "kept-row cases: \(keptRow)")
         // The canvas page: room for a taller row without shrinking anything else first.
         let canvas = OneBasketLayout.of(height: 804, itemCount: 4, isRegular: false, messageNeed: 130)
         #expect(canvas.messageRow == 130 && canvas.cell == OneBasketLayout.cellMost)

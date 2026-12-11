@@ -152,8 +152,8 @@ public enum SortAppLine {
 /// taller than that for its longest line takes the room from the open basket (down to
 /// `openLeast`), never from the shelf.
 ///
-/// iPhone: header 72 · 12 · message row 122 · 12 · stage 322 (open basket 190 × 300 at the
-/// bottom, 22 above it; small baskets × 0.368 in a column each side) · 12 · shelf (4 cards: 2
+/// iPhone: header 72 · 12 · message row 122 · 12 · stage 308 (open basket 190 × 300 at the
+/// bottom, 8 above it, `openTop`; small baskets × 0.368 in a column each side) · 12 · shelf (4 cards: 2
 /// columns; 5–6: 3 columns; 2 rows, cells 120). iPad: open basket 240 × 360, small 88 × 138,
 /// shelf 3 columns of 150; never shrinks (touch targets do not shrink on iPad).
 public struct OneBasketLayout: Equatable, Sendable {
@@ -183,8 +183,10 @@ public struct OneBasketLayout: Equatable, Sendable {
     public static let messageRowLeast: CGFloat = 108
     public static let cellMost: CGFloat = 120
     public static let cellLeast: CGFloat = 104
-    /// Above the open basket in the stage (canvas 22).
-    public static let openTop: CGFloat = 22
+    /// Above the open basket in the stage. SK-166 (designer 11/12): 22 → 8, the stage 322 → 308
+    /// (the discs rise at most 22 over the rim from y 6 of the sheet; the lid's fall stays in `gap`).
+    /// Shared with the iPad stage (`360 + openTop`).
+    public static let openTop: CGFloat = 8
     /// The open basket is never smaller than this (the name and photo stay readable).
     public static let openLeast: CGFloat = 200
 

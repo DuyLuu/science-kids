@@ -17,16 +17,19 @@ import { foldName, type MdIssue } from "../markdown/source.ts";
 import type { Block, Child, Field, ParsedMd, Section } from "../markdown/syntax.ts";
 import { countWords, factNumbers, leadSentence, sentencesOf } from "./age-rules.ts";
 
-/** Codes of this file, all warnings (README and SK-128 list the same table). */
+/**
+ * Codes of this file (README and SK-128 list the same table). SK-166 (11/12): the codes that were 0 on the
+ * whole repository (all three age groups) are errors now; the others still have lines and stay warnings.
+ */
 export const RUBRIC_CODES = {
-  rubric_sentence_length: "warning",
+  rubric_sentence_length: "error",
   rubric_term_ceiling: "warning",
   rubric_lead_sentence: "warning",
-  rubric_axis_question: "warning",
-  rubric_number_density: "warning",
-  rubric_key_point_name: "warning",
-  rubric_basis_missing: "warning",
-} as const satisfies Record<string, "warning">;
+  rubric_axis_question: "error",
+  rubric_number_density: "error",
+  rubric_key_point_name: "error",
+  rubric_basis_missing: "error",
+} as const satisfies Record<string, "warning" | "error">;
 export type RubricCode = keyof typeof RUBRIC_CODES;
 
 /** K6 (Scientist): soạn ≤ 12 từ, 13–15 cần lý do ở dòng `>`; trần máy 15 là age_words_en. */

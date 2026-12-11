@@ -24,6 +24,11 @@ import XCTest
 ///   `testSK106Lesson6RowStrip`, `testSK106Lesson8AxisStaggered`, `testSK105Lesson7StackLandscape`,
 ///   `testSK098Lesson6ShortNamesWhole` (names already ≤ 18: whole), `testExplorerBubble`.
 ///
+/// SK-166: the Discoverer and Scientist sweeps also check the bubble once checked (`messages.done`)
+/// and print `SK116 CALIBRATION <group>`: the cards over `arrange_label_max_chars` (the machine's
+/// `arrange_label_long`) shown whole or cut, and the longest names shown whole, so dev can set
+/// the limit from what the screen shows.
+///
 /// SK-136 / SK-137: `SK116_TOPICS=<syllabus key>,<key>` (`TEST_RUNNER_SK116_TOPICS` on
 /// xcodebuild's command line) narrows a sweep to the boards of those topics, so a content batch
 /// re-measures only the boards it reworded (the whole Scientist sweep runs ~34 min).
@@ -52,13 +57,16 @@ final class SK116ArrangeLabelsUITests: XCTestCase {
         var problems: [String] = []
         var names = 0
         var cuts: [String] = []
+        var calibration = Calibration(limit: Self.labelLimit(group))
         for board in boards {
             let found = check(board.lesson, name: "\(board.topic)/\(board.number) \(board.lesson.slug)", explorer: group == "explorer")
             problems += found.problems
             names += found.names
             cuts += cutList(board.lesson, group: group, probes: found.cut)
+            calibration.add(board.lesson, cut: found.cut)
         }
         print("SK116 sweep \(group): \(boards.count) boards, \(names) names measured, \(problems.count) problems, \(cuts.count) names cut")
+        if group != "explorer" { print("SK116 CALIBRATION \(group): \(calibration.summary)") }
         for problem in problems { print("SK116 \(problem)") }
         for cut in cuts { print("SK116 CUT \(cut)") }
         let attachment = XCTAttachment(string: (["file\tcard\tEN\tVI\tprobe"] + cuts).joined(separator: "\n"))
@@ -100,7 +108,73 @@ final class SK116ArrangeLabelsUITests: XCTestCase {
             XCTAssertEqual(pictures.count, places.count, "\(name): a picture probe per stack place")
         }
         XCTAssertGreaterThan(places.count, 0, "\(name): no place probe (is -SKPlayProbe on?)")
+        // SK-166: the check, every place right: the bubble says `messages.done` (machine warning
+        // `play_message_long`, e.g. *Dải Ngân Hà* done EN 80 > 78). A card's `feedback` is not
+        // measured: on Discoverer and Scientist it is only read aloud, never in the bubble.
+        let checkButton = app.buttons["lesson.arrange.check"].firstMatch
+        if checkButton.exists, checkButton.isEnabled {
+            checkButton.tap()
+            _ = A2Lesson.element(app, "lesson.play.done").waitForExistence(timeout: 5)
+            usleep(PlayDrag.settle)
+            problems += bubble(app, name: "\(name) done")
+            if let shot { PackPlay.shot(self, "\(shot)-02-done") }
+        } else {
+            problems.append("\(name): no check to tap after every card placed; \(A2Lesson.screenNow(app))")
+        }
         return (problems, measured, cut)
+    }
+
+    /// SK-166: the machine's warning `arrange_label_long` against what the screen shows. For each
+    /// card of a swept board (bank and place probes together): over `arrange_label_max_chars` of
+    /// `content/rules.json` (EN or VI) or not, cut on screen or not; the longest name shown whole.
+    /// Lets dev set the group's limit from measures, not from an estimate of the font.
+    struct Calibration {
+        let limit: (en: Int, vi: Int)?
+        var overWhole = 0, overCut = 0, underCut = 0, underWhole = 0
+        var longestWhole = (en: 0, vi: 0)
+
+        mutating func add(_ lesson: Pack.Lesson, cut: [(id: String, value: String)]) {
+            let play = lesson.raw["play"] as? [String: Any] ?? [:]
+            let slots = play["slots"] as? [[String: Any]] ?? []
+            let cutKeys = Set(cut.map { probe -> String in
+                let id = String(probe.id.dropLast(".name".count))
+                if id.hasPrefix("lesson.arrange.slot.") {
+                    let slot = String(id.dropFirst("lesson.arrange.slot.".count))
+                    return slots.first { $0["key"] as? String == slot }?["answer"] as? String ?? slot
+                }
+                return String(id.dropFirst("lesson.arrange.card.".count))
+            })
+            for card in play["cards"] as? [[String: Any]] ?? [] {
+                guard let key = card["key"] as? String, let label = card["label"] as? [String: Any] else { continue }
+                let en = (label["en"] as? String ?? "").count
+                let vi = (label["vi"] as? String ?? "").count
+                let over = limit.map { en > $0.en || vi > $0.vi } ?? false
+                let isCut = cutKeys.contains(key)
+                switch (over, isCut) {
+                case (true, true): overCut += 1
+                case (true, false): overWhole += 1
+                case (false, true): underCut += 1
+                case (false, false): underWhole += 1
+                }
+                if !isCut { longestWhole = (max(longestWhole.en, en), max(longestWhole.vi, vi)) }
+            }
+        }
+
+        var summary: String {
+            let rule = limit.map { "limit EN \($0.en) VI \($0.vi)" } ?? "no limit"
+            return "\(rule); over the limit: \(overWhole) whole, \(overCut) cut; under: \(underWhole) whole, \(underCut) cut; "
+                + "longest shown whole EN \(longestWhole.en) VI \(longestWhole.vi)"
+        }
+    }
+
+    /// `<group>.authoring.arrange_label_max_chars` of `content/rules.json` (nil when absent).
+    static func labelLimit(_ group: String) -> (en: Int, vi: Int)? {
+        guard let root = try? Pack.repoRoot(),
+              let data = try? Data(contentsOf: root.appendingPathComponent("content/rules.json")),
+              let rules = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+              let max = ((rules[group] as? [String: Any])?["authoring"] as? [String: Any])?["arrange_label_max_chars"] as? [String: Any],
+              let en = max["en"] as? Int, let vi = max["vi"] as? Int else { return nil }
+        return (en, vi)
     }
 
     /// A name the child sees whole: whole once shrunk to 0.85, and no word broken at 0.85.

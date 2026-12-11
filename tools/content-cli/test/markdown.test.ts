@@ -18,7 +18,7 @@ import { runImport, runIds, runMarkdownValidate } from "../src/markdown/command.
 import { DIFFICULTY_KEYS, LEARN_TYPES, LEGACY_PLAY_TYPES, PLAY_TYPES, QUIZ_FORMATS_MD } from "../src/markdown/convert.ts";
 import { formatMdIssue, MD_CODES, type MdIssue } from "../src/markdown/source.ts";
 import { QUIZ_FORMATS } from "../src/validate/format-renderers.ts";
-import { CLI_ROOT, LESSON_FILE, rulesFileWithoutLaterWarnings, TOPIC_FILE } from "./helpers.ts";
+import { CLI_ROOT, LESSON_FILE, rulesFileWithoutLaterWarnings, rulesFileWithoutRubric, TOPIC_FILE } from "./helpers.ts";
 
 const cli = path.join(CLI_ROOT, "src", "cli.ts");
 const REPO = path.resolve(CLI_ROOT, "..", "..");
@@ -134,7 +134,8 @@ describe("bài 1: markdown -> JSON khớp fixture (A1, A2)", () => {
     const report = checkMarkdown({
       inputs: [path.join(root, TOPIC_REL)],
       contentRoot: root,
-      rulesFile: DEFAULT_RULES_FILE,
+      // SK-166: rubric_* errors off here; the copy of lesson 1 loses `archived` and has no "Câu hỏi trục" line.
+      rulesFile: rulesFileWithoutLaterWarnings(),
       minAppVersion: "0.1.0",
       display: (file) => file,
       idsCommand: (file) => file,
@@ -184,7 +185,7 @@ describe("bài 1: markdown -> JSON khớp fixture (A1, A2)", () => {
   test("CLI import (spawn): exit 0, ghi <age_group>/<slug>/topic.json + 01-….json trùng fixture, in lệnh tts/build tiếp theo", () => {
     const root = lesson1FromContent("cli-import-src");
     const out = path.join(scratch, "cli-import");
-    const result = spawnSync(process.execPath, [cli, "import", path.join(root, TOPIC_REL), "--out", out], { cwd: CLI_ROOT, encoding: "utf8", env: { ...process.env, INIT_CWD: CLI_ROOT } });
+    const result = spawnSync(process.execPath, [cli, "import", path.join(root, TOPIC_REL), "--out", out, "--rules", rulesFileWithoutLaterWarnings()], { cwd: CLI_ROOT, encoding: "utf8", env: { ...process.env, INIT_CWD: CLI_ROOT } });
     assert.equal(result.status, 0, result.stdout + result.stderr);
     assert.deepEqual(readdirSync(path.join(out, "discoverer", "an-uong-lanh-manh")).sort(), ["01-thuc-an-cho-ta-nhung-gi.json", "topic.json"]);
     assert.deepEqual(readFileSync(path.join(out, "discoverer", "an-uong-lanh-manh", "topic.json")), readFileSync(TOPIC_FILE));
@@ -405,7 +406,7 @@ describe("gọi lệnh (D2) và không nạp tts (D1)", () => {
     )}`;
     const root = materialize("d1");
     const out = path.join(scratch, "d1-out");
-    for (const args of [["validate", path.join(root, TOPIC_REL)], ["import", path.join(root, TOPIC_REL), "--out", out], ["ids", path.join(root, TOPIC_REL)]]) {
+    for (const args of [["validate", path.join(root, TOPIC_REL), "--rules", rulesFileWithoutLaterWarnings()], ["import", path.join(root, TOPIC_REL), "--out", out, "--rules", rulesFileWithoutLaterWarnings()], ["ids", path.join(root, TOPIC_REL)]]) {
       const result = run(args, { preload: hook });
       assert.equal(result.status, 0, result.out + result.err);
       assert.doesNotMatch(result.err, /LOADED/, `${args[0]}: ${result.err}`);
@@ -426,15 +427,15 @@ describe("gọi lệnh (D2) và không nạp tts (D1)", () => {
     for (const code of Object.keys(MD_CODES)) assert.ok(readme.includes(`\`${code}\``), `README thiếu ${code}`);
   });
 
-  // Ceiling 5 s (tester, SK-123 06/12: content/ grew; the parallel suite measured 3,2-3,45 s, alone 2,95 s). Before: 3 s, not 2 s (SK-069: PM decided ahead, red twice on 27/11 at 2,08 s and 2,38 s with ~130 lessons).
-  test("validate cả thư mục content/: chạy hết, dưới 5 giây (D5)", () => {
+  // Ceiling 8 s (SK-166 11/12: content/ is now 273 files, the run took 4,1 s with only 0,9 s to spare, and the machine is often busy with builds or TTS; the test only catches a large slowdown). Was 5 s (tester, SK-123 06/12: content/ grew; the parallel suite measured 3,2-3,45 s, alone 2,95 s). Before: 3 s, not 2 s (SK-069: PM decided ahead, red twice on 27/11 at 2,08 s and 2,38 s with ~130 lessons).
+  test("validate cả thư mục content/: chạy hết, dưới 8 giây (D5)", () => {
     const started = performance.now();
     const result = run(["validate", path.join(REPO, "content")]);
     const took = performance.now() - started;
     // A lesson being written may still have errors (exit 1); this test only times the run.
     assert.ok(result.status === 0 || result.status === 1, result.out + result.err);
     assert.match(result.out, /^validate: \d+ file markdown/m);
-    assert.ok(took < 5000, `${took} ms`);
+    assert.ok(took < 8000, `${took} ms`);
   });
 });
 
@@ -1074,13 +1075,13 @@ describe("SK-069 alt_words_en, key_point_picture, --key-points", () => {
 
   test("validate --key-points in bảng ghép của mỗi bài: ô, từ chung, điểm theo ô", () => {
     const root = materialize("kp-table", good);
-    const { status, out } = quiet(() => runMarkdownValidate({ ...mdOptions(root, [TOPIC_REL]), rulesFile: DEFAULT_RULES_FILE, keyPoints: true }));
+    const { status, out } = quiet(() => runMarkdownValidate({ ...mdOptions(root, [TOPIC_REL]), rulesFile: rulesFileWithoutRubric(), keyPoints: true }));
     assert.equal(status, 0, out);
     assert.match(out, /Ghép ý chính với ô Học \(KeyPointPictures\.match, validate --key-points\):/);
     assert.match(out, /  ô: 1 "Carbohydrates" · 2 "Protein" · 3 "Fats" · 4 "Vitamins, minerals"/);
     assert.match(out, /  ý 1 → ô 1 "Carbohydrates" · 3 từ chung \(carbohydrat, giv, energy\) · điểm theo ô \[3, 0, 2, 0\]/);
     assert.match(out, /  ý 3 → ô 3 "Fats" · 3 từ chung \(fat, keep, warm\)/);
-    const plain = quiet(() => runMarkdownValidate({ ...mdOptions(root, [TOPIC_REL]), rulesFile: DEFAULT_RULES_FILE }));
+    const plain = quiet(() => runMarkdownValidate({ ...mdOptions(root, [TOPIC_REL]), rulesFile: rulesFileWithoutRubric() }));
     assert.doesNotMatch(plain.out, /Ghép ý chính với ô Học/);
   });
 });

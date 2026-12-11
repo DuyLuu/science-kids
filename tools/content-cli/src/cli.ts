@@ -38,7 +38,7 @@ validate: đọc bài markdown (thư mục: mọi thư mục chủ đề có _to
      Thư mục có syllabus.json ngay bên trong (content/) thì kiểm luôn danh mục đó (SK-030), id đối chiếu với
      markdown trong thư mục ấy; dòng: <syllabus.json> <JSON pointer> [<mã>] <thông báo>.
      Không ghi gì. Không trộn .md với .json trong một lần gọi (exit 2); file .json thì kiểm như cũ.
-     Cảnh báo rubric K1–K16 (SK-128, chỉ markdown, mọi mã chỉ là cảnh báo): rubric_sentence_length (Scientist, câu 13–15 từ không có dòng > lý do),
+     Cảnh báo rubric K1–K16 (SK-128, chỉ markdown; SK-166: sentence_length, axis_question, key_point_name, basis_missing là lỗi, các mã khác là cảnh báo): rubric_sentence_length (Scientist, câu 13–15 từ không có dòng > lý do),
      rubric_term_ceiling (K14 máy vượt trần 2 · 3 · 4, theo thứ tự học; xem lệnh terms), rubric_lead_sentence (câu đầu đoạn có từ in đậm,
      thuật ngữ mới, dạng định nghĩa), rubric_axis_question (thiếu "> Câu hỏi trục:"), rubric_number_density (hơn một con số mỗi đoạn),
      rubric_key_point_name (ý chính chủ yếu đặt tên), rubric_basis_missing (SK-161, chỉ Explorer: câu Khởi động/Quiz thiếu "> dựa trên ô" / "> ôn bài").

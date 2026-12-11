@@ -16,7 +16,7 @@ import { DEFAULT_RULES_FILE } from "../src/paths.ts";
 import { runMarkdownValidate } from "../src/markdown/command.ts";
 import { contentIndex } from "../src/markdown/files.ts";
 import { SYLLABUS_CODES } from "../src/markdown/syllabus.ts";
-import { CLI_ROOT, rulesFileWithoutLaterWarnings } from "./helpers.ts";
+import { CLI_ROOT, rulesFileWithoutLaterWarnings, rulesFileWithoutRubric } from "./helpers.ts";
 
 const cli = path.join(CLI_ROOT, "src", "cli.ts");
 const REPO = path.resolve(CLI_ROOT, "..", "..");
@@ -82,6 +82,8 @@ function linkedSlot(syllabus: Syllabus) {
 }
 
 function cliRun(args: string[], cwd = CLI_ROOT) {
+  // SK-166: rubric_* are errors; the copied lesson 1 is not written to the rubric, so validate runs with them off.
+  if (args[0] === "validate" && !args.includes("--rules")) args = [...args, "--rules", rulesFileWithoutRubric()];
   const result = spawnSync(process.execPath, [cli, ...args], { cwd, encoding: "utf8", env: { ...process.env, INIT_CWD: cwd } });
   return { status: result.status, out: result.stdout, err: result.stderr, lines: result.stdout.split("\n").filter(Boolean) };
 }

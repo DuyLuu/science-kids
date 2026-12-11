@@ -13,7 +13,7 @@ import { auditTopicDir } from "../src/quiz/command.ts";
 import { parseMarkdown } from "../src/markdown/syntax.ts";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
 import { checkTopicRoute, realPlayForm, THINKING_TOOLS, TOPIC_CODES, type RouteLesson, type RouteTopic, type TopicRules } from "../src/validate/topic-route.ts";
-import { CLI_ROOT } from "./helpers.ts";
+import { CLI_ROOT, rulesFileWithoutRubric } from "./helpers.ts";
 
 const { rules } = loadRules(DEFAULT_RULES_FILE);
 const DISCOVERER = rules!.discoverer!.topic as TopicRules;
@@ -343,7 +343,7 @@ describe("SK-081 trên markdown (check.ts)", () => {
     const report = checkMarkdown({
       inputs: inputs.map((input) => path.join(root, input)),
       contentRoot: root,
-      rulesFile: DEFAULT_RULES_FILE,
+      rulesFile: rulesFileWithoutRubric(),
       minAppVersion: "0.1.0",
       display: (file) => path.relative(root, file),
       idsCommand: (file) => file,
@@ -397,7 +397,7 @@ describe("SK-081 trên markdown (check.ts)", () => {
   test("CLI: --topic-summary in bảng tóm tắt; --topic-rules=off tắt mã topic_*; giá trị khác on/off thì exit 2", () => {
     const root = copy("cli");
     const cli = path.join(CLI_ROOT, "src", "cli.ts");
-    const spawn = (...args: string[]) => spawnSync(process.execPath, [cli, "validate", path.join(root, TOPIC_REL), "--content-root", root, ...args], { cwd: CLI_ROOT, encoding: "utf8", env: { ...process.env, INIT_CWD: CLI_ROOT } });
+    const spawn = (...args: string[]) => spawnSync(process.execPath, [cli, "validate", path.join(root, TOPIC_REL), "--content-root", root, "--rules", rulesFileWithoutRubric(), ...args], { cwd: CLI_ROOT, encoding: "utf8", env: { ...process.env, INIT_CWD: CLI_ROOT } });
     const summary = spawn("--topic-summary");
     assert.equal(summary.status, 0, summary.stdout + summary.stderr);
     assert.match(summary.stdout, /\[topic_route_missing\] cảnh báo: /);

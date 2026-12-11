@@ -544,6 +544,7 @@ Mỗi dòng: `<file> <JSON pointer> [<mã>] <thông báo>`. Cảnh báo có `c�
 | `age_format_variety` | lỗi | Số format khác nhau < `min_formats` | `/quiz` |
 | `age_dok_order` | cảnh báo | DOK giảm giữa hai câu quiz liên tiếp | `/quiz/<i>/dok` (câu sau) |
 | `age_words_en` | cảnh báo | Một câu EN dài hơn `max_words_en` từ | chuỗi, vd `/quiz/2/prompt/en` |
+| `multi_choice_single_correct` | cảnh báo | SK-166: câu `multi_choice` ở Khởi động hoặc Quiz có đúng 1 đáp án đúng mà `instruction.en` hứa nhiều ("Pick all…", "all the right answers"). "Pick the right answer or answers." không bị bắt. Sửa chữ hoặc đổi `single_choice` | `/quiz/4/instruction` |
 | `format_not_rendered` | lỗi ở `build`, cảnh báo ở `validate` | Format chưa hiện được ở bản app của chủ đề; SK-080: cả dạng Chơi (`PLAY_FIRST_APP_VERSION`: `sort_into_groups` 0.1.0, `arrange_board` chưa có) | `/quiz/<i>/format`, `/play/type` |
 | `image_missing` | cảnh báo | Thiếu `image` ở chỗ `image_expected` ghi (SK-033); Duy duyệt bài thử thì chuyển chỗ đó sang `image_required`. Không báo ở nội dung lưu kho (SK-062) | câu `/quiz/1`, lựa chọn `/quiz/0/options/2`, thẻ từ `/quiz/1/bank/0`, món `/play/items/3` |
 | `image_brief_keywords` | cảnh báo | `brief` thiếu "Từ khoá tìm ảnh (EN): …" (khi `image_search_keywords: true`), brief dùng lại không nêu key, hoặc brief ghép không có từ khoá lẫn hình dùng lại. Không báo ở nội dung lưu kho (SK-062) | `…/image/brief`, hoặc `…/image` khi không có brief |
@@ -972,7 +973,7 @@ Năm danh sách (`common-words-en.txt`, `non-concept-words-en.txt`, `same-root-e
 
 ### Cảnh báo rubric trong `validate` (và `import`)
 
-Mọi mã **warning**, không làm `validate` đỏ (exit 0); pm đổi sang error sau các lô SK-125. Chỉ chạy trên markdown, cho bài không lưu kho đã qua ba bước của `validate`. Tắt được bằng `authoring.rubric_warnings: false` của nhóm trong `content/rules.json` (thiếu khoá = bật; `content/rules.json` hiện không đặt khoá này; test cũ đếm cảnh báo dùng bản rules đã tắt, `test/helpers.ts`). K14 đọc cả nhóm từ gốc nội dung nên `validate` một bài lẻ vẫn tính đúng "đã học".
+Từ SK-166 (11/12) bốn mã đo được 0 trên cả kho (cả ba nhóm tuổi) là **error** (`rubric_sentence_length`, `rubric_axis_question`, `rubric_key_point_name`, `rubric_basis_missing`: làm `validate` exit 1); ba mã còn dòng (`rubric_term_ceiling`, `rubric_lead_sentence`, `rubric_number_density`) vẫn là **warning** (exit 0). Chỉ chạy trên markdown, cho bài không lưu kho đã qua ba bước của `validate`. Tắt được bằng `authoring.rubric_warnings: false` của nhóm trong `content/rules.json` (thiếu khoá = bật; `content/rules.json` hiện không đặt khoá này; test cũ đếm cảnh báo dùng bản rules đã tắt, `test/helpers.ts`). K14 đọc cả nhóm từ gốc nội dung nên `validate` một bài lẻ vẫn tính đúng "đã học".
 
 | Mã | Luật | Báo khi |
 | --- | --- | --- |

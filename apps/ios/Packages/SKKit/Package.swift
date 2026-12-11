@@ -4,11 +4,15 @@
 // One external dependency, approved in docs/ios-test-build.md section 5: supabase-swift, only its
 // Auth and PostgREST products, used by `Sync` alone (SK-022). Pinned to an exact version; the
 // resolved versions of its own dependencies are kept in apps/ios/Package.resolved (bootstrap.sh).
+import Foundation
 import PackageDescription
 
 let package = Package(
     name: "SKKit",
-    platforms: [.iOS(.v17)],
+    // The app is iOS 17+. macOS 14 (SK-166) only lets `swift build` / `swift test` resolve the
+    // package on a Mac: supabase-swift's Auth needs macOS 13, `@Observable` macOS 14. It changes
+    // nothing on iOS; which targets build on macOS is written in SK-166 (ios-dev 11/12).
+    platforms: [.iOS(.v17), .macOS(.v14)],
     products: [
         .library(name: "DesignSystem", targets: ["DesignSystem"]),
         .library(name: "ContentModel", targets: ["ContentModel"]),
@@ -65,3 +69,16 @@ let package = Package(
         .testTarget(name: "SyncTests", dependencies: ["Sync", "Profiles"]),
     ]
 )
+
+// SK-166: `SKKIT_PORTABLE=1 swift test` on a Mac runs the modules that use no UIKit (ContentModel,
+// LessonEngine, ContentKit, Profiles, Sync) and their tests. DesignSystem, AudioKit and
+// LessonPlayer draw with UIKit / AVAudioSession and are built and tested for iOS only
+// (`xcodebuild … -destination 'generic/platform=iOS Simulator'`). Xcode never sets the variable,
+// so the app's package is unchanged.
+if ProcessInfo.processInfo.environment["SKKIT_PORTABLE"] == "1" {
+    let iOSOnly: Set<String> = ["DesignSystem", "AudioKit", "LessonPlayer"]
+    package.targets.removeAll { target in
+        iOSOnly.contains(target.name) || iOSOnly.contains(where: { target.name == "\($0)Tests" })
+    }
+    package.products.removeAll { iOSOnly.contains($0.name) }
+}

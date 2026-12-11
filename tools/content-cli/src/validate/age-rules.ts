@@ -32,6 +32,7 @@ export type IssueCode =
   | "image_brief_keywords"
   | "image_reuse_target_missing"
   | "multi_choice_correct_spread"
+  | "multi_choice_single_correct"
   | "vocab_item_uses_lesson_word"
   | "fact_words_en"
   | "fact_same_as_sentence"
@@ -99,6 +100,8 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   // SK-047: a warning while content-editor reworked the 40 Discoverer lessons; an error since the
   // content passed (15/11), so validate exits 1 and build stops on it.
   multi_choice_correct_spread: "error",
+  // SK-166: a multi_choice with exactly one right answer whose instruction promises several ("Pick all the right answers.").
+  multi_choice_single_correct: "warning",
   // SK-047 wave 1: an approximation (label vs vocab term), so it stays a warning.
   vocab_item_uses_lesson_word: "warning",
   // SK-070: `fact` ("Bé có biết?") of an explore_groups group.
@@ -234,6 +237,7 @@ type QuizItem = {
   dok: number;
   image?: unknown;
   misconception_id?: string;
+  instruction?: { en?: string };
   options?: Entry[];
   items?: Entry[];
   bank?: Entry[];
@@ -364,6 +368,7 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
         });
       }
       if (authoring) checkQuiz(lesson, (lesson.data.quiz ?? []) as QuizItem[], authoring, group, push);
+      checkSingleCorrect(lesson, lesson.data, push);
       checkPlayType(lesson, lesson.data.play as { type?: string } | undefined, authoring, group, push);
       // SK-080: a Chơi type needs an app that draws it too; an older app skips the Chơi step.
       const playType = (lesson.data.play as { type?: string } | undefined)?.type;
@@ -387,7 +392,7 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
       checkScientistLesson(lesson, authoring, group, push);
       if ((lesson.data.play as { type?: string } | undefined)?.type === "arrange_board") checkArrange(lesson, lesson.data.play as ArrangeBoard, "/play", "Chơi", authoring, group, push);
       checkLayoutMismatch(lesson, push);
-      if (authoring?.play_message_max_chars) checkPlayMessages(lesson, authoring.play_message_max_chars, group, push);
+      if (authoring?.play_message_max_chars) checkPlayMessages(lesson, authoring.play_message_max_chars, group, (rules as Record<string, { arrange_mode?: string } | undefined>)[group]?.arrange_mode, push);
       checkSort(lesson, lesson.data.play as Sort | undefined, authoring, group, { topic: String(topic.data.slug), slug: String(lesson.data.slug), order: Number(lesson.data.order) }, push);
       if (authoring?.vocab_item_uses_lesson_word === true) checkVocabItems(lesson, push);
       checkCoverImage(lesson, push);
@@ -685,16 +690,20 @@ type PlayLines = { messages?: Record<string, { en?: string; vi?: string } | unde
 
 /**
  * SK-116 (designer spec S2, S7) play_message_long (warning): what the mascot bubble of ## Chơi says,
- * every `messages.*` and every card `feedback` (arrange_board cards, sort_into_groups items), longer
+ * every `messages.*` and every card `feedback` (arrange_board cards of one_slot_at_a_time boards, sort_into_groups items), longer
  * than play_message_max_chars of the group (Discoverer, Scientist EN 78 / VI 100; Explorer 66 / 80).
  * One line per sentence and language.
  */
-function checkPlayMessages(lesson: AgeDoc, max: { en: number; vi: number }, group: string, push: Push) {
-  const play = lesson.data.play as PlayLines | undefined;
+function checkPlayMessages(lesson: AgeDoc, max: { en: number; vi: number }, group: string, arrangeMode: string | undefined, push: Push) {
+  const play = lesson.data.play as (PlayLines & { type?: string }) | undefined;
   if (!play) return;
+  // SK-166 (ios-dev): an arrange_board played as check_all (Discoverer, Scientist; also when the key is missing) only speaks a
+  // card's feedback, the bubble never shows it, so it cannot be cut. one_slot_at_a_time (Explorer) shows it.
+  const feedbackShown = !(play.type === "arrange_board" && arrangeMode !== "one_slot_at_a_time");
   const lines: { pointer: string; what: string; text?: { en?: string; vi?: string } }[] = [];
   for (const [name, text] of Object.entries(play.messages ?? {})) lines.push({ pointer: `/play/messages/${name}`, what: `messages.${name}`, text });
   for (const field of ["cards", "items"] as const) {
+    if (field === "cards" && !feedbackShown) continue;
     (play[field] ?? []).forEach((entry, j) => entry.feedback && lines.push({ pointer: `/play/${field}/${j}/feedback`, what: `${entry.key} feedback`, text: entry.feedback }));
   }
   for (const line of lines) {
@@ -866,6 +875,27 @@ function checkQuiz(doc: AgeDoc, quiz: QuizItem[], authoring: Authoring, group: s
   for (let i = 1; i < quiz.length; i++) {
     const [before, now] = [quiz[i - 1]!.dok, quiz[i]!.dok];
     if (now < before) push(doc, `/quiz/${i}/dok`, "age_dok_order", `DOK giảm từ ${before} (câu ${i}) xuống ${now} (câu ${i + 1}); quiz xếp dễ → khó`);
+  }
+}
+
+/**
+ * SK-166: true when an instruction promises more than one right answer: "Pick all the right answers.",
+ * "Pick all …", "all the right/correct answers". "Pick the right answer or answers." does not promise.
+ */
+export function promisesSeveralAnswers(instructionEn: string): boolean {
+  return /\bpick all\b/i.test(instructionEn) || /\ball (?:of )?the (?:right|correct) answers\b/i.test(instructionEn);
+}
+
+/** multi_choice_single_correct (warning): a multi_choice of the warm-up or quiz with one right answer and an instruction that promises several. */
+function checkSingleCorrect(doc: AgeDoc, data: Record<string, unknown>, push: Push) {
+  for (const section of ["warmup", "quiz"] as const) {
+    ((data[section] ?? []) as QuizItem[]).forEach((item, i) => {
+      if (item.format !== "multi_choice" || typeof item.instruction?.en !== "string") return;
+      const right = (item.options ?? []).filter((option) => option.correct === true).length;
+      if (right === 1 && promisesSeveralAnswers(item.instruction.en)) {
+        push(doc, `/${section}/${i}/instruction`, "multi_choice_single_correct", `câu ${item.key} là multi_choice chỉ có 1 đáp án đúng nhưng instruction hứa nhiều đáp án ("${item.instruction.en}"): đổi chữ thành "Pick the right answer or answers." hoặc đổi sang single_choice (SK-166)`);
+      }
+    });
   }
 }
 

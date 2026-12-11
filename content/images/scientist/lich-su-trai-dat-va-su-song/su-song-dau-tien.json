@@ -346,9 +346,6 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 4.0."
     },
-    "vocab.ancient": {
-      "same_as": "learn.read.read_p3"
-    },
     "reward.living_stromatolites": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Hamelin_Pool_(Stromatolites)_(2051682115).jpg",

@@ -246,12 +246,12 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg",
       "crop": {
-        "left": 0.4375,
-        "top": 0.0407,
-        "width": 0.1771,
-        "height": 0.3704
+        "left": 0.371,
+        "top": 0.04,
+        "width": 0.32,
+        "height": 0.6688
       },
-      "note": "NOAA Photo Library expl2285 (Lost City 2005, NOAA/OAR/OER cùng IFE, URI-IAO, UW; trang ghi PD): \"a lone bioluminescent jellyfish\" trong nước tối. Khung video nhỏ, crop chặt quanh con sứa (khoảng 227×267 px sau fetch): ảnh mềm, chỉ dùng ở ô kệ, thẻ 4:5 q3, thẻ xếp q4 (ô nhỏ). Trước đây là nguồn của ô Học explore_glow (nay là giấy cắt)."
+      "note": "NOAA Photo Library expl2285 (Lost City 2005, NOAA/OAR/OER cùng IFE, URI-IAO, UW; trang ghi PD): \"a lone bioluminescent jellyfish\" trong nước tối. SK-166 (designer 11/12): khung video 1920×1080 (trước tải bản 1280); crop rộng hơn quanh con sứa, vẫn một con sứa trong nước tối, sau fetch khoảng 614×722; ảnh vẫn mềm (khung video), dùng ở ô kệ, thẻ 4:5 q3, thẻ xếp q4. Trước đây là nguồn của ô Học explore_glow (nay là giấy cắt)."
     },
     "q3.q3_moon": {
       "same_as": "q1.q1_moon",
