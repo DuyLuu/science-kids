@@ -411,6 +411,48 @@
     "tray.tray_hot": {
       "same_as": "learn.explore.explore_sunny",
       "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    },
+    "arrange.arrange_sunny": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coconut_tree_view_in_summer_weather.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Coconut_tree_view_in_summer_weather.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coconut tree view in summer weather",
+      "author": "Harsh saha",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.35,
+        "top": 0,
+        "width": 0.5627,
+        "height": 1
+      },
+      "note": "Designer 11/12, SK-165 vòng sửa ảnh: ngày nắng rõ: trời xanh đậm, hai cây dừa cao và tán cây xanh sáng dưới nắng; không người, không chữ; crop vuông ~2296 px. Thay explore_sunny (Mặt Trời mờ, nền xám, giống ngày đông)."
+    },
+    "arrange.arrange_autumn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-10-24_-_vivid_yellow_ginkgo_leaf_on_distant_twig_against_a_blue_sky_-_DSM4694.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/2024-10-24_-_vivid_yellow_ginkgo_leaf_on_distant_twig_against_a_blue_sky_-_DSM4694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "2024-10-24 - vivid yellow ginkgo leaf on distant twig against a blue sky - DSM4694",
+      "author": "Franz van Duns",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.6667
+      },
+      "note": "Designer 11/12, SK-165: cùng ảnh q4_yellow/q2 (lá bạch quả vàng, trời xanh trong), crop vuông 1:1 (2000 px) thấy cả hai lá. Không dùng lại explore_autumn vì explore_autumn, vocab.autumn, vocab.cool đã ba chỗ: thêm thẻ nữa là places_in_lesson 4. Trời xanh trong khớp feedback của thẻ."
+    },
+    "arrange.arrange_winter": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dry_grass_with_frost_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dry_grass_with_frost_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dry grass with frost 2",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Designer 11/12, SK-165 (phiên chính chốt): cỏ khô phủ sương giá trắng, rõ là lạnh; không người, không chữ; ảnh gốc đã vuông 3283 px, không crop. Thay ảnh phố sương (khó đọc là lạnh). Khác explore_winter, vocab.winter, q6."
     }
   }
 }

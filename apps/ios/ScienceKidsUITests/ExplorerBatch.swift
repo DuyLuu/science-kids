@@ -107,6 +107,31 @@ enum ExplorerBatch {
         return problems
     }
 
+    /// SK-165: the Explorer `arrange_board` bubble (`PlayBubbleRow`, probes `lesson.play.message.first`
+    /// / `.second`, `-SKPlayProbe YES`, value `whole|cut;fit85=whole|cut;second=…;shown=…;needs=…`)
+    /// prints the line now shown whole: `fit85=whole`, what the child sees once the line shrinks to
+    /// 0.85 (the SK-116 criterion; the 1.0 result is only printed). The board's row has no
+    /// `.longest` probe: only the line on screen is measured. Empty when whole.
+    static func arrangeBubbleCut(_ app: XCUIApplication, name: String) -> [String] {
+        let first = A2Lesson.element(app, "lesson.play.message.first")
+        guard first.waitForExistence(timeout: 5) else { return ["\(name): no bubble probe (is -SKPlayProbe on?)"] }
+        var problems: [String] = []
+        let firstValue = first.value as? String ?? ""
+        var secondValue = "none"
+        if !firstValue.contains("fit85=whole") { problems.append("\(name): bubble EN \(firstValue)") }
+        if firstValue.contains("second=true") {
+            let second = A2Lesson.element(app, "lesson.play.message.second")
+            if !second.waitForExistence(timeout: 2) {
+                problems.append("\(name): no bubble VI probe")
+            } else {
+                secondValue = second.value as? String ?? ""
+                if !secondValue.contains("fit85=whole") { problems.append("\(name): bubble VI \(secondValue)") }
+            }
+        }
+        print("SK165 arrange bubble \(name): first \(firstValue) · second \(secondValue)")
+        return problems
+    }
+
     /// The number after `name=` in a probe value (`…;name=12;…`).
     static func probeNumber(_ value: String, _ name: String) -> Int? {
         value.split(separator: ";").first { $0.hasPrefix("\(name)=") }.flatMap { Int($0.dropFirst(name.count + 1)) }
@@ -149,14 +174,21 @@ enum ExplorerBatch {
 
     // MARK: A whole lesson
 
-    /// A `sort_into_groups` Explorer lesson from Khởi động to Thưởng, all right on the first try:
-    /// Học page by page, the baskets one at a time, the quiz, Tổng kết read against the pack (one
-    /// card per key point with its words; page 2 exactly the words of `word_list`, the objective,
-    /// the myth card when the app's rule gives one, with its claim), Thưởng. Shots `<shots>-00…05`.
+    /// An Explorer lesson from Khởi động to Thưởng, all right on the first try: Học page by page,
+    /// Chơi (the baskets one at a time, or, SK-165, the `arrange_board` one place at a time with
+    /// its bubble checked at the start and once done), the quiz, Tổng kết read against the pack
+    /// (one card per key point with its words; page 2 exactly the words of `word_list`, the
+    /// objective, the myth card when the app's rule gives one, with its claim), Thưởng. Shots
+    /// `<shots>-00…05` (`-01-baskets` or `-01-board`, `-01-board-done`).
     static func playToReward(_ lesson: Pack.Lesson, test: XCTestCase, shots: String, name: String,
                              file: StaticString = #filePath, line: UInt = #line) {
-        XCTAssertEqual(play(lesson)["type"] as? String, "sort_into_groups", "\(name) plays baskets", file: file, line: line)
-        XCTAssertFalse(lesson.sortCards.isEmpty, "\(name): cards in the baskets", file: file, line: line)
+        let type = play(lesson)["type"] as? String
+        XCTAssertTrue(type == "sort_into_groups" || type == "arrange_board", "\(name): play is \(type ?? "none")", file: file, line: line)
+        if type == "arrange_board" {
+            XCTAssertFalse(lesson.arrangeCards.isEmpty, "\(name): cards on the board", file: file, line: line)
+        } else {
+            XCTAssertFalse(lesson.sortCards.isEmpty, "\(name): cards in the baskets", file: file, line: line)
+        }
         let app = PackPlay.launch(openLesson: lesson.id)
         defer { app.terminate() }
 
@@ -172,12 +204,30 @@ enum ExplorerBatch {
         PackPlay.shot(test, "\(shots)-00-learn1")
         A2Lesson.learn(app, file: file, line: line)
 
-        // Chơi: one basket at a time, every card in, the arrow.
-        let groups = Set(lesson.sortCards.map(\.group))
-        XCTAssertTrue(waitAnyBasket(app, groups), "\(name): a basket of \(groups.sorted()); \(A2Lesson.screenNow(app))", file: file, line: line)
-        usleep(PlayDrag.settle)
-        PackPlay.shot(test, "\(shots)-01-baskets")
-        PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug, file: file, line: line)
+        if type == "arrange_board" {
+            // Chơi: the board, one place at a time, every card right on the first tap, the arrow.
+            let first = lesson.arrangeCards.first ?? ""
+            XCTAssertTrue(app.buttons["lesson.arrange.card.\(first)"].firstMatch.waitForExistence(timeout: 20),
+                          "\(name): the board's card \(first); \(A2Lesson.screenNow(app))", file: file, line: line)
+            XCTAssertFalse(app.buttons["lesson.arrange.check"].firstMatch.exists, "\(name): Explorer has no check button", file: file, line: line)
+            usleep(PlayDrag.settle)
+            PackPlay.shot(test, "\(shots)-01-board")
+            let start = arrangeBubbleCut(app, name: "\(name) start")
+            XCTAssertTrue(start.isEmpty, start.joined(separator: "; "), file: file, line: line)
+            PlayDrag.arrangeAll(app, lesson.arrangeCards, slug: lesson.slug, tapDone: false, file: file, line: line)
+            usleep(PlayDrag.settle)
+            PackPlay.shot(test, "\(shots)-01-board-done")
+            let done = arrangeBubbleCut(app, name: "\(name) done")
+            XCTAssertTrue(done.isEmpty, done.joined(separator: "; "), file: file, line: line)
+            A2Lesson.tap(app, "lesson.play.done", file: file, line: line)
+        } else {
+            // Chơi: one basket at a time, every card in, the arrow.
+            let groups = Set(lesson.sortCards.map(\.group))
+            XCTAssertTrue(waitAnyBasket(app, groups), "\(name): a basket of \(groups.sorted()); \(A2Lesson.screenNow(app))", file: file, line: line)
+            usleep(PlayDrag.settle)
+            PackPlay.shot(test, "\(shots)-01-baskets")
+            PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug, file: file, line: line)
+        }
 
         // Quiz: every question right on the first try.
         waitQuiz(app, lesson.slug, file: file, line: line)

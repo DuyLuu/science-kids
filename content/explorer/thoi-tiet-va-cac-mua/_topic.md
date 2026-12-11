@@ -87,6 +87,7 @@ note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 6: ý chính một
 ## Lộ trình
 
 > SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 1 · 2 · 2 · 2 · 4.
+> **SK-165 (11/12):** bài 3 đổi sang `arrange_board/axis` (nóng → lạnh). Nay ba dạng (giỏ, `axis`, `cycle`): `topic_play_variety` về 0; `topic_play_repeat` còn bài 1–2 và 5–6 (bài 2–3, 3–4 hết cặp giỏ liền nhau). Các dòng "Cảnh báo còn lại" ngay dưới là trước SK-165.
 > Cảnh báo còn lại, có lý do: (1) `topic_play_variety`: 2 dạng (giỏ, `cycle`), dưới 3; (2) `topic_play_repeat` bài 1–2, 2–3, 3–4 (giỏ, nhóm cảnh báo giỏ Duy đã chấp nhận) và **bài 5–6 cùng `cycle`** (vòng mười hai tháng, vòng bốn mùa: hai hình tư duy vòng của chủ đề; đổi một bài sang dạng khác cần `axis` hay `table` của SK-080 đợt 2). PM xem cặp 5–6 có cùng mức chấp nhận như giỏ không.
 > Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc).
 > Sửa dãy Quiz 29/11 tối: bài 6 câu q3 SC → TF (bài 5–6 trước cùng dãy SC · TF · SC · OS · SC · TF).
@@ -108,12 +109,12 @@ tier: 1
 > 2 giỏ Mùa xuân · Mùa hè, 5 thẻ (hoa đào, bánh chưng; hoa phượng, hoa sen, ve sầu); câu 5 SC.
 
 ### 03-mua-thu-va-mua-dong
-thinking_tool: cluster
-play: sort_into_groups/one_group
+thinking_tool: spectrum
+play: arrange_board/axis
 q5: single_choice
 q6: true_false
 tier: 2
-> 2 giỏ Trời lạnh · Trời nóng, 6 thẻ (mũ len, khăn len, chăn bông; nón lá, quạt nan, áo cộc tay); câu 5 SC.
+> SK-165 (content-editor 11/12, nháp AI; pm chốt bước 0): đổi giỏ Trời lạnh · Trời nóng (sáu thẻ đồ dùng) sang `axis` lạnh → nóng (lật chiều 11/12 cho khớp cái nêm "càng phải càng nhiều"): ba ô ngày đông · ngày thu · ngày nắng, không ô mốc, ba thẻ bé đặt, hai đầu trục "Cold" · "Hot". Không đặt mùa xuân (xuân và thu không hơn kém nhau chắc chắn về nhiệt độ ở miền Bắc). Ba thẻ dùng ảnh có sẵn, chỉ crop. Câu 5 SC. (Lịch sử: 2 giỏ, 6 thẻ mũ len, khăn len, chăn bông; nón lá, quạt nan, áo cộc tay.)
 
 ### 04-mua-mua-va-mua-kho
 thinking_tool: cluster

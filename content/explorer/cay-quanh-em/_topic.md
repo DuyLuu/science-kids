@@ -97,6 +97,7 @@ note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L6 common
 
 > SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 1 · 2 · 2 · 3 · 3 · 4.
 > Cảnh báo còn lại, có lý do: `topic_play_variety` (2 dạng: `row`, giỏ) và `topic_play_repeat` bài 2–3, 3–4, 4–5, 5–6, 6–7 (giỏ liền nhau): nhóm cảnh báo giỏ Duy đã chấp nhận (R2 phương án 1). Dạng đích sau mốc (SK-080 đợt 2): bài 3 có thể là `stack` (lá · thân · rễ, trên xuống dưới), chưa khai báo.
+> **SK-165 (11/12):** bài 7 đổi sang `arrange_board/cycle` (vòng đời xoài). Nay ba dạng (`row`, giỏ, `cycle`): `topic_play_variety` về 0; `topic_play_repeat` còn bài 2–3, 3–4, 4–5, 5–6 (bốn cặp giỏ, nhóm Duy đã chấp nhận; máy báo thật khi dev chạy). Đoạn "Phần Chơi (giỏ, SK-071)" dưới đây là lịch sử cho bài 7.
 > Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc). Không đổi dãy Quiz: bảy bài, không cặp liền nhau nào cùng dãy sáu format.
 > E2 29/11 tối (SK-082 danh sách Quiz Explorer; PM chốt sau E1 mục 4, 8): bài 1 câu q4 `order_sequence` (lặp bảng ráp) → `true_false` ý 1.3 có từ "shoot"; câu q5 bài 1 giữ (khoá SC). Bài 2 q1 (đáp án "light"), bài 3 q5 (ý 3.3, "branches"), bài 4 q5 (ý 4.2), bài 5 q5 (thêm "fruit"), bài 7 q1 (thêm "petals"), q5 (ý 7.3). Mọi câu 5 đổi chữ vẫn giữ đúng format SC của khối dưới. Dãy sau E2: SC·TF·TF·TF·SC·TF · SC·TF·SC·OS·SC·TF · SC·TF·TF·OS·SC·TF · SC·TF·SC·OS·SC·TF · TF·TF·SC·SC·SC·TF · SC·TF·TF·TF·SC·TF · SC·TF·TF·SC·SC·TF; không hai bài liền nhau trùng.
 
@@ -149,12 +150,13 @@ tier: 3
 > 3 giỏ Lá dài · Lá tròn · Lá li ti, 4 thẻ gần nhau (lá ngô; lá bàng đỏ, lá bàng xanh; lá trinh nữ); câu 5 SC. Theo bảng 4 thẻ là bậc 2; ghi 3 vì thẻ bẫy màu (lá bàng đỏ vào giỏ lá tròn, phải nhìn hình dáng, không nhìn màu).
 
 ### 07-hoa-nhieu-mau-nhieu-hinh
-thinking_tool: cluster
-play: sort_into_groups/one_group
+thinking_tool: feedback_loop
+play: arrange_board/cycle
 q5: single_choice
 q6: true_false
 tier: 4
 capstone: true
+> SK-165 (content-editor 11/12, nháp AI; pm chốt bước 0): đổi giỏ Hoa · Quả · Hạt (sáu thẻ) sang `cycle` vòng đời cây xoài, năm ô, ô mốc hạt xoài, bốn thẻ bé đặt (cây xoài con, cây xoài to, hoa xoài, xoài xanh). Khớp bậc 4 (bốn thẻ có mốc). Ý ráp cả chủ đề: hạt mọc thành cây, hoa thành quả, trong quả có hạt. Ba ảnh mới (hạt xoài, cây xoài con, hoa xoài). Lệch với mục tiêu bài ("so hoa theo màu và hình") ghi ở mục Chơi của bài.
 > Ráp hình lớn (29/11 tối, đã đổi Chơi): 3 giỏ Hoa · Quả · Hạt, 6 thẻ (hoa sen, hoa giấy của bài 7; bí non, xoài xanh của bài 4; lạc của bài 5; đậu xanh của bài 1). Ý cả chủ đề: hạt mọc thành cây, hoa thành quả, trong quả có hạt. Giỏ màu cũ (Hồng · Vàng · Không có hoa) bỏ; ý "có cây không có hoa" còn ở ô Học, câu q6.
 
 ## Ghi chú
@@ -448,7 +450,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | 4 | Fruit · Quả (2) `gi_dong` cây cà chua (bài 5 `explore_eat_fruits`); Bud · Nụ (1) `cham` nụ sen (ảnh mới); Flower · Hoa (2) `vang_hoe` hoa sen `w1_lotus` | quả xoài xanh, quả bí non; nụ hoa bí; hoa bí, hoa mười giờ | theo luật; bỏ nhóm `limit` Not from a plant (trứng, bi); thứ tự giỏ không theo chuỗi nụ, hoa, quả (khỏi làm sẵn câu q4) |
 | 5 | Root · Rễ (2) `vang_hoe` rễ cây (bài 3 `explore_roots`); Flower · Hoa (2) `cham` hoa mười giờ (bài 4 `explore_look`); Seed · Hạt (2) `nau_dat` đậu xanh (bài 1 `explore_seeds`) | cà rốt, củ cải trắng; súp lơ, hoa bí; hạt lạc, hạt sen | theo luật; bỏ nhóm `limit` From animals (trứng, cá) |
 | 6 | Long leaves · Lá dài (1) `cham` lá chuối `explore_banana_leaf`; Round leaves · Lá tròn (2) `vang_hoe` lá sen (ảnh mới); Tiny leaves · Lá li ti (1) `gi_dong` lá phượng `explore_flame_leaf` | lá ngô (ảnh mới); lá bàng, lá bàng đỏ; lá trinh nữ | theo luật; bỏ nhóm `limit` Not a leaf (hoa sen, xoài xanh) |
-| 7 | No flowers · Không có hoa (1) `gi_dong` dương xỉ `explore_no_flowers`; Pink flowers · Hoa màu hồng (2) `cham` hoa mười giờ (bài 4 `explore_look`); Yellow flowers · Hoa màu vàng (1) `vang_hoe` hoa bí (bài 4 `tray_pumpkin_flower`) | rêu; hoa sen, hoa giấy; hướng dương | lệch: nhóm `limit` No flowers thành giỏ thật (ý chính một, `all_plants_have_flowers`); 29/11 chiều giỏ này chuyển xuống mở **cuối** (luật giỏ dễ thấy đứng đầu), thứ tự mở Pink, Yellow, No flowers; bỏ nhóm Red (hoa phượng) và thẻ hoa mai (nhãn EN có chữ "Yellow") |
+| 7 | *(lịch sử; từ SK-081 là giỏ Hoa · Quả · Hạt, từ SK-165 là `cycle` vòng đời xoài, không giỏ)* No flowers · Không có hoa (1) `gi_dong` dương xỉ `explore_no_flowers`; Pink flowers · Hoa màu hồng (2) `cham` hoa mười giờ (bài 4 `explore_look`); Yellow flowers · Hoa màu vàng (1) `vang_hoe` hoa bí (bài 4 `tray_pumpkin_flower`) | rêu; hoa sen, hoa giấy; hướng dương | lệch: nhóm `limit` No flowers thành giỏ thật (ý chính một, `all_plants_have_flowers`); 29/11 chiều giỏ này chuyển xuống mở **cuối** (luật giỏ dễ thấy đứng đầu), thứ tự mở Pink, Yellow, No flowers; bỏ nhóm Red (hoa phượng) và thẻ hoa mai (nhãn EN có chữ "Yellow") |
 
 - **Ý "đủ nhóm" SK-072 làm mất (bài 1 tới 5):** bài 2 tới 5 lấy lại bằng ba nhóm `required` thành ba giỏ; bài 1 lấy lại khi soạn SK-080 (hàng ba ô). Bài 6, 7 (mất một phần): lấy lại ba hình lá; bài 7 còn hai màu, thêm giỏ "No flowers".
 - **Ảnh mới (bốn, ảnh thật miễn phí cho phép thương mại, không AI):** bài 2 thẻ `tray_pale` (mầm khoai tây nhợt trong hầm, E2 29/11 tối; trước là cây non vàng nhợt, không tìm được ảnh), bài 4 giỏ `tray_buds` (nụ sen), bài 6 giỏ `tray_round` (lá sen), thẻ `tray_corn` (lá ngô). Brief đầy đủ ở chỗ dùng trong bài.

@@ -66,8 +66,9 @@ enum PlayDrag {
 
     /// SK-080 (E4 30/11): an Explorer `arrange_board` Chơi (one place at a time), then the arrow.
     /// A tap on a card is the answer for the lit place; a wrong card hops back, so the cards are
-    /// tapped in the content's order round after round until the board is done.
-    static func arrangeAll(_ app: XCUIApplication, _ cards: [String], slug: String,
+    /// tapped in the content's order round after round until the board is done. `tapDone` false
+    /// (SK-165): the board is left done, its arrow not tapped (the `done` bubble can be read).
+    static func arrangeAll(_ app: XCUIApplication, _ cards: [String], slug: String, tapDone: Bool = true,
                            file: StaticString = #filePath, line: UInt = #line) {
         let done = app.buttons["lesson.play.done"].firstMatch
         var rounds = 0
@@ -81,7 +82,7 @@ enum PlayDrag {
             rounds += 1
         }
         XCTAssertTrue(done.waitForExistence(timeout: 5), "the board is not done (\(slug))", file: file, line: line)
-        done.tap()
+        if tapDone { done.tap() }
     }
 }
 

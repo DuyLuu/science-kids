@@ -14,7 +14,7 @@
             "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
           },
           {
-            "same_as": "tray.tray_tadpole_legs"
+            "same_as": "arrange.arrange_tadpole_legs"
           },
           {
             "same_as": "tray.tray_froglet"
@@ -51,7 +51,7 @@
             "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
           },
           {
-            "same_as": "tray.tray_chrysalis"
+            "same_as": "q4.q4_chrysalis"
           },
           {
             "same_as": "q4.q4_butterfly"
@@ -61,18 +61,27 @@
       "title": "Eggs, caterpillar, chrysalis and butterfly in a circle",
       "note": "Designer (agent) 19/11, SK-053: bốn ảnh tròn xếp vòng theo chiều kim đồng hồ (trứng trên lá cải, sâu, nhộng, bướm; cả bốn là Pieris rapae), mũi tên cong giữa hai ảnh, mũi tên cuối từ bướm về trứng. Trứng là ảnh thật (Tom Wess, CC BY 2.5), không vẽ; ảnh tròn cùng cỡ trên nền giấy điệp, mũi tên giấy cắt màu chàm, không chữ, không số, không nét viền (khuôn chuoi-thuc-an explore_chain)."
     },
-    "tray.tray_chrysalis": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "557b4cb1-8524-4ebe-8cb7-c9dde6b41e9b",
-      "source_url": "https://www.flickr.com/photos/52450054@N04/54151178675",
-      "file_url": "https://live.staticflickr.com/65535/54151178675_66d16ee562_b.jpg",
-      "title": "Cabbage White - Pieris rapae chrysalis, Occoquan Regional Park, Lorton, Virginia, October 25, 2019",
-      "author": "Judy Gallagher",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "note": "Designer (agent) 19/11, SK-053: nhộng Pieris rapae màu nâu nhạt bám trên mặt lá (không phải màu xanh, không trên thân); Flickr ghi CC BY 2.0 (đã mở trang 19/11). Hình gốc của chủ đề."
+    "arrange.arrange_eggs": {
+      "same_as": "arrange.arrange_eggs",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
-    "tray.tray_tadpole_legs": {
+    "arrange.arrange_tadpole": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toad_tadpole_(edbb5be5-155d-451f-6767-a2c37e6d4ec8).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Toad_tadpole_%28edbb5be5-155d-451f-6767-a2c37e6d4ec8%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Toad tadpole",
+      "author": "NPS Photo",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Toad_tadpole_(edbb5be5-155d-451f-6767-a2c37e6d4ec8).JPG",
+      "crop": {
+        "left": 0.4,
+        "top": 0.05,
+        "width": 0.5356,
+        "height": 0.8
+      },
+      "note": "Designer 11/12, SK-165: một con nòng nọc nhỏ, thân tròn, đuôi dài, chưa mọc chân, bơi trên nền cát sáng (ảnh NPS, Public domain; trang gốc ghi nòng nọc cóc, hình dáng như nòng nọc ếch ở chặng này). Khác explore_tadpoles (w2, q1) và Viksjoen (q2). Crop vuông 1:1 (~2074 px)."
+    },
+    "arrange.arrange_tadpole_legs": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tadpole_-_Flickr_-_GregTheBusker.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Tadpole_-_Flickr_-_GregTheBusker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -81,12 +90,28 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.3027,
-        "top": 0.1432,
-        "width": 0.4297,
-        "height": 0.5729
+        "left": 0.33,
+        "top": 0.3,
+        "width": 0.3,
+        "height": 0.4
       },
-      "note": "Designer (agent) 19/11 lượt 2, SK-053 (tester B3): thay ảnh nòng nọc cũ (chân sau mờ) bằng nòng nọc to chụp từ trên xuống trong suối nông, nền đá vàng và nước xanh thẫm; hai chân sau có bàn chân thấy rõ ở gốc đuôi. Ảnh gốc 3072×2304, Commons (từ Flickr), không ghi loài. Hình gốc của chủ đề."
+      "note": "Designer (agent) 19/11 lượt 2, SK-053 (tester B3): thay ảnh nòng nọc cũ (chân sau mờ) bằng nòng nọc to chụp từ trên xuống trong suối nông, nền đá vàng và nước xanh thẫm; hai chân sau có bàn chân thấy rõ ở gốc đuôi. Ảnh gốc 3072×2304, Commons (từ Flickr), không ghi loài. Hình gốc của chủ đề. · SK-165 (designer 11/12): khoá đổi từ tray.tray_tadpole_legs thành arrange.arrange_tadpole_legs, ảnh và crop không đổi (crop đã vuông 1:1 ~1320 px). · SK-165 vòng sửa ảnh (11/12): crop lại sát chỗ hai chân sau mọc ở gốc đuôi (922 px) để thấy chân ở cỡ thẻ; crop cũ rộng cả con."
+    },
+    "arrange.arrange_froglet": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wood_frog_early_metamorph.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Wood_frog_early_metamorph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wood frog early metamorph",
+      "author": "Brian Gratwicke",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0.1,
+        "width": 0.6,
+        "height": 0.868
+      },
+      "note": "Designer 11/12, SK-165 vòng sửa ảnh: ếch con mới biến thái, đủ bốn chân, chỉ còn một mẩu đuôi ngắn, nâu trên nền trắng; thay Semuasiji (đuôi dài sẫm). Crop vuông ~1729 px. Phần ghép explore_frog dựng sẵn vẫn dùng ảnh cũ, chỉ ghi credit theo khoá này; xem ghi chú ticket."
     },
     "tray.tray_froglet": {
       "source": "Wikimedia Commons",
@@ -96,12 +121,7 @@
       "author": "Semuasiji",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Designer (agent) 19/11, SK-053: ếch con đủ bốn chân còn đuôi (giai đoạn chuyển), chụp trên nền trắng; trang gốc ghi Unidentified Anura (Indonesia). Ảnh thật nên không vẽ. SK-071 (content-editor 29/11 chiều): không còn là thẻ Chơi (thay bằng tray.tray_frog_eggs); mục giữ vì là phần của hình ghép learn.explore.explore_frog."
-    },
-    "tray.tray_frog_eggs": {
-      "same_as": "arrange.arrange_eggs",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
-      "note": "designer 29/11 tối: trỏ sang thẻ vuông arrange_eggs (q4_eggs nay crop 5:2 cho câu q4)"
+      "note": "Designer (agent) 19/11, SK-053: ếch con đủ bốn chân còn đuôi (giai đoạn chuyển), chụp trên nền trắng; trang gốc ghi Unidentified Anura (Indonesia). Ảnh thật nên không vẽ. SK-071 (content-editor 29/11 chiều): không còn là thẻ Chơi (thay bằng tray.tray_frog_eggs); mục giữ vì là phần của hình ghép learn.explore.explore_frog. · SK-165 vòng sửa ảnh (11/12): giữ mục này (không còn là thẻ Chơi) chỉ vì hình ghép dựng sẵn explore_frog dùng ảnh này; credit phần ghép trỏ về đây."
     },
     "q4.q4_butterfly": {
       "source": "Wikimedia Commons",
@@ -161,22 +181,6 @@
       "same_as": "learn.explore.explore_plant_food",
       "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
     },
-    "tray.tray_tadpoles": {
-      "same_as": "learn.explore.explore_tadpoles",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
-    },
-    "tray.tray_kitten": {
-      "same_as": "q4",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "tray.tray_caterpillar": {
-      "same_as": "learn.explore.explore_plant_food",
-      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
-    },
-    "tray.tray_calf": {
-      "same_as": "q3",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
-    },
     "q1": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
@@ -235,7 +239,15 @@
       }
     },
     "q4.q4_chrysalis": {
-      "same_as": "tray.tray_chrysalis"
+      "source": "Openverse/Flickr",
+      "openverse_id": "557b4cb1-8524-4ebe-8cb7-c9dde6b41e9b",
+      "source_url": "https://www.flickr.com/photos/52450054@N04/54151178675",
+      "file_url": "https://live.staticflickr.com/65535/54151178675_66d16ee562_b.jpg",
+      "title": "Cabbage White - Pieris rapae chrysalis, Occoquan Regional Park, Lorton, Virginia, October 25, 2019",
+      "author": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "Designer (agent) 19/11, SK-053: nhộng Pieris rapae màu nâu nhạt bám trên mặt lá (không phải màu xanh, không trên thân); Flickr ghi CC BY 2.0 (đã mở trang 19/11). Hình gốc của chủ đề. · SK-165 (designer 11/12): khoá đổi từ tray.tray_chrysalis thành q4.q4_chrysalis (hình gốc, ảnh không đổi); q4_chrysalis trước là same_as."
     },
     "q5": {
       "same_as": "w1",
@@ -294,43 +306,10 @@
       "note": "Designer (agent) 19/11 lượt 2, SK-053 (tester B5): bản cắt khung thẻ từ 2:1 của q4.q4_butterfly, cả con bướm và bông hoa kế bên."
     },
     "vocab.chrysalis": {
-      "same_as": "tray.tray_chrysalis"
+      "same_as": "q4.q4_chrysalis"
     },
     "reward.butterfly_card": {
       "same_as": "q4.q4_butterfly"
-    },
-    "tray.tray_like_mum": {
-      "same_as": "learn.explore.explore_like"
-    },
-    "tray.tray_frog": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
-      "author": "Thomas Brown",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "SK-071/SK-079 (designer 29/11): chép mục `q4.q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
-    },
-    "tray.tray_butterfly": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Butterfly_Feeding_on_Nectar_(44575670234).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Butterfly_Feeding_on_Nectar_%2844575670234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Butterfly Feeding on Nectar (44575670234)",
-      "author": "John Brighenti from Rockville, MD, United States",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.1002,
-        "top": 0.0656,
-        "width": 0.5597,
-        "height": 0.8389
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung. · SK-114 F1 (designer 01/12): hình gốc chuyển từ tray.tray_butterfly (thẻ Chơi bỏ) sang q4.q4_butterfly; cùng ảnh, cùng crop. · SK-114 vòng 2 (designer 01/12): giữ crop vuông 1:1 ở đây (trước same_as q4.q4_butterfly của goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan, mục đó đổi sang 5:2)."
-    },
-    "tray.tray_piglets": {
-      "same_as": "learn.explore.explore_piglets",
-      "lesson": "lon-len/con-vat-de-con"
     },
     "q3.q3_pond": {
       "same_as": "q1",
@@ -382,6 +361,22 @@
         "height": 0.8
       },
       "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w3.w3_lizard` ở discoverer/khung-long/khung-long-la-gi (same_as không qua nhóm tuổi; brief `w3_lizard`)."
+    },
+    "arrange.arrange_frog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
+      "author": "Thomas Brown",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.13,
+        "top": 0,
+        "width": 0.668,
+        "height": 1
+      },
+      "note": "Designer 11/12, SK-165: cùng ảnh q4_frog (khung-long/khung-long-la-gi), crop vuông 1:1 lấy mặt và hai chân trước."
     }
   }
 }

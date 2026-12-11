@@ -85,6 +85,7 @@ note: Key ở bảng "Phạm vi" SK-053. Nguồn: misconception Oak Y2 L5 the-ba
 ## Lộ trình
 
 > SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 1 · 2 · 3 · 3 · 4. Chơi `cycle` · giỏ · giỏ · giỏ · `cycle` · giỏ: 2 dạng (`topic_play_variety`, cảnh báo) và bài 2–3, 3–4 liền nhau cùng giỏ (`topic_play_repeat`, cảnh báo): nhóm cảnh báo giỏ Duy đã chấp nhận (R2 phương án 1).
+> **SK-165 (11/12):** bài 4 đổi sang `arrange_board/row` (đời ếch). Nay ba dạng (`cycle`, giỏ, `row`): `topic_play_variety` về 0; `topic_play_repeat` còn bài 2–3 (bài 3–4 hết cặp giỏ liền nhau). Dòng "Chơi `cycle` · giỏ · giỏ · giỏ · `cycle` · giỏ" ở trên là trước SK-165.
 > Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc).
 > Sửa 29/11 tối: dãy Quiz bài 1–5 trước đây giống hệt nhau (SC · TF · TF · OS · SC · TF, `topic_quiz_same_sequence` bốn cặp): bài 2 câu q2 TF → SC ("Which one is a calf?"), bài 4 câu q3 TF → SC ("Where do cabbage white butterflies lay eggs?"). Khởi động bài 6 ba câu TF (`warmup_same_format`): câu w3 TF → SC.
 > E2 29/11 tối (SK-082 danh sách Quiz Explorer; PM chốt sau E1 mục 8): bài 1 q3 (ý 1.3, "life cycle"; giữ TF vì bài 1–2 đã khác dãy), bài 2 q2 ("Which one is an adult?", thêm "adult"), q5 (ý 2.1), bài 4 q5 (ý 4.2), bài 5 q4 `order_sequence` → TF (lặp bảng ráp), q5 (ý 5.3), bài 6 q4 (ý 6.2). Câu 5 đổi chữ vẫn giữ format SC của khối dưới. **Bài 3 không đổi format:** danh sách SK-082 (bảng 02:07) ghi bài 3–4 trùng dãy, nhưng E1a đã đổi bài 4 câu q3 sang SC; nay bài 3 SC·TF·TF·OS·SC·TF khác bài 2 (SC·SC·TF·OS·SC·TF) và bài 4 (SC·TF·SC·OS·SC·TF). Đổi một ô bất kỳ ở bài 3 (q2 hay q3 sang SC) sẽ làm bài 3 trùng đúng bài 2 hay bài 4. Dãy sáu bài sau E2: SC·TF·TF·OS·SC·TF · SC·SC·TF·OS·SC·TF · SC·TF·TF·OS·SC·TF · SC·TF·SC·OS·SC·TF · SC·TF·TF·TF·SC·TF · SC·TF·TF·SC·TF·TF; không hai bài liền nhau trùng (bài 1 và 3 cùng dãy, không liền nhau).
@@ -114,12 +115,12 @@ tier: 2
 > 2 giỏ Nở từ trứng · Bú sữa, 5 thẻ gần nhau hơn (gà con, rùa con, cá con; mèo con, chó con); câu 5 SC.
 
 ### 04-con-vat-doi-hinh-dang
-thinking_tool: cluster
-play: sort_into_groups/one_group
+thinking_tool: sequence
+play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 3
-> 3 giỏ Giống mẹ · Sẽ thành ếch · Sẽ thành bướm, 6 thẻ (mèo con, lợn con; nòng nọc mọc chân, trứng ếch; sâu, nhộng); câu 5 SC. Bé phải biết con non đổi hình dạng (ảnh giỏ khác hẳn thẻ). Câu q3 đổi TF → SC 29/11 tối.
+> SK-165 (content-editor 11/12, nháp AI; pm chốt bước 0): đổi 3 giỏ Giống mẹ · Sẽ thành ếch · Sẽ thành bướm (sáu thẻ) sang `row` đời con ếch: năm ô trứng ếch (mốc) · nòng nọc · nòng nọc mọc chân · ếch con còn đuôi · ếch, bốn thẻ bé đặt (bậc 3). Mất khỏi Chơi cặp "giống mẹ / không giống mẹ" (`young_look_like_parents` còn ở ô Học 1, 2, 4 và câu q6) và hai thẻ bướm (bướm còn ở ô Học và q4 `order_sequence`). Câu 5 SC. Một ảnh mới (nòng nọc nhỏ chưa mọc chân). (Lịch sử: câu q3 đổi TF → SC 29/11 tối.)
 
 ### 05-vong-doi-cua-cay
 thinking_tool: feedback_loop

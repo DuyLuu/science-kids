@@ -24,8 +24,8 @@ import XCTest
 ///   key point with its words, exactly the words of `word_list`, the objective, the myth card of
 ///   q6 with its claim), Thưởng. Shots `sk163-n6-*`.
 /// - `testEveryE3LessonOpensItsPlay`: the 25 lessons opened right at Chơi (`-SKOpenAtPlay`): a
-///   basket open (one at a time; 21 lessons) or the Explorer board (cay/01, lon/01, lon/05,
-///   bau/03) with its first card. Shots `sk163-play-cay1…7`, `-lon1…6`, `-nui1…6`, `-bau1…6`.
+///   basket open (one at a time; 21 lessons, 19 since SK-165) or the Explorer board (cay/01,
+///   lon/01, lon/05, bau/03; SK-165 adds cay/07 `cycle` and lon/04 `row`) with its first card. Shots `sk163-play-cay1…7`, `-lon1…6`, `-nui1…6`, `-bau1…6`.
 ///
 /// Helpers shared with SK-161 and SK-162 (`ExplorerBatch`). Muted (`SKApp.make()`), Reduce
 /// Motion. Run once on iPhone 16.

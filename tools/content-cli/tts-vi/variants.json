@@ -34507,6 +34507,25 @@
           ],
           "chosen_at": "2026-12-02T03:55:32.410Z"
         },
+        "Em nhìn bầu trời xanh trong.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nhìn bầu trời xanh trong",
+            "em nhìn bầu trời xanh trong"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T02:39:13.952Z"
+        },
         "Em nhìn bộ xương. Chân nằm ở đâu so với thân?": {
           "variant": 0,
           "flags_before": [
@@ -52950,6 +52969,25 @@
           ],
           "chosen_at": "2026-12-09T19:04:31.567Z"
         },
+        "Lạnh": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lạnh",
+            "lạnh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T02:39:13.953Z"
+        },
         "Lạp Hộ là một chòm sao mà gần như ở đâu ta cũng thấy được.": {
           "variant": 0,
           "flags_before": [
@@ -58834,6 +58872,25 @@
           ],
           "chosen_at": "2026-12-04T07:29:01.735Z"
         },
+        "Mặt Trời chiếu sáng chói.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mặt trời chiếu sáng chói",
+            "mặt trời chiếu sáng chói"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T02:39:13.951Z"
+        },
         "Mặt Trời chiếu sáng cả ban ngày": {
           "variant": 3,
           "flags_before": [
@@ -64442,6 +64499,25 @@
           ],
           "chosen_at": "2026-11-17T18:08:12.650Z"
         },
+        "Ngày nắng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ngày nắng",
+            "ngày nắng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T02:39:13.948Z"
+        },
         "Ngày nắng thấy ấm vì Mặt Trời sưởi nóng mọi thứ.": {
           "variant": 0,
           "flags_before": [
@@ -64481,6 +64557,25 @@
             4
           ],
           "chosen_at": "2026-11-11T09:52:29.420Z"
+        },
+        "Ngày thu": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ngày thu",
+            "ngày thu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T02:39:13.952Z"
         },
         "Ngày xưa đã có phụ nữ làm khoa học, như Me ri.": {
           "variant": 0,
@@ -64565,6 +64660,25 @@
             4
           ],
           "chosen_at": "2026-12-05T15:05:34.757Z"
+        },
+        "Ngày đông": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ngày đông",
+            "ngày đông"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T02:39:13.952Z"
         },
         "Ngó dâu tây chạm đất ở đâu là ra rễ ở đó.": {
           "variant": 0,
@@ -69240,6 +69354,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.916Z"
+        },
+        "Nóng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nóng",
+            "nóng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T02:39:13.953Z"
         },
         "Nóng chảy, rồi nguội lại": {
           "variant": 2,
@@ -74879,6 +75012,25 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:49.043Z"
+        },
+        "Quả xoài xanh treo lủng lẳng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "quả xoài xanh treo lũng lẳng",
+            "quả xoài xanh treo lũng lẳng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T02:40:34.817Z"
         },
         "Quả đồi": {
           "variant": 1,
@@ -81288,6 +81440,25 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:48.981Z"
+        },
+        "Sương giá trắng phủ cỏ.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sương giá trắng phủ cỏ",
+            "sương giá trắng phủ cỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-11T02:39:13.952Z"
         },
         "Sương mù được tạo thành từ gì?": {
           "variant": 0,

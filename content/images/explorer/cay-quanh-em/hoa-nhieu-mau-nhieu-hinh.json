@@ -327,34 +327,6 @@
       "same_as": "tray.tray_pumpkin_flower",
       "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
     },
-    "tray.tray_flowers": {
-      "same_as": "tray_pumpkin_flower",
-      "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
-    },
-    "tray.tray_fruits": {
-      "same_as": "explore_eat_fruits",
-      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
-    },
-    "tray.tray_seeds": {
-      "same_as": "tray_lotus_seeds",
-      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
-    },
-    "tray.tray_pumpkin": {
-      "same_as": "q4_pumpkin",
-      "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
-    },
-    "tray.tray_peanuts": {
-      "same_as": "tray_peanuts",
-      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
-    },
-    "tray.tray_mango": {
-      "same_as": "tray_green_mango",
-      "lesson": "co-the-cua-em/nem-va-so"
-    },
-    "tray.tray_beans": {
-      "same_as": "explore_seeds",
-      "lesson": "cay-quanh-em/cay-moc-len-tu-hat"
-    },
     "q5.q5_bed": {
       "same_as": "q1.q1_flowers",
       "lesson": "sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho",
@@ -391,6 +363,74 @@
         "height": 0.5333
       },
       "note": "SK-164 (designer 11/12): một bông dâm bụt đỏ một màu trên bụi lá xanh, không người, không chữ; crop 5:2 cho lựa chọn q5 (đỏ cả bông)."
+    },
+    "arrange.arrange_seed": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mango_kernels.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Mango_kernels.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mango kernels",
+      "author": "User:Mattes",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mango_kernels.JPG",
+      "crop": {
+        "left": 0.3,
+        "top": 0.16,
+        "width": 0.36,
+        "height": 0.48
+      },
+      "note": "Designer 11/12, SK-165: hạt xoài (hột) bổ ra, vỏ hạt xanh nhạt và nhân trắng nằm trong, trên mặt bàn gỗ nâu đỏ; không tay, không chữ; crop vuông 1:1 (~1014 px). TẠM: ảnh hạt xoài nguyên hạt hợp giấy phép không tìm được (Commons: mọi ảnh 'Mango seed/kernel/stone' đều CC BY-SA; Openverse: hope_art 'Mangoes seeds' CC BY 2.0 chỉ 640x640 thật, Openverse ghi 500x500 nên fetch từ chối dưới MIN_EDGE 600). Hình gốc của bài."
+    },
+    "arrange.arrange_young": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mango_sprout.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Mango_sprout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mango sprout",
+      "author": "SYFTV1",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.18,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "Designer 11/12, SK-165: cây xoài con vài lá non mọc từ hạt trong chậu đất (thấy hai hạt còn nằm trên mặt đất); không tay, không chữ. Crop vuông 1:1."
+    },
+    "arrange.arrange_tree": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mango_tree_(Mangifera_indica).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Mango_tree_%28Mangifera_indica%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mango tree (Mangifera indica)",
+      "author": "Philipola",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1,
+        "top": 0.12,
+        "width": 0.767,
+        "height": 0.88
+      },
+      "note": "Designer 11/12, SK-165: cùng ảnh `explore_big_tree` (bài cay-moc-len-tu-hat), crop vuông 1:1 (~2320 px) thấy cả tán, thân và gốc cây; lấy sát hai bên để bớt mái nhà ở hai góc dưới; quả chỉ là chấm nhỏ trong tán."
+    },
+    "arrange.arrange_flowers": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mangifera_indica--_Mango_Flowers_(27187839673).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Mangifera_indica--_Mango_Flowers_%2827187839673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mangifera indica-- Mango Flowers (27187839673)",
+      "author": "Dick Culbert from Gibsons, B.C., Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.018,
+        "top": 0,
+        "width": 0.964,
+        "height": 1
+      },
+      "note": "Designer 11/12, SK-165: chùm hoa xoài li ti vàng nhạt trên cuống hồng, lá xanh làm nền, chưa có quả; crop vuông 1:1 (ảnh gốc 1000x964)."
+    },
+    "arrange.arrange_mango": {
+      "same_as": "tray.tray_green_mango",
+      "lesson": "co-the-cua-em/nem-va-so"
     }
   }
 }

@@ -92,7 +92,8 @@ import UIKit
         try #require(EmbeddedPack.isBuilt, "OneBasketBubbleFitTests: no built pack (content/.build/pack): not measured")
         try #require(BundledFonts.registered, "OneBasketBubbleFitTests: bundled fonts not registered: not measured")
         let baskets = Self.baskets(in: try await EmbeddedPack.library())
-        #expect(baskets.count >= 50, "\(baskets.count) Explorer baskets")
+        // SK-165: 53 → 50 basket lessons (cay/07, tt/03, lon/04 play an `arrange_board`).
+        #expect(baskets.count >= 45, "\(baskets.count) Explorer baskets")
         // The two lessons of the debt must be in the sweep.
         for site in ["goi-ten-va-nhom-dong-vat/con-vat-an-gi", "noi-song-tren-trai-dat/dong-co-xavan"] {
             #expect(baskets.contains { $0.site == site }, "\(site) plays baskets")

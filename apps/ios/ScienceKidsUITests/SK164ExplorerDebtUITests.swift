@@ -20,7 +20,8 @@ import XCTest
 ///   q5 the stalactites (version 3), bau/01 q5 rebuilt (R vòng 2, version 2), bau/04 q5 the
 ///   orange (version 3)). Fails with "(pack not rebuilt after SK-164?)" on an older pack.
 /// - `testFlowersLesson7ToReward`: cay/07 (rebuilt) from Khởi động to Thưởng, every answer right on
-///   the first try (`ExplorerBatch.playToReward`). Shots `sk164-c7-*`.
+///   the first try (`ExplorerBatch.playToReward`). Shots `sk164-c7-*`. Since SK-165 its Chơi is
+///   the mango `cycle` board (`playToReward` plays either).
 ///
 /// Every other Explorer basket is swept by `ExplorerBatch.openPlay` (`SK161`/`SK162`/`SK163`
 /// `…OpensItsPlay`, same probe) and by `OneBasketBubbleFitTests` (unit, every line of every

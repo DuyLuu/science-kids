@@ -8,7 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
-thinking_tool: cluster
+thinking_tool: spectrum
 ---
 
 ## Tiêu đề
@@ -22,6 +22,7 @@ vi: Em kể được dấu hiệu của mùa thu và mùa đông.
 > Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E2 (SK-162, content-editor V1, 10/12): bậc sửa tại chỗ (ý chính 1 đổi cho ghép ô; q5 bỏ "foggy"; không bump). Tên autumn, winter nay bắt đầu ở bài này (bài 2 đã bỏ hai tên).
 > Chủ đề mới, không bám Oak (`_topic.md` mục Nguồn). Ý lấy từ `signs-of-autumn`, `signs-of-winter`, `weather-in-autumn`, `weather-in-winter`, `day-length-in-winter`; viết lại bằng dấu hiệu miền Bắc Việt Nam; không chép câu, hình, câu quiz.
 > Bài core. Sửa `winter_means_snow` ở ô Học "Winter" (ảnh phố mùa đông không tuyết) và câu q6 (gắn key).
+> SK-165 (11/12): Chơi đổi từ giỏ sang `arrange_board/axis` nóng → lạnh (xem mục Chơi). K10 đạt: không câu Quiz nào dựa vào Chơi (q1 ô Winter; q2 ô Autumn; q3 ô Short days; q4 ô Autumn, Winter và bài 2; q5 ô Red leaves, Winter; q6 ô Winter). Ý chính, Khởi động, Học không đổi.
 > SK-075 (27/11, nháp AI, G1–G5): tên bài, Mục tiêu, ba ý chính vốn không nói miền hay Việt Nam, giữ nguyên. Bài thôi gắn với miền Bắc: mùa thu, mùa đông là của "những nơi có bốn mùa" (ý chính một bài 2). Chỗ duy nhất bé nghe "Hà Nội" là giải thích câu q6; nay nói ý chung "nhiều nơi mùa đông không có tuyết" (sửa luôn `correction` của `winter_means_snow` ở `_topic.md`). Ví dụ Việt Nam còn lại (lá bàng đỏ, ảnh phố Hà Nội, ví dụ không đọc: Trung thu, hoa sữa) đều đứng cạnh ví dụ nơi khác trong cùng ô (`fact` ô "Autumn", "Red leaves" dẫn nguồn cây vùng ôn đới; `fact` ô "Winter" nói sương mù chung).
 
 ## Ý chính
@@ -167,7 +168,7 @@ examples.2.vi: mình mặc áo khoác, quàng khăn
 examples.3.en: a cold wind blows
 examples.3.vi: gió lạnh thổi
 > Ví dụ một bắt buộc (`_topic.md`), dạy sẵn ý đúng của `winter_means_snow` trước câu q6. Câu chính dạy trước dấu hiệu sương mù của câu q5. Từ SK-070 lô 2 ví dụ không còn được đọc (xử lý ở dòng `>` đầu mục Học).
-> Sửa 18/11 theo ảnh mới (designer đổi ảnh phố Hà Nội 2008 sang ảnh sương mù Hà Nội, không người): câu chính nói điều bé thấy trong ảnh (sương mù); "we wear coats and scarves" chuyển xuống ví dụ hai, ý chính hai và Chơi vẫn dạy mặc áo ấm (từ SK-071: giỏ "Cold days").
+> Sửa 18/11 theo ảnh mới (designer đổi ảnh phố Hà Nội 2008 sang ảnh sương mù Hà Nội, không người): câu chính nói điều bé thấy trong ảnh (sương mù); "we wear coats and scarves" chuyển xuống ví dụ hai, ý chính hai vẫn dạy mặc áo ấm (Chơi giỏ "Cold days" từ SK-071 tới SK-165, nay là `axis` nóng tới lạnh, không còn đồ dùng).
 > Câu q6 có gợi ý "nhìn mặt đường": ảnh phải thấy mặt đường không tuyết (ảnh mới thấy mặt đường ướt).
 > [CẦN KIỂM] Hà Nội không có tuyết vào mùa đông; tuyết, băng giá chỉ thỉnh thoảng có ở núi cao phía Bắc (Sa Pa, Mẫu Sơn); sáng sớm mùa đông miền Bắc hay có sương mù.
 
@@ -225,105 +226,69 @@ term_keys: autumn, winter
 
 ## Chơi
 
-> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ "Cold days" · "Ngày lạnh" (mũ len, khăn len, chăn bông) và "Hot days" · "Ngày nóng" (nón lá, quạt nan, áo cộc tay). Sáu thẻ, ba mỗi giỏ. Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
-> **Lệch luật "mỗi nhóm `required` một giỏ"** (PM chốt qua đêm, Duy xem lại, như *Sinh vật sống ở đâu?* bài một): ba nhóm cũ "Warm clothes", "Scarf", "Warm bed" chỉ chia đồ ấm theo loại; giỏ "Scarf" chỉ có thẻ khăn len (tên giỏ gọi đúng tên thẻ, trái quy ước tên giỏ số sáu), giỏ "Warm bed" chỉ có chăn bông. Ranh giới có ý của bài nằm giữa đồ ấm và nhóm `limit` "For hot days": ý chính hai "Winter is cold. We wear warm clothes." Vì vậy ba nhóm đồ ấm gộp thành giỏ "Cold days", nhóm `limit` thành giỏ thật "Hot days". Mọi thẻ có giỏ, không có món bẫy.
-> Thẻ áo khoác bỏ: ảnh áo phao (`explore_cold`, bài 1) nay là ảnh giỏ "Cold days" (luật ảnh giỏ khác thẻ). Ảnh giỏ không lấy ô Học: bốn ảnh ô Học là dấu hiệu mùa (trời thu, phố sương mù, lá bàng đỏ, phố lên đèn), không phải ngày lạnh, ngày nóng; ảnh phố sương mù và trời thu đã ba chỗ. Giỏ "Hot days" dùng ảnh Mặt Trời chói trên trời xanh (ô Học "Sunny" bài 1), ảnh cảnh, không đồ vật nào giống thẻ.
-> Thứ tự giỏ: "Cold days" mở trước (ý của bài, ảnh áo phao dễ nhận), "Hot days" là giỏ cuối. Lúc giỏ lạnh mở, chạm nón lá thì thẻ về kệ và bé nghe `feedback` "It shades your head from strong sunshine.".
+> SK-165 (content-editor 11/12, nháp AI; pm chốt bước 0): Chơi đổi từ giỏ (`sort_into_groups`, hai giỏ "Cold days" · "Hot days", sáu thẻ đồ dùng) sang ráp hình `arrange_board` `axis` "lạnh tới nóng" (lật chiều 11/12, xem dòng `>` ở khối `### arrange`), đúng lộ trình ở `_topic.md` (khối 03, bậc 2, hình tư duy `spectrum`). Ba ô từ trái sang phải: ngày đông · ngày thu · ngày nắng. Không ô mốc (như *Gọi tên và nhóm động vật* bài 5); bé đặt cả ba thẻ, đúng "bậc 1–2 ba thẻ". Hai đầu trục có chữ "Cold" · "Lạnh" (trái) và "Hot" · "Nóng" (phải).
+> **Vì sao chỉ ba mùa, không đặt mùa xuân:** xuân đầu năm ở miền Bắc mát, có mưa phùn, chưa chắc ấm hơn thu; xếp xuân với thu theo nhiệt độ là thứ tự giả. Nắng nóng (hè) → thu mát → đông lạnh đúng ở mọi nơi có bốn mùa. Ngày nắng là ảnh Mặt Trời ở bài 1 ("Sunny days are bright and often hot"); ảnh trời thu và phố mùa đông là hai ảnh ô Học của bài này.
+> **Hai kiểu xếp trong một bài, ghi cho tester:** câu q4 vẫn là `order_sequence` bốn mùa theo lịch (xuân, hè, thu), còn Chơi xếp ngày theo lạnh tới nóng (đông, thu, nắng). Khác trục, khác thẻ, nhưng cùng "xếp thứ tự"; kiểm bé có lẫn không khi chơi thử trên iPhone 16.
+> **Mất khỏi Chơi (pm chốt):** sáu thẻ đồ dùng (mũ len, khăn len, chăn bông, nón lá, quạt nan, áo cộc tay) và hai ảnh giỏ. Ý chính hai "Winter is cold. We wear warm clothes." nay chỉ còn ở ý chính, giải thích q5 ("We wear warm coats in winter.") và từ `coat`, `scarf`; Chơi không luyện "mặc áo ấm" nữa. pm cân. Bài 1 (giỏ đồ theo thời tiết) vẫn dạy ý đồ dùng theo trời.
+> Chế độ từng ô một: ô ngày đông sáng trước. Sai thì thẻ nảy về, app tự đọc `feedback`; sai hai lần thì thẻ đúng sáng. Không nút Xong.
+> `prompt` năm từ, `start` bảy từ, `done` tám từ EN; `prompt` cộng `start` mười hai từ. Chữ mới **cần clip** EN và VI: `prompt`, `start`, `done`, nhãn hai đầu trục (`axis.low`, `axis.high`), ba nhãn thẻ, ba `feedback`.
+> *(Lịch sử, trước SK-165: giỏ SK-071 bước 2 29/11; giỏ "Cold days" (ảnh áo phao `explore_cold`; mũ len, khăn len, chăn bông) và "Hot days" (ảnh Mặt Trời `explore_sunny`; nón lá, quạt nan, áo cộc tay). Chi tiết xem git.)*
 
-### tray
+### arrange
 id: afeea43f-caaf-4464-9f5c-811acd8e2084
-type: sort_into_groups
-version: 1
-prompt.en: Put each thing in its basket.
-prompt.vi: Em xếp mỗi món vào đúng giỏ nhé.
-messages.start.en: Is each one for cold or hot days?
-messages.start.vi: Mỗi món dùng khi trời lạnh hay trời nóng nhỉ?
-messages.done.en: Great! Winter is cold. We wear warm clothes.
-messages.done.vi: Tuyệt! Mùa đông trời lạnh. Mình mặc áo ấm.
-> `prompt` sáu từ, `start` tám từ, `done` tám từ (đúng chữ ý chính hai). Lời `balanced`, `has_limited` của khay SK-072 bỏ. Sinh lại clip `prompt`, `start`, `done` EN và VI.
+type: arrange_board
+version: 2
+> version 1 thành 2 (SK-165): đổi dạng khối Chơi (`sort_into_groups` sang `arrange_board`); giữ `id` của khối.
+layout: axis
+prompt.en: Put the days in order.
+prompt.vi: Em xếp các ngày theo thứ tự nhé.
+axis.low.en: Cold
+axis.low.vi: Lạnh
+axis.high.en: Hot
+axis.high.vi: Nóng
+messages.start.en: Sort these days from cold to hot.
+messages.start.vi: Em xếp các ngày từ lạnh đến nóng nhé.
+messages.done.en: Great! Each day gets a bit warmer.
+messages.done.vi: Tuyệt! Mỗi ngày lại ấm hơn một chút.
+> Lật trục (11/12, phiên chính chốt phương án B của ios-dev): trước là nóng → lạnh. Cái nêm Explorer không chữ, mỏng ở trái, dày ở phải; các bài `axis` khác (`gn/02`, `gn/05`, `gn/07`) đều "càng phải càng nhiều", nên "Cold" ở đầu trái, "Hot" ở đầu phải. Trục đo độ nóng, không theo lịch nên không cần khớp q4. `version` giữ 2 (chưa phát hành). Cần `tts` lại `start`, `done`, hai nhãn đầu trục.
 
-#### group tray_cold
-label.en: Cold days
-label.vi: Ngày lạnh
-color: nau_dat
-image.brief: Dùng lại hình `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): winter coat hanger
-image.alt.en: A warm coat on a hanger
-image.alt.vi: Chiếc áo khoác ấm trên móc
+#### slot arrange_s1
+answer: arrange_winter
 
-#### group tray_hot
-label.en: Hot days
-label.vi: Ngày nóng
-color: vang_hoe
-image.brief: Dùng lại hình `explore_sunny` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): sun bright blue sky
-image.alt.en: The bright sun in the sky
-image.alt.vi: Mặt Trời chói sáng trên trời
-> Hai nhãn cùng dạng ("<…> days" · "Ngày <…>"), không gọi tên thẻ. Màu: `nau_dat` như ô "Cold" bài 1, `vang_hoe` như ô "Sunny" bài 1.
-> Ảnh Mặt Trời: chỉ là ảnh trên giỏ, chụp trời xanh. Không câu nào bảo bé nhìn Mặt Trời (`_topic.md` Lỗi hay gặp số mười lăm).
+#### slot arrange_s2
+answer: arrange_autumn
 
-#### item tray_wool_hat
-label.en: Wool hat
-label.vi: Mũ len
-group: tray_cold
-image.brief: [ảnh] Một chiếc mũ len đan có sọc màu (kem, xanh, đỏ), chụp thẳng thấy cả mũ; không người đội, không nhãn hiệu, không hình in, không chữ; khác hẳn dáng nón lá. Từ khoá tìm ảnh (EN): knitted wool hat; knit beanie
-image.alt.en: A knitted wool hat
-image.alt.vi: Chiếc mũ len
-feedback.en: Thick wool keeps your ears warm.
-feedback.vi: Len dày giữ ấm cho đôi tai em.
-> Ảnh mới chỉ dùng ở bài này.
+#### slot arrange_s3
+answer: arrange_sunny
 
-#### item tray_hat
-label.en: Conical hats
-label.vi: Nón lá
-group: tray_hot
-image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Ảnh là nhiều chiếc nón lá treo thành hàng. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
-image.alt.en: Conical hats hanging in rows
-image.alt.vi: Những chiếc nón lá treo thành hàng
-feedback.en: They shade your head from strong sunshine.
-feedback.vi: Nón che cho đầu em khỏi nắng gắt.
-> SK-114 F3 (content-editor 01/12, vòng 2, nháp AI; pm chốt điểm 5): ảnh nhiều nón treo giữ, nhãn và `alt` sang số nhiều (như bài một). `label.en` "Conical hat" → "Conical hats"; `feedback.en` "It" → "They". Chữ VI không đổi.
+#### card arrange_sunny
+label.en: Sunny day
+label.vi: Ngày nắng
+image.brief: Ảnh hàng dừa cao dưới nắng, trời xanh đậm (designer chọn sau tester SK-165: *Coconut tree view in summer weather*, Harsh saha, CC0), crop vuông 1:1. Thay crop `explore_sunny` cũ (trông như ngày đông sương mù). Từ khoá tìm ảnh (EN): coconut palms bright blue sky sunny
+image.alt.en: Tall coconut palms under a bright blue sky
+image.alt.vi: Hàng dừa cao dưới trời xanh nắng chói
+feedback.en: Palm trees stand in bright sunshine.
+feedback.vi: Hàng dừa đứng dưới nắng chói.
 
-#### item tray_scarf
-label.en: Scarf
-label.vi: Khăn len
-group: tray_cold
-image.brief: Dùng lại hình `tray_scarf` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): knitted wool scarf
-image.alt.en: A knitted scarf
-image.alt.vi: Chiếc khăn len
-feedback.en: Wrap it round your neck. It feels warm.
-feedback.vi: Quàng khăn quanh cổ, em thấy ấm áp.
+#### card arrange_autumn
+label.en: Autumn day
+label.vi: Ngày thu
+image.brief: Ảnh lá bạch quả vàng trên nền trời xanh (designer chọn ở SK-165), crop vuông 1:1. Từ khoá tìm ảnh (EN): yellow ginkgo leaves blue sky
+image.alt.en: Yellow leaves against a blue sky
+image.alt.vi: Lá vàng trên nền trời xanh
+feedback.en: Look at the yellow leaves.
+feedback.vi: Em nhìn những chiếc lá vàng.
 
-#### item tray_fan
-label.en: Hand fan
-label.vi: Quạt nan
-group: tray_hot
-image.brief: [ảnh] Quạt cầm tay đan bằng lá cọ, treo thành chồng ở sạp, chụp thẳng thấy rõ mặt quạt đan; không quạt điện, không ổ cắm, không người, không hình in, không chữ. Từ khoá tìm ảnh (EN): woven hand fan; palm leaf hand fan; bamboo hand fan woven
-image.alt.en: Woven hand fans
-image.alt.vi: Những chiếc quạt nan đan
-feedback.en: When do we wave a fan?
-feedback.vi: Khi nào mình phe phẩy quạt nhỉ?
-> Ảnh mới chỉ dùng ở bài này (`_topic.md`: quạt nan, không quạt điện có nhãn hiệu). Ảnh thật là một chồng quạt đan lá cọ treo ở sạp, nên `alt` nói nhiều chiếc (18/11).
-
-#### item tray_quilt
-label.en: Quilt
-label.vi: Chăn bông
-group: tray_cold
-image.brief: [ảnh] Một chiếc chăn bông dày màu trắng trải phẳng trên giường đơn, thấy rõ chăn phồng và dày, không người, không trẻ em, không nhãn hiệu, không chữ. Hình gốc của cả chủ đề (bài 4 dùng lại). Từ khoá tìm ảnh (EN): quilt blanket bed; white duvet bed
-image.alt.en: A thick quilt on a bed
-image.alt.vi: Chăn bông dày trên giường
-feedback.en: A thick quilt keeps you warm at night.
-feedback.vi: Chăn bông dày giữ ấm cho em ban đêm.
-> Hình gốc của cả chủ đề (bài 4 trỏ tới đến SK-071; từ SK-071 bài 4 bỏ thẻ chăn bông). Giữ là thẻ.
-
-#### item tray_tshirt
-label.en: T-shirt
-label.vi: Áo cộc tay
-group: tray_hot
-image.brief: Dùng lại hình `tray_tshirt` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): plain t-shirt
-image.alt.en: A short-sleeved T-shirt
-image.alt.vi: Chiếc áo cộc tay
-feedback.en: Short, thin sleeves. When do we wear this?
-feedback.vi: Tay áo ngắn và mỏng. Khi nào mình mặc áo này?
-> `feedback` năm tới tám từ EN, không gọi tên giỏ đúng (thẻ giỏ lạnh không có "cold", "lạnh", "days", "ngày"; thẻ giỏ nóng không có "hot", "nóng", "days", "ngày"). Ba câu đồ ấm trỏ len dày, chăn dày (giữ ấm); ba câu đồ nóng trỏ nắng gắt, phe phẩy quạt, tay áo mỏng.
+#### card arrange_winter
+label.en: Winter day
+label.vi: Ngày đông
+image.brief: [ảnh] Cỏ khô phủ sương giá trắng, không người, không chữ (designer chốt 11/12: *Dry grass with frost 2*, W.carter, CC0; không tìm được ảnh hợp luật có người mặc áo ấm). Vuông 1:1. Từ khoá tìm ảnh (EN): frost on dry grass winter
+image.alt.en: Dry grass covered in white frost
+image.alt.vi: Cỏ khô phủ sương giá trắng
+feedback.en: White frost covers the grass.
+feedback.vi: Sương giá trắng phủ cỏ.
+> Ba thẻ toàn ảnh chụp, không ảnh mới (designer chỉ crop vuông). `feedback` ba thẻ năm tới sáu từ EN, tả điều nhìn thấy, không nói "hot", "cold", "nóng", "lạnh" (chữ hai đầu trục), không nói ô nào. Ảnh `explore_autumn`, `explore_winter` nay có thêm một chỗ dùng (xem bảng ở Ghi chú cho hoạ sĩ). `done` (vòng chỉnh ảnh 11/12, phiên chính sửa) là "Each day gets a bit warmer." (sau khi lật trục lạnh → nóng): không trộn "ngày" với "mùa", đúng chiều trục; không còn "summer", cả bài Chơi không nói mùa xuân. Ảnh thẻ thu đổi lá bạch quả vàng trên trời xanh; ảnh thẻ đông đang tìm (người mặc áo ấm), designer chốt ảnh cỏ phủ sương giá (CC0), nên `feedback` đông là "White frost covers the grass." (phiên chính sửa 11/12). Sau tester SK-165: thẻ nắng đổi ảnh hàng dừa dưới trời xanh, feedback "Palm trees stand in bright sunshine."; thẻ thu feedback đổi "Look at the yellow leaves." để trời xanh không là điểm của thẻ thu. Sương giá trên cỏ dùng được theo G1–G5 (ví dụ chung thế giới), không phải dạy "mùa đông Việt Nam có sương giá".
+> [CẦN KIỂM] Ở nơi có bốn mùa, ngày nắng mùa hè nóng hơn ngày thu mát, ngày đông lạnh nhất (nhiệt độ trung bình tăng giảm theo mùa).
 
 ## Quiz
 
@@ -484,7 +449,7 @@ explanation_correct.en: Yes! We wear warm coats in winter.
 explanation_correct.vi: Đúng rồi! Mùa đông mình mặc áo khoác ấm.
 explanation_wrong.en: The answer is winter. It is cold and grey.
 explanation_wrong.vi: Đáp án là mùa đông. Trời lạnh và xám.
-> DOK 2: nghe hai dấu hiệu (lá bàng đỏ, sương mù buổi sáng), nhận ra mùa, rồi chọn ảnh một dấu hiệu khác của cùng mùa (áo khoác ấm: câu chính ô "Cold" bài 1, ý chính hai, ảnh giỏ "Cold days" ở Chơi từ SK-071; từ SK-070 lô 2 ví dụ hai ô "Winter" không còn được đọc). Mỗi lựa chọn là ảnh một dấu hiệu, `label` gọi tên mùa (`_topic.md` Khuôn chung). Dấu hiệu trên ảnh không trùng chữ trong `prompt`.
+> DOK 2: nghe hai dấu hiệu (lá bàng đỏ, sương mù buổi sáng), nhận ra mùa, rồi chọn ảnh một dấu hiệu khác của cùng mùa (áo khoác ấm: câu chính ô "Cold" bài 1, ý chính hai; Chơi từng có giỏ "Cold days" đỡ ý này, SK-165 bỏ nên chỉ còn ý chính hai và từ `coat`; từ SK-070 lô 2 ví dụ hai ô "Winter" không còn được đọc). Mỗi lựa chọn là ảnh một dấu hiệu, `label` gọi tên mùa (`_topic.md` Khuôn chung). Dấu hiệu trên ảnh không trùng chữ trong `prompt`.
 > Đổi 18/11: ảnh sương mù nay là ảnh ô Học "Winter" và câu q6 (cùng ảnh gốc), nên thẻ mùa đông đổi sang ảnh áo khoác `explore_cold` (như bài 2 q5) để bé không chọn theo trí nhớ hình vừa xem; `prompt` đổi "warm coats" thành "foggy mornings" để dấu hiệu trên ảnh không trùng chữ câu hỏi.
 > `feedback` nói dấu hiệu trên ảnh bé chọn, không nói tên đáp án (Lỗi hay gặp số mười tám).
 
@@ -627,28 +592,29 @@ image.alt.vi: Những chùm hoa nhỏ màu trắng
 
 - **Loại hình:** toàn ảnh chụp thật. Không tuyết, không băng trong bất kỳ ảnh nào của bài (bài sửa `winter_means_snow`). Không lá đỏ rực kiểu ôn đới cho mùa thu. Không thiên tai. Người trong cảnh ở xa, không nhận ra mặt; không biển hiệu, biển số, đồng hồ hay chữ.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** tán cây dưới trời xanh trong, nhìn từ dưới lên (`explore_autumn`); phố Hà Nội mùa đông trong sương mù dày, mặt đường ướt, không người, không tuyết (`explore_winter`, cũng là hình câu q6 và từ `winter`; ảnh đổi 18/11); dãy phố ven kênh lên đèn lúc chiều tối (`explore_short_days`); chăn bông trắng trải phẳng trên giường (`tray_quilt`, bài 4 dùng lại); lá vàng trên cành, nền trời xanh (`q4_yellow`, ảnh mới không tuyết; w2, q2 bài này, bài 2, 6 dùng lại).
-- **Ảnh mới chỉ dùng ở bài này:** mũ len có sọc (`tray_wool_hat`), chồng quạt đan lá cọ (`tray_fan`, không quạt điện), chùm hoa sữa (`blackboard_tree_card`).
-- **Ảnh dùng lại:** bài 1 `thoi-tiet-hom-nay`: `explore_cold` (áo khoác: ảnh giỏ "Cold days" từ SK-071, trước là món kệ; từ `coat`, thẻ mùa đông câu q5 từ 18/11), `explore_sunny` (Mặt Trời: ảnh giỏ "Hot days", SK-071), `tray_scarf`, `tray_tshirt`. Bài 2 `mua-xuan-va-mua-he`: `explore_spring` (hoa đào), `explore_summer` (hoa phượng), `explore_buds` (lộc non), `tray_cicada`. *Sinh vật sống ở đâu?* bài ba: `almond_card` (lá bàng đỏ, ô Học và q1). *Gọi tên và nhóm động vật* bài một: `w1` (hàng rào tre, hình câu w1, q1, q4, q5), `w1_hat` (nón lá).
+- **Ảnh mới chỉ dùng ở bài này:** chùm hoa sữa (`blackboard_tree_card`). (Mũ len `tray_wool_hat`, chồng quạt nan `tray_fan` hết chỗ dùng từ SK-165, xem Chơi.)
+- **Ảnh dùng lại:** bài 1 `thoi-tiet-hom-nay`: `explore_cold` (áo khoác: từ `coat`, thẻ mùa đông câu q5 từ 18/11; hết ảnh giỏ "Cold days" ở SK-165), `explore_sunny` (Mặt Trời: thẻ `arrange_sunny` từ SK-165, crop vuông), `tray_scarf` (từ `scarf`). Bài 2 `mua-xuan-va-mua-he`: `explore_spring` (hoa đào), `explore_summer` (hoa phượng), `explore_buds` (lộc non), `tray_cicada`. *Sinh vật sống ở đâu?* bài ba: `almond_card` (lá bàng đỏ, ô Học và q1). *Gọi tên và nhóm động vật* bài một: `w1` (hàng rào tre, hình câu w1, q1, q4, q5), `w1_hat` (nón lá).
 - **Câu q4 (sắp thứ tự):** ba thẻ khung vuông cùng kiểu ảnh hoa, lá chụp gần: hoa đào, hoa phượng, lá vàng. Ảnh hoa phượng gốc thấy cả tán; làm `crop` vuông gần chùm hoa để ba thẻ cùng cỡ vật.
 - **Ảnh khó:** phố mùa đông Hà Nội không tuyết (18/11: không tìm được ảnh hợp luật có người mặc áo ấm ở xa, nên dùng ảnh sương mù Hà Nội không người; `alt` không ghi tên nơi); sương mù không tuyết (nhiều ảnh sương mù ôn đới có sương giá trắng trên cỏ: loại); hoa sữa đúng loài, không lẫn hoa nhài hay hoa ngọc lan.
 - **`q4_yellow` (18/11):** đã thay bằng ảnh lá vàng mới không tuyết (lượt hai: lá bạch quả trên nền trời xanh), gốc ở câu q4 bài này; không dùng `q4_yellow` của *Sinh vật sống ở đâu?* (phiên chính 18/11).
-- **Màu:** Học: mùa thu `vang_hoe`, mùa đông `cham`, lá bàng đỏ `do_son`, ngày ngắn `nau_dat`. Giỏ (SK-071, 29/11): ngày lạnh `nau_dat`, ngày nóng `vang_hoe` (bốn màu của khay cũ bỏ).
-- **Màn giỏ (SK-071 bước 2):** "Cold days" là ảnh áo phao trên móc (`explore_cold` bài 1; thẻ: mũ len, khăn len, chăn bông), "Hot days" là ảnh Mặt Trời chói trên trời xanh (`explore_sunny` bài 1; thẻ: nón lá, quạt nan, áo cộc tay). Khung vuông `tray_item`: áo phao thấy cả chiếc áo; ảnh trời xanh có đĩa Mặt Trời như ô Học bài 1, không người nhìn lên. Thẻ áo khoác cũ thành ảnh giỏ, cùng ảnh: đổi mục `tray.tray_coat` → `tray.tray_cold`; thêm mục giỏ `tray.tray_hot` (dùng lại ảnh bài 1). Không khoá nào bỏ ngoài `tray_coat` (đã grep: không bài nào trỏ `tray_coat` của bài 3).
-- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), sau khi đổi giỏ; chốt sau khi phiên chính chạy `images check`:
+- **Màu:** Học: mùa thu `vang_hoe`, mùa đông `cham`, lá bàng đỏ `do_son`, ngày ngắn `nau_dat`. Chơi `axis` không có màu giỏ (SK-165; màu giỏ cũ `nau_dat`, `vang_hoe` bỏ).
+- **Màn `axis` nóng → lạnh (SK-165, 11/12), không ảnh mới:** ba thẻ vuông 1:1 toàn ảnh chụp, chỉ crop. `arrange.arrange_sunny` ← `explore_sunny` của `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` (`same_as`; thấy đĩa Mặt Trời), `arrange.arrange_autumn` ← `explore_autumn` (ô Học bài này), `arrange.arrange_winter` ← `explore_winter` (ô Học bài này; thấy mặt đường ướt, không tuyết). Không đặt thẻ mùa xuân.
+- **Khoá của màn giỏ cũ bị bỏ (designer xử lý; grep `content/` 11/12: không bài nào ngoài bài này trỏ khoá nào dưới đây):** nhóm `tray.tray_cold`, `tray.tray_hot` (ảnh `explore_cold`, `explore_sunny` là ảnh bài 1, còn ở đó); thẻ `tray.tray_hat` (`same_as` `w1_hat` của *Gọi tên và nhóm động vật* bài 1), `tray.tray_scarf`, `tray.tray_tshirt` (`same_as` ảnh bài 1 của chủ đề này). Ba ảnh gốc chỉ dùng ở bài này, **nay không còn chỗ nào dùng**: `tray.tray_wool_hat` (mũ len), `tray.tray_fan` (quạt nan), `tray.tray_quilt` (chăn bông); designer quyết giữ hay bỏ file (bài 4 từng trỏ `tray_quilt`, đã bỏ từ SK-071). Từ vựng `scarf` vẫn trỏ `tray_scarf` của bài 1, không đổi.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), sau SK-165; chốt khi chạy `images check`:
 
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
   | --- | --- | --- |
-  | `thoi-tiet-hom-nay/explore_cold` áo phao | giỏ "Cold days", q5_winter, từ `coat` | 3 (thẻ thành giỏ, không tăng) |
-  | `thoi-tiet-hom-nay/explore_sunny` Mặt Trời | giỏ "Hot days" | 1 |
-  | `tray_wool_hat`, `tray_fan`, `tray_quilt` | thẻ | 1 mỗi ảnh |
-  | `tray_scarf` (bài 1) | thẻ, từ `scarf` | 2 |
-  | `tray_tshirt` (bài 1), `w1_hat` nón lá | thẻ | 1 mỗi ảnh |
+  | `explore_autumn` trời thu | ô Học, từ `autumn`, từ `cool`, thẻ `arrange_autumn` | 4 (thêm một chỗ ở SK-165; quá luật 7, pm nhận hay đổi ảnh từ `cool`) |
+  | `explore_winter` phố sương mù | ô Học, q6, từ `winter`, thẻ `arrange_winter` | 4 (thêm một chỗ ở SK-165; như trên) |
+  | `thoi-tiet-hom-nay/explore_sunny` Mặt Trời | thẻ `arrange_sunny` | 1 |
+  | `thoi-tiet-hom-nay/explore_cold` áo phao | q5_winter, từ `coat` | 2 (hết ảnh giỏ) |
   | `mua-xuan-va-mua-he/explore_summer` cây phượng | w1_flame, q1_flame, q4_flame, q5_summer | 4 (không dùng ở Chơi; quá từ trước, SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (autumn, winter). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_cold`, `tray_hot`, theo thứ tự mở), sáu thẻ (ba, ba), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`winter_means_snow`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (autumn, winter). Chơi `arrange_board` `axis` (SK-165, 11/12): ba ô (không ô mốc), ba thẻ bé đặt, `axis.low` "Cold" · `axis.high` "Hot" (lật 11/12), `thinking_tool: spectrum`, `version` 2 (đổi dạng khối). Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`winter_means_snow`). Không có `labels` ở câu `true_false`.
 - **`order_sequence`:** Explorer `order_sequence` có renderer từ app 0.1.0 (SK-040); `build` không báo `format_not_rendered`. Chủ đề dùng ở q4 bài 3, 5, 6 (bài 4 q4 đổi sang `single_choice` 18/11).
-- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Cold days" mở; chạm Nón lá → thẻ về kệ, đọc `feedback` ("It shades your head from strong sunshine."); chạm Mũ len, Khăn len, Chăn bông → giỏ đóng, giỏ "Hot days" mở; chạm Nón lá, Quạt nan, Áo cộc tay → `done` và mũi tên sang Quiz.
+- **Màn Chơi, ví dụ để kiểm (`axis`, từng ô một):** mở màn → `start` ("Sort these days from cold to hot."), hai đầu trục "Cold" · "Lạnh" (trái) và "Hot" · "Nóng" (phải), ô thứ nhất sáng; chạm Ngày nắng → thẻ nảy về kệ, đọc `feedback` ("The Sun shines bright."); chạm Ngày đông → vào ô một; kế tiếp Ngày thu, Ngày nắng → `done` và mũi tên sang Quiz.
+- **Cần dev chạy bằng máy (người soạn không chạy được lệnh):** `content-cli validate` Explorer (nhìn `arrange_layout_mismatch`, `arrange_feedback_required`, `arrange_label_long`, `age_words_en`, `play_message_long`, `topic_play_*`, `image_reuse_target_missing`); `measure-explorer` (`start`, `done`); kiểm app có vẽ chữ hai đầu `axis.low`/`axis.high` ở Explorer không (TEMPLATE: "Explorer thường không cần"; nếu app bỏ chữ thì cái nêm giấy đổi chiều có làm bé hiểu sai "nhỏ tới to" không, báo ios-dev).
 - **Khởi động trỏ:** w1 → `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (bài 2 phải có id trước), w2 → `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** autumn, Mid-Autumn, star lanterns, blackboard tree, Indian almond, foggy, scarves, quilt, wool hat, hand fan, flame tree, peach blossom, cicada, Hanoi. Nghe thử giọng EN đọc "Hanoi", "Mid-Autumn", "Indian almond", "blackboard tree".
