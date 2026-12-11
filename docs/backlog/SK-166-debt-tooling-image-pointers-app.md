@@ -1,6 +1,6 @@
 # SK-166 · Nợ máy kiểm, con trỏ ảnh và app sau soi (A5c, chung Discoverer + Scientist)
 
-Trạng thái: done (pm nghiệm thu 11/12, commit `<chờ>`) · Ngày: 2026-12-11 · Phụ trách: pm (bước 0, chốt từng dòng nợ) → dev (số trước + máy kiểm) ∥ designer (con trỏ ảnh, ảnh máy đo, `openTop`) ∥ ios-dev (app) → dev (build) → tester · Tester: tester
+Trạng thái: done (pm nghiệm thu 11/12, commit `07ab7bd`) · Ngày: 2026-12-11 · Phụ trách: pm (bước 0, chốt từng dòng nợ) → dev (số trước + máy kiểm) ∥ designer (con trỏ ảnh, ảnh máy đo, `openTop`) ∥ ios-dev (app) → dev (build) → tester · Tester: tester
 
 Nguồn:
 - `docs/autopilot.md` dòng A5 (các đoạn "Thêm 09/12 lô 7" tới "Thêm 11/12 SK-164") và dòng A5b (nợ mới SK-165).
@@ -124,7 +124,7 @@ Ngoài bảng (Explorer, giữ ở A5): `noi/04`, `ct/03` chưa có lưới 16 c
 **Build, test, kết thúc**
 - [x] `validate` toàn kho 0 lỗi; `build` 6 bước exit 0; hash gói phẳng và tách trước → sau. (Phẳng `cd2abadcdee5` → `1196abd6afcb`; tách `8c3a62baeff6` → `d0637825415c`.)
 - [x] Một lượt iPhone 16 (tắt tiếng SK-113, `pgrep -x xcodebuild` rỗng trước; ghi `memory_pressure` và đĩa trước/sau theo Quyết định (a) SK-164): `ContentPackTests`, `SK116ArrangeLabelsUITests`, UI test `stack` mới, `OneBasketBubbleFitTests` (nếu `openTop` đổi), mẫu ảnh con trỏ đổi xanh. (Lượt 1 39/40, lỗi duy nhất ở test mới; lượt 2 `OneBasketSessionTests` 10/10; vòng 3 `SK166StripEdgeUITests` 1/1. Mẫu ảnh con trỏ chỉ kiểm qua `ContentPackTests` + `images check`, chụp màn chuyển SK-167/168: xem Quyết định.)
-- [ ] Commit một lần bằng `git commit -- <đường dẫn>`, message có `SK-166`; không push. (commit `<chờ>`)
+- [x] Commit một lần bằng `git commit -- <đường dẫn>`, message có `SK-166`; không push. (commit `07ab7bd`)
 - [x] pm cập nhật `autopilot.md` (A5c, A5 gỡ dòng đã trả), `progress-<ngày>.md`; số trước chép sang SK-167, SK-168 mục Nguồn.
 
 ## Phụ thuộc
@@ -139,7 +139,7 @@ Ngoài bảng (Explorer, giữ ở A5): `noi/04`, `ct/03` chưa có lưới 16 c
 - (pm 11/12) Đề xuất trước cho bước 0, chờ số dev: `multi_choice` một đáp án giữ dạng nhiều lựa chọn (bé tự quyết có bao nhiêu đáp án là một phần điều hỏi) nhưng `instruction` đổi sang câu không hứa "nhiều" (ví dụ "Pick every right answer."); câu nào không cố ý thì đổi sang `single_choice`. Chốt cuối sau khi có số và ý content-editor.
 - (phiên chính 11/12, bước 0) Chốt từng dòng nợ ở Thảo luận "phiên chính chốt bước 0": `multi_choice` đổi `instruction` thành "Pick the right answer or answers." (sửa chữ SK-167 7 câu, SK-168 25 câu); 5 mã `rubric_*` (gồm `number_density`) thành error, `term_ceiling`, `lead_sentence` giữ warning; ngưỡng "validate dưới 5 giây" → 8 s; `bacterium/bacteria` và "Cốt-xta" gỡ khỏi nợ; `image_reuse_target_missing` 2, `alt_words_en` 9 → SK-168; `topic_play_repeat` 14, `topic_play_variety` 2, `topic_last_not_capstone` 3, `topic_quiz_same_sequence` 20, `topic_format_unused` 5, `warmup_same_format` 7, `arrange_layout_mismatch` 4 (Discoverer) → A5, ticket riêng sau SK-168; `image_reused` *Hệ Mặt Trời*, *Đại dương* nhận lại; iPad giữ A5. pm đọc lại, không đổi mục nào.
 
-**pm nghiệm thu 11/12: done, commit `<chờ>`.**
+**pm nghiệm thu 11/12: done, commit `07ab7bd`.**
 - (pm 11/12) **`arrange_label_long` Scientist 87 và Discoverer 3: nhận lại, không sửa chữ.** Quét `SK116` trên iPhone 16: Scientist 87 nhãn vượt ngưỡng đều hiện trọn, 0 cắt, dài nhất hiện trọn EN 42 / VI 46; Discoverer 3 nhãn vượt hiện trọn (EN 26 / VI 28). Ngưỡng 22/21 là ước theo cỡ chữ, thấp hơn đo thật. **Dev nâng `authoring.arrange_label_max_chars` nhóm Scientist ở SK-167** (phần dev, đi cùng A1; để đệm dưới số đo, ví dụ EN 38 / VI 42, dev chọn và ghi lý do); Discoverer giữ ngưỡng (chỉ 3 dòng, đo 26/28 sát ngưỡng). Lý do giao SK-167 thay vì ticket tooling riêng: dev đã chạy `validate` ở SK-167, đổi một dòng `rules.json` không cần lượt máy.
 - (pm 11/12) **`play_message_long` còn 1** (`cac-vi-sao-va-vu-tru/04:242`, `done` EN 80 > 78): nhận lại; quét `SK116` đo `messages.done` 0 vấn đề. Hai dòng `feedback` thẻ đã hết nhờ luật không đếm `feedback` ở `check_all`.
 - (pm 11/12) **Chưa kiểm bằng mắt màn một giỏ với `openTop` 8:** nhận, không chặn. Đã có `OneBasketBubbleFitTests` 2/2 và `OneBasketSessionTests` 10/10 xanh, canvas và code khớp số. Chuyển **SK-167** lượt iPhone 16: thêm `SK071OneBasketUITests` (một lần), tester xem ảnh khoảng bong bóng → vành giỏ và nắp rơi.
