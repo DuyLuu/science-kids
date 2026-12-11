@@ -1,6 +1,6 @@
 # SK-165 · Đa dạng dạng Chơi Explorer (ưu tiên Cây quanh em, Thời tiết, Lớn lên)
 
-Trạng thái: done (phiên chính nghiệm thu 11/12; commit `<chờ>`) · Ngày: 2026-12-11 · Phụ trách: pm (bước 0, chọn bài) → content-editor ∥ designer → dev (pipeline) ∥ ios-dev (test) → tester · Tester: tester
+Trạng thái: done (phiên chính nghiệm thu 11/12; commit `dc8a0a2`) · Ngày: 2026-12-11 · Phụ trách: pm (bước 0, chọn bài) → content-editor ∥ designer → dev (pipeline) ∥ ios-dev (test) → tester · Tester: tester
 Nguồn: `docs/autopilot.md` dòng A5b; quyết định bước 0 [SK-164](SK-164-explorer-debt-after-review.md) (nhận nợ `topic_play_*`, mở ticket riêng); bảng `topic_play_*` mười chủ đề ở Thảo luận SK-164 (dev số trước, mục 3); `docs/learning-philosophy.md` 6.6; `content/TEMPLATE.md`.
 
 ## Mục tiêu
