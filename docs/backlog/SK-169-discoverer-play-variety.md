@@ -1,6 +1,6 @@
 # SK-169 · Đa dạng dạng Chơi và lộ trình Discoverer (A5f)
 
-Trạng thái: done · Ngày: 2026-12-12 (done 13/12) · Phụ trách: pm (bước 0, chốt bài) → content-editor ×6 (A–F, mỗi phiên ≤ 7 bài sửa lớn) ∥ designer → dev (pipeline) ∥ ios-dev (test) → tester · Tester: tester
+Trạng thái: done · Ngày: 2026-12-12 (done 13/12, commit `ddd18c8`) · Phụ trách: pm (bước 0, chốt bài) → content-editor ×6 (A–F, mỗi phiên ≤ 7 bài sửa lớn) ∥ designer → dev (pipeline) ∥ ios-dev (test) → tester · Tester: tester
 Nguồn: `docs/autopilot.md` dòng A5 (đoạn "Thêm 11/12 SK-166", "Thêm 12/12 SK-168") và mục 12/12; số trước ở [SK-166](SK-166-debt-tooling-image-pointers-app.md) Thảo luận "dev số trước" mục 1 (HEAD `51d7239`); khuôn [SK-165](SK-165-explorer-play-variety.md) (bản Explorer, done `dc8a0a2`); luật R1–R6 ở `tools/content-cli/src/validate/topic-route.ts`, `arrange_layout_mismatch` ở `validate/age-rules.ts` (`THINKING_TOOL_SHAPES`); `content/rules.json` `discoverer.topic` (`min_play_types` 3, `required_formats` SC · TF · FBB · OS); `docs/learning-philosophy.md` (thứ tự ưu tiên dòng 145: nguyên tắc 2 > 8 > 6 > R1 > R2, R3); `content/TEMPLATE.md`; `syllabus-progression.md` (DOK, ngưỡng đạt).
 
 ## Mục tiêu
