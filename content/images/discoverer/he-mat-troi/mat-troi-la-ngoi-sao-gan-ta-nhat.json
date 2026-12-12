@@ -9,15 +9,14 @@
       "same_as": "learn.explore.explore_light"
     },
     "w2.w2_sun": {
-      "same_as": "q3_sun",
-      "lesson": "be-mat-trai-dat/nui-lua"
+      "same_as": "q1"
     },
     "w2.w2_moon": {
       "same_as": "q1_moon",
       "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
     },
     "w2.w2_cloud": {
-      "same_as": "tray.tray_white_cloud",
+      "same_as": "q1_white",
       "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
     },
     "w3": {
@@ -118,8 +117,19 @@
       "note": "SK-117 lô 3 (designer 05/12): thẻ vuông, chép mục be-mat-trai-dat/nui-lua q3.q3_sun (cùng ảnh với q1 bài này) và cắt vuông quanh Mặt Trời: đĩa sáng chói giữa khung, ngọn cây ở mép dưới, bỏ lan can."
     },
     "q1": {
-      "same_as": "q3_sun",
-      "lesson": "be-mat-trai-dat/nui-lua"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_sun_shines_back_from_the_blue_skies.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_sun_shines_back_from_the_blue_skies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The sun shines back from the blue skies",
+      "author": "Philsacor",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.55
+      }
     },
     "q1.q1_planet": {
       "composed": {
@@ -161,9 +171,9 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Tormenta_solar.jpg",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2,
-        "width": 1.0,
+        "width": 1,
         "height": 0.6
       },
       "note": "SK-065 (designer 23/11): cận cảnh mép Mặt Trời chụp từ vũ trụ (NASA SDO AIA, phạm vi công cộng): một vòng khí sáng rực vươn ra khỏi bề mặt, nền đen; không chữ."
@@ -203,9 +213,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.2,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-065 sau tester lượt 1 (designer 23/11): thay ảnh trời xanh nhạt (ở ô kệ đọc như ban ngày) bằng ảnh đồi cát Great Sand Dunes dưới trời đêm tối nhiều sao, dãy núi tuyết xa (Commons, CC BY 2.0); không trăng, không người. SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_stars_desert sang q3.q3_desert (cùng ảnh)."
     },

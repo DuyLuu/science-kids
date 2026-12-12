@@ -113,6 +113,7 @@ q5: single_choice
 q6: true_false
 tier: 1
 > Chơi: 3 giỏ cùng lúc Châu lục · Đại dương · Quốc gia, 8 thẻ; giỏ Quốc gia giữ `continent_is_country` (bậc 1). Cùng dạng Chơi với bài 1.
+> **SK-169: nhận cặp `topic_play_repeat` 01→02.** Lý do: cả hai là phân loại thật (bài 1: ba loại nơi có nước; bài 2: châu lục, đại dương, quốc gia), không có thứ tự hay trục thật để đổi. Giỏ Quốc gia ở bài 2 là chỗ sửa `continent_is_country`; chuyển sang trục kích cỡ sẽ mất chỗ sửa đó. Chủ đề đã có ba dạng (giỏ, `stack`, `row`) và hai bài giỏ đầu là bậc 1.
 
 ### 03-ben-trong-trai-dat
 thinking_tool: layer
@@ -129,6 +130,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Chơi: 2 giỏ Do núi lửa · Không do núi lửa, 7 thẻ; giỏ giữa chủ đề, bé phải nghĩ thứ này do đâu mà có (bậc 2). Câu 5 SC.
+> SK-169: Quiz q3 đổi sang `order_sequence` (mác-ma đẩy lên → dung nham trào ra → dung nham nguội), dãy SC · FBB · OS · MC · SC · TF. Gỡ `topic_format_unused` của chủ đề. Chơi giỏ không đổi (không trùng chuỗi).
 
 ### 05-dong-dat-va-song-than
 thinking_tool: causal_chain

@@ -211,7 +211,10 @@ final class SK117DiscovererPlayUITests: XCTestCase {
     static let lightKey = "introduction-to-light-and-shadows"
     static let soundKey = "introduction-to-sound"
     static let natureKey = "living-things-and-the-environment"
-    /// Lô 4 and lô 5: (syllabus key, lesson numbers, shot tag).
+    /// Lô 4 and lô 5: (syllabus key, lesson numbers, shot tag). SK-169: `new-weather` 4 is now an
+    /// `axis` board (was `row`); `openPlay` reads the pack's type, so the list stays. No other test
+    /// here points at a lesson SK-169 gave a new Chơi (`khung-long` 2, `thoi-tiet` 3, `da-va-dat` 7,
+    /// `be-mat` 4 keep their baskets; their changed questions are answered from the pack).
     static let batch4: [(String, [Int], String)] = [
         ("new-earth-surface", [3, 5], "es"), ("new-dinosaurs", [1, 5], "dn"), ("new-breathing", [2, 3], "br"),
     ]

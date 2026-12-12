@@ -34,9 +34,9 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2904,
-        "width": 1.0,
+        "width": 1,
         "height": 0.3191
       },
       "note": "Cùng ảnh tray.tray_honey của bài the-ran-long-va-khi, cắt riêng cho lựa chọn 5:2."
@@ -50,9 +50,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.3,
-        "width": 1.0,
+        "width": 1,
         "height": 0.3999
       },
       "note": "Cùng ảnh q3.q3_ice của bài the-ran-long-va-khi, cắt riêng cho lựa chọn 5:2."
@@ -66,9 +66,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2333,
-        "width": 1.0,
+        "width": 1,
         "height": 0.5333
       },
       "note": "Cùng ảnh learn.explore.explore_gas của bài the-ran-long-va-khi, cắt riêng cho lựa chọn 5:2."
@@ -83,9 +83,9 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.1813,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6375,
-        "height": 1.0
+        "height": 1
       },
       "note": "John Hardin (CC BY 4.0), Nam Cực: ba chim cánh cụt A-đê-li đứng trên băng biển phủ tuyết, biển sẫm phía sau; không người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh Gentoo Penguins of Danco Island (có ba du khách, nền sỏi trần)."
     },
@@ -99,9 +99,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.1813,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6375,
-        "height": 1.0
+        "height": 1
       },
       "note": "Katja Schulz (CC BY 2.0), Rock Creek: nước tan chảy thành dòng suối len giữa hai bờ tuyết, cây trơ lá; không người, nhà, đường. (Bản đầu chọn 'Melting snow - Norway.jpg': nhìn như tranh trắng đen, khó nhận ra, đã đổi.)"
     },
@@ -115,9 +115,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
       "crop": {
         "left": 0.1812,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6375,
-        "height": 1.0
+        "height": 1
       },
       "note": "NPS (PD), hồ Superior: mặt hồ đóng băng có vết nứt, bờ tuyết, trời xanh; không người trượt băng, lều, xe."
     },
@@ -135,9 +135,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Waves_breaking_at_Holei_Sea_Arch_(52018487478).jpg",
       "crop": {
         "left": 0.4109,
-        "top": 0.0,
+        "top": 0,
         "width": 0.4781,
-        "height": 1.0
+        "height": 1
       },
       "note": "Chép mục be-mat-trai-dat/nui-lua learn.explore.explore_new_rock (discoverer), cắt riêng cho ô Học dọc 0,85."
     },
@@ -158,9 +158,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.3569,
-        "width": 1.0,
+        "width": 1,
         "height": 0.5262
       },
       "note": "Serge Melki (CC BY 2.0): đầu một cột băng đang nhỏ giọt, giọt nước treo ở đầu; không mái nhà trong khung, người. Lệch brief nhẹ: không thấy mỏm đá."
@@ -180,9 +180,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:20221205-FS-MK-Ice-Waterfall-Winter-Tongass-0007_(53336356868).jpg",
       "crop": {
         "left": 0.17,
-        "top": 0.0,
+        "top": 0,
         "width": 0.75,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-117 lô 2 (designer 05/12): USDA Forest Service Alaska Region (Melissa Kulack, PD), Trail of Time, rừng quốc gia Tongass: thác nước đóng băng, những cột băng dài rủ theo vách đá, thông và cây trụi lá phía trên, tuyết trên băng; không người, biển báo, chữ, dấu ngày giờ (đã mở trang Commons, phóng bốn góc). Khác hẳn frozen_waterfall_card bài 4 (Zapata Falls). Lệch brief nhẹ: chụp gần từ dưới lên, không thấy trọn thác từ xa (ảnh thác đóng băng giữa rừng hợp lệ khác đều có người hoặc là hẻm đá trống). Crop vuông quanh chùm cột băng."
     },
@@ -196,9 +196,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
         "left": 0.125,
-        "top": 0.0,
+        "top": 0,
         "width": 0.75,
-        "height": 1.0
+        "height": 1
       },
       "note": "Gerda Arendt (CC0): vũng nước trên đường đất đã đóng băng, viền băng trắng, lá khô quanh mép, chụp từ trên; không chân người, bánh xe."
     },
@@ -224,9 +224,9 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2333,
-        "width": 1.0,
+        "width": 1,
         "height": 0.5333
       },
       "note": "Cùng ảnh learn.explore.explore_freeze, cắt riêng cho lựa chọn 5:2."
@@ -240,9 +240,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2333,
-        "width": 1.0,
+        "width": 1,
         "height": 0.5333
       },
       "note": "Cùng ảnh learn.explore.explore_melt, cắt riêng cho lựa chọn 5:2."
@@ -256,9 +256,9 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.3,
-        "width": 1.0,
+        "width": 1,
         "height": 0.4
       },
       "note": "Cùng ảnh learn.explore.explore_solid của bài the-ran-long-va-khi, cắt riêng cho lựa chọn 5:2."
@@ -273,9 +273,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.0567,
-        "top": 0.0,
+        "top": 0,
         "width": 0.8865,
-        "height": 1.0
+        "height": 1
       },
       "note": "ptwo (CC BY 2.0), ao Walden cuối thu: mặt nước phẳng, chưa có băng, cây thay lá. Hình câu bị ẩn (mọi thẻ có hình); trời xanh chứ không xám như brief."
     },
@@ -294,9 +294,9 @@
       "license": "CC BY 2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2252,
-        "width": 1.0,
+        "width": 1,
         "height": 0.7496
       },
       "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_stream (discoverer), cắt riêng cho thẻ từ 1:1."
@@ -316,9 +316,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
         "left": 0.287,
-        "top": 0.0,
+        "top": 0,
         "width": 0.666,
-        "height": 1.0
+        "height": 1
       },
       "note": "Designer (agent) 22/11: tảng băng trôi trắng nổi trên biển xanh, chụp xa (StockSnap, CC0; Openverse); không tàu, không người. Cắt vuông quanh tảng băng. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_iceberg` chuyển về chỗ dùng còn lại."
     },
@@ -332,9 +332,9 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "crop": {
         "left": 0.275,
-        "top": 0.0,
+        "top": 0,
         "width": 0.45,
-        "height": 1.0
+        "height": 1
       },
       "note": "Brian Stansberry (CC BY 3.0), Knoxville: tảng đá cẩm thạch hồng trắng nằm giữa cỏ ngoài trời; không người, chữ. Vòng 3 (tester vòng 2, phiên chính 24/11): thay hình ghép nền studio (một câu một kiểu hình)."
     },
@@ -348,9 +348,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.5",
       "crop": {
         "left": 0.2,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6,
-        "height": 1.0
+        "height": 1
       },
       "note": "Dror Feitelson (CC BY 2.5): tuyết trắng phủ trên cành thông xanh có quả, tuyết đang rơi; không người, nhà."
     },
@@ -364,9 +364,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.2352,
-        "top": 0.0,
+        "top": 0,
         "width": 0.5296,
-        "height": 1.0
+        "height": 1
       },
       "note": "Chép mục be-mat-trai-dat/nui-lua tray.tray_shell (discoverer), cắt riêng cho lựa chọn 4:5."
     },
@@ -416,9 +416,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.0556,
-        "top": 0.0,
+        "top": 0,
         "width": 0.8888,
-        "height": 1.0
+        "height": 1
       },
       "note": "Cùng ảnh learn.explore.explore_three của bài the-ran-long-va-khi, cắt riêng cho hình câu 4:3."
     },
@@ -454,11 +454,53 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Icicles,_rock_and_tress._(4e7fee8621074de29960067e72d86ff9).JPG",
       "crop": {
         "left": 0.125,
-        "top": 0.0,
+        "top": 0,
         "width": 0.75,
-        "height": 1.0
+        "height": 1
       },
       "note": "Steve Redman, NPS NPGallery (PD), Mount Rainier: hàng cột băng dài rủ từ mỏm đá phủ tuyết cạnh cây thông, không nhỏ giọt; không mái nhà, người."
+    },
+    "q5.q5_rock": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Olivine_basalt_(Pleistocene;_lava_flow_near_Keeler,_California,_USA)_(16540711697).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Olivine_basalt_%28Pleistocene%3B_lava_flow_near_Keeler%2C_California%2C_USA%29_%2816540711697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Olivine basalt (Pleistocene; lava flow near Keeler, California, USA) (16540711697)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.105,
+        "width": 1,
+        "height": 0.79
+      },
+      "note": "SK-169 (designer 12/12): mẫu đá ba-dan sẫm, sần (James St. John)."
+    },
+    "q5.q5_flow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alae_lava_cascade_5_august_1969.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Alae_lava_cascade_5_august_1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Alae lava cascade 5 august 1969",
+      "author": "Donald A. Swanson, USGS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Alae_lava_cascade_5_august_1969.jpg",
+      "note": "SK-169 (designer 12/12): thác dung nham đỏ cam, Kilauea 1969 (USGS)."
+    },
+    "q5.q5_water": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rock_puddle_in_Mongolia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Rock_puddle_in_Mongolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rock puddle in Mongolia",
+      "author": "Nrantuya",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.37,
+        "width": 1,
+        "height": 0.319
+      },
+      "note": "SK-169 vòng 2 (designer 12/12): vũng nước trong hõm đá xám phủ địa y, CC0, cắt vuông 1:1; không người, không chữ. Alt đề xuất: EN «Water in a hollow of grey rock» · VI «Nước trong hõm đá xám»."
     }
   }
 }

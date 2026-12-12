@@ -10,9 +10,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2324,
-        "width": 1.0,
+        "width": 1,
         "height": 0.5352
       },
       "note": "Cùng ảnh learn.explore.explore_zero của bài nong-len-lanh-di, cắt riêng cho hình câu 4:3."
@@ -36,9 +36,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
         "left": 0.1812,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6375,
-        "height": 1.0
+        "height": 1
       },
       "note": "Chép mục dai-duong/vi-sao-nuoc-bien-man learn.explore.explore_dried (discoverer), cắt riêng cho ô Học dọc 0,85."
     },
@@ -51,9 +51,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.0594,
-        "width": 1.0,
+        "width": 1,
         "height": 0.8811
       },
       "note": "Ivan Radic (CC BY 2.0): vũng nước nông còn lại trên nền bùn nứt nẻ đang khô, mép vũng sẫm ướt, cây xa; khung dọc sẵn; không người, chữ."
@@ -68,9 +68,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
         "left": 0.1312,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6375,
-        "height": 1.0
+        "height": 1
       },
       "note": "Hka1987 (CC0), vũng nước Okaukuejo, Etosha (Na-mi-bi-a) mùa khô: vũng nước nhỏ giữa bãi đá khô, cây keo, thú ở xa rất nhỏ; không người, xe."
     },
@@ -88,15 +88,15 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.2167,
-        "top": 0.0,
+        "top": 0,
         "width": 0.5666,
-        "height": 1.0
+        "height": 1
       },
       "note": "Joe Parks (CC BY 2.0), lòng chảo muối Badwater, thung lũng Chết: mặt muối trắng phẳng nứt thành ô, núi xa lúc chạng vạng; không người, lối đi, biển. Brief ưu tiên ảnh NPS: ảnh NPS tìm được có biển chỉ dẫn hay lối ván."
     },
     "tray.tray_sun_group": {
-      "same_as": "q3.q3_sun",
-      "lesson": "be-mat-trai-dat/nui-lua",
+      "same_as": "q1",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat",
       "note": "SK-117 lô 2 (designer 05/12): ảnh giỏ Nắng (trước là món tray_bright_sun)."
     },
     "tray.tray_wind_group": {
@@ -114,9 +114,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.25,
-        "top": 0.0,
+        "top": 0,
         "width": 0.75,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-117 lô 2 (designer 05/12): Nicholas A. Tonelli (CC BY 2.0), rừng West Branch (Pennsylvania): vũng nước mùa xuân lặng trong bóng râm dày dưới tán rừng, dương xỉ và cỏ quanh mép, không vệt nắng, không giọt mưa; không người, ủng, bánh xe, chữ, dấu ngày giờ (đã mở trang Commons, phóng bốn góc). Khác tray_puddle (vũng ngoài trời trống). Nước màu nâu trà (lá mục), mặt nước soi bóng cây. Crop vuông lệch phải vào mặt nước."
     },
@@ -134,9 +134,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
         "left": 0.125,
-        "top": 0.0,
+        "top": 0,
         "width": 0.75,
-        "height": 1.0
+        "height": 1
       },
       "note": "Chép mục da-va-dat/cac-loai-dat-o-viet-nam tray.tray_desert (discoverer), cắt riêng cho kệ 1:1."
     },
@@ -156,9 +156,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
         "left": 0.166,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6679,
-        "height": 1.0
+        "height": 1
       },
       "note": "Chép mục thoi-tiet-va-thien-tai/nang-mua-gio-may learn.explore.explore_cloudy (discoverer), cắt riêng cho kệ 1:1."
     },
@@ -173,9 +173,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
         "left": 0.1652,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6695,
-        "height": 1.0
+        "height": 1
       },
       "note": "Chép mục dai-duong/song-va-thuy-trieu learn.explore.explore_wind (discoverer), cắt riêng cho kệ 1:1."
     },
@@ -189,8 +189,8 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q2": {
-      "same_as": "q3.q3_sun",
-      "lesson": "be-mat-trai-dat/nui-lua"
+      "same_as": "q1",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "q2.q2_freeze": {
       "same_as": "learn.explore.explore_freeze",
@@ -228,9 +228,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
         "left": 0.2338,
-        "top": 0.0,
+        "top": 0,
         "width": 0.5325,
-        "height": 1.0
+        "height": 1
       },
       "note": "Chép mục dai-duong/song-va-thuy-trieu tray.tray_waterfall (discoverer), cắt riêng cho lựa chọn 4:5."
     },
@@ -244,9 +244,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.25,
-        "top": 0.0,
+        "top": 0,
         "width": 0.503,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-152 vòng 2 (designer 09/12): đổi từ q3_low_rocks (trùng w2 trong lượt) sang ghềnh đá đen ướt ven biển, chép mục be-mat-trai-dat/nui-lua tray.tray_shore_rocks (Gành Đá Đĩa, CC BY 2.0), cắt 4:5 phần đá và mép biển."
     },
@@ -323,9 +323,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.22,
-        "width": 1.0,
+        "width": 1,
         "height": 0.75
       },
       "note": "SK-152 vòng 2 (designer 09/12): đổi từ explore_faster (trùng q3_waterhole) sang vũng nước đọng trên đường đất, chép mục vocab.puddle của chính bài (Commons), cắt 4:3 cho hình câu hỏi."
@@ -339,9 +339,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2191,
-        "width": 1.0,
+        "width": 1,
         "height": 0.5617
       },
       "note": "Cùng ảnh learn.explore.explore_evaporate, cắt riêng cho thẻ từ vựng 4:3."
@@ -364,9 +364,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.288,
-        "top": 0.0,
+        "top": 0,
         "width": 0.664,
-        "height": 1.0
+        "height": 1
       },
       "note": "Designer (agent) 22/11: vũng nước mưa trên đường đất phẳng giữa đồng (Bồ Đào Nha), chụp chéo; không người, không xe. Cắt vuông quanh vũng nước. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_puddle` (Đá và đất bài 12) chuyển về từ `puddle`."
     },
@@ -380,9 +380,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.0556,
-        "top": 0.0,
+        "top": 0,
         "width": 0.8888,
-        "height": 1.0
+        "height": 1
       },
       "note": "Cùng ảnh learn.explore.explore_salt_flat, cắt riêng cho thẻ từ vựng 4:3."
     },
@@ -396,11 +396,59 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.1663,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6673,
-        "height": 1.0
+        "height": 1
       },
       "note": "Otávio Nogueira (CC BY 2.0), Uy-u-ni mùa mưa: lớp nước mỏng trên muối soi bóng trời và mây như gương, thấy ô muối dưới nước; không người, xe."
+    },
+    "w3.w3_low": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pond_G_(23766763208).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Pond_G_%2823766763208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pond G (23766763208)",
+      "author": "Pacific Southwest Region USFWS from Sacramento, US",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Pond_G_(23766763208).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.106,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-169 (designer 12/12): ao nhỏ nước rút thấp, đất quanh mép khô (USFWS)."
+    },
+    "w3.w3_full": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ideal_Water_Level_-_Two_Ponds_NWR_(9822525144).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Ideal_Water_Level_-_Two_Ponds_NWR_%289822525144%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ideal Water Level - Two Ponds NWR (9822525144)",
+      "author": "USFWS Mountain Prairie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Ideal_Water_Level_-_Two_Ponds_NWR_(9822525144).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.056,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-169 (designer 12/12): ao đầy nước phẳng lặng, bờ cỏ cây (USFWS)."
+    },
+    "w3.w3_flood": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Queen%27s_Marsh_in_flood_(38556192275).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Queen%27s_Marsh_in_flood_%2838556192275%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Queen's Marsh in flood (38556192275)",
+      "author": "Phil Gayton from Totnes, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.051,
+        "width": 1,
+        "height": 0.898
+      },
+      "note": "SK-169 (designer 12/12): đầm nước tràn bờ qua hàng rào."
     }
   }
 }

@@ -247,7 +247,7 @@ image.alt.vi: Bộ xương bò sát biển trong đá
 label.en: Imprints
 label.vi: Dấu in
 color: do_son
-image.brief: Dùng lại hình `tray_rock_print` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
+image.brief: Dùng lại hình `footprint` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
 image.alt.en: A dinosaur footprint in rock
 image.alt.vi: Dấu chân khủng long in trên đá
 

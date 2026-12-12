@@ -318,7 +318,7 @@ feedback.vi: Mai thấy nước mát ở chỗ nào?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Bốn format: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3), `true_false` (q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ có hình.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format (SK-169): `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3), `order_sequence` (q4), `true_false` (q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ có hình.
 
 ### q1
 id: 7ab8ea69-21ae-4d31-9c22-accdfad55516
@@ -472,52 +472,54 @@ image.alt.vi: Những đường gân xanh dưới da cổ tay
 
 ### q4
 id: 76609464-58db-40e1-910e-cbfd6b43ee89
-format: single_choice
-version: 1
+format: order_sequence
+version: 2
 dok: 2
-prompt.en: What soft, furry thing is Lan touching?
-prompt.vi: Lan đang sờ thấy thứ gì mềm và có lông?
-image.brief: [hình vẽ] Một bạn nhỏ bị bịt mắt bằng chiếc khăn vải đỏ (trò bịt mắt đoán đồ), vẽ từ phía sau lưng, thấy nút khăn buộc sau đầu và hai tay đưa ra phía trước; không vẽ nét mặt, không có chữ, không có logo. Từ khoá tìm ảnh (EN): child blindfolded game from behind
-image.alt.en: A child with a blindfold, seen from behind
-image.alt.vi: Bạn nhỏ bịt mắt, nhìn từ phía sau
-> Rà chữ tester 10/11 (n8): hình câu hỏi cũ (tay thò vào túi vải) lệch với câu "Lan nhắm mắt". Giữ câu hỏi, đổi hình sang trò bịt mắt. Không đổi câu sang trò túi như tester gợi ý, vì một chú mèo con trong túi là cảnh lạ, không nên gợi cho trẻ.
-hint.en: Think of holding each one in your hands.
-hint.vi: Em tưởng tượng cầm từng thứ trong tay nhé.
-explanation_correct.en: Her skin felt soft fur, so she knew: a kitten.
-explanation_correct.vi: Da Lan thấy lông mềm, nên bạn biết ngay: mèo con.
-explanation_wrong.en: Only the kitten is both soft and furry.
-explanation_wrong.vi: Chỉ mèo con vừa mềm vừa có lông.
-> 14/11 (ngân sách A2): câu hỏi cũ ba câu, mười lăm từ EN, mười tám chữ VI; nay một câu bảy từ EN, mười chữ VI. Ý "Lan nhắm mắt" nằm ở hình (Lan bịt mắt, nhìn từ phía sau).
-> DOK 2: bé ghép hai tin của da (mềm, có lông) để loại cái gối (chỉ mềm) và hòn đá (cứng). Câu hỏi dùng "most likely" · "dễ là gì nhất" (luật của *Khủng long*). Ba hình vẽ riêng cho câu này, cùng kiểu: một vật nguyên cái, cùng cỡ, nền trơn (theo hình designer 10/11: không có ảnh hòn cuội nền trơn hợp giấy phép, nên vẽ cả ba; ảnh gối của câu q5 bài một và ảnh mèo của kệ Chơi giữ ở chỗ gốc).
+prompt.en: Put them in order, from the drum to the brain.
+prompt.vi: Xếp theo thứ tự, từ tiếng trống tới bộ não.
+image.brief: Dùng lại hình `q1` ở bài `ho-hap/tho-khi-chay-nhay` (sân trường vắng). Từ khoá tìm ảnh (EN): empty school yard morning
+image.alt.en: An empty school yard
+image.alt.vi: Sân trường vắng
+answer: q4_drum, q4_ear, q4_nerve, q4_brain
+hint.en: Follow the sound, step by step.
+hint.vi: Em đi theo tiếng trống, từng bước một nhé.
+explanation_correct.en: The ear sends news along nerves, so the brain knows.
+explanation_correct.vi: Tai gửi tin theo dây thần kinh, nên bộ não biết.
+explanation_wrong.en: Drum, ear, nerves, then brain. Nerves carry the message to the brain.
+explanation_wrong.vi: Trống, tai, dây thần kinh, rồi bộ não. Dây thần kinh mang tin về não.
+> SK-169 vòng 2 (12/12, L6d): `explanation_correct` trước không có lý do vì/nên (K13); nay "so" (ear sends news along nerves, so the brain knows). `version` giữ 2.
+> version 1 thành 2 (SK-169): câu `single_choice` (Lan sờ vật mềm có lông; đáp án mèo con) đổi thành `order_sequence` bốn thẻ. Lý do: cả chủ đề `nao-bo-va-giac-quan` chưa có câu `order_sequence` (R3), và cặp bài 3 và 4 cùng dãy format (R3). Thứ tự là thứ tự thật của ý chính hai ("mỗi giác quan gửi tin về não theo dây thần kinh") và ô Học "To the brain" (tiếng trống trường). Ba thẻ dùng hình đã có, thẻ trống là hình của ô Học.
+> K10: Chơi bài này là giỏ Tai, Mũi, Da, không có chuỗi nào trùng. Bài hai có Chơi `row` dây thần kinh, não, tay (tin về bàn tay), khác chuỗi. Ý Lan bịt mắt (da) vẫn có ở Chơi giỏ "Skin" và câu q3.
+> DOK 2: bé nối bốn bước, biết đoạn nào là giác quan, đoạn nào là đường đi, đoạn nào là não. Thẻ xếp thứ tự là thẻ dọc khoảng 0,72:1, cắt riêng, không `same_as` tới hình ghép. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+> [CẦN KIỂM] Tiếng trống đi vào tai, tin theo dây thần kinh về não, não nhận ra "tới giờ vào lớp": cách nói giản lược cho trẻ, như ô Học "To the brain".
 
-#### option q4_pillow
-correct: false
-feedback.en: A pillow is soft, but it has no fur.
-feedback.vi: Gối mềm, nhưng không có lông.
-label.en: pillow
-label.vi: cái gối
-image.brief: [hình vẽ] Một cái gối trắng đặt trên nền trơn, vẽ chéo, cả cái gối trong khung; không có hoa văn chữ; cùng nét, cùng cỡ với hai lựa chọn kia. Từ khoá tìm ảnh (EN): white pillow plain background
-image.alt.en: A pillow
-image.alt.vi: Cái gối
+#### item q4_drum
+label.en: drum sound
+label.vi: tiếng trống
+image.brief: Dùng lại hình `explore_send` (trống trường), cắt riêng thẻ dọc khoảng 0,72:1 quanh cái trống. Từ khoá tìm ảnh (EN): school drum
+image.alt.en: A school drum
+image.alt.vi: Cái trống trường
 
-#### option q4_kitten
-correct: true
-label.en: kitten
-label.vi: mèo con
-image.brief: [hình vẽ] Chú mèo con lông xám nằm cuộn tròn, vẽ cả con trên nền trơn; không có vòng cổ có chữ; cùng nét, cùng cỡ với hai lựa chọn kia. Từ khoá tìm ảnh (EN): fluffy kitten curled up plain background
-image.alt.en: A kitten curled up
-image.alt.vi: Chú mèo con nằm cuộn tròn
-> Rà chữ tester 10/11 (n8): `alt` không nhắc lại chữ "mềm, có lông" của câu hỏi.
+#### item q4_ear
+label.en: ear
+label.vi: tai
+image.brief: [hình vẽ] Dùng lại hình `nao-dieu-khien-co-the/w1_ear` (bộ giác quan), cắt riêng thẻ dọc khoảng 0,72:1. Từ khoá tìm ảnh (EN): ear drawing
+image.alt.en: An ear
+image.alt.vi: Cái tai
 
-#### option q4_stone
-correct: false
-feedback.en: A stone feels hard and smooth.
-feedback.vi: Hòn đá sờ vào thấy cứng và nhẵn.
-label.en: stone
-label.vi: hòn đá cuội
-image.brief: [hình vẽ] Một hòn đá cuội nhẵn màu xám đặt trên nền trơn, vẽ chéo, cùng cỡ trong khung với cái gối và mèo con; không có chữ. Từ khoá tìm ảnh (EN): smooth river stone plain background
-image.alt.en: A smooth stone
-image.alt.vi: Hòn đá cuội nhẵn
+#### item q4_nerve
+label.en: nerves
+label.vi: dây thần kinh
+image.brief: [hình vẽ] Dùng lại hình `day-than-kinh-truyen-tin/q4_nerve` (bộ cơ quan), cắt riêng thẻ dọc khoảng 0,72:1. Từ khoá tìm ảnh (EN): nerve drawing
+image.alt.en: A thin nerve
+image.alt.vi: Một dây thần kinh mảnh
+
+#### item q4_brain
+label.en: brain
+label.vi: bộ não
+image.brief: [hình vẽ] Dùng lại hình `nao-dieu-khien-co-the/q2_brain` (bộ cơ quan), cắt riêng thẻ dọc khoảng 0,72:1. Từ khoá tìm ảnh (EN): brain drawing
+image.alt.en: A brain
+image.alt.vi: Bộ não
 
 ### q5
 id: e0508aea-1234-403a-a920-727539b26bc4
@@ -710,7 +712,7 @@ image.alt.vi: Cái lưỡi
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
   - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_ears`, `tray_nose`, `tray_skin`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1 ôn bài một), `true_false` (w2 ôn bài hai, đáp án Sai).
-  - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2, ba thẻ từ có hình), `multi_choice` (q3), `true_false` (q6, `speaker: na`, đáp án Sai). Bốn format.
+  - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2, ba thẻ từ có hình), `multi_choice` (q3), `order_sequence` (q4, SK-169, bốn thẻ dọc: trống, tai, dây thần kinh, bộ não), `true_false` (q6, `speaker: na`, đáp án Sai). Năm format. Gỡ ba khoá ảnh `q4_pillow`, `q4_kitten`, `q4_stone` và hình bịt mắt của câu q4 (không nơi nào dùng lại, đã grep); thẻ q4 mới cắt dọc từ hình có sẵn.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `taste_only_tongue`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
 - **Tham chiếu:** `recall_from.lesson` trỏ bài một (w1) và bài hai (w2) của chủ đề này, đã có id.

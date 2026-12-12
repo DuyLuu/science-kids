@@ -124,9 +124,10 @@ tier: 1
 ### 03-bang-tan-nuoc-dong-bang
 thinking_tool: cluster
 play: sort_into_groups
-q5: true_false
+q5: single_choice
 q6: true_false
 tier: 2
+> SK-169 (12/12): `q5` đổi `true_false` → `single_choice` (dung nham nguội đi thì thành gì; bỏ cặp R3 02/03 và 03/04); Chơi, `q6` không đổi. Khởi động bài này không đổi.
 > SK-117: hai giỏ cùng lúc Melting · Freezing, sáu thẻ, cả sáu đều có băng (bậc 2). Như Bảng rà.
 > SK-152 (09/12): Chơi không đổi. Hai câu chính ô Tan chảy, Đóng băng nay là "turns into water", "turns into ice" (ý trước, tên sau); thẻ Chơi vẫn dựa vào hai ô đó ("ấm lên" hay "rất lạnh").
 
@@ -158,10 +159,11 @@ tier: 3
 ### 07-bang-o-hai-cuc-va-tren-nui-cao
 thinking_tool: causal_chain
 play: arrange_board/row
-q5: true_false
+q5: single_choice
 q6: true_false
 tier: 4
 capstone: true
+> SK-169 (12/12): `q5` đổi `true_false` → `single_choice` (tảng băng trôi vào biển ấm thì ra sao; bỏ cặp R3 06/07); Chơi `row`, `tier: 4`, `capstone: true`, `q6` không đổi. Chuỗi `row` của Chơi không trùng q4. Khởi động w1 đổi `single_choice`.
 > SK-117: ráp hình lớn `row` sáu ô, ô mốc "Icy peak": suối băng tan → sông chảy ra biển → nắng sưởi ấm biển → mây trên đỉnh núi → tuyết mới rơi (bậc 4; ráp ý bài 1, 3, 5, 6, 7). Như Bảng rà. Không `cycle`, không chữ "vòng tuần hoàn" (bài của *Sông hồ* bài 6).
 
 ## Ghi chú
@@ -382,7 +384,7 @@ Ranh giới phần bài 5–7 (từ ghi chú biên tập viên bài 5–7):
 | 7 | `q4` | Hình câu hỏi q4, khung 4:3: vịnh biển lạnh dưới dãy núi xám xanh, chưa có tuyết, băng | — |
 | 7 | `q4_snow`, `q4_glacier`, `q4_iceberg` | Ba thẻ dọc khoảng 0,72:1, cùng vịnh, cùng dãy núi: đỉnh núi tuyết dày, tuyết rơi; dòng băng lấp thung lũng xuống tới mép biển; tảng băng trôi nổi trên biển chàm | — |
 
-- Câu q4, q5 bài 5, câu q4 bài 6, câu q4 bài 7 toàn giấy cắt (một câu một kiểu hình); câu q5 bài 7 chỉ có hình câu hỏi (giấy cắt); mọi câu, mọi kệ khác của bài 5–7 toàn ảnh chụp.
+- Câu q4, q5 bài 5, câu q4 bài 6, câu q4 bài 7 toàn giấy cắt (một câu một kiểu hình); câu q5 bài 7 (SK-169: nay `single_choice`) có hình câu hỏi giấy cắt và ba lựa chọn ảnh chụp mới `q5_shrink`, `q5_same`, `q5_steam` (vòng 2, thay `q5_rock`); mọi câu, mọi kệ khác của bài 5–7 toàn ảnh chụp.
 
 - File giấy cắt: `content/images/own/nuoc-doi-dang/<slug bài>.<khoá hình>.jpg`; script `design/illustrations/nuoc-doi-dang/` (bộ mảnh dùng lại `design/illustrations/dai-duong/`, `design/illustrations/he-mat-troi/`).
 - Bài 1 không có hình vẽ mới (câu w3 dùng lại bốn hình giấy cắt của *Xuống tới lõi Trái Đất*).
@@ -442,13 +444,13 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 | Bài | w1 | w2 | w3 |
 | --- | --- | --- | --- |
-| 1 | `he-mat-troi/sao-choi-thien-thach-va-sao-bang` (mười bài, khoảng một tuần), TF "A comet is a ball of ice and dust." · Đúng | `thoi-tiet-va-thien-tai/nang-mua-gio-may` (ba mươi lăm bài, rất xa), TF "Clouds are made of smoke." · Sai | `da-va-dat/xuong-toi-loi-trai-dat` (mười bảy bài), TF "Earth's outer core is solid rock." · Sai |
+| 1 | `he-mat-troi/sao-choi-thien-thach-va-sao-bang` (mười bài, khoảng một tuần), SC "What is a comet made of?" · băng lẫn bụi ✓; khí nóng; nước lỏng (SK-169) | `thoi-tiet-va-thien-tai/nang-mua-gio-may` (ba mươi lăm bài, rất xa), TF "Clouds are made of smoke." · Sai | `da-va-dat/xuong-toi-loi-trai-dat` (mười bảy bài), TF "Earth's outer core is solid rock." · Sai |
 | 2 | bài 1 (hôm trước), TF "A gas keeps its own shape, like a rock." · Sai | `dai-duong/song-va-thuy-trieu` (bảy bài, khoảng một tuần), TF "Wind blowing over the sea makes waves." · Đúng | `ho-hap/vi-sao-ta-phai-tho` (bốn mươi bốn bài, rất xa), SC "Which one breathes air?" · chim sẻ ✓; quả bóng bay; vỏ ốc rỗng |
 | 3 | bài 2 (hôm trước), FBB "A bottle that looks empty is full of {1}." · air ✓; water; sand | `thoi-tiet-va-thien-tai/giong-sam-va-set` (ba mươi sáu bài, rất xa), TF "Hail is ice that falls from storm clouds." · Đúng | bài 1 (hai bài), SC "Which one is a solid?" · tảng băng ✓; mật ong; bọt khí |
-| 4 | bài 3 (hôm trước), TF "Ice and water are the same stuff in two forms." · Đúng | `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat` (mười bảy bài), TF "The Sun is a huge ball of burning rock." · Sai | `thoi-tiet-va-thien-tai/nang-mua-gio-may` (ba mươi tám bài, rất xa), TF "On sunny days, the Sun warms the ground and air." · Đúng |
-| 5 | bài 4 (hôm trước), TF "Ice melts and water freezes at zero degrees Celsius." · Đúng | `dai-duong/bo-bien-va-vung-trieu` (sáu bài, khoảng một tuần), TF "At low tide, the sun dries the rocks." · Đúng | `thoi-tiet-va-thien-tai/lu-lut-va-han-han` (ba mươi sáu bài, rất xa), TF "In a long drought, ponds and rivers stay full." · Sai |
-| 6 | bài 5 (hôm trước), TF "When ponds dry up, their water is gone forever." · Sai | bài 1 (năm bài, khoảng một tuần), TF "Water vapour is a liquid." · Sai | `thoi-tiet-va-thien-tai/nang-mua-gio-may` (bốn mươi bài, rất xa), TF "Clouds are made of tiny drops of water." · Đúng |
-| 7 | bài 6 (hôm trước), TF "Dew comes out from inside the leaves." · Sai | bài 1 (sáu bài, khoảng một tuần), TF "Sand pours, but each grain of sand is solid." · Đúng (hỏi lại câu "Em nghĩ sao?") | bài 3 (bốn bài), TF "Ice and water are two different things." · Sai |
+| 4 | bài 3 (hôm trước), TF "Ice and water are the same stuff in two forms." · Đúng | `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat` (mười bảy bài), TF "The Sun is a huge ball of burning rock." · Sai | `thoi-tiet-va-thien-tai/nang-mua-gio-may` (ba mươi tám bài, rất xa), SC "What warms the ground and air on sunny days?" · Mặt Trời ✓; Mặt Trăng; đám mây (SK-169) |
+| 5 | bài 4 (hôm trước), TF "Ice melts and water freezes at zero degrees Celsius." · Đúng | `dai-duong/bo-bien-va-vung-trieu` (sáu bài, khoảng một tuần), TF "At low tide, the sun dries the rocks." · Đúng | `thoi-tiet-va-thien-tai/lu-lut-va-han-han` (ba mươi sáu bài, rất xa), SC "What happens to ponds in a long drought?" · nước cạn dần ✓; vẫn đầy nước; nước tràn ra đất (SK-169) |
+| 6 | bài 5 (hôm trước), TF "When ponds dry up, their water is gone forever." · Sai | bài 1 (năm bài, khoảng một tuần), SC "Which one is like water vapour?" · bọt khí ✓; nước suối; hòn cuội (SK-169) | `thoi-tiet-va-thien-tai/nang-mua-gio-may` (bốn mươi bài, rất xa), TF "Clouds are made of tiny drops of water." · Đúng |
+| 7 | bài 6 (hôm trước), SC "Where do the drops of dew come from?" · không khí xung quanh ✓; bên trong chiếc lá; đất bên dưới (SK-169) | bài 1 (sáu bài, khoảng một tuần), TF "Sand pours, but each grain of sand is solid." · Đúng (hỏi lại câu "Em nghĩ sao?") | bài 3 (bốn bài), TF "Ice and water are two different things." · Sai |
 
 - Bài 5, 6, 7 là bài thứ năm mươi tám, năm mươi chín, sáu mươi của Discoverer. Bài 5, 6 mỗi bài đủ ba mốc; bài 7 (bài ôn) chỉ ôn trong chủ đề và hỏi lại câu "Em nghĩ sao?" của bài 1, như *Đại dương* bài 8. *Đại dương* bài 2 cách bài 5 mười một bài (ngoài mốc khoảng một tuần), nên ý đó ở ô Học đầu bài 5, không làm câu Khởi động.
 - Bài 1 w1 cách mười bài: đúng mép trên của mốc "khoảng một tuần" (năm tới mười bài).
@@ -462,7 +464,6 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 | Bài | Câu `true_false` | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "A comet is a ball of ice and dust." | Đúng |
 | 1 | w2 "Clouds are made of smoke." | Sai |
 | 1 | w3 "Earth's outer core is solid rock." | Sai |
 | 1 | q4 "Rain fills a hole in a rock. The water takes the hole's shape." | Đúng |
@@ -473,30 +474,24 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 2 | q5 "Pour water on dry soil. Bubbles come up from it." | Đúng |
 | 2 | q6 `empty_bottle_has_nothing` "The bottle looks empty. But it is full of air." | **Đúng** |
 | 3 | w2 "Hail is ice that falls from storm clouds." | Đúng |
-| 3 | q5 "Lava cools and hardens. A liquid has turned into a solid." | Đúng |
 | 3 | q6 `ice_is_not_water` "Ice is hard, and water flows. So ice is not water." | Sai |
 | 4 | w1 "Ice and water are the same stuff in two forms." | Đúng |
 | 4 | w2 "The Sun is a huge ball of burning rock." | Sai |
-| 4 | w3 "On sunny days, the Sun warms the ground and air." | Đúng |
 | 4 | q5 "Mai tests ice in sun and shade. Both cubes must be the same size." | Đúng |
 | 4 | q6 `big_ice_melts_hotter` "The small ice in the sun melted first. So big ice needs a hotter place to melt." | Sai |
 | 5 | w1 "Ice melts and water freezes at zero degrees Celsius." | Đúng |
 | 5 | w2 "At low tide, the sun dries the rocks." | Đúng |
-| 5 | w3 "In a long drought, ponds and rivers stay full." | Sai |
 | 5 | q1 "We can see water vapour in the air." (SK-152: bỏ "like a white cloud") | Sai |
 | 5 | q6 `evaporated_water_is_gone` "I cannot see the water. So it is gone forever." | Sai |
 | 6 | w1 "When ponds dry up, their water is gone forever." | Sai |
-| 6 | w2 "Water vapour is a liquid." | Sai |
 | 6 | w3 "Clouds are made of tiny drops of water." | Đúng |
 | 6 | q5 "Fog and clouds are made of the same thing." | Đúng |
 | 6 | q6 `cold_glass_leaks` "These drops came from the air, not through the glass." | **Đúng** |
-| 7 | w1 "Dew comes out from inside the leaves." | Sai |
 | 7 | w2 "Sand pours, but each grain of sand is solid." | Đúng |
 | 7 | w3 "Ice and water are two different things." | Sai |
-| 7 | q5 "An iceberg in a warm sea stays frozen forever." | Sai |
 | 7 | q6 `ice_sinks_in_water` "Ice is a solid. So it must sink in water." | Sai |
 
-- Bài 1 tới 4: mười tám câu, mười một Đúng, bảy Sai. Bài 5 tới 7: mười lăm câu, sáu Đúng, chín Sai. Cả chủ đề: ba mươi ba câu, mười bảy Đúng, mười sáu Sai (tester vòng 1 `mc.py` xác nhận). Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
+- SK-169 (12/12): bảy câu `true_false` đổi sang `single_choice` (bài 1 w1, bài 3 q5, bài 4 w3, bài 5 w3, bài 6 w2, bài 7 w1 và q5), nên bị bỏ khỏi bảng. Bài 1 tới 4: mười lăm câu, tám Đúng, bảy Sai. Bài 5 tới 7: mười một câu, sáu Đúng, năm Sai. Cả chủ đề: hai mươi sáu câu, mười bốn Đúng, mười hai Sai (đếm tay, chờ `mc.py`). Trước SK-169 (tester vòng 1 `mc.py`): ba mươi ba câu, mười bảy Đúng, mười sáu Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047, `multi_choice_correct_spread`)
 

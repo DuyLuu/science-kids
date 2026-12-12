@@ -325,7 +325,7 @@ image.alt.vi: Cá voi thở ra trên mặt biển
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Format: `single_choice` (q1, q5), `fill_blank_bank` (q2, câu Từ mới, từ `nest`), `multi_choice` (q3, ba lựa chọn, **một** đáp án đúng), `order_sequence` (q4, bốn thẻ, gợi ý của ticket), `true_false` (q6, lời Na, Sai). Năm format.
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Format: `single_choice` (q1, q5), `fill_blank_bank` (q2, câu Từ mới, từ `nest`), `single_choice` (q3, ba lựa chọn, **một** đáp án đúng; SK-169, trước là `multi_choice`), `order_sequence` (q4, bốn thẻ, gợi ý của ticket), `true_false` (q6, lời Na, Sai). Năm format.
 > Kiểu hình: cả sáu câu là ảnh chụp.
 > Đáp án: q1 để sinh con; q2 nest; q3 rùa biển; q4 rùa mẹ lên bãi, trứng trong tổ, rùa con nở, rùa con bò ra biển; q5 bãi biển gần nơi này; q6 Sai.
 
@@ -423,14 +423,12 @@ image.alt.vi: Cửa tối trong vách núi đá
 
 ### q3
 id: 3393ac55-c0a5-490c-ba2c-4294af873381
-format: multi_choice
-version: 1
+format: single_choice
+version: 2
 dok: 2
 prompt.en: Which one comes onto the beach only to lay eggs?
 prompt.vi: Con nào chỉ lên bãi biển để đẻ trứng?
-instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
-> version giữ (SK-168): chỉ đổi instruction (A8).
+> version 1 thành 2 (SK-169): `multi_choice` (một đáp án đúng, có instruction "Pick the right answer or answers" ở SK-168) đổi `single_choice`, để bài 6 không cùng dãy format với bài 5 (R3, `topic_quiz_same_sequence`) và để câu "Which one" một đáp án đúng đúng dạng. Bỏ `instruction`. Đáp án, ba lựa chọn, ảnh, lời giải thích giữ nguyên.
 image.brief: Dùng lại hình `explore_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
 image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
@@ -440,7 +438,7 @@ explanation_correct.en: Mother turtles live at sea. So they come ashore only to 
 explanation_correct.vi: Rùa mẹ sống ngoài biển. Nên chúng chỉ lên bờ để làm tổ.
 explanation_wrong.en: The answer is the sea turtle. Mothers nest on beaches.
 explanation_wrong.vi: Đáp án là rùa biển. Rùa mẹ lên bãi biển làm tổ.
-> DOK 2: so ba con vật biển theo nơi sống. **Một** đáp án đúng (`_topic.md` bảng `multi_choice`). Bẫy: cá heo (sống cả đời dưới nước), cua cát (ở bãi cát hằng ngày). Cả ba ảnh chụp; ảnh rùa là rùa đang bơi, không phải rùa trên cát (để không lộ đáp án bằng hình).
+> DOK 2: so ba con vật biển theo nơi sống. **Một** đáp án đúng (SK-169: nay là `single_choice`). Bẫy: cá heo (sống cả đời dưới nước), cua cát (ở bãi cát hằng ngày). Cả ba ảnh chụp; ảnh rùa là rùa đang bơi, không phải rùa trên cát (để không lộ đáp án bằng hình).
 
 #### option q3_crab
 correct: false
@@ -692,7 +690,7 @@ image.alt.vi: Cá voi có đôi vây ngực trắng rất dài
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: migrate, journey, nest).
   - Chơi: `arrange_board` (`arrange`, id mới để trống; id khay cũ `f1cbb999-…` thôi dùng) `layout: cycle`, bốn ô, `fixed: arrange_s1`, không nhãn mũi tên, không hình nền; ba thẻ bé đặt có `feedback`. `thinking_tool: feedback_loop`.
   - Khởi động: `fill_blank_bank` (w1), `true_false` (w2 Đúng, w3 Đúng). DOK 1.
-  - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, ba lựa chọn, một đúng), `order_sequence` (q4, bốn thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: sea_turtles_live_on_beach`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+  - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `single_choice` (q3, ba lựa chọn, một đúng; SK-169), `order_sequence` (q4, bốn thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: sea_turtles_live_on_beach`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `recall_from.lesson` trỏ `dai-duong/bien-sau-toi-tam` (bài 5), `ho-hap/moi-loai-tho-mot-kieu`, `dai-duong/day-bien-co-gi` (bài 1). Hình dùng lại trỏ bài 2 `explore_dried`, bài 3 `explore_wind` (key lấy từ bảng Hình dùng chung của `_topic.md`; bài đổi key thì sửa brief ở đây).
 - **Màn Chơi, ví dụ để kiểm:**
   - ô một đặt sẵn Ăn ở biển lạnh; kéo Mẹ con bơi về vào ô hai → thẻ bật lại, hiện `feedback` của thẻ đó; kéo Cá voi con ra đời vào ô hai → `feedback` của thẻ đó;

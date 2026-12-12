@@ -41,7 +41,7 @@ vi: Em nói được khi nào nước đóng băng, khi nào băng tan và khi n
 
 ## Khởi động
 
-> Ba câu `true_false`, DOK một, mọi câu trỏ bài Discoverer (bảng Khởi động ở `_topic.md`):
+> Ba câu, DOK một (w3 `single_choice` từ SK-169, w1 và w2 `true_false`), mọi câu trỏ bài Discoverer (bảng Khởi động ở `_topic.md`):
 > - w1 ôn bài 3 (hôm trước): băng và nước là cùng một thứ (ý chính ba bài 3).
 > - w2 ôn *Mặt Trời là ngôi sao gần ta nhất* (mười bảy bài trước): Mặt Trời là quả cầu khí rất nóng, không phải đá.
 > - w3 ôn *Nắng, mưa, gió, mây* (ba mươi tám bài trước, rất xa): Mặt Trời làm mặt đất và không khí ấm lên. SK-152: giải thích khi đúng nay nói chuỗi của bài đó (Mặt Trời sưởi mặt đất, không khí ấm theo), không còn bắc cầu "làm băng tuyết tan".
@@ -96,27 +96,53 @@ feedback_true.vi: Mặt Trời được tạo thành từ khí rất nóng, khô
 
 ### w3
 id: 9cdc3444-d74f-47a1-8413-4b5ca9f40236
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may
-prompt.en: On sunny days, the Sun warms the ground and air.
-prompt.vi: Ngày nắng, Mặt Trời làm mặt đất và không khí ấm lên.
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+prompt.en: What warms the ground and air on sunny days?
+prompt.vi: Ngày nắng, thứ gì làm mặt đất và không khí ấm lên?
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
-answer: true
 hint.en: Think how a road feels at noon in summer.
 hint.vi: Em nghĩ xem buổi trưa mùa hè, mặt đường thế nào nhé.
 explanation_correct.en: The Sun heats the ground, so the air warms too.
 explanation_correct.vi: Mặt Trời sưởi nóng mặt đất, nên không khí cũng ấm lên.
 explanation_wrong.en: Sunshine warms the ground, and the ground warms the air.
 explanation_wrong.vi: Nắng sưởi ấm mặt đất, mặt đất làm không khí ấm lên.
-feedback_false.en: Sunny days feel warm because the Sun heats things.
-feedback_false.vi: Ngày nắng thấy ấm vì Mặt Trời sưởi nóng mọi thứ.
+> version 1 thành 2 (SK-169): `true_false` → `single_choice` (R5, ba câu Khởi động cùng dạng); cùng ý ôn, cùng bài ôn, `id` giữ. Bỏ `answer`, `feedback_false`; thêm ba lựa chọn, đáp án đúng `w3_sun`.
 > dựa trên ô về ngày nắng của *Nắng, mưa, gió, mây* (câu chính "On sunny days, the sun warms the ground and air."; đã đọc lại 09/12: bài đó nay vẫn dạy đúng câu này).
-> Câu khẳng định khớp câu chính ô đó (hình gốc của ô đó là ảnh `q3_sun` của *Núi lửa*). `explanation_wrong` chép ý dòng `[CẦN KIỂM]` của ô đó (cách nói giản lược). SK-152: `explanation_correct` bỏ "can melt ice and snow" (kiến thức của bài này, không thuộc bài được ôn, K10) và có lý do (K13).
+> Hình câu hỏi là cảnh ngày nắng (app ẩn khi mọi lựa chọn có hình; `alt` nói "Mặt Trời", nên ở bản vẽ lại nên cân nhắc hình câu hỏi trung tính nếu máy báo). Hai lựa chọn sai là hai thứ trên trời bé thấy hằng ngày, không làm ấm mặt đất. `explanation_wrong` chép ý dòng `[CẦN KIỂM]` của ô đó (cách nói giản lược). Hình Mặt Trời của w2 là ảnh chụp từ vũ trụ, hình w3_sun là ảnh trời nắng, khác nhau.
+
+#### option w3_sun
+correct: true
+label.en: the Sun
+label.vi: Mặt Trời
+image.brief: Hình mới: Mặt Trời nhìn qua tán cây giữa ngày nắng, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY). Khác hình câu hỏi `q3_sun`. Từ khoá tìm ảnh (EN): sun shining through tree branches midday
+image.alt.en: Sunshine streaming through tree branches
+image.alt.vi: Nắng chiếu xuyên qua tán cây
+
+#### option w3_moon
+correct: false
+feedback.en: The Moon shines at night, but it gives no warmth.
+feedback.vi: Mặt Trăng sáng về đêm, nhưng không sưởi ấm cho ta.
+label.en: the Moon
+label.vi: Mặt Trăng
+image.brief: Hình mới: Mặt Trăng tròn trên trời đêm, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY). Từ khoá tìm ảnh (EN): full moon night sky
+image.alt.en: A full moon in the night sky
+image.alt.vi: Trăng tròn trên bầu trời đêm
+
+#### option w3_cloud
+correct: false
+feedback.en: A cloud gives shade, so it keeps the ground cooler.
+feedback.vi: Đám mây che nắng, nên mặt đất mát hơn.
+label.en: a cloud
+label.vi: đám mây
+image.brief: Hình mới: một đám mây trắng giữa trời xanh, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY). Từ khoá tìm ảnh (EN): single white cloud blue sky
+image.alt.en: A white cloud in a blue sky
+image.alt.vi: Một đám mây trắng giữa trời xanh
 
 ## Học
 

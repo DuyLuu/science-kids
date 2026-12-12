@@ -96,7 +96,7 @@ note: Ba bài đầu chủ đề dạy phổi của người, nên trẻ dễ co
 ## Lộ trình
 
 > SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12". Bài `04-giu-phoi-khoe` lưu kho, không có khối.
-> Đường bậc sau SK-117 lô 4 (06/12): 1 · 1 · 2 · 2; ba dạng Chơi (`sort_into_groups`, `arrange_board/row`, `arrange_board/axis`). Cảnh báo dự kiến: `topic_format_unused` (`order_sequence`), `topic_last_not_capstone` (bài 04 giữ capstone ở dòng riêng, bậc 2, như SK-081).
+> Đường bậc sau SK-117 lô 4 (06/12): 1 · 1 · 2 · 2; ba dạng Chơi (`sort_into_groups`, `arrange_board/row`, `arrange_board/axis`). Cảnh báo dự kiến: `topic_format_unused` (`order_sequence`; SK-169 giải bằng câu q5 bài 04), `topic_last_not_capstone` (bài 04 giữ capstone ở dòng riêng, bậc 2, như SK-081; SK-169 nhận, lý do ở dòng `>` bài 04).
 
 ### 01-vi-sao-ta-phai-tho
 thinking_tool: cluster
@@ -125,11 +125,12 @@ tier: 2
 ### 04-moi-loai-tho-mot-kieu
 thinking_tool: cluster
 play: sort_into_groups
-q5: single_choice
+q5: order_sequence
 q6: true_false
 tier: 2
 capstone: true
-> Chơi: 3 giỏ cùng lúc Mang · Da ẩm · Lỗ thở nhỏ, 5 thẻ (giỏ giữa chủ đề, bậc 2); bài cuối chưa ráp hình lớn. Đích bậc 4 (SK-079 lưỡng lự): `arrange_board/table` con vật × cách thở, ếch đánh dấu hai ô, thẻ lấy cả bài 1 (chờ SK-080 đợt 2).
+> Chơi: 3 giỏ cùng lúc Mang · Da ẩm · Lỗ thở nhỏ, 5 thẻ (giỏ giữa chủ đề, bậc 2). SK-169 (12/12): câu 5 đổi `order_sequence` (nước vào miệng cá → qua mang → ra hai bên đầu); dãy Quiz TF · FBB · MC · SC · OS · TF.
+> **Nhận `topic_last_not_capstone` (SK-169, pm chốt):** bài cuối giữ `tier: 2`, `capstone: true`, không lên bậc 4. Lý do: ráp ý cả chủ đề (người, mèo, chim thở bằng phổi; cá bằng mang; ếch qua da; côn trùng qua lỗ thở) cần bốn nhóm giỏ trở lên hoặc bảng con vật × cách thở (`table`), mà `rules.json` Discoverer chỉ cho giỏ hai tới ba nhóm (`sort_group_count`) và app chưa có `table`; `row` hay `cycle` không có chuỗi thật nối bốn bài (không có thứ tự hay vòng chung cho phổi, mang, da, lỗ thở). Không ép thứ tự giả.
 
 ## Ghi chú
 

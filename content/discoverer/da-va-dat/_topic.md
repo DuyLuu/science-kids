@@ -233,6 +233,7 @@ note: SK-063 (22/11), mới, bài mười bốn *Xuống tới lõi Trái Đất
 ## Lộ trình
 
 > SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12". Năm bài lưu kho (`04-thang-do-cung-mohs`, `06-da-dung-lam-gi`, `09-nhieu-cach-tao-thanh-hoa-thach`, `10-mary-anning-nguoi-san-hoa-thach`, `15-nha-dia-chat-lam-gi`) không có khối.
+> SK-169 (12/12): bài 06, 08, 11 đổi Chơi sang `row`/`axis`/`row`; bài 02, 06, 09 đổi format câu 5. `topic_play_repeat` còn ba cặp nhận (01–02, 04–05, 09–10), `topic_quiz_same_sequence` về 0, bậc giữ nguyên. Dòng "Cảnh báo dự kiến" bên dưới là bản 02/12 (lịch sử).
 > Đường bậc hiện có: 1 · 1 · 1 · 2 · 2 · 2 · 2 · 2 · 2 · 2 · 2 · 1 · 1 · 2. Cảnh báo dự kiến: `topic_play_repeat` 8 cặp (01–02, 04–05 tới 10–11; chấp nhận, R2 phương án 1), `topic_play_variety` (một dạng), `topic_quiz_same_sequence` 01–02, 02–03, 05–06, 08–09, 09–10, `topic_curve_drop` 11 → 12, `topic_last_not_capstone`.
 
 ### 01-lam-quen-voi-da
@@ -242,14 +243,16 @@ q5: single_choice
 q6: true_false
 tier: 1
 > Chơi: 2 giỏ Đá tự nhiên · Do người làm, 8 thẻ (giỏ bài đầu, bậc 1).
+> SK-169 (12/12, content-editor A): cặp 01–02 cùng `sort_into_groups`, **xin nhận** (R2): cả hai là phân loại thật (bài 1: đá tự nhiên hay do người làm; bài 2: ba cách nhìn đá, hạt, lỗ, lớp), không có thứ tự, chu kỳ hay trục; không ép `row`/`axis` giả.
 
 ### 02-nhin-ky-cac-loai-da
 thinking_tool: cluster
 play: sort_into_groups
-q5: single_choice
+q5: multi_choice
 q6: true_false
 tier: 1
-> Chơi: 3 giỏ cùng lúc Có hạt · Có lỗ nhỏ · Có từng lớp, 6 thẻ (bậc 1). Cùng dạng Chơi và cùng dãy Quiz với bài 1.
+> Chơi: 3 giỏ cùng lúc Có hạt · Có lỗ nhỏ · Có từng lớp, 6 thẻ (bậc 1). Cùng dạng Chơi với bài 1 (cặp nhận, xem dòng `>` ở bài 1).
+> SK-169 (12/12): q5 `single_choice` thành `multi_choice` ("Which ones are real rocks?", hòn cuội, đá vôi đúng; đường phèn, bọt biển sai), `version` 1 thành 2. Dãy Quiz bài 2 nay `SC · FBB · MC · SC · MC · TF`, khác bài 1 và bài 3.
 
 ### 03-da-nao-cung-hon
 thinking_tool: spectrum
@@ -266,6 +269,7 @@ q5: order_sequence
 q6: true_false
 tier: 2
 > Chơi: 3 giỏ cùng lúc Từ đá nóng chảy · Từ các lớp · Đá biến đổi, 6 thẻ (giỏ giữa chủ đề, bậc 2). Câu 5 OS (bậc 2).
+> SK-169 (12/12, content-editor A): cặp 04–05 cùng `sort_into_groups`, **xin nhận** (R2): bài 4 phân đá theo ba cách hình thành, bài 5 phân đá thấm hay không thấm nước, đều phân loại thật. Bài 4 không đổi được: chu kỳ đá nằm ngoài chủ đề (Scientist #3), còn `row` cát lắng, chồng lớp, ép thành đá sẽ trùng y chuỗi câu 5 `order_sequence` cùng bài.
 
 ### 05-da-nao-tham-nuoc
 thinking_tool: cluster
@@ -277,12 +281,12 @@ tier: 2
 > SK-139 (08/12): trục "Does water go into every rock?"; ô cuối "Impermeable" trả lời; bậc, Chơi, `q5`, `q6` giữ.
 
 ### 06-da-bi-bao-mon-theo-thoi-gian
-thinking_tool: cluster
-play: sort_into_groups
-q5: single_choice
+thinking_tool: causal_chain
+play: arrange_board/row
+q5: multi_choice
 q6: true_false
 tier: 2
-> Chơi: 3 giỏ cùng lúc Nước · Gió · Cây, 6 thẻ (bậc 2). Cùng dãy Quiz với bài 5.
+> SK-169 (12/12, content-editor A): Chơi `row` ba ô, không số, không ô mốc (bậc 2 giữ): rễ nứt đá → đá vỡ mảnh nhỏ → sông mang mảnh vụn đi. Thứ tự thật: phong hoá trước, xói mòn sau. Thay ba giỏ Nước · Gió · Cây. q5 `single_choice` thành `multi_choice` (bờ sông lở: kè đá, trồng cỏ đúng; đồng bộ 11/12 thêm đáp án đúng thứ ba `q5_trees` "trồng cây ven bờ", năm lựa chọn, để chủ đề đủ trần `multi_choice_correct_spread`: 8 câu hai đáp án đúng, 7 câu ba đáp án đúng), `version` 1 thành 2; dãy Quiz `SC · FBB · MC · SC · MC · TF`, khác bài 5 và bài 7. Chơi `version` 1 thành 2.
 > SK-139 (08/12): trục "Can we slow down soil and rock washing away?"; ô cuối "Slowing it down" trả lời; chỗ nối *Thời tiết* 05 ở ví dụ ba ô Xói mòn; bậc, Chơi, `q5`, `q6` giữ.
 
 ### 07-hoa-thach-hinh-thanh-the-nao
@@ -295,21 +299,22 @@ tier: 2
 > SK-139 (08/12): trục "In what ways can a living thing become a fossil?"; ô cuối "In amber" trả lời ("three ways"); từ vựng core còn sediment, imprint, amber (bỏ decay, minerals; vòng 2 08/12 bỏ thêm khối `resin`, chữ nói "sticky sap from a tree"); q4 `version` 3, khoá thẻ và thứ tự giữ; bậc, Chơi, `q5`, `q6` giữ.
 
 ### 08-dat-gom-nhung-gi
-thinking_tool: cluster
-play: sort_into_groups
+thinking_tool: spectrum
+play: arrange_board/axis
 q5: single_choice
 q6: true_false
 tier: 2
-> Chơi: 3 giỏ cùng lúc Mảnh đá · Chất hữu cơ · Nước, 6 thẻ (bậc 2).
+> SK-169 (12/12, content-editor A): Chơi `axis` ba ô, không số, không ô mốc (bậc 2 giữ): sỏi nhỏ → cát → đất sét, hạt to → hạt rất nhỏ (đúng ô Bits of rock ví dụ hai). Thay ba giỏ Mảnh đá · Chất hữu cơ · Nước. K10 (pm 12/12): Chơi trục dạy trước, q2 hỏi lại ý ô Bits of rock; q2 giữ. Chơi `version` 1 thành 2.
 > SK-140 (08/12): trục "What is hiding in a handful of soil?"; ô cuối "Spaces" (khe hở giữ khí và nước) trả lời; ý chính khớp ô [2,3,4]; từ vựng bốn khối core soil, silt, organic matter, clay (bỏ `prediction`); w2 không dùng chữ "weathering"; Chơi, `q5`, `q6`, bậc giữ.
 
 ### 09-cac-loai-dat-o-viet-nam
 thinking_tool: cluster
 play: sort_into_groups
-q5: single_choice
+q5: true_false
 q6: true_false
 tier: 2
-> Chơi: 3 giỏ cùng lúc Đất phù sa · Đất đỏ ba-dan · Đất cát, 6 thẻ (bậc 2). Cùng dãy Quiz với bài 8.
+> Chơi: 3 giỏ cùng lúc Đất phù sa · Đất đỏ ba-dan · Đất cát, 6 thẻ (bậc 2).
+> SK-169 (12/12, content-editor A): q5 `single_choice` ba hình thành `true_false` ("Sand grains are bigger than red soil grains.", Đúng), `version` 2 thành 3; dãy Quiz `SC · FBB · MC · SC · TF · TF`, khác bài 8 và bài 10. Cặp 09–10 cùng `sort_into_groups`, **xin nhận** (R2): bài 9 phân nơi chốn theo loại đất, bài 10 phân sinh vật trong đất theo việc chúng làm, đều phân loại thật, không có thứ tự hay trục dạy trong bài (bài 10 không dạy vòng cây hút lại mùn, nên không có chu kỳ thật).
 > SK-140 (08/12): trục "How do soils differ from place to place?"; ô cuối "Dark soil" (nhãn đổi từ "Black soil") trả lời; ý chính khớp ô [1,2,4]; core sandy soil, alluvial soil, red soil, extra silt (bỏ `texture`, `loam`); chữ "delta" đổi "plain"; Chơi, `q5`, `q6`, bậc giữ.
 
 ### 10-the-nao-la-dat-tot
@@ -318,16 +323,16 @@ play: sort_into_groups
 q5: single_choice
 q6: true_false
 tier: 2
-> Chơi: 3 giỏ cùng lúc Con vật đào đất · Rễ cây · Thứ đang mục, 6 thẻ (bậc 2). Cùng dãy Quiz với bài 9.
+> Chơi: 3 giỏ cùng lúc Con vật đào đất · Rễ cây · Thứ đang mục, 6 thẻ (bậc 2). Cặp 09–10 cùng dạng Chơi, nhận (xem dòng `>` ở bài 9); dãy Quiz đã khác bài 9 (SK-169).
 > SK-140 (08/12): trục "What lives in soil, and what does it do?"; ô cuối "Humus" trả lời; ý chính khớp ô [1,2,4]; core earthworm, tunnel, humus, extra organic matter (ôn bài 8; bỏ `nutrient`); `explore` 3, q1 3; Chơi, `q5`, `q6`, bậc giữ.
 
 ### 11-nuoc-tham-qua-dat-nao-nhanh-hon
-thinking_tool: cluster
-play: sort_into_groups
+thinking_tool: sequence
+play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 2
-> Chơi: 3 giỏ cùng lúc Hai bên giống nhau · Thứ được thay đổi · Thứ cần đo, 6 thẻ (bậc 2). Câu 4 biểu đồ cột.
+> SK-169 (12/12, content-editor A): Chơi `row` bốn ô, không số, không ô mốc (bậc 2 giữ): đặt câu hỏi → đoán trước → đổ cùng lượng nước vào hai chai đất → làm lại để kiểm. Thứ tự thật của một thí nghiệm công bằng (ô Plan, Keep it fair, Do it better). Thay ba giỏ Hai bên giống nhau · Thứ được thay đổi · Thứ cần đo. Câu 4 biểu đồ cột giữ. Chơi `version` 1 thành 2.
 > SK-140 (08/12): trục "How can we be sure which soil is fastest?"; ô cuối "Do it better" trả lời; ý chính khớp ô [1,2,3]; ô Học còn 3 ví dụ (bỏ ví dụ an toàn, G3); q4 biểu đồ giữ nguyên; Chơi, `q5`, `q6`, bậc giữ.
 
 ### 12-duoi-lop-dat-la-gi

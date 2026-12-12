@@ -10,11 +10,11 @@
       "lesson": "da-va-dat/dat-gom-nhung-gi"
     },
     "w1.w1_stones": {
-      "same_as": "tray_stones",
+      "same_as": "q1_stones",
       "lesson": "da-va-dat/dat-gom-nhung-gi"
     },
     "w1.w1_leaves": {
-      "same_as": "tray_rotting_leaves",
+      "same_as": "q1_leaves",
       "lesson": "da-va-dat/dat-gom-nhung-gi"
     },
     "w2": {
@@ -190,30 +190,6 @@
     "q5": {
       "same_as": "magnifying_glass",
       "lesson": "da-va-dat/nhin-ky-cac-loai-da"
-    },
-    "q5.q5_smaller": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b12-q5_smaller.jpg",
-        "method": "drawn"
-      },
-      "title": "Pale soil with grains smaller than the red soil",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "q5.q5_bigger": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b12-q5_bigger.jpg",
-        "method": "drawn"
-      },
-      "title": "Pale soil with grains bigger than the red soil",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "q5.q5_same": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b12-q5_same.jpg",
-        "method": "drawn"
-      },
-      "title": "Pale soil with grains the same as the red soil",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q6": {
       "source": "Wikimedia Commons",

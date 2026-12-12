@@ -189,9 +189,9 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.35,
-        "width": 1.0,
+        "width": 1,
         "height": 0.3
       },
       "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/the-ran-long-va-khi tray.tray_sand (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Great Sand Dunes National Park and Preserve (NPS, PD): một dòng cát khô vừa trượt xuống sườn đồi cát thành hình quạt, gợn cát phía dưới; không người, dấu chân."
@@ -253,7 +253,7 @@
         "method": "drawn"
       },
       "title": "Small pools left, a thin stream still flowing",
-      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-misc.mjs: bản ngang 5:2 (1280×512) vẽ lại cùng cảnh: Mặt Trời cao, đất khô nhạt, vài vũng nước giữa lau sậy, suối mảnh ở mép."
     },
     "q4.q4_full": {
       "own": {
@@ -261,15 +261,7 @@
         "method": "drawn"
       },
       "title": "A wetland brimming with water under rain clouds",
-      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
-    },
-    "q4.q4_lower": {
-      "own": {
-        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc.q4.q4_lower.jpg",
-        "method": "drawn"
-      },
-      "title": "Lower water, mud showing around the reeds",
-      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-misc.mjs: bản ngang 5:2 vẽ lại cùng cảnh: mây xám, vệt mưa, mặt nước rộng phủ chân lau sậy, suối to."
     },
     "q5": {
       "same_as": "tray.tray_glacier_lake"
@@ -353,6 +345,14 @@
         "height": 0.5333
       },
       "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (mặt hồ đóng băng nứt) từ ảnh của nuoc-doi-dang/bang-tan-nuoc-dong-bang learn.explore.explore_freeze; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q4.q4_dry": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc.q4.q4_dry.jpg",
+        "method": "drawn"
+      },
+      "title": "Dry cracked mud and yellow reeds",
+      "note": "SK-169 vòng 2 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, 5:2, vẽ bằng design/illustrations/sk169/sk169-r2-land.mjs: cùng cảnh, cùng trời, cùng mặt trời với q4_pools và q4_full; bùn khô nứt nẻ, lau sậy khô vàng úa, không nước, không suối. Thay q4_lower (nước rút dần, cũng hợp lý)."
     }
   }
 }

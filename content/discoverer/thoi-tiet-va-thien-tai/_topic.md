@@ -115,6 +115,7 @@ note: Trẻ lập luận theo sức nặng ("bỏ cây đi đồi nhẹ hơn") v
 
 > SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12". Bài `02-do-thoi-tiet`, `05-an-toan-khi-co-bao-lu` lưu kho, không có khối.
 > Đường bậc hiện có: 1 · 1 · 2 · 1 · 2. Cảnh báo dự kiến: `topic_play_repeat` 01–02, 02–03 (chấp nhận, R2 phương án 1), `topic_play_variety` (một dạng), `topic_quiz_same_sequence` 01–02, 02–03, 03–04, 04–05 (cả năm bài cùng dãy SC · FBB · MC · SC · TF · TF), `topic_format_unused` (`order_sequence`), `topic_curve_drop` 03 → 04, `topic_last_not_capstone`.
+> **SK-169 (content-editor D, 12/12, nháp AI):** đường bậc nay 1 · 1 · 2 · 2 · 4; Chơi giỏ · `row` · giỏ · `axis` · giỏ (3 dạng, không hai bài liền cùng dạng); dãy Quiz 01 SC·FBB·MC·SC·TF·TF, 02 SC·FBB·MC·MC·TF·TF, 03 như 01, 04 SC·FBB·MC·OS·TF·TF, 05 như 01 (không hai bài liền giống nhau; `order_sequence` ở 04 q4); bài 05 là capstone bậc 4. Đổi ở bài 02 (Chơi, q4), 04 (Chơi, q4), 05 (Chơi); bài 01, 03 giữ.
 
 ### 01-nang-mua-gio-may
 thinking_tool: cluster
@@ -125,12 +126,12 @@ tier: 1
 > Chơi: 3 giỏ cùng lúc Trời nắng · Trời mưa · Trời có gió, 6 thẻ (giỏ bài đầu, bậc 1). Câu 5 TF.
 
 ### 02-giong-sam-va-set
-thinking_tool: cluster
-play: sort_into_groups
+thinking_tool: causal_chain
+play: arrange_board/row
 q5: true_false
 q6: true_false
 tier: 1
-> Chơi: 3 giỏ cùng lúc Mây giông · Tia sét · Mưa hoặc mưa đá, 6 thẻ (bậc 1). Cùng dạng Chơi và cùng dãy Quiz với bài 1.
+> SK-169 (12/12): Chơi đổi từ giỏ ba nhóm sang `row` ba ô, bé đặt cả ba thẻ, không ô mốc (bậc 1): ngày nóng ẩm → khối mây cao vút → tia sét. Chuỗi thật, đều có ở ô Học bài này (ví dụ hai ô "Storm clouds"; câu chính ô "Lightning"). Phá `topic_play_repeat` 01–02, 02–03. Quiz: q4 đổi `single_choice` → `multi_choice` (dãy SC · FBB · MC · MC · TF · TF, khác bài 01 và 03).
 
 ### 03-mua-mua-bao
 thinking_tool: cluster
@@ -138,24 +139,24 @@ play: sort_into_groups
 q5: true_false
 q6: true_false
 tier: 2
-> Chơi: 2 giỏ Giúp bão mạnh lên · Làm bão yếu đi, 8 thẻ; giỏ giữa chủ đề, bé nghĩ nguyên nhân (bậc 2). Cùng dạng Chơi và cùng dãy Quiz với bài 2.
+> Chơi: 2 giỏ Giúp bão mạnh lên · Làm bão yếu đi, 8 thẻ; giỏ giữa chủ đề, bé nghĩ nguyên nhân (bậc 2). SK-169: **giữ giỏ, không đổi**. Lý do: bài 02 (`row`) và 04 (`axis`) đứng hai bên đã khác dạng nên không còn cặp lặp; đổi 03 sang `axis`/`row` thì trùng ý câu q4 ("Where will this typhoon be weakest?") hay lặp `row` với 02, thứ tự ép. Quiz: dãy SC · FBB · MC · SC · TF · TF khác bài 02 (MC · MC) và 04 (OS) nên không đổi.
 
 ### 04-lu-lut-va-han-han
-thinking_tool: causal_chain
-play: arrange_board/row
+thinking_tool: spectrum
+play: arrange_board/axis
 q5: true_false
 q6: true_false
 tier: 2
-> SK-117 lô 5: `row` năm ô, hai ô mốc hai đầu (mưa to ở nơi xa · sông tràn bờ), ba thẻ giữa bé đặt: nước chảy xuống suối → sông mang nước đi xa → sông đầy nước (bậc 2, không nhãn mũi tên). Như Bảng rà; câu 5 TF vẫn bậc 1, bài tính bậc 2.
+> SK-169 (12/12): Chơi đổi `row` (SK-117 lô 5) → `axis` bốn ô, một ô mốc, ba thẻ bé đặt, `axis.low` "Too little water", `axis.high` "Too much water": sông gần cạn → sông trong bờ → sông đầy sát mép → sông tràn bờ (bậc 2, cùng một con sông ở bốn mức nước; khớp Mục tiêu lũ lụt và hạn hán khác nhau). Chuỗi mưa ở nơi xa → suối → sông chuyển nguyên thành câu q4 `order_sequence` (khác chuỗi mực nước). Câu 5 TF; bậc 2 giữ nên không sinh `topic_curve_drop`.
 
 ### 05-sat-lo-dat-va-lu-quet
 thinking_tool: cluster
 play: sort_into_groups
 q5: true_false
 q6: true_false
-tier: 2
+tier: 4
 capstone: true
-> Chơi: 2 giỏ Làm đất dễ sạt lở · Giữ đất lại, 8 thẻ (bậc 2); bài cuối chưa ráp hình lớn. Đích bậc 4 (SK-079): giỏ ráp hình lớn Bão · Lũ · Sạt lở, thẻ dấu hiệu lấy từ bài 3–5.
+> SK-169 (12/12): **capstone**. Chơi: 3 giỏ Bão · Lũ · Sạt lở đất, 8 thẻ (3 · 3 · 2), thẻ dấu hiệu tả hiện tượng lấy từ bài 3 (biển ấm, mây xoáy, gió mạnh), bài 4 và 5 (mưa trên núi xa, sông đục dâng cao, nước đổ ào xuống thung lũng, sườn đồi trọc, đất sũng nước); ảnh chụp từ xa, không người, không nhà hư hại (bậc 4: bé phải nhận ra dấu hiệu của ba hiện tượng đã học, không chỉ nhớ một bài). Thay hai giỏ Làm đất dễ sạt lở · Giữ đất lại (bậc 2); ý rễ cây giữ đất còn ở ô Học, câu q6 và thẻ thưởng.
 
 ## Ghi chú
 

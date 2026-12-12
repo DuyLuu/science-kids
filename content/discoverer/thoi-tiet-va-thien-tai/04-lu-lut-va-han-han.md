@@ -19,7 +19,7 @@ vi: Lũ lụt và hạn hán
 en: I can say how floods and droughts are different.
 vi: Em nói được lũ lụt và hạn hán khác nhau thế nào.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-038, ngày 11/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` sau bài một và bài ba (câu w1 trỏ bài ba, câu w3 trỏ bài một).
-> Bài vận dụng (`apply`, bài áp chót): bé dùng điều đã học (mưa từ mây, mùa mưa bão) để phân biệt lũ lụt với hạn hán, dự đoán chỗ ngập trước (câu q4) và lập luận "lũ có thể đến khi trời nắng" (câu q6).
+> Bài vận dụng (`apply`, bài áp chót): bé dùng điều đã học (mưa từ mây, mùa mưa bão) để phân biệt lũ lụt với hạn hán, xếp chuỗi mưa ở nơi xa tới sông (câu q4, SK-169; trước là dự đoán chỗ ngập trước) và lập luận "lũ có thể đến khi trời nắng" (câu q6).
 > Bài sửa `flood_only_where_it_rains` (misconception chính của chủ đề) ở ý chính ba, ô "Mưa ở nơi xa", câu q4 và câu q6 (gắn key, Na nói đúng). `drought_is_one_hot_day` sửa ở ý chính hai, ô "Hạn hán" và câu q2, không gắn key.
 > 14/11 (SK-044, ngân sách chữ Discoverer A2): thêm `feedback` cho mọi lựa chọn sai và `feedback_true/false`; hai lời giải thích còn một câu, bỏ "Yes!" · "Đúng rồi!" và "The answer is…" · "Đáp án là…"; câu hỏi tối đa mười chữ VI, lời Na và câu ô Học một câu tối đa mười hai chữ. Nháp AI.
 > 22/11 (SK-063, nháp AI): bài giữ tên, Mục tiêu, ý chính (bản rà 20/11: Đạt). Ba chỗ sửa: (1) câu w1 theo bài ba mới (bão sinh ra trên biển ấm; hình câu hỏi đổi vì bài ba bỏ ô "Dự báo"); (2) thêm ô "Cùng người lớn" ở phần Học, nhận các câu an toàn về nước lũ, dây điện của bài lưu kho `an-toan-khi-co-bao-lu`; (3) ghi chú trỏ bài năm cũ sửa theo bài năm mới *Sạt lở đất và lũ quét*. Không câu Khởi động, Quiz nào hỏi về an toàn (đã rà: q1–q6 chỉ hỏi hiện tượng).
@@ -172,7 +172,7 @@ feedback_false.vi: Mây chứa giọt nước nhỏ, rơi xuống thành mưa.
 > SK-137 (08/12): trục mới (Mục tiêu: "nói được lũ lụt và hạn hán khác nhau thế nào"). Ô cuối "Two seasons" trả lời (lũ là quá nhiều nước, hạn là quá ít; một nơi có thể gặp cả hai). Nhãn, câu chính và ý chính giữ nguyên; thứ tự ô giữ.
 > Bốn ô:
 > - Lũ lụt (ý chính một) và Hạn hán (ý chính hai): hai ảnh thật, một cảnh quá nhiều nước, một cảnh quá ít nước;
-> - Mưa ở nơi xa (ý chính ba): mưa trên núi chảy xuống suối, ra sông, đi rất xa; ô không nói "nơi lũ về có khi trời vẫn nắng" (để câu q6 là việc vận dụng), không nói "chỗ trũng ngập trước" (để câu q4 là việc vận dụng);
+> - Mưa ở nơi xa (ý chính ba): mưa trên núi chảy xuống suối, ra sông, đi rất xa; ô không nói "nơi lũ về có khi trời vẫn nắng" (để câu q6 là việc vận dụng), không nói "chỗ trũng ngập trước" (câu q4 cũ; SK-169: q4 nay xếp chuỗi mưa → suối → sông từ ví dụ hai, ba ô này);
 > - Hai mùa: mùa mưa có thể gây lũ, mùa khô có thể gây hạn; nhiều nhà trữ nước cho ngày hạn (chuẩn bị phần Chơi).
 > - Cùng người lớn (SK-063, ô thứ năm): câu an toàn với nước lũ và dây điện đứt, lấy từ bài lưu kho `an-toan-khi-co-bao-lu` (ý chính ba, ô "Nước lũ", ô "Dây điện"). Không câu Khởi động, Quiz nào hỏi về an toàn.
 >
@@ -239,7 +239,7 @@ examples.2.en: rain on mountains runs into streams, then rivers
 examples.2.vi: mưa trên núi chảy xuống suối, rồi ra sông
 examples.3.en: the river carries it far, like a pipe
 examples.3.vi: sông mang nước đi xa, như một đường ống dài
-> SK-137 (08/12): ba ví dụ (trước bốn, K15). K5: ví dụ một là câu hỏi dẫn. K4: "nước mưa ở xa theo sông về" là điều bé không thấy; so sánh đường ống (đổ nước vào đầu này, nước ra đầu kia). Ví dụ hai gộp hai chặng đầu của chuỗi Chơi (mưa to ở nơi xa, nước chảy xuống suối); ví dụ ba là chặng "sông mang nước đi xa"; hai chặng sau (sông đầy, sông tràn bờ) bé tự nối từ ô Lũ lụt ("a river gets too full").
+> SK-137 (08/12): ba ví dụ (trước bốn, K15). K5: ví dụ một là câu hỏi dẫn. K4: "nước mưa ở xa theo sông về" là điều bé không thấy; so sánh đường ống (đổ nước vào đầu này, nước ra đầu kia). Ví dụ hai gộp hai chặng đầu của chuỗi (mưa to ở nơi xa, nước chảy xuống suối); ví dụ ba là chặng "sông mang nước đi xa"; ba chặng này là ba thẻ câu q4 `order_sequence` (SK-169; trước là chuỗi Chơi `row`). Hai mức sau (sông đầy, sông tràn bờ) bé nối từ ô Lũ lụt ("a river gets too full") và là hai thẻ trục mực nước của Chơi.
 > [CẦN KIỂM] So sánh mới: sông mang nước mưa từ xa về giống một đường ống dài chuyển nước (đúng ở điểm "nước vào ở đầu này, ra ở đầu kia"; sông không kín như ống và còn nhận thêm nước dọc đường).
 > [CẦN KIỂM] như `flood_only_where_it_rains` ở `_topic.md`.
 > Tranh chỉ vẽ phía núi đang mưa và dòng sông chảy đi, không vẽ làng nắng ở cuối sông: câu q6 để bé tự suy ra "ở đây trời nắng mà sông vẫn có thể dâng lũ" (rút kinh nghiệm SK-036 N2).
@@ -261,7 +261,7 @@ examples.2.vi: một nơi có thể gặp cả hai trong một năm
 examples.3.en: families store water for dry days
 examples.3.vi: nhiều nhà trữ nước cho những ngày hạn
 > [CẦN KIỂM] Ví dụ ba: nhiều vùng ở Việt Nam (miền Trung, đồng bằng sông Cửu Long) có thể gặp lũ vào mùa mưa và hạn vào mùa khô.
-> Ví dụ bốn nối từ `store` (chum hứng nước mưa); phần Chơi cũ có nhóm "Trữ nước", Chơi mới (SK-117 lô 5) là chuỗi mưa → sông tràn bờ và không còn nhóm này.
+> Ví dụ bốn nối từ `store` (chum hứng nước mưa); phần Chơi cũ có nhóm "Trữ nước", Chơi hiện tại (SK-169) là trục mực nước sông và không có nhóm này.
 
 #### group explore_grown_up
 label.en: With grown-ups
@@ -292,71 +292,63 @@ term_keys: flood, drought, rise
 
 ## Chơi
 
-> SK-117 lô 5 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `d7e5c03a-…` thôi dùng) đổi sang ráp chuỗi `arrange_board` `row` (`causal_chain`), **bậc 2, mắt giữa trống** (đúng Bảng rà): năm ô, hai ô mốc ở hai đầu ("Mưa to ở nơi xa" và "Sông tràn bờ"), bé đặt ba thẻ ở giữa, **không nhãn mũi tên**. Chuỗi: Mưa to ở nơi xa → Nước chảy xuống suối → Sông mang nước đi xa → Sông đầy nước → Sông tràn bờ. Trò chơi dùng ngay ý chính ba (mưa ở nơi xa làm sông ở đây dâng lũ) và ô Mưa ở nơi xa; gỡ `curve_drop` 03 → 04 vì bài lên bậc 2.
-> Bỏ khay cũ: ruộng ngập, ruộng khô nứt, ao cạn, chum, bồn nước (nhóm "Lũ lụt", "Hạn hán", "Trữ nước") và ba món bẫy phí nước (vòi nước, ống rò, xịt đường). Ý hạn hán đã có ở ô Hạn hán, câu q1, q2; ý "trữ nước" chỉ còn ở ô Hai mùa. **Ảnh gốc chuyển chỗ:** `tray_cracked` → lựa chọn `q1_cracked` (ô Hai mùa trỏ theo); `tray_dry_pond` → hình câu hỏi `q2`; `tray_jar` → từ `store`; `tray_river_over` giữ khoá, thành thẻ ô mốc cuối (từ `rise`, `q2_flood` trỏ theo). Ảnh thôi dùng: `tray_fields`, `tray_tap`, `tray_leak`, `tray_hose`, `tray_tank`.
-> Kiểm trùng Quiz: câu q4 (đoán chỗ ngập, ba bản của một hình đồi núi, sông, ruộng trũng) cùng ý "nước đổ về chỗ thấp" nhưng khác việc làm (chọn chỗ, không xếp chuỗi); câu q6 (lũ đến khi trời nắng) nối thẳng từ chuỗi này. Giữ như các lô trước.
-> Năm ảnh vẽ cùng nét với `explore_far_rain`: hai bản cắt vuông của chính tranh đó (trái: núi có mưa; phải: sông lớn chảy ra xa), `tray_river_over` có sẵn, **hai hình vẽ mới** (`arrange_streams`, `arrange_river_full`). Không phải bản đồ, không chữ, không người, nhà cửa nguyên vẹn (`_topic.md`, Quy ước hình mục bốn). Nhãn EN dài nhất hai mươi ký tự, VI hai mươi. `feedback` dài nhất chín từ, hỏi cách nghĩ, không nói ô nào.
-> [CẦN KIỂM] như `flood_only_where_it_rains` ở `_topic.md`: ở sườn dốc nước mưa chảy thành suối nhỏ rồi nhập vào sông lớn; khi nước đổ về nhiều hơn lòng sông chứa được, sông tràn bờ.
+> SK-169 (content-editor D, 12/12, nháp AI): Chơi đổi từ `row` (chuỗi mưa ở nơi xa → sông tràn bờ, SK-117 lô 5) sang `arrange_board` `axis`, `thinking_tool: spectrum`, **bậc 2 giữ**. Lý do: chủ đề chỉ có giỏ và `row` (`topic_play_variety` 2 dạng); trục "quá ít nước ↔ quá nhiều nước" khớp Mục tiêu bài (lũ lụt và hạn hán khác nhau thế nào) và câu hỏi trục ở `## Học`. Chuỗi mưa ở nơi xa không mất: chuyển nguyên thành câu q4 `order_sequence` (ý chính ba, ô "Rain far away").
+> Trục thật: cùng một dòng sông ở bốn mức nước, từ thấp tới cao: gần cạn → chảy trong bờ → đầy sát mép → tràn bờ. Đầu thấp là cảnh hạn hán (ô Hạn hán, ví dụ hai: sông, ao, giếng cạn nước), đầu cao là lũ lụt (ô Lũ lụt, ví dụ hai: sông đầy nước, tràn qua bờ). Bốn ô, ô một là ô mốc (sông gần cạn), ba thẻ bé đặt: sông trong bờ, sông đầy, sông tràn bờ. `axis.low` "Too little water", `axis.high` "Too much water"; không `tick`. Bốn hình vẽ cùng nét, cùng góc nhìn (như `arrange_river_full`, `tray_river_over`, hai lúc của một con sông).
+> Kiểm trùng Quiz (K10): câu q4 là `order_sequence` chuỗi mưa ở nơi xa (mưa → suối → sông), khác trục mực nước: không cùng chuỗi. Câu q1 (hình nào có lũ), q2 (từ hạn hán, lũ lụt) hỏi nhận mặt, không xếp mức nước; hình thẻ trục không trùng hình lựa chọn q1, q2 (thẻ `tray_river_over` đã là thẻ bank `q2_flood` từ SK-117: giữ như trước, designer kiểm `option_and_card`). Câu q6 vẫn nối được: bé có chuỗi mưa ở nơi xa từ q4 và ô Học.
+> Ảnh chuyển chỗ: `arrange_far_rain`, `arrange_streams`, `arrange_river_far` (thẻ `row` cũ) thành ba thẻ của q4 (cắt dọc 0,72:1, xem q4). `arrange_river_full`, `tray_river_over` giữ khoá, vẫn là thẻ Chơi. Mới: `arrange_river_dry`, `arrange_river_calm` (hình vẽ). Không phải bản đồ, không chữ, không người, nhà cửa nguyên vẹn (`_topic.md`, Quy ước hình mục bốn). Nhãn EN dài nhất hai mươi ký tự. `feedback` dài nhất chín từ, hỏi cách nghĩ, không nói ô nào.
+> [CẦN KIỂM] Mực nước sông tăng dần tới đầy bờ, rồi tràn bờ là lũ; sông gần cạn trong mùa khô dài là dấu hiệu thiếu nước (hạn). Chuyên môn xác nhận cách nói cho trẻ.
 
 ### arrange
 id: f20e60bf-6302-43c7-8588-0c87264f10ad
 type: arrange_board
-version: 1
-layout: row
-prompt.en: Follow far-away rain to a flood here.
-prompt.vi: Em lần theo mưa ở nơi xa tới cơn lũ ở đây.
-fixed: arrange_s1, arrange_s5
-messages.start.en: The rain far away and the flood here are set.
-messages.start.vi: Mưa ở nơi xa và cơn lũ ở đây đã đặt sẵn.
-messages.done.en: Great! Rain far away can flood a river here.
-messages.done.vi: Tuyệt! Mưa ở nơi xa cũng có thể làm sông ở đây dâng lũ.
-> `prompt` bảy từ; `start` chín từ; `done` hai câu, một và tám từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, năm nhãn thẻ, ba `feedback`).
+version: 2
+layout: axis
+prompt.en: Order the rivers from too little to too much water.
+prompt.vi: Em xếp các dòng sông từ quá ít nước tới quá nhiều nước.
+fixed: arrange_s1
+axis.low.en: Too little water
+axis.low.vi: Quá ít nước
+axis.high.en: Too much water
+axis.high.vi: Quá nhiều nước
+messages.start.en: The dry river is set. What comes next?
+messages.start.vi: Dòng sông gần cạn đã đặt sẵn. Tiếp theo là hình nào?
+messages.done.en: Great! Too little is drought. Too much is a flood.
+messages.done.vi: Tuyệt! Quá ít nước là hạn hán. Quá nhiều nước là lũ lụt.
+> version 1 thành 2 (SK-169): đổi `row` → `axis`; `id` giữ. `prompt` mười từ; `start` hai câu năm và ba từ (nhắc ô mốc); `done` hai câu bốn và năm từ ("Great!" không tính). Chữ mới, **cần clip** EN và VI (`prompt`, `axis.low`, `axis.high`, `start`, `done`, bốn nhãn thẻ, ba `feedback`).
 
 #### slot arrange_s1
-answer: arrange_far_rain
+answer: arrange_river_dry
 
 #### slot arrange_s2
-answer: arrange_streams
+answer: arrange_river_calm
 
 #### slot arrange_s3
-answer: arrange_river_far
-
-#### slot arrange_s4
 answer: arrange_river_full
 
-#### slot arrange_s5
+#### slot arrange_s4
 answer: tray_river_over
 
-#### card arrange_far_rain
-label.en: Heavy rain far away
-label.vi: Mưa to ở nơi xa
-image.brief: Dùng lại hình `explore_far_rain` (cắt vuông 1:1 phần bên trái: dãy núi có mây đen và mưa xám; không lấy dòng sông ở mép phải). Từ khoá tìm ảnh (EN): rain on mountains landscape
-image.alt.en: Rain on the mountains
-image.alt.vi: Mưa trên dãy núi
+#### card arrange_river_dry
+label.en: A river almost dry
+label.vi: Dòng sông gần cạn
+image.brief: [hình vẽ] Hình vẽ mới (SK-169), cùng nét, cùng bảng màu, cùng góc nhìn với `tray_river_over` và `arrange_river_full`, khung vuông 1:1: lòng sông nâu khô nứt nẻ, chỉ còn một dòng nước mảnh ở giữa, bờ cỏ úa vàng, hàng cây ven sông vẫn đứng yên; không nhà, không người, không thuyền, không con vật, không chữ, không mũi tên. Thẻ ô mốc. Từ khoá tìm ảnh (EN): almost dry river bed cracked mud thin stream illustration
+image.alt.en: A river bed with only a thin stream
+image.alt.vi: Lòng sông chỉ còn một dòng nước mảnh
 
-#### card arrange_streams
-label.en: Water in streams
-label.vi: Nước chảy xuống suối
-feedback.en: Where does water on a hillside run to?
-feedback.vi: Nước trên sườn đồi chảy đi đâu?
-image.brief: [hình vẽ] Hình vẽ mới (SK-117 lô 5), cùng nét, cùng bảng màu với `explore_far_rain`, khung vuông 1:1: sườn núi xanh sau cơn mưa, mấy dòng suối nhỏ nước trong lấp lánh chảy xuống giữa đá và cây, mưa đã tạnh, trời xám nhạt; không phải bản đồ, không người, không nhà, không chữ, không mũi tên. Từ khoá tìm ảnh (EN): mountain streams flowing downhill illustration
-image.alt.en: Small streams running down a hillside
-image.alt.vi: Mấy dòng suối nhỏ chảy xuống sườn đồi
-
-#### card arrange_river_far
-label.en: River carries it far
-label.vi: Sông mang nước đi xa
-feedback.en: Streams join one big water path. What is it?
-feedback.vi: Các suối nhập lại thành đường nước lớn. Đó là gì?
-image.brief: Dùng lại hình `explore_far_rain` (cắt vuông 1:1 phần bên phải: con sông lớn uốn khúc chảy ra xa về phía đồng bằng; không lấy núi có mưa ở mép trái). Từ khoá tìm ảnh (EN): winding river plain landscape
-image.alt.en: A big river winding away to the plain
-image.alt.vi: Con sông lớn uốn khúc chảy ra đồng bằng
+#### card arrange_river_calm
+label.en: A river in its banks
+label.vi: Dòng sông trong bờ
+feedback.en: Does the water reach the top of the banks?
+feedback.vi: Nước đã dâng tới mép bờ chưa?
+image.brief: [hình vẽ] Hình vẽ mới (SK-169), cùng nét, cùng bảng màu, cùng góc nhìn với `tray_river_over` và `arrange_river_full`, khung vuông 1:1: con sông nước nâu chảy êm, mặt nước còn thấp hơn mép bờ một đoạn, thấy rõ thành bờ, bờ cỏ xanh, hàng cây ven sông; không nhà, không người, không thuyền, không chữ, không mũi tên. Từ khoá tìm ảnh (EN): calm brown river inside banks illustration
+image.alt.en: A calm brown river below its banks
+image.alt.vi: Dòng sông nước nâu êm, thấp hơn mép bờ
 
 #### card arrange_river_full
 label.en: River fills up
 label.vi: Sông đầy nước
-feedback.en: More water comes down. What happens to the river?
-feedback.vi: Nước đổ về nhiều. Con sông sẽ ra sao?
+feedback.en: Water almost reaches the top. Has it spilled out?
+feedback.vi: Nước gần dâng tới mép bờ. Đã tràn ra ngoài chưa?
 image.brief: [hình vẽ] Hình vẽ mới (SK-117 lô 5), cùng nét, cùng bảng màu với `tray_river_over`, khung vuông 1:1: con sông nước nâu dâng cao gần đầy tới mép bờ, bờ cỏ và hàng cây ven sông vẫn khô, nước **chưa** tràn ra ngoài; cùng góc nhìn với `tray_river_over`, để thấy rõ hai hình là hai lúc của một con sông; không nhà, không người, không thuyền, không chữ, không mũi tên. Từ khoá tìm ảnh (EN): brown river high water near banks illustration
 image.alt.en: A brown river full to its banks
 image.alt.vi: Dòng sông nước nâu đầy sát mép bờ
@@ -364,13 +356,15 @@ image.alt.vi: Dòng sông nước nâu đầy sát mép bờ
 #### card tray_river_over
 label.en: River over its banks
 label.vi: Sông tràn bờ
-image.brief: [hình vẽ] Một con sông nước nâu dâng cao tràn qua bờ, ngập bãi cỏ và hàng cây ven sông; không có nhà gần bờ, không có người, không có thuyền, không có chữ. Thẻ vuông 1:1, ô mốc cuối. Từ rise và `q2_flood` dùng lại hình này.
+feedback.en: Water spills onto dry land. How much water is that?
+feedback.vi: Nước tràn lên đất khô. Như vậy là nhiều hay ít nước?
+image.brief: [hình vẽ] Một con sông nước nâu dâng cao tràn qua bờ, ngập bãi cỏ và hàng cây ven sông; không có nhà gần bờ, không có người, không có thuyền, không có chữ. Thẻ vuông 1:1. Từ rise và `q2_flood` dùng lại hình này.
 image.alt.en: A brown river spilling over its banks
 image.alt.vi: Dòng sông nước nâu tràn qua bờ
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Bốn format: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3), `true_false` (q5, q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, mọi thẻ từ có hình.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Bốn format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3), `order_sequence` (q4, SK-169), `true_false` (q5, q6). Dãy 6 format: SC · FBB · MC · OS · TF · TF. Mọi câu có hình ở câu hỏi; mọi lựa chọn, mọi thẻ từ có hình.
 > Vai của hình: ảnh lũ lụt ở ô Học chỉ đúng (câu q1); ảnh đất khô nứt nẻ ở ô Học chỉ sai (câu q1, vì câu hỏi tìm cảnh lũ), không là lựa chọn đúng ở câu nào; các câu về hạn hán (q3) dùng hình vẽ mới. Không hai câu nào dùng chung một hình lựa chọn.
 
 ### q1
@@ -477,7 +471,7 @@ prompt.en: What can happen in a drought?
 prompt.vi: Khi hạn hán, điều gì có thể xảy ra?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 hint.en: Think what too little rain does.
@@ -528,50 +522,46 @@ image.alt.vi: Đồng cỏ khô úa vàng
 
 ### q4
 id: 81e57e47-987a-42d0-b36b-3e66d5fc24cf
-format: single_choice
-version: 1
+format: order_sequence
+version: 2
 dok: 2
-prompt.en: After heavy rain in the hills, what floods first?
-prompt.vi: Mưa to trên đồi núi, chỗ nào ngập trước?
-image.brief: [hình vẽ] Phong cảnh vẽ nghiêng, cùng nét tranh ô "Mưa ở nơi xa": đồi núi bên trái có mây đen và mưa, một con sông chảy từ núi xuống đồng bằng; bên sông có một thửa ruộng trũng, một con đường đắp cao chạy song song, và một ngọn đồi nhỏ; chưa có nước ngập; không có người, không có nhà, không có chữ, không có mũi tên. Ba lựa chọn là ba bản của hình này.
+prompt.en: Follow the rain from the mountains to the river.
+prompt.vi: Em lần theo mưa từ trên núi ra tới sông.
+image.brief: [hình vẽ] Phong cảnh vẽ nghiêng, cùng nét tranh ô "Mưa ở nơi xa": đồi núi bên trái có mây đen và mưa, một con sông chảy từ núi xuống đồng bằng; bên sông có một thửa ruộng trũng, một con đường đắp cao chạy song song, và một ngọn đồi nhỏ; chưa có nước ngập; không có người, không có nhà, không có chữ, không có mũi tên. SK-169: giữ đúng hình câu hỏi q4 cũ, không còn ba bản lựa chọn.
 image.alt.en: Hills, a river, a low field and a high road
 image.alt.vi: Đồi núi, dòng sông, ruộng trũng và đường đắp cao
-hint.en: Look where the river water will go first.
-hint.vi: Em nhìn xem nước sông sẽ tràn tới đâu trước nhé.
-explanation_correct.en: Water runs downhill, so low places fill first.
-explanation_correct.vi: Nước chảy xuống thấp, nên chỗ trũng ngập trước.
-explanation_wrong.en: The low field by the river fills with water first.
-explanation_wrong.vi: Ruộng trũng ven sông bị ngập nước trước.
-> DOK 2: dự đoán từ ý chính ba (nước mưa chảy từ núi xuống theo sông) và hiểu biết đời sống (nước chảy chỗ trũng). Ô Học không nói "chỗ trũng ngập trước".
-> Rà chữ tester 11/11 (N1): gợi ý cũ "Water always runs down to lower places." · "Nước luôn chảy xuống chỗ thấp hơn." vừa nói nguyên tắc vừa dùng chữ "low/lower" của nhãn đáp án. Gợi ý mới (đề xuất của tester) đưa bé nhìn vào hình, không nói "thấp". Nhãn gọi tên chỗ, không gọi vị trí trong hình; ba bản hình đánh dấu một chỗ bằng vầng sáng vàng nhạt.> [CẦN KIỂM] Chỗ trũng ven sông thường ngập trước khi sông dâng.
+answer: q4_rain, q4_streams, q4_river
+hint.en: Think of water running downhill.
+hint.vi: Em nghĩ tới nước chảy xuống chỗ thấp nhé.
+explanation_correct.en: The order is rain, streams, then river. Water runs downhill, so it travels far.
+explanation_correct.vi: Thứ tự là mưa, suối, rồi sông. Nước chảy xuống thấp, nên đi được rất xa.
+explanation_wrong.en: Rain falls on mountains first, then streams join the river.
+explanation_wrong.vi: Mưa rơi trên núi trước, rồi các suối nhập vào sông.
+> version 1 thành 2 (SK-169): đổi `single_choice` (chỗ nào ngập trước) → `order_sequence`; đổi điều được hỏi và đáp án; `id` giữ. Dãy 6 format bài này: SC · FBB · MC · OS · TF · TF, khác bài 03 và 05 (`topic_quiz_same_sequence` 03–04, 04–05); chủ đề có đủ `order_sequence` (`topic_format_unused`).
+> DOK 2: bé xếp ba chặng của ví dụ hai, ba ô "Rain far away" (mưa trên núi chảy xuống suối, rồi ra sông; sông mang nước đi xa). Ba thẻ lấy từ ba thẻ đầu của chuỗi Chơi `row` cũ (SK-117 lô 5); Chơi nay là trục mực nước, không cùng chuỗi nên không trùng K10.
+> Dựa trên ô "Rain far away" (ý chính ba). Câu q6 (sông vẫn có thể dâng lũ ngày nắng) dùng chuỗi này để suy ra. `explanation_correct` theo khuôn "The order is …" + một câu quan hệ (K13).
+> [CẦN KIỂM] như `flood_only_where_it_rains` ở `_topic.md`: nước mưa trên núi chảy thành suối nhỏ, suối nhập vào sông lớn, sông mang nước đi xa.
 
-#### option q4_low
-correct: true
-label.en: the low field
-label.vi: ruộng trũng ven sông
-image.brief: [hình vẽ] Cùng hình câu q4; thửa ruộng trũng ven sông được đánh dấu bằng một vầng sáng vàng nhạt, hai chỗ kia giữ màu thường; không có chữ, không có mũi tên.
-image.alt.en: The landscape, with the low field marked
-image.alt.vi: Phong cảnh, đánh dấu ruộng trũng ven sông
+#### item q4_rain
+label.en: heavy rain on the mountains
+label.vi: mưa to trên núi
+image.brief: [hình vẽ] Thẻ dọc khoảng 0,72:1, cắt riêng từ hình `explore_far_rain` (phần bên trái: dãy núi có mây đen và mưa xám; không lấy dòng sông ở mép phải); cùng nét các hình vẽ của bài. Trước là thẻ Chơi `arrange_far_rain` (khoá cũ `arrange.arrange_far_rain`, thẻ vuông 1:1; thẻ OS cần cắt dọc riêng). Từ khoá tìm ảnh (EN): rain on mountains landscape
+image.alt.en: Rain on the mountains
+image.alt.vi: Mưa trên dãy núi
 
-#### option q4_road
-correct: false
-feedback.en: The road is built up high above the field.
-feedback.vi: Con đường được đắp cao hơn ruộng.
-label.en: the high road
-label.vi: con đường đắp cao
-image.brief: [hình vẽ] Cùng hình câu q4; con đường đắp cao được đánh dấu bằng một vầng sáng vàng nhạt, hai chỗ kia giữ màu thường; không có chữ, không có mũi tên.
-image.alt.en: The landscape, with the high road marked
-image.alt.vi: Phong cảnh, đánh dấu con đường đắp cao
+#### item q4_streams
+label.en: water in small streams
+label.vi: nước chảy thành suối nhỏ
+image.brief: [hình vẽ] Thẻ dọc khoảng 0,72:1, cắt riêng từ hình vẽ `arrange_streams` (SK-117 lô 5): sườn núi xanh sau cơn mưa, mấy dòng suối nhỏ nước trong lấp lánh chảy xuống giữa đá và cây, mưa đã tạnh; không phải bản đồ, không người, không nhà, không chữ, không mũi tên. Từ khoá tìm ảnh (EN): mountain streams flowing downhill illustration
+image.alt.en: Small streams running down a hillside
+image.alt.vi: Mấy dòng suối nhỏ chảy xuống sườn đồi
 
-#### option q4_hill
-correct: false
-feedback.en: Water runs down from the hilltop, not onto it.
-feedback.vi: Nước chảy từ đỉnh đồi xuống, không đọng lại.
-label.en: the hilltop
-label.vi: đỉnh đồi
-image.brief: [hình vẽ] Cùng hình câu q4; đỉnh ngọn đồi nhỏ được đánh dấu bằng một vầng sáng vàng nhạt, hai chỗ kia giữ màu thường; không có chữ, không có mũi tên.
-image.alt.en: The landscape, with the hilltop marked
-image.alt.vi: Phong cảnh, đánh dấu đỉnh đồi
+#### item q4_river
+label.en: a big river carries it away
+label.vi: sông lớn mang nước đi xa
+image.brief: [hình vẽ] Thẻ dọc khoảng 0,72:1, cắt riêng từ hình `explore_far_rain` (phần bên phải: con sông lớn uốn khúc chảy ra xa về phía đồng bằng; không lấy núi có mưa ở mép trái). Trước là thẻ Chơi `arrange_river_far` (khoá cũ). Từ khoá tìm ảnh (EN): winding river plain landscape
+image.alt.en: A big river winding away to the plain
+image.alt.vi: Con sông lớn uốn khúc chảy ra đồng bằng
 
 ### q5
 id: efc0a824-0fb3-49bd-9853-e218af0e9462
@@ -732,9 +722,9 @@ image.alt.vi: Cánh đồng mùa nước nổi ở đồng bằng sông Cửu Lo
 - **SK-063 (22/11):** đổi câu w1 (`version` 3) và khối `explore` (`version` 2, thêm nhóm `explore_grown_up`); không có dòng `id:` mới. Chạy lại `tts` EN và VI cho câu w1, ô "Cùng người lớn" và hai thẻ sai của câu w1 (feedback đổi chữ "storms" thành "typhoons").
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm: bốn ô tự nhiên và ô "Cùng người lớn"), `word_list` (`new_words`, ba từ core: flood, drought, rise).
-  - Chơi: `arrange_board` `row` (`arrange`, SK-117 lô 5): năm ô, hai ô `fixed` (s1, s5), ba thẻ bé đặt, một cách xếp đúng, không nhãn mũi tên. Khối `id:` để trống, chạy `ids`; `id` khay cũ `d7e5c03a-…` thôi dùng.
+  - Chơi (SK-169): `arrange_board` `axis` (`arrange`, `version` 2, giữ `id`): bốn ô, một ô `fixed` (s1, mốc đầu thấp), ba thẻ bé đặt, `axis.low` "Too little water", `axis.high` "Too much water", không `tick`, không nhãn mũi tên, không nền. Thẻ `arrange_far_rain`, `arrange_streams`, `arrange_river_far` chuyển thành thẻ q4.
   - Khởi động: `fill_blank_bank` (w1, `recall_from.lesson: thoi-tiet-va-thien-tai/mua-mua-bao`), `single_choice` (w2, `recall_from.lesson: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`, đã có id), `true_false` (w3 Đúng, `recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may`). DOK một.
-  - Quiz: `single_choice` (q1; q4 ba bản của một hình vẽ), `fill_blank_bank` (q2, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q5 Sai; q6 Đúng, `speaker: na`).
+  - Quiz: `single_choice` (q1), `order_sequence` (q4, ba thẻ, SK-169), `fill_blank_bank` (q2, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q5 Sai; q6 Đúng, `speaker: na`).
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
   - Câu có `misconception`: q6, key `flood_only_where_it_rains`.
 - **Tham chiếu:** chạy `ids` cho bài một, bài ba trước bài này.
@@ -742,7 +732,7 @@ image.alt.vi: Cánh đồng mùa nước nổi ở đồng bằng sông Cửu Lo
 - **q2 (15/11, SK-047):** câu Từ mới "drought", `version` 2.
 - **Màn Chơi, ví dụ để kiểm:** mở màn → `start` (hai đầu đã đặt); đặt Nước chảy xuống suối, Sông mang nước đi xa, Sông đầy nước theo thứ tự → `done`; đặt Sông đầy nước vào ô thứ hai → thẻ nảy về, hiện `feedback`.
 - **Nhãn dài:** "River carries it far", "Sông mang nước đi xa" (thẻ Chơi), "đường phố ngập nước", "streets fill with water" (q3), "con đường đắp cao" (q4). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
-- **Câu q4:** như câu q4 bài hai, ba bản của một hình, đánh dấu bằng vầng sáng; nhãn gọi tên chỗ. Nhờ tester xem ba bản đủ khác nhau trên iPhone.
+- **Câu q4 (SK-169):** `order_sequence` ba thẻ dọc 0,72:1, nhãn "heavy rain on the mountains", "water in small streams", "a big river carries it away" (nhãn dài, nhờ tester xem trên iPhone nhỏ nhất). **Designer (SK-169):** ảnh mới `arrange_river_dry`, `arrange_river_calm` (hình vẽ vuông 1:1, cùng nét `tray_river_over`); ba thẻ q4 cắt dọc từ `explore_far_rain` (trái, phải) và `arrange_streams`; **bỏ khoá** `q4_low`, `q4_road`, `q4_hill` (ba bản đánh dấu; grep `same_as` và "Dùng lại hình" toàn `content/` trước); giữ hình câu hỏi `q4`; các khoá `arrange.arrange_far_rain`, `arrange.arrange_river_far` thôi là thẻ Chơi.
 - **Số từ EN trên một màn:** Học khoảng ba mươi sáu (mục tiêu 9, hướng dẫn 3, năm nhãn 9, câu dài nhất 10, ô Từ mới 5); hai từ thêm là nhãn ô "Cùng người lớn" (SK-063), như bài hai, ba, năm. Nhiều chữ nhất ở Quiz là q3 (khoảng ba mươi: câu hỏi 7, hướng dẫn 5, bốn nhãn 12, giải thích 8 đến 10) và q4 (khoảng hai mươi lăm).
 - **Từ EN có thể ngoài Starters/Movers:** từ mới flood, drought, rise, crop, store; covers, usually, mountains, streams, spreads, seasons, tap, leaking, pipe, hosing, tank, banks, overflow, wells, Mekong, farmers, mud.
 - **Giọng đọc:** EN "drought", "Mekong", "Nile", "Egypt" (thẻ thưởng, SK-063); VI "sông Nin", "Ai Cập"; VI `term.vi` có dấu phẩy ở `store`. Chuỗi VI không có chữ số, ký hiệu, dấu "—".

@@ -43,9 +43,9 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.125,
-        "width": 1.0,
+        "width": 1,
         "height": 0.75
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 3024x4032."
@@ -60,9 +60,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.403,
-        "top": 0.0,
+        "top": 0,
         "width": 0.393,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 8506x3345."
     },
@@ -86,9 +86,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.1,
-        "top": 0.0,
+        "top": 0,
         "width": 0.8,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 1479x1183."
     },
@@ -108,9 +108,9 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.167,
-        "top": 0.0,
+        "top": 0,
         "width": 0.667,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 5568x3712."
     },
@@ -124,9 +124,9 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.156,
-        "top": 0.0,
+        "top": 0,
         "width": 0.688,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 3759x2587."
     },
@@ -140,9 +140,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Hooker_Glacier_Lake_with_Hooker_Glacier_terminus_and_Mount_Cook_in_the_background.jpg",
       "crop": {
         "left": 0.117,
-        "top": 0.0,
+        "top": 0,
         "width": 0.667,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 4896x3264."
     },
@@ -156,9 +156,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
         "left": 0.125,
-        "top": 0.0,
+        "top": 0,
         "width": 0.75,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 3968x2976."
     },
@@ -172,9 +172,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Tree_bark_detailed.jpg",
       "crop": {
         "left": 0.125,
-        "top": 0.0,
+        "top": 0,
         "width": 0.75,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 2304x1728."
     },
@@ -227,9 +227,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2,
-        "width": 1.0,
+        "width": 1,
         "height": 0.6
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 5:2. Nguồn 6000x4000."
@@ -246,8 +246,8 @@
       "lesson": "anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang"
     },
     "q2.q2_make": {
-      "same_as": "learn.explore.explore_living",
-      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+      "same_as": "q2_make",
+      "lesson": "anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang"
     },
     "q3": {
       "same_as": "learn.explore.explore_mirror"
@@ -333,9 +333,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.166,
-        "top": 0.0,
+        "top": 0,
         "width": 0.667,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 4140x2763."
     }

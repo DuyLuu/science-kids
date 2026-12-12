@@ -138,7 +138,7 @@ explanation_wrong.vi: Cát được tạo từ đá đã vỡ vụn từ rất l
 correct: true
 label.en: sand
 label.vi: cát
-image.brief: Dùng lại hình `tray_sand` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): pile of sand close up grains
+image.brief: Dùng lại hình `q1_sand` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): pile of sand close up grains
 image.alt.en: A small pile of sand
 image.alt.vi: Một đống cát nhỏ
 
@@ -148,7 +148,7 @@ feedback.en: Rotting leaves come from plants, not rock.
 feedback.vi: Lá mục có từ cây cối, không phải từ đá.
 label.en: rotting leaves
 label.vi: lá mục
-image.brief: Dùng lại hình `tray_rotting_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
+image.brief: Dùng lại hình `q1_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
 image.alt.en: A pile of rotting leaves
 image.alt.vi: Một nắm lá mục
 
@@ -158,7 +158,7 @@ feedback.en: Rain falls from clouds, not from rock.
 feedback.vi: Nước mưa rơi từ mây, không phải từ đá.
 label.en: rain
 label.vi: nước mưa
-image.brief: Dùng lại hình `tray_rain` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): raindrops falling on soil close up
+image.brief: [hình vẽ] Những giọt mưa rơi xuống mặt đất vườn, nước bắn lên thành tia nhỏ, vẽ gần, ngang mặt đất; không có người, không có chữ. SK-169 (11/12): hình gốc chuyển về đây từ món Chơi `tray_rain` của *Đất gồm những gì* (đã bỏ); không bài nào khác dùng lại. Designer chuyển mục chọn ảnh `tray.tray_rain` của bài đó sang `w3.w3_rain` của bài này. Từ khoá tìm ảnh (EN): raindrops falling on soil close up
 image.alt.en: Raindrops falling on soil
 image.alt.vi: Giọt mưa rơi xuống đất
 

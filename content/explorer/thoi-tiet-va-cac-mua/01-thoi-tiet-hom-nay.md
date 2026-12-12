@@ -132,7 +132,7 @@ fact.en: Wet clothes dry fast in the sun.
 fact.vi: Quần áo ướt phơi nắng khô rất nhanh.
 > (đã bỏ, SK-162: `fact` cũ về mắt đổi thành "Wet clothes dry fast in the sun." cho câu q4; không còn lời dặn nhìn Mặt Trời trong chữ bé nghe) Nhìn thẳng vào Mặt Trời, kể cả trong thời gian ngắn, có thể làm hỏng mắt. Nguồn (đã mở 26/11): NASA Science, "Eclipse Safety", https://science.nasa.gov/eclipses/safety/ ("it is not safe to look directly at the Sun without specialized eye protection for solar viewing."); Cleveland Clinic, "Solar Retinopathy", https://my.clevelandclinic.org/health/diseases/solar-retinopathy ("Staring at the sun … can damage the retinas in your eyes"). SK-111 giữ cờ: dòng an toàn (mắt); nguồn NASA, Cleveland Clinic đỡ đúng câu, chờ người kiểm.
 > Lời dặn an toàn bắt buộc của ô (trước là ví dụ một "never look straight at the Sun"), nay nói bằng lý do (luật 5, Quyết định 22), không dùng khuôn "look, but never touch". Không bảo bé nhìn lên trời.
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 examples.1.en: never look straight at the Sun
@@ -387,7 +387,7 @@ dok: 1
 > dựa trên ô Sunny
 prompt.en: Sunny days are often hot.
 prompt.vi: Ngày nắng thường nóng.
-image.brief: Dùng lại hình `explore_sunny`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 answer: true
@@ -427,7 +427,7 @@ feedback.en: This sky is blue and bright.
 feedback.vi: Bầu trời này xanh và sáng.
 label.en: sunny sky
 label.vi: trời nắng
-image.brief: Dùng lại hình `explore_sunny`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 
@@ -555,7 +555,7 @@ term.en: sunny
 term.vi: trời nắng
 example.en: It is sunny, so I wear a hat.
 example.vi: Trời nắng nên em đội nón.
-image.brief: Dùng lại hình `explore_sunny`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 

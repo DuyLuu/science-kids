@@ -41,7 +41,7 @@ vi: Em nói được nước đi đâu khi vũng nước khô đi.
 
 ## Khởi động
 
-> Ba câu, DOK 1, mọi câu có hình ở câu hỏi. Bài này là bài thứ năm mươi tám của Discoverer (#1 tới #8 có năm mươi ba bài):
+> Ba câu, DOK 1 (w3 `single_choice` từ SK-169, w1 và w2 `true_false`), mọi câu có hình ở câu hỏi. Bài này là bài thứ năm mươi tám của Discoverer (#1 tới #8 có năm mươi ba bài):
 > - w1 ôn bài 4 (hôm trước): băng tan, nước đóng băng ở không độ C (Quyết định 4 cho phép "không độ C" ở Khởi động sau bài 4).
 > - w2 ôn *Đại dương* bài 7 *Bờ biển và vùng triều* (sáu bài trước, khoảng một tuần): lúc triều xuống, nắng làm khô bãi đá (ví dụ hai ô `explore_tough`). Giải thích khi đúng nhắc ốc đóng nắp để giữ nước (ví dụ một ô `explore_hold`).
 > - w3 ôn *Thời tiết và thiên tai* bài 4 *Lũ lụt và hạn hán* (ba mươi sáu bài trước, rất xa), `true_false` Sai: hạn hán làm ao hồ, sông suối cạn (ví dụ hai ô `explore_drought`). Giải thích khi sai dẫn vào bài ("Vậy nước đi đâu?").
@@ -98,27 +98,54 @@ feedback_false.vi: Đá ướt phơi nắng sẽ khô dần.
 
 ### w3
 id: 2f894a59-4918-46c4-a1a7-45d69e1a5227
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-thien-tai/lu-lut-va-han-han
-prompt.en: In a long drought, ponds and rivers stay full.
-prompt.vi: Khi hạn hán kéo dài, ao hồ và sông suối vẫn đầy nước.
+prompt.en: What happens to ponds in a long drought?
+prompt.vi: Khi hạn hán kéo dài, ao hồ ra sao?
 image.brief: Dùng lại hình `q2` ở bài `be-mat-trai-dat/dong-dat-va-song-than`. Từ khoá tìm ảnh (EN): mud cracked dry ground
 image.alt.en: Dry ground cracked into pieces
 image.alt.vi: Mặt đất khô nứt thành nhiều mảng
-answer: false
 hint.en: Think of weeks and weeks with little rain.
 hint.vi: Em nghĩ tới nhiều tuần liền ít mưa nhé.
 explanation_correct.en: With so little rain, ponds and rivers get low.
 explanation_correct.vi: Mưa quá ít nên ao hồ và sông suối cạn dần.
 explanation_wrong.en: Ponds and rivers get low. Where does the water go?
 explanation_wrong.vi: Ao hồ, sông suối cạn dần. Vậy nước đi đâu?
-feedback_true.en: A drought has too little rain, so water runs low.
-feedback_true.vi: Hạn hán là mưa quá ít, nên nước cạn dần.
+> version 1 thành 2 (SK-169): `true_false` (Sai) → `single_choice` (R5, ba câu Khởi động cùng dạng); cùng ý ôn, cùng bài ôn, `id` giữ. Bỏ `answer`, `feedback_true`; thêm ba lựa chọn, đáp án đúng `w3_low`. Giải thích khi sai vẫn dẫn vào bài ("Vậy nước đi đâu?").
 > dựa trên bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han` ô Hạn hán (câu chính "a long time with too little rain"; ví dụ hai "ponds, rivers and wells run low"; đã soát 09/12). Bài đó nay bỏ "the ground dries and cracks" khỏi ô, nên `feedback_true` cũ đổi sang nói thiếu mưa (chữ cùng nghĩa với ô, `version` giữ).
 > Ôn ví dụ hai ô `explore_drought` ("ponds and rivers get low"), viết thành câu đáp án Sai để các câu Đúng/Sai của bài 5 tới 7 không nghiêng về Đúng (bảng Đúng/Sai ở ticket). `explanation_correct` đứng một mình được (SK-047). Hình câu hỏi là hình gốc của ô đó (đất nứt nẻ). Mốc rất xa: ba mươi sáu bài.
+> Ba lựa chọn đều là ao hồ tả bằng mực nước, không lựa chọn nào nói nước đi đâu (để bài 5 dạy). Hình đáp án đúng không lặp `explore_zero` của w1.
+
+#### option w3_low
+correct: true
+label.en: they get low
+label.vi: nước cạn dần
+image.brief: Hình mới: ao nhỏ nước rút thấp, bùn khô nứt quanh mép, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY). Từ khoá tìm ảnh (EN): shrinking pond dry mud edge drought
+image.alt.en: A small pond with a dry, muddy edge
+image.alt.vi: Ao nhỏ có mép bùn khô quanh bờ
+
+#### option w3_full
+correct: false
+feedback.en: With so little rain, ponds cannot stay full.
+feedback.vi: Mưa quá ít nên ao hồ không thể đầy mãi.
+label.en: they stay full
+label.vi: vẫn đầy nước
+image.brief: Hình mới: ao đầy nước trong, bờ cỏ xanh, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY). Từ khoá tìm ảnh (EN): full pond green grass bank calm water
+image.alt.en: A pond full of water with green banks
+image.alt.vi: Ao đầy nước, bờ cỏ xanh
+
+#### option w3_flood
+correct: false
+feedback.en: Too much water is a flood. A drought is too little.
+feedback.vi: Quá nhiều nước là lũ. Hạn hán là quá ít nước.
+label.en: they flood the land
+label.vi: nước tràn ra đất
+image.brief: Hình mới: ao tràn nước ra bãi cỏ, có thể thấy hàng rào nhỏ hoặc chòi nhỏ ở xa, không người, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY). Từ khoá tìm ảnh (EN): pond overflowing flooded grass
+image.alt.en: Pond water spilling over the grass
+image.alt.vi: Nước ao tràn ra bãi cỏ
 
 ## Học
 
@@ -257,7 +284,7 @@ messages.done.vi: Tuyệt! Nắng và gió làm vũng nước mau khô.
 label.en: Sunshine
 label.vi: Nắng
 color: vang_hoe
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 
@@ -373,7 +400,7 @@ version: 1
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 sentence.en: In the warm sun, puddle water will slowly {1}.

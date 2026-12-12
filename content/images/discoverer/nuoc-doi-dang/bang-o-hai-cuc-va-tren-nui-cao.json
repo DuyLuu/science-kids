@@ -22,9 +22,9 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Corp2458_-_Flickr_-_NOAA_Photo_Library.jpg",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.1123,
-        "width": 1.0,
+        "width": 1,
         "height": 0.7753
       },
       "note": "Michael Van Woert, NOAA NESDIS (NOAA Photo Library, PD), biển Ross: một chim cánh cụt A-đê-li đi trên mặt băng biển phủ tuyết trải tới chân trời; khung dọc sẵn; không người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh Gentoo Penguins of Danco Island."
@@ -39,9 +39,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Glacier_National_Park_Shooting_Star_4283.jpg",
       "crop": {
         "left": 0.1667,
-        "top": 0.0,
+        "top": 0,
         "width": 0.5666,
-        "height": 1.0
+        "height": 1
       },
       "note": "NPS Digital Image Archives (PD), Vườn quốc gia Glacier: hoa dại mùa hè ở tiền cảnh, đỉnh núi còn tuyết và băng phía sau; không người, nhà."
     },
@@ -55,9 +55,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
         "left": 0.1812,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6375,
-        "height": 1.0
+        "height": 1
       },
       "note": "USDA Forest Service, Alaska Region (CC0): sông băng La Perouse chảy giữa hai sườn núi, thấy rõ dòng băng có vệt, chụp từ máy bay; không người, công trình (cánh máy bay không lọt khung)."
     },
@@ -79,9 +79,9 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.2085,
-        "top": 0.0,
+        "top": 0,
         "width": 0.5829,
-        "height": 1.0
+        "height": 1
       },
       "note": "Ethan Sahagun (CC BY 4.0): chân sông băng Athabasca, dòng nước băng tan xám đục chảy ra giữa bãi đá cuội, núi tuyết phía sau; không người, biển báo, cột mốc năm."
     },
@@ -95,7 +95,7 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.4,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6,
         "height": 0.9
       },
@@ -112,9 +112,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
         "left": 0.1667,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6667,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-117 lô 2 (designer 05/12): cùng ảnh tray_snow của he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam (chép nguyên credit), crop vuông giữa: cây bạch đàn tuyết oằn trong tuyết đang rơi."
     },
@@ -128,9 +128,9 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.1668,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6664,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-117 lô 2 (designer 05/12): cùng ảnh tray_sunny_sea của thoi-tiet-va-thien-tai/mua-mua-bao (chép nguyên credit), crop vuông giữa: biển xanh nắng trưa, mây nhỏ."
     },
@@ -144,9 +144,9 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.157,
-        "top": 0.0,
+        "top": 0,
         "width": 0.686,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-117 lô 2 (designer 05/12): cùng ảnh explore_melting_faster (chép nguyên credit), crop vuông cao trọn ảnh: núi băng phía trên, dòng nước băng tan chảy ra giữa bãi đá."
     },
@@ -160,7 +160,7 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.0234,
-        "top": 0.0,
+        "top": 0,
         "width": 0.4844,
         "height": 0.7268
       },
@@ -176,9 +176,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Klamath_River_mouth_aerial_view.jpg",
       "crop": {
         "left": 0.17,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6673,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-117 lô 2 (designer 05/12): cùng ảnh explore_water của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat (chép nguyên credit), crop vuông giữ cửa sông gặp biển."
     },
@@ -211,9 +211,9 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2004,
-        "width": 1.0,
+        "width": 1,
         "height": 0.5991
       },
       "note": "Chép mục da-va-dat/vo-trai-dat tray.tray_himalaya (discoverer), cắt riêng cho lựa chọn 5:2."
@@ -256,9 +256,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
         "left": 0.1672,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6656,
-        "height": 1.0
+        "height": 1
       },
       "note": "Chép mục dai-duong/song-va-thuy-trieu tray.tray_waterfall (discoverer), cắt riêng cho thẻ từ 1:1."
     },
@@ -325,9 +325,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.125,
-        "width": 1.0,
+        "width": 1,
         "height": 0.75
       },
       "note": "Cùng ảnh q3.q3_ice của bài the-ran-long-va-khi, cắt riêng cho hình câu 4:3."
@@ -374,11 +374,107 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Icebergs._Southern_Ocean_-_Flickr_-_NOAA_Photo_Library.jpg",
       "crop": {
         "left": 0.0476,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6648,
-        "height": 1.0
+        "height": 1
       },
       "note": "Lieutenant Elizabeth Crapo, NOAA Corps (NOAA Photo Library, PD), Nam Đại Dương: tảng băng trôi phẳng đỉnh rất lớn, vách trắng xanh trên biển xanh sẫm; không tàu, người, con vật. Khác tray_iceberg, explore_more_oceans."
+    },
+    "w1.w1_air": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pangetkon,_Shan_Hills,_Myanmar,_Single_tree_in_the_field,_blue_sky,_landscape_in_remote_Myanmar.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Pangetkon%2C_Shan_Hills%2C_Myanmar%2C_Single_tree_in_the_field%2C_blue_sky%2C_landscape_in_remote_Myanmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pangetkon, Shan Hills, Myanmar, Single tree in the field, blue sky, landscape in remote Myanmar",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.243,
+        "top": 0.1,
+        "width": 0.674,
+        "height": 0.8
+      },
+      "note": "SK-169 (designer 12/12): bản cắt 3:2 của cùng ảnh explore_sky (bài Không khí ở quanh ta) cho thẻ ba lựa chọn."
+    },
+    "w1.w1_leaf": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Green_leaf_with_sunlight.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Green_leaf_with_sunlight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Green leaf with sunlight",
+      "author": "Joselodos",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.15,
+        "top": 0.15,
+        "width": 0.7,
+        "height": 0.7
+      },
+      "note": "SK-169 (designer 12/12): chiếc lá xanh cận cảnh, thấy gân lá."
+    },
+    "w1.w1_soil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MD.OR.Ivancea_-_Chernozem_field_near_Ivancea_-_jun_2017_-_05.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/MD.OR.Ivancea_-_Chernozem_field_near_Ivancea_-_jun_2017_-_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "MD.OR.Ivancea - Chernozem field near Ivancea - jun 2017 - 05",
+      "author": "Gikü",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.5,
+        "top": 0.556,
+        "width": 0.5,
+        "height": 0.444
+      },
+      "note": "SK-169 (designer 12/12): đất nâu sẫm vón cục trên ruộng (cắt sát mặt đất); còn vài mẩu rơm."
+    },
+    "q5.q5_shrink": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Iceberg_from_above_(14582404180).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Iceberg_from_above_%2814582404180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Iceberg from above (14582404180)",
+      "author": "US Embassy Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.233,
+        "top": 0.2,
+        "width": 0.533,
+        "height": 0.6
+      },
+      "note": "SK-169 (designer 12/12): tảng băng nhỏ nổi trên biển, chụp từ trên cao."
+    },
+    "q5.q5_same": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glacial_iceberg_in_Argentina.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Glacial_iceberg_in_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Glacial iceberg in Argentina",
+      "author": "IlyaHaykinson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.055,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-169 (designer 12/12): tảng băng lớn nổi trên nước lạnh (hồ băng ở Argentina, không phải biển); khác ảnh q3_iceberg."
+    },
+    "q5.q5_steam": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coffee_steaming_in_a_mug.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Coffee_steaming_in_a_mug.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coffee steaming in a mug",
+      "author": "PedanticNarrativeController",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.08,
+        "top": 0.0,
+        "width": 0.84,
+        "height": 0.494
+      },
+      "note": "SK-169 vòng 2 (designer 12/12): hơi nước bốc lên từ cốc nóng đặt trên bàn, CC0, cắt vuông 1:1; không người, không chữ. Alt đề xuất: EN «Steam rising from a hot mug» · VI «Hơi nước bốc lên từ cốc nóng»."
     }
   }
 }

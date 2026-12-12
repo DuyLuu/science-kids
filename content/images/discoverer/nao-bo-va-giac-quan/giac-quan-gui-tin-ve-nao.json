@@ -233,36 +233,8 @@
       "same_as": "q2.q2_veins"
     },
     "q4": {
-      "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.q4.jpg",
-        "method": "drawn"
-      },
-      "title": "A child with a blindfold, seen from behind",
-      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. Không có ảnh bạn nhỏ bịt mắt nhìn từ sau hợp giấy phép, nên vẽ theo phương án trong brief: khăn đỏ buộc sau đầu, hai tay đưa ra trước, không nét mặt."
-    },
-    "q4.q4_pillow": {
-      "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.q4.q4_pillow.jpg",
-        "method": "drawn"
-      },
-      "title": "A pillow",
-      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. Vẽ riêng cho câu q4 để ba lựa chọn cùng là hình vẽ (phiên chính 10/11 tối): không có ảnh hòn cuội nền trơn hợp giấy phép."
-    },
-    "q4.q4_kitten": {
-      "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.q4.q4_kitten.jpg",
-        "method": "drawn"
-      },
-      "title": "A kitten curled up",
-      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. Vẽ riêng cho câu q4 để ba lựa chọn cùng là hình vẽ (phiên chính 10/11 tối): không có ảnh hòn cuội nền trơn hợp giấy phép."
-    },
-    "q4.q4_stone": {
-      "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.q4.q4_stone.jpg",
-        "method": "drawn"
-      },
-      "title": "A smooth stone",
-      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. Vẽ riêng cho câu q4 để ba lựa chọn cùng là hình vẽ (phiên chính 10/11 tối): không có ảnh hòn cuội nền trơn hợp giấy phép."
+      "same_as": "q1",
+      "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "q5": {
       "source": "Wikimedia Commons",
@@ -338,6 +310,25 @@
     "tray.tray_skin": {
       "same_as": "q5.q5_hand",
       "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
+    },
+    "q4.q4_brain": {
+      "same_as": "q2_brain",
+      "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
+    },
+    "q4.q4_nerve": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.q4.q4_nerve.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin nerve",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-extra.mjs: một sợi dây thần kinh mảnh màu vàng uốn nhẹ trên nền kem; thẻ dọc 0,72:1 (720×1000); thay hình cắt từ cùng hình với q3_nerve."
+    },
+    "q4.q4_ear": {
+      "same_as": "w1_ear",
+      "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
+    },
+    "q4.q4_drum": {
+      "same_as": "explore_send"
     }
   }
 }

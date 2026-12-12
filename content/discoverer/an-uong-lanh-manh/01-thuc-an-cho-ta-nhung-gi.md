@@ -366,7 +366,7 @@ label.en: sunlight
 label.vi: ánh nắng
 feedback.en: Sunlight comes from the sun, not from food.
 feedback.vi: Ánh nắng đến từ Mặt Trời, không từ thức ăn.
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 > SK-047 (15/11): ba hình dùng lại; không cần hình mới. Chủ đề này chưa có file chọn ảnh (SK-043 dev 14/11); designer thêm ba mục khi làm file. Hình `nutrient` là hình tả bằng chữ kiểu cũ (chưa theo luật SK-033), designer xem có cần đổi brief không.

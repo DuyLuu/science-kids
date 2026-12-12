@@ -131,8 +131,8 @@
       "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "q1.q1_sun": {
-      "same_as": "q3_sun",
-      "lesson": "be-mat-trai-dat/nui-lua"
+      "same_as": "q1",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "q1.q1_moon": {
       "composed": {
@@ -216,9 +216,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.22,
-        "width": 1.0,
+        "width": 1,
         "height": 0.31
       },
       "note": "SK-065 (designer 23/11): cùng ảnh q3_autumn của bài 1, mục cắt ngang 5:2 riêng cho thẻ ba lựa chọn: dải tán cây đỏ, vàng dưới trời xanh."
@@ -258,9 +258,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.12,
-        "width": 1.0,
+        "width": 1,
         "height": 0.56
       },
       "note": "SK-065 (designer 23/11): cùng ảnh q3_autumn của bài 1, mục cắt 4:3 riêng cho thẻ Từ mới."

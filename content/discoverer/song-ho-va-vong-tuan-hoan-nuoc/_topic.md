@@ -134,6 +134,7 @@ q5: true_false
 q6: true_false
 tier: 2
 > Chơi (29/11): 3 giỏ cùng lúc theo cách hình thành: sông băng · núi lửa · **dòng sông** (hồ hình móng ngựa; Duy 29/11 sáng: theo ý chính một, không "người đắp"). 5 thẻ. Bậc 2: thẻ "Ngũ Đại Hồ" có sông đổ vào mà do sông băng khoét, thẻ "Hồ nhỏ nước đục" không giống núi lửa; bé phải nghĩ nguyên nhân. Câu 5 hiện là TF, câu 6 TF (chờ đổi).
+> SK-169 (12/12): Chơi, `q5`, `q6`, `tier` giữ. Quiz `q4` đổi `order_sequence` → `single_choice` (R3, `topic_quiz_same_sequence` 03–04–05); không đổi `q5` vì ba ảnh lựa chọn hợp lý (băng · núi lửa · sông) đã hiện trong lượt.
 
 ### 05-nuoc-ngam
 thinking_tool: layer
@@ -150,15 +151,17 @@ q5: arrange_board/axis
 q6: true_false
 tier: 3
 > Chơi: vòng 4 bước, gắn tên mũi tên: bay hơi, ngưng tụ, mưa, chảy. Hiện tại (29/11, SK-080 đợt 1): `cycle` 4 ô, ô mốc biển, 3 thẻ (hơi nước · mây · sông), 4 nhãn mũi tên, nền `vong-tuan-hoan-nuoc.svg`; câu 5 đã là `arrange_board` `axis` (ít → nhiều nước). Câu 6 còn TF (chờ `claim_check`). Oak ý sáu (vòng chạy cả khi lạnh) rời câu 5, nay ở ô Bay hơi ví dụ một (SK-155 vòng 2, 09/12) và bài 7 câu w1; bảng "Sáu ý bắt buộc" đã sửa.
+> SK-169 (12/12, pm nhận `arrange_layout_mismatch`): giữ `thinking_tool: feedback_loop` (hợp Chơi `cycle`, ý cốt của bài là vòng) và câu 5 `axis` (ít nước → nhiều nước). Lý do nhận: `THINKING_TOOL_SHAPES` chỉ cho `feedback_loop` hình `cycle`, nên không đổi `thinking_tool` để hợp `axis` được; câu 5 là phép so sánh trên một thang, kỹ năng khác Chơi, không trùng chuỗi nào của Chơi hay q4 (K10); đổi câu 5 sang `true_false` làm bài 6 trùng dãy format bài 5 (R3), sang `single_choice` mất câu `axis` duy nhất của chủ đề.
 
 ### 07-sinh-vat-o-song-va-ho
-thinking_tool: comparison
+thinking_tool: cluster
 play: sort_into_groups
 q5: true_false
 q6: true_false
 tier: 4
 capstone: true
 > Ráp hình lớn: ba giỏ cùng lúc Nước chảy · Nước lặng · Ở cả hai, sáu thẻ lấy từ bài 1–6 (thác, hẻm, hồ móng ngựa, hồ miệng núi lửa) cộng hai sinh vật bài này. Hiện tại (content-editor 06/12, SK-117 lô 5): đã đổi từ khay cũ sang giỏ; dạng `table` ghi trước đó đổi sang `sort_into_groups` vì một bảng hai chiều quá nặng cho bé Discoverer, ba giỏ giữ ý so sánh. Câu 5, 6 là `true_false` như bài thật (khoá có/không và `claim_check` ghi cũ chưa làm).
+> SK-169 (12/12): `thinking_tool` đổi `comparison` → `cluster`. Lý do: Chơi là ba giỏ (Nước chảy · Nước lặng · Ở cả hai), tức so sánh bằng cách xếp nhóm; `comparison` hợp `table`/`picture_bar_chart`, app chưa có `table`, còn `cluster` hợp giỏ (`THINKING_TOOL_SHAPES`). Chơi, `q5`, `q6`, `tier`, `capstone` giữ; `version` các khối giữ.
 
 ## Ghi chú
 
@@ -412,7 +415,7 @@ EN và VI; không tính dòng `>`, `image.brief`, `note`, mục Ghi chú, mục 
 | 3 | `q4_cloudy`, `q4_settling`, `q4_clear` | Ba thẻ dọc khoảng 0,72:1, cùng một lọ thuỷ tinh không nhãn, không nắp, trên tảng đá bên bờ sông: cả lọ nâu đục; nửa trên nhạt, nửa dưới đậm; trong hẳn, lớp cát rồi lớp bùn dưới đáy. Không tay, không vạch đo | `q4_clear`: từ `settle` (bản 4:3) |
 | 4 | `explore_grown_up` | Ô "Cùng người lớn": hồ có vịt ở xa, bờ lau sậy, bãi cỏ, người lớn và bạn nhỏ trên lối đi khô xa mép nước, vẽ từ phía sau | — |
 | 4 | `q4` | Hình câu hỏi câu q4 (4:3, khung ngang nhìn xa): cả vùng ngập nước có lau sậy, một con cò, dòng suối chảy ra ở mép; mực nước vừa | — |
-| 4 | `q4_full`, `q4_lower`, `q4_pools` | Ba thẻ dọc khoảng 0,72:1, cùng cảnh, **cùng màu nền trời** (25/11, tester vòng 2): mây mưa, nước đầy quá chân lau sậy, suối ra to; trời quang, nước thấp, lộ bùn, suối vẫn chảy; nắng gắt, còn vài vũng, suối mảnh vẫn chảy. Biên tập thêm (ticket chưa ghi; bài này đủ ảnh thật cho ba cách hồ hình thành nên không vẽ sơ đồ đó) | — |
+| 4 | `q4_full`, `q4_lower`, `q4_pools` | (SK-169: nay là ba lựa chọn ngang 5:2 của câu `single_choice`, cắt riêng bản từ hình dọc cũ.) Ba thẻ dọc khoảng 0,72:1, cùng cảnh, **cùng màu nền trời** (25/11, tester vòng 2): mây mưa, nước đầy quá chân lau sậy, suối ra to; trời quang, nước thấp, lộ bùn, suối vẫn chảy; nắng gắt, còn vài vũng, suối mảnh vẫn chảy. Biên tập thêm (ticket chưa ghi; bài này đủ ảnh thật cho ba cách hồ hình thành nên không vẽ sơ đồ đó) | — |
 | 5 | `explore_soak` | Ô Học, lát cắt sườn đồi = mẫu `mau.nuoc-ngam.jpg` (đã duyệt): mưa trên đỉnh đồi, nước đang thấm qua đất mặt, lớp cát ngấm nước, đá gốc có khe, mạch nước trồi ở chân đồi; giữ rõ mưa và nước đang thấm, phần dưới nhạt | Từ `soak` (bản 4:3); bài 6 câu w1 |
 | 5 | `explore_groundwater` | Ô Học, cùng lát cắt, thêm vòng phóng to (đĩa giấy nổi) hạt cát tròn sát nhau, nước gỉ đồng lấp khe; **không hồ ngầm** | Từ `groundwater` (bản 4:3) |
 | 5 | `vocab.spring` (4:3) | Thêm 25/11 (tester vòng 2, thay ảnh Cave Spring không thấy nước): phóng to chân đồi của lát cắt, lớp cát ngấm nước gặp sườn dốc, nước chảy ra thành suối | Bài 1 từ `spring` |

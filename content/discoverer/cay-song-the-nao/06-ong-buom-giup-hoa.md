@@ -493,6 +493,7 @@ axis.low.vi: Ít ong
 axis.high.en: More bees
 axis.high.vi: Nhiều ong
 > DOK 2: so sánh ba nơi trên một thang (ý chính ba), áp vào cảnh mới. Ba thẻ ảnh chụp cùng kiểu (ngoài trời, ngang tầm), crop vuông 1:1. Không có `image.*` của câu (bảng là hình). Thẻ không có `feedback` (app đọc `hint`).
+> SK-169 (12/12, pm nhận `arrange_layout_mismatch`; `version` giữ): bài có `thinking_tool: causal_chain` khớp Chơi `row` (chuỗi nhân quả); câu 5 `axis` so sánh ba nơi từ ít ong tới nhiều ong, kỹ năng khác Chơi, không trùng chuỗi Chơi (K10), nên không lệch ý dù validate báo hình `axis` khác `causal_chain`.
 
 #### slot q5_s1
 answer: q5_lawn

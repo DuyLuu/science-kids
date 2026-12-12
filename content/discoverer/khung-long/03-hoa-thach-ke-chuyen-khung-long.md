@@ -203,7 +203,7 @@ label.vi: Dấu chân và trứng
 color: gi_dong
 sentence.en: Footprints and eggs can be fossils, too.
 sentence.vi: Dấu chân và trứng cũng có thể thành hoá thạch.
-image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/tray_rock_trackway`, không thêm nhãn chữ (Duy 10/11: hình không có chữ)
+image.brief: [ảnh] Một đường nhiều dấu chân ba ngón của một con khủng long nối tiếp nhau trên mặt đá rộng ở Mill Canyon (Utah, Mỹ), chụp chéo từ trên cao; có vài dấu lẻ hai bên nhưng đường chính rõ; đã cắt bỏ phần xa phía trên; không có người, không có biển chữ, không thêm nhãn chữ (Duy 10/11: hình không có chữ). Chỉ một đường dấu chân, không phải nhiều đường song song (bài bốn dùng "dấu chân cả đàn"). SK-169: ảnh gốc chuyển từ thẻ Chơi `tray_rock_trackway` (đã bỏ). Từ khoá tìm ảnh (EN): dinosaur trackway fossil rock surface single track
 image.alt.en: A line of fossil footprints in rock
 image.alt.vi: Đường dấu chân hoá thạch trên đá
 examples.1.en: a line of footprints in rock
@@ -269,129 +269,78 @@ term_keys: fossil, skeleton, footprint
 
 ## Chơi
 
-> Xếp vào hai giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). **Chia giỏ lại** theo bảng rà SK-079: "Fossils" · "Hoá thạch" (năm thẻ: xương đùi, dấu chân, đường dấu chân, quả trứng, ổ trứng) và "Not fossils" · "Không phải hoá thạch" (ba thẻ: xương gà, dấu chân chó trên cát ướt, khủng long đồ chơi). Tám thẻ (trần Discoverer). Thẻ sai không vào giỏ; xếp hết tám thẻ là xong.
-> - Trò chơi dùng ngay ý một và ý hai, và là bước sửa thứ hai của `fossil_is_old_bone` trước câu q6: bé phải tự phân biệt xương đã hoá thành đá với xương gà trong mâm cơm. **Nhóm `limit` cũ thành giỏ thật** (PM chốt qua đêm, Duy xem lại): ba món "không phải hoá thạch" chính là chỗ sửa `fossil_is_old_bone`, nên thành giỏ, không bỏ. Không còn món bẫy. Ba nhóm khay cũ (xương và răng, dấu chân, trứng) gộp thành giỏ "Hoá thạch": cả năm thẻ vẫn trải đủ ba loại của ý chính một.
-> - Mỗi thẻ "Không phải hoá thạch" vẫn giống một loại hoá thạch (xương gà với xương đùi, dấu chân chó với dấu chân trong đá, đồ chơi với khủng long). Bé không xếp được theo hình dáng; bé phải hỏi "thứ này có từ thời xa xưa và đã hoá thành đá chưa" (lời `start`).
-> - Bỏ thẻ "Tooth in rock" (`tray_rock_tooth`; không bài nào dùng lại) để tổng là tám; lệch 5·3. Răng vẫn có ở ô Học "Xương và răng".
-> - Nhãn thẻ giữ nguyên (không thẻ nào có chữ "fossil" · "hoá thạch"; thẻ đúng nói "in rock", "turned to rock" là tiêu chí, như khay cũ).
-> - Ảnh giỏ: "Hoá thạch" lấy ảnh ô Học `explore_bones` (bộ xương khủng long bạo chúa trong bảo tàng, ảnh gốc `t_rex` của bài một; khác ảnh thẻ xương đùi). "Không phải hoá thạch": ô Học không có ảnh thứ ngày nay; lấy ảnh con mèo `w3_cat` của bài hai (con vật đang sống hôm nay, không giống thẻ nào, không là lựa chọn Quiz của bài này). Không trùng ảnh thẻ.
+> SK-169 (content-editor 12/12, nháp AI): đổi giỏ `sort_into_groups` hai giỏ (Hoá thạch · Không phải hoá thạch, tám thẻ) sang **`arrange_board` `row`** (`thinking_tool: sequence`), bậc 2 giữ. Lý do: bài này có một thứ tự thật (ý hai và ô Học "Hình khủng long từ đâu mà có"): xương nằm trong bùn → bùn cát phủ lên → xương hoá thành đá → nhà khoa học đào ra khỏi đá. Hai bài kề (02, 04) vẫn là giỏ, nên `topic_play_repeat` 02→03 và 03→04 hết cùng lúc.
+> Bốn ô, ô một là ô mốc "Bones in mud" (`fixed: arrange_s1`), ba thẻ bé đặt, không số, không nhãn mũi tên. Chuỗi: Xương trong bùn → Bùn phủ lên xương → Hoá thành đá → Đào ra khỏi đá. Bé thấy một chuỗi từ chuyện đang xảy ra (xương nằm đó) tới chuyện cực chậm (hoá đá) rồi tới người đào lên.
+> Mất bước sửa `fossil_is_old_bone` của giỏ cũ (xương gà, dấu chân chó trên cát ướt, đồ chơi không phải hoá thạch). Ý đó còn ở ô Học Hình thành (ví dụ ba "bones and mud slowly turn to rock"), câu q1, q4 (hai món sai là hàng mới: mô hình, trứng gà) và q6 (lời Na). Bài bốn Khởi động w1 và w2 từng ôn "trò tìm hoá thạch" ở bài này; đã sửa lời (xem bài bốn).
+> Kiểm trùng Quiz: không câu `order_sequence` cùng bài (q3 cũ "What happened next to these bones in the mud?" trùng đúng bước hai nên đổi sang `fill_blank_bank`, xem q3). q1 ("What do buried bones slowly turn into?") và q5 ("Which bone is most likely to become a fossil?") là `single_choice` hỏi một chặng, không hỏi thứ tự; cùng ý với ô Hình thành nên Chơi đi trước chỉ củng cố, không lộ đáp án. Không câu nào dựa vào Chơi cũ.
+> **Ảnh gốc chuyển chỗ (bỏ 8 khoá giỏ cũ):** `tray_rock_trackway` → ô Học `explore_tracks` (nay là ảnh gốc); `tray_rock_print` → từ vựng `footprint`; `tray_sand_prints`, `tray_rock_bone` → bài bốn (`w1_sand`, `w2`); `tray_rock_nest` → bài bốn `explore_eggs`; `tray_rock_egg` → bài bốn thẻ thưởng `long_neck_egg`. Hai giỏ `tray_fossils`, `tray_not_fossils` chỉ dùng lại (`t_rex`, `w3_cat`), bỏ không ảnh hưởng gốc. `tray_toy` chỉ dùng lại `q6` bài một, bỏ. `tray_chicken_bone` không còn chỗ dùng: bỏ hẳn. Khung một và khung ba của `explore_forms` (trước là hình câu q3 và lựa chọn q3_dig) thành thẻ `arrange_mud`, `arrange_dug`; hình câu q1 (khung hai) dùng lại cho thẻ `arrange_covered`. Một hình vẽ mới `arrange_rock`. Ba hình vẽ ở q3_covered, q3_museum bỏ (q3 nay là câu điền từ).
+> Bảng một kiểu hình: cả bốn thẻ là hình vẽ (khung `explore_forms`), thẻ vuông 1:1.
 
-### tray
+### arrange
 id: 0a9b1553-38be-4498-90d1-6d4d9a260c2b
-type: sort_into_groups
-version: 1
-prompt.en: Which ones are fossils? Sort them.
-prompt.vi: Thứ nào là hoá thạch? Em xếp vào đúng giỏ nhé.
-messages.start.en: Look closely. Has it turned to rock?
-messages.start.vi: Em nhìn kỹ nhé. Thứ này đã hoá thành đá chưa?
-messages.done.en: Great! You found three kinds of fossils. All of them turned to rock.
-messages.done.vi: Tuyệt! Em đã tìm đủ ba loại hoá thạch. Tất cả đều đã hoá thành đá.
-> `prompt` sáu từ, `start` hai câu hai và năm từ (hỏi đúng tiêu chí, không chỉ thẻ nào vào giỏ nào), `done` mười hai từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá): giỏ "Hoá thạch" vẫn có đủ ba loại (xương, dấu chân, trứng), "All of them" nói về thứ trong giỏ đó. **Chạy lại `tts`** cho `prompt`, `start`.
-> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`. Ba nhóm cũ `tray_bones`, `tray_tracks`, `tray_eggs` gộp thành `tray_fossils`; nhóm `tray_not_fossils` bỏ `role: limit`, thành giỏ.
+type: arrange_board
+version: 2
+layout: row
+fixed: arrange_s1
+prompt.en: Put the steps in order, from bones in mud.
+prompt.vi: Em xếp các bước theo thứ tự, bắt đầu từ xương nằm trong bùn.
+messages.start.en: The bones lie in mud first. What comes next?
+messages.start.vi: Xương nằm trong bùn trước. Rồi tới bước nào?
+messages.done.en: Great! Buried bones turn to rock. Then scientists dig them up.
+messages.done.vi: Tuyệt! Xương bị vùi dần hoá thành đá. Rồi nhà khoa học đào chúng lên.
+> version 1 thành 2 (SK-169): đổi dạng Chơi (`sort_into_groups` → `arrange_board` `row`), id giữ. `prompt` tám từ; `start` hai câu, sáu và ba từ; `done` hai câu, năm và bảy từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, bốn nhãn thẻ, ba `feedback`).
+> Thứ tự thật, không ép: ý hai "buried bones slowly turn to rock" (bước phủ rồi hoá đá) và ô Học cuối "scientists dig fossils out of rock" (đào sau khi đã là đá). Không có cách nào đào xương ra khỏi đá trước khi nó nằm trong đá.
 
-#### group tray_fossils
-label.en: Fossils
-label.vi: Hoá thạch
-color: nau_dat
-image.brief: Dùng lại hình `t_rex` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): Tyrannosaurus rex skeleton museum mount side view horizontal posture
-image.alt.en: A T. rex skeleton in a museum
-image.alt.vi: Bộ xương khủng long bạo chúa trong bảo tàng
-> Cùng ảnh với ô Học `explore_bones`. `alt` chép đúng gốc. Màu nâu đất như nhóm xương và răng cũ.
+#### slot arrange_s1
+answer: arrange_mud
 
-#### group tray_not_fossils
-label.en: Not fossils
-label.vi: Không phải hoá thạch
-color: cham
-image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
-image.alt.en: A cat on a step
-image.alt.vi: Con mèo trên bậc thềm
-> `alt` chép đúng gốc. Nhãn VI hai mươi ký tự (vừa trần designer).
+#### slot arrange_s2
+answer: arrange_covered
 
-#### item tray_chicken_bone
-label.en: Chicken bone
-label.vi: Xương gà
-group: tray_not_fossils
-image.brief: [ảnh] Một khúc xương gà sạch thịt nằm trên mặt đất, chụp gần sát đất, giống kiểu chụp xương hoá thạch; không có đĩa, bát cơm, đôi đũa như brief đầu (không có ảnh mâm cơm Việt Nam hợp giấy phép); không có người, không có chữ. Từ khoá tìm ảnh (EN): chicken bone on ground close up
-image.alt.en: A chicken bone
-image.alt.vi: Khúc xương gà
-feedback.en: Did this bone come from long ago, or today?
-feedback.vi: Khúc xương này có từ xa xưa, hay mới hôm nay?
+#### slot arrange_s3
+answer: arrange_rock
 
-#### item tray_rock_print
-label.en: Footprint in rock
-label.vi: Dấu chân in trên đá
-group: tray_fossils
-feedback.en: Was this print made in soft mud or hard rock?
-feedback.vi: Dấu chân này in trên bùn mềm hay trên đá cứng?
-image.brief: [ảnh] Một dấu chân ba ngón của khủng long in lõm trên mặt đá phẳng màu xám, chụp thẳng từ trên xuống, dấu chân chiếm gần hết khung; không có người, không có bàn chân hay vật để so kích thước, không có chữ. Từ vựng `footprint` dùng lại ảnh này. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
-image.alt.en: A dinosaur footprint in rock
-image.alt.vi: Dấu chân khủng long in trên đá
+#### slot arrange_s4
+answer: arrange_dug
 
-#### item tray_rock_egg
-label.en: Egg turned to rock
-label.vi: Trứng đã hoá thành đá
-group: tray_fossils
-feedback.en: Could this egg still hatch today? Why?
-feedback.vi: Quả trứng này còn nở được không? Vì sao?
-image.brief: [ảnh] Một quả trứng khủng long hoá thạch to, vỏ nứt thành nhiều mảnh nhỏ màu xám nâu như đá, chụp gần; không có thước, không có nhãn hay chữ. Trứng Dendroolithus (Tây Hạp, Trung Quốc), chưa rõ loài khủng long nào đẻ, không phải trứng khủng long cổ dài như brief đầu ưu tiên (không có ảnh trứng khủng long cổ dài hợp giấy phép). Từ khoá tìm ảnh (EN): Dendroolithus dinosaur egg fossil
-image.alt.en: A dinosaur egg turned to rock
-image.alt.vi: Quả trứng khủng long đã hoá thành đá
-> Hình gốc, dùng lại ở bài bốn (nửa trái thẻ `long_neck_egg`). Câu q1 bài bốn thôi dùng hình này (rà chữ tester 9/11 n10).
-> SK-033: ảnh Duy duyệt không phải trứng khủng long cổ dài, nên thẻ `long_neck_egg` của bài bốn chưa ghép được với ảnh này; cách xử lý ghi ở thẻ đó.
+#### card arrange_dug
+label.en: Dug out of rock
+label.vi: Đào ra khỏi đá
+feedback.en: Can anyone dig it up before it is rock?
+feedback.vi: Có ai đào nó lên trước khi nó thành đá không?
+image.brief: [hình vẽ] Khung ba của hình vẽ `explore_forms` (ảnh gốc chuyển từ lựa chọn `q3_dig`, ghi lại 10/11 tối): vách đá nhiều lớp, khúc xương hoá thạch nâu sẫm lộ ra trong đá, bàn tay nhà cổ sinh vật học cầm chổi nhỏ chải đá (chỉ thấy bàn tay và tay áo, không thấy mặt); không có chữ. Thẻ vuông 1:1, cắt sát. Từ khoá tìm ảnh (EN): palaeontologist brushing fossil bone in rock wall illustration
+image.alt.en: A hand brushing a fossil bone out of rock
+image.alt.vi: Bàn tay chải khúc xương hoá thạch lộ ra trong đá
 
-#### item tray_sand_prints
-label.en: Footprints in wet sand
-label.vi: Dấu chân trên cát ướt
-group: tray_not_fossils
-feedback.en: What will the waves do to these prints?
-feedback.vi: Sóng biển sẽ làm gì những dấu chân này?
-image.brief: [ảnh] Nhiều dấu chân con chó in rõ đệm chân và các ngón tròn trên cát bãi biển, chụp thẳng từ trên xuống, cùng kiểu chụp với món `tray_rock_print`; nhiều dấu lẫn nhau, không thành một đường; cát hơi khô, không thấy mép sóng; không thấy con chó, không có người, không có chữ. Từ khoá tìm ảnh (EN): dog paw prints sand beach top view
-image.alt.en: Dog footprints in wet sand
-image.alt.vi: Dấu chân chó trên cát ướt
-> Rà chữ tester 9/11 (N4): bản trước là dấu chân chim ba ngón, đặt cạnh dấu chân khủng long ba ngón thì trẻ dễ hỏi "chim giống khủng long à?", ngược quyết định Duy 9/11 (không nhắc chim là khủng long). Đổi sang dấu chân con chó, con vật quen với trẻ Việt Nam. Món vẫn là bẫy tốt: cũng là dấu chân, cùng góc chụp với `tray_rock_print`; điểm khác là cát ướt, mới in, sóng sẽ xoá, chưa hoá thành đá. Nhãn món giữ nguyên.
+#### card arrange_covered
+label.en: Mud covers bones
+label.vi: Bùn phủ lên xương
+feedback.en: What must happen to bones before they change?
+feedback.vi: Xương phải được làm sao trước khi biến đổi?
+image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/q1` (hình vẽ khung hai của `explore_forms`: lớp bùn cát phủ dày trên xương, không có chữ), cắt vuông 1:1
+image.alt.en: Bones buried under mud and sand
+image.alt.vi: Xương bị vùi dưới bùn và cát
 
-#### item tray_rock_bone
-label.en: Bone turned to rock
-label.vi: Xương đã hoá thành đá
-group: tray_fossils
-feedback.en: Is this bone light, or heavy like rock?
-feedback.vi: Khúc xương này nhẹ, hay nặng như đá?
-image.brief: [ảnh] Một khúc xương đùi hoá thạch khủng long rất lớn, màu xám nâu nhạt, nằm ngang trên giá trưng bày trong tủ kính bảo tàng; nền sáng, không phải nền tối như brief đầu; đã cắt bỏ mép tủ phía trên; không có người, không thấy biển tên. Từ khoá tìm ảnh (EN): dinosaur femur fossil museum display
-image.alt.en: A dinosaur leg bone in a museum
-image.alt.vi: Xương chân khủng long trong bảo tàng
+#### card arrange_mud
+label.en: Bones in mud
+label.vi: Xương trong bùn
+image.brief: [hình vẽ] Khung một của hình vẽ `explore_forms` (ảnh gốc chuyển từ hình câu `q3`, ghi lại 10/11): vài khúc xương lớn nằm nửa chìm trong bùn nâu ven một con sông thời xa xưa, bờ có dương xỉ; chỉ có xương sạch, không có thịt, không có xác con vật, không có chữ. Thẻ vuông 1:1, cắt sát. Từ khoá tìm ảnh (EN): bones half buried in river mud illustration
+image.alt.en: Clean bones lying half buried in river mud
+image.alt.vi: Mấy khúc xương sạch nằm nửa chìm trong bùn ven sông
+> Ô mốc, không cần `feedback`.
 
-#### item tray_toy
-label.en: Plastic dinosaur
-label.vi: Khủng long đồ chơi bằng nhựa
-group: tray_not_fossils
-feedback.en: Who made this toy, and from what?
-feedback.vi: Ai làm ra đồ chơi này, làm bằng gì?
-image.brief: Dùng lại hình `q6` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): plastic toy dinosaur on table
-image.alt.en: A plastic toy dinosaur
-image.alt.vi: Khủng long đồ chơi bằng nhựa
-> SK-033 (10/11): file chọn ảnh dùng nguyên ảnh câu q6 bài một (một con khủng long bọc giáp đồ chơi bằng nhựa trên mặt bàn), không cắt, không tìm ảnh riêng. Brief cũ tả khủng long ba sừng đồ chơi màu xanh lá, nay bỏ. Alt giữ: ảnh vẫn là khủng long đồ chơi bằng nhựa. Lựa chọn w1_toy bài bốn cũng trỏ thẳng về ảnh này.
+#### card arrange_rock
+label.en: Turned to rock
+label.vi: Hoá thành đá
+feedback.en: This takes millions of years. Early or late?
+feedback.vi: Việc này mất hàng triệu năm. Sớm hay muộn?
+image.brief: [hình vẽ] Hình mới, cùng nét ba khung `explore_forms`: mặt cắt lòng đất rất lâu sau, lớp bùn cát bên trên đã cứng thành đá xám nhiều lớp, khúc xương nâu sẫm nằm trong đá; không có bàn tay, không có người, không có dụng cụ, không có chữ. Khác khung ba (không có tay chải) để bé không đọc ra bước "đào". Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): fossil bone inside layered rock cross section illustration
+image.alt.en: A dark bone inside layers of grey rock
+image.alt.vi: Khúc xương sẫm màu nằm trong các lớp đá xám
 
-#### item tray_rock_trackway
-label.en: Line of footprints in rock
-label.vi: Đường dấu chân trên đá
-group: tray_fossils
-feedback.en: How long ago were these footprints made?
-feedback.vi: Những dấu chân này có từ bao giờ?
-image.brief: [ảnh] Một đường nhiều dấu chân ba ngón của một con khủng long nối tiếp nhau trên mặt đá rộng ở Mill Canyon (Utah, Mỹ), chụp chéo từ trên cao; có vài dấu lẻ hai bên nhưng đường chính rõ; đã cắt bỏ phần xa phía trên; không có người, không có biển chữ. Chỉ một đường dấu chân, không phải nhiều đường song song (bài bốn dùng "dấu chân cả đàn"). Ô Học `explore_tracks` dùng lại ảnh này. Từ khoá tìm ảnh (EN): dinosaur trackway fossil rock surface single track
-image.alt.en: A line of dinosaur footprints in rock
-image.alt.vi: Đường dấu chân khủng long trên đá
-
-#### item tray_rock_nest
-label.en: Eggs in rock
-label.vi: Ổ trứng trong đá
-group: tray_fossils
-feedback.en: These eggs sit in rock. How old are they?
-feedback.vi: Ổ trứng này nằm trong đá. Nó có từ bao giờ?
-image.brief: [ảnh] Một ổ gồm nhiều quả trứng khủng long hoá thạch dài, xếp thành vòng tròn trên khối đá nâu đỏ; chụp chéo từ trên xuống; có một tấm nhãn nhỏ ở giữa ổ, chữ không đọc được ở cỡ ô, không cắt được vì nằm giữa. Bài bốn dùng lại ảnh này cho ô Học `explore_eggs`. Từ khoá tìm ảnh (EN): dinosaur egg clutch fossil nest in rock
-image.alt.en: A nest of eggs in rock
-image.alt.vi: Ổ trứng trong đá
-> SK-079: `alt` ba thẻ giỏ "Hoá thạch" bỏ chữ "fossil" · "hoá thạch" (tên giỏ), để VoiceOver không đọc sẵn giỏ (SK-054): `tray_rock_egg`, `tray_rock_bone`, `tray_rock_nest`. Ảnh không đổi; chỗ dùng lại ở bài bốn giữ `alt` riêng. Chạy lại `tts` cho `alt` nếu `alt` có tiếng.
-> `feedback` tám thẻ bảy tới mười từ EN, không có chữ của nhãn giỏ đúng ("fossil", "not"; VI "hoá thạch", "không phải"), chỉ trỏ cách nghĩ: cứng hay mềm, nặng hay nhẹ, có từ bao giờ, ai làm ra.
+> Bốn thẻ, ba thẻ bé đặt (trong `arrange_card_count` Discoverer ba tới sáu). Nhãn EN dài nhất mười lăm ký tự ("Dug out of rock"), VI dài nhất mười bảy ("Bùn phủ lên xương"); trong ngưỡng SK-116 (EN ≤ 22, VI ≤ 21). `feedback` dài nhất tám từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
+> Số chỗ dùng ảnh trong bài (tối đa ba): khung hai (`q1`) hai (hình câu q1, thẻ `arrange_covered`); khung một (`arrange_mud`) một; khung ba (`arrange_dug`) một cộng `explore_forms` ba khung (một ảnh ghép); `arrange_rock` một.
+> Bảng một kiểu hình (hình vẽ), thẻ trong file không theo thứ tự đúng. Ảnh chụp cũ của giỏ (dấu chân, trứng, xương, xương gà, cát ướt) không còn trong bài này: xem dòng "Ảnh gốc chuyển chỗ" ở đầu phần Chơi.
 
 ## Quiz
 
@@ -492,53 +441,52 @@ image.alt.vi: Bên trong bảo tàng
 
 ### q3
 id: d8d5f596-9863-43ce-baec-4e489cbcc704
-format: single_choice
-version: 1
+format: fill_blank_bank
+version: 2
 dok: 2
-prompt.en: What happened next to these bones in the mud?
-prompt.vi: Xương nằm trong bùn, chuyện gì xảy ra tiếp?
-> SK-044 (14/11, A2): câu cũ hai câu, mười một từ, mười lăm tiếng; nay một câu chín từ, mười tiếng. Ảnh xương trong bùn ven sông giữ ngữ cảnh "ven sông".
-image.brief: [hình vẽ] Khung một của hình vẽ `explore_forms`, designer vẽ thành file riêng (10/11): vài khúc xương sạch nằm nửa chìm trong bùn nâu ven sông, bờ có dương xỉ; không có thịt, không có xác con vật, không có chữ
-image.alt.en: Bones in mud by a river
-image.alt.vi: Xương nằm trong bùn ven sông
-hint.en: What must happen before bones can turn to rock?
-hint.vi: Muốn hoá thành đá, trước hết xương phải ra sao?
-explanation_correct.en: Covered bones stay safe, so they can turn to rock.
-explanation_correct.vi: Xương được phủ kín thì giữ nguyên, nên mới có thể hoá đá.
-explanation_wrong.en: Bones must be covered before they can turn to rock.
-explanation_wrong.vi: Xương phải được phủ kín trước rồi mới hoá đá.
-> DOK 2: xếp thứ tự các bước, thay cho câu `order_sequence` mà app 0.1.0 chưa hiện được. Ba lựa chọn đều là bước thật của câu chuyện hoá thạch; bé phải chọn bước ngay sau, không chọn bước muộn hơn.
-> Lựa chọn đúng dùng cùng khung tranh với hình câu q1. Đây là chủ ý cho nhất quán, không phải lộ đáp án: câu q1 hỏi xương hoá thành gì, câu này hỏi thứ tự.
+prompt.en: Pick the missing word
+prompt.vi: Chọn từ còn thiếu
+image.brief: Dùng lại hình `explore_pictures` (bộ xương khủng long ba sừng cạnh mô hình, ảnh chụp ở bảo tàng). Hình câu hỏi app ẩn. Từ khoá tìm ảnh (EN): Triceratops skeleton and model museum
+image.alt.en: A Triceratops skeleton next to a model
+image.alt.vi: Bộ xương khủng long ba sừng bên cạnh mô hình
+sentence.en: No one took photos of dinosaurs, so scientists study {1}.
+sentence.vi: Chưa ai chụp ảnh khủng long, nên nhà khoa học nghiên cứu {1}.
+answers: q3_fossils
+hint.en: Dinosaurs lived long ago. What remains of them?
+hint.vi: Khủng long sống từ rất xưa. Còn lại gì của chúng?
+explanation_correct.en: Yes! No photos exist, so fossils show how they looked.
+explanation_correct.vi: Đúng rồi! Không có ảnh chụp, nên hoá thạch cho biết chúng trông ra sao.
+explanation_wrong.en: The answer is fossils. Scientists learn from them.
+explanation_wrong.vi: Đáp án là hoá thạch. Nhà khoa học học hỏi từ chúng.
+> version 1 thành 2 (SK-169): đổi format (`single_choice` "What happened next to these bones in the mud?" → `fill_blank_bank`) và điều được hỏi. Lý do: bước "xương nằm trong bùn, rồi bị phủ" nay là hai ô đầu của Chơi `row`, nên câu cũ trùng Chơi (K10). Câu mới hỏi ô Học cuối ("Where pictures come from", ví dụ ba "no one took photos of living dinosaurs", câu chính "Scientists study fossils…"): có "so" nối lý do, bé suy ra từ "không có ảnh chụp" tới "nghiên cứu hoá thạch" (DOK 2, một bước suy luận). DOK giữ 2 nên phân bổ 2·3·1 không đổi.
+> Mọi thẻ cùng là danh từ số nhiều. Đáp án `q3_fossils` dùng từ core `fossils`; hai thẻ sai là hai điều bé có thể nghĩ ("chụp ảnh", "đồ chơi"). Đã gặp từ `fossil` ở Từ mới, không phải câu "định nghĩa → tên" (K11): câu điền theo một lý do, không phải định nghĩa.
+> Hình câu hỏi dùng lại `explore_pictures` (app ẩn hình câu hỏi của câu điền từ nên không lộ đáp án).
 
-#### option q3_dig
-correct: false
-feedback.en: Digging came millions of years later.
-feedback.vi: Hàng triệu năm sau mới có người đào lên.
-label.en: dug out of rock
-label.vi: được đào lên từ đá
-image.brief: [hình vẽ] Khung ba của hình vẽ `explore_forms`, designer xuất thành file riêng (10/11 tối): vách đá nhiều lớp, khúc xương hoá thạch nâu sẫm lộ ra trong đá, bàn tay nhà cổ sinh vật học cầm chổi nhỏ chải đá (chỉ thấy bàn tay và tay áo, không thấy mặt); không có chữ
-image.alt.en: A palaeontologist digging out a fossil
-image.alt.vi: Nhà cổ sinh vật học đào hoá thạch
-> SK-033 (10/11 tối): hình vẽ thay ảnh chụp bàn tay đào hoá thạch ở Utah, để ba lựa chọn của câu q3 cùng là hình vẽ (`q3_covered` là khung hai). Ảnh chụp đó nay là hình riêng của từ `palaeontologist`. Alt giữ.
+#### bank q3_fossils
+label.en: fossils
+label.vi: hoá thạch
+image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/q6` (khúc xương hoá thạch khủng long cổ dài nằm trong vách đá xám)
+image.alt.en: A fossil bone in rock
+image.alt.vi: Khúc xương hoá thạch trong đá
 
-#### option q3_covered
-correct: true
-label.en: covered by mud and sand
-label.vi: bùn và cát phủ lên
-image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/q1` (hình vẽ khung hai của explore_forms: lớp bùn cát phủ dày trên xương, không có chữ)
-image.alt.en: Bones buried under mud and sand
-image.alt.vi: Xương bị vùi dưới bùn và cát
+#### bank q3_cameras
+label.en: cameras
+label.vi: máy ảnh
+feedback.en: Cameras came long after the dinosaurs.
+feedback.vi: Máy ảnh có sau khủng long rất lâu.
+image.brief: [ảnh] Một chiếc máy ảnh cũ đặt trên mặt bàn gỗ, chụp từ chếch phía trước, nền trơn; không có người, không có chữ hay nhãn hiệu đọc được. Từ khoá tìm ảnh (EN): old camera on wooden table
+image.alt.en: An old camera on a table
+image.alt.vi: Chiếc máy ảnh cũ trên bàn
 
-#### option q3_museum
-correct: false
-feedback.en: The museum is the very last step.
-feedback.vi: Vào bảo tàng là bước sau cùng.
-label.en: in a museum
-label.vi: trong bảo tàng
-image.brief: [hình vẽ] Khung thứ tư cùng nét với ba khung của hình `explore_forms`: khúc xương hoá thạch nâu sẫm của khung ba đặt trên hai giá đỡ trong tủ kính, trên bệ trắng, đèn chiếu từ trên xuống, tường xanh xám; không có bảng chữ, không có người, không có chữ
-image.alt.en: A fossil bone in a museum
-image.alt.vi: Xương hoá thạch trong bảo tàng
-> SK-033 (10/11 tối): hình tự vẽ thay ảnh bộ xương `t_rex` của bài một, để ba lựa chọn cùng là hình vẽ. Alt đổi theo hình (trước: "A T. rex skeleton in a museum" · "Bộ xương khủng long bạo chúa trong bảo tàng"). Ba lựa chọn nay là ba bước của cùng một câu chuyện hoá thạch, cùng nét vẽ (khung hai, khung ba, khung bốn), nên câu hỏi về thứ tự rõ hơn.
+#### bank q3_paintings
+label.en: paintings
+label.vi: tranh vẽ
+feedback.en: People paint from fossils. Scientists study fossils.
+feedback.vi: Người ta vẽ tranh dựa vào hoá thạch. Nhà khoa học nghiên cứu hoá thạch.
+image.brief: Dùng lại hình `tray_long_neck` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): long necked dinosaur painting white background
+image.alt.en: A painting of a long-necked dinosaur
+image.alt.vi: Tranh vẽ khủng long cổ dài
+> SK-169 vòng 2 (12/12, L6b): thay `q3_toys` ("toys", vô lý, không ai nghĩ đồ chơi là thứ nhà khoa học nghiên cứu) bằng "paintings", lựa chọn hợp lý hơn (bé thấy tranh khủng long ở ô Học "Pictures"); câu EN thêm "of dinosaurs" cho khớp VI; hint bỏ "leave in rock" (gần lộ). `version` giữ 2 (đã tăng ở SK-169). Designer: ảnh `tray_long_neck` là tranh phục dựng; trùng thẻ q2 của bài `khung-long/khung-long-la-gi`, không trùng bài này; gỡ mục `q3.q3_toys`.
 
 ### q4
 id: 983a5ce1-2c14-4e5d-bf55-197aba0d94d3
@@ -597,7 +545,7 @@ image.alt.vi: Trứng nâu trên rơm
 correct: true
 label.en: eggs in rock
 label.vi: trứng trong đá
-image.brief: [ảnh] Mấy quả trứng khủng long hoá thạch tròn lộ ra trên vách đá nâu đỏ ở nơi tìm thấy (công viên khủng long Tây Hạp, Trung Quốc); ảnh mới, khác ảnh `tray_rock_nest`; không có người, không có chữ. Từ khoá tìm ảnh (EN): dinosaur eggs fossil in situ rock
+image.brief: [ảnh] Mấy quả trứng khủng long hoá thạch tròn lộ ra trên vách đá nâu đỏ ở nơi tìm thấy (công viên khủng long Tây Hạp, Trung Quốc); ảnh mới, khác ảnh ổ trứng trong đá ở bài bốn (`explore_eggs`); không có người, không có chữ. Từ khoá tìm ảnh (EN): dinosaur eggs fossil in situ rock
 image.alt.en: Round eggs in rock
 image.alt.vi: Những quả trứng tròn trong đá
 
@@ -681,7 +629,7 @@ explanation_wrong.en: Over a long time, buried bones turn into hard rock.
 explanation_wrong.vi: Qua thời gian rất dài, xương bị vùi dần hoá thành đá cứng.
 feedback_true.en: A fossil bone feels hard and heavy, like rock.
 feedback_true.vi: Xương hoá thạch sờ thấy cứng và nặng như đá.
-> DOK 3: bắt lỗi một lời nói bằng bằng chứng trong bài (ô Hoá thạch hình thành ra sao, phần Chơi). Lời Na đúng theo `_topic.md` mục "Câu sáu, lời Na". Đáp án Sai theo bảng Đáp án Đúng/Sai.
+> DOK 3: bắt lỗi một lời nói bằng bằng chứng trong bài (ô Hoá thạch hình thành ra sao, hàng ba bước ở phần Chơi). Lời Na đúng theo `_topic.md` mục "Câu sáu, lời Na". Đáp án Sai theo bảng Đáp án Đúng/Sai.
 > Giải thích khi đúng không mở đầu bằng "Yes!" · "Đúng rồi!", vì đáp án là "No". Gợi ý hỏi về quá trình, không nói thẳng "hoá thành đá".
 > [CẦN KIỂM] Như `fossil_is_old_bone`: có hoá thạch vẫn còn một phần chất của xương; với trẻ bảy đến chín tuổi, câu "Xương hoá thạch chỉ là xương cũ, không phải đá" được coi là sai. "Cứng và nặng như đá" cần chuyên môn xác nhận.
 
@@ -716,7 +664,7 @@ term.en: footprint
 term.vi: dấu chân
 example.en: A dinosaur footprint in mud turned to rock.
 example.vi: Dấu chân khủng long trên bùn đã hoá thành đá.
-image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/tray_rock_print`
+image.brief: [ảnh] Một dấu chân ba ngón của khủng long in lõm trên mặt đá phẳng màu xám, chụp thẳng từ trên xuống, dấu chân chiếm gần hết khung; không có người, không có bàn chân hay vật để so kích thước, không có chữ. SK-169: ảnh gốc chuyển từ thẻ Chơi `tray_rock_print` (đã bỏ); bài bốn (`w1_rock`) dùng lại ảnh này. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
 image.alt.en: A dinosaur footprint in rock
 image.alt.vi: Dấu chân khủng long in trên đá
 > [CẦN KIỂM] Giản lược như ô Dấu chân và trứng: dấu chân in trên bùn mềm, được phủ kín, rồi dần hoá thành đá.
@@ -776,35 +724,35 @@ image.alt.vi: Phân khủng long hoá thạch
   - khung một và khung hai của `explore_forms` có file vẽ riêng (câu q3, câu q1), không có chữ.
 - **Cùng khung, cùng kiểu trong một câu:** q1 (cát, bùn, đá trên nền trơn), q5 (cùng một khúc xương ở ba chỗ), các lựa chọn của w1 (ba tranh nền kem của kệ Chơi bài hai).
   - Câu q3 và q5 (10/11): trước đây đáp án đúng là hình vẽ duy nhất giữa hai ảnh chụp. Đã xử lý 10/11 tối: designer vẽ thêm q3_dig, q3_museum, q5_grass, q5_dog cùng nét, nên ba lựa chọn của mỗi câu đều là hình vẽ. Chữ của hai câu không đổi; alt q3_museum đổi theo hình.
-- **Kệ Chơi** chín hình cùng khung, mỗi hình một vật (SK-079: còn tám thẻ, bỏ `tray_rock_tooth`). Ba thẻ giỏ "Không phải hoá thạch" (trước là món bẫy) cố ý giống thẻ hoá thạch: dấu chân chó trên cát ướt chụp cùng góc từ trên xuống như `tray_rock_print` (không dùng dấu chân chim, rà chữ tester 9/11 N4); xương gà chụp gần như xương hoá thạch. Đừng vẽ ba món bẫy khác hẳn kiểu.
+- **Hàng Chơi `row` (SK-169, 12/12)** bốn hình vẽ cùng nét với `explore_forms`: `arrange_mud` (khung một, ô mốc), `arrange_covered` (khung hai), `arrange_rock` (hình mới), `arrange_dug` (khung ba). Thẻ vuông 1:1. Khung một chỉ vẽ xương sạch, không vẽ con vật vừa chết; `arrange_rock` không có bàn tay hay dụng cụ để bé không đọc ra bước "đào". Giỏ cũ (hai giỏ, tám thẻ ảnh chụp) đã bỏ: xem dòng "Ảnh gốc chuyển chỗ" ở đầu phần Chơi.
 - **Gần với trẻ Việt Nam:** cây vạn tuế (w3), ếch trên lá sen, con trâu, xương gà, trứng gà trong ổ rơm (SK-168), cánh đồng lúa Việt Nam. Ảnh Duy duyệt (SK-033) không có sân chùa, mâm cơm hay rặng tre như brief đầu. Ảnh bảo tàng ở Việt Nam nếu có ảnh dùng được [CẦN KIỂM].
 - **Ảnh cần tìm (hai mươi bảy; rà chéo 9/11):**
   - Khởi động (một): cảnh bờ biển thời khủng long (câu w1). Ba lựa chọn w1, con gà (w2), cây vạn tuế và ba lựa chọn w3 đều dùng lại bài một, bài hai.
-  - Học (hai): ba khung `explore_forms` (tính một bức; designer tự vẽ 10/11); bộ xương khủng long ba sừng cho nửa trái `explore_pictures`. `explore_bones` dùng lại bộ xương khủng long bạo chúa của bài một; `explore_tracks` dùng lại một ảnh của kệ Chơi (`tray_rock_trackway`), không còn ghép hai ảnh (rà chữ 9/11, tester n11).
-  - Chơi (chín): cả chín món. SK-079 còn tám thẻ (bỏ răng trong đá); ảnh giỏ đều dùng lại.
+  - Học (hai): ba khung `explore_forms` (tính một bức; designer tự vẽ 10/11); bộ xương khủng long ba sừng cho nửa trái `explore_pictures`. `explore_bones` dùng lại bộ xương khủng long bạo chúa của bài một; `explore_tracks` nay là ảnh gốc đường dấu chân (SK-169, chuyển từ thẻ Chơi `tray_rock_trackway` đã bỏ), không ghép hai ảnh (rà chữ 9/11, tester n11).
+  - Chơi (SK-169): một hình vẽ mới `arrange_rock`; ba thẻ còn lại dùng lại ba khung `explore_forms` (`arrange_mud`, `arrange_covered`, `arrange_dug`).
   - Quiz (mười bốn): ba lựa chọn q1; q2_museum, q2_zoo; hình câu hỏi q4, q4_skull, q4_hen_eggs, q4_rock_eggs; hình câu hỏi và ba lựa chọn q5 (hình câu hỏi và q5_mud là hình tự vẽ 10/11; q5_grass, q5_dog là hình tự vẽ 10/11 tối); hình câu q6. Từ 10/11 tối thêm ba hình không có trong danh sách 9/11: ảnh hộp sọ (câu q2), hình vẽ q3_dig và q3_museum.
   - Thưởng (một): phân hoá thạch.
 - **Dùng lại trong bài** (`brief` ghi "Dùng lại hình `hoa-thach-ke-chuyen-khung-long/<key>`"):
   - khung một, hai của `explore_forms`: từ 10/11 là hai file vẽ riêng, hình câu q3 (khung một) và hình câu q1 (khung hai); lựa chọn q3_covered dùng lại hình câu q1; lựa chọn q3_dig là khung ba xuất thành file riêng (10/11 tối); từ vựng `palaeontologist` nay là ảnh chụp riêng (ảnh cũ của q3_dig), không dùng lại hình nào;
-  - `tray_rock_trackway` cho `explore_tracks`; `tray_rock_print` cho từ vựng `footprint`; ảnh câu q6 cho từ vựng `fossil`; `q2_museum` cho từ vựng `museum`.
+  - `explore_tracks`, `footprint` là ảnh gốc (SK-169); ảnh câu q6 cho từ vựng `fossil` và thẻ từ `q3_fossils`; `q2_museum` cho từ vựng `museum`; khung hai `q1` cho thẻ `arrange_covered`.
 - **Dùng lại từ bài khác:**
-  - bài một: bộ xương khủng long bạo chúa `t_rex` (`explore_bones`, từ `skeleton`; từ 10/11 tối câu q2 và q3_museum không dùng ảnh này nữa); con trâu `w1_buffalo`, mô hình voi ma mút `tray_mammoth`, ếch `q3_frog`, cây vạn tuế `q3_cycad` (câu w3); ruộng lúa `q2_rice` (q2_field); mô hình khủng long cổ dài `tray_longneck` (q4_model); khủng long đồ chơi `q6` (món `tray_toy`, dùng nguyên ảnh). `explore_pictures` nay là một ảnh riêng có cả bộ xương và mô hình (SK-033), không dùng lại `w1_triceratops`;
-  - bài hai: ba tranh nền kem `tray_pterosaur`, `tray_sea_reptile`, `tray_triceratops` (ba lựa chọn w1); gà mái `w3_hen` (câu w2); con mèo `w3_cat` (giỏ "Không phải hoá thạch", SK-079).
-  - bài một (SK-079): `t_rex` thêm chỗ dùng ở giỏ "Hoá thạch".
-- **Bài bốn dùng lại hình của bài này** (bảng hình dùng chung ở `_topic.md`): `tray_rock_print`, `tray_sand_prints`, `tray_rock_bone`, `tray_rock_egg`, `tray_rock_nest`, câu q4 (dụng cụ ở bãi đào). Khủng long đồ chơi (lựa chọn w1_toy bài bốn) trỏ thẳng về ảnh gốc `q6` bài một, không qua món `tray_toy`. Thẻ thưởng bài bốn ("Trứng khủng long", key `long_neck_egg`) dùng nguyên ảnh `tray_rock_egg` (trứng Dendroolithus), không ghép với vật nào để so kích thước (Duy chốt 10/11).
+  - bài một: bộ xương khủng long bạo chúa `t_rex` (`explore_bones`, từ `skeleton`; từ 10/11 tối câu q2 và q3_museum không dùng ảnh này nữa); con trâu `w1_buffalo`, mô hình voi ma mút `tray_mammoth`, ếch `q3_frog`, cây vạn tuế `q3_cycad` (câu w3); ruộng lúa `q2_rice` (q2_field); mô hình khủng long cổ dài `tray_longneck` (q4_model); khủng long đồ chơi `q6` (thẻ từ `q3_toys`, dùng nguyên ảnh). `explore_pictures` nay là một ảnh riêng có cả bộ xương và mô hình (SK-033), không dùng lại `w1_triceratops`;
+  - bài hai: ba tranh nền kem `tray_pterosaur`, `tray_sea_reptile`, `tray_triceratops` (ba lựa chọn w1); gà mái `w3_hen` (câu w2).
+- **Bài bốn dùng lại hình của bài này:** `footprint` (lựa chọn `w1_rock`), câu q4 (dụng cụ ở bãi đào). SK-169: bốn ảnh chụp cũ của giỏ (`tray_sand_prints`, `tray_rock_bone`, `tray_rock_egg`, `tray_rock_nest`) chuyển ảnh gốc sang bài bốn (`w1_sand`, `w2`, thẻ thưởng `long_neck_egg`, `explore_eggs`).
 - **Màu:**
   - Học: xương và răng `nau_dat`, dấu chân và trứng `gi_dong`, hoá thạch hình thành `vang_hoe`, hình khủng long `do_son`.
-  - Chơi (giỏ, SK-079): Hoá thạch `nau_dat`, Không phải hoá thạch `cham`.
-- **Màn giỏ (SK-079):** hai giỏ, tám thẻ (kệ ba hàng, spec designer). Ảnh giỏ: "Hoá thạch" bộ xương khủng long bạo chúa (ảnh `t_rex` bài một, cùng ảnh ô Học `explore_bones`); "Không phải hoá thạch" con mèo `w3_cat` của bài hai. Không trùng ảnh thẻ, không ảnh mới. Bỏ thẻ `tray_rock_tooth` (không bài nào trỏ; mục chọn ảnh `tray.tray_rock_tooth` không còn chỗ trỏ, designer bỏ được).
+  - Chơi `row` (SK-169): không dùng màu giỏ.
+- **Khoá ảnh cũ của giỏ (SK-169), designer xử lý trong file chọn ảnh:** gỡ `tray.tray_fossils`, `tray.tray_not_fossils` (chỉ dùng lại), `tray.tray_chicken_bone`, `tray.tray_toy` (chỉ dùng lại `q6`); chuyển ảnh gốc `tray_rock_trackway` → `explore_tracks`, `tray_rock_print` → `vocab.footprint`, `tray_sand_prints`, `tray_rock_bone`, `tray_rock_nest`, `tray_rock_egg` → bài bốn; `q3` → `arrange.arrange_mud`, `q3_dig` → `arrange.arrange_dug`; bỏ `q3_covered`, `q3_museum`; thêm `arrange.arrange_rock`, `q3.q3_cameras` (ảnh chụp mới), `q3.q3_fossils`, `q3.q3_toys` (dùng lại).
 - **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
 
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
   | --- | --- | --- |
-  | `trai-dat-rat-lau-ve-truoc/t_rex` bộ xương khủng long bạo chúa | ô Học `explore_bones`, từ `skeleton`, giỏ | 3 |
-  | `tray_rock_trackway` đường dấu chân | thẻ, ô Học `explore_tracks` | 2 |
-  | `tray_rock_print` dấu chân trong đá | thẻ, từ `footprint` | 2 |
-  | `khung-long-la-gi/w3_cat` con mèo | giỏ | 1 |
-  | `tray_rock_egg`, `tray_rock_nest`, `tray_rock_bone`, `tray_chicken_bone`, `tray_sand_prints`, `trai-dat-rat-lau-ve-truoc/q6` (thẻ `tray_toy`) | thẻ | 1 mỗi ảnh |
+  | `trai-dat-rat-lau-ve-truoc/t_rex` bộ xương khủng long bạo chúa | ô Học `explore_bones`, từ `skeleton` | 2 |
+  | `explore_tracks` đường dấu chân | ô Học | 1 |
+  | `footprint` dấu chân trong đá | từ `footprint` (bài bốn `w1_rock` dùng lại) | 2 |
+  | `khung-long-la-gi/tray_long_neck` tranh khủng long cổ dài (vòng 2, thay đồ chơi) | thẻ từ `q3_paintings` | 1 |
+  | `q6` khúc xương hoá thạch trong đá | hình câu q6, từ `fossil`, thẻ từ `q3_fossils` | 3 |
+  | khung một, hai, ba của `explore_forms` | `arrange_mud`, `arrange_covered` (cùng hình câu q1), `arrange_dug` | 1, 2, 1 |
 - **Nguồn ảnh** theo SK-033: ghi nguồn, tác giả, giấy phép; ưu tiên kho mở và bộ sưu tập mở của bảo tàng. Pinterest chỉ để tham khảo, không làm nguồn.
 - Ý chính chưa có trường hình trong schema v1. Gợi ý nếu sau này có màn tóm tắt: (1) ổ trứng và dấu chân trong đá; (2) ba khung `explore_forms`; (3) bộ xương cạnh mô hình.
 
@@ -812,23 +760,23 @@ image.alt.vi: Phân khủng long hoá thạch
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
-  - Chơi: `sort_into_groups` (`tray`, SK-079): **hai** giỏ cùng lúc (`tray_fossils` năm thẻ, `tray_not_fossils` ba thẻ), **tám thẻ**, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá giỏ `tray_fossils` mới (ba nhóm cũ gộp lại).
+  - Chơi: `arrange_board` `row` (`arrange`, SK-169, `version` 2): bốn ô, ô một `fixed` (`arrange_s1`), ba thẻ bé đặt, không nhãn mũi tên; mọi thẻ bé đặt có `feedback`. `thinking_tool: sequence`.
   - Khởi động: `single_choice` (w1), `true_false` (w2, đáp án Đúng, có hình), `single_choice` (w3). Mọi câu có hình ở câu hỏi, mọi lựa chọn có hình.
-  - Quiz: `single_choice` ×4 (q1, q2, q3, q5), `multi_choice` (q4), `true_false` (q6, `speaker: na`, đáp án Sai). Ba format, đều hiện được ở app 0.1.0. Không dùng `fill_blank_bank` (Duy 9/11, thẻ từ chưa có hình).
+  - Quiz: `single_choice` ×3 (q1, q2, q5), `fill_blank_bank` (q3, SK-169, `version` 2, ba thẻ từ có hình), `multi_choice` (q4), `true_false` (q6, `speaker: na`, đáp án Sai). Dãy SC · SC · FBB · MC · SC · TF.
   - DOK q1 đến q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Câu có `misconception`: q6, key `fossil_is_old_bone`.
 - **Luật hình (Duy 9/11) máy chưa kiểm:** `content/rules.json` của Discoverer để `image_required: []`. Biên tập đã tự kiểm: ba câu Khởi động, sáu câu Quiz đều có `image` ở câu hỏi; hai mươi hai lựa chọn đều có `image`; tám thẻ và hai giỏ Chơi (SK-079), bốn ô Học, năm từ vựng, một thẻ đều có `image`.
 - **Tham chiếu:**
   - `topic: khung-long` → `topic_id`.
   - w1, w2: `recall_from.lesson: khung-long/khung-long-la-gi` → `lesson_id` của bài hai. w3: `recall_from.lesson: khung-long/trai-dat-rat-lau-ve-truoc` → `lesson_id` của bài một. Hai bài đã có id; slug đúng (rà chéo 9/11).
   - `misconception: fossil_is_old_bone` → `misconception_id` trong `_topic.md` (đã có id).
-  - `group:` trỏ giỏ của `tray`; `term_keys` trỏ Từ vựng. Mọi key duy nhất trong bài.
+  - `fixed: arrange_s1` và `answer:` của ô trỏ khoá thẻ `arrange_*`; `answers: q3_fossils` trỏ `#### bank`; `term_keys` trỏ Từ vựng. Mọi key duy nhất trong bài.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kệ Chơi).
-- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Xương gà vào giỏ "Hoá thạch" → thẻ trượt về kệ, hiện `feedback` "Did this bone come from long ago, or today?"; sai lần hai → giỏ "Không phải hoá thạch" sáng; Xương đã hoá thành đá vào "Hoá thạch" → thẻ vào giỏ, đọc tên giỏ; xếp hết tám thẻ → `done`, mũi tên sang Quiz. Kệ tám thẻ: ba hàng.
+- **Màn Chơi, ví dụ để kiểm (`arrange_board` `row`, SK-169):** mở màn → tự đọc `start`; ô một đã có thẻ "Bones in mud". Bản đặt sai cho lần kiểm tra một: "Dug out of rock" ở ô hai, "Mud covers bones" ở ô bốn, "Turned to rock" ở ô ba → ô ba đúng khoá, hai thẻ kia về kho; thẻ "Dug out of rock" nhấc lên hiện `feedback` "Can anyone dig it up before it is rock?". Đặt đúng cả ba → `done`, mũi tên sang Quiz.
 - **Số từ EN trên một màn** (đếm như bài mẫu: trạng thái nhiều chữ nhất):
   - Học khoảng ba mươi tám từ: mục tiêu 7, hướng dẫn 3, bốn nhãn 13, câu dài nhất 10 (ô Hoá thạch hình thành ra sao), ô Từ mới 5. Vượt ba mươi vì có ô thứ tư, như `_topic.md` đã dự kiến. Cách giảm nhẹ nhất: bỏ `title` của `word_list` (bớt 2), đổi nhãn ô bốn thành "Models and pictures" (bớt 1).
   - Khởi động: mọi màn dưới ba mươi từ.
   - Quiz: q3 và q4 nhiều nhất, khoảng ba mươi hai từ. q3: câu hỏi 11, ba nhãn 12, gợi ý 9. q4: câu hỏi 5, hướng dẫn 5, bốn nhãn 12, gợi ý 10. Nếu PM muốn đúng ba mươi, q3 đổi nhãn "dug out of rock" thành "dug up" · "được đào lên". Các câu khác từ hai mươi mốt đến ba mươi.
-  - Chơi (giỏ, SK-079) khoảng bốn mươi từ: tám tên thẻ 25, hai tên giỏ 3, lời dài nhất 12 (`done`), lệnh 6. Cả hai thứ tiếng in nhãn EN trên thẻ (spec designer), nên tên thẻ dài nhất "Line of footprints in rock" (năm từ) cần xem hai dòng trên ô 108.
+  - Chơi (`row`, SK-169) khoảng ba mươi hai từ: lệnh 8, bốn nhãn thẻ 11, lời dài nhất 10 (`done`), ba `feedback` 24 chỉ hiện khi bé bấm "Nghe gợi ý".
 - **Đếm câu bằng máy:** `sentencesOf` tách câu sau dấu chấm của "T." trong "T. rex", nên số từ đếm ra ít hơn thật; mọi câu có "T. rex" vẫn dưới mười từ khi đếm tay. [Nghe thử] giọng EN đọc "T. rex" liền một hơi (bảng Tên gọi).
 - **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ của biên tập, cần đối chiếu danh sách Cambridge):
   - từ mới của bài: fossil, skeleton, footprint, palaeontologist, museum;
@@ -840,5 +788,5 @@ image.alt.vi: Phân khủng long hoá thạch
 - **Không dùng dấu "—"** và không có ký hiệu trong chuỗi tiếng Việt; không có chữ tiếng Anh trong chuỗi VI.
 - **Bộ thẻ `set: dinosaurs`:** ios-dev đã thêm khoá `collectible.set.dinosaurs` "Dinosaur cards" · "Thẻ khủng long" (SK-033, 9/11).
 - **Câu w1 đã đổi nhãn** (rà chéo 9/11, luật câu phân loại): ba nhãn tả cách di chuyển ("flew with big wings", "walked on strong legs", "swam with flippers", theo thứ tự trong file), `alt` tả đặc điểm; key lựa chọn và đáp án không đổi. Ghi chú vị trí đáp án của rà chữ 9/11: hết hiệu lực 15/11 (SK-047, app xáo). Ba hình dùng lại ba tranh nền kem của bài hai.
-- **Đề xuất khi app hiện được `order_sequence`** (GĐ 1 S4): câu q3 nên đổi thành câu sắp thứ tự ba thẻ, dùng ba khung của `explore_forms`: "bones in mud" · "covered by mud and sand" · "dug out of rock". Khi đổi thì tăng `version`.
+- **Thứ tự bùn → đá → đào** nay là phần Chơi `row` (SK-169); không đổi q3 thành `order_sequence` (sẽ trùng chuỗi Chơi).
 - **Asset:** không có audio và `asset` trong markdown; máy điền khi chạy `tts` và `assets`. Na là asset chung của app.

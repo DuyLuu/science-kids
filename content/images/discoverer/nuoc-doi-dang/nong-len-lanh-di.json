@@ -11,9 +11,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.0556,
-        "top": 0.0,
+        "top": 0,
         "width": 0.8888,
-        "height": 1.0
+        "height": 1
       },
       "note": "Cùng ảnh learn.explore.explore_three của bài the-ran-long-va-khi, cắt riêng cho hình câu 4:3."
     },
@@ -22,8 +22,8 @@
       "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "w3": {
-      "same_as": "q3.q3_sun",
-      "lesson": "be-mat-trai-dat/nui-lua"
+      "same_as": "q1",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "learn.explore.explore_recall": {
       "same_as": "learn.explore.explore_melt",
@@ -46,9 +46,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.0802,
-        "width": 1.0,
+        "width": 1,
         "height": 0.8395
       },
       "note": "Ruth Hartnup (CC BY 2.0), Vancouver: lớp băng mỏng trong suốt đang hình thành sát bờ cỏ, ngay cạnh phần nước chưa đóng băng; khung dọc sẵn; không người, nhiệt kế."
@@ -71,9 +71,9 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "crop": {
         "left": 0.2169,
-        "top": 0.0,
+        "top": 0,
         "width": 0.5661,
-        "height": 1.0
+        "height": 1
       },
       "note": "Chép mục be-mat-trai-dat/nui-lua q4.q4_slope (discoverer), cắt riêng cho ô Học dọc 0,85."
     },
@@ -99,9 +99,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Geysers_steam_boiling_Yellowstone.jpg",
       "crop": {
         "left": 0.1754,
-        "top": 0.0,
+        "top": 0,
         "width": 0.7492,
-        "height": 1.0
+        "height": 1
       },
       "note": "Jon Sullivan (PD), Yellowstone: vũng suối nước nóng tự nhiên sủi bọt, làn trắng mỏng; không người, lối đi, biển báo. Kệ toàn ảnh chụp nên không dùng lại hình vẽ explore_boil (một kệ một kiểu hình)."
     },
@@ -120,9 +120,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.28,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6664,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-117 lô 2 (designer 05/12): cùng ảnh explore_three của bài the-ran-long-va-khi (chép nguyên credit), crop vuông lệch phải cho thẻ ráp hình 1:1: mảng băng vỡ và nước hở ở giữa khung, bớt bờ đá."
     },
@@ -139,9 +139,9 @@
       "license": "CC BY 2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.4501,
-        "width": 1.0,
+        "width": 1,
         "height": 0.2998
       },
       "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_stream (discoverer), cắt riêng cho lựa chọn 5:2."
@@ -155,9 +155,9 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2333,
-        "width": 1.0,
+        "width": 1,
         "height": 0.5333
       },
       "note": "Cùng ảnh learn.explore.explore_freeze của bài bang-tan-nuoc-dong-bang, cắt riêng cho lựa chọn 5:2."
@@ -172,9 +172,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.1993,
-        "width": 1.0,
+        "width": 1,
         "height": 0.6014
       },
       "note": "Chép mục dai-duong/day-bien-co-gi tray.tray_shallows (discoverer), cắt riêng cho lựa chọn 5:2."
@@ -200,9 +200,9 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "crop": {
         "left": 0.1675,
-        "top": 0.0,
+        "top": 0,
         "width": 0.665,
-        "height": 1.0
+        "height": 1
       },
       "note": "Mediopathin (CC BY 3.0, nhập từ 500px): giọt mưa rơi xuống vũng nước nâu, mặt nước đầy vòng sóng tròn; không nhà, người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh mưa có căn nhà gỗ làm chủ thể."
     },
@@ -219,9 +219,9 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.0,
-        "top": 0.0,
-        "width": 1.0,
+        "left": 0,
+        "top": 0,
+        "width": 1,
         "height": 0.8332
       },
       "note": "Chép mục be-mat-trai-dat/nui-lua q1.q1_ice (discoverer), cắt riêng cho lựa chọn 4:5."
@@ -236,9 +236,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.2301,
-        "top": 0.0,
+        "top": 0,
         "width": 0.5398,
-        "height": 1.0
+        "height": 1
       },
       "note": "Chép mục be-mat-trai-dat/nui-lua tray.tray_dark_rock (discoverer), cắt riêng cho lựa chọn 4:5."
     },
@@ -252,9 +252,9 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "crop": {
         "left": 0.0034,
-        "top": 0.0,
+        "top": 0,
         "width": 0.5332,
-        "height": 1.0
+        "height": 1
       },
       "note": "Vanesa López (CC BY 3.0): vài miếng sô-cô-la nâu xếp chồng trên tấm gỗ trơn, không vỏ, không nhãn; cắt dọc quanh sô-cô-la, bỏ cốc và bánh."
     },
@@ -310,9 +310,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2324,
-        "width": 1.0,
+        "width": 1,
         "height": 0.5352
       },
       "note": "Cùng ảnh learn.explore.explore_zero, cắt riêng cho thẻ từ vựng 4:3."
@@ -341,12 +341,60 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Zapata_Falls_(40406618631).jpg",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.125,
-        "width": 1.0,
+        "width": 1,
         "height": 0.75
       },
       "note": "NPS, Great Sand Dunes National Park and Preserve (PD): thác Zapata đóng băng hoàn toàn thành cột và rèm băng xanh trắng trong khe đá, không thấy nước chảy; không người, dây. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh thác Peričnik (nước còn chảy)."
+    },
+    "w3.w3_sun": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sun_through_trees_at_copper_creek.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Sun_through_trees_at_copper_creek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sun through trees at copper creek",
+      "author": "C. E. Price",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sun_through_trees_at_copper_creek.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.833
+      },
+      "note": "SK-169 (designer 12/12): Mặt Trời loé qua tán cây (C. E. Price, USDA/USFS)."
+    },
+    "w3.w3_moon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Full_Moon_in_the_night_sky,_Quebec_City.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Full_Moon_in_the_night_sky%2C_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Full Moon in the night sky, Quebec City",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1,
+        "top": 0.115,
+        "width": 0.8,
+        "height": 0.771
+      },
+      "note": "SK-169 (designer 12/12): trăng tròn trên trời đêm."
+    },
+    "w3.w3_cloud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Single_cloud_in_blue_sky.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Single_cloud_in_blue_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Single cloud in blue sky",
+      "author": "Rosmarie Voegtli",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.051,
+        "width": 1,
+        "height": 0.798
+      },
+      "note": "SK-169 (designer 12/12): một đám mây trắng giữa trời xanh."
     }
   }
 }

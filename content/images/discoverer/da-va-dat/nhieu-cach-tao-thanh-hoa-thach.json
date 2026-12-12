@@ -36,7 +36,7 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.3,
         "width": 0.82,
         "height": 0.4
@@ -142,7 +142,7 @@
       "note": "Vỏ ốc hoá đá xám trên lòng bàn tay người lớn (Glacier NPS, public domain); không có ảnh mẫu vật nền trơn hợp lệ."
     },
     "tray.tray_rock_print": {
-      "same_as": "tray_rock_print",
+      "same_as": "footprint",
       "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
     },
     "tray.tray_old_lamp": {
@@ -218,7 +218,7 @@
       "same_as": "tray.tray_stone_shell"
     },
     "q3.q3_footprint": {
-      "same_as": "tray.tray_rock_print",
+      "same_as": "footprint",
       "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
     },
     "q4": {
@@ -342,8 +342,8 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.0,
-        "top": 0.0,
+        "left": 0,
+        "top": 0,
         "width": 0.86,
         "height": 0.86
       },

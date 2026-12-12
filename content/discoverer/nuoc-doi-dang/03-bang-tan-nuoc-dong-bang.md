@@ -376,7 +376,7 @@ image.alt.vi: Lớp băng mỏng ở mép nước lạnh
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `order_sequence` (q4), `true_false` (q5, q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình.
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `order_sequence` (q4), `single_choice` (q5, từ SK-169; trước là `true_false`), `true_false` (q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình.
 > Kiểu hình: q4 toàn giấy cắt (hình câu hỏi và ba thẻ: chuỗi khung viên băng tan, SK-067 mục B bài 3); q1, q2, q3, q5, q6 toàn ảnh chụp. Không ảnh nào dùng quá ba chỗ; không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác.
 
 ### q1
@@ -573,25 +573,53 @@ image.alt.vi: Băng nhỏ lại, nước loang quanh
 
 ### q5
 id: bc3dbc68-58fe-4d00-8a57-d280f713bf85
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
-prompt.en: Lava cools and hardens. A liquid has turned into a solid.
-prompt.vi: Dung nham nguội đi và cứng lại. Một chất lỏng đã thành vật rắn.
+prompt.en: Hot lava cools down. What happens to it?
+prompt.vi: Dung nham nóng nguội đi. Chuyện gì xảy ra với nó?
 image.brief: Dùng lại hình `explore_new_rock` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava field cooled coast ferns
-image.alt.en: Cooled lava made new land by the sea
-image.alt.vi: Dung nham nguội thành đất mới bên bờ biển
-answer: true
+image.alt.en: A rocky shore with a dark, rough surface
+image.alt.vi: Bờ đá có mặt đá sẫm, sần sùi
 hint.en: Think how lava moves before it cools.
 hint.vi: Em nghĩ xem dung nham di chuyển thế nào trước khi nguội nhé.
 explanation_correct.en: Yes! Like water, hot lava turns solid when it cools.
 explanation_correct.vi: Đúng rồi! Giống nước, dung nham nóng nguội đi thì thành vật rắn.
 explanation_wrong.en: Cooled lava stops flowing, so it is solid rock.
 explanation_wrong.vi: Dung nham nguội thì thôi chảy, nên là đá rắn.
-feedback_false.en: Lava flows like a liquid, then hardens into rock.
-feedback_false.vi: Dung nham chảy như chất lỏng, rồi cứng lại thành đá.
+> version 1 thành 2 (SK-169): `true_false` (Đúng) → `single_choice` (R3, bỏ cặp 02/03 và 03/04 cùng dãy format); cùng ý hỏi (dung nham nguội thì lỏng thành rắn), cùng DOK 2, `id` giữ. Bỏ `answer`, `feedback_false`; thêm ba lựa chọn, đáp án đúng `q5_rock`. `alt` hình câu hỏi bỏ chữ "dung nham nguội" để khỏi lộ đáp án (hình câu hỏi app ẩn khi mọi lựa chọn có hình).
 > dựa trên ô Rock melts too (ví dụ một "lava is a liquid, like water"; ví dụ hai "as it cools, it turns solid").
-> DOK 2: áp ý "lỏng thành rắn khi lạnh đi" (ý chính hai) cho một chất khác nước (ô Đá cũng tan chảy; Oak lesson 6). Câu khẳng định, đáp án Đúng.
+> DOK 2: áp ý "lỏng thành rắn khi lạnh đi" (ý chính hai) cho một chất khác nước (ô Đá cũng tan chảy; Oak lesson 6). K10: Chơi bài này là sáu thẻ băng (Melting/Freezing), không có dung nham, nên không câu nào trùng Chơi. Hai lựa chọn sai: "vẫn chảy mãi" (bẫy quên ý nguội thì cứng) và "thành băng" (bẫy nhầm với nước); `feedback` nói điều thấy được, không nói ô.
+
+#### option q5_rock
+correct: true
+label.en: it hardens into rock
+label.vi: nó cứng lại thành đá
+image.brief: Hình mới: đá núi lửa sẫm màu, mặt sần, đã nguội, khung vuông 1:1, ảnh chụp (USGS/NPS miền công cộng hay CC0/CC BY). Từ khoá tìm ảnh (EN): cooled basalt lava rock surface close up
+image.alt.en: Dark, rough rock from cooled lava
+image.alt.vi: Đá sẫm, sần sùi từ dung nham đã nguội
+
+#### option q5_flow
+correct: false
+feedback.en: Lava stops flowing once it cools down.
+feedback.vi: Dung nham nguội rồi thì thôi chảy.
+label.en: it keeps flowing
+label.vi: nó vẫn chảy mãi
+image.brief: Hình mới: dòng dung nham đỏ chảy, ảnh chụp ban đêm hay chiều, khung vuông 1:1 (USGS/NPS miền công cộng hay CC0/CC BY). Không người. Từ khoá tìm ảnh (EN): lava flow glowing slope USGS
+image.alt.en: Glowing red lava flowing downhill
+image.alt.vi: Dung nham đỏ rực chảy xuống dốc
+
+#### option q5_water
+correct: false
+feedback.en: Lava is melted rock, not water. Cooled lava turns hard.
+feedback.vi: Dung nham là đá chảy, không phải nước. Dung nham nguội thì cứng lại.
+label.en: it turns into water
+label.vi: nó biến thành nước
+image.brief: Hình mới: nước trong chảy thành vũng nhỏ trên mặt đá sẫm, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY); không người, không chữ. Từ khoá tìm ảnh (EN): clear water puddle on dark rock close up
+image.alt.en: Water in a hollow of grey rock
+image.alt.vi: Nước trong hõm đá xám
+> version giữ (SK-169): alt theo ảnh (hõm đá xám, nền có địa y).
+> SK-169 vòng 2 (12/12, L6f): thay `q5_ice` ("it turns into ice", vô lý vì dung nham không phải nước) bằng "water" (bé có thể nhầm khi bài so lava với nước, ô "Rock melts too" ví dụ một "lava is a liquid, like water"). `version` giữ 2 (đã tăng ở SK-169). Designer gỡ khoá `q5.q5_ice`, thêm `q5.q5_water`.
 
 ### q6
 id: b4183af8-c424-4273-9bca-ce4c462daf6c
@@ -730,7 +758,7 @@ image.alt.vi: Những cột băng dài rủ xuống từ mỏm đá
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: melt, freeze, ice).
   - Chơi: `sort_into_groups` (`tray`, giữ `id` khay cũ, SK-117 lô 2): hai giỏ mở cùng lúc, mỗi giỏ có ảnh; sáu thẻ, ba thẻ mỗi giỏ, thẻ nào cũng có `feedback`.
   - Khởi động: `fill_blank_bank` (w1, `recall_from.lesson: nuoc-doi-dang/khong-khi-o-quanh-ta`), `true_false` (w2 Đúng, `thoi-tiet-va-thien-tai/giong-sam-va-set`), `single_choice` (w3, `nuoc-doi-dang/the-ran-long-va-khi`). DOK 1. Bài 1, 2 chủ đề này chưa có id: chạy `ids` theo thứ tự.
-  - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: ice_is_not_water`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+  - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `single_choice` (q5, ba lựa chọn, SK-169; trước là `true_false`), `true_false` (q6 Sai, `speaker: na`, `misconception: ice_is_not_water`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **SK-152 (09/12):** `explore` `version` 2: **đổi thứ tự ô** (Hai cực băng giá, Tan chảy, Đóng băng, Đá cũng tan chảy, Cùng là nước), ghép ý chính [2,3,5] (trước [2,3,4]) → ios-dev sửa `QuizWaveOneTests` (~723–729, hàng bài 03); ý chính một, hai đổi chữ. `q3` `version` 2: nhãn lựa chọn `q3_iceberg` "iceberg" → "huge ice in the sea" (khoá, ảnh, `alt` giữ; ios-dev grep chữ ghi cứng "iceberg"). Ví dụ từ `ice` đổi (bỏ "iceberg"). Không ảnh mới.
 - **Tham chiếu:** `topic: nuoc-doi-dang`; `misconception: ice_is_not_water` (key mới ở `_topic.md`). Bài 4 trỏ bài này ở câu w1.
 - **Màn Chơi, ví dụ để kiểm:**

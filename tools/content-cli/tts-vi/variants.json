@@ -9013,6 +9013,27 @@
           ],
           "chosen_at": "2026-11-14T22:28:07.883Z"
         },
+        "Chỉ hòn cuội và đá vôi là đá thật.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "chỉ hòn cụi và đá vôi là đá thật",
+            "chỉ hòn cụi và đá vôi là đá thật"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:08:36.466Z"
+        },
         "Chỉ khi không có lực kéo mới như vậy. Trọng lực Mặt Trời uốn cong đường đi.": {
           "variant": 3,
           "flags_before": [
@@ -26055,6 +26076,25 @@
           ],
           "chosen_at": "2026-12-09T20:25:26.371Z"
         },
+        "Dung nham là đá chảy, không phải nước. Dung nham nguội thì cứng lại.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "dung nham là đá chảy không phải nước dung nham nguội thì cứng lại",
+            "dung nham là đá chảy không phải nước dung nham nguội thì cứng lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:45:39.579Z"
+        },
         "Dung nham là đá nóng chảy tuôn ra từ núi lửa.": {
           "variant": 2,
           "flags_before": [
@@ -26160,6 +26200,25 @@
           ],
           "chosen_at": "2026-12-03T00:25:52.961Z"
         },
+        "Dung nham nguội": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "dung nham nguội",
+            "dung nham nguội"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:03:27.749Z"
+        },
         "Dung nham nguội chỉ trong vài giây thành thuỷ tinh đen bóng, gọi là đá vỏ chai!": {
           "variant": 0,
           "flags_before": [
@@ -26241,6 +26300,25 @@
             4
           ],
           "chosen_at": "2026-11-22T13:31:27.163Z"
+        },
+        "Dung nham nguội rồi thì thôi chảy.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "dung nham nguội rồi thì thôi chảy",
+            "dung nham nguội rồi thì thôi chảy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:23:23.645Z"
         },
         "Dung nham nguội thành đá, nên tự nhiên đã làm ra những cột này.": {
           "variant": 1,
@@ -26506,6 +26584,27 @@
             4
           ],
           "chosen_at": "2026-11-14T22:28:07.869Z"
+        },
+        "Dung nham nóng nguội đi. Chuyện gì xảy ra với nó?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dung nham nóng nguội đi chuyện gì xảy ra với nó",
+            "dung nham nóng ngủi đi chuyện gì xảy ra với nó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:23:23.643Z"
         },
         "Dung nham nóng phát sáng màu đỏ cam.": {
           "variant": 0,
@@ -34422,6 +34521,25 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.389Z"
         },
+        "Em nghĩ xem từ đám mây cao, tối sẫm rơi xuống những gì nhé.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ xem từ đám mây cao tối sẫm rơi xuống những gì nhé",
+            "em nghĩ xem từ đám mây cao tối sẫm rơi xuống những gì nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:31:08.282Z"
+        },
         "Em nghĩ xem voọc thích ở chỗ nào nhé.": {
           "variant": 0,
           "flags_before": [
@@ -39106,6 +39224,25 @@
           ],
           "chosen_at": "2026-12-05T15:05:34.632Z"
         },
+        "Em xếp các mảnh đá theo cỡ hạt nhé.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em xếp các mảnh đá theo cỡ hạt nhé",
+            "em xếp các mảnh đá theo cỡ hạt nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:08:36.468Z"
+        },
         "Em xếp các nơi theo loại đất ở đó nhé.": {
           "variant": 1,
           "flags_before": [
@@ -39411,6 +39548,25 @@
             4
           ],
           "chosen_at": "2026-12-04T05:57:33.668Z"
+        },
+        "Em đi theo một chú mèo đang săn mồi ban đêm nhé.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em đi theo một chú mèo đang săn mồi ban đêm nhé",
+            "em đi theo một chú mèo đang săn mồi ban đêm nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:17:09.310Z"
         },
         "Em đã bao giờ nối các chấm để thành một bức hình chưa? Từ xa xưa, người ta cũng làm vậy với các sao sáng. Một hình sao như thế gọi là chòm sao. Mỗi nơi thấy một hình khác. Cùng bảy ngôi sao, có người thấy cái gáo. Người khác thấy cái cày.": {
           "variant": 2,
@@ -42443,6 +42599,25 @@
           ],
           "chosen_at": "2026-12-03T09:30:14.186Z"
         },
+        "Hai chai có nhận cùng một lượng nước không?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hai trai có nhận cùng một lượng nước không",
+            "hai trai có nhận cùng một lượng nước không"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:08:36.473Z"
+        },
         "Hai cái tai giúp em biết tiếng động từ đâu tới.": {
           "variant": 1,
           "flags_before": [
@@ -44139,6 +44314,27 @@
             4
           ],
           "chosen_at": "2026-12-09T06:29:23.983Z"
+        },
+        "Hòn cuội giữ nguyên hình dạng. Hơi nước thì không.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "hòn cụi giữ nguyên hình dạng hơi nước thì không",
+            "hòn cụi giữ nguyên hình dạng hơi nước thì không"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:23:23.645Z"
         },
         "Hòn cuội không phải thực vật, nên không cất được năng lượng của nắng.": {
           "variant": 0,
@@ -55895,6 +56091,48 @@
           ],
           "chosen_at": "2026-12-03T08:42:52.949Z"
         },
+        "Mác-ma đẩy lên": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mát ma đẩy lên",
+            "magma đẩy lên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:03:27.751Z"
+        },
+        "Mác-ma đẩy lên trước. Dung nham trào ra, rồi nguội thành đá.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mát ma đẩy lên trước dùng nham chào ra rồi nguội thành đá",
+            "mát ma đẩy lên trước dung nham chào ra rồi nguội thành đá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:03:27.748Z"
+        },
         "Mác-ma đẩy lên và trào ra ngoài": {
           "variant": 2,
           "flags_before": [
@@ -56037,6 +56275,27 @@
             4
           ],
           "chosen_at": "2026-11-14T22:28:07.930Z"
+        },
+        "Máy ảnh có sau khủng long rất lâu.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mấy ảnh có sau khủng long rất lâu",
+            "máy ảnh có sau khủng long rất lâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:15:10.140Z"
         },
         "Mâm cơm cân bằng": {
           "variant": 2,
@@ -58565,6 +58824,25 @@
           ],
           "chosen_at": "2026-11-22T11:44:53.416Z"
         },
+        "Mưa ở đây chảy xuống chỗ thấp. Cuối cùng nước đi đâu?": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mưa ở đây chảy xuống chỗ thấp cuối cùng nước đi đâu",
+            "mưa ở đây chảy xuống chỗ thấp cuối cùng nước đi đâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:31:08.285Z"
+        },
         "Mưa, băng và gió từ từ bào mòn núi. Núi trẻ như dãy Hi-ma-lay-a thì cao, đỉnh nhọn. Núi già như dãy Áp-pa-lát ở Bắc Mỹ đã mòn thấp và tròn. Vì vậy núi già thấp hơn núi trẻ.": {
           "variant": 1,
           "flags_before": [
@@ -58623,6 +58901,27 @@
             4
           ],
           "chosen_at": "2026-11-24T18:06:46.559Z"
+        },
+        "Mạng nhện không có nước bên trong, mà sương vẫn đọng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mạng nhện không có nước bên trong mà sương vẫn động",
+            "mạng nhện không có nước bên trong mà xương vẫn động"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:23:23.646Z"
         },
         "Mảng là một mảnh của lớp cứng ngoài cùng, không phải một lớp.": {
           "variant": 0,
@@ -58955,6 +59254,44 @@
           ],
           "chosen_at": "2026-12-10T18:04:19.609Z"
         },
+        "Mắt thấy khi gần tối": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mắt thấy khi gần tối",
+            "mắt thấy khi gần tối"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:44:05.809Z"
+        },
+        "Mắt đón ánh sáng. Con chuột ở xa hay ở gần?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mắt đón ánh sáng con chuột ở xa hay ở gần",
+            "mắt đón ánh sáng con chuột ở xa hay ở gần"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:44:05.811Z"
+        },
         "Mắt, tai, mũi, lưỡi, da: năm giác quan.": {
           "variant": 2,
           "flags_before": [
@@ -59226,6 +59563,27 @@
             4
           ],
           "chosen_at": "2026-12-07T22:45:37.212Z"
+        },
+        "Mặt Trăng sáng về đêm, nhưng không sưởi ấm cho ta.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mặt trăng sáng về đêm nhưng không sửi ấm cho ta",
+            "mặt trăng sáng về đêm nhưng không sửa ấm cho ta"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:23:23.645Z"
         },
         "Mặt Trăng đẩy sắt vào trong": {
           "variant": 0,
@@ -70877,6 +71235,25 @@
           ],
           "chosen_at": "2026-11-09T09:10:02.315Z"
         },
+        "Nước biển ấm không nóng như hơi nước. Băng tan thành nước.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nước biển ấm không nóng như hơi nước băng tan thành nước",
+            "nước biển ấm không nóng như hơi nước băng tan thành nước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:45:39.581Z"
+        },
         "Nước biển ấm nuôi bão, nên bão lớn mạnh dần.": {
           "variant": 0,
           "flags_before": [
@@ -71718,6 +72095,25 @@
           ],
           "chosen_at": "2026-12-09T20:25:26.400Z"
         },
+        "Nước này chảy rất nhanh. Cái gì đã nuôi nó?": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nước này chảy rất nhanh cái gì đã nuôi nó",
+            "nước này chảy rất nhanh cái gì đã nuôi nó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:31:08.287Z"
+        },
         "Nước nóng lên rất nhiều thì sôi và sủi bọt. Nước sôi ở một trăm độ C.": {
           "variant": 1,
           "flags_before": [
@@ -72206,6 +72602,25 @@
             4
           ],
           "chosen_at": "2026-11-14T22:28:07.919Z"
+        },
+        "Nước ấm chạm vào băng, nên băng tan.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nước ấm chạm vào băng nên băng tan",
+            "nước ấm chạm vào băng nên băng tan"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:23:23.646Z"
         },
         "Nước ấm chảy tới nơi lạnh, nên nó mang theo hơi ấm.": {
           "variant": 0,
@@ -72861,6 +73276,27 @@
             4
           ],
           "chosen_at": "2026-12-08T05:35:20.017Z"
+        },
+        "Nắng sưởi ấm mặt đất ẩm. Rồi điều gì lớn lên?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nắng sửi ấm mặt đất ẩm rồi điều gì lớn lên",
+            "nắng sửi ấm mặt đất ẩm rồi điều gì lớn lên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:31:08.276Z"
         },
         "Nắng sưởi ấm mặt đất, mặt đất làm không khí ấm lên.": {
           "variant": 0,
@@ -75817,6 +76253,27 @@
           ],
           "chosen_at": "2026-12-08T05:14:43.285Z"
         },
+        "Ria cảm nhận làn gió. Con chuột ở xa hay ở gần?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "rìa cảm nhận làng gió con chuột ở xa hay ở gần",
+            "rìa cảm nhận làng gió con chuột ở xa hay ở gần"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:44:05.811Z"
+        },
         "Ria cảm nhận được làn gió rất nhẹ.": {
           "variant": 2,
           "flags_before": [
@@ -75837,6 +76294,27 @@
             4
           ],
           "chosen_at": "2026-11-22T10:40:36.328Z"
+        },
+        "Ria cảm nhận ở gần": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "re cảm nhận ở gần",
+            "rìa cảm nhận ở gần"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:44:05.811Z"
         },
         "Ria mèo": {
           "variant": 0,
@@ -76128,6 +76606,25 @@
             4
           ],
           "chosen_at": "2026-12-10T09:24:49.115Z"
+        },
+        "Ruộng nứt nẻ là ruộng đã lâu không có mưa.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ruộng nứt nẻ là ruộng đã lâu không có mưa",
+            "ruộng nứt nẻ là ruộng đã lâu không có mưa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:31:08.283Z"
         },
         "Ruộng trũng ven sông bị ngập nước trước.": {
           "variant": 3,
@@ -81958,6 +82455,27 @@
           ],
           "chosen_at": "2026-12-02T22:10:02.090Z"
         },
+        "Sương còn đọng trên mạng nhện, cao hơn mặt đất.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "xương còn động trên mạng nhện cao hơn mặt đất",
+            "xương còn động trên mạng nhện cao hơn mặt đất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:23:23.646Z"
+        },
         "Sương còn đọng trên mạng nhện, mà mạng nhện không chứa nước.": {
           "variant": 0,
           "flags_before": [
@@ -83193,6 +83711,44 @@
           ],
           "chosen_at": "2026-11-17T19:16:41.905Z"
         },
+        "Tai gửi tin theo dây thần kinh, nên bộ não biết.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tai gửi tin theo dây thần kinh nên bộ não biết",
+            "tai gửi tin theo dây thần kinh nên bộ não biết"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:44:05.801Z"
+        },
+        "Tai nghe sột soạt": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tai nghe sột soạt",
+            "tai nghe sột soạt"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:17:09.313Z"
+        },
         "Tai nghe tiếng lộp độp, cả khi em nhắm mắt.": {
           "variant": 0,
           "flags_before": [
@@ -83213,6 +83769,25 @@
             4
           ],
           "chosen_at": "2026-11-14T13:24:05.932Z"
+        },
+        "Tai nghe từ xa": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tai nghe từ xa",
+            "tai nghe từ xa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:44:05.803Z"
         },
         "Tai nhỏ": {
           "variant": 2,
@@ -86420,6 +86995,27 @@
             4
           ],
           "chosen_at": "2026-12-10T18:04:19.606Z"
+        },
+        "Thứ tự là mác-ma, dung nham, đá. Dung nham nguội thành đá mới.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "thứ tự là magma dung nham đá dung nham nguội thành đá mới",
+            "thứ tự là mát ma dung nham đá dung nham nguội thành đá mới"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:03:27.746Z"
         },
         "Thứ tự là ngựa vằn, voi, hươu cao cổ.": {
           "variant": 1,
@@ -91774,6 +92370,25 @@
           ],
           "chosen_at": "2026-11-22T13:31:27.230Z"
         },
+        "Tuyệt! Ngày nóng ẩm dựng nên mây cao. Rồi sét loé lên.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tuyệt ngày nóng ẩm dựng nên mây cao rồi xét lóe lên",
+            "tuyệt ngày nóng ẩm dựng nên mây cao rồi xét lóe lên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:31:08.280Z"
+        },
         "Tuyệt! Nước có chỗ chảy đi, có chỗ đứng yên.": {
           "variant": 0,
           "flags_before": [
@@ -91968,6 +92583,27 @@
           ],
           "chosen_at": "2026-11-28T22:22:27.236Z"
         },
+        "Tuyệt! Thí nghiệm tốt được lên kế hoạch, rồi làm lại.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "tuyệt thí nghiệm tốt được lên kế hoạch rồi làm lại",
+            "tuyệt thiết nghiệm tốt được lên kế hoạch rồi làm lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:08:36.475Z"
+        },
         "Tuyệt! Thỏ và linh miêu lần lượt đông lên rồi ít đi.": {
           "variant": 1,
           "flags_before": [
@@ -92064,6 +92700,25 @@
             4
           ],
           "chosen_at": "2026-11-28T22:39:30.299Z"
+        },
+        "Tuyệt! Xương bị vùi dần hoá thành đá. Rồi nhà khoa học đào chúng lên.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tuyệt xương bị vùi dần hóa thành đá rồi nhà khoa học đào chúng lên",
+            "tuyệt xương bị vùi dần hóa thành đá rồi nhà khoa học đào chúng lên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:15:10.137Z"
         },
         "Tuyệt! Ánh nắng và giọt mưa cùng tạo nên cầu vồng.": {
           "variant": 3,
@@ -108903,6 +109558,25 @@
           ],
           "chosen_at": "2026-11-22T13:31:27.211Z"
         },
+        "khô cạn, bùn nứt nẻ": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "khô cạn bùng nứt nẻ",
+            "khô cạn bùng nứt nẻ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:46:26.048Z"
+        },
         "không chạm vào, kể cả bằng que": {
           "variant": 1,
           "flags_before": [
@@ -110204,6 +110878,25 @@
             4
           ],
           "chosen_at": "2026-11-19T23:12:24.000Z"
+        },
+        "máy ảnh": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "máy ảnh",
+            "máy ảnh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:15:10.139Z"
         },
         "máy ở rất xa ghi lại sóng": {
           "variant": 2,
@@ -125309,6 +126002,25 @@
           ],
           "chosen_at": "2026-11-17T18:08:12.642Z"
         },
+        "Đáp án là hoá thạch. Nhà khoa học học hỏi từ chúng.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đáp án là hóa thạch nhà khoa học học hỏi từ chúng",
+            "đáp án là hóa thạch nhà khoa học học hỏi từ chúng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:15:10.139Z"
+        },
         "Đáp án là hoạt thạch và thạch cao.": {
           "variant": 0,
           "flags_before": [
@@ -137980,6 +138692,25 @@
           ],
           "chosen_at": "2026-12-02T16:25:12.662Z"
         },
+        "Đất sét": {
+          "variant": 1,
+          "flags_before": [
+            "engine_retry"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đất xét",
+            "đất xét"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:08:36.473Z"
+        },
         "Đất sét gồm những mẩu đá tí hon. Nó mịn và dính.": {
           "variant": 0,
           "flags_before": [
@@ -139447,6 +140178,25 @@
             4
           ],
           "chosen_at": "2026-11-12T06:30:07.189Z"
+        },
+        "Đổ cùng lượng nước": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đổ cùng lượng nước",
+            "đổ cùng lượng nước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T13:08:36.473Z"
         },
         "Đổ nước qua đất cát và đất sét để so sánh.": {
           "variant": 1,

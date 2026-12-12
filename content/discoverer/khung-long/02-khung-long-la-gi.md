@@ -184,7 +184,7 @@ image.alt.vi: Con thằn lằn trên hòn đá
 ### explore
 id: 836eb459-6e7d-45f3-a74f-7fba2fbe0ad9
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -200,12 +200,13 @@ image.alt.en: Dinosaur paintings next to a bus and a chicken
 image.alt.vi: Tranh khủng long đặt cạnh xe buýt và con gà
 > SK-033 (10/11 tối): designer ghép xong. Xe buýt là hình tự vẽ (một phần của hình ghép), vì không có ảnh xe buýt chụp ngang hợp giấy phép mà không có logo, số tuyến, biển số hay quảng cáo; nên brief bỏ dòng từ khoá tìm ảnh xe buýt. Hai hàng để các hình không quá nhỏ. Alt vẫn đúng, giữ.
 > Chỗ chưa chắc: đúng tỉ lệ thì khủng long nhỏ và con gà chỉ là chấm nhỏ ở cỡ ô Học trên iPhone, trong khi món ví dụ ba nói "small ones, as small as a chicken". Nhờ tester xem bé còn nhận ra hai con này không; nếu không, đề xuất designer thêm một vòng phóng to bằng giấy cạnh hai con (giữ đúng tỉ lệ giữa khủng long nhỏ và con gà), không phóng to riêng một con.
-examples.1.en: from bus-sized to chicken-sized
-examples.1.vi: từ to cỡ chiếc xe buýt tới nhỏ cỡ con gà
+examples.1.en: chicken-sized, bus-sized, even longer than a bus
+examples.1.vi: nhỏ cỡ con gà, to cỡ xe buýt, có loài còn dài hơn xe buýt
 examples.2.en: some had horns or plates
 examples.2.vi: có loài có sừng, có loài có phiến
 examples.3.en: so what makes a dinosaur?
 examples.3.vi: vậy điều gì làm nên một khủng long?
+> SK-169 vòng 2 (12/12, L3): ví dụ một đổi từ "from bus-sized to chicken-sized" thành ba cỡ theo thứ tự nhỏ → to ("chicken-sized, bus-sized, even longer than a bus", đếm tay 7 từ), để q2 (xếp gà · bạo chúa · cổ dài từ nhỏ tới to) có chỗ dạy: gà nhỏ nhất, bạo chúa cỡ xe buýt, cổ dài dài hơn xe buýt. `explore` `version` 1 thành 2 (đổi ví dụ). Hình `explore_kinds` giữ (đã có xe buýt và con gà cạnh khủng long). [CẦN KIỂM] Khủng long bạo chúa cỡ xe buýt, khủng long cổ dài dài hơn xe buýt (số liệu ở dòng dưới). Gợi ý q2 "bus and the hen" vẫn khớp.
 > SK-134 (08/12): ba ví dụ (trước bốn, K15). Ví dụ một gộp xe buýt và con gà thành một so sánh (K4; hình có đúng hai thứ này); bỏ "giant long-necked", "armour" (không câu nào hỏi, bớt từ mới); ví dụ hai giữ "plates" vì đáp án đúng của câu q3; ví dụ ba là câu hỏi dẫn (K5).
 > [CẦN KIỂM] Kích thước, biên tập nhớ, chưa tra nguồn: khủng long bạo chúa dài khoảng mười hai mét; xe buýt thành phố dài khoảng mười tới mười hai mét; khủng long cổ dài (ví dụ Brachiosaurus) dài hơn hai mươi mét; khủng long nhỏ cỡ con gà (ví dụ Compsognathus) dài khoảng một mét tính cả đuôi, nặng vài ki-lô-gam. Tên loài chỉ ở gợi ý hình.
 > Bảng so kích thước đặt khủng long cổ dài (kỷ Jura) cạnh khủng long bạo chúa (cuối kỷ Phấn Trắng). Đây là bảng có vạch chia trên nền trơn, không phải cảnh sống chung, nên không trái luật `all_dinosaurs_same_time`. Muốn chặt hơn thì chọn loài cổ dài sống cùng thời khủng long bạo chúa (biên tập nhớ ví dụ Alamosaurus) [CẦN KIỂM].
@@ -247,7 +248,7 @@ examples.2.en: mammoths had fur, not scales
 examples.2.vi: voi ma mút có lông, không có vảy
 examples.3.en: so look at legs and where it lived
 examples.3.vi: vậy hãy nhìn chân và nơi nó sống
-> SK-134 (08/12): ba ví dụ (trước bốn, K15); bỏ hai ví dụ chỉ nhắc lại tên ("flying reptiles", "sea reptiles", đã nằm ở câu chính). Giữ ví dụ "cả hai sống cùng thời khủng long" (rà chữ tester 9/11 n12: câu w3 bài bốn ôn đúng ý này). Ví dụ hai thay "mammoths came much later" (đã ở bài một): voi ma mút có lông, không có vảy, nên không phải bò sát, là điều cần cho q3 và q5 (K10); [CẦN KIỂM] voi ma mút là thú có lông dày (đúng), bé chỉ cần nhớ "có lông, không phải vảy". Ví dụ ba chốt câu hỏi trục: dựa vào chân và nơi sống (q2, q4, q5).
+> SK-134 (08/12): ba ví dụ (trước bốn, K15); bỏ hai ví dụ chỉ nhắc lại tên ("flying reptiles", "sea reptiles", đã nằm ở câu chính). Giữ ví dụ "cả hai sống cùng thời khủng long" (rà chữ tester 9/11 n12: câu w3 bài bốn ôn đúng ý này). Ví dụ hai thay "mammoths came much later" (đã ở bài một): voi ma mút có lông, không có vảy, nên không phải bò sát, là điều cần cho q3 và q5 (K10); [CẦN KIỂM] voi ma mút là thú có lông dày (đúng), bé chỉ cần nhớ "có lông, không phải vảy". Ví dụ ba chốt câu hỏi trục: dựa vào chân và nơi sống (q4, q5).
 > [CẦN KIỂM] Thằn lằn bay và bò sát biển sống cùng thời khủng long nhưng không thuộc nhóm khủng long. Biên tập nhớ Pteranodon và Styxosaurus cùng sống ở vùng biển nội địa Bắc Mỹ, khoảng tám mươi lăm triệu năm trước; chuyên môn chọn hai loài đúng cùng thời, cùng nơi. Cổ dài của bò sát biển kiểu này không ngóc cao được như cổ thiên nga (cách vẽ cũ).
 > Voi ma mút chỉ là món ví dụ, không có trong hình: đặt voi ma mút vào cảnh biển thời khủng long là sai thời. Phần Chơi có hình voi ma mút riêng.
 > [CẦN KIỂM] Hình ghép 10/11 dùng tranh Elasmosaurus của món `tray_sea_reptile`, không phải Styxosaurus như brief cũ. Chuyên môn xác nhận Elasmosaurus và Pteranodon sống cùng thời, cùng vùng biển (designer ghi: biển nội địa Bắc Mỹ, cuối kỷ Phấn Trắng).
@@ -404,7 +405,7 @@ image.alt.vi: Tranh vẽ khủng long nhỏ có lông vũ
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Ba format: `single_choice` (q1, q2, q4, q5), `multi_choice` (q3), `true_false` (q6). Không dùng `fill_blank_bank` (luật hình Duy 9/11, thẻ từ chưa có hình).
+> Sáu câu, dễ tới khó. DOK: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Bốn format: `single_choice` (q1, q4, q5), `order_sequence` (q2, SK-169), `multi_choice` (q3), `true_false` (q6). Dãy SC · OS · MC · SC · SC · TF.
 > Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình. Hình câu hỏi là cảnh chung hoặc vật được hỏi, không phải hình đáp án.
 > Câu phân loại (q3, q5) dùng nhãn tả đặc điểm ("small, with feathers", "swam like a dolphin"), không dùng tên con vật, và `alt` cũng không nói tên. Nếu dùng tên thì nhãn tự lộ đáp án: tên tiếng Việt của mọi khủng long đều có chữ "khủng long".
 > Chỉ q6 gắn misconception (`big_old_animal_is_dinosaur`). q3 và q5 cũng chạm ý này nhưng không gắn key, vì Discoverer có đúng một câu misconception.
@@ -458,51 +459,48 @@ image.alt.vi: Con cá sấu trên bờ sông
 > Hình gốc, dùng lại ở bài năm (thẻ thưởng `crocodile`, lựa chọn q3_croc).
 ### q2
 id: 6ea3afd2-4746-4218-900f-e72943058745
-format: single_choice
-version: 1
+format: order_sequence
+version: 2
 dok: 1
-prompt.en: Where did dinosaurs live?
-prompt.vi: Khủng long sống ở đâu?
-image.brief: Dùng lại hình `khung-long-la-gi/tray_triceratops`
-image.alt.en: A painting of a Triceratops
-image.alt.vi: Tranh vẽ khủng long ba sừng
-hint.en: Think of the animals that were not dinosaurs.
-hint.vi: Em nhớ lại những con vật không phải khủng long nhé.
-explanation_correct.en: Their legs stood under them, so they walked on land.
-explanation_correct.vi: Chân chúng thẳng dưới thân, nên chúng đi trên cạn.
-explanation_wrong.en: Sea reptiles swam. Flying reptiles flew. Dinosaurs walked.
-explanation_wrong.vi: Bò sát biển thì bơi. Thằn lằn bay thì bay. Khủng long đi trên cạn.
-> DOK 1: nhớ lại ý chính hai. Hai lựa chọn sai ứng với hai nhóm không phải khủng long ở ý ba (bò sát biển, thằn lằn bay), chuẩn bị cho q6.
-> Rà chéo 9/11: hình câu hỏi đổi từ ảnh mô hình trên tường trơn sang tranh tray_triceratops của kệ Chơi (nền kem, thấy rõ bốn chân). Hai hình cùng ý "không có cảnh nền cây cỏ hay nước", đỡ tìm một ảnh.
-> [CẦN KIỂM] "Trên trời" là sai khi không tính chim (Duy 9/11). Biên tập nhớ có loài khủng long nhỏ lượn được giữa các cây (ví dụ Microraptor), nhưng không sống trên trời; bài không nhắc loài này.
-> Rà chữ tester 9/11 (N2): gợi ý cũ "Chân của nó dùng để đi, để bơi hay để bay?" đọc gần như ba lựa chọn, và hình câu hỏi thấy rõ bốn chân, nên đã trả lời thay bé. Gợi ý mới chỉ chỗ cần nhớ (ô Học "Không phải khủng long": thằn lằn bay, bò sát biển) để bé tự loại trừ, không nêu đáp án.
-#### option q2_sea
-correct: false
-feedback.en: Sea reptiles swam there, but they were not dinosaurs.
-feedback.vi: Bò sát biển ở đó, nhưng không phải khủng long.
-label.en: in the sea
-label.vi: dưới biển
-image.brief: [ảnh] Cảnh dưới mặt biển xanh trong, ánh nắng rọi xuống thành từng vệt, không thấy đáy, không có con vật; không có chữ. Từ khoá tìm ảnh (EN): underwater ocean sunlight rays empty blue
-image.alt.en: Under the sea
-image.alt.vi: Dưới biển
+prompt.en: Put them in order, from smallest to biggest.
+prompt.vi: Em xếp theo thứ tự, từ nhỏ nhất tới to nhất.
+image.brief: Dùng lại hình `khung-long-la-gi/w3_hen` (con gà mái, vật để so cỡ; không lộ thứ tự ba thẻ)
+image.alt.en: A hen
+image.alt.vi: Con gà mái
+answer: q2_slim, q2_trex, q2_long
+hint.en: Remember the picture with the bus and the hen.
+hint.vi: Em nhớ lại hình có xe buýt và con gà nhé.
+explanation_correct.en: The order is small to big. Long necks make dinosaurs very long.
+explanation_correct.vi: Thứ tự là từ nhỏ tới to. Cổ dài làm khủng long rất dài.
+explanation_wrong.en: The slim one is smallest. The long-necked one is longest.
+explanation_wrong.vi: Con dáng mảnh nhỏ nhất. Con cổ dài là dài nhất.
+> version 1 thành 2 (SK-169): đổi format (`single_choice` "Where did dinosaurs live?" → `order_sequence`), điều được hỏi và đáp án đổi. Lý do chọn q2 thay vì q4: q4 ("legs like a dinosaur's") hỏi lại ví dụ ba ô "On land" và là ảnh gốc của ô đó; ý "khủng long sống trên cạn, chân thẳng dưới thân" vẫn còn ở q4, q5 và ô Học nên bỏ q2 không mất ý. Ba thẻ lấy từ hình so kích thước ở ô Học "Many kinds" (hàng trên: khủng long cỡ con gà, khủng long cổ dài; hàng dưới: khủng long bạo chúa cạnh xe buýt): dáng mảnh (cỡ con gà) → khủng long bạo chúa (cỡ chiếc xe buýt) → cổ dài (dài hơn xe buýt). Thứ tự theo kích thước thật, không ép. K10: câu dựa vào ô "Many kinds", ví dụ một "from bus-sized to chicken-sized". Phần Chơi bài này là giỏ (to · nhỏ · không là khủng long), không phải một chuỗi, nên không trùng chuỗi `order_sequence` (bé xếp giỏ rồi xếp thứ tự trong giỏ "to": củng cố, không lộ).
+> DOK 1: nhớ lại hình so kích thước ở ô Học (nhìn hình, nhớ con nào dài nhất, con nào nhỏ nhất). DOK giữ 1 nên phân bổ 2·3·1 không đổi (1, 1, 2, 2, 2, 3). `order_sequence` không có `feedback`; app đọc `hint`.
+> [CẦN KIỂM] Kích thước theo ô "Many kinds": khủng long cỡ con gà (ví dụ Compsognathus) dài khoảng một mét; khủng long bạo chúa dài khoảng mười hai mét; xe buýt thành phố dài khoảng mười tới mười hai mét; khủng long cổ dài dài hơn hai mươi mét (biên tập nhớ, chưa tra nguồn). Chữ cho trẻ không có số.
 
-#### option q2_land
-correct: true
-label.en: on land
-label.vi: trên cạn
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/q2_ferns`
-image.alt.en: A forest of tall ferns
-image.alt.vi: Khu rừng dương xỉ cao
+#### item q2_long
+label.en: Long-necked dinosaur
+label.vi: Khủng long cổ dài
+image.brief: Dùng lại hình `khung-long-la-gi/tray_long_neck`, cắt dọc quanh chủ thể, thẻ dọc khoảng 0,72:1 (không `same_as` tới hình ghép `explore_kinds`)
+image.alt.en: A painting of a long-necked dinosaur
+image.alt.vi: Tranh vẽ khủng long cổ dài
 
-#### option q2_sky
-correct: false
-feedback.en: Flying reptiles were up there, not dinosaurs.
-feedback.vi: Trên trời là thằn lằn bay, không phải khủng long.
-label.en: in the sky
-label.vi: trên trời
-image.brief: [ảnh] Đám mây trắng lớn trên trời xanh, chụp ngửa lên; không có chim, không có máy bay, không có chữ. Từ khoá tìm ảnh (EN): cumulus clouds blue sky. (Vòng 2, 08/12: bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` đã thôi dùng hình `q2_cloud` nên brief không còn "dùng lại" được; → designer: mục `q2.q2_sky` của bài này giữ ảnh đám mây cũ như một mục riêng, ghi nguồn Commons "Cumulus congestus clouds (27075262952)" đã có ở file chọn ảnh của bài kia, thay vì `same_as` sang bài đó. Hình và chữ không đổi.)
-image.alt.en: A blue sky with clouds
-image.alt.vi: Bầu trời xanh có mây
+#### item q2_slim
+label.en: Slim dinosaur
+label.vi: Khủng long dáng mảnh
+image.brief: Dùng lại hình `khung-long-la-gi/tray_chicken_size`, cắt dọc quanh chủ thể, thẻ dọc khoảng 0,72:1
+image.alt.en: A painting of a small dinosaur
+image.alt.vi: Tranh vẽ khủng long nhỏ
+
+#### item q2_trex
+label.en: T. rex
+label.vi: Khủng long bạo chúa
+image.brief: Dùng lại hình `khung-long-la-gi/tray_t_rex`, cắt dọc quanh chủ thể, thẻ dọc khoảng 0,72:1
+image.alt.en: A painting of a T. rex
+image.alt.vi: Tranh vẽ khủng long bạo chúa
+> Ba thẻ là ba tranh phục dựng nền trắng cùng kiểu (một kiểu hình). Mỗi tranh là một chỗ dùng mới (ngoài giỏ Chơi và hình ghép `explore_kinds`); designer kiểm `places_in_lesson` (tối đa ba chỗ mỗi ảnh). Thẻ trong file không theo thứ tự đúng.
+
+> Bỏ ba lựa chọn cũ `q2_sea` (cảnh dưới biển), `q2_land` (dùng lại `q2_ferns` bài một, không ảnh hưởng gốc), `q2_sky` (ảnh đám mây; mục `q2.q2_sky` trong file chọn ảnh của bài này không còn chỗ trỏ, designer gỡ sau khi grep).
 
 ### q3
 id: 844d8eac-8449-4244-b2a3-0659c7f40e16
@@ -692,7 +690,7 @@ explanation_wrong.vi: Nó sống cùng thời, nhưng nó bay. Khủng long đi 
 feedback_false.en: Living with dinosaurs does not make it a dinosaur.
 feedback_false.vi: Sống cùng thời chưa chắc đã là khủng long.
 > Lời Na, hình và đáp án Đúng theo `_topic.md` (mục "Câu sáu, lời Na" và bảng "Đáp án Đúng/Sai dự kiến"). Nhãn câu sáu, nhãn hai nút và `speaker: na` như mọi câu sáu của chủ đề.
-> DOK 3: đánh giá một lập luận có hai vế. Bé còn tin "sống cùng thời khủng long thì là khủng long" hay "con vật to, cổ xưa nào cũng là khủng long" sẽ cho là Na sai. Gợi ý dẫn về bằng chứng: ý chính hai (khủng long sống trên cạn, câu q2 vừa hỏi) và hình (con này đang bay; ảnh Duy duyệt là tranh thằn lằn bay trên nền trắng, không có biển, nhưng dáng bay vẫn trả lời được "con này đang ở đâu"). Gợi ý không nói thẳng đáp án.
+> DOK 3: đánh giá một lập luận có hai vế. Bé còn tin "sống cùng thời khủng long thì là khủng long" hay "con vật to, cổ xưa nào cũng là khủng long" sẽ cho là Na sai. Gợi ý dẫn về bằng chứng: ý chính hai (khủng long sống trên cạn, câu q4 hỏi về chân) và hình (con này đang bay; ảnh Duy duyệt là tranh thằn lằn bay trên nền trắng, không có biển, nhưng dáng bay vẫn trả lời được "con này đang ở đâu"). Gợi ý không nói thẳng đáp án.
 > Gợi ý không hỏi "chân thẳng dưới thân" như bản nháp đầu: thằn lằn bay cũng đi lại trên mặt đất bằng bốn chi, và chân sau của chúng có thể khá thẳng [CẦN KIỂM]. Gợi ý chỉ hỏi chỗ con vật trong hình đang ở.
 > Giải thích không nói "biết bay thì không phải khủng long": lý do đúng là thằn lằn bay không thuộc nhóm khủng long, và câu này phải vẫn đúng nếu sau này chủ đề nói tới chim.
 > [CẦN KIỂM] Thằn lằn bay sống cùng thời khủng long nhưng không thuộc nhóm khủng long (correction của `big_old_animal_is_dinosaur`).
@@ -807,17 +805,17 @@ image.alt.vi: Tranh vẽ thằn lằn bay khổng lồ
   - Học (bốn): ảnh xe buýt cho `explore_kinds` (ba tranh khủng long và con gà dùng lại hình của bài; 10/11 tối: không có ảnh hợp lệ, designer vẽ xe buýt, không cần tìm); hai ảnh của `explore_reptiles` (kỳ đà và bộ xương khủng long cổ dài; 10/11 designer ghép từ ảnh q4_lizard và ảnh gốc của câu q4, không cần tìm thêm); tranh `explore_not_dinosaurs` (10/11 designer ghép từ hai tranh kệ Chơi, không cần tìm thêm);
   - Chơi (mười): cả mười món ở kệ; SK-079 còn tám thẻ (bỏ phiến sừng, bọc giáp), thêm một ảnh giỏ mới (bộ xương khủng long nhỏ);
   - Khởi động (sáu): w1_people, ảnh ruộng lúa có con trâu (w2), ảnh góc vườn (w3), w3_lizard, w3_hen, w3_cat;
-  - Quiz (chín): q1_fish, q1_reptiles, q2_sea, q2_sky, q4_buffalo, q4_frog, q5_dolphin_like, q5_crested, q5_rhino;
+  - Quiz (bảy; SK-169 bỏ `q2_sea`, `q2_sky`): q1_fish, q1_reptiles, q4_buffalo, q4_frog, q5_dolphin_like, q5_crested, q5_rhino;
   - Từ vựng (một): vảy kỳ đà (`scales`);
   - Thưởng (một): thằn lằn bay khổng lồ.
 - **Dùng lại trong bài** (`brief` ghi "Dùng lại hình `khung-long-la-gi/<key>`"):
-  - w1_mammoths là mục riêng, tranh vẽ của Mauricio Antón (SK-168, không dùng `tray_mammoth`); w1_dinosaurs dùng tray_long_neck; hình câu q2 dùng tray_triceratops;
+  - w1_mammoths là mục riêng, tranh vẽ của Mauricio Antón (SK-168, không dùng `tray_mammoth`); w1_dinosaurs dùng tray_long_neck; thẻ q2 (SK-169) dùng lại `tray_long_neck`, `tray_chicken_size`, `tray_t_rex` (cắt dọc); hình câu q2 dùng `w3_hen`;
   - bốn lựa chọn q3 dùng tray_feathered, tray_sea_reptile, tray_mammoth; q3_stegosaurus nay là brief gốc của tranh phiến sừng (SK-079, món `tray_stegosaurus` đã bỏ);
   - giỏ (SK-079; đổi 29/11 chiều): "Khủng long to" dùng tranh `tray_stegosaurus` (trước là ảnh câu q4), "Không phải khủng long" tạm dùng w3_lizard tới khi có tranh mới;
   - q6 dùng tray_pterosaur (SK-033: thay bản cắt nửa trên của `explore_not_dinosaurs`); q4 (câu hỏi) và q4_lizard là hai ảnh riêng, không cắt từ `explore_reptiles`; ngược lại, `explore_reptiles` ghép từ q4_lizard và ảnh gốc của q4 (10/11); `explore_not_dinosaurs` ghép từ tray_pterosaur và tray_sea_reptile (10/11);
   - `explore_kinds` ghép từ tray_long_neck, tray_t_rex, tray_chicken_size, w3_hen và một hình tự vẽ xe buýt (10/11 tối);
   - từ `reptile` dùng w3_lizard; `pterosaur`, `sea_reptile`, `mammoth` dùng ba thẻ giỏ "Không phải khủng long".
-- **Dùng lại từ bài một:** rừng dương xỉ `q2_ferns` (câu w1, q2_land), bộ xương khủng long bạo chúa `t_rex` (câu q1), chuồn chuồn `q3_dragonfly` (q1_insects), sảnh bảo tàng `q5` (câu q3), bãi đào `w1` (câu q5).
+- **Dùng lại từ bài một:** rừng dương xỉ `q2_ferns` (câu w1; SK-169 bỏ chỗ q2_land), bộ xương khủng long bạo chúa `t_rex` (câu q1), chuồn chuồn `q3_dragonfly` (q1_insects), sảnh bảo tàng `q5` (câu q3), bãi đào `w1` (câu q5).
 - **Bài khác dùng lại hình của bài này** (bảng hình dùng chung ở `_topic.md`, Quy ước hình mục mười): w3_lizard, w3_hen, tray_long_neck, tray_triceratops, tray_t_rex, tray_stegosaurus (SK-079: món đã bỏ, mục chọn ảnh giữ, brief ở q3_stegosaurus), tray_pterosaur, tray_sea_reptile, q1_fish, q1_reptiles. Hình ghép `explore_not_dinosaurs` không còn dùng ở bài khác: câu w3 bài bốn dùng thẳng tray_pterosaur, như câu q6 bài này. Kệ Chơi phải cùng kiểu tranh nền kem, vì bài một ghép tray_stegosaurus và tray_t_rex vào ô `explore_dinosaurs`, bài ba dùng ba tranh làm lựa chọn câu w1.
 - **Màu:**
   - Học: "Nhiều loài" `nau_dat`, "Bò sát trên cạn" `gi_dong`, "Không phải khủng long" `cham`.
@@ -834,7 +832,7 @@ image.alt.vi: Tranh vẽ thằn lằn bay khổng lồ
   | `tray_pterosaur` thằn lằn bay | thẻ, câu q6, từ `pterosaur` | 3 |
   | `tray_sea_reptile` bò sát biển | thẻ, q3_sea_reptile, từ `sea_reptile` | 3 |
   | `q4` bộ xương khủng long cổ dài | câu q4 | 1 (29/11 chiều: không còn là giỏ) |
-  | `tray_long_neck`, `tray_triceratops`, `tray_feathered` | thẻ, và w1_dinosaurs, hình câu q2, q3_feathered | 2 mỗi ảnh |
+  | `tray_long_neck`, `tray_triceratops`, `tray_feathered` | thẻ, và w1_dinosaurs, thẻ q2 (`tray_long_neck`), hình câu q3_feathered (`tray_triceratops` bỏ chỗ hình câu q2) | 2 đến 3 mỗi ảnh |
   | `tray_t_rex`, `tray_chicken_size`, `q3_stegosaurus`, `tray_small` (mới) | một chỗ | 1 mỗi ảnh |
 - Ý chính chưa có trường hình trong schema v1. Gợi ý nếu sau này có màn tóm tắt: (1) bảng so kích thước `explore_kinds`; (2) hai nửa của `explore_reptiles`; (3) tranh `explore_not_dinosaurs`.
 
@@ -844,7 +842,7 @@ image.alt.vi: Tranh vẽ thằn lằn bay khổng lồ
   - Học: `explore_groups` (`explore`, ba nhóm), `word_list` (`new_words`, ba từ core: reptile, scales, pterosaur).
   - Chơi: `sort_into_groups` (`tray`, SK-079): **ba** giỏ cùng lúc (`tray_giant` ba thẻ, `tray_small` hai thẻ, `tray_not_dinosaurs` ba thẻ), **tám thẻ**, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá giỏ giữ khoá nhóm cũ; bỏ nhóm `tray_armour`, hai món `tray_stegosaurus`, `tray_armoured`.
   - Khởi động: `single_choice` (w1, w3), `true_false` (w2, đáp án Sai). Mọi câu `dok: 1`.
-  - Quiz: `single_choice` ×4 (q1, q2, q4, q5), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q6, `speaker: na`, đáp án Đúng). Ba format, đều hiện được ở app 0.1.0. Không có `fill_blank_bank`.
+  - Quiz: `single_choice` ×3 (q1, q4, q5), `order_sequence` (q2, SK-169, ba thẻ có hình, `version` 2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q6, `speaker: na`, đáp án Đúng).
   - DOK q1 đến q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: chỉ q6, key `big_old_animal_is_dinosaur`.
 - **Tham chiếu:**
   - `topic: khung-long` → `topic_id`.

@@ -72,13 +72,13 @@ label.vi: khủng long đồ chơi
 image.brief: Dùng lại hình `q6` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): plastic toy dinosaur on table
 image.alt.en: A plastic toy dinosaur
 image.alt.vi: Khủng long đồ chơi bằng nhựa
-> SK-033 (10/11): món `tray_toy` bài ba dùng nguyên ảnh câu q6 bài một, nên lựa chọn này trỏ thẳng về ảnh gốc đó (Quy ước hình mục ba: không trỏ qua một hình dùng lại khác), đúng như file chọn ảnh. Vẫn cùng hình với món ở phần Chơi bài ba mà câu này ôn lại.
+> SK-033 (10/11): món `tray_toy` bài ba dùng nguyên ảnh câu q6 bài một, nên lựa chọn này trỏ thẳng về ảnh gốc đó (Quy ước hình mục ba: không trỏ qua một hình dùng lại khác), đúng như file chọn ảnh. (SK-169: phần Chơi bài ba nay là hàng ba bước, không còn món đồ chơi; hình vẫn là ảnh bài một.) w1 ôn ý "hoá thạch là thứ đã hoá thành đá" ở ô Học bài ba, không ôn phần Chơi.
 
 #### option w1_rock
 correct: true
 label.en: footprint in rock
 label.vi: dấu chân in trên đá
-image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/tray_rock_print`
+image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/footprint` (từ vựng `footprint`, ảnh gốc từ SK-169)
 image.alt.en: A dinosaur footprint in rock
 image.alt.vi: Dấu chân khủng long in trên đá
 > Nhãn tiếng Việt đổi "dấu chân trong đá" thành "dấu chân in trên đá" cho khớp đúng tên món ở phần Chơi bài ba (bảng Tên gọi).
@@ -88,7 +88,7 @@ feedback.en: Prints in wet sand soon wash away.
 feedback.vi: Dấu chân trên cát ướt sớm bị nước xoá.
 label.en: footprint in wet sand
 label.vi: dấu chân trên cát ướt
-image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/tray_sand_prints`
+image.brief: [ảnh] Nhiều dấu chân con chó in rõ đệm chân và các ngón tròn trên cát bãi biển, chụp thẳng từ trên xuống, cùng kiểu chụp với ảnh `footprint`; nhiều dấu lẫn nhau, không thành một đường; cát hơi khô, không thấy mép sóng; không thấy con chó, không có người, không có chữ. SK-169: ảnh gốc chuyển từ thẻ Chơi `tray_sand_prints` bài ba (đã bỏ). Từ khoá tìm ảnh (EN): dog paw prints sand beach top view
 image.alt.en: Dog footprints in wet sand
 image.alt.vi: Dấu chân chó trên cát ướt
 > Rà chữ tester 9/11 (N4): hình gốc ở bài ba đổi từ dấu chân chim sang dấu chân chó, để không gợi chuyện chim và khủng long (Duy 9/11). Chỗ khác nhau với lựa chọn w1_rock vẫn nhìn thấy được: cát ướt hôm nay và đá rất cũ, đúng ý bé cần nhớ.
@@ -102,18 +102,19 @@ recall_from.kind: lesson
 recall_from.lesson: khung-long/hoa-thach-ke-chuyen-khung-long
 prompt.en: Only bones can become fossils.
 prompt.vi: Chỉ có xương mới thành hoá thạch.
-image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/tray_rock_bone`
+image.brief: [ảnh] Một khúc xương đùi hoá thạch khủng long rất lớn, màu xám nâu nhạt, nằm ngang trên giá trưng bày trong tủ kính bảo tàng; nền sáng; đã cắt bỏ mép tủ phía trên; không có người, không thấy biển tên. SK-169: ảnh gốc chuyển từ thẻ Chơi `tray_rock_bone` bài ba (đã bỏ). Từ khoá tìm ảnh (EN): dinosaur femur fossil museum display
 image.alt.en: A fossil bone in a museum
 image.alt.vi: Khúc xương hoá thạch trong bảo tàng
 answer: false
-hint.en: Remember the fossil game in the last lesson.
-hint.vi: Em nhớ lại trò tìm hoá thạch ở bài trước nhé.
+hint.en: Remember the pictures of fossils in the last lesson.
+hint.vi: Em nhớ lại những hình hoá thạch ở bài trước nhé.
 explanation_correct.en: Footprints and eggs turn to rock, so they are fossils.
 explanation_correct.vi: Dấu chân và trứng cũng hoá thành đá, nên cũng là hoá thạch.
 explanation_wrong.en: Footprints and eggs can turn to rock, too.
 explanation_wrong.vi: Dấu chân và trứng cũng có thể hoá đá.
-feedback_true.en: In the fossil game, you found eggs in rock.
-feedback_true.vi: Ở trò chơi, em đã tìm thấy trứng trong đá.
+feedback_true.en: Last lesson showed eggs in rock, too.
+feedback_true.vi: Bài trước em đã thấy cả trứng trong đá.
+> version giữ (SK-169): chỉ đổi lời `hint` và `feedback_true` (bỏ "trò tìm hoá thạch"/"fossil game", vì phần Chơi bài ba nay là hàng ba bước, không còn trò xếp giỏ). Hình đổi chỗ gốc (xem brief). Đáp án, điều được hỏi không đổi.
 > Câu trong bảng Khởi động ở `_topic.md`, đáp án Sai. Giải thích khi đúng không mở đầu bằng "Yes!", vì bé vừa chọn Sai. Hình chỉ có một khúc xương, không có trứng hay dấu chân, để không lộ đáp án.
 > Rà chữ tester 9/11 (N2): gợi ý cũ "Tất cả đều là xương sao?" đã nói ý trả lời. Gợi ý mới chỉ chỗ cần nhớ (phần Chơi "Tìm ba loại hoá thạch" của bài ba), không nêu đáp án.
 
@@ -167,9 +168,10 @@ complete_when: all_seen
 label.en: Eggs and nests
 label.vi: Trứng và tổ
 color: vang_hoe
-sentence.en: Baby dinosaurs hatched from eggs in nests.
-sentence.vi: Khủng long con nở ra từ trứng trong tổ.
-image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/tray_rock_nest`, không thêm nhãn chữ (Duy 10/11: hình không có chữ)
+sentence.en: Baby dinosaurs came out of eggs in nests.
+sentence.vi: Khủng long con chui ra từ trứng trong tổ.
+> version giữ (SK-169): câu chính ô đầu đổi "hatched" thành "came out of" để ô đầu chỉ nói điều bé đã biết (bài ba đã không còn dạy "hatch" ở phần Chơi); từ `hatch` dạy ở từ vựng. Ý chính 1 giữ nguyên "hatched from eggs"; còn chung baby, dinosaurs, eggs, nests với câu ô, nhờ dev chạy `validate --key-points` xác nhận.
+image.brief: [ảnh] Một ổ gồm nhiều quả trứng khủng long hoá thạch dài, xếp thành vòng tròn trên khối đá nâu đỏ; chụp chéo từ trên xuống; có một tấm nhãn nhỏ ở giữa ổ, chữ không đọc được ở cỡ ô, không cắt được vì nằm giữa; không thêm nhãn chữ (Duy 10/11: hình không có chữ). SK-169: ảnh gốc chuyển từ thẻ Chơi `tray_rock_nest` bài ba (đã bỏ); lựa chọn `q1_nest` và từ `nest` dùng lại. Từ khoá tìm ảnh (EN): dinosaur egg clutch fossil nest in rock
 image.alt.en: A fossil dinosaur nest with eggs
 image.alt.vi: Tổ trứng khủng long hoá thạch
 examples.1.en: many eggs in one nest
@@ -425,7 +427,7 @@ image.alt.vi: Trứng bướm trên lá cây
 correct: true
 label.en: in a nest
 label.vi: trong tổ
-image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/tray_rock_nest`
+image.brief: Dùng lại hình `explore_eggs`
 image.alt.en: A fossil dinosaur nest with eggs
 image.alt.vi: Tổ trứng khủng long hoá thạch
 
@@ -698,7 +700,7 @@ term.en: nest
 term.vi: tổ
 example.en: Dinosaurs laid their eggs in nests.
 example.vi: Khủng long đẻ trứng trong tổ.
-image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/tray_rock_nest`
+image.brief: Dùng lại hình `explore_eggs`
 image.alt.en: A fossil dinosaur nest with eggs
 image.alt.vi: Tổ trứng khủng long hoá thạch
 
@@ -749,7 +751,7 @@ tag.en: Fossil egg
 tag.vi: Trứng hoá thạch
 fact.en: Many dinosaurs laid eggs with hard shells, like chicken eggs. Scientists find these eggs in rock.
 fact.vi: Nhiều loài khủng long đẻ trứng có vỏ cứng, như trứng gà. Các nhà khoa học tìm thấy những quả trứng ấy trong đá.
-image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/tray_rock_egg`
+image.brief: [ảnh] Một quả trứng khủng long hoá thạch to, vỏ nứt thành nhiều mảnh nhỏ màu xám nâu như đá, chụp gần; không có thước, không có nhãn hay chữ. Trứng Dendroolithus (Tây Hạp, Trung Quốc), chưa rõ loài khủng long nào đẻ. SK-169: ảnh gốc chuyển từ thẻ Chơi `tray_rock_egg` bài ba (đã bỏ). Từ khoá tìm ảnh (EN): Dendroolithus dinosaur egg fossil
 image.alt.en: A fossil dinosaur egg in rock
 image.alt.vi: Trứng khủng long hoá thạch nằm trong đá
 > SK-033 (Duy chốt 10/11): thẻ đổi từ "Long-necked dinosaur egg" · "Trứng khủng long cổ dài" thành "Dinosaur egg" · "Trứng khủng long", dùng lại nguyên ảnh `tray_rock_egg` của bài ba (trứng Dendroolithus, chưa rõ loài khủng long nào đẻ), không ghép ảnh quả dừa. Bỏ ý "trứng khủng long cổ dài chỉ cỡ quả dừa", vì ảnh không phải trứng khủng long cổ dài và không có vật để so. Key `long_neck_egg` giữ nguyên để không phải sửa tham chiếu; key không hiện cho bé.
@@ -784,7 +786,7 @@ image.alt.vi: Trứng khủng long hoá thạch nằm trong đá
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
   | --- | --- | --- |
   | `explore_meat` hộp sọ khủng long bạo chúa | ô Học, q2_sharp (cắt cận), câu q6, từ `carnivore` | 4 (quá ba từ trước, không do giỏ; chuyển SK-077) |
-  | `hoa-thach-ke-chuyen-khung-long/tray_rock_nest` ổ trứng | ô Học `explore_eggs`, q1_nest, từ `nest` | 3 |
+  | `explore_eggs` ổ trứng (ảnh gốc từ SK-169) | ô Học `explore_eggs`, q1_nest, từ `nest` | 3 |
   | `trai-dat-rat-lau-ve-truoc/fern` dương xỉ | thẻ, q3_fern, hình câu q5 | 3 |
   | `explore_plants` hộp sọ khủng long cổ dài | ô Học, giỏ | 2 |
   | `tray_flat_teeth`, `tray_pencil_teeth`, `tray_sharp_tooth` | thẻ, và q2_flat, q2_pencil, từ `clue` | 2 mỗi ảnh |
@@ -798,12 +800,12 @@ image.alt.vi: Trứng khủng long hoá thạch nằm trong đá
   - Khởi động, không: cả ba câu và ba lựa chọn w1 dùng lại hình bài hai, bài ba;
   - Quiz, chín: q1_pond, q1_leaf, hộp sọ khủng long mỏ vịt (q3), bãi dấu chân thứ hai (q4), ba tranh q4, mô hình khủng long bạo chúa, mô hình khủng long bọc giáp (q5);
   - Từ vựng, hai: hatch, herd;
-  - Thưởng, không: thẻ dùng lại nguyên ảnh `tray_rock_egg` của bài ba, không ghép quả dừa (Duy chốt 10/11).
+  - Thưởng, không: thẻ dùng nguyên ảnh quả trứng hoá thạch (nay là ảnh gốc ở thẻ này, SK-169), không ghép quả dừa (Duy chốt 10/11).
 - **Dùng lại trong bài** (`brief` ghi "Dùng lại hình `khung-long-an-gi-song-ra-sao/<key>`"): SK-033 đổi: explore_plants chỉ còn ảnh hộp sọ, tray_pencil_teeth là ảnh riêng (q2_pencil cắt từ đó), hình câu q5 dùng lại dương xỉ `fern` của bài một; explore_meat (q2_sharp cắt cận đoạn hàm, q6, từ carnivore); explore_safe (dự phòng cho q4; SK-079 bỏ món `tray_herd_tracks`); explore_plants (giỏ "Ăn thực vật", SK-079); tray_flat_teeth (q2_flat); tray_sharp_tooth (từ clue); từ `hatch` (hình câu q1).
 - **Dùng lại từ bài khác** (bảng hình dùng chung ở `_topic.md`, Quy ước hình mục mười):
   - bài một: dương xỉ `fern` (tray_fern, q3_fern), vạn tuế `q3_cycad` (tray_cycad), mô hình khủng long ba sừng `w1_triceratops` (q5_triceratops, từ herbivore), mô hình khủng long cổ dài `tray_longneck` (q5_long_neck), khủng long đồ chơi `q6` (w1_toy; cùng ảnh với món `tray_toy` bài ba);
   - bài hai: thằn lằn `w3_lizard` (tray_lizard, q3_lizard), cá chép `q1_fish` (tray_fish, q3_fish), tranh thằn lằn bay `tray_pterosaur` (câu w3; SK-033 thay bản cắt nửa trên của `explore_not_dinosaurs`);
-  - bài ba: dụng cụ ở bãi đào `q4` (câu w1, q2), `tray_sand_prints` (nay là dấu chân chó), `tray_rock_print` (ba lựa chọn w1), xương đùi `tray_rock_bone` (câu w2), quả trứng `tray_rock_egg` (thẻ thưởng), ổ trứng `tray_rock_nest` (`explore_eggs`, q1_nest, từ nest).
+  - bài ba: dụng cụ ở bãi đào `q4` (câu w1, q2), `footprint` (lựa chọn w1_rock). SK-169: dấu chân chó trên cát ướt (`w1_sand`), xương đùi (câu w2), quả trứng (thẻ thưởng), ổ trứng (`explore_eggs`) là ảnh gốc của bài này, chuyển từ giỏ bài ba đã bỏ.
 - **Cho bài năm:** câu w1 bài năm (khủng long cổ dài ăn gì: con cá, dương xỉ, con thằn lằn nhỏ) dùng cùng ba hình gốc với câu q3 bài này.
 - **Màu:**
   - Học: trứng và tổ `vang_hoe`, ăn thực vật `gi_dong`, ăn thịt `do_son`, cách tự vệ `nau_dat`;

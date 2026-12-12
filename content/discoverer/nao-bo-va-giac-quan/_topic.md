@@ -96,7 +96,7 @@ note: Trẻ lấy cơ thể mình làm chuẩn: mình không ngửi thấy thì 
 ## Lộ trình
 
 > SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12". Bài `04-ngu-du-giac-va-doi-mu-bao-hiem` lưu kho, không có khối.
-> Đường bậc hiện có: 1 · 1 · 2 · 2. Cảnh báo dự kiến: `topic_play_repeat` 03–04 (chấp nhận, R2 phương án 1), `topic_play_variety` (một dạng), `topic_quiz_same_sequence` 03–04, `topic_format_unused` (`order_sequence`), `topic_last_not_capstone`.
+> Đường bậc hiện có: 1 · 1 · 2 · 4 (SK-169; trước 1 · 1 · 2 · 2). Ba dạng Chơi: giỏ, `row`, `cycle`. Câu `order_sequence` ở bài 3 (q4). SK-169 giải các cảnh báo `topic_play_repeat`, `topic_play_variety`, `topic_quiz_same_sequence`, `topic_format_unused`, `topic_last_not_capstone`.
 
 ### 01-nao-dieu-khien-co-the
 thinking_tool: cluster
@@ -120,16 +120,16 @@ play: sort_into_groups
 q5: single_choice
 q6: true_false
 tier: 2
-> Chơi: 3 giỏ cùng lúc Tai · Mũi · Da, 6 thẻ (giỏ giữa chủ đề, bậc 2). Câu 5 SC.
+> Chơi: 3 giỏ cùng lúc Tai · Mũi · Da, 6 thẻ (giỏ giữa chủ đề, bậc 2). Câu 5 SC. SK-169: câu 4 đổi `order_sequence` (tiếng trống → tai → dây thần kinh → bộ não); dãy Quiz SC · FBB · MC · OS · SC · TF, khác bài 4.
 
 ### 04-giac-quan-cua-con-vat
-thinking_tool: cluster
-play: sort_into_groups
+thinking_tool: feedback_loop
+play: arrange_board/cycle
 q5: single_choice
 q6: true_false
-tier: 2
+tier: 4
 capstone: true
-> Chơi: 3 giỏ cùng lúc Ngửi · Trong bóng tối · Hơi ấm, 6 thẻ (bậc 2); bài cuối chưa ráp hình lớn. Cùng dạng Chơi và cùng dãy Quiz SC · FBB · MC · SC · SC · TF với bài 3. Đích bậc 4 (SK-079 lưỡng lự): `arrange_board/table` con vật × giác quan, so với người, thẻ lấy cả bài 3 (chờ SK-080 đợt 2).
+> SK-169 (12/12): Chơi `arrange_board/cycle` bốn ô, ô mốc đầu "Tai mèo nghe tiếng sột soạt", ba thẻ bé đặt: dây thần kinh → bộ não → chân bật lên, rồi tai nghe tiếp (bậc 4, bài cuối ráp cả chủ đề). Vòng thật: giác quan không tắt sau khi mèo vồ, nên tin lại đi về não. Thẻ lấy từ bài 2 (dây thần kinh), bài 1 (bộ não, chân cử động), bài 3 (tai gửi tin về não). Trước SK-169: giỏ Ngửi · Trong bóng tối · Hơi ấm, 6 thẻ (bậc 2), cùng dạng với bài 3 và cùng dãy Quiz. Đích `table` bỏ (app chưa có).
 
 ## Ghi chú
 
@@ -243,7 +243,7 @@ capstone: true
    | `nao-dieu-khien-co-the/w1`: gà trống gáy | 1 | 3 (tray_rooster) |
    | `nao-dieu-khien-co-the/w2`: khóm hoa nhài | 1 | 3 (tray_jasmine, từ `smell`) |
    | ~~`nao-dieu-khien-co-the/q5_helmet`: mũ bảo hiểm nửa đầu~~ | 1 | bài lưu kho (hình câu q4, từ `helmet`). SK-063: bài một câu q5 đổi đáp án sang `q5_coconut` (nửa quả dừa), không còn dùng ảnh mũ bảo hiểm |
-   | `nao-dieu-khien-co-the/q5_pillow`: cái gối | 1 | 3 (q4_pillow) |
+   | `nao-dieu-khien-co-the/q5_pillow`: cái gối | 1 | (bài 3 bỏ q4_pillow, SK-169) |
    | `nao-dieu-khien-co-the/tray_book`: bạn nhỏ đọc sách | 1 | 2 (w1_read); 4 (tray_book, q3_book) |
    | `nao-dieu-khien-co-the/explore_think`: đôi tay ghép tranh | 1 | 4 (tray_puzzle) |
    | `nao-dieu-khien-co-the/tray_bike`: bạn nhỏ đạp xe, đội mũ | 1 | 2 (w1_ride) |

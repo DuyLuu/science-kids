@@ -92,7 +92,7 @@ explanation_wrong.vi: Ngày nắng, Mặt Trời làm mặt đất và không kh
 correct: true
 label.en: the Sun
 label.vi: Mặt Trời
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 
@@ -268,7 +268,7 @@ term_keys: star, gas, huge
 > **Lệch Bảng rà** (Mặt Trăng → Mặt Trời → ngôi sao khác): đã mở bài kiểm như Bảng rà dặn. Ý chính hai có nói khoảng cách, nên giữ `axis`. Nhưng bài này chưa dạy Mặt Trăng gần hơn Mặt Trời (bài bốn, bài tám mới dạy), nên thay Mặt Trăng bằng **mây**: bé có bằng chứng ngay trên trời, mây che được Mặt Trời nên mây ở gần hơn. Ảnh trăng tròn `q1_moon` cũng đang là lựa chọn câu q1, q3, không làm thẻ được.
 > Kiểm trùng Quiz: câu q5 (`order_sequence`) xếp **cỡ** từ nhỏ tới to (núi, Mặt Trăng, Trái Đất, Mặt Trời); Chơi xếp **khoảng cách**, khác trục, không thẻ nào trùng ảnh. Câu q6 dùng ý "ở xa nên trông nhỏ"; Chơi dùng cùng bằng chứng nhưng không hỏi lại câu Na. Bé thấy cỡ và khoảng cách là hai chuyện khác nhau. Ghi cho pm (đề xuất ở ticket).
 > Bỏ khay cũ: Mặt Trời chụp từ vũ trụ, Mặt Trời đang mọc, Mặt Trời trên trời xanh, sao trên dãy đồi, sao trên sa mạc, trăng tròn, đèn đường, đèn lồng giấy. **Ảnh gốc chuyển chỗ:** `tray_street_lamps` → lựa chọn `q3_lamps`; `tray_stars_desert` → lựa chọn `q3_desert`. Ảnh `tray_lantern` thôi dùng (bài bốn cũng bỏ món dùng lại ảnh này). Các món còn lại là "Dùng lại hình", bỏ không ảnh hưởng gốc.
-> Ba thẻ ảnh chụp, cắt vuông 1:1. Không dùng `explore_star` (lựa chọn `q3_sun_space`), `explore_far_suns` (lựa chọn `q1_star`), `tray_stars_desert` (gốc của lựa chọn `q3_desert`) làm thẻ. Thẻ Mặt Trời dùng lại `q3_sun` của *Núi lửa* (ở bài này chỉ là hình câu q1); thẻ mây dùng lại ảnh mây trắng của *Giông, sấm và sét*; **một ảnh mới** (`arrange_far_stars`).
+> Ba thẻ ảnh chụp, cắt vuông 1:1. Không dùng `explore_star` (lựa chọn `q3_sun_space`), `explore_far_suns` (lựa chọn `q1_star`), `tray_stars_desert` (gốc của lựa chọn `q3_desert`) làm thẻ. Thẻ Mặt Trời dùng lại hình câu q1 của bài này (hình gốc `q3_sun` của *Núi lửa* đã chuyển về q1, SK-169); thẻ mây dùng lại ảnh mây trắng của *Giông, sấm và sét*; **một ảnh mới** (`arrange_far_stars`).
 
 ### arrange
 id: 9b681e65-9339-483c-b4b3-d4379797d6dc
@@ -320,11 +320,11 @@ label.en: The Sun
 label.vi: Mặt Trời
 feedback.en: Our star looks big and bright. Near or far?
 feedback.vi: Ngôi sao của ta trông to và sáng. Gần hay xa?
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 > Ba thẻ, không ô mốc (trong `arrange_card_count` Discoverer ba tới sáu). Nhãn EN dài nhất mười một ký tự ("Night stars"), VI dài nhất mười một ("Sao ban đêm"). `feedback` dài nhất chín từ. Hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
-> Ảnh `q3_sun` hai chỗ trong bài (hình câu q1, thẻ này). `alt` hai ảnh dùng lại chép đúng chữ ở bài gốc.
+> Ảnh `q1` hai chỗ trong bài (hình câu q1, thẻ này) và một chỗ ở câu w2. `alt` các ảnh dùng lại chép đúng chữ ở hình gốc.
 
 ## Quiz
 
@@ -338,7 +338,7 @@ version: 1
 dok: 1
 prompt.en: What is the Sun?
 prompt.vi: Mặt Trời là gì?
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: [ảnh] Mặt Trời chói sáng trên bầu trời xanh trong, chụp từ mặt đất, mép dưới có ngọn cây hoặc mái nhà; không chói trắng cả khung; không có người, không có chữ. SK-169 (11/12): hình gốc chuyển về đây từ `q3_sun` của *Núi lửa* (lựa chọn đó đã bỏ); khoảng hai mươi chỗ ở bài khác (Discoverer và Explorer) dùng lại hình này ("Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`"); designer chuyển mục chọn ảnh `q3_sun` của *Núi lửa* sang `q1` của bài này. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 hint.en: Think about what the Sun is made of.
@@ -684,10 +684,10 @@ image.alt.vi: Mặt Trời chụp từ vũ trụ, có một vòng khí sáng
 
 - **Hình giấy cắt style E (sáu, SK-065 mục E):** ô `explore_size` (cung Mặt Trời rất lớn ở mép trái, một chấm Trái Đất nhỏ; vẽ lại 23/11 sau tester lượt 1), ô `explore_grown_up` (bạn nhỏ và người lớn từ phía sau, không ai nhìn lên trời, Mặt Trời không trong khung), hình câu hỏi `q4` (nền vũ trụ trơn) và ba lựa chọn câu q4 (`q4_huge_sun` đúng, kiểu cung Mặt Trời ở mép trái; `q4_same`, `q4_big_earth` cố ý sai tỉ lệ). Không mũi tên, không chữ, không số; Trái Đất theo bộ mảnh chung.
 - **Ảnh Mặt Trời chụp từ vũ trụ (Quyết định 7):** `explore_star`, `q2_gas`, thẻ `our_star_card` là ảnh NASA SDO (đọc credit trang gốc; cắt bỏ chữ, khung ngày giờ). Không dùng ảnh ESA thường (CC BY-SA 3.0 IGO). Không ảnh người nhìn thẳng Mặt Trời; không ảnh Mặt Trời chói trắng cả khung chụp từ mặt đất.
-- **Chơi (SK-117 lô 3):** bảng `axis` ba thẻ ảnh chụp cắt vuông 1:1. **Một ảnh mới** `arrange_far_stars` (trời sao trên hồ lặng hay rặng thông, khác `explore_far_suns` và `q3_desert`). Hai thẻ cắt vuông từ ảnh bài khác: `arrange_clouds` (từ `q1_white` *Giông, sấm và sét*), `arrange_sun` (từ `q3_sun` *Núi lửa*).
+- **Chơi (SK-117 lô 3):** bảng `axis` ba thẻ ảnh chụp cắt vuông 1:1. **Một ảnh mới** `arrange_far_stars` (trời sao trên hồ lặng hay rặng thông, khác `explore_far_suns` và `q3_desert`). Hai thẻ cắt vuông từ ảnh bài khác: `arrange_clouds` (từ `q1_white` *Giông, sấm và sét*), `arrange_sun` (từ `q1` của bài này).
 - **Ảnh mới cần tìm:** ô Học `explore_light` (tia nắng xuyên rừng), `explore_star` (SDO), `explore_far_suns` (trời sao trên đồi); câu q3: đèn đường ban đêm (`q3_lamps`, ảnh gốc cũ của `tray_street_lamps`), trời sao trên sa mạc (`q3_desert`, ảnh gốc cũ của `tray_stars_desert`); bảng Chơi `arrange_far_stars`; thẻ q2 `q2_gas` (vòng khí sáng); thẻ `our_star_card`. Ảnh đèn lồng giấy (`tray_lantern`) thôi dùng từ SK-117 lô 3.
 - **Trời sao:** không thấy dải Ngân Hà rõ nét, không nét nối chòm sao, không chữ (SK-065 mục E).
-- **Dùng lại từ bài khác:** bài một `q6`, `q3_night`; bài hai `explore_orbit`, `q1_moon`; *Bề mặt Trái Đất* bài 1 `surface`, `tray_mountain`, `q4`; *Núi lửa* `q3_sun` (hình câu q1, thẻ Chơi `arrange_sun`); *Giông, sấm và sét* `q1_white` (thẻ Chơi `arrange_clouds`); *Đá và đất* bài 2 `granite`.
+- **Dùng lại từ bài khác:** bài một `q6`, `q3_night`; bài hai `explore_orbit`, `q1_moon`; *Bề mặt Trái Đất* bài 1 `surface`, `tray_mountain`, `q4`; *Giông, sấm và sét* `q1_white` (thẻ Chơi `arrange_clouds`); *Đá và đất* bài 2 `granite`.
 - **Dùng lại trong bài:** `explore_star` (hình câu q2, lựa chọn `q3_sun_space`, thẻ `q5_sun`, từ `glow`), `explore_far_suns` (câu w3, q6, lựa chọn `q1_star`, từ `star`), `q2_gas` (từ `gas`), `explore_size` (từ `huge`).
 - **Bài khác dùng lại:** bài một `explore_far_suns` (thẻ Chơi); bài bốn `explore_far_suns`, `arrange_far_stars` (SK-144 vòng 2); bài tám `explore_star`, `explore_far_suns`.
 - **Màu:** Học: Ánh nắng `vang_hoe`, Một ngôi sao `do_son`, Mặt trời ở xa `cham`, Khổng lồ `gi_dong`, Cùng người lớn `nau_dat`. Chơi: bảng `axis` không có màu nhóm.

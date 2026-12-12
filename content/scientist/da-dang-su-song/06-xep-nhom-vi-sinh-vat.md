@@ -52,7 +52,7 @@ recall_from.kind: lesson
 recall_from.lesson: da-va-dat/the-nao-la-dat-tot
 prompt.en: Dead leaves slowly rot into dark humus in the soil.
 prompt.vi: Lá rụng mục dần thành mùn sẫm màu trong đất.
-image.brief: Dùng lại hình `tray_rotting_leaves` ở bài `da-va-dat/dat-gom-nhung-gi` (hình vẽ). `same_as` không trỏ sang nhóm tuổi khác, nên file chọn ảnh chép nguyên mục hình đó. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
+image.brief: Dùng lại hình `q1_leaves` ở bài `da-va-dat/dat-gom-nhung-gi` (hình vẽ). `same_as` không trỏ sang nhóm tuổi khác, nên file chọn ảnh chép nguyên mục hình đó. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
 image.alt.en: A pile of rotting leaves
 image.alt.vi: Một đống lá mục
 answer: true

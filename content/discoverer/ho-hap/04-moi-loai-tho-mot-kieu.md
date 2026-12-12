@@ -185,7 +185,7 @@ image.alt.vi: Nửa là đất, nửa là biển
 ### explore
 id: 73bfd6cc-6d46-4964-87b1-1406887f854b
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -201,8 +201,8 @@ image.alt.en: A close-up of fish gills
 image.alt.vi: Cận cảnh mang cá
 examples.1.en: oxygen mixes in water, like sugar in tea
 examples.1.vi: ô-xi hoà trong nước, như đường trong cốc trà
-examples.2.en: in at the mouth, out over the gills
-examples.2.vi: nước vào miệng, chảy qua mang rồi ra ngoài
+examples.2.en: in at the mouth, over the gills, out the sides
+examples.2.vi: nước vào miệng, chảy qua mang, rồi ra hai bên đầu
 examples.3.en: sharks, crabs, shrimps and tadpoles have gills
 examples.3.vi: cá mập, cua, tôm và nòng nọc đều có mang
 > Câu của ô nhắc lại ý nền (một câu: K1, ô đầu nhắc lại bài 1), ba ví dụ là phần đào sâu: so sánh "đường trong trà" nhắc lại ô Con vật bài 1 (K4: ô-xi ở trong nước nhưng mắt không thấy), đường đi của nước (chuẩn bị câu q5), mang không chỉ có ở cá (chuẩn bị câu q3, K10: cá mập, tôm, nòng nọc).
@@ -379,7 +379,7 @@ feedback.vi: Châu chấu là côn trùng. Côn trùng thở thế nào?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Bốn format: `true_false` (q1, q6), `fill_blank_bank` (q2, câu Từ mới), `multi_choice` (q3, ba đáp án đúng), `single_choice` (q4, q5). Đúng một câu misconception (q6, `all_animals_have_lungs`). Không câu nào hỏi về an toàn, sức khoẻ.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Năm format (SK-169): `true_false` (q1, q6), `fill_blank_bank` (q2, câu Từ mới), `multi_choice` (q3, ba đáp án đúng), `single_choice` (q4), `order_sequence` (q5). Đúng một câu misconception (q6, `all_animals_have_lungs`). Không câu nào hỏi về an toàn, sức khoẻ.
 > Mọi câu có hình ở câu hỏi; mọi lựa chọn, mọi thẻ từ có hình; trong một câu, các lựa chọn cùng là ảnh chụp.
 
 ### q1
@@ -559,53 +559,49 @@ image.alt.vi: Mặt đất khô nứt thành nhiều mảng
 
 ### q5
 id: fc2e0215-3455-4aad-a2a8-bb11ebab6315
-format: single_choice
-version: 1
+format: order_sequence
+version: 2
 dok: 2
-prompt.en: Why does a fish keep opening its mouth?
-prompt.vi: Vì sao cá cứ há miệng rồi ngậm lại?
+prompt.en: Follow the water through a fish.
+prompt.vi: Em đi theo dòng nước qua cơ thể một con cá nhé.
 image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
 image.alt.en: A goldfish in a tank
 image.alt.vi: Cá vàng trong bể
+answer: q5_mouth, q5_gills, q5_out
 hint.en: Remember where the water goes after the mouth.
 hint.vi: Em nhớ lại nước đi đâu sau khi vào miệng cá nhé.
-explanation_correct.en: Each mouthful of water gives its gills new oxygen.
-explanation_correct.vi: Mỗi ngụm nước đưa thêm ô-xi cho mang của cá.
-explanation_wrong.en: The fish is breathing as water flows over its gills.
-explanation_wrong.vi: Cá đang thở, nước chảy qua mang của cá.
-> DOK 2: giải thích một điều bé đã thấy ở bể cá (cá há miệng liên tục) bằng đường đi của nước ở ô Mang (ví dụ một tới ba). Bẫy "thổi bong bóng": bé hay thấy bọt khí trong bể cá và nghĩ cá thổi ra.
-> [CẦN KIỂM] Cá há miệng, ngậm miệng và mở nắp mang để bơm nước qua mang. Bọt khí trong bể phần lớn từ máy sục khí; cá đôi khi nhả bọt nhỏ.
-> Ba lựa chọn là ba ảnh chụp mới, cùng khung; không ảnh nào bé đã gặp. Theo hình designer chọn 22/11: hai ảnh chụp trong nước (cá koi há miệng, bọt khí), ảnh thức ăn là viên thức ăn trong chậu (không có ảnh hợp lệ thức ăn nổi trên mặt nước). Ảnh thức ăn khác nền với hai ảnh kia, nhưng là lựa chọn sai, nên không làm nổi đáp án đúng; nhờ tester xem trên máy.
+explanation_correct.en: The order is mouth, gills, then out. Gills take oxygen from the water.
+explanation_correct.vi: Thứ tự là miệng, mang, rồi ra ngoài. Mang lấy ô-xi từ nước.
+explanation_wrong.en: Water goes in the mouth, over the gills, then out.
+explanation_wrong.vi: Nước vào miệng, chảy qua mang, rồi ra ngoài.
+> SK-169 vòng 2 (12/12, L6e): `prompt` bỏ "Where does it go first?" (câu xếp ba bước, không hỏi một chỗ); ví dụ hai ô Mang thêm "out the sides" ("in at the mouth, over the gills, out the sides") để thẻ "sides of the head" có chỗ dạy; `explore` `version` 1 thành 2. Ảnh thẻ `q5_gills` (designer: cá há miệng, chưa thấy khe mang): brief đổi, cần ảnh thấy rõ nắp mang hay khe mang bên đầu cá, khác ảnh `q5_mouth`; `q5_out` vẫn là khe mang cá mập (hai bên đầu).
+> version 1 thành 2 (SK-169): câu `single_choice` ("Vì sao cá cứ há miệng?", đáp án "để thở") đổi thành `order_sequence` ba thẻ. Lý do: cả chủ đề `ho-hap` chưa có câu `order_sequence` (R3). Thứ tự là thứ tự thật của ô Học "Gills" (nước vào miệng, chảy qua mang, ra hai bên đầu). Ý "cá há miệng để thở, không để ăn hay thổi bong bóng" vẫn nằm ở ô Học và `explanation_correct`.
+> K10: Chơi bài này là giỏ (Mang, Da ẩm, Lỗ thở nhỏ), không có chuỗi nào trùng. Bẫy "thổi bong bóng" của câu cũ bỏ; không câu khác dựa vào nó. Bài một đã hỏi "cá thở bằng mang" (q2), không trùng thứ tự.
+> DOK 2: bé nối ba bước của ô Mang thành một đường đi. Ba thẻ cùng kiểu ảnh chụp, cắt dọc khoảng 0,72:1, cắt riêng từ ba ảnh có sẵn (không `same_as` tới ảnh ngang). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+> [CẦN KIỂM] Cá há miệng đưa nước vào, nước chảy qua mang, thoát ra qua khe mang hai bên đầu (cách giản lược cho trẻ, như ô Học "Gills").
 
-#### option q5_eat
-correct: false
-feedback.en: A fish eats now and then, not all the time.
-feedback.vi: Cá chỉ ăn lúc có thức ăn, không ăn suốt.
-label.en: to eat
-label.vi: để ăn
-image.brief: [ảnh] Mấy viên thức ăn cho cá nổi trên mặt nước bể hoặc mặt ao, chụp gần; không có cá đang đớp, không có tay người, không có bao bì, nhãn hiệu hay chữ. Từ khoá tìm ảnh (EN): fish food pellets floating water
-image.alt.en: Fish food pellets
-image.alt.vi: Những viên thức ăn cho cá
-> Theo hình designer chọn (SK-063, ghi chú designer 22/11, mục 1): không có ảnh hợp lệ thức ăn cá nổi trên mặt nước mà không có cá đang đớp; ảnh đang dùng là viên thức ăn cá trong chậu nhựa, chụp từ trên xuống (CC0). `alt` đổi theo ảnh (trước: "Fish food floating on the water" · "Thức ăn cho cá nổi trên mặt nước"). Nhãn "to eat" · "để ăn", `feedback` và câu q5 không đổi, vẫn đúng nghĩa: ảnh là thức ăn của cá. Brief giữ, phòng khi sau này có ảnh đúng brief. `alt` không có trong chữ bé nghe, không cần chạy lại `tts`.
-
-#### option q5_breathe
-correct: true
-label.en: to breathe
-label.vi: để thở
-image.brief: [ảnh] Cận đầu một con cá (cá chép, cá koi hay cá vàng) nhìn thẳng hoặc hơi chếch, miệng đang mở, thấy mép nắp mang hơi hé; trong nước, không có thức ăn, không có bọt khí to; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): fish mouth open close up underwater
+#### item q5_mouth
+label.en: mouth
+label.vi: miệng cá
+image.brief: [ảnh] Cận đầu một con cá (cá chép, cá koi hay cá vàng) nhìn thẳng hoặc hơi chếch, miệng đang mở, thấy mép nắp mang hơi hé; trong nước, không có thức ăn, không có bọt khí to; không có tay người, không có chữ; cắt thẻ dọc khoảng 0,72:1. SK-169: ảnh gốc của lựa chọn cũ `q5_breathe` (đã bỏ), nay là hình gốc của thẻ này; designer chuyển mục chọn ảnh `q5.q5_breathe` sang `q5.q5_mouth`. Từ khoá tìm ảnh (EN): fish mouth open close up underwater
 image.alt.en: A fish with its mouth open
 image.alt.vi: Con cá đang há miệng
-> Theo hình designer chọn (SK-063, ghi chú designer 22/11, mục 2): cá koi há miệng rõ, không thấy nắp mang hé. `alt` và chữ của câu q5 không nói nắp mang (giải thích chỉ nói nước chảy qua mang), nên không đổi; không cần chạy lại `tts`.
 
-#### option q5_bubbles
-correct: false
-feedback.en: A fish opens its mouth even with no bubbles.
-feedback.vi: Cá vẫn há miệng cả khi không có bọt nào.
-label.en: to blow bubbles
-label.vi: để thổi bong bóng
-image.brief: [ảnh] Chuỗi bọt khí nổi lên trong nước trong, nền xanh mờ, chụp gần; không có cá, không có máy sục khí hay ống dây thấy rõ, không có chữ. Khác ảnh bể cá sục khí (từ `oxygen` bài một). Từ khoá tìm ảnh (EN): air bubbles rising water close up
-image.alt.en: Bubbles rising in water
-image.alt.vi: Bọt khí nổi lên trong nước
+#### item q5_gills
+label.en: gills
+label.vi: mang cá
+image.brief: [ảnh] Cận đầu một con cá sống đang bơi trong nước, nhìn nghiêng, thấy rõ nắp mang bên đầu (miệng khép hay hé nhẹ); không cá chết, không cá trên thớt hay trong chợ, không tay người, không chữ; cắt thẻ dọc khoảng 0,72:1. Ảnh riêng của thẻ (không dùng lại `q2_gills`). Từ khoá tìm ảnh (EN): live fish head side view gill cover underwater
+image.alt.en: A live fish with its gill cover showing
+image.alt.vi: Con cá sống để lộ nắp mang
+> version giữ (SK-169): alt theo ảnh (cá sống, thấy nắp mang).
+
+#### item q5_out
+label.en: sides of the head
+label.vi: hai bên đầu cá
+image.brief: Dùng lại hình `q3_shark` của bài này (cá mập bơi nghiêng, thấy khe mang), cắt riêng thẻ dọc khoảng 0,72:1 quanh phần đầu và khe mang. Từ khoá tìm ảnh (EN): reef shark side view gill slits
+image.alt.en: A shark's head with gill slits
+image.alt.vi: Đầu cá mập thấy các khe mang
+> Ba thẻ cùng là ảnh chụp, không lộ thứ tự qua nhãn. Bỏ ba khoá lựa chọn cũ `q5_eat`, `q5_breathe`, `q5_bubbles`: `q5_breathe` thành nguồn của thẻ `q5_mouth`. **Hình `q5_bubbles` đã chuyển gốc sang `dai-duong/08-sinh-vat-phu-du` (`q1.q1_bubbles`, SK-169 đồng bộ 11/12)**; bài này không còn giữ hình đó, designer chuyển mục chọn ảnh rồi gỡ.
 
 ### q6
 id: d917043b-51ca-40e7-b7ec-6d48a8291bf4
@@ -724,7 +720,7 @@ image.alt.vi: Cá thòi lòi trên bãi bùn ướt
 - **Loại hình:** ảnh chụp thật là chính (CC0, PD, PDM, CC BY có ghi công; không BY-SA, NC, ND; không AI). Không có hình tự vẽ mới. Riêng câu w1, w2 dùng lại hình của bài ba, bài hai (đúng như câu cũ ở bài lưu kho; phần lớn là hình tự vẽ của designer 10/11). Hình không có chữ.
 - **Ảnh mới cần tìm (bảy):**
   - Học: `explore_skin` (ếch da bóng ướt, không thấy ao); `explore_holes` (sâu bướm thấy hàng lỗ thở).
-  - Quiz: `q3_shark` (cá mập bơi nghiêng, thấy khe mang); `q5_eat` (viên thức ăn cá nổi); `q5_breathe` (cận đầu cá há miệng); `q5_bubbles` (chuỗi bọt khí, không có cá).
+  - Quiz: `q3_shark` (cá mập bơi nghiêng, thấy khe mang); SK-169: q5 là `order_sequence` ba thẻ dọc cắt riêng từ `q5_mouth` (miệng cá, gốc từ `q5_breathe` cũ), `vi-sao-ta-phai-tho/q2_gills` (mang), `q3_shark` (khe mang); gỡ lựa chọn `q5_eat`; `q5_bubbles` đã chuyển gốc sang `dai-duong/08`.
   - Thưởng: `mudskipper` (cá thòi lòi trên bùn).
 - **Dùng lại** (mọi "Dùng lại hình" trỏ thẳng hình gốc):
   - *Hô hấp*: `vi-sao-ta-phai-tho/q2_gills` (ô Mang, thẻ q2_gills), `whale` (ô Con nào cũng cần ô-xi; món tray_whale bỏ ở SK-079), `tray_shrimp` (q3), `q4` (hình câu q3); `duong-di-cua-khong-khi/q6` (w2); `tho-khi-chay-nhay/q1`, `q3_chess`, `q3_hammock`, `tray_rope` (w1).
@@ -760,7 +756,7 @@ image.alt.vi: Cá thòi lòi trên bãi bùn ướt
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: insect, breathing holes, skin).
   - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_gills`, `tray_skin`, `tray_holes`), năm thẻ (2·1·2), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1, w3), `true_false` (w2, đáp án Sai). DOK một. `recall_from.lesson`: `ho-hap/tho-khi-chay-nhay`, `ho-hap/duong-di-cua-khong-khi`, `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (đều đã có id).
-  - Quiz: `true_false` (q1 Đúng, q6 Sai, `speaker: na`), `fill_blank_bank` (q2, một ô trống, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, ba đúng), `single_choice` (q4, q5, ba lựa chọn). Bốn format, đều hiện được ở app hiện tại.
+  - Quiz: `true_false` (q1 Đúng, q6 Sai, `speaker: na`), `fill_blank_bank` (q2, một ô trống, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, ba đúng), `single_choice` (q4, ba lựa chọn), `order_sequence` (q5, SK-169, ba thẻ dọc). Năm format, đều hiện được ở app hiện tại.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
   - Câu có `misconception`: q6, key `all_animals_have_lungs` (key mới ở `_topic.md`, `id:` trống, chạy `ids` cho `_topic.md`).
 - **`order: 4`** trùng `order` với bài lưu kho `04-giu-phoi-khoe.md` (`archived: true`). Nếu `validate`, `ids` hay `build` báo trùng thì dừng, báo PM (phương án dự phòng ở SK-063 mục A: đổi `order` bài lưu kho thành 91–99).

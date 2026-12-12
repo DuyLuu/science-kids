@@ -89,7 +89,7 @@ explanation_wrong.vi: Đáp án là lượng nước. Phải giữ nguyên lư�
 correct: true
 label.en: the amount of water
 label.vi: lượng nước
-image.brief: Dùng lại hình `tray_same_water` ở bài `da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon`.
+image.brief: Dùng lại hình `q3_water` ở bài `da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon`.
 image.alt.en: One jug of water for both bottles
 image.alt.vi: Một ca nước dùng cho cả hai chai
 
@@ -99,7 +99,7 @@ feedback.en: The kind of soil is the one thing you change.
 feedback.vi: Loại đất là thứ duy nhất mình đổi.
 label.en: the kind of soil
 label.vi: loại đất
-image.brief: Dùng lại hình `tray_sand_clay` ở bài `da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon`.
+image.brief: Dùng lại hình `q3_kind` ở bài `da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon`.
 image.alt.en: A pile of sandy soil and a pile of clay
 image.alt.vi: Một đống đất cát và một đống đất sét
 
@@ -109,7 +109,7 @@ feedback.en: That is the result. You watch it, not set it.
 feedback.vi: Đó là kết quả. Mình quan sát nó, không đặt sẵn nó.
 label.en: how much water drips out
 label.vi: lượng nước nhỏ giọt ra
-image.brief: Dùng lại hình `tray_drips` ở bài `da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon`.
+image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": đáy một chai thí nghiệm nhỏ giọt xuống cốc nhựa trong, trong cốc có một ít nước, không có vạch số; nền kem trơn; không có chữ. SK-169 (11/12): hình gốc chuyển về đây từ món Chơi `tray_drips` của *Nước thấm qua đất nào nhanh hơn* (đã bỏ); không bài nào khác dùng lại. Designer chuyển mục chọn ảnh `tray.tray_drips` của bài đó sang `w2.w2_drips` của bài này.
 image.alt.en: Water dripping into a cup
 image.alt.vi: Nước nhỏ giọt vào cốc
 
@@ -518,6 +518,7 @@ explanation_wrong.en: The answer is light and water. That bar is tallest.
 explanation_wrong.vi: Đáp án là cây có ánh sáng và nước. Cột ấy cao nhất.
 > DOK 2: đọc biểu đồ và nối với ý chính một (cây đủ thứ cần thì khoẻ nhất). Ba cột cùng một màu; câu hỏi không kể tên ba cây theo thứ tự. Hình câu không cho thấy kết quả (không lộ đáp án).
 > [CẦN KIỂM] `value` ba, một, tám là số minh hoạ (cây trong tối rụng bớt lá, cây không nước héo rụng lá), chưa lấy từ thí nghiệm thật. Mỗi cột chỉ khác cột "light and water" một thứ (thiếu sáng, hay thiếu nước), đúng tinh thần thử nghiệm công bằng.
+> SK-169 (12/12, pm nhận `arrange_layout_mismatch`; `version` giữ): bài có `thinking_tool: spectrum` khớp Chơi `axis` (thang ít → nhiều sáng); câu 5 là biểu đồ cột (`picture_bar_chart`), kỹ năng đọc số liệu từ một thử nghiệm, khác Chơi và không trùng chuỗi nào của Chơi hay câu khác (K10), nên không lệch ý dù validate báo hình `comparison` khác `spectrum`.
 
 #### bar q5_bar_dark
 label.en: in the dark

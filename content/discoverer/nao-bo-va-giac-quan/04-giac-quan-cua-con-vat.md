@@ -249,115 +249,75 @@ term_keys: whiskers, warmth, feelers
 
 ## Chơi
 
-> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu giác quan của con vật vào ba giỏ: để ngửi (mũi chó, râu kiến), dùng trong bóng tối (mắt cú, ria mèo), cảm nhận hơi ấm (hố cảm nhiệt của rắn, râu muỗi). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
-> Trò chơi dùng ngay ba ô Mũi thính, Mắt nhìn đêm, Giác quan đặc biệt. Râu muỗi là điều mới nhỏ, nối với ví dụ "muỗi tìm tới làn da ấm". Lời `done` nói ý chính ba.
-> **Bỏ hai món bẫy** (mai rùa, cánh cò; nhóm `limit` "Not a sense"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý của bẫy cũ (bộ phận giúp con vật sống nhưng không phải giác quan) đã có ở Quiz: câu q2 có hai thẻ từ sai là đuôi (giữ thăng bằng) và bàn chân (đi, trèo) của mèo, đều là bộ phận không dùng để cảm nhận làn gió. Không đề xuất câu mới. Hai hình bẫy đều dùng lại hình của chủ đề khác (`khung-long/vi-sao-khung-long-bien-mat/q3_turtle`, `ho-hap/vi-sao-ta-phai-tho/tray_egret`), không bài nào dùng lại từ bài này.
-> **Ảnh giỏ không lấy ô Học được:** ba ô Mũi thính, Mắt nhìn đêm, Giác quan đặc biệt đã là ảnh của ba thẻ (mũi chó, mắt cú, đầu rắn); ô Giống em là hình ghép năm giác quan của người. Ảnh giỏ vì vậy là ảnh gợi giác quan, không cùng con vật với thẻ nào, để bé không xếp bằng cách ghép hai ảnh giống nhau:
-> - "Smell": gấu đang hếch mõm đánh hơi (`q3_bear`, lựa chọn đúng của câu q3 "tìm thức ăn nhờ mùi", cùng vai);
-> - "In the dark": hàng cây lúc chạng vạng (hình câu q1, không có con vật);
-> - "Warmth": **ảnh mới**, ảnh nhiệt của một con chuột (brief ở giỏ). Không dùng ảnh rắn của câu q5 vì trùng loài với thẻ rắn. (PM chốt qua đêm, Duy xem lại: nếu không có ảnh nhiệt hợp giấy phép, không chữ, designer báo; phương án dự phòng là hình vẽ bàn tay `day-than-kinh-truyen-tin/q5_hand` hơ gần một cốc nước ấm, cần vẽ mới.)
-> Kệ sáu thẻ, toàn ảnh chụp; chỉ con muỗi trên cánh tay có da người (không thấy mặt), như hình gốc của bài hai. App xáo kệ mỗi lượt học.
+> version 1 thành 2 (SK-169): đổi Chơi từ giỏ ba nhóm (`sort_into_groups`: Ngửi, Trong bóng tối, Hơi ấm; sáu thẻ) sang `arrange_board/cycle`, bài cuối thành capstone `tier: 4`. Lý do: cùng dạng Chơi với bài 3 (R2), chủ đề chỉ có hai dạng (R2), và bài cuối chưa ráp ý cả chủ đề (R4). Nội dung gốc của giỏ cũ (mũi chó, mắt cú, ria mèo, hố cảm nhiệt, râu muỗi, râu kiến) vẫn có ở ô Học và câu q1 tới q5.
+> **Vòng 2 (12/12, L2, chọn (a), tester review vòng 1):** bỏ hai thẻ `arrange_nerve`, `arrange_brain`. Lý do: (1) thứ tự "tai → dây thần kinh → não → chân" không duy nhất, vì dây thần kinh vừa đưa tin lên não vừa đưa lệnh xuống chân (bài 2, ô "From the brain"), bé nghĩ "tai → não → dây thần kinh → chân" cũng đúng; (2) đoạn "tai → dây thần kinh → não" lặp y chuỗi `order_sequence` q4 của bài 3 (lần thứ ba trong chủ đề); (3) Chơi không luyện ý riêng của bài 4.
+> **Chu kỳ mới, thứ tự duy nhất theo khoảng cách (ý riêng của bài 4: mỗi giác quan có tầm riêng):** tai mèo nghe tiếng sột soạt từ xa (ô mốc) → mắt nhìn thấy bóng khi trời tối mờ (ô "Night eyes", ví dụ ba: mèo nhìn rõ lúc chiều muộn) → ria cảm nhận khi con mồi ở sát (ô "Special senses", ví dụ ba, và q2) → chân bật lên vồ → tai lại nghe tiếng mới, vòng lại bắt đầu. Nghe được từ xa nhất, nhìn khi lại gần, ria chỉ chạm tới khi sát; bé đặt theo "xa → gần", không cần biết điều chưa học. Lý do giữ `cycle` (không lùi `row`): một cuộc săn lặp lại thật, ô cuối nối về ô mốc tự nhiên; vẫn khác bài 3 (bài 3 xếp `order_sequence`/Chơi theo dây thần kinh, không có cycle) nên `topic_play_variety` giữ nguyên.
+> Hai hình mới (hình vẽ cùng nét bộ giác quan): mắt mèo nhìn trong chạng vạng (`arrange_eyes`), ria mèo sát một vật nhỏ (`arrange_whiskers`); ô mốc `arrange_listen` giữ; `arrange_legs` vẽ lại thấy mèo bật lên vồ (L2: ảnh cũ chỉ thấy mông và hai chân sau mèo đang đứng). Không còn dùng lại `q4_nerve`, `q2_brain`: designer gỡ chỗ mượn.
+> Nếu thấy vòng này gượng, lùi về `row` (bốn ô một chiều), vẫn `tier: 4`. Giữ `cycle` vì tin đi về não rồi não ra lệnh đi ra (ô Học "From the brain" ở bài hai), nên vòng kín đúng ý.
+> K10: không câu Quiz nào hỏi thứ tự này. q3 (mũi tìm thức ăn), q5 (hơi ấm) hỏi giác quan nào của con vật nào, không hỏi chuỗi; không lộ đáp án. Câu q2 (ria mèo, điền từ `whiskers`) và thẻ ria của Chơi (vòng 2) cùng ý ở hai mức: Chơi xếp ria theo tầm gần, q2 hỏi tên từ; ghi cho tester K10. Không có câu `order_sequence` ở bài.
+> `feedback` thẻ bé đặt tả việc của thẻ, không nói ô. Bé đặt ba thẻ (mắt, ria, chân; vòng 2). Cách chơi ở iPad hay iPhone do app lo.
+> [CẦN KIỂM] Vòng mèo nghe, tin về não, não ra lệnh, chân vồ: cách giản lược cho trẻ bảy đến chín tuổi (không nói tuỷ sống, phản xạ).
 
-### tray
+### arrange
 id: 31283bd0-6973-4f61-abc3-e4e9fca2c716
-type: sort_into_groups
-version: 1
-prompt.en: Sort the animal senses.
-prompt.vi: Em xếp giác quan của con vật vào đúng giỏ nhé.
-messages.start.en: Look at each body part. What does it sense?
-messages.start.vi: Em xem từng bộ phận. Nó giúp con vật cảm nhận điều gì?
-messages.done.en: Great! Each animal has senses that fit its life.
-messages.done.vi: Tuyệt! Mỗi con vật có giác quan hợp với cách sống của nó.
-> `prompt` bốn từ, `start` hai câu năm và bốn từ, `done` chín từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá), nói ý chính ba. `start` không nêu tên giỏ.
-> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
+type: arrange_board
+version: 2
+layout: cycle
+prompt.en: Follow a cat hunting at night.
+prompt.vi: Em đi theo một chú mèo đang săn mồi ban đêm nhé.
+fixed: arrange_s1
+messages.start.en: The cat hears a rustle. What happens next?
+messages.start.vi: Mèo nghe thấy tiếng sột soạt. Điều gì xảy ra tiếp theo?
+messages.done.en: Yes! Far to near, each sense helps the cat hunt.
+messages.done.vi: Đúng rồi! Từ xa tới gần, giác quan nào cũng giúp mèo săn mồi.
+> `prompt` sáu từ, `start` hai câu năm và bốn từ, `done` chín từ (vòng 2 đổi chữ `done`; chạy lại `tts`). Không `background_image` (ô tuỳ chọn). Ô mốc là ô đầu.
 
-#### group tray_smell
-label.en: Smell
-label.vi: Ngửi
-color: gi_dong
-image.brief: Dùng lại hình `q3_bear`. Từ khoá tìm ảnh (EN): brown bear sniffing air meadow
-image.alt.en: A bear in a meadow
-image.alt.vi: Con gấu trên đồng cỏ
+#### slot arrange_s1
+answer: arrange_listen
 
-#### group tray_dark
-label.en: In the dark
-label.vi: Trong bóng tối
-color: cham
-image.brief: Dùng lại hình `q1`. Từ khoá tìm ảnh (EN): forest edge dusk twilight trees
-image.alt.en: Trees in the evening
-image.alt.vi: Hàng cây lúc chạng vạng
+#### slot arrange_s2
+answer: arrange_eyes
 
-#### group tray_warmth
-label.en: Warmth
-label.vi: Hơi ấm
-color: do_son
-image.brief: [ảnh] Ảnh nhiệt (chụp bằng máy ảnh hồng ngoại) của một con chuột hoặc một con mèo nằm yên: thân con vật sáng màu vàng cam, nổi rõ trên nền xanh tím tối; thấy được hình dáng cả con; không có thang nhiệt độ, không có con số, không có chữ, không có logo máy ảnh, không có người. Ưu tiên ảnh PD hoặc CC0, CC BY trên Wikimedia Commons; nếu ảnh có thang nhiệt ở mép thì cắt bỏ phần đó. Không dùng ảnh AI. Từ khoá tìm ảnh (EN): thermal image mouse infrared
-image.alt.en: A heat picture of a mouse
-image.alt.vi: Ảnh nhiệt của con chuột
-> Ảnh mới (SK-079). Ảnh nhiệt cho bé thấy hơi ấm của con vật mà mắt người không thấy (ý chính hai), nối với câu ô Học "Some snakes feel a mouse's warmth in the dark." Nếu ảnh là con mèo thì `alt` đổi "A heat picture of a cat" · "Ảnh nhiệt của con mèo". [CẦN KIỂM] Màu ảnh nhiệt tuỳ máy; designer chọn ảnh mà thân con vật sáng hơn hẳn nền.
-> Ba tên giỏ giữ như nhóm khay cũ. Khác dạng ngữ pháp (động từ, cụm nơi chốn, danh từ), nhưng đổi tên thì ô Học và lời Quiz không còn khớp chữ; giữ (PM chốt qua đêm, Duy xem lại).
+#### slot arrange_s3
+answer: arrange_whiskers
 
-#### item tray_dog_nose
-label.en: Dog's nose
-label.vi: Mũi chó
-group: tray_smell
-image.brief: Dùng lại hình `explore_nose`. Từ khoá tìm ảnh (EN): dog nose close up
-image.alt.en: A dog's wet nose
-image.alt.vi: Mũi ướt của chú chó
-feedback.en: What does a dog do with its wet nose?
-feedback.vi: Chú chó dùng cái mũi ướt để làm gì?
+#### slot arrange_s4
+answer: arrange_legs
 
-#### item tray_owl_eyes
-label.en: Owl's eyes
-label.vi: Mắt cú
-group: tray_dark
-image.brief: Dùng lại hình `explore_night`. Từ khoá tìm ảnh (EN): great horned owl perched
-image.alt.en: An owl on a branch
-image.alt.vi: Con cú đậu trên cành
-feedback.en: When does an owl hunt? Look at its big eyes.
-feedback.vi: Cú đi săn lúc nào? Em nhìn đôi mắt to của cú nhé.
+#### card arrange_listen
+label.en: Ears hear it far off
+label.vi: Tai nghe từ xa
+image.brief: [hình vẽ] Hình vẽ cùng nét, cùng nền kem với bộ giác quan của chủ đề: một chú mèo vằn nhìn nghiêng, hai tai vểnh lên về phía trước, đầu hơi nghiêng, mắt nhìn xuống, không con mồi trong hình; không chữ. Crop vuông 1:1. Từ khoá tìm ảnh (EN): cat ears up listening
+image.alt.en: A cat with its ears up
+image.alt.vi: Chú mèo vểnh tai lên
 
-#### item tray_mosquito
-label.en: Mosquito's feelers
-label.vi: Râu muỗi
-group: tray_warmth
-image.brief: Dùng lại hình `day-than-kinh-truyen-tin/explore_to_brain`
-image.alt.en: A mosquito on an arm
-image.alt.vi: Con muỗi đậu trên cánh tay
-feedback.en: What does a mosquito look for on your arm?
-feedback.vi: Muỗi tìm điều gì trên cánh tay em?
-> [CẦN KIỂM] như ô Giác quan đặc biệt (muỗi cảm nhận hơi ấm bằng râu). Nếu chuyên môn không xác nhận "bằng râu", đổi nhãn thành "Mosquito" · "Con muỗi" (giỏ Hơi ấm vẫn đúng).
+#### card arrange_eyes
+label.en: Eyes see at night
+label.vi: Mắt thấy khi gần tối
+image.brief: [hình vẽ] Hình vẽ cùng nét, cùng nền kem với bộ giác quan: đầu một chú mèo vằn nhìn nghiêng trong buổi chạng vạng tím, đôi mắt to sáng nhìn về phía trước, tai vểnh; không con mồi, không chữ. Crop vuông 1:1. Khác `arrange_listen` (mắt nhìn xuống, trời không tím). Hình mới (vòng 2). Từ khoá tìm ảnh (EN): cat eyes evening side view
+image.alt.en: A cat's big eyes in the evening
+image.alt.vi: Đôi mắt to của mèo buổi chiều muộn
+feedback.en: Eyes catch light. Is the mouse far or near?
+feedback.vi: Mắt đón ánh sáng. Con chuột ở xa hay ở gần?
 
-#### item tray_ant_feelers
-label.en: Ant's feelers
-label.vi: Râu kiến
-group: tray_smell
-image.brief: Dùng lại hình `tray_ant` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): weaver ant on leaf close up
-image.alt.en: An ant on a leaf
-image.alt.vi: Con kiến trên lá
-feedback.en: Ants follow trails. What do their feelers pick up?
-feedback.vi: Kiến đi theo vệt. Râu kiến nhận ra điều gì?
+#### card arrange_whiskers
+label.en: Whiskers feel it close
+label.vi: Ria cảm nhận ở gần
+image.brief: [hình vẽ] Hình vẽ cùng nét, cùng nền kem với bộ giác quan: mõm một chú mèo vằn nhìn gần, ria dài chĩa ra về phía một chiếc lá nhỏ ngay sát đầu ria; không con mồi, không chữ. Crop vuông 1:1. Hình mới (vòng 2). Từ khoá tìm ảnh (EN): cat whiskers close to leaf drawing
+image.alt.en: A cat's whiskers near a leaf
+image.alt.vi: Ria mèo sát một chiếc lá
+feedback.en: Whiskers feel air move. Is the mouse far or near?
+feedback.vi: Ria cảm nhận làn gió. Con chuột ở xa hay ở gần?
 
-#### item tray_snake_pits
-label.en: Snake's heat holes
-label.vi: Hố cảm nhiệt của rắn
-group: tray_warmth
-image.brief: Dùng lại hình `explore_special`. Từ khoá tìm ảnh (EN): pit viper head heat pit close up
-image.alt.en: A snake's head up close
-image.alt.vi: Đầu con rắn nhìn gần
-feedback.en: What do these tiny holes feel?
-feedback.vi: Những hố nhỏ này cảm nhận được gì?
-
-#### item tray_cat_whiskers
-label.en: Cat's whiskers
-label.vi: Ria mèo
-group: tray_dark
-image.brief: Dùng lại hình `q2_whiskers`. Từ khoá tìm ảnh (EN): cat face whiskers close up
-image.alt.en: A cat's long whiskers
-image.alt.vi: Những sợi ria dài của mèo
-feedback.en: How does a cat find its way at night?
-feedback.vi: Ban đêm, mèo dò đường bằng cách nào?
-> `feedback` sáu thẻ sáu tới mười từ EN, hỏi bộ phận đó giúp con vật làm gì, lúc nào; không gọi tên giỏ. Thẻ rắn không nói "dark" để khỏi đẩy bé sang giỏ "In the dark".
+#### card arrange_legs
+label.en: Legs jump
+label.vi: Chân bật lên
+image.brief: [hình vẽ] Hình vẽ cùng nét, cùng nền kem với bộ giác quan: cả một chú mèo vằn đang bật lên vồ, thân vươn dài giữa không trung, hai chân sau vừa rời đất, hai chân trước duỗi ra phía trước; nhìn nghiêng; không con mồi, không chữ. Crop vuông 1:1. Vẽ lại (vòng 2, L2): bản cũ chỉ thấy mông và hai chân sau mèo đang đứng. Từ khoá tìm ảnh (EN): cat pouncing mid air side view
+image.alt.en: A cat leaping up to pounce
+image.alt.vi: Chú mèo bật lên vồ mồi
+feedback.en: Strong back legs push the cat forward.
+feedback.vi: Hai chân sau khoẻ đẩy mèo lao về phía trước.
+> Khoá giỏ và thẻ cũ bỏ: `tray_smell`, `tray_dark`, `tray_warmth`, `tray_dog_nose`, `tray_owl_eyes`, `tray_mosquito`, `tray_ant_feelers`, `tray_snake_pits`, `tray_cat_whiskers` (designer grep `same_as` và "Dùng lại hình" trước khi gỡ: `tray_ant` của `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` và `day-than-kinh-truyen-tin/explore_to_brain` mất một chỗ dùng; ảnh nhiệt chuột mới của giỏ "Hơi ấm" không còn cần). Hình gốc `q3_bear`, `q1`, `explore_nose`, `explore_night`, `explore_special`, `q2_whiskers` vẫn dùng ở ô Học và Quiz.
 
 ## Quiz
 
@@ -744,7 +704,7 @@ image.alt.vi: Con cá trê có râu dài
   | `tray_ant` kiến (Explorer) | thẻ `tray_ant_feelers`, q3_ant | 2 |
   | `explore_to_brain` muỗi (bài hai) | thẻ `tray_mosquito` | 1 |
 - **Hai ảnh cú, hai ảnh rắn có chủ ý:** ô Học dùng cú sừng mắt to (`explore_owl` của Explorer) và đầu rắn cận (`explore_special`); câu q1, q5 dùng ảnh cú, ảnh rắn khác, để đáp án đúng không là ảnh duy nhất bé đã gặp ở phần Học.
-- **Cùng kiểu trong một câu:** q1, q3, q5 là ảnh con vật; q2 ba ảnh cận bộ phận mèo cùng cỡ; q4 ba hình vẽ của bộ giác quan; w1 ba hình vẽ. Kệ Chơi sáu thẻ toàn ảnh chụp; ba giỏ cũng là ảnh chụp (SK-079).
+- **Cùng kiểu trong một câu:** q1, q3, q5 là ảnh con vật; q2 ba ảnh cận bộ phận mèo cùng cỡ; q4 ba hình vẽ của bộ giác quan; w1 ba hình vẽ. **Bảng Chơi (SK-169):** bốn thẻ cùng kiểu hình vẽ cùng nét, nền kem: hai hình vẽ mới (`arrange_listen`, `arrange_legs`, mèo vằn) và hai hình dùng lại (`q4_nerve`, `q2_brain`), crop vuông 1:1. Không còn bảng ảnh số chỗ dùng cho giỏ: các dòng bảng dưới nhắc `tray_*`, giỏ "Smell", "In the dark", "Warmth" là trạng thái cũ, cập nhật sau `images check` (đã gỡ thẻ `tray_dog_nose`, `tray_owl_eyes`, `tray_snake_pits`, `tray_cat_whiskers`, `tray_ant_feelers`, `tray_mosquito`, ba giỏ và ảnh nhiệt mới; mỗi ảnh gốc mất một chỗ dùng).
 - **Không lộ đáp án:** hình câu q1 là bìa rừng không có con vật; q3 là ngô nướng; q4 là con cú (vật được hỏi), không thấy chuột; q5 là cái hang trống; q6 là chó nằm, không đang đánh hơi.
 - **An toàn, không gây sợ:** rắn không há miệng, không nanh, không đang bắt mồi; không cảnh săn mồi, không máu; gấu ở xa, không có người gần; muỗi trên cánh tay không thấy máu (hình gốc bài hai).
 - **Màu:** Học: Giống em `vang_hoe`, Mũi thính `gi_dong`, Mắt nhìn đêm `cham`, Giác quan đặc biệt `do_son`. Giỏ: Ngửi `gi_dong`, Trong bóng tối `cham`, Hơi ấm `do_son`.
@@ -754,13 +714,13 @@ image.alt.vi: Con cá trê có râu dài
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: whiskers, warmth, feelers).
-  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_smell`, `tray_dark`, `tray_warmth`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
+  - Chơi (SK-169): `arrange_board` (`arrange`), `layout: cycle`, bốn ô, `fixed: arrange_s1` (ô mốc `arrange_listen`), ba thẻ bé đặt (`arrange_eyes`, `arrange_whiskers`, `arrange_legs`; vòng 2, thay `arrange_nerve`, `arrange_brain`) → ios-dev sửa `boards` trong `SK169…` theo khoá mới, không `background_image`, không nhãn mũi tên. `thinking_tool: feedback_loop`, `tier: 4`, `capstone: true`. Thay giỏ `sort_into_groups` cũ (`tray_*`).
   - Khởi động: `single_choice` (w1), `true_false` (w2 Đúng, w3 Sai). DOK một. `recall_from.lesson`: `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`, `ho-hap/moi-loai-tho-mot-kieu` (**bài mới, cần chạy `ids` cho bài đó trước**), `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
   - Quiz: `single_choice` (q1, q4, q5; ba lựa chọn), `fill_blank_bank` (q2, một ô trống, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, ba đúng), `true_false` (q6 Đúng, `speaker: na`). Bốn format.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
   - Câu có `misconception`: q6, key `animals_sense_like_us` (key mới ở `_topic.md`, `id:` trống).
 - **`order: 4`** trùng `order` với bài lưu kho `04-ngu-du-giac-va-doi-mu-bao-hiem.md` (`archived: true`). Nếu `validate`, `ids` hay `build` báo trùng thì dừng, báo PM (phương án dự phòng ở SK-063 mục A).
-- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Ria mèo vào giỏ "Hơi ấm" → thẻ trượt về kệ, hiện `feedback` "How does a cat find its way at night?"; sai lần hai → giỏ "Trong bóng tối" sáng; Mũi chó vào "Ngửi" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz. Nhãn thẻ dài nhất "Hố cảm nhiệt của rắn": xem không bị cắt trên ô kệ 108 pt.
+- **Màn Chơi, ví dụ để kiểm (`arrange_board/cycle`, SK-169):** mở màn → tự đọc `start`, ô mốc "Tai nghe tiếng sột soạt" đã đặt sẵn; bé đặt "Chân bật lên" vào ô hai (sai) → ô đúng khoá lần một, thẻ về kho, bấm loa nghe `feedback` "Strong back legs push the cat forward."; đặt đủ ba thẻ đúng → mũi tên cuối nối về ô đầu, đọc `done`, sang Quiz. Nhãn thẻ dài nhất "Tai nghe tiếng sột soạt" (ô mốc) và "Chân bật lên": xem không bị cắt.
 - **Số từ EN trên một màn** (đếm như các bài trước):
   - Học khoảng hai mươi tám: mục tiêu 9, hướng dẫn 3, bốn nhãn 7, câu dài nhất 9, ô Từ mới 5.
   - Quiz nhiều nhất là q5 (khoảng hai mươi lăm: câu hỏi 12, ba nhãn 3, giải thích đúng 9) và q6 (khoảng hai mươi bảy).

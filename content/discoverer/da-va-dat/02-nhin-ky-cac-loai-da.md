@@ -532,20 +532,23 @@ image.alt.vi: Hòn đá màu trắng
 
 ### q5
 id: 89a1dab5-e215-4fa7-8ecc-f8f6b593e8d3
-format: single_choice
-version: 1
+format: multi_choice
+version: 2
 dok: 2
-prompt.en: Which one is a real rock?
-prompt.vi: Thứ nào là đá thật?
+prompt.en: Which ones are real rocks?
+prompt.vi: Những thứ nào là đá thật?
+instruction.en: Pick all the right answers.
+instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `rock` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): limestone karst Ninh Binh river
 image.alt.en: A grey rocky mountain
 image.alt.vi: Núi đá vôi màu xám
 hint.en: Think about where each one comes from.
 hint.vi: Em nghĩ xem mỗi thứ từ đâu mà có nhé.
-explanation_correct.en: Nature made the pebble, so it is real rock.
-explanation_correct.vi: Tự nhiên làm ra hòn cuội, nên nó là đá thật.
-explanation_wrong.en: Only the pebble is real rock from nature.
-explanation_wrong.vi: Chỉ hòn cuội là đá thật có sẵn trong tự nhiên.
+explanation_correct.en: Nature made both, so both are real rock.
+explanation_correct.vi: Tự nhiên làm ra cả hai, nên cả hai là đá thật.
+explanation_wrong.en: Only the pebble and the limestone are real rock.
+explanation_wrong.vi: Chỉ hòn cuội và đá vôi là đá thật.
+> SK-169 (content-editor A, 12/12, nháp AI): `single_choice` thành `multi_choice` (hai đáp án đúng: hòn cuội, đá vôi; hai sai: đường phèn, bọt biển) để 01, 02 và 03 hết cùng dãy Quiz (R3). `version` 1 thành 2 (SK-169): đổi format và đáp án. DOK 2 giữ, điều được hỏi giữ (đá thật có sẵn trong tự nhiên, ôn bài một). Thêm lựa chọn `q5_limestone`, dùng lại ảnh mẫu đá vôi `q3_limestone` của bài ba (không ảnh mới). Giải thích khi đúng không mở bằng "Yes!". `rocks_all_look_same` vẫn ở q6 (không đổi). **Chạy lại `tts`** cho prompt, instruction, hai giải thích, `feedback` các lựa chọn nếu đổi. [CẦN KIỂM] Đá vôi là đá có sẵn trong tự nhiên (đã dạy ở `_topic.md`, bài bốn: đá phấn từ vỏ sò biển nhỏ).
 > A2 (SK-043, 14/11): bỏ câu ngữ cảnh "Ba thứ này trông hơi giống đá" (câu hỏi cũ mười lăm chữ, nay năm chữ); ba ảnh tự cho thấy điều đó.
 > DOK 2: nhìn kỹ để phân biệt đá thật với thứ trông giống đá (ôn bài một: đá có sẵn trong tự nhiên). Đường phèn lấp lánh như đá hoa cương, bọt biển có lỗ như đá bọt.
 > Đường phèn và bọt biển là ảnh của phần Chơi; hòn cuội là ảnh của *Hô hấp*, mới với bài này. Ba ảnh chụp, cùng là một vật chụp gần.
@@ -569,6 +572,15 @@ image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. 
 image.alt.en: A smooth stone
 image.alt.vi: Hòn đá cuội
 > Theo hình designer 11/11: hòn cuội của bài một nay là hình vẽ, mà câu này toàn ảnh, nên trỏ ảnh hòn cuội của *Hô hấp*. Ảnh đó có nền cát: designer cắt sát quanh hòn cuội để nền cát không làm hòn cuội nổi bật (hai lựa chọn kia trên nền trơn).
+
+#### option q5_limestone
+correct: true
+label.en: limestone
+label.vi: đá vôi
+image.brief: Dùng lại hình `q3_limestone` ở bài `da-va-dat/da-nao-cung-hon` (ảnh mẫu đá vôi, cắt sát, nền trơn như hai ảnh kia). Từ khoá tìm ảnh (EN): limestone rock sample
+image.alt.en: A pale rock
+image.alt.vi: Hòn đá màu nhạt
+> SK-169: lựa chọn mới. Ảnh mượn từ bài ba (lựa chọn q3 ở đó); không có ảnh mới. `alt` chỉ tả màu.
 
 #### option q5_sponge
 correct: false

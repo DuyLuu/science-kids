@@ -223,31 +223,20 @@
       "same_as": "tray.tray_branch_coral"
     },
     "q5": {
-      "same_as": "tray.tray_reef_fish"
-    },
-    "q5.q5_icy": {
-      "source": "Openverse/StockSnap",
-      "openverse_id": "497100cb-0f9f-4354-ab79-0f643f454b15",
-      "source_url": "https://stocksnap.io/photo/iceberg-ocean-SADCRYGJ8O",
-      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/SADCRYGJ8O.jpg",
-      "title": "Iceberg Ocean",
-      "author": "Travel Photographer",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CBNMS_Corals_-_Flickr_-_National_Marine_Sanctuaries.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/CBNMS_Corals_-_Flickr_-_National_Marine_Sanctuaries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CBNMS Corals - Flickr - National Marine Sanctuaries",
+      "author": "National Marine Sanctuaries",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
-        "top": 0.16,
-        "width": 1.0,
-        "height": 0.6
+        "left": 0.084,
+        "top": 0,
+        "width": 0.831,
+        "height": 1
       },
-      "note": "SK-066 (designer 23/11): bản cắt 5:2 riêng cho thẻ ba lựa chọn (chép mục tray_iceberg của da-va-dat/vo-trai-dat, cùng ảnh, cắt cả bề ngang, từ đỉnh tảng băng xuống mặt biển)."
-    },
-    "q5.q5_warm": {
-      "same_as": "learn.explore.explore_warm"
-    },
-    "q5.q5_river": {
-      "same_as": "tray_river",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+      "note": "SK-169 (designer 12/12): đàn cá nhiều màu quanh san hô (Thánh địa biển quốc gia Mỹ); khác ảnh tray_reef_fish của q3_fish để hai câu không trùng ảnh."
     },
     "q6": {
       "source": "Wikimedia Commons",

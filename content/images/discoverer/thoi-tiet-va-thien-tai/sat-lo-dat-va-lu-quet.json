@@ -46,9 +46,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.15,
-        "top": 0.0,
+        "top": 0,
         "width": 0.85,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-063 (designer 22/11): lũ quét: nước nâu đục đổ ào từ khe đá xuống lòng suối giữa hai vách núi (Tatahatso Wash, Grand Canyon), cỏ ven suối rạp theo dòng nước; không người, không nhà, không xe."
     },
@@ -77,9 +77,9 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2,
-        "width": 1.0,
+        "width": 1,
         "height": 0.75
       },
       "note": "SK-063 (designer 22/11): thung lũng núi dốc đứng, sườn đá trơ ít cây, một dòng sông nhỏ uốn dưới đáy; cắt gần vuông; không làng, đường, người."
@@ -92,53 +92,17 @@
       "title": "A child and a grown-up on a dry path",
       "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x1024. Khung vuông 1:1: bạn nhỏ nắm tay người lớn (cả hai từ phía sau) đi lên lối đất khô, rời xa dòng suối nước nâu đục đang dâng sát mép cỏ; mây mưa xám, mưa nhẹ trên dãy đồi xanh phía xa; không ai ở dưới nước, không nhà hư hại. Cùng bộ người với ô Cùng người lớn bài hai."
     },
-    "tray.tray_hill_rain": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Monsoon_rains_over_the_Margella_Hills,_Islamabad,_Pakistan_2018.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Monsoon_rains_over_the_Margella_Hills%2C_Islamabad%2C_Pakistan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Monsoon rains over the Margella Hills, Islamabad, Pakistan 2018",
-      "author": "Forbes Johnston",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "SK-063 (designer 22/11): mưa mùa lớn phủ xám những dãy đồi (đồi Margalla), màn mưa làm mờ các sườn đồi, cây xanh ở gần; không nhà, người, xe. Mưa thấy qua màn hơi xám, không thấy rõ hạt mưa."
-    },
-    "tray.tray_roots": {
-      "same_as": "learn.explore.explore_roots"
-    },
-    "tray.tray_steep_rock": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Keremeos_talus_slope_(9188093051).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Keremeos_talus_slope_%289188093051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Keremeos talus slope (9188093051)",
-      "author": "Gerry Thomasen from Nanaimo, Canada",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "SK-063 (designer 22/11): sườn núi rất dốc phủ đá vụn, sỏi (sườn đá lở dưới vách núi, Keremeos), lác đác vài cây thông; không người, đường, nhà."
-    },
     "tray.tray_bare_hill": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "a4aac9bd-8c87-43d0-b3c0-c9f2bf4dd526",
-      "source_url": "https://www.flickr.com/photos/79721788@N00/52022694371",
-      "file_url": "https://live.staticflickr.com/65535/52022694371_65da81d288_b.jpg",
-      "title": "Eroded Hillside",
-      "author": "D-Stanley",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0.0,
-        "width": 1.0,
-        "height": 0.76
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet.tray.tray_bare_hill.jpg",
+        "method": "drawn"
       },
-      "note": "SK-063 (designer 22/11): sườn đồi trơ đất nâu, gần như không có cây cỏ, vài mảng tuyết nhỏ; cắt bỏ dải biển ở dưới; không người, nhà, máy móc, chưa có vết sạt. Lấy bản Flickr gốc (Commons trả 429 khi tải bản sao); đã mở trang Flickr 22/11: license id 4 = CC BY 2.0, realname David Stanley."
+      "title": "A bare hillside with no trees",
+      "note": "SK-169 vòng 2 (designer 12/12, L8): thay ảnh Flickr (núi sẫm có tuyết, giống núi lửa) bằng hình giấy cắt style E, vẽ bằng design/illustrations/sk169/sk169-r2-land.mjs: đồi trọc đất nâu, vài rãnh xói, gốc cây thấp lác đác, trời xám; không tuyết, không vết sạt lở, không người, nhà."
     },
     "tray.tray_typhoon": {
       "same_as": "q1.q1_storm",
       "lesson": "khung-long/vi-sao-khung-long-bien-mat"
-    },
-    "tray.tray_forest": {
-      "same_as": "w1.w1_forest",
-      "lesson": "thoi-tiet-va-thien-tai/lu-lut-va-han-han"
     },
     "tray.tray_slide": {
       "same_as": "learn.explore.explore_where"
@@ -159,25 +123,22 @@
       },
       "note": "SK-063 (designer 22/11): cận cảnh đất bùn tơi ướt sũng sau mưa, nhiều vũng nước nhỏ; không cây cỏ, không dấu chân, không người."
     },
-    "tray.tray_grass": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Roadtrip_(Unsplash_bY5ULeKr4bk).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Roadtrip_%28Unsplash_bY5ULeKr4bk%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Roadtrip (Unsplash bY5ULeKr4bk)",
-      "author": "Roman Bozhko romanbozhko",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-063 (designer 22/11): chép mục Explorer nui-song-va-bien/nui-va-doi tray.tray_grass_hills (same_as không sang nhóm tuổi khác): những quả đồi phủ kín cỏ xanh dày nối nhau dưới trời mây, không thấy đất trống; dốc thoai thoải hơn brief (không tìm được ảnh sườn dốc phủ cỏ dày hợp lệ không có người); không người, nhà, chữ."
-    },
     "q1": {
       "same_as": "learn.explore.explore_where"
     },
     "q1.q1_rain": {
-      "same_as": "tray.tray_hill_rain"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monsoon_rains_over_the_Margella_Hills,_Islamabad,_Pakistan_2018.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Monsoon_rains_over_the_Margella_Hills%2C_Islamabad%2C_Pakistan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Monsoon rains over the Margella Hills, Islamabad, Pakistan 2018",
+      "author": "Forbes Johnston",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-063 (designer 22/11): mưa mùa lớn phủ xám những dãy đồi (đồi Margalla), màn mưa làm mờ các sườn đồi, cây xanh ở gần; không nhà, người, xe. Mưa thấy qua màn hơi xám, không thấy rõ hạt mưa. SK-169 vòng 2 (designer 12/12): chuyển từ thẻ Chơi `tray_hill_rain` (đã bỏ, L1) về `q1.q1_rain`, không còn chỗ dùng nào khác; ảnh giữ nguyên."
     },
     "q1.q1_sun": {
-      "same_as": "q3.q3_sun",
-      "lesson": "be-mat-trai-dat/nui-lua"
+      "same_as": "q1",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "q1.q1_wind": {
       "same_as": "w1",
@@ -198,7 +159,7 @@
       "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
     },
     "q3": {
-      "same_as": "tray.tray_dark_base",
+      "same_as": "q3",
       "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
     },
     "q3.q3_field": {
@@ -206,7 +167,14 @@
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q3.q3_mountain": {
-      "same_as": "tray.tray_steep_rock"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Keremeos_talus_slope_(9188093051).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Keremeos_talus_slope_%289188093051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Keremeos talus slope (9188093051)",
+      "author": "Gerry Thomasen from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-063 (designer 22/11): sườn núi rất dốc phủ đá vụn, sỏi (sườn đá lở dưới vách núi, Keremeos), lác đác vài cây thông; không người, đường, nhà."
     },
     "q3.q3_lake": {
       "same_as": "tray.tray_lake",
@@ -264,8 +232,53 @@
       "title": "Vetiver grass with very long roots",
       "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x1024. Khung vuông 1:1 cho thẻ thưởng: khóm cỏ hương bài nhổ lên, còn cục đất ở gốc, chùm rễ nâu dài toả xuống, dài hơn hẳn phần lá; nền giấy điệp, đĩa giấy lõm; không tay, người, chữ. Vẽ vì không có ảnh rễ cỏ hương bài hợp giấy phép (brief cho phép); content-editor đổi nhãn brief thành [hình vẽ]."
     },
-    "tray.tray_hold": {
-      "same_as": "reward.vetiver_roots"
+    "tray.tray_flood": {
+      "same_as": "tray_river_over",
+      "lesson": "thoi-tiet-va-thien-tai/lu-lut-va-han-han"
+    },
+    "tray.tray_storm": {
+      "same_as": "explore_storm",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "tray.tray_warm_sea": {
+      "same_as": "tray_sunny_sea",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "tray.tray_wind": {
+      "same_as": "q3_wind",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "tray.tray_river_high": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet.tray.tray_river_high.jpg",
+        "method": "drawn"
+      },
+      "title": "A muddy brown river running high",
+      "note": "SK-169 vòng 2 (designer 12/12, L8): thay ảnh Missouri (nhìn như hồ) bằng hình giấy cắt style E, vẽ bằng design/illustrations/sk169/sk169-r2-land.mjs: nhìn từ trên cao, sông nước nâu đục uốn khúc, dâng đầy và bắt đầu lấn lên cỏ hai bên, cây đứng ở mép; không nhà, người, thuyền."
+    },
+    "tray.tray_rush": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tatahatso_Wash_during_a_flash_flood_event_in_July_2018_(51314490745).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Tatahatso_Wash_during_a_flash_flood_event_in_July_2018_%2851314490745%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tatahatso Wash during a flash flood event in July 2018 (51314490745)",
+      "author": "Grand Canyon National Park",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.333,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-169 (designer 12/12): nước nâu đổ xuống vách đá hẹp (lũ quét ở hẻm Tatahatso, Grand Canyon, NPS); khác ảnh explore_flash_flood cùng nguồn Grand Canyon NPS."
+    },
+    "tray.tray_stream_rain": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet.tray.tray_stream_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain falling on a swollen brown stream",
+      "note": "SK-169 vòng 2 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng design/illustrations/sk169/sk169-r2-land.mjs: con suối nhỏ nước đục dâng đầy sát mép cỏ, mưa lất phất, gợn tròn trên mặt nước; không nhà, cầu, người, không đất đá sạt. Giấy cắt vì không có ảnh CC phù hợp."
     }
   }
 }

@@ -451,54 +451,46 @@ image.alt.vi: Đá nóng chảy sâu dưới lòng đất
 
 ### q3
 id: a2dd16a1-5e33-49a7-800b-4c677634c553
-format: single_choice
-version: 1
+format: order_sequence
+version: 2
 dok: 2
-prompt.en: How does a volcano erupt?
-prompt.vi: Núi lửa phun trào như thế nào?
+prompt.en: Put the steps in order, from deep underground.
+prompt.vi: Em xếp các bước theo thứ tự, bắt đầu từ sâu dưới lòng đất.
 image.brief: Dùng lại hình `q1`. Ảnh núi lửa yên lặng không cho thấy bên trong có gì, để không lộ đáp án. Từ khoá tìm ảnh (EN): volcano cone quiet landscape
 image.alt.en: A quiet volcano
 image.alt.vi: Núi lửa đang yên lặng
+answer: q3_up, q3_out, q3_cool
 hint.en: Think about what is deep under the volcano.
 hint.vi: Em nghĩ xem sâu dưới núi lửa có gì nhé.
-explanation_correct.en: Magma rises up a narrow pipe, then flows out.
-explanation_correct.vi: Mác-ma dâng lên theo một ống hẹp rồi trào ra.
-explanation_wrong.en: Magma pushes up, like toothpaste in a tube.
-explanation_wrong.vi: Mác-ma đẩy lên, như kem đánh răng trong tuýp.
-> Rà chữ 9/11 (tester, lỗi nhỏ 8): giải thích sai cũ chỉ nói "đó là đá nóng chảy, không phải lửa", không khớp khi bé chọn Mặt Trời. Câu mới nói tới cả hai lựa chọn sai.
-> SK-044 (14/11, A2): giải thích sai còn một câu nói lý do; vì sao lửa và Mặt Trời chưa đúng nay nằm ở `feedback` của từng lựa chọn. Ý "mác-ma là đá nóng chảy" đã có ở câu q1 và câu q2 ngay trước. Ba lựa chọn bỏ dấu chấm cuối câu cho giống các bài khác.
-> DOK 2: chọn cách giải thích đúng cho một quá trình. Hai lựa chọn sai là hai cách nghĩ ngây thơ: bên trong núi có lửa cháy (tên tiếng Việt "núi lửa" dễ gợi ý này) và Mặt Trời làm núi nóng. Câu không gắn `misconception` vì Discoverer chỉ có đúng một câu như vậy. Ý "núi lửa có lửa cháy" đã được ghi thành key `volcano_is_fire` trong `_topic.md` (rà chéo 9/11), chỉ để ghi nhận, không gắn ở câu này.
-> Khi app hiện được `order_sequence`, câu này nên đổi thành câu sắp thứ tự ba thẻ: mác-ma đẩy lên, dung nham trào ra, dung nham nguội thành đá (xem Ghi chú cho dev).
+explanation_correct.en: The order is magma, lava, rock. Lava cools into new rock.
+explanation_correct.vi: Thứ tự là mác-ma, dung nham, đá. Dung nham nguội thành đá mới.
+explanation_wrong.en: Magma pushes up first. Lava flows out, then cools to rock.
+explanation_wrong.vi: Mác-ma đẩy lên trước. Dung nham trào ra, rồi nguội thành đá.
+> version 1 thành 2 (SK-169): đổi format (`single_choice` "How does a volcano erupt?" → `order_sequence`) và điều được hỏi. Đây đúng là việc dòng `>` cũ đã dặn ("khi app hiện được `order_sequence`, đổi thành sắp thứ tự ba thẻ"). Thứ tự thật, theo ba ý chính: mác-ma chờ sâu dưới đất (ý hai) → dâng lên và trào ra thành dung nham (ý một) → dung nham nguội thành đá mới (ý ba). K10: câu dựa vào ba ô Học (Magma, Volcano, New rock). Phần Chơi bài này là giỏ (Do núi lửa · Không do núi lửa), không phải một chuỗi, nên không trùng chuỗi `order_sequence`; không câu Quiz nào dựa vào Chơi.
+> Bỏ ba lựa chọn cũ `q3_fire`, `q3_sun`, `q3_magma` (ảnh đống lửa, Mặt Trời, vòi dung nham). Ý bẫy "bên trong núi lửa có lửa cháy" (`volcano_is_fire`) vẫn còn ở ô Học Volcano và q6; designer gỡ mục ảnh sau khi grep `same_as`. SK-169 đồng bộ 11/12: hình gốc `q3_sun` chuyển sang `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat` (`q1`), `q3_fire` sang `thoi-tiet-va-thien-tai/giong-sam-va-set` (`w3.w3_fire`).
+> `order_sequence` không có `feedback`; app đọc `hint`. DOK giữ 2: xếp ba bước của một quá trình (áp ý chính một, hai, ba), phân bổ DOK không đổi.
 
-> SK-033 (9/11): ba lựa chọn đều là ảnh chụp. Ảnh lựa chọn đúng là vòi dung nham phun lên từ lòng đất, không dùng sơ đồ ô explore_magma: sơ đồ duy nhất giữa hai ảnh sẽ lộ đáp án. Ảnh đống lửa và ảnh vòi dung nham cùng màu cam, nên bé phải phân biệt đá nóng chảy với lửa cháy, đúng chỗ dễ nhầm `volcano_is_fire`.
+#### item q3_cool
+label.en: Lava cools
+label.vi: Dung nham nguội
+image.brief: [hình vẽ] Giấy cắt style E, thẻ dọc khoảng 0,72:1: dòng dung nham đã sẫm lại, nguội thành đá đen xám ở sườn núi, chỉ còn vài vệt đỏ mờ ở mép; không có người, không có chữ, không mũi tên, không số. Cùng bộ mảnh với hai thẻ kia (một kiểu hình). Từ khoá tìm ảnh (EN): cooled black lava rock slope paper cut illustration
+image.alt.en: Lava turning into dark rock on a slope
+image.alt.vi: Dung nham sẫm lại thành đá trên sườn núi
 
-#### option q3_fire
-correct: false
-feedback.en: Deep underground, there is no wood to burn.
-feedback.vi: Sâu dưới lòng đất không có củi để cháy.
-label.en: A fire burns inside it
-label.vi: Lửa cháy bên trong núi
-image.brief: [ảnh] Một đống lửa củi đang cháy, ngọn lửa vàng cam, chụp gần trên nền tối; không có người, không có chữ. Từ khoá tìm ảnh (EN): campfire flames wood
-image.alt.en: A wood fire burning
-image.alt.vi: Đống lửa củi đang cháy
+#### item q3_out
+label.en: Lava flows out
+label.vi: Dung nham trào ra
+image.brief: [hình vẽ] Giấy cắt style E, thẻ dọc khoảng 0,72:1: miệng núi lửa nhìn từ xa, dòng dung nham đỏ cam trào ra khỏi miệng và chảy xuống sườn; không có người, nhà, không có chữ, không mũi tên, không số. Từ khoá tìm ảnh (EN): lava flowing from volcano crater paper cut illustration
+image.alt.en: Red lava flowing out of a volcano
+image.alt.vi: Dung nham đỏ trào ra từ núi lửa
 
-#### option q3_sun
-correct: false
-feedback.en: The sun warms the ground, but only a little.
-feedback.vi: Mặt Trời chỉ sưởi ấm mặt đất một chút.
-label.en: The sun makes it hot
-label.vi: Mặt Trời làm núi nóng lên
-image.brief: [ảnh] Mặt Trời chói sáng trên bầu trời xanh trong, chụp từ mặt đất, mép dưới có ngọn cây hoặc mái nhà; không có người, không có chữ. Từ khoá tìm ảnh (EN): sun bright blue sky
-image.alt.en: The bright sun in the sky
-image.alt.vi: Mặt Trời chói sáng trên trời
-
-#### option q3_magma
-correct: true
-label.en: Magma pushes up and out
-label.vi: Mác-ma đẩy lên và trào ra ngoài
-image.brief: [ảnh] Dung nham đỏ cam phun vọt lên từ một khe trên mặt đất (vòi dung nham), chụp từ xa vừa; không có người, nhà, không có chữ; ưu tiên ảnh public domain của USGS, không kèm logo. Ảnh cho thấy đá nóng chảy từ dưới đẩy lên và trào ra. Từ khoá tìm ảnh (EN): lava fountain eruption vent
-image.alt.en: Lava pushing up out of the ground
-image.alt.vi: Dung nham trào lên từ lòng đất
+#### item q3_up
+label.en: Magma pushes up
+label.vi: Mác-ma đẩy lên
+image.brief: [hình vẽ] Giấy cắt style E, thẻ dọc khoảng 0,72:1: mặt cắt núi lửa, đá nóng chảy màu cam sâu dưới đất đang dâng lên theo ống hẹp tới gần miệng núi, đỉnh núi còn yên; không có lửa củi, không có chữ, không mũi tên, không số. Tham khảo sơ đồ ô Học `explore_magma` nhưng vẽ lại thành thẻ riêng (không `same_as`). Từ khoá tìm ảnh (EN): volcano cross section magma rising pipe paper cut illustration
+image.alt.en: Magma rising up a pipe under a volcano
+image.alt.vi: Mác-ma dâng lên theo ống dưới núi lửa
+> Ba thẻ hình vẽ giấy cắt cùng bộ, thẻ vuông dọc 0,72:1 cắt riêng, thẻ trong file không theo thứ tự đúng. Nhãn EN dài nhất mười lăm ký tự ("Magma pushes up"), VI mười lăm ("Dung nham nguội", "Dung nham trào ra"); trong ngưỡng SK-116 (EN ≤ 22, VI ≤ 21).
 
 ### q4
 id: 1edf91ae-8f34-4065-a8a6-ba08e08f01af
@@ -734,9 +726,9 @@ image.alt.vi: Đảo Lý Sơn bên biển xanh
   - luôn chụp từ xa, cảnh hùng vĩ;
   - không có người, con vật, nhà cửa, xe cộ ở gần;
   - không có rừng cháy hay cảnh tàn phá;
-  - không có ngọn lửa trong ảnh núi lửa (dung nham là đá nóng chảy, không phải lửa, xem câu q3). Ảnh đống lửa chỉ ở lựa chọn sai `q3_fire`.
+  - không có ngọn lửa trong ảnh núi lửa (dung nham là đá nóng chảy, không phải lửa, xem câu q3). Ảnh đống lửa không còn ở bài này (SK-169 bỏ lựa chọn `q3_fire`).
 
-  Hình có núi lửa đang phun hoặc dung nham: `explore_erupt`, `q3_magma`, `q4_ash`, `q4_slope`, `q4_sea`.
+  Hình có núi lửa đang phun hoặc dung nham: `explore_erupt`, `q3_out` (hình vẽ giấy cắt, SK-169), `q4_ash`, `q4_slope`, `q4_sea`.
 - **Sơ đồ mặt cắt núi lửa** (designer tự vẽ 10/11, vì không có sơ đồ public domain hợp đường ảnh) có ba bản, cả ba **không có chữ**:
   - `explore_magma`: mác-ma là một túi đá nóng chảy nằm riêng trong lớp đá rắn, không lan thành "biển dung nham" dưới cả mặt đất (misconception `inside_is_lava` của bài ba); có mũi tên cong chỉ lên;
   - câu q2: cùng sơ đồ, **không mũi tên**;
@@ -805,7 +797,7 @@ image.alt.vi: Đảo Lý Sơn bên biển xanh
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, bốn từ core).
   - Chơi: `sort_into_groups` (`tray`, SK-079): **hai** giỏ cùng lúc (`tray_volcano` bốn thẻ, `tray_not_volcano` ba thẻ), **bảy thẻ**, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá giỏ `tray_volcano` mới (ba nhóm cũ gộp lại).
   - Khởi động: `single_choice` (w1), `true_false` (w2 đáp án Sai, có hình; w3 đáp án Đúng).
-  - Quiz: `single_choice` ×3 (q1, q3, q5), `fill_blank_bank` hai ô trống (q2), `multi_choice` (q4), `true_false` (q6, `speaker: na`). Bốn format, đều hiện được ở app 0.1.0.
+  - Quiz: `single_choice` ×2 (q1, q5), `fill_blank_bank` hai ô trống (q2), `order_sequence` ba thẻ (q3, SK-169, `version` 2), `multi_choice` (q4), `true_false` (q6, `speaker: na`). Dãy SC · FBB · OS · MC · SC · TF.
   - DOK q1 đến q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Câu có `misconception`: q6, key `volcanoes_far_away`.
 - **Tham chiếu:**
   - `topic: be-mat-trai-dat` → `topic_id`.
@@ -816,7 +808,7 @@ image.alt.vi: Đảo Lý Sơn bên biển xanh
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Ghềnh đá đen ven biển vào giỏ "Không do núi lửa" → thẻ trượt về kệ, hiện `feedback` "What hot, runny thing cooled into these rocks?"; sai lần hai → giỏ "Do núi lửa" sáng; Cây dừa vào "Không do núi lửa" → thẻ vào giỏ, đọc tên giỏ; xếp hết bảy thẻ → `done`, mũi tên sang Quiz. Kệ bảy thẻ: ba hàng.
 - **Chữ giao diện màn Chơi:** ios-dev đã đổi sang chữ chung và kệ trung tính, xáo thứ tự mỗi lượt học (9/11, SK-031 Quyết định đã ghi). Lời nhắn trong bài vẫn tránh gọi tên vật chứa.
 - **Bộ thẻ `set: earth`:** app đã có khoá `collectible.set.earth` "Earth cards · Thẻ Trái Đất" (ios-dev 9/11). Không cần tạm xoá khối `### ly_son`.
-- **Đề xuất khi app hiện được `order_sequence`** (GĐ 1 S4): câu q3 nên đổi thành câu sắp thứ tự ba thẻ: "Magma pushes up" · "Lava comes out" · "Lava cools into rock". Câu này khớp mục tiêu "kể được núi lửa phun trào ra sao" hơn câu chọn một. Khi đổi thì tăng `version`.
+- **Đã làm (SK-169, 12/12):** câu q3 nay là `order_sequence`: "Magma pushes up" · "Lava flows out" · "Lava cools". `version` 2.
 - **Số từ EN trên một màn** (đếm như bài một: trạng thái nhiều chữ nhất):
   - Học khoảng ba mươi ba từ: mục tiêu 7, hướng dẫn 3, bốn nhãn 8, câu dài nhất 9 (ô "Núi lửa đã tắt"), ô Từ mới 6.
     - Vượt ba mươi vì có ô thứ tư.
@@ -838,4 +830,4 @@ image.alt.vi: Đảo Lý Sơn bên biển xanh
   - Brief "Dùng lại hình `<key>`." (khác bài: "… ở bài `<slug chủ đề>/<slug bài>`.") theo `content/TEMPLATE.md`: dùng đúng ảnh đã chọn cho khoá đó. Bài này dùng lại năm hình của bài ba.
   - Sơ đồ mặt cắt núi lửa có ba bản (`explore_magma`, câu q2, `q4_underground`; brief `[hình vẽ]`, "Cùng sơ đồ tự vẽ của `explore_magma`"). SK-033 10/11: ba bản là hình tự vẽ, mục `own` trong file chọn ảnh, credit "Science Kids", `changes: ["drawn"]`; không còn là bản chỉnh từ sơ đồ USGS.
   - Alt đổi theo ảnh mới, chữ bé đọc và nghe không đổi: câu w3 ("A small island in the sea" thành "A beach on a small island"), vì ảnh hòn đảo nhìn từ xa lộ đáp án Đúng.
-  - Lựa chọn có hình dài chữ nhất: ba lựa chọn của q3 (đến năm từ, "Magma pushes up and out"). Nhờ ios-dev xem nhãn có bị cắt trong ô hình ba cột không.
+  - Thẻ có hình dài chữ nhất: ba thẻ của q3 (đến ba từ, "Magma pushes up"). Nhờ ios-dev xem nhãn có bị cắt trong thẻ dọc không.

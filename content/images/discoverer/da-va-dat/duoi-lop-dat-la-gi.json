@@ -26,16 +26,20 @@
       "lesson": "da-va-dat/dat-gom-nhung-gi"
     },
     "w3.w3_sand": {
-      "same_as": "tray.tray_sand",
+      "same_as": "q1_sand",
       "lesson": "da-va-dat/dat-gom-nhung-gi"
     },
     "w3.w3_leaves": {
-      "same_as": "tray.tray_rotting_leaves",
+      "same_as": "q1_leaves",
       "lesson": "da-va-dat/dat-gom-nhung-gi"
     },
     "w3.w3_rain": {
-      "same_as": "tray.tray_rain",
-      "lesson": "da-va-dat/dat-gom-nhung-gi"
+      "own": {
+        "file": "content/images/own/da-va-dat/duoi-lop-dat-la-gi.w3.w3_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Raindrops falling on soil",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
     },
     "learn.explore.explore_topsoil": {
       "own": {
@@ -119,9 +123,9 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.219,
-        "top": 0.0,
+        "top": 0,
         "width": 0.562,
-        "height": 1.0
+        "height": 1
       },
       "note": "Designer (agent) 22/11: bãi cỏ xanh phẳng chụp chéo, không thấy đất, không người, không đồ vật. Cắt vuông. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_lawn` chuyển về hình câu `q1`."
     },
@@ -134,9 +138,9 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.148,
-        "width": 1.0,
+        "width": 1,
         "height": 0.603
       },
       "note": "Designer (agent) 22/11: mảng đất mặt nâu sẫm tơi thành cục, có cỏ ở mép, chụp từ trên xuống (USDA NRCS, phạm vi công cộng); không tay, không dụng cụ. Cắt 5:2 cho thẻ ba lựa chọn; q4.q4_topsoil (vuông) và vocab.topsoil (4:3) là bản cắt khác của cùng ảnh."
@@ -151,9 +155,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.233,
-        "width": 1.0,
+        "width": 1,
         "height": 0.534
       },
       "note": "Designer (agent) 22/11: mặt đá gốc xám sẫm liền khối chụp gần (đá phiến lộ thiên, Manhattan, New York; James St. John, CC BY 2.0; Flickr qua Openverse); không người, búa, chữ. Ảnh granit lộ thiên Mt. Airy (Commons, 1128 px) bị Commons trả HTTP 429 nhiều lượt khi tải ảnh gốc nên đổi. Cắt 5:2 cho thẻ ba lựa chọn; q4.q4_bedrock (vuông), vocab.bedrock (4:3) là bản cắt khác; bài vo-trai-dat, xuong-toi-loi-trai-dat dùng lại."
@@ -167,9 +171,9 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Gravel_texture.jpg",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.233,
-        "width": 1.0,
+        "width": 1,
         "height": 0.533
       },
       "note": "Designer (agent) 22/11: mảnh đá góc cạnh to nhỏ lẫn đất nâu nhạt, chụp từ trên xuống; không cỏ, không tay. Cắt 5:2 cho thẻ ba lựa chọn; q4.q4_broken là bản vuông của cùng ảnh."
@@ -209,9 +213,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
         "left": 0.22,
-        "top": 0.0,
+        "top": 0,
         "width": 0.659,
-        "height": 1.0
+        "height": 1
       },
       "note": "Designer (agent) 22/11: vách đồi bị xẻ bên đường (Virginia, Hoa Kỳ), các lớp đá nghiêng, cây trên đỉnh, mép đường ở dưới; không xe, không người, không biển chữ. Cắt vuông. Dùng cho câu q3 (ẩn vì lựa chọn có hình) và từ layer. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_road_cut` chuyển về hình câu `q3` (từ `layer` trỏ theo)."
     },
@@ -266,9 +270,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Gravel_texture.jpg",
       "crop": {
         "left": 0.125,
-        "top": 0.0,
+        "top": 0,
         "width": 0.75,
-        "height": 1.0
+        "height": 1
       },
       "note": "Cùng ảnh q1_broken, cắt vuông cho thẻ xếp thứ tự."
     },
@@ -282,9 +286,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
       "crop": {
         "left": 0.119,
-        "top": 0.0,
+        "top": 0,
         "width": 0.662,
-        "height": 1.0
+        "height": 1
       },
       "note": "Cùng ảnh q1_topsoil, cắt vuông cho thẻ xếp thứ tự."
     },
@@ -299,9 +303,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
         "left": 0.126,
-        "top": 0.0,
+        "top": 0,
         "width": 0.748,
-        "height": 1.0
+        "height": 1
       },
       "note": "Cùng ảnh q1_bedrock, cắt vuông cho thẻ xếp thứ tự."
     },
@@ -314,8 +318,8 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_03_(27294448529).jpg",
       "crop": {
-        "left": 0.0,
-        "top": 0.0,
+        "left": 0,
+        "top": 0,
         "width": 0.497,
         "height": 0.75
       },
@@ -351,9 +355,9 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.198,
-        "width": 1.0,
+        "width": 1,
         "height": 0.603
       },
       "note": "Designer (agent) 22/11: cát vàng nhạt khô chụp gần thấy hạt; không vỏ ốc, không dấu chân. Cắt 5:2 cho thẻ ba lựa chọn."
@@ -367,9 +371,9 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.2,
-        "width": 1.0,
+        "width": 1,
         "height": 0.6
       },
       "note": "Designer (agent) 22/11: sỏi nhỏ xám góc cạnh chụp gần. Cắt 5:2."
@@ -388,9 +392,9 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
       "crop": {
         "left": 0.058,
-        "top": 0.0,
+        "top": 0,
         "width": 0.883,
-        "height": 1.0
+        "height": 1
       },
       "note": "Cùng ảnh q1_topsoil, cắt 4:3 cho thẻ từ."
     },
@@ -403,7 +407,7 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_03_(27294448529).jpg",
       "crop": {
-        "left": 0.0,
+        "left": 0,
         "top": 0.1,
         "width": 0.5,
         "height": 0.566
@@ -421,9 +425,9 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
         "left": 0.001,
-        "top": 0.0,
+        "top": 0,
         "width": 0.997,
-        "height": 1.0
+        "height": 1
       },
       "note": "Cùng ảnh q1_bedrock, cắt 4:3 cho thẻ từ."
     },

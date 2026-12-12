@@ -151,7 +151,7 @@ feedback.en: Heavy rain loosens soil and washes it down.
 feedback.vi: Mưa to làm đất bở ra và cuốn đất xuống.
 label.en: heavy rain
 label.vi: mưa to
-image.brief: Dùng lại hình `tray_hill_rain` ở bài `thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet`. Từ khoá tìm ảnh (EN): heavy rain over green hills
+image.brief: Dùng lại hình `q1_rain` ở bài `thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet`. Từ khoá tìm ảnh (EN): heavy rain over green hills
 image.alt.en: Heavy rain over green hills
 image.alt.vi: Mưa lớn trên những ngọn đồi xanh
 
@@ -269,114 +269,60 @@ term_keys: weathering, erosion, crack
 
 ## Chơi
 
-> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu cảnh đá đang đổi vào ba giỏ theo lực tự nhiên làm đá đổi: nước (đá vôi có rãnh, suối chảy qua đá), gió (đồi cát, tảng đá hình cây nấm), cây (rễ đa trùm tường đá, bậc đá nứt bung). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong. Trò chơi dùng ngay ý chính một.
-> - **Bỏ hai món bẫy** (gầu máy xúc, cái đục đá; nhóm `limit` "Not natural forces"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý "người và máy không phải lực tự nhiên" đã có câu q1 hỏi (máy xúc, cái đục, mưa), nên không cần đề xuất câu Quiz. Brief gốc hai hình chuyển xuống `q1_digger`, `q1_chisel`.
-> - Cả kệ là hình vẽ (designer 11/11), kể cả suối và rễ đa (trước đây dùng lại `tray_stream` của *Đất và nước trên Trái Đất* và ảnh `explore_weathering`).
-> - Món "rễ cây mọc qua khe đá" của kế hoạch đổi thành "rễ cây làm nứt bậc đá", để khác hẳn hình câu q6 (rễ cây trong khe tảng đá trong rừng).
-> - Nhãn thẻ là cụm danh từ tả cảnh. SK-079: Discoverer in nhãn thẻ lên màn, nên nhãn không được nói sẵn lực làm đá đổi. Đổi ba nhãn: "Rain-worn limestone" · "Đá vôi bị mưa bào mòn" → "Grooved limestone" · "Đá vôi có rãnh sâu"; "Blowing sand dunes" · "Đồi cát gió thổi" → "Sand dunes" · "Đồi cát"; "Rock shaped by wind" · "Tảng đá bị gió mài" → "Mushroom-shaped rock" · "Tảng đá hình cây nấm"; VI "Rễ cây làm nứt bậc đá" → "Bậc đá nứt bung" (EN "Cracked stone steps"). **Chạy lại `tts`** cho bốn nhãn này.
-> - Ảnh giỏ: "Water" lấy ô Học `explore_forces` (mưa trên đá ven suối); "Plants" lấy ô Học `explore_slow` (cây phủ sườn đồi). Ô Học không có cảnh gió, và ảnh rễ cây `explore_weathering` đã đủ ba chỗ (lại gần giống thẻ rễ đa), nên giỏ "Wind" dùng lại ảnh hàng cây nghiêng trong gió `q2_wind` của bài bốn. Không trùng ảnh thẻ.
+> SK-169 (content-editor A, 12/12, nháp AI): Chơi đổi từ `sort_into_groups` ba giỏ (Nước · Gió · Cây, `cluster`) sang `arrange_board` `layout: row`, `thinking_tool: causal_chain`, ba ô, **không số đo, không ô mốc, bậc 2 giữ**. Thứ tự thật: đá nứt, vỡ ngay tại chỗ (phong hoá) trước, rồi nước mang mảnh vụn đi (xói mòn) sau; đúng thứ tự ý chính hai rồi ba, ô Phong hoá rồi ô Xói mòn. Thẻ cuối dừng ở "bị mang đi", không có thẻ "bồi đất mới", để không lộ đáp án q4 (cửa sông). Ý chính một (lực tự nhiên) vẫn do q1 hỏi; phân loại theo lực (nước, gió, cây) bỏ khỏi Chơi.
+> Ba thẻ là ba hình vẽ cùng nét, vuông 1:1 (một bảng một kiểu hình). Hình rễ trên tường đá vẽ lại từ thẻ `tray_banyan` cũ; hai hình mới (`arrange_pieces`, `arrange_carried`). `feedback` hỏi điều nhìn thấy trong hình, không nói ô.
+> K10: q1 hỏi lực tự nhiên (không dựa vào Chơi). q3 (bốn cảnh phong hoá hay xói mòn) trước đây mượn bốn hình thẻ Chơi: nay bốn hình đó thuộc riêng q3 (khoá `q3_*`, designer đổi khoá, xem Ghi chú cho hoạ sĩ), nên `option_and_card` giảm, không tăng. q4 (bãi đất mới ở cửa sông) không dựa vào Chơi: thẻ cuối chỉ nói mảnh vụn bị sông mang đi. q5 (làm chậm xói mòn) không dựa vào Chơi.
+> Bỏ nhóm giỏ "Nước · Gió · Cây" và sáu thẻ cũ; `id` khối giữ, `version` 1 thành 2 (SK-169): đổi dạng Chơi. **Chạy lại `tts`** cho `prompt`, `start`, `done`, ba nhãn thẻ, ba `feedback`.
+> [CẦN KIỂM] Thứ tự "đá nứt, vỡ tại chỗ rồi mảnh vụn mới bị nước mang đi" (cách chia giản lược phong hoá, xói mòn ở `_topic.md`, mục `weathering_is_erosion`); thẻ "Roots in a rock crack" (rễ len vào khe làm nứt đá) và "River with rock bits" (sông mang mảnh đá, bùn đi).
 
-### tray
+### arrange
 id: 82d41111-245b-4228-819e-3f8332527fe9
-type: sort_into_groups
-version: 1
-prompt.en: Sort the scenes by what changes the rock.
-prompt.vi: Em xếp các cảnh theo thứ làm đá thay đổi nhé.
-messages.start.en: Look at each scene. What is changing the rock?
-messages.start.vi: Em xem từng cảnh. Thứ gì đang làm đá thay đổi?
-messages.done.en: Great! Water, wind and plants all change rocks slowly.
-messages.done.vi: Tuyệt! Nước, gió và cây đều làm đá thay đổi từ từ.
-> `prompt` tám từ, `start` hai câu bốn và năm từ, `done` chín từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ. **Chạy lại `tts`** cho `prompt`, `start`.
-> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
+type: arrange_board
+version: 2
+layout: row
+prompt.en: Order what happens to a big rock.
+prompt.vi: Em xếp những chuyện xảy ra với tảng đá to nhé.
+messages.start.en: What happens first? What comes next?
+messages.start.vi: Chuyện gì xảy ra trước? Chuyện gì xảy ra sau?
+messages.done.en: Great! The rock breaks first. Then the bits are carried away.
+messages.done.vi: Tuyệt! Đá vỡ ra trước. Rồi các mảnh vụn bị mang đi.
+> `prompt` bảy từ, `start` hai câu năm và năm từ, `done` ba câu (một, bốn, sáu từ). **Chạy lại `tts`** cho cả ba.
 
-#### group tray_water_group
-label.en: Water
-label.vi: Nước
-color: cham
-image.brief: Dùng lại hình `explore_forces`.
-image.alt.en: Rain falling on rocks
-image.alt.vi: Mưa rơi trên những tảng đá
+#### slot arrange_s1
+answer: arrange_crack
 
-#### group tray_wind_group
-label.en: Wind
-label.vi: Gió
-color: vang_hoe
-image.brief: Dùng lại hình `q2_wind` ở bài `da-va-dat/da-sinh-ra-the-nao`. Từ khoá tìm ảnh (EN): trees bending strong wind
-image.alt.en: Trees bending in a strong wind
-image.alt.vi: Hàng cây nghiêng trong gió mạnh
-> `alt` chép đúng thẻ `q2_wind` bài bốn. Ảnh chụp, khác kiểu sáu thẻ hình vẽ.
+#### slot arrange_s2
+answer: arrange_pieces
 
-#### group tray_plant_group
-label.en: Plants
-label.vi: Cây
-color: gi_dong
-image.brief: Dùng lại hình `explore_slow`. Từ khoá tìm ảnh (EN): trees planted on hillside green slope
-image.alt.en: Trees growing on a hillside
-image.alt.vi: Cây xanh mọc trên sườn đồi
-> Ba tên giỏ giữ như nhóm khay cũ.
+#### slot arrange_s3
+answer: arrange_carried
 
-#### item tray_rain_limestone
-label.en: Grooved limestone
-label.vi: Đá vôi có rãnh sâu
-group: tray_water_group
-image.brief: [hình vẽ] Mặt một khối đá vôi xám ngoài trời có nhiều rãnh sâu và lỗ chỗ do nước mưa chảy qua nhiều năm, vẽ gần vừa từ trên xuống; không có người, không có chữ. Câu q3 dùng lại hình này.
-image.alt.en: Grey rock with deep grooves
-image.alt.vi: Mặt đá xám có nhiều rãnh sâu
-feedback.en: What runs over this rock again and again?
-feedback.vi: Thứ gì chảy qua mặt đá này hết lần này tới lần khác?
-> [CẦN KIỂM] Rãnh trên mặt đá vôi ngoài trời do nước mưa làm mòn dần (biên tập nhớ).
+#### card arrange_crack
+label.en: Roots in a rock crack
+label.vi: Rễ cây trong khe đá
+image.brief: [hình vẽ] Rễ to của một cây cổ thụ len vào khe một tảng đá lớn xám, đá có một vết nứt dài nhưng còn nguyên một khối, vẽ gần vừa, cắt vuông 1:1; không có người, không có tượng thờ, không có chữ. Vẽ lại từ hình thẻ `tray_banyan` cũ (rễ đa trùm tường đá). Khác ảnh `explore_weathering` và hình `q3_banyan`.
+image.alt.en: Tree roots growing into a rock crack
+image.alt.vi: Rễ cây mọc len vào khe nứt của tảng đá
+feedback.en: What is pushing into this big rock?
+feedback.vi: Thứ gì đang đẩy vào tảng đá to này?
 
-#### item tray_dunes
-label.en: Sand dunes
-label.vi: Đồi cát
-group: tray_wind_group
-image.brief: [hình vẽ] Gió thổi cát bay thành làn mỏng trên đỉnh một đồi cát vàng ven biển, vẽ ngang; không có người, không có xe, không có chữ. Câu q3 dùng lại hình này.
-image.alt.en: Wind blowing sand over dunes
-image.alt.vi: Gió thổi cát bay trên đồi cát
-feedback.en: What is lifting the sand into the air?
-feedback.vi: Cái gì đang làm cát bay lên?
+#### card arrange_pieces
+label.en: Small rock pieces
+label.vi: Những mảnh đá nhỏ
+image.brief: [hình vẽ] Một đống mảnh đá xám nhỏ, vỡ sắc cạnh, nằm ngay dưới chỗ tảng đá cũ trên nền đất khô, vẽ gần vừa, cắt vuông 1:1; không có nước, không có người, không có chữ. Cùng nét với `arrange_crack`. Khác ảnh `q1` (đá vụn dưới chân vách, ảnh chụp). Từ khoá: vẽ giấy cắt style E, không ảnh.
+image.alt.en: A pile of small broken rocks
+image.alt.vi: Một đống mảnh đá nhỏ vỡ ra
+feedback.en: Is this rock still one big piece?
+feedback.vi: Hòn đá này còn là một khối to không?
 
-#### item tray_banyan
-label.en: Banyan roots on a wall
-label.vi: Rễ đa trùm tường đá
-group: tray_plant_group
-image.brief: [hình vẽ] Rễ to của một cây đa cổ thụ trùm lên bức tường đá cũ, rễ len vào khe làm đá nứt, vẽ gần vừa; không có người, không có tượng thờ, bát hương, không có chữ. Kệ toàn hình vẽ nên vẽ riêng; ảnh `explore_weathering` vẫn là gốc ở ô Học, câu q4, từ `weathering`.
-image.alt.en: Tree roots over an old stone wall
-image.alt.vi: Rễ cây trùm lên bức tường đá cũ
-feedback.en: What is growing into the cracks?
-feedback.vi: Thứ gì đang mọc len vào khe đá?
-
-#### item tray_stream
-label.en: Stream over rocks
-label.vi: Suối chảy qua đá
-group: tray_water_group
-image.brief: [hình vẽ] Một con suối nhỏ, nước trong chảy qua những hòn đá tròn nhẵn giữa hai bờ cỏ, vẽ chéo; không có thác lớn, không có người, không có chữ. Kệ toàn hình vẽ nên vẽ riêng thay ảnh `tray_stream` của *Đất và nước trên Trái Đất*. Câu q3 dùng lại hình này.
-image.alt.en: A small stream over rocks
-image.alt.vi: Con suối nhỏ chảy qua đá
-feedback.en: What made these stones round and smooth?
-feedback.vi: Điều gì làm những hòn đá này tròn và nhẵn?
-
-#### item tray_wind_rock
-label.en: Mushroom-shaped rock
-label.vi: Tảng đá hình cây nấm
-group: tray_wind_group
-image.brief: [hình vẽ] Một tảng đá đứng riêng ở vùng khô, bị gió và cát mài thành hình thù lạ (chân thắt nhỏ, đầu to như cây nấm), vẽ ngang cả tảng; không có người, không có chữ.
-image.alt.en: A rock with a strange worn shape
-image.alt.vi: Tảng đá có hình thù bị mài mòn lạ
-feedback.en: What rubbed sand on this rock for years?
-feedback.vi: Cái gì đã cọ cát vào tảng đá này nhiều năm?
-> [CẦN KIỂM] Gió mang cát mài mòn đá thành hình thù lạ ở vùng khô (biên tập nhớ).
-
-#### item tray_roots_steps
-label.en: Cracked stone steps
-label.vi: Bậc đá nứt bung
-group: tray_plant_group
-image.brief: [hình vẽ] Rễ to của một cây cổ thụ len vào và làm bung, nứt mấy bậc đá cũ, vẽ gần vừa; không có người, không có chữ. Khác ảnh `explore_weathering` (tường đá) và hình câu q6 (tảng đá trong rừng). Câu q3 dùng lại hình này.
-image.alt.en: Tree roots lifting stone steps
-image.alt.vi: Rễ cây làm bậc đá nứt và bung lên
-feedback.en: What pushed up from under these steps?
-feedback.vi: Thứ gì từ bên dưới đẩy bậc đá bung lên?
-> `feedback` sáu thẻ sáu tới tám từ EN, hỏi điều gì làm ra dấu vết trên đá (bé tự nghĩ ra nước, gió hay cây), không gọi tên giỏ.
+#### card arrange_carried
+label.en: River with rock bits
+label.vi: Sông có mảnh đá vụn
+image.brief: [hình vẽ] Một dòng sông nhỏ chảy, nước đục nâu mang theo những mảnh đá vụn và bùn trôi xuôi dòng, vẽ ngang gần vừa, cắt vuông 1:1; không có người, không có cảnh lũ, không có cửa sông, không có chữ. Cùng nét với `arrange_crack`. Khác ảnh `explore_erosion` và `q4`.
+image.alt.en: A river carrying rock bits and mud
+image.alt.vi: Dòng sông mang mảnh đá vụn và bùn
+feedback.en: Where are the rock pieces going now?
+feedback.vi: Giờ các mảnh đá vụn đang đi đâu?
 
 ## Quiz
 
@@ -466,7 +412,7 @@ label.en: fossil
 label.vi: hoá thạch
 feedback.en: A fossil comes from a living thing long ago.
 feedback.vi: Hoá thạch là dấu vết sinh vật từ rất lâu.
-image.brief: Dùng lại hình `tray_rock_print` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
+image.brief: Dùng lại hình `footprint` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
 image.alt.en: A dinosaur footprint in rock
 image.alt.vi: Dấu chân khủng long in trên đá
 
@@ -502,7 +448,7 @@ explanation_wrong.vi: Rễ cây và mưa làm đá vỡ ngay tại chỗ.
 correct: true
 label.en: roots cracking stone steps
 label.vi: rễ cây làm nứt bậc đá
-image.brief: Dùng lại hình `tray_roots_steps`.
+image.brief: [hình vẽ] Rễ to của một cây cổ thụ len vào và làm bung, nứt mấy bậc đá cũ, vẽ gần vừa; không có người, không có chữ. Khác ảnh `explore_weathering` (tường đá) và hình câu q6 (tảng đá trong rừng). SK-169: hình này trước là thẻ Chơi `tray_roots_steps`; thẻ Chơi bỏ, designer đổi khoá thành `q3_roots`.
 image.alt.en: Tree roots lifting stone steps
 image.alt.vi: Rễ cây làm bậc đá nứt và bung lên
 
@@ -510,7 +456,7 @@ image.alt.vi: Rễ cây làm bậc đá nứt và bung lên
 correct: true
 label.en: rain wearing down limestone
 label.vi: mưa bào mòn đá vôi
-image.brief: Dùng lại hình `tray_rain_limestone`.
+image.brief: [hình vẽ] Mặt một khối đá vôi xám ngoài trời có nhiều rãnh sâu và lỗ chỗ do nước mưa chảy qua nhiều năm, vẽ gần vừa từ trên xuống; không có người, không có chữ. SK-169: hình này trước là thẻ Chơi `tray_rain_limestone`; designer đổi khoá thành `q3_rain`.
 image.alt.en: Grey rock with deep grooves
 image.alt.vi: Mặt đá xám có nhiều rãnh sâu
 
@@ -520,7 +466,7 @@ feedback.en: Wind carrying sand away is erosion, not weathering.
 feedback.vi: Gió mang cát đi nơi khác, đó là xói mòn.
 label.en: wind blowing sand away
 label.vi: gió thổi cát bay đi
-image.brief: Dùng lại hình `tray_dunes`.
+image.brief: [hình vẽ] Gió thổi cát bay thành làn mỏng trên đỉnh một đồi cát vàng ven biển, vẽ ngang; không có người, không có xe, không có chữ. SK-169: hình này trước là thẻ Chơi `tray_dunes`; designer đổi khoá thành `q3_dunes`.
 image.alt.en: Wind blowing sand over dunes
 image.alt.vi: Gió thổi cát bay trên đồi cát
 
@@ -528,7 +474,7 @@ image.alt.vi: Gió thổi cát bay trên đồi cát
 correct: true
 label.en: roots cracking a stone wall
 label.vi: rễ đa làm nứt tường đá
-image.brief: Dùng lại hình `tray_banyan`.
+image.brief: [hình vẽ] Rễ to của một cây đa cổ thụ trùm lên bức tường đá cũ, rễ len vào khe làm đá nứt, vẽ gần vừa; không có người, không có tượng thờ, bát hương, không có chữ. SK-169: hình này trước là thẻ Chơi `tray_banyan`; designer đổi khoá thành `q3_banyan` (hình thẻ Chơi mới `arrange_crack` vẽ khác: rễ trong khe tảng đá).
 image.alt.en: Tree roots over an old stone wall
 image.alt.vi: Rễ cây trùm lên bức tường đá cũ
 > SK-047 (15/11): thay `q3_stream`; hình kệ Chơi (hình vẽ, cùng nét ba lựa chọn kia), không cần hình mới. Nhãn cùng khuôn "vật đang làm gì" như ba nhãn kia.
@@ -588,21 +534,24 @@ image.alt.vi: Rễ cây trùm lên bức tường đá cũ
 
 ### q5
 id: e0791c63-8349-462c-91a7-b042586cccfc
-format: single_choice
-version: 1
+format: multi_choice
+version: 2
 dok: 2
-prompt.en: What helps most when a riverbank keeps falling in?
-prompt.vi: Bờ sông bị lở, việc nào giúp ích nhất?
+prompt.en: What helps when a riverbank keeps falling in?
+prompt.vi: Bờ sông bị lở, những việc nào giúp ích?
+instruction.en: Pick all the right answers.
+instruction.vi: Chọn tất cả đáp án đúng
 image.brief: [ảnh] Bờ sông bằng đất bị lở thành vách thấp, rễ cây nhỏ lộ ra, có tuyết phủ (ảnh designer chọn 11/11), chụp gần vừa từ dưới mép nước; không có nhà, không có người, không có chữ. Khác ảnh `explore_erosion` (ảnh đó chụp xa cả khúc sông). Từ khoá tìm ảnh (EN): eroded riverbank exposed roots close
 image.alt.en: A riverbank falling in
 image.alt.vi: Bờ sông đang bị lở
 hint.en: Think of something that protects the bank.
 hint.vi: Em nghĩ xem thứ gì che chắn cho bờ sông nhé.
-explanation_correct.en: A stone bank stops water washing the soil away.
-explanation_correct.vi: Kè đá ngăn nước cuốn trôi đất ở bờ sông.
-explanation_wrong.en: A stone bank slows erosion down.
-explanation_wrong.vi: Kè đá giúp xói mòn chậm lại.
-> DOK 2: áp ô "Slowing it down" vào một bờ sông đang lở, như gợi ý ở `_topic.md`. Hai lựa chọn sai có sức hút: chặt cây ven bờ (bé có thể nghĩ cây làm vướng dòng nước), hút cát dưới sông (bé có thể nghĩ lòng sông sâu hơn thì nước chảy êm hơn). Ba lựa chọn là ba hình vẽ cùng nét (designer 11/11: không có ảnh tàu hút cát không chữ), cùng là cảnh bờ sông; hình câu hỏi là ảnh.
+explanation_correct.en: Grass, big trees and stones all hold the soil.
+explanation_correct.vi: Cỏ, cây to và kè đá đều giữ đất lại.
+explanation_wrong.en: Grass, big trees and a stone bank slow erosion down.
+explanation_wrong.vi: Trồng cỏ, giữ cây to và xây kè đá giúp xói mòn chậm lại.
+> SK-169 (content-editor A, 12/12, nháp AI): `single_choice` thành `multi_choice` (hai đáp án đúng: kè đá, trồng cỏ ven bờ; hai sai: chặt cây, hút cát) để 05 và 06 hết cùng dãy Quiz (R3). `version` 1 thành 2 (SK-169): đổi format và đáp án. DOK 2 giữ. Thêm lựa chọn `q5_grass`; ý "rễ giữ đất" đã ở ô "Slowing it down" ví dụ ba. Giải thích khi đúng không mở bằng "Yes!". **Chạy lại `tts`** cho prompt, instruction, hai giải thích, hint, feedback `q5_grass` nếu có. [CẦN KIỂM] Trồng cỏ ven bờ giúp giữ đất bờ sông (biên tập nhớ).
+> DOK 2: áp ô "Slowing it down" vào một bờ sông đang lở, như gợi ý ở `_topic.md`. Hai lựa chọn sai có sức hút: chặt cây ven bờ (bé có thể nghĩ cây làm vướng dòng nước), hút cát dưới sông (bé có thể nghĩ lòng sông sâu hơn thì nước chảy êm hơn). Năm lựa chọn là năm hình vẽ cùng nét (designer 11/11: không có ảnh tàu hút cát không chữ), cùng là cảnh bờ sông; hình câu hỏi là ảnh.
 > [CẦN KIỂM] Chặt cây ven bờ và hút cát dưới lòng sông làm bờ sông dễ lở hơn; kè đá giúp giữ bờ (biên tập nhớ, chuyện hay gặp ở Việt Nam).
 
 #### option q5_cut
@@ -633,6 +582,24 @@ image.brief: [hình vẽ] Một chiếc tàu hút cát trên sông, ống hút t
 image.alt.en: A boat digging sand from a river
 image.alt.vi: Tàu hút cát trên sông
 
+#### option q5_grass
+correct: true
+label.en: plant grass on the bank
+label.vi: trồng cỏ trên bờ
+image.brief: [hình vẽ] Một bờ sông đất phủ cỏ xanh dày, rễ cỏ lộ nhẹ ở mép đất sát nước, vẽ gần vừa, cùng nét ba hình kia của câu; không có người, không có chữ. Khác ảnh `explore_slow` (sườn đồi cây) và hình câu hỏi.
+image.alt.en: Green grass growing on a riverbank
+image.alt.vi: Cỏ xanh mọc trên bờ sông
+
+#### option q5_trees
+correct: true
+label.en: keep the big trees there
+label.vi: giữ lại cây to ven bờ
+image.brief: [hình vẽ] Một cây to già đứng sát mép bờ sông đất, rễ lớn lộ ra bám chặt vào đất bờ, nước sông phía dưới; vẽ gần vừa, cùng nét bốn hình kia của câu; không có người, không có chữ, không có cỏ phủ kín bờ. Khác `q5_grass` (cỏ phủ kín bờ) bằng thân cây lớn và rễ to; khác `q5_cut` (gốc cây bị chặt).
+image.alt.en: A big old tree with roots gripping a riverbank
+image.alt.vi: Cây to già có rễ bám chặt bờ sông
+> SK-169 vòng 2 (12/12, L6a): nhãn "plant trees on the bank" khác "plant grass on the bank" đúng một chữ (K11) và hai hình cùng bố cục; đổi thành "keep the big trees there" · "giữ lại cây to ven bờ", hình cây to già rễ bám bờ (ví dụ ba ô "Slowing it down": rễ giữ đất như tấm lưới; đối nghịch với `q5_cut`). Giải thích q5 sửa theo: "Grass, big trees and a stone bank hold the soil."; khoá `q5_trees` giữ; designer vẽ lại hình. `version` giữ 2.
+> SK-169 đồng bộ (11/12, nháp AI): lựa chọn đúng thứ ba để chủ đề `da-va-dat` đủ số câu `multi_choice` khác số đáp án đúng (câu này từ hai thành ba đáp án đúng, năm lựa chọn). Ý đã dạy ở ô "Slowing it down" (ví dụ một "plant trees on hills", ví dụ ba "roots hold soil, like a net") và ở w3. `explanation_correct`, `explanation_wrong` sửa theo ba ý; `version` giữ 2 (đã tăng ở SK-169).
+
 ### q6
 id: 8e73f0de-002f-44a1-b744-8c72d5e7c0cf
 format: true_false
@@ -651,7 +618,7 @@ labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: true
-image.brief: [ảnh] Rễ một cái cây trong rừng trùm lên và len vào khe một tảng đá lớn, chụp gần vừa (ảnh designer chọn 11/11: không thấy rõ hai mảnh đá tách đôi); khác ảnh `explore_weathering` (tường đá) và hình món `tray_roots_steps` (bậc đá); không có người, không có chữ. Từ khoá tìm ảnh (EN): tree roots splitting boulder forest
+image.brief: [ảnh] Rễ một cái cây trong rừng trùm lên và len vào khe một tảng đá lớn, chụp gần vừa (ảnh designer chọn 11/11: không thấy rõ hai mảnh đá tách đôi); khác ảnh `explore_weathering` (tường đá) và hình lựa chọn `q3_roots` (bậc đá); không có người, không có chữ. Từ khoá tìm ảnh (EN): tree roots splitting boulder forest
 image.alt.en: Tree roots over a big rock
 image.alt.vi: Rễ cây trùm lên tảng đá lớn
 hint.en: Think of roots cracking old stone steps.
@@ -737,7 +704,7 @@ image.alt.vi: Bên trong động Phong Nha
 - **Ảnh nguồn (mười một):** `explore_weathering` (hình gốc của bảng Hình dùng chung), `explore_erosion` (hình gốc; sông Cowpasture, nước xanh đục), `explore_slow`; hình câu q1 (đá vụn), q2 (cây đa), q3 (tảng đá), q4 (cửa sông), q5 (bờ sông lở có tuyết), q6 (rễ cây trùm tảng đá); `crack`; thẻ Phong Nha (từ `cave` dùng lại).
 - **Hình tự vẽ (mười hai):** `explore_forces`; sáu thẻ Chơi và hai hình câu q1 (`q1_digger`, `q1_chisel`, trước là món kệ); `q5_cut`, `q5_bank`, `q5_dig`.
 - **Dùng lại trong bài:** `explore_forces` (q1, giỏ "Water"); `explore_slow` (giỏ "Plants"); `explore_weathering` (q4, từ `weathering`); `explore_erosion` (q4, từ `erosion`); `tray_roots_steps`, `tray_rain_limestone`, `tray_dunes`, `tray_stream` (q3); `crack` (thẻ q2); `phong_nha_card` (từ `cave`). *(SK-079: gầu máy xúc, cái đục nay có gốc ở `q1_digger`, `q1_chisel`; designer chuyển hình từ mục `tray.tray_digger`, `tray.tray_chisel`.)*
-- **Màn giỏ (SK-079):** ảnh giỏ "Water" là hình vẽ ô Học `explore_forces`, "Plants" là ảnh ô Học `explore_slow`, "Wind" là ảnh `q2_wind` của bài bốn (hàng cây nghiêng trong gió mạnh). Không trùng thẻ. Ba giỏ khác kiểu nhau (một hình vẽ, hai ảnh); nếu designer thấy lệch, có thể thay giỏ "Water" bằng ảnh chụp khác, báo PM.
+- **SK-169 (12/12, content-editor A):** Chơi đổi sang `arrange_board` `row` ba thẻ hình vẽ. **Khoá mới:** `arrange_crack` (vẽ lại từ `tray_banyan`), `arrange_pieces`, `arrange_carried` (vuông 1:1, cùng nét); `q5_grass` (hình vẽ bờ sông phủ cỏ). **Đổi khoá (cùng hình, designer đổi tên):** `tray_roots_steps` → `q3_roots`, `tray_rain_limestone` → `q3_rain`, `tray_dunes` → `q3_dunes`, `tray_banyan` → `q3_banyan` (q3 nay chủ hình). `tray_stream`, `tray_wind_rock`: **bỏ** (không còn chỗ dùng; grep `same_as` và "Dùng lại hình" trước khi xoá; brief ở bài khác có thể mượn `tray_stream`). Giỏ cũ: ba ảnh giỏ dùng lại ô Học và `q2_wind` của bài bốn, không còn ở đây (không có khoá giỏ riêng cần bỏ).
 - **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
 
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
@@ -760,9 +727,9 @@ image.alt.vi: Bên trong động Phong Nha
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
-  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_water_group`, `tray_wind_group`, `tray_plant_group`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
+  - Chơi (SK-169): `arrange_board` `row` (`arrange`, ba `slot`, ba `card` hình vẽ, không `fixed`, không `arrow`), `version` 2, `thinking_tool: causal_chain`.
   - Khởi động: `single_choice` (w1 ôn bài năm; w3 ôn `thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet`; cả hai SK-063), `true_false` (w2 ôn bài ba, Sai).
-  - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3), `true_false` (q6, `speaker: na`, Đúng). Bốn format.
+  - Quiz (SK-169): `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, q5; q5 `version` 2, hai đáp án đúng), `true_false` (q6, `speaker: na`, Đúng). Bốn format.
   - DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `weathering_is_erosion`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
 - **q3 (15/11, SK-047):** `multi_choice` ba đáp án đúng, `version` 2.

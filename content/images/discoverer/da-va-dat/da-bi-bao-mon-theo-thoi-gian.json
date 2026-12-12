@@ -47,60 +47,12 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "Sườn đồi phủ kín cây xanh; không người, không nhà."
     },
-    "tray.tray_rain_limestone": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b07-tray.tray_rain_limestone.jpg",
-        "method": "drawn"
-      },
-      "title": "Grey rock with deep grooves",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ."
-    },
-    "tray.tray_dunes": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b07-tray.tray_dunes.jpg",
-        "method": "drawn"
-      },
-      "title": "Wind blowing sand over dunes",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ."
-    },
-    "tray.tray_banyan": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b07-tray.tray_banyan.jpg",
-        "method": "drawn"
-      },
-      "title": "Tree roots over an old stone wall",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ. Ảnh ô Học `explore_weathering` vẫn là gốc của bảng Hình dùng chung."
-    },
     "tray.tray_digger": {
       "own": {
         "file": "content/images/own/da-va-dat/b07-tray.tray_digger.jpg",
         "method": "drawn"
       },
       "title": "A digger scooping rocks",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ."
-    },
-    "tray.tray_stream": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b07-tray.tray_stream.jpg",
-        "method": "drawn"
-      },
-      "title": "A small stream over rocks",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ. Vẽ con suối thay ảnh `tray_stream` của Đất và nước."
-    },
-    "tray.tray_wind_rock": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b07-tray.tray_wind_rock.jpg",
-        "method": "drawn"
-      },
-      "title": "A rock with a strange worn shape",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ."
-    },
-    "tray.tray_roots_steps": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b07-tray.tray_roots_steps.jpg",
-        "method": "drawn"
-      },
-      "title": "Tree roots lifting stone steps",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ."
     },
     "tray.tray_chisel": {
@@ -145,7 +97,7 @@
       "lesson": "da-va-dat/nhin-ky-cac-loai-da"
     },
     "q2.q2_fossil": {
-      "same_as": "tray_rock_print",
+      "same_as": "footprint",
       "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
     },
     "q2.q2_crack": {
@@ -162,16 +114,36 @@
       "note": "Tảng đá lớn nằm trên bãi cỏ dưới hàng cây (Chester, Mỹ); không có cây mọc trên đá."
     },
     "q3.q3_roots": {
-      "same_as": "tray.tray_roots_steps"
+      "own": {
+        "file": "content/images/own/da-va-dat/da-bi-bao-mon-theo-thoi-gian.q3.q3_roots.jpg",
+        "method": "drawn"
+      },
+      "title": "Tree roots lifting stone steps",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ."
     },
     "q3.q3_rain": {
-      "same_as": "tray.tray_rain_limestone"
+      "own": {
+        "file": "content/images/own/da-va-dat/da-bi-bao-mon-theo-thoi-gian.q3.q3_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Grey rock with deep grooves",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ."
     },
     "q3.q3_dunes": {
-      "same_as": "tray.tray_dunes"
+      "own": {
+        "file": "content/images/own/da-va-dat/da-bi-bao-mon-theo-thoi-gian.q3.q3_dunes.jpg",
+        "method": "drawn"
+      },
+      "title": "Wind blowing sand over dunes",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ."
     },
     "q3.q3_banyan": {
-      "same_as": "tray.tray_banyan"
+      "own": {
+        "file": "content/images/own/da-va-dat/da-bi-bao-mon-theo-thoi-gian.q3.q3_banyan.jpg",
+        "method": "drawn"
+      },
+      "title": "Tree roots over an old stone wall",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ. Ảnh ô Học `explore_weathering` vẫn là gốc của bảng Hình dùng chung."
     },
     "q4": {
       "source": "Wikimedia Commons",
@@ -299,22 +271,52 @@
       "lesson": "thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet"
     },
     "w3.w3_rain": {
-      "same_as": "tray_hill_rain",
+      "same_as": "q1_rain",
       "lesson": "thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet"
     },
     "w3.w3_loose_soil": {
       "same_as": "tray_loose_soil",
       "lesson": "thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet"
     },
-    "tray.tray_water_group": {
-      "same_as": "learn.explore.explore_forces"
+    "arrange.arrange_crack": {
+      "own": {
+        "file": "content/images/own/da-va-dat/da-bi-bao-mon-theo-thoi-gian.arrange.arrange_crack.jpg",
+        "method": "drawn"
+      },
+      "title": "Tree roots growing into a rock crack",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-weathering.mjs: rễ to của cây cổ thụ len vào vết nứt dài của một tảng đá xám còn nguyên khối."
     },
-    "tray.tray_wind_group": {
-      "same_as": "q2.q2_wind",
-      "lesson": "da-va-dat/da-sinh-ra-the-nao"
+    "arrange.arrange_pieces": {
+      "own": {
+        "file": "content/images/own/da-va-dat/da-bi-bao-mon-theo-thoi-gian.arrange.arrange_pieces.jpg",
+        "method": "drawn"
+      },
+      "title": "A pile of small broken rocks",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-weathering.mjs: đống mảnh đá xám vỡ sắc cạnh dưới mép tảng đá cũ, nền đất khô."
     },
-    "tray.tray_plant_group": {
-      "same_as": "learn.explore.explore_slow"
+    "arrange.arrange_carried": {
+      "own": {
+        "file": "content/images/own/da-va-dat/da-bi-bao-mon-theo-thoi-gian.arrange.arrange_carried.jpg",
+        "method": "drawn"
+      },
+      "title": "A river carrying rock bits and mud",
+      "note": "SK-169 vòng 2 (designer 12/12, L8): vẽ lại, giấy cắt style E, bóng paperE nướng sẵn, vẽ bằng design/illustrations/sk169/sk169-r2-land.mjs: nhìn từ trên cao, dòng sông uốn khúc nước xanh xám, bùn nâu loang theo dòng và những mảnh đá vụn xám trôi trên mặt nước, bờ đất ôm hai bên, cỏ và cây xung quanh; không người, không lũ, không cửa sông. Bản cũ là dải nâu giữa đồng cỏ, giống đường đất."
+    },
+    "q5.q5_grass": {
+      "own": {
+        "file": "content/images/own/da-va-dat/da-bi-bao-mon-theo-thoi-gian.q5.q5_grass.jpg",
+        "method": "drawn"
+      },
+      "title": "Green grass growing on a riverbank",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-weathering.mjs: bờ sông cắt ngang, cỏ xanh dày phủ kín, rễ cỏ lộ nhẹ ở mép đất sát nước."
+    },
+    "q5.q5_trees": {
+      "own": {
+        "file": "content/images/own/da-va-dat/da-bi-bao-mon-theo-thoi-gian.q5.q5_trees.jpg",
+        "method": "drawn"
+      },
+      "title": "A big old tree with roots gripping a riverbank",
+      "note": "SK-169 vòng 2 (designer 12/12): vẽ lại, giấy cắt style E, vẽ bằng design/illustrations/sk169/sk169-r2-land.mjs: một cây già thân to, tán rộng, rễ lớn xoè ra bám chặt vào vách bờ đất cắt ngang, sông phía dưới; không cỏ phủ kín bờ, không người. Bản cũ là hàng cây non rễ dài, gần giống q5_grass."
     }
   }
 }

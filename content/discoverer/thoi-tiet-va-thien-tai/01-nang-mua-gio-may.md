@@ -167,7 +167,7 @@ label.vi: Trời nắng
 color: vang_hoe
 sentence.en: On sunny days, the sun warms the ground and air.
 sentence.vi: Ngày nắng, Mặt Trời làm mặt đất và không khí ấm lên.
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 examples.1.en: look outside: a bright, clear sky
@@ -538,7 +538,7 @@ explanation_wrong.vi: Nắng ấm làm quần áo ướt mau khô.
 correct: true
 label.en: a sunny day
 label.vi: hôm trời nắng
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 
@@ -632,7 +632,7 @@ term.en: weather
 term.vi: thời tiết
 example.en: The weather today is sunny and hot.
 example.vi: Thời tiết hôm nay nắng và nóng.
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 

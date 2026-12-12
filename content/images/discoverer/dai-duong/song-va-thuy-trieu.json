@@ -218,9 +218,9 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "crop": {
         "left": 0.12,
-        "top": 0.0,
+        "top": 0,
         "width": 0.6,
-        "height": 1.0
+        "height": 1
       },
       "note": "SK-066 (designer 23/11): sửa sau tester vòng 1 (lỗi 13): Hopewell Rocks, vịnh Fundy (Ca-na-đa) lúc triều lên, mùa hè: nước biển nâu đỏ dâng bao quanh chân các cột đá có cây, không còn bãi; cắt bỏ lan can gỗ ở góc phải dưới. Cùng nơi, cùng mùa với tray_low_tide, chỉ khác mực nước."
     },
@@ -261,6 +261,18 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "SK-066 (designer 23/11): một con sóng lớn cuộn tròn, nước xanh trong, bọt trắng trên ngọn, chụp ngang mặt nước; không người lướt sóng; khác ảnh tray_breaking_wave."
+    },
+    "w1.w1_river": {
+      "same_as": "tray_river",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w1.w1_sun": {
+      "same_as": "q1",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
+    },
+    "w1.w1_whale": {
+      "same_as": "tray_pacific",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
     }
   }
 }

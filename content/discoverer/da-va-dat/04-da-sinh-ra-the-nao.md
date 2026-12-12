@@ -527,7 +527,7 @@ version: 3
 dok: 2
 prompt.en: How does sand become sandstone?
 prompt.vi: Cát thành sa thạch như thế nào?
-image.brief: Dùng lại hình `tray_sand` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): pile of sand close up grains
+image.brief: Dùng lại hình `q1_sand` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): pile of sand close up grains
 image.alt.en: A small pile of sand
 image.alt.vi: Một đống cát nhỏ
 answer: q5_settle, q5_pile, q5_press

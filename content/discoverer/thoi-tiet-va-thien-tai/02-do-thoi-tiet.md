@@ -350,7 +350,7 @@ version: 1
 dok: 1
 prompt.en: Which one measures how hot the air is?
 prompt.vi: Thứ nào đo được không khí nóng hay lạnh?
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 hint.en: Which one changes when the air gets hotter?
@@ -621,7 +621,7 @@ term.en: temperature
 term.vi: nhiệt độ
 example.en: The temperature goes up on hot days.
 example.vi: Ngày nóng, nhiệt độ lên cao.
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 > Nghe thử giọng EN đọc "temperature".

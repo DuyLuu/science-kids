@@ -276,36 +276,7 @@
       }
     },
     "q2": {
-      "same_as": "tray.tray_triceratops"
-    },
-    "q2.q2_sea": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_(Ifremer_00378-48922_-_902).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_%28Ifremer_00378-48922_-_902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Soleil à travers un paysage sous-marin de Bretagne (Ifremer 00378-48922 - 902)",
-      "author": "Olivier Dugornay",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0"
-    },
-    "q2.q2_land": {
-      "same_as": "q2.q2_ferns",
-      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
-    },
-    "q2.q2_sky": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_congestus_clouds_(27075262952).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cumulus_congestus_clouds_%2827075262952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cumulus congestus clouds (27075262952)",
-      "author": "HO JJ from Taipei, Taiwan",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0,
-        "width": 1,
-        "height": 0.6
-      },
-      "note": "SK-134 vòng 2 (designer 08/12): mục riêng thay same_as sang be-mat-trai-dat/dat-va-nuoc-tren-trai-dat q2.q2_cloud (bài đó thôi dùng ảnh ở câu q2, không còn đích để trỏ); chép nguyên credit, crop 5:2 ngang (toàn bề ngang, 60% chiều cao từ trên, giữ đỉnh tháp mây) vì thẻ lựa chọn 3 ô là khung 5:2; đám mây trắng trời xanh chụp ngửa, không chim, không máy bay, không chữ."
+      "same_as": "w3_hen"
     },
     "q3": {
       "same_as": "q5",
@@ -349,7 +320,7 @@
             "license": "CC BY 2.0",
             "license_url": "https://creativecommons.org/licenses/by/2.0",
             "crop": {
-              "left": 0.0,
+              "left": 0,
               "top": 0.57,
               "width": 0.5,
               "height": 0.3333
@@ -522,6 +493,15 @@
     "tray.tray_not_dinosaurs": {
       "same_as": "w3.w3_lizard",
       "note": "SK-079 (content-editor 29/11 chiều): TẠM. Brief tranh mới trong .md (cá sấu khổng lồ thời khủng long); designer chọn tranh rồi thay mục này. tray.tray_small chưa có mục (brief tranh mới)."
+    },
+    "q2.q2_long": {
+      "same_as": "tray_long_neck"
+    },
+    "q2.q2_slim": {
+      "same_as": "tray_chicken_size"
+    },
+    "q2.q2_trex": {
+      "same_as": "tray_t_rex"
     }
   }
 }

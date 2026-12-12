@@ -144,47 +144,6 @@
     "q3": {
       "same_as": "q1"
     },
-    "q3.q3_fire": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "72a38166-c541-4d7c-9aec-2ec5a5e0fad0",
-      "source_url": "https://www.flickr.com/photos/193754588@N02/51402504891",
-      "file_url": "https://live.staticflickr.com/65535/51402504891_682f5a1877_b.jpg",
-      "title": "Campfire",
-      "author": "kestingoforth",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "note": "Openverse/Flickr: đã mở trang gốc 10/11, Flickr ghi license 4 = CC BY 2.0. A2 14/11 (designer, SK-043): crop đổi cho khung 5:2 (crop cũ null).",
-      "crop": {
-        "left": 0,
-        "top": 0.2,
-        "width": 1.0,
-        "height": 0.4
-      }
-    },
-    "q3.q3_sun": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:The_sun_shines_back_from_the_blue_skies.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_sun_shines_back_from_the_blue_skies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "The sun shines back from the blue skies",
-      "author": "Philsacor",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0,
-        "width": 1,
-        "height": 0.55
-      }
-    },
-    "q3.q3_magma": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lava_fountaining_(11_September_2023)_(summit_of_Kilauea_Volcano,_Hawaii)_1.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Lava_fountaining_%2811_September_2023%29_%28summit_of_Kilauea_Volcano%2C_Hawaii%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Lava fountaining (11 September 2023) (summit of Kilauea Volcano, Hawaii) 1",
-      "author": "James St. John",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Lava_fountaining_(11_September_2023)_(summit_of_Kilauea_Volcano,_Hawaii)_1.jpg"
-    },
     "q4": {
       "same_as": "q1"
     },
@@ -348,6 +307,30 @@
     "tray.tray_not_volcano": {
       "same_as": "w2",
       "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "q3.q3_up": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.q3.q3_up.jpg",
+        "method": "drawn"
+      },
+      "title": "Magma rising up a pipe under a volcano",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-volcano.mjs: mặt cắt núi lửa, đá nóng chảy cam dâng theo ống hẹp lên gần miệng núi, đỉnh còn yên. Thẻ dọc 0,72:1 (720×1000)."
+    },
+    "q3.q3_out": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.q3.q3_out.jpg",
+        "method": "drawn"
+      },
+      "title": "Red lava flowing out of a volcano",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-volcano.mjs: núi lửa nhìn từ xa, dòng dung nham đỏ cam trào ra từ miệng và chảy xuống sườn. Thẻ dọc 0,72:1."
+    },
+    "q3.q3_cool": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.q3.q3_cool.jpg",
+        "method": "drawn"
+      },
+      "title": "Lava turning into dark rock on a slope",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-volcano.mjs: cùng cảnh q3_out, dòng dung nham đã sẫm lại thành đá đen xám, còn vài vệt đỏ mờ ở mép. Thẻ dọc 0,72:1."
     }
   }
 }

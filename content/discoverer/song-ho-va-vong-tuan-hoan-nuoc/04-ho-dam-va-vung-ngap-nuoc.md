@@ -158,7 +158,7 @@ feedback_false.vi: Lớp băng dày trượt xuống núi, như một dòng sôn
 ### explore
 id: 274ca94a-c5af-408b-aa04-dcebc415d3fa
 type: explore_groups
-version: 2
+version: 3
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -215,10 +215,11 @@ image.alt.en: Tall grass in shallow water with a thin channel
 image.alt.vi: Cỏ cao mọc trong nước nông, có lạch nước nhỏ
 examples.1.en: it fills up in the rainy season
 examples.1.vi: mùa mưa, vùng ngập nước đầy nước
-examples.2.en: in the dry season, it gives water to streams slowly
-examples.2.vi: mùa khô, nó nhả nước cho các dòng suối dần dần
+examples.2.en: in the dry season, small pools stay and streams flow
+examples.2.vi: mùa khô, còn vài vũng nhỏ và các dòng suối vẫn chảy
 examples.3.en: ponds and lotus marshes are shallow wetlands, too
 examples.3.vi: ao, đầm sen cũng là vùng ngập nước nông
+> SK-169 vòng 2 (12/12, L4): ví dụ hai đổi từ "gives water to streams slowly" thành "small pools stay and streams flow" (mười từ), để đáp án q4 "small pools" có chỗ dạy và chữ "slowly" không còn là chỗ trùng với lựa chọn sai; `explore` `version` 2 thành 3. Ý "nhả nước dần" vẫn ở hint, lời giải thích q4 và ví dụ một nối (đầy mùa mưa, cạn dần mùa khô). [CẦN KIỂM] Mùa khô nhiều vùng ngập nước còn vũng nước nhỏ và suối vẫn chảy (USGS Water Science School, "Wetlands"; mức cạn tuỳ vùng).
 > SK-155 (K3, K4, K15): câu chính tả trước (đất có nước nông, giữ nước mưa như bọt biển) rồi mới gọi tên; so sánh "như miếng bọt biển" là so sánh đời thường của ô. Ví dụ hai nay có chữ "suối" (nền cho q4, nơi nhả nước ra). Ví dụ ba là chỗ dạy "đầm" trong tên bài (đầm sen) và từ `pond`. Bỏ vùng Pan-ta-nan (quá ba ví dụ, K15). Không nói vùng ngập nước giúp chống lũ (để #14).
 > [CẦN KIỂM] Vùng ngập nước nhả nước dần cho sông, suối mùa khô (USGS Water Science School, mục "Wetlands"; U.S. EPA: "Wetlands function as natural sponges"). Chữ cho trẻ không có số.
 
@@ -370,7 +371,7 @@ image.alt.vi: Hồ nước đục nhỏ trong một lòng chảo đất đá tr�
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `order_sequence` (q4), `true_false` (q5, q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình.
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `single_choice` (q4, SK-169; trước là `order_sequence`), `true_false` (q5, q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình.
 > Kiểu hình: q4 toàn giấy cắt (hình câu hỏi và ba thẻ); mọi câu khác toàn ảnh chụp.
 > **Không câu nào hỏi về an toàn, bơi, lội** (G1, G3; mục D).
 
@@ -530,44 +531,54 @@ image.alt.vi: Vách đá vàng bên một hồ rất lớn lúc hoàng hôn
 
 ### q4
 id: 3e1d3e60-0cb1-4bf7-a201-fe5e74994e84
-format: order_sequence
-version: 1
+format: single_choice
+version: 2
 dok: 2
-prompt.en: Put the wetland in order, from rainy to dry season.
-prompt.vi: Xếp vùng ngập nước theo thứ tự, từ mùa mưa tới mùa khô.
+prompt.en: After a long dry season, how does the wetland look?
+prompt.vi: Sau một mùa khô thật dài, vùng ngập nước trông thế nào?
 image.brief: [hình vẽ] Giấy cắt style E (SK-068), khung 4:3, cùng bộ mảnh với ba thẻ nhưng nhìn xa, khung ngang: cả vùng ngập nước có lau sậy, một con cò trắng, một dòng suối nhỏ chảy ra ở mép; mực nước vừa phải, trời không mưa, không nắng gắt. Không mũi tên, không chữ, không số, không người.
 image.alt.en: A wide wetland with a stream flowing out
 image.alt.vi: Vùng ngập nước rộng có dòng suối chảy ra
-answer: q4_full, q4_lower, q4_pools
 hint.en: Think of a wet sponge you leave out to dry.
 hint.vi: Em nghĩ tới miếng bọt biển ướt để ngoài nắng cho khô nhé.
-explanation_correct.en: Yes! It lets water out slowly, so streams keep flowing.
-explanation_correct.vi: Đúng rồi! Nó nhả nước ra dần dần, nên các dòng suối vẫn chảy.
-explanation_wrong.en: Like a sponge, it fills first, then lets water out.
-explanation_wrong.vi: Như miếng bọt biển, nó đầy nước trước, rồi mới nhả nước ra.
+explanation_correct.en: It lets water out slowly, so only small pools stay.
+explanation_correct.vi: Nó nhả nước ra dần dần, nên chỉ còn lại vài vũng nhỏ.
+explanation_wrong.en: The answer is small pools. It slowly let water go.
+explanation_wrong.vi: Đáp án là còn vài vũng nhỏ. Vùng ngập nước đã nhả nước đi dần dần.
+> version 1 thành 2 (SK-169): `order_sequence` ("Put the wetland in order, from rainy to dry season", ba thẻ giấy cắt) đổi `single_choice` cùng ba hình, để bài 4 không cùng dãy format với bài 3 và 5 (R3). **Lệch bảng pm** (đề xuất bước 0 là đổi q5 `true_false` → `single_choice`): ba lựa chọn hợp lý cho q5 (băng · núi lửa · sông) là `explore_glacier`, `explore_erupt`, `explore_recall`, đã hiện trong lượt ở w3, q2, q1, q6, nên đổi q5 vi phạm luật ảnh "một ảnh một lần trong lượt"; đổi q4 dùng đúng ba hình giấy cắt của q4, không ảnh mới. `q5` giữ `true_false` nên dòng `q5:` của Lộ trình giữ.
 > dựa trên ô Like a sponge (ví dụ một: mùa mưa đầy nước; ví dụ hai: mùa khô nhả nước cho các dòng suối dần dần).
-> DOK 2: quan sát theo thời gian, xếp ba khung vùng ngập nước qua hai mùa (ý chính hai). Ba thẻ giấy cắt cùng cảnh, cùng góc (luật ảnh 4: cặp ảnh đầy, cạn cùng cảnh; không có ảnh thật thì chuỗi khung giấy cắt). Thẻ dọc khoảng 0,72:1. Mọi thẻ đều có dòng suối chảy ra (ý "nhả nước ra dần"). **Mọi thẻ và hình câu hỏi cùng một màu nền trời**; mùa chỉ đọc qua mây mưa, Mặt Trời, mực nước (designer vẽ lại theo tester vòng 2, 25/11: bản trước thẻ cuối `q4_pools` nền kem, chỉ điểm thẻ cuối bằng màu). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+> DOK 2: áp ý "như miếng bọt biển" vào một tình huống mới: sau mùa khô dài, vùng ngập nước còn ít nước nhất (ý chính hai); bé không xếp thứ tự mà chọn khung hợp. Ba hình giấy cắt cùng cảnh, cùng góc (luật ảnh 4: cặp ảnh đầy, cạn cùng cảnh); ba lựa chọn đều có hình nên app ẩn hình câu hỏi. Đáp án `q4_pools` (còn vài vũng nhỏ); `q4_dry` (khô cạn, bùn nứt; vòng 2, thay `q4_lower`) là bẫy cho bé nghĩ vùng ngập nước cạn khô hẳn. Không câu nào khác dựa vào Chơi giỏ (cách hồ hình thành).
+> [CẦN KIỂM] Cuối mùa khô dài, nhiều vùng ngập nước chỉ còn vài vũng nước; mức cạn thay đổi theo từng vùng (USGS Water Science School, mục "Wetlands"). Chữ cho trẻ chỉ nói một vùng ngập nước điển hình.
+> Hình (giữ từ câu xếp thứ tự cũ): mọi hình đều có dòng suối chảy ra (ý "nhả nước ra dần"). **Mọi lựa chọn và hình câu hỏi cùng một màu nền trời**; mùa chỉ đọc qua mây mưa, Mặt Trời, mực nước (designer vẽ lại theo tester vòng 2, 25/11: bản trước thẻ cuối `q4_pools` nền kem, chỉ điểm thẻ cuối bằng màu). Lựa chọn là thẻ ngang 5:2: **cần bản cắt riêng 5:2** từ ba hình dọc 0,72:1 cũ (cùng nguồn giấy cắt, giữ khoá `q4_pools`, `q4_full`, `q4_lower`; chủ thể không chạm mép); designer quyết cắt hay vẽ lại cho vừa khung. Lựa chọn sai có `feedback`; không dùng `hint` thay.
 
-#### item q4_pools
+#### option q4_pools
+correct: true
 label.en: small pools, stream still flowing
 label.vi: còn vũng nhỏ, suối vẫn chảy
-image.brief: [hình vẽ] Giấy cắt style E (SK-068), thẻ dọc khoảng 0,72:1, cùng cảnh với hai thẻ kia: Mặt Trời giấy cao, bùn ở rìa khô nhạt màu, chỉ còn vài vũng nước giữa lau sậy, dòng suối mảnh vẫn chảy ra ở mép. Không mũi tên, không chữ, không số, không người.
+image.brief: [hình vẽ] Giấy cắt style E (SK-068; SK-169: cắt riêng bản ngang 5:2 từ hình dọc 0,72:1 cũ, chủ thể không chạm mép), cùng cảnh với hai lựa chọn kia: Mặt Trời giấy cao, bùn ở rìa khô nhạt màu, chỉ còn vài vũng nước giữa lau sậy, dòng suối mảnh vẫn chảy ra ở mép. Không mũi tên, không chữ, không số, không người.
 image.alt.en: Small pools left, a thin stream still flowing
 image.alt.vi: Còn vài vũng nhỏ, dòng suối mảnh vẫn chảy
 
-#### item q4_full
+#### option q4_full
+correct: false
+feedback.en: This wetland is full of water, like after rain.
+feedback.vi: Vùng ngập nước này đầy nước, giống như sau mưa.
 label.en: full after the rains
 label.vi: đầy nước sau mùa mưa
-image.brief: [hình vẽ] Giấy cắt style E (SK-068), thẻ dọc khoảng 0,72:1, cùng cảnh: mây xám, vệt mưa giấy mảnh, mặt nước gỉ đồng rộng phủ quá chân lau sậy, dòng suối chảy ra ở mép to và đầy. Không mũi tên, không chữ, không số, không người.
+image.brief: [hình vẽ] Giấy cắt style E (SK-068; SK-169: cắt riêng bản ngang 5:2 từ hình dọc 0,72:1 cũ, chủ thể không chạm mép), cùng cảnh: mây xám, vệt mưa giấy mảnh, mặt nước gỉ đồng rộng phủ quá chân lau sậy, dòng suối chảy ra ở mép to và đầy. Không mũi tên, không chữ, không số, không người.
 image.alt.en: A wetland brimming with water under rain clouds
 image.alt.vi: Vùng ngập nước đầy ắp dưới mây mưa
 
-#### item q4_lower
-label.en: water slowly going down
-label.vi: nước rút dần
-image.brief: [hình vẽ] Giấy cắt style E (SK-068), thẻ dọc khoảng 0,72:1, cùng cảnh: trời quang, Mặt Trời giấy, mặt nước thấp hơn, lộ bùn quanh chân lau sậy, dòng suối vẫn chảy ra. Không mũi tên, không chữ, không số, không người.
-image.alt.en: Lower water, mud showing around the reeds
-image.alt.vi: Nước thấp hơn, lộ bùn quanh chân lau sậy
+#### option q4_dry
+correct: false
+feedback.en: A wetland soaks up water, so it keeps some.
+feedback.vi: Vùng ngập nước giữ được nước, nên vẫn còn một ít.
+label.en: bone dry, cracked mud
+label.vi: khô cạn, bùn nứt nẻ
+image.brief: [hình vẽ] Giấy cắt style E (SK-068; SK-169 vòng 2: hình mới, thay `q4_lower` "nước rút dần" vì lựa chọn đó cũng hợp lý), cắt ngang 5:2, cùng cảnh với hai lựa chọn kia: trời quang, Mặt Trời giấy cao, lau sậy khô vàng đứng trên nền bùn nứt nẻ, không còn nước, không có dòng suối chảy ra. Không mũi tên, không chữ, không số, không người. Designer gỡ khoá `q4.q4_lower`, thêm `q4.q4_dry`.
+image.alt.en: Dry cracked mud and yellow reeds
+image.alt.vi: Bùn nứt nẻ và lau sậy vàng khô
+> SK-169 vòng 2 (12/12, L4): đổi lựa chọn sai thứ hai từ "water slowly going down" (hợp lý và trùng chữ "slowly" của ô Học) sang "bone dry, cracked mud" (sai rõ: vùng ngập nước như bọt biển nên vẫn giữ nước, ví dụ hai ô Like a sponge). `version` giữ 2 (đã tăng ở SK-169).
 
 ### q5
 id: 7cfba5fa-2c22-4a3f-a415-4851b71e8f1d
@@ -725,7 +736,7 @@ image.alt.vi: Đàn vịt trời lớn bay lên trên vùng ngập nước
   - Học: `explore_groups` (`explore`, năm nhóm; nhóm cuối là "Cùng người lớn"), `word_list` (`new_words`, ba từ core: wetland, pond, migrate).
   - Chơi (29/11, SK-079): `sort_into_groups` (`tray`), ba giỏ cùng lúc `tray_glacier` (hai thẻ: `tray_glacier_lake`, `tray_great_lakes`), `tray_volcano` (hai: `tray_crater`, `tray_bien_ho`), `tray_river` (một: `tray_oxbow`); năm thẻ, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá bỏ: `tray_rapids`, `tray_falls`, bốn nhóm `*_group`. Khoá mới: ba giỏ, `tray_great_lakes`.
   - Khởi động: w1 `single_choice` (ba lựa chọn, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat`), w2, w3 `true_false` (w2 Sai, `dai-duong/ca-voi-va-rua-bien-di-xa`; w3 Đúng, `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`). DOK 1. Bài 3 chủ đề này chưa có id: chạy `ids` theo thứ tự.
-  - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: all_lakes_dug_by_people`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+  - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `single_choice` (q4, ba lựa chọn; SK-169, trước là `order_sequence` ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: all_lakes_dug_by_people`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: song-ho-va-vong-tuan-hoan-nuoc`; `misconception: all_lakes_dug_by_people` (key mới ở `_topic.md`).
 - **Màn Chơi, ví dụ để kiểm (29/11, giỏ cùng lúc):** mở màn → app đọc `start`; nhấc Ngũ Đại Hồ, thả vào "Do sông" → nảy về kệ, in `feedback` "Think back: what dug the Great Lakes long ago?"; thả lại vào "Do sông" lần hai → giỏ "Do sông băng" sáng; thả vào "Do sông băng" → nằm trong giỏ; xếp hết năm thẻ → `done`, +10 XP `xp_game_complete`.
 - ~~Dòng điều kiện màn Chơi~~ (khay đã bỏ, SK-078).

@@ -403,9 +403,11 @@ label.en: make
 label.vi: tạo ra
 feedback.en: Water does not make trees. It shows a picture.
 feedback.vi: Nước không tạo ra cây. Nước cho thấy một hình ảnh.
-image.brief: Dùng lại hình `explore_living` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien` (đom đóm tự tạo ra ánh sáng; bài 2 dạy "make"). Gốc là `explore_living`, không trỏ qua `q2_make` bài 3. Ghi chú: hình này đã mượn ở bài này (xem "Ảnh mượn"); nếu `images check` báo `twice_in_run` thì dùng `tray_firefly` hay `tray_lava` của bài 2 (cùng ý "tự tạo ra"). Từ khoá tìm ảnh (EN): fireflies glowing in forest at night long exposure
-image.alt.en: Many fireflies glowing in a forest at night
-image.alt.vi: Rất nhiều đom đóm phát sáng trong rừng đêm
+image.brief: Dùng lại hình `q2_make` ở bài `anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang` (SK-169: ảnh gốc mới ở bài 3, bóng đèn dây tóc đang sáng; thay `explore_living` đom đóm, để một động từ "tạo ra" chỉ có một hình ở cả hai bài). Từ khoá tìm ảnh (EN): glowing light bulb close up
+image.alt.en: A glowing light bulb
+image.alt.vi: Bóng đèn đang sáng
+> version giữ (SK-169): alt theo ảnh.
+> version giữ (SK-169): chỉ đổi ảnh và `alt` thẻ `q2_make` cho khớp bài 3 (đáp án, thẻ sai, điều được hỏi không đổi).
 > Thay hai thẻ "melt", "grow" (SK-168 B9, K11: chưa dạy; "Water can grow the trees" lạ tới mức bé gạt được không cần học). Hai động từ mới đã dạy: "block" (bài 3, từ core) và "make" (bài 2). Không dùng "bounce" (nước thật sự hắt ánh sáng, câu thành đúng). Bỏ khoá `q2_melt` (mượn của bài 3) và `q2_grow` (mượn `tray_sunflower`). `version` 1 → 2.
 
 ### q3

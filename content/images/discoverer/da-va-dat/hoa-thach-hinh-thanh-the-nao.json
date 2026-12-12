@@ -66,10 +66,10 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.0,
-        "top": 0.0,
+        "left": 0,
+        "top": 0,
         "width": 0.82,
-        "height": 1.0
+        "height": 1
       },
       "note": "Dương xỉ Pecopteris in trên phiến đá xám (Naturmuseum Freiburg); cắt bỏ số nhỏ viết tay ở mép phải."
     },
@@ -356,7 +356,7 @@
       "note": "SK-079 (content-editor 29/11 chiều): thay phiến đá vỏ sò (giống thẻ cúc đá). Designer xem crop vuông của ảnh ghép."
     },
     "tray.tray_imprint_group": {
-      "same_as": "tray.tray_rock_print",
+      "same_as": "footprint",
       "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long",
       "note": "SK-079 (content-editor 29/11 chiều): thay hình vẽ đôi tay ấn vỏ ốc (bàn tay làm chủ thể, trái luật 9)."
     },

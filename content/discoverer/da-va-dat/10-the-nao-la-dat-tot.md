@@ -317,7 +317,7 @@ image.alt.vi: Rễ cây trùm lên bức tường đá cũ
 label.en: Rotting things
 label.vi: Thứ đang mục
 color: do_son
-image.brief: Dùng lại hình `tray_rotting_twig` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting twig on ground moss
+image.brief: Dùng lại hình `q3` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting twig on ground moss
 image.alt.en: A rotting twig on the ground
 image.alt.vi: Cành cây mục trên mặt đất
 > Ba tên giỏ giữ như nhóm khay cũ.
@@ -346,7 +346,7 @@ feedback.vi: Thứ gì toả ra dưới gốc cây?
 label.en: Old leaves
 label.vi: Đống lá cũ
 group: tray_rotting_group
-image.brief: Dùng lại hình `tray_rotting_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
+image.brief: Dùng lại hình `q1_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
 image.alt.en: A pile of rotting leaves
 image.alt.vi: Một nắm lá mục
 feedback.en: What is happening to these old leaves?
@@ -395,7 +395,7 @@ version: 3
 dok: 1
 prompt.en: What do dead leaves slowly rot into?
 prompt.vi: Lá rụng mục dần thành gì?
-image.brief: Dùng lại hình `tray_rotting_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
+image.brief: Dùng lại hình `q1_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
 image.alt.en: A pile of rotting leaves
 image.alt.vi: Một nắm lá mục
 hint.en: Think about what happens to leaves on the ground.

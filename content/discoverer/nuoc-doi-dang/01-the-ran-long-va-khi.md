@@ -38,7 +38,7 @@ vi: Em xếp được các thứ quanh em thành vật rắn, chất lỏng và 
 
 ## Khởi động
 
-> Ba câu `true_false`, DOK một, mọi câu trỏ bài Discoverer (bảng Khởi động ở `_topic.md`):
+> Ba câu, DOK một (w1 `single_choice` từ SK-169, w2 và w3 `true_false`), mọi câu trỏ bài Discoverer (bảng Khởi động ở `_topic.md`):
 > - w1 ôn *Sao chổi, thiên thạch và sao băng* (mười bài trước, khoảng một tuần): sao chổi là khối băng lẫn bụi. Giải thích khi đúng bắc cầu: băng là vật rắn.
 > - w2 ôn *Nắng, mưa, gió, mây* (ba mươi lăm bài trước, rất xa): mây là giọt nước, không phải khói.
 > - w3 ôn *Xuống tới lõi Trái Đất* (mười bảy bài trước): nhân ngoài là kim loại lỏng. Gợi ý và phản hồi nói "chảy được nên không phải vật rắn", dẫn vào ý chính một, hai.
@@ -46,27 +46,53 @@ vi: Em xếp được các thứ quanh em thành vật rắn, chất lỏng và 
 
 ### w1
 id: 4f902802-1b93-4f9b-88a9-4fec83380644
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: he-mat-troi/sao-choi-thien-thach-va-sao-bang
-prompt.en: A comet is a ball of ice and dust.
-prompt.vi: Sao chổi là một khối băng lẫn bụi.
+prompt.en: What is a comet made of?
+prompt.vi: Sao chổi được tạo thành từ gì?
 image.brief: Dùng lại hình `explore_comet` ở bài `he-mat-troi/sao-choi-thien-thach-va-sao-bang`. Từ khoá tìm ảnh (EN): comet tail night sky landscape
 image.alt.en: A fuzzy light with a long glowing tail
 image.alt.vi: Đốm sáng mờ có cái đuôi dài phát sáng
-answer: true
 hint.en: Picture a comet far from the Sun, cold and dark.
 hint.vi: Em hình dung sao chổi ở thật xa Mặt Trời, lạnh và tối nhé.
 explanation_correct.en: Yes! A comet's ice is a solid, like ice on Earth.
 explanation_correct.vi: Đúng rồi! Băng của sao chổi là vật rắn, như băng trên Trái Đất.
 explanation_wrong.en: A comet is ice and dust. Near the Sun, it grows a tail.
 explanation_wrong.vi: Sao chổi là băng lẫn bụi. Tới gần Mặt Trời, nó mọc ra đuôi dài.
-feedback_false.en: A comet holds lots of ice, mixed with dust.
-feedback_false.vi: Sao chổi có rất nhiều băng, trộn lẫn với bụi.
+> version 1 thành 2 (SK-169): `true_false` → `single_choice` (R5, ba câu Khởi động cùng dạng); cùng ý ôn, cùng bài ôn, `id` giữ. Bỏ `answer`, `feedback_false`; thêm ba lựa chọn, đáp án đúng `w1_ice_dust`.
 > dựa trên ô Comet của *Sao chổi, thiên thạch và sao băng* (câu chính "A ball of ice and dust is called a comet.", đã đọc lại 09/12: bài đó nay vẫn dạy đúng ý này).
-> Câu khẳng định đúng ý câu chính ô đó. Hình là ảnh sao chổi gốc, `alt` không nói băng.
+> Hình câu hỏi là ảnh sao chổi gốc (app ẩn khi mọi lựa chọn có hình), `alt` không nói băng. Hai lựa chọn sai là hai ý bé hay đoán: sao chổi giống Mặt Trời (khí nóng) hay giống nước trong cốc. Không lựa chọn nào lặp ảnh Quiz của bài.
+
+#### option w1_ice_dust
+correct: true
+label.en: ice and dust
+label.vi: băng lẫn bụi
+image.brief: Hình mới: nhân sao chổi Hartley 2 (ảnh chụp tàu vũ trụ EPOXI; nguồn NASA/JPL-Caltech/UMD, miền công cộng; khung vuông 1:1). Từ khoá tìm ảnh (EN): comet nucleus Hartley 2 EPOXI NASA
+image.alt.en: A grey lump of icy rock in space
+image.alt.vi: Một khối đá xám lẫn băng giữa vũ trụ
+
+#### option w1_gas
+correct: false
+feedback.en: A comet is cold and solid, not hot gas.
+feedback.vi: Sao chổi lạnh và rắn, không phải khí nóng.
+label.en: hot gas
+label.vi: khí nóng
+image.brief: Dùng lại hình `explore_star` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): Sun SDO full disk NASA
+image.alt.en: The Sun, photographed from space
+image.alt.vi: Mặt Trời chụp từ vũ trụ
+
+#### option w1_water
+correct: false
+feedback.en: Far from the Sun, a comet's water is frozen.
+feedback.vi: Ở xa Mặt Trời, nước của sao chổi đã đóng băng.
+label.en: liquid water
+label.vi: nước lỏng
+image.brief: Hình mới: nước rót vào cốc thuỷ tinh trong, cận cảnh, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY). Từ khoá tìm ảnh (EN): water pouring into clear glass close up
+image.alt.en: Water pouring into a clear glass
+image.alt.vi: Nước rót vào chiếc cốc thuỷ tinh trong
 
 ### w2
 id: 059f9b76-d15e-4627-93fb-7142953b1b02

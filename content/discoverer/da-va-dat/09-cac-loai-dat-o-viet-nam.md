@@ -75,7 +75,7 @@ image.alt.vi: Một khối đất sét dẻo
 correct: true
 label.en: small stones
 label.vi: sỏi nhỏ
-image.brief: Dùng lại hình `tray_stones` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): small gravel stones pile close up
+image.brief: Dùng lại hình `q1_stones` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): small gravel stones pile close up
 image.alt.en: A small pile of little stones
 image.alt.vi: Một đống sỏi nhỏ
 
@@ -85,7 +85,7 @@ feedback.en: Leaves are light, so they float on top.
 feedback.vi: Lá nhẹ, nên nổi lên trên mặt nước.
 label.en: rotting leaves
 label.vi: lá mục
-image.brief: Dùng lại hình `tray_rotting_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
+image.brief: Dùng lại hình `q1_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
 image.alt.en: A pile of rotting leaves
 image.alt.vi: Một nắm lá mục
 
@@ -591,52 +591,29 @@ image.alt.vi: Nắm đất nâu sẫm tơi xốp
 
 ### q5
 id: 2891503e-da64-4585-b266-9733ee366e7f
-format: single_choice
-version: 2
+format: true_false
+version: 3
 dok: 2
-prompt.en: Next to red soil, what are sandy grains like?
-prompt.vi: So với đất đỏ, hạt đất cát thế nào?
+prompt.en: Sand grains are bigger than red soil grains.
+prompt.vi: Hạt cát to hơn hạt đất đỏ.
 image.brief: Dùng lại hình `magnifying_glass` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): magnifying glass plain background
 image.alt.en: A magnifying glass
 image.alt.vi: Chiếc kính lúp
+answer: true
 hint.en: Think of sugar grains next to flour.
 hint.vi: Em nghĩ tới hạt đường đặt cạnh bột mì nhé.
 explanation_correct.en: Sand is like sugar, and red soil is finer.
 explanation_correct.vi: Cát giống hạt đường, còn đất đỏ mịn hơn.
 explanation_wrong.en: Sand grains are bigger, so they feel rough.
 explanation_wrong.vi: Hạt cát to hơn, nên sờ thấy ráp.
+feedback_false.en: Up close, sandy soil looks different from red soil.
+feedback_false.vi: Nhìn kỹ, đất cát khác hẳn đất đỏ.
+> SK-169 (content-editor A, 12/12, nháp AI): `single_choice` ba hình (nhỏ hơn · to hơn · bằng nhau) thành `true_false` "Sand grains are bigger than red soil grains." (Đúng) để 08, 09 và 10 hết cùng dãy Quiz (R3). Điều được hỏi giữ (cỡ hạt đất cát so với đất đỏ). `version` 2 thành 3 (SK-169): đổi format và cách trả lời. DOK 2 giữ: bé vẫn phải so hai loại đất bằng điều đã học (ô Cát và sét ví dụ một, ô Đất đỏ ví dụ bốn), chỉ không chọn giữa ba hình. Ba hình lựa chọn cũ (`q5_smaller`, `q5_bigger`, `q5_same`) **bỏ** (không còn chỗ dùng; designer grep trước khi xoá). K10: q6 hỏi đất cát ráp, nước thoát nhanh (ô Cát và sét ví dụ hai); hai câu cùng ý "đất cát hạt to", q5 hỏi cỡ hạt, q6 hỏi nước thoát và cảm giác khi sờ, nên không lộ nhau. **Chạy lại `tts`** cho prompt, `feedback_false`; hint và hai giải thích giữ chữ.
+> [CẦN KIỂM] Đất đỏ ba-dan nhiều sét, hạt mịn hơn đất cát (như trước).
 > SK-063: gợi ý đổi tên ô ("Sandy soil" · "Đất cát" thành "Sand and clay" · "Cát và sét"); chạy lại `tts` cho hai chuỗi gợi ý.
 > SK-140: câu hỏi so cỡ hạt đất cát với đất đỏ: ô Cát và sét ví dụ một (đường, bột mì) cho cát to; ô Đất đỏ ví dụ bốn ("small, fine grains") cho đất đỏ nhỏ mịn, nên K10 đạt (trước đó cỡ hạt đất đỏ không có ở ô nào). Gợi ý trỏ so sánh đường, bột mì (K12). Đếm từ EN: hint 7, correct 9, wrong 8.
 > DOK 2: so sánh hai loại đất theo một đặc điểm (cỡ hạt), sửa đúng `all_soil_is_same`. Ba lựa chọn là ba hình vẽ cùng khung.
 > [CẦN KIỂM] Đất đỏ ba-dan nhiều sét, hạt mịn hơn đất cát.
-
-#### option q5_smaller
-correct: false
-feedback.en: Small grains feel smooth, but sandy soil feels rough.
-feedback.vi: Hạt nhỏ sờ thấy mịn, còn đất cát sờ ráp.
-label.en: smaller grains
-label.vi: hạt nhỏ hơn
-image.brief: [hình vẽ] Hai đống đất nhỏ cạnh nhau trên nền kem trơn, vẽ gần như soi kính lúp: đống trái màu đỏ gạch, hạt mịn; đống phải màu vàng nhạt, hạt còn mịn hơn đống trái; cùng khung với hai lựa chọn kia; không có chữ, không có kính lúp trong hình.
-image.alt.en: Pale soil with grains smaller than the red soil
-image.alt.vi: Đất nhạt màu có hạt nhỏ hơn đất đỏ
-
-#### option q5_bigger
-correct: true
-label.en: bigger grains
-label.vi: hạt to hơn
-image.brief: [hình vẽ] Cùng khung với `q5_smaller`: đống trái đỏ gạch, hạt mịn; đống phải vàng nhạt, hạt to, rời, nhìn rõ từng hạt; không có chữ.
-image.alt.en: Pale soil with grains bigger than the red soil
-image.alt.vi: Đất nhạt màu có hạt to hơn đất đỏ
-
-#### option q5_same
-correct: false
-feedback.en: Up close, sandy soil looks different from red soil.
-feedback.vi: Nhìn kỹ, đất cát khác hẳn đất đỏ.
-label.en: same-size grains
-label.vi: hạt bằng nhau
-image.brief: [hình vẽ] Cùng khung với `q5_smaller`: đống trái đỏ gạch, hạt mịn; đống phải vàng nhạt, hạt mịn đúng bằng đống trái; không có chữ.
-image.alt.en: Pale soil with grains the same as the red soil
-image.alt.vi: Đất nhạt màu có hạt bằng đất đỏ
 
 ### q6
 id: cf954b05-91f8-45cd-947b-31029f43c41c

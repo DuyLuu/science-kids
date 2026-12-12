@@ -40,7 +40,7 @@ vi: Em tả được sông băng, tảng băng trôi và băng ở hai cực.
 
 ## Khởi động
 
-> Ba câu, DOK 1, ôn trộn trong chủ đề (bài ôn, SK-067 mục B bài 7). Bài này là bài thứ sáu mươi:
+> Ba câu, DOK 1 (w1 `single_choice` từ SK-169, w2 và w3 `true_false`), ôn trộn trong chủ đề (bài ôn, SK-067 mục B bài 7). Bài này là bài thứ sáu mươi:
 > - w1 ôn bài 6 (hôm trước), `true_false` Sai: "sương thoát ra từ trong lá" (quan niệm Oak lesson 12, ví dụ ba ô Sương bài 6).
 > - w2 ôn bài 1 (sáu bài trước, khoảng một tuần), `true_false` Đúng: **hỏi lại câu "Em nghĩ sao?" của bài 1** ("Is sand a solid or a liquid?"), viết thành câu khẳng định đáp án Đúng để khác câu sai `pours_so_liquid`. Bé tự so với câu trả lời của mình ở bài 1.
 > - w3 ôn bài 3 (bốn bài trước), `true_false` Sai: hỏi lại quan niệm `ice_is_not_water` (đúng chữ `statement` gợi ý ở SK-067 mục B bài 3), không gắn `misconception:` (Khởi động không tính; key đã gắn ở câu q6 bài 3).
@@ -48,27 +48,53 @@ vi: Em tả được sông băng, tảng băng trôi và băng ở hai cực.
 
 ### w1
 id: ddea1463-3721-4ee1-b14b-c6bf34b26d3d
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: nuoc-doi-dang/suong-may-va-giot-nuoc
-prompt.en: Dew comes out from inside the leaves.
-prompt.vi: Sương thoát ra từ bên trong lá cây.
+prompt.en: Where do the drops of dew come from?
+prompt.vi: Những giọt sương đến từ đâu?
 image.brief: Dùng lại hình `tray_dew_grass` ở bài `nuoc-doi-dang/suong-may-va-giot-nuoc`. Từ khoá tìm ảnh (EN): dew drops grass blades morning
 image.alt.en: Dew drops on blades of grass
 image.alt.vi: Giọt sương đọng trên những ngọn cỏ
-answer: false
 hint.en: Think of dew on a spider web, too.
 hint.vi: Em nghĩ tới sương trên mạng nhện nữa nhé.
 explanation_correct.en: Dew forms from water vapour, which we cannot see.
 explanation_correct.vi: Sương sinh ra từ hơi nước, thứ ta không nhìn thấy được.
 explanation_wrong.en: Dew comes from water vapour we cannot see.
 explanation_wrong.vi: Sương đến từ hơi nước mà ta không nhìn thấy.
-feedback_true.en: Dew also forms on webs, which hold no water.
-feedback_true.vi: Sương còn đọng trên mạng nhện, mà mạng nhện không chứa nước.
-> dựa trên bài `suong-may-va-giot-nuoc` ô Sương (câu chính "drops form on leaves and webs"; ví dụ hai "the drops come from the air, not from inside leaves", soát 09/12 theo bản viết lại của bài 6). Chữ không đổi, `version` giữ.
-> Câu khẳng định đáp án Sai; `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047) và là chỗ "hơi nước" xuất hiện lần đầu trong bài, nên đi kèm "không nhìn thấy được". Gợi ý trỏ bằng chứng (mạng nhện cũng đọng sương), không trỏ tên ô.
+> version 1 thành 2 (SK-169): `true_false` (Sai) → `single_choice` (R5, ba câu Khởi động cùng dạng); cùng ý ôn (sương đến từ không khí, không từ trong lá), cùng bài ôn, `id` giữ. Bỏ `answer`, `feedback_true`; thêm ba lựa chọn, đáp án đúng `w1_air`.
+> dựa trên bài `suong-may-va-giot-nuoc` ô Sương (câu chính "drops form on leaves and webs"; ví dụ hai "the drops come from the air, not from inside leaves", soát 09/12 theo bản viết lại của bài 6).
+> `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047) và là chỗ "hơi nước" xuất hiện lần đầu trong bài, nên đi kèm "không nhìn thấy được". Gợi ý trỏ bằng chứng (mạng nhện cũng đọng sương, mà mạng nhện không có nước bên trong), không trỏ tên ô. Quan niệm bé hay có "sương ra từ lá" nay là lựa chọn sai `w1_leaf`.
+
+#### option w1_air
+correct: true
+label.en: the air around
+label.vi: không khí xung quanh
+image.brief: Dùng lại hình `explore_sky` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): clear blue sky flat grassy field
+image.alt.en: A clear sky over a flat, grassy field
+image.alt.vi: Bầu trời trong trên cánh đồng cỏ phẳng
+
+#### option w1_leaf
+correct: false
+feedback.en: A web has no water inside, yet dew forms.
+feedback.vi: Mạng nhện không có nước bên trong, mà sương vẫn đọng.
+label.en: inside the leaf
+label.vi: bên trong chiếc lá
+image.brief: Hình mới: một chiếc lá xanh cận cảnh, mặt lá khô, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY). Từ khoá tìm ảnh (EN): green leaf close up dry surface
+image.alt.en: A green leaf, close up
+image.alt.vi: Chiếc lá xanh chụp gần
+
+#### option w1_soil
+correct: false
+feedback.en: Dew also forms on webs, high above the soil.
+feedback.vi: Sương còn đọng trên mạng nhện, cao hơn mặt đất.
+label.en: the soil below
+label.vi: đất bên dưới
+image.brief: Hình mới: đất nâu ẩm, cận cảnh từ trên xuống, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY). Từ khoá tìm ảnh (EN): dark moist garden soil close up
+image.alt.en: Dark, damp soil, close up
+image.alt.vi: Đất nâu ẩm chụp gần
 
 ### w2
 id: a0fb8128-cd91-4527-a577-6c76158ae0b4
@@ -331,7 +357,7 @@ image.alt.vi: Dòng sông chảy ra biển
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, một đáp án đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Sai, q6 Sai). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình.
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, một đáp án đúng), `order_sequence` (q4, ba thẻ), `single_choice` (q5, từ SK-169; trước là `true_false`), `true_false` (q6 Sai). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình.
 > Kiểu hình: q4 toàn giấy cắt style E; q5 chỉ có hình câu hỏi là giấy cắt (`explore_iceberg`); q1, q2, q3, q6 toàn ảnh chụp.
 > Câu cầu nối (băng tan nhanh hơn) không vào câu nào (Quyết định 6). Câu q3 ôn bài 1 và bài 6; câu q5 ôn bài 3.
 
@@ -537,25 +563,54 @@ image.alt.vi: Băng lấp đầy thung lũng, xuống tới biển
 
 ### q5
 id: e5592f61-d1dd-4764-b1ca-a02d18d6f59a
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
-prompt.en: An iceberg in a warm sea stays frozen forever.
-prompt.vi: Tảng băng trôi vào vùng biển ấm sẽ không bao giờ tan.
+prompt.en: An iceberg floats into a warm sea. What happens?
+prompt.vi: Một tảng băng trôi vào vùng biển ấm. Chuyện gì xảy ra?
 image.brief: Dùng lại hình `explore_iceberg`.
 image.alt.en: An iceberg cut away to show it under water
 image.alt.vi: Tảng băng trôi cắt ngang, thấy cả phần dưới nước
-answer: false
 hint.en: Think of an ice cube left in the sun.
 hint.vi: Em nghĩ tới viên nước đá để ngoài nắng nhé.
 explanation_correct.en: Warm water melts ice, so an iceberg slowly shrinks.
 explanation_correct.vi: Nước ấm làm băng tan, nên tảng băng trôi nhỏ dần.
 explanation_wrong.en: Warm water melts the ice, bit by bit.
 explanation_wrong.vi: Nước ấm làm băng tan dần từng chút.
-feedback_true.en: Ice meets warmth and melts, even huge icebergs.
-feedback_true.vi: Băng gặp ấm thì tan, kể cả tảng băng khổng lồ.
-> dựa trên ô Nước đóng băng ví dụ hai ("ice melts back into water when it warms") và ô Sông băng ví dụ ba ("melting glacier ice runs into streams"); ôn bài 3 (băng gặp ấm thì tan). K13 (SK-152): `explanation_correct` có "so". Chữ cùng nghĩa, `version` giữ.
-> DOK 2: áp ý chính một của bài 3 (băng gặp ấm thì tan) vào một tình huống mới (tảng băng trôi khổng lồ). Câu đáp án Sai (cân bảng Đúng/Sai cả chủ đề); `explanation_correct` đứng một mình được (SK-047). Câu nói về một tảng băng trôi vào vùng biển ấm, không nói "băng tan nhanh hơn trước", không phải câu cầu nối (Quyết định 6). Hình là hình giấy cắt duy nhất của câu, nên không phạm luật một câu một kiểu hình.
+> version 1 thành 2 (SK-169): `true_false` (Sai) → `single_choice` (R3, bỏ cặp 06/07 cùng dãy format); cùng ý hỏi (băng gặp ấm thì tan), cùng DOK 2, `id` giữ. Bỏ `answer`, `feedback_true`; thêm ba lựa chọn, đáp án đúng `q5_shrink`.
+> dựa trên ô Nước đóng băng ví dụ hai ("ice melts back into water when it warms") và ô Sông băng ví dụ ba ("melting glacier ice runs into streams"); ôn bài 3 (băng gặp ấm thì tan). K13 (SK-152): `explanation_correct` có "so".
+> DOK 2: áp ý chính một của bài 3 (băng gặp ấm thì tan) vào một tình huống mới (tảng băng trôi khổng lồ). K10: Chơi `row` của bài (suối băng tan → sông → biển → nắng sưởi biển → mây → tuyết) và q4 (tuyết → sông băng → tảng băng) không là câu này; không câu nào trùng chuỗi. Hình câu hỏi giữ `explore_iceberg` (app ẩn khi mọi lựa chọn có hình). Bẫy sai: "không tan" (ý bé hay nghĩ "băng khổng lồ thì không tan") và "thành đá" (nhầm băng với đá). Không có lựa chọn nào trùng ảnh thẻ q4 (hình vẽ).
+
+#### option q5_shrink
+correct: true
+label.en: it slowly shrinks
+label.vi: nó nhỏ dần
+image.brief: Hình mới: tảng băng trôi nhỏ, rìa tan, nước quanh xanh nhạt, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY). Từ khoá tìm ảnh (EN): small melting iceberg floating sea
+image.alt.en: A small iceberg melting in the sea
+image.alt.vi: Tảng băng nhỏ đang tan trên biển
+
+#### option q5_same
+correct: false
+feedback.en: Warm water meets the ice, so the ice melts.
+feedback.vi: Nước ấm chạm vào băng, nên băng tan.
+label.en: it stays the same size
+label.vi: nó giữ nguyên cỡ
+image.brief: Hình mới: tảng băng lớn nổi trong nước lạnh, nguyên vẹn, không nói rõ là biển, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY). Khác `explore_iceberg` (hình cắt ngang). Từ khoá tìm ảnh (EN): large iceberg floating cold water
+image.alt.en: A large iceberg floating in cold water
+image.alt.vi: Tảng băng lớn nổi trong nước lạnh
+> version giữ (SK-169): alt theo ảnh. Đã kiểm: câu hỏi "warm sea", feedback "Warm water meets the ice, so the ice melts." và nhãn "stays the same size" vẫn đúng, ảnh chỉ cho thấy băng nguyên vẹn trong nước lạnh, không lộ đáp án.
+
+#### option q5_steam
+correct: false
+feedback.en: Warm sea water is not hot like steam. Ice melts into water.
+feedback.vi: Nước biển ấm không nóng như hơi nước. Băng tan thành nước.
+label.en: it turns into steam
+label.vi: nó biến thành hơi nước
+image.brief: Hình mới: hơi nước trắng bốc lên từ một cốc hay ấm nước nóng đặt trên mặt bàn, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY); không người, không chữ, không nhãn hiệu. Từ khoá tìm ảnh (EN): steam rising from hot cup close up
+image.alt.en: Steam rising from a hot mug
+image.alt.vi: Hơi nước bốc lên từ cốc nóng
+> version giữ (SK-169): alt theo ảnh.
+> SK-169 vòng 2 (12/12, L6f): thay `q5_rock` ("it turns into rock", vô lý: băng và đá không dễ nhầm) bằng "steam" (bé nhầm "gặp ấm thì thành hơi"; hơi nước đã nói ở bài 5). `version` giữ 2 (đã tăng ở SK-169). Designer gỡ khoá `q5.q5_rock`, thêm `q5.q5_steam`; câu hỏi, đáp án đúng không đổi.
 
 ### q6
 id: e4b6b4ba-36e6-47ef-be23-c28cadb9fc10
@@ -683,8 +738,8 @@ image.alt.vi: Tảng băng trôi khổng lồ trắng xanh trên biển lặng
   - Học: `explore_groups` (`explore`, năm nhóm, **`version` 2**; SK-152 đổi thứ tự: Nước đóng băng · Băng quanh năm · Sông băng · Tan nhanh hơn · Tảng băng trôi; **ghép ý chính đổi thành ô 2, 3, 5**, ios-dev sửa `QuizWaveOneTests` ~723–729 và `KeyPointPicturesTests`), `word_list` (`new_words`, ba từ core: glacier, iceberg, float; thêm hai từ extra pole, snow).
   - SK-152: chữ đổi, ảnh giữ; không khối từ vựng bị bỏ; không `id` nào bỏ. `alt` ô Học và hình không đổi.
   - Chơi: `arrange_board` (`arrange`, `layout: row`, `id:` trống, SK-117 lô 2): sáu ô, `fixed: arrange_s1`, năm thẻ có `feedback`; bài cuối, bậc 4 (ráp hình lớn). `id` khay cũ `23fed60a-1b70-4ed6-9275-eefbf581bf1a` thôi dùng.
-  - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: nuoc-doi-dang/suong-may-va-giot-nuoc`; w2 Đúng, `recall_from.lesson: nuoc-doi-dang/the-ran-long-va-khi`; w3 Sai, `recall_from.lesson: nuoc-doi-dang/bang-tan-nuoc-dong-bang`). DOK 1.
-  - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, một đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Sai; q6 Sai, `speaker: na`, `misconception: ice_sinks_in_water`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+  - Khởi động: `single_choice` (w1, SK-169, `recall_from.lesson: nuoc-doi-dang/suong-may-va-giot-nuoc`), `true_false` (w2 Đúng, `recall_from.lesson: nuoc-doi-dang/the-ran-long-va-khi`; w3 Sai, `recall_from.lesson: nuoc-doi-dang/bang-tan-nuoc-dong-bang`). DOK 1.
+  - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, một đúng), `order_sequence` (q4, ba thẻ), `single_choice` (q5, ba lựa chọn, SK-169; trước là `true_false` Sai), `true_false` (q6 Sai, `speaker: na`, `misconception: ice_sinks_in_water`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** Khởi động trỏ bài 6, bài 1, bài 3: chạy `ids` cho các bài đó trước bài này.
 - **Màn Chơi, ví dụ để kiểm:**
   - mở màn: Đỉnh núi phủ băng đã nằm ở ô một, đọc `start`;

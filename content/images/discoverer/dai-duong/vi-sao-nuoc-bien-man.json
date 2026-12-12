@@ -173,8 +173,8 @@
       "lesson": "be-mat-trai-dat/nui-lua"
     },
     "q3.q3_sun": {
-      "same_as": "q3_sun",
-      "lesson": "be-mat-trai-dat/nui-lua"
+      "same_as": "q1",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "q3.q3_fish": {
       "source": "Openverse/Flickr",
@@ -194,25 +194,40 @@
       "note": "SK-066 (designer 23/11): Derek Keats: một đàn cá biển (cá chub) bơi dày đặc giữa làn nước xanh ở Ga-la-pa-gốt, chụp dưới nước, không phải bể nuôi; cắt bỏ viền đen quanh ảnh; không người, lưới, chữ."
     },
     "q4": {
-      "same_as": "learn.explore.explore_salt_stays"
+      "same_as": "tray_shallows",
+      "lesson": "dai-duong/day-bien-co-gi"
     },
     "q4.q4_river": {
       "same_as": "tray_river",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q4.q4_sea": {
-      "same_as": "tray_deep_ocean",
-      "lesson": "da-va-dat/vo-trai-dat"
-    },
-    "q4.q4_rock": {
-      "same_as": "arrange.tray_rain_rocks"
+      "own": {
+        "file": "content/images/own/dai-duong/vi-sao-nuoc-bien-man.q4.q4_sea.jpg",
+        "method": "drawn"
+      },
+      "title": "Deep blue ocean with no land",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-extra.mjs: biển sâu xanh thẫm nhiều lớp sóng, không có đất liền; thẻ ngang 3:2 (1230×820); thay ảnh dùng chung với q1_sea để không trùng trong một lượt."
     },
     "q5": {
       "same_as": "tray_river",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q6": {
-      "same_as": "q3.q3_fish"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NOAA_diver_bigeye_scad_school_Saipan_2022.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/NOAA_diver_bigeye_scad_school_Saipan_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "NOAA diver bigeye scad school Saipan 2022",
+      "author": "NOAA Fisheries/Jeff Milisen",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:NOAA_diver_bigeye_scad_school_Saipan_2022.png",
+      "crop": {
+        "left": 0.014,
+        "top": 0,
+        "width": 0.671,
+        "height": 0.75
+      },
+      "note": "SK-169 (designer 12/12): đàn cá bigeye scad bơi dày trong nước xanh (NOAA Fisheries, phạm vi công cộng); khác ảnh q3_fish để hai câu không trùng ảnh."
     },
     "vocab.salt": {
       "same_as": "learn.explore.explore_dried"
@@ -238,6 +253,21 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "SK-066 (designer 23/11): James St. John: lớp muối biển trắng kết tinh tự nhiên trên đá sẫm trong hõm sóng tạt (Green Cay, Ba-ha-ma), chụp gần; khác ảnh explore_dried (ảnh đó thấy cả hõm đá); không phải ruộng muối."
+    },
+    "w1.w1_deep_mud": {
+      "same_as": "tray_deep_mud",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "w1.w1_island": {
+      "same_as": "explore_volcano_island",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "w1.w1_shallows": {
+      "same_as": "tray_shallows",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "q4.q4_salty": {
+      "same_as": "learn.explore.explore_salt_stays"
     }
   }
 }

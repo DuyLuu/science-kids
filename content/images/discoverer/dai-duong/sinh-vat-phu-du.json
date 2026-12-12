@@ -213,8 +213,21 @@
       "note": "Cùng ảnh explore_drift, crop 5:2."
     },
     "q1.q1_bubbles": {
-      "same_as": "q5_bubbles",
-      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+      "source": "Openverse/Flickr",
+      "openverse_id": "8d5aa1cc-d025-4ba3-838b-8ab1a52cad26",
+      "source_url": "https://www.flickr.com/photos/11599314@N00/399970490",
+      "file_url": "https://live.staticflickr.com/145/399970490_8c2421e199_b.jpg",
+      "title": "H2O",
+      "author": "Luz Adriana Villa A.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "SK-063 (designer 22/11): nhiều bọt khí to nhỏ nổi trong nước xanh, chụp gần; không cá, không máy sục khí, không ống dây, không chữ (khác ảnh bể cá sục khí của từ `oxygen` bài một). Crop 5:2. Openverse/Flickr: đã mở trang gốc 22/11, Flickr ghi license 4 = CC BY 2.0, tiêu đề «H2O», realname «Luz Adriana Villa»."
     },
     "q2": {
       "same_as": "q4.q4_plankton"

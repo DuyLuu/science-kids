@@ -41,7 +41,7 @@ vi: Em nói được hơi nước, thứ ta không nhìn thấy được, trở 
 
 ## Khởi động
 
-> Ba câu, DOK 1, mọi câu có hình ở câu hỏi. Bài này là bài thứ năm mươi chín:
+> Ba câu, DOK 1 (w2 `single_choice` từ SK-169, w1 và w3 `true_false`), mọi câu có hình ở câu hỏi. Bài này là bài thứ năm mươi chín:
 > - w1 ôn bài 5 (hôm trước), `true_false` Sai: "ao hồ cạn khô thì nước mất hẳn" (hỏi lại `evaporated_water_is_gone`). Giải thích khi đúng nói "hơi nước" kèm "không nhìn thấy được" (lần đầu "hơi nước" xuất hiện trong bài).
 > - w2 ôn bài 1 (năm bài trước, khoảng một tuần), `true_false` Sai: "hơi nước là chất lỏng"; giải thích khi đúng: hơi nước là chất khí, như không khí (ý chính ba bài 1 theo SK-067 mục B).
 > - w3 ôn *Thời tiết và thiên tai* bài 1 *Nắng, mưa, gió, mây* (bốn mươi bài trước, rất xa): mây gồm giọt nước nhỏ li ti (ý chính ba, đúng chữ). Giải thích khi đúng dẫn vào bài.
@@ -73,27 +73,54 @@ feedback_true.vi: Nước không mất đi. Nước đã bay vào không khí.
 
 ### w2
 id: a479076d-5c88-4263-9d74-88878dd6b16d
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: nuoc-doi-dang/the-ran-long-va-khi
-prompt.en: Water vapour is a liquid.
-prompt.vi: Hơi nước là một chất lỏng.
+prompt.en: Which one is like water vapour?
+prompt.vi: Thứ nào giống hơi nước?
 image.brief: Dùng lại hình `explore_sky` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`.
 image.alt.en: A clear sky over a flat, grassy field
 image.alt.vi: Bầu trời trong trên cánh đồng cỏ phẳng
-answer: false
 hint.en: Remember the three groups: solid, liquid and gas.
 hint.vi: Em nhớ lại ba nhóm vật rắn, chất lỏng và chất khí nhé.
-explanation_correct.en: Water vapour is a gas, like air.
-explanation_correct.vi: Hơi nước là chất khí, giống không khí.
+explanation_correct.en: Water vapour is a gas, like the air in bubbles.
+explanation_correct.vi: Hơi nước là chất khí, giống không khí trong bọt khí.
 explanation_wrong.en: Water vapour is a gas. It spreads out like air.
 explanation_wrong.vi: Hơi nước là chất khí. Nó lan ra như không khí.
-feedback_true.en: A liquid can be poured. Water vapour spreads through air.
-feedback_true.vi: Chất lỏng rót được. Hơi nước lan ra trong không khí.
+> version 1 thành 2 (SK-169): `true_false` (Sai) → `single_choice` (R5, ba câu Khởi động cùng dạng); cùng ý ôn (hơi nước là chất khí), cùng bài ôn, `id` giữ. Bỏ `answer`, `feedback_true`; thêm ba lựa chọn, đáp án đúng `tray_bubbles`. Ba lựa chọn mượn đúng ba ví dụ khí, lỏng, rắn của bài 1 (K10: ô Chất khí; bé đã gặp bọt khí, dòng suối, đá cuội).
+> Không hỏi "hơi nước là nhóm nào" (tên nhóm không vẽ được thành một vật, TEMPLATE mục hình); hỏi "giống thứ nào" để mỗi lựa chọn là một vật có hình. Hình `explore_sky` là hình câu hỏi (app ẩn khi mọi lựa chọn có hình). Ba hình mượn không xuất hiện ở câu Quiz nào của bài 6 (designer kiểm `twice_in_run` khi build).
 > dựa trên bài `the-ran-long-va-khi` (ví dụ ba ô Chất khí: "water vapour is water as a gas" ở bản hiện tại; bài 01 đang do G viết lại, nếu G bỏ ý này thì đổi `recall_from` sang bài 05) và bài `nuoc-bay-hoi` ô Vẫn còn đó ("a gas we cannot see").
-> Câu đáp án Sai (cân bảng Đúng/Sai bài 5 tới 7); `explanation_correct` đứng một mình được. Ôn ý chính ba bài 1 (SK-067 mục B: "chất khí lan ra đầy chỗ chứa, thường không nhìn thấy: không khí, hơi nước"). Tên VI "vật rắn, chất lỏng, chất khí" theo `_topic.md` mục Tên gọi. Hình là trời trong của bài 2 (`_topic.md` mục "Hình dùng chung"; không khí có hơi nước mà không thấy gì), không có làn trắng.
+> `explanation_correct` đứng một mình được. Ôn ý chính ba bài 1 (SK-067 mục B: "chất khí lan ra đầy chỗ chứa, thường không nhìn thấy: không khí, hơi nước"). Tên VI "vật rắn, chất lỏng, chất khí" theo `_topic.md` mục Tên gọi. Hình câu hỏi là trời trong của bài 2 (`_topic.md` mục "Hình dùng chung"; không khí có hơi nước mà không thấy gì), không có làn trắng.
+
+#### option tray_bubbles
+correct: true
+label.en: air bubbles
+label.vi: bọt khí
+image.brief: Dùng lại hình `tray_bubbles` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): air bubbles underwater rising clear water
+image.alt.en: Air bubbles rising in clear water
+image.alt.vi: Bọt khí nổi lên trong làn nước trong
+
+#### option tray_stream
+correct: false
+feedback.en: Stream water flows. Water vapour spreads out like air.
+feedback.vi: Nước suối chảy thành dòng. Hơi nước thì lan ra như không khí.
+label.en: stream water
+label.vi: nước suối
+image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
+image.alt.en: A stream flowing over small rocks
+image.alt.vi: Dòng suối chảy qua những hòn đá nhỏ
+
+#### option tray_pebbles
+correct: false
+feedback.en: A pebble keeps its own shape. Water vapour does not.
+feedback.vi: Hòn cuội giữ nguyên hình dạng. Hơi nước thì không.
+label.en: a pebble
+label.vi: hòn cuội
+image.brief: Dùng lại hình `tray_pebbles` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): river pebbles stones close up
+image.alt.en: Smooth river pebbles of many colours
+image.alt.vi: Đá cuội nhẵn nhiều màu ở bờ suối
 
 ### w3
 id: bc5b293b-5e1b-41ae-980b-d92ac116cd49

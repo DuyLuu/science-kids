@@ -381,7 +381,7 @@ explanation_wrong.vi: Đáp án là ánh nắng. Cây dùng ánh sáng để l�
 correct: true
 label.en: sunlight
 label.vi: ánh nắng
-image.brief: Dùng lại hình `explore_sunny` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): bright sun blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): bright sun blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 

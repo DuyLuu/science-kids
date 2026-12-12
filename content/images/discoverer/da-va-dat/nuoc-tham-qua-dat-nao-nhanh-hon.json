@@ -71,60 +71,12 @@
       "title": "Gloved hands pouring water into a test bottle",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
-    "tray.tray_same_water": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b14-tray_same_water.jpg",
-        "method": "drawn"
-      },
-      "title": "One jug of water for both bottles",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "tray.tray_sand_clay": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b14-tray_sand_clay.jpg",
-        "method": "drawn"
-      },
-      "title": "A pile of sandy soil and a pile of clay",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "tray.tray_timer": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b14-tray_timer.jpg",
-        "method": "drawn"
-      },
-      "title": "A stopwatch with no numbers",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
     "tray.tray_more_water": {
       "own": {
         "file": "content/images/own/da-va-dat/b14-tray_more_water.jpg",
         "method": "drawn"
       },
       "title": "A full jug and a nearly empty jug",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "tray.tray_same_bottles": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b14-tray_same_bottles.jpg",
-        "method": "drawn"
-      },
-      "title": "Two bottles the same size",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "tray.tray_garden_sand": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b14-tray_garden_sand.jpg",
-        "method": "drawn"
-      },
-      "title": "A pile of garden soil and one of sand",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "tray.tray_drips": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b14-tray_drips.jpg",
-        "method": "drawn"
-      },
-      "title": "Water dripping into a cup",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "tray.tray_bigger_bottle": {
@@ -168,7 +120,12 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q1.q1_timer": {
-      "same_as": "tray.tray_timer"
+      "own": {
+        "file": "content/images/own/da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon.q1.q1_timer.jpg",
+        "method": "drawn"
+      },
+      "title": "A stopwatch with no numbers",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q2": {
       "same_as": "learn.explore.explore_better"
@@ -186,7 +143,12 @@
       "same_as": "learn.explore.explore_setup"
     },
     "q3.q3_kind": {
-      "same_as": "tray.tray_sand_clay"
+      "own": {
+        "file": "content/images/own/da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon.q3.q3_kind.jpg",
+        "method": "drawn"
+      },
+      "title": "A pile of sandy soil and a pile of clay",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q3.q3_soil": {
       "own": {
@@ -197,15 +159,20 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q3.q3_water": {
-      "same_as": "tray.tray_same_water"
+      "own": {
+        "file": "content/images/own/da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon.q3.q3_water.jpg",
+        "method": "drawn"
+      },
+      "title": "One jug of water for both bottles",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q3.q3_bottles": {
       "own": {
-        "file": "content/images/own/da-va-dat/b14-q3_bottles.jpg",
+        "file": "content/images/own/da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon.q3.q3_bottles.jpg",
         "method": "drawn"
       },
       "title": "Two bottles the same size",
-      "note": "SK-047 15/11 (designer): bản khung 4:5 (lưới 2×2) của hình kệ tray_same_bottles: cắt sát hai chai, đệm trên dưới bằng chính nền kem (lật gương); không vẽ thêm vật. Cắt giữa thì mỗi chai mất một nửa."
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q4": {
       "own": {
@@ -224,7 +191,7 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Không có ảnh sân đất đọng nước hợp lệ (Commons 11/11)."
     },
     "q5.q5_sand": {
-      "same_as": "tray_sand",
+      "same_as": "q1_sand",
       "lesson": "da-va-dat/dat-gom-nhung-gi"
     },
     "q5.q5_clay": {
@@ -237,13 +204,18 @@
       "note": "Ba lựa chọn cùng là hình vẽ đất của bài 11 (cát, đất sét, bùn mịn)."
     },
     "q6": {
-      "same_as": "tray.tray_garden_sand"
+      "own": {
+        "file": "content/images/own/da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon.q6.jpg",
+        "method": "drawn"
+      },
+      "title": "A pile of garden soil and one of sand",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "vocab.fair_test": {
       "same_as": "learn.explore.explore_fair"
     },
     "vocab.measure": {
-      "same_as": "tray.tray_timer"
+      "same_as": "q1_timer"
     },
     "vocab.result": {
       "same_as": "learn.explore.explore_results"
@@ -270,16 +242,37 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "Ruộng bậc thang ở Sơn La (CC0); không có ảnh ruộng mới cấy phản chiếu trời hợp lệ ở đồng bằng."
     },
-    "tray.tray_same_group": {
-      "same_as": "q3.q3_soil"
+    "arrange.arrange_ask": {
+      "own": {
+        "file": "content/images/own/da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon.arrange.arrange_ask.jpg",
+        "method": "drawn"
+      },
+      "title": "Two bottles of soil with an empty thought bubble",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-bottles.mjs: hai chai úp ngược (cát · sét), bong bóng suy nghĩ trống, nền kem."
     },
-    "tray.tray_change_group": {
-      "same_as": "learn.explore.explore_sandy",
-      "lesson": "da-va-dat/cac-loai-dat-o-viet-nam",
-      "note": "SK-079 (content-editor 29/11 chiều): TẠM. Brief hình vẽ mới trong .md (ba thìa đất trên chiếc chai rỗng); designer vẽ rồi thay mục này bằng mục own. Ảnh hiện tại gần như cùng hình thẻ tray_sand_clay."
+    "arrange.arrange_guess": {
+      "own": {
+        "file": "content/images/own/da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon.arrange.arrange_guess.jpg",
+        "method": "drawn"
+      },
+      "title": "Two bottles and a thought bubble with water drops",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-bottles.mjs: như arrange_ask, bong bóng có cốc nhỏ và vài giọt nước (không nói của chai nào)."
     },
-    "tray.tray_measure_group": {
-      "same_as": "vocab.data"
+    "arrange.arrange_pour": {
+      "own": {
+        "file": "content/images/own/da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon.arrange.arrange_pour.jpg",
+        "method": "drawn"
+      },
+      "title": "Water poured into two bottles of soil",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-bottles.mjs: ca đong nghiêng rót vào chai cát; chai sét kề bên đã có nước cùng mực; cả hai có cốc hứng."
+    },
+    "arrange.arrange_again": {
+      "own": {
+        "file": "content/images/own/da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon.arrange.arrange_again.jpg",
+        "method": "drawn"
+      },
+      "title": "Two sets of bottles, one set used and one new",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-bottles.mjs: hai bộ hai chai thành hai hàng, hàng sau cốc đã có nước, hàng trước cốc còn trống."
     }
   }
 }

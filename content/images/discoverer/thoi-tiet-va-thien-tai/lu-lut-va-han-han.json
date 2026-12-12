@@ -84,30 +84,6 @@
       "lesson": "thoi-tiet-va-thien-tai/an-toan-khi-co-bao-lu",
       "note": "SK-063 (designer 22/11): ô Cùng người lớn mới, dùng lại hình vẽ bạn nhỏ trên bậc cao khô ráo của bài lưu kho."
     },
-    "arrange.arrange_far_rain": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.arrange.arrange_far_rain.jpg",
-        "method": "drawn"
-      },
-      "title": "Rain on the mountains",
-      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (640 px) nửa trái của `explore_far_rain`: dãy núi có mây đen và mưa."
-    },
-    "arrange.arrange_streams": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.arrange.arrange_streams.jpg",
-        "method": "drawn"
-      },
-      "title": "Small streams running down a hillside",
-      "note": "SK-117 lô 5 (designer 06/12): hình giấy cắt mới (style E, bóng nướng sẵn): ba dòng suối nhỏ chảy xuống sườn đồi sau mưa, gộp dần; vẽ bằng design/illustrations/thoi-tiet-va-thien-tai/sk117-lo5.mjs. Bảng màu lấy từ explore_far_rain; hai hình cũ là hình vẽ màu chuyển nhẹ nên nét hơi khác."
-    },
-    "arrange.arrange_river_far": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.arrange.arrange_river_far.jpg",
-        "method": "drawn"
-      },
-      "title": "A big river winding away to the plain",
-      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (640 px) nửa phải của `explore_far_rain`: con sông lớn uốn khúc ra đồng bằng."
-    },
     "arrange.arrange_river_full": {
       "own": {
         "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.arrange.arrange_river_full.jpg",
@@ -122,7 +98,7 @@
         "method": "drawn"
       },
       "title": "A brown river spilling over its banks",
-      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (768 px) của hình sông tràn bờ (giữa khung), ô mốc cuối; bản 4:3 gốc ở `q2_flood`. Khoá gốc cũ tray.tray_river_over."
+      "note": "SK-169 vòng 2 (designer 12/12, L8): vẽ lại bằng design/illustrations/sk169/sk169-r2-land.mjs, giấy cắt style E, cùng nét, góc nhìn và bảng màu với arrange_river_full: sông tràn bờ, nước nâu phủ kín đồng, cây ngập chân. Thay bản vẽ mềm cũ (nét khác bộ). Bản 4:3 gốc vẫn ở `q2_flood`. Khoá gốc cũ tray.tray_river_over."
     },
     "q1": {
       "same_as": "tray_river",
@@ -169,8 +145,8 @@
       "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
     },
     "q3": {
-      "same_as": "q3_sun",
-      "lesson": "be-mat-trai-dat/nui-lua"
+      "same_as": "q1",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "q3.q3_streets": {
       "own": {
@@ -210,30 +186,6 @@
         "method": "drawn"
       },
       "title": "Hills, a river, a low field and a high road",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "q4.q4_low": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.q4.q4_low.jpg",
-        "method": "drawn"
-      },
-      "title": "The landscape, with the low field marked",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "q4.q4_road": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.q4.q4_road.jpg",
-        "method": "drawn"
-      },
-      "title": "The landscape, with the high road marked",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "q4.q4_hill": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.q4.q4_hill.jpg",
-        "method": "drawn"
-      },
-      "title": "The landscape, with the hilltop marked",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q5": {
@@ -277,6 +229,46 @@
       },
       "title": "Flooded fields in the Mekong Delta",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Không có ảnh mùa nước nổi hợp lệ (Commons, 11/11: chỉ ảnh vệ tinh thấy đất liền, ảnh Biển Hồ Campuchia có người); vẽ đồng ngập, hàng cây, xuồng nhỏ ở xa, không người."
+    },
+    "q4.q4_rain": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.q4.q4_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain on the mountains",
+      "note": "SK-169 (designer 12/12): thẻ dọc 0,72:1 cắt phần bên trái explore_far_rain (núi, mây đen, mưa)."
+    },
+    "q4.q4_river": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.q4.q4_river.jpg",
+        "method": "drawn"
+      },
+      "title": "A big river winding away to the plain",
+      "note": "SK-169 (designer 12/12): thẻ dọc 0,72:1 cắt phần bên phải explore_far_rain (sông uốn ra đồng bằng)."
+    },
+    "q4.q4_streams": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.q4.q4_streams.jpg",
+        "method": "drawn"
+      },
+      "title": "Small streams running down a hillside",
+      "note": "SK-169 (designer 12/12): thẻ dọc 0,72:1 cắt giữa arrange_streams (SK-117 lô 5)."
+    },
+    "arrange.arrange_river_dry": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.arrange.arrange_river_dry.jpg",
+        "method": "drawn"
+      },
+      "title": "A river bed with only a thin stream",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-misc.mjs: cùng góc nhìn arrange_river_full; lòng sông nâu khô nứt nẻ, một dòng nước mảnh ở giữa, cỏ úa vàng."
+    },
+    "arrange.arrange_river_calm": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.arrange.arrange_river_calm.jpg",
+        "method": "drawn"
+      },
+      "title": "A calm brown river below its banks",
+      "note": "SK-169 vòng 2 (designer 12/12, L8): làm lại bằng design/illustrations/sk169/sk169-r2-land.mjs, giấy cắt style E, bóng paperE nướng sẵn: cùng góc nhìn arrange_river_full nhưng nước thấp tận đáy lòng sông hẹp, trong xanh xám, hai vách đất nâu cao lộ rõ; khác rõ arrange_river_full (nước nâu dâng sát mép). Bản cũ chỉ khác một dải mỏng."
     }
   }
 }

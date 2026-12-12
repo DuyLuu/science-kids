@@ -325,7 +325,7 @@ image.alt.vi: Vỏ ốc hoá thành đá
 label.en: Footprint in rock
 label.vi: Dấu chân in trên đá
 group: tray_imprint_group
-image.brief: Dùng lại hình `tray_rock_print` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
+image.brief: Dùng lại hình `footprint` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
 image.alt.en: A dinosaur footprint in rock
 image.alt.vi: Dấu chân khủng long in trên đá
 
@@ -487,7 +487,7 @@ image.alt.vi: Vỏ ốc hoá thành đá
 correct: true
 label.en: footprint in rock
 label.vi: dấu chân in trên đá
-image.brief: Dùng lại hình `tray_rock_print` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
+image.brief: Dùng lại hình `footprint` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
 image.alt.en: A footprint in rock
 image.alt.vi: Dấu chân in trên đá
 > SK-047 (15/11): thay `q3_brick`; cùng hình với món `tray_rock_print` của kệ Chơi (ảnh chụp, như ba lựa chọn kia), không cần hình mới. `alt` không có chữ "dinosaur", để phụ đề không nói thêm điều câu đang hỏi.

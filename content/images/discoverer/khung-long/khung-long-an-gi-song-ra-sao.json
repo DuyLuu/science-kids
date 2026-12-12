@@ -22,12 +22,29 @@
       "note": "A2 14/11 (designer, SK-043): cùng ảnh với khung-long/hoa-thach-ke-chuyen-khung-long tray.tray_rock_print, cắt riêng cho khung 5:2 (trước: same_as tray_rock_print (khung-long/hoa-thach-ke-chuyen-khung-long))."
     },
     "w1.w1_sand": {
-      "same_as": "tray_sand_prints",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dog_paw_prints_in_the_sand_-_Lagos_-_The_Algarve,_Portugal_(1470423402).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Dog_paw_prints_in_the_sand_-_Lagos_-_The_Algarve%2C_Portugal_%281470423402%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dog paw prints in the sand - Lagos - The Algarve, Portugal (1470423402)",
+      "author": "Glen Bowman from Newcastle, England",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Khác ý brief: cát hơi khô, nhiều dấu chân lẫn nhau, không thấy mép nước. Alt giữ được."
     },
     "w2": {
-      "same_as": "tray_rock_bone",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dinosaur_Femur_(9974209864).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Dinosaur_Femur_%289974209864%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dinosaur Femur (9974209864)",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.18,
+        "width": 1,
+        "height": 0.72
+      }
     },
     "w3": {
       "same_as": "tray_pterosaur",
@@ -35,8 +52,13 @@
       "note": "Brief chỉ khung-long-la-gi/explore_not_dinosaurs (cắt nửa trên); bài hai chưa có ảnh ô đó nên dùng tray_pterosaur (tranh thằn lằn bay). Alt giữ được."
     },
     "learn.explore.explore_eggs": {
-      "same_as": "tray_rock_nest",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macroelongatoolithus_nest_HGM_41HIII1219.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Macroelongatoolithus_nest_HGM_41HIII1219.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Macroelongatoolithus nest HGM 41HIII1219",
+      "author": "Gary Todd",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     "learn.explore.explore_plants": {
       "source": "Wikimedia Commons",
@@ -205,8 +227,7 @@
       "note": "Chỉ một quả trứng, nhỏ trong khung; cần xem trên máy xem có nhận ra không."
     },
     "q1.q1_nest": {
-      "same_as": "tray_rock_nest",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+      "same_as": "explore_eggs"
     },
     "q2": {
       "same_as": "q4",
@@ -374,8 +395,7 @@
       "same_as": "learn.explore.explore_meat"
     },
     "vocab.nest": {
-      "same_as": "tray_rock_nest",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+      "same_as": "explore_eggs"
     },
     "vocab.hatch": {
       "source": "Wikimedia Commons",
@@ -471,8 +491,20 @@
       "note": "Ghép (designer 10/11): tranh CC0 «Brontosaurus TD» tách nền trắng, đặt lên nền bãi bùn ven hồ vẽ (trời, hồ, bãi bùn, bóng đổ). Một con đứng yên, trước mặt là ổ trứng tròn vùi nửa trong cát (ổ trứng vẽ thêm). Không cúi được cổ như brief vì tranh gốc."
     },
     "reward.long_neck_egg": {
-      "same_as": "tray.tray_rock_egg",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dendroolithus_sp._(dinosaur_egg)_(Majiacun_Formation,_Upper_Cretaceous;_Xixia_Basin,_Henan,_China).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dendroolithus_sp._%28dinosaur_egg%29_%28Majiacun_Formation%2C_Upper_Cretaceous%3B_Xixia_Basin%2C_Henan%2C_China%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dendroolithus sp. (dinosaur egg) (Majiacun Formation, Upper Cretaceous; Xixia Basin, Henan, China)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.02,
+        "top": 0.02,
+        "width": 0.9,
+        "height": 0.96
+      },
+      "note": "Trứng Dendroolithus, chưa rõ loài khủng long nào đẻ, không phải trứng khủng long cổ dài như brief ưu tiên. Ảnh hưởng thẻ thưởng bài bốn long_neck_egg (xem file chọn ảnh bài bốn). Alt giữ được: «A fossil dinosaur egg»."
     },
     "tray.tray_plants": {
       "same_as": "learn.explore.explore_plants"

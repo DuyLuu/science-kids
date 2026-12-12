@@ -22,10 +22,10 @@
         "file": "content/images/composed/da-va-dat/b11-explore_rock_bits.jpg",
         "parts": [
           {
-            "same_as": "tray.tray_stones"
+            "same_as": "q1_stones"
           },
           {
-            "same_as": "tray.tray_sand"
+            "same_as": "q1_sand"
           },
           {
             "same_as": "q2.q2_silt"
@@ -62,60 +62,12 @@
       "title": "Bits of soil with tiny spaces between them",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
-    "tray.tray_sand": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b11-tray_sand.jpg",
-        "method": "drawn"
-      },
-      "title": "A small pile of sand",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
-    },
-    "tray.tray_rotting_leaves": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b11-tray_rotting_leaves.jpg",
-        "method": "drawn"
-      },
-      "title": "A pile of rotting leaves",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
-    },
-    "tray.tray_rain": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b11-tray_rain.jpg",
-        "method": "drawn"
-      },
-      "title": "Raindrops falling on soil",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
-    },
     "tray.tray_plastic_bag": {
       "own": {
         "file": "content/images/own/da-va-dat/b11-tray_plastic_bag.jpg",
         "method": "drawn"
       },
       "title": "A plastic bag on the ground",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
-    },
-    "tray.tray_stones": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b11-tray_stones.jpg",
-        "method": "drawn"
-      },
-      "title": "A small pile of little stones",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
-    },
-    "tray.tray_rotting_twig": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b11-tray_rotting_twig.jpg",
-        "method": "drawn"
-      },
-      "title": "A rotting twig on the ground",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
-    },
-    "tray.tray_watering": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b11-tray_watering.jpg",
-        "method": "drawn"
-      },
-      "title": "Water pouring from a watering can",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
     },
     "tray.tray_bottle": {
@@ -143,13 +95,28 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-140 (designer 08/12): chủ ảnh chuyển từ từ vựng `prediction` (bỏ khỏi bài, K14) sang hình câu q1; câu q4 và bài 09 (w1) dùng lại. File giữ tên b11-prediction.jpg (khoá cache)."
     },
     "q1.q1_stones": {
-      "same_as": "tray.tray_stones"
+      "own": {
+        "file": "content/images/own/da-va-dat/dat-gom-nhung-gi.q1.q1_stones.jpg",
+        "method": "drawn"
+      },
+      "title": "A small pile of little stones",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
     },
     "q1.q1_leaves": {
-      "same_as": "tray.tray_rotting_leaves"
+      "own": {
+        "file": "content/images/own/da-va-dat/dat-gom-nhung-gi.q1.q1_leaves.jpg",
+        "method": "drawn"
+      },
+      "title": "A pile of rotting leaves",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
     },
     "q1.q1_sand": {
-      "same_as": "tray.tray_sand"
+      "own": {
+        "file": "content/images/own/da-va-dat/dat-gom-nhung-gi.q1.q1_sand.jpg",
+        "method": "drawn"
+      },
+      "title": "A small pile of sand",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
     },
     "q2": {
       "same_as": "vocab.soil"
@@ -174,7 +141,12 @@
       "same_as": "vocab.clay"
     },
     "q3": {
-      "same_as": "tray.tray_rotting_twig"
+      "own": {
+        "file": "content/images/own/da-va-dat/dat-gom-nhung-gi.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "A rotting twig on the ground",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
     },
     "q3.q3_leaf": {
       "own": {
@@ -331,16 +303,19 @@
       "same_as": "q1.q1_ice",
       "lesson": "be-mat-trai-dat/nui-lua"
     },
-    "tray.tray_rock_group": {
-      "same_as": "q1",
-      "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian"
+    "arrange.arrange_stones": {
+      "own": {
+        "file": "content/images/own/da-va-dat/dat-gom-nhung-gi.arrange.arrange_stones.jpg",
+        "method": "drawn"
+      },
+      "title": "A few big round stones on the soil",
+      "note": "SK-169 vòng 2 (designer 12/12, L8): thay hình dùng lại q1_stones (đống sỏi nhỏ, khó phân biệt cỡ với cát) bằng giấy cắt style E, vẽ bằng design/illustrations/sk169/sk169-r2-land.mjs: năm hòn sỏi tròn to xám và be trên nền đất nâu, mỗi hòn lớn hơn hẳn hạt cát ở thẻ arrange_sand; không tay, không dụng cụ. Đề xuất chữ: brief và alt ở `.md` đổi từ \"đống sỏi nhỏ\" sang \"vài hòn sỏi to\"."
     },
-    "tray.tray_organic_group": {
-      "same_as": "learn.explore.explore_organic"
+    "arrange.arrange_sand": {
+      "same_as": "q1_sand"
     },
-    "tray.tray_water_group": {
-      "same_as": "q1.q1_water",
-      "lesson": "da-va-dat/da-nao-cung-hon"
+    "arrange.arrange_clay": {
+      "same_as": "clay"
     }
   }
 }

@@ -400,7 +400,7 @@ feedback.en: Bubbles are just air. They are not alive.
 feedback.vi: Bọt chỉ là không khí. Bọt không sống.
 label.en: air bubbles
 label.vi: bọt khí
-image.brief: Dùng lại hình `q5_bubbles` ở bài `ho-hap/moi-loai-tho-mot-kieu`. Từ khoá tìm ảnh (EN): air bubbles rising water close up
+image.brief: [ảnh] Chuỗi bọt khí nổi lên trong nước trong, nền xanh mờ, chụp gần; không có cá, không có máy sục khí hay ống dây thấy rõ, không có chữ. Khác ảnh bể cá sục khí (từ `oxygen` của *Hô hấp* bài một). SK-169 (11/12): ảnh gốc chuyển về đây từ lựa chọn `q5_bubbles` của `ho-hap/moi-loai-tho-mot-kieu` (đã bỏ); designer chuyển mục chọn ảnh `q5.q5_bubbles` của bài đó sang `q1.q1_bubbles` của bài này. Từ khoá tìm ảnh (EN): air bubbles rising water close up
 image.alt.en: Bubbles rising in water
 image.alt.vi: Bọt khí nổi lên trong nước
 

@@ -10,16 +10,20 @@
       "lesson": "da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon"
     },
     "w2.w2_water": {
-      "same_as": "tray_same_water",
+      "same_as": "q3_water",
       "lesson": "da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon"
     },
     "w2.w2_soil": {
-      "same_as": "tray_sand_clay",
+      "same_as": "q3_kind",
       "lesson": "da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon"
     },
     "w2.w2_drips": {
-      "same_as": "tray_drips",
-      "lesson": "da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon"
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.w2.w2_drips.jpg",
+        "method": "drawn"
+      },
+      "title": "Water dripping into a cup",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "learn.explore.explore_needs": {
       "source": "Wikimedia Commons",

@@ -710,7 +710,7 @@ term.en: evidence
 term.vi: bằng chứng
 example.en: Footprints in rock are evidence that dinosaurs walked there.
 example.vi: Dấu chân trên đá là bằng chứng khủng long từng đi qua đó.
-image.brief: Dùng lại hình `tray_rock_print` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
+image.brief: Dùng lại hình `footprint` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): dinosaur footprint fossil three toed rock top view
 image.alt.en: A dinosaur footprint in rock
 image.alt.vi: Dấu chân khủng long in trên đá
 > Câu ví dụ khác câu q2, để từ mới không đưa sẵn đáp án.

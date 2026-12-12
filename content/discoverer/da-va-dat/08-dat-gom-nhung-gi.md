@@ -159,7 +159,7 @@ label.vi: Mảnh đá
 color: nau_dat
 sentence.en: Over a very long time, rock breaks into tiny bits.
 sentence.vi: Qua rất lâu, đá vỡ vụn thành những mảnh rất nhỏ.
-image.brief: [sơ đồ ghép ảnh] Bốn hình vẽ xếp thành lưới hai hàng, hai cột trên cùng nền kem trơn, hạt nhỏ dần theo thứ tự đọc: hàng trên `tray_stones`, `tray_sand`; hàng dưới `q2_silt`, `clay`; không có chữ, không có mũi tên, không có thước đo.
+image.brief: [sơ đồ ghép ảnh] Bốn hình vẽ xếp thành lưới hai hàng, hai cột trên cùng nền kem trơn, hạt nhỏ dần theo thứ tự đọc: hàng trên `q1_stones`, `q1_sand`; hàng dưới `q2_silt`, `clay`; không có chữ, không có mũi tên, không có thước đo.
 image.alt.en: Small stones, sand, silt and clay
 image.alt.vi: Sỏi nhỏ, cát, bùn mịn và đất sét
 > Theo hình designer làm 11/11: ghép bốn hình vẽ của bài (bùn mịn là hình vẽ `q2_silt`, không phải ảnh `silt`), lưới hai hàng hai cột vì ô Học hiện ô vuông.
@@ -219,110 +219,66 @@ term_keys: soil, silt, organic_matter, clay
 
 ## Chơi
 
-> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu thứ tạo nên đất vào ba giỏ: mảnh đá (cát, sỏi nhỏ), chất hữu cơ (lá mục, cành cây mục), nước (mưa rơi, bình tưới). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong. Dùng ngay ý chính một, hai, ba (SK-140: ý chính đã đánh số lại). Chữ Chơi không đổi, không cần `tts` mới; đã soát nhãn và `feedback` ≤ 10 từ EN, không thuật ngữ mới.
-> Không khí khó chụp nên giỏ thứ ba chỉ là "Nước" (`_topic.md`); không khí nằm ở ô "Tiny spaces" và câu q5.
-> **Bỏ ba món bẫy** (túi nhựa, chai nhựa, vỏ lon; nhóm `limit` "Not part of soil"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý "rác không phải thành phần của đất" (vế "đất là bất cứ thứ gì dưới chân" của Oak) đã có câu q3 hỏi (túi nhựa là lựa chọn sai), nên không cần đề xuất câu Quiz. Brief gốc túi nhựa chuyển xuống `q3_bag`.
-> SK-079: Discoverer in nhãn thẻ lên màn, nên nhãn không được nói sẵn tên giỏ. Đổi hai nhãn: "Rain" · "Nước mưa" → "Raindrops" · "Mưa rơi"; "Water for plants" · "Nước tưới cây" → "Watering can" · "Bình tưới cây". **Chạy lại `tts`** cho hai nhãn này.
-> Ảnh giỏ: "Organic matter" lấy ô Học `explore_organic`. Ô "Bits of rock" là hình ghép có chính hai ảnh thẻ (sỏi, cát) nên không dùng; giỏ lấy ảnh đá vụn dưới vách đá (hình câu q1 của bài sáu). Ô Học không có ảnh nước; giỏ "Water" lấy hình vẽ cốc nhựa đựng nước của bài ba (đã là lựa chọn `q5_water`). Hai giỏ đầu là ảnh chụp, giỏ "Water" và sáu thẻ là hình vẽ; hình cốc nước khác hẳn hai thẻ nước (mưa rơi, bình tưới).
+> SK-169 (content-editor A, 12/12, nháp AI): Chơi đổi từ `sort_into_groups` ba giỏ (Mảnh đá · Chất hữu cơ · Nước, `cluster`) sang `arrange_board` `layout: axis`, `thinking_tool: spectrum`, ba ô, **không số đo, không ô mốc, bậc 2 giữ** (như `axis` của bài ba và bài mười ba). Trục thật: cỡ hạt từ to tới nhỏ, đúng "from big to tiny: stones, sand, silt, clay" ở ví dụ hai ô Bits of rock. Hai đầu trục "Big grains" · "Tiny grains". Ba thẻ: sỏi nhỏ → cát → đất sét. Bỏ bùn mịn vì hai hình vẽ bùn mịn và đất sét khó phân biệt trên thẻ vuông.
+> Ba thẻ dùng lại ba hình vẽ có sẵn (sỏi `tray_stones`, cát `tray_sand`, đất sét `clay`), cắt vuông 1:1, cùng nét hình vẽ nền kem, **không hình mới**. Ba hình này cũng là lựa chọn q1 (sỏi, cát) và q2 (đất sét): cảnh báo `option_and_card` có từ trước với sỏi và cát (khay cũ), thêm một với đất sét.
+> K10 (pm chốt 12/12): Chơi trục dạy trước, q2 hỏi lại ý ô Bits of rock ("hạt nhỏ nhất là đất sét"); Chơi đi trước Quiz là củng cố, không lộ vì thẻ không có nhãn nói "nhỏ nhất" và q2 hỏi bằng từ điền. q2 giữ nguyên. q4 (lọ đất lắng, đất sét ở đáy hay cát) cùng ý, giữ nguyên. q1, q3, q5, q6 không dựa vào Chơi.
+> Hai ý "chất hữu cơ" và "khe hở giữ khí, nước" hết có ở Chơi; vẫn có ở ô Học và q3, q5. Ý "rác không phải thành phần của đất" vẫn ở q3 (túi nhựa là lựa chọn sai).
+> Bỏ ba nhóm giỏ và sáu thẻ cũ khỏi Chơi (cát, sỏi nay là thẻ trục; lá mục, mưa rơi, cành cây mục, bình tưới không còn ở Chơi; xem Ghi chú cho hoạ sĩ: nhiều khoá còn bài khác mượn nên giữ). `id` khối giữ, `version` 1 thành 2 (SK-169): đổi dạng Chơi. **Chạy lại `tts`** cho `prompt`, hai đầu trục, `start`, `done`, ba nhãn thẻ, ba `feedback`.
+> [CẦN KIỂM] Thứ tự cỡ hạt sỏi lớn hơn cát lớn hơn hạt đất sét (đúng thang cỡ hạt đất; chữ cho trẻ không có số đo).
 
-### tray
+### arrange
 id: ff004606-3079-4fef-961b-cb52237ce02d
-type: sort_into_groups
-version: 1
-prompt.en: Sort the things that make up soil.
-prompt.vi: Em xếp những thứ tạo nên đất vào đúng giỏ nhé.
-messages.start.en: Look at each picture. What part of soil is it?
-messages.start.vi: Em xem từng hình. Đó là phần nào của đất?
-messages.done.en: Great! These all mix together in soil.
-messages.done.vi: Tuyệt! Những thứ này trộn lẫn với nhau trong đất.
-> `prompt` bảy từ, `start` hai câu bốn và sáu từ, `done` bảy từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ. **Chạy lại `tts`** cho `prompt`, `start`.
-> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
+type: arrange_board
+version: 2
+layout: axis
+prompt.en: Order the bits of rock by size.
+prompt.vi: Em xếp các mảnh đá theo cỡ hạt nhé.
+axis.low.en: Big grains
+axis.low.vi: Hạt to
+axis.high.en: Tiny grains
+axis.high.vi: Hạt rất nhỏ
+messages.start.en: Look at the grains. Which are big? Which are tiny?
+messages.start.vi: Em nhìn các hạt. Hạt nào to? Hạt nào rất nhỏ?
+messages.done.en: Great! Stones, sand and clay get smaller and smaller.
+messages.done.vi: Tuyệt! Sỏi, cát và đất sét nhỏ dần.
+> `prompt` bảy từ, `start` ba câu (bốn, ba, ba từ), `done` hai câu (một, tám từ). Hai đầu trục hai từ.
 
-#### group tray_rock_group
-label.en: Bits of rock
-label.vi: Mảnh đá
-color: do_son
-image.brief: Dùng lại hình `q1` ở bài `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Từ khoá tìm ảnh (EN): rock fragments scree base of cliff
-image.alt.en: Broken rocks below a cliff
-image.alt.vi: Đá vụn dưới chân vách đá
+#### slot arrange_s1
+answer: arrange_stones
 
-#### group tray_organic_group
-label.en: Organic matter
-label.vi: Chất hữu cơ
-color: gi_dong
-image.brief: Dùng lại hình `explore_organic`. Từ khoá tìm ảnh (EN): topsoil roots organic matter soil profile
-image.alt.en: Dark topsoil with roots and bits of leaf
-image.alt.vi: Lớp đất mặt sẫm màu có rễ cây và vụn lá
+#### slot arrange_s2
+answer: arrange_sand
 
-#### group tray_water_group
-label.en: Water
-label.vi: Nước
-color: cham
-image.brief: Dùng lại hình `q1_water` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): clear plastic cup of water plain background
-image.alt.en: A plastic cup of water
-image.alt.vi: Cốc nhựa đựng nước
-> Ba tên giỏ giữ như ô Học và nhóm khay cũ. `alt` giỏ "Water" chép đúng gốc `q1_water` bài ba.
+#### slot arrange_s3
+answer: arrange_clay
 
-#### item tray_sand
-label.en: Sand
-label.vi: Cát
-group: tray_rock_group
-image.brief: [hình vẽ] Một nắm cát vàng nâu đổ thành đống nhỏ, vẽ gần từ trên xuống, thấy rõ từng hạt cát, nền kem trơn; không có vỏ ốc, không có tay, không có chữ. Ô `explore_rock_bits`, câu q1 và bài 14 (câu q5) dùng lại. Từ khoá tìm ảnh (EN): pile of sand close up grains
-image.alt.en: A small pile of sand
-image.alt.vi: Một đống cát nhỏ
-feedback.en: Sand comes from something hard. What is it?
-feedback.vi: Cát đến từ một thứ rất cứng. Đó là gì?
-
-#### item tray_rotting_leaves
-label.en: Rotting leaves
-label.vi: Lá mục
-group: tray_organic_group
-image.brief: [hình vẽ] Một nắm lá mục nâu đen đã nát vụn một phần, nằm trên mặt đất ẩm, vẽ gần từ trên xuống; không có rác, không có tay, không có chữ. Câu q1 dùng lại; bài 12 (câu w1) và bài 13 (kệ Chơi, từ nutrient) dùng lại. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
-image.alt.en: A pile of rotting leaves
-image.alt.vi: Một nắm lá mục
-feedback.en: These leaves were once alive. What are they now?
-feedback.vi: Lá này từng sống. Giờ chúng đang ra sao?
-
-#### item tray_rain
-label.en: Raindrops
-label.vi: Mưa rơi
-group: tray_water_group
-image.brief: [hình vẽ] Những giọt mưa rơi xuống mặt đất vườn, nước bắn lên thành tia nhỏ, vẽ gần, ngang mặt đất; không có người, không có chữ. Bài 12 dùng lại. Từ khoá tìm ảnh (EN): raindrops falling on soil close up
-image.alt.en: Raindrops falling on soil
-image.alt.vi: Giọt mưa rơi xuống đất
-feedback.en: What is falling onto the soil here?
-feedback.vi: Thứ gì đang rơi xuống đất ở đây?
-
-#### item tray_stones
+#### card arrange_stones
 label.en: Small stones
 label.vi: Sỏi nhỏ
-group: tray_rock_group
-image.brief: [hình vẽ] Một đống sỏi nhỏ màu xám nâu, mỗi viên cỡ hạt ngô, vẽ gần từ trên xuống, nền kem trơn; không có tay, không có chữ, không có thước. Ô `explore_rock_bits`, câu q1 và bài 12 (câu w1) dùng lại. Từ khoá tìm ảnh (EN): small gravel stones pile close up
-image.alt.en: A small pile of little stones
-image.alt.vi: Một đống sỏi nhỏ
-feedback.en: Look at these little stones. What were they once?
-feedback.vi: Em nhìn những viên sỏi nhỏ. Trước kia chúng là gì?
+image.brief: [hình vẽ] Vài hòn sỏi tròn to màu xám nâu nằm trên nền đất, hòn nào cũng lớn hơn hẳn một hạt cát ở thẻ `arrange_sand`; vẽ gần từ trên xuống, nền kem trơn, cùng nét bộ ba thẻ; không tay, không chữ, không thước. Cắt vuông 1:1. Hình mới riêng của thẻ (không còn dùng lại `q1_stones`). Từ khoá tìm ảnh (EN): a few big round stones on soil
+image.alt.en: A few big round stones
+image.alt.vi: Vài hòn sỏi tròn to
+> version giữ (SK-169): alt theo ảnh.
+feedback.en: Look at each grain. How big is it?
+feedback.vi: Em nhìn từng hạt. Nó to cỡ nào?
 
-#### item tray_rotting_twig
-label.en: Rotting twig
-label.vi: Cành cây mục
-group: tray_organic_group
-image.brief: [hình vẽ] Một cành cây khô đã mục, vỏ bong, có rêu, nằm trên mặt đất ẩm, vẽ gần; không có tay, không có chữ. Từ khoá tìm ảnh (EN): rotting twig on ground moss
-image.alt.en: A rotting twig on the ground
-image.alt.vi: Cành cây mục trên mặt đất
-feedback.en: This twig came from a tree. What is happening?
-feedback.vi: Cành này từ một cái cây. Nó đang ra sao?
+#### card arrange_sand
+label.en: Sand
+label.vi: Cát
+image.brief: Dùng lại hình `q1_sand` (nắm cát vàng nâu, hình vẽ nền kem; cắt vuông 1:1). Từ khoá tìm ảnh (EN): pile of sand close up grains
+image.alt.en: A small pile of sand
+image.alt.vi: Một đống cát nhỏ
+feedback.en: Can you still see each grain of sand?
+feedback.vi: Em còn thấy rõ từng hạt cát không?
 
-#### item tray_watering
-label.en: Watering can
-label.vi: Bình tưới cây
-group: tray_water_group
-image.brief: [hình vẽ] Một bình tưới rót nước xuống gốc cây rau trên luống đất, chỉ thấy vòi bình và dòng nước, không thấy tay; bình không có nhãn hiệu, không có chữ. Bài 13 (kệ Chơi, câu q5) dùng lại. Từ khoá tìm ảnh (EN): watering can pouring water soil plant
-image.alt.en: Water pouring from a watering can
-image.alt.vi: Nước chảy từ bình tưới
-feedback.en: What does the can pour onto the soil?
-feedback.vi: Bình tưới rót gì xuống đất?
-> `feedback` sáu thẻ bảy tới chín từ EN, hỏi thứ đó từ đâu ra hay đang thế nào (đá cứng, từng sống, rơi xuống, rót xuống), không gọi tên giỏ.
+#### card arrange_clay
+label.en: Clay
+label.vi: Đất sét
+image.brief: Dùng lại hình `q2_clay` (khối đất sét dẻo, hình vẽ nền kem; gốc `clay`; cắt vuông 1:1). Từ khoá tìm ảnh (EN): lump of wet clay soil
+image.alt.en: A lump of soft clay
+image.alt.vi: Một khối đất sét dẻo
+feedback.en: Can you see any grains in this clay?
+feedback.vi: Em có thấy hạt nào trong đất sét này không?
 
 ## Quiz
 
@@ -354,7 +310,7 @@ feedback.en: Small stones are heavy, so they sink.
 feedback.vi: Sỏi nhỏ nặng, nên chìm xuống.
 label.en: small stones
 label.vi: sỏi nhỏ
-image.brief: Dùng lại hình `tray_stones`. Từ khoá tìm ảnh (EN): small gravel stones pile close up
+image.brief: [hình vẽ] Một đống sỏi nhỏ màu xám nâu, mỗi viên cỡ hạt ngô, vẽ gần từ trên xuống, nền kem trơn; không có tay, không có chữ, không có thước. SK-169 (11/12): hình gốc chuyển về đây từ món Chơi `tray_stones` (đã bỏ); ô `explore_rock_bits`, thẻ trục Chơi, bài chín (câu w1) dùng lại. Từ khoá tìm ảnh (EN): small gravel stones pile close up
 image.alt.en: A small pile of little stones
 image.alt.vi: Một đống sỏi nhỏ
 
@@ -362,7 +318,7 @@ image.alt.vi: Một đống sỏi nhỏ
 correct: true
 label.en: rotting leaves
 label.vi: lá mục
-image.brief: Dùng lại hình `tray_rotting_leaves`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
+image.brief: [hình vẽ] Một nắm lá mục nâu đen đã nát vụn một phần, nằm trên mặt đất ẩm, vẽ gần từ trên xuống; không có rác, không có tay, không có chữ. SK-169 (11/12): hình gốc chuyển về đây từ món Chơi `tray_rotting_leaves` (đã bỏ); bài chín (câu w1), bài mười (hai chỗ), bài 12 (câu w1) và `scientist/da-dang-su-song/xep-nhom-vi-sinh-vat` (câu w1) dùng lại. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
 image.alt.en: A pile of rotting leaves
 image.alt.vi: Một nắm lá mục
 
@@ -372,7 +328,7 @@ feedback.en: Sand is heavy too, so it sinks.
 feedback.vi: Cát cũng nặng, nên chìm xuống.
 label.en: sand
 label.vi: cát
-image.brief: Dùng lại hình `tray_sand`. Từ khoá tìm ảnh (EN): pile of sand close up grains
+image.brief: [hình vẽ] Một nắm cát vàng nâu đổ thành đống nhỏ, vẽ gần từ trên xuống, thấy rõ từng hạt cát, nền kem trơn; không có vỏ ốc, không có tay, không có chữ. SK-169 (11/12): hình gốc chuyển về đây từ món Chơi `tray_sand` (đã bỏ); ô `explore_rock_bits`, thẻ trục Chơi, bài 04 (câu q5), bài 11 (câu q5), bài 12 (câu w3) dùng lại. Từ khoá tìm ảnh (EN): pile of sand close up grains
 image.alt.en: A small pile of sand
 image.alt.vi: Một đống cát nhỏ
 
@@ -432,7 +388,7 @@ prompt.en: Which ones will rot into organic matter?
 prompt.vi: Những thứ nào sẽ mục dần thành chất hữu cơ?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-image.brief: Dùng lại hình `tray_rotting_twig`. Từ khoá tìm ảnh (EN): rotting twig on ground moss
+image.brief: [hình vẽ] Một cành cây khô đã mục, vỏ bong, có rêu, nằm trên mặt đất ẩm, vẽ gần; không có tay, không có chữ. SK-169 (11/12): hình gốc chuyển về đây từ món Chơi `tray_rotting_twig` (đã bỏ); bài mười (nhóm Chơi) dùng lại. Từ khoá tìm ảnh (EN): rotting twig on ground moss
 image.alt.en: A rotting twig on the ground
 image.alt.vi: Cành cây mục trên mặt đất
 hint.en: Think about what was once alive.
@@ -703,7 +659,7 @@ image.alt.vi: Một thìa đầy đất
 - **Hình ghép (ba):** `explore_rock_bits` (lưới hai hàng hai cột từ `tray_stones`, `tray_sand`, `q2_silt`, `clay`); `w1_toy`, `w1_coin` (tách nền, đặt nền kem).
 - **Hình gốc chuyển về bài này (29/11, sửa `image_reuse_target_missing`):** mật ong chảy (`w1_honey`, ảnh, brief đầy đủ). Món `tray_honey` của bài bảy đã bỏ ở SK-079; designer chuyển mục chọn ảnh `tray.tray_honey` của `hoa-thach-hinh-thanh-the-nao` sang `w1.w1_honey` của bài này.
 - **Dùng lại từ bài khác:** SK-063: câu w1 nay dùng `amber`, `resin` của bài bảy mới (mật ong nay là hình gốc ở đây, xem dòng trên) và `q1_ice` của *Núi lửa*; bỏ hai hình ghép `w1_toy`, `w1_coin` và hai hình bài lưu kho *Mary Anning* (`explore_finds`, `q1_cliffs`). Giữ: `ha_long` của *Bề mặt Trái Đất* bài một (w2); `q1_water` bài ba (q5).
-- **Hình gốc cho bài sau:** `explore_jar`, `soil`, `clay`, `tray_stones`, `tray_rotting_leaves` (bắt buộc theo `_topic.md`); thêm `q1` lọ vừa lắc (trước là `prediction`; bài chín w1 dùng lại; SK-140), `silt` (bài 12 q2), `q2_silt` (bài 14 q5), `tray_sand` (bài 14 q5), `tray_watering` (bài 13), `q6` (bài 13 q4, bài 15), `explore_organic` (bài 15 q5).
+- **Hình gốc cho bài sau:** `explore_jar`, `soil`, `clay`, `q1_stones`, `q1_leaves`, `q1_sand`, `q3` (cành mục; SK-169: gốc của bốn hình này chuyển từ kệ Chơi cũ xuống Quiz; bắt buộc theo `_topic.md`); thêm `q1` lọ vừa lắc (trước là `prediction`; bài chín w1 dùng lại; SK-140), `silt` (bài 12 q2), `q2_silt` (bài 14 q5), `tray_watering` (bài 13), `q6` (bài 13 q4, bài 15), `explore_organic` (bài 15 q5).
 - **Cùng kiểu trong một câu:** w1 ba ảnh trên nền kem (hai hình ghép tách nền, ảnh bộ xương); q1, q2, q3, q5 toàn hình vẽ; q4 ba bản cùng một lọ.
 - **Kệ Chơi (SK-079):** sáu hình vẽ cùng nét. SK-079 bỏ ba món bẫy: chai nhựa, vỏ lon (không chỗ nào dùng lại) và túi nhựa (gốc chuyển xuống `q3_bag`; designer chuyển mục `tray.tray_plastic_bag` sang `q3.q3_bag`; bài mười cũng bỏ món bẫy túi ni-lông ở SK-079, nên không còn bài nào trỏ khoá cũ).
 - **Màn giỏ (SK-079):** ảnh giỏ không trùng thẻ: "Bits of rock" đá vụn dưới vách đá (ảnh, hình câu q1 bài sáu), "Organic matter" ô Học `explore_organic` (ảnh), "Water" cốc nhựa đựng nước (hình vẽ `q1_water` bài ba). Không dùng ô `explore_rock_bits` vì hình ghép có chính hai ảnh thẻ sỏi, cát.
@@ -725,7 +681,8 @@ image.alt.vi: Một thìa đầy đất
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, bốn từ core: soil, silt, organic_matter, clay; `clay` thêm 15/11, SK-047).
-  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_rock_group`, `tray_organic_group`, `tray_water_group`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
+  - Chơi (SK-169): `arrange_board` `axis` (`arrange`, ba `slot`, ba `card` hình vẽ dùng lại, không `fixed`, không `tick`), `axis.low`/`axis.high` Big grains · Tiny grains, `version` 2, `thinking_tool: spectrum`.
+  - **Khoá ảnh (SK-169, designer):** không có khoá mới. Ba thẻ dùng lại hình `tray_stones`, `tray_sand`, `clay` (q1_stones, q1_sand, q2_clay). **Giữ** khoá `tray_stones`, `tray_sand`, `tray_rotting_leaves`, `tray_rotting_twig` (q1, q3, ô Học, bài 04 q5, bài 09, bài 10 còn mượn). Ba ảnh giỏ cũ (dùng lại `q1` bài 06, `explore_organic`, `q1_water` bài 03) không còn chỗ dùng ở đây (khoá gốc ở bài khác giữ). `tray_rain`, `tray_watering`: không còn chỗ dùng sau khi bỏ thẻ Chơi; grep `same_as`/"Dùng lại hình" toàn `content/` trước khi xoá (`tray_rain` của bài này khác `tray_rain` của *Nước bay hơi*).
   - Khởi động: `single_choice` (w1, ba lựa chọn), `true_false` (w2, Đúng). DOK một. `recall_from.lesson`: `da-va-dat/hoa-thach-hinh-thanh-the-nao` (w1, SK-063), `da-va-dat/da-bi-bao-mon-theo-thoi-gian` (w2).
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2, ba thẻ), `multi_choice` (q3, bốn lựa chọn, ba đúng), `true_false` (q6 Sai, `speaker: na`, `misconception: soil_was_always_there`).
 - **Tham chiếu:** chạy `ids` cho bài bảy và bài mười trước bài này.

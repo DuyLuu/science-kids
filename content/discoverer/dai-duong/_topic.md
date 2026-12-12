@@ -128,6 +128,7 @@ q6: true_false
 tier: 1
 > SK-117: `row` bốn ô, ô mốc "Rain on rocks", ba thẻ bé đặt: suối nhỏ → sông rộng → muối ở lại biển; không nhãn mũi tên (bậc 1). Lệch Bảng rà: thêm ô "muối ở lại biển" để chuỗi tới ý chính ba.
 > SK-148 (09/12): Chơi giữ nguyên chữ và dạng. Ô Học đổi thứ tự (Khô đi lên trước Từ đất đá); `q5`, `q6` giữ.
+> SK-169 (12/12): Chơi, `q5`, `q6` giữ. Khởi động w1 đổi `true_false` → `single_choice` (R5); Quiz `q4` đổi `order_sequence` → `single_choice` (R3; gỡ luôn chỗ `q4` cũ trùng chuỗi Chơi `row`).
 
 ### 03-song-va-thuy-trieu
 thinking_tool: feedback_loop
@@ -137,15 +138,17 @@ q6: true_false
 tier: 2
 > SK-117: `cycle` bốn ô, ô mốc "High tide · Triều lên", không nhãn mũi tên: nước rút dần → triều xuống → nước dâng dần (bậc 2). Bốn thẻ giấy cắt cùng cảnh `explore_tide`.
 > SK-148 (09/12): Chơi giữ nguyên chữ và dạng. `q5`, `q6` giữ.
+> SK-169 (12/12): Chơi, `q5`, `q6` giữ. Khởi động w1 đổi `true_false` → `single_choice` (R5, `warmup_same_format`).
 
 ### 04-ran-san-ho
 thinking_tool: cluster
 play: sort_into_groups
-q5: single_choice
+q5: true_false
 q6: true_false
 tier: 2
 > SK-117: ba giỏ cùng lúc Coral · Fish · Other animals, sáu thẻ (bậc 2: giỏ "Other animals" ngầm nói san hô là con vật). Tên giỏ ngắn hơn Bảng rà ("Fish" thay "Cá rạn").
 > SK-148 (09/12): Chơi giữ nguyên chữ và dạng. `q5`, `q6` giữ.
+> SK-169 (12/12): `q5` đổi `single_choice` → `true_false` (vòng 2, 12/12: câu Sai "A reef can grow in cold, dark water.", trước là câu Đúng nhắc lại ô Biển ấm) để bài 4 không cùng dãy format với bài 3 và 5 (R3). Chơi, `tier` giữ.
 
 ### 05-bien-sau-toi-tam
 thinking_tool: layer
@@ -164,6 +167,7 @@ q6: true_false
 tier: 2
 > SK-117: `cycle` bốn ô, ô mốc "Food in cold sea", **không nhãn mũi tên**: bơi đi rất xa → cá voi con ra đời → mẹ con bơi về (bậc 2). Liền bài 5 khác dạng; cách bài 3 một bài.
 > SK-148 (09/12, H): Chơi giữ nguyên chữ và dạng. `q5`, `q6` giữ.
+> SK-169 (12/12): Chơi, `q5`, `q6` giữ. Quiz `q3` đổi `multi_choice` → `single_choice` (R3).
 
 ### 07-bo-bien-va-vung-trieu
 thinking_tool: cluster
@@ -436,8 +440,8 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | Bài | w1 | w2 | w3 |
 | --- | --- | --- | --- |
 | 1 | `da-va-dat/vo-trai-dat` (mười bài, khoảng một tuần), TF "The crust under the ocean is thinner than under land." · Đúng | `be-mat-trai-dat/cac-chau-luc-va-dai-duong` (bốn mươi bốn bài, rất xa), SC "What is an ocean?" · vùng nước mặn rất rộng ✓; vùng đất rất rộng; hồ nước ngọt | `prior_knowledge` (Explorer #9 bài 5), TF "An island floats on the sea, like a boat." · Sai |
-| 2 | bài 1 (hôm trước), TF "Some mountains under the sea rise up as islands." · Đúng (SK-148: trước "Some seamounts rise above the sea as islands", mâu thuẫn với ô Núi ngầm bài 1 "đỉnh nằm dưới nước"; `version` 2) | `be-mat-trai-dat/cac-chau-luc-va-dai-duong` (bốn mươi lăm bài, rất xa), TF "Oceans are huge areas of salty water." · Đúng | `prior_knowledge` (Explorer #4 bài 5), TF "River water is as salty as sea water." · Sai |
-| 3 | bài 2 (hôm trước), TF "Sea salt comes from rocks on land." · Đúng | `he-mat-troi/mat-trang-trang-tron-trang-khuyet` (bảy bài, khoảng một tuần), TF "The Moon goes around Earth." · Đúng | `thoi-tiet-va-thien-tai/mua-mua-bao` (hai mươi bảy bài, rất xa), TF "A typhoon brings calm, flat seas." · Sai |
+| 2 | bài 1 (hôm trước), SC "Which one is the top of a sea mountain?" · đảo núi lửa ✓; đáy cát nông; đáy bùn biển sâu (SK-169, `version` 3: trước TF "Some mountains under the sea rise up as islands." · Đúng; SK-148: bản đầu "Some seamounts rise above the sea as islands" mâu thuẫn với ô Núi ngầm bài 1 "đỉnh nằm dưới nước") | `be-mat-trai-dat/cac-chau-luc-va-dai-duong` (bốn mươi lăm bài, rất xa), TF "Oceans are huge areas of salty water." · Đúng | `prior_knowledge` (Explorer #4 bài 5), TF "River water is as salty as sea water." · Sai |
+| 3 | bài 2 (hôm trước), SC "What brings salt to the sea?" · dòng sông ✓; cá voi; ánh nắng (SK-169, `version` 2: trước TF "Sea salt comes from rocks on land." · Đúng) | `he-mat-troi/mat-trang-trang-tron-trang-khuyet` (bảy bài, khoảng một tuần), TF "The Moon goes around Earth." · Đúng | `thoi-tiet-va-thien-tai/mua-mua-bao` (hai mươi bảy bài, rất xa), TF "A typhoon brings calm, flat seas." · Sai |
 | 4 | bài 3 (hôm trước), SC "What makes the tide come in each day?" · Mặt Trăng kéo ✓; gió; mưa | `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat` (chín bài, khoảng một tuần), TF "The Sun gives us light and warmth." · Đúng | `prior_knowledge` (Explorer #4 bài 5), TF "Coral reefs are cold and have few fish." · Sai |
 | 5 | bài 4 (hôm trước), SC "Where do coral reefs grow best?" · biển ấm và nông ✓; biển có băng; dòng sông | `he-mat-troi/mat-trang-trang-tron-trang-khuyet` (chín bài, khoảng một tuần), TF "The Moon makes its own light." · Sai | `nao-bo-va-giac-quan/giac-quan-cua-con-vat` (ba mươi hai bài, rất xa), TF "Owls see well when there is very little light." · Đúng |
 | 6 | bài 5 (hôm trước), FBB "No plants grow in the deep sea. There is no {1}." · sunlight ✓; sand; salt | `ho-hap/moi-loai-tho-mot-kieu` (ba mươi bảy bài, rất xa), TF "A whale comes up to breathe air." · Đúng | bài 1 (năm bài, khoảng một tuần), TF "The deepest sea is deeper than the tallest mountain." · Đúng |
@@ -459,17 +463,16 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 1 | w3 "An island floats on the sea, like a boat." | Sai |
 | 1 | q5 "Put the tallest mountain in the deepest trench. Its top would stick out." | Sai |
 | 1 | q6 `ocean_floor_is_flat` "The beach is flat sand. So the whole sea floor is flat, too." | Sai |
-| 2 | w1 "Some mountains under the sea rise up as islands." (SK-148) | Đúng |
 | 2 | w2 "Oceans are huge areas of salty water." | Đúng |
 | 2 | w3 "River water is as salty as sea water." | Sai |
 | 2 | q5 "Let river water dry up. A tiny bit of salt stays." | Đúng |
 | 2 | q6 `sea_animals_make_salt` "Sea animals live in salty water. They must make the salt." | Sai |
-| 3 | w1 "Sea salt comes from rocks on land." | Đúng |
 | 3 | w2 "The Moon goes around Earth." | Đúng |
 | 3 | w3 "A typhoon brings calm, flat seas." | Sai |
 | 3 | q6 `tide_made_by_wind` "The wind pushes the sea up the beach. That makes high tide." | Sai |
 | 4 | w2 "The Sun gives us light and warmth." | Đúng |
 | 4 | w3 "Coral reefs are cold and have few fish." | Sai |
+| 4 | q5 "A reef can grow in warm, clear, sunny water." (SK-169) | Đúng |
 | 4 | q6 `coral_is_a_plant` "Coral stays in one place and has branches. So it is a plant." | Sai |
 | 5 | w2 "The Moon makes its own light." | Sai |
 | 5 | w3 "Owls see well when there is very little light." | Đúng |
@@ -484,7 +487,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 8 | w3 "Coral is a plant that grows on rocks." | Sai |
 | 8 | q6 `big_animals_eat_big_food` "The blue whale is the biggest animal. It must eat big fish." | Sai |
 
-- Bài 1 tới 4: mười sáu câu, bảy Đúng, chín Sai. Bài 5 tới 8: mười hai câu, bảy Đúng, năm Sai; câu q6 bài 7 Na nói đúng (như #7 bài 7). Cả chủ đề: hai mươi tám câu, mười bốn Đúng, mười bốn Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
+- Bài 1 tới 4: mười lăm câu, sáu Đúng, chín Sai (SK-169: bài 2 w1, bài 3 w1 đổi `single_choice`, bài 4 thêm q5 Đúng). Bài 5 tới 8: mười hai câu, bảy Đúng, năm Sai; câu q6 bài 7 Na nói đúng (như #7 bài 7). Cả chủ đề: hai mươi bảy câu, mười ba Đúng, mười bốn Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047, `multi_choice_correct_spread`)
 
@@ -495,11 +498,11 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 3 | q3 "Which ones happen because the Moon pulls on the sea?" | một |
 | 4 | q3 "Which ones build the reef?" | hai |
 | 5 | q3 "Which ones make their own light?" | hai |
-| 6 | q3 "Which one comes onto the beach only to lay eggs?" | một |
+| 6 | (SK-169: q3 "Which one comes onto the beach only to lay eggs?" đổi `single_choice`, không còn là `multi_choice`) | — |
 | 7 | q3 "Which ones could you find in a tide pool?" | ba |
 | 8 | q3 "Which ones eat plankton?" | ba |
 
-- Cả chủ đề tám câu: một đáp án hai câu (bài 3, 6), hai đáp án ba câu (bài 2, 4, 5), ba đáp án ba câu (bài 1, 7, 8). Không số nào quá một nửa số câu `multi_choice`.
+- Cả chủ đề bảy câu `multi_choice` (SK-169: bài 6 q3 đổi `single_choice`): một đáp án một câu (bài 3), hai đáp án ba câu (bài 2, 4, 5), ba đáp án ba câu (bài 1, 7, 8). Không số nào quá một nửa số câu `multi_choice`.
 - Format khác ở bài 5 tới 8: `order_sequence` bài 5 q4 (ba thẻ, nước từ sáng tới tối), bài 6 q4 (bốn thẻ, hành trình rùa), bài 8 q4 (bốn thẻ, chuỗi thức ăn biển, không mũi tên). Câu Từ mới (`fill_blank_bank` q2): `deep_sea`, `nest`, `shell`, `drift`.
 
 ### Thẻ thưởng (bộ mới `set: ocean`)

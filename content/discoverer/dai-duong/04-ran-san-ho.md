@@ -164,7 +164,7 @@ label.vi: Biển ấm
 color: cham
 sentence.en: Some seas are warm, shallow and sunny.
 sentence.vi: Có những vùng biển ấm, nông và nhiều nắng.
-image.brief: [ảnh] Rạn san hô nông nhìn sát mặt nước hoặc ngay dưới mặt nước: nước trong xanh ngọc, nắng chiếu thành vệt, thấy mảng san hô nâu, vàng, tím dưới đáy; ưu tiên NOAA hoặc U.S. Fish and Wildlife Service (phạm vi công cộng); không người, không thuyền, không san hô trắng bệch, không rác, không chữ. Khác ảnh `explore_reef_home` (ảnh đó đông cá, có rùa). Thẻ q2 (hình câu hỏi), lựa chọn `q5_warm` dùng lại. Từ khoá tìm ảnh (EN): shallow coral reef sunlight clear water
+image.brief: [ảnh] Rạn san hô nông nhìn sát mặt nước hoặc ngay dưới mặt nước: nước trong xanh ngọc, nắng chiếu thành vệt, thấy mảng san hô nâu, vàng, tím dưới đáy; ưu tiên NOAA hoặc U.S. Fish and Wildlife Service (phạm vi công cộng); không người, không thuyền, không san hô trắng bệch, không rác, không chữ. Khác ảnh `explore_reef_home` (ảnh đó đông cá, có rùa). Thẻ q2 (hình câu hỏi) dùng lại (lựa chọn `q5_warm` đã bỏ ở SK-169). Từ khoá tìm ảnh (EN): shallow coral reef sunlight clear water
 image.alt.en: A sunny reef in clear, shallow water
 image.alt.vi: Rạn san hô trong làn nước nông, trong, đầy nắng
 examples.1.en: corals grow best in clear water and sunshine
@@ -347,7 +347,7 @@ image.alt.vi: Con tôm sọc trên san hô
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `order_sequence` (q4), `true_false` (q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình. Cả sáu câu toàn ảnh chụp.
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `order_sequence` (q4), `true_false` (q5 Đúng, SK-169, trước là `single_choice`; q6 Sai). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình. Cả sáu câu toàn ảnh chụp.
 > Câu q1 hỏi thẳng "san hô là gì" (DOK 1), câu q6 bắt lập luận dẫn tới quan niệm sai (DOK 3), như #7 bài 3 (q1 và q6 cùng ý "Mặt Trời là ngôi sao").
 
 ### q1
@@ -541,49 +541,27 @@ image.alt.vi: San hô có nhiều nhánh
 
 ### q5
 id: 4393f78f-8937-4079-b575-93a6e777c742
-format: single_choice
-version: 1
+format: true_false
+version: 2
 dok: 2
-prompt.en: Where would a coral reef most likely grow?
-prompt.vi: Rạn san hô dễ mọc lên ở đâu nhất?
+prompt.en: Reefs near the shore grow best in cold, dark water.
+prompt.vi: Rạn san hô gần bờ lớn tốt nhất ở vùng nước lạnh, tối.
 image.brief: Dùng lại hình `tray_reef_fish`. Từ khoá tìm ảnh (EN): colorful reef fish around coral NOAA
 image.alt.en: Colourful fish around coral
 image.alt.vi: Những con cá nhiều màu quanh san hô
+answer: false
 hint.en: Think what corals need to grow.
 hint.vi: Em nghĩ xem san hô cần gì để lớn lên nhé.
-explanation_correct.en: Corals need warm, clear, sunny water, so reefs grow there.
-explanation_correct.vi: San hô cần nước ấm, trong và nhiều nắng, nên rạn mọc ở đó.
-explanation_wrong.en: The answer is the warm, shallow, sunny sea.
-explanation_wrong.vi: Đáp án là vùng biển ấm, nông và nhiều nắng.
-> DOK 2: áp câu chính ô Biển ấm và ví dụ ba (tảo cần ánh nắng) vào việc chọn nơi. "Most likely" vì ở biển sâu lạnh cũng có san hô xây rạn (dòng `[CẦN KIỂM]` ô Biển ấm). Ba ảnh chụp: đáp án là ảnh ô Học, hai bẫy đã gặp ở #6 và bài 2.
-
-#### option q5_icy
-correct: false
-feedback.en: Icy water is too cold for reef corals.
-feedback.vi: Nước băng giá quá lạnh với san hô tạo rạn.
-label.en: icy sea
-label.vi: biển băng giá
-image.brief: Dùng lại hình `q3_iceberg` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): iceberg floating sea
-image.alt.en: An iceberg floating in the sea
-image.alt.vi: Tảng băng trôi trên biển
-
-#### option q5_warm
-correct: true
-label.en: warm, sunny sea
-label.vi: biển ấm, nhiều nắng
-image.brief: Dùng lại hình `explore_warm`. Từ khoá tìm ảnh (EN): shallow coral reef sunlight clear water
-image.alt.en: A sunny reef in clear, shallow water
-image.alt.vi: Rạn san hô trong làn nước nông, trong, đầy nắng
-
-#### option q5_river
-correct: false
-feedback.en: A river is fresh water, not the salty sea.
-feedback.vi: Sông là nước ngọt, không phải biển mặn.
-label.en: river
-label.vi: dòng sông
-image.brief: Dùng lại hình `tray_river` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): river boat countryside Vietnam
-image.alt.en: A river with a small boat
-image.alt.vi: Dòng sông có con đò nhỏ
+explanation_correct.en: Reef corals near the shore need warm, sunny water.
+explanation_correct.vi: San hô tạo rạn gần bờ cần nước ấm và nắng.
+explanation_wrong.en: This is false. Reefs need warm, clear, sunny water.
+explanation_wrong.vi: Điều này sai. Rạn cần vùng nước ấm, trong, nhiều nắng.
+feedback_true.en: Reef corals need warm, clear water and sunlight.
+feedback_true.vi: San hô tạo rạn cần nước ấm, trong và ánh nắng.
+> SK-169 vòng 2 (12/12, L6g): câu "A reef can grow in warm, clear, sunny water." (Đúng) chỉ nhắc lại câu chính ô Warm seas, DOK 2 hơi cao. Đảo thành "cold, dark water" (Sai): bé phải dùng điều kiện đã học để loại nước lạnh, tối, đúng mức áp dụng DOK 2; đổi `answer` true → false (đổi đáp án nên `version` giữ 2, đã tăng ở SK-169). Bảng Đáp án Đúng/Sai ở `_topic.md` cần đổi q5 bài 4 thành Sai → pm/dev kiểm phân bố Đúng/Sai của chủ đề. [CẦN KIỂM] San hô tạo rạn cần nước ấm, trong, có nắng (NOAA).
+> version giữ (SK-169, tester vòng 2 lỗi 1): thêm "near the shore" và "best" vì có san hô nước sâu lạnh xây rạn thật (Lophelia); câu chỉ hỏi rạn gần bờ đã học, đáp án vẫn Sai. [CẦN KIỂM] Rạn san hô nước nông cần nước ấm, trong, có nắng; có rạn san hô nước sâu lạnh (NOAA).
+> version 1 thành 2 (SK-169): `single_choice` ("Where would a coral reef most likely grow?", ba ảnh biển ấm · biển băng giá · sông) đổi `true_false`, câu Đúng, để bài 4 không cùng dãy format với bài 3 và bài 5 (R3, `topic_quiz_same_sequence`). DOK 2 giữ: áp ý ô Biển ấm (câu chính và ví dụ ba: san hô cần nước trong và ánh nắng) vào một nơi cụ thể. Giữ nguyên ý (nơi rạn mọc), không dạy ý mới; câu Đúng nên không cần "most likely" (ở biển sâu lạnh có san hô xây rạn là ngoại lệ, dòng `[CẦN KIỂM]` ô Biển ấm).
+> Lựa chọn bỏ: `q5_icy` (mượn `q3_iceberg` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`), `q5_warm` (ảnh `explore_warm`, ảnh này còn ở ô Học và hình câu q2), `q5_river` (mượn `tray_river`). Không ảnh mới. Hình câu hỏi giữ `tray_reef_fish`: cá quanh san hô, không thấy nước trong hay nắng, nên không lộ đáp án.
 
 ### q6
 id: c05fcad1-163e-4a50-a465-ee8d21ec1b02
@@ -689,7 +667,7 @@ image.alt.vi: Khối san hô não tròn có rãnh ngoằn ngoèo
 - **San hô luôn còn sống, màu tự nhiên; không ảnh san hô trắng bệch** (dễ đọc thành tẩy trắng, Quyết định 7), không ảnh bộ khung san hô chết dạt bờ, không người chạm san hô, không thợ lặn, không con vật trong bể nuôi.
 - **Ảnh mới cần tìm (mười ba):** ô Học `explore_warm` (rạn nông đầy nắng), `explore_polyp` (nhiều pô-líp, macro), `explore_skeleton` (san hô cứng có ô nhỏ), `explore_reef_home` (rạn đông cá, có rùa); thẻ Chơi `tray_branch_coral`, `tray_reef_fish`, `tray_turtle`, `tray_parrotfish`, `tray_shrimp`; thẻ q2 `q2_polyp` (một pô-líp), `q2_pebble`; thẻ q4 `q4_reef` (rạn nhìn từ trên cao); thẻ `brain_coral_card`.
 - **Ảnh rạn nhìn từ trên cao (`q4_reef`):** ảnh chụp từ máy bay hay flycam; không ảnh vệ tinh, không bản đồ, không thấy vùng Đông Nam Á.
-- **Dùng lại từ bài khác:** bài 1 `tray_seagrass`; bài 2 `q3_fish` (ảnh giỏ Cá); bài 3 `q5_high`; bài 7 `tray_starfish` (ảnh giỏ Con vật khác); bài 8 `tray_green` (từ `algae`); *Vỏ Trái Đất* `tray_deep_ocean`, `tray_iceberg`; *Đất và nước trên Trái Đất* `tray_river`; *Núi lửa* `q1_rain`, `tray_shell`, `tray_shore_rocks`; *Trái Đất quay quanh Mặt Trời* `q1_moon`; *Mặt Trời là ngôi sao gần ta nhất* `explore_light`; *Mùa mưa bão* `q3_wind`.
+- **Dùng lại từ bài khác:** bài 1 `tray_seagrass`; bài 2 `q3_fish` (ảnh giỏ Cá); bài 3 `q5_high`; bài 7 `tray_starfish` (ảnh giỏ Con vật khác); bài 8 `tray_green` (từ `algae`); *Vỏ Trái Đất* `tray_deep_ocean`; (SK-169: `tray_iceberg`, `tray_river` mượn cho `q5_icy`, `q5_river` không còn dùng ở bài này); *Núi lửa* `q1_rain`, `tray_shell`, `tray_shore_rocks`; *Trái Đất quay quanh Mặt Trời* `q1_moon`; *Mặt Trời là ngôi sao gần ta nhất* `explore_light`; *Mùa mưa bão* `q3_wind`.
 - **Dùng lại trong bài:** `explore_warm` (hình câu q2, lựa chọn q5), `explore_polyp` (lựa chọn q1, ảnh giỏ San hô), `explore_skeleton` (thẻ Chơi, lựa chọn q3), `explore_reef_home` (hình câu q1, q3), `tray_branch_coral` (lựa chọn q3, thẻ q4), `q6` (từ `coral`), `tray_reef_fish` (lựa chọn q3, hình câu q5), `tray_turtle` (lựa chọn q3, hình câu q4), `q2_polyp` (thẻ q4, từ `polyp`), `q4_reef` (từ `reef`).
 - **Ảnh mới SK-117 (hai, gỡ lỗi ảnh dùng quá ba chỗ trong bài):** hình câu `q6` (san hô sừng hươu sống, Florida Keys National Marine Sanctuary, NOAA, phạm vi công cộng; từ `coral` dùng lại) thay chỗ `tray_branch_coral` (trước năm chỗ); từ `skeleton` (cận cảnh san hô sao *Montastraea cavernosa*, Ryan McMinds, CC BY 2.0) thay chỗ `explore_skeleton` (trước bốn chỗ).
 - **Bài sau dùng lại:** bài 6 có thể dùng `tray_turtle`; bài 8 có thể dùng `explore_polyp`, `explore_warm`.
@@ -702,7 +680,7 @@ image.alt.vi: Khối san hô não tròn có rãnh ngoằn ngoèo
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: coral, reef, polyp).
   - Chơi: `sort_into_groups` (`tray`, giữ id cũ): ba giỏ có ảnh, sáu thẻ, hai thẻ mỗi giỏ, mỗi thẻ có `feedback`. Không `role`, không thẻ bẫy.
   - Khởi động: `single_choice` (w1, `recall_from.lesson: dai-duong/song-va-thuy-trieu`), `true_false` (w2 Đúng, `recall_from.lesson: he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`; w3 Sai, `prior_knowledge`). DOK 1.
-  - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: coral_is_a_plant`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+  - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng, SK-169; q6 Sai, `speaker: na`, `misconception: coral_is_a_plant`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** câu w1 trỏ bài 3 (bài mới): chạy `ids` cho bài 3 trước bài này.
 - **Màn Chơi, ví dụ để kiểm:**
   - kéo Cá vẹt vào giỏ Con vật khác → thẻ bật lại, hiện `feedback` của Cá vẹt; kéo vào giỏ Cá → nằm yên;

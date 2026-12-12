@@ -373,18 +373,21 @@ label.en: make
 label.vi: tạo ra
 feedback.en: Leaves do not make sunlight. The Sun does.
 feedback.vi: Lá không tạo ra ánh nắng. Mặt Trời mới tạo ra.
-image.brief: Dùng lại hình `tray_firefly` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien` (đom đóm đậu trên đá, đuôi sáng; tự tạo ra ánh sáng). Từ khoá tìm ảnh (EN): firefly on rock glowing tail
-image.alt.en: A firefly on a rock, its tail glowing
-image.alt.vi: Con đom đóm đậu trên đá, đuôi phát sáng
+image.brief: [ảnh] Một bóng đèn dây tóc đang sáng rõ, ánh vàng toả ra, chụp gần; không có tay, không thấy mặt người, không có chữ hay nhãn hiệu. Ảnh gốc mới (SK-169), thay ảnh đom đóm mượn `explore_living` (đuôi đom đóm nhỏ, bé khó thấy hành động "tạo ra ánh sáng"); bài `07` thẻ `q2_make` dùng lại ảnh này. Chỉ ảnh CC0, phạm vi công cộng hoặc CC BY; không AI. Từ khoá tìm ảnh (EN): glowing light bulb close up
+image.alt.en: A glowing light bulb
+image.alt.vi: Bóng đèn đang sáng
+> version giữ (SK-169): alt theo ảnh (bóng đèn đang sáng; nhãn "make" · "tạo ra" vẫn hợp: bóng đèn tạo ra ánh sáng).
 
 #### bank q2_turn
 label.en: turn
 label.vi: làm rẽ
 feedback.en: Leaves do not turn light. They stop it.
 feedback.vi: Lá không làm ánh sáng rẽ hướng. Lá chặn ánh sáng lại.
-image.brief: Dùng lại hình `explore_corner` (cáo ló dưới khúc gỗ đổ; ô Round corners dạy "ánh sáng không rẽ qua góc"). Nếu `images check` báo `option_and_card` hay vượt ba chỗ thì tìm ảnh khác cùng ý (vật chắn che một con vật). Từ khoá tìm ảnh (EN): fox peeking from under fallen log
-image.alt.en: A fox peeking out from under a fallen log
-image.alt.vi: Con cáo ló mặt ra từ dưới khúc gỗ đổ
+image.brief: [ảnh] Những chiếc xe đạp đang rẽ ở một góc đường, chụp từ trên cao, thấy rõ đường đổi hướng; người đi xe nhỏ, không thấy mặt, không biển hiệu, không biển số, không chữ. Ảnh gốc mới (SK-169), thay ảnh cáo mượn `explore_corner` (cáo ló dưới khúc gỗ không có động tác "rẽ", bé khó gắn với động từ); nối ô Round corners ("Light cannot turn corners"). Chỉ ảnh CC0, phạm vi công cộng hoặc CC BY; không AI. Từ khoá tìm ảnh (EN): cyclist turning street corner rear view
+image.alt.en: Bikes turning a street corner, seen from above
+image.alt.vi: Những chiếc xe đạp rẽ ở góc đường, nhìn từ trên cao
+> version giữ (SK-169): alt theo ảnh (đèn bàn không nói phòng tối hẳn; nhiều xe đạp, nhìn từ trên cao).
+> version giữ (SK-169): chỉ đổi ảnh và `alt` của hai thẻ `q2_make`, `q2_turn` (đáp án `q2_block`, thẻ sai, điều được hỏi không đổi): ảnh cũ (đom đóm, con cáo) trừu tượng, bé khó gắn ảnh với động từ (SK-168). `q2_make` là ảnh bật đèn trong phòng tối (người bật đèn tạo ra ánh sáng); `q2_turn` là xe đạp đang rẽ ở góc đường. Cần clip `alt` nếu `alt` có tiếng.
 > Thay hai thẻ "melt", "grow" (SK-168 B4, K11): hai động từ đó chưa nằm trong bài và "Leaves grow the sunlight" lạ tới mức bé gạt được không cần học. Hai động từ mới đã dạy: "make" (bài 2, "Makes light") và "turn" (ô Round corners: "Light cannot turn corners"). Không dùng "bounce" (lá có hắt một phần ánh sáng nên câu đúng một phần). Khoá cũ `q2_melt` (cột băng tan) còn **bài 07 mượn** (`07` thẻ `q2_melt`): designer giữ hay chuyển chủ; `q2_grow` (`tray_sunflower`) không bài nào mượn lại. `version` 1 → 2.
 
 ### q3
@@ -607,7 +610,7 @@ image.alt.vi: Những đốm nắng lưỡi liềm nhỏ dưới tán cây
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E (năm):** nền Chơi `arrange.background_image` 5:6 (rừng mưa bốn tầng, dải sáng thẳng ngắn dần); hình câu q4 và ba lựa chọn `q4_front`, `q4_behind`, `q4_log` (cú trên cành, tảng đá, khúc gỗ rỗng; chuột ở ba chỗ). Không chữ, không mũi tên, không số.
-- **Ảnh mới cần tìm (mười ba):** ô Học `explore_beams`, `explore_corner` (cáo ló dưới khúc gỗ đổ), `explore_gaps` (đốm nắng tròn), `explore_forest`; thẻ Chơi `arrange_top`, `arrange_middle`, `arrange_shade`, `arrange_floor`; lựa chọn `q1_river`, `q3_floor` (thay `q3_spiral`, SK-168), `q3_underwater`, `q3_cave_beam`; thẻ từ `q2_make`, `q2_turn` (mượn `explore_living`, `explore_corner`; thay `q2_melt`, `q2_grow`, SK-168); hình câu q6 (cú sau thân cây); thẻ `sun_dapples_card`.
+- **Ảnh mới cần tìm (mười ba):** ô Học `explore_beams`, `explore_corner` (cáo ló dưới khúc gỗ đổ), `explore_gaps` (đốm nắng tròn), `explore_forest`; thẻ Chơi `arrange_top`, `arrange_middle`, `arrange_shade`, `arrange_floor`; lựa chọn `q1_river`, `q3_floor` (thay `q3_spiral`, SK-168), `q3_underwater`, `q3_cave_beam`; thẻ từ `q2_make` (ảnh bật đèn bàn trong phòng tối), `q2_turn` (xe đạp rẽ ở góc phố) (ảnh mới SK-169, trước mượn `explore_living`, `explore_corner`; thay `q2_melt`, `q2_grow`, SK-168); hình câu q6 (cú sau thân cây); thẻ `sun_dapples_card`.
 - **Ảnh mượn:** `explore_living`, `q3_cave` (bài 1, 2 chủ đề này); `q1`, `q1_cloud` (*Nhật thực*; SK-117 lô 3, khoá cũ `tray_total_solar`, `tray_cloud_sun`); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `surface` (*Đất và nước trên Trái Đất*); `explore_rise` (*Trái Đất tự quay*); `tray_rain` (*Nước bay hơi*); `tray_sunflower` (*Rễ hút nước*); `tray_sunlight` (*Lá làm thức ăn cho cây*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_beams` ba (ô Học, thẻ từ q1, từ straight); `q3_cave_beam` hai (lựa chọn q3, từ sunbeam); `explore_forest` ba (ô Học, thẻ q2, từ block); `q3_underwater` hai; `arrange_shade` hai (thẻ Chơi, hình câu q2 ẩn); `arrange_top` hai (thẻ Chơi, hình câu q3 ẩn).
 - **Ảnh khó:** cáo ló sau thân cây (có thể thay chồn, sóc, nai; sửa label và alt theo); cột nắng vào hang (nhiều ảnh hang Thái Lan, Mexico, xem giấy phép); đốm nắng lưỡi liềm không lộ bóng người.

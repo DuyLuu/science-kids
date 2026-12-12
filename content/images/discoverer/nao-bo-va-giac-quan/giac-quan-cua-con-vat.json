@@ -84,45 +84,13 @@
       },
       "note": "SK-063 (designer 22/11): đầu rắn đuôi chuông lưng kim cương (Crotalus atrox, một loài rắn lục có hố) nhìn nghiêng, thấy rõ mắt, lỗ mũi và hố cảm nhiệt nằm giữa mắt và lỗ mũi; miệng khép, không nanh, không con mồi, không người; nền cam mờ. Mắt đục vì sắp lột da. Crop vuông lấy trọn đầu (ô Học, kệ, thẻ từ 4:3). Giấy phép kiểm ở trang gốc (Commons API): CC BY 3.0."
     },
-    "tray.tray_dog_nose": {
-      "same_as": "learn.explore.explore_nose"
-    },
     "tray.tray_turtle_shell": {
       "same_as": "q3.q3_turtle",
       "lesson": "khung-long/vi-sao-khung-long-bien-mat"
     },
-    "tray.tray_owl_eyes": {
-      "same_as": "learn.explore.explore_night"
-    },
-    "tray.tray_mosquito": {
-      "same_as": "learn.explore.explore_to_brain",
-      "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
-    },
-    "tray.tray_ant_feelers": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Weaver_ant_(Oecophylla_smaragdina)%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_(15280824806).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Weaver_ant_%28Oecophylla_smaragdina%29%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_%2815280824806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Weaver ant (Oecophylla smaragdina)പുളിയുറുമ്പ് (15280824806)",
-      "author": "Rison Thumboor from Thrissur, India",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.211,
-        "top": 0.1247,
-        "width": 0.548,
-        "height": 0.7307
-      },
-      "note": "SK-063 (designer 22/11): chép mục `q4.q4_ant` của Explorer `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
-    },
-    "tray.tray_snake_pits": {
-      "same_as": "learn.explore.explore_special"
-    },
     "tray.tray_egret_wings": {
       "same_as": "tray.tray_egret",
       "lesson": "ho-hap/vi-sao-ta-phai-tho"
-    },
-    "tray.tray_cat_whiskers": {
-      "same_as": "q2.q2_whiskers"
     },
     "q1": {
       "source": "Wikimedia Commons",
@@ -250,7 +218,20 @@
       "note": "SK-063 (designer 22/11): gấu nâu non (vườn quốc gia Katmai, ảnh NPS) đi trên đồng cỏ, mõm hếch lên đánh hơi, thấy cả con, chụp từ xa; không người, xe, lồng, hàng rào, con mồi, chữ. Crop 4:5 cho thẻ bốn lựa chọn. Giấy phép kiểm ở trang gốc (Commons API): Public domain (NPS)."
     },
     "q3.q3_ant": {
-      "same_as": "tray.tray_ant_feelers"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weaver_ant_(Oecophylla_smaragdina)%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_(15280824806).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Weaver_ant_%28Oecophylla_smaragdina%29%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_%2815280824806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Weaver ant (Oecophylla smaragdina)പുളിയുറുമ്പ് (15280824806)",
+      "author": "Rison Thumboor from Thrissur, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.211,
+        "top": 0.1247,
+        "width": 0.548,
+        "height": 0.7307
+      },
+      "note": "SK-063 (designer 22/11): chép mục `q4.q4_ant` của Explorer `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
     },
     "q4": {
       "source": "Wikimedia Commons",
@@ -328,21 +309,34 @@
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "crop": {
-        "left": 0.0,
-        "top": 0.0,
-        "width": 1.0,
-        "height": 1.0
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 1
       },
       "note": "SK-063 (designer 22/11): chép mục `learn.explore.explore_pets` của Explorer `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
     },
     "vocab.whiskers": {
-      "same_as": "q2.q2_whiskers"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brown_tabby_cat_portrait_close_up_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Brown_tabby_cat_portrait_close_up_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Brown tabby cat portrait close up 02",
+      "author": "Catzyofficial",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.4,
+        "top": 0.395,
+        "width": 0.6,
+        "height": 0.45
+      },
+      "note": "SK-169 (designer 12/12): cận mặt mèo vằn, ria trắng dài (CC BY 4.0); khác ảnh kitten của q2 để thẻ từ không trùng."
     },
     "vocab.warmth": {
       "same_as": "learn.explore.explore_special"
     },
     "vocab.feelers": {
-      "same_as": "tray.tray_ant_feelers"
+      "same_as": "q3_ant"
     },
     "vocab.owl": {
       "same_as": "learn.explore.explore_night"
@@ -363,11 +357,37 @@
       },
       "note": "SK-063 (designer 22/11): cá trê (Clarias batrachus, walking catfish) nằm sát đáy sỏi trong bể nước trong, nhìn nghiêng, thấy rõ những sợi râu dài quanh miệng; không lưới, móc câu, tay người, không chữ. Crop vuông lấy đầu, râu và nửa thân trước (thẻ thưởng). Giấy phép kiểm ở trang gốc (Commons API): CC0."
     },
-    "tray.tray_smell": {
-      "same_as": "q3.q3_bear"
+    "arrange.arrange_listen": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-cua-con-vat.arrange.arrange_listen.jpg",
+        "method": "drawn"
+      },
+      "title": "A cat with its ears up",
+      "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-misc.mjs: mèo vằn nhìn nghiêng, hai tai vểnh về phía trước, đầu hơi nghiêng, nền kem."
     },
-    "tray.tray_dark": {
-      "same_as": "q1"
+    "arrange.arrange_legs": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-cua-con-vat.arrange.arrange_legs.jpg",
+        "method": "drawn"
+      },
+      "title": "A cat leaping up to pounce",
+      "note": "SK-169 vòng 2 (designer 12/12, L2): vẽ lại bằng design/illustrations/sk169/sk169-r2-cats.mjs: cả chú mèo vằn bật lên vồ giữa không trung, thân vươn dài, hai chân sau vừa rời đất, hai chân trước duỗi ra trước, đuôi cong; không con mồi, không chữ, nền kem. Bản cũ chỉ thấy mông và hai chân sau mèo đang đứng."
+    },
+    "arrange.arrange_eyes": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-cua-con-vat.arrange.arrange_eyes.jpg",
+        "method": "drawn"
+      },
+      "title": "A cat's big eyes in the evening",
+      "note": "SK-169 vòng 2 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng design/illustrations/sk169/sk169-r2-cats.mjs: đầu mèo vằn nhìn thẳng lúc chạng vạng tím, đôi mắt to sáng tròng vàng xanh con ngươi dọc, có trăng và sao; không con mồi, không chữ. Khác arrange_listen (mắt nhìn xuống, nền kem)."
+    },
+    "arrange.arrange_whiskers": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-cua-con-vat.arrange.arrange_whiskers.jpg",
+        "method": "drawn"
+      },
+      "title": "A cat's whiskers near a leaf",
+      "note": "SK-169 vòng 2 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng design/illustrations/sk169/sk169-r2-cats.mjs: mõm mèo vằn nhìn nghiêng rất gần, ria dài chĩa ra phía trước, đầu ria sát một chiếc lá xanh nhỏ; không con mồi, không chữ, nền kem."
     }
   }
 }

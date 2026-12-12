@@ -200,7 +200,7 @@ label.vi: Rễ cây
 color: gi_dong
 sentence.en: Tree roots hold the soil together.
 sentence.vi: Rễ cây giữ chặt đất lại với nhau.
-image.brief: [ảnh] Bờ đất dốc bị lở một mảng, thấy rõ những rễ cây chằng chịt bám giữ lớp đất phía trên, cây vẫn đứng vững; chụp gần vừa; không có người, máy móc, không có chữ. Món kệ `tray_roots` và từ root dùng lại ảnh này. Từ khoá tìm ảnh (EN): tree roots holding soil bank
+image.brief: [ảnh] Bờ đất dốc bị lở một mảng, thấy rõ những rễ cây chằng chịt bám giữ lớp đất phía trên, cây vẫn đứng vững; chụp gần vừa; không có người, máy móc, không có chữ. Từ root dùng lại ảnh này (SK-169: thẻ Chơi `tray_roots` đã bỏ). Từ khoá tìm ảnh (EN): tree roots holding soil bank
 image.alt.en: Tree roots holding soil on a bank
 image.alt.vi: Rễ cây bám giữ đất trên bờ dốc
 examples.1.en: roots spread like a net underground
@@ -218,7 +218,7 @@ label.vi: Nơi đất dốc
 color: vang_hoe
 sentence.en: Landslides happen on steep land around the world.
 sentence.vi: Sạt lở xảy ra ở vùng đất dốc khắp thế giới.
-image.brief: [ảnh] Một thung lũng núi rất dốc, hai sườn núi dựng đứng, ít cây, một dòng sông nhỏ dưới đáy, chụp từ xa; không có làng, đường, người, không có chữ; không phải ảnh một vụ sạt lở có thật có người gặp nạn. Câu q1 (hình câu hỏi) và giỏ "Làm đất dễ sạt lở" dùng lại ảnh này (món kệ `tray_valley` bỏ ở SK-079). Từ khoá tìm ảnh (EN): steep mountain valley slopes Himalaya
+image.brief: [ảnh] Một thung lũng núi rất dốc, hai sườn núi dựng đứng, ít cây, một dòng sông nhỏ dưới đáy, chụp từ xa; không có làng, đường, người, không có chữ; không phải ảnh một vụ sạt lở có thật có người gặp nạn. Câu q1 (hình câu hỏi) và giỏ "Landslide" (SK-169; trước "Làm đất dễ sạt lở") dùng lại ảnh này (món kệ `tray_valley` bỏ ở SK-079). Từ khoá tìm ảnh (EN): steep mountain valley slopes Himalaya
 image.alt.en: A steep mountain valley
 image.alt.vi: Thung lũng núi dốc đứng
 examples.1.en: steep hills in Japan and Peru
@@ -262,76 +262,64 @@ term_keys: landslide, flash_flood, root
 
 ## Chơi
 
-> Xếp vào hai giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). **Chia giỏ lại** theo bảng rà SK-079: nhóm `limit` cũ (rễ cây, rừng trên đồi, đồi phủ kín cỏ) là ý chính ba (rễ cây giữ đất) và misconception của câu q6 (`trees_make_hills_slide`), không phải bẫy. Hai giỏ: "Makes slides likely" · "Làm đất dễ sạt lở" (năm thẻ: mưa lớn trên đồi, bão đang tới, sườn núi dốc nhiều đá, sườn đồi trọc, đất tơi sũng nước) và "Holds the soil" · "Giữ đất lại" (ba thẻ: rễ cây, rừng trên đồi, đồi phủ kín cỏ). Tám thẻ (trần Discoverer). Thẻ sai không vào giỏ; xếp hết tám thẻ là xong.
-> - **Nhóm `limit` cũ thành giỏ thật** (PM chốt qua đêm, Duy xem lại). Không còn món bẫy. Thẻ "Bão đang tới" ôn bài ba (mưa bão).
-> - Bỏ thẻ "A steep valley" (`tray_valley`; chỉ dùng lại ảnh ô Học `explore_where`, không bài nào trỏ khoá này) để tổng là tám; lệch 5·3. Giỏ "Làm đất dễ sạt lở" vẫn có mưa nhiều, sườn dốc, đất trống.
-> - Kệ không bác lập luận "cây nặng" của câu q6: thẻ chỉ cho thấy rễ, rừng, cỏ giữ đất, như khay cũ. Câu q6 vẫn đòi bé tự nối "bỏ cây là bỏ rễ".
-> - Nhãn thẻ giữ nguyên (không thẻ nào có tên giỏ; "Loose, wet soil" · "Đất tơi, sũng nước" có chữ "đất" chung cho cả hai giỏ, không lộ giỏ).
-> - Cả kệ là ảnh chụp (Quy ước hình mục hai ở `_topic.md`). Không ảnh nào có nhà, người, cảnh hư hại.
-> - Ảnh giỏ: "Làm đất dễ sạt lở" lấy ảnh ô Học `explore_where` (thung lũng núi dốc đứng; không còn là thẻ). "Giữ đất lại": ô Học `explore_roots` đã ba chỗ và trùng thẻ rễ cây; lấy hình vẽ khóm cỏ hương bài rễ dài của thẻ thưởng (`vetiver_roots`; hình vẽ, không giống thẻ ảnh chụp nào). Ô `explore_landslide` đã ba chỗ. Không trùng ảnh thẻ. Hình giỏ "Giữ đất lại" là hình của thẻ thưởng nên bé gặp trước khi nhận thẻ; PM xem có nhận không (phương án khác: ảnh mới đồi chè hay ruộng bậc thang phủ cây).
+> SK-169 (content-editor D, 12/12, nháp AI): **Chơi capstone** của chủ đề (bài cuối, `tier: 4`, `capstone: true`, `thinking_tool: cluster`). Giữ dạng giỏ `sort_into_groups`; đổi từ hai giỏ "Làm đất dễ sạt lở / Giữ đất lại" (chỉ ý bài này, bậc 2) sang **ba giỏ Bão · Lũ · Sạt lở đất, tám thẻ (3 · 3 · 2)**; mỗi thẻ là một dấu hiệu tả điều nhìn thấy, bé phải nhận ra dấu hiệu ấy thuộc hiện tượng nào.
+> Ráp ý cả chủ đề, thẻ lấy từ ba bài: **Bão (bài 3):** nước biển ấm (ô "Warm sea"), mây xoáy tròn trên biển (ô "Warm sea", ví dụ hai), hàng dừa cong rạp trong gió mạnh (ô "Typhoon"). **Lũ (bài 4, 5):** mưa đổ đầy con suối (ô "Flood", vòng 2; trước là mưa trên núi xa), dòng sông nước đục dâng cao (ô "Flood"), nước đổ ào xuống thung lũng (ô "Flash flood", bài này). **Sạt lở đất (bài 5):** sườn đồi trọc, đất tơi sũng nước (ô "Landslide").
+> Thẻ chỉ tả hiện tượng, không có chữ "typhoon", "flood", "slide" của tên giỏ; ảnh chụp từ xa, không người, không nhà, không cảnh hư hại (`_topic.md`, Quy ước hình mục bốn). `feedback` hỏi cách nghĩ, không nói giỏ.
+> **Bỏ:** hai giỏ cũ, thẻ rễ cây, rừng trên đồi, đồi phủ kín cỏ, sườn núi dốc nhiều đá, mưa lớn trên đồi (vòng 2: cũng bỏ nốt thẻ "Rain on far mountains"). Ý "rễ cây giữ đất" (ý chính ba, misconception `trees_make_hills_slide` của câu q6) nay chỉ ở ô Học "Tree roots", câu q6 và thẻ thưởng: bé vẫn có ô Học để suy ra; ghi cho tester xem K10.
+> Kiểm trùng Quiz (K10): q1 (cái gì làm sườn đồi dốc sạt) và q3 (sạt lở hay xảy ra ở đâu) hỏi nguyên nhân và nơi chốn, khác việc nhận dấu hiệu theo hiện tượng; q2 (từ landslide, flash flood, drought) trùng ba tên giỏ chung chữ: câu q2 cho nghĩa, bé chọn từ, không đọc tên giỏ để đáp án, nhưng tester soát lại. q5 ("lũ quét có thể đổ xuống ngày nắng") không trùng thẻ nào.
+> Vòng 2 (12/12): thẻ mưa trên đồi đã bỏ (nhập nhằng với sạt lở); giỏ Lũ nay là sông dâng, nước đổ ào, mưa đổ đầy con suối (xem L1 ở thẻ `tray_stream_rain`).
 
 ### tray
 id: d189a5c2-d2e1-4654-854c-a12c69196735
 type: sort_into_groups
-version: 1
-prompt.en: What makes a slide likely? What holds the soil?
-prompt.vi: Điều gì làm đất dễ sạt lở? Điều gì giữ đất lại?
-messages.start.en: Does each one cause landslides, or hold the soil?
-messages.start.vi: Mỗi thứ làm đất dễ sạt lở, hay giữ đất lại?
-> 29/11 (SK-079, Duy chốt: màn giỏ Discoverer chỉ tự đọc `start`): `start` cũ "Think about rain, slopes and roots." đứng một mình không nói bé phải làm gì. Câu mới chín từ EN. Chữ mới, cần clip.
-messages.done.en: Great! Rain and steep slopes cause slides. Roots hold the soil.
-messages.done.vi: Tuyệt! Mưa lớn, sườn dốc gây sạt lở. Rễ cây giữ đất lại.
-> `prompt` hai câu năm và bốn từ (nêu hai câu hỏi của bài), `start` sáu từ, `done` hai câu sáu và bốn từ (nhắc ý chính một và ba). `done` là chữ mới: `balanced` cũ ("Together, these can make a hillside slide.") sai khi màn có cả thứ giữ đất. **Chạy lại `tts`** cho `prompt`, `start`, `done`.
-> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`. Ba nhóm cũ `tray_rain`, `tray_steep`, `tray_bare` gộp thành `tray_slide`; nhóm `tray_hold` bỏ `role: limit`, đổi nhãn, thành giỏ.
+version: 2
+prompt.en: Sort each clue: typhoon, flood or landslide?
+prompt.vi: Em xếp từng dấu hiệu: bão, lũ hay sạt lở đất?
+messages.start.en: Look closely at each clue. Which event does it show?
+messages.start.vi: Em nhìn kỹ từng dấu hiệu. Hình này cho thấy hiện tượng nào?
+messages.done.en: Great! You can tell typhoons, floods and landslides apart.
+messages.done.vi: Tuyệt! Em phân biệt được bão, lũ và sạt lở đất rồi.
+> version 1 thành 2 (SK-169): đổi giỏ (hai giỏ → ba giỏ), đổi thẻ; `id` giữ. `prompt` bảy từ; `start` hai câu bốn và năm từ, không nêu tên giỏ; `done` chín từ ("Great!" không tính). Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, ba nhãn giỏ, tám nhãn thẻ, các `feedback` thẻ mới hay đổi). Tên ba giỏ là ba hiện tượng của chủ đề (bài 3, 4, 5); thẻ không có chữ của tên giỏ.
+> Giỏ `tray_slide` giữ khoá, đổi nhãn; `tray_hold` thôi dùng; thêm `tray_storm`, `tray_flood`.
+
+#### group tray_storm
+label.en: Typhoon
+label.vi: Bão
+color: do_son
+image.brief: Dùng lại hình `explore_storm` ở bài `thoi-tiet-va-thien-tai/mua-mua-bao`. Từ khoá tìm ảnh (EN): seaside village storm rain palm trees
+image.alt.en: A seaside village in a storm
+image.alt.vi: Làng ven biển trong cơn bão
+> Ảnh giỏ là hình vẽ ô Học "Typhoon" của bài 3 (cùng màu `do_son`), không phải thẻ nào của bảng; giỏ khác kiểu hình với thẻ ảnh chụp, như các lượt trước (`_topic.md`, Quy ước hình mục hai).
+
+#### group tray_flood
+label.en: Flood
+label.vi: Lũ
+color: cham
+image.brief: Dùng lại hình `tray_river_over` ở bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han`. Từ khoá tìm ảnh (EN): brown river over banks illustration
+image.alt.en: A brown river spilling over its banks
+image.alt.vi: Dòng sông nước nâu tràn qua bờ
+> Ảnh giỏ là hình vẽ thẻ Chơi bài 4 (màu chàm như ô Học "Flood"). Thẻ "A muddy, high river" là ảnh chụp khác, không dùng chung hình này.
 
 #### group tray_slide
-label.en: Makes slides likely
-label.vi: Làm đất dễ sạt lở
+label.en: Landslide
+label.vi: Sạt lở đất
 color: nau_dat
 image.brief: Dùng lại hình `explore_where`. Từ khoá tìm ảnh (EN): steep mountain valley slopes Himalaya
 image.alt.en: A steep mountain valley
 image.alt.vi: Thung lũng núi dốc đứng
-> `alt` chép đúng gốc. Màu nâu đất như ô Học "Sạt lở đất". Nhãn mười chín và mười bảy ký tự.
+> `alt` chép đúng gốc. Màu nâu đất như ô Học "Sạt lở đất". SK-169: nhãn đổi từ "Makes slides likely" · "Làm đất dễ sạt lở".
 
-#### group tray_hold
-label.en: Holds the soil
-label.vi: Giữ đất lại
-color: gi_dong
-image.brief: Dùng lại hình `vetiver_roots`.
-image.alt.en: Vetiver grass with very long roots
-image.alt.vi: Khóm cỏ hương bài có bộ rễ rất dài
-> Khoá giữ `tray_hold`; nhãn đổi từ "Not causing slides" · "Không gây sạt lở". Màu lá tre như ô Học "Rễ cây" (trước là `do_son`). `alt` chép đúng gốc thẻ thưởng.
-
-#### item tray_hill_rain
-label.en: Heavy rain on hills
-label.vi: Mưa lớn trên đồi
-group: tray_slide
-feedback.en: What happens to hillsides soaked by heavy rain?
-feedback.vi: Mưa lớn ngấm mãi vào sườn đồi thì sao?
-image.brief: [ảnh] Màn mưa xám dày trút xuống những ngọn đồi xanh, chụp từ xa; mây đen thấp; không có nhà, người, xe, không có chữ. Lựa chọn q1_rain của câu q1 dùng lại ảnh này. Từ khoá tìm ảnh (EN): heavy rain over green hills
-image.alt.en: Heavy rain hiding the hills
-image.alt.vi: Mưa lớn phủ mờ dãy đồi
-> Designer 22/11 (SK-063, lệch brief 5): ảnh là mưa mùa phủ xám, làm mờ dãy đồi; không thấy rõ màn mưa, mây không đen. `alt` đổi theo ảnh (trước: "Heavy rain over green hills" · "Mưa lớn trên những ngọn đồi xanh"), sửa cả lựa chọn q1_rain. Nhãn "Heavy rain on hills" · "Mưa lớn trên đồi" vẫn đúng, giữ. Chạy lại `tts` cho `alt` nếu `alt` có tiếng.
-
-#### item tray_roots
-label.en: Tree roots
-label.vi: Rễ cây
-group: tray_hold
-feedback.en: What do these roots grip under the ground?
-feedback.vi: Những rễ này bám chặt vào thứ gì?
-image.brief: Dùng lại hình `explore_roots`. Từ khoá tìm ảnh (EN): tree roots holding soil bank
-image.alt.en: Tree roots holding soil on a bank
-image.alt.vi: Rễ cây bám giữ đất trên bờ dốc
-
-#### item tray_steep_rock
-label.en: A steep, rocky slope
-label.vi: Sườn núi dốc, nhiều đá
-group: tray_slide
-feedback.en: On a slope this steep, where do loose stones go?
-feedback.vi: Sườn dốc thế này, đá vụn sẽ đi đâu?
-image.brief: [ảnh] Một sườn núi rất dốc phủ đá vụn và sỏi, không có cây, chụp từ xa; không có người, đường, nhà, không có chữ. Lựa chọn q3_mountain của câu q3 dùng lại ảnh này (từ slope bỏ ở vòng 2, 08/12). Từ khoá tìm ảnh (EN): steep rocky mountain slope scree
-image.alt.en: A steep, rocky mountain slope
-image.alt.vi: Sườn núi dốc, nhiều đá vụn
+#### item tray_stream_rain
+label.en: Rain filling a stream
+label.vi: Mưa đổ đầy con suối
+group: tray_flood
+feedback.en: The stream is rising fast. Where will the water go?
+feedback.vi: Con suối đang dâng nhanh. Nước sẽ chảy đi đâu?
+image.brief: [hình vẽ] Giấy cắt cùng nét giỏ Lũ: một con suối nhỏ nước nâu đục đã dâng đầy gần sát mép bờ cỏ, mưa rơi lất phất làm mặt nước gợn tròn; không có nhà, cầu, người, xe, không có chữ; không có đất đá sạt xuống. Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): rain falling swollen brown stream grass banks
+image.alt.en: Rain falling on a swollen brown stream
+image.alt.vi: Mưa rơi trên con suối nước nâu dâng đầy
+> version giữ (SK-169): alt theo ảnh (giữ alt cũ; ảnh là hình vẽ giấy cắt).
+> SK-169 vòng 2 (12/12, L1): thay thẻ `tray_hill_rain` ("Rain on far mountains"). Thẻ cũ dùng ảnh mưa phủ mờ đồi, trùng đáp án đúng q1 (mưa lớn làm đồi sạt) mà bé phải bỏ vào giỏ Lũ, nên nhập nhằng với giỏ Sạt lở; ảnh không thấy "xa". Thẻ mới chỉ có dòng nước dâng trong lòng suối: chỉ hợp giỏ Lũ (ô "Flood", ví dụ hai: sông đầy nước), không có đồi, không có đất đổ, không có gió xoáy, không có cảnh hư hại. Khác thẻ `tray_river_high` (sông lớn dâng giữa đồng) bằng cỡ nước (suối nhỏ) và có mưa đang rơi. Phân bố giữ 3 · 3 · 2. Feedback hai câu, năm từ và bảy từ. **Cần designer tìm ảnh/vẽ mới `tray.tray_stream_rain`.** Chữ mới cần clip EN và VI (nhãn, `feedback`, `alt` nếu có tiếng).
 
 #### item tray_bare_hill
 label.en: A bare hillside
@@ -339,30 +327,66 @@ label.vi: Sườn đồi trọc
 group: tray_slide
 feedback.en: No roots here. What keeps this hillside in place?
 feedback.vi: Ở đây không có rễ cây. Cái gì níu sườn đồi?
-image.brief: [ảnh] Một sườn đồi trơ đất nâu, gần như không còn cây cỏ, chỉ lác đác vài gốc cây thấp, chụp từ xa; không có máy móc, người, nhà, không có chữ; chưa có vết sạt lở (khác ảnh ô "Sạt lở đất"). Từ khoá tìm ảnh (EN): bare eroded hillside no trees
+image.brief: [hình vẽ] Giấy cắt cùng nét bảng: một sườn đồi trơ đất nâu, có vài rãnh xói, gần như không còn cây cỏ, chỉ lác đác vài gốc cây thấp, trời xám, nhìn từ xa; không tuyết, không máy móc, người, nhà, không có chữ; chưa có vết sạt lở (khác ảnh ô "Sạt lở đất"). Từ khoá tìm ảnh (EN): bare eroded hillside no trees
 image.alt.en: A bare hillside with no trees
 image.alt.vi: Sườn đồi trọc không có cây
 
 #### item tray_typhoon
-label.en: A typhoon arriving
-label.vi: Bão đang tới
-group: tray_slide
-feedback.en: What does a typhoon bring to the hills?
-feedback.vi: Bão mang gì tới vùng đồi núi?
+label.en: Clouds spinning over the sea
+label.vi: Mây xoáy tròn trên biển
+group: tray_storm
+feedback.en: Look at the spin. Where does it start?
+feedback.vi: Em nhìn vòng xoáy nhé. Nó bắt đầu ở đâu?
 image.brief: Dùng lại hình `q1_storm` ở bài `khung-long/vi-sao-khung-long-bien-mat`. Từ khoá tìm ảnh (EN): cyclone eye from space ocean
 image.alt.en: A big storm seen from space
 image.alt.vi: Cơn bão lớn nhìn từ vũ trụ
-> Ôn bài ba: bão mang mưa to vào sâu trong đất liền (ô "Vào đất liền", ví dụ bốn).
+> SK-169: nhãn đổi từ "A typhoon arriving" · "Bão đang tới" (có chữ "typhoon" của tên giỏ); thẻ ở giỏ Bão (bài 3, ô "Warm sea", ví dụ hai: mây tụ lại và bắt đầu xoay). Ảnh chỉ thấy mây và biển, không thấy đất liền.
 
-#### item tray_forest
-label.en: A forest on a hill
-label.vi: Rừng trên đồi
-group: tray_hold
-feedback.en: What spreads under all these trees, like a net?
-feedback.vi: Dưới cả khu rừng này, thứ gì toả ra như tấm lưới?
-image.brief: Dùng lại hình `w1_forest` ở bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han`. Từ khoá tìm ảnh (EN): forest green canopy aerial
-image.alt.en: A green forest
-image.alt.vi: Khu rừng xanh
+#### item tray_warm_sea
+label.en: Warm sea water
+label.vi: Nước biển ấm
+group: tray_storm
+feedback.en: Is this water warm or cold? What can it feed?
+feedback.vi: Nước này ấm hay lạnh? Nó nuôi được thứ gì?
+image.brief: Dùng lại hình `tray_sunny_sea` ở bài `thoi-tiet-va-thien-tai/mua-mua-bao`. Từ khoá tìm ảnh (EN): tropical sea sparkling sunlight noon
+image.alt.en: Sunlight sparkling on a warm sea
+image.alt.vi: Nắng lấp lánh trên mặt biển ấm
+> Thẻ mới (SK-169), bài 3, ô "Warm sea" (ví dụ ba: nước biển ấm cứ nuôi cơn bão lớn dần). Nhãn không có chữ "typhoon", "storm". `feedback` hai câu, năm và năm từ EN.
+
+#### item tray_wind
+label.en: Palm trees bent by wind
+label.vi: Hàng dừa cong rạp trong gió
+group: tray_storm
+feedback.en: Is this just a breeze? Look how they bend.
+feedback.vi: Đây chỉ là gió nhẹ sao? Em nhìn cây cong kìa.
+image.brief: Dùng lại hình `q3_wind` ở bài `thoi-tiet-va-thien-tai/mua-mua-bao`. Từ khoá tìm ảnh (EN): palm trees bending storm wind beach
+image.alt.en: Palm trees bending in strong wind
+image.alt.vi: Hàng dừa cong rạp trong gió mạnh
+> Thẻ mới (SK-169), bài 3, ô "Typhoon" (câu chính: gió mạnh, mưa to, sóng lớn). Ảnh chụp từ xa, không người, không nhà hư hại. [CẦN KIỂM] Hàng dừa cong rạp vì gió mạnh cũng có ở ngày giông; ba thẻ giỏ Bão (biển ấm, mây xoáy, gió mạnh) cùng nhau chỉ về bão, một thẻ đứng riêng thì chưa chắc.
+
+#### item tray_river_high
+label.en: A muddy, high river
+label.vi: Dòng sông nước đục dâng cao
+group: tray_flood
+feedback.en: The water is high and brown. Where is it going?
+feedback.vi: Nước sông dâng cao và đục. Nó đang chảy đi đâu?
+image.brief: [hình vẽ] Giấy cắt cùng nét bảng: nhìn từ trên cao, một con sông nước nâu đục uốn khúc dâng đầy, lấn lên bãi cỏ, vài cây đứng ở mép; không có nhà, người, thuyền, xe, cây đổ, không có chữ. Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): muddy brown river high water fields from above
+image.alt.en: A brown river from above, full to its banks
+image.alt.vi: Dòng sông nâu nhìn từ trên cao, đầy sát bờ
+> version giữ (SK-169): alt theo ảnh.
+> Thẻ mới (SK-169), bài 4, ô "Flood" (ví dụ hai: sông đầy nước, tràn qua bờ). Không dùng ảnh lũ có nhà, người; nếu không có ảnh hợp lệ, designer báo để chuyển sang hình vẽ cả bảng (một kiểu hình cho cả bảng).
+
+#### item tray_rush
+label.en: Water rushing down rocks
+label.vi: Nước đổ ào xuống vách đá
+group: tray_flood
+feedback.en: This water moves very fast. What fed it?
+feedback.vi: Nước này chảy rất nhanh. Cái gì đã nuôi nó?
+image.brief: [ảnh] Dòng nước nâu đục đổ nhanh xuống một vách đá, nước trắng xoá ở mép, chụp từ xa; không có nhà, cầu, đường, người, xe, cây đổ, không có chữ. Thẻ vuông 1:1 (NPS, CC BY 2.0). Từ khoá tìm ảnh (EN): muddy brown waterfall rock cliff
+image.alt.en: Brown water pouring down a rock wall
+image.alt.vi: Nước nâu đục đổ xuống vách đá
+> version giữ (SK-169): alt theo ảnh; nhãn thẻ đổi "valley" thành "rocks" cho khớp, vẫn hợp ô "Flash flood" (nước mưa đổ rất nhanh).
+> Thẻ mới (SK-169), bài này, ô "Flash flood" (nước mưa đổ xuống rất nhanh, rất mạnh). Không dùng ảnh một trận lũ quét có thật có người gặp nạn (`_topic.md`, Quy ước hình mục bốn).
 
 #### item tray_loose_soil
 label.en: Loose, wet soil
@@ -374,23 +398,15 @@ image.brief: [ảnh] Cận cảnh một mảng đất tơi, ướt sũng, lầy 
 image.alt.en: Loose, wet, muddy soil
 image.alt.vi: Đất tơi, ướt sũng nước
 
-#### item tray_grass
-label.en: Hills covered in thick grass
-label.vi: Đồi phủ kín cỏ xanh dày
-group: tray_hold
-feedback.en: Can grass roots help, too? Remember the lesson.
-feedback.vi: Rễ cỏ có giúp ích không? Em nhớ phần Học nhé.
-image.brief: [ảnh] Những ngọn đồi phủ kín cỏ xanh mọc dày, không thấy đất trống, chụp ngang; không có người, con vật, không có chữ. Từ khoá tìm ảnh (EN): grassy slope thick green grass
-image.alt.en: Hills covered in thick grass
-image.alt.vi: Đồi phủ kín cỏ xanh dày
-> Designer 22/11 (SK-063, lệch brief 6): ảnh là đồi cỏ xanh dày nhưng thoai thoải, không dốc như brief (ảnh sườn dốc phủ cỏ hợp lệ đều có người leo núi). Nhãn và `alt` đổi theo ảnh (trước: "Thick grass on a slope" · "Cỏ mọc dày trên dốc"; `alt` "Thick green grass on a slope" · "Cỏ xanh mọc dày trên sườn dốc"). Món vẫn thuộc nhóm "Không gây sạt lở" (cỏ giữ đất; SK-079: nay là giỏ "Giữ đất lại"). Chạy lại `tts` EN và VI cho nhãn và `alt` mới.
-> `feedback` tám thẻ tám tới mười từ EN, không có chữ của nhãn giỏ đúng ("slide", "likely", "makes"; "hold", "soil"; VI "sạt lở", "dễ", "làm", "đất", "giữ"), chỉ trỏ cách nghĩ: mưa ngấm vào sườn đồi, bão mang gì tới, dốc thế nào, rễ bám vào đâu, rễ toả ra như lưới.
+> SK-169: bỏ năm thẻ cũ `tray_roots`, `tray_steep_rock`, `tray_forest`, `tray_grass` (và `tray_hold` giỏ). Ảnh `tray_steep_rock` còn là lựa chọn `q3_mountain` (brief đầy đủ nay ở q3_mountain); `explore_roots` còn là ô Học và từ `root`; `w1_forest` còn ở bài 4 và lựa chọn `w3_forest`. `tray_grass` hết dùng (ảnh đồi cỏ): designer grep trước khi bỏ khoá.
+> `feedback` tám thẻ chín tới mười từ EN, không có chữ của tên giỏ ("typhoon", "flood", "landslide", "slide"; VI "bão", "lũ", "sạt lở"), chỉ trỏ cách nghĩ: vòng xoáy bắt đầu ở đâu, nước ấm nuôi gì, gió cong cây, mưa chảy đi đâu, sông dâng cao chảy đi đâu, nước chảy nhanh do đâu, sườn đồi không rễ cây, đất sũng nước nặng và trơn.
+> Phân bố 3 · 3 · 2 (bão 3: bài 3; lũ 3: bài 4, 5; sạt lở đất 2: bài 5); ba bài trước đều có thẻ.
 
 ## Quiz
 
 > Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Bốn format: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, một đáp án đúng), `true_false` (q5 Đúng, q6 Sai). Mọi câu có hình ở câu hỏi; mọi lựa chọn, mọi thẻ từ có hình.
 > Ôn trộn: q2 (thẻ hạn hán, bài bốn), q4 (suối và sông, bài bốn), q5 (mưa ở nơi xa, bài bốn).
-> Không câu nào hỏi về an toàn. Vai của hình: ảnh mưa lớn trên đồi đúng ở kệ và câu q1; ảnh sườn núi dốc đúng ở kệ và câu q3; ảnh rừng ở giỏ "Giữ đất lại" (SK-079; trước là món sai, không gây sạt) và sai ở câu w3 (không phải núi), không trái nhau. Không hai câu nào dùng chung một hình lựa chọn.
+> Không câu nào hỏi về an toàn. Vai của hình (SK-169): ảnh mưa lớn trên đồi chỉ còn ở câu q1 (đúng, làm đồi dốc sạt; thẻ Chơi "Rain on far mountains" đã bỏ ở vòng 2); ảnh sườn núi dốc đúng ở câu q3 (không còn là thẻ Chơi); ảnh rừng sai ở câu w3 (không phải núi). K10: Chơi giỏ phân loại dấu hiệu theo hiện tượng, không có câu `order_sequence`. Không hai câu nào dùng chung một hình lựa chọn.
 
 ### q1
 id: 766530ad-7bf6-409e-8280-aac2bfdf7fcd
@@ -414,10 +430,11 @@ explanation_wrong.vi: Đất sũng nước nặng và trơn trên sườn dốc.
 correct: true
 label.en: heavy rain
 label.vi: mưa lớn
-image.brief: Dùng lại hình `tray_hill_rain`. Từ khoá tìm ảnh (EN): heavy rain over green hills
+image.brief: [ảnh] Màn mưa xám dày trút xuống những ngọn đồi xanh, chụp từ xa; mây đen thấp; không có nhà, người, xe, không có chữ. SK-169 vòng 2 (12/12): ảnh gốc chuyển về đây từ thẻ Chơi `tray_hill_rain` (đã bỏ, L1); không còn chỗ dùng nào khác. Từ khoá tìm ảnh (EN): heavy rain over green hills
 image.alt.en: Heavy rain hiding the hills
 image.alt.vi: Mưa lớn phủ mờ dãy đồi
-> SK-063 (22/11): `alt` chép `alt` mới của `tray_hill_rain` (ghi chú designer, lệch brief 5). Chạy lại `tts` cho `alt` nếu `alt` có tiếng.
+> SK-063 (22/11): `alt` theo ảnh designer chọn (ảnh là mưa phủ xám làm mờ dãy đồi). Chạy lại `tts` cho `alt` nếu `alt` có tiếng.
+> version giữ (SK-169): chỉ chuyển gốc ảnh về đây (không đổi câu, đáp án).
 
 #### option q1_sun
 correct: false
@@ -425,7 +442,7 @@ feedback.en: Sunshine dries the soil; it does not push it.
 feedback.vi: Nắng làm đất khô, không đẩy đất trượt xuống.
 label.en: bright sunshine
 label.vi: nắng chói chang
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 
@@ -498,7 +515,7 @@ prompt.vi: Sạt lở đất hay xảy ra ở đâu?
 instruction.en: Pick the right answer or answers.
 instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
 > version giữ (SK-168): chỉ đổi instruction.
-image.brief: Dùng lại hình `tray_dark_base` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): shelf cloud storm approaching field
+image.brief: Dùng lại hình `q3` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): shelf cloud storm approaching field
 image.alt.en: Dark clouds rolling in
 image.alt.vi: Mây đen ùn ùn kéo tới
 hint.en: Think of which land is tilted the most.
@@ -524,7 +541,7 @@ image.alt.vi: Ruộng lúa xanh
 correct: true
 label.en: steep mountainsides
 label.vi: sườn núi dốc
-image.brief: Dùng lại hình `tray_steep_rock`. Từ khoá tìm ảnh (EN): steep rocky mountain slope scree
+image.brief: [ảnh] Một sườn núi rất dốc phủ đá vụn và sỏi, không có cây, chụp từ xa; không có người, đường, nhà, không có chữ. SK-169: brief gốc chuyển từ thẻ Chơi cũ `tray_steep_rock` (đã bỏ) xuống đây, ảnh và `alt` không đổi; designer giữ mục chọn ảnh `tray.tray_steep_rock` hay chuyển sang `q3.q3_mountain`. Từ khoá tìm ảnh (EN): steep rocky mountain slope scree
 image.alt.en: A steep, rocky mountain slope
 image.alt.vi: Sườn núi dốc, nhiều đá vụn
 
@@ -727,7 +744,7 @@ image.alt.vi: Khóm cỏ hương bài có bộ rễ rất dài
 - **Không gây sợ:** không có người, con vật, nhà, xe trong ảnh sạt lở, lũ quét; không chọn ảnh một vụ có người gặp nạn hay nhà cửa hư hại (SK-063 mục E). Ảnh lũ quét chụp từ xa, trên bờ cao.
 - **Không có chữ:** ảnh USGS, Cục Công viên hay có biển chỉ dẫn, cọc đo có số; cắt bỏ.
 - **Các lựa chọn trong một câu cùng khung, cùng kiểu:** w3 ba ảnh nơi chốn; q1 ba ảnh thời tiết; q2 ba ảnh chụp (lũ quét, sạt lở, đất nứt); q3 bốn ảnh phong cảnh; q4 ba ảnh nơi có nước.
-- **Màn giỏ (SK-079):** hai giỏ, tám thẻ (kệ ba hàng, spec designer). Ảnh giỏ: "Làm đất dễ sạt lở" ảnh ô Học `explore_where` (thung lũng núi dốc đứng); "Giữ đất lại" hình vẽ khóm cỏ hương bài của thẻ thưởng (`vetiver_roots`). Không trùng ảnh thẻ, không ảnh mới. Bỏ thẻ `tray_valley` (mục chọn ảnh `tray.tray_valley` không còn chỗ trỏ, designer bỏ được). Ảnh giỏ là một ảnh chụp và một hình vẽ, như các lượt trước.
+- **Màn giỏ (SK-169, capstone):** ba giỏ, tám thẻ (kệ ba hàng). Ảnh giỏ: "Typhoon" hình vẽ `explore_storm` (bài 3); "Flood" hình vẽ `tray_river_over` (bài 4); "Landslide" ảnh ô Học `explore_where`. Thẻ toàn ảnh chụp từ xa, không người, không nhà: giữ khoá `tray_hill_rain`, `tray_bare_hill`, `tray_loose_soil`, `tray_typhoon` (`q1_storm`); mượn `tray_warm_sea` (`tray_sunny_sea` bài 3), `tray_wind` (`q3_wind` bài 3); **mới hai ảnh**: `tray_river_high` (sông đục dâng cao, chụp xa), `tray_rush` (nước đổ xuống thung lũng, chụp rất xa). Nếu không có ảnh hợp lệ, designer báo để pm quyết (không có ảnh AI). **Bỏ khoá** `tray_roots`, `tray_steep_rock` (brief nay ở `q3_mountain`), `tray_forest`, `tray_grass`, giỏ `tray_hold`; `vetiver_roots` còn là thẻ thưởng. Grep `same_as` toàn `content/` trước khi bỏ.
 - **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
 
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
@@ -737,22 +754,22 @@ image.alt.vi: Khóm cỏ hương bài có bộ rễ rất dài
   | `explore_roots` rễ cây | ô Học, thẻ, từ `root` | 3 |
   | `tray_steep_rock` sườn núi dốc | thẻ, q3_mountain (từ `slope` bỏ 08/12) | 2 |
   | `vetiver_roots` cỏ hương bài | thẻ thưởng, giỏ | 2 |
-  | `tray_hill_rain`, `tray_loose_soil` | thẻ, và q1_rain, từ `mud` | 2 mỗi ảnh |
+  | `q1_rain` (gốc cũ `tray_hill_rain`, bỏ thẻ ở vòng 2), `tray_loose_soil` | q1_rain 1 chỗ; `tray_loose_soil` thẻ và từ `mud` | 1 · 2 |
   | `vi-sao-khung-long-bien-mat/q1_storm` (thẻ bão), `lu-lut-va-han-han/w1_forest` (thẻ rừng) | thẻ, và hình câu q2, w3_forest | 2 mỗi ảnh |
   | `tray_bare_hill`, `tray_grass` | thẻ | 1 mỗi ảnh |
-- **Màu:** Học: sạt lở đất `nau_dat`, lũ quét `cham`, rễ cây `gi_dong`, nơi đất dốc `vang_hoe`, cùng người lớn `do_son`. Chơi (giỏ, SK-079): Làm đất dễ sạt lở `nau_dat`, Giữ đất lại `gi_dong`.
+- **Màu:** Học: sạt lở đất `nau_dat`, lũ quét `cham`, rễ cây `gi_dong`, nơi đất dốc `vang_hoe`, cùng người lớn `do_son`. Chơi (giỏ, SK-169): Bão `do_son`, Lũ `cham`, Sạt lở đất `nau_dat`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm: bốn ô tự nhiên và ô "Cùng người lớn"), `word_list` (`new_words`, ba từ core: landslide, flash_flood, root).
-  - Chơi: `sort_into_groups` (`tray`, SK-079): **hai** giỏ cùng lúc (`tray_slide` năm thẻ, `tray_hold` ba thẻ), **tám thẻ**, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá giỏ `tray_slide` mới (ba nhóm cũ gộp lại).
+  - Chơi (capstone, SK-169): `sort_into_groups` (`tray`, `version` 2, giữ `id`): **ba** giỏ cùng lúc (`tray_storm` ba thẻ, `tray_flood` ba thẻ, `tray_slide` hai thẻ), **tám thẻ**, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Lộ trình: `tier: 4`, `capstone: true`.
   - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: thoi-tiet-va-thien-tai/lu-lut-va-han-han`; w2 Đúng, `thoi-tiet-va-thien-tai/mua-mua-bao`), `single_choice` (w3, `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`). Ba bài được trỏ đều đã có id. DOK một.
   - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, một đúng), `true_false` (q5 Đúng; q6 Sai, `speaker: na`).
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `trees_make_hills_slide` (key mới, thêm ở `_topic.md`).
 - **`ids`:** chạy sau `_topic.md`. Câu q3 trỏ hình `tray_dark_base` của bài hai mới: file chọn ảnh bài hai cần có trước khi `images fetch` bài này.
-- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Rừng trên đồi vào giỏ "Làm đất dễ sạt lở" → thẻ trượt về kệ, hiện `feedback` "What spreads under all these trees, like a net?"; sai lần hai → giỏ "Giữ đất lại" sáng; Sườn đồi trọc vào "Làm đất dễ sạt lở" → thẻ vào giỏ, đọc tên giỏ; xếp hết tám thẻ → `done`, mũi tên sang Quiz. Kệ tám thẻ: ba hàng.
-- **Nhãn dài:** "Hills covered in thick grass", "Sườn núi dốc, nhiều đá", "Đồi phủ kín cỏ xanh dày" (thẻ Chơi), "Makes slides likely" · "Làm đất dễ sạt lở" (giỏ, mười chín và mười bảy ký tự), "a wide river on the plain" (q4). Nhãn món "Loose, wet soil" và "Sườn núi dốc, nhiều đá" có dấu phẩy (nhãn món, không phải nhãn nhóm). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; "Warm sea water" vào giỏ "Landslide" → thẻ trượt về kệ, hiện `feedback` "Is this water warm or cold? What can it feed?"; sai lần hai → giỏ "Typhoon" sáng; "A bare hillside" vào "Landslide" → thẻ vào giỏ, đọc tên giỏ; xếp hết tám thẻ → `done`, mũi tên sang Quiz. Kệ tám thẻ: ba hàng.
+- **Nhãn dài (SK-169):** "Clouds spinning over the sea", "Mây xoáy tròn trên biển", "Water rushing down a valley", "Nước đổ ào xuống thung lũng", "Dòng sông nước đục dâng cao" (thẻ Chơi), "a wide river on the plain" (q4). Nhãn món "A muddy, high river" và "Loose, wet soil" có dấu phẩy (nhãn món, không phải nhãn nhóm); ba nhãn giỏ ngắn. Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
 - **Số từ EN trên một màn:** Học khoảng ba mươi lăm (mục tiêu 9, hướng dẫn 3, năm nhãn 9, câu dài nhất 10, ô Từ mới 4), cao hơn ngân sách vì ô thứ năm "Cùng người lớn", như bài hai, ba, bốn. Nhiều chữ nhất ở Quiz là q4 (khoảng hai mươi tư). Chơi (giỏ, SK-079) khoảng bốn mươi: tám tên thẻ 24, hai tên giỏ 6, lời dài nhất 10 (`done`), lệnh 9.
 - **Từ EN có thể ngoài Starters/Movers:** từ mới landslide, flash flood, root, mud; hillside, steep, soaks, slippery, valleys, logs, grip, Himalayas, Japan, Peru, cracks, warnings, vetiver, typhoon, drought, mountainsides, plain.
 - **Giọng đọc:** EN "Himalayas", "Peru", "Vetiver"; VI "Hi-ma-lay-a", "Pê-ru". Chuỗi VI không có chữ số, ký hiệu, dấu "—".

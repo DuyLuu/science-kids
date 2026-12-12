@@ -8,7 +8,7 @@ est_minutes: 8
 sensitive: false
 archived: false
 ai_draft: true
-thinking_tool: comparison
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -20,6 +20,7 @@ vi: Sinh vật ở sông và hồ: cá, ếch, chuồn chuồn
 en: I can name living things in rivers and lakes.
 vi: Em kể được những sinh vật sống ở sông và hồ.
 > Trạng thái: **nháp do AI soạn (content-editor, biên tập viên bài 5–7), chưa duyệt.** Ticket SK-068 mục B, bài 7, ngày 24/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` theo thứ tự `_topic.md` (Khởi động trỏ bài 6, 1, 5).
+> SK-169 (12/12): frontmatter `thinking_tool` đổi `comparison` → `cluster` (Chơi là ba giỏ Nước chảy · Nước lặng · Ở cả hai, tức xếp nhóm; tránh `arrange_layout_mismatch`). `version` các khối giữ.
 > Bài ôn (`review`): Khởi động ôn trộn trong chủ đề (bài 6, bài 1, bài 5) và **hỏi lại câu "Em nghĩ sao?" của bài 1** ("Nước sông từ đâu mà có?"). Ô Học đầu nhắc lại Explorer *Gọi tên và nhóm động vật* bài 4 (cá, ếch sống dưới nước; nòng nọc là ếch con), *Hô hấp* bài 4 (cá thở bằng mang, ếch thở cả qua da), *Đại dương* bài 2 (nước sông, hồ là nước ngọt). Câu q3 ôn *Đại dương* (vũng triều, biển mặn).
 > Không dạy (mục C): lưới thức ăn (#14 bài 1); loài nguy cấp, cá heo sông bị đe doạ (#14 bài 5); sông bẩn (#14 bài 4); vòng đời ếch đủ các giai đoạn (Explorer *Lớn lên* bài 4); câu cá, nuôi cá (G2); cây thích nghi với nước (#11 bài 9; súng, sen chỉ là nơi sống).
 > G1–G5: tên bài, Mục tiêu, ý chính chỉ nói sinh vật và nơi sống. Ví dụ: sông Mê Kông đứng cạnh sông A-ma-dôn; cá bám đá ở suối Việt Nam đứng cạnh cá hồi Bắc Mỹ; hà mã sông Nin (châu Phi); thú mỏ vịt (Ô-xtrây-li-a).
@@ -264,7 +265,7 @@ term_keys: freshwater, dragonfly, current
 
 ## Chơi
 
-> Ráp hình lớn, bài cuối (`sort_into_groups`, SK-117 lô 5, content-editor 06/12, nháp AI; thay khay `build_tray` "Tìm sinh vật cho một cái ao"). "Nước chảy hay nước lặng?": ba giỏ cùng lúc "Running water" · "Nước chảy", "Still water" · "Nước lặng", "Both" · "Ở cả hai". Sáu thẻ, 2·2·2: hai thác (bài 2), hai hồ (bài 4), hai sinh vật sống được ở cả hai nơi (bài này). Thinking tool `comparison`, bậc 4.
+> Ráp hình lớn, bài cuối (`sort_into_groups`, SK-117 lô 5, content-editor 06/12, nháp AI; thay khay `build_tray` "Tìm sinh vật cho một cái ao"). "Nước chảy hay nước lặng?": ba giỏ cùng lúc "Running water" · "Nước chảy", "Still water" · "Nước lặng", "Both" · "Ở cả hai". Sáu thẻ, 2·2·2: hai thác (bài 2), hai hồ (bài 4), hai sinh vật sống được ở cả hai nơi (bài này). Thinking tool `cluster` (SK-169; trước là `comparison`), bậc 4.
 > - **Lệch Bảng rà:** Bảng ghi "sáu thẻ từ bài 1–6". Bốn thẻ lấy từ bài 2 và bài 4; hai thẻ "Ở cả hai" là sinh vật bài 7 (rái cá, chuồn chuồn non), vì bài 1–6 không có thẻ nào đúng thật cho giỏ này (sông, hồ, thác, hẻm đều có chỗ chảy, chỗ lặng tuỳ khúc). Bé so sánh hai nơi sống và thấy có sinh vật sống được ở cả hai.
 > - **Giỏ "Ở cả hai" đúng thật:** rái cá sông sống ở sông, suối lẫn hồ. Ấu trùng chuồn chuồn có loài ở suối chảy, có loài ở ao hồ. [CẦN KIỂM] chữ "có loài" cho chuồn chuồn non; người duyệt đối chiếu nguồn mở (Smithsonian, British Dragonfly Society).
 > - **Bậc 4:** thẻ "Hồ móng ngựa" có gốc là dòng sông nhưng nay nước lặng; thẻ "Thác giữa rừng" nước đổ xuống nhưng dưới chân thác nước vẫn chảy. Bé xếp theo nước *hiện đang* thế nào. Hồ móng ngựa dễ nhầm sang "Nước chảy".
@@ -272,7 +273,7 @@ term_keys: freshwater, dragonfly, current
 > - **Ảnh gốc chuyển chỗ** (grep 06/12 `content/`): `tray_carp` → `q1_carp`; `tray_tadpoles` → từ `tadpole`; `tray_water_lily` → hình câu q2; `tray_nymph` giữ khoá, thành thẻ "Ở cả hai". Đã sửa brief trỏ theo ở `am-thanh-quanh-ta/05-am-cao-va-am-thap.md` (hai dòng). Thôi dùng: `tray_starfish`, `tray_lotus` (`w1_lotus`), `tray_reef_fish`, `tray_pond_fish` (ảnh bluegill USFWS, không chỗ nào trỏ).
 > - Khoá nhóm cũ `tray_plant_group`, `tray_fish_group`, `tray_young_group`, `tray_sea_group` bỏ; nhóm mới `tray_running`, `tray_still`, `tray_both`. Giữ `id` khối cũ.
 
-> SK-155 (09/12, K10): chữ, ảnh, `version` giữ. Hai thẻ "Ở cả hai" dựa trên ô Ven sông ví dụ hai ("otters swim in rivers and in lakes") và ô Lúc nhỏ dưới nước ví dụ hai ("young dragonflies live in streams or ponds"). Bốn thẻ thác và hồ (bài 2, 4) là ôn chéo bài (bài ôn, `thinking_tool: comparison`): chữ của chúng nằm ở bài 2, 4, không ở ô Học bài này. **Câu hỏi cho pm:** chấp nhận ngoại lệ K10 cho Chơi bài ôn, hay đổi bốn thẻ thành thẻ của bài 7 (cần ảnh mới).
+> SK-155 (09/12, K10): chữ, ảnh, `version` giữ. Hai thẻ "Ở cả hai" dựa trên ô Ven sông ví dụ hai ("otters swim in rivers and in lakes") và ô Lúc nhỏ dưới nước ví dụ hai ("young dragonflies live in streams or ponds"). Bốn thẻ thác và hồ (bài 2, 4) là ôn chéo bài (bài ôn, `thinking_tool: cluster` từ SK-169): chữ của chúng nằm ở bài 2, 4, không ở ô Học bài này. **Câu hỏi cho pm:** chấp nhận ngoại lệ K10 cho Chơi bài ôn, hay đổi bốn thẻ thành thẻ của bài 7 (cần ảnh mới).
 
 ### tray
 id: 0db63917-7bf5-4835-9ee7-e581bb669fdb

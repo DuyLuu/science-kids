@@ -136,7 +136,7 @@ feedback.en: A volcano has melted rock, not burning wood.
 feedback.vi: Núi lửa có đá nóng chảy, không có củi cháy.
 label.en: burning wood
 label.vi: củi đang cháy
-image.brief: Dùng lại hình `q3_fire` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): campfire flames wood
+image.brief: [ảnh] Một đống lửa củi đang cháy, ngọn lửa vàng cam, chụp gần trên nền tối; không có người, không có chữ. SK-169 (11/12): hình gốc chuyển về đây từ `q3_fire` của *Núi lửa* (lựa chọn đó đã bỏ); không bài nào khác dùng lại. Designer chuyển mục chọn ảnh `q3_fire` của *Núi lửa* sang `w3.w3_fire` của bài này. Từ khoá tìm ảnh (EN): campfire flames wood
 image.alt.en: A wood fire burning
 image.alt.vi: Đống lửa củi đang cháy
 
@@ -268,123 +268,69 @@ term_keys: thunderstorm, lightning, spark
 
 ## Chơi
 
-> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu thứ có trong cơn giông vào ba giỏ: mây giông (đám mây cao tối sẫm, mây đen kéo tới), tia sét (vệt sáng ngoằn ngoèo, đám mây sáng rực), mưa hoặc mưa đá (nước trút xuống, những viên băng nhỏ). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong. Trò dùng ngay ý chính một, hai và ô "Băng trong mây".
-> **Bỏ ba món bẫy** (đám mây trắng nhỏ, đom đóm, nắng chói; nhóm `limit` "Not from a storm"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý của bẫy cũ (thứ của ngày êm trời không phải giông) đã có ở Quiz: câu q1 có lựa chọn sai "a small white cloud" và "a thin, high cloud". Không đề xuất câu mới.
-> **Nhãn thẻ đổi (SK-079):** Discoverer in nhãn thẻ lên màn; nhãn cũ nói sẵn tên giỏ ("A tall storm cloud", "Lightning to the ground", "Lightning inside a cloud", "Heavy rain", "Hailstones"), bé chỉ cần dò chữ. Nhãn mới tả điều nhìn thấy, bé phải dùng ý của bài: đám mây sáng rực là sét trong mây; viên băng nhỏ rơi xuống là mưa đá (ô "Băng trong mây"). **Chạy lại `tts`** cho năm nhãn.
-> **Ảnh giỏ:** ba ảnh Học mây giông, tia sét, mưa đá đã là ảnh thẻ và đã dùng bốn tới năm chỗ trong bài, nên không làm ảnh giỏ được. Giỏ "Lightning" lấy ô Học "Vật cao" (sét đánh vào cột cao, không phải thẻ). Giỏ "Rain or hail" dùng lại ảnh mưa trên mái nhà (`tray_rain_roof` của *Não bộ* bài ba; bài một chủ đề này cũng dùng làm giỏ "Rainy"). Giỏ "Storm cloud" là **ảnh mới** (brief ở giỏ): một đám mây giông khác, chụp trên đồng bằng, khác ảnh thẻ.
-> Cả kệ là ảnh chụp (Quy ước hình mục hai ở `_topic.md`).
-> Đám mây trắng nhỏ là hình gốc của câu q1 (`q1_white`) và của bài `he-mat-troi/mat-trang-trang-tron-trang-khuyet`: brief đầy đủ chuyển xuống lựa chọn `q1_white` (chỉ đổi chỗ để brief, không đổi ảnh, nhãn hay chữ của câu q1). **Giữ mục chọn ảnh `tray.tray_white_cloud`** ở `content/images` để bài *Mặt Trăng* vẫn trỏ được (ghi ở SK-079). Đom đóm không bài nào dùng lại; Explorer có ảnh riêng.
+> SK-169 (content-editor D, 12/12, nháp AI): Chơi đổi từ giỏ ba nhóm (`sort_into_groups`, SK-079) sang ráp chuỗi `arrange_board` `row`, `thinking_tool: causal_chain`, bậc 1. Lý do: bài 01 và 03 cùng chơi giỏ, `topic_play_repeat` 01–02, 02–03; chủ đề chỉ có giỏ và `row` (`topic_play_variety`).
+> Chuỗi thật, đều có trong ô Học: ngày nóng ẩm (ô "Storm clouds", ví dụ hai: mây giông lớn lên vào những ngày nóng ẩm) → khối mây cao vút (câu chính ô một) → tia sét (câu chính ô ba). Ba ô, bé đặt cả ba thẻ, không ô mốc, không nhãn mũi tên (bậc 1). Bỏ bước "hạt băng va nhau": ảnh chụp bước đó không có, và ô "Ice inside" dành cho câu q2 và q4 mới.
+> Cả bảng là ảnh chụp (Quy ước hình mục hai ở `_topic.md`). Thẻ giữa và thẻ cuối dùng lại ảnh Học `explore_cloud`, `explore_lightning`; thẻ đầu là ảnh mới.
+> Kiểm trùng Quiz (K10): bài không có câu `order_sequence`. Câu q4 cũ ("When do thunderstorms often grow?", chọn buổi chiều nóng ẩm) cùng ý với ô đầu của chuỗi nên đổi sang `multi_choice` về điều cơn giông mang tới (xem q4). Câu q1 (đám mây nào mang giông) khác việc: nhận mặt mây, không xếp chuỗi.
+> Bỏ sáu thẻ giỏ cũ, ba giỏ và ba nhãn giỏ. Hình `tray_dark_base`, `tray_cloud_flash` còn được câu q3, q5 bài này và câu q3 bài 05 dùng làm hình câu hỏi: **giữ mục chọn ảnh cũ `tray.tray_dark_base`, `tray.tray_cloud_flash`, `tray.tray_white_cloud`**, brief đầy đủ nay nằm ở câu q3, q5, lựa chọn `q1_white`. Các khoá `tray_cloud` (giỏ, ảnh mới), `tray_flash`, `tray_falling`, `tray_tall_cloud`, `tray_bolt`, `tray_rain`, `tray_hail` hết dùng ở bài này (hình `explore_tall`, `explore_ice`, `q1_rain`, `tray_rain_roof` còn chỗ khác; designer grep trước khi bỏ khoá `tray_cloud` ảnh mới).
 
-### tray
+### arrange
 id: c9ce5e4a-7ce3-4661-85fc-47b3e20a8027
-type: sort_into_groups
-version: 1
-prompt.en: Sort the parts of a thunderstorm.
-prompt.vi: Em xếp những thứ có trong cơn giông vào đúng giỏ nhé.
-messages.start.en: Look at each picture. What part of the storm is it?
-messages.start.vi: Em xem từng hình. Đó là phần nào của cơn giông?
-messages.done.en: Great! A thunderstorm has all three.
-messages.done.vi: Tuyệt! Cơn giông có đủ cả ba thứ này.
-> `prompt` sáu từ, `start` hai câu bốn và sáu từ, `done` sáu từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ.
-> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
+type: arrange_board
+version: 2
+layout: row
+prompt.en: Order the pictures from the hot day to the flash.
+prompt.vi: Em xếp các hình từ ngày nóng tới tia sét.
+messages.start.en: Think about how a storm grows. What comes first?
+messages.start.vi: Em nghĩ xem cơn giông lớn lên thế nào. Hình nào có trước?
+messages.done.en: Great! Hot, wet days grow tall clouds. Then lightning flashes.
+messages.done.vi: Tuyệt! Ngày nóng ẩm dựng nên mây cao. Rồi sét loé lên.
+> version 1 thành 2 (SK-169): đổi dạng Chơi giỏ → `arrange_board`/`row`; `id` giữ, khoá khối `tray` đổi `arrange`. `prompt` mười từ; `start` hai câu sáu và ba từ; `done` hai câu sáu và ba từ ("Great!" không tính). Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, ba nhãn thẻ, ba `feedback`).
+> `start` không nói ô nào có trước; `feedback` mỗi thẻ hỏi cách nghĩ, không nói "ô một".
 
-#### group tray_cloud
-label.en: Storm cloud
-label.vi: Mây giông
-color: nau_dat
-image.brief: [ảnh] Một đám mây giông (mây vũ tích) đang lớn trên đồng bằng hoặc ruộng lúa vào buổi chiều: thân mây trắng xám cuồn cuộn vươn cao, chân mây xám tối; chụp từ xa, mặt đất chỉ là dải mỏng ở mép dưới; không có tia sét, cầu vồng, người, nhà gần, chữ. Khác ảnh `explore_cloud` (không phải đỉnh hình đe trên biển) và khác `tray_dark_base` (không phải dải mây thềm sà thấp). Ưu tiên ảnh PD của NOAA hoặc CC0, CC BY; không ảnh AI. Từ khoá tìm ảnh (EN): cumulonimbus building over farmland afternoon
-image.alt.en: A storm cloud growing over the fields
-image.alt.vi: Mây giông đang lớn trên cánh đồng
-> Ảnh mới (SK-079). [CẦN KIỂM] Designer chọn ảnh thấy rõ là mây vũ tích (cao, chân tối), không phải mây tích trắng ngày đẹp trời.
+#### slot arrange_s1
+answer: arrange_hot
 
-#### group tray_flash
-label.en: Lightning
-label.vi: Tia sét
-color: vang_hoe
-image.brief: Dùng lại hình `explore_tall`. Từ khoá tìm ảnh (EN): lightning strike tower top night
-image.alt.en: Lightning hitting the top of a tall tower
-image.alt.vi: Tia sét đánh vào đỉnh một ngọn tháp cao
+#### slot arrange_s2
+answer: arrange_tall
 
-#### group tray_falling
-label.en: Rain or hail
-label.vi: Mưa hoặc mưa đá
-color: cham
-image.brief: Dùng lại hình `tray_rain_roof` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rain on corrugated metal roof close up
-image.alt.en: Rain on a roof
-image.alt.vi: Mưa rơi trên mái nhà
-> Ba tên giỏ giữ như nhóm khay cũ (cùng là tên thứ có trong cơn giông).
+#### slot arrange_s3
+answer: arrange_spark
 
-#### item tray_tall_cloud
-label.en: A dark tower in the sky
-label.vi: Khối xám cao vút trên trời
-group: tray_cloud
-> Sửa 29/11 chiều (tester SK-079 "Nội dung lô giỏ Discoverer"): nhãn cũ "A tall, dark cloud" · "Đám mây cao, tối sẫm" có chữ "cloud" · "mây" của tên giỏ "Storm cloud" · "Mây giông". Nhãn mới tả hình (khối cao, xám, như cái tháp; khớp `feedback` "like a tower"), không có chữ của tên giỏ. Chữ "cloud" nay chỉ còn ở thẻ "A cloud lit up" (giỏ "Lightning"), nên bé dò chữ sẽ không ra đáp án. Cần sinh lại clip nhãn EN và VI.
+#### card arrange_hot
+label.en: A hot, wet day
+label.vi: Ngày nóng ẩm
+feedback.en: The sun warms wet ground. What grows next?
+feedback.vi: Nắng sưởi ấm mặt đất ẩm. Rồi điều gì lớn lên?
+image.brief: [ảnh] Một cánh đồng lúa hay ruộng rau xanh, mặt ruộng còn ẩm nước, giữa buổi chiều nắng gắt; hơi nước mờ mờ trên mặt ruộng, trời xanh, chưa có mây giông, chưa mưa; chụp ngang từ xa; không có người, nhà, xe, không có chữ. Thẻ vuông 1:1, cùng kiểu ảnh chụp với hai thẻ còn lại. Từ khoá tìm ảnh (EN): hot sunny afternoon wet rice field haze
+image.alt.en: A hot sun over a wet green field
+image.alt.vi: Nắng gắt trên cánh đồng xanh còn ẩm nước
+
+#### card arrange_tall
+label.en: A dark cloud tower
+label.vi: Tháp mây xám cao
+feedback.en: Tall and dark like a tower. What can it bring?
+feedback.vi: Cao và tối như cái tháp. Đám mây này mang tới điều gì?
 image.brief: Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower
 image.alt.en: A very tall storm cloud
 image.alt.vi: Đám mây giông cao vút
-feedback.en: Tall and dark like a tower. What can it bring?
-feedback.vi: Cao và tối như cái tháp. Đám mây này mang tới điều gì?
-> (Lượt trước: nhãn trùng nhãn lựa chọn đúng câu q1 "a tall, dark cloud". Từ 29/11 chiều nhãn thẻ khác nhãn câu q1; câu q1 giữ chữ của nó.)
 
-#### item tray_bolt
+#### card arrange_spark
 label.en: A bright zigzag
 label.vi: Vệt sáng ngoằn ngoèo
-group: tray_flash
+feedback.en: A giant spark lights the sky. What makes it?
+feedback.vi: Một tia lửa điện khổng lồ làm sáng trời. Điều gì tạo ra nó?
 image.brief: Dùng lại hình `explore_lightning`. Từ khoá tìm ảnh (EN): lightning bolt night sky field
 image.alt.en: A lightning bolt in the night sky
 image.alt.vi: Tia sét trên bầu trời đêm
-feedback.en: A giant spark lights the sky. What is it?
-feedback.vi: Một tia lửa điện khổng lồ làm sáng trời. Đó là gì?
-
-#### item tray_rain
-label.en: Water pouring down
-label.vi: Nước trút xuống
-group: tray_falling
-image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden
-image.alt.en: Heavy rain falling
-image.alt.vi: Mưa to đang rơi
-feedback.en: Look closely. What is falling from the sky?
-feedback.vi: Em nhìn kỹ. Cái gì đang rơi từ trên trời xuống?
-
-#### item tray_dark_base
-label.en: A dark sky rolling in
-label.vi: Trời tối sầm kéo tới
-group: tray_cloud
-> Sửa 29/11 chiều (tester): nhãn cũ "Dark clouds rolling in" · "Mây đen ùn ùn kéo tới" có chữ "clouds" · "mây" của tên giỏ. Nhãn mới tả cảnh trời tối kéo tới, không có chữ của tên giỏ. `alt` giữ (VoiceOver; câu q3 dùng `alt` này). Cần sinh lại clip nhãn EN và VI.
-image.brief: [ảnh] Một dải mây đen dày, dài, sà thấp (mây thềm trước cơn giông) đang kéo tới trên một cánh đồng trống hoặc mặt biển, phía trước còn trời sáng; chưa thấy tia sét; không có người, xe, nhà gần, không có chữ. Câu q3 dùng lại ảnh này làm hình câu hỏi. Từ khoá tìm ảnh (EN): shelf cloud storm approaching field
-image.alt.en: Dark clouds rolling in
-image.alt.vi: Mây đen ùn ùn kéo tới
-feedback.en: Look closely. Is anything falling or flashing yet?
-feedback.vi: Em nhìn kỹ nhé. Đã có gì rơi xuống hay loé sáng chưa?
-> SK-079 (29/11, sửa theo tester): câu cũ "…come before a storm" lộ tên giỏ "Storm cloud" · "Mây giông". Câu mới (tám từ) chỉ chỗ cần nhìn: trong ảnh chưa có mưa, chưa có sét, nên thẻ không thuộc hai giỏ kia. **Chạy lại `tts`** cho câu này.
-
-#### item tray_cloud_flash
-label.en: A cloud lit up
-label.vi: Đám mây sáng rực
-group: tray_flash
-image.brief: [ảnh] Ban đêm, cả một đám mây sáng rực từ bên trong vì sét, không thấy tia sét chạm đất; không có đèn thành phố gần, không có người, không có chữ. Câu q5 dùng lại ảnh này làm hình câu hỏi. Từ khoá tìm ảnh (EN): intracloud lightning cloud glowing night
-image.alt.en: A cloud lit up by lightning
-image.alt.vi: Đám mây sáng rực vì sét
-feedback.en: What flash can light a cloud from inside?
-feedback.vi: Vệt sáng nào làm đám mây sáng rực từ bên trong?
-> Nối ví dụ bốn ô "Tia sét" ("most lightning stays inside the clouds"). `alt` có chữ "lightning": VoiceOver đọc `alt`, nhưng app không in `alt` lên thẻ; giữ như cũ vì câu q5 cũng dùng `alt` này.
-
-#### item tray_hail
-label.en: Little balls of ice
-label.vi: Những viên băng nhỏ
-group: tray_falling
-image.brief: Dùng lại hình `explore_ice`. Từ khoá tìm ảnh (EN): hailstones on green grass
-image.alt.en: Hailstones on the grass
-image.alt.vi: Hạt mưa đá trên bãi cỏ
-feedback.en: Ice from the cloud lands on the grass. What is it?
-feedback.vi: Băng từ đám mây rơi xuống bãi cỏ. Đó là gì?
-> `feedback` sáu thẻ tám tới mười từ EN, nhắc lại một ý của ô Học (tia lửa điện, băng trong mây, mây tới trước cơn giông) rồi hỏi "đó là gì", không gọi tên giỏ.
+> [CẦN KIỂM] Giông nhiệt thường lớn lên vào những ngày nóng ẩm, mây vươn cao rồi mới có sét (ví dụ hai ô "Storm clouds", câu chính ô "Lightning"); chữ cho trẻ không nói cơ chế điện tích, không có bước trung gian.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Bốn format: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, ba đáp án đúng), `true_false` (q5 Sai, q6 Đúng). Mọi câu có hình ở câu hỏi; mọi lựa chọn, mọi thẻ từ có hình.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Bốn format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3 ba đáp án đúng, q4 hai đáp án đúng; SK-169), `true_false` (q5 Sai, q6 Đúng). Dãy 6 format: SC · FBB · MC · MC · TF · TF (khác bài 01 và 03). Mọi câu có hình ở câu hỏi; mọi lựa chọn, mọi thẻ từ có hình.
 > Không câu nào hỏi về sấm, về khoảng cách giữa chớp và sấm, hay về an toàn.
-> Vai của hình: ảnh mây giông đúng ở kệ Chơi và câu q1; ảnh mây trắng nhỏ sai ở kệ và câu q1 (cùng vai). Ảnh mưa, mưa đá đúng ở kệ (có trong cơn giông) và là thẻ sai ở câu q2 (không phải tia lửa điện): hai ý khác nhau, không trái nhau. Không hai câu nào dùng chung một hình lựa chọn.
+> Vai của hình: ảnh mây giông đúng ở ô Học, thẻ Chơi `arrange_tall` và câu q1. Ảnh mưa, mưa đá là thẻ sai ở câu q2 (không phải tia lửa điện) và lựa chọn đúng ở q4 (cơn giông mang tới): hai ý khác nhau, hai ảnh mưa đá khác nhau. Không hai câu nào dùng chung một hình lựa chọn.
+> K10 sau SK-169: Chơi chuỗi (ngày nóng ẩm → mây cao → sét) không có câu `order_sequence` trùng; q1 (nhận mặt mây giông) và q3 (sét đánh vào đâu) hỏi việc khác với xếp chuỗi.
 
 ### q1
 id: 35153339-fa7d-4417-ace1-558505beef3e
@@ -491,7 +437,7 @@ prompt.en: Where does lightning often strike?
 prompt.vi: Sét hay đánh vào những chỗ nào?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-image.brief: Dùng lại hình `tray_dark_base`. Từ khoá tìm ảnh (EN): shelf cloud storm approaching field
+image.brief: [ảnh] Một dải mây đen dày, dài, sà thấp (mây thềm trước cơn giông) đang kéo tới trên một cánh đồng trống hoặc mặt biển, phía trước còn trời sáng; chưa thấy tia sét; không có người, xe, nhà gần, không có chữ. SK-169: brief gốc chuyển từ thẻ Chơi cũ `tray_dark_base` xuống đây (ảnh, `alt` không đổi); designer chuyển mục chọn ảnh `tray.tray_dark_base` sang `q3` của bài này (SK-169 đồng bộ 11/12); câu q3 bài 05 dùng lại hình `q3` này. Từ khoá tìm ảnh (EN): shelf cloud storm approaching field
 image.alt.en: Dark clouds rolling in
 image.alt.vi: Mây đen ùn ùn kéo tới
 hint.en: Think of what stands closest to the cloud.
@@ -551,53 +497,65 @@ image.alt.vi: Khu vườn nhỏ giữa những nhà cao
 
 ### q4
 id: 828bc504-d0b6-4122-be19-26ead1c7ca40
-format: single_choice
-version: 1
+format: multi_choice
+version: 2
 dok: 2
-prompt.en: When do thunderstorms often grow?
-prompt.vi: Giông hay hình thành vào lúc nào?
-image.brief: [hình vẽ] Một làng quê bên cánh đồng, vẽ nhìn ngang: mấy mái nhà, hàng cây, ruộng phía trước; trời xám nhạt đều, không thấy Mặt Trời, trăng sao hay mây giông; không có người, không có chữ. Ba lựa chọn là ba bản của cảnh này.
-image.alt.en: A village by the fields
-image.alt.vi: Làng quê bên cánh đồng
-hint.en: Think of when the sun has warmed the ground longest.
-hint.vi: Em nghĩ xem lúc nào mặt đất được nắng sưởi lâu nhất nhé.
-explanation_correct.en: Sun warms wet ground all day, so clouds grow tall.
-explanation_correct.vi: Nắng sưởi ấm mặt đất ẩm cả ngày, nên mây dựng cao.
-> SK-137 (08/12, K10): giải thích cũ "không khí ấm, ẩm bốc lên" là điều bài không dạy; nay dùng ý bài một (nắng làm mặt đất ấm) và ô Mây giông ví dụ hai (ngày nóng ẩm).
-> [CẦN KIỂM] Cách nói giản lược: nắng sưởi ấm mặt đất ẩm làm hơi nước ấm bốc lên và dựng mây giông cao; chuyên môn xác nhận.
-explanation_wrong.en: Thunderstorms often grow on hot, wet afternoons.
-explanation_wrong.vi: Giông hay hình thành vào những buổi chiều nóng ẩm.
-> DOK 2: chọn cảnh hợp với điều kiện ở ô "Mây giông" (ngày nóng ẩm, mùa mưa hay có giông buổi chiều). Ba bản cùng một cảnh, chỉ khác giờ và thời tiết, như câu q4 bài bốn. Gợi ý không nói chữ "nóng", "chiều" của nhãn đáp án.
-> [CẦN KIỂM] Giông nhiệt hay hình thành chiều và chập tối; ở vài nơi giông có cả ban đêm (thẻ thưởng hồ Maracaibo), nhưng lựa chọn "đêm" ở đây là đêm trời quang, không có mây.
+prompt.en: What can a thunderstorm bring?
+prompt.vi: Cơn giông có thể mang tới những gì?
+instruction.en: Pick all the right answers.
+instruction.vi: Chọn tất cả đáp án đúng
+image.brief: [ảnh] Một đám mây giông lớn ở phía xa trên một cánh đồng trống vào buổi chiều; thân mây cao, chân mây xám tối, chưa có mưa, chưa có sét; mặt đất chỉ là dải mỏng ở mép dưới; không có người, nhà gần, chữ. Khác `explore_cloud` (không có đỉnh hình đe), khác `q3`. Từ khoá tìm ảnh (EN): thunderstorm cloud building over open field afternoon
+image.alt.en: A storm cloud over an open field
+image.alt.vi: Đám mây giông trên cánh đồng
+> version giữ (SK-169): alt theo ảnh (mây giông trên cánh đồng, không có làng).
+hint.en: Think of what falls from a tall, dark cloud.
+hint.vi: Em nghĩ xem từ đám mây cao, tối sẫm rơi xuống những gì nhé.
+explanation_correct.en: The cloud holds water and ice, so both can fall.
+explanation_correct.vi: Mây giông chứa nước và băng, nên cả hai có thể rơi xuống.
+explanation_wrong.en: A thunderstorm drops rain and hail.
+explanation_wrong.vi: Cơn giông làm rơi mưa và mưa đá.
+> version 1 thành 2 (SK-169): đổi format `single_choice` → `multi_choice`, đổi điều được hỏi (trước: lúc nào giông hay hình thành; câu cũ trùng ô đầu của chuỗi Chơi mới "ngày nóng ẩm") và đổi đáp án; `id` giữ. Phá cặp dãy 6 format 01–02, 02–03 (`topic_quiz_same_sequence`).
+> DOK 2: bé áp ô "Băng trong mây" (ví dụ ba: có khi băng rơi xuống thành mưa đá) và bài một (mưa rơi từ mây) vào tình huống "ngày nóng". Hai đáp án đúng, hai sai (bé phải chọn, không chọn hết); phân bố đúng một nửa.
+> K10: q2 đã dạy mưa, mưa đá là thứ rơi xuống (thẻ sai của câu q2); q4 hỏi lại ở góc "cơn giông mang tới gì", hình lựa chọn khác hình q2 (không hai câu dùng chung một hình).
+> SK-169 vòng 2 (12/12, L6c): bỏ "hot-day" khỏi câu hỏi (chữ đó tự loại lựa chọn tuyết); lý do loại tuyết nay ở `feedback` ("storms grow in warm, wet air", ý ô Học "Hot, wet days" và Chơi chuỗi ngày nóng ẩm). Lựa chọn sai ruộng nứt nẻ giữ (đối lập mưa). `version` giữ 2 (đã tăng ở SK-169); `explanation_wrong` bỏ "hot-day".
+> [CẦN KIỂM] Cơn giông ngày nóng mang mưa, có khi mưa đá; không mang tuyết. Tuyết trong giông (thundersnow) có nhưng rất hiếm, chỉ ở vùng lạnh; chữ cho trẻ đã đặt "ngày nóng" để tránh nhập nhằng. Chuyên môn xác nhận.
 
-#### option q4_afternoon
+#### option q4_rain
 correct: true
-label.en: a hot, wet afternoon
-label.vi: buổi chiều nóng ẩm
-image.brief: [hình vẽ] Cùng cảnh làng quê của hình câu hỏi: buổi chiều nắng nóng, hơi nước mờ mờ trên ruộng, những đám mây trắng đang vươn cao thành tháp ở phía xa; chưa mưa, chưa có sét; không có người, không có chữ.
-image.alt.en: The village on a hot afternoon
-image.alt.vi: Làng quê một buổi chiều nóng
+label.en: heavy rain
+label.vi: mưa to
+image.brief: Dùng lại hình `tray_rain_roof` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rain on corrugated metal roof close up
+image.alt.en: Rain on a roof
+image.alt.vi: Mưa rơi trên mái nhà
 
-#### option q4_morning
-correct: false
-feedback.en: Cold, dry air rarely builds tall storm clouds.
-feedback.vi: Không khí lạnh, khô ít khi dựng được mây giông.
-label.en: a cold, dry morning
-label.vi: buổi sáng lạnh, hanh khô
-image.brief: [hình vẽ] Cùng cảnh làng quê: buổi sáng mùa đông, trời trong và nhợt, cây khô lá, ruộng khô, không có mây, không có sương mù dày; không có người, không có chữ.
-image.alt.en: The village on a cold morning
-image.alt.vi: Làng quê một buổi sáng lạnh
+#### option q4_hail
+correct: true
+label.en: balls of ice
+label.vi: những viên băng
+image.brief: [ảnh] Cận cảnh những viên mưa đá trắng đục nằm trên mặt đất sẫm hay trên mấy chiếc lá xanh, vài viên đang tan; chụp gần; không có tay, người, thước đo, đồng xu, không có chữ. Khác ảnh `explore_ice` (bãi cỏ). Từ khoá tìm ảnh (EN): hailstones on leaves close up
+image.alt.en: Hailstones on green leaves
+image.alt.vi: Hạt mưa đá trên mấy chiếc lá xanh
 
-#### option q4_night
+#### option q4_dry
 correct: false
-feedback.en: A clear night sky has no tall clouds.
-feedback.vi: Đêm trời quang không có đám mây cao nào.
-label.en: a cool, clear night
-label.vi: đêm mát, trời quang
-image.brief: [hình vẽ] Cùng cảnh làng quê: ban đêm, trời quang đầy sao, trăng khuyết, không có mây; vài ô cửa sổ sáng đèn ấm; không có người, không có chữ.
-image.alt.en: The village on a clear night
-image.alt.vi: Làng quê một đêm trời quang
-> `alt` ba lựa chọn cùng khuôn "The village on …" · "Làng quê một …".
+feedback.en: A cracked field has had no rain for long.
+feedback.vi: Ruộng nứt nẻ là ruộng đã lâu không có mưa.
+label.en: a dry, cracked field
+label.vi: ruộng khô nứt nẻ
+image.brief: Dùng lại hình `q2` ở bài `be-mat-trai-dat/dong-dat-va-song-than` (đất khô nứt nẻ). Từ khoá tìm ảnh (EN): dry cracked soil drought
+image.alt.en: Dry, cracked ground
+image.alt.vi: Mặt đất khô nứt nẻ
+
+#### option q4_snow
+correct: false
+feedback.en: Storms grow in warm, wet air, so it rains.
+feedback.vi: Giông hình thành trong không khí ấm và ẩm, nên rơi mưa chứ không có tuyết.
+label.en: snow on the ground
+label.vi: tuyết phủ trên mặt đất
+image.brief: [ảnh] Một cánh đồng phủ tuyết dày dưới trời xám nhạt, chụp ngang từ xa; không có người, nhà, xe, dấu chân, không có chữ. Cùng cỡ cảnh với ba ảnh lựa chọn còn lại. Từ khoá tìm ảnh (EN): snow covered field winter
+image.alt.en: A field covered in snow
+image.alt.vi: Cánh đồng phủ tuyết trắng
+> Nhãn bốn lựa chọn cùng cụm danh từ. Bốn ảnh chụp lựa chọn cùng khung; ảnh mưa trên mái và ảnh đất nứt nẻ mượn từ bài khác, hai ảnh còn lại (mưa đá trên lá, ruộng tuyết) là ảnh mới.
 
 ### q5
 id: f3271b98-0ae3-4fb6-988f-6bbf60fb2cdd
@@ -606,7 +564,7 @@ version: 1
 dok: 2
 prompt.en: Lightning is fire falling from the sky.
 prompt.vi: Sét là lửa từ trên trời rơi xuống.
-image.brief: Dùng lại hình `tray_cloud_flash`. Từ khoá tìm ảnh (EN): intracloud lightning cloud glowing night
+image.brief: [ảnh] Ban đêm, cả một đám mây sáng rực từ bên trong vì sét, không thấy tia sét chạm đất; không có đèn thành phố gần, không có người, không có chữ. SK-169: brief gốc chuyển từ thẻ Chơi cũ `tray_cloud_flash` xuống đây (ảnh, `alt` không đổi); giữ mục chọn ảnh `tray.tray_cloud_flash`. Từ khoá tìm ảnh (EN): intracloud lightning cloud glowing night
 image.alt.en: A cloud lit up by lightning
 image.alt.vi: Đám mây sáng rực vì sét
 answer: false
@@ -723,10 +681,11 @@ image.alt.vi: Sét loé trên hồ nước ban đêm
 
 ## Ghi chú cho hoạ sĩ
 
-- **Loại hình:** gần như toàn ảnh chụp: mây giông, sét, mưa đá chụp đẹp và có nhiều ảnh public domain (NOAA, NASA). Hình vẽ chỉ ở ô "Cùng người lớn" (có trẻ), câu q4 (bốn bản của một cảnh làng) và từ `spark` (tia lửa áo len). Câu w2 là hình vẽ của *Não bộ*.
+- **Loại hình:** gần như toàn ảnh chụp: mây giông, sét, mưa đá chụp đẹp và có nhiều ảnh public domain (NOAA, NASA). Hình vẽ chỉ ở ô "Cùng người lớn" (có trẻ) và từ `spark` (tia lửa áo len). Câu w2 là hình vẽ của *Não bộ*. SK-169: câu q4 nay toàn ảnh chụp (bốn lựa chọn), kệ Chơi ba thẻ ảnh chụp.
 - **File chọn ảnh mới:** `content/images/discoverer/thoi-tiet-va-thien-tai/giong-sam-va-set.json`. Bài ba (câu w1, thẻ q2_thunderstorm) và bài năm (hình câu q3) trỏ sang file này, nên làm file này trước.
 - **Ảnh mới cần tìm (mười lăm):** mây giông hình đe (`explore_cloud`); hạt mưa đá trên cỏ (`explore_ice`); tia sét đánh xuống đồng trống (`explore_lightning`); tia sét đánh đỉnh tháp (`explore_tall`); đom đóm (`tray_fireflies`, chép mục Explorer nếu hợp); mây trắng nhỏ ngày đẹp trời (`tray_white_cloud`); mây thềm đen kéo tới (`tray_dark_base`); đám mây sáng rực vì sét bên trong (`tray_cloud_flash`); mây ti mỏng (`q1_thin`); cây đứng một mình, tháp trên đồi, bụi cây dưới hàng cây cao, khu vườn nhỏ giữa nhà cao (q3, bốn ảnh); cây có vết sét (`q6`); sét trên hồ ban đêm (thẻ thưởng).
-- **Hình vẽ mới (sáu):** bạn nhỏ cùng người lớn vào nhà trước cơn giông (`explore_grown_up`); cảnh làng quê (hình câu q4) và ba bản chiều, sáng, đêm (`q4_afternoon`, `q4_morning`, `q4_night`); tay kéo áo len có tia lửa nhỏ (từ `spark`).
+- **Hình vẽ mới (hai; SK-169 bỏ bốn hình vẽ làng quê của q4 cũ):** bạn nhỏ cùng người lớn vào nhà trước cơn giông (`explore_grown_up`); tay kéo áo len có tia lửa nhỏ (từ `spark`).
+- **SK-169, ảnh mới cho designer (không sửa ở đây):** thẻ Chơi `arrange_hot` (ruộng ẩm ngày nắng gắt, 1:1); câu q4: hình câu hỏi `q4` (mây giông xa trên làng quê), `q4_hail` (mưa đá trên lá), `q4_snow` (ruộng tuyết); mượn `tray_rain_roof` (cho `q4_rain`) và `be-mat-trai-dat/dong-dat-va-song-than/q2` (cho `q4_dry`). **Khoá bỏ:** `tray_cloud` (giỏ, ảnh mây giông đồng bằng; grep `same_as` trước), `tray_flash`, `tray_falling`, `tray_tall_cloud`, `tray_bolt`, `tray_rain`, `tray_hail`, `q4_afternoon`, `q4_morning`, `q4_night` (grep `same_as` và "Dùng lại hình" toàn `content/` trước khi bỏ). **Giữ khoá:** `tray.tray_dark_base` (q3 bài này, q3 bài 05), `tray.tray_cloud_flash` (q5), `tray.tray_white_cloud` (bài *Mặt Trăng*). Thẻ Chơi `arrange_tall`, `arrange_spark` chép từ `explore_cloud`, `explore_lightning`.
 - **Dùng lại:** từ bài một `explore_cloudy` (w1); từ *Não bộ* `day-than-kinh-truyen-tin/q3_rain` (w2); từ *Núi lửa* `q1`, `q4_slope`, `q1_ice`, `q3_fire` (w3), `q1_rain` (thẻ, thẻ q2_rain); từ *Đất và nước trên Trái Đất* `tray_mountain` (q3_peak); từ *Các châu lục và đại dương* `w1_sky` (hình câu q1); từ *Não bộ* `giac-quan-gui-tin-ve-nao/tray_rain_roof` (giỏ, SK-079). Trong bài: `explore_cloud` (thẻ, q1, q2, từ), `explore_ice` (thẻ, q2, từ), `explore_lightning` (thẻ, q2, từ), `explore_tall` (giỏ), `tray_dark_base` (q3), `tray_cloud_flash` (q5). SK-079: `q3_sun` của *Núi lửa* thôi dùng (món bẫy nắng chói đã bỏ).
 - **Bài khác dùng lại hình của bài này:** bài ba câu w1 (`explore_cloud` làm hình câu hỏi; `q3_tree`, `q3_bush`, `q3_flowers` làm ba lựa chọn), câu q2 bài ba (`explore_cloud`, thẻ thunderstorm); bài năm câu q3 (`tray_dark_base`, hình câu hỏi).
 - **Không gây sợ:** không có người bị sét đánh, không cây cháy, nhà cháy, không người dưới trời giông. Ảnh sét chụp từ rất xa. Ảnh cây có vết sét: cây vẫn sống, trời đã quang.
@@ -754,12 +713,12 @@ image.alt.vi: Sét loé trên hồ nước ban đêm
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm: bốn ô tự nhiên và ô "Cùng người lớn"), `word_list` (`new_words`, ba từ core: thunderstorm, lightning, spark).
-  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_cloud`, `tray_flash`, `tray_falling`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
+  - Chơi (SK-169): `arrange_board` (`arrange`, `layout: row`, giữ `id` của khối `tray` cũ, `version` 2): ba ô, ba thẻ bé đặt, không `fixed`, không `arrow`, không nền. Giỏ cũ bỏ.
   - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may`; w2 Đúng, `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`), `single_choice` (w3, `be-mat-trai-dat/nui-lua`). Ba bài được trỏ đều đã có id. DOK một.
-  - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2, ba thẻ có hình), `multi_choice` (q3, năm lựa chọn, ba đúng), `true_false` (q5 Sai; q6 Đúng, `speaker: na`).
+  - Quiz: `single_choice` (q1), `fill_blank_bank` (q2, ba thẻ có hình), `multi_choice` (q3 năm lựa chọn ba đúng; q4 bốn lựa chọn hai đúng, SK-169), `true_false` (q5 Sai; q6 Đúng, `speaker: na`).
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `lightning_never_strikes_twice` (key mới, thêm ở `_topic.md`).
 - **`ids`:** chạy cho bài này sau `_topic.md` (misconception mới) và trước bài ba (câu w1 bài ba trỏ về đây).
-- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Những viên băng nhỏ vào giỏ "Mây giông" → thẻ trượt về kệ, hiện `feedback` "Ice from the cloud lands on the grass. What is it?"; sai lần hai → giỏ "Mưa hoặc mưa đá" sáng; Vệt sáng ngoằn ngoèo vào "Tia sét" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
+- **Màn Chơi, ví dụ để kiểm (`arrange_board` `row`, SK-169):** mở màn → tự đọc `start`; đặt "Vệt sáng ngoằn ngoèo" vào ô một, "Ngày nóng ẩm" vào ô hai, "Khối xám cao vút" vào ô ba, bấm kiểm tra → lần một sai: ô đúng khoá, thẻ sai về kho, bấm loa hiện `feedback` ("A giant spark lights the sky. What makes it?"); đặt đủ đúng → `done`, mũi tên sang Quiz.
 - **Nhãn dài:** "A dark tower in the sky", "Khối xám cao vút trên trời", "Trời tối sầm kéo tới" (đổi 29/11 chiều), "Những viên băng nhỏ" (thẻ Chơi), "Mưa hoặc mưa đá" (giỏ), "a garden between tall houses", "cây đứng một mình giữa đồng" (q3). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
 - **Số từ EN trên một màn:** Học khoảng ba mươi tư (mục tiêu 8, hướng dẫn 3, năm nhãn 9, câu dài nhất 10, ô Từ mới 4), cao hơn ngân sách hai mươi lăm tới ba mươi vì có ô thứ năm "Cùng người lớn"; các bài ba, bốn, năm cũng vậy. Nhiều chữ nhất ở Quiz là q3 (khoảng ba mươi: câu hỏi 5, hướng dẫn 5, năm nhãn 21).
 - **Từ EN có thể ngoài Starters/Movers:** từ mới thunderstorm, lightning, spark, hail; electricity, crackle, sweater, wool, gusty, gust, freezing, tosses, split, trunk, pole, lone, peak, bush, fireflies, glowing, Venezuela, nerves.

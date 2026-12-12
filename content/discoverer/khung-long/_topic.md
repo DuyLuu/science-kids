@@ -105,7 +105,8 @@ note: Trẻ hình dung khối đá rơi đè lên từng con khủng long, chưa
 ## Lộ trình
 
 > SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12".
-> Đường bậc sau SK-117 lô 4 (06/12): 1 · 1 · 2 · 2 · 4; ba dạng Chơi (`arrange_board/row`, `sort_into_groups`, `arrange_board/axis`). Cảnh báo dự kiến: `topic_play_repeat` 02–03, 03–04 (chấp nhận, R2 phương án 1), `topic_quiz_same_sequence` 01–02, `topic_format_unused` (`fill_blank_bank`, `order_sequence`). Hết `topic_curve_drop`, `topic_last_not_capstone`, `topic_play_variety`.
+> Đường bậc sau SK-117 lô 4 (06/12): 1 · 1 · 2 · 2 · 4; ba dạng Chơi (`arrange_board/row`, `sort_into_groups`, `arrange_board/axis`). Cảnh báo dự kiến (trước SK-169): `topic_play_repeat` 02–03, 03–04 (chấp nhận, R2 phương án 1), `topic_quiz_same_sequence` 01–02, `topic_format_unused` (`fill_blank_bank`, `order_sequence`). Hết `topic_curve_drop`, `topic_last_not_capstone`, `topic_play_variety`.
+> **SK-169 (12/12):** 03 đổi Chơi sang `row` (`sequence`), 03 q3 sang `fill_blank_bank`, 02 q2 sang `order_sequence`. Dạng Chơi: row · giỏ · row · giỏ · axis. Quiz: 01 SC·SC·MC·SC·SC·TF · 02 SC·OS·MC·SC·SC·TF · 03 SC·SC·FBB·MC·SC·TF · 04 SC·SC·SC·SC·MC·TF · 05 SC·SC·MC·SC·SC·TF. Còn 0 `topic_play_repeat`, 0 `topic_quiz_same_sequence`, 0 `topic_format_unused` ở chủ đề này.
 
 ### 01-trai-dat-rat-lau-ve-truoc
 thinking_tool: sequence
@@ -121,15 +122,15 @@ play: sort_into_groups
 q5: single_choice
 q6: true_false
 tier: 1
-> Chơi: 3 giỏ cùng lúc Khủng long to · Khủng long nhỏ · Không là khủng long, 8 thẻ (bậc 1). Dãy Quiz SC · SC · MC · SC · SC · TF trùng bài 1.
+> Chơi: 3 giỏ cùng lúc Khủng long to · Khủng long nhỏ · Không là khủng long, 8 thẻ (bậc 1). SK-169: Quiz q2 đổi sang `order_sequence` (xếp ba khủng long từ nhỏ tới to, theo hình so kích thước ở ô Học), dãy SC · OS · MC · SC · SC · TF khác bài 1 (không còn `topic_quiz_same_sequence` 01–02).
 
 ### 03-hoa-thach-ke-chuyen-khung-long
-thinking_tool: cluster
-play: sort_into_groups
+thinking_tool: sequence
+play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 2
-> Chơi: 2 giỏ Hoá thạch · Không phải hoá thạch, 8 thẻ; giỏ giữa chủ đề, giữ `fossil_is_old_bone` (bậc 2). Cùng dạng Chơi với bài 2.
+> SK-169: Chơi `arrange_board/row` bốn ô, ô mốc "Bones in mud" + ba thẻ: bùn phủ lên xương → hoá thành đá → đào ra khỏi đá (bậc 2). Thứ tự thật của ý hai và ô Học "Where pictures come from". Thay hai giỏ Hoá thạch · Không phải hoá thạch (tám thẻ); `fossil_is_old_bone` nay sửa bằng ô Học Hình thành, q1, q4, q6. Quiz q3 đổi sang `fill_blank_bank` (không trùng chuỗi Chơi), dãy SC · SC · FBB · MC · SC · TF. Hết `topic_play_repeat` 02→03 và 03→04.
 
 ### 04-khung-long-an-gi-song-ra-sao
 thinking_tool: cluster
@@ -137,7 +138,7 @@ play: sort_into_groups
 q5: multi_choice
 q6: true_false
 tier: 2
-> Chơi: 2 giỏ Ăn thực vật · Ăn thịt, 8 thẻ (bậc 2). Câu 5 `multi_choice` (dạng cũ, quyết định 13: đổi khi mở lại bài). Cùng dạng Chơi với bài 3.
+> Chơi: 2 giỏ Ăn thực vật · Ăn thịt, 8 thẻ (bậc 2). Câu 5 `multi_choice` (dạng cũ, quyết định 13: đổi khi mở lại bài). Chơi giỏ nằm giữa hai bài khác dạng (03 `row`, 05 `axis`).
 
 ### 05-vi-sao-khung-long-bien-mat
 thinking_tool: timeline
@@ -339,11 +340,11 @@ capstone: true
     | `khung-long-la-gi/tray_sea_reptile`: tranh bò sát biển nền kem | 2 | 2 (q3, từ `sea_reptile`, một phần của hình ghép `explore_not_dinosaurs`); 3 (w1_sea) |
     | `khung-long-la-gi/q1_fish`: cá chép đang bơi | 2 | 4 (tray_fish, q3_fish); 5 (w1_fish) |
     | `khung-long-la-gi/q1_reptiles`: cá sấu Xiêm trên bờ sông | 2 | 5 (thẻ `crocodile`, q3_croc) |
-    | `hoa-thach-ke-chuyen-khung-long/tray_rock_print`: dấu chân ba ngón trên đá | 3 | 3 (từ `footprint`); 4 (w1_rock) |
-    | `hoa-thach-ke-chuyen-khung-long/tray_sand_prints`: dấu chân chó trên cát ướt | 3 | 4 (w1_sand) |
-    | `hoa-thach-ke-chuyen-khung-long/tray_rock_bone`: xương đùi hoá thạch | 3 | 4 (câu w2) |
-    | `hoa-thach-ke-chuyen-khung-long/tray_rock_egg`: một quả trứng khủng long hoá thạch nằm trong đá | 3 | 4 (thẻ `long_neck_egg` "Trứng khủng long", dùng nguyên ảnh, không ghép; Duy chốt 10/11) |
-    | `hoa-thach-ke-chuyen-khung-long/tray_rock_nest`: ổ trứng hoá thạch trong đá | 3 | 4 (`explore_eggs`, q1_nest, từ `nest`) |
+    | `hoa-thach-ke-chuyen-khung-long/footprint`: dấu chân ba ngón trên đá (SK-169: gốc chuyển từ thẻ Chơi `tray_rock_print` sang từ vựng) | 3 | 3 (từ `footprint`); 4 (w1_rock) |
+    | `khung-long-an-gi-song-ra-sao/w1_sand`: dấu chân chó trên cát ướt (SK-169: gốc chuyển từ `tray_sand_prints` bài ba) | 4 | 4 (w1_sand) |
+    | `khung-long-an-gi-song-ra-sao/w2`: xương đùi hoá thạch (SK-169: gốc chuyển từ `tray_rock_bone` bài ba) | 4 | 4 (câu w2) |
+    | `khung-long-an-gi-song-ra-sao/long_neck_egg`: một quả trứng khủng long hoá thạch nằm trong đá (SK-169: gốc chuyển từ `tray_rock_egg` bài ba) | 4 | 4 (thẻ `long_neck_egg` "Trứng khủng long", dùng nguyên ảnh, không ghép; Duy chốt 10/11) |
+    | `khung-long-an-gi-song-ra-sao/explore_eggs`: ổ trứng hoá thạch trong đá (SK-169: gốc chuyển từ `tray_rock_nest` bài ba) | 4 | 4 (`explore_eggs`, q1_nest, từ `nest`) |
     | `hoa-thach-ke-chuyen-khung-long/q4`: dụng cụ ở bãi đào, không có hoá thạch | 3 | 4 (câu w1, câu q2) |
 
     Rà lại 10/11 tối theo file chọn ảnh: hình ghép `khung-long-la-gi/explore_not_dinosaurs` không còn dùng xuyên bài (câu q6 bài hai và câu w3 bài bốn dùng thẳng `tray_pterosaur`), nên bỏ khỏi bảng; khủng long đồ chơi là ảnh gốc `trai-dat-rat-lau-ve-truoc/q6`, món `tray_toy` bài ba chỉ dùng lại. Dùng chung với chủ đề *Bề mặt Trái Đất*: bài một câu w2 (ảnh Trái Đất từ vũ trụ, từ `surface`) và ô `explore_how_long` (đồng hồ treo tường); bài hai `q2_sky` (đám mây); bài năm `q2_rain` (hình tự vẽ mưa to của câu q1 bài *Động đất và sóng thần*). Chiều ngược lại: bài *Động đất và sóng thần* lựa chọn `w1_sand` dùng lại `hoa-thach-ke-chuyen-khung-long/q1_sand`.
@@ -407,7 +408,7 @@ Sáu câu Đúng, sáu câu Sai; câu sáu là Sai, Đúng, Sai, Sai, Đúng. Kh
   | 1 | `prior_knowledge`, `single_choice`: con nào là khủng long (mô hình khủng long ba sừng, con voi, con trâu), nhãn tả đặc điểm ("three horns", "a long trunk", "two curved horns") | `be-mat-trai-dat/dong-dat-va-song-than`, `true_false`: "Earth's crust is broken into giant pieces called plates." (Đúng; đúng chữ ý chính một của bài đó). Chuẩn bị ý "thời xa xưa phần lớn các vùng đất nối liền" | không có |
   | 2 | `khung-long/trai-dat-rat-lau-ve-truoc`, `single_choice`: loài nào có mặt sớm nhất (voi ma mút, con người, khủng long) | `khung-long/trai-dat-rat-lau-ve-truoc`, `true_false`: "In dinosaur times, Earth looked just like today." (Sai) | `prior_knowledge`, `single_choice`: con nào là bò sát (thằn lằn, gà mái, mèo) |
   | 3 | `khung-long/khung-long-la-gi`, `single_choice`: con nào là khủng long (thằn lằn bay, bò sát biển, khủng long ba sừng), nhãn tả cách di chuyển ("flew with big wings", "swam with flippers", "walked on strong legs") | `khung-long/khung-long-la-gi`, `true_false`: "Some dinosaurs were as small as a chicken." (Đúng) | `khung-long/trai-dat-rat-lau-ve-truoc`, `single_choice`: con nào đã có từ thời khủng long (ếch, voi ma mút, con trâu) |
-  | 4 | `khung-long/hoa-thach-ke-chuyen-khung-long`, `single_choice`: cái nào là hoá thạch (khủng long đồ chơi, dấu chân trên cát ướt, dấu chân in trên đá; ba món của phần Chơi bài ba) | `khung-long/hoa-thach-ke-chuyen-khung-long`, `true_false`: "Only bones can become fossils." (Sai) | `khung-long/khung-long-la-gi`, `true_false`: "Flying reptiles lived at the same time as dinosaurs." (Đúng) |
+  | 4 | `khung-long/hoa-thach-ke-chuyen-khung-long`, `single_choice`: cái nào là hoá thạch (khủng long đồ chơi, dấu chân trên cát ướt, dấu chân in trên đá; ba hình ôn ý "hoá thạch đã hoá thành đá", không còn là ba món của phần Chơi bài ba từ SK-169) | `khung-long/hoa-thach-ke-chuyen-khung-long`, `true_false`: "Only bones can become fossils." (Sai) | `khung-long/khung-long-la-gi`, `true_false`: "Flying reptiles lived at the same time as dinosaurs." (Đúng) |
   | 5 | `khung-long/khung-long-an-gi-song-ra-sao`, `single_choice`: khủng long cổ dài ăn gì (con cá, dương xỉ, con thằn lằn nhỏ; ba hình của câu q3 bài bốn) | `khung-long/trai-dat-rat-lau-ve-truoc`, câu "Em nghĩ sao?" ở dạng `true_false` (Sai), không gắn key | `khung-long/hoa-thach-ke-chuyen-khung-long`, `true_false`: "A footprint can become a fossil." (Đúng) |
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, như hai chủ đề trước): bài một hỏi "People and dinosaurs lived at the same time. What do you think?" · "Con người và khủng long từng sống cùng một thời. Em nghĩ sao?". Bài năm hỏi lại đúng câu này ở w2, để bé tự so.
 - **Câu sáu, lời Na** (mỗi câu EN tối đa mười từ). SK-044 (14/11, A2): trong năm bài, lời Na đã gộp thành một câu, tối đa mười từ EN và mười hai tiếng VI (bài một "In cartoons people ride dinosaurs, so they lived together."; bài hai "This flying reptile lived with dinosaurs but was not one."; bài ba "A fossil bone is just an old bone, not rock."; bài bốn "T. rex ate meat, so all dinosaurs ate meat."; bài năm "The rock hit one place, but the whole Earth changed."). Bản trong file bài là bản dùng; danh sách dưới là kế hoạch gốc.

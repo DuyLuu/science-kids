@@ -40,32 +40,58 @@ vi: Em nói được cái gì làm ra sóng và thuỷ triều.
 ## Khởi động
 
 > Ba câu, DOK một, mọi câu có hình ở câu hỏi (bảng Khởi động ở `_topic.md`):
-> - w1 ôn bài 2 (hôm trước): muối biển đến từ đất đá trên cạn.
+> - w1 ôn bài 2 (hôm trước): muối biển đến từ đất đá trên cạn, do sông mang ra (SK-169: đổi sang `single_choice`).
 > - w2 ôn *Mặt Trăng: trăng tròn, trăng khuyết* (bảy bài trước, khoảng một tuần): Mặt Trăng đi quanh Trái Đất. Câu dẫn vào ý chính ba.
 > - w3 ôn *Mùa mưa bão* (hai mươi bảy bài trước, rất xa): bão làm biển động, sóng lớn. Câu dẫn vào ý chính một.
 
 ### w1
 id: c92fab1d-afb8-4122-b5e4-4f08d02d8ad8
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: dai-duong/vi-sao-nuoc-bien-man
-prompt.en: Sea salt comes from rocks on land.
-prompt.vi: Muối biển đến từ đất đá trên cạn.
+prompt.en: What brings salt to the sea?
+prompt.vi: Cái gì mang muối ra biển?
 image.brief: Dùng lại hình `explore_water` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): river mouth sea aerial
 image.alt.en: A river flowing into the sea
 image.alt.vi: Dòng sông chảy ra biển
-answer: true
-hint.en: Think of where rivers flow before the sea.
-hint.vi: Em nghĩ xem sông chảy qua đâu trước khi ra biển nhé.
-explanation_correct.en: Rivers carry it there, so the sea gets salty.
-explanation_correct.vi: Sông mang muối ra đó, nên biển mặn dần.
-explanation_wrong.en: Sea salt comes from rocks, carried by rivers.
-explanation_wrong.vi: Muối biển đến từ đất đá, do sông mang ra.
-feedback_false.en: Rain and rivers carry salt from rocks to the sea.
-feedback_false.vi: Mưa và sông mang muối từ đất đá ra biển.
-> Câu khẳng định gần đúng chữ `correction` của `sea_animals_make_salt`. Hình là ảnh ô Từ đất đá bài 2 (ảnh gốc ở *Đất và nước trên Trái Đất*).
+hint.en: Think of what flows over rocks to the sea.
+hint.vi: Em nghĩ xem thứ gì chảy qua đất đá rồi ra biển nhé.
+explanation_correct.en: Rivers carry salt from rocks, so the sea is salty.
+explanation_correct.vi: Sông mang muối từ đất đá, nên biển mặn.
+explanation_wrong.en: The answer is a river. It carries salt from rocks.
+explanation_wrong.vi: Đáp án là dòng sông. Sông mang muối từ đất đá.
+> version 1 thành 2 (SK-169): `true_false` ("Sea salt comes from rocks on land", Đúng) đổi `single_choice` để ba câu Khởi động không cùng dạng (R5, `warmup_same_format`); vẫn ôn đúng ý bài 2 (sông mang muối từ đất đá ra biển, ý `sea_animals_make_salt`). Hình câu hỏi là ô Từ đất đá bài 2 (cửa sông, ảnh gốc ở *Đất và nước trên Trái Đất*); ba lựa chọn đều có hình nên app ẩn hình câu hỏi. Hình câu hỏi và lựa chọn `w1_river` khác ảnh (cửa sông nhìn từ trên; sông có thuyền).
+> Ba lựa chọn mượn ảnh có sẵn, không ảnh mới: `w1_river` ← `tray_river` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`; `w1_whale` ← `tray_pacific` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`; `w1_sun` ← `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Cùng ba ảnh bài 2 đã dùng ở câu q3 và q4, nên bé đã gặp. Không ảnh nào trùng ảnh Quiz bài 3.
+
+#### option w1_river
+correct: true
+label.en: river
+label.vi: dòng sông
+image.brief: Dùng lại hình `tray_river` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): river boat countryside Vietnam
+image.alt.en: A river with a small boat
+image.alt.vi: Dòng sông có con đò nhỏ
+
+#### option w1_whale
+correct: false
+feedback.en: A whale lives in the sea but brings no salt.
+feedback.vi: Cá voi sống ở biển nhưng không mang muối tới.
+label.en: whale
+label.vi: cá voi
+image.brief: Dùng lại hình `tray_pacific` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): humpback whale breaching ocean
+image.alt.en: A whale in a wide blue ocean
+image.alt.vi: Cá voi giữa đại dương xanh
+
+#### option w1_sun
+correct: false
+feedback.en: Sunshine warms the sea but brings no salt.
+feedback.vi: Nắng sưởi ấm biển nhưng không mang muối tới.
+label.en: sunshine
+label.vi: ánh nắng
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.alt.en: The bright sun in the sky
+image.alt.vi: Mặt Trời chói sáng trên trời
 
 ### w2
 id: d9d319cd-735a-496d-9cd5-6159d1bdae48

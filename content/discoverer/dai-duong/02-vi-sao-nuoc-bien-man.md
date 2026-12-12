@@ -40,32 +40,58 @@ vi: Em nói được muối trong nước biển từ đâu mà có.
 ## Khởi động
 
 > Ba câu, DOK một, mọi câu có hình ở câu hỏi (bảng Khởi động ở `_topic.md`):
-> - w1 ôn bài 1 (hôm trước): có núi ngầm nhô lên thành đảo.
+> - w1 ôn bài 1 (hôm trước): có núi ngầm nhô lên thành đảo (SK-169: đổi sang `single_choice`, để ba câu không cùng dạng).
 > - w2 ôn *Các châu lục và đại dương* (bốn mươi lăm bài trước, rất xa): đại dương là vùng nước mặn rất rộng. Giải thích khi đúng dẫn vào bài.
 > - w3 ôn ý Explorer #4 bài 5 bằng `prior_knowledge`: nước sông ngọt, không mặn như nước biển. Giải thích khi đúng báo trước ý chính hai (nước sông cũng có chút muối).
 
 ### w1
 id: 80217b33-dbc1-40ba-a478-0bdd3a052ba7
-format: true_false
-version: 2
+format: single_choice
+version: 3
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: dai-duong/day-bien-co-gi
-prompt.en: Some mountains under the sea rise up as islands.
-prompt.vi: Có những ngọn núi dưới biển nhô lên thành đảo.
+prompt.en: Which one is the top of a sea mountain?
+prompt.vi: Hình nào là đỉnh của một ngọn núi dưới biển?
 image.brief: Dùng lại hình `explore_seamount` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): NOAA seamount deep sea corals sponges
 image.alt.en: Corals and sponges on an undersea mountain
 image.alt.vi: San hô và bọt biển trên một ngọn núi dưới biển
-answer: true
 hint.en: Think what an island stands on.
 hint.vi: Em nghĩ xem hòn đảo đứng trên cái gì nhé.
 explanation_correct.en: The top pokes out, so it is an island.
 explanation_correct.vi: Đỉnh núi nhô lên khỏi mặt nước, nên đó là một hòn đảo.
-explanation_wrong.en: Some mountains under the sea rise up as islands.
-explanation_wrong.vi: Có những ngọn núi dưới biển nhô lên thành đảo.
-feedback_false.en: Some mountains reach the air and become islands.
-feedback_false.vi: Có ngọn núi vươn lên khỏi mặt nước, thành đảo.
-> Câu khẳng định khớp ý chính ba bài 1 (SK-148: "Mountains stand under the sea, too. Some rise up as islands."). Đổi từ "seamounts" thành "mountains under the sea" vì ô Núi ngầm bài 1 nay nói đỉnh núi ngầm nằm dưới nước (câu cũ mâu thuẫn). Hình là núi ngầm dưới nước (không phải đảo), nên không lộ đáp án.
+explanation_wrong.en: The answer is the volcano island. Its top pokes out.
+explanation_wrong.vi: Đáp án là đảo núi lửa. Đỉnh núi của nó nhô lên khỏi mặt nước.
+> version 2 thành 3 (SK-169): `true_false` ("Some mountains under the sea rise up as islands", Đúng) đổi `single_choice` để Khởi động có hai dạng (R5, `warmup_same_format`); vẫn ôn đúng ý chính ba bài 1 (một số núi dưới biển nhô lên thành đảo). `answer` và `feedback_false` bỏ. Hình câu hỏi là núi ngầm dưới nước (không phải đảo), nên không lộ đáp án; ba lựa chọn đều có hình nên app ẩn hình câu hỏi.
+> Ba lựa chọn mượn từ bài 1, đúng khoá cũ (khoá mới ở bài này: `w1_island`, `w1_shallows`, `w1_deep_mud`; ảnh không đụng ảnh nào trong Quiz bài này).
+
+#### option w1_island
+correct: true
+label.en: volcano island
+label.vi: đảo núi lửa
+image.brief: Dùng lại hình `explore_volcano_island` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): volcanic island rising from sea Surtsey
+image.alt.en: A volcano island rising out of the sea
+image.alt.vi: Đảo núi lửa nhô lên giữa biển
+
+#### option w1_shallows
+correct: false
+feedback.en: This sandy floor is flat, with no peak.
+feedback.vi: Đáy cát này phẳng, không có đỉnh nhô lên.
+label.en: sandy shallows
+label.vi: đáy cát nông
+image.brief: Dùng lại hình `tray_shallows` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): shallow sea sandy bottom sunlight underwater
+image.alt.en: Sunlight on a shallow sandy sea floor
+image.alt.vi: Nắng chiếu trên đáy cát nông
+
+#### option w1_deep_mud
+correct: false
+feedback.en: This deep floor is flat, soft mud.
+feedback.vi: Đáy biển sâu này là bùn mềm, phẳng.
+label.en: muddy deep floor
+label.vi: đáy bùn ở biển sâu
+image.brief: Dùng lại hình `tray_deep_mud` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): NOAA abyssal plain sea cucumber deep seafloor
+image.alt.en: A sea cucumber on flat, dark mud
+image.alt.vi: Hải sâm trên đáy bùn phẳng, tối
 
 ### w2
 id: affd932c-ad29-4a61-b2d2-bdb791635351
@@ -237,7 +263,7 @@ term_keys: salt, salty, dissolve
 
 > SK-117 lô 1 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `60c3231e-…` thôi dùng) đổi sang ráp hình `arrange_board` `row` (`sequence`), **bậc 1**: bốn ô có mũi tên, ô một là ô mốc "Rain on rocks", ba thẻ bé đặt, **không nhãn mũi tên**, không mắt trống. Chuỗi: Mưa trên đá → Con suối nhỏ → Dòng sông rộng → Muối ở lại trong biển (ý chính hai, ba).
 > Lệch Bảng rà (đất đá → sông suối → biển, ba ô): thêm ô cuối "Salt stays in sea" (ảnh ô Học muối đọng bên Biển Chết) và tách sông suối thành suối nhỏ, sông rộng, để bảng có ba thẻ bé đặt sau ô mốc và chở luôn ý chính ba (muối ở lại).
-> **Trùng với câu q4 (cho PM):** câu q4 `order_sequence` "Put the salt's trip in order." xếp đất đá → sông → biển, trùng một phần chuỗi này (khác ở ô suối và ô muối ở lại). Không sửa Quiz trong lượt đổi Chơi; đề xuất khi mở lại Quiz đổi q4 sang câu khác (ví dụ xếp ba vũng nước theo lượng muối còn lại khi khô).
+> **Trùng với câu q4 (đã gỡ, SK-169):** câu q4 cũ `order_sequence` xếp đất đá → sông → biển, trùng một phần chuỗi này. Nay q4 là `single_choice` hỏi nước nào để lại nhiều muối nhất khi khô, không còn xếp thứ tự.
 > Bỏ năm món khay cũ: cá voi, đàn cá (nhóm `limit` con vật biển; ý `sea_animals_make_salt` vẫn có ở câu q3, q6), biển khơi, núi đá, nước biển trong. Ảnh gốc `tray_fish_school` chuyển sang lựa chọn `q3_fish` (câu q6 trỏ theo).
 > Cả bảng là ảnh chụp; bốn ảnh đều có sẵn (không ảnh mới).
 
@@ -305,7 +331,7 @@ image.alt.vi: Con suối nhỏ nước trong
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `order_sequence` (q4), `true_false` (q5 Đúng, q6 Sai). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình. Kiểu hình: q2 toàn giấy cắt (hình câu hỏi và ba thẻ, designer 23/11); q1, q3, q4, q5, q6 toàn ảnh chụp.
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `single_choice` (q4, SK-169; trước là `order_sequence`), `true_false` (q5 Đúng, q6 Sai). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình. Kiểu hình: q2 toàn giấy cắt (hình câu hỏi và ba thẻ, designer 23/11); q1, q3, q4, q5, q6 toàn ảnh chụp.
 > Vai của hình: ảnh mưa chỉ ở câu q3 (đúng: mưa cuốn muối từ đất đá); câu q1 không dùng ảnh mưa, để "mưa là nước ngọt" và "mưa mang muối" không đứng ở hai câu như hai đáp án trái nhau.
 
 ### q1
@@ -454,7 +480,7 @@ feedback.en: Sunshine warms the sea but brings no salt.
 feedback.vi: Nắng sưởi ấm biển nhưng không mang muối tới.
 label.en: sunshine
 label.vi: ánh nắng
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 
@@ -470,43 +496,53 @@ image.alt.vi: Đàn cá bơi giữa biển xanh
 
 ### q4
 id: 0949b4b1-838b-472b-a34c-41a5f34724f8
-format: order_sequence
-version: 1
+format: single_choice
+version: 2
 dok: 2
-prompt.en: Put the salt's trip in order.
-prompt.vi: Xếp đường đi của muối theo thứ tự.
-image.brief: Dùng lại hình `explore_salt_stays`. Từ khoá tìm ảnh (EN): Dead Sea salt formations shore
-image.alt.en: White salt piled up by a very salty sea
-image.alt.vi: Muối trắng đọng thành khối bên một vùng biển rất mặn
-answer: q4_rock, q4_river, q4_sea
-hint.en: Think where rain falls first.
-hint.vi: Em nghĩ xem mưa rơi xuống đâu trước nhé.
-explanation_correct.en: Rivers carry the salt on, so the sea keeps it.
-explanation_correct.vi: Sông mang muối đi tiếp, nên biển giữ lại muối.
-explanation_wrong.en: Rocks first, then a river. The salt ends in the sea.
-explanation_wrong.vi: Đất đá trước, rồi tới sông. Muối cuối cùng ở lại biển.
-> DOK 2: xếp ba bước theo ý chính hai, ba. Ba ảnh chụp, cắt thẻ dọc khoảng 0,72:1 (ba ảnh gốc đều không phải hình ghép). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`. Hình câu hỏi (muối bên Biển Chết) không phải thẻ nào.
+prompt.en: Which water leaves the least salt when it dries?
+prompt.vi: Nước nào để lại ít muối nhất khi khô đi?
+image.brief: Dùng lại hình `tray_shallows` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): shallow sea sandy bottom sunlight underwater
+image.alt.en: Sunlight on a shallow sandy sea floor
+image.alt.vi: Ánh nắng trên đáy biển nông có cát
+hint.en: Think about which water tasted fresh at the start.
+hint.vi: Em nghĩ xem nước nào có vị ngọt ngay từ đầu nhé.
+explanation_correct.en: River water has little salt, so little is left.
+explanation_correct.vi: Nước sông chỉ có rất ít muối, nên khô đi còn lại rất ít.
+explanation_wrong.en: Dried river water leaves only a tiny bit of salt.
+explanation_wrong.vi: Nước sông khô đi chỉ để lại rất ít muối.
+> version 1 thành 2 (SK-169): `order_sequence` ("Put the salt's trip in order", đất đá → sông → biển) đổi `single_choice`, để chủ đề bớt trùng dãy format với bài 1 (R3, `topic_quiz_same_sequence`) và gỡ chỗ q4 cũ trùng một phần chuỗi Chơi `row` (dòng `>` ở Chơi, SK-117). DOK 2 giữ: so sánh lượng muối còn lại khi ba loại nước khô đi.
+> K10: dựa ô Khô đi (ví dụ một "a puddle of sea water dries on a rock", ví dụ ba "dried river water leaves only a tiny bit") và ô Muối ở lại. Chơi `row` dạy chuỗi đường đi; q4 không còn hỏi thứ tự đó, nên không lộ Chơi.
+> SK-169 vòng 2 (12/12, L5, tester): q4 trước cùng cặp sông/biển và cùng đáp án "sea water" với q1; hình câu hỏi (muối trắng bên biển rất mặn) gần như lộ đáp án; feedback "rain water" nói điều chưa dạy. Đổi: hỏi chiều ngược lại ("ít muối nhất khi khô"), đáp án đúng là nước sông (ô Khô đi, ví dụ ba "dried river water leaves only a tiny bit"; ô Từ đất đá, ví dụ ba "river water tastes fresh"), khác đáp án q1; hình câu hỏi dùng đáy biển nông trung tính; lựa chọn "rain water" bỏ, thay bằng "very salty sea water" (ô Muối ở lại, ví dụ ba, bốn: có biển mặn hơn, có biển nhạt hơn). `version` giữ 2 (đã tăng ở SK-169); đổi điều hỏi và đáp án.
+> Khoá: `q4_river` (nay đúng), `q4_sea` (nay sai), `q4_salty` mới (thay `q4_rock`, bỏ). Ảnh: `q4_salty` dùng lại `explore_salt_stays` (Biển Chết, muối đọng thành khối): hình đó không còn là hình câu hỏi q4. Designer: mục chọn ảnh `q4.q4_rock` gỡ, `q4` đổi sang dùng lại `tray_shallows`, thêm `q4.q4_salty`; hình giấy cắt `q4_sea` của designer giữ cho lựa chọn sai "sea water".
+> [CẦN KIỂM] Nước sông có rất ít muối; nước biển khoảng ba mươi lăm gam muối mỗi lít; vùng biển rất mặn (Biển Chết, nhiều hơn biển thường nhiều lần). Nên người có chuyên môn xem giúp.
 
-#### item q4_river
-label.en: river
-label.vi: dòng sông
+#### option q4_river
+correct: true
+label.en: river water
+label.vi: nước sông
 image.brief: Dùng lại hình `tray_river` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): river boat countryside Vietnam
 image.alt.en: A river with a small boat
 image.alt.vi: Dòng sông có con đò nhỏ
 
-#### item q4_sea
-label.en: sea
-label.vi: biển
+#### option q4_sea
+correct: false
+feedback.en: Sea water leaves white salt when it dries.
+feedback.vi: Nước biển khô đi thì để lại muối trắng.
+label.en: sea water
+label.vi: nước biển
 image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
 image.alt.en: Deep blue ocean with no land
 image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
 
-#### item q4_rock
-label.en: rain on rocks
-label.vi: mưa trên đá
-image.brief: Dùng lại hình `tray_rain_rocks`. Từ khoá tìm ảnh (EN): rain water running down rock face
-image.alt.en: Rain running down bare rock
-image.alt.vi: Nước mưa chảy trên mặt đá
+#### option q4_salty
+correct: false
+feedback.en: A very salty sea leaves even more salt.
+feedback.vi: Biển rất mặn khô đi để lại còn nhiều muối hơn.
+label.en: very salty sea water
+label.vi: nước biển rất mặn
+image.brief: Dùng lại hình `explore_salt_stays`. Từ khoá tìm ảnh (EN): Dead Sea salt formations shore
+image.alt.en: White salt piled up by a very salty sea
+image.alt.vi: Muối trắng đọng thành khối bên một vùng biển rất mặn
 
 ### q5
 id: 0efc9c97-f2b5-42cf-a9bb-78f07fb83dcd
@@ -632,7 +668,7 @@ image.alt.vi: Tinh thể muối biển trên đá ven biển
 - **Hình ghép (một):** `explore_fresh_salty`: hai ảnh có sẵn (`tray_deep_ocean`, `tray_lake`) xếp **trên dưới** cho vừa khung dọc 0,8 tới 0,89 của trang Học (luật khung 1 ở `TEMPLATE.md`); xem ở khung 0,8 và 0,89 trước khi giao.
 - **Ảnh mới cần tìm (năm):** ô Học `explore_salt_stays` (muối bên Biển Chết), `explore_dried` (muối trên hõm đá khô); thẻ Chơi `tray_rain_rocks` (mưa chảy trên đá); lựa chọn `q3_fish` (đàn cá, NOAA; trước 05/12 khoá `tray_fish_school`); từ `crystal` (tinh thể muối). Cộng thẻ `sea_salt_card`: sáu.
 - **Không ruộng muối, không đống muối do người gom** ở mọi ảnh (Quyết định 4, G2). Ảnh Biển Chết không có người tắm, ghế, ô, khách sạn.
-- **Dùng lại từ bài khác:** bài 1 `explore_seamount`, `tray_shallows`; *Vỏ Trái Đất* `tray_deep_ocean`, `tray_andes`; *Đất và nước trên Trái Đất* `tray_lake`, `tray_river`, `tray_stream`, `explore_water`, `q4`; *Các châu lục và đại dương* `tray_atlantic`, `tray_pacific`; *Núi lửa* `q1_rain`, `q3_sun`.
+- **Dùng lại từ bài khác:** bài 1 `explore_seamount`, `tray_shallows` (cũng là lựa chọn `w1_shallows`, SK-169), `explore_volcano_island` (lựa chọn `w1_island`), `tray_deep_mud` (lựa chọn `w1_deep_mud`); *Vỏ Trái Đất* `tray_deep_ocean`, `tray_andes`; *Đất và nước trên Trái Đất* `tray_lake`, `tray_river`, `tray_stream`, `explore_water`, `q4`; *Các châu lục và đại dương* `tray_atlantic`, `tray_pacific`; *Núi lửa* `q1_rain`, `q3_sun`.
 - **Dùng lại trong bài:** `tray_rain_rocks` (thẻ ô mốc Chơi, thẻ `q4_rock`), `q3_fish` (gốc mới của ảnh đàn cá, trước là `tray_fish_school`; hình câu q6), `explore_salt_stays` (thẻ Chơi `arrange_salt_stays`, hình câu q4), `explore_dried` (từ `salt`), `q2_dissolve` (từ `dissolve`).
 - **Chơi `arrange_board` `row` (SK-117, 05/12):** bốn thẻ ảnh chụp vuông 1:1, đều có sẵn: `tray_rain_rocks` (ô mốc), `tray_stream`, `tray_big_river` (ảnh `tray_river` của *Đất và nước trên Trái Đất*), `arrange_salt_stays` (ảnh `explore_salt_stays`, cắt vuông). Không ảnh mới. **Đổi khoá file chọn ảnh:** `tray.tray_fish_school` → `q3.q3_fish` (ảnh gốc), câu q6 `same_as` `q3_fish`; `tray.tray_rain_rocks`, `tray.tray_stream`, `tray.tray_big_river` thành mục của `play.cards`.
 - **Màu:** Học: Ngọt hay mặn `cham`, Hoà tan `gi_dong`, Từ đất đá `nau_dat`, Muối ở lại `vang_hoe`, Khô đi `do_son`. Chơi: bảng ráp hình dùng màu của app.
@@ -644,7 +680,7 @@ image.alt.vi: Tinh thể muối biển trên đá ven biển
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: salt, salty, dissolve).
   - Chơi (SK-117): `arrange_board` (`arrange`, `layout: row`): bốn ô, ô mốc `arrange_s1`, ba thẻ bé đặt, không nhãn mũi tên. Khối mới, `id` để trống.
   - Khởi động: `true_false` (w1 Đúng, `recall_from.lesson: dai-duong/day-bien-co-gi`; w2 Đúng, `recall_from.lesson: be-mat-trai-dat/cac-chau-luc-va-dai-duong`; w3 Sai, `prior_knowledge`). DOK 1.
-  - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: sea_animals_make_salt`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+  - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, hai đúng), `single_choice` (q4, ba lựa chọn; SK-169, trước là `order_sequence`), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: sea_animals_make_salt`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** câu w1 trỏ bài 1 (bài mới): chạy `ids` cho bài 1 trước bài này. Bài 3 trỏ bài này ở câu w1.
 - **Màn Chơi, ví dụ để kiểm (SK-117, Discoverer `check_all`):** ô mốc "Rain on rocks" đặt sẵn. Bé đặt "Wide river" vào ô hai, "Small stream" vào ô ba, "Salt stays in sea" vào ô bốn, bấm kiểm tra → ô bốn khoá, hai thẻ sông và suối về kho; loa "Nghe gợi ý" của "Small stream" đọc "A stream is small. Does the water grow or shrink?". Lần hai đặt đúng → `done`.
 - **Số từ EN trên một màn:** Học khoảng ba mươi sáu từ (mục tiêu tám, hướng dẫn ba, năm nhãn mười, câu dài nhất mười, ô Từ mới khoảng năm), hơi quá ba mươi (SK-065 Quyết định PM 2). Quiz nhiều chữ nhất: q3 (câu hỏi bảy, hướng dẫn năm, năm nhãn sáu), q6 (khoảng hai mươi hai).

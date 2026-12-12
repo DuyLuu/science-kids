@@ -169,11 +169,30 @@
       "same_as": "learn.explore.explore_forest"
     },
     "q2.q2_make": {
-      "same_as": "tray.tray_firefly",
-      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glowing_bulbs_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Glowing_bulbs_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Glowing bulbs (Unsplash)",
+      "author": "Patrick Tomasso impatrickt",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-169 vòng 2 (designer 12/12, L8): thay ảnh bàn tay bật đèn bàn (đèn không thấy sáng) bằng bóng đèn dây tóc đang sáng rõ, CC0 (Unsplash, Patrick Tomasso); không người, không chữ. Alt đề xuất: EN «A glowing light bulb» · VI «Bóng đèn đang sáng». Bài 07 q2_make trỏ theo (same_as)."
     },
     "q2.q2_turn": {
-      "same_as": "learn.explore.explore_corner"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bicycle_races_corner_turn.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Bicycle_races_corner_turn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bicycle races corner turn",
+      "author": "Limarie Cabrera from White Plains, NY, United Stat",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.175,
+        "top": 0.167,
+        "width": 0.55,
+        "height": 0.367
+      },
+      "note": "SK-169 (designer 12/12): nhóm xe đạp đua rẽ ở góc phố, chụp từ trên cao, không thấy mặt; thay ảnh cáo. Alt đề xuất: EN «Bikes turning a street corner» · VI «Xe đạp rẽ ở góc phố»."
     },
     "q3": {
       "same_as": "arrange.arrange_top"

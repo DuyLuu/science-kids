@@ -273,55 +273,6 @@
     "q5": {
       "same_as": "tray.tray_goldfish"
     },
-    "q5.q5_eat": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Fish_feed.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Fish_feed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Fish feed",
-      "author": "Judethedeus",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0.42,
-        "width": 1,
-        "height": 0.3
-      },
-      "note": "SK-063 (designer 22/11): KHÁC BRIEF. Viên thức ăn cho cá màu nâu đổ trong chậu nhựa hồng, chụp gần từ trên xuống; không cá, không tay người, không bao bì, không chữ. Không tìm được ảnh hợp lệ thức ăn cá nổi trên mặt nước mà không có cá đang đớp (Commons, Openverse, 22/11). Đề xuất alt: EN «Fish food pellets» · VI «Những viên thức ăn cho cá» (content-editor quyết). Crop 5:2 lấy đống viên thức ăn. Giấy phép kiểm ở trang gốc (Commons API): CC0."
-    },
-    "q5.q5_breathe": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Koi_Carp._(9962457875).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Koi_Carp._%289962457875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Koi Carp. (9962457875)",
-      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0.3,
-        "width": 1,
-        "height": 0.6017
-      },
-      "note": "SK-063 (designer 22/11): cận đầu một con cá chép koi trắng đỏ trong ao, nhìn thẳng, miệng đang mở tròn; không có thức ăn, không bọt khí to, không tay người, không chữ. Không thấy rõ nắp mang (ảnh hợp lệ có cả miệng mở và nắp mang hé không tìm được). Crop 5:2 lấy đầu cá. Giấy phép kiểm ở trang gốc (Commons API): CC0."
-    },
-    "q5.q5_bubbles": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "8d5aa1cc-d025-4ba3-838b-8ab1a52cad26",
-      "source_url": "https://www.flickr.com/photos/11599314@N00/399970490",
-      "file_url": "https://live.staticflickr.com/145/399970490_8c2421e199_b.jpg",
-      "title": "H2O",
-      "author": "Luz Adriana Villa A.",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "crop": {
-        "left": 0,
-        "top": 0.25,
-        "width": 1,
-        "height": 0.5333
-      },
-      "note": "SK-063 (designer 22/11): nhiều bọt khí to nhỏ nổi trong nước xanh, chụp gần; không cá, không máy sục khí, không ống dây, không chữ (khác ảnh bể cá sục khí của từ `oxygen` bài một). Crop 5:2. Openverse/Flickr: đã mở trang gốc 22/11, Flickr ghi license 4 = CC BY 2.0, tiêu đề «H2O», realname «Luz Adriana Villa»."
-    },
     "q6": {
       "same_as": "tray.tray_ant"
     },
@@ -382,6 +333,54 @@
     "tray.tray_holes": {
       "same_as": "q1.q1_butterfly",
       "lesson": "nao-bo-va-giac-quan/giac-quan-cua-con-vat"
+    },
+    "q5.q5_mouth": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koi_Carp._(9962457875).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Koi_Carp._%289962457875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Koi Carp. (9962457875)",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.293,
+        "top": 0.05,
+        "width": 0.455,
+        "height": 0.95
+      },
+      "note": "SK-169 (designer 12/12): cận đầu cá chép koi, miệng mở tròn; thẻ dọc 0,72:1 cắt lại từ ảnh 5:2 cũ (CC0, Bernard Spragg)."
+    },
+    "q5.q5_gills": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asian_Black_Carp.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Asian_Black_Carp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Asian Black Carp",
+      "author": "Photo by Ryan Hagerty/U.S. Fish and Wildlife Service/Invasive Carp Regional Coordinating Committee",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Asian_Black_Carp.jpg",
+      "crop": {
+        "left": 0.5,
+        "top": 0,
+        "width": 0.48,
+        "height": 1
+      },
+      "note": "SK-169 vòng 2 (designer 12/12, đổi lần ba theo phiên chính): cá trắm đen sống trong nước, nhìn nghiêng, thấy rõ nắp mang sau mắt, miệng khép; cắt thẻ dọc 0,72:1. Thay cá diếc chết trên thớt; khác nguồn q2_gills."
+    },
+    "q5.q5_out": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Head_close-up_of_a_Caribbean_Reef_Shark_at_Tiger_Beach,_Bahamas.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Head_close-up_of_a_Caribbean_Reef_Shark_at_Tiger_Beach%2C_Bahamas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Head close-up of a Caribbean Reef Shark at Tiger Beach, Bahamas",
+      "author": "Dennis Hipp (Zepto)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.08,
+        "top": 0,
+        "width": 0.54,
+        "height": 1
+      },
+      "note": "SK-169 (designer 12/12): cận đầu cá mập rạn Caribe (CC0, Dennis Hipp), thấy khe mang sau mắt; khác ảnh q3_shark."
     }
   }
 }

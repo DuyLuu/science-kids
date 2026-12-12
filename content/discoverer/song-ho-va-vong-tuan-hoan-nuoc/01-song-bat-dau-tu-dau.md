@@ -127,7 +127,7 @@ feedback.en: Sunny days are dry. So rain is not from the sun.
 feedback.vi: Ngày nắng thì khô ráo. Nên mưa không từ Mặt Trời mà ra.
 label.en: the sun
 label.vi: Mặt Trời
-image.brief: Dùng lại hình `explore_sunny` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): bright sun blue sky
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): bright sun blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời sáng chói trên bầu trời
 
