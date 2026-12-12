@@ -402,7 +402,7 @@ Dùng lại thì brief viết "Dùng lại hình `<key>` ở bài `cay-song-the-
 | `explore_water` · bài 1 | Bèo cái nổi, rễ thõng trong nước | Floating water lettuce with roots hanging in water · Bèo cái nổi, rễ thõng xuống nước |
 | `q1_leaves`, `q1_flower`, `q6` · bài 1 | Cành lá xanh; hoa dâm bụt đỏ; giọt mưa trên lá to | Fresh green leaves on a branch · Cành lá xanh tươi; A red flower on a green plant · Bông hoa đỏ trên cây xanh; Raindrops sitting on big green leaves · Giọt mưa đọng trên những chiếc lá xanh to |
 | `explore_tall` · bài 2 | Rừng cây gỗ đỏ nhìn từ gốc lên | Very tall redwood trees seen from below · Những cây gỗ đỏ rất cao nhìn từ dưới gốc |
-| `arrange_soil`, `arrange_stem`, `q3_flower` · bài 2 | Đất ẩm sau mưa; thân tre; hoa trắng to | Dark, wet soil after rain · Đất sẫm màu, ẩm ướt sau mưa; A straight green bamboo stem · Thân tre xanh thẳng; A large white flower, wide open · Bông hoa trắng to đang nở |
+| `arrange_soil` (SK-168: chỉ còn thẻ Chơi), `arrange_stem`, `q3_flower` · bài 2 (lựa chọn `q3_hairs` mượn `q2_hairs` bài 1, giấy cắt) | Đất ẩm sau mưa; thân tre; hoa trắng to | Dark, wet soil after rain · Đất sẫm màu, ẩm ướt sau mưa; A straight green bamboo stem · Thân tre xanh thẳng; A large white flower, wide open · Bông hoa trắng to đang nở |
 | `explore_sun` · bài 3 | Lá cây đón nắng, nắng xuyên qua lá | Green leaves glowing in bright sunlight · Lá xanh sáng lên dưới nắng |
 | `explore_oxygen` · bài 3 | Rong dưới nước có bọt khí nhỏ (đã ba chỗ trong bài 3) | Water plant with tiny bubbles under water · Rong dưới nước có những bọt khí nhỏ |
 
@@ -469,7 +469,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | Bài | Câu | Số đáp án đúng |
 | --- | --- | --- |
 | 1 | q3 "Which of these plants have roots?" (hướng dương, bèo cái, cây lúa; sai: rêu) | ba |
-| 2 | q3 "Which parts get water from the stem?" (lá, hoa; sai: rễ, đất) | hai |
+| 2 | q3 "Which parts get water from the stem?" (lá, hoa; sai: rễ, lông hút; SK-168 A3 `version` 2, đổi "đất" thành `q3_hairs`) | hai |
 | 3 | q3 "What does a leaf use to make food?" (ánh nắng, nước, không khí; sai: đất, ánh trăng) | ba |
 | 4 | q3 "You want to test light. What do you change?" | một |
 | 5 | q3 "Which of these carry pollen between flowers?" (bướm, gió; sai: giun, cá) | hai |

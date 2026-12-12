@@ -24,8 +24,9 @@ vi: Em kể được con người làm rừng, sông và biển thay đổi th�
 > Giọng (ticket SK-098): nói việc xảy ra, không đổ lỗi cho bé hay gia đình, không chữ "bad people", không kêu gọi mua bán, quyên góp. Không ảnh cháy rừng có lửa, không bãi rác, không biển đầy rác, không con vật mắc rác. Ô cuối là chuyện sông sạch lại, con vật quay về.
 
 ## Ý chính
-1.en: A habitat gives food, water and a hiding place.
-1.vi: Nơi sống cho thức ăn, nước và chỗ nấp.
+1.en: Food, water and a hiding place make a habitat.
+1.vi: Thức ăn, nước và chỗ nấp tạo nên một nơi sống.
+> SK-168 (D3, K1): ý chính một không còn mở bằng thuật ngữ "habitat"; câu nói trước ba thứ cụ thể, rồi mới đặt tên. Ô Habitats giữ câu cái ao (K3: tả cảnh quen trước, đặt tên sau), nên ý một ghép ô theo ba từ chung "food, water, hiding place", không nguyên câu; dev chạy lại `validate --key-points`.
 2.en: When forests are cut down, animals lose their homes.
 2.vi: Khi rừng bị chặt, con vật mất nhà.
 3.en: Rubbish and dirty water can harm rivers and seas.
@@ -176,8 +177,10 @@ fact.vi: Có những con rùa biển tưởng túi ni lông trôi nổi là sứ
 image.brief: [ảnh] Một chai nhựa mắc trong cỏ ở mép sông, nước vẫn trong, chụp gần ngang mặt nước (ảnh đã chọn có một chai); **ít rác**, không bãi rác, không con vật, không người, không nhãn hiệu đọc được, không chữ. Thẻ từ `q1_litter` và từ `litter` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): plastic bottle caught riverbank grass
 image.alt.en: A plastic bottle caught in grass at the river's edge
 image.alt.vi: Một chai nhựa mắc trong cỏ ở mép sông
-examples.1.en: rubbish in rivers often flows to the sea
-examples.1.vi: rác trên sông thường trôi ra biển
+examples.1.en: like leaf boats, rubbish floats out to sea
+examples.1.vi: như những chiếc thuyền lá, rác trôi theo sông ra biển
+> version giữ (SK-168 D7, K4): ví dụ 1 thêm so sánh đời thường (thuyền lá thả xuống dòng nước).
+> [CẦN KIỂM] SK-168 (D7): chỗ khác thật của so sánh thuyền lá: thuyền lá nhẹ, mềm, tan theo thời gian; rác nhựa thì không tan, có thể trôi rất xa và ở lại lâu. Bé chỉ cần ý "dòng nước cuốn đồ trôi đi".
 examples.2.en: mud from bare hills makes rivers cloudy
 examples.2.vi: đất từ đồi trọc làm sông đục
 examples.3.en: dirty water is hard for fish to breathe
@@ -291,10 +294,11 @@ image.alt.vi: Những hàng dài thẳng tắp của một loại cây trồng
 ### q1
 id: 1db0b4a6-d2bf-4da7-8dad-e09ca0e6d089
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
+> `version` 1 → 2 (SK-168 D5, K11): thẻ sai `q1_rock` "rock" (lấp chỗ, chưa dạy) đổi thành `q1_predator` "predator" (từ cốt lõi bài 2, cùng loại danh từ). Ticket gợi "food web" nhưng "a pond is the food web of frogs" nghe gần đúng nên đổi sang "predator" (sai rõ). Thẻ đúng `q1_habitat`, thẻ `q1_litter` giữ.
 image.brief: Dùng lại hình `arrange_park`. Từ khoá tìm ảnh (EN): park pond reeds trees bushes no people
 image.alt.en: A park with big trees, bushes and a reedy pond
 image.alt.vi: Công viên có cây to, bụi cây và ao lau sậy
@@ -326,14 +330,14 @@ image.brief: Dùng lại hình `explore_water`. Từ khoá tìm ảnh (EN): plas
 image.alt.en: A plastic bottle caught in grass at the river's edge
 image.alt.vi: Một chai nhựa mắc trong cỏ ở mép sông
 
-#### bank q1_rock
-label.en: rock
-label.vi: hòn đá
-feedback.en: A rock is one thing. A pond gives much more.
-feedback.vi: Hòn đá chỉ là một vật. Cái ao cho nhiều thứ hơn thế.
-image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
-image.alt.en: A smooth stone
-image.alt.vi: Hòn đá cuội
+#### bank q1_predator
+label.en: predator
+label.vi: con săn mồi
+feedback.en: A predator hunts other animals. A pond does not.
+feedback.vi: Con săn mồi đi săn con vật khác. Cái ao thì không.
+image.brief: Dùng lại hình `explore_hunt` ở bài `bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien` (linh miêu bước trên tuyết). Từ khoá tìm ảnh (EN): Canada lynx walking in snow
+image.alt.en: A lynx walking on snow with big, furry feet
+image.alt.vi: Con linh miêu bước trên tuyết, bàn chân to nhiều lông
 
 ### q2
 id: c0635273-fac1-4c56-9b7e-9cb11a77ade8

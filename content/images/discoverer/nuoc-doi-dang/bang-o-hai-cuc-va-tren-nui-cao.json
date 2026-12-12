@@ -186,21 +186,21 @@
       "same_as": "q1.q1_ice",
       "lesson": "be-mat-trai-dat/nui-lua"
     },
-    "q1.q1_beach": {
+    "q1.q1_puddle": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Koh_Mak_(island),_Thailand,_Palm_trees_on_the_beach.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Koh_Mak_%28island%29%2C_Thailand%2C_Palm_trees_on_the_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Koh Mak (island), Thailand, Palm trees on the beach",
-      "author": "Vyacheslav Argenberg",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20171202Eispfuetze_Hockenheim1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/20171202Eispfuetze_Hockenheim1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "20171202Eispfuetze Hockenheim1",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.0,
-        "top": 0.55,
-        "width": 0.75,
-        "height": 0.45
+        "left": 0,
+        "top": 0.467,
+        "width": 1,
+        "height": 0.533
       },
-      "note": "SK-114 F8 (designer 01/12): thay ảnh Openverse/Flickr \"Qui Nhon Beach\" (file ghi \"Loi Nguyen Duc\" = tên thật trên trang Flickr, Openverse ghi \"Nguyen Duc Loi\" = username, fetch cảnh báo lệch tác giả) bằng ảnh mới của mục gốc Explorer nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_sandy (SK-111 C; Commons, tác giả rõ, kiểm lại khi fetch). Chép mục vì same_as không sang nhóm tuổi khác. Crop lựa chọn 5:2: dải nước, ghềnh đá và bãi cát nắng; mép phải dừng ở x 0,75 (bỏ người rất nhỏ ở xa)."
+      "note": "SK-168 (designer 12/12): khoá mới q1_puddle: mặt vũng nước đóng băng có một chiếc lá vàng (1500×1125, CC0), cắt 5:2 phần dưới ảnh. Khác ảnh w3 (tray_frozen_puddle), nên hết twice_in_run. Alt đề xuất: EN «A puddle frozen over, with a leaf on the ice» · VI «Vũng nước đóng băng, có chiếc lá nằm trên băng»."
     },
     "q1.q1_peaks": {
       "source": "Wikimedia Commons",
@@ -218,21 +218,21 @@
       },
       "note": "Chép mục da-va-dat/vo-trai-dat tray.tray_himalaya (discoverer), cắt riêng cho lựa chọn 5:2."
     },
-    "q1.q1_rice": {
+    "q1.q1_lake": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Rice_Field_in_Vietnam_-_panoramio.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Rice_Field_in_Vietnam_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Rice Field in Vietnam - panoramio",
-      "author": "Gonzo Gooner",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Breaking Up of the Ice on the Teno River - 51260424877",
+      "author": "Ninara",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
-        "top": 0.2333,
-        "width": 1.0,
-        "height": 0.5333
+        "left": 0.02,
+        "top": 0.38,
+        "width": 0.96,
+        "height": 0.576
       },
-      "note": "Chép mục khung-long/trai-dat-rat-lau-ve-truoc q2.q2_rice (discoverer), cắt riêng cho lựa chọn 5:2."
+      "note": "SK-168 (designer 12/12): mục riêng cho khoá q1_lake, chép ảnh explore_three của bài the-ran-long-va-khi (sông Teno băng vỡ), cắt 5:2 dải băng và nước. Alt đề xuất: EN «Ice breaking up on a river» · VI «Băng đang vỡ trên mặt sông» (editor đã đổi nhãn md sang «melting river ice», khớp ảnh sông; dev 12/12)."
     },
     "q2": {
       "same_as": "arrange.tray_himalaya",

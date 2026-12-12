@@ -428,8 +428,9 @@ version: 1
 dok: 2
 prompt.en: Which one comes onto the beach only to lay eggs?
 prompt.vi: Con nào chỉ lên bãi biển để đẻ trứng?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: Dùng lại hình `explore_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
 image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng

@@ -133,9 +133,10 @@ label.vi: Cao và thấp
 color: vang_hoe
 sentence.en: A songbird sings high. A bullfrog croaks low.
 sentence.vi: Chim hót giọng cao. Ễnh ương kêu giọng trầm.
-fact.en: Many birds sing together at dawn.
-fact.vi: Lúc rạng sáng, nhiều loài chim cùng hót.
-> [CẦN KIỂM] Nhiều loài chim hót rộ lúc rạng sáng, nhất là mùa sinh sản. Nguồn (chưa mở): Royal Society for the Protection of Birds (RSPB), "The dawn chorus"; Cornell Lab of Ornithology, "Why do birds sing at dawn?". Bỏ cụm "the dawn chorus" khỏi chữ bé (thuật ngữ thừa, K14).
+fact.en: Small birds have tiny throats, so they often sing high.
+fact.vi: Chim nhỏ có cổ họng bé xíu, nên thường hót giọng cao.
+> SK-168 (C5): `fact` cũ "Many birds sing together at dawn." lệch ý chính một (cao, thấp); thay bằng một dữ kiện nối ảnh chim hót với ý "cao". `fact` mười từ, không số. Chỉ nói "often" vì là xu hướng (ý ba, ô Small and big, giải thích rõ hơn). `version` giữ (SK-168): chỉ đổi `fact`.
+> [CẦN KIỂM] Chim nhỏ thường có thanh quản (syrinx) nhỏ nên hót giọng cao hơn chim lớn; xu hướng chung, có ngoại lệ. Nguồn (chưa mở): Cornell Lab of Ornithology, "How birds sing: the syrinx"; Ryan và Brenowitz 1985, "The role of body size, phylogeny, and ambient noise in the evolution of bird song", The American Naturalist.
 > [CẦN KIỂM] Tên VI "độ cao của tiếng" cho `pitch` (thay "cao độ", thuật ngữ nhạc; "độ cao của âm" dễ lẫn với "âm cao"). Nguồn: BBC Bitesize KS2 "Pitch"; sách Khoa học tiểu học Việt Nam nói "độ cao của âm"; biên tập chọn "độ cao của tiếng" cho nghe xuôi, chờ người duyệt chuyên môn.
 image.brief: [ảnh] Một con chim nhỏ (chích choè, chim cổ đỏ châu Âu hay chim hét) đậu trên cành, mỏ mở đang hót, cổ hơi phồng, chụp gần ngang tầm; không người, không lồng, không chữ. Giỏ `tray_high` và câu q6 dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): songbird singing on branch beak open
 image.alt.en: A small bird singing on a branch
@@ -153,9 +154,10 @@ label.vi: Cao không phải là to
 color: gi_dong
 sentence.en: High is not the same as loud.
 sentence.vi: Tiếng cao không có nghĩa là tiếng to.
-fact.en: Thunder can rumble for many seconds.
-fact.vi: Tiếng sấm có thể gầm gừ nhiều giây liền.
-> [CẦN KIỂM] Sấm kéo dài vài giây tới vài chục giây vì sét dài và âm vọng, tiếng gầm trầm. Nguồn (chưa mở): NOAA National Weather Service, "Thunder"; NOAA SciJinks, "What causes thunder?". `fact` không nói ý sửa q6 (chim ở xa).
+fact.en: Thunder can rattle windows, yet it sounds low.
+fact.vi: Sấm có thể làm rung cửa sổ, nhưng tiếng vẫn trầm.
+> SK-168 (C6): `fact` cũ "Thunder can rumble for many seconds." lệch ý chính (cao khác to). Pm gợi ý "A lion's roar is loud and low."; đổi sang sấm vì ảnh ô này là mây giông (`fact` phải khớp hình), và sấm đã ở bài 4. Ví dụ một "thunder is loud, but it is low" vẫn đứng; `fact` thêm điều mới (sấm đủ mạnh làm rung cửa sổ, tức to). `fact` tám từ. `version` giữ (SK-168): chỉ đổi `fact`.
+> [CẦN KIỂM] Sấm gần đủ mạnh làm rung cửa kính; phần năng lượng chính của sấm ở vùng tần số thấp. Nguồn (chưa mở): NOAA National Weather Service, "Thunder"; NOAA SciJinks, "What causes thunder?". `fact` không nói ý sửa q6 (chim ở xa).
 > [CẦN KIỂM] So sánh mới: sấm to nhưng trầm; tiếng muỗi vo ve nhỏ nhưng cao; "rung mạnh thì to, rung nhanh thì cao" (nối bài 4: rung mạnh thì to). Chỗ khác thật: tiếng sấm gồm nhiều tần số, phần mạnh nhất nằm ở vùng trầm; muỗi vo ve nghe nhỏ vì cánh rất nhỏ. Nguồn (chưa mở): BBC Bitesize KS2 "Pitch and volume"; Institute of Physics, "Supporting physics teaching: sound".
 image.brief: [ảnh] Mây giông sẫm màu cuồn cuộn trên cánh đồng hay thảo nguyên phẳng, chụp ngang, nền trời xám; không tia sét đánh xuống, không người, không nhà, không cột điện, không chữ. Ảnh mới, một chỗ (thay ảnh voi con của ô Very low cũ). Từ khoá tìm ảnh (EN): dark thunderstorm clouds over open plain no lightning
 image.alt.en: Dark storm clouds over wide, grassy hills
@@ -320,7 +322,7 @@ image.alt.vi: Sư tử gầm trên đồng cỏ khô
 ### q1
 id: 504dcb29-177d-4ba1-8727-bae16940dc54
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -337,6 +339,8 @@ explanation_correct.vi: Đúng rồi! Cổ họng to rung chậm nên tiếng tr
 explanation_wrong.en: Low. A bullfrog shakes slowly, so its voice is low.
 explanation_wrong.vi: Đáp án là thấp. Ễnh ương rung chậm nên giọng trầm.
 > dựa trên ô High and low (ễnh ương kêu trầm). Câu Từ mới (SK-047): ô trống là từ core `low`. Thẻ `high` là đối nghĩa (bé vừa học cả hai); thẻ thứ ba khác loại. Hình câu hỏi app ẩn. K12: gợi ý bảo so hai con vật, không chép câu chính. K13: có "so".
+> SK-168 (C3, K11) `version` 2 → 3: thẻ sai "shiny" (nói về ánh sáng, loại bằng mẹo) thay bằng "quiet" (từ đã học ở bài 4, cùng loại tính từ về âm thanh; ô High is not loud dạy to/nhỏ khác cao/thấp). Đáp án `q1_low` không đổi. Câu trống không đổi.
+> [CẦN KIỂM] Ễnh ương kêu rất to (tiếng kêu nghe được xa hàng trăm mét); chỉ dùng trong `feedback`, không ở ô Học. Nguồn (chưa mở): Encyclopaedia Britannica, "Bullfrog"; Smithsonian's National Zoo, "American bullfrog".
 > `version` 1 → 2: hỏi điều khác (trước: "An elephant's rumble is very {1}", voi không còn trong ô Học). Đáp án vẫn `q1_low`; `id` các thẻ giữ.
 
 #### bank q1_low
@@ -355,14 +359,14 @@ image.brief: Dùng lại hình `tray_nestlings`. Từ khoá tìm ảnh (EN): fie
 image.alt.en: Two baby birds sitting in a nest
 image.alt.vi: Hai chú chim non nằm trong tổ
 
-#### bank q1_shiny
-label.en: shiny
-label.vi: sáng bóng
-feedback.en: Shiny is about light, not about sound.
-feedback.vi: Sáng bóng là nói về ánh sáng, không phải âm thanh.
-image.brief: Dùng lại hình `tray_snow` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien`. Từ khoá tìm ảnh (EN): snowy mountain peak bright sunshine blue sky
-image.alt.en: A snowy mountain peak shining in the sun
-image.alt.vi: Đỉnh núi tuyết sáng loá dưới nắng
+#### bank q1_quiet
+label.en: quiet
+label.vi: nhỏ
+feedback.en: A bullfrog croaks loudly. Quiet is not low.
+feedback.vi: Ễnh ương kêu rất to. Tiếng nhỏ không phải tiếng trầm.
+image.brief: [ảnh] Một chú mèo tam thể ngủ trên chiếc ghế, nằm duỗi, yên tĩnh, chụp gần ngang tầm; không người, không chữ. Từ khoá tìm ảnh (EN): cat sleeping on chair quiet
+image.alt.en: A cat asleep on a chair
+image.alt.vi: Chú mèo ngủ trên chiếc ghế
 
 ### q2
 id: 7ebbbfaf-97cd-4462-a8d0-c796524a6d92
@@ -417,8 +421,9 @@ version: 1
 dok: 2
 prompt.en: Which wings beat fast enough to whine high?
 prompt.vi: Đôi cánh nào đập đủ nhanh để kêu vo ve cao?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `tray_hummingbird` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): hummingbird hovering flower blurred wings
 image.alt.en: A hummingbird hovering by a flower
 image.alt.vi: Chim ruồi bay đứng bên bông hoa
@@ -639,7 +644,7 @@ image.alt.vi: Chú ếch nhỏ màu nâu trên chiếc lá xanh
   - **Không mũi tên, không chữ, không số.**
 - **Ảnh mới cần tìm (chín):** ô Học `explore_birds` (chim hót), `explore_loud` (**mới, SK-159**: mây giông trên cánh đồng, không sét), `explore_size` (ếch peeper); thẻ Chơi `tray_mouse`, `tray_nestlings`, `tray_bullfrog`, `tray_alligator`; giỏ `tray_low` (voi con và voi mẹ, **chuyển chỗ** từ `explore_rumble`); thẻ `coqui_card`. Chưa chọn ảnh thật cho tám ảnh cũ (SK-097); `explore_loud` là ảnh duy nhất mới thật sự.
 - **Ảnh bỏ:** `explore_rumble` (ô Very low). Ảnh voi con mẹ chuyển sang `tray_low`; **dev gỡ khoá `explore_rumble`** (grep `same_as` chéo chủ đề: không chủ đề nào mượn, đã kiểm trong brief cũ chỉ nói q5, tray_low).
-- **Ảnh mượn:** `explore_far` (bài 4); `tadpole` (từ, trước là `tray_tadpoles`), `tray_nymph`, `q1_carp` (trước là `tray_carp`) (*Sinh vật ở sông và hồ*); `w1_lotus` (*Con vật nuôi trong nhà*); `explore_air` (bài 2); `explore_stop`, `tray_lion`, `tray_hummingbird`, `tray_mosquito`, `q3_butterfly`, `q3_owl`, `q3_eagle` (bài 1); `tray_snow` (*Nguồn sáng trong tự nhiên*). Bỏ `explore_ground` (q1 cũ).
+- **Ảnh mượn:** `explore_far` (bài 4); `tadpole` (từ, trước là `tray_tadpoles`), `tray_nymph`, `q1_carp` (trước là `tray_carp`) (*Sinh vật ở sông và hồ*); `w1_lotus` (*Con vật nuôi trong nhà*); `explore_air` (bài 2); `explore_stop`, `tray_lion`, `tray_hummingbird`, `tray_mosquito`, `q3_butterfly`, `q3_owl`, `q3_eagle` (bài 1); (SK-168: bỏ mượn `tray_snow`, thẻ `q1_quiet` là ảnh mới hay mượn do designer chọn). Bỏ `explore_ground` (q1 cũ).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_birds` ba (ô Học, giỏ, q6); `tray_low` hai (giỏ, câu q5); `explore_speed` ba (ô Học, hình câu q4, từ pitch); `tray_bullfrog` ba (thẻ, thẻ từ q1, từ low); `tray_nestlings` ba (thẻ, thẻ từ q1, từ high); `explore_size` ba (ô Học, hình câu q1, từ peep); `explore_loud` một; `tray_mouse`, `tray_alligator`, `explore_stop` (thẻ dế) hai.
 - **Đúng khoa học:** ảnh `explore_size` phải là ếch peeper (vì `fact`); ảnh `tray_low` có cả voi mẹ và voi con (câu q5); chim non không có tay người; ảnh mây giông không có tia sét đánh xuống, không người, không nhà (G3).
 - **Màu:** Học: Cao và thấp `vang_hoe`, Cao không phải là to `gi_dong`, Nhanh và chậm `do_son`, Nhỏ và to `cham`. Giỏ: Tiếng cao `vang_hoe`, Tiếng thấp `gi_dong`.

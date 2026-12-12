@@ -133,7 +133,7 @@ sentence.en: You see, hear, smell, taste and touch.
 sentence.vi: Em nhìn, nghe, ngửi, nếm và chạm.
 image.brief: [sơ đồ ghép ảnh] Năm hình vẽ của bộ giác quan xếp thành hai hàng (ba trên, hai dưới) trong ảnh vuông, nền kem trơn, cách đều nhau, cùng cỡ: dùng lại hình `nao-dieu-khien-co-the/w1_eye`, `nao-dieu-khien-co-the/w1_ear`, `tray_nose` ở bài `ho-hap/duong-di-cua-khong-khi`, `giac-quan-gui-tin-ve-nao/q1_tongue`, `day-than-kinh-truyen-tin/q5_hand`; không có nhãn, không có mũi tên, không có chữ. Từ `sense` dùng lại hình này.
 > Rà chữ tester 10/11 (chéo với *Hô hấp*): phần mũi trỏ thẳng về hình mũi của *Hô hấp*, vì lựa chọn `w1_nose` bài một nay dùng lại hình đó.
-image.alt.en: An eye, an ear, a nose, a tongue and a hand
+image.alt.en: An eye, ear, nose, tongue and hand
 image.alt.vi: Mắt, tai, mũi, lưỡi và bàn tay
 examples.1.en: eyes see, ears hear
 examples.1.vi: mắt để nhìn, tai để nghe
@@ -400,7 +400,7 @@ image.alt.vi: Những đường gân xanh dưới da cổ tay
 label.en: senses
 label.vi: giác quan
 image.brief: Dùng lại hình `giac-quan-gui-tin-ve-nao/explore_five`
-image.alt.en: An eye, an ear, a nose, a tongue and a hand
+image.alt.en: An eye, ear, nose, tongue and hand
 image.alt.vi: Mắt, tai, mũi, lưỡi và bàn tay
 > SK-047 (15/11): cùng hình với từ `sense` (hình ghép bộ giác quan, hình vẽ), cùng nét hai thẻ kia; không cần hình mới.
 
@@ -610,7 +610,7 @@ term.vi: giác quan
 example.en: Seeing and hearing are two of your senses.
 example.vi: Nhìn và nghe là hai trong năm giác quan của em.
 image.brief: Dùng lại hình `giac-quan-gui-tin-ve-nao/explore_five`
-image.alt.en: An eye, an ear, a nose, a tongue and a hand
+image.alt.en: An eye, ear, nose, tongue and hand
 image.alt.vi: Mắt, tai, mũi, lưỡi và bàn tay
 
 ### smell

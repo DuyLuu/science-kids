@@ -462,7 +462,7 @@ feedback.en: Flat teeth grind up plants.
 feedback.vi: Răng dẹt dùng để nghiền thực vật.
 label.en: flat teeth
 label.vi: răng dẹt
-image.brief: Dùng lại hình `khung-long-an-gi-song-ra-sao/tray_flat_teeth`, cắt cận đoạn có nhiều răng dẹt xếp sát nhau, bỏ chữ chú thích bên dưới; không cắt vuông, vì ô lựa chọn trong app rộng khoảng gấp đôi bề cao
+image.brief: Ô A của cùng ảnh gốc (hàm hoá thạch Edmontosaurus), cắt dải đoạn có nhiều răng dẹt xếp sát nhau, bỏ chữ chú thích bên dưới; không còn là ảnh `tray_flat_teeth` (nay là ô C); không cắt vuông, vì ô lựa chọn trong app rộng khoảng gấp đôi bề cao. Từ khoá tìm ảnh (EN): edmontosaurus jaw teeth fossil
 image.alt.en: A fossil jaw with many flat teeth
 image.alt.vi: Hàm hoá thạch có nhiều răng dẹt
 

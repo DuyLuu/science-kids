@@ -192,8 +192,9 @@ image.alt.en: Green leaves glowing in bright sunlight
 image.alt.vi: Lá xanh sáng lên dưới nắng
 examples.1.en: most leaves are wide and flat
 examples.1.vi: phần lớn lá rộng và dẹt
-examples.2.en: banana and lotus leaves are huge
-examples.2.vi: lá chuối, lá sen rất to
+examples.2.en: banana and giant water lily leaves are huge
+examples.2.vi: lá chuối, lá súng nia rất to
+> [CẦN KIỂM] Ví dụ 2 (SK-168 A5, G5): thay lá sen (châu Á) bằng súng nia khổng lồ (Victoria amazonica, Nam Mỹ), phiến lá rộng tới hơn hai mét. Chuối trồng khắp vùng nhiệt đới. Nguồn (chưa mở): Royal Botanic Gardens, Kew, "Victoria amazonica"; Encyclopaedia Britannica, "Victoria (plant)". Ví dụ 8 từ. version giữ (SK-168): chỉ đổi ví dụ.
 examples.3.en: leaves spread out to share the light
 examples.3.vi: lá xoè ra để chia nhau ánh sáng
 
@@ -203,9 +204,10 @@ label.vi: Làm thức ăn
 color: do_son
 sentence.en: Leaves use sunlight, water and air to make food. The food is sugar.
 sentence.vi: Lá dùng ánh nắng, nước và không khí để làm ra thức ăn. Thức ăn ấy là đường.
-fact.en: A leaf can only make food while light shines.
-fact.vi: Lá chỉ làm được thức ăn khi có ánh sáng.
-> [CẦN KIỂM] Quang hợp cần ánh sáng; trong tối cây ngừng làm đường, chỉ dùng đường đã có. Nguồn (chưa mở): Encyclopaedia Britannica, "Photosynthesis", https://www.britannica.com/science/photosynthesis; NASA Earth Observatory, "Photosynthesis", https://earthobservatory.nasa.gov/. Bài 4 dùng ý này (cây trong tối).
+fact.en: Moonlight is too dim. Leaves make food by day.
+fact.vi: Ánh trăng quá yếu. Lá làm thức ăn ban ngày.
+> [CẦN KIỂM] Quang hợp cần ánh sáng; trong tối cây ngừng làm đường, chỉ dùng đường đã có. Ánh trăng là ánh nắng phản chiếu, yếu hơn hàng trăm nghìn lần, quá yếu cho quang hợp đáng kể. Nguồn (chưa mở): NASA, "Moonlight"; Encyclopaedia Britannica, "Photosynthesis", https://www.britannica.com/science/photosynthesis; NASA Earth Observatory, "Photosynthesis", https://earthobservatory.nasa.gov/. Bài 4 dùng ý này (cây trong tối). Chữ cho bé chỉ nói "quá yếu".
+> version giữ (SK-168): đổi `fact` ô Making food để dạy ánh trăng trước q3 `q3_moonlight` (A4, K10); chuyển dòng [CẦN KIỂM] ánh trăng từ dưới q3 lên đây. Khoá ảnh `q3_moonlight` giữ (bài 09 w2 mượn). `fact` 9 từ, không số.
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), khung dọc: một chiếc lá to xanh lá nhìn nghiêng trên cuống; vài dải giấy mảnh vàng hoe chiếu xiên xuống lá (ánh nắng, không đầu mũi tên); vài chấm nước gỉ đồng ở cuống lá; vài hạt tròn trong suốt nhỏ quanh lá (không khí); trong lá vài hạt trắng nhỏ như hạt đường. Không mũi tên, không chữ, không số. Từ `photosynthesis` dùng lại (bản 4:3).
 image.alt.en: A leaf with sunlight, water and air coming in
 image.alt.vi: Chiếc lá cùng ánh nắng, nước và không khí đi vào
@@ -425,7 +427,7 @@ explanation_wrong.vi: Lá dùng ánh nắng, nước và không khí. Đất kh�
 > DOK 2: phân loại theo ý chính hai. **Ba đáp án đúng** (ánh nắng, nước, không khí; lượt 6 thêm "không khí" để hết lỗi `multi_choice_correct_spread`: cả chủ đề ba câu một đáp án, ba câu hai đáp án, ba câu ba đáp án, bảng `multi_choice` ở `_topic.md`). Ba đáp án đúng trông khác hẳn nhau (trời có tia nắng; mặt nước có giọt mưa; đồi cỏ rạp theo gió). Bẫy đất (quan niệm q6), ánh trăng (ánh sáng quá yếu).
 > Ảnh `tray_air` nay ba chỗ: thẻ Chơi, hình câu q1 (app ẩn), lựa chọn `q3_air`; trong lượt chỉ hiện một lần (hình câu q1 bị ẩn).
 > Hình câu hỏi app ẩn: giấy cắt `explore_food`, `alt` viết lại ngắn không kể ba thứ đi vào (không lộ đáp án). Câu có hình câu giấy cắt và lựa chọn ảnh chụp: hình câu bị ẩn trên màn nên không trộn trên màn; nếu tester thấy cần, đổi hình câu sang `explore_sun` (đã ba chỗ) thì chọn ảnh khác.
-> [CẦN KIỂM] Ánh trăng là ánh nắng phản chiếu, yếu hơn hàng trăm nghìn lần, quá yếu cho quang hợp đáng kể. Nguồn: NASA, "Moonlight"; Britannica "Photosynthesis". Chữ cho bé chỉ nói "quá yếu".
+> [CẦN KIỂM] Ánh trăng quá yếu cho quang hợp: đã chuyển lên dưới `fact` ô Making food (SK-168 A4).
 
 #### option q3_sunlight
 correct: true

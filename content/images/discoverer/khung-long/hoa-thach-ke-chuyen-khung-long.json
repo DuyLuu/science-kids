@@ -300,21 +300,20 @@
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q4.q4_hen_eggs": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "e7a58298-ca19-4b6c-8ca4-94faf50affda",
-      "source_url": "https://www.flickr.com/photos/136594255@N06/25921784211",
-      "file_url": "https://live.staticflickr.com/1565/25921784211_5a977e77cd_b.jpg",
-      "title": "eggs in basket",
-      "author": "lisafree54",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eggs_(5237987733).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Eggs_%285237987733%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Eggs (5237987733)",
+      "author": "Moyan Brenn from Italy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.45,
-        "top": 0.15,
-        "width": 0.34,
-        "height": 0.55
+        "left": 0.41,
+        "top": 0.12,
+        "width": 0.398,
+        "height": 0.8
       },
-      "note": "Openverse/Flickr: đã mở trang gốc Flickr 10/11, ghi «CC0 (Public Domain Dedication)». Thay ảnh Rawpixel không kiểm được giấy phép ở trang gốc (main session quyết 10/11). Ảnh gốc có găng tay và bàn tay tượng, đã cắt bỏ. A2 14/11 (designer, SK-043): crop đổi cho khung 4:5 (crop cũ {\"left\": 0.36, \"top\": 0.18, \"width\": 0.47, \"height\": 0.32})."
+      "note": "SK-168 (designer 12/12): thay ảnh Flickr 'eggs in basket' (CC0, crop quá nhỏ, image_small) bằng ảnh trứng gà nâu trên rơm của Moyan Brenn (3840×2390, CC BY 2.0, Wikimedia Commons). Cắt dọc 4:5 vào cụm trứng nâu giữa ảnh; bỏ tấm bảng chữ đen bên trái, hàng trứng xanh nhạt và dòng chữ bản quyền ở đáy ảnh. Không có bàn tay hay người. Còn một mẩu quai giỏ mây nâu ở góc trên phải. Alt đề xuất: EN «Brown eggs in straw» · VI «Trứng nâu trên rơm»; brief md bỏ «rổ mây lót vải đỏ» → «trứng gà nâu xếp trên rơm»."
     },
     "q4.q4_rock_eggs": {
       "source": "Wikimedia Commons",

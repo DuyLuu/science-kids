@@ -475,8 +475,9 @@ version: 1
 dok: 2
 prompt.en: Which places have fresh water?
 prompt.vi: Những nơi nào có nước ngọt?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction
 image.brief: Dùng lại hình `tray_nymph`. Từ khoá tìm ảnh (EN): dragonfly nymph underwater pond
 image.alt.en: A young dragonfly underwater on a muddy stone
 image.alt.vi: Chuồn chuồn non dưới nước trên hòn đá bùn
@@ -487,8 +488,8 @@ explanation_correct.vi: Ao có nước ngọt, nên nước ao không mặn.
 explanation_wrong.en: Only the pond is fresh, so the others are salty.
 explanation_wrong.vi: Chỉ ao là nước ngọt, nên những nơi kia là nước mặn.
 > dựa trên ô Mang và da (ví dụ hai "river and lake water is fresh, not salty") và ô Nước ngọt (câu chính). K10, K13 (SK-155): hai lựa chọn sai (vũng triều, biển khơi) chỉ nói "nước mặn, không ngọt"; nhãn và ảnh giữ (đổi nhãn cần ảnh mới). Giải thích có "so".
-> DOK 2: phân loại ba nơi theo ý chính một và *Đại dương* (vũng triều giữ nước biển khi triều xuống). **Một đáp án đúng** (SK-047: chủ đề có câu một đáp án đúng; `instruction` giữ "Pick all the right answers."). Vũng triều là bẫy có chủ ý: nhỏ, lặng như ao nhưng là nước biển. Ba ảnh chụp; hình câu hỏi (chuồn chuồn non) không phải lựa chọn nào, app ẩn.
-> Tester vòng 2 góp ý 2 (25/11): câu "chọn nhiều" mà một ô đúng. **Giữ `multi_choice` một đáp án đúng** (content-editor, 25/11), vì: (1) đổi sang `single_choice` thì chủ đề còn năm câu `multi_choice`, ba câu hai đáp án đúng vượt giới hạn `max(1, floor(0.5 × 5)) = 2` của `multi_choice_correct_spread` (mức lỗi, `validate` dừng); (2) thêm một nơi nước ngọt đúng thì chủ đề có bốn câu hai đáp án trên sáu, vượt giới hạn ba, cũng lỗi; (3) TEMPLATE mục Quiz ghi chủ đề nên có câu một đáp án đúng, giữ `instruction` "Pick all the right answers." cả khi chỉ một đáp án (bé học rằng "chọn tất cả" có khi chỉ một). Lý do ghi ở ticket.
+> DOK 2: phân loại ba nơi theo ý chính một và *Đại dương* (vũng triều giữ nước biển khi triều xuống). **Một đáp án đúng** (SK-047: chủ đề có câu một đáp án đúng; SK-168 E6: `instruction` "Pick the right answer or answers.", không báo số). Vũng triều là bẫy có chủ ý: nhỏ, lặng như ao nhưng là nước biển. Ba ảnh chụp; hình câu hỏi (chuồn chuồn non) không phải lựa chọn nào, app ẩn.
+> Tester vòng 2 góp ý 2 (25/11): câu "chọn nhiều" mà một ô đúng. **Giữ `multi_choice` một đáp án đúng** (content-editor, 25/11), vì: (1) đổi sang `single_choice` thì chủ đề còn năm câu `multi_choice`, ba câu hai đáp án đúng vượt giới hạn `max(1, floor(0.5 × 5)) = 2` của `multi_choice_correct_spread` (mức lỗi, `validate` dừng); (2) thêm một nơi nước ngọt đúng thì chủ đề có bốn câu hai đáp án trên sáu, vượt giới hạn ba, cũng lỗi; (3) TEMPLATE mục Quiz ghi chủ đề nên có câu một đáp án đúng, `instruction` nói chung cả khi chỉ một đáp án (bé học rằng "chọn đáp án đúng" có khi chỉ một; SK-168 E6 đổi chữ thành "Pick the right answer or answers.", không báo số). Lý do ghi ở ticket.
 
 #### option q3_pool
 correct: false

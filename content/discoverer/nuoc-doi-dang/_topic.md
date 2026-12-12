@@ -136,7 +136,7 @@ play: arrange_board/axis
 q5: true_false
 q6: true_false
 tier: 2
-> SK-117: `axis` Very cold → Very hot, **không mốc số đo**, không ô mốc, bốn thẻ: vũng đóng băng → băng hồ đang tan → bãi biển nắng → suối nước nóng (bậc 2). Lệch Bảng rà: thẻ là nơi có nước, không phải "nước mát, nước ấm, nước sôi" (ảnh suối, biển nông đã là lựa chọn q1; nồi nước sôi không vào Chơi).
+> SK-117: `axis` Very cold → Very hot, **không mốc số đo**, không ô mốc, bốn thẻ: vũng đóng băng → băng sông đang tan → bãi biển nắng → suối nước nóng (bậc 2). Lệch Bảng rà: thẻ là nơi có nước, không phải "nước mát, nước ấm, nước sôi" (ảnh suối, biển nông đã là lựa chọn q1; nồi nước sôi không vào Chơi).
 > SK-152 (09/12): Chơi không đổi (trục lạnh → nóng, thẻ, đáp án). Chữ "bubbles" ở lời nhắn mở màn và lời chúc (thẻ Suối nước nóng) vẫn khớp ô Nước sôi ("Very hot water bubbles hard.", ví dụ ba "some hot springs bubble like this").
 
 ### 05-nuoc-bay-hoi

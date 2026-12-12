@@ -187,13 +187,13 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-098 designer 2 (04/12 lượt 7). Hổ hoang dã đi trong cỏ cao, vườn quốc gia Ranthambore; không xe, không người, không con mồi. 1,78 hợp thẻ từ 1:1 và từ 4:3. Nguồn 4317x2428."
     },
-    "q2.q2_tiny": {
-      "same_as": "explore_small",
-      "lesson": "bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien"
+    "q2.q2_common": {
+      "same_as": "learn.explore.explore_birds",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc"
     },
-    "q2.q2_frozen": {
-      "same_as": "explore_freeze",
-      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    "q2.q2_gone": {
+      "same_as": "learn.explore.explore_gone",
+      "lesson": "bao-ve-thien-nhien/khi-mot-loai-bien-mat"
     },
     "q3": {
       "same_as": "tray.tray_koala"
@@ -225,9 +225,21 @@
     "q4.q4_caught": {
       "same_as": "learn.explore.explore_taken"
     },
-    "q4.q4_salt": {
-      "same_as": "explore_dried",
-      "lesson": "dai-duong/vi-sao-nuoc-bien-man"
+    "q4.q4_picked": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cornflowers_In_The_Morning_(261643105).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Cornflowers_In_The_Morning_%28261643105%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cornflowers In The Morning",
+      "author": "Terry Lucas",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.546
+      },
+      "note": "SK-168 (designer 12/12): khoá mới q4_picked: hoa dại xanh (ngô đồng) mọc giữa cỏ, cắt 5:2 (1441×576). Chụp cận, nhiều thân, không tay, không bó. Alt đề xuất: EN «Wild flowers growing in a meadow» · VI «Hoa dại mọc trên bãi cỏ»."
     },
     "q5": {
       "same_as": "explore_humpback",

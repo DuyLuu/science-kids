@@ -392,7 +392,7 @@ image.alt.vi: Mặt hồ phẳng lặng như gương
 ### q2
 id: 102a3f79-5c18-4331-b8a9-d2b42d6d81dc
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -417,28 +417,29 @@ image.brief: Dùng lại hình `explore_living`. Từ khoá tìm ảnh (EN): fir
 image.alt.en: Many fireflies glowing in a forest at night
 image.alt.vi: Rất nhiều đom đóm phát sáng trong rừng đêm
 
-#### bank q2_rock
-label.en: rock
-label.vi: hòn đá
-feedback.en: A rock cannot make any light.
-feedback.vi: Hòn đá không tự phát ra ánh sáng.
-image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth stone pebble
-image.alt.en: A smooth stone
-image.alt.vi: Hòn đá cuội
+#### bank q2_dewdrop
+label.en: dewdrop
+label.vi: giọt sương
+feedback.en: A dewdrop sparkles, but it makes no light.
+feedback.vi: Giọt sương lấp lánh nhưng không tự phát sáng.
+image.brief: [ảnh] Một giọt sương tròn lớn đọng trên ngọn lá cỏ, chụp rất gần; không tay, không chữ. Khác `tray_dew` và `explore_dew` (mạng nhện đẫm sương). Từ khoá tìm ảnh (EN): single dewdrop on grass blade macro morning sun
+image.alt.en: A big dewdrop on a blade of grass
+image.alt.vi: Một giọt sương lớn trên ngọn cỏ
 
-#### bank q2_leaf
-label.en: leaf
-label.vi: chiếc lá
-feedback.en: Leaves catch light. They do not make it.
-feedback.vi: Lá hứng ánh sáng. Lá không tự phát sáng.
-image.brief: Dùng lại hình `q1_leaves` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): fresh green leaves branch
-image.alt.en: Fresh green leaves on a branch
-image.alt.vi: Cành lá xanh tươi
+#### bank q2_moon
+label.en: moon
+label.vi: mặt trăng
+feedback.en: The Moon bounces sunlight. It makes none.
+feedback.vi: Mặt Trăng chỉ hắt ánh nắng, không tự phát sáng.
+image.brief: Dùng lại hình `explore_shapes` ở bài `he-mat-troi/mat-trang-trang-tron-trang-khuyet` (trăng khuyết lúc hoàng hôn). Khác `q1_moon` (trăng tròn, q1 cùng bài) và `explore_sunlit` (nửa trăng, hình câu w3). Từ khoá tìm ảnh (EN): crescent moon sunset
+image.alt.en: A crescent moon at sunset
+image.alt.vi: Trăng khuyết lúc hoàng hôn
+> Thay hai thẻ "rock", "leaf" (SK-168 B2, K11): "a tiny rock/leaf with wings" là lỗ hổng, vì chưa từng được dạy là vật hắt sáng, và hòn đá, chiếc lá chưa nằm trong bài. Hai danh từ mới là vật hắt ánh sáng đã dạy ở bài (giọt sương: thẻ Chơi `tray_dew`; Mặt Trăng: ô Bounced light, q1), cùng loại với đáp án "light source", không dùng "beetle" (đom đóm là bọ cánh cứng nên câu sẽ đúng). Khoá cũ `q2_rock` (mượn `w1_stone` của `ho-hap`), `q2_leaf` (mượn `q1_leaves` của `cay-song-the-nao/re-hut-nuoc`) bỏ, không bài nào mượn lại. `version` 1 → 2.
 
 ### q3
 id: c179dc06-1d62-4726-96db-fdd07b8ef378
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which of these make their own light?
 prompt.vi: Những thứ nào tự phát ra ánh sáng?
@@ -463,15 +464,16 @@ image.brief: [ảnh] Một cụm nấm nhỏ phát sáng xanh lục trên khúc 
 image.alt.en: Little mushrooms glowing green on a log
 image.alt.vi: Những cây nấm nhỏ phát sáng xanh trên khúc gỗ
 
-#### option q3_shell
+#### option q3_beetle
 correct: false
-feedback.en: A shiny shell bounces light. It makes none.
-feedback.vi: Vỏ ốc óng ánh chỉ hắt ánh sáng lại.
-label.en: a shiny seashell
-label.vi: vỏ ốc óng ánh
-image.brief: [ảnh] Mặt trong một vỏ trai hay vỏ bào ngư óng ánh xà cừ nhiều màu, chụp gần dưới nắng; không tay, không chữ. Từ khoá tìm ảnh (EN): mother of pearl abalone shell shiny close up
-image.alt.en: The shiny, pearly inside of a seashell
-image.alt.vi: Mặt trong vỏ ốc óng ánh xà cừ
+feedback.en: A shiny beetle bounces light. It makes none.
+feedback.vi: Bọ cánh cứng óng ánh chỉ hắt ánh sáng lại.
+label.en: a shiny beetle
+label.vi: bọ cánh cứng óng ánh
+image.brief: [ảnh, khác thẻ Chơi `tray_beetle`] Một con bọ cánh cứng xanh óng ánh, nhìn từ trên, nền trắng, chụp gần; không tay người, không ghim tiêu bản, không chữ. Khác ảnh `tray_beetle` (bọ xanh lục trên lá). Từ khoá tìm ảnh (EN): shiny jewel beetle white background close up
+image.alt.en: A shiny green beetle
+image.alt.vi: Con bọ cánh cứng xanh óng ánh
+> Thay "a shiny seashell" (SK-168 B3, K11: vỏ ốc chưa dạy). Bọ cánh cứng óng ánh đã dạy ở thẻ Chơi `tray_beetle`.
 
 #### option q3_waves
 correct: true
@@ -482,15 +484,16 @@ image.alt.en: Waves glowing blue on a beach at night
 image.alt.vi: Sóng phát sáng xanh lam trên bãi biển đêm
 > Nối *Đại dương* bài 8 (sinh vật phù du). [CẦN KIỂM] Ánh sáng do tảo đơn bào phát quang khi bị khuấy động. Nguồn (chưa mở): NOAA Ocean Service, "What is bioluminescence?", https://oceanservice.noaa.gov/facts/bioluminescence.html; Smithsonian Ocean, "Bioluminescence".
 
-#### option q3_ice
+#### option q3_mountain
 correct: false
-feedback.en: Ice sparkles in sun, but it makes no light.
-feedback.vi: Băng lấp lánh trong nắng nhưng không tự phát sáng.
-label.en: a sparkling icicle
-label.vi: cột băng lấp lánh
-image.brief: [ảnh] Một cột băng trong suốt rủ xuống từ cành cây, nắng chiếu xuyên qua làm lấp lánh, nền trời xanh, chụp gần; không mái nhà, không người, không chữ. Bài 4 dùng lại làm thẻ Chơi `tray_icicle`. Từ khoá tìm ảnh (EN): clear icicle hanging from branch sunlight
-image.alt.en: A clear icicle sparkling in the sun
-image.alt.vi: Cột băng trong suốt lấp lánh dưới nắng
+feedback.en: Snow shines in sun, but it makes no light.
+feedback.vi: Tuyết sáng dưới nắng nhưng không tự phát sáng.
+label.en: a snowy mountain
+label.vi: núi tuyết
+image.brief: [ảnh, khác thẻ `tray_snow` và hình câu q6] Dãy núi phủ tuyết trắng nhiều đỉnh, nhìn từ trên cao, chụp xa; không người, không cáp treo, không chữ. Khác `tray_snow` (một đỉnh núi tuyết). Từ khoá tìm ảnh (EN): snow covered mountain range aerial
+image.alt.en: A range of snowy mountains
+image.alt.vi: Dãy núi phủ tuyết
+> Thay "a sparkling icicle" (SK-168 B3, K11: cột băng chưa dạy). Núi tuyết đã dạy ở thẻ Chơi `tray_snow` và ô Bounced light ("water and snow"). **Khoá cũ `q3.q3_ice` (cột băng) còn được bài 04 (`tray_icicle`) và bài 05 (`q3_ice`) mượn: đã sửa brief ở hai bài ấy, chủ ảnh cột băng chuyển sang `04` `tray_icicle`, bài 05 trỏ về `04`. Designer chuyển file ảnh sang khoá `tray_icicle` của bài 04 (hay giữ khoá cũ trong JSON tới khi `same_as` đổi), không để `same_as` chết.** `version` của q3: 1 → 2.
 
 ### q4
 id: 983a51e8-a4f4-4a91-9703-8c5c97ca51d8
@@ -656,8 +659,8 @@ image.alt.vi: Những đốm sáng xanh nhỏ phủ kín trần hang
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt:** không có hình mới; w2 mượn bốn hình giấy cắt của *Thí nghiệm: cây thiếu một thứ thì sao?*.
-- **Ảnh mới cần tìm (mười bốn):** ô Học `explore_sun` (Mặt Trời lặn mờ trên biển), `explore_lightning`, `explore_living` (đom đóm phơi sáng), `explore_bounced` (nắng lấp lánh trên biển); thẻ Chơi `tray_firefly`, `tray_lava`, `tray_storm`, `tray_beetle`, `tray_snow`; hình câu q3 (rừng tối); lựa chọn `q3_mushroom`, `q3_shell`, `q3_waves`, `q3_ice`, `q4_rainbow`; thẻ `glowworm_card`.
-- **Ảnh mượn:** `explore_dark`, `arrange_starry` (bài 1); bốn hình giấy cắt *Thí nghiệm: cây thiếu một thứ*; `explore_sunlit` (*Mặt Trăng tròn khuyết*); `q1_cloud` (*Nhật thực*; SK-117 lô 3, khoá cũ `tray_cloud_sun`); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `tray_still_lake` (*Không khí ở quanh ta*); `w1_stone` (*Vì sao ta phải thở*); `q1_leaves` (*Rễ hút nước*); `tray_sunlight` (*Lá làm thức ăn cho cây*); `explore_glow` (*Biển sâu tối tăm*); `explore_dew` (*Sương, mây và giọt nước*).
+- **Ảnh mới cần tìm (mười bốn):** ô Học `explore_sun` (Mặt Trời lặn mờ trên biển), `explore_lightning`, `explore_living` (đom đóm phơi sáng), `explore_bounced` (nắng lấp lánh trên biển); thẻ Chơi `tray_firefly`, `tray_lava`, `tray_storm`, `tray_beetle`, `tray_snow`; hình câu q3 (rừng tối); lựa chọn `q3_mushroom`, `q3_beetle`, `q3_waves`, `q3_mountain`, `q4_rainbow` (SK-168 B3: `q3_beetle`, `q3_mountain` thay `q3_shell`, `q3_ice`); thẻ từ `q2_dewdrop`, `q2_moon` (SK-168 B2); thẻ `glowworm_card`.
+- **Ảnh mượn:** `explore_dark`, `arrange_starry` (bài 1); bốn hình giấy cắt *Thí nghiệm: cây thiếu một thứ*; `explore_sunlit` (*Mặt Trăng tròn khuyết*); `q1_cloud` (*Nhật thực*; SK-117 lô 3, khoá cũ `tray_cloud_sun`); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `tray_still_lake` (*Không khí ở quanh ta*); `tray_sunlight` (*Lá làm thức ăn cho cây*); `explore_glow` (*Biển sâu tối tăm*); `explore_dew` (*Sương, mây và giọt nước*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_sun` ba (ô Học, giỏ, từ); `explore_bounced` ba (ô Học, giỏ, từ); `explore_living` hai (ô Học, thẻ `q2_source`); `explore_lightning` hai; `tray_firefly` hai (thẻ Chơi, lựa chọn q4); `tray_storm` hai (thẻ Chơi, hình câu q2 ẩn); `tray_snow` hai; `tray_lava` hai; `q3_waves` hai.
 - **Ảnh khó:** đom đóm ảnh thật hợp giấy phép (nhiều ảnh phơi sáng ở Commons, tránh ảnh ghép); nấm phát sáng (Mycena, Panellus; chọn ảnh không chỉnh màu quá đà); sóng phát sáng (nhiều ảnh Maldives, California). Hang ấu trùng phát sáng: ưu tiên ảnh Commons hay của cơ quan bảo tồn.
 - **An toàn:** ảnh Mặt Trời chỉ lúc lặn, mờ qua mây; không ảnh người nhìn Mặt Trời; không lửa trại, không nến.
@@ -673,4 +676,4 @@ image.alt.vi: Những đốm sáng xanh nhỏ phủ kín trần hang
 - **Từ khoá `light_source`:** term hai chữ "light source"; key dùng gạch dưới.
 - **Màn Chơi, ví dụ để kiểm:** đặt Núi tuyết vào "Makes light" → Kiểm tra → thẻ về kho, in `feedback` "Snow is bright in sun. What about at night?"; đặt lại đúng → `done`.
 - **Giọng đọc:** nghe thử VI "dung nham", "xà cừ", "loé", "ấu trùng"; EN "lava", "glowworm", "beetle".
-- **Từ EN có thể ngoài Starters/Movers:** light source, glow, sparkle, lava, lightning, firefly, beetle, seashell, icicle, glowworm.
+- **Từ EN có thể ngoài Starters/Movers:** light source, glow, sparkle, lava, lightning, firefly, beetle, dewdrop, glowworm.

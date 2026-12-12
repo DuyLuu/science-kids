@@ -413,8 +413,8 @@ label.vi: đất
 feedback.en: Soil is the top layer where plants grow.
 feedback.vi: Đất là lớp trên cùng, nơi cây mọc.
 image.brief: Dùng lại hình `tray_red_soil` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): red soil field Vietnam basalt
-image.alt.en: Red soil in a field
-image.alt.vi: Đất đỏ trên ruộng
+image.alt.en: Red soil on a dirt path
+image.alt.vi: Đất đỏ trên đường đất
 
 #### bank q2_lava
 label.en: lava

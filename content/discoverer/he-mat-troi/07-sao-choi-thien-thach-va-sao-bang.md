@@ -465,8 +465,9 @@ version: 1
 dok: 2
 prompt.en: Which one could you hold in your hand?
 prompt.vi: Thứ nào em có thể cầm trên tay?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `soil` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): hand holding garden soil
 image.alt.en: Garden soil in a hand
 image.alt.vi: Nắm đất vườn trong lòng bàn tay

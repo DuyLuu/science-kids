@@ -45,8 +45,8 @@ note: Bài một (*Lưới thức ăn*): ý chính ba; câu q6 gắn key (Na ch�
 id: 048cf7d6-8de5-466a-b1f7-f8f16c38b56c
 statement.en: Predators are bad for nature.
 statement.vi: Con săn mồi có hại cho thiên nhiên.
-correction.en: Predators help keep nature in balance.
-correction.vi: Con săn mồi giúp giữ thiên nhiên cân bằng.
+correction.en: Predators eat some prey, so nature stays in balance.
+correction.vi: Con săn mồi ăn bớt con mồi, nên thiên nhiên giữ được cân bằng.
 > [CẦN KIỂM] Trẻ xem con săn mồi là "kẻ xấu", muốn bỏ chúng để cứu con mồi (Allen 2010; chưa tra lại). Nguồn khoa học: U.S. National Park Service, "Wolf reintroduction changes ecosystem in Yellowstone"; Encyclopaedia Britannica, "Predation".
 note: Bài hai (*Săn mồi và cân bằng tự nhiên*): ý chính ba; câu q6 gắn key, **Na nói đúng** ("Without lynx, hares could eat too much grass.", đáp án Đúng; SK-160 đổi từ cáo và thỏ sang linh miêu và thỏ rừng cho khớp ô Học): bé còn giữ ý sai sẽ chọn "Na chưa đúng". Nháp AI 03/12/2026.
 
@@ -72,8 +72,8 @@ note: Bài bốn (*Con người thay đổi nơi sống*): ý chính ba; câu q4
 id: 306c5b47-e590-4288-b0c5-d36d54710065
 statement.en: Only animals can be in danger.
 statement.vi: Chỉ con vật mới có thể gặp nguy hiểm.
-correction.en: Plants can be in danger too.
-correction.vi: Cây cũng có thể gặp nguy hiểm.
+correction.en: Many orchids were picked, so plants can be in danger.
+correction.vi: Nhiều cây lan bị hái, nên cây cũng có thể gặp nguy hiểm.
 > [CẦN KIỂM] "Plant blindness": trẻ (và người lớn) ít để ý cây, nghĩ "loài nguy cấp" là con vật (Wandersee và Schussler 1999; chưa tra lại). Nguồn khoa học: IUCN Red List, "Plants"; Royal Botanic Gardens Kew, "State of the World's Plants and Fungi".
 note: Bài năm (*Loài đang gặp nguy hiểm*): ô `explore_plants`; câu q6 gắn key, **Na nói đúng** ("Some orchids are in danger. People picked too many.", đáp án Đúng). Bài sáu câu w1 hỏi lại (lan hài, không gắn key). Nháp AI 03/12/2026.
 
@@ -193,9 +193,9 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | 1 · `01-luoi-thuc-an.md` | Food webs · Lưới thức ăn | Cây và rong biển là sinh vật sản xuất · con vật là sinh vật tiêu thụ · nhiều chuỗi nối thành lưới | `one_food_only` · chưa đúng | food_web, producer, consumer · grassland | `krill_card` |
 | 2 · `02-san-moi-va-can-bang-tu-nhien.md` | Predators, prey and balance · Săn mồi và cân bằng tự nhiên | Con săn mồi và con mồi · nhiều mồi thì thú săn đông lên · có thú săn, con mồi không ăn hết cây cỏ | `predators_are_bad` · **đúng** | predator, prey, balance · hare | `wolf_card` |
 | 3 · `03-khi-mot-loai-bien-mat.md` | When a species disappears · Khi một loài biến mất | Loài là một kiểu sinh vật · mất một loài làm nhiều loài khác thay đổi · loài quay về thì loài khác hồi phục | `one_loss_changes_nothing` · chưa đúng | species, disappear, kelp · sea_urchin | `sea_otter_card` |
-| 4 · `04-con-nguoi-thay-doi-noi-song.md` | People change habitats · Con người thay đổi nơi sống: rừng, sông, biển | Nơi sống cho thức ăn, nước, chỗ trú · chặt rừng thì con vật mất nhà · rác và nước bẩn hại sông, biển | `litter_disappears` · chưa đúng | habitat, pollution, litter · bare | `beaver_card` |
+| 4 · `04-con-nguoi-thay-doi-noi-song.md` | People change habitats · Con người thay đổi nơi sống: rừng, sông, biển | Thức ăn, nước, chỗ nấp tạo nên nơi sống · chặt rừng thì con vật mất nhà · rác và nước bẩn hại sông, biển | `litter_disappears` · chưa đúng | habitat, pollution, litter · bare | `beaver_card` |
 | 5 · `05-loai-dang-gap-nguy-hiem.md` | Living things in danger · Loài đang gặp nguy hiểm | Còn rất ít là gặp nguy hiểm · mất nơi sống hay bị bắt, hái quá nhiều · được giúp thì quay về | `only_animals_endangered` · **đúng** | endangered, rare, wild · orchid | `pangolin_card` |
-| 6 · `06-giu-thien-nhien.md` | Protecting nature · Giữ thiên nhiên: khu bảo tồn và trồng rừng | Khu bảo tồn giữ nơi sống · trồng cây bản địa giúp rừng mọc lại · nơi sống quay về thì cả lưới quay về | `lost_forest_forever` · chưa đúng | nature_reserve, replant, native · mangrove | `cassowary_card` (**`rare`**) |
+| 6 · `06-giu-thien-nhien.md` | Protecting nature · Giữ thiên nhiên: khu bảo tồn và trồng rừng | Nơi hoang dã được giữ an toàn trong khu bảo tồn · trồng cây bản địa giúp rừng mọc lại · nơi sống quay về thì cả lưới quay về | `lost_forest_forever` · chưa đúng | nature_reserve, replant, native · mangrove | `cassowary_card` (**`rare`**) |
 
 - **Na nói đúng:** bài 2 và bài 5 (hai bài, không liền nhau, như #11, #12, #13).
 - Thẻ `rare`: chỉ bài 6 (capstone).

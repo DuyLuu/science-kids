@@ -344,7 +344,7 @@ image.alt.vi: Cỏ cao ngả rạp theo gió
 ### q2
 id: 9c382ce6-e0b1-43f2-8959-43a46a17b046
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -358,8 +358,8 @@ hint.en: Think of the camels' long necks on the sand.
 hint.vi: Em nghĩ tới những cái cổ dài của lạc đà trên cát.
 explanation_correct.en: Yes! The edge of a shadow is its outline.
 explanation_correct.vi: Đúng rồi! Mép của bóng là đường viền của nó.
-explanation_wrong.en: The answer is outline. Shadows have no colour or smell.
-explanation_wrong.vi: Đáp án là đường viền. Bóng không có màu hay mùi.
+explanation_wrong.en: The answer is outline. Colour and size are not the edge.
+explanation_wrong.vi: Đáp án là đường viền. Màu sắc và kích thước không phải là mép bóng.
 > Câu Từ mới (SK-047): ô trống là từ core `outline`. Ba thẻ cùng là danh từ. Hình câu hỏi app ẩn.
 > dựa trên ô Same shape (ví dụ hai: "the edge of the shadow is its outline"; ví dụ ba: bóng không có màu). `version` 1 → 2 (SK-158): câu hỏi đổi từ "same {1} as the thing" sang "edge of a shadow is its {1}" vì ô ba nay tả hình dạng trước, đặt tên `outline` sau. Đáp án vẫn `q2_outline`, ba thẻ giữ.
 
@@ -379,14 +379,15 @@ image.brief: Dùng lại hình `q1_flower` ở bài `cay-song-the-nao/re-hut-nuo
 image.alt.en: A red flower on a green plant
 image.alt.vi: Bông hoa đỏ trên cây xanh
 
-#### bank q2_smell
-label.en: smell
-label.vi: mùi
-feedback.en: Noses smell things. Shadows have no smell.
-feedback.vi: Mũi ngửi được mùi. Bóng không có mùi.
-image.brief: [ảnh] Một con cáo cúi mũi đánh hơi trên nền tuyết hay cỏ, chụp ngang tầm thấp; không người, không chữ. Từ khoá tìm ảnh (EN): fox sniffing ground nose down
-image.alt.en: A fox sniffing the ground with its nose
-image.alt.vi: Con cáo cúi mũi đánh hơi trên mặt đất
+#### bank q2_size
+label.en: size
+label.vi: kích thước
+feedback.en: Size is how big a shadow is, not its edge.
+feedback.vi: Kích thước là bóng to hay nhỏ, không phải mép bóng.
+image.brief: Dùng lại hình `explore_closer` (giấy cắt: bướm đêm gần đèn pin, bóng to; gần vách, bóng nhỏ; ô Closer to light dạy bóng to nhỏ đổi theo khoảng cách). Nếu `images check` báo vượt ba chỗ trong bài (và bài `06` mượn) thì vẽ một hình giấy cắt khác cùng ý: hai cái bóng cùng một vật, một to một nhỏ, không chữ. Từ khoá tìm ảnh (EN): small and large shadow of same object
+image.alt.en: A moth near a torch, then near the wall
+image.alt.vi: Bướm đêm gần đèn pin, rồi gần vách hang
+> Thay thẻ "smell" (SK-168 B7, K11: bóng "có mùi" vô nghĩa, bé gạt được không cần học; câu hỏi nay chọn giữa mép/màu/kích thước của bóng, cùng loại). "Size" nối ô Closer to light (bóng to nhỏ theo khoảng cách); câu chính ô ghi "bigger" nên giải thích dùng "how big". Khoá cũ `q2_smell` (cáo đánh hơi) còn **bài 06 mượn** (`06` `q2_smell`, B8 cũng đổi): designer giữ khoá cho tới khi 06 xong. `version` 2 → 3.
 
 ### q3
 id: 9540b3f0-b8c8-4649-9746-ce781d2b053d
@@ -395,8 +396,9 @@ version: 1
 dok: 2
 prompt.en: Opaque things block light. Which makes the darkest shadow?
 prompt.vi: Vật chắn sáng chặn ánh sáng. Thứ nào tạo ra bóng tối nhất?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (SK-166 `multi_choice_single_correct`).
 image.brief: Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cloud shadows on dry brown hills
 image.alt.en: Dark cloud shadows on dry brown hills
 image.alt.vi: Bóng mây tối trên đồi nâu khô
@@ -423,7 +425,7 @@ feedback.en: Clear ice is not opaque. Its shadow is very faint.
 feedback.vi: Băng trong không phải vật chắn sáng. Bóng của nó rất nhạt.
 label.en: a clear icicle
 label.vi: cột băng trong
-image.brief: Dùng lại hình `q3_ice` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien`. Từ khoá tìm ảnh (EN): clear icicle hanging from branch sunlight
+image.brief: Dùng lại hình `tray_icicle` ở bài `anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua` (SK-168 B3: bài `02` đổi lựa chọn, chủ ảnh cột băng chuyển về bài `04`). Từ khoá tìm ảnh (EN): clear icicle hanging from branch sunlight
 image.alt.en: A clear icicle sparkling in the sun
 image.alt.vi: Cột băng trong suốt lấp lánh dưới nắng
 
@@ -615,8 +617,8 @@ image.alt.vi: Con diệc đen xoè cánh thành chiếc ô
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E:** ô Học `explore_closer` (4:3, hai nửa); bốn thẻ Chơi vuông (bướm đêm ở bốn khoảng cách, **không vẽ bóng**); hình câu q4 và bốn thẻ `q4_*` (mây trôi qua đồng, bóng mây ngay bên dưới, mây trôi trái sang phải); hình câu q5 (ếch sát đèn pin, không vẽ bóng). Đèn pin luôn **nằm trên tảng đá**, không tay cầm, chiếu vào vách.
-- **Ảnh mới cần tìm (bảy):** ô Học `explore_block` (cây keo giữa đồng khô), `explore_cloud` (bóng mây trên đồi nâu khô), `explore_shape` (bóng lạc đà); thẻ `q2_smell` (cáo đánh hơi); hình câu q6 (đàn dơi); từ `shade` (bò nghỉ dưới bóng cây); thẻ `black_heron_card`.
-- **Ảnh mượn:** bài 4 `explore_opaque`, `explore_jelly`, `tray_wing`, `tray_trunk`, `tray_tortoise`, `tray_mist`; bài 2 `q3_ice`; bài 1 `arrange_noon`, `arrange_starry`; *Thí nghiệm: cây thiếu một thứ* `explore_fair`; *Nước bay hơi* `tray_rain`; *Lá làm thức ăn cho cây* `tray_air`, `explore_recall`; *Rễ hút nước* `q1_flower`.
+- **Ảnh mới cần tìm (bảy):** ô Học `explore_block` (cây keo giữa đồng khô), `explore_cloud` (bóng mây trên đồi nâu khô), `explore_shape` (bóng lạc đà); thẻ `q2_smell` (cáo đánh hơi; SK-168 B7 đổi thẻ q2 thành `q2_size` mượn `explore_closer`, giữ khoá `q2_smell` tới khi bài 06 xong B8); hình câu q6 (đàn dơi); từ `shade` (bò nghỉ dưới bóng cây); thẻ `black_heron_card`.
+- **Ảnh mượn:** bài 4 `explore_opaque`, `explore_jelly`, `tray_wing`, `tray_trunk`, `tray_tortoise`, `tray_mist`, `tray_icicle` (SK-168: trước mượn `q3_ice` bài 2); bài 1 `arrange_noon`, `arrange_starry`; *Thí nghiệm: cây thiếu một thứ* `explore_fair`; *Nước bay hơi* `tray_rain`; *Lá làm thức ăn cho cây* `tray_air`, `explore_recall`; *Rễ hút nước* `q1_flower`.
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_block` ba (ô Học, lựa chọn q1, từ shadow); `explore_shape` ba (ô Học, thẻ q2, từ outline); `explore_cloud` ba (ô Học, hình câu q3 ẩn, từ cast). Mọi ảnh khác một chỗ.
 - **Ảnh khó:** bóng lạc đà chụp từ trên cao (nhiều ảnh có người cưỡi; chọn ảnh người rất nhỏ hay thay bằng bóng hươu cao cổ); diệc đen xoè cánh (ảnh Commons có, xem giấy phép).
 - **Đúng khoa học:** bóng ngả ngược phía Mặt Trời; bóng mây nằm ngay dưới mây theo hướng nắng; dơi trong ảnh có ánh sáng (ảnh chụp cần ánh sáng) nhưng câu nói về hang tối hoàn toàn.

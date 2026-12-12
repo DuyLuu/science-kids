@@ -589,9 +589,9 @@ feedback.en: Hen's eggs are new, not turned to rock.
 feedback.vi: Trứng gà là trứng mới, chưa hoá đá.
 label.en: hen's eggs
 label.vi: trứng gà
-image.brief: [ảnh] Mấy quả trứng gà màu trắng ngà và nâu xếp trong rổ mây lót vải đỏ, chụp gần, cắt sát đám trứng; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): chicken eggs in basket
-image.alt.en: Hen's eggs in a basket
-image.alt.vi: Trứng gà trong rổ
+image.brief: [ảnh] Mấy quả trứng gà nâu xếp trên rơm, chụp gần, cắt sát đám trứng (`Eggs (5237987733).jpg`, Wikimedia Commons, CC BY 2.0); không có tay người, không có chữ. (SK-168 A9, theo SK-166 G2: ảnh mới thay ảnh cũ "rổ mây lót vải đỏ" bị nhỏ.) Từ khoá tìm ảnh (EN): chicken eggs in straw
+image.alt.en: Brown eggs in straw
+image.alt.vi: Trứng nâu trên rơm
 
 #### option q4_rock_eggs
 correct: true
@@ -777,7 +777,7 @@ image.alt.vi: Phân khủng long hoá thạch
 - **Cùng khung, cùng kiểu trong một câu:** q1 (cát, bùn, đá trên nền trơn), q5 (cùng một khúc xương ở ba chỗ), các lựa chọn của w1 (ba tranh nền kem của kệ Chơi bài hai).
   - Câu q3 và q5 (10/11): trước đây đáp án đúng là hình vẽ duy nhất giữa hai ảnh chụp. Đã xử lý 10/11 tối: designer vẽ thêm q3_dig, q3_museum, q5_grass, q5_dog cùng nét, nên ba lựa chọn của mỗi câu đều là hình vẽ. Chữ của hai câu không đổi; alt q3_museum đổi theo hình.
 - **Kệ Chơi** chín hình cùng khung, mỗi hình một vật (SK-079: còn tám thẻ, bỏ `tray_rock_tooth`). Ba thẻ giỏ "Không phải hoá thạch" (trước là món bẫy) cố ý giống thẻ hoá thạch: dấu chân chó trên cát ướt chụp cùng góc từ trên xuống như `tray_rock_print` (không dùng dấu chân chim, rà chữ tester 9/11 N4); xương gà chụp gần như xương hoá thạch. Đừng vẽ ba món bẫy khác hẳn kiểu.
-- **Gần với trẻ Việt Nam:** cây vạn tuế (w3), ếch trên lá sen, con trâu, xương gà, trứng gà trong rổ, cánh đồng lúa Việt Nam. Ảnh Duy duyệt (SK-033) không có sân chùa, mâm cơm hay rặng tre như brief đầu. Ảnh bảo tàng ở Việt Nam nếu có ảnh dùng được [CẦN KIỂM].
+- **Gần với trẻ Việt Nam:** cây vạn tuế (w3), ếch trên lá sen, con trâu, xương gà, trứng gà trong ổ rơm (SK-168), cánh đồng lúa Việt Nam. Ảnh Duy duyệt (SK-033) không có sân chùa, mâm cơm hay rặng tre như brief đầu. Ảnh bảo tàng ở Việt Nam nếu có ảnh dùng được [CẦN KIỂM].
 - **Ảnh cần tìm (hai mươi bảy; rà chéo 9/11):**
   - Khởi động (một): cảnh bờ biển thời khủng long (câu w1). Ba lựa chọn w1, con gà (w2), cây vạn tuế và ba lựa chọn w3 đều dùng lại bài một, bài hai.
   - Học (hai): ba khung `explore_forms` (tính một bức; designer tự vẽ 10/11); bộ xương khủng long ba sừng cho nửa trái `explore_pictures`. `explore_bones` dùng lại bộ xương khủng long bạo chúa của bài một; `explore_tracks` dùng lại một ảnh của kệ Chơi (`tray_rock_trackway`), không còn ghép hai ảnh (rà chữ 9/11, tester n11).

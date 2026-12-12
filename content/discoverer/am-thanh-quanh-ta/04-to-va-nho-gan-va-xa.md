@@ -288,12 +288,12 @@ image.alt.vi: Con hươu nhỏ ở bìa rừng, xa thác hơn
 ## Quiz
 
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, **hai** đáp án đúng), `order_sequence` (q4, bốn thẻ giấy cắt), `true_false` (q5 Sai, q6 Sai lời Na).
-> Ảnh hiện trong lượt không lặp: w1 `explore_far` (bài 3); w2 ba ảnh *Nguồn sáng trong tự nhiên*; q1 ba ảnh mượn; q2 ba ảnh; q3 bốn ảnh; q4 bốn hình giấy cắt; q5 `explore_count`; q6 `explore_thunder`.
+> Ảnh hiện trong lượt không lặp: w1 `explore_far` (bài 3); w2 ba ảnh *Nguồn sáng trong tự nhiên*; q1 ba ảnh mượn (SK-168: `q1_rain` thay `q1_moon`); q2 ba ảnh; q3 bốn ảnh; q4 bốn hình giấy cắt; q5 `explore_count`; q6 `explore_thunder`.
 
 ### q1
 id: 446e9332-da8f-4af7-b375-2b8da8bb47fd
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: What makes the boom of thunder?
 prompt.vi: Cái gì tạo ra tiếng sấm nổ vang?
@@ -307,6 +307,8 @@ explanation_correct.vi: Đúng rồi! Tia sét làm không khí nóng lên và n
 explanation_wrong.en: The answer is lightning. Thunder is the sound it makes.
 explanation_wrong.vi: Đáp án là tia sét. Tiếng sấm là âm thanh do sét tạo ra.
 > Dựa trên ô Flash, then boom (`fact`: "Lightning heats the air so fast that it booms.").
+> SK-168 (C2, K11): lựa chọn sai "the Moon" (không liên quan, loại bằng mẹo) thay bằng "heavy rain": cơn giông nào cũng có mưa to nên bé dễ nhầm là nguyên nhân; *Giông, sấm và sét* có thẻ "Water pouring down". Không dùng "mây va vào nhau": *Giông, sấm và sét* chưa dạy sấm không do mây va nhau (chỉ dạy băng trong mây cọ nhau tạo điện), nên lựa chọn ấy sẽ gây rối.
+> [CẦN KIỂM] Mưa to đi cùng cơn giông nhưng không tạo ra tiếng sấm; sấm do không khí quanh tia sét nóng lên và nở đột ngột (cùng nguồn với `fact` ô Flash, then boom).
 > DOK 1: nhớ `fact` ô Flash, then boom và ví dụ của *Giông, sấm và sét*. Hình câu hỏi app ẩn. Designer kiểm lại từ khoá ảnh gốc `explore_cloud` (dòng ở đây là từ khoá chung).
 
 #### option q1_lightning
@@ -327,15 +329,15 @@ image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ k
 image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
 
-#### option q1_moon
+#### option q1_rain
 correct: false
-feedback.en: The Moon is far away and silent.
-feedback.vi: Mặt Trăng ở rất xa và im lặng.
-label.en: the Moon
-label.vi: Mặt Trăng
-image.brief: Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA
-image.alt.en: A bright full Moon in a black sky
-image.alt.vi: Trăng tròn sáng trên nền trời đen
+feedback.en: Storms bring heavy rain, but rain does not make thunder.
+feedback.vi: Cơn giông có mưa to, nhưng mưa không tạo ra tiếng sấm.
+label.en: heavy rain
+label.vi: mưa to
+image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua` (mưa to trên nhà giữa vườn; gốc của `tray_rain`, JSON trỏ thẳng gốc). Từ khoá tìm ảnh (EN): heavy rain house garden
+image.alt.en: Heavy rain falling
+image.alt.vi: Mưa to đang rơi
 
 ### q2
 id: 60488acd-b43d-4042-a930-2c3a46487b5e
@@ -613,7 +615,7 @@ image.alt.vi: Hai con khỉ rú ngồi trên cành cây
   - Câu q4, bốn thẻ dọc khoảng 0,72:1 cùng cảnh: đồi xa dưới mây giông, con thỏ nâu phía trước: chớp loé; thỏ ngẩng nhìn khi trời sáng; vòng cung lan qua đồi; vòng cung chạm tai thỏ.
   - **Không mũi tên, không chữ, không số.** Vòng cung âm thanh như bài 1, bài 2.
 - **Ảnh mới cần tìm (sáu):** ô Học `explore_big` (thác Victoria), `explore_far` (sói nhỏ xíu tru giữa thung lũng tuyết, ban ngày), `explore_thunder` (sét chẻ nhánh trên đồng), `explore_count` (giông xa lúc hoàng hôn, không thấy tia chớp); lựa chọn `q3_snow`; thẻ `howler_monkey_card` (hai con khỉ rú ngồi, ngậm miệng).
-- **Ảnh mượn:** `explore_far` (bài 3, w1); `tray_snow`, `tray_firefly`, `tray_lava`, `explore_sun` (*Nguồn sáng trong tự nhiên*); hình câu q4 (ẩn) nay dùng lại thẻ `q4_flash`; `q1_cloud` (*Nhật thực và nguyệt thực*; SK-117 lô 3, khoá cũ `tray_cloud_sun`); `explore_cloud`, `explore_lightning` (*Giông, sấm và sét*); `w1` (*Vì sao ta phải thở*); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `tray_wolf`, `q3_butterfly`, `explore_nature` (bài 1); `tray_honey` (*Thể rắn, lỏng và khí*); `explore_recall` (*Cây thích nghi với nơi khó*).
+- **Ảnh mượn:** `explore_far` (bài 3, w1); `tray_snow`, `tray_firefly`, `tray_lava`, `explore_sun` (*Nguồn sáng trong tự nhiên*); hình câu q4 (ẩn) nay dùng lại thẻ `q4_flash`; `q1_cloud` (*Nhật thực và nguyệt thực*; SK-117 lô 3, khoá cũ `tray_cloud_sun`); `explore_cloud`, `explore_lightning` (*Giông, sấm và sét*); `w1` (*Vì sao ta phải thở*); `tray_rain` (*Giông, sấm và sét*, lựa chọn `q1_rain`; SK-168 thay `q1_moon`); `tray_wolf`, `q3_butterfly`, `explore_nature` (bài 1); `tray_honey` (*Thể rắn, lỏng và khí*); `explore_recall` (*Cây thích nghi với nơi khó*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_big` ba (ô Học, lựa chọn q3, từ loud); `explore_far` ba (ô Học, thẻ từ q2, từ quiet); `explore_thunder` ba (ô Học, hình câu q6, từ thunder); `explore_count` ba (ô Học, hình câu q5, từ distance).
 - **Đúng khoa học:** ảnh `explore_big` phải là thác Victoria (SK-159: `fact` không gọi tên thác, chỉ nói "tên địa phương của thác này nghĩa là làn khói biết gầm"; chữ đó chỉ đúng với thác Victoria, tên Mosi-oa-Tunya, nên ảnh vẫn phải đúng thác Victoria; không đổi `fact`); sét đánh xuống đồng trống, không đánh vào người, nhà, cây đơn độc; trong chuỗi q4 tia chớp và vòng âm thanh không cùng khung (ánh sáng tới trước).
 - **Màu:** Học: To và nhỏ `do_son`, Gần và xa `gi_dong`, Chớp rồi mới sấm `vang_hoe`, Đếm từng giây `cham`.

@@ -497,8 +497,9 @@ prompt.vi: Những gì có thể gây ra sóng thần?
 image.brief: Dùng lại hình `tray_sea` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): sea horizon fishing boat
 image.alt.en: The wide blue sea
 image.alt.vi: Biển xanh rộng
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (A8).
 hint.en: Remember the steps you just put in order.
 hint.vi: Em nhớ lại các bước em vừa xếp nhé.
 > SK-117 lô 4 (06/12): gợi ý cũ nói "ba bước vừa chơi" (khay cũ ba nhóm); Chơi mới có sáu ô, nên đổi chữ. Chữ Spoken đổi, **cần clip lại** EN và VI. Không đổi đáp án, DOK, lựa chọn.
@@ -507,7 +508,7 @@ explanation_correct.vi: Mảng trượt đẩy cả khối nước phía trên l
 explanation_wrong.en: Slipping plates push up the water. Rain and ships do not.
 explanation_wrong.vi: Mảng trượt đẩy nước lên. Mưa và tàu thì không.
 > SK-063: câu mới thay câu an toàn cũ ("When the classroom shakes, what is safe?"); giữ `id`, `version` 3. DOK 2: phân loại ba thứ làm biển dậy sóng, chỉ một thứ gây ra sóng thần (ý chính ba, ô Sóng thần, nhóm Mảng trượt của phần Chơi).
-> Một đáp án đúng, có chủ ý: luật phân bố MC của chủ đề (năm câu MC: bài một một đúng, bài hai ba đúng, bài ba hai đúng, bài bốn hai đúng; câu này một đúng), không số nào quá một nửa. `instruction` vẫn "Pick all the right answers." (SK-047).
+> Một đáp án đúng, có chủ ý: luật phân bố MC của chủ đề (năm câu MC: bài một một đúng, bài hai ba đúng, bài ba hai đúng, bài bốn hai đúng; câu này một đúng), không số nào quá một nửa. `instruction` "Pick the right answer or answers." (SK-168: đổi từ "Pick all…" vì chỉ một đáp án đúng; SK-047 cũ).
 > Không có núi lửa trong lựa chọn (núi lửa dưới biển cũng có thể gây sóng thần, ghi chú ở ý chính ba). Không có "gió mạnh": để dành câu q6.
 > Hình câu hỏi là biển khơi yên (bài một), không cho thấy đáy biển hay con sóng lớn. Ba lựa chọn cùng là hình vẽ.
 
@@ -819,7 +820,7 @@ image.alt.vi: Máy đo động đất vẽ đường nhấp nhô
 - **Bài khác trỏ vào bài này:** `khung-long/trai-dat-rat-lau-ve-truoc` w2 (ý chính một, không đổi); `thoi-tiet-va-thien-tai/mua-mua-bao` w2 (ý chính ba, không đổi; còn dùng lại `q1_rain`, `q1_shake`, `q4_lava`, đều giữ); `thoi-tiet-va-thien-tai/lu-lut-va-han-han` (dùng lại `q2`, giữ); `khung-long/vi-sao-khung-long-bien-mat` (dùng lại `q1_rain`, giữ); `ho-hap/moi-loai-tho-mot-kieu` (dùng lại `w2`, `q2`). Hai bài lưu kho trỏ `q3`, `tray_window` (xem Ghi chú cho hoạ sĩ).
 - **Màn Chơi, ví dụ để kiểm:** ô một sáng sẵn "Mảng chuyển động chậm". Đặt cả năm thẻ đúng thứ tự (mảng trượt đột ngột, động đất dưới biển, sóng lớn bắt đầu, sóng lớn lan qua biển, sóng vào tới bờ) rồi kiểm tra → đạt (`done`). Đổi chỗ "Động đất dưới biển" và "Sóng vào tới bờ" → lần một: bốn ô đúng khoá, hai thẻ về kho, `feedback` của hai thẻ đó đọc khi bé bấm "Nghe gợi ý".
 - **Câu q4 có hai chỗ trống** (không đổi): app có xử lý (`QuestionViews.swift` so `keys.count` với `fill.answers.count`).
-- **Câu q3 `multi_choice` một đáp án đúng:** `instruction` vẫn "Pick all the right answers." (SK-047). Luật `multi_choice_correct_spread` của chủ đề: năm câu MC, số đáp án đúng 1, 3, 2, 2, 1; không số nào quá một nửa.
+- **Câu q3 `multi_choice` một đáp án đúng:** `instruction` "Pick the right answer or answers." (SK-168; trước là "Pick all…" của SK-047). Luật `multi_choice_correct_spread` của chủ đề: năm câu MC, số đáp án đúng 1, 3, 2, 2, 1; không số nào quá một nửa.
 - **Số từ EN trên một màn** (đếm như bài một: trạng thái nhiều chữ nhất, món ví dụ ở Học không tính):
   - Học khoảng ba mươi hai từ: mục tiêu 8, hướng dẫn 3, bốn nhãn 7, câu dài nhất 9, ô Từ mới 6. Vượt ba mươi vì có ô thứ tư (như trước SK-063).
   - Khởi động và Quiz: nhiều nhất là q6 (khoảng hai mươi chín: câu hỏi 3, hướng dẫn 4, lời Na 10, hai nhãn 2, giải thích đúng 10) và q5 (khoảng hai mươi lăm).

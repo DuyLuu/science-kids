@@ -204,8 +204,9 @@ image.alt.en: A baby strawberry plant on a long runner
 image.alt.vi: Cây dâu tây con ở đầu một ngó dài
 examples.1.en: a red rose cutting grows red roses
 examples.1.vi: cành giâm hoa hồng đỏ cho hoa hồng đỏ
-examples.2.en: the baby plant has the same leaves
-examples.2.vi: cây con có lá giống hệt cây mẹ
+examples.2.en: a spider plant's babies hang from long stems
+examples.2.vi: cây con của lan chi treo trên những cọng dài
+> version giữ (SK-168 A7, K10): ví dụ 2 dạy lan chi trước q4 (`q4_spider`); ví dụ cũ "lá giống hệt cây mẹ" đã có ở câu chính và `fact`. Ví dụ 8 từ. Dữ kiện lan chi cùng [CẦN KIỂM] ở `q4_spider` (RHS; University of Wisconsin–Madison Extension).
 examples.3.en: farmers grow sweet bananas from shoots this way
 examples.3.vi: người trồng chuối lấy cây con mọc từ gốc để trồng tiếp
 > [CẦN KIỂM] Chuối trồng (giống không hạt) nhân bằng chồi con ở gốc. Nguồn: Encyclopaedia Britannica, "Banana"; FAO, "Banana propagation". Ví dụ một ngược với câu q3 (q3 hỏi hoa hồng đỏ cho hoa vàng): bé được nghe ý đúng trước khi gặp câu q3.
@@ -424,8 +425,9 @@ version: 1
 dok: 2
 prompt.en: Which one shows a new plant growing without seeds?
 prompt.vi: Hình nào cho thấy cây mới mọc lên mà không cần hạt?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: Dùng lại hình `explore_copy`. Từ khoá tìm ảnh (EN): strawberry runner baby plant rooting soil
 image.alt.en: A baby strawberry plant on a long runner
 image.alt.vi: Cây dâu tây con ở đầu một ngó dài
@@ -435,7 +437,7 @@ explanation_correct.en: Yes! The spider plant grows babies on its stems.
 explanation_correct.vi: Đúng rồi! Cây lan chi mọc cây con trên những cọng dài.
 explanation_wrong.en: Only the spider plant. Its babies hang on long stems.
 explanation_wrong.vi: Chỉ có cây lan chi. Cây con treo trên những cọng dài.
-> DOK 2: nhận ra cách mới (cây con trên cọng) từ ý chính một, ba; bé chưa thấy lan chi ở Học. **Một đáp án đúng.** Bẫy: ong mang phấn (giúp tạo hạt, bài 5) và lá mục (chất khoáng, bài 4). Câu EN chín từ. Ba lựa chọn (`option_count` cho phép hai tới sáu), ba ảnh chụp.
+> DOK 2: nhận ra cách mới (cây con trên cọng) từ ý chính một, ba; lan chi đã được dạy ở ví dụ 2 ô Giống cây mẹ (SK-168 A7), bé nhận lại hình chứ không đoán từ chưa học. **Một đáp án đúng.** Bẫy: ong mang phấn (giúp tạo hạt, bài 5) và lá mục (chất khoáng, bài 4). Câu EN chín từ. Ba lựa chọn (`option_count` cho phép hai tới sáu), ba ảnh chụp.
 
 #### option q4_spider
 correct: true

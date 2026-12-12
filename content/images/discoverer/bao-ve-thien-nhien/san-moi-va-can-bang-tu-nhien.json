@@ -227,12 +227,12 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
-        "left": 0,
-        "top": 0,
-        "width": 1,
-        "height": 0.622
+        "left": 0.2773,
+        "top": 0.5167,
+        "width": 0.7227,
+        "height": 0.4498
       },
-      "note": "SK-098 designer 1 (04/12). Openverse/Flickr (Mary Gillham Archive Project): đã mở trang gốc 04/12, CC BY 2.0. Thẻ 5:2, cắt bỏ dấu lưu trữ góc dưới trái. Bãi cỏ bị thỏ gặm trụi lộ đất, có lỗ hang thỏ; không con vật. Nguồn 1024x658."
+      "note": "SK-168 (designer 12/12): đổi crop sang phần đất cát trơ ở nửa dưới ảnh (740×296 px, 2,5:1), bỏ hai hang thỏ và vệt bóng hang; không còn hang hay lỗ đào, còn vài cây nhỏ và hòn đá. Không còn cỏ ngắn: alt đề xuất EN «Bare, bumpy ground with only a few small plants» · VI «Mặt đất trơ, chỉ còn vài cây nhỏ». Cũ: SK-098 designer 1 (04/12). Openverse/Flickr (Mary Gillham Archive Project): đã mở trang gốc 04/12, CC BY 2.0. Thẻ 5:2, cắt bỏ dấu lưu trữ góc dưới trái. Bãi cỏ bị thỏ gặm trụi lộ đất, có lỗ hang thỏ; không con vật. Nguồn 1024x658."
     },
     "q3.q3_grass": {
       "source": "Wikimedia Commons",

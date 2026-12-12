@@ -471,8 +471,9 @@ version: 2
 dok: 2
 prompt.en: A storm comes tonight, so what should Lan do now?
 prompt.vi: Tối nay bão tới, bây giờ Lan nên làm gì?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `q3` ở bài `thoi-tiet-va-thien-tai/mua-mua-bao`.
 image.alt.en: A quiet yard in the afternoon
 image.alt.vi: Sân nhà yên ả buổi chiều

@@ -41,8 +41,15 @@
       "note": "SK-096 designer 03/12: ảnh w1.w1_sand của dai-duong/ca-voi-va-rua-bien-di-xa, cắt riêng 5:2 cho thẻ ba lựa chọn; credit giữ nguyên."
     },
     "w2.w2_salt": {
-      "same_as": "q2.q2_salty",
-      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
+      "source": "Openverse/Flickr",
+      "openverse_id": "269ea883-12d0-4cc3-b551-852e2e65f416",
+      "source_url": "https://www.flickr.com/photos/12357841@N02/40054041895",
+      "file_url": "https://live.staticflickr.com/4781/40054041895_17ce179b42_b.jpg",
+      "title": "Do These Look Like Ice Cubes?",
+      "author": "Me in ME",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-168 (designer 12/12): chủ ảnh muối chuyển từ q2.q2_salty của bài can-anh-sang-de-nhin-thay (khoá đó bị bỏ). SK-148 (designer 09/12): chuyển từ dai-duong/vi-sao-nuoc-bien-man vocab.crystal (khối từ vựng bị bỏ). SK-066 (designer 23/11): tinh thể muối ăn hình khối vuông chụp rất gần trên nền tối (mô tả trang gốc: crystals of table salt); không thìa, bao bì, chữ."
     },
     "learn.explore.explore_clear": {
       "source": "Wikimedia Commons",
@@ -92,8 +99,14 @@
       "lesson": "ho-hap/vi-sao-ta-phai-tho"
     },
     "tray.tray_icicle": {
-      "same_as": "q3_ice",
-      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Icicle_On_Twig.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Icicle_On_Twig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Icicle On Twig",
+      "author": "Konstantine Gagua",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-168 (designer 12/12): chủ ảnh cột băng chuyển từ q3.q3_ice của bài nguon-sang-trong-tu-nhien (khoá đó đổi thành q3_mountain). "
     },
     "tray.tray_wing": {
       "source": "Wikimedia Commons",
@@ -194,8 +207,7 @@
       "same_as": "learn.explore.explore_translucent"
     },
     "q3.q3_ice": {
-      "same_as": "q3.q3_ice",
-      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+      "same_as": "tray.tray_icicle"
     },
     "q3.q3_fog": {
       "same_as": "tray.tray_mist"

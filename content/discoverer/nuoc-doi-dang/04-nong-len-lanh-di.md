@@ -258,7 +258,7 @@ term_keys: temperature, thermometer, boil
 ## Chơi
 
 > SK-117 lô 2 (content-editor 05/12, nháp AI): khay cũ đổi sang bảng xếp `arrange_board`, `layout: axis` lạnh → nóng, **không mốc số đo** (bậc 2, như Bảng rà). Bốn thẻ ảnh chụp, không ô mốc: bé tự xếp cả bốn nơi có nước, từ lạnh nhất tới nóng nhất. Trò chơi dùng ngay ý chính một, hai: dưới không độ C nước là băng, quanh không độ C băng đang tan, ấm thì là nước lỏng, rất nóng thì nước sủi bọt.
-> **Lệch Bảng rà** (băng → nước mát → nước ấm → nước sôi): thẻ là bốn *nơi có nước* ở bốn mức nóng, vì ảnh suối và biển nông đã là lựa chọn câu q1 (ảnh lựa chọn không được làm thẻ ở màn khác trong bài), còn nồi nước sôi không được vào Chơi (G3, chỉ ở ô Học). Thứ tự: vũng đóng băng (dưới không độ C) → băng hồ đang tan (quanh không độ C) → bãi biển nắng (nước ấm) → suối nước nóng sủi bọt (rất nóng). Không thẻ nào ghi số.
+> **Lệch Bảng rà** (băng → nước mát → nước ấm → nước sôi): thẻ là bốn *nơi có nước* ở bốn mức nóng, vì ảnh suối và biển nông đã là lựa chọn câu q1 (ảnh lựa chọn không được làm thẻ ở màn khác trong bài), còn nồi nước sôi không được vào Chơi (G3, chỉ ở ô Học). Thứ tự: vũng đóng băng (dưới không độ C) → băng sông đang tan (quanh không độ C) → bãi biển nắng (nước ấm) → suối nước nóng sủi bọt (rất nóng). Không thẻ nào ghi số.
 > Không dùng cột băng nhỏ giọt (`tray_drip`) dù hợp ý: ảnh đó là thẻ câu q2. Bỏ dung nham (ý chính ba đã có ở câu q3, q4) và cánh đồng lúa (không thấy nước).
 > Trùng một phần với câu q4 (xếp lạnh nhất → nóng nhất), nhưng khác thẻ (q4 là ba hình giấy cắt hồ băng, cánh đồng, dung nham) và khác bộ hình. Không sửa Quiz (khuôn lô 1). `id` khay cũ `eeeea0b6-…` thôi dùng. Không ảnh mới.
 
@@ -319,13 +319,13 @@ image.alt.en: A frozen puddle with icy patterns
 image.alt.vi: Vũng nước đóng băng có hoa văn
 
 #### card arrange_lake_thaw
-label.en: Melting lake ice
-label.vi: Băng hồ đang tan
+label.en: Melting river ice
+label.vi: Băng sông đang tan
 feedback.en: Ice and water side by side. Is it near zero?
 feedback.vi: Băng và nước nằm cạnh nhau. Ở đó có gần không độ C không?
 image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi` (cắt vuông 1:1, mảng băng và nước hở ở giữa khung). Từ khoá tìm ảnh (EN): ice floes river spring thaw
-image.alt.en: Ice floating on a cold lake
-image.alt.vi: Băng nổi trên mặt hồ lạnh
+image.alt.en: Ice floating on a cold river
+image.alt.vi: Băng nổi trên mặt sông lạnh
 > `feedback` mọi thẻ tối đa mười từ, hỏi cách nghĩ, không nói ô đúng.
 
 ## Quiz
@@ -401,6 +401,7 @@ explanation_correct.vi: Nhiệt độ tăng lên, nên băng bắt đầu tan.
 explanation_wrong.en: We read warm or cold from the temperature.
 explanation_wrong.vi: Ta biết ấm hay lạnh nhờ nhiệt độ.
 > dựa trên ô Thermometer (ví dụ ba "how hot or cold: its temperature, in degrees Celsius") và ô Zero degrees (ví dụ một "warmer, ice melts").
+> K11 (SK-168 E1, nhận): `wind` và `rain` là hai danh từ không phải nhiệt độ, đặt vào câu vẫn đọc được nhưng sai nghĩa. Đã dò danh từ đã dạy ở bài 1 tới 4: `heat` (*Đá sinh ra thế nào*) đặt vào "the heat rises above zero" bé có thể thấy hợp lý vì "nhiệt" và "nhiệt độ" gần nghĩa, nên câu có hai đáp án đúng; `air`, `water`, `ice` đều làm câu đúng một nửa hoặc tự mâu thuẫn ("ice melts when the ice…"). Mọi danh từ đo lường khác chưa dạy ở Discoverer. Giữ hai thẻ; hai thẻ vẫn cùng loại (danh từ về thời tiết, ảnh chụp). `version` giữ.
 > SK-152: `explanation_*` có lý do, không chép câu chính (K13). Câu Từ mới (SK-047): ô trống là từ core `temperature`. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ, cùng ảnh chụp. Gợi ý trỏ ô Nhiệt kế bằng điều nó làm, không trỏ chữ "temperature".
 
 #### bank q2_wind
@@ -447,7 +448,7 @@ explanation_correct.vi: Đá phải nóng đỏ rực. Băng tan ngay trong bàn
 explanation_wrong.en: Only the rock needs huge heat. The others melt easily.
 explanation_wrong.vi: Chỉ có đá phải rất rất nóng. Những thứ kia tan dễ dàng.
 > dựa trên ô Not all the same (ví dụ một "ice and chocolate melt in a warm hand"; ví dụ hai "rock must be red-hot to melt"). Tuyết (lựa chọn sai) không có trong ô; feedback chỉ nói tuyết tan ngày nắng dịu, không là đáp án.
-> SK-152: `explanation_correct` đối chiếu đá với băng (K13). DOK 2: so sánh mức nóng để tan của bốn vật (ý chính ba). **Một đáp án đúng** (bảng `multi_choice` ở `_topic.md`; vẫn giữ lời dặn "Chọn tất cả đáp án đúng", SK-047). Ba bẫy đều tan dễ: viên nước đá, sô-cô-la, tuyết. Bốn ảnh chụp. Hình câu hỏi không phải lựa chọn nào.
+> SK-152: `explanation_correct` đối chiếu đá với băng (K13). DOK 2: so sánh mức nóng để tan của bốn vật (ý chính ba). **Một đáp án đúng** (bảng `multi_choice` ở `_topic.md`; `instruction` "Pick the right answer or answers.", không báo số). Ba bẫy đều tan dễ: viên nước đá, sô-cô-la, tuyết. Bốn ảnh chụp. Hình câu hỏi không phải lựa chọn nào.
 
 #### option q3_ice
 correct: false

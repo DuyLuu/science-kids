@@ -195,9 +195,21 @@
     "q1.q1_high": {
       "same_as": "tray.tray_nestlings"
     },
-    "q1.q1_shiny": {
-      "same_as": "tray_snow",
-      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    "q1.q1_quiet": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SleepingGreekCat.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/SleepingGreekCat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "SleepingGreekCat",
+      "author": "Robert Calderon",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.22,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-168 (designer 12/12): khoá mới q1_quiet: mèo tam thể ngủ trên ghế sắt (3456×2304, CC BY 3.0), cắt vuông quanh đầu và thân. Mèo nằm duỗi, không cuộn tròn. Alt đề xuất: EN «A cat asleep on a chair» · VI «Chú mèo ngủ trên chiếc ghế»."
     },
     "q2": {
       "same_as": "explore_air",

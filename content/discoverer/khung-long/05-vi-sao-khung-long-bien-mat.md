@@ -477,8 +477,9 @@ dok: 2
 prompt.en: Which reptiles still live today?
 prompt.vi: Những con bò sát nào ngày nay vẫn còn?
 > SK-044 (14/11, A2): câu cũ hai câu, mười lăm tiếng; bỏ câu "Khủng long là bò sát" (ảnh da vảy của mô hình khủng long gợi ý này; `feedback` của lựa chọn khủng long ba sừng nhắc lại). Nay năm từ, chín tiếng.
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: [ảnh mô hình] Nhìn gần mô hình khủng long ba sừng cỡ thật ở công viên (Anava, Israel, cùng công viên với `tray_longneck` bài một), cắt vuông quanh diềm cổ, mắt, vai và lưng, thấy rõ da có vảy; mép dưới thấy vài gai diềm của một mô hình con nhỏ; không thấy chân; không có người, không có chữ, không có biển tên. Từ khoá tìm ảnh (EN): Triceratops model scaly skin close up
 image.alt.en: A close look at a dinosaur model's scaly skin
 image.alt.vi: Nhìn gần lớp da có vảy của mô hình khủng long

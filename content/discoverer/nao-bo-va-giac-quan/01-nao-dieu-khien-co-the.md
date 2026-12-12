@@ -472,8 +472,9 @@ version: 2
 dok: 2
 prompt.en: What does Mai's brain still do while she sleeps?
 prompt.vi: Khi Mai ngủ, bộ não vẫn làm gì?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `q1` ở bài `ho-hap/vi-sao-ta-phai-tho`
 image.alt.en: A child asleep under a mosquito net
 image.alt.vi: Bạn nhỏ ngủ trong màn

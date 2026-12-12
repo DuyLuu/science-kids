@@ -398,8 +398,9 @@ version: 1
 dok: 2
 prompt.en: You want to test light. What do you change?
 prompt.vi: Em muốn thử xem ánh sáng có quan trọng không. Em đổi thứ gì?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: Dùng lại hình `arrange_sun`.
 image.alt.en: A bushy, dark green bean plant
 image.alt.vi: Cây đậu xanh đậm, lá rậm

@@ -392,8 +392,9 @@ prompt.vi: Chạm vào tất cả những nơi là đất.
 image.brief: Dùng lại hình `surface`. Từ khoá tìm ảnh (EN): Earth from space Africa
 image.alt.en: Earth seen from space
 image.alt.vi: Trái Đất nhìn từ vũ trụ
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (A8).
 hint.en: Think of a place for walking, not swimming.
 hint.vi: Em nghĩ tới nơi để đi bộ, không phải để bơi nhé.
 > Rà chữ 9/11: gợi ý cũ "Em có thể dựng nhà ở đâu?" dẫn sang nhà nổi trên sông, bè trên hồ. SK-131 (07/12): gợi ý "Land is dry…" (dùng lại của q1) chép câu chính cũ; mới trỏ cảnh đi bộ, không bơi (K12). Dựa trên ô Land ("even an island is land").

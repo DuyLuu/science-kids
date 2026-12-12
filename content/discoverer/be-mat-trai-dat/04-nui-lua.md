@@ -325,9 +325,9 @@ label.vi: Đất đỏ
 group: tray_volcano
 feedback.en: Which kind of rock broke down into this soil?
 feedback.vi: Đất đỏ này từ loại đá nào mà thành?
-image.brief: [ảnh] Một mảnh ruộng đất đỏ ba-dan vừa được cày xới ở bang São Paulo (Brasil), chưa trồng cây, cắt sát mặt ruộng thấy rõ màu đỏ và hạt đất; còn vài chồi cỏ nhỏ, không có cây trồng, để không lẫn với cây dừa; đã cắt bỏ trời, hàng rào, cột điện; không có người, không có chữ. Không có ảnh đất đỏ ba-dan ở Tây Nguyên hợp giấy phép; tìm được thì thay ảnh này. Từ khoá tìm ảnh (EN): red soil field Vietnam basalt
-image.alt.en: Red soil in a field
-image.alt.vi: Đất đỏ trên ruộng
+image.brief: [ảnh] Một con đường đất đỏ ba-dan ở bang Paraná (Brasil), cắt sát mặt đường thấy rõ màu đỏ và hạt đất, không cây, không cỏ; đã cắt bỏ trời, hàng rào, cột điện; không có người, không có chữ. Không có ảnh ruộng đất đỏ sắc nét hợp giấy phép, cũng không có ảnh đất đỏ ba-dan ở Tây Nguyên; tìm được thì thay ảnh này. Từ khoá tìm ảnh (EN): red soil dirt road basalt
+image.alt.en: Red soil on a dirt path
+image.alt.vi: Đất đỏ trên đường đất
 > SK-033 (10/11 tối): ảnh chụp ở Brasil, không phải Tây Nguyên. [CẦN KIỂM] Designer ghi đất đỏ trong ảnh (terra roxa) hình thành từ đá ba-dan, cùng loại đất đỏ ba-dan như Tây Nguyên; chuyên môn xác nhận đất này do dung nham núi lửa thời xưa nguội lại rồi phong hoá mà thành, vì chữ của trò chơi nói núi lửa đã tắt tạo ra thứ này. Ảnh hơi nhoè (chụp từ xe đang chạy); nhờ tester xem ở ô kệ Chơi trên iPhone. Lời nhắn khi đạt đã sửa để không nói thứ trong ảnh nằm ở Việt Nam (xem dưới `messages.balanced`).
 
 #### item tray_shore_rocks

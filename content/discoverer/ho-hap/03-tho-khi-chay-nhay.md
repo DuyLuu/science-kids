@@ -404,8 +404,9 @@ version: 2
 dok: 2
 prompt.en: Which ones make you breathe faster?
 prompt.vi: Những việc nào làm em thở nhanh hơn?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction
 image.brief: Dùng lại hình `q1`. Từ khoá tìm ảnh (EN): empty schoolyard Vietnam trees
 image.alt.en: An empty schoolyard
 image.alt.vi: Sân trường vắng
@@ -590,7 +591,7 @@ term.vi: máu
 example.en: Blood takes oxygen all around your body.
 example.vi: Máu mang ô-xi đi khắp cơ thể.
 image.brief: [hình vẽ] Sơ đồ đơn giản thân một bạn nhỏ nhìn thẳng, nét mềm: trái tim ở giữa ngực, những đường mạch máu đỏ son và xanh chàm chạy ra hai tay, hai chân; không có máu chảy, không có vết thương, không vẽ nét mặt, không có chữ; nền kem trơn, cùng nét với sơ đồ đường thở của bài hai.
-image.alt.en: A body drawing with blood paths to the arms and legs
+image.alt.en: A body drawing with blood paths to arms and legs
 image.alt.vi: Hình vẽ cơ thể, các đường máu chạy tới tay chân
 > Hình tự vẽ: ảnh chụp về máu không hợp trẻ bảy đến chín tuổi (mục An toàn ở `_topic.md`). [CẦN KIỂM] Sơ đồ mạch máu đỏ, xanh là cách vẽ quy ước trong sách; máu trong cơ thể không có màu xanh. Nếu chuyên môn thấy dễ hiểu nhầm thì vẽ toàn màu đỏ son.
 

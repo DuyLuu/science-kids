@@ -495,8 +495,9 @@ version: 1
 dok: 2
 prompt.en: Where do landslides happen most often?
 prompt.vi: Sạt lở đất hay xảy ra ở đâu?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `tray_dark_base` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): shelf cloud storm approaching field
 image.alt.en: Dark clouds rolling in
 image.alt.vi: Mây đen ùn ùn kéo tới
@@ -506,7 +507,7 @@ explanation_correct.en: Soil slides down steep land, so flat land rarely slides.
 explanation_correct.vi: Đất trượt xuống ở nơi dốc, nên nơi bằng phẳng hiếm khi sạt.
 explanation_wrong.en: Steep mountainsides slide most; flat places rarely do.
 explanation_wrong.vi: Sườn núi dốc hay sạt nhất, nơi bằng phẳng ít khi sạt.
-> DOK 2: phân loại bốn cảnh theo độ dốc. Một đáp án đúng (luật phân bố MC của chủ đề, `_topic.md`); `instruction` vẫn là "Pick all the right answers." (SK-047). Ba lựa chọn sai là ba nơi bằng phẳng bé quen. Bốn nhãn cùng dạng cụm danh từ số nhiều.
+> DOK 2: phân loại bốn cảnh theo độ dốc. Một đáp án đúng (luật phân bố MC của chủ đề, `_topic.md`); `instruction` là "Pick the right answer or answers." (SK-168; trước SK-047 là "Pick all the right answers."). Ba lựa chọn sai là ba nơi bằng phẳng bé quen. Bốn nhãn cùng dạng cụm danh từ số nhiều.
 > Hình câu hỏi là mây đen kéo tới (sắp mưa lớn), không cho thấy nơi nào dốc.
 
 #### option q3_field

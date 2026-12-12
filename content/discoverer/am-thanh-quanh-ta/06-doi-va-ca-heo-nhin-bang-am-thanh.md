@@ -135,10 +135,11 @@ label.vi: Tiếng vọng là gì?
 color: cham
 sentence.en: Sound can bounce off a wall, like a ball.
 sentence.vi: Âm thanh có thể dội lại từ vách, như quả bóng.
-fact.en: Bat clicks are often too high for people to hear.
-fact.vi: Tiếng lách cách của dơi thường cao tới mức người không nghe được.
+fact.en: A shout in a big, empty room can come back.
+fact.vi: Tiếng hét trong căn phòng lớn, trống trải có thể vọng lại.
+> SK-168 (C7): `fact` cũ (tiếng dơi quá cao, người không nghe) lệch ý ô (âm thanh dội lại, tiếng vọng). `fact` mới nói đúng ý ô bằng cảnh quen, không trùng ví dụ ô (dơi, bướm đêm) và không trùng bài 7 (hang, núi). Ảnh ô là hình giấy cắt dơi và vách đá; `fact` nói về căn phòng nên không tả ảnh, chấp nhận vì `fact` đứng cạnh câu chính "âm thanh dội lại từ vách". `version` giữ (SK-168): chỉ đổi `fact`.
+> [CẦN KIỂM] Tiếng hét trong căn phòng lớn, trống, tường cứng (hội trường, nhà thờ, phòng tập) dội lại thành tiếng vọng. Nguồn (chưa mở): BBC Bitesize KS3 "Reflection of sound"; Encyclopaedia Britannica, "Echo".
 > [CẦN KIỂM] So sánh mới (K4): âm thanh dội lại từ vách giống quả bóng nảy lại khỏi tường. Chỗ khác thật: âm thanh không phải vật, nhưng cũng "bật" lại khi gặp vách cứng; ví dụ dưới nói rõ đó là tiếng vọng. Nguồn (chưa mở): BBC Bitesize KS3 "Reflection of sound"; Encyclopaedia Britannica, "Echo".
-> [CẦN KIỂM] Phần lớn tiếng định vị của dơi là siêu âm, cao hơn ngưỡng tai người. Nguồn (chưa mở): Bat Conservation International, "Echolocation"; Encyclopaedia Britannica, "Echolocation". Nối bài 5 (rung nhanh, tiếng cao).
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), khung Học: đêm tím sẫm; một con dơi giấy cắt bay bên trái, miệng mở; bên phải một vách đá xám; giữa dơi và vách là các vòng cung giấy mảnh màu vàng hoe toả từ miệng dơi, sát vách thì có các vòng cung màu chàm quay ngược về phía dơi. Không chữ, không mũi tên, không số. Từ `echo` dùng lại (hai chỗ).
 image.alt.en: A bat's sound rings bouncing back from a rock wall
 image.alt.vi: Vòng âm thanh của dơi dội lại từ vách đá
@@ -352,7 +353,7 @@ image.alt.vi: Đại bàng lượn trên trời, cánh dang thẳng
 ### q2
 id: b6e5c1a9-9c08-4727-b1e4-d4b610d0e26d
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -368,7 +369,8 @@ explanation_correct.en: Yes! Clicks bounce back, so bats hear echoes.
 explanation_correct.vi: Đúng rồi! Tiếng lách cách dội lại, nên dơi nghe được tiếng vọng.
 explanation_wrong.en: Echo. A click bounces back, so the bat hears it.
 explanation_wrong.vi: Đáp án là tiếng vọng. Tiếng lách cách dội lại nên dơi nghe được.
-> dựa trên ô What is an echo? (ví dụ ba: dơi nghe tiếng vọng quay về). Câu Từ mới (SK-047): ô trống là từ core `echo`. Ba thẻ cùng là danh từ. Hình câu hỏi app ẩn. K12: gợi ý cũ chép định nghĩa; nay hỏi điều bé nghe. K13: có "so". `version` giữ 1.
+> dựa trên ô What is an echo? (ví dụ ba: dơi nghe tiếng vọng quay về). Câu Từ mới (SK-047): ô trống là từ core `echo`. Ba thẻ cùng là danh từ. Hình câu hỏi app ẩn. K12: gợi ý cũ chép định nghĩa; nay hỏi điều bé nghe. K13: có "so".
+> SK-168 (C4, K11) `version` 1 → 2: thẻ sai "smell" (không có ở bài nào của chủ đề) thay bằng "flash" ("ánh chớp", bài 4 ô Flash, then boom: thứ ta nhìn thấy). Đáp án `q2_echo` và câu trống không đổi. Hai thẻ sai cùng là thứ bé nhìn thấy nên `feedback` phải khác nhau: "colour" = thứ ta nhìn; "flash" = từ tia sét.
 
 #### bank q2_echo
 label.en: echo
@@ -386,14 +388,14 @@ image.brief: Dùng lại hình `explore_reef` ở bài `am-thanh-quanh-ta/am-tha
 image.alt.en: Many colourful fish around a coral reef
 image.alt.vi: Rất nhiều cá nhiều màu quanh rạn san hô
 
-#### bank q2_smell
-label.en: smell
-label.vi: mùi
-feedback.en: A smell is not made by a click.
-feedback.vi: Tiếng lách cách không tạo ra mùi.
-image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
-image.alt.en: A lotus flower on a pond
-image.alt.vi: Bông hoa sen trên mặt ao
+#### bank q2_flash
+label.en: flash
+label.vi: ánh chớp
+feedback.en: A flash comes from lightning, not from a click.
+feedback.vi: Ánh chớp đến từ tia sét, không phải từ tiếng lách cách.
+image.brief: Dùng lại hình `explore_lightning` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): lightning bolt night sky field
+image.alt.en: A lightning bolt in the night sky
+image.alt.vi: Tia sét trên bầu trời đêm
 
 ### q3
 id: f7ab687e-a093-4593-8ac9-497e8a977a23
@@ -617,7 +619,7 @@ image.alt.vi: Chim dầu nâu đỏ đậu trên gờ đá
   - Câu q4, ba thẻ dọc 3:4 (khung CARD): dơi ở đáy, bướm đêm ở gần, giữa, xa. **Không vòng âm thanh.**
   - **Không mũi tên, không chữ, không số.** Tiếng đi ra màu vàng hoe, tiếng vọng màu chàm, giữ cố định cho bài 7.
 - **Ảnh mới cần tìm (bảy):** ô Học `explore_bat`, `explore_dolphin`; lựa chọn `q1_bat`, `q3_swiftlet`; hình câu `q5` (cá heo sông Amazon), `q6` (dơi ăn quả mắt to); thẻ `oilbird_card`.
-- **Ảnh mượn:** `explore_speed` (bài 5); `tray_heron`, `tray_windy`, `tray_bark`, `explore_ripples` (*Mặt hồ, gương và ánh sáng phản chiếu*); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `q3_butterfly`, `q3_eagle`, `q3_owl` (bài 1); `explore_ears` (bài 2); `explore_reef`, `explore_whale`, `tray_beluga` (bài 3); `w1_lotus` (*Con vật nuôi trong nhà*).
+- **Ảnh mượn:** `explore_speed` (bài 5); `tray_heron`, `tray_windy`, `tray_bark`, `explore_ripples` (*Mặt hồ, gương và ánh sáng phản chiếu*); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `q3_butterfly`, `q3_eagle`, `q3_owl` (bài 1); `explore_ears` (bài 2); `explore_reef`, `explore_whale`, `tray_beluga` (bài 3); `explore_lightning` (*Giông, sấm và sét*; SK-168 thay `w1_lotus` của thẻ `q2_smell`).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_dolphin` ba (ô Học, lựa chọn q3, từ click); `explore_distance` ba (ô Học, hình câu q4, từ moth); `explore_bat` hai (ô Học, thẻ từ q2); `explore_echo` hai (ô Học, từ echo); `q5` hai (câu q5, từ murky).
 - **Đúng khoa học:** ba ảnh dơi khác nhau (bay đêm, ra hang, dơi ăn quả mắt to); không cảnh dơi cắn mồi, không dơi trong tay người; chim yến đậu cạnh tổ trong hang (ảnh đã chọn), không cảnh khai thác tổ.
 - **Màu:** Học: Tiếng vọng là gì `cham`, Dơi `vang_hoe`, Cá heo `gi_dong`, Gần hay xa `do_son`.

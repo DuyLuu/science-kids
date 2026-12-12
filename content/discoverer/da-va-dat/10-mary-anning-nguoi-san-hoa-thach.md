@@ -493,8 +493,9 @@ version: 2
 dok: 2
 prompt.en: Which ones are safe on a fossil hunt?
 prompt.vi: Những việc nào an toàn khi đi tìm hoá thạch?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: Dùng lại hình `tray_shore_rocks` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): black rocks coast Ly Son Island
 image.alt.en: Dark rocks by the sea
 image.alt.vi: Ghềnh đá đen ven biển

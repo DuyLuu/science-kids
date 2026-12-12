@@ -178,9 +178,10 @@ label.vi: Sinh vật sản xuất
 color: vang_hoe
 sentence.en: Plants and seaweeds make their own food. They are producers.
 sentence.vi: Cây và rong biển tự làm ra thức ăn. Chúng là sinh vật sản xuất.
-fact.en: Giant seaweed can grow as tall as trees.
-fact.vi: Rong biển khổng lồ có thể cao ngang cây gỗ lớn.
-> [CẦN KIỂM] SK-160 (K14): fact nói "seaweed" thay "kelp" (kelp là từ lõi bài 3). Rong biển khổng lồ (tảo bẹ khổng lồ, Macrocystis pyrifera) dài tới khoảng bốn mươi lăm mét. Nguồn (chưa mở): NOAA Ocean Service, "What is kelp?", https://oceanservice.noaa.gov/facts/kelp.html; Monterey Bay Aquarium, "Giant kelp".
+fact.en: Seaweed grows where sunlight reaches, so it can make food.
+fact.vi: Rong biển mọc ở nơi có ánh nắng chiếu tới, nên nó tự làm ra thức ăn.
+> version giữ (SK-168): chỉ đổi fact (D2) cho khớp ý ô "tự làm ra thức ăn"; fact cũ nói chiều cao rong biển, lệch ý ô.
+> [CẦN KIỂM] SK-168 (D2): rong biển (tảo lớn) quang hợp nên chỉ sống ở vùng nước nông có ánh sáng tới được; câu nói gọn "mọc ở nơi nắng chiếu tới". Ghi chú cũ SK-160 (K14, bỏ "kelp" khỏi fact): tảo bẹ khổng lồ (Macrocystis pyrifera) dài tới khoảng bốn mươi lăm mét. Nguồn (chưa mở): NOAA Ocean Service, "What is kelp?", https://oceanservice.noaa.gov/facts/kelp.html; Monterey Bay Aquarium, "Giant kelp".
 image.brief: [ảnh] Rừng tảo bẹ khổng lồ dưới biển, nắng rọi xuống qua các dải tảo vàng nâu đứng thẳng, chụp dưới nước, vài con cá nhỏ; không thợ lặn, không người, không chữ. Khác ảnh ô Học bài 3 (bài 3 là nhím biển giữa tảo). Giỏ `tray_producer` và thẻ từ `q2_producer` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): giant kelp forest underwater sunlight
 image.alt.en: Tall seaweed under the sea with sunlight shining through
 image.alt.vi: Rừng rong biển cao dưới biển, nắng rọi qua
@@ -197,16 +198,17 @@ label.vi: Sinh vật tiêu thụ
 color: do_son
 sentence.en: Animals eat plants or other animals. They are consumers.
 sentence.vi: Con vật ăn cây hay ăn con vật khác. Chúng là sinh vật tiêu thụ.
-fact.en: Giraffes use long tongues to pull leaves off branches.
-fact.vi: Hươu cao cổ dùng chiếc lưỡi dài để tuốt lá khỏi cành.
-> [CẦN KIỂM] Lưỡi hươu cao cổ dài, cuốn được lá cây keo có gai. Nguồn (chưa mở): San Diego Zoo Wildlife Alliance, "Giraffe", https://animals.sandiegozoo.org/animals/giraffe; Smithsonian's National Zoo, "Giraffe".
+fact.en: A giraffe eats leaves, because it cannot make food.
+fact.vi: Hươu cao cổ ăn lá cây, vì nó không tự làm ra thức ăn.
+> version giữ (SK-168): chỉ đổi fact (D2) cho khớp ý ô "ăn cây hay ăn con vật khác"; fact cũ nói cái lưỡi, lệch ý ô.
+> [CẦN KIỂM] SK-168 (D2): hươu cao cổ là loài ăn cây (lá, chồi), động vật không tự quang hợp. Ghi chú cũ: lưỡi hươu cao cổ dài, cuốn được lá cây keo có gai. Nguồn (chưa mở): San Diego Zoo Wildlife Alliance, "Giraffe", https://animals.sandiegozoo.org/animals/giraffe; Smithsonian's National Zoo, "Giraffe".
 image.brief: [ảnh] Một con hươu cao cổ đang ăn lá trên ngọn cây keo ở đồng cỏ châu Phi, thấy rõ lưỡi hay miệng chạm lá, chụp ngang; không xe, không người, không chuồng, không chữ. Giỏ `tray_consumer` và thẻ từ `q2_consumer` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): giraffe eating acacia leaves tongue
 image.alt.en: A giraffe eating leaves from a tall tree
 image.alt.vi: Hươu cao cổ ăn lá trên cây cao
 examples.1.en: a giraffe eats leaves
 examples.1.vi: hươu cao cổ ăn lá
-examples.2.en: a heron eats fish
-examples.2.vi: con diệc ăn cá
+examples.2.en: zebras eat grass; lions hunt zebras
+examples.2.vi: ngựa vằn ăn cỏ; sư tử săn ngựa vằn
 examples.3.en: consumers cannot make their own food
 examples.3.vi: sinh vật tiêu thụ không tự làm ra thức ăn
 

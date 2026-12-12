@@ -450,8 +450,9 @@ version: 1
 dok: 2
 prompt.en: Which ones help scientists learn about the core?
 prompt.vi: Những thứ nào giúp nhà khoa học tìm hiểu về nhân?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: Dùng lại hình `q2` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth cut open to show its layers
 image.alt.vi: Mặt cắt Trái Đất thấy các lớp bên trong

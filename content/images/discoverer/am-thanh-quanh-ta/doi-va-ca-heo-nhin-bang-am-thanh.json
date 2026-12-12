@@ -196,10 +196,9 @@
       "same_as": "explore_reef",
       "lesson": "am-thanh-quanh-ta/am-thanh-duoi-nuoc"
     },
-    "q2.q2_smell": {
-      "same_as": "w2",
-      "lesson": "am-thanh-quanh-ta/am-cao-va-am-thap",
-      "note": "w1_lotus ở bài Explorer (nhóm tuổi khác, same_as không trỏ được); dùng bản chép tray_lotus của Discoverer (SK-068)."
+    "q2.q2_flash": {
+      "same_as": "learn.explore.explore_lightning",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
     },
     "q3": {
       "same_as": "explore_whale",

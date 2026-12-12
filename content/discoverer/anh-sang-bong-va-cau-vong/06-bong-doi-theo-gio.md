@@ -352,7 +352,7 @@ image.alt.vi: Sao trên hàng cây tối trong đêm không trăng
 ### q2
 id: e8553f98-4aa6-4e6f-8765-8029c77c17e2
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -378,23 +378,25 @@ image.brief: Dùng lại hình `explore_long`. Từ khoá tìm ảnh (EN): lone 
 image.alt.en: A lone tree with a very long shadow on snow
 image.alt.vi: Cái cây đứng một mình, bóng rất dài trên tuyết
 
-#### bank q2_smell
-label.en: smell
-label.vi: mùi
-feedback.en: Shadows have no smell at all.
-feedback.vi: Bóng hoàn toàn không có mùi.
-image.brief: Dùng lại hình `q2_smell` ở bài `anh-sang-bong-va-cau-vong/bong-tu-dau-ra`. Từ khoá tìm ảnh (EN): fox sniffing ground nose down
-image.alt.en: A fox sniffing the ground with its nose
-image.alt.vi: Con cáo cúi mũi đánh hơi trên mặt đất
+#### bank q2_colour
+label.en: colour
+label.vi: màu sắc
+feedback.en: A shadow does not change colour. It stays dark.
+feedback.vi: Bóng không đổi màu. Bóng luôn tối.
+image.brief: Dùng lại hình `q1_flower` ở bài `cay-song-the-nao/re-hut-nuoc` (gốc, không trỏ qua `q2_colour` bài 05 để khỏi chuỗi `same_as`). Từ khoá tìm ảnh (EN): red flower green plant
+image.alt.en: A red flower on a green plant
+image.alt.vi: Bông hoa đỏ trên cây xanh
 
-#### bank q2_taste
-label.en: taste
-label.vi: vị
-feedback.en: Salt has a taste. Shadows do not.
-feedback.vi: Muối có vị. Bóng thì không.
-image.brief: Dùng lại hình `q2_salty` ở bài `anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay`. Từ khoá tìm ảnh (EN): salt crystals macro cubes
-image.alt.en: Tiny salt crystals shaped like cubes
-image.alt.vi: Tinh thể muối nhỏ hình khối vuông
+#### bank q2_darkness
+label.en: darkness
+label.vi: độ tối
+feedback.en: A shadow stays dark. Only its length changes.
+feedback.vi: Bóng vẫn tối. Chỉ chiều dài của bóng đổi.
+image.brief: Dùng lại hình `explore_shape` (bóng lạc đà trên cát) ở bài 05 (`anh-sang-bong-va-cau-vong/bong-tu-dau-ra`); khác `explore_long` và `explore_block`. Từ khoá tìm ảnh (EN): dark sharp shadow on sand aerial
+image.alt.en: A dark shadow on bright sand
+image.alt.vi: Một cái bóng sẫm trên nền cát sáng
+> Thay hai thẻ "smell", "taste" (SK-168 B8, K11: bóng "có mùi, có vị" vô nghĩa, bé gạt được không cần học). Hai danh từ mới cùng loại với "length", đã dạy ở bài 05 (bóng luôn tối, không mang màu của vật) và không đổi theo giờ; không dùng "direction", "shape", "position" (bóng thật sự đổi hướng, vị trí, hình, nên câu thành đúng). Khoá cũ `q2_smell` (cáo, bài 05 là chủ) và `q2_taste` (mượn `q2_salty` của bài 01) bỏ ở bài này. `version` 1 → 2.
+> [CẦN KIỂM] "Bóng vẫn tối cả ngày, chỉ dài ngắn đổi" (SK-168 B8): ở mức bé 7–9 tuổi, bóng của vật chắn sáng luôn là chỗ thiếu ánh sáng trực tiếp; độ đậm nhạt phụ thuộc vật (ý bài 05: vật chắn sáng cho bóng tối nhất) và ánh sáng quanh, không phụ thuộc giờ ở mức bé cần. Nguồn (chưa mở): Institute of Physics, "Shadows"; BBC Bitesize KS2 "Shadows".
 
 ### q3
 id: 46951e48-6bb9-4c0a-a4d6-8cbe7c457233
@@ -620,7 +622,7 @@ image.alt.vi: Ki-ốt nhỏ giữa trưa gần như không có bóng
 
 - **Hình giấy cắt style E:** ô Học `explore_path` (ba Mặt Trời theo vòng cung, không vẽ bóng), `explore_sides` (hai nửa, bóng ngả ngược nhau); nền Chơi 5:6 (màu trời một ngày, không cây, không Mặt Trời) và bốn thẻ Chơi cùng một cái cây (sáng, trưa, chiều, đêm không bóng); hình câu q4 và bốn thẻ q4 (không vẽ Mặt Trời, bóng ngắn dần).
 - **Ảnh mới cần tìm (mười):** ô Học `explore_long` (cây một mình trên tuyết, bóng rất dài), `explore_short` (hàng dừa giữa trưa); lựa chọn `q3_cow`, `q3_rock` (mấy hòn đá nhỏ ở Balos), `q3_snow_tree`, `q3_sunset`; hình câu q5 (hai cây trên bãi cỏ công viên), q6 (ngựa vằn trong vườn thú); từ `sundial` (có số La Mã); thẻ `zero_shadow_day_card` (ki-ốt ở Lahaina).
-- **Ảnh mượn:** bài 5 `explore_closer`, `arrange_wall`, `arrange_middle`, `arrange_torch`, `explore_block`, `explore_cloud`, `q2_smell`; bài 1 `arrange_dawn`, `arrange_starry`; *Trái Đất tự quay* `explore_rise`; *Lá làm thức ăn cho cây* `tray_sunlight`; bài 1 `q2_salty`.
+- **Ảnh mượn:** bài 5 `explore_closer`, `arrange_wall`, `arrange_middle`, `arrange_torch`, `explore_block`, `explore_cloud` (SK-168 B8: bỏ `q2_smell`); bài 1 `arrange_dawn`, `arrange_starry`; *Trái Đất tự quay* `explore_rise`; *Lá làm thức ăn cho cây* `tray_sunlight`; *Rễ hút nước* `q1_flower` (thẻ `q2_colour`; bỏ `q2_salty` bài 1); thẻ `q2_darkness` mượn ảnh bóng sẫm bài 05 hay ảnh mới.
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_short` ba (ô Học, lựa chọn q1, từ noon); `explore_long` ba (ô Học, thẻ q2, từ length); `explore_sides` hai (ô Học, từ opposite). Mọi ảnh khác một chỗ.
 - **Đúng khoa học:** bóng ngả **ngược** phía Mặt Trời ở mọi hình; thẻ Trưa bóng ngắn ngay dưới gốc; thẻ Đêm không có bóng (không trăng). Ảnh q5: bóng phải ngả về phía người chụp hay ra xa nguồn sáng, đúng hướng.
 - **Màu:** Học: Đường đi của Mặt Trời `vang_hoe`, Mặt Trời thấp `do_son`, Mặt Trời cao `gi_dong`, Hai phía ngược nhau `cham`.

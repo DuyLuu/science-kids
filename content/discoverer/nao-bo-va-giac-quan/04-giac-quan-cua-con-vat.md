@@ -170,7 +170,7 @@ color: vang_hoe
 sentence.en: Animals see, hear, smell, taste and touch, like you.
 sentence.vi: Con vật cũng nhìn, nghe, ngửi, nếm và chạm, giống em.
 image.brief: Dùng lại hình `giac-quan-gui-tin-ve-nao/explore_five`
-image.alt.en: An eye, an ear, a nose, a tongue and a hand
+image.alt.en: An eye, ear, nose, tongue and hand
 image.alt.vi: Mắt, tai, mũi, lưỡi và bàn tay
 examples.1.en: dogs and cats have eyes, ears and noses
 examples.1.vi: chó, mèo cũng có mắt, tai và mũi

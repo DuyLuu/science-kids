@@ -168,18 +168,12 @@
     "q2.q2_block": {
       "same_as": "learn.explore.explore_forest"
     },
-    "q2.q2_melt": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Icicle_Drop_(32527373030).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Icicle_Drop_%2832527373030%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Icicle Drop (32527373030)",
-      "author": "Paul VanDerWerf from Brunswick, Maine, USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    "q2.q2_make": {
+      "same_as": "tray.tray_firefly",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
     },
-    "q2.q2_grow": {
-      "same_as": "tray_sunflower",
-      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    "q2.q2_turn": {
+      "same_as": "learn.explore.explore_corner"
     },
     "q3": {
       "same_as": "arrange.arrange_top"
@@ -188,20 +182,21 @@
       "same_as": "tray_sunlight",
       "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
     },
-    "q3.q3_spiral": {
+    "q3.q3_floor": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:To_Rent..._(8476622190).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/To_Rent..._%288476622190%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "To Rent... (8476622190)",
-      "author": "Ian Kirk from Broadstone, Dorset, UK",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fallen_wood_on_a_hardwood_forest_floor_under_green_canopy,_Potawatomi_State_Park,_Wisconsin.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Fallen_wood_on_a_hardwood_forest_floor_under_green_canopy%2C_Potawatomi_State_Park%2C_Wisconsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fallen wood on a hardwood forest floor under green canopy, Potawatomi State Park, Wisconsin",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.07,
+        "left": 0.2,
         "top": 0,
-        "width": 0.86,
+        "width": 0.6,
         "height": 1
-      }
+      },
+      "note": "SK-168 (designer 12/12): khoá mới q3_floor: nền rừng lá rộng có tán xanh che, ánh sáng tản, không có tia nắng nào; khác explore_forest, arrange_floor, arrange_shade. Cắt dọc 4:5 giữa ảnh (8064×6048, CC0). Không tối hẳn: ảnh trời râm. Alt đề xuất: EN «A shady forest floor with no sunbeams» · VI «Nền rừng rợp bóng, không có tia nắng»."
     },
     "q3.q3_underwater": {
       "source": "Wikimedia Commons",

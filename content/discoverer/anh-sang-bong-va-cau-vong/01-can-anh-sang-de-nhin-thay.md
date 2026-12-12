@@ -33,7 +33,7 @@ vi: Em giải thích được vì sao cần ánh sáng để nhìn thấy.
 3.vi: Ánh sáng hắt lại từ các vật rồi đi vào mắt ta.
 > Ba ý đi từ thấy được (có nắng thì thấy) tới so sánh (tối mờ và tối đen) rồi tới cách nhìn (ánh sáng đi vào mắt). Sáu; bốn và năm; chín từ.
 > [CẦN KIỂM] Ta thấy một vật khi ánh sáng từ vật (tự phát ra hay hắt lại) đi vào mắt; không có ánh sáng thì mắt nào cũng không thấy. Nguồn: Institute of Physics, "How we see"; Science Learning Hub (University of Waikato), "Light and sight".
-> K1–K16 (SK-158, 10/12): bậc sửa tại chỗ có sửa Học (ví dụ) và vài lựa chọn Quiz (trước trượt: K5 không có câu trục và không có câu hỏi dẫn, K4 "ánh sáng đi vào mắt" chưa có so sánh, K10 q5 nói Mặt Trăng mà ô Học chưa nói, K12 hint q3, q4, q5, q6 (hỏi có/không hay lộ thứ tự), K13 q3 không có lý do) → sau 0/16. K14 = 2 (total darkness, bounce; thẻ Chơi "Moonlit night" đổi thành "Full Moon night" để bỏ `moonlit night`; trước 3). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ (dài nhất 9, ý chính ba); ví dụ ≤ 9 từ; ≤ 3 ví dụ mỗi ô. K11 nhẹ còn lại: q2 thẻ "salty", "sticky" (kiểu câu Từ mới, giữ vì ảnh `q2_salty` đang được bài khác mượn).
+> K1–K16 (SK-158, 10/12): bậc sửa tại chỗ có sửa Học (ví dụ) và vài lựa chọn Quiz (trước trượt: K5 không có câu trục và không có câu hỏi dẫn, K4 "ánh sáng đi vào mắt" chưa có so sánh, K10 q5 nói Mặt Trăng mà ô Học chưa nói, K12 hint q3, q4, q5, q6 (hỏi có/không hay lộ thứ tự), K13 q3 không có lý do) → sau 0/16. K14 = 2 (total darkness, bounce; thẻ Chơi "Moonlit night" đổi thành "Full Moon night" để bỏ `moonlit night`; trước 3). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ (dài nhất 9, ý chính ba); ví dụ ≤ 9 từ; ≤ 3 ví dụ mỗi ô. K11 nhẹ còn lại: q2 thẻ "salty", "sticky" (kiểu câu Từ mới, giữ vì ảnh `q2_salty` đang được bài khác mượn; đã sửa ở SK-168 B1: thẻ "bright", "strong").
 
 ## Khởi động
 
@@ -233,7 +233,7 @@ examples.2.en: some of it goes into the frog's eyes
 examples.2.vi: một phần ánh sáng đi vào mắt con ếch
 examples.3.en: sunlight bounces off the Moon, too
 examples.3.vi: ánh nắng cũng hắt lại từ Mặt Trăng
-> Ô này đặt nền cho bài 7 (mọi vật hắt lại ánh sáng).
+> Ô này đặt nền cho bài 7 (hầu hết vật hắt lại ánh sáng).
 > [CẦN KIỂM] So sánh mới (SK-158, K4): ánh sáng hắt khỏi bông hoa giống quả bóng nảy khỏi bức tường (cả hai bị dội lại khi gặp vật). Chỗ khác thật: ánh sáng hắt đi mọi hướng và không "nảy" từng nhịp như bóng; ví dụ không nói tới chỗ khác ấy. Ví dụ ba (Mặt Trăng hắt ánh nắng) nối *Hệ Mặt Trời* bài 4, chỗ dựa cho q5. Nguồn (chưa mở): Institute of Physics, "Reflection"; BBC Bitesize KS2 "How we see".
 
 ### new_words
@@ -372,20 +372,20 @@ image.alt.vi: Đất đỏ nâu có một mầm cây nhỏ
 ### q2
 id: ebf5622b-711c-41f2-bdf5-d6257d31c7a9
 format: fill_blank_bank
-version: 1
+version: 3
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_sunlit` ở bài `he-mat-troi/mat-trang-trang-tron-trang-khuyet`. Từ khoá tìm ảnh (EN): half moon first quarter night sky
 image.alt.en: Half of the Moon, bright on one side
 image.alt.vi: Nửa vầng trăng sáng một bên
-sentence.en: Owls can still see well in {1} light.
-sentence.vi: Cú vẫn nhìn rõ trong ánh sáng {1}.
+sentence.en: When the Sun goes down, the light gets {1}.
+sentence.vi: Khi Mặt Trời lặn, ánh sáng trở nên {1}.
 answers: q2_dim
 hint.en: Think of the light at dusk, not quite dark.
 hint.vi: Em nghĩ tới ánh sáng lúc chạng vạng, chưa tối hẳn.
-explanation_correct.en: Yes! Owls see well when the light is dim.
-explanation_correct.vi: Đúng rồi! Cú nhìn rõ khi ánh sáng mờ.
+explanation_correct.en: Yes! After sunset, the light is dim.
+explanation_correct.vi: Đúng rồi! Sau khi Mặt Trời lặn, ánh sáng mờ đi.
 explanation_wrong.en: The answer is dim. Dim light is weak light.
 explanation_wrong.vi: Đáp án là mờ. Ánh sáng mờ là ánh sáng yếu.
 > Câu Từ mới (SK-047): ô trống là từ core `dim`. Câu EN, VI không chứa đáp án. Ba thẻ cùng là tính từ, cùng ảnh chụp. Hình câu hỏi app ẩn.
@@ -397,23 +397,24 @@ image.brief: Dùng lại hình `explore_dim`. Từ khoá tìm ảnh (EN): owl pe
 image.alt.en: An owl sitting in dry grass
 image.alt.vi: Con cú đậu trong bụi cỏ khô
 
-#### bank q2_salty
-label.en: salty
-label.vi: mặn
-feedback.en: Salty is a taste, like sea water.
-feedback.vi: Mặn là một vị, như vị nước biển.
-image.brief: [ảnh] Muối ăn chụp rất gần: các hạt muối hình khối vuông, trắng, trong, nằm trên nền trơn; không tay người, không thìa, không chữ. Ảnh thật đã có ở khoá `q2.q2_salty` (chuyển từ `crystal` của bài `dai-duong/vi-sao-nuoc-bien-man`, Flickr CC BY 2.0); bài này là chủ ảnh, bài `04` và `06` dùng lại. Từ khoá tìm ảnh (EN): salt crystals macro cubes
-image.alt.en: Tiny salt crystals shaped like cubes
-image.alt.vi: Tinh thể muối nhỏ hình khối vuông
+#### bank q2_bright
+label.en: bright
+label.vi: chói
+feedback.en: Bright light does not come when the Sun goes down.
+feedback.vi: Khi Mặt Trời lặn, ánh sáng chói không đến.
+image.brief: Dùng lại hình `explore_sun` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay` (lá xanh sáng rực dưới nắng; không dùng `arrange_noon` vì `option_and_card` với `q3_noon`). Từ khoá tìm ảnh (EN): bright green leaves sunlight
+image.alt.en: Green leaves glowing in bright sunlight
+image.alt.vi: Lá xanh sáng rực dưới nắng
 
-#### bank q2_sticky
-label.en: sticky
-label.vi: dính
-feedback.en: Sticky is how honey feels. Light is not sticky.
-feedback.vi: Dính là cảm giác khi chạm mật ong. Ánh sáng không dính.
-image.brief: [ảnh, đã chọn 03/12] Mật ong vàng óng chảy chậm từ một que múc xuống hũ, chụp gần; không tay, không lọ có nhãn, không chữ. Từ khoá tìm ảnh (EN): honey dripping from honey dipper into jar
-image.alt.en: Golden honey dripping from a dipper into a jar
-image.alt.vi: Mật ong vàng óng chảy từ que múc xuống hũ
+#### bank q2_strong
+label.en: strong
+label.vi: mạnh
+feedback.en: The Sun goes down, so light gets weak, not strong.
+feedback.vi: Mặt Trời lặn, nên ánh sáng yếu đi, không mạnh lên.
+image.brief: Dùng lại hình `explore_short` ở bài `anh-sang-bong-va-cau-vong/bong-doi-theo-gio` (cọ giữa trưa, bóng ngắn; khác `arrange_noon` và `explore_light`). Từ khoá tìm ảnh (EN): harsh midday sunlight short shadow grass
+image.alt.en: Harsh midday sun and short tree shadows
+image.alt.vi: Nắng gắt giữa trưa và bóng cây ngắn
+> Thay hai thẻ "salty", "sticky" (SK-168 B1, K11): hai tính từ chỉ độ sáng, đã gặp ở bài này ("bright" ở trục Chơi "Very bright" và thẻ "Sunny noon"; "strong" ở `feedback` thẻ Chơi "high and strong", đối của "weak" trong giải thích q2), cùng loại với đáp án "dim". Câu đổi (SK-168 vòng 1, `version` 2 → 3) thành "When the Sun goes down, the light gets {1}." để "bright", "strong" sai chắc một nghĩa (Mặt Trời lặn thì ánh sáng yếu đi; câu "At night, owls ... in {1} light" vẫn đúng với trăng rằm, đèn đường). Khoá thẻ, ảnh thẻ giữ nguyên (thẻ `q2_dim` vẫn là cú lúc chạng vạng); không cần ảnh mới. Ảnh câu hỏi (nửa trăng) app ẩn. Khoá cũ `q2.q2_salty` chủ ảnh muối ở `dai-duong/vi-sao-nuoc-bien-man` còn bài `04`, `06` mượn: **designer grep `same_as` trước khi bỏ khoá**; khoá mới `q2.q2_bright`, `q2.q2_strong`; `q2_sticky` (mật ong) bỏ nếu không bài nào mượn. `version` 1 → 2.
 
 ### q3
 id: 85f7c5de-223f-4d72-a2d1-298b82a33530
@@ -422,8 +423,9 @@ version: 1
 dok: 2
 prompt.en: Where could you see nothing at all?
 prompt.vi: Ở đâu em sẽ không nhìn thấy gì cả?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (SK-166 `multi_choice_single_correct`).
 image.brief: Dùng lại hình `arrange_starry`. Từ khoá tìm ảnh (EN): starry night sky dark trees silhouette no moon
 image.alt.en: Stars above dark trees on a moonless night
 image.alt.vi: Sao trên hàng cây tối trong đêm không trăng
@@ -638,8 +640,8 @@ image.alt.vi: Con khỉ lùn nhỏ xíu có đôi mắt tròn to trên cành
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E (sáu):** ô Học `explore_bounce` (Mặt Trời, bông hoa đỏ, con ếch, hai dải sáng thẳng không đầu mũi tên); hình câu q4 (cùng cảnh, không dải sáng) và bốn thẻ q4 dọc khoảng 0,72:1, cùng cảnh, chỉ khác chỗ của một chấm sáng vàng hoe (sát Mặt Trời; trên cánh hoa; giữa hoa và ếch; trong mắt ếch). Không mũi tên, không chữ, không số.
-- **Ảnh mới cần tìm (mười hai):** ô Học `explore_light` (đồng hoa có bướm), `explore_dim` (cú đậu trong bụi cỏ khô), `explore_dark` (cá hang mù); Chơi `arrange_starry`, `arrange_dawn`, `arrange_noon`; lựa chọn `q1_soil` (đất đỏ nâu có một mầm), `q3_cave` (nhìn từ trong hang ra); thẻ từ `q2_sticky` (mật ong từ que múc xuống hũ); hình câu q6 (cú lợn bay lúc chạng vạng); từ `pupil`; thẻ `tarsier_card`.
-- **Ảnh mượn (mở lại, phóng to như ảnh mới):** *Cây thích nghi với nơi khó* `explore_lily` (w1); *Lá làm thức ăn cho cây* `explore_sun` (hình câu w2, app ẩn), `tray_sunlight` (w2), `q3_moonlight` (Chơi, q3), `tray_air` (q1); *Trái Đất tự quay: ngày và đêm* `explore_rise` (hình câu q1); *Mặt Trăng tròn khuyết* `explore_sunlit` (hình câu q2); *Nước bay hơi* `tray_rain` (w2); *Thí nghiệm: cây thiếu một thứ thì sao?* `explore_nutrients` (w2); *Biển sâu tối tăm* `explore_far_below` (w3); `q2.q2_salty` (q2; ảnh của bài này, trước mượn `crystal` của *Vì sao nước biển mặn*); *Trái Đất quay quanh Mặt Trời một năm* `q1_moon` (q5).
+- **Ảnh mới cần tìm (mười hai):** ô Học `explore_light` (đồng hoa có bướm), `explore_dim` (cú đậu trong bụi cỏ khô), `explore_dark` (cá hang mù); Chơi `arrange_starry`, `arrange_dawn`, `arrange_noon`; lựa chọn `q1_soil` (đất đỏ nâu có một mầm), `q3_cave` (nhìn từ trong hang ra); thẻ từ `q2_strong` (nắng gắt giữa trưa, bóng cây ngắn; SK-168 thay `q2_sticky` mật ong); hình câu q6 (cú lợn bay lúc chạng vạng); từ `pupil`; thẻ `tarsier_card`.
+- **Ảnh mượn (mở lại, phóng to như ảnh mới):** *Cây thích nghi với nơi khó* `explore_lily` (w1); *Lá làm thức ăn cho cây* `explore_sun` (hình câu w2, app ẩn), `tray_sunlight` (w2), `q3_moonlight` (Chơi, q3), `tray_air` (q1); *Trái Đất tự quay: ngày và đêm* `explore_rise` (hình câu q1); *Mặt Trăng tròn khuyết* `explore_sunlit` (hình câu q2); *Nước bay hơi* `tray_rain` (w2); *Thí nghiệm: cây thiếu một thứ thì sao?* `explore_nutrients` (w2); *Biển sâu tối tăm* `explore_far_below` (w3); `arrange_noon` (thẻ `q2_bright`, SK-168; trước q2 dùng `q2.q2_salty`, ảnh muối của bài này, bài `04`, `06` đang mượn: xem ghi chú thẻ `q2_bright`); *Trái Đất quay quanh Mặt Trời một năm* `q1_moon` (q5).
 - **Ảnh khó:** cá hang mù hợp giấy phép (Commons có nhiều ảnh Astyanax mexicanus; tránh ảnh bể có nhãn); cú bay đêm không đèn flash quá gắt; tarsier không bị người cầm (nhiều ảnh du lịch có tay người).
 - **Số chỗ dùng mỗi ảnh trong bài (tối đa ba):**
   - `explore_light`: ô Học, lựa chọn `q1_light` (hai).
@@ -666,4 +668,4 @@ image.alt.vi: Con khỉ lùn nhỏ xíu có đôi mắt tròn to trên cành
 - **Bộ thẻ mới** `light_colour` (ios-dev thêm `collectible.set.light_colour`, "Light and colour cards" · "Thẻ ánh sáng và màu sắc").
 - **Màn Chơi, ví dụ để kiểm:** mở màn → app đọc `start`; bé đặt Bình minh ở ô hai, Đêm trăng ở ô ba, Trưa nắng ở ô bốn → bấm Kiểm tra → ô bốn khoá, hai thẻ sai về kho, in `feedback` ("The Moon gives a little light. Is it a lot?"); đặt lại đúng → `done`, +10 XP.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu. Nghe thử VI "chạng vạng", "khỉ lùn", "con ngươi", "tối mờ". Nghe thử EN "dim", "darkness", "tarsier", "moonlit", "Astyanax" (không có trong chữ bé nghe).
-- **Từ EN có thể ngoài Starters/Movers:** dim, darkness, bounce, pupil, dusk, meadow, cave, tarsier, moonlit, sticky.
+- **Từ EN có thể ngoài Starters/Movers:** dim, darkness, bounce, pupil, dusk, meadow, cave, tarsier, moonlit.

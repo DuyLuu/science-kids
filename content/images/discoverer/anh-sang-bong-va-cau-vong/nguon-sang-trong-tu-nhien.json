@@ -192,25 +192,25 @@
     "q2.q2_source": {
       "same_as": "learn.explore.explore_living"
     },
-    "q2.q2_rock": {
-      "same_as": "w1_stone",
-      "lesson": "ho-hap/vi-sao-ta-phai-tho"
-    },
-    "q2.q2_leaf": {
+    "q2.q2_dewdrop": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Beech_leaves_-_Flickr_-_Stiller_Beobachter.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Beech_leaves_-_Flickr_-_Stiller_Beobachter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Beech leaves - Flickr - Stiller Beobachter",
-      "author": "Stiller Beobachter from Ansbach, Germany",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Drop_On_A_Blade_Of_Grass_(276538639).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Drop_On_A_Blade_Of_Grass_%28276538639%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Drop On A Blade Of Grass (276538639)",
+      "author": "Audrey from Central Pennsylvania, USA",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.17,
+        "left": 0.15,
         "top": 0,
-        "width": 0.667,
+        "width": 0.633,
         "height": 1
       },
-      "note": "SK-096 designer 03/12: ảnh q1_leaves của cay-song-the-nao/re-hut-nuoc, cắt riêng vuông cho thẻ từ; credit giữ nguyên."
+      "note": "SK-168 (designer 12/12): khoá mới q2_dewdrop: một giọt sương tròn to trên ngọn lá cỏ, nền xanh mờ (1024×648, cắt vuông 648). Khác thẻ Chơi tray_dew (mạng nhện sương). Alt đề xuất: EN «A big dewdrop on a blade of grass» · VI «Giọt sương to trên ngọn cỏ»."
+    },
+    "q2.q2_moon": {
+      "same_as": "learn.explore.explore_shapes",
+      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
     },
     "q3": {
       "source": "Wikimedia Commons",
@@ -230,14 +230,21 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:PanellusStipticusAug12_2009.jpg"
     },
-    "q3.q3_shell": {
+    "q3.q3_beetle": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Pinctada_margaritifera_(black-lipped_pearl_oyster)_(Tuamotu_Islands,_French_Polynesia,_Pacific_Ocean).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Pinctada_margaritifera_%28black-lipped_pearl_oyster%29_%28Tuamotu_Islands%2C_French_Polynesia%2C_Pacific_Ocean%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Pinctada margaritifera (black-lipped pearl oyster) (Tuamotu Islands, French Polynesia, Pacific Ocean)",
-      "author": "James St. John",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0"
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wood's_Jewel_Scarab_(Scarabaeidae,_Chrysina_woodi)_(29502816602)_cropped.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Wood%27s_Jewel_Scarab_%28Scarabaeidae%2C_Chrysina_woodi%29_%2829502816602%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wood's Jewel Scarab (Scarabaeidae, Chrysina woodi) (29502816602) cropped",
+      "author": "Insects Unlocked",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.127,
+        "top": 0,
+        "width": 0.7453,
+        "height": 1
+      },
+      "note": "SK-168 (designer 12/12): khoá mới q3_beetle: bọ cánh cứng xanh óng (Chrysina woodi) nhìn từ trên, nền trắng, khác thẻ Chơi tray_beetle (bọ xanh trên lá). Cắt dọc 4:5. Không có cành như brief. Alt đề xuất: EN «A shiny green beetle» · VI «Con bọ cánh cứng xanh óng ánh»."
     },
     "q3.q3_waves": {
       "source": "Wikimedia Commons",
@@ -248,14 +255,21 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0"
     },
-    "q3.q3_ice": {
+    "q3.q3_mountain": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Icicle_On_Twig.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Icicle_On_Twig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Icicle On Twig",
-      "author": "Konstantine Gagua",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0"
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alp_mountains_covered_with_snow.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Alp_mountains_covered_with_snow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Alp mountains covered with snow",
+      "author": "Rosendahl",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Alp_mountains_covered_with_snow.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.5719,
+        "height": 1
+      },
+      "note": "SK-168 (designer 12/12): khoá mới q3_mountain: dãy núi tuyết nhìn từ trên cao, nhiều đỉnh (khác tray_snow: một đỉnh Pumori). Cắt dọc 4:5, giữ hai đỉnh lớn. Ảnh chụp từ trên đỉnh tuyết, không phải từ thung lũng. Alt đề xuất: EN «A range of snowy mountains» · VI «Dãy núi phủ tuyết»."
     },
     "q4": {
       "same_as": "arrange_starry",

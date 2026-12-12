@@ -195,8 +195,9 @@ examples.1.en: roots spread out and down, like fingers
 examples.1.vi: rễ toả ra và đâm xuống, như những ngón tay
 examples.2.en: strong wind cannot easily push the tree over
 examples.2.vi: gió mạnh khó xô đổ được cây
-examples.3.en: a sunflower stands tall on its roots
-examples.3.vi: cây hướng dương đứng thẳng nhờ rễ
+examples.3.en: a sunflower or a cactus stands on its roots
+examples.3.vi: hướng dương hay xương rồng đều đứng nhờ rễ
+> version giữ (SK-168): ví dụ 3 dạy thêm xương rồng để q3 `q3_cactus` không còn đáp án chưa học (A1, K10); câu hỏi và lựa chọn q3 không đổi. Khoá ảnh `q3_cactus` giữ (bài 09 mượn).
 > G4: ô nói rễ giữ **cây**, không nói rễ giữ đất (ý của *Sạt lở đất và lũ quét*).
 
 #### group explore_hairs

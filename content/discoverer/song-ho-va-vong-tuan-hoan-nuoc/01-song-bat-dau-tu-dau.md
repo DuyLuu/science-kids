@@ -407,7 +407,7 @@ label.en: cloud
 label.vi: đám mây
 feedback.en: Clouds float in the sky, so rivers cannot begin there.
 feedback.vi: Mây trôi trên trời, nên sông không thể bắt đầu từ đó.
-image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): cloud white blue sky
+image.brief: Dùng lại hình `w3_cloud` ở bài `cay-song-the-nao/re-hut-nuoc` (SK-168 E4: khoá cũ `q2_cloud` của `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` không còn). Từ khoá tìm ảnh (EN): cloud white blue sky
 image.alt.en: A white cloud in the sky
 image.alt.vi: Đám mây trắng trên trời
 > 29/11 tối: đổi ảnh. Bản cũ (`explore_cloudy`) trùng ảnh lựa chọn `w3_clouds` cùng lượt (`images check`, `option_and_card`). `w3_clouds` giữ `explore_cloudy` vì ba lựa chọn w3 là ba ảnh ô Học của bài được ôn. Chữ thẻ không đổi.
@@ -675,7 +675,7 @@ image.alt.vi: Suối trong chảy qua đá giữa rừng xanh
   - `q3_waterfall`: hình câu q2 (app ẩn), từ `downhill` (hai).
   - `tray_stream` (*Đất và nước trên Trái Đất*): hình câu q3 (app ẩn), từ `stream`, thẻ Chơi `arrange_stream` (ba).
   - `explore_glacier` (*Băng ở hai cực và trên núi cao*): hình câu w1, thẻ Chơi `arrange_source` (hai).
-  - (29/11 tối) `explore_cloudy` (*Nắng, mưa, gió, mây*): lựa chọn `w3_clouds` (một). Thẻ `q2_cloud` đổi sang ảnh `q2_cloud` của *Đất và nước trên Trái Đất* (mây trắng trời xanh) (một).
+  - (29/11 tối) `explore_cloudy` (*Nắng, mưa, gió, mây*): lựa chọn `w3_clouds` (một). Thẻ `q2_cloud` dùng lại ảnh `w3_cloud` của *Rễ hút nước* (mây trắng trời xanh; SK-168 E4, khoá cũ `q2_cloud` của *Đất và nước trên Trái Đất* không còn) (một).
   - Mọi ảnh khác: một chỗ.
 - **Chơi `arrange_board` (SK-080, 29/11):** bốn thẻ ảnh chụp, crop vuông 1:1 (khung `arrange_card`), chủ thể giữa khung: sông băng (`explore_glacier`), suối (`tray_stream`), sông uốn khúc (`explore_recall`), cửa sông ra biển (`explore_downhill`). Không ảnh mới. Ảnh `tray_lake_end` (Hurricane River) không còn dùng ở bài này. Designer đổi khoá mục ảnh `tray.tray_spring` thành `quiz.q3_spring` (cùng file) trong file chọn ảnh.
 - **Màu:** Học: Sông chảy `vang_hoe`, Nơi sông bắt đầu `gi_dong`, Suối gặp nhau `cham`, Xuôi về biển `nau_dat`. Chơi: bảng `arrange_board` không dùng màu nhóm.

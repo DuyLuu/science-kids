@@ -194,13 +194,13 @@
     "q2.q2_disappear": {
       "same_as": "learn.explore.explore_gone"
     },
-    "q2.q2_grow": {
+    "q2.q2_recover": {
       "same_as": "learn.explore.explore_space",
       "lesson": "cay-song-the-nao/hat-di-xa"
     },
-    "q2.q2_swim": {
-      "same_as": "tray.tray_turtle",
-      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    "q2.q2_hunt": {
+      "same_as": "learn.explore.explore_hunt",
+      "lesson": "bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien"
     },
     "q3": {
       "same_as": "learn.explore.explore_nectar",

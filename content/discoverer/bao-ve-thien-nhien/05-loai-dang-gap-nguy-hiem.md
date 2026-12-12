@@ -152,9 +152,10 @@ label.vi: Bị bắt, bị hái
 color: vang_hoe
 sentence.en: Some lose their homes. Others are caught or picked too much.
 sentence.vi: Có loài mất nơi sống. Có loài bị bắt hay bị hái quá nhiều.
-fact.en: A pangolin has no teeth and licks up ants.
-fact.vi: Tê tê không có răng, chúng liếm kiến để ăn.
-> [CẦN KIỂM] Tê tê không có răng, dùng lưỡi dài dính để ăn kiến, mối. Nguồn (chưa mở): San Diego Zoo Wildlife Alliance, "Pangolin"; Save Vietnam's Wildlife, "Pangolins".
+fact.en: A pangolin curls up, so it is easy to catch.
+fact.vi: Tê tê cuộn tròn lại, nên rất dễ bị bắt.
+> version giữ (SK-168): fact đổi (D2) cho khớp ý ô "bị bắt hay bị hái"; fact cũ nói tê tê ăn kiến, lệch ý ô. Chữ chỉ nêu việc xảy ra, không tên nước, không đổ lỗi.
+> [CẦN KIỂM] SK-168 (D2): khi bị đe doạ tê tê cuộn tròn thành quả bóng vảy; cách này chống thú săn nhưng khiến người dễ nhặt lên mang đi, một lý do tê tê bị bắt nhiều. Ghi chú cũ: tê tê không có răng, dùng lưỡi dài dính để ăn kiến, mối. Nguồn (chưa mở): San Diego Zoo Wildlife Alliance, "Pangolin"; Save Vietnam's Wildlife, "Pangolins".
 image.brief: [ảnh] Một con tê tê (tê tê Java hay tê tê Trung Hoa, hai loài có ở Việt Nam) đi trên nền rừng hay bám thân cây, thấy rõ lớp vảy, chụp ngang; ảnh hoang dã, không tay người, không lồng, không túi, không chữ. Ảnh đã chọn: tê tê Trung Hoa (*Manis pentadactyla*) bò trên lá khô (không có ảnh tê tê Java hoang dã đủ rõ); chữ nói chung "pangolin" nên vẫn đúng. Giỏ `tray_taken` và lựa chọn `q4_caught` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): Chinese pangolin wild forest floor
 image.alt.en: A pangolin covered in scales walking on leaves
 image.alt.vi: Con tê tê phủ vảy bò trên lớp lá
@@ -162,9 +163,10 @@ examples.1.en: too many pangolins are caught
 examples.1.vi: quá nhiều tê tê bị bắt
 examples.2.en: too many big fish are caught at sea
 examples.2.vi: quá nhiều cá lớn bị đánh bắt ngoài biển
-examples.3.en: too many sharks are caught by fishing boats
-examples.3.vi: quá nhiều cá mập bị tàu đánh cá bắt
-> [CẦN KIỂM] Nhiều loài cá mập giảm mạnh vì bị đánh bắt quá mức (SK-160 tester vòng 2). Nguồn (chưa mở): IUCN Red List, đánh giá cá mập và cá đuối đại dương 2021 (Pacoureau et al., Nature 2021). Không ghi số trong chữ bé đọc.
+examples.3.en: too many wild flowers are picked
+examples.3.vi: quá nhiều hoa dại bị hái
+> version giữ (SK-168 D9): ví dụ 3 cũ (cá mập, lặp ý ví dụ 2 là cá bị đánh bắt, và lộ thẻ Chơi `tray_shark`) đổi thành ví dụ "bị hái"; không loài nào trong ví dụ trùng thẻ Chơi. Nguồn cũ về cá mập (IUCN Red List 2021, Pacoureau et al., Nature 2021) bỏ khỏi ô; thẻ `tray_shark` còn nguồn riêng ở ghi chú Chơi.
+> [CẦN KIỂM] SK-168 (D9): nhiều loài hoa dại ngoài tự nhiên giảm vì bị hái quá nhiều (ví dụ hoa lan, hoa tuyết). Nguồn (chưa mở): Plantlife, "Wild flower picking"; IUCN, "Plant conservation". Không ghi số trong chữ bé đọc.
 
 #### group explore_plants
 label.en: Plants too
@@ -364,13 +366,14 @@ image.alt.vi: Đại bàng lượn trên trời, cánh dang thẳng
 ### q2
 id: 3f023c27-9af8-44f6-aaf9-d8bd3e583faa
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `tray_oak` ở bài `bao-ve-thien-nhien/luoi-thuc-an`. Từ khoá tìm ảnh (EN): lone oak tree summer meadow
 image.alt.en: A big oak tree standing in a green meadow
 image.alt.vi: Cây sồi lớn đứng giữa đồng cỏ xanh
+> `version` 1 → 2 (SK-168 D5, K11): thẻ sai `q2_tiny` "tiny" và `q2_frozen` "frozen" (lấp chỗ, chưa dạy) đổi thành `q2_common` (trái nghĩa "rare", dạy ở thẻ Từ mới `rare`) và `q2_gone` (đã dạy ở bài 3, 4). Thẻ đúng `q2_endangered` không đổi.
 sentence.en: Very few tigers are left in the wild. Tigers are {1}.
 sentence.vi: Chỉ còn rất ít hổ sống trong tự nhiên. Hổ là loài {1}.
 answers: q2_endangered
@@ -391,23 +394,23 @@ image.brief: [ảnh] Một con hổ đi trong rừng hay đồng cỏ cao, chụ
 image.alt.en: A tiger walking through tall grass
 image.alt.vi: Con hổ đi qua đám cỏ cao
 
-#### bank q2_tiny
-label.en: tiny
-label.vi: tí hon
-feedback.en: Tigers are big cats, not tiny ones.
-feedback.vi: Hổ là loài mèo lớn, không hề tí hon.
-image.brief: Dùng lại hình `explore_small` ở bài `bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien`. Từ khoá tìm ảnh (EN): ladybird eating aphids stem macro
-image.alt.en: A ladybird eating tiny green aphids on a stem
-image.alt.vi: Con bọ rùa ăn những con rệp xanh nhỏ trên thân cây
+#### bank q2_common
+label.en: common
+label.vi: phổ biến
+feedback.en: Common means many. Very few tigers are left.
+feedback.vi: Phổ biến là có nhiều. Chỉ còn rất ít hổ.
+image.brief: Dùng lại hình `explore_birds` ở bài `song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc` (đàn sếu đông, hợp nghĩa "nhiều"). Từ khoá tìm ảnh (EN): cranes resting shallow wetland USFWS
+image.alt.en: A big flock of cranes resting in a shallow wetland
+image.alt.vi: Đàn sếu lớn nghỉ chân trong vùng ngập nước nông
 
-#### bank q2_frozen
-label.en: frozen
-label.vi: đóng băng
-feedback.en: Frozen means turned to ice. Tigers are warm animals.
-feedback.vi: Đóng băng là hoá thành băng. Hổ là con vật ấm áp.
-image.brief: Dùng lại hình `explore_freeze` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): frozen lake winter
-image.alt.en: A frozen lake in winter
-image.alt.vi: Mặt hồ đóng băng giữa mùa đông
+#### bank q2_gone
+label.en: gone
+label.vi: biến mất hết
+feedback.en: Gone means none left. Some tigers still live wild.
+feedback.vi: Biến mất hết là không còn con nào. Vẫn còn một số hổ sống hoang dã.
+image.brief: Dùng lại hình `explore_gone` ở bài `bao-ve-thien-nhien/khi-mot-loai-bien-mat` (đá trơ, tảo bẹ không còn). Từ khoá tìm ảnh (EN): urchin barren sea urchins bare rock
+image.alt.en: Many sea urchins on bare rock, no kelp left
+image.alt.vi: Rất nhiều nhím biển trên đá trơ, không còn tảo bẹ
 
 ### q3
 id: cd2250bd-6d20-490e-86b9-35f29f5f9a4e
@@ -467,19 +470,20 @@ image.alt.vi: Một dải hoa dại bên cánh đồng
 ### q4
 id: 19fc44af-ac6e-4b04-9e0e-ddc825e729c5
 format: single_choice
-version: 1
+version: 2
+> `version` 1 → 2 (SK-168 D4, O20): đề cũ "Few gibbons are left where forests were cut. Why?" lộ sẵn nguyên nhân (rừng bị chặt); đề mới chỉ tả cảnh (vượn sống trên cây cao, đất giờ là ruộng) để bé tự suy ra "mất nhà". Lựa chọn sai `q4_salt` "The sea got too salty" (vô lý, K11) đổi thành `q4_picked` "Too many wild flowers were picked" (ví dụ 3 ô Caught or picked, sai có lý vì vượn không phải cây); `feedback` `q4_caught` và `explanation` theo đề mới.
 dok: 2
-prompt.en: Few gibbons are left where forests were cut. Why?
-prompt.vi: Nơi rừng bị chặt chỉ còn ít vượn. Vì sao?
+prompt.en: Gibbons swing in tall trees. Now this land is fields. Why are few left?
+prompt.vi: Vượn đu trên những cây cao. Giờ đất này là ruộng. Vì sao còn ít vượn?
 image.brief: Dùng lại hình `explore_air` ở bài `am-thanh-quanh-ta/am-thanh-di-toi-tai`. Từ khoá tìm ảnh (EN): gibbon swinging in rainforest canopy
 image.alt.en: A gibbon swinging high in the rainforest
 image.alt.vi: Con vượn đu cành trên cao giữa rừng mưa
 hint.en: What did the gibbons need from the forest?
 hint.vi: Vượn cần gì ở khu rừng?
-explanation_correct.en: Yes! Gibbons live high in trees. No trees, no home.
-explanation_correct.vi: Đúng rồi! Vượn sống trên ngọn cây. Không còn cây là không còn nhà.
-explanation_wrong.en: They lost their homes when the forest was cut.
-explanation_wrong.vi: Đáp án là chúng mất nhà khi rừng bị chặt.
+explanation_correct.en: Yes! Gibbons live in trees. The forest became fields, so they lost their homes.
+explanation_correct.vi: Đúng rồi! Vượn sống trên cây. Rừng đã thành ruộng, nên chúng mất nhà.
+explanation_wrong.en: They lost their homes when the forest became fields.
+explanation_wrong.vi: Đáp án là chúng mất nhà khi rừng thành ruộng.
 > dựa trên ô Caught or picked (câu chính "Some lose their homes") và ô Plants too (ví dụ "plants lose their homes too"); vượn là loài mới, cùng quy luật mất nơi sống (DOK 2).
 > DOK 2: áp ý chính hai vào loài mới (vượn, có ở rừng Việt Nam và Đông Nam Á), chọn đúng nguyên nhân từ câu chuyện. Hình câu hỏi app ẩn.
 
@@ -493,23 +497,23 @@ image.alt.vi: Rừng rậm nằm sát những cánh đồng từng là rừng
 
 #### option q4_caught
 correct: false
-feedback.en: Look again. What happened to their forest?
-feedback.vi: Em đọc lại xem. Khu rừng của chúng đã ra sao?
+feedback.en: Think about the tall trees. Where did they go?
+feedback.vi: Em nghĩ tới những cây cao. Chúng đã đi đâu?
 label.en: Too many were caught
 label.vi: Quá nhiều con bị bắt
 image.brief: Dùng lại hình `explore_taken`. Từ khoá tìm ảnh (EN): Chinese pangolin wild forest floor
 image.alt.en: A pangolin covered in scales walking on leaves
 image.alt.vi: Con tê tê phủ vảy bò trên lớp lá
 
-#### option q4_salt
+#### option q4_picked
 correct: false
-feedback.en: Gibbons live in trees, far from the sea.
-feedback.vi: Vượn sống trên cây, xa biển.
-label.en: The sea got too salty
-label.vi: Nước biển mặn quá
-image.brief: Dùng lại hình `explore_dried` ở bài `dai-duong/vi-sao-nuoc-bien-man`. Từ khoá tìm ảnh (EN): sea salt crust dried rock pool
-image.alt.en: White salt left on a dry rock
-image.alt.vi: Muối trắng đọng lại trên tảng đá khô
+feedback.en: Gibbons are animals, not flowers.
+feedback.vi: Vượn là con vật, không phải hoa.
+label.en: Too many wild flowers were picked
+label.vi: Quá nhiều hoa dại bị hái
+image.brief: [ảnh] Hoa dại nở trên bãi cỏ, chụp cận, hoa nguyên cây mọc tự nhiên, không bó hoa, không tay, không người, không chữ; khác `explore_fewer` (dải hoa dại bên cánh đồng, đã dùng ở `q3_flowers` cùng bài). Ưu tiên designer mượn một ảnh hoa dại sẵn có ở bài khác nếu không trùng lượt, không trùng `q6`/thẻ Chơi. Từ khoá tìm ảnh (EN): wild flowers meadow close up
+image.alt.en: Wild flowers growing in a meadow
+image.alt.vi: Hoa dại mọc trên bãi cỏ
 
 ### q5
 id: 0d7df323-daf3-4cf0-aee3-0dbe3787efa6
@@ -524,8 +528,9 @@ image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
 answer: true
 hint.en: Think of what helped the pandas.
 hint.vi: Em nghĩ xem điều gì đã giúp gấu trúc.
-explanation_correct.en: Yes! Many humpback whales are back.
-explanation_correct.vi: Đúng rồi! Nhiều cá voi lưng gù đã quay lại.
+explanation_correct.en: Yes! Fewer whales were caught, so many humpbacks are back.
+explanation_correct.vi: Đúng rồi! Ít cá voi bị bắt hơn, nên nhiều cá voi lưng gù đã quay lại.
+> version giữ (SK-168): chỉ đổi lời giải thích, thêm "so" (D6).
 explanation_wrong.en: It is true. Many humpback whales are back.
 explanation_wrong.vi: Câu này đúng. Nhiều cá voi lưng gù đã quay lại.
 feedback_false.en: Think again. Did pandas come back with help?
@@ -557,8 +562,9 @@ image.alt.en: A slipper orchid flower growing on a mossy rock
 image.alt.vi: Hoa lan hài mọc trên đá phủ rêu
 hint.en: Remember the orchids on the rocky hills.
 hint.vi: Em nhớ những cây lan trên đồi đá.
-explanation_correct.en: Plants can be in danger too.
-explanation_correct.vi: Cây cũng có thể gặp nguy hiểm.
+explanation_correct.en: Many orchids were picked, so plants can be in danger.
+explanation_correct.vi: Nhiều cây lan bị hái, nên cây cũng có thể gặp nguy hiểm.
+> version giữ (SK-168): chỉ đổi lời giải thích, thêm "so" (D6); `correction` của `only_animals_endangered` ở `_topic.md` đổi cùng chữ.
 explanation_wrong.en: Na is right. Too many wild orchids were picked.
 explanation_wrong.vi: Na nói đúng. Lan rừng bị hái quá nhiều.
 feedback_false.en: Can a plant be taken from the wild too?
@@ -584,8 +590,9 @@ id: 3811c70c-5f85-4bc3-b833-31dadfb1c06b
 tier: core
 term.en: rare
 term.vi: hiếm
-example.en: Red pandas are rare. Few people see one.
-example.vi: Gấu trúc đỏ rất hiếm. Ít người được thấy chúng.
+example.en: Red pandas are rare, not common. Few people see one.
+example.vi: Gấu trúc đỏ rất hiếm, không phổ biến. Ít người được thấy chúng.
+> version giữ (SK-168 D5): thêm "not common" để dạy từ trái nghĩa `common` dùng ở thẻ q2.
 image.brief: Dùng lại hình `tray_redpanda`. Từ khoá tìm ảnh (EN): red panda on mossy branch
 image.alt.en: A red panda resting on a mossy branch
 image.alt.vi: Con gấu trúc đỏ nằm trên cành cây phủ rêu
@@ -634,7 +641,7 @@ image.alt.vi: Con tê tê cuộn tròn thành quả bóng vảy
 
 - **Không có hình giấy cắt.** Cả bài là ảnh chụp hoang dã.
 - **Ảnh mới cần tìm (mười ba):** ô Học `explore_few` (đười ươi mẹ con), `explore_taken` (tê tê bò trên lá), `explore_plants` (lan hài trên đá rêu), `explore_help` (gấu trúc ăn tre); thẻ Chơi `tray_koala`, `tray_crane`, `tray_redpanda`, `tray_shark`, `tray_tuna`, `tray_orchid`; lựa chọn `q1_many` (sáo đá); thẻ từ `q2_endangered` (hổ); thẻ `pangolin_card`.
-- **Ảnh mượn:** `explore_better`, `arrange_wild`, `arrange_bare`, `arrange_field`, `explore_habitat`, `q3_litter`, `explore_forest` (bài 4); `tray_oak` (bài 1); `explore_small` (bài 2); `explore_turtle`, `explore_babies`, `explore_humpback` (*Cá voi và rùa biển đi xa*); `q3_eagle` (#13/1); `explore_air` (#13/2); `explore_freeze` (*Băng tan, nước đóng băng*); `explore_fewer` (*Ong bướm giúp hoa*); `explore_dried` (*Vì sao nước biển mặn*).
+- **Ảnh mượn:** `explore_better`, `arrange_wild`, `arrange_bare`, `arrange_field`, `explore_habitat`, `q3_litter`, `explore_forest` (bài 4); `tray_oak` (bài 1); `explore_small` (bài 2); `explore_turtle`, `explore_babies`, `explore_humpback` (*Cá voi và rùa biển đi xa*); `q3_eagle` (#13/1); `explore_air` (#13/2); `explore_freeze` (*Băng tan, nước đóng băng*); `explore_fewer` (*Ong bướm giúp hoa*); `explore_dried` (*Vì sao nước biển mặn*). SK-168: bỏ mượn `explore_small` (bài 2), `explore_freeze`, `explore_dried`; thêm mượn `explore_birds` (*Hồ, đầm và vùng ngập nước*), `explore_gone` (bài 3); `q4_picked` là ảnh mới (designer).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_few` ba (ô Học, giỏ, lựa chọn q1); `explore_taken` ba (ô Học, giỏ, lựa chọn q4); `explore_help` ba (ô Học, hình câu q1 ẩn, từ wild); `explore_plants` hai (ô Học, hình câu q6); `tray_koala` hai (thẻ Chơi, hình câu q3 ẩn); `tray_redpanda` hai (thẻ Chơi, từ rare); `tray_orchid` hai (thẻ Chơi, từ orchid); `q2_endangered` hai (thẻ từ q2, từ endangered).
 - **Ảnh giỏ khác loài với thẻ:** giỏ Mất nơi sống là đười ươi; giỏ Bị bắt, hái quá nhiều là tê tê. Không thẻ nào là đười ươi hay tê tê.
 - **Giọng hình (ticket SK-098):** ảnh hoang dã hay khu bảo tồn tự nhiên; không lồng, chuồng, trại có người, không bẫy, lưới, móc, chợ, không con vật chết, không người bế con vật. Hai lan hài khác màu nhau để thẻ và ô Học không trùng.

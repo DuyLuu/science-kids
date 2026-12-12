@@ -196,7 +196,7 @@ color: nau_dat
 sentence.en: Air goes to your lungs, food goes to your stomach.
 sentence.vi: Không khí vào phổi, còn thức ăn xuống dạ dày.
 image.brief: [hình vẽ] Cùng sơ đồ đường thở gốc, bản tô hai đường: thực quản và dạ dày tô nâu đất, khí quản và hai lá phổi tô đỏ son dịu; hai đường tách nhau rõ ở dưới họng; không có chữ, không có mũi tên.
-image.alt.en: A body drawing with two paths coloured, one to the stomach and one to the lungs
+image.alt.en: Two paths in a body: to the stomach and lungs
 image.alt.vi: Hình vẽ cơ thể, tô hai đường, một đường xuống dạ dày, một đường vào phổi
 examples.1.en: food has its own tube, the food pipe
 examples.1.vi: thức ăn có ống riêng, gọi là thực quản

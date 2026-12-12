@@ -106,7 +106,7 @@ feedback.en: Salt stays in the sea. Fog is made of water.
 feedback.vi: Muối ở lại trong biển. Sương mù là nước.
 label.en: salt
 label.vi: muối
-image.brief: Dùng lại hình `q2_salty` ở bài `anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay`. Từ khoá tìm ảnh (EN): salt crystals macro cubes
+image.brief: Ảnh tinh thể muối ăn hình khối chụp rất gần trên nền tối (gốc ở chính khoá này, `w2_salt`; trước ở `q2_salty` bài 01, khoá đó đã bỏ). Từ khoá tìm ảnh (EN): salt crystals macro cubes
 image.alt.en: Tiny salt crystals shaped like cubes
 image.alt.vi: Tinh thể muối nhỏ hình khối vuông
 
@@ -260,7 +260,7 @@ label.vi: Cột băng trong
 group: tray_transparent
 feedback.en: Can you see the sky clearly through it?
 feedback.vi: Em có nhìn rõ bầu trời qua nó không?
-image.brief: Dùng lại hình `q3_ice` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien`. Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): clear icicle hanging from branch sunlight
+image.brief: [ảnh; chủ ảnh chuyển về bài này ở SK-168 B3, trước mượn `q3_ice` của bài `02`, nay bài 02 đổi lựa chọn nên khoá `02` `q3_ice` bỏ: designer chuyển file ảnh cột băng sang khoá `tray_icicle` ở đây; bài `05` `q3_ice` và `q3_ice` bài 04 trỏ về `tray_icicle`] Một cột băng trong suốt rủ xuống từ cành cây, nắng chiếu xuyên qua làm lấp lánh, nền trời xanh, chụp gần; không mái nhà, không người, không chữ. Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): clear icicle hanging from branch sunlight
 image.alt.en: A clear icicle sparkling in the sun
 image.alt.vi: Cột băng trong suốt lấp lánh dưới nắng
 
@@ -634,7 +634,7 @@ image.alt.vi: Con ếch thuỷ tinh có bụng trong suốt
 
 - **Hình giấy cắt style E (bốn):** hình câu q4 (Mặt Trời, dải nắng, nền đất trống) và ba lựa chọn `q4_ice`, `q4_leaf`, `q4_shell` cùng cảnh, mỗi hình một vật trên dải nắng; **không vẽ vệt dưới đất**. Không đèn pin (đã đổi khỏi danh sách cũ của `_topic.md`).
 - **Ảnh mới cần tìm (mười hai):** ô Học `explore_clear`, `explore_jelly`, `explore_translucent`, `explore_opaque`; thẻ Chơi `tray_wing`, `tray_mist`, `tray_tortoise`, `tray_trunk`; hình câu q5 (sông đục), q6 (vách đá phấn); thẻ `glass_frog_card`.
-- **Ảnh mượn:** `explore_beams` (bài 3), `q3_ice` (bài 2, làm thẻ `tray_icicle`); `explore_fog`, `explore_dew` (*Sương, mây và giọt nước*); `w1_sand` (*Cá voi và rùa biển đi xa*); `q2_salty` (*Cần ánh sáng để nhìn thấy*, bài 1); `explore_recall` (*Lá làm thức ăn cho cây*, thẻ `tray_leaf`); `explore_far_below` (*Biển sâu tối tăm*); `w1_stone` (*Vì sao ta phải thở*); `arrange_soil` (*Nước đi trong thân cây*); `explore_moss` (*Rễ hút nước*).
+- **Ảnh mượn:** `explore_beams` (bài 3), `explore_fog`, `explore_dew` (*Sương, mây và giọt nước*); `w1_sand` (*Cá voi và rùa biển đi xa*); `crystal` (*Vì sao nước biển mặn*; SK-168: trước mượn `q2_salty` bài 1; `tray_icicle` nay là ảnh của bài này, trước mượn `q3_ice` bài 2); `explore_recall` (*Lá làm thức ăn cho cây*, thẻ `tray_leaf`); `explore_far_below` (*Biển sâu tối tăm*); `w1_stone` (*Vì sao ta phải thở*); `arrange_soil` (*Nước đi trong thân cây*); `explore_moss` (*Rễ hút nước*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_clear` ba (ô Học, lựa chọn q1, từ); `explore_translucent` ba (ô Học, lựa chọn q3, từ); `explore_opaque` ba (ô Học, thẻ q2, từ); `explore_jelly` ba (ô Học, giỏ, hình câu q2 ẩn); `explore_fog` hai (hình câu w2 ẩn, giỏ); `w1_stone` hai (giỏ, lựa chọn q1); `tray_mist` ba (thẻ, q3, từ blurry); `tray_icicle` hai; `tray_tortoise` hai; `tray_trunk` hai; `tray_wing` hai.
 - **Đúng khoa học:** chuồn chuồn có cánh trong suốt thật (không phải cánh màu); vách đá phấn không có hang thủng ánh sáng; ếch thuỷ tinh chụp từ dưới (thấy bụng).
 - **Màu:** Học: Trong suốt `cham`, Con vật trong suốt `gi_dong`, Trong mờ `vang_hoe`, Chắn sáng `nau_dat`. Giỏ: Trong suốt `cham`, Trong mờ `vang_hoe`, Chắn sáng `nau_dat`.

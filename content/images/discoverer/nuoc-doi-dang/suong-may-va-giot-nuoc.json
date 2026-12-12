@@ -266,21 +266,21 @@
     "q3.q3_breath": {
       "same_as": "learn.explore.explore_condense"
     },
-    "q3.q3_river": {
+    "q3.q3_dew": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:River_and_tourists_boats,_northern_Vietnam.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/River_and_tourists_boats%2C_northern_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "River and tourists boats, northern Vietnam",
-      "author": "Quangpraha",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Water_Drops_on_Sunray_Leaves_(cc2c5034-332f-4cfb-9107-9d5337822820).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Water_Drops_on_Sunray_Leaves_%28cc2c5034-332f-4cfb-9107-9d5337822820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Water Drops on Sunray Leaves (cc2c5034-332f-4cfb-9107-9d5337822820)",
+      "author": "Andrew Cattoir (Lake Mead National Recreation Area)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Water_Drops_on_Sunray_Leaves_(cc2c5034-332f-4cfb-9107-9d5337822820).jpg",
       "crop": {
-        "left": 0.2332,
-        "top": 0.0,
-        "width": 0.5335,
-        "height": 1.0
+        "left": 0.12,
+        "top": 0,
+        "width": 0.6,
+        "height": 1
       },
-      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_river (discoverer), cắt riêng cho lựa chọn 4:5."
+      "note": "SK-168 (designer 12/12): khoá mới q3_dew: nhiều giọt nước tròn trên lá xanh xám to (5184×3888, PD, Lake Mead NRA). Cắt dọc 4:5 theo chiếc lá lớn. Là nước đọng sau mưa hay sương, không rõ; lá màu xanh xám, không côn trùng/mạng nhện/chữ. Alt đề xuất: EN «Round drops resting on a green leaf» · VI «Những giọt tròn đọng trên chiếc lá xanh»."
     },
     "q4": {
       "own": {

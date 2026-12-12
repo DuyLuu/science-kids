@@ -248,14 +248,15 @@ fact.vi: Nước có khi mất cả một ngày mới lên tới ngọn cây.
 image.brief: [ảnh] Rừng cây gỗ đỏ ven biển (Sequoia sempervirens) chụp từ gốc ngước lên, thân nâu đỏ thẳng vút lên tới tán xanh rất cao; không người, không lối đi có lan can, không biển, không chữ. Khung dọc. Khác ảnh thẻ `redwood_card`. Từ khoá tìm ảnh (EN): coast redwood trunks looking up canopy NPS
 image.alt.en: Very tall redwood trees seen from below
 image.alt.vi: Những cây gỗ đỏ rất cao nhìn từ dưới gốc
-examples.1.en: a redwood can be taller than a very tall building
-examples.1.vi: cây gỗ đỏ có thể cao hơn cả một toà nhà rất cao
+examples.1.en: some redwoods are taller than a football field is long
+examples.1.vi: có cây gỗ đỏ cao hơn chiều dài sân bóng đá
 examples.2.en: a gum tree in Australia lifts water, too
 examples.2.vi: cây bạch đàn ở nước Úc cũng đưa nước lên cao
 examples.3.en: no pump, only tiny tubes
 examples.3.vi: không có máy bơm, chỉ có những ống nhỏ
 > [CẦN KIỂM] Bạch đàn núi (mountain ash, Eucalyptus regnans) ở Úc là cây có hoa cao nhất, cỡ trên một trăm mét. Nguồn (chưa mở): Forestry Tasmania hay Parks Victoria, "Eucalyptus regnans"; Encyclopaedia Britannica, "Eucalyptus". Thêm châu Đại Dương cho G5; cây dừa (châu Á) bỏ khỏi ô này.
-> [CẦN KIỂM] Ví dụ một: cây gỗ đỏ cao nhất khoảng một trăm mười lăm mét, cao hơn toà nhà ba mươi tầng. Nguồn: U.S. National Park Service, Redwood National and State Parks.
+> [CẦN KIỂM] Ví dụ một (SK-168 A2): cây gỗ đỏ cao nhất khoảng một trăm mười lăm mét (cây Hyperion), sân bóng đá tiêu chuẩn dài một trăm tới một trăm mười mét, nên cây cao hơn chiều dài sân. Chữ cho bé không có số; so với vật bé biết, thay "toà nhà rất cao" mơ hồ. Nguồn: U.S. National Park Service, Redwood National and State Parks; FIFA, Laws of the Game (kích thước sân).
+> version giữ (SK-168): chỉ đổi ví dụ ô Tall trees (A2); câu ví dụ 10 từ, bằng câu cũ.
 
 ### new_words
 id: 44bed54a-1e88-4360-886e-60767ac83a0f
@@ -298,7 +299,7 @@ answer: arrange_leaves
 #### card arrange_soil
 label.en: Wet soil
 label.vi: Đất ẩm
-image.brief: [ảnh] Cận cảnh mặt đất vườn sẫm màu, ẩm ướt sau mưa, vài giọt nước đọng; không cây lớn, không tay, không dụng cụ, không chữ. Thẻ vuông 1:1. Lựa chọn `q3_soil` dùng lại. Từ khoá tìm ảnh (EN): moist dark garden soil close up after rain
+image.brief: [ảnh] Cận cảnh mặt đất vườn sẫm màu, ẩm ướt sau mưa, vài giọt nước đọng; không cây lớn, không tay, không dụng cụ, không chữ. Thẻ vuông 1:1. (SK-168: lựa chọn `q3_soil` cũ đã bỏ; thẻ chỉ còn một chỗ.) Từ khoá tìm ảnh (EN): moist dark garden soil close up after rain
 image.alt.en: Dark, wet soil after rain
 image.alt.vi: Đất sẫm màu, ẩm ướt sau mưa
 feedback.en: Where does a plant find its water first?
@@ -408,7 +409,7 @@ feedback_false.vi: Cánh hoa ngả xanh cho thấy nước đã đi lên.
 ### q3
 id: 36e6cddc-34f0-4f49-b671-2c746e66568d
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which parts get water from the stem?
 prompt.vi: Những phần nào nhận nước từ thân cây?
@@ -423,7 +424,7 @@ explanation_correct.en: Yes! Leaves and flowers both get water from the stem.
 explanation_correct.vi: Đúng rồi! Lá và hoa đều nhận nước từ thân.
 explanation_wrong.en: Leaves and flowers get water from the stem. Roots send it.
 explanation_wrong.vi: Lá và hoa nhận nước từ thân. Rễ là nơi gửi nước lên.
-> DOK 2: phân loại theo chiều nước đi (ý chính một). **Hai đáp án đúng**, trông khác hẳn nhau (tán lá xanh; bông hoa trắng to). Bẫy rễ, đất: nơi nước đi **ra** để vào thân, không nhận nước từ thân. Bốn ảnh chụp.
+> DOK 2: phân loại theo chiều nước đi (ý chính một). **Hai đáp án đúng**, trông khác hẳn nhau (tán lá xanh; bông hoa trắng to). Bẫy rễ, lông hút: nơi nước đi **vào** rồi gửi lên thân, không nhận nước từ thân (lông hút dạy ở bài 1). SK-168 A3 (K11): `q3_soil` "đất" không phải bộ phận cây, đổi thành `q3_hairs`; `version` 1 → 2. Ba ảnh chụp, một hình giấy cắt (`q3_hairs`, mượn `q2_hairs` bài 1) nếu designer chưa có ảnh chụp lông hút; **khoá ảnh cho designer:** `q3_hairs` (bỏ khoá `q3_soil`, thẻ Chơi `arrange_soil` giữ).
 > Hình câu hỏi app ẩn; `arrange_stem` là thẻ Chơi (không thuộc lượt).
 
 #### option q3_leaf
@@ -452,15 +453,15 @@ image.brief: Dùng lại hình `explore_water` ở bài `cay-song-the-nao/re-hut
 image.alt.en: Floating water lettuce with roots hanging in water
 image.alt.vi: Bèo cái nổi, rễ thõng xuống nước
 
-#### option q3_soil
+#### option q3_hairs
 correct: false
-feedback.en: Soil gives water to roots. It gets none from the stem.
-feedback.vi: Đất cho rễ nước. Đất không nhận nước từ thân.
-label.en: the soil
-label.vi: đất
-image.brief: Dùng lại hình `arrange_soil`. Từ khoá tìm ảnh (EN): moist dark garden soil close up after rain
-image.alt.en: Dark, wet soil after rain
-image.alt.vi: Đất sẫm màu, ẩm ướt sau mưa
+feedback.en: Root hairs take water in. They are below the stem.
+feedback.vi: Lông hút hút nước vào rễ. Chúng nằm dưới thân.
+label.en: root hairs
+label.vi: lông hút
+image.brief: [hình vẽ] Giấy cắt style E (SK-095): dùng lại hình `q2_hairs` của bài `cay-song-the-nao/re-hut-nuoc` (rễ cây con có lớp lông hút trắng mịn, nền trơn; không tay, không chữ). Nếu designer tìm được ảnh chụp lông hút CC0/PD/CC BY thì thay. Từ khoá tìm ảnh (EN): root hairs seedling close up
+image.alt.en: A seedling root covered in fine white hairs
+image.alt.vi: Rễ cây con phủ lớp lông trắng mịn
 
 ### q4
 id: 409d9b06-daea-46d4-9b57-4413ca8e611f
@@ -666,7 +667,7 @@ image.alt.vi: Thân cây gỗ đỏ khổng lồ giữa rừng
   - `explore_tubes` (giấy cắt): ô Học, từ `tube` (hai).
   - `explore_colour`: ô Học, từ `travel` (hai).
   - `explore_tall`: ô Học, hình câu q1 (app ẩn) (hai).
-  - `arrange_soil`: thẻ Chơi, lựa chọn `q3_soil` (hai).
+  - `arrange_soil`: thẻ Chơi (một; SK-168 A3: lựa chọn `q3_soil` đã đổi thành `q3_hairs`, mượn `q2_hairs` bài 1).
   - `arrange_stem`: thẻ Chơi, hình câu q3 (app ẩn) (hai).
   - `arrange_leaves`: thẻ Chơi, lựa chọn `q3_leaf` (hai).
   - `q6` (cần tây): hình câu q6, từ `celery` (hai).

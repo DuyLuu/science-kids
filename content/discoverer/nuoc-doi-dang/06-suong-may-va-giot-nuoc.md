@@ -222,7 +222,7 @@ term_keys: condense, dew, fog, cloud
 
 > SK-117 lô 2 (content-editor 05/12, nháp AI): khay cũ đổi sang bảng xếp `arrange_board`, `layout: stack` ba tầng **có nhãn** theo độ cao (bậc 3, như Bảng rà): "High in the sky" · "Trên trời cao", "Near the ground" · "Sát mặt đất", "On plants" · "Đọng trên cây cỏ". Ba thẻ ảnh chụp, không ô mốc: mây · sương mù · giọt sương. Nhãn tầng nói *chỗ*, không nói tên thẻ; bé phải nối "giọt nước sinh ra ở đâu" với tên của nó.
 > Trò chơi dùng ngay ý chính hai (sương đọng trên lá, cỏ) và ý chính ba (mây và sương mù cùng là giọt nước nhỏ, chỉ khác độ cao; ví dụ một ô Mây và sương mù). Thẻ sát ranh giới: sương mù thung lũng chụp từ trên cao trông như mây; `feedback` chỉ vào đồi nhô lên trên nó.
-> Bỏ nhóm `limit` "Nước trên mặt đất" (suối, thác): giỏ, bảng Discoverer không có bẫy; ý "nước chảy trên mặt đất không lơ lửng" đã có ở lựa chọn sai `q3_river`. Bỏ các món dùng lại (`tray_dew_web`, `tray_stream`, `tray_valley_fog`, `tray_white_cloud`, `tray_waterfall`). **Ảnh gốc chuyển chỗ:** `tray_sea_fog` → từ `fog` (bài này); `tray_peak_cloud` → thẻ Chơi bài 7 (cùng khoá).
+> Bỏ nhóm `limit` "Nước trên mặt đất" (suối, thác): giỏ, bảng Discoverer không có bẫy; ý "nước chảy trên mặt đất không lơ lửng" đã có ở lựa chọn sai `q3_dew` (SK-168: trước là `q3_river`, nay là sương trên lá). Bỏ các món dùng lại (`tray_dew_web`, `tray_stream`, `tray_valley_fog`, `tray_white_cloud`, `tray_waterfall`). **Ảnh gốc chuyển chỗ:** `tray_sea_fog` → từ `fog` (bài này); `tray_peak_cloud` → thẻ Chơi bài 7 (cùng khoá).
 > Trùng một phần với câu q5 (sương mù và mây cùng một thứ): Chơi hỏi *chỗ* hình thành, q5 hỏi *chất*; giữ cả hai (khuôn lô 1, không sửa Quiz). Nền giấy cắt mới (một hình); ba thẻ ảnh chụp, không ảnh thẻ mới. `id` khay cũ `fa314c9e-…` thôi dùng.
 
 ### arrange
@@ -333,7 +333,7 @@ feedback.en: Salt is left by dried sea water, not cool air.
 feedback.vi: Muối do nước biển khô đi để lại, không do không khí mát.
 label.en: salt
 label.vi: muối
-image.brief: Dùng lại hình `q2_salty` ở bài `anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay`. Từ khoá tìm ảnh (EN): salt crystals macro cubes
+image.brief: Dùng lại hình `w2_salt` ở bài `anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua` (JSON là mục riêng cùng ảnh). Từ khoá tìm ảnh (EN): salt crystals macro cubes
 image.alt.en: Tiny salt crystals shaped like cubes
 image.alt.vi: Tinh thể muối nhỏ hình khối vuông
 
@@ -387,7 +387,7 @@ image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
 ### q3
 id: ccc719d2-0476-4bf6-8b05-8a32893a9871
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which ones are tiny water drops floating in air?
 prompt.vi: Những thứ nào là giọt nước nhỏ lơ lửng trong không khí?
@@ -403,7 +403,7 @@ explanation_correct.vi: Cả hai là giọt nước nhỏ, tạo ra khi hơi nư
 explanation_wrong.en: Clouds and white breath are tiny floating drops.
 explanation_wrong.vi: Mây và hơi thở trắng là những giọt nước nhỏ lơ lửng.
 > dựa trên ô Mây và sương mù (câu chính "made of tiny drops of water") và ô Ngưng tụ ví dụ một ("your breath makes tiny white drops"). K10, K13 (SK-152): nhãn "white breath" đúng chữ ví dụ một ô Ngưng tụ; `explanation_correct` nói vì sao (gặp lạnh). Chữ cùng nghĩa, `version` giữ.
-> DOK 2: phân loại bốn ảnh theo ý chính một và ba: giọt nước lơ lửng (mây, làn hơi thở trắng), khác băng (tuyết) và nước chảy trên mặt đất (sông). **Hai đáp án đúng**, trông khác hẳn nhau (bầu trời mây trên đồng; con bò rừng thở ra làn trắng). `alt` hai đáp án đúng không chung chữ gọi tên đáp án ("drop", "droplet"). Bốn ảnh chụp.
+> DOK 2: phân loại bốn ảnh theo ý chính một và ba: giọt nước lơ lửng (mây, làn hơi thở trắng), khác băng (tuyết) và giọt nước nằm trên lá (sương; SK-168 E2, trước là sông). **Hai đáp án đúng**, trông khác hẳn nhau (bầu trời mây trên đồng; con bò rừng thở ra làn trắng). `alt` hai đáp án đúng không chung chữ gọi tên đáp án ("drop", "droplet"). Bốn ảnh chụp.
 > [CẦN KIỂM] Tuyết là tinh thể băng (feedback của `q3_snow`).
 
 #### option q3_cloud
@@ -432,15 +432,16 @@ image.brief: Dùng lại hình `explore_condense`. Từ khoá tìm ảnh (EN): b
 image.alt.en: A bison with white breath on a cold morning
 image.alt.vi: Con bò rừng có hơi thở trắng vào buổi sáng lạnh
 
-#### option q3_river
+#### option q3_dew
 correct: false
-feedback.en: A river flows on the ground. It does not float.
-feedback.vi: Dòng sông chảy trên mặt đất, không lơ lửng.
-label.en: river
-label.vi: dòng sông
-image.brief: Dùng lại hình `tray_river` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): river boat countryside Vietnam
-image.alt.en: A river with a small boat
-image.alt.vi: Dòng sông có con đò nhỏ
+feedback.en: Dew sits on leaves. It does not float.
+feedback.vi: Sương đọng trên lá, không lơ lửng trong không khí.
+label.en: dew on a leaf
+label.vi: sương trên lá
+image.brief: [ảnh] Nhiều giọt nước tròn trên một chiếc lá xanh xám to, chụp gần từ phía trên; không rõ là sương hay nước mưa; không côn trùng, mạng nhện, người, chữ. Khác ảnh `explore_dew` (mạng nhện), `tray_dew_grass` (ngọn cỏ) và `dewdrops_card`: cả ba đã dùng ở bài này, không mượn được (không thẻ Chơi hay thẻ thưởng nào là lựa chọn Quiz). Từ khoá tìm ảnh (EN): dew drops on green leaf close up
+image.alt.en: Round drops resting on a green leaf
+image.alt.vi: Những giọt tròn đọng trên chiếc lá xanh
+> SK-168 E2 (K11): trước là "river" (sông không bay, không liên quan giọt nước bay); nay là sương đã dạy ở ô Sương, cùng loại (giọt nước nhỏ) với hai đáp án đúng nhưng nằm trên lá, không lơ lửng. Ô Sương dạy "drops form on leaves", nên bé trả lời được từ bài. Đổi khoá `q3_river` thành `q3_dew`; `version` 2.
 
 ### q4
 id: cddb959b-e742-4c5d-8fb9-aeb48cc60aaf
@@ -612,9 +613,10 @@ image.alt.vi: Những giọt sương tròn lấp lánh chụp gần
 
 - **Hình giấy cắt style E (bốn, SK-067):** câu q4 toàn giấy cắt: hình câu hỏi `q4` (mạng nhện giữa hai cành, không giọt, không Mặt Trời, khung 4:3) và ba thẻ dọc khoảng 0,72:1 `q4_dawn` (đầy giọt sương, Mặt Trời vừa nhô, trời hồng nhạt), `q4_morning` (vài giọt, Mặt Trời giữa khung, trời vàng nhạt), `q4_noon` (khô, Mặt Trời cao, trời xanh sáng). Cùng mạng nhện, cùng hai cành làm mốc; vẽ riêng từng thẻ. Không mũi tên, chữ, số; không vẽ làn trắng hay làn khói bốc lên (Quyết định 5).
 - **Nền Chơi `stack` (SK-117 lô 2, hình mới):** giấy cắt 5:6, ba tầng trời · khoảng không thung lũng · ngọn cỏ; không mây, sương mù, giọt nước (brief ở `background_image.brief`).
+- **Ảnh mới SK-168 E2:** lựa chọn `q3_dew` (sương trên chiếc lá xanh, chụp gần), thay `tray_river`.
 - **Ảnh mới cần tìm (bảy):** ô Học `explore_condense` (bò rừng bison thở ra làn trắng sáng giá lạnh, designer đã chọn), `explore_dew` (sương trên mạng nhện), `explore_fog` (sương mù thung lũng, nhìn từ trên cao); thẻ Chơi `tray_dew_grass` (sương trên ngọn cỏ); từ `fog` (sương mù bờ biển đá, không cầu; gốc trước là món kệ `tray_sea_fog`, SK-117 lô 2); thẻ từ `q2_condense` (cốc nước đá đọng giọt ngoài, không nhãn hiệu); thẻ thưởng `dewdrops_card` (giọt sương trên lá, macro). Ảnh `tray_peak_cloud` (dãy Ergaki) chuyển gốc sang thẻ Chơi bài 7 (cùng khoá).
 - **Dùng lại trong chủ đề:** bài 5 `explore_evaporate` (ô đầu, thẻ `q2_evaporate`), `explore_faster` (câu w1); bài 3 `explore_melt` (thẻ `q2_melt`); bài 2 `explore_sky` (câu w2). Key bài 2, 3 theo `_topic.md` mục "Hình dùng chung".
-- **Dùng lại từ chủ đề khác:** *Nắng, mưa, gió, mây* `explore_cloudy`; *Bầu trời ngày và đêm* (Explorer) `explore_sunrise`; *Đại dương* bài 6 `w1_sand`; *Ánh sáng, bóng và cầu vồng* bài 1 `q2_salty`; *Núi lửa* `q1_ice`; *Đất và nước trên Trái Đất* `tray_lake`, `tray_river`, `q2_cloud` (thẻ Chơi `arrange_cloud`, cắt vuông); *Trái Đất quay quanh Mặt Trời* `q4_winter` (trước SK-117 lô 3 là `tray_snow`). SK-117 lô 2 bỏ món `tray_stream`, `tray_waterfall` (không còn dùng `q3_waterfall` của *Đại dương* bài 3 ở bài này).
+- **Dùng lại từ chủ đề khác:** *Nắng, mưa, gió, mây* `explore_cloudy`; *Bầu trời ngày và đêm* (Explorer) `explore_sunrise`; *Đại dương* bài 6 `w1_sand`; *Ánh sáng, bóng và cầu vồng* bài 1 `q2_salty`; *Núi lửa* `q1_ice`; *Đất và nước trên Trái Đất* `tray_lake`, `q2_cloud` (thẻ Chơi `arrange_cloud`, cắt vuông); *Trái Đất quay quanh Mặt Trời* `q4_winter` (trước SK-117 lô 3 là `tray_snow`). SK-117 lô 2 bỏ món `tray_stream`, `tray_waterfall` (không còn dùng `q3_waterfall` của *Đại dương* bài 3 ở bài này).
 - **Dùng lại trong bài (không ảnh nào quá ba chỗ):** `explore_dew` (ô Học, lựa chọn `q1_dew`); `explore_fog` (ô Học, thẻ Chơi `arrange_fog`, hình câu q5); `explore_condense` (ô Học, lựa chọn `q3_breath`, từ `mist`); `q2_condense` (thẻ q2, từ `condense`; designer vòng 2 đổi sang `Cold water (1733066814).jpg`, hình câu q6 giữ ảnh cũ `川越 水` làm ảnh riêng); `explore_cloudy` của #5 (câu w3, từ `cloud`; lựa chọn `q3_cloud` từ vòng 2 SK-152 dùng `q1_white` của *Giông, sấm và sét*); `tray_dew_grass` (thẻ Chơi, từ `dew`); ảnh sương mù bờ biển (từ `fog`, một chỗ). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác; không thẻ Chơi nào là lựa chọn hay thẻ Quiz.
 - **Không dùng:** nồi, ấm, bếp, làn trắng trên nồi (bài không có ô "Cùng người lớn"); đồ uống có nhãn hiệu; ảnh cầu Cổng Vàng hay công trình nổi tiếng trong sương mù; bản đồ, ảnh vệ tinh.
 - **Màu:** Học: Vào không khí `vang_hoe`, Ngưng tụ `gi_dong`, Sương `cham`, Mây và sương mù `nau_dat`. Chơi: bảng `stack` không màu nhóm; màu ba tầng nằm ở nền.

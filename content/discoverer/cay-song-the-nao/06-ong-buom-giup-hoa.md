@@ -383,8 +383,9 @@ version: 2
 dok: 2
 prompt.en: Which of these grew thanks to animal pollinators?
 prompt.vi: Thứ nào lớn lên được là nhờ con vật thụ phấn?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: Dùng lại hình `explore_fruit`. Từ khoá tìm ảnh (EN): young squash fruit behind flower
 image.alt.en: A young green squash growing behind its flower
 image.alt.vi: Quả bí non xanh lớn lên sau bông hoa
@@ -429,15 +430,15 @@ image.alt.vi: Bông lúa trổ hoa, có túi phấn trắng nhỏ
 ### q4
 id: b9ea4969-b101-4546-a043-c8f6fee68041
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `arrange_bees`.
 image.alt.en: An empty sky with only one small bee
 image.alt.vi: Bầu trời trống, chỉ có một con ong nhỏ
-sentence.en: Bees, birds and bats that help flowers are {1}.
-sentence.vi: Ong, chim và dơi giúp hoa đều là {1}.
+sentence.en: Bees and butterflies that help flowers are {1}.
+sentence.vi: Ong và bướm giúp hoa đều là {1}.
 answers: q4_pollinators
 hint.en: Think of the new word for flower helpers.
 hint.vi: Em nghĩ tới từ mới chỉ những con vật giúp hoa nhé.
@@ -446,7 +447,7 @@ explanation_correct.vi: Đúng rồi! Con vật thụ phấn mang phấn đi gi�
 explanation_wrong.en: The answer is pollinators. They carry pollen for flowers.
 explanation_wrong.vi: Đáp án là con vật thụ phấn. Chúng mang phấn cho hoa.
 > DOK 2: câu Từ mới (SK-047), ô trống là từ core `pollinator` (số nhiều); bé phải gom ba con vật khác nhau vào một nhóm theo việc làm. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ số nhiều, cùng ảnh chụp. Hình câu hỏi (thẻ Chơi giấy cắt) app ẩn.
-> [CẦN KIỂM] Có loài dơi (dơi ăn mật) thụ phấn cho cây, ví dụ cây chuối rừng, sầu riêng, cây thùa. Nguồn: U.S. Forest Service, "Bat pollination".
+> SK-168 A6 (K10): câu đổi từ "Ong, chim và dơi" sang "Ong và bướm" (ô `explore_nectar` có bướm; ảnh `q4_pollinators` là ong và bướm; dơi chưa dạy ở đâu trong bài, chim ruồi chỉ có ở thẻ thưởng). Bỏ dòng [CẦN KIỂM] dơi vì chữ dơi không còn trong bài. `version` 1 → 2. Không cần ảnh mới.
 
 #### bank q4_hives
 label.en: nests

@@ -184,21 +184,8 @@
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với cay-song-the-nao/re-hut-nuoc q1_flower; cắt riêng cho khung 1:1."
     },
-    "q2.q2_smell": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:%27That_smells_familiar%27_(5585295930).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%27That_smells_familiar%27_%285585295930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "'That smells familiar' (5585295930)",
-      "author": "Peter Trimming from Croydon, England",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.108,
-        "top": 0.0,
-        "width": 0.683,
-        "height": 1.0
-      },
-      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 1142x780."
+    "q2.q2_size": {
+      "same_as": "learn.explore.explore_closer"
     },
     "q3": {
       "same_as": "learn.explore.explore_cloud"
@@ -220,8 +207,8 @@
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua tray_tortoise; cắt riêng cho khung 4:5."
     },
     "q3.q3_ice": {
-      "same_as": "q3_ice",
-      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+      "same_as": "tray.tray_icicle",
+      "lesson": "anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua"
     },
     "q3.q3_leaf": {
       "same_as": "explore_recall",

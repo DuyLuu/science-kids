@@ -241,13 +241,13 @@
     "q2.q2_reflect": {
       "same_as": "learn.explore.explore_still"
     },
-    "q2.q2_melt": {
-      "same_as": "q2_melt",
+    "q2.q2_block": {
+      "same_as": "learn.explore.explore_forest",
       "lesson": "anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang"
     },
-    "q2.q2_grow": {
-      "same_as": "tray_sunflower",
-      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    "q2.q2_make": {
+      "same_as": "learn.explore.explore_living",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
     },
     "q3": {
       "same_as": "learn.explore.explore_mirror"

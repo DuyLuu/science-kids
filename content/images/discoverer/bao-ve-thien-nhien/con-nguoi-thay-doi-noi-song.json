@@ -140,9 +140,9 @@
     "q1.q1_litter": {
       "same_as": "learn.explore.explore_water"
     },
-    "q1.q1_rock": {
-      "same_as": "w1_stone",
-      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    "q1.q1_predator": {
+      "same_as": "learn.explore.explore_hunt",
+      "lesson": "bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien"
     },
     "q2": {
       "same_as": "arrange.arrange_wild"

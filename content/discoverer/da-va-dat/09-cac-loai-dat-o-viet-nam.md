@@ -159,9 +159,9 @@ correct: true
 label.en: red soil
 label.vi: đất đỏ
 image.brief: Dùng lại hình `tray_red_soil` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): red soil field Vietnam basalt
-image.alt.en: A deep red field
-image.alt.vi: Mặt ruộng màu đỏ sẫm
-> `alt` sửa so với gốc ("Red soil in a field" · "Đất đỏ trên ruộng") để ba lựa chọn cùng cách tả (màu, hạt).
+image.alt.en: Red soil on a path
+image.alt.vi: Đất đỏ trên đường đất
+> `alt` (SK-168 vòng 1): bỏ "sẫm" vì ảnh đường đất đỏ cam nhạt; ảnh nay là đường đất, không còn là ruộng.
 
 ## Học
 
@@ -228,8 +228,8 @@ color: do_son
 sentence.en: Old lava rock slowly crumbled into red soil.
 sentence.vi: Đá dung nham xưa vỡ vụn dần thành đất đỏ ba-dan.
 image.brief: Dùng lại hình `tray_red_soil` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): red soil field Vietnam basalt
-image.alt.en: Red soil in a field
-image.alt.vi: Đất đỏ trên ruộng
+image.alt.en: Red soil on a dirt path
+image.alt.vi: Đất đỏ trên đường đất
 examples.1.en: the Central Highlands of Vietnam
 examples.1.vi: Tây Nguyên ở Việt Nam
 examples.2.en: parts of Brazil and India
@@ -691,8 +691,8 @@ term.vi: đất đỏ ba-dan
 example.en: Red soil forms from old lava rock.
 example.vi: Đất đỏ ba-dan hình thành từ đá dung nham xưa.
 image.brief: Dùng lại hình `tray_red_soil` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): red soil field Vietnam basalt
-image.alt.en: Red soil in a field
-image.alt.vi: Đất đỏ trên ruộng
+image.alt.en: Red soil on a dirt path
+image.alt.vi: Đất đỏ trên đường đất
 > SK-063: câu ví dụ cũ "Coffee grows on red soil in the Central Highlands." nói cây trồng, chỉ có ví dụ Việt Nam; câu mới nói nguồn gốc. Chạy lại `tts`.
 
 ### sandy_soil
@@ -735,8 +735,8 @@ fact.vi: Đất đỏ có màu đỏ nhờ gỉ sắt. Sắt trong đá dần d�
 > SK-063: thẻ mới thay thẻ `coffee_card` (cà phê trên đất đỏ ở Tây Nguyên: cây trồng, chỉ có ví dụ Việt Nam; `_topic.md` mục Còn mở cũ đã đề xuất đổi). Thẻ cũ có id 662ea437…, xoá cùng khối; thẻ mới `id:` trống. Bộ `rocks` vẫn mười bốn thẻ.
 > [CẦN KIỂM] Màu đỏ của đất đỏ do các ô-xít sắt (gỉ sắt) sinh ra khi đá ba-dan giàu sắt phong hoá (biên tập nhớ).
 image.brief: Dùng lại hình `tray_red_soil` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): red soil field Vietnam basalt
-image.alt.en: Red soil in a field
-image.alt.vi: Đất đỏ trên ruộng
+image.alt.en: Red soil on a dirt path
+image.alt.vi: Đất đỏ trên đường đất
 
 ## Ghi chú cho hoạ sĩ
 

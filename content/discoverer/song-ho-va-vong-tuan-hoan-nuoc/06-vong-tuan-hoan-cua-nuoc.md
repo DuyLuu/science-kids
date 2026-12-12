@@ -327,7 +327,7 @@ feedback.vi: Ta không nhìn thấy nó. Nó bốc lên từ biển và hồ.
 #### card arrange_cloud
 label.en: Clouds
 label.vi: Mây
-image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (một đám mây trắng lớn trên trời xanh, chụp ngửa lên). Thẻ 1:1: cắt vuông quanh đám mây. Từ khoá tìm ảnh (EN): cloud white blue sky
+image.brief: Dùng lại hình `w3_cloud` ở bài `cay-song-the-nao/re-hut-nuoc` (SK-168 E4: khoá cũ `q2_cloud` của `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` không còn; một đám mây trắng lớn trên trời xanh, chụp ngửa lên). Thẻ 1:1: cắt vuông quanh đám mây. Từ khoá tìm ảnh (EN): cloud white blue sky
 image.alt.en: A white cloud in the sky
 image.alt.vi: Đám mây trắng trên trời
 > 29/11 tối: đổi ảnh. Bản cũ (`tray_peak_cloud`, mây quấn đỉnh núi) khó đọc ở cỡ kho (designer SK-080 mục E). Một đám mây trên nền trời trơn đọc được ở cỡ nhỏ. Chữ thẻ không đổi.
@@ -764,7 +764,7 @@ image.alt.vi: Màn mưa rơi từ mây xuống biển
 | `explore_cycle` (giấy cắt) | ô Học, từ `water_cycle` (bản 4:3) | hai |
 | `explore_evaporate` (giấy cắt) | ô Học, từ `evaporate` (bản 4:3) | hai |
 | `tray_peak_cloud` | câu w2, hình câu q3 (app ẩn) | hai |
-| (29/11 tối, Chơi) `q2_cloud` của *Đất và nước trên Trái Đất* (mây trắng trời xanh) | thẻ `arrange_cloud` (bản cắt vuông) | một |
+| (29/11 tối, Chơi) `w3_cloud` của *Rễ hút nước* (mây trắng trời xanh; SK-168 E4, trước là `q2_cloud` của *Đất và nước trên Trái Đất*) | thẻ `arrange_cloud` (bản cắt vuông) | một |
 | `tray_deep_ocean` | lựa chọn `q1_sea` | một |
 | `explore_cloudy` | lựa chọn `q1_clouds`, từ `condense` | hai |
 | `tray_rain` | lựa chọn `q3_rain` | một |

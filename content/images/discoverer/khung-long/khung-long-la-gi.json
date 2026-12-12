@@ -183,18 +183,19 @@
     },
     "tray.tray_mammoth": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Woolly_mammoth_(Mammuthus_primigenius)_-_Mauricio_Ant%C3%B3n.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Woolly_mammoth_%28Mammuthus_primigenius%29_-_Mauricio_Ant%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Woolly mammoth (Mammuthus primigenius) - Mauricio Antón",
-      "author": "Mauricio Antón",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Woolly_mammoth_model_Royal_BC_Museum_in_Victoria.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Woolly_mammoth_model_Royal_BC_Museum_in_Victoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Woolly mammoth model Royal BC Museum in Victoria",
+      "author": "Thomas Quine",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.05,
-        "top": 0.2,
-        "width": 0.34,
-        "height": 0.58
-      }
+        "left": 0.2,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-168 (designer 12/12): đổi từ tranh Mauricio Antón (cắt 449 px) sang ảnh mô hình voi ma mút ở Royal BC Museum (5472×3648, CC BY 2.0), cùng ảnh với q3.q3_mammoth của bài khung-long/trai-dat-rat-lau-ve-truoc. Cắt vuông 1:1 quanh con voi, thấy đủ hai ngà và bốn chân. Alt đề xuất: EN «A model of a mammoth» · VI «Mô hình voi ma mút». Đây là mô hình ở bảo tàng, không còn là tranh; w1.w1_mammoths vẫn là tranh Mauricio Antón."
     },
     "tray.tray_t_rex": {
       "source": "Wikimedia Commons",
@@ -320,7 +321,20 @@
       "same_as": "tray.tray_stegosaurus"
     },
     "q3.q3_mammoth": {
-      "same_as": "tray.tray_mammoth"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Woolly_mammoth_model_Royal_BC_Museum_in_Victoria.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Woolly_mammoth_model_Royal_BC_Museum_in_Victoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Woolly mammoth model Royal BC Museum in Victoria",
+      "author": "Thomas Quine",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.32,
+        "top": 0,
+        "width": 0.5333,
+        "height": 1
+      },
+      "note": "SK-168 (designer 12/12): khung choice_4 4:5. Cắt dọc 4:5 từ ảnh mô hình voi ma mút (bỏ phần đầu mút ngà trái), còn thấy cả thân lông dài, một ngà và chân. Alt đề xuất: EN «A model of a mammoth with long hair and tusks» · VI «Mô hình voi ma mút lông dài, có ngà»."
     },
     "q4": {
       "composed": {
@@ -449,7 +463,20 @@
       "same_as": "tray.tray_sea_reptile"
     },
     "vocab.mammoth": {
-      "same_as": "tray.tray_mammoth"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Woolly_mammoth_model_Royal_BC_Museum_in_Victoria.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Woolly_mammoth_model_Royal_BC_Museum_in_Victoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Woolly mammoth model Royal BC Museum in Victoria",
+      "author": "Thomas Quine",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.8884,
+        "height": 1
+      },
+      "note": "SK-168 (designer 12/12): khung vocab 4:3. Cắt gần cả ảnh, giữ trọn hai ngà và thân. Alt đề xuất: EN «A model of a mammoth» · VI «Mô hình voi ma mút»."
     },
     "reward.giant_pterosaur": {
       "source": "Wikimedia Commons",

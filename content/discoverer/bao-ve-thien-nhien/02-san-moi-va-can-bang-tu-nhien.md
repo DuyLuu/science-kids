@@ -132,19 +132,21 @@ label.vi: Con săn mồi và con mồi
 color: do_son
 sentence.en: A lynx hunts hares for food.
 sentence.vi: Linh miêu săn thỏ để ăn.
-fact.en: A lynx's big, furry feet work like snowshoes.
-fact.vi: Bàn chân to, nhiều lông của linh miêu giúp nó đi trên tuyết không bị lún.
+fact.en: A hare can zigzag fast to escape a lynx.
+fact.vi: Thỏ rừng có thể chạy ngoằn ngoèo thật nhanh để thoát khỏi linh miêu.
+> version giữ (SK-168): fact đổi (D2) cho khớp ý ô "con săn mồi và con mồi"; fact cũ nói bàn chân linh miêu, lệch ý ô. Ảnh ô vẫn là linh miêu trên tuyết (tả "chân to" ở alt vẫn đúng, không bắt buộc đổi).
+> [CẦN KIỂM] SK-168 (D2): thỏ tuyết/thỏ rừng chạy ngoằn ngoèo, đổi hướng đột ngột khi bị săn. Nguồn (chưa mở): Encyclopaedia Britannica, "Snowshoe hare"; U.S. Fish and Wildlife Service, "Snowshoe hare". Ghi chú cũ về chân linh miêu (U.S. Fish and Wildlife Service, "Canada lynx") không còn dùng.
 > [CẦN KIỂM] Linh miêu Canada có bàn chân to, phủ lông, đi trên tuyết xốp. Nguồn (chưa mở): U.S. Fish and Wildlife Service, "Canada lynx"; National Park Service, "Canada lynx", https://www.nps.gov/. VI không dịch "snowshoes" (giày đi tuyết là vật lạ với bé), nói thẳng việc nó làm.
 > K1 (phiên chính 10/12, SK-160 tester vòng 2): câu chính đã chỉ tả một cảnh (con này săn con kia để ăn), predator/prey xuống ví dụ 1. Máy còn báo `rubric_lead_sentence` vì "hare" là từ của bài (chuỗi lên xuống ô sau); "hare" là tên một con vật cụ thể, không phải khái niệm, và ý chính một phải nói con gì săn con gì để ô Up and down nối tiếp. Nhận lệnh miễn, giữ câu chính nguyên chữ với ý chính một.
 image.brief: [ảnh] Một con linh miêu Canada đứng hay bước trên tuyết trong rừng thông, thấy rõ bàn chân to, chụp ngang; không con mồi, không người, không chuồng, không vòng cổ theo dõi, không chữ. Thẻ từ `q1_predator` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): Canada lynx walking in snow
 image.alt.en: A lynx walking on snow with big, furry feet
 image.alt.vi: Con linh miêu bước trên tuyết, bàn chân to nhiều lông
-examples.1.en: a hunter is a predator; prey gets hunted
-examples.1.vi: con đi săn là con săn mồi, con bị săn là con mồi
+examples.1.en: the lynx is the predator
+examples.1.vi: linh miêu là con săn mồi
 examples.2.en: who else hunts? eagles hunt snakes and fish
 examples.2.vi: còn ai đi săn? đại bàng săn rắn và cá
-examples.3.en: a heron hunts fish in a pond
-examples.3.vi: con diệc săn cá trong ao
+examples.3.en: the hare is its prey
+examples.3.vi: thỏ là con mồi của nó
 
 #### group explore_numbers
 label.en: Up and down
@@ -152,9 +154,10 @@ label.vi: Lên rồi xuống
 color: vang_hoe
 sentence.en: More prey means more food, so predators grow in number.
 sentence.vi: Nhiều con mồi thì nhiều thức ăn, nên con săn mồi đông lên.
-fact.en: Snowshoe hares turn white in winter and brown in summer.
-fact.vi: Thỏ tuyết có bộ lông trắng vào mùa đông và nâu vào mùa hè.
-> [CẦN KIỂM] Thỏ tuyết thay lông theo mùa. Nguồn (chưa mở): U.S. Fish and Wildlife Service, "Snowshoe hare"; Encyclopaedia Britannica, "Snowshoe hare".
+fact.en: When hares grow few, lynx numbers soon drop too.
+fact.vi: Khi thỏ ít đi, số linh miêu cũng sớm giảm theo.
+> version giữ (SK-168): fact đổi (D2) cho khớp ý ô "lên rồi xuống"; fact cũ nói đổi màu lông, lệch ý ô. Ảnh ô vẫn là thỏ tuyết lông trắng (alt không đổi).
+> [CẦN KIỂM] SK-168 (D2): ở Bắc Mỹ, số linh miêu Canada lên xuống theo số thỏ tuyết, linh miêu giảm sau khi thỏ giảm. Ghi chú cũ: thỏ tuyết thay lông theo mùa. Nguồn (chưa mở): U.S. Fish and Wildlife Service, "Snowshoe hare"; Encyclopaedia Britannica, "Snowshoe hare".
 image.brief: [ảnh] Một con thỏ tuyết lông trắng ngồi trên tuyết hay dưới bụi cây mùa đông, chụp ngang; không người, không tay, không chữ. Thẻ từ `q1_prey` và từ `prey` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): snowshoe hare white winter coat
 image.alt.en: A white snowshoe hare sitting in the snow
 image.alt.vi: Con thỏ tuyết lông trắng ngồi trên tuyết
@@ -177,12 +180,14 @@ fact.vi: Các nhà khoa học cho rằng sói đã giúp cây liễu ở Yellows
 image.brief: [ảnh] Một con sói xám đi trên tuyết ở Yellowstone, chụp ngang từ xa (NPS phạm vi công cộng); không vòng cổ theo dõi (nếu khó tìm, vòng cổ nhỏ không rõ chữ cũng được, ghi ở file chọn ảnh), không con mồi, không người, không xe, không chữ. Khác ảnh sói đang tru `tray_wolf` của #13/1 và ảnh bầy sói ở thẻ `wolf_card`. Hình câu q5 và từ `balance` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): grey wolf walking snow Yellowstone NPS
 image.alt.en: A grey wolf walking through the snow
 image.alt.vi: Con sói xám đi trên tuyết
-examples.1.en: wolves came back to a big park
-examples.1.vi: sói trở về một công viên lớn
-examples.2.en: elk may eat young trees less often
-examples.2.vi: nai sừng tấm có thể ăn cây non ít hơn
-examples.3.en: in some places, willows grew back
-examples.3.vi: ở một số nơi, cây liễu mọc lại
+examples.1.en: balance is like a seesaw held level
+examples.1.vi: cân bằng giống như cái bập bênh giữ ngang
+examples.2.en: wolves came back to a big park
+examples.2.vi: sói trở về một công viên lớn
+examples.3.en: elk may eat young trees less often
+examples.3.vi: nai sừng tấm có thể ăn cây non ít hơn
+> version giữ (SK-168): ví dụ 1 mới là so sánh đời thường (D7); ý "ở một số nơi, liễu mọc lại" đã nằm trong fact của ô nên bỏ.
+> [CẦN KIỂM] SK-168 (D7): chỗ khác thật của so sánh bập bênh: bập bênh cân bằng khi hai đầu nặng bằng nhau, còn tự nhiên cân bằng là số con mồi và con săn mồi cùng giữ ở mức ổn định, không bằng nhau và vẫn lên xuống nhẹ. Bé chỉ cần ý "không bên nào quá nặng".
 
 #### group explore_small
 label.en: Tiny hunters
@@ -346,8 +351,9 @@ image.alt.en: A zebra grazing on the savanna
 image.alt.vi: Con ngựa vằn gặm cỏ trên đồng cỏ
 hint.en: Think about what each one eats.
 hint.vi: Em nghĩ xem mỗi con ăn gì.
-explanation_correct.en: Yes! An eagle hunts snakes and fish.
-explanation_correct.vi: Đúng rồi! Đại bàng săn rắn và cá.
+explanation_correct.en: Yes! An eagle hunts snakes, so it is a predator.
+explanation_correct.vi: Đúng rồi! Đại bàng săn rắn, nên nó là con săn mồi.
+> version giữ (SK-168): chỉ đổi lời giải thích, thêm "so" (D6).
 explanation_wrong.en: The answer is the eagle. It hunts other animals.
 explanation_wrong.vi: Đáp án là đại bàng. Đại bàng săn con vật khác.
 > DOK 1: nhớ ý chính một. Hình câu hỏi app ẩn.
@@ -389,8 +395,9 @@ version: 2
 dok: 2
 prompt.en: Too many hares and no lynx. What could happen?
 prompt.vi: Quá nhiều thỏ mà không có linh miêu. Chuyện gì có thể xảy ra?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (D11).
 image.brief: Dùng lại hình `arrange_many_hares` (thẻ Chơi, giấy cắt; hình câu hỏi app ẩn; trước là `explore_recall`). Từ khoá tìm ảnh (EN): [hình vẽ] many white hares in a snowy pine forest
 image.alt.en: Many white hares and one lynx far away
 image.alt.vi: Nhiều thỏ trắng và một con linh miêu ở xa
@@ -408,9 +415,9 @@ explanation_wrong.vi: Cỏ bị gặm trụi. Không có linh miêu giữ cho s�
 correct: true
 label.en: The grass gets eaten down
 label.vi: Cỏ bị gặm trụi
-image.brief: [ảnh] Một bãi đất cỏ bị thỏ gặm trụi sát gốc, lộ đất, có vài lỗ hang thỏ, chụp ngang tầm; không con thỏ chết, không người, không hàng rào, không chữ. Từ khoá tìm ảnh (EN): rabbit warren grazed bare ground burrows
-image.alt.en: Bare, nibbled ground with rabbit holes
-image.alt.vi: Bãi đất bị gặm trụi, có những lỗ hang thỏ
+image.brief: [ảnh] Một bãi đất cát trơ, lộ đất, chỉ còn vài cây nhỏ, chụp ngang tầm; không hang, không lỗ đào (thỏ rừng không đào hang), không con thỏ chết, không người, không hàng rào, không chữ. Từ khoá tìm ảnh (EN): overgrazed grassland bare ground
+image.alt.en: Bare, bumpy ground with only a few small plants
+image.alt.vi: Mặt đất trơ, chỉ còn vài cây nhỏ
 
 #### option q3_grass
 correct: false
@@ -487,8 +494,9 @@ image.alt.vi: Con sói xám đi trên tuyết
 answer: true
 hint.en: Remember the wolves and the willow trees.
 hint.vi: Em nhớ chuyện sói và những cây liễu.
-explanation_correct.en: Yes! Wolves may keep elk from eating too many young trees.
-explanation_correct.vi: Đúng rồi! Sói có thể giữ cho nai không ăn quá nhiều cây non.
+explanation_correct.en: Yes! Wolves hunt elk, so elk may eat fewer young trees.
+explanation_correct.vi: Đúng rồi! Sói săn nai sừng tấm, nên nai có thể ăn ít cây non hơn.
+> version giữ (SK-168): chỉ đổi lời giải thích, thêm "so" (D6).
 explanation_wrong.en: It is true. Wolves may help young trees grow.
 explanation_wrong.vi: Câu này đúng. Sói có thể giúp cây non lớn lên.
 feedback_false.en: With no wolves near, what eats the young trees?
@@ -520,8 +528,9 @@ image.alt.en: One lynx, two hares and young plants
 image.alt.vi: Một con linh miêu, hai con thỏ và cây non
 hint.en: Think of the hares when lynx were few.
 hint.vi: Em nghĩ tới đàn thỏ khi linh miêu còn ít.
-explanation_correct.en: Predators help keep nature in balance.
-explanation_correct.vi: Con săn mồi giúp giữ thiên nhiên cân bằng.
+explanation_correct.en: Predators eat some prey, so nature stays in balance.
+explanation_correct.vi: Con săn mồi ăn bớt con mồi, nên thiên nhiên giữ được cân bằng.
+> version giữ (SK-168): chỉ đổi lời giải thích, thêm "so" (D6); `correction` của `predators_are_bad` ở `_topic.md` đổi cùng chữ.
 explanation_wrong.en: Na is right. Lynx keep hares from eating too much.
 explanation_wrong.vi: Na nói đúng. Linh miêu giữ cho thỏ không ăn quá nhiều.
 feedback_false.en: With no lynx, what stops hares eating the grass?

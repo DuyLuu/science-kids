@@ -47,7 +47,7 @@ statement.en: Anything that shines brightly makes its own light.
 statement.vi: Thứ gì sáng lấp lánh cũng tự phát ra ánh sáng.
 correction.en: Many bright things only bounce light from the Sun.
 correction.vi: Nhiều thứ trông sáng chỉ hắt lại ánh sáng của Mặt Trời.
-> Khác key về Mặt Trăng của *Hệ Mặt Trời* bài 4 (Mặt Trăng không tự phát sáng): key này nói chung cho mọi vật lấp lánh (tuyết, mặt nước, bọ cánh cứng), Mặt Trăng chỉ là ví dụ nhắc lại.
+> Khác key về Mặt Trăng của *Hệ Mặt Trời* bài 4 (Mặt Trăng không tự phát sáng): key này nói chung cho nhiều vật lấp lánh (tuyết, mặt nước, bọ cánh cứng), Mặt Trăng chỉ là ví dụ nhắc lại.
 > [CẦN KIỂM] Trẻ gộp "sáng" với "phát sáng" (dự án SPACE về ánh sáng; chưa tra lại). Nguồn khoa học: Institute of Physics, "Light sources and reflection" (tài liệu dạy tiểu học); BBC Bitesize KS2 "Light sources".
 note: Bài hai (*Nguồn sáng trong tự nhiên*): ý chính một, ba; câu q6 gắn key (Na chưa đúng: "Snow sparkles brightly in the sun. So snow makes light."). Nháp AI 03/12/2026.
 
@@ -94,7 +94,7 @@ statement.en: Only shiny things reflect light.
 statement.vi: Chỉ vật bóng loáng mới phản chiếu ánh sáng.
 correction.en: Most things we see reflect light. Smooth things show clear pictures.
 correction.vi: Hầu hết vật ta nhìn thấy hắt lại ánh sáng. Vật nhẵn cho hình rõ.
-> Nối bài một ý chính ba (ánh sáng hắt lại từ mọi vật vào mắt). [CẦN KIỂM] Quan niệm "chỉ gương, nước mới phản chiếu" (dự án SPACE; chưa tra lại). Nguồn khoa học: Institute of Physics, "Reflection"; Science Learning Hub, "Reflection of light".
+> Nối bài một ý chính ba (ánh sáng hắt lại từ hầu hết vật vào mắt). [CẦN KIỂM] Quan niệm "chỉ gương, nước mới phản chiếu" (dự án SPACE; chưa tra lại). Nguồn khoa học: Institute of Physics, "Reflection"; Science Learning Hub, "Reflection of light".
 note: Bài bảy (*Mặt hồ, gương và ánh sáng phản chiếu*): ý chính một; câu q6 gắn key (Na chưa đúng: "Bark is rough, not shiny. So it reflects no light."). Nháp AI 03/12/2026.
 
 ### sunlight_is_one_colour
@@ -230,7 +230,7 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | 4 · `04-vat-nao-cho-anh-sang-di-qua.md` | What lets light through? · Vật nào cho ánh sáng đi qua? | Trong suốt · trong mờ · chắn sáng | `opaque_means_dark` · chưa đúng | transparent, translucent, opaque · blurry | `glass_frog_card` |
 | 5 · `05-bong-tu-dau-ra.md` | Where do shadows come from? · Bóng từ đâu ra? | Bóng hình thành khi vật chắn ánh sáng · bóng có đường viền của vật · gần nguồn sáng thì bóng to | `shadow_without_light` · chưa đúng | shadow, outline, cast · shade | `black_heron_card` |
 | 6 · `06-bong-doi-theo-gio.md` | Shadows change during the day · Bóng đổi theo giờ | Mặt Trời như đi ngang trời · Mặt Trời thấp thì bóng dài · Mặt Trời cao thì bóng ngắn | `shadow_longest_at_noon` · **đúng** | noon, length, opposite · sundial | `zero_shadow_day_card` |
-| 7 · `07-mat-ho-guong-va-anh-sang-phan-chieu.md` | Reflections in water and mirrors · Mặt hồ, gương và ánh sáng phản chiếu | Mọi vật hắt lại ánh sáng · nước lặng cho hình rõ như gương · sóng gợn, mặt sần làm hình vỡ | `only_shiny_things_reflect` · chưa đúng | reflect, mirror, smooth · ripple | `salt_flat_mirror_card` |
+| 7 · `07-mat-ho-guong-va-anh-sang-phan-chieu.md` | Reflections in water and mirrors · Mặt hồ, gương và ánh sáng phản chiếu | Hầu hết vật hắt lại ánh sáng · nước lặng cho hình rõ như gương · sóng gợn, mặt sần làm hình vỡ | `only_shiny_things_reflect` · chưa đúng | reflect, mirror, smooth · ripple | `salt_flat_mirror_card` |
 | 8 · `08-cau-vong-anh-sang-co-nhieu-mau.md` | Rainbows: light has many colours · Cầu vồng: ánh sáng có nhiều màu | Ánh nắng là hỗn hợp nhiều màu · giọt mưa tách màu, ta thấy cầu vồng · màu cầu vồng luôn cùng thứ tự | `sunlight_is_one_colour` · chưa đúng | rainbow, mix, split · prism | `moonbow_card` (**`rare`**) |
 
 - **Na nói đúng:** bài 3 và bài 6 (hai bài, không liền nhau, như #11).
@@ -289,7 +289,7 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | Ban ngày sáng, ban đêm tối; Mặt Trời mọc, lên cao, lặn | Explorer *Bầu trời ngày và đêm* bài 2, 3 (không nói "bóng") | Bài 1 ô đầu, bài 6 ô đầu nhắc một câu; bài 6 dạy **bóng** đổi theo vị trí Mặt Trời | |
 | Không nhìn thẳng Mặt Trời | Explorer *Bầu trời ngày và đêm* bài 1 | Bài 2 ví dụ ô Mặt Trời, bài 8 (quay lưng về Mặt Trời mới thấy cầu vồng) | |
 | Mắt để nhìn | Explorer *Cơ thể của em* bài 4, 5; Discoverer *Não bộ và giác quan* bài 3 | Bài 1: ánh sáng vào mắt thì mới thấy (mức biết, "lỗ nhỏ" là `extra` pupil) | Cấu tạo mắt, thấu kính: không dạy |
-| Mặt Trăng không tự phát sáng | Discoverer *Hệ Mặt Trời* bài 4 | Bài 2 nhắc ở Khởi động w3 và ví dụ ô "Bounced light"; ý mới là mọi vật lấp lánh | |
+| Mặt Trăng không tự phát sáng | Discoverer *Hệ Mặt Trời* bài 4 | Bài 2 nhắc ở Khởi động w3 và ví dụ ô "Bounced light"; ý mới là nhiều vật lấp lánh | |
 | Trái Đất tự quay nên có ngày đêm | Discoverer *Hệ Mặt Trời* bài 1 | Bài 6 Khởi động w2; bài 6 chỉ nói "Mặt Trời **như** đi ngang trời" | Vì sao bóng khác nhau theo mùa, vĩ độ: Scientist #3 *Trái Đất chuyển động* |
 | Nhật thực, bóng Trái Đất | Discoverer *Hệ Mặt Trời* bài 8 (bóng là từ đời thường) | Bài 3 Khởi động w2; thẻ thưởng bài 3 (đốm nắng lưỡi liềm khi nhật thực) | Bóng Trái Đất tròn làm bằng chứng Trái Đất tròn: Scientist #1 bài 1 |
 | Biển sâu tối, con vật phát sáng | Discoverer *Đại dương* bài 5 | Bài 1 Khởi động w3; bài 2 câu q5 (nối lại, không dạy lại) | |
@@ -394,8 +394,8 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | Bài | Câu | Số đáp án đúng |
 | --- | --- | --- |
 | 1 | q3 "Where could you see nothing at all?" (sâu trong hang; sai: đêm trăng, bình minh, trưa nắng) | một |
-| 2 | q3 "Which of these make their own light?" (nấm phát sáng, sóng biển phát sáng; sai: vỏ ốc óng ánh, cột băng lấp lánh) | hai |
-| 3 | q3 "Which pictures show light going in straight lines?" (tia nắng qua mây, tia nắng dưới nước, tia nắng vào hang; sai: vỏ ốc xoắn) | ba |
+| 2 | q3 "Which of these make their own light?" (nấm phát sáng, sóng biển phát sáng; sai: bọ cánh cứng óng ánh, núi tuyết; SK-168 B3 thay vỏ ốc, cột băng) | hai |
+| 3 | q3 "Which pictures show light going in straight lines?" (tia nắng qua mây, tia nắng dưới nước, tia nắng vào hang; sai: nền rừng tối mờ, SK-168 B5 thay vỏ ốc xoắn) | ba |
 | 4 | q3 "Which let some light through, but look blurry?" (cánh hoa ngược nắng, sương mù; sai: băng trong, mai rùa) | hai |
 | 5 | q3 "Which one makes the darkest shadow?" (mai rùa; sai: cột băng, lá mỏng, sương mù) | một |
 | 6 | q3 "Which show the Sun is low in the sky?" (bò bóng dài, cây bóng dài trên tuyết, trời hoàng hôn; sai: tảng đá bóng ngắn) | ba |

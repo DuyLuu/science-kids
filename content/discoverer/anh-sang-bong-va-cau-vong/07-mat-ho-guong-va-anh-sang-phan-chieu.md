@@ -30,7 +30,7 @@ vi: Em giải thích được vì sao có mặt phẳng cho hình phản chiếu
 2.vi: Mặt nước nhẵn và lặng phản chiếu hình rõ, như một tấm gương.
 3.en: Little waves and rough surfaces break the picture up.
 3.vi: Sóng nhỏ và mặt sần sùi làm hình phản chiếu vỡ ra.
-> Từ ý chung (mọi vật hắt ánh sáng, nối bài 1) tới mặt nhẵn (hình rõ) và mặt sần (hình vỡ). Bảy; mười; tám từ.
+> Từ ý chung (hầu hết vật hắt ánh sáng, nối bài 1) tới mặt nhẵn (hình rõ) và mặt sần (hình vỡ). Bảy; mười; tám từ.
 > K1–K16 (SK-158, 10/12, content-editor N): trước trượt `rubric_lead_sentence` (07:129 "This is called reflection" là định nghĩa; K8 "gọi là") → nay ý một bỏ "called"; `reflect` được đặt tên ở ví dụ hai của ô một ("light that bounces back is reflected") sau khi ý đã tả. K1 đạt (w1, w2 nhắc bài 6, bài 2; ô đầu mở bằng vách đá mà bé thấy được nhờ ánh sáng hắt lại); K3 đạt; K5 đạt (câu trục hỏi vì sao hồ có lúc rõ có lúc vỡ; ô cuối "Ripples" trả lời, ví dụ một là câu hỏi dẫn); K8 đạt; K9 đạt; K10 đạt (q3 "sand" chỉ dựa vào "rough things" của ô một; ghi ở q3); K13 đạt; K14 tự đếm 1 (reflect; `mirror`, `smooth`, `ripple` là từ thường, `smooth` đã học); K15 ≤ 3 ví dụ mỗi ô; K16 một số ("twelve percent" chỉ ở [CẦN KIỂM], `fact` không số). Câu chính ô Still water (07:149) giữ nguyên chữ cho *Âm thanh* bài 06 (tiếng vọng). Ghép ý chính (tính tay): ý một ghép ô Most things reflect (nguyên câu); ý hai, ba giữ.
 > [CẦN KIỂM] Hầu hết vật nhìn thấy được phản xạ ánh sáng (vật tự phát sáng như đom đóm, Mặt Trời là ngoại lệ, SK-158 N-B); mặt nhẵn phản xạ đều nên cho ảnh, mặt nhám phản xạ tán xạ nên không cho ảnh. Nguồn: Institute of Physics, "Reflection"; Science Learning Hub, "Reflection of light".
 
@@ -116,7 +116,7 @@ image.alt.vi: Đỉnh núi tuyết sáng loá dưới nắng
 
 > Câu hỏi trục: Why does a lake show a clear picture only sometimes? · Vì sao có lúc mặt hồ cho hình rõ, có lúc không?
 
-> Bốn ô: mọi vật hắt ánh sáng (vách đá sần), mặt hồ lặng, gương, sóng gợn. Ô cuối "Ripples" trả lời câu trục (gió làm gợn sóng thì hình vỡ, gió ngừng thì hình rõ trở lại).
+> Bốn ô: hầu hết vật hắt ánh sáng (vách đá sần), mặt hồ lặng, gương, sóng gợn. Ô cuối "Ripples" trả lời câu trục (gió làm gợn sóng thì hình vỡ, gió ngừng thì hình rõ trở lại).
 > Ghép ý chính với ô: ý một ghép ô Most things reflect; ý hai ghép ô Still water; ý ba ghép ô Ripples (đều nguyên câu). Ô Mirror là ví dụ thêm. Nhờ dev chạy `validate --key-points`.
 
 ### explore
@@ -363,7 +363,7 @@ image.alt.vi: Lớp lông cừu xoăn dày
 ### q2
 id: 98641635-1c86-4093-913f-b198642c136a
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -389,23 +389,24 @@ image.brief: Dùng lại hình `explore_still`. Từ khoá tìm ảnh (EN): calm
 image.alt.en: Autumn trees reflected in a calm lake
 image.alt.vi: Hàng cây mùa thu phản chiếu trên mặt hồ lặng
 
-#### bank q2_melt
-label.en: melt
-label.vi: làm tan
-feedback.en: Ice melts. Water cannot melt trees.
-feedback.vi: Băng tan. Nước không làm tan cây được.
-image.brief: Dùng lại hình `q2_melt` ở bài `anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang`. Từ khoá tìm ảnh (EN): melting icicle dripping water drops sun
-image.alt.en: An icicle melting and dripping in the sun
-image.alt.vi: Cột băng đang tan, nhỏ giọt dưới nắng
+#### bank q2_block
+label.en: block
+label.vi: chắn
+feedback.en: Water does not block the trees. It shows them.
+feedback.vi: Nước không chắn hàng cây. Nước cho ta thấy hàng cây.
+image.brief: Dùng lại hình `explore_forest` ở bài `anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang` (lá chắn ánh sáng; bài 3 dạy "block"). Gốc là `explore_forest`, không trỏ qua `q2_block` bài 3. Từ khoá tìm ảnh (EN): dense rainforest interior dim light tall trunks
+image.alt.en: Tall trees and dim light inside a rainforest
+image.alt.vi: Cây cao và ánh sáng lờ mờ trong rừng mưa
 
-#### bank q2_grow
-label.en: grow
-label.vi: làm lớn lên
-feedback.en: Plants grow by themselves. Water shows a picture here.
-feedback.vi: Cây tự lớn. Ở đây nước cho thấy một hình ảnh.
-image.brief: Dùng lại hình `tray_sunflower` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): tall sunflower field
-image.alt.en: A tall sunflower growing in a field
-image.alt.vi: Cây hướng dương cao mọc trên ruộng
+#### bank q2_make
+label.en: make
+label.vi: tạo ra
+feedback.en: Water does not make trees. It shows a picture.
+feedback.vi: Nước không tạo ra cây. Nước cho thấy một hình ảnh.
+image.brief: Dùng lại hình `explore_living` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien` (đom đóm tự tạo ra ánh sáng; bài 2 dạy "make"). Gốc là `explore_living`, không trỏ qua `q2_make` bài 3. Ghi chú: hình này đã mượn ở bài này (xem "Ảnh mượn"); nếu `images check` báo `twice_in_run` thì dùng `tray_firefly` hay `tray_lava` của bài 2 (cùng ý "tự tạo ra"). Từ khoá tìm ảnh (EN): fireflies glowing in forest at night long exposure
+image.alt.en: Many fireflies glowing in a forest at night
+image.alt.vi: Rất nhiều đom đóm phát sáng trong rừng đêm
+> Thay hai thẻ "melt", "grow" (SK-168 B9, K11: chưa dạy; "Water can grow the trees" lạ tới mức bé gạt được không cần học). Hai động từ mới đã dạy: "block" (bài 3, từ core) và "make" (bài 2). Không dùng "bounce" (nước thật sự hắt ánh sáng, câu thành đúng). Bỏ khoá `q2_melt` (mượn của bài 3) và `q2_grow` (mượn `tray_sunflower`). `version` 1 → 2.
 
 ### q3
 id: dd8eea66-49a7-4aeb-a06a-d62190f85473
@@ -564,7 +565,7 @@ explanation_wrong.vi: Na nhầm rồi. Ta thấy vỏ cây vì nó hắt lại �
 feedback_true.en: If bark reflected no light, could we see it?
 feedback_true.vi: Nếu vỏ cây không hắt ánh sáng, ta có thấy nó không?
 > dựa trên ô Most things reflect (câu chính: ánh sáng hắt lại từ hầu hết vật ta nhìn thấy; ví dụ ba: vật sần hắt ánh sáng đi lộn xộn) và ô Still water (nhẵn, lặng thì hình rõ).
-> DOK 3: tách "hắt ánh sáng" (mọi vật) và "cho hình rõ" (vật nhẵn). Lời Na hai câu, năm và năm từ. `explanation_correct` đúng chữ `correction` của `only_shiny_things_reflect`.
+> DOK 3: tách "hắt ánh sáng" (hầu hết vật) và "cho hình rõ" (vật nhẵn). Lời Na hai câu, năm và năm từ. `explanation_correct` đúng chữ `correction` của `only_shiny_things_reflect`.
 
 ## Từ vựng
 
@@ -633,11 +634,11 @@ image.alt.vi: Cánh đồng muối ướt phản chiếu mây và trời
 
 - **Hình giấy cắt style E (năm):** hình câu q4 (hồ lặng, cây bên bờ, hình cây lộn ngược) và bốn thẻ q4 cùng cảnh: vịt bay tới; vịt đáp nước té nước; sóng gợn làm vỡ hình; nước lặng lại, hình rõ (có cả hình vịt).
 - **Ảnh mới cần tìm (mười hai):** ô Học `explore_everything` (vách đá cát nhiều lớp bên biển), `explore_still` (hồ lặng cây mùa thu), `explore_mirror` (mèo con soi gương), `explore_ripples`; thẻ Chơi `tray_puddle`, `tray_heron`, `tray_ice`, `tray_windy`, `tray_bark`; lựa chọn `q1_wool`; thẻ `salt_flat_mirror_card`.
-- **Ảnh mượn:** bài 6 `explore_short`; bài 2 `explore_living`, `tray_firefly`, `tray_snow`; bài 3 `q2_melt`; *Trái Đất quay quanh Mặt Trời* `q1_moon`; *Lá làm thức ăn cho cây* `q5_sand`; *Không khí ở quanh ta* `tray_still_lake`; *Rễ hút nước* `explore_moss`, `tray_sunflower`; *Sương, mây và giọt nước* `explore_dew`; *Cây thích nghi với nơi khó* `explore_lily`.
+- **Ảnh mượn:** bài 6 `explore_short`; bài 2 `explore_living` (cũng thẻ `q2_make`, SK-168), `tray_firefly`, `tray_snow`; bài 3 `explore_forest` (thẻ `q2_block`, SK-168; bỏ `q2_melt`); *Trái Đất quay quanh Mặt Trời* `q1_moon`; *Lá làm thức ăn cho cây* `q5_sand`; *Không khí ở quanh ta* `tray_still_lake`; *Rễ hút nước* `explore_moss` (bỏ `tray_sunflower`); *Sương, mây và giọt nước* `explore_dew`; *Cây thích nghi với nơi khó* `explore_lily`.
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_still` ba (ô Học, giỏ, thẻ q2); `explore_mirror` ba (ô Học, hình câu q3 ẩn, từ mirror); `tray_heron` ba (thẻ Chơi, hình câu q5, từ reflect); `tray_ice` ba (thẻ Chơi, lựa chọn q3, từ smooth); `explore_everything` hai; `explore_ripples` hai; `tray_puddle` hai; `tray_windy` hai; `tray_bark` hai; `q5_sand` hai.
 - **Ảnh khó:** mèo soi gương (tránh gương nhà tắm, gương có chữ, gương vỡ); mặt băng trong phản chiếu; Uyuni không có người (nhiều ảnh du lịch có người, chọn ảnh trống).
 - **Đúng khoa học:** hình phản chiếu lộn ngược và nằm đúng dưới vật; ảnh hồ có gió không có hình rõ.
-- **Màu:** Học: Mọi vật đều hắt sáng `nau_dat`, Mặt nước lặng `cham`, Gương `vang_hoe`, Sóng gợn `gi_dong`. Giỏ: Phản chiếu rõ `cham`, Không rõ hình `nau_dat`.
+- **Màu:** Học: Hầu hết vật hắt sáng `nau_dat`, Mặt nước lặng `cham`, Gương `vang_hoe`, Sóng gợn `gi_dong`. Giỏ: Phản chiếu rõ `cham`, Không rõ hình `nau_dat`.
 
 ## Ghi chú cho dev
 

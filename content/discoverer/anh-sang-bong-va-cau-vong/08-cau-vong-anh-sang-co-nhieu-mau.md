@@ -397,8 +397,9 @@ version: 1
 dok: 2
 prompt.en: Where could you see a rainbow?
 prompt.vi: Ở đâu em có thể thấy cầu vồng?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (SK-166 `multi_choice_single_correct`).
 image.brief: Dùng lại hình `explore_far_below` ở bài `dai-duong/bien-sau-toi-tam`. Từ khoá tìm ảnh (EN): sunlight fading deep blue ocean water
 image.alt.en: Sunlight fading into deep blue water
 image.alt.vi: Nắng nhạt dần trong làn nước xanh thẳm

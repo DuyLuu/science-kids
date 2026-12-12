@@ -131,9 +131,10 @@ label.vi: Một loài
 color: do_son
 sentence.en: All sea otters are one kind of animal.
 sentence.vi: Mọi con rái cá biển là cùng một kiểu con vật.
-fact.en: Sea otters have very thick, soft fur.
-fact.vi: Rái cá biển có bộ lông rất dày và mềm.
-> [CẦN KIỂM] SK-160 (K16): bỏ "thickest… of any animal", nói "very thick". Rái cá biển có mật độ lông cao nhất trong giới động vật (không có lớp mỡ dày như hải cẩu). Nguồn (chưa mở): Monterey Bay Aquarium, "Sea otter"; U.S. Fish and Wildlife Service, "Southern sea otter".
+fact.en: Sea otters only have babies with other sea otters.
+fact.vi: Rái cá biển chỉ có con với những con rái cá biển khác.
+> version giữ (SK-168): fact đổi (D2) cho khớp ý ô "một loài là cùng một kiểu con vật"; fact cũ nói bộ lông, lệch ý ô.
+> [CẦN KIỂM] SK-168 (D2): một loài là nhóm sinh vật giống nhau và sinh sản được với nhau, nên rái cá biển chỉ sinh con với rái cá biển; "have babies" nói nhẹ cho trẻ 7–9 tuổi. Nguồn (chưa mở): Encyclopaedia Britannica, "Species"; National Geographic Education, "Species". Ghi chú cũ về bộ lông dày không còn dùng. SK-160 (K16, ghi chú cũ): bỏ "thickest… of any animal", nói "very thick". Rái cá biển có mật độ lông cao nhất trong giới động vật (không có lớp mỡ dày như hải cẩu). Nguồn (chưa mở): Monterey Bay Aquarium, "Sea otter"; U.S. Fish and Wildlife Service, "Southern sea otter".
 image.brief: [ảnh] Một con rái cá biển nằm ngửa nổi trên mặt nước xanh, hai chân trước khép trên ngực, chụp ngang mặt nước; không người, không thuyền, không thẻ đánh dấu, không chữ. Lựa chọn `q1_kind` và từ `species` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): sea otter floating on back
 image.alt.en: A sea otter floating on its back
 image.alt.vi: Con rái cá biển nằm ngửa nổi trên mặt nước
@@ -345,7 +346,8 @@ image.alt.vi: Hòn đá cuội
 ### q2
 id: 47631006-57b1-43f8-bf3f-691b1973d9f1
 format: fill_blank_bank
-version: 1
+version: 2
+> `version` 1 → 2 (SK-168 D5, K11): thẻ sai `q2_grow` "grow" và `q2_swim` "swim" (lấp chỗ, "swim" chưa dạy ở bài này) đổi thành `q2_recover` (ô Coming back) và `q2_hunt` (từ bài 2). Cả hai đều là động từ như đáp án; thẻ đúng `q2_disappear` không đổi.
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -371,23 +373,23 @@ image.brief: Dùng lại hình `explore_gone`. Từ khoá tìm ảnh (EN): urchi
 image.alt.en: Many sea urchins on bare rock, no kelp left
 image.alt.vi: Rất nhiều nhím biển trên đá trơ, không còn tảo bẹ
 
-#### bank q2_grow
-label.en: grow
-label.vi: lớn lên
-feedback.en: Growing means getting bigger, not going away.
-feedback.vi: Lớn lên là to ra, không phải mất đi.
-image.brief: Dùng lại hình `explore_space` ở bài `cay-song-the-nao/hat-di-xa`. Từ khoá tìm ảnh (EN): tree seedling forest gap sunlight
+#### bank q2_recover
+label.en: recover
+label.vi: hồi phục
+feedback.en: To recover, a species needs some left to grow again.
+feedback.vi: Muốn hồi phục, loài đó cần còn vài con để lớn lên lại.
+image.brief: Dùng lại hình `explore_space` ở bài `cay-song-the-nao/hat-di-xa` (cây non mọc lại ở khoảng trống; hình cũ của thẻ `q2_grow`, giữ nguyên ảnh). Nếu designer muốn sát bài hơn: tảo bẹ non mọc lại trên đá, nhưng không bắt buộc. Từ khoá tìm ảnh (EN): tree seedling forest gap sunlight
 image.alt.en: A young tree growing in a sunny forest gap
 image.alt.vi: Cây non mọc ở khoảng trống có nắng trong rừng
 
-#### bank q2_swim
-label.en: swim
-label.vi: bơi
-feedback.en: Swimming is moving through water.
-feedback.vi: Bơi là di chuyển trong nước.
-image.brief: Dùng lại hình `explore_turtle` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): Chelonia mydas; green sea turtle swimming
-image.alt.en: A sea turtle swimming
-image.alt.vi: Rùa biển đang bơi
+#### bank q2_hunt
+label.en: hunt
+label.vi: đi săn
+feedback.en: A species cannot hunt when none are left.
+feedback.vi: Khi không còn con nào, loài đó không thể đi săn.
+image.brief: Dùng lại hình `explore_hunt` ở bài `bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien` (linh miêu bước trên tuyết). Từ khoá tìm ảnh (EN): Canada lynx walking in snow
+image.alt.en: A lynx walking on snow with big, furry feet
+image.alt.vi: Con linh miêu bước trên tuyết, bàn chân to nhiều lông
 
 ### q3
 id: 5b8543e7-eb28-447e-b0ab-79f91cdcbcfb

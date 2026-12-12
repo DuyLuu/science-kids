@@ -98,7 +98,7 @@ feedback.en: This shell curls round. Light does not curl.
 feedback.vi: Vỏ ốc cuộn tròn. Ánh sáng không cuộn như thế.
 label.en: a curly snail shell
 label.vi: vỏ ốc xoắn
-image.brief: Dùng lại hình `q3_spiral` ở bài `anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang`. Từ khoá tìm ảnh (EN): spiral snail shell close up on moss
+image.brief: Ảnh gốc ở chính bài này (vỏ ốc xoắn trên rêu; trước ở `q3_spiral` bài Ánh sáng 03, khoá đó nay là `q3_floor`). Từ khoá tìm ảnh (EN): spiral snail shell close up on moss
 image.alt.en: A curly snail shell on green moss
 image.alt.vi: Vỏ ốc sên xoắn trên đám rêu xanh
 
@@ -343,7 +343,7 @@ image.alt.vi: Sư tử biển đang sủa trên mỏm đá
 ### q1
 id: e220078b-cbbf-4cb5-8bc3-aecfa5a14587
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: What starts every sound?
 prompt.vi: Mọi âm thanh bắt đầu từ đâu?
@@ -367,15 +367,15 @@ image.brief: Dùng lại hình `explore_animal`. Từ khoá tìm ảnh (EN): mar
 image.alt.en: A frog calling with its throat sacs puffed up
 image.alt.vi: Con ếch đang kêu, túi kêu phồng to
 
-#### option q1_sunlight
+#### option q1_boulder
 correct: false
-feedback.en: Sunlight brings light and warmth, not sound.
-feedback.vi: Ánh nắng mang ánh sáng và hơi ấm, không mang âm thanh.
-label.en: bright sunlight
-label.vi: ánh nắng chói
-image.brief: Dùng lại hình `tray_sunlight` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): sunbeams through clouds sky
-image.alt.en: Sunbeams shining down through the clouds
-image.alt.vi: Tia nắng chiếu xuống qua những đám mây
+feedback.en: A big rock sits still. Size does not make sound.
+feedback.vi: Tảng đá lớn nằm yên. Vật to không tự phát ra tiếng.
+label.en: something very big
+label.vi: một vật rất to
+image.brief: [ảnh] Một tảng đá góc cạnh rất lớn nằm yên trên bãi cỏ, thấy rõ là to (cỏ quanh chân tảng nhỏ hơn nhiều); không người, không chữ. Từ khoá tìm ảnh (EN): large boulder resting in meadow
+image.alt.en: A huge rock resting in the grass
+image.alt.vi: Tảng đá khổng lồ nằm yên trên bãi cỏ
 
 #### option q1_lake
 correct: false
@@ -441,8 +441,9 @@ version: 1
 dok: 2
 prompt.en: Whose wings make a buzz we can hear?
 prompt.vi: Cánh của con nào tạo ra tiếng vo ve mà ta nghe được?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `tray_hummingbird`. Từ khoá tìm ảnh (EN): hummingbird hovering flower blurred wings
 image.alt.en: A hummingbird hovering by a flower
 image.alt.vi: Chim ruồi bay đứng bên bông hoa
@@ -664,7 +665,7 @@ image.alt.vi: Con ve sầu cánh có gân nâu đậu trên vỏ thông
 
 - **Hình giấy cắt style E (bốn):** câu q4, bốn thẻ dọc khoảng 0,72:1 cùng cảnh một bông hoa vàng và một con ong: ong bay tới (cánh nhòe, ba vòng cung giấy mảnh), bay đứng (hai vòng cung), vừa đậu (cánh hơi nhòe, không vòng), đậu yên cánh xếp (không vòng). Vòng cung là dải giấy mảnh màu nhạt, **không mũi tên, không chữ, không số**. Đây là cách vẽ "rung động" chung cho cả chủ đề (xem `_topic.md` mục Quy ước hình).
 - **Ảnh mới cần tìm (mười lăm):** ô Học `explore_animal` (ếch phồng túi kêu), `explore_vibration` (ong mật bay, cánh nhòe), `explore_nature` (sóng đập ghềnh), `explore_stop` (dế); thẻ Chơi `tray_mosquito`, `tray_hummingbird`, `tray_fly`, `tray_wolf`, `tray_lion`, `tray_sealion`; lựa chọn `q3_bumblebee`, `q3_butterfly`, `q3_owl`, `q3_eagle`; thẻ `cicada_card`.
-- **Ảnh mượn:** `explore_order` (*Cầu vồng*); `explore_gaps`, `q3_cave_beam`, `q3_spiral`, `q1_river` (*Ánh sáng đi theo đường thẳng*); `explore_sky`, `tray_still_lake` (*Không khí ở quanh ta*); `tray_sunlight` (*Lá làm thức ăn cho cây*); `explore_block` (*Bóng từ đâu ra?*); `q4_rainbow` (*Nguồn sáng trong tự nhiên*). SK-159: bỏ mượn `explore_recall` (*Sinh vật ở sông và hồ*) vì thay từ `croak` bằng `shake`.
+- **Ảnh mượn:** `explore_order` (*Cầu vồng*); `explore_gaps`, `q3_cave_beam`, `q3_spiral`, `q1_river` (*Ánh sáng đi theo đường thẳng*); `explore_sky`, `tray_still_lake` (*Không khí ở quanh ta*); `explore_block` (*Bóng từ đâu ra?*); `q4_rainbow` (*Nguồn sáng trong tự nhiên*). SK-159: bỏ mượn `explore_recall` (*Sinh vật ở sông và hồ*) vì thay từ `croak` bằng `shake`.
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_animal` ba (ô Học, giỏ, lựa chọn q1); `explore_vibration` ba (ô Học, giỏ, thẻ từ q2); `explore_nature` ba (ô Học, hình câu q5, từ vibration); `explore_stop` ba (ô Học, hình câu q1 ẩn, hình câu q6); `tray_mosquito` ba (thẻ Chơi, hình câu q2 ẩn, từ buzz); `tray_hummingbird` ba (thẻ Chơi, hình câu q3 ẩn, từ shake); `tray_wolf` hai (thẻ Chơi, từ throat).
 - **Ảnh giỏ khác loài với thẻ:** giỏ Cánh rung là ong mật, không thẻ nào là ong (ong nghệ chỉ ở câu q3); giỏ Cổ họng rung là ếch, không thẻ nào là ếch.
 - **Đúng khoa học:** ếch phải đang kêu (túi kêu phồng); ong mật cánh nhòe thật, không ghép; muỗi không đốt người; sư tử há miệng gầm, không cảnh săn mồi; cú bay là cú lợn hay cú lông mềm, không phải chim ưng.

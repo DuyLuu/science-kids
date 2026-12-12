@@ -136,9 +136,9 @@ label.vi: Tia nắng
 color: vang_hoe
 sentence.en: Sunbeams look straight. Light travels in straight lines.
 sentence.vi: Tia nắng trông thẳng tắp. Ánh sáng đi theo đường thẳng.
-fact.en: Nothing in the universe travels faster than light.
-fact.vi: Không gì trong vũ trụ đi nhanh hơn ánh sáng.
-> [CẦN KIỂM] Ánh sáng trong chân không là giới hạn tốc độ. Nguồn (chưa mở): NASA Science, "What is light?"; Encyclopaedia Britannica, "Speed of light", https://www.britannica.com/science/speed-of-light.
+fact.en: Dust or mist lets us see light's straight path.
+fact.vi: Bụi hay sương cho ta thấy đường thẳng của ánh sáng.
+> [CẦN KIỂM] SK-168 B6: `fact` cũ ("Nothing in the universe travels faster than light") nói tốc độ, lệch ý ô (đường thẳng); đã bỏ. Câu mới: ánh sáng đi qua không khí sạch thì mắt không thấy đường đi; hạt bụi, giọt sương nhỏ làm một phần ánh sáng toả ra mọi hướng nên mắt thấy tia sáng thẳng. Nguồn (chưa mở): Institute of Physics, "Light travels in straight lines"; Encyclopaedia Britannica, "Tyndall effect", https://www.britannica.com/science/Tyndall-effect; NASA Science, "Crepuscular rays". Không nói chữ "tán xạ" cho bé.
 image.brief: [ảnh] Những tia nắng thẳng tắp xuyên qua màn sương giữa các thân cây trong rừng, chụp ngang tầm; Mặt Trời không có trong khung; không người, không đường, không chữ. Từ `straight` và `sunbeam` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): sunbeams through misty forest trees crepuscular rays
 image.alt.en: Straight sunbeams shining through a misty forest
 image.alt.vi: Tia nắng thẳng tắp chiếu qua khu rừng có sương
@@ -288,7 +288,7 @@ image.alt.vi: Con khỉ mũ trên cành, nắng rơi lốm đốm
 
 ## Quiz
 
-> Dựa trên ô (K10): q1 ô Sunbeams; q2 ô Dim forest floor; q3 ô Sunbeams (ví dụ một, hai; hình ốc xoắn là bẫy ngoài ô); q4 ô Round corners; q5 ô Round corners và ô Sunbeams (hang); q6 ô Round corners và ô Dim forest floor.
+> Dựa trên ô (K10): q1 ô Sunbeams; q2 ô Dim forest floor; q3 ô Sunbeams (ví dụ một, hai) và ô Dim forest floor (nền rừng không có tia; SK-168 thay hình ốc xoắn); q4 ô Round corners; q5 ô Round corners và ô Sunbeams (hang); q6 ô Round corners và ô Dim forest floor.
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Bốn format: `fill_blank_bank` (q1, q2), `single_choice` (q4), `multi_choice` (q3, **ba** đáp án đúng), `true_false` (q5 Sai, q6 Đúng lời Na).
 > Kiểu hình: q4 toàn giấy cắt; mọi câu khác toàn ảnh chụp.
 > Ảnh hiện trong lượt không lặp: w1 `explore_living` bài 2, w2 bốn ảnh mượn; q1 bốn ảnh; q2 bốn ảnh; q3 năm ảnh; q4 bốn hình giấy cắt; q5 `q3_cave` bài 1; q6 ảnh mới.
@@ -343,7 +343,7 @@ image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
 ### q2
 id: aadb5c82-d46f-48b9-8816-1035e53ecfc8
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -368,28 +368,29 @@ image.brief: Dùng lại hình `explore_forest`. Từ khoá tìm ảnh (EN): den
 image.alt.en: Tall trees and dim light inside a rainforest
 image.alt.vi: Cây cao và ánh sáng lờ mờ trong rừng mưa
 
-#### bank q2_melt
-label.en: melt
-label.vi: làm tan
-feedback.en: Ice melts. Leaves cannot melt light.
-feedback.vi: Băng tan. Lá không làm tan ánh sáng được.
-image.brief: [ảnh] Một cột băng đang tan, nhỏ giọt nước xuống dưới nắng, chụp gần; không mái nhà, không người, không chữ. Khác ảnh `q3_ice` bài 2 (cột băng còn nguyên). Từ khoá tìm ảnh (EN): melting icicle dripping water drops sun
-image.alt.en: An icicle melting and dripping in the sun
-image.alt.vi: Cột băng đang tan, nhỏ giọt dưới nắng
+#### bank q2_make
+label.en: make
+label.vi: tạo ra
+feedback.en: Leaves do not make sunlight. The Sun does.
+feedback.vi: Lá không tạo ra ánh nắng. Mặt Trời mới tạo ra.
+image.brief: Dùng lại hình `tray_firefly` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien` (đom đóm đậu trên đá, đuôi sáng; tự tạo ra ánh sáng). Từ khoá tìm ảnh (EN): firefly on rock glowing tail
+image.alt.en: A firefly on a rock, its tail glowing
+image.alt.vi: Con đom đóm đậu trên đá, đuôi phát sáng
 
-#### bank q2_grow
-label.en: grow
-label.vi: làm lớn lên
-feedback.en: Plants grow. Light does not grow from leaves.
-feedback.vi: Cây lớn lên. Ánh sáng không lớn lên từ lá.
-image.brief: Dùng lại hình `tray_sunflower` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): tall sunflower field
-image.alt.en: A tall sunflower growing in a field
-image.alt.vi: Cây hướng dương cao mọc trên ruộng
+#### bank q2_turn
+label.en: turn
+label.vi: làm rẽ
+feedback.en: Leaves do not turn light. They stop it.
+feedback.vi: Lá không làm ánh sáng rẽ hướng. Lá chặn ánh sáng lại.
+image.brief: Dùng lại hình `explore_corner` (cáo ló dưới khúc gỗ đổ; ô Round corners dạy "ánh sáng không rẽ qua góc"). Nếu `images check` báo `option_and_card` hay vượt ba chỗ thì tìm ảnh khác cùng ý (vật chắn che một con vật). Từ khoá tìm ảnh (EN): fox peeking from under fallen log
+image.alt.en: A fox peeking out from under a fallen log
+image.alt.vi: Con cáo ló mặt ra từ dưới khúc gỗ đổ
+> Thay hai thẻ "melt", "grow" (SK-168 B4, K11): hai động từ đó chưa nằm trong bài và "Leaves grow the sunlight" lạ tới mức bé gạt được không cần học. Hai động từ mới đã dạy: "make" (bài 2, "Makes light") và "turn" (ô Round corners: "Light cannot turn corners"). Không dùng "bounce" (lá có hắt một phần ánh sáng nên câu đúng một phần). Khoá cũ `q2_melt` (cột băng tan) còn **bài 07 mượn** (`07` thẻ `q2_melt`): designer giữ hay chuyển chủ; `q2_grow` (`tray_sunflower`) không bài nào mượn lại. `version` 1 → 2.
 
 ### q3
 id: 6f76c329-7d0a-4d4f-bf6f-c34629414f0c
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which pictures show light going in straight lines?
 prompt.vi: Hình nào cho thấy ánh sáng đi theo đường thẳng?
@@ -402,8 +403,8 @@ hint.en: Look for beams. Are their edges straight?
 hint.vi: Em tìm các tia sáng. Mép tia có thẳng không?
 explanation_correct.en: Yes! Beams in clouds, sea and caves are straight.
 explanation_correct.vi: Đúng rồi! Tia nắng qua mây, dưới biển, vào hang đều thẳng.
-explanation_wrong.en: The three sunbeams are straight. A snail shell is not light.
-explanation_wrong.vi: Ba tia nắng đều thẳng. Vỏ ốc không phải ánh sáng.
+explanation_wrong.en: The three sunbeams are straight. A dim floor shows no beam.
+explanation_wrong.vi: Ba tia nắng đều thẳng. Nền rừng tối mờ thì không có tia nào.
 > DOK 2: áp ý chính một vào ba nơi mới (trên trời, dưới nước, trong hang). **Ba đáp án đúng.** Hình câu hỏi app ẩn.
 
 #### option q3_clouds
@@ -414,15 +415,16 @@ image.brief: Dùng lại hình `tray_sunlight` ở bài `cay-song-the-nao/la-lam
 image.alt.en: Sunbeams shining down through the clouds
 image.alt.vi: Tia nắng chiếu xuống qua những đám mây
 
-#### option q3_spiral
+#### option q3_floor
 correct: false
-feedback.en: This shell curls round. It is not a beam of light.
-feedback.vi: Vỏ ốc cuộn tròn. Đây không phải tia sáng.
-label.en: a curly snail shell
-label.vi: vỏ ốc xoắn
-image.brief: [ảnh] Một vỏ ốc sên xoắn tròn màu nâu vàng trên rêu, chụp gần từ bên cạnh thấy rõ đường xoắn; không tay, không chữ. Từ khoá tìm ảnh (EN): spiral snail shell close up on moss
-image.alt.en: A curly snail shell on green moss
-image.alt.vi: Vỏ ốc sên xoắn trên đám rêu xanh
+feedback.en: Leaves block the light here. We see no beam.
+feedback.vi: Lá chắn ánh sáng ở đây. Ta không thấy tia nào.
+label.en: a dim forest floor
+label.vi: nền rừng tối mờ
+image.brief: [ảnh, khác `explore_forest` và thẻ Chơi `arrange_floor`/`arrange_shade`] Nền một khu rừng lá rộng râm, ánh sáng tản, khúc gỗ đổ và lá khô, không có vệt nắng hay tia sáng nào, chụp ngang tầm; không người, không lối đi, không chữ. Từ khoá tìm ảnh (EN): shady forest floor no sunbeams fallen wood
+image.alt.en: A shady forest floor with no sunbeams
+image.alt.vi: Nền rừng rợp bóng, không có tia nắng
+> Thay "a curly snail shell" (SK-168 B5, K11: vỏ ốc không liên quan ánh sáng, bé gạt được không cần học). Nền rừng tối mờ đã dạy ở ô Dim forest floor: lá chắn ánh sáng nên không có tia nào xuống tới. Ảnh phải không có tia nắng (nếu có thì đáp án thành mơ hồ). `version` của q3: 1 → 2.
 
 #### option q3_underwater
 correct: true
@@ -605,7 +607,7 @@ image.alt.vi: Những đốm nắng lưỡi liềm nhỏ dưới tán cây
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E (năm):** nền Chơi `arrange.background_image` 5:6 (rừng mưa bốn tầng, dải sáng thẳng ngắn dần); hình câu q4 và ba lựa chọn `q4_front`, `q4_behind`, `q4_log` (cú trên cành, tảng đá, khúc gỗ rỗng; chuột ở ba chỗ). Không chữ, không mũi tên, không số.
-- **Ảnh mới cần tìm (mười ba):** ô Học `explore_beams`, `explore_corner` (cáo ló dưới khúc gỗ đổ), `explore_gaps` (đốm nắng tròn), `explore_forest`; thẻ Chơi `arrange_top`, `arrange_middle`, `arrange_shade`, `arrange_floor`; lựa chọn `q1_river`, `q3_spiral`, `q3_underwater`, `q3_cave_beam`; thẻ `q2_melt`; hình câu q6 (cú sau thân cây); thẻ `sun_dapples_card`.
+- **Ảnh mới cần tìm (mười ba):** ô Học `explore_beams`, `explore_corner` (cáo ló dưới khúc gỗ đổ), `explore_gaps` (đốm nắng tròn), `explore_forest`; thẻ Chơi `arrange_top`, `arrange_middle`, `arrange_shade`, `arrange_floor`; lựa chọn `q1_river`, `q3_floor` (thay `q3_spiral`, SK-168), `q3_underwater`, `q3_cave_beam`; thẻ từ `q2_make`, `q2_turn` (mượn `explore_living`, `explore_corner`; thay `q2_melt`, `q2_grow`, SK-168); hình câu q6 (cú sau thân cây); thẻ `sun_dapples_card`.
 - **Ảnh mượn:** `explore_living`, `q3_cave` (bài 1, 2 chủ đề này); `q1`, `q1_cloud` (*Nhật thực*; SK-117 lô 3, khoá cũ `tray_total_solar`, `tray_cloud_sun`); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `surface` (*Đất và nước trên Trái Đất*); `explore_rise` (*Trái Đất tự quay*); `tray_rain` (*Nước bay hơi*); `tray_sunflower` (*Rễ hút nước*); `tray_sunlight` (*Lá làm thức ăn cho cây*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_beams` ba (ô Học, thẻ từ q1, từ straight); `q3_cave_beam` hai (lựa chọn q3, từ sunbeam); `explore_forest` ba (ô Học, thẻ q2, từ block); `q3_underwater` hai; `arrange_shade` hai (thẻ Chơi, hình câu q2 ẩn); `arrange_top` hai (thẻ Chơi, hình câu q3 ẩn).
 - **Ảnh khó:** cáo ló sau thân cây (có thể thay chồn, sóc, nai; sửa label và alt theo); cột nắng vào hang (nhiều ảnh hang Thái Lan, Mexico, xem giấy phép); đốm nắng lưỡi liềm không lộ bóng người.

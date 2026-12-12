@@ -408,8 +408,9 @@ version: 1
 dok: 2
 prompt.en: Which ones happen because the Moon pulls on the sea?
 prompt.vi: Những cảnh nào có là nhờ Mặt Trăng kéo nước biển?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: Dùng lại hình `tray_full_sea` ở bài `he-mat-troi/mat-trang-trang-tron-trang-khuyet`. Từ khoá tìm ảnh (EN): full moon over sea night
 image.alt.en: A full Moon above the night sea
 image.alt.vi: Trăng tròn trên mặt biển đêm

@@ -421,8 +421,9 @@ version: 1
 dok: 2
 prompt.en: Which ones come back only once a year?
 prompt.vi: Những điều nào mỗi năm chỉ trở lại một lần?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+> version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `explore_year`. Từ khoá tìm ảnh (EN): tree rings stump cross section
 image.alt.en: Rings inside a cut tree trunk
 image.alt.vi: Những vòng gỗ trên mặt cắt thân cây

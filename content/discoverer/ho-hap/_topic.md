@@ -293,7 +293,7 @@ Sáu câu Đúng, sáu câu Sai. Câu sáu là Sai, Đúng, Đúng, Sai. Trong m
 
 **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn). Bảng cân vị trí bằng tay đã bỏ; thứ tự `####` trong file không còn là thứ tự trên màn.
 
-**Câu `multi_choice` (SK-047, 15/11):** trong chủ đề, không số đáp án đúng nào chiếm quá một nửa số câu MC (luật `multi_choice_correct_spread`). Bốn câu: bài 1 q3 hai đúng, bài 2 q4 hai đúng, bài 3 q3 một đúng, bài 4 q3 ba đúng (bài bốn mới SK-063: "Which animals breathe with gills?", cá mập, tôm, nòng nọc đúng, rùa biển sai). Câu hướng dẫn giữ "Pick all the right answers.", không báo số.
+**Câu `multi_choice` (SK-047, 15/11):** trong chủ đề, không số đáp án đúng nào chiếm quá một nửa số câu MC (luật `multi_choice_correct_spread`). Bốn câu: bài 1 q3 hai đúng, bài 2 q4 hai đúng, bài 3 q3 một đúng, bài 4 q3 ba đúng (bài bốn mới SK-063: "Which animals breathe with gills?", cá mập, tôm, nòng nọc đúng, rùa biển sai). Câu hướng dẫn "Pick the right answer or answers." (SK-168 E6; trước là "Pick all the right answers."), không báo số.
 
 **Câu Từ mới (SK-047):** câu `fill_blank_bank` ở Quiz điền một từ `core` của chính bài. Bài bốn mới: "breathing holes" (q2).
 

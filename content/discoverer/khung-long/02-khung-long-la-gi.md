@@ -78,9 +78,9 @@ feedback.en: Mammoths came much later, close to people's time.
 feedback.vi: Voi ma mút có muộn, gần thời con người.
 label.en: mammoths
 label.vi: voi ma mút
-image.brief: Dùng lại hình `khung-long-la-gi/tray_mammoth`
-image.alt.en: A painting of a mammoth
-image.alt.vi: Tranh vẽ voi ma mút
+image.brief: Cắt dải bốn voi ma mút từ tranh của Mauricio Antón (mục riêng `w1.w1_mammoths`; không dùng lại `tray_mammoth`, nay là ảnh mô hình; hai khoá cùng một con vật nhưng khác kiểu ảnh: tranh và mô hình). Từ khoá tìm ảnh (EN): mammoth herd painting Mauricio Anton
+image.alt.en: A painting of mammoths
+image.alt.vi: Tranh vẽ những con voi ma mút
 
 #### option w1_people
 correct: false
@@ -363,9 +363,9 @@ feedback.vi: Con này có vừa trong nhà em không?
 label.en: Mammoth
 label.vi: Voi ma mút
 group: tray_not_dinosaurs
-image.brief: [tranh phục dựng] Một con voi ma mút lông dài màu nâu, cặp ngà cong dài, cắt lấy một con nhìn chéo từ phía trước từ tranh của hoạ sĩ Mauricio Antón; nền đồng tuyết, không phải nền trơn như các món khác ở kệ; đã cắt bỏ hẳn góc tranh gốc có con sư tử và con mồi; không có người, không có chữ. Từ khoá tìm ảnh (EN): woolly mammoth life restoration painting
-image.alt.en: A painting of a mammoth
-image.alt.vi: Tranh vẽ voi ma mút
+image.brief: [ảnh mô hình bảo tàng] Mô hình voi ma mút lông dài màu nâu, cặp ngà cong dài, nhìn nghiêng hay chéo từ phía trước; chụp ở Royal BC Museum (CC BY 2.0); cắt sát con voi, không có người, không có chữ, không có biển giải thích. (SK-168 A9, theo SK-166 G2: ảnh mô hình thay tranh phục dựng cũ; nền ảnh bảo tàng, designer cắt gọn.) Từ khoá tìm ảnh (EN): woolly mammoth model Royal BC Museum
+image.alt.en: A model of a mammoth
+image.alt.vi: Mô hình voi ma mút
 feedback.en: Look at its long hair. When did it live?
 feedback.vi: Em nhìn bộ lông dài. Con này sống vào thời nào?
 
@@ -559,8 +559,8 @@ feedback.vi: Lông không phải vảy, nên con này không phải bò sát.
 label.en: long hair and tusks
 label.vi: lông dài, có ngà
 image.brief: Dùng lại hình `khung-long-la-gi/tray_mammoth`
-image.alt.en: A painting of an animal with long hair and tusks
-image.alt.vi: Tranh vẽ một con vật lông dài, có ngà
+image.alt.en: A model of an animal with long hair and tusks
+image.alt.vi: Mô hình một con vật lông dài, có ngà
 
 ### q4
 id: a539c419-5923-4b3e-b202-fe6dd3472670
@@ -754,8 +754,8 @@ term.vi: voi ma mút
 example.en: Mammoths came long after the dinosaurs.
 example.vi: Voi ma mút có mặt rất lâu sau khủng long.
 image.brief: Dùng lại hình `khung-long-la-gi/tray_mammoth`
-image.alt.en: A painting of a mammoth
-image.alt.vi: Tranh vẽ voi ma mút
+image.alt.en: A model of a mammoth
+image.alt.vi: Mô hình voi ma mút
 
 ## Thưởng
 
@@ -811,7 +811,7 @@ image.alt.vi: Tranh vẽ thằn lằn bay khổng lồ
   - Từ vựng (một): vảy kỳ đà (`scales`);
   - Thưởng (một): thằn lằn bay khổng lồ.
 - **Dùng lại trong bài** (`brief` ghi "Dùng lại hình `khung-long-la-gi/<key>`"):
-  - w1_mammoths dùng tray_mammoth; w1_dinosaurs dùng tray_long_neck; hình câu q2 dùng tray_triceratops;
+  - w1_mammoths là mục riêng, tranh vẽ của Mauricio Antón (SK-168, không dùng `tray_mammoth`); w1_dinosaurs dùng tray_long_neck; hình câu q2 dùng tray_triceratops;
   - bốn lựa chọn q3 dùng tray_feathered, tray_sea_reptile, tray_mammoth; q3_stegosaurus nay là brief gốc của tranh phiến sừng (SK-079, món `tray_stegosaurus` đã bỏ);
   - giỏ (SK-079; đổi 29/11 chiều): "Khủng long to" dùng tranh `tray_stegosaurus` (trước là ảnh câu q4), "Không phải khủng long" tạm dùng w3_lizard tới khi có tranh mới;
   - q6 dùng tray_pterosaur (SK-033: thay bản cắt nửa trên của `explore_not_dinosaurs`); q4 (câu hỏi) và q4_lizard là hai ảnh riêng, không cắt từ `explore_reptiles`; ngược lại, `explore_reptiles` ghép từ q4_lizard và ảnh gốc của q4 (10/11); `explore_not_dinosaurs` ghép từ tray_pterosaur và tray_sea_reptile (10/11);

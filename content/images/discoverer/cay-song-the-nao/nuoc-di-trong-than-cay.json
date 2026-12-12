@@ -190,8 +190,9 @@
       "same_as": "learn.explore.explore_water",
       "lesson": "cay-song-the-nao/re-hut-nuoc"
     },
-    "q3.q3_soil": {
-      "same_as": "arrange.arrange_soil"
+    "q3.q3_hairs": {
+      "same_as": "q2.q2_hairs",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
     },
     "q4": {
       "own": {

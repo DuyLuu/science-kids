@@ -236,7 +236,7 @@ color: vang_hoe
 sentence.en: Ants breathe through tiny holes along their body.
 sentence.vi: Kiến thở qua những lỗ rất nhỏ dọc thân.
 image.brief: [ảnh] Cận cảnh thân một con sâu bướm to (sâu của bướm đêm hay bướm phượng), nhìn nghiêng, thấy rõ một hàng chấm tròn nhỏ dọc hai bên thân (lỗ thở); nền lá xanh; không có tay người, không có chữ, không có mũi tên hay vòng khoanh. Từ khoá tìm ảnh (EN): caterpillar spiracles side close up
-image.alt.en: A caterpillar with a row of tiny dots on its side
+image.alt.en: A caterpillar with tiny dots along its side
 image.alt.vi: Sâu bướm có một hàng chấm nhỏ dọc thân
 examples.1.en: an ant has no lungs, just breathing holes
 examples.1.vi: kiến không có phổi, chỉ có lỗ thở
@@ -429,7 +429,7 @@ explanation_wrong.vi: Côn trùng không có phổi. Không khí vào qua lỗ t
 label.en: breathing holes
 label.vi: lỗ thở
 image.brief: Dùng lại hình `explore_holes`. Từ khoá tìm ảnh (EN): caterpillar spiracles side close up
-image.alt.en: A caterpillar with a row of tiny dots on its side
+image.alt.en: A caterpillar with tiny dots along its side
 image.alt.vi: Sâu bướm có một hàng chấm nhỏ dọc thân
 
 #### bank q2_gills
@@ -662,7 +662,7 @@ term.vi: lỗ thở
 example.en: A caterpillar has a row of breathing holes.
 example.vi: Sâu bướm có một hàng lỗ thở dọc thân.
 image.brief: Dùng lại hình `explore_holes`. Từ khoá tìm ảnh (EN): caterpillar spiracles side close up
-image.alt.en: A caterpillar with a row of tiny dots on its side
+image.alt.en: A caterpillar with tiny dots along its side
 image.alt.vi: Sâu bướm có một hàng chấm nhỏ dọc thân
 > Từ hai chữ, viết số nhiều như nhãn thẻ đúng của câu q2. Nghe thử giọng EN đọc "breathing holes".
 

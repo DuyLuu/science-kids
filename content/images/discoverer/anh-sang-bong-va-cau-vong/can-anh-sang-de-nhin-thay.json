@@ -147,25 +147,13 @@
     "q2.q2_dim": {
       "same_as": "learn.explore.explore_dim"
     },
-    "q2.q2_salty": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "269ea883-12d0-4cc3-b551-852e2e65f416",
-      "source_url": "https://www.flickr.com/photos/12357841@N02/40054041895",
-      "file_url": "https://live.staticflickr.com/4781/40054041895_17ce179b42_b.jpg",
-      "title": "Do These Look Like Ice Cubes?",
-      "author": "Me in ME",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "note": "SK-148 (designer 09/12): chuyển từ dai-duong/vi-sao-nuoc-bien-man vocab.crystal (khối từ vựng bị bỏ). SK-066 (designer 23/11): tinh thể muối ăn hình khối vuông chụp rất gần trên nền tối (mô tả trang gốc: crystals of table salt); không thìa, bao bì, chữ."
+    "q2.q2_bright": {
+      "same_as": "learn.explore.explore_sun",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
     },
-    "q2.q2_sticky": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Honey_dripper_load.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Honey_dripper_load.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Honey dripper load",
-      "author": "Matankic",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    "q2.q2_strong": {
+      "same_as": "learn.explore.explore_short",
+      "lesson": "anh-sang-bong-va-cau-vong/bong-doi-theo-gio"
     },
     "q3": {
       "same_as": "arrange.arrange_starry"
