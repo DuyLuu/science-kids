@@ -1,6 +1,6 @@
 # SK-088 · Khoá nội dung Premium và mua trong app (IAP)
 
-Trạng thái: todo (sau P2 Explorer → máy thật; giá, phạm vi gói, thời điểm bật: **Duy quyết**) · Ngày: 2026-11-30 · Phụ trách: pm (phương án), designer (màn khoá, cổng phụ huynh), dev (`billing_entitlements`, webhook/Edge Function, Storage RLS), ios-dev (StoreKit 2, màn) · Tester: tester (pgTAP RLS, luồng mua sandbox)
+Trạng thái: chờ Duy (pm 13/12: kể cả phần kỹ thuật; chờ `cho-duy.md` mục 3, nhất là câu (f) RevenueCat hay tự làm; lý do ở `docs/autopilot.md` P4 dòng 28) · Ghi cũ: todo (sau P2 Explorer → máy thật; giá, phạm vi gói, thời điểm bật: **Duy quyết**) · Ngày: 2026-11-30 · Phụ trách: pm (phương án), designer (màn khoá, cổng phụ huynh), dev (`billing_entitlements`, webhook/Edge Function, Storage RLS), ios-dev (StoreKit 2, màn) · Tester: tester (pgTAP RLS, luồng mua sandbox)
 Nguồn: Duy 30/11; `prd.md` mục 5 (Freemium unlock, tạm tắt từ 9/11/2026), mục 6 (bốn quy tắc, bảng Khách/Premium, luồng chính, câu hỏi mở dòng 115–121); `technical-plan.md` B5 (`billing_entitlements`, RLS chỉ `service_role` ghi), B6 (`get_entitlement()`, `billing-webhook`, bucket `content-premium` + Storage RLS), mục so sánh RevenueCat / tự làm (dòng ~656–659), sprint S6; canvas Discoverer màn 6 (Nhờ bố mẹ mở khoá), 7 (Đăng ký phụ huynh), 17 (Góc phụ huynh, tab Hồ sơ và gói); App Store Review Guidelines 1.3 (Kids Category), 3.1.1 (IAP), 4.8 (Sign in with Apple).
 
 ## Mục tiêu

@@ -1,6 +1,6 @@
 # SK-054 · VoiceOver trên thẻ lựa chọn Explorer không được lộ đáp án
 
-Trạng thái: in_progress (27/11 lượt 3: phần app xong và PM nghiệm thu, xem "Nghiệm thu PM đợt 2" cuối ticket; còn máy quét `alt` của tester (đợt 4), sửa `alt` theo SK-071, VoiceOver thật của Duy) · phương án A đã chốt 27/11 (PM, chế độ auto) · Ngày: 2026-11-19 · Phụ trách: ios-dev (app) · tester (máy quét `alt`) · content-editor (sửa `alt` máy báo, trong lượt SK-071) · Tester: tester
+Trạng thái: done phần agent (pm 13/12: phần app done 27/11; máy quét và sửa `alt` chuyển sang [SK-175](SK-175-explorer-choice-alt-no-reveal.md), ba câu hỏi PM bên dưới trả lời ở đó; VoiceOver thật → `cho-duy.md` 7) · Ghi cũ: in_progress (27/11 lượt 3: phần app xong và PM nghiệm thu, xem "Nghiệm thu PM đợt 2" cuối ticket; còn máy quét `alt` của tester (đợt 4), sửa `alt` theo SK-071, VoiceOver thật của Duy) · phương án A đã chốt 27/11 (PM, chế độ auto) · Ngày: 2026-11-19 · Phụ trách: ios-dev (app) · tester (máy quét `alt`) · content-editor (sửa `alt` máy báo, trong lượt SK-071) · Tester: tester
 Nguồn: SK-053, mục "Ghi chú content-editor (19/11, lượt 2)" (phát hiện) và "Rà ảnh (tester 19/11, lượt 2)" c11; `apps/ios/Packages/SKKit/Sources/LessonPlayer/Views/ExplorerQuestionStep.swift:165, 173`; SK-040 (app chạy bài Explorer, "chưa VoiceOver thật"); SK-044, SK-047
 
 ## Mục tiêu

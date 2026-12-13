@@ -1,6 +1,6 @@
 # SK-077 · Sửa ảnh theo luật 6–13: mục máy báo, ảnh mượn lỗi, lượt #10, rà bằng mắt 37 bài pilot
 
-Trạng thái: todo (27/11 lượt 2: có số máy báo của SK-069 mục 8; PM chốt Quyết định 6–8) · Ngày: 2026-11-27 · Phụ trách: designer (ảnh, `content/images/`), content-editor (`alt`, brief trong bài), tester (rà mắt cùng designer, kiểm lại); phiên chính (`images fetch`, build, `check-pack`, chạy thử) · Tester: tester
+Trạng thái: hết hiệu lực (pm 13/12: phần Explorer gộp SK-111 `df9c230`, SK-114, SK-164; phần Discoverer, Scientist trả ở SK-166–SK-170, lệch khung cả kho 0; `docs/autopilot.md` P0 dòng 8) · Ghi cũ: todo (27/11 lượt 2: có số máy báo của SK-069 mục 8; PM chốt Quyết định 6–8) · Ngày: 2026-11-27 · Phụ trách: designer (ảnh, `content/images/`), content-editor (`alt`, brief trong bài), tester (rà mắt cùng designer, kiểm lại); phiên chính (`images fetch`, build, `check-pack`, chạy thử) · Tester: tester
 Nguồn: `docs/audit-template-2026-11-27.md` mục 2 (T12, T13), 5 (ưu tiên 6, 9), 8 (câu 2, 3); `content/TEMPLATE.md` "Khung ảnh" luật 6–12; [SK-069](SK-069-content-cli-image-warnings.md) mục 8 (danh sách máy báo); `docs/tasks.md` mục 4 cũ (lượt sửa ảnh #10, ảnh mượn có lỗi); [SK-068](SK-068-discoverer-10-rivers-lakes-water-cycle.md) Quyết định 15–16; kế hoạch [SK-074](SK-074-update-old-lessons-to-template.md) đợt 6 và 11.
 
 ## Mục tiêu
