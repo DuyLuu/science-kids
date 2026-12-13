@@ -167,7 +167,7 @@ struct PlayZoomSheet: View {
 
 extension PlayZoomSheet {
     /// SK-073 C2–C3: "Pick it" / "Chọn" / "Pick it · Chọn" in the profile's language mode (from
-    /// each `.lproj`, like the hint); the VoiceOver label in the device's language.
+    /// each `.lproj`, like the hint); the VoiceOver label in the lesson's language (SK-093).
     fileprivate var pickButton: some View {
         let en = PlayHintText.text(PlayPickTitle.key, language: "en")
         let vi = PlayHintText.text(PlayPickTitle.key, language: "vi")

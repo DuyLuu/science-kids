@@ -62,6 +62,8 @@ public struct LessonPlayerView: View {
                 }
             }
             .onDisappear { speech?.stop() }
+            // SK-093: the lesson's own words in the profile's language mode, not the device's.
+            .environment(\.locale, LessonChrome.locale(for: session.languageMode))
             #if DEBUG
             .overlay(alignment: .topLeading) {
                 // SK-071 / SK-079 (UI tests on the real pack): whether the attempt counts Chơi as

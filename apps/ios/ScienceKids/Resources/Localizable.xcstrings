@@ -6247,42 +6247,6 @@
         }
       }
     },
-    "lesson.reward.card_a11y %@" : {
-      "comment" : "VoiceOver label of the collectible card (button).",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ card, tap to turn"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thẻ %@, chạm để lật"
-          }
-        }
-      }
-    },
-    "lesson.reward.card_label" : {
-      "comment" : "Reward: line over the collectible card.",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A new card for your collection · tap to turn"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thẻ mới cho bộ sưu tập · chạm để lật"
-          }
-        }
-      }
-    },
     "lesson.reward.cards" : {
       "comment" : "Reward: button to the Cards tab.",
       "extractionState" : "manual",
@@ -6459,6 +6423,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Thẻ mới"
+          }
+        }
+      }
+    },
+    "lesson.reward.new_card_a11y %@ %@" : {
+      "comment" : "Reward (Discoverer): VoiceOver label of the new card: its name, then its fact (SK-093). Said in the lesson's language mode; Cả hai says the English one, then the Vietnamese one.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New card: %1$@. %2$@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ mới: %1$@. %2$@"
           }
         }
       }

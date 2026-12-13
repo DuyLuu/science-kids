@@ -223,6 +223,11 @@ struct RewardStep: View {
                         .fixedSize(horizontal: false, vertical: true)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
+                // SK-093: the tag, name and fact read as one label in one language by the mode
+                // (Cả hai: English, then Vietnamese), never "Thẻ mới" before an English name.
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(Text(verbatim: LessonChrome.newCardLabel(name: collectible.name, fact: collectible.fact, mode: mode)))
+                .accessibilityIdentifier("lesson.reward.card.info")
                 ListenButton(say, label: "lesson.listen.card")
             }
         }
@@ -236,6 +241,7 @@ struct RewardStep: View {
         .overlay(alignment: .topLeading) {
             PaperTag(Text("lesson.reward.new_card"), style: .cut(eyebrow: true))
                 .offset(x: -Tokens.Space.s6, y: -Tokens.Space.s10)
+                .accessibilityHidden(true)  // said by `lesson.reward.card.info`
         }
         .padding(.trailing, metrics.gridTrailingInset)
         .accessibilityElement(children: .contain)

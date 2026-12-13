@@ -143,7 +143,8 @@ struct ExplorerRewardStep: View {
                     .rotationEffect(ExplorerMetrics.stickerTilt)
             }
             .buttonStyle(.paperPress)
-            .accessibilityLabel(Text("lesson.explorer.reward.sticker_a11y \(mode.sentence(collectible.name))"))
+            // SK-093: one language by the mode (Cả hai: English, then Vietnamese).
+            .accessibilityLabel(Text(verbatim: LessonChrome.stickerLabel(collectible.name, mode: mode)))
             .accessibilityValue(stuck ? Text("lesson.explorer.reward.stuck") : Text(verbatim: ""))
             .accessibilityIdentifier("lesson.reward.sticker")
             Text(verbatim: mode.name(collectible.name))

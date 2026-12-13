@@ -349,7 +349,8 @@ struct ArrangeBoardView: View {
     private func placeName(_ slot: ArrangeSlot) -> String {
         if let label = slot.label { return mode.spokenName(label) }
         let index = (board.slots.firstIndex { $0.key == slot.key } ?? 0) + 1
-        return String(localized: "lesson.arrange.a11y.place_n \(index)", bundle: .main)
+        // SK-093: in the lesson's language (`LessonChrome`), like the `Text` labels around it.
+        return LessonChrome.format("lesson.arrange.a11y.place_n %lld", language: LessonChrome.language(for: mode), index)
     }
 
     private func arrowHint(_ slot: String) -> Text {

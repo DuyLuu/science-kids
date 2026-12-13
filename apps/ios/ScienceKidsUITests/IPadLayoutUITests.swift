@@ -302,7 +302,7 @@ final class IPadLayoutUITests: XCTestCase {
         try toLearn(app)
         toQuiz(app)
         let index = try XCTUnwrap(fixture.quiz.firstIndex { $0.format == "multi_choice" }, "the sample lesson has a multi choice question")
-        let number = "Câu \(index + 1) trên \(fixture.quiz.count)"
+        let number = "Question \(index + 1) of \(fixture.quiz.count)"  // SK-093: Song ngữ lesson words are English
         for question in fixture.quiz.prefix(index) { answer(question, check: true, in: app) }
         A2Lesson.waitQuiz(app)
         let counter = element(app, "lesson.progress")

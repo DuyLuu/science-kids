@@ -21,6 +21,8 @@ final class LessonUITests: XCTestCase {
     // MARK: - Flow helpers
 
     /// Vietnamese interface, Song ngữ profile; motion off unless asked (every frame settled).
+    /// SK-093: inside the lesson its own words follow the mode, and Song ngữ prints English (A2),
+    /// so the labels checked below ("Question 3 of 6", "Not yet", "2 of 3 stars") are English.
     private func launch(reset: Bool, motion: Bool = false) -> XCUIApplication {
         let app = SKApp.make()
         // No server in these tests (SK-022): SyncUITests covers it.
@@ -92,7 +94,7 @@ final class LessonUITests: XCTestCase {
     /// lesson's Chơi away; the 29/11 pack gives it baskets (SK-079): every card in, then the quiz.
     private func doLearn(_ app: XCUIApplication) {
         XCTAssertEqual(fixture.hasPlay, !fixture.sortCards.isEmpty, "the sample lesson's play is baskets or nothing")
-        XCTAssertEqual(element(app, "lesson.learn.page").label, "Trang 1 trên \(fixture.exploreGroups.count + 1)")
+        XCTAssertEqual(element(app, "lesson.learn.page").label, "Page 1 of \(fixture.exploreGroups.count + 1)")
         A2Lesson.learnThroughPlay(app, cards: fixture.sortCards, slug: "sample lesson")
     }
 
@@ -102,7 +104,7 @@ final class LessonUITests: XCTestCase {
         A2Lesson.waitResult(app, question.key)
         XCTAssertTrue(element(app, "lesson.result.xp").exists, "\(question.key): right on the first try earns XP")
         if question.format == "fill_blank_bank" {
-            expectWordMarks(app, question, [question.right[0]: "Đúng"])
+            expectWordMarks(app, question, [question.right[0]: "Right"])
         }
         next(app)
     }
@@ -158,8 +160,8 @@ final class LessonUITests: XCTestCase {
         for question in fixture.quiz { answerRight(question, in: app) }
         let result = reward(app)
         print("golden path reward: score '\(result.score)', stars '\(result.stars)', xp '\(result.xp)'")
-        XCTAssertTrue(result.score.hasPrefix("Đúng 6 trên 6"), result.score)
-        XCTAssertEqual(result.stars, "Được 2 trên 3 sao")
+        XCTAssertTrue(result.score.hasPrefix("6 of 6 right"), result.score)
+        XCTAssertEqual(result.stars, "2 of 3 stars")
         XCTAssertTrue(result.xp.hasPrefix("+\(expectedXP(correct: 6))"), result.xp)
         // Back to the journey.
         tap(app, "lesson.reward.home")
@@ -200,8 +202,8 @@ final class LessonUITests: XCTestCase {
         }
         let result = reward(app)
         print("4/6 reward: score '\(result.score)', stars '\(result.stars)', xp '\(result.xp)'")
-        XCTAssertTrue(result.score.hasPrefix("Đúng 4 trên 6"), result.score)
-        XCTAssertEqual(result.stars, "Được 1 trên 3 sao")
+        XCTAssertTrue(result.score.hasPrefix("4 of 6 right"), result.score)
+        XCTAssertEqual(result.stars, "1 of 3 stars")
         XCTAssertTrue(result.xp.hasPrefix("+\(expectedXP(correct: 4))"), result.xp)
         XCTAssertTrue(element(app, "lesson.reward.stars").exists)
     }
@@ -216,17 +218,17 @@ final class LessonUITests: XCTestCase {
         doLearn(app)
         for question in fixture.quiz.prefix(2) { answerRight(question, in: app) }
         A2Lesson.waitQuiz(app)
-        XCTAssertEqual(A2Lesson.quizCounter(app), "Câu 3 trên 6")
+        XCTAssertEqual(A2Lesson.quizCounter(app), "Question 3 of 6")
         app.terminate()
 
         let again = launch(reset: false)
         let counter = element(again, "lesson.progress")
         XCTAssertTrue(counter.waitForExistence(timeout: 15), "the app did not reopen the lesson")
-        XCTAssertEqual(counter.label, "Câu 3 trên 6")
+        XCTAssertEqual(counter.label, "Question 3 of 6")
         print("relaunch → '\(counter.label)'")
         for question in fixture.quiz.dropFirst(2) { answerRight(question, in: again) }
         let result = reward(again)
-        XCTAssertTrue(result.score.hasPrefix("Đúng 6 trên 6"), "q1–q2 kept: \(result.score)")
+        XCTAssertTrue(result.score.hasPrefix("6 of 6 right"), "q1–q2 kept: \(result.score)")
     }
 
     /// Leaving with the close button: the app opens on Home next time, and the lesson goes on at the
@@ -251,10 +253,10 @@ final class LessonUITests: XCTestCase {
         let again = launch(reset: false)
         XCTAssertTrue(again.staticTexts["home.greeting"].waitForExistence(timeout: 15), "a paused lesson waits on Home")
         startLesson(again, landing: "lesson.prompt")
-        XCTAssertEqual(A2Lesson.quizCounter(again), "Câu 2 trên 6")
+        XCTAssertEqual(A2Lesson.quizCounter(again), "Question 2 of 6")
         XCTAssertTrue(element(again, "lesson.hint").exists, "the wrong first try of q2 is kept")
         // The tried word is peeled and cannot be tapped again; the others still can.
-        XCTAssertEqual(again.buttons["lesson.bank.\(q2.wrongs[0][0])"].value as? String, "Chưa đúng")
+        XCTAssertEqual(again.buttons["lesson.bank.\(q2.wrongs[0][0])"].value as? String, "Not yet")
     }
 
     // MARK: - Touch targets and accessibility
@@ -486,14 +488,14 @@ final class LessonUITests: XCTestCase {
         // (no "Thử lại" button); the right word is not shown yet.
         XCTAssertTrue(prompt.label.contains("?"), "q2 try 1: the blank empties again: '\(prompt.label)'")
         print("q2 try 1 wrong: prompt '\(prompt.label)'")
-        expectWordMarks(app, q2, [q2.wrongs[0][0]: "Chưa đúng"])
+        expectWordMarks(app, q2, [q2.wrongs[0][0]: "Not yet"])
         try shot("11-quiz-q2-wrong")
 
         answer(q2, q2.wrongs[1], check: true, in: app)
         A2Lesson.waitResult(app, "q2 try 2")
         XCTAssertTrue(element(app, "lesson.result.explanation").label.contains(q2.explanationWrongEN), element(app, "lesson.result.explanation").label)
         print("q2 try 2 wrong: prompt '\(prompt.label)'")
-        expectWordMarks(app, q2, [q2.wrongs[0][0]: "Chưa đúng", q2.wrongs[1][0]: "Chưa đúng", q2.right[0]: "Đáp án"])
+        expectWordMarks(app, q2, [q2.wrongs[0][0]: "Not yet", q2.wrongs[1][0]: "Not yet", q2.right[0]: "Answer"])
         try shot("11-quiz-q2-wrong-last")
     }
 
