@@ -1,6 +1,6 @@
 # SK-172 · Bảng cặp máy hay nghe nhầm (known-asr-misses) cho self-check VI
 
-Trạng thái: done (13/12, commit HASH) · Ngày: 2026-12-13 · Phụ trách: dev · Tester: tester
+Trạng thái: done (13/12, commit `f1c1196`) · Ngày: 2026-12-13 · Phụ trách: dev · Tester: tester
 Nguồn: `docs/autopilot.md` dòng A5 (cuối đoạn "Đề xuất ticket `known-asr-misses`") và dòng 27b; `docs/cho-duy.md` mục 8 (dòng 13/12 SK-170); báo cáo `content/.build/tts/vi-asr-flags-sk170.md` (ngoài git); `docs/backlog/SK-170-small-debt-after-sk169.md` (bước 1 dev, quy tắc phân nhóm); `tools/content-cli/src/tts/self-check.ts`, `src/tts/command.ts` (mục 7 Report)
 
 ## Mục tiêu
