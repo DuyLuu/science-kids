@@ -1,6 +1,6 @@
 # SK-091 · Phát clip không làm đứng app
 
-Trạng thái: done (13/12; commit: xem nhật ký autopilot) · Ngày: 2026-12-01 · Phụ trách: ios-dev · Tester: tester
+Trạng thái: done (13/12; commit `d40d87a`) · Ngày: 2026-12-01 · Phụ trách: ios-dev · Tester: tester
 Nguồn: `docs/tasks.md` mục 4 (SK-071 ios-dev đợt 4, 28/11): `AVClipBackend.play` gọi `AVAudioPlayer.prepareToPlay`/`play` trên luồng chính; khi CoreAudio kẹt cả app đứng.
 
 ## Mục tiêu
