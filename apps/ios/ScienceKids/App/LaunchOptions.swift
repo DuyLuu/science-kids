@@ -96,6 +96,10 @@ struct LaunchOptions: Equatable {
     var contentBaseURL: String?
     /// `-SKResetDownloads YES` (SK-124): delete the downloaded topics (the store) at launch.
     var resetsDownloads = false
+    /// `-SKOpenCredits <sha256 prefix,prefix…>` (SK-094): once the content is open (and a profile
+    /// exists), open "Image credits" listing only those pictures (and the other files of the same
+    /// picture), so a UI test can shoot cards that sit hundreds of rows down the full list.
+    var openCredits: [String] = []
 
     init(arguments: [String], environment: [String: String] = [:]) {
         #if DEBUG
@@ -127,6 +131,8 @@ struct LaunchOptions: Equatable {
         resetsDownloads = Self.flag("-SKResetDownloads", in: arguments)
         openLesson = Self.value("-SKOpenLesson", in: arguments).flatMap(UUID.init(uuidString:))
         openTopic = Self.value("-SKOpenTopic", in: arguments)
+        openCredits = (Self.value("-SKOpenCredits", in: arguments) ?? "")
+            .split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces).lowercased() }.filter { !$0.isEmpty }
         mutesAudio = AudioMute.isRequested(arguments: arguments, environment: environment)
         hangsAudio = AudioHang.isRequested(arguments: arguments, environment: environment)
         breaksClips = Self.flag("-SKBreakClips", in: arguments)

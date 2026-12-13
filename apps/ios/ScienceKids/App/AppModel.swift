@@ -108,6 +108,9 @@ final class AppModel {
     #endif
     /// Debug (`-SKOpenTopic`): the topic whose lesson list opens once the content is ready.
     @ObservationIgnored var openTopicAtLaunch: String?
+    /// Debug (`-SKOpenCredits`, SK-094): sha256 prefixes of the pictures "Image credits" lists
+    /// alone, opened once the content is ready. Empty: the full list, nothing opened.
+    @ObservationIgnored var creditsOnlyAtLaunch: [String] = []
     /// Debug (`-SKSeedProgress`): how many first lessons of `openTopicAtLaunch` count as done.
     @ObservationIgnored var seedProgressAtLaunch = 0
     /// Debug: lessons counted as done for this run only (best stars), laid over the history.
@@ -278,6 +281,8 @@ final class AppModel {
             path = [.lesson(topicID: found.topic.id, lessonID: found.lesson.id)]
         } else if profile != nil, let wanted = openTopicAtLaunch {
             openSeededTopic(wanted, ready: ready)
+        } else if profile != nil, !creditsOnlyAtLaunch.isEmpty {
+            path = [.imageCredits]
         }
     }
 
@@ -370,6 +375,7 @@ final class AppModel {
         model.breaksClipsAtLaunch = options.breaksClips
         #endif
         model.openTopicAtLaunch = options.openTopic
+        model.creditsOnlyAtLaunch = options.openCredits
         model.seedProgressAtLaunch = options.seedProgress
         #if DEBUG
         if let mode = options.testProfile { model.makeTestProfileIfNone(languageMode: mode) }
@@ -755,7 +761,35 @@ final class AppModel {
     /// Pictures of the content to credit (SK-033); empty without a pack or without pictures, and
     /// then Home shows no "Image credits" link.
     var imageCredits: [PackManifest.AssetEntry] {
-        content.ready?.imageCredits ?? []
+        Self.credits(content.ready?.imageCredits ?? [], only: creditsOnlyAtLaunch)
+    }
+
+    /// Debug (`-SKOpenCredits`, SK-094): the entries whose sha256 starts with one of `prefixes`,
+    /// with every other file of the same picture (same credit but `changes`), so the card reads
+    /// as in the full list. No prefixes: every entry.
+    nonisolated static func credits(_ entries: [PackManifest.AssetEntry], only prefixes: [String]) -> [PackManifest.AssetEntry] {
+        guard !prefixes.isEmpty else { return entries }
+        let picked = entries.filter { entry in prefixes.contains { entry.sha256.lowercased().hasPrefix($0) } }
+        let pictures = Set(picked.compactMap { $0.credit.map(CreditPicture.init) })
+        return entries.filter { entry in
+            picked.contains(entry) || entry.credit.map { pictures.contains(CreditPicture($0)) } == true
+        }
+    }
+
+    /// A credit without its `changes`: the files of one picture share it.
+    private struct CreditPicture: Hashable {
+        let title, author, license, licenseURL, source, sourceURL: String?
+        let parts: [PackManifest.ImageCredit.Part]
+
+        init(_ credit: PackManifest.ImageCredit) {
+            title = credit.title
+            author = credit.author
+            license = credit.license
+            licenseURL = credit.licenseURL
+            source = credit.source
+            sourceURL = credit.sourceURL
+            parts = credit.parts
+        }
     }
 
     /// Back to Home on `tab` (topic words → Từ vựng, streak chip → Huy hiệu).
