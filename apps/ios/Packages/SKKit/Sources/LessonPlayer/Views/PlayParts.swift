@@ -245,6 +245,13 @@ struct DiscovererPlayMessageRow: View {
     #endif
     @Environment(\.speechPlayer) private var speech
     @Environment(\.ageGroup) private var ageGroup
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+
+    /// SK-019 vòng 2: above the default text size the words may not fit the fixed row (XXXL cut
+    /// "Which basket fits each place? Water covers…"): the lines are not limited and the row
+    /// grows from `height` (the page scrolls; the baskets screen then drags after a hold).
+    static func grows(_ size: DynamicTypeSize) -> Bool { size > .large }
+    private var grows: Bool { Self.grows(dynamicTypeSize) }
 
     static let mascot: CGFloat = 52
     static let gap: CGFloat = 6
@@ -277,7 +284,7 @@ struct DiscovererPlayMessageRow: View {
             bubble
             speaker
         }
-        .frame(height: height)
+        .modifier(MessageRowHeight(height: height, grows: grows))
         #if DEBUG
         .overlay(alignment: .topLeading) {
             if PlayProbe.isOn {
@@ -336,7 +343,8 @@ struct DiscovererPlayMessageRow: View {
                 Text(verbatim: mode.sentence(text))
                     .typography(Self.firstLine)
                     .foregroundStyle(Tokens.Role.textPrimary)
-                    .lineLimit(secondShown ? firstLines : Self.oneLanguageLines)
+                    .lineLimit(grows ? nil : (secondShown ? firstLines : Self.oneLanguageLines))
+                    .fixedSize(horizontal: false, vertical: grows)
                     .minimumScaleFactor(PlayLayout.minimumScale)
                     #if DEBUG
                     .background { if PlayProbe.isOn { BubbleLineProbe(text: mode.sentence(text), typography: Self.firstLine, lines: secondShown ? firstLines : Self.oneLanguageLines, measure: $firstLineMeasure) } }
@@ -345,7 +353,8 @@ struct DiscovererPlayMessageRow: View {
                     Text(verbatim: mode.secondSentence(text))
                         .typography(Self.secondLine)
                         .foregroundStyle(Tokens.Role.textSecondary)
-                        .lineLimit(secondLines)
+                        .lineLimit(grows ? nil : secondLines)
+                        .fixedSize(horizontal: false, vertical: grows)
                         .minimumScaleFactor(PlayLayout.minimumScale)
                         #if DEBUG
                         .background { if PlayProbe.isOn { BubbleLineProbe(text: mode.secondSentence(text), typography: Self.secondLine, lines: secondLines, measure: $secondLineMeasure) } }
@@ -390,6 +399,23 @@ struct DiscovererPlayMessageRow: View {
         .accessibilityLabel(feedback ? Text("lesson.play.listen_hint", bundle: .main) : Text("lesson.play.listen_again", bundle: .main))
         .accessibilityAddTraits(.startsMediaSession)
         .accessibilityIdentifier("lesson.play.listen")
+    }
+}
+
+/// The Discoverer message row's height: fixed at the default text size (a long line never moves
+/// the baskets), at least `height` and as tall as its words above it (SK-019 vòng 2).
+private struct MessageRowHeight: ViewModifier {
+    let height: CGFloat
+    let grows: Bool
+
+    func body(content: Content) -> some View {
+        if grows {
+            content
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(minHeight: height)
+        } else {
+            content.frame(height: height)
+        }
     }
 }
 

@@ -155,8 +155,10 @@ struct ScientistHeader<Counter: View>: View {
                 .typography(Tokens.Typography.captionS)
                 .foregroundStyle(Tokens.Role.textSecondary)
                 // iPad (SK-101 vòng 3): "topic · Lesson n of N" may take a second line too.
-                .lineLimit(metrics.ipadZones == nil ? 1 : 2)
-                .fixedSize(horizontal: false, vertical: metrics.ipadZones != nil)
+                // SK-019 vòng 2: the phone too; at the default text size "Hệ Mặt Trời và trọng lực
+                // · Lesson 2/8" and "Home experiment · 10 minutes" were cut in 213 pt.
+                .lineLimit(2)
+                .fixedSize(horizontal: false, vertical: true)
         }
     }
 
@@ -432,8 +434,13 @@ struct ScientistMainButton: View {
 
     var body: some View {
         TwoLayerButton(role: role, action: action) {
+            // SK-019 vòng 2: two lines before the words shrink, so a long label at large text
+            // ("STEP 1 DONE" beside "Làm sau") wraps instead of ending in "…"; the face's least
+            // height (touch 48) stays and it grows with the second line.
             PaperButtonLabel(Text(title), icon: icon)
-                .lineLimit(1)
+                .lineLimit(2)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
                 .minimumScaleFactor(ScientistMetrics.labelMinimumScale)
                 // A secondary face hugs its words; "Làm sau" takes its whole slot (canvas 128 / 180).
                 .frame(maxWidth: role == .secondary ? .infinity : nil)

@@ -239,6 +239,11 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 - Lựa chọn: (a) thuê một giáo viên khoa học tiểu học đọc theo danh sách gom loại; (b) Duy đọc mục "cần chuyên gia trước" (khoảng 20 dòng).
 - **Khuyến nghị:** (b) ngay, (a) trước phát hành.
 
+### 16. SK-019 luồng vàng iOS: hết 3 vòng, 3 test mới còn đỏ vì nhiễu đo (13/12)
+
+Luồng chính ba nhóm tuổi xanh, vùng chạm đạt (Explorer 0/133 dưới 72 pt, Scientist 0/200 dưới 48 pt), chữ to nhất không còn chữ bị cắt hay tràn (ios-dev đã sửa 3 chỗ cắt chữ ở vòng 2, đã commit). Ba test mới `SK019GoldenPathUITests` vẫn đỏ vì: audit "Potentially inaccessible text" ở màn Chơi giỏ Explorer và Chơi bảng Scientist (audit không chỉ ra phần tử), và 10 dòng "chữ chồng nút" ở Scientist XXXL mà tester đánh giá là nhiễu đo. Luật quá 3 vòng nên ghi ở đây; team không chặn.
+Đề xuất của team: chấp nhận SK-019 có điều kiện (hai mục trên thành góp ý), mở ticket ios-dev riêng tìm phần tử "Potentially inaccessible text", tester vá lọc "crossing". Duy trả lời "đồng ý" hoặc ghi cách khác.
+
 ## Xác nhận không chặn (team đã làm theo, Duy đổi được)
 
 ### 10. Lộ trình Scientist 9 chủ đề / 65 bài

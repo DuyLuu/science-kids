@@ -49,6 +49,7 @@ struct SortStep<Header: View>: View {
     @Environment(\.layoutMetrics) private var metrics
     @Environment(\.speechPlayer) private var speech
     @Environment(\.ageGroup) private var ageGroup
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @ReducedMotion private var reduced
 
     @State private var zoomKey: String?
@@ -682,7 +683,8 @@ struct SortStep<Header: View>: View {
             // SK-079 B: the sizes fit the page (no scroll) or the page scrolls; the message row's
             // height is fixed, so the hint never changes it.
             guard pageHeight != nil else { return nil }
-            return discoverer.fits ? .immediate : .hold
+            // SK-019 vòng 2: at large text the message row grows, so the page may scroll.
+            return discoverer.fits && !DiscovererPlayMessageRow.grows(dynamicTypeSize) ? .immediate : .hold
         }
         guard let lockedShelf, let lockedRoom else { return nil }
         var hintExtra: CGFloat? = 0
