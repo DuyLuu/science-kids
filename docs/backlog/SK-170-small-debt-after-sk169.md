@@ -1,6 +1,6 @@
 # SK-170 · Nợ nhỏ cuối A5: ảnh thẻ, câu Quiz lệch, cờ VI (A5g)
 
-Trạng thái: done (13/12, pm nghiệm thu; commit: phiên chính điền) · Ngày: 2026-12-13 · Phụ trách: pm (bước 0, chốt) → content-editor ×3 (A, B, C; mỗi phiên ≤ 7 bài) ∥ designer → dev (pipeline + phân loại cờ VI) ∥ ios-dev (test) → tester · Tester: tester
+Trạng thái: done (13/12, pm nghiệm thu; commit `8756e6c`) · Ngày: 2026-12-13 · Phụ trách: pm (bước 0, chốt) → content-editor ×3 (A, B, C; mỗi phiên ≤ 7 bài) ∥ designer → dev (pipeline + phân loại cờ VI) ∥ ios-dev (test) → tester · Tester: tester
 Nguồn: `docs/autopilot.md` dòng A5 (đoạn "Thêm 12/12 SK-168 (nợ nhỏ nhận)", "Thêm 13/12 SK-169", phần "Còn giữ ở A5" về Explorer); [SK-169](SK-169-discoverer-play-variety.md) "tester vòng 2" (Lỗi 2–4, Góp ý 1–5) và "pm nghiệm thu" (Nợ nhỏ); [SK-168](SK-168-discoverer-debt-after-rewrite.md) tester (24 `multi_choice` một đáp án, 23 dùng câu chuẩn); [SK-164](SK-164-explorer-debt-after-review.md) (nợ Explorer nhận); `content/TEMPLATE.md`; `docs/learning-philosophy.md` mục 6 (K1–K16, 6.6 Explorer); `cho-duy.md` mục 8 (cờ VI).
 
 ## Mục tiêu
