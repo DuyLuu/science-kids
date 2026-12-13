@@ -1,0 +1,184 @@
+# Bảng cặp máy nghe nhầm quen (SK-172), tiếng Việt.
+# Mỗi dòng: chữ gốc, mũi tên, máy nghe (một chiều; cho phép nhiều tiếng; muốn cả hai chiều thì ghi hai dòng).
+# Chỉ để TÁCH cờ ở báo cáo tts self-check; clip (q) vẫn nằm trong báo cáo để lấy mẫu nghe. Xem README.md mục "Bảng cặp nhầm quen".
+# Khởi đầu: nhóm (q) của báo cáo SK-170 (lô SK-169, 15 chủ đề Discoverer); số sau "SK-170" là số clip có cặp đó.
+# Không có vế phải rỗng (máy bỏ mất chữ là dấu hiệu nên nghe). Biến thể dấu kiểu cũ/mới (hoá/hóa, loé/lóe) tự khớp, không cần dòng.
+
+ong → ông # SK-170 64 clip
+vồng → vòng # SK-170 27 clip
+li → ly # SK-170 25 clip
+cuội → cụi # SK-170 22 clip
+me ri → mary # SK-170 21 clip
+vảy → vẫy # SK-170 20 clip
+đọng → động # SK-170 20 clip
+muỗi → mũi # SK-170 18 clip
+sóng → sống # SK-170 18 clip
+nhím → nhiếm # SK-170 14 clip
+trong → trông # SK-170 12 clip
+hươu → hưu # SK-170 10 clip
+diều → dìu # SK-170 10 clip
+hoá → hóa # SK-170 10 clip
+ễnh → ảnh # SK-170 9 clip
+rệp → rẹp # SK-170 9 clip
+vì → vị # SK-170 9 clip
+long → lông # SK-170 9 clip
+dung → dùng # SK-170 8 clip
+ruồi → rùi # SK-170 7 clip
+hon → hòn # SK-170 7 clip
+trong → trồng # SK-170 7 clip
+rong → rồng # SK-170 7 clip
+thìa → thịa # SK-170 7 clip
+thằn → thằng # SK-170 7 clip
+họng → hỏng # SK-170 6 clip
+voi → vòi # SK-170 6 clip
+hươu → hư # SK-170 6 clip
+nứt → nước # SK-170 6 clip
+giun → dung # SK-170 6 clip
+giun → dùng # SK-170 6 clip
+pô líp → polyp # SK-170 6 clip
+óng → ống # SK-170 5 clip
+bọ → bỏ # SK-170 5 clip
+lặn → lặng # SK-170 5 clip
+làn → làng # SK-170 5 clip
+ria → rìa # SK-170 5 clip
+sưởi → sửa # SK-170 5 clip
+chũi → chuỗi # SK-170 4 clip
+con → còn # SK-170 4 clip
+cong → công # SK-170 4 clip
+nhím → nhiễm # SK-170 4 clip
+giếng → diến # SK-170 4 clip
+mác → mát # SK-170 4 clip
+dan → giang # SK-170 4 clip
+nguội → ngụy # SK-170 4 clip
+sưởi → sửi # SK-170 4 clip
+thợ lặn → thở lặng # SK-170 4 clip
+mút → múc # SK-170 4 clip
+bạo → bảo # SK-170 4 clip
+tai → tài # SK-170 3 clip
+nham → nhàm # SK-170 3 clip
+nòng → nồng # SK-170 3 clip
+chiêm → chim # SK-170 3 clip
+dơi → giời # SK-170 3 clip
+na → nà # SK-170 3 clip
+sương → xương # SK-170 3 clip
+miêu → miu # SK-170 3 clip
+đười → đùi # SK-170 3 clip
+mác ma → magma # SK-170 3 clip
+dâu → dầu # SK-170 3 clip
+xốp → sốt # SK-170 3 clip
+nguội → ngụi # SK-170 3 clip
+xước → sước # SK-170 3 clip
+giếng → diễn # SK-170 3 clip
+me ri → mary mary # SK-170 3 clip
+đống → đóng # SK-170 3 clip
+trông → trong # SK-170 3 clip
+ngoi → ngòi # SK-170 3 clip
+ngoi → ngôi # SK-170 3 clip
+ngừ → ngự # SK-170 3 clip
+ẩm → ấm # SK-170 3 clip
+tin → tình # SK-170 3 clip
+khoét → khuét # SK-170 3 clip
+crây → xe rây # SK-170 3 clip
+tru → chu # SK-170 2 clip
+chim → chìm # SK-170 2 clip
+dơi → dời # SK-170 2 clip
+lay → lây # SK-170 2 clip
+trông nhoè → trong nhòe # SK-170 2 clip
+khoẻ → khỏe # SK-170 2 clip
+nấp → nắp # SK-170 2 clip
+ti vi → tv # SK-170 2 clip
+mảnh → mạnh # SK-170 2 clip
+ha oai → hawaii # SK-170 2 clip
+thềm → thêm # SK-170 2 clip
+san → sang # SK-170 2 clip
+rong → rông # SK-170 2 clip
+ngoi → ngồi # SK-170 2 clip
+ô xi → oxy # SK-170 2 clip
+thợ → thở # SK-170 2 clip
+lồng → lòng # SK-170 2 clip
+độp → đột # SK-170 2 clip
+grin len → greenland # SK-170 2 clip
+kông → công # SK-170 2 clip
+chảy → chạy # SK-170 2 clip
+i goa xu → iwa su # SK-170 2 clip
+crây tơ → c rater # SK-170 2 clip
+crây → xê rây # SK-170 2 clip
+con ong → còn ông # SK-170 1 clip
+ong nhoè → ông nhòe # SK-170 1 clip
+phồng → phòng # SK-170 1 clip
+tru → chua # SK-170 1 clip
+na → nga # SK-170 1 clip
+hắt → hát # SK-170 1 clip
+tia → tìa # SK-170 1 clip
+dung nham → dùng nhằm # SK-170 1 clip
+ửng → ứng # SK-170 1 clip
+len → lèn # SK-170 1 clip
+hang → hàng # SK-170 1 clip
+rong → ròng # SK-170 1 clip
+thụ → thủ # SK-170 1 clip
+tảo → táo # SK-170 1 clip
+cô xta ri ca → coexterica # SK-170 1 clip
+xta ri ca → esterica # SK-170 1 clip
+manti → malti # SK-170 1 clip
+mác ma → magma magma # SK-170 1 clip
+con sóng → còn sống # SK-170 1 clip
+lông → lồng # SK-170 1 clip
+nhả → nhã # SK-170 1 clip
+tây → tay # SK-170 1 clip
+dung nham → dùng nhàm # SK-170 1 clip
+soi → xoay # SK-170 1 clip
+me ri an → mary ann # SK-170 1 clip
+bra xin → brazil # SK-170 1 clip
+sờ → sợ # SK-170 1 clip
+me ri → nha mary # SK-170 1 clip
+trong → trọng # SK-170 1 clip
+ai xơ len → iceland # SK-170 1 clip
+ngày → ngay # SK-170 1 clip
+tai → tay # SK-170 1 clip
+a lát xca → alak exi # SK-170 1 clip
+lát xca → lac exi # SK-170 1 clip
+cô xta ri ca → coatirica # SK-170 1 clip
+pu éc tô ri cô → puerto rico # SK-170 1 clip
+man → mang # SK-170 1 clip
+hon → hoan # SK-170 1 clip
+vảy → vậy # SK-170 1 clip
+em → êm # SK-170 1 clip
+sâu → sau # SK-170 1 clip
+sau → sao # SK-170 1 clip
+voi → vôi # SK-170 1 clip
+choãi → trải # SK-170 1 clip
+voi ma → vòi mà # SK-170 1 clip
+ma → mà # SK-170 1 clip
+da → gia # SK-170 1 clip
+tin → tinh # SK-170 1 clip
+tai → ai # SK-170 1 clip
+ngay → ngày # SK-170 1 clip
+băng → bằng # SK-170 1 clip
+đọng → đồng # SK-170 1 clip
+đray nur → the rainer # SK-170 1 clip
+đray nur → de rainer # SK-170 1 clip
+i goa xu → iwasu # SK-170 1 clip
+plây cu → pelecu # SK-170 1 clip
+xa ha ra → sahara # SK-170 1 clip
+xa → sa # SK-170 1 clip
+chum → chung # SK-170 1 clip
+ống → ông # SK-170 1 clip
+ruy → ri # SK-170 1 clip
+nhé → nha # SK-170 1 clip
+ria → re # SK-170 1 clip
+
+# Tên riêng và từ nước ngoài phiên âm, máy nghe viết liền bằng chữ Latin (quy tắc SK-170; 13/12 thêm từ các clip (m) có cặp này)
+ca na đa → canada # SK-170 2 clip
+ca ri bê → caribe # SK-170 1 clip
+na mi bi a → namibia # SK-170 1 clip
+bô li vi a → bolivia # SK-170 1 clip
+pa ta gô ni a → patagonia # SK-170 1 clip
+vích to ri a → victoria # SK-170 1 clip
+cô lô ra đô → colorado # SK-170 1 clip
+mê kông → mekong # SK-170 1 clip
+vê nê xu ê la → venezuela # SK-170 1 clip
+pê ru → peru # SK-170 1 clip
+hi ma lay a → himalaya # SK-170 1 clip
+uy u ni → uyuni # SK-170 1 clip
+ti vi → tivi # SK-170 1 clip
+krill → creel # SK-170 1 clip

@@ -18,6 +18,7 @@
     "ui-voice": "node src/cli.ts ui-voice",
     "quiz": "node src/cli.ts quiz",
     "terms": "node src/cli.ts terms",
+    "asr-flags": "node src/cli.ts asr-flags",
     "make-age-fixtures": "node scripts/make-age-fixtures.ts",
     "measure-explorer": "node scripts/measure-explorer.ts",
     "fetch-model": "node src/cli.ts fetch-model",

@@ -19,6 +19,7 @@ import type { EngineSpec, Synthesizer } from "./engine.ts";
 import { kokoroEn } from "./kokoro-en.ts";
 import type { Dtype } from "./kokoro-model.ts";
 import { reviewPointers, vocabPointers, writeReview, type ReviewItem } from "./review.ts";
+import { labelClips, loadMissTable, type MissTable } from "./known-asr-misses.ts";
 import { FLAG_LABELS, selfCheck, type CheckJob, type CheckResult } from "./self-check.ts";
 import { blankStrategy, speak } from "./utterance.ts";
 import { engineFingerprint, VariantTable } from "./variants.ts";
@@ -140,6 +141,8 @@ export async function runTts(options: TtsOptions): Promise<number> {
   const blank = blankStrategy(engine.blankPauseMs);
   const fingerprint = engineFingerprint(engine.descriptor);
   const variants = lang === "vi" ? new VariantTable() : undefined;
+  // SK-172: read the known-miss table now so a syntax error stops the run before hours of TTS, not after.
+  const missTable: MissTable | undefined = lang === "vi" ? loadMissTable() : undefined;
   const post = postSpec(lang);
   const keyOf = (text: string, variant: number) => cacheKey({ lang, text, engine: engine.descriptor, blank, encoding, post, variant });
   const pins = new Map<string, { variant: number; note: string }>();
@@ -403,6 +406,8 @@ export async function runTts(options: TtsOptions): Promise<number> {
   const generated = allClips.filter((clip) => clip.status === "generated");
   const checked = allClips.filter((clip) => clip.check);
   const stillFlagged = checked.filter((clip) => clip.check!.flags.length > 0);
+  // SK-172: class every still-flagged VI clip k / q / m; still_flagged stays as it was (= k + q + m).
+  const asr = missTable ? labelClips(stillFlagged, missTable) : undefined;
   const totals = {
     spoken: spokenTotal,
     with_audio: uses.length,
@@ -426,6 +431,8 @@ export async function runTts(options: TtsOptions): Promise<number> {
           flagged_first_check: checked.filter((clip) => (clip.firstCheck ?? clip.check)!.flags.length > 0).length,
           changed_variant: checked.filter((clip) => clip.variant !== 0 && !clip.fromTable).length,
           still_flagged: stillFlagged.length,
+          flagged_known: asr?.q ?? 0,
+          flagged_listen: (asr?.k ?? 0) + (asr?.m ?? 0),
           variants_from_table: allClips.filter((clip) => clip.fromTable).length,
         }
       : {}),
@@ -455,6 +462,7 @@ export async function runTts(options: TtsOptions): Promise<number> {
       text: clip.text,
       ...(lang === "vi" ? { variant: clip.variant, from_table: clip.fromTable, seeds: clip.entry!.seeds, retried: clip.retried, tried: clip.tried } : {}),
       ...(clip.check ? { check: summarizeCheck(clip.check), first_check: clip.firstCheck ? summarizeCheck(clip.firstCheck) : undefined } : {}),
+      ...(asr?.labels.get(clip) ? { asr_class: asr.labels.get(clip)!.class, known_pairs: asr.labels.get(clip)!.known_pairs, unknown_pairs: asr.labels.get(clip)!.unknown_pairs } : {}),
       uses: clip.uses.map((use) => `${use.input.name}#${use.pointer}`),
     })),
   };
@@ -474,7 +482,8 @@ export async function runTts(options: TtsOptions): Promise<number> {
     ...(lang === "vi" && checked.length
       ? [
           `Tự kiểm: ${checked.length} clip · bị đánh dấu ở lần đầu ${totals.flagged_first_check} · đổi seed ${totals.changed_variant} · còn đánh dấu ${stillFlagged.length}${totals.variants_from_table ? ` · ${totals.variants_from_table} clip dùng biến thể đã chọn trước (tts-vi/variants.json)` : ""}`,
-          ...stillFlagged.map((clip) => `  ⚑ ${JSON.stringify(clip.text)}: ${clip.check!.flags.map((f) => FLAG_LABELS[f] ?? f).join("; ")} · máy nghe: ${clip.check!.hyp.map((h) => JSON.stringify(h)).join(" / ")}`),
+          ...(asr && stillFlagged.length ? [`Cờ còn lại: (k) kỹ thuật ${asr.k} · (q) nhầm quen ${asr.q} · (m) cần nghe ${asr.m}`] : []),
+          ...stillFlagged.map((clip) => `  ⚑ ${JSON.stringify(clip.text)}: ${clip.check!.flags.map((f) => FLAG_LABELS[f] ?? f).join("; ")} · máy nghe: ${clip.check!.hyp.map((h) => JSON.stringify(h)).join(" / ")}${asr?.labels.get(clip) ? ` · nhóm ${asr.labels.get(clip)!.class}` : ""}`),
         ]
       : []),
     `Cảnh báo chuẩn hoá: ${warnings.length}`,

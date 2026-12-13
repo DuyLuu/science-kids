@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // content-cli: Science Kids content pipeline (MVP). Commands: validate, import, ids (markdown),
-// tts, build, images (search, fetch: SK-033), ui-voice build (SK-059), quiz audit (SK-082), terms (SK-128), fetch-model. Exit 0 = ok, 1 = content or runtime error, 2 = wrong usage.
+// tts, build, images (search, fetch: SK-033), ui-voice build (SK-059), quiz audit (SK-082), terms (SK-128), asr-flags (SK-172), fetch-model. Exit 0 = ok, 1 = content or runtime error, 2 = wrong usage.
 // validate, import and ids never load a module of src/tts (no model, no Python, no network).
 
 // .ts runs through Node's type stripping (no build step): needs ^22.18 or >= 23.6.
@@ -76,6 +76,19 @@ terms: với mỗi bài (không có đối số: cả kho), theo THỨ TỰ HỌ
   --unknown-limit <n>  số từ lạ khác in ở mỗi bài (mặc định 40)
   --out <file>         ghi thêm ra file (vd content/.build/terms.md; content/.build không commit)
   --content-root <dir> gốc nội dung, mặc định content/`;
+
+const ASR_FLAGS_USAGE = `Cách dùng (phân loại cờ tự kiểm VI, SK-172):
+  node src/cli.ts asr-flags <report-*-vi.json | log tts>... [--out <file.md>] [--table <file>]
+  Từ gốc repo: npm --prefix tools/content-cli run asr-flags -- content/.audio/report-dai-duong-01_02-vi.json
+
+asr-flags: đọc báo cáo tts đã có (clips[].check) hoặc log tts (dòng ⚑), gom theo chữ, rồi phân loại từng clip còn cờ:
+     (k) kỹ thuật  = có cờ khác asr, máy nghe rỗng, hoặc độ dài chữ nghe < ½ hay > 2 lần chữ gốc (không bao giờ hạ xuống q);
+     (q) nhầm quen = chỉ cờ asr, mọi chỗ lệch ở mọi lượt đều là cặp trong tts-vi/known-asr-misses.txt (hoặc biến thể dấu hoá/hóa);
+     (m) cần nghe  = còn lại.
+     Không sinh audio, không gọi Python/Whisper, không mạng. In số k/q/m; --out ghi danh sách markdown
+     (k và m theo chủ đề; q gom theo cặp kèm số clip và từng clip).
+  --out <file>   ghi danh sách markdown (vd content/.build/tts/vi-asr-flags.md; content/.build không commit)
+  --table <file> bảng cặp khác thay cho tts-vi/known-asr-misses.txt`;
 
 const IMAGES_USAGE = `Cách dùng (ảnh, SK-033):
   node src/cli.ts images search <file bài .md hoặc thư mục chủ đề>... [--key <khoá hình>]... [--per-image <n>] [--refresh]
@@ -162,6 +175,7 @@ function usage(defaults: { DEFAULT_DTYPE: string; DEFAULT_VOICE: string; DEFAULT
   node src/cli.ts ui-voice build [tuỳ chọn]                        (chữ giao diện có giọng, xem dưới)
   node src/cli.ts quiz audit <thư mục chủ đề>... | --all           (rà quiz, xem dưới)
   node src/cli.ts terms [<thư mục hoặc file .md>...] [--group <nhóm>]    (thuật ngữ K14 theo thứ tự học, SK-128, xem dưới)
+  node src/cli.ts asr-flags <report-*-vi.json | log tts>... [--out <file.md>]   (phân loại cờ tự kiểm VI k/q/m, SK-172, xem dưới)
   node src/cli.ts fetch-model [--dtype fp32|fp16|q8]
 
 ${MD_USAGE}
@@ -173,6 +187,8 @@ ${UI_VOICE_USAGE}
 ${QUIZ_USAGE}
 
 ${TERMS_USAGE}
+
+${ASR_FLAGS_USAGE}
 
 tts: sinh clip cho mọi chuỗi Spoken (en hoặc vi) của các file topic/lesson, ghi bản sao có
      audio.<lang> (sha256 của file m4a) vào --out. Bài lẻ thì đưa kèm topic.json của chủ đề.
@@ -876,6 +892,35 @@ async function main(): Promise<number> {
       json: values.json,
       out: values.out ? fromUser(values.out) : undefined,
       unknownLimit: limit,
+      display: shown,
+    });
+  }
+  if (command === "asr-flags") {
+    let parsed;
+    try {
+      parsed = parseArgs({
+        args: rest,
+        allowPositionals: true,
+        options: { out: { type: "string" }, table: { type: "string" }, help: { type: "boolean", short: "h", default: false } },
+      });
+    } catch (error) {
+      console.error(`${(error as Error).message}\n\n${ASR_FLAGS_USAGE}`);
+      return 2;
+    }
+    const { values, positionals } = parsed;
+    if (values.help) {
+      console.log(ASR_FLAGS_USAGE);
+      return 0;
+    }
+    if (positionals.length === 0) {
+      console.error(`Thiếu file báo cáo hoặc log.\n\n${ASR_FLAGS_USAGE}`);
+      return 2;
+    }
+    const { runAsrFlags } = await import("./tts/asr-flags.ts");
+    return runAsrFlags({
+      inputs: positionals.map(fromUser),
+      out: values.out ? fromUser(values.out) : undefined,
+      table: values.table ? fromUser(values.table) : undefined,
       display: shown,
     });
   }

@@ -73,3 +73,40 @@ HF_HUB_OFFLINE=1 UV_PROJECT_ENVIRONMENT=.venv-eval uv run --only-group eval pyth
 - **Linux x86_64 (VPS) chưa chạy thử.** Mọi gói trong `uv.lock` đều có wheel `manylinux_2_28` x86_64 cho Python 3.12 (đã kiểm bằng `uv pip compile --python-platform x86_64-manylinux_2_28 --only-binary :all:`), nên cài được mà không phải build. Thiếu `afconvert`: trên Linux phải mã hoá AAC bằng `ffmpeg` (xem SK-014 quyết định 9 về độ dài khi giải mã).
 - Gói `vieneu` kéo theo `gradio` (giao diện web của tác giả); script không import nó, nhưng nó chiếm chỗ trong `.venv`.
 - Xoá cache model: `rm -rf ../.models/vieneu`. Xoá môi trường: `rm -rf .venv`.
+
+## Bảng cặp nhầm quen (`known-asr-misses.txt`, SK-172)
+
+Máy chấm (Whisper) hay nghe sai dấu ở một số chữ dù giọng đọc đúng ("ong" nghe ra "ông", "me ri" ra "mary"). Mỗi lô TTS có vài trăm cờ như vậy; bảng này để `tts` tự tách chúng khỏi những clip đáng nghe thật. **Bảng chỉ tách cờ, không xoá**: clip (q) vẫn nằm trong báo cáo, Duy lấy mẫu nghe được (cặp quen có thể trùng đúng chỗ đọc sai thật).
+
+Ba nhóm cho mỗi clip còn cờ:
+
+| Nhóm | Điều kiện | Việc |
+| --- | --- | --- |
+| (k) kỹ thuật | có cờ khác `asr` (`cut_end`, `no_lead`, `long_pause`, `engine_retry`, `too_short`, `silent`), hoặc một lượt ASR rỗng, hoặc số tiếng nghe được < ½ hay > 2 lần số tiếng gốc | sinh lại/nghe; **không bao giờ** hạ xuống (q) dù có cặp quen |
+| (q) nhầm quen | chỉ cờ `asr`, và mọi chỗ lệch ở **cả hai** lượt ASR là một cặp trong bảng hoặc biến thể dấu | lấy mẫu nghe |
+| (m) cần nghe | còn lại: có chỗ lệch chưa có trong bảng, bỏ mất hay thêm chữ, hoặc cờ `asr` mà không tìm ra chữ lệch | nghe |
+
+**Cú pháp** (`tts-vi/known-asr-misses.txt`, UTF-8):
+
+```text
+# cả dòng là chú thích
+ong → ông                    # nguồn ghi sau # (vd. SK-170 64 clip)
+thợ lặn → thở lặng           # nhiều tiếng được
+me ri → mary
+```
+
+- Một chiều: `trong → trông` không kéo theo `trông → trong` (muốn cả hai thì ghi hai dòng).
+- Vế phải không được rỗng (máy bỏ mất chữ là dấu hiệu nên nghe); vế trái cũng không. Dòng sai (thiếu `→`, vế rỗng) làm `tts` và `asr-flags` dừng và báo số dòng; cặp trùng chỉ cảnh báo.
+- Không cần dòng cho biến thể vị trí dấu kiểu cũ/mới (hoá/hóa, khoẻ/khỏe, loé/lóe), hoa thường, dấu câu, gạch nối. Không bỏ thanh điệu nói chung: hoá khác hòa.
+- **So khớp:** so từng tiếng, căn theo dãy con chung dài nhất; mỗi đoạn lệch liên tục (x tiếng gốc ↔ y tiếng nghe) phải cắt được thành các đoạn liền nhau, đoạn nào cũng là một dòng của bảng. Chữ lệch ở một lượt ASR mà lượt kia nghe đúng thì vẫn tính (q).
+- **Ai được thêm cặp:** dev, khi một cặp lặp từ 3 lần trở lên ở báo cáo, hoặc đã có người nghe xác nhận giọng đọc đúng; ghi nguồn sau `#`. Cặp mới gặp 1–2 lần ở (m) chờ người nghe, đừng thêm.
+
+`tts` (vi) đọc bảng ngay lúc bắt đầu (lỗi cú pháp dừng trước khi tốn giờ chạy), rồi ghi vào báo cáo `asr_class` (`k`/`q`/`m`), `known_pairs`, `unknown_pairs` cho mỗi clip còn cờ, và `totals.flagged_known` (= q), `totals.flagged_listen` (= k + m); `still_flagged` giữ nguyên. Log cuối lượt in "Cờ còn lại: (k) · (q) · (m)".
+
+**Phân loại lại từ báo cáo hay log có sẵn** (không sinh audio, không Python, không mạng):
+
+```sh
+npm --prefix tools/content-cli run asr-flags -- content/.audio/report-dai-duong-01_02-vi.json [thêm file…] --out content/.build/tts/vi-asr-flags.md
+```
+
+Đầu vào là `report-*-vi.json` hoặc log `tts` (dòng `⚑`). Cùng một chữ ở nhiều file gộp thành một clip (mọi chuỗi máy nghe được tính là một lượt). Danh sách markdown: (k) và (m) theo chủ đề, (q) gom theo cặp kèm số clip rồi liệt kê từng clip.
