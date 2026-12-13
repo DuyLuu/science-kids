@@ -39,7 +39,7 @@ const run = (...args: string[]) => {
 const LESSON1 = [path.relative(CLI_ROOT, TOPIC_FILE), path.relative(CLI_ROOT, LESSON_FILE)];
 
 describe("bảng mã và bảng format → bản app", () => {
-  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033, 1 mã dùng lại hình liên bài (SK-071), 2 mã của SK-047, 5 mã fact của SK-070/SK-076, 6 mã Chơi của SK-071/SK-078/SK-079, 4 mã arrange_board của SK-080, 4 mã hint của SK-084 và 2 mã của SK-069, đúng mức", () => {
+  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033, 1 mã dùng lại hình liên bài (SK-071), 2 mã của SK-047, 5 mã fact của SK-070/SK-076, 6 mã Chơi của SK-071/SK-078/SK-079, 4 mã arrange_board của SK-080, 4 mã hint của SK-084 và 2 mã của SK-069 và 2 mã nhịp quiz của SK-174, đúng mức", () => {
     assert.deepEqual(ISSUE_LEVELS, {
       age_rules_missing: "error",
       age_format_not_allowed: "error",
@@ -50,6 +50,8 @@ describe("bảng mã và bảng format → bản app", () => {
       age_misconception_count: "error",
       age_format_variety: "error",
       age_dok_order: "warning",
+      quiz_hard_run: "warning",
+      quiz_last_item_hardest: "warning",
       age_words_en: "warning",
       format_not_rendered: "build: error, validate: warning",
       image_missing: "warning",
@@ -1241,5 +1243,100 @@ describe("SK-116: độ dài tên thẻ arrange_board và lời màn Chơi", () 
       lesson.play.messages.done = { en: "a".repeat(200), vi: "Giỏi quá!" };
     });
     assert.deepEqual(checkAgeRules(docs, loose, { minAppVersion: "0.4.0", mode: "validate", rulesDisplay: "x" }).filter((issue) => SK116_CODES.has(issue.code)), []);
+  });
+});
+
+describe("SK-174: cảnh báo nhịp quiz quiz_hard_run, quiz_last_item_hardest (mặc định tắt)", () => {
+  const topicData = JSON.parse(readFileSync(TOPIC_FILE, "utf8"));
+  const lessonData = JSON.parse(readFileSync(LESSON_FILE, "utf8"));
+  const PACING = new Set(["quiz_hard_run", "quiz_last_item_hardest"]);
+  const withAuthoring = (extra: Record<string, unknown>) => {
+    const copy = structuredClone(rules!) as any;
+    Object.assign(copy.discoverer.authoring, extra);
+    return copy as typeof rules;
+  };
+  /** Pacing issues of a discoverer lesson whose six quiz items have these DOK levels. */
+  const pacing = (doks: number[], extra: Record<string, unknown>, archived = false) => {
+    const lesson = structuredClone(lessonData);
+    lesson.quiz.forEach((item: { dok: number }, i: number) => (item.dok = doks[i]!));
+    if (archived) lesson.archived = true;
+    const docs = [{ display: "topic.json", data: topicData }, { display: "01.json", data: lesson }] as AgeDoc[];
+    return checkAgeRules(docs, withAuthoring(extra)!, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "x" }).filter((issue) => PACING.has(issue.code));
+  };
+  const at = (issues: Issue[]) => issues.map(({ pointer, code }) => `${code} ${pointer}`);
+
+  test("hai mã mức cảnh báo", () => {
+    assert.equal(ISSUE_LEVELS.quiz_hard_run, "warning");
+    assert.equal(ISSUE_LEVELS.quiz_last_item_hardest, "warning");
+  });
+
+  test("thiếu tham số thì không báo, kể cả DOK 1,2,2,2,2,3", () => {
+    assert.deepEqual(pacing([1, 2, 2, 2, 2, 3], {}), []);
+    assert.deepEqual(pacing([1, 2, 2, 2, 2, 3], { last_item_not_hardest: false }), []);
+  });
+
+  test("max_consecutive_hard = 2: 1,2,2,1,3,2 không báo; 1,1,2,2,2,3 báo một dòng ở /quiz/4/dok", () => {
+    assert.deepEqual(pacing([1, 2, 2, 1, 3, 2], { max_consecutive_hard: 2 }), []);
+    const issues = pacing([1, 1, 2, 2, 2, 3], { max_consecutive_hard: 2 });
+    assert.deepEqual(at(issues), ["quiz_hard_run /quiz/4/dok"]);
+    assert.equal(issues[0]!.severity, "warning");
+    assert.match(issues[0]!.message, /2,2,2,3/);
+    assert.match(issues[0]!.message, /tối đa 2/);
+  });
+
+  test("max_consecutive_hard = 1: 1,2,2,1,2,2 báo hai dòng, mỗi dãy một dòng", () => {
+    assert.deepEqual(at(pacing([1, 2, 2, 1, 2, 2], { max_consecutive_hard: 1 })), ["quiz_hard_run /quiz/2/dok", "quiz_hard_run /quiz/5/dok"]);
+  });
+
+  test("last_item_not_hardest = true", () => {
+    assert.deepEqual(at(pacing([1, 1, 2, 2, 2, 3], { last_item_not_hardest: true })), ["quiz_last_item_hardest /quiz/5/dok"]);
+    assert.deepEqual(pacing([1, 2, 3, 2, 2, 1], { last_item_not_hardest: true }), []);
+    assert.deepEqual(pacing([1, 1, 1, 1, 1, 1], { last_item_not_hardest: true }), []);
+    assert.deepEqual(at(pacing([1, 3, 2, 2, 2, 3], { last_item_not_hardest: true })), ["quiz_last_item_hardest /quiz/5/dok"]);
+  });
+
+  test("bài archived: true không báo", () => {
+    assert.deepEqual(pacing([1, 1, 2, 2, 2, 3], { max_consecutive_hard: 1, last_item_not_hardest: true }, true), []);
+    assert.equal(at(pacing([1, 1, 2, 2, 2, 3], { max_consecutive_hard: 1, last_item_not_hardest: true })).length, 2);
+  });
+
+  test("rules.schema.json từ chối max_consecutive_hard: 0 và last_item_not_hardest: \"yes\"", () => {
+    const dir = mkdtempSync(path.join(tmpdir(), "rules-pacing-"));
+    try {
+      const file = path.join(dir, "rules.json");
+      const bad: [Record<string, unknown>, RegExp][] = [
+        [{ max_consecutive_hard: 0 }, /max_consecutive_hard/],
+        [{ last_item_not_hardest: "yes" }, /last_item_not_hardest/],
+      ];
+      for (const [extra, pointer] of bad) {
+        writeFileSync(file, JSON.stringify(withAuthoring(extra)));
+        const { errors } = loadRules(file);
+        assert.ok(errors.some((error) => pointer.test(error.pointer)), `${JSON.stringify(extra)}: ${JSON.stringify(errors)}`);
+      }
+      writeFileSync(file, JSON.stringify(withAuthoring({ max_consecutive_hard: 2, last_item_not_hardest: true })));
+      assert.deepEqual(loadRules(file).errors, []);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test("validate trên content/ với rules bật cả hai: có hai mã, vẫn exit 0; rules thật không có dòng nào", () => {
+    const dir = mkdtempSync(path.join(tmpdir(), "rules-pacing-cli-"));
+    try {
+      const file = path.join(dir, "rules.json");
+      const on = structuredClone(rules!) as any;
+      Object.assign(on.explorer.authoring, { max_consecutive_hard: 1, last_item_not_hardest: true });
+      writeFileSync(file, JSON.stringify(on));
+      const content = path.resolve(CLI_ROOT, "../../content");
+      const enabled = run("validate", content, "--rules", file);
+      assert.equal(enabled.status, 0, enabled.err);
+      assert.ok(enabled.lines.some((line) => line.includes("[quiz_hard_run]")));
+      assert.ok(enabled.lines.some((line) => line.includes("[quiz_last_item_hardest]")));
+      const real = run("validate", content);
+      assert.equal(real.status, 0, real.err);
+      assert.ok(!real.lines.some((line) => line.includes("[quiz_hard_run]") || line.includes("[quiz_last_item_hardest]")));
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
   });
 });

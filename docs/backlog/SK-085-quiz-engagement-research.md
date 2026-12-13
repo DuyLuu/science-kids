@@ -58,6 +58,7 @@ Tham số ban đầu (đ = đề xuất, chưa có dữ liệu bé thật; sốn
 
 Đo: **phương án A làm luôn** (trên máy, `AttemptStore` thêm `abandoned_at_step` + thời lượng, hiện ở Góc phụ huynh, không gửi đi). B (gửi số tổng hợp lên server) và playtest C cần Duy: `docs/cho-duy.md` mục 5.
 *(pm 13/12)* Ticket con không còn chờ SK-083 (SK-083 lùi; các tham số dưới đây là cảnh báo `validate` và đo trên máy, không cần planner). Số đề xuất: **SK-174**, pm viết khi tới lượt, sau SK-173. Ticket con khi tới lượt (P4): dev (`quiz_hard_run`, `last_item_easy` cảnh báo, vector `hint_escalate`), ios-dev (đo A, dấu tiến độ nếu thiếu). Nguồn nghiên cứu (tiêu chí 1) PM bổ sung khi có agent web.
+*(pm 13/12, đã viết [SK-174](SK-174-validate-quiz-pacing-warnings.md))* SK-174 chỉ làm hai cảnh báo validate, mặc định tắt. Lý do: `max_consecutive_hard` và `last_item_easy` (đổi tên thành `last_item_not_hardest`) mâu thuẫn với luật "quiz xếp dễ → khó" ở `syllabus-progression.md` mục 7; riêng Explorer 3·3·0 thì không có cách xếp nào đạt. `hint_escalate` và đo A tách ra, chờ Duy: `cho-duy.md` mục 5 (c), (d). Ghi chú "A làm luôn" ở trên không còn đúng.
 
 ## Phụ thuộc · Câu hỏi cho Duy
 - Phụ thuộc: SK-083 (nơi tham số sống), SK-084 (gợi ý). Sau P2.

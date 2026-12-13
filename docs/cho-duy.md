@@ -64,9 +64,17 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 - **Khuyến nghị:** (b) cho v1 (không rủi ro pháp lý), (a) khi có nguồn có giấy phép rõ.
 
 ### 5. SK-085 đo bé bỏ quiz giữa chừng
-- Phương án A (chỉ đếm trên máy, phụ huynh xem) team làm luôn, không gửi gì ra ngoài.
-- Cần Duy: (a) beta có gửi số tổng hợp lên server không (trường `lesson_attempts.status = abandoned`, bước dừng, thời lượng; không thêm định danh)? (b) playtest có quan sát 5–8 bé mỗi nhóm trước beta, ai tổ chức, phụ huynh ký đồng ý?
-- **Khuyến nghị:** (a) có, chỉ số tổng hợp theo hồ sơ đã đồng bộ, ghi vào chính sách quyền riêng tư; (b) có, Duy tổ chức qua người quen, không quay mặt bé.
+- *(pm 13/12, SK-174)* Phương án A (chỉ đếm trên máy, phụ huynh xem) **chưa làm**, sửa lại ghi chú cũ "team làm luôn". Lý do: chưa có ai dùng số liệu (playtest chưa duyệt, chưa beta). Màn Góc phụ huynh là màn mới. Bước dừng và thời lượng là dữ liệu hành vi của trẻ dù chỉ lưu trên máy.
+- Cần Duy:
+  - (a) Beta có gửi số tổng hợp lên server không? Gồm trường `lesson_attempts.status = abandoned`, bước dừng, thời lượng; không thêm định danh.
+  - (b) Có playtest có quan sát 5–8 bé mỗi nhóm trước beta không? Ai tổ chức? Phụ huynh có ký đồng ý không?
+  - (c) Có cho lưu bước dừng và thời lượng trên máy, hiện ở Góc phụ huynh (phương án A), không?
+  - (d) Nhịp DOK trong quiz (SK-174). Luật đã chốt là "xếp dễ → khó", nên câu 6 luôn là câu khó nhất và các câu khó dồn về cuối. Có đổi để bé kết thúc bằng câu dễ hơn và không gặp nhiều câu khó liền nhau không? Đổi thì phải sắp xếp lại khoảng 228 quiz. Riêng Explorer (DOK 3·3·0) không xếp được với "tối đa 1 câu khó liền", nên phải đổi DOK thành 4·2·0 hoặc nới lên 2. Code cảnh báo đã có, đang tắt; bật bằng `rules.json`.
+- **Khuyến nghị:**
+  - (a) Có, chỉ số tổng hợp theo hồ sơ đã đồng bộ, ghi vào chính sách quyền riêng tư.
+  - (b) Có, Duy tổ chức qua người quen, không quay mặt bé.
+  - (c) Làm cùng lúc với (b): chỉ trên máy, phụ huynh xoá được.
+  - (d) Giữ dễ → khó tới khi có số từ playtest. Lý do: chưa có bằng chứng bé bỏ ở câu khó cuối, còn sắp xếp lại 228 quiz thì tốn công.
 
 ### 6. Openverse: 4 cảnh báo tác giả
 - Bốn ảnh Openverse thiếu hoặc lệch tên tác giả (CC BY bắt buộc ghi công). Lựa chọn: (a) designer thay bằng ảnh khác rõ tác giả; (b) Duy xác nhận dùng với ghi "Unknown author".

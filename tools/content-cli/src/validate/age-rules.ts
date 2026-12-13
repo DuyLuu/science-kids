@@ -26,6 +26,8 @@ export type IssueCode =
   | "age_misconception_count"
   | "age_format_variety"
   | "age_dok_order"
+  | "quiz_hard_run"
+  | "quiz_last_item_hardest"
   | "age_words_en"
   | "format_not_rendered"
   | "image_missing"
@@ -91,6 +93,8 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   age_misconception_count: "error",
   age_format_variety: "error",
   age_dok_order: "warning",
+  quiz_hard_run: "warning",
+  quiz_last_item_hardest: "warning",
   age_words_en: "warning",
   format_not_rendered: "build: error, validate: warning",
   image_missing: "warning",
@@ -197,6 +201,9 @@ export const ARCHIVED_SKIPS: ReadonlySet<IssueCode> = new Set([
   "hint_reveals_answer",
   "hint_too_long",
   "hint_names_position",
+  // SK-174: quiz pacing is a rewrite-time concern, not for archived lessons.
+  "quiz_hard_run",
+  "quiz_last_item_hardest",
 ]);
 
 export type Issue = { file: string; pointer: string; code: IssueCode; severity: Severity; message: string };
@@ -875,6 +882,33 @@ function checkQuiz(doc: AgeDoc, quiz: QuizItem[], authoring: Authoring, group: s
   for (let i = 1; i < quiz.length; i++) {
     const [before, now] = [quiz[i - 1]!.dok, quiz[i]!.dok];
     if (now < before) push(doc, `/quiz/${i}/dok`, "age_dok_order", `DOK giảm từ ${before} (câu ${i}) xuống ${now} (câu ${i + 1}); quiz xếp dễ → khó`);
+  }
+  checkQuizPacing(doc, quiz, authoring, group, push);
+}
+
+/** SK-174: optional pacing warnings of a quiz (authoring.max_consecutive_hard, authoring.last_item_not_hardest); absent keys = off. */
+function checkQuizPacing(doc: AgeDoc, quiz: QuizItem[], authoring: Authoring, group: string, push: Push) {
+  const maxRun = authoring.max_consecutive_hard;
+  if (maxRun !== undefined) {
+    for (let i = 0; i < quiz.length; ) {
+      if (quiz[i]!.dok < 2) { i++; continue; }
+      let end = i;
+      while (end + 1 < quiz.length && quiz[end + 1]!.dok >= 2) end++;
+      const length = end - i + 1;
+      if (length > maxRun) {
+        const doks = quiz.slice(i, end + 1).map((item) => item.dok).join(",");
+        push(doc, `/quiz/${i + maxRun}/dok`, "quiz_hard_run", `${length} câu khó (DOK ≥ 2) liền nhau từ câu ${i + 1} (DOK ${doks}); nhóm ${group} cho tối đa ${maxRun}`);
+      }
+      i = end + 1;
+    }
+  }
+  if (authoring.last_item_not_hardest === true && quiz.length >= 2) {
+    const doks = quiz.map((item) => item.dok);
+    const hardest = Math.max(...doks);
+    const last = quiz.length - 1;
+    if (doks[last]! >= hardest && doks.some((dok) => dok !== hardest)) {
+      push(doc, `/quiz/${last}/dok`, "quiz_last_item_hardest", `câu ${quiz.length} (DOK ${doks[last]}) là câu khó nhất của quiz (DOK ${doks.join(",")}); nhóm ${group} cần câu cuối không khó nhất`);
+    }
   }
 }
 

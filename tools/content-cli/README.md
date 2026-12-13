@@ -545,6 +545,8 @@ Mỗi dòng: `<file> <JSON pointer> [<mã>] <thông báo>`. Cảnh báo có `c�
 | `age_misconception_count` | lỗi | Số câu có `misconception_id` ngoài `misconception_items` | `/quiz` |
 | `age_format_variety` | lỗi | Số format khác nhau < `min_formats` | `/quiz` |
 | `age_dok_order` | cảnh báo | DOK giảm giữa hai câu quiz liên tiếp | `/quiz/<i>/dok` (câu sau) |
+| `quiz_hard_run` | cảnh báo (SK-174, chỉ khi `authoring.max_consecutive_hard` có trong rules) | dãy câu DOK ≥ 2 liền nhau dài hơn ngưỡng; mỗi dãy một dòng | `/quiz/<i>/dok` (câu đầu tiên vượt ngưỡng) |
+| `quiz_last_item_hardest` | cảnh báo (SK-174, chỉ khi `authoring.last_item_not_hardest: true`) | câu cuối có DOK bằng DOK lớn nhất của quiz (quiz có ít nhất hai mức DOK) | `/quiz/<n-1>/dok` |
 | `age_words_en` | cảnh báo | Một câu EN dài hơn `max_words_en` từ | chuỗi, vd `/quiz/2/prompt/en` |
 | `multi_choice_single_correct` | cảnh báo | SK-166: câu `multi_choice` ở Khởi động hoặc Quiz có đúng 1 đáp án đúng mà `instruction.en` hứa nhiều ("Pick all…", "all the right answers"). "Pick the right answer or answers." không bị bắt. Sửa chữ hoặc đổi `single_choice` | `/quiz/4/instruction` |
 | `format_not_rendered` | lỗi ở `build`, cảnh báo ở `validate` | Format chưa hiện được ở bản app của chủ đề; SK-080: cả dạng Chơi (`PLAY_FIRST_APP_VERSION`: `sort_into_groups` 0.1.0, `arrange_board` chưa có) | `/quiz/<i>/format`, `/play/type` |
