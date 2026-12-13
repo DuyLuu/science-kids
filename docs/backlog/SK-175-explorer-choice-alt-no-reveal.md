@@ -1,6 +1,6 @@
 # SK-175 · `alt` thẻ lựa chọn Explorer không lộ đáp án: luật `validate` và sửa kho
 
-Trạng thái: review (nội dung + luật đạt 13/12, commit HASH; chờ build gói: cần Duy cho chạy import + tts cache 10 chủ đề Explorer, `cho-duy.md` mục 18) · Ngày: 2026-12-13 · Phụ trách: dev (luật `validate`, build gói), content-editor (sửa `alt`) · Tester: tester
+Trạng thái: review (nội dung + luật đạt 13/12, commit `96424ce`; chờ build gói: cần Duy cho chạy import + tts cache 10 chủ đề Explorer, `cho-duy.md` mục 18) · Ngày: 2026-12-13 · Phụ trách: dev (luật `validate`, build gói), content-editor (sửa `alt`) · Tester: tester
 Nguồn: [SK-054](SK-054-explorer-choice-voiceover-label.md) mục "Máy quét `alt` lựa chọn" và "Đề nghị cho dev" (tester 27/11, script `docs/backlog/SK-054-alt-scan.py`, kết quả cũ `SK-054-alt-scan.tsv`); `apps/ios/Packages/SKKit/Sources/LessonPlayer/ChoiceAccessibility.swift` (VoiceOver đọc `alt` của thẻ `single_choice` Explorer trước khi bé trả lời); `tools/content-cli/src/validate/age-rules.ts` (`alt_words_en`, `hint_reveals_answer`); `content/TEMPLATE.md`; `docs/autopilot.md` P0 dòng 6.
 
 ## Mục tiêu
