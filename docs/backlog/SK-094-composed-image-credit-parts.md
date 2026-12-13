@@ -1,6 +1,6 @@
 # SK-094 · Màn Nguồn hình ghi công tác giả của ảnh ghép CC BY
 
-Trạng thái: done (13/12; commit HASH) · Ngày: 2026-12-01 · Phụ trách: tester (kiểm) → ios-dev/dev (sửa nếu thiếu) · Tester: tester
+Trạng thái: done (13/12; commit `ceb1851`) · Ngày: 2026-12-01 · Phụ trách: tester (kiểm) → ios-dev/dev (sửa nếu thiếu) · Tester: tester
 Nguồn: `docs/tasks.md` mục 4 (SK-068 tester vòng 2 góp ý 1): ảnh `composed` ghi `author: "Science Kids"`, tác giả thật nằm trong `credit.parts`; CC BY đòi ghi công tác giả.
 
 ## Tiêu chí nghiệm thu
