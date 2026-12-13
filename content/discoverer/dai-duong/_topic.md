@@ -37,7 +37,7 @@ statement.vi: Đáy biển ở đâu cũng phẳng và toàn cát.
 correction.en: Because of trenches and mountains, the floor is not flat.
 correction.vi: Vì có vực sâu và núi cao, đáy biển không phẳng.
 > [CẦN KIỂM] Trẻ hay hình dung đáy biển như đáy bể bơi: phẳng, có cát, sâu đều (biên tập nhớ từ tài liệu dạy khoa học Trái Đất cho trẻ, chưa tra nguồn cụ thể). Bằng chứng ở mức biết: đảo là đỉnh núi mọc từ đáy biển.
-note: Bài một (*Đáy biển có gì*): ý chính một tới ba; câu q6 gắn key (Na chưa đúng: "The beach is flat sand. So the whole sea floor is flat, too."); `explanation_correct` câu q6 đúng chữ `correction`. Câu "Em nghĩ sao?" của bài một hỏi đúng ý này; bài tám hỏi lại ở Khởi động. Khác key Explorer `islands_float` (mức thấy: đảo không nổi). Nháp AI 23/11/2026.
+note: Bài một (*Đáy biển có gì*): ý chính một tới ba; câu q6 gắn key (SK-170: Na nói đúng, "Near the beach, the floor is flat sand. Far out, it has mountains."; trước là Na chưa đúng "The beach is flat sand. So the whole sea floor is flat, too."). Câu "Em nghĩ sao?" của bài một hỏi đúng ý này; bài tám hỏi lại ở Khởi động. Khác key Explorer `islands_float` (mức thấy: đảo không nổi). Nháp AI 23/11/2026.
 
 ### sea_animals_make_salt
 id: fef88753-a422-46d7-b330-241d88c8ab7d
@@ -64,7 +64,7 @@ statement.vi: San hô là một loài cây mọc trên đá.
 correction.en: Coral is made of tiny animals that catch food.
 correction.vi: San hô gồm những con vật tí hon biết bắt thức ăn.
 > [CẦN KIỂM] "San hô là cây" hoặc "san hô là đá" là quan niệm hay gặp ở trẻ và cả người lớn (biên tập nhớ, chưa tra nguồn cụ thể). San hô tạo rạn là động vật ngành Thích ty bào (chữ cho trẻ không nói ngành).
-note: Bài bốn (*Rạn san hô*): ý chính một; ô `explore_polyp` (ví dụ "a coral looks like a plant, but it is an animal"); câu q1 (san hô là con vật); câu q6 gắn key (Na chưa đúng: "Coral stays in one place and has branches. So it is a plant."). `explanation_correct` câu q6 đúng chữ `correction`. Nháp AI 23/11/2026.
+note: Bài bốn (*Rạn san hô*): ý chính một; ô `explore_polyp` (ví dụ "a coral looks like a plant, but it is an animal"); câu q1 (san hô là con vật); câu q6 gắn key (SK-170: Na nói đúng, "Coral stays in one place and has branches. But it is made of tiny animals."; trước là Na chưa đúng "… So it is a plant."). Nháp AI 23/11/2026.
 
 ### plants_grow_in_deep_sea
 id: 87b10bf3-b188-4777-9797-53e638ed3b3b
@@ -83,7 +83,7 @@ statement.vi: Rùa biển sống trên bãi biển.
 correction.en: Sea turtles live at sea. So mothers come ashore only to lay eggs.
 correction.vi: Rùa biển sống ngoài biển. Nên chỉ rùa mẹ lên bờ để đẻ trứng.
 > [CẦN KIỂM] Rùa biển đực gần như không bao giờ lên bờ sau khi nở; rùa cái lên bờ để đẻ trứng.
-note: Bài sáu (*Cá voi và rùa biển đi xa*): ý chính ba; ô `explore_turtle`; câu q3 (con nào chỉ lên bãi để đẻ trứng); câu q6 gắn key (Na chưa đúng: "I saw sea turtles on the beach. They must live there."), `explanation_correct` đúng chữ `correction`. Bài bảy w1 ôn lại. Không trùng key Explorer (Explorer có thẻ `sea_turtle_card`, không có key này). Nháp AI 23/11/2026.
+note: Bài sáu (*Cá voi và rùa biển đi xa*): ý chính ba; ô `explore_turtle`; câu q3 (con nào chỉ lên bãi để đẻ trứng); câu q6 gắn key (SK-170: Na nói đúng, "I saw a sea turtle on the beach. Mothers come ashore to lay eggs."; trước là Na chưa đúng "… They must live there."). Bài bảy w1 ôn lại. Không trùng key Explorer (Explorer có thẻ `sea_turtle_card`, không có key này). Nháp AI 23/11/2026.
 
 ### tide_pool_animals_are_stuck
 id: 19ba8f5a-fcfb-4597-9181-d990cfddb0dc
@@ -462,24 +462,24 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 1 | w1 "The crust under the ocean is thinner than under land." | Đúng |
 | 1 | w3 "An island floats on the sea, like a boat." | Sai |
 | 1 | q5 "Put the tallest mountain in the deepest trench. Its top would stick out." | Sai |
-| 1 | q6 `ocean_floor_is_flat` "The beach is flat sand. So the whole sea floor is flat, too." | Sai |
+| 1 | q6 `ocean_floor_is_flat` "Near the beach, the floor is flat sand. Far out, it has mountains." (SK-170, Na nói đúng) | **Đúng** |
 | 2 | w2 "Oceans are huge areas of salty water." | Đúng |
 | 2 | w3 "River water is as salty as sea water." | Sai |
-| 2 | q5 "Let river water dry up. A tiny bit of salt stays." | Đúng |
+| 2 | q5 "A river flows into the sea. The salt it carries stays there." (SK-170, đổi ý khỏi q4) | Đúng |
 | 2 | q6 `sea_animals_make_salt` "Sea animals live in salty water. They must make the salt." | Sai |
 | 3 | w2 "The Moon goes around Earth." | Đúng |
 | 3 | w3 "A typhoon brings calm, flat seas." | Sai |
 | 3 | q6 `tide_made_by_wind` "The wind pushes the sea up the beach. That makes high tide." | Sai |
 | 4 | w2 "The Sun gives us light and warmth." | Đúng |
 | 4 | w3 "Coral reefs are cold and have few fish." | Sai |
-| 4 | q5 "A reef can grow in warm, clear, sunny water." (SK-169) | Đúng |
-| 4 | q6 `coral_is_a_plant` "Coral stays in one place and has branches. So it is a plant." | Sai |
+| 4 | q5 "Reefs near the shore grow best in cold, dark water." (SK-169 vòng 2) | Sai |
+| 4 | q6 `coral_is_a_plant` "Coral stays in one place and has branches. But it is made of tiny animals." (SK-170, Na nói đúng) | **Đúng** |
 | 5 | w2 "The Moon makes its own light." | Sai |
 | 5 | w3 "Owls see well when there is very little light." | Đúng |
 | 5 | q6 `plants_grow_in_deep_sea` "Plants love water. So the deep sea must be full of plants." | Sai |
 | 6 | w2 "A whale comes up to breathe air." | Đúng |
 | 6 | w3 "The deepest sea is deeper than the tallest mountain." | Đúng |
-| 6 | q6 `sea_turtles_live_on_beach` "I saw sea turtles on the beach. They must live there." | Sai |
+| 6 | q6 `sea_turtles_live_on_beach` "I saw a sea turtle on the beach. Mothers come ashore to lay eggs." (SK-170, Na nói đúng) | **Đúng** |
 | 7 | w2 "When sea water dries on a rock, salt is left." | Đúng |
 | 7 | w3 "Wind blowing over the sea makes waves." (SK-148 vòng 3) | Đúng |
 | 7 | q6 `tide_pool_animals_are_stuck` "These animals are not lost. The pool is their home." | **Đúng** |
@@ -487,6 +487,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 8 | w3 "Coral is a plant that grows on rocks." | Sai |
 | 8 | q6 `big_animals_eat_big_food` "The blue whale is the biggest animal. It must eat big fish." | Sai |
 
+- **SK-170 (13/12), chỉ Quiz** (không Khởi động; bảng trên còn thiếu q ở vài bài, đếm theo file): trước Đúng 2 · Sai 9 (Đúng: 02 q5, 07 q6); sau Đúng 5 · Sai 6 (thêm 01 q6, 04 q6, 06 q6 Na nói đúng). Mô tả dưới đây là số cũ của cả Khởi động và Quiz.
 - Bài 1 tới 4: mười lăm câu, sáu Đúng, chín Sai (SK-169: bài 2 w1, bài 3 w1 đổi `single_choice`, bài 4 thêm q5 Đúng). Bài 5 tới 8: mười hai câu, bảy Đúng, năm Sai; câu q6 bài 7 Na nói đúng (như #7 bài 7). Cả chủ đề: hai mươi bảy câu, mười ba Đúng, mười bốn Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047, `multi_choice_correct_spread`)

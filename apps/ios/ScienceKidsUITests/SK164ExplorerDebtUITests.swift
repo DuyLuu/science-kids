@@ -78,9 +78,11 @@ final class SK164ExplorerDebtUITests: XCTestCase {
         XCTAssertEqual(flowers.keyPoints.last, "Petals are big and soft.", "cay/07 key point 3 \(rebuilt)")
         XCTAssertEqual(flowers.keyPoints.count, 3, "cay/07: three key points")
         let petals = try XCTUnwrap(flowers.item("q3"), "cay/07: q3")
-        XCTAssertEqual(petals.prompt, "These petals are hard and grey.", "cay/07 q3 \(rebuilt)")
+        // SK-170 (C vòng 1): "hard and grey" gave the answer away → "soft and yellow", version 3
+        // (SK170SmallDebtUITests checks the new text).
+        XCTAssertEqual(petals.prompt, "These petals are soft and yellow.", "cay/07 q3 (pack not rebuilt after SK-170?)")
         XCTAssertFalse(petals.isTrue, "cay/07 q3 is false")
-        XCTAssertEqual(petals.raw["version"] as? Int, 2, "cay/07 q3 version 2 \(rebuilt)")
+        XCTAssertEqual(petals.raw["version"] as? Int, 3, "cay/07 q3 version 3 (pack not rebuilt after SK-170?)")
         let colours = try XCTUnwrap(flowers.item("q5"), "cay/07: q5")
         XCTAssertEqual(colours.prompt, "Which picture shows flowers of many colours?", "cay/07 q5 \(rebuilt)")
         XCTAssertEqual(Set(colours.optionKeys), ["q5_pumpkin_flower", "q5_hibiscus", "q5_bed"], "cay/07 q5 options \(rebuilt)")

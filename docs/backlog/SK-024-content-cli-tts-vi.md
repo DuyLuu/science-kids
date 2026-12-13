@@ -1,6 +1,6 @@
 # SK-024 · `content-cli tts` cho tiếng Việt (VieNeu-TTS): chuẩn hoá, sinh `audio.vi` bài 1, build lại gói
 
-Trạng thái: todo · Ngày: 2026-10-31 · Phụ trách: dev · Tester: tester
+Trạng thái: done (pm đóng 13/12/2026, P4 dòng 32: engine VieNeu Kim Thanh, chuẩn hoá VI, cân âm lượng, `--require-lang en,vi` đã chạy thật trong pipeline từ 01/11 tới nay, khoảng 34 nghìn clip VI trong gói `d4f35f35865d`; sau đó đổi Opus ở SK-119. Tiêu chí "Duy nghe hết" chuyển sang `cho-duy.md` mục 8, không còn việc agent) · Ngày: 2026-10-31 · Phụ trách: dev · Tester: tester
 Nguồn: Duy 31/10 (giọng VI ưu tiên trước mọi việc khác); technical-plan.md B4.1 (chuỗi đọc to có `audio.en` và `audio.vi`), B4.3 (asset theo `sha256`), B8.0 (lệnh `tts`), B9 (Audio VI, chuẩn hoá chữ, duyệt audio: nghe hết phần VI); SK-014 (`EngineSpec`, `NORMALIZERS`, khoá cache, file nghe thử); SK-015 (`build`, `check-pack.sh`); SK-023 (giọng, tốc độ, runtime VieNeu, giấy phép); docs/ios-test-build.md mục "Giọng tiếng Việt"
 
 ## Mục tiêu

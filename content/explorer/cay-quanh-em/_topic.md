@@ -406,7 +406,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | 7 | w2 "Roots grow at the top of a tree." | Sai |
 | 7 | w3 "Flame trees have red flowers in summer." (SK-163, bump; cũ "Lotus flowers bloom in summer.") | Đúng |
 | 7 | q2 "A sunflower is round, like the Sun." | Đúng |
-| 7 | q3 "These petals are hard and grey." (SK-164; cũ "We pick the flowers we see in parks.") | Sai |
+| 7 | q3 "These petals are soft and yellow." (SK-170; trước "hard and grey" SK-164, cũ "We pick the flowers we see in parks.") | Sai |
 | 7 | q6 `all_plants_have_flowers` "Every plant has flowers." | Sai |
 
 - Hai mươi chín câu: mười Đúng, mười chín Sai. Không tính bảy câu q6: mười Đúng, mười hai Sai. Bài nào cũng có cả hai.

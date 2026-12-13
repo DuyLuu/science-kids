@@ -593,34 +593,34 @@ feedback_true.vi: Vực sâu nhất chứa trọn được cả ngọn núi.
 ### q6
 id: 9079405f-295a-4ed8-bc37-be7edb20dffe
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: ocean_floor_is_flat
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The beach is flat sand. So the whole ocean floor is flat, too.
-statement.vi: Bãi biển là cát phẳng. Vậy cả đáy biển cũng phẳng.
+statement.en: Near the beach, the floor is flat sand. Far out, it has mountains.
+statement.vi: Gần bãi biển, đáy là cát phẳng. Xa bờ, đáy có núi.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `tray_shallows`. Từ khoá tìm ảnh (EN): shallow sea sandy bottom sunlight underwater
 image.alt.en: Sunlight on a shallow sandy sea floor
 image.alt.vi: Nắng chiếu trên đáy cát nông
 hint.en: Think of an island far out at sea.
 hint.vi: Em nghĩ tới một hòn đảo ở xa ngoài biển nhé.
-explanation_correct.en: Because of trenches and mountains, the floor is not flat.
-explanation_correct.vi: Vì có vực sâu và núi cao, đáy biển không phẳng.
+explanation_correct.en: Na is right. Near land it is flat. Far out, it has mountains and trenches.
+explanation_correct.vi: Na nói đúng. Gần bờ đáy phẳng. Xa bờ có núi và vực sâu.
 explanation_wrong.en: Flat near the beach, but far out are deep trenches.
 explanation_wrong.vi: Gần bờ thì phẳng, nhưng xa bờ có những vực rất sâu.
-feedback_true.en: Far from the beach, the floor has peaks and trenches.
-feedback_true.vi: Xa bãi biển, đáy biển có đỉnh núi và vực sâu.
-> DOK 3: bắt lỗi một lập luận (vế đầu đúng điều bé thấy ở bãi biển; kết luận sai: suy cho cả đáy biển). Bé phải dùng ý chính hai, ba và bằng chứng "đảo là đỉnh núi mọc từ đáy biển" (ví dụ ba ô Đảo núi lửa; gợi ý trỏ vào đây, không trỏ câu chính của ô Vực sâu hay Núi ngầm). Lời Na hai câu, năm và tám từ EN. Cả màn khoảng hai mươi hai từ EN.
-> `explanation_correct` đúng chữ `correction` của `ocean_floor_is_flat`, đứng một mình được. Hình là tình huống (bãi cát phẳng Na thấy), không phải bằng chứng.
+feedback_false.en: Both parts are true. Near land it is flat. Far out, it has peaks.
+feedback_false.vi: Cả hai vế đều đúng. Gần bờ đáy phẳng. Xa bờ có đỉnh núi.
+> DOK 3: Na nói điều đúng mà bé hay nghĩ sai (SK-170, 13/12): vế đầu đúng điều bé thấy ở bãi biển (cát phẳng), vế sau đúng điều bài dạy (xa bờ có núi, vực). Bé còn giữ ý "cả đáy biển phẳng" sẽ nghĩ Na nói quá và chọn "Na chưa đúng"; bé dùng ý chính hai, ba và bằng chứng "đảo là đỉnh núi mọc từ đáy biển" (ví dụ ba ô Đảo núi lửa; gợi ý trỏ vào đây) sẽ chọn "Na đúng". Lời Na hai câu, tám và năm từ EN. Cả màn khoảng hai mươi hai từ EN. K11: không chữ tuyệt đối báo trước đáp án (câu có "near" và "far", không "all", "must").
+> version 1 thành 2 (SK-170): đổi `answer` false → true; lời Na trước là "The beach is flat sand. So the whole ocean floor is flat, too." (Sai), để Quiz `dai-duong` bớt lệch về Sai. `feedback_true` bỏ, thêm `feedback_false`; `explanation_correct` viết lại cho Na đúng (ý cũ "đáy không phẳng" vẫn nằm ở `explanation_wrong`). Misconception `ocean_floor_is_flat` vẫn được dạy: bé chọn "Na chưa đúng" vì tin đáy biển phẳng thì gặp `feedback_false`. Hình `tray_shallows` giữ (đáy cát phẳng gần bờ, khớp vế đầu), không ảnh mới.
 
 ## Từ vựng
 

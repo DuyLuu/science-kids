@@ -456,8 +456,9 @@ hint.en: Dinosaurs lived long ago. What remains of them?
 hint.vi: Khủng long sống từ rất xưa. Còn lại gì của chúng?
 explanation_correct.en: Yes! No photos exist, so fossils show how they looked.
 explanation_correct.vi: Đúng rồi! Không có ảnh chụp, nên hoá thạch cho biết chúng trông ra sao.
-explanation_wrong.en: The answer is fossils. Scientists learn from them.
-explanation_wrong.vi: Đáp án là hoá thạch. Nhà khoa học học hỏi từ chúng.
+explanation_wrong.en: The answer is fossils. Fossils show how dinosaurs looked, so scientists study them.
+explanation_wrong.vi: Đáp án là hoá thạch. Hoá thạch cho biết khủng long trông ra sao, nên nhà khoa học nghiên cứu chúng.
+> version giữ (SK-170): `explanation_wrong` thêm lý do (K13): "Scientists learn from them." → "Fossils show how dinosaurs looked, so scientists study them." (chín từ, có "so"; cùng ý với `explanation_correct`, không thêm sự kiện mới). Cần sinh lại clip EN và VI của `explanation_wrong`.
 > version 1 thành 2 (SK-169): đổi format (`single_choice` "What happened next to these bones in the mud?" → `fill_blank_bank`) và điều được hỏi. Lý do: bước "xương nằm trong bùn, rồi bị phủ" nay là hai ô đầu của Chơi `row`, nên câu cũ trùng Chơi (K10). Câu mới hỏi ô Học cuối ("Where pictures come from", ví dụ ba "no one took photos of living dinosaurs", câu chính "Scientists study fossils…"): có "so" nối lý do, bé suy ra từ "không có ảnh chụp" tới "nghiên cứu hoá thạch" (DOK 2, một bước suy luận). DOK giữ 2 nên phân bổ 2·3·1 không đổi.
 > Mọi thẻ cùng là danh từ số nhiều. Đáp án `q3_fossils` dùng từ core `fossils`; hai thẻ sai là hai điều bé có thể nghĩ ("chụp ảnh", "đồ chơi"). Đã gặp từ `fossil` ở Từ mới, không phải câu "định nghĩa → tên" (K11): câu điền theo một lý do, không phải định nghĩa.
 > Hình câu hỏi dùng lại `explore_pictures` (app ẩn hình câu hỏi của câu điền từ nên không lộ đáp án).

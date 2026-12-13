@@ -495,13 +495,46 @@
       "note": "SK-079 (content-editor 29/11 chiều): TẠM. Brief tranh mới trong .md (cá sấu khổng lồ thời khủng long); designer chọn tranh rồi thay mục này. tray.tray_small chưa có mục (brief tranh mới)."
     },
     "q2.q2_long": {
-      "same_as": "tray_long_neck"
+      "composed": {
+        "file": "content/images/composed/khung-long/khung-long-la-gi.q2.q2_long.jpg",
+        "parts": [
+          {
+            "same_as": "w1.w1_dinosaurs"
+          }
+        ]
+      },
+      "title": "A painting of a long-necked dinosaur",
+      "note": "SK-170 (designer 13/12): thẻ dọc 737x1024 (0,72:1) nền trắng, cắt sát chủ thể rồi đặt giữa thẻ (design/illustrations/sk170/sk170-q2-cards.mjs); bề ngang chủ thể theo thứ tự cỡ (con gà 56% < bạo chúa 84% < cổ dài 98%), không đúng tỉ lệ thật. Thay mục same_as tới thẻ vuông của kệ Chơi."
     },
     "q2.q2_slim": {
-      "same_as": "tray_chicken_size"
+      "composed": {
+        "file": "content/images/composed/khung-long/khung-long-la-gi.q2.q2_slim.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Compsognathus_TD.png",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Compsognathus_TD.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Compsognathus TD",
+            "author": "TotalDino",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0"
+          }
+        ]
+      },
+      "title": "A painting of a small dinosaur",
+      "note": "SK-170 (designer 13/12): thẻ dọc 737x1024 (0,72:1) nền trắng, cắt sát chủ thể rồi đặt giữa thẻ (design/illustrations/sk170/sk170-q2-cards.mjs); bề ngang chủ thể theo thứ tự cỡ (con gà 56% < bạo chúa 84% < cổ dài 98%), không đúng tỉ lệ thật. Thay mục same_as tới thẻ vuông của kệ Chơi."
     },
     "q2.q2_trex": {
-      "same_as": "tray_t_rex"
+      "composed": {
+        "file": "content/images/composed/khung-long/khung-long-la-gi.q2.q2_trex.jpg",
+        "parts": [
+          {
+            "same_as": "tray.tray_t_rex"
+          }
+        ]
+      },
+      "title": "A painting of a T. rex",
+      "note": "SK-170 (designer 13/12): thẻ dọc 737x1024 (0,72:1) nền trắng, cắt sát chủ thể rồi đặt giữa thẻ (design/illustrations/sk170/sk170-q2-cards.mjs); bề ngang chủ thể theo thứ tự cỡ (con gà 56% < bạo chúa 84% < cổ dài 98%), không đúng tỉ lệ thật. Thay mục same_as tới thẻ vuông của kệ Chơi. Đã xoá dấu ký hiệu tác giả ở góc (ảnh CC0)."
     }
   }
 }

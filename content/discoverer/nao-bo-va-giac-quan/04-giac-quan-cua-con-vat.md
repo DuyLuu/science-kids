@@ -158,7 +158,7 @@ feedback_true.vi: Lúc ngủ, em vẫn thở và tim vẫn đập.
 ### explore
 id: 972bde6f-ab9a-4b7c-8f82-98f077c47e66
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -174,10 +174,12 @@ image.alt.en: An eye, ear, nose, tongue and hand
 image.alt.vi: Mắt, tai, mũi, lưỡi và bàn tay
 examples.1.en: dogs and cats have eyes, ears and noses
 examples.1.vi: chó, mèo cũng có mắt, tai và mũi
-examples.2.en: but some senses are much sharper
-examples.2.vi: nhưng có giác quan tinh hơn mình nhiều
+examples.2.en: A cat hears, then sees, then feels with whiskers.
+examples.2.vi: Con mèo nghe trước, rồi nhìn, rồi cảm nhận bằng ria.
+> SK-170 vòng 2 (13/12, tester lỗi 1): ví dụ hai nêu rõ con mèo và bỏ "eyes see nearer" (gợi mắt chỉ nhìn gần); chỉ nói thứ tự tai → mắt → ria, khớp Chơi tai, mắt, ria, chân (chín từ EN; "hears far off" bỏ để ≤ mười từ, ý xa → gần nằm ở thứ tự). `explore` `version` giữ 2 (đã bump ở SK-170). Cần sinh lại clip EN và VI của ví dụ hai.
 examples.3.en: so, who senses things we cannot?
 examples.3.vi: vậy con nào cảm nhận được điều mình không cảm nhận được?
+> SK-170 (13/12, tester vòng 2): Học nói rõ "xa → gần" trước khi Chơi `cycle` dùng nó (tai nghe từ xa → mắt thấy khi gần tối → ria cảm nhận ở gần → chân bật). Ví dụ hai "but some senses are much sharper" → "ears hear far, eyes see nearer, whiskers feel closest" (chín từ; đúng thứ tự thẻ Chơi tai, mắt, ria). Ô đầu là ô bé chạm trước nhất nên ý khoảng cách đứng trước ba ô sau; ví dụ ba (câu hỏi dẫn) giữ. Ý "tinh hơn mình" vẫn ở câu chính các ô Mũi thính, Mắt nhìn đêm. `explore` `version` 1 thành 2 (đổi ví dụ Học). Cần sinh lại clip EN và VI của ví dụ hai. [CẦN KIỂM] Tầm giác quan của mèo xếp xa → gần (tai, mắt lúc chạng vạng, ria) là cách giản lược cho trẻ bảy đến chín tuổi; mắt mèo nhìn được xa, ý chỉ là khi săn trong tối mờ thì tai báo trước, ria chỉ chạm khi sát.
 > Ô đầu nhắc lại năm giác quan bằng một câu (Explorer *Cơ thể của em* bài bốn tới sáu, bài ba chủ đề này), dùng lại hình năm giác quan của bài ba. Ví dụ hai mở sang phần đào sâu, sửa `animals_sense_like_us`.
 > SK-137: ví dụ "fish taste their food too" bỏ (không câu Quiz hay thẻ Chơi dùng; K15) và thay bằng câu hỏi dẫn (K5). Thẻ thưởng cá trê vẫn đứng được: tự nó nói "taste buds all over its skin". [CẦN KIỂM] về cá bỏ khỏi ô này; còn ở thẻ thưởng.
 

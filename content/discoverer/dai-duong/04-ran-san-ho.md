@@ -566,34 +566,34 @@ feedback_true.vi: San hô tạo rạn cần nước ấm, trong và ánh nắng.
 ### q6
 id: c05fcad1-163e-4a50-a465-ee8d21ec1b02
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: coral_is_a_plant
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Coral stays in one place and has branches. So it is a plant.
-statement.vi: San hô đứng yên một chỗ và có nhánh. Vậy san hô là cây.
+statement.en: Coral stays in one place and has branches. It is made of tiny animals.
+statement.vi: San hô đứng yên một chỗ và có nhánh. Nó gồm những con vật tí hon.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] San hô sừng hươu sống màu nâu vàng trong nước xanh thẫm, vài con cá nhỏ; NOAA (Florida Keys National Marine Sanctuary), phạm vi công cộng. Ảnh khác `tray_branch_coral` (SK-117: gỡ lỗi ảnh đó dùng năm chỗ trong bài); từ `coral` dùng lại. Từ khoá tìm ảnh (EN): staghorn coral Florida Keys NOAA
 image.alt.en: Branching coral with a few small fish
 image.alt.vi: San hô nhiều nhánh, có vài con cá nhỏ
 hint.en: Think what a polyp does at night.
 hint.vi: Em nghĩ xem pô-líp làm gì vào ban đêm nhé.
-explanation_correct.en: Coral is made of tiny animals that catch food.
-explanation_correct.vi: San hô gồm những con vật tí hon biết bắt thức ăn.
+explanation_correct.en: Na is right. Coral is made of tiny animals that catch food.
+explanation_correct.vi: Na nói đúng. San hô gồm những con vật tí hon biết bắt thức ăn.
 explanation_wrong.en: Coral looks like a plant, but it is tiny animals.
 explanation_wrong.vi: San hô trông như cây, nhưng là những con vật tí hon.
-feedback_true.en: Staying still does not make it a plant.
-feedback_true.vi: Đứng yên một chỗ chưa chắc đã là cây.
-> DOK 3: bắt lỗi một lập luận (hai vế đầu đúng điều bé thấy: đứng yên, có nhánh; kết luận sai: vậy là cây). Bé phải dùng ý chính một và bằng chứng "ban đêm pô-líp bắt thức ăn" (ví dụ hai ô Con vật tí hon; gợi ý trỏ vào đây, không trỏ câu chính của ô). Lời Na hai câu, tám và năm từ EN. Cả màn khoảng hai mươi hai từ EN.
-> `explanation_correct` đúng chữ `correction` của `coral_is_a_plant`, đứng một mình được. Hình là tình huống (san hô nhánh trông như cây), không phải bằng chứng.
+feedback_false.en: Staying still does not make it a plant.
+feedback_false.vi: Đứng yên một chỗ chưa chắc đã là cây.
+> DOK 3: Na nói điều đúng mà bé hay nghĩ sai (SK-170, 13/12): hai vế đầu đúng điều bé thấy (đứng yên, có nhánh), vế sau đúng điều bài dạy (gồm những con vật tí hon). Bé còn giữ ý "đứng yên, có nhánh thì là cây" sẽ chọn "Na chưa đúng"; bé dùng ý chính một và bằng chứng "ban đêm pô-líp bắt thức ăn" (ví dụ hai ô Con vật tí hon; gợi ý trỏ vào đây, không trỏ câu chính của ô) sẽ chọn "Na đúng". Lời Na hai câu, tám và sáu từ EN. Cả màn khoảng hai mươi từ EN. K11: lời Na không có chữ tuyệt đối ("so", "must"). SK-170 vòng 2 (13/12): bỏ "But" báo trước ở câu hai; chữ "But" báo trước là Na đổi ý, lộ đáp án; nay hai câu nói bằng giọng Na tự nhiên.
+> version 1 thành 2 (SK-170): đổi `answer` false → true; lời Na trước là "Coral stays in one place and has branches. So it is a plant." (Sai), để Quiz `dai-duong` bớt lệch về Sai. `feedback_true` đổi thành `feedback_false` (cùng chữ, nay hiện khi bé chọn "Na chưa đúng"); `explanation_correct` thêm "Na is right." (K13 giữ: có lý do "made of tiny animals that catch food"). Misconception `coral_is_a_plant` vẫn được dạy. Hình `staghorn` giữ, không ảnh mới. Không đụng q5 (SK-169, `[CẦN KIỂM]` chờ).
 
 ## Từ vựng
 

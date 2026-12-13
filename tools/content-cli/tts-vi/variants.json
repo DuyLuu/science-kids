@@ -10884,6 +10884,27 @@
           ],
           "chosen_at": "2026-11-17T19:16:41.850Z"
         },
+        "Con mèo nghe trước, rồi nhìn, rồi cảm nhận bằng ria.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "con mèo nghe trước rồi nhìn rồi cảm nhận bằng riêng",
+            "con mèo nghe trước rồi nhìn rồi cảm nhận bằng riêng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-13T01:58:46.462Z"
+        },
         "Con người có rất lâu sau khủng long.": {
           "variant": 1,
           "flags_before": [
@@ -22543,6 +22564,25 @@
             4
           ],
           "chosen_at": "2026-11-24T09:21:38.612Z"
+        },
+        "Có loài nhỏ cỡ con gà. Khủng long bạo chúa to cỡ xe buýt. Loài cổ dài còn dài hơn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "có loài nhỏ cỡ con gà khủng long bạo chúa to cỡ xe buýt loài cổ dài còn dài hơn",
+            "có loài nhỏ cỡ con gà khủng long bạo chúa to cỡ xe buýt loài cổ dài còn dài hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-13T02:00:33.034Z"
         },
         "Có loài phù du dùng ánh nắng để làm thức ăn, giống như cây.": {
           "variant": 0,
@@ -46527,7 +46567,7 @@
             3,
             4
           ],
-          "chosen_at": "2026-11-14T22:28:07.969Z"
+          "chosen_at": "2026-12-13T02:06:09.225Z"
         },
         "Hố thiên thạch là cái hố hình chảo do đá từ vũ trụ đâm xuống.": {
           "variant": 1,
@@ -61719,6 +61759,25 @@
           ],
           "chosen_at": "2026-12-08T17:48:46.504Z"
         },
+        "Một con sông chảy ra biển. Muối sông mang theo ở lại trong biển.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "một con sông chảy ra biển muối sông mang theo ở lại trong biển",
+            "một con sông chảy ra biển muối sông mang theo ở lại trong biển"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T19:42:24.700Z"
+        },
         "Một con thằn lằn sa mạc lần lượt nhấc chân lên cho mát trên cát nóng. Đây là gì?": {
           "variant": 0,
           "flags_before": [
@@ -64285,6 +64344,46 @@
             4
           ],
           "chosen_at": "2026-11-10T16:09:30.445Z"
+        },
+        "Na nói đúng. Rùa biển sống ngoài biển. Nên chỉ rùa mẹ lên bờ để đẻ trứng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "na nói đúng rùa biển sống ngoài biển nên chỉ rùa mẹ lên bờ để đẻ trứng",
+            "na nói đúng rùa biển sống ngoài biển nên chỉ rùa mẹ lên bờ để đẻ trứng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T19:42:24.706Z"
+        },
+        "Na nói đúng. San hô gồm những con vật tí hon biết bắt thức ăn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nà nói đúng sang hô gồm những con vật tí hon biết bắt thức ăn",
+            "nà nói đúng sang hô gồm những con vật tí hon biết bắt thức ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T19:42:24.702Z"
         },
         "Na nói đúng. Tin trên dây thần kinh đi rất nhanh.": {
           "variant": 2,
@@ -79171,6 +79270,25 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:48.997Z"
+        },
+        "San hô đứng yên một chỗ và có nhánh. Nhưng nó gồm những con vật tí hon.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sang hô đứng yên một chỗ và có nhánh nhưng nó gồm những con vật tí hon",
+            "sang hô đứng yên một chỗ và có nhánh nhưng nó gồm những con vật tí hon"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T19:42:24.704Z"
         },
         "Sao Hoả có màu đỏ vì đá ở đó bị gỉ.": {
           "variant": 0,
@@ -110924,21 +111042,19 @@
           "flags_before": [
             "asr"
           ],
-          "flags_after": [
-            "asr"
-          ],
+          "flags_after": [],
           "heard": [
-            "",
+            "mây",
             "mây"
           ],
           "tried": [
-            0,
-            1,
-            2,
-            3,
-            4
+            4,
+            5,
+            6,
+            7,
+            8
           ],
-          "chosen_at": "2026-11-11T09:52:29.462Z"
+          "chosen_at": "2026-12-12T20:59:55.801Z"
         },
         "mây có thể che khuất các vì sao": {
           "variant": 0,
@@ -117139,6 +117255,27 @@
             4
           ],
           "chosen_at": "2026-12-10T05:57:29.463Z"
+        },
+        "tai nghe được xa, mắt nhìn gần hơn, ria cảm nhận gần nhất": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "tài nghe được xa mắt nhìn gần hơn ri cảm nhận gần nhất",
+            "tài nghe được xa mắt nhìn gần hơn ri cảm nhận gần nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-12T19:43:53.094Z"
         },
         "tai to giúp cáo fennec mát": {
           "variant": 1,
@@ -123978,23 +124115,24 @@
         "Đá rất nóng thì tan chảy. Dung nham nguội đi thành đá rắn.": {
           "variant": 1,
           "flags_before": [
-            "asr"
+            "long_pause"
           ],
           "flags_after": [
+            "asr",
             "long_pause"
           ],
           "heard": [
             "đá rất nóng thì tan chảy dung nham nguội đi thành đá rắn",
-            "đá rất nóng thì tan chảy dung nham nguội đi thành đá rắn"
+            "đá rất nóng thì tan chảy dùng nham nguội đi thành đá rắn"
           ],
           "tried": [
-            0,
             1,
             2,
             3,
-            4
+            4,
+            5
           ],
-          "chosen_at": "2026-11-24T09:21:38.619Z"
+          "chosen_at": "2026-12-12T20:59:55.793Z"
         },
         "Đá rắn nóng chảy chậm": {
           "variant": 1,

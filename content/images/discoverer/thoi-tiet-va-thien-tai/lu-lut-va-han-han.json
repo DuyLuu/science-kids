@@ -235,8 +235,8 @@
         "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.q4.q4_rain.jpg",
         "method": "drawn"
       },
-      "title": "Rain on the mountains",
-      "note": "SK-169 (designer 12/12): thẻ dọc 0,72:1 cắt phần bên trái explore_far_rain (núi, mây đen, mưa)."
+      "title": "Dark clouds and rain over mountains",
+      "note": "SK-170 (designer 13/12): vẽ lại giấy cắt style E, sk170-r1.mjs, thẻ dọc 576x800 (0,72:1): mây đen dày, mưa rơi xuống đỉnh núi; không có sông hay đồng ở khung (thay bản cắt cũ từ explore_far_rain lọt đoạn sông)."
     },
     "q4.q4_river": {
       "own": {

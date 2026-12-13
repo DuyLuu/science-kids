@@ -606,10 +606,11 @@ feedback.en: Warm sea water is not hot like steam. Ice melts into water.
 feedback.vi: Nước biển ấm không nóng như hơi nước. Băng tan thành nước.
 label.en: it turns into steam
 label.vi: nó biến thành hơi nước
-image.brief: Hình mới: hơi nước trắng bốc lên từ một cốc hay ấm nước nóng đặt trên mặt bàn, khung vuông 1:1, ảnh chụp (CC0/PD/CC BY); không người, không chữ, không nhãn hiệu. Từ khoá tìm ảnh (EN): steam rising from hot cup close up
+image.brief: [hình vẽ] Giấy cắt style E, khung 5:2 (thẻ ngang như hai lựa chọn kia): cốc đỏ thấy rõ miệng, mặt nước nóng, ba làn hơi trên nền chàm tối; không người, không chữ, không nhãn hiệu.
 image.alt.en: Steam rising from a hot mug
 image.alt.vi: Hơi nước bốc lên từ cốc nóng
 > version giữ (SK-169): alt theo ảnh.
+> version giữ (SK-170): alt/brief theo ảnh; brief đổi sang khung 5:2, hình vẽ giấy cắt cốc đỏ ba làn hơi; alt giữ (vẫn đúng ảnh).
 > SK-169 vòng 2 (12/12, L6f): thay `q5_rock` ("it turns into rock", vô lý: băng và đá không dễ nhầm) bằng "steam" (bé nhầm "gặp ấm thì thành hơi"; hơi nước đã nói ở bài 5). `version` giữ 2 (đã tăng ở SK-169). Designer gỡ khoá `q5.q5_rock`, thêm `q5.q5_steam`; câu hỏi, đáp án đúng không đổi.
 
 ### q6

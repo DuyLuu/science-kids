@@ -414,22 +414,24 @@ feedback_false.vi: Bông hướng dương này có hình tròn.
 ### q3
 id: 5cd7f243-c3ac-40e2-8f08-e507d04f9f2c
 format: true_false
-version: 2
+version: 3
 dok: 1
 > dựa trên ô Petals (câu chính "A lotus has big, soft pink petals."; ý chính 3 "Petals are big and soft."; hình sen hồng)
 > SK-164 (R vòng 1, 11/12): dựng lại theo ý chính ba mới. Câu cũ "We pick the flowers we see in parks." (Sai, dựa `fact` hoa héo) bỏ cùng ý chính ba cũ. Câu mới vẫn `true_false` DOK 1 đáp án Sai; đổi điều được hỏi nên `version` 1 thành 2. Giữ `id`.
-prompt.en: These petals are hard and grey.
-prompt.vi: Những cánh hoa này cứng và màu xám.
+prompt.en: These petals are soft and yellow.
+prompt.vi: Những cánh hoa này mềm và màu vàng.
+> SK-170 (13/12, content-editor C, `version` 2 thành 3: đổi điều được hỏi): câu cũ "hard and grey" có cả hai vế đều sai rõ, bé gạt được mà không cần nhìn (xám, cứng không hợp bất kỳ hoa nào bé biết). Câu mới nửa đúng nửa sai: "soft" đúng (ô Petals, ý chính ba), "yellow" sai (ảnh hồng và trắng); bé phải kiểm màu trên ảnh. Vẫn `true_false` DOK 1, đáp án Sai, ngưỡng 6.6 (một thuộc tính nhìn thấy, từ đã nghe). Màu vàng là màu hoa hướng dương ở q1, nên bé không coi "vàng" là màu lạ.
 image.brief: Dùng lại hình `explore_look` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa` (hoa mười giờ hồng, cánh mềm, thấy rõ ở ảnh; không dùng ảnh sen vì sen đã nhiều chỗ). Từ khoá tìm ảnh (EN): Portulaca grandiflora. Thay `q3` cũ (luống hoa) trong JSON; luống hoa chuyển sang đáp án q5.
 image.alt.en: A pink and white flower with thin green leaves
 image.alt.vi: Bông hoa hồng và trắng với lá xanh mảnh
 answer: false
 hint.en: Look at the colour of the petals.
 hint.vi: Em nhìn màu của các cánh hoa nhé.
-explanation_correct.en: These petals are soft and pink.
-explanation_correct.vi: Những cánh hoa này mềm và màu hồng.
-explanation_wrong.en: This is false. These petals are soft.
-explanation_wrong.vi: Câu này sai. Những cánh hoa này mềm.
+> hint giữ (đã trỏ màu, không nói đáp án).
+explanation_correct.en: These petals are pink and white, not yellow.
+explanation_correct.vi: Những cánh hoa này màu hồng và trắng, không phải màu vàng.
+explanation_wrong.en: This is false. These petals are pink and white.
+explanation_wrong.vi: Câu này sai. Những cánh hoa này màu hồng và trắng.
 feedback_true.en: Look! The petals are pink and white.
 feedback_true.vi: Em nhìn kìa! Cánh hoa màu hồng và trắng.
 > SK-164 vòng 1b (11/12, theo ảnh designer: hoa mười giờ hồng pha trắng, cánh nếp mềm, lá mảnh như kim): `alt` bỏ "thick leaves", "bright"; `feedback_true` bỏ "bright, not grey" (ảnh không tươi chói), nói màu thấy được. Chỉ đổi lời, `version` giữ 2 (đã bump vòng 1). TF Sai "hard and grey" vẫn rõ: cánh hồng, trắng, mềm, không xám. Câu chính ô Petals "soft pink" khớp ảnh (hồng nhạt); `explanation_correct` "soft and pink" giữ.

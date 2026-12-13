@@ -243,9 +243,10 @@ answer: arrange_again
 label.en: Ask a question
 label.vi: Đặt một câu hỏi
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": hai chai thí nghiệm úp ngược đứng cạnh nhau trên mặt bàn, một chai đựng đất cát vàng nhạt, một chai đựng đất sét nâu xám; phía trên hai chai có một bong bóng suy nghĩ trống; nền kem trơn; không có người, không có dấu hỏi, không có chữ. Cắt vuông 1:1.
-image.alt.en: Two soil funnels and an empty thought bubble
-image.alt.vi: Hai phễu đất và bong bóng suy nghĩ trống
+image.alt.en: Two soil bottles and an empty thought bubble
+image.alt.vi: Hai chai đất và bong bóng suy nghĩ trống
 > version giữ (SK-169): alt bốn thẻ `arrange_*` theo ảnh: hình là nửa chai úp làm phễu đặt trên cốc (brief "chai úp ngược làm phễu"), nên `alt` nói "phễu"; `feedback` giữ chữ "bottles" (nửa chai, bé đã gặp ở ô Học).
+> version giữ (SK-170): thống nhất một từ "bottles" · "chai" cho cả bốn thẻ `arrange_*` (alt, nhãn, feedback), vì ô Học, Quiz và nhãn ("Pour the same water" cùng hình hai chai) đều gọi vật này là chai; bé chưa gặp từ "funnel" ở đâu trong bài. Bốn alt đổi "soil funnels" → "soil bottles", "sets of funnels" → "sets of bottles" (VI "phễu" → "chai"). Hình không đổi. Alt đọc cho người dùng đọc màn hình, nếu pipeline sinh clip alt thì sinh lại; không đổi `feedback`.
 feedback.en: What do these two bottles make you wonder?
 feedback.vi: Nhìn hai chai này, em thắc mắc điều gì?
 
@@ -253,8 +254,8 @@ feedback.vi: Nhìn hai chai này, em thắc mắc điều gì?
 label.en: Guess first
 label.vi: Đoán trước
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": hai chai thí nghiệm úp ngược đứng cạnh nhau, chưa có nước; trên đầu là một bong bóng suy nghĩ lớn có hình một cốc nhỏ với vài giọt nước, không nói cốc của chai nào; nền kem trơn; không có người, không có chữ, không có mũi tên. Cắt vuông 1:1. Khác `arrange_ask` (bong bóng trống).
-image.alt.en: Two soil funnels and a bubble with drops
-image.alt.vi: Hai phễu đất và bong bóng có giọt nước
+image.alt.en: Two soil bottles and a bubble with drops
+image.alt.vi: Hai chai đất và bong bóng có giọt nước
 feedback.en: Has the test started yet?
 feedback.vi: Thí nghiệm đã bắt đầu chưa?
 
@@ -262,8 +263,8 @@ feedback.vi: Thí nghiệm đã bắt đầu chưa?
 label.en: Pour the same water
 label.vi: Đổ cùng lượng nước
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": một ca đong nhựa nghiêng, nước chảy xuống một trong hai chai úp ngược đựng đất, chai kia kề bên đã có nước chảy vào cùng mực; cả hai có cốc hứng bên dưới; không có vạch số; nền kem trơn; không có tay, không có chữ. Cắt vuông 1:1. Khác `tray_same_water` (ca nước đứng giữa hai chai, lựa chọn q3).
-image.alt.en: Water poured into two soil funnels
-image.alt.vi: Nước được đổ vào hai phễu đất
+image.alt.en: Water poured into two soil bottles
+image.alt.vi: Nước được đổ vào hai chai đất
 feedback.en: Is the same water going into both bottles?
 feedback.vi: Hai chai có nhận cùng một lượng nước không?
 
@@ -271,8 +272,8 @@ feedback.vi: Hai chai có nhận cùng một lượng nước không?
 label.en: Test it again
 label.vi: Làm lại lần nữa
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": hai bộ hai chai y hệt nhau đặt trên bàn thành hai hàng; hàng sau cốc đã có nước, hàng trước cốc còn trống; không có vạch số; nền kem trơn; không có người, không có chữ, không có mũi tên. Cắt vuông 1:1.
-image.alt.en: Two sets of funnels, one used and one new
-image.alt.vi: Hai bộ phễu, một bộ đã dùng và một bộ mới
+image.alt.en: Two sets of bottles, one used and one new
+image.alt.vi: Hai bộ chai, một bộ đã dùng và một bộ mới
 feedback.en: Is this the first time or the next time?
 feedback.vi: Đây là lần đầu hay là lần sau?
 

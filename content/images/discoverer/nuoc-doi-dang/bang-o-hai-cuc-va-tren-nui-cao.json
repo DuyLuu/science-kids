@@ -461,20 +461,12 @@
       "note": "SK-169 (designer 12/12): tảng băng lớn nổi trên nước lạnh (hồ băng ở Argentina, không phải biển); khác ảnh q3_iceberg."
     },
     "q5.q5_steam": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Coffee_steaming_in_a_mug.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Coffee_steaming_in_a_mug.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Coffee steaming in a mug",
-      "author": "PedanticNarrativeController",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.08,
-        "top": 0.0,
-        "width": 0.84,
-        "height": 0.494
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao.q5.q5_steam.jpg",
+        "method": "drawn"
       },
-      "note": "SK-169 vòng 2 (designer 12/12): hơi nước bốc lên từ cốc nóng đặt trên bàn, CC0, cắt vuông 1:1; không người, không chữ. Alt đề xuất: EN «Steam rising from a hot mug» · VI «Hơi nước bốc lên từ cốc nóng»."
+      "title": "Steam rising from a hot mug",
+      "note": "SK-170 (designer 13/12): thay ảnh Commons cốc ngược sáng (cắt mất miệng cốc) bằng giấy cắt style E, sk170-r1.mjs: cốc đỏ son thấy rõ miệng, lòng cốc và mặt nước nóng, ba làn hơi trắng bốc lên, nền chàm xám tối; khung 5:2 (1024x410) theo chỗ dùng (brief ghi 1:1, nhưng ba lựa chọn q5 là thẻ ngang). Alt giữ."
     }
   }
 }

@@ -97,8 +97,8 @@
         "file": "content/images/own/thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet.tray.tray_bare_hill.jpg",
         "method": "drawn"
       },
-      "title": "A bare hillside with no trees",
-      "note": "SK-169 vòng 2 (designer 12/12, L8): thay ảnh Flickr (núi sẫm có tuyết, giống núi lửa) bằng hình giấy cắt style E, vẽ bằng design/illustrations/sk169/sk169-r2-land.mjs: đồi trọc đất nâu, vài rãnh xói, gốc cây thấp lác đác, trời xám; không tuyết, không vết sạt lở, không người, nhà."
+      "title": "A steep, bare hillside with no trees",
+      "note": "SK-170 (designer 13/12): vẽ lại giấy cắt style E, sk170-r1.mjs: một sườn đồi dốc thẳng, đất nâu trọc, rãnh xói chạy xuống theo dốc, gốc cây thấp và đá vụn lác đác; không gò tròn, không tuyết, không vết sạt, không người, nhà."
     },
     "tray.tray_typhoon": {
       "same_as": "q1.q1_storm",
@@ -277,8 +277,8 @@
         "file": "content/images/own/thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet.tray.tray_stream_rain.jpg",
         "method": "drawn"
       },
-      "title": "Rain falling on a swollen brown stream",
-      "note": "SK-169 vòng 2 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng design/illustrations/sk169/sk169-r2-land.mjs: con suối nhỏ nước đục dâng đầy sát mép cỏ, mưa lất phất, gợn tròn trên mặt nước; không nhà, cầu, người, không đất đá sạt. Giấy cắt vì không có ảnh CC phù hợp."
+      "title": "Rain falling on a wide, muddy stream",
+      "note": "SK-170 (designer 13/12): vẽ lại giấy cắt style E, bóng paperE nướng sẵn, design/illustrations/sk170/sk170-r1.mjs: lòng suối rộng nước nâu đục, hai bờ đất rõ (mép sẫm, mặt bờ sáng), mưa lất phất, gợn tròn trên mặt nước; không nhà, cầu, người, đất đá sạt. Cùng bảng màu tray_river_high."
     }
   }
 }

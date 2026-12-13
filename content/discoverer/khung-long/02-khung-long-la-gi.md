@@ -184,7 +184,7 @@ image.alt.vi: Con thằn lằn trên hòn đá
 ### explore
 id: 836eb459-6e7d-45f3-a74f-7fba2fbe0ad9
 type: explore_groups
-version: 2
+version: 3
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -200,13 +200,15 @@ image.alt.en: Dinosaur paintings next to a bus and a chicken
 image.alt.vi: Tranh khủng long đặt cạnh xe buýt và con gà
 > SK-033 (10/11 tối): designer ghép xong. Xe buýt là hình tự vẽ (một phần của hình ghép), vì không có ảnh xe buýt chụp ngang hợp giấy phép mà không có logo, số tuyến, biển số hay quảng cáo; nên brief bỏ dòng từ khoá tìm ảnh xe buýt. Hai hàng để các hình không quá nhỏ. Alt vẫn đúng, giữ.
 > Chỗ chưa chắc: đúng tỉ lệ thì khủng long nhỏ và con gà chỉ là chấm nhỏ ở cỡ ô Học trên iPhone, trong khi món ví dụ ba nói "small ones, as small as a chicken". Nhờ tester xem bé còn nhận ra hai con này không; nếu không, đề xuất designer thêm một vòng phóng to bằng giấy cạnh hai con (giữ đúng tỉ lệ giữa khủng long nhỏ và con gà), không phóng to riêng một con.
-examples.1.en: chicken-sized, bus-sized, even longer than a bus
-examples.1.vi: nhỏ cỡ con gà, to cỡ xe buýt, có loài còn dài hơn xe buýt
+examples.1.en: Some were chicken-sized. A T. rex was as big as a bus. Long-necked ones were even longer.
+examples.1.vi: Có loài nhỏ cỡ con gà. Khủng long bạo chúa to cỡ xe buýt. Loài cổ dài còn dài hơn.
+> SK-170 vòng 2 (13/12, tester lỗi 5): "T. rex bus-sized" khó đọc to; viết lại thành ba câu ngắn theo cỡ tăng dần: gà → bạo chúa (to cỡ xe buýt) → cổ dài còn dài hơn. Vòng 2 lỡ bỏ "chicken-sized", phiên chính trả lại vì q2 (xếp gà · bạo chúa · cổ dài) cần chữ dạy gà nhỏ nhất. `explore` `version` giữ 3. Cần sinh lại clip EN và VI ví dụ một.
 examples.2.en: some had horns or plates
 examples.2.vi: có loài có sừng, có loài có phiến
 examples.3.en: so what makes a dinosaur?
 examples.3.vi: vậy điều gì làm nên một khủng long?
 > SK-169 vòng 2 (12/12, L3): ví dụ một đổi từ "from bus-sized to chicken-sized" thành ba cỡ theo thứ tự nhỏ → to ("chicken-sized, bus-sized, even longer than a bus", đếm tay 7 từ), để q2 (xếp gà · bạo chúa · cổ dài từ nhỏ tới to) có chỗ dạy: gà nhỏ nhất, bạo chúa cỡ xe buýt, cổ dài dài hơn xe buýt. `explore` `version` 1 thành 2 (đổi ví dụ). Hình `explore_kinds` giữ (đã có xe buýt và con gà cạnh khủng long). [CẦN KIỂM] Khủng long bạo chúa cỡ xe buýt, khủng long cổ dài dài hơn xe buýt (số liệu ở dòng dưới). Gợi ý q2 "bus and the hen" vẫn khớp.
+> SK-170 (13/12, tester vòng 2 chấm T): ví dụ một nay nói thẳng T. rex và khủng long cổ dài bằng chữ, không chỉ qua hình: "chicken-sized, bus-sized, even longer than a bus" → "chicken-sized, T. rex bus-sized, long-necked ones even longer" (tám từ; thứ tự nhỏ → to giữ, q2 vẫn có chỗ dạy). `explore` `version` 2 thành 3 (đổi ví dụ Học). Cần sinh lại clip EN và VI của ví dụ một. "T. rex" đã có ở hình `explore_kinds` và thẻ Chơi `tray_t_rex`; không thêm sự kiện mới (số đo đã có `[CẦN KIỂM]` ở trên).
 > SK-134 (08/12): ba ví dụ (trước bốn, K15). Ví dụ một gộp xe buýt và con gà thành một so sánh (K4; hình có đúng hai thứ này); bỏ "giant long-necked", "armour" (không câu nào hỏi, bớt từ mới); ví dụ hai giữ "plates" vì đáp án đúng của câu q3; ví dụ ba là câu hỏi dẫn (K5).
 > [CẦN KIỂM] Kích thước, biên tập nhớ, chưa tra nguồn: khủng long bạo chúa dài khoảng mười hai mét; xe buýt thành phố dài khoảng mười tới mười hai mét; khủng long cổ dài (ví dụ Brachiosaurus) dài hơn hai mươi mét; khủng long nhỏ cỡ con gà (ví dụ Compsognathus) dài khoảng một mét tính cả đuôi, nặng vài ki-lô-gam. Tên loài chỉ ở gợi ý hình.
 > Bảng so kích thước đặt khủng long cổ dài (kỷ Jura) cạnh khủng long bạo chúa (cuối kỷ Phấn Trắng). Đây là bảng có vạch chia trên nền trơn, không phải cảnh sống chung, nên không trái luật `all_dinosaurs_same_time`. Muốn chặt hơn thì chọn loài cổ dài sống cùng thời khủng long bạo chúa (biên tập nhớ ví dụ Alamosaurus) [CẦN KIỂM].
@@ -481,23 +483,24 @@ explanation_wrong.vi: Con dáng mảnh nhỏ nhất. Con cổ dài là dài nh�
 #### item q2_long
 label.en: Long-necked dinosaur
 label.vi: Khủng long cổ dài
-image.brief: Dùng lại hình `khung-long-la-gi/tray_long_neck`, cắt dọc quanh chủ thể, thẻ dọc khoảng 0,72:1 (không `same_as` tới hình ghép `explore_kinds`)
+image.brief: [hình vẽ] Hình riêng, thẻ dọc 0,72:1, khủng long cổ dài (Brontosaurus), nền trắng cùng kiểu hai thẻ kia. Nguồn: Plegadis, CC0.
 image.alt.en: A painting of a long-necked dinosaur
 image.alt.vi: Tranh vẽ khủng long cổ dài
 
 #### item q2_slim
 label.en: Slim dinosaur
 label.vi: Khủng long dáng mảnh
-image.brief: Dùng lại hình `khung-long-la-gi/tray_chicken_size`, cắt dọc quanh chủ thể, thẻ dọc khoảng 0,72:1
+image.brief: [hình vẽ] Hình riêng, thẻ dọc 0,72:1, khủng long dáng mảnh cỡ con gà (Compsognathus), nền trắng. Nguồn: TotalDino, CC BY 4.0.
 image.alt.en: A painting of a small dinosaur
 image.alt.vi: Tranh vẽ khủng long nhỏ
 
 #### item q2_trex
 label.en: T. rex
 label.vi: Khủng long bạo chúa
-image.brief: Dùng lại hình `khung-long-la-gi/tray_t_rex`, cắt dọc quanh chủ thể, thẻ dọc khoảng 0,72:1
+image.brief: [hình vẽ] Hình riêng, thẻ dọc 0,72:1, khủng long bạo chúa (Tyrannosaurus), nền trắng. Nguồn: Plegadis, CC0.
 image.alt.en: A painting of a T. rex
 image.alt.vi: Tranh vẽ khủng long bạo chúa
+> version giữ (SK-170): brief theo ảnh riêng thẻ dọc, không còn dùng lại thẻ vuông kệ Chơi; alt giữ.
 > Ba thẻ là ba tranh phục dựng nền trắng cùng kiểu (một kiểu hình). Mỗi tranh là một chỗ dùng mới (ngoài giỏ Chơi và hình ghép `explore_kinds`); designer kiểm `places_in_lesson` (tối đa ba chỗ mỗi ảnh). Thẻ trong file không theo thứ tự đúng.
 
 > Bỏ ba lựa chọn cũ `q2_sea` (cảnh dưới biển), `q2_land` (dùng lại `q2_ferns` bài một, không ảnh hưởng gốc), `q2_sky` (ảnh đám mây; mục `q2.q2_sky` trong file chọn ảnh của bài này không còn chỗ trỏ, designer gỡ sau khi grep).

@@ -239,8 +239,9 @@ color: do_son
 sentence.en: Water can be a solid, a liquid or a gas.
 sentence.vi: Nước có thể là vật rắn, chất lỏng hoặc chất khí.
 image.brief: [ảnh] Mặt hồ hay mặt sông lúc băng tan đầu xuân: những mảng băng trắng trôi trên làn nước xanh sẫm, thấy rõ cả băng lẫn nước; chụp từ bờ; không người, thuyền, chữ; không có sương mù dày (sương mù là giọt nước, dễ lẫn với hơi nước). Bài 3 (ô `explore_same`, hình câu q6), bài 4 (hình câu w1) dùng lại. Từ khoá tìm ảnh (EN): ice floes river spring thaw
-image.alt.en: Ice floating on a cold lake
-image.alt.vi: Băng nổi trên mặt hồ lạnh
+image.alt.en: Ice floating on a cold river
+image.alt.vi: Băng nổi trên mặt sông lạnh
+> version giữ (SK-170): alt đổi "lake" thành "river" cho khớp ảnh (sông Teno, băng vỡ trôi); không đổi ảnh, không đổi chữ đọc to.
 examples.1.en: ice is water as a solid
 examples.1.vi: băng là nước ở thể rắn
 examples.2.en: rain is water as a liquid

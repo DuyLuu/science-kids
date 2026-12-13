@@ -212,20 +212,12 @@
       "note": "Mặt ruộng vừa cày, đất nâu mịn, chụp gần."
     },
     "vocab.red_soil": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Estradinha_perto_de_-_Terra_Roxa_-_PR,_Brasil_-_103_-_panoramio.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Estradinha_perto_de_-_Terra_Roxa_-_PR%2C_Brasil_-_103_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Estradinha perto de - Terra Roxa - PR, Brasil - 103 - panoramio",
-      "author": "joão Scarpi",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.33,
-        "top": 0.58,
-        "width": 0.42,
-        "height": 0.42
+      "own": {
+        "file": "content/images/own/da-va-dat/cac-loai-dat-o-viet-nam.vocab.red_soil.jpg",
+        "method": "drawn"
       },
-      "note": "SK-168 (designer 12/12): chép mục tray.tray_red_soil của *Núi lửa* (ảnh đường đất đỏ Terra Roxa, Paraná), cắt hẹp hơn (672×504 px, 4:3 của thẻ Từ mới) để lệch khung dưới ngưỡng 1,6. Alt đề xuất như tray_red_soil."
+      "title": "Red soil lying on dark rock",
+      "note": "SK-170 (designer 13/12): thay ảnh đường đất đỏ Terra Roxa (nhạt) bằng giấy cắt style E, sk170-r1.mjs, 4:3: lát cắt đứng, cỏ, lớp đất đỏ có hạt vón, dưới là đá gốc xám sẫm nứt khối. Chỉ đổi Từ mới của bài này; tray_red_soil ở Núi lửa giữ ảnh cũ."
     },
     "vocab.sandy_soil": {
       "source": "Wikimedia Commons",

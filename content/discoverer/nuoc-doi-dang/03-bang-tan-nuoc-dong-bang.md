@@ -261,8 +261,9 @@ color: do_son
 sentence.en: Ice and water are the same stuff in different forms.
 sentence.vi: Băng và nước là cùng một thứ, chỉ khác dạng.
 image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): ice floes river spring thaw
-image.alt.en: Ice floating on a cold lake
-image.alt.vi: Băng nổi trên mặt hồ lạnh
+image.alt.en: Ice floating on a cold river
+image.alt.vi: Băng nổi trên mặt sông lạnh
+> version giữ (SK-170): alt đổi "lake" thành "river" cho khớp ảnh sông Teno.
 examples.1.en: melt ice, and you get water
 examples.1.vi: băng tan lại thành nước
 examples.2.en: freeze that water, and you get ice
@@ -355,14 +356,15 @@ image.alt.en: A frozen waterfall with long ice columns
 image.alt.vi: Thác nước đóng băng, có những cột băng dài
 
 #### item tray_spring_ice
-label.en: Spring lake ice
-label.vi: Băng hồ mùa xuân
+label.en: Spring river ice
+label.vi: Băng sông mùa xuân
 group: tray_melt_group
-feedback.en: Spring days get warmer. What happens to lake ice?
-feedback.vi: Ngày xuân ấm dần lên. Băng trên hồ sẽ thế nào?
-image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi` (ảnh gốc là băng vỡ trôi trên hồ khi xuân về). Từ khoá tìm ảnh (EN): ice floes river spring thaw
-image.alt.en: Ice floating on a cold lake
-image.alt.vi: Băng nổi trên mặt hồ lạnh
+feedback.en: Spring days get warmer. What happens to river ice?
+feedback.vi: Ngày xuân ấm dần lên. Băng trên sông sẽ thế nào?
+image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi` (ảnh gốc là băng vỡ trôi trên sông khi xuân về). Từ khoá tìm ảnh (EN): ice floes river spring thaw
+image.alt.en: Ice floating on a cold river
+image.alt.vi: Băng nổi trên mặt sông lạnh
+> version giữ (SK-170): nhãn, feedback, alt đổi "lake/hồ" thành "river/sông" cho khớp ảnh (thẻ Tan chảy; đáp án giỏ không đổi). Clip nhãn và feedback EN + VI của thẻ cần sinh lại. Bài 04 đã gọi cùng ảnh là "Melting river ice".
 
 #### item tray_icy_edge
 label.en: Icy stream edge
@@ -640,8 +642,9 @@ labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: false
 image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): ice floes river spring thaw
-image.alt.en: Ice floating on a cold lake
-image.alt.vi: Băng nổi trên mặt hồ lạnh
+image.alt.en: Ice floating on a cold river
+image.alt.vi: Băng nổi trên mặt sông lạnh
+> version giữ (SK-170): alt đổi "lake" thành "river" cho khớp ảnh.
 hint.en: Think what you get when ice melts.
 hint.vi: Em nghĩ xem băng tan thì thành gì nhé.
 explanation_correct.en: Ice is frozen water. Melt it and you get water.
@@ -763,7 +766,7 @@ image.alt.vi: Những cột băng dài rủ xuống từ mỏm đá
 - **Tham chiếu:** `topic: nuoc-doi-dang`; `misconception: ice_is_not_water` (key mới ở `_topic.md`). Bài 4 trỏ bài này ở câu w1.
 - **Màn Chơi, ví dụ để kiểm:**
   - thả Mưa đá đang tan vào giỏ Đóng băng → thẻ bật về, hiện `feedback` "It fell on warm grass…";
-  - xếp Cột băng nhỏ giọt, Mưa đá đang tan, Băng hồ mùa xuân vào Tan chảy; Vũng đóng băng, Thác đóng băng, Băng ở mép suối vào Đóng băng → `done`.
+  - xếp Cột băng nhỏ giọt, Mưa đá đang tan, Băng sông mùa xuân vào Tan chảy; Vũng đóng băng, Thác đóng băng, Băng ở mép suối vào Đóng băng → `done`.
 - **Số từ EN trên một màn:** Học khoảng ba mươi lăm từ (mục tiêu chín, hướng dẫn ba, năm nhãn mười, câu dài nhất mười, ô Từ mới khoảng năm). Quiz nhiều chữ nhất: q6 (khoảng hai mươi mốt), q5 (mười một, cộng gợi ý bảy).
 - **Từ EN có thể ngoài Starters/Movers:** melt, freeze, ice, icicle, snow (Movers có), iceberg, marble, hail, lava, beeswax, freezer, Alps, Canada, Russia, pole, spike.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "An-pơ", "Ca-na-đa", "Bai-can" (chỉ ở brief), "cột băng rủ", "đông lại thành băng", "mưa đá". Nghe thử EN "icicle", "Alps".

@@ -546,8 +546,9 @@ explanation_wrong.vi: Mưa rơi trên núi trước, rồi các suối nhập v�
 label.en: heavy rain on the mountains
 label.vi: mưa to trên núi
 image.brief: [hình vẽ] Thẻ dọc khoảng 0,72:1, cắt riêng từ hình `explore_far_rain` (phần bên trái: dãy núi có mây đen và mưa xám; không lấy dòng sông ở mép phải); cùng nét các hình vẽ của bài. Trước là thẻ Chơi `arrange_far_rain` (khoá cũ `arrange.arrange_far_rain`, thẻ vuông 1:1; thẻ OS cần cắt dọc riêng). Từ khoá tìm ảnh (EN): rain on mountains landscape
-image.alt.en: Rain on the mountains
-image.alt.vi: Mưa trên dãy núi
+image.alt.en: Dark clouds and rain over mountains
+image.alt.vi: Mây đen và mưa trên dãy núi
+> version giữ (SK-170): thẻ `q4_rain` bị khung lọt đoạn sông ở mép phải (tester vòng 2), nên bé thấy sông ngay ở thẻ "mưa trên núi" và lộ thứ tự. Brief thêm: khung cắt chỉ lấy núi, mây đen và mưa, **không** lọt nước sông (designer cắt lại phần bên trái, hay lấy sát hơn). Alt "Rain on the mountains" → "Dark clouds and rain over mountains" (tả đúng điều thẻ phải có: mây đen, mưa, núi; không nhắc sông). Nếu designer chọn ảnh khác, đối chiếu lại alt; alt đọc cho đọc màn hình, sinh lại clip nếu pipeline có.
 
 #### item q4_streams
 label.en: water in small streams

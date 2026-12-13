@@ -1,6 +1,6 @@
 # SK-043 · Thiết kế lại màn Học, Chơi, Quiz theo hướng A "Sách tranh" (ít chữ, hình to)
 
-Trạng thái: in_progress (thiết kế, chưa code) · Ngày: 2026-11-13 · Phụ trách: designer → ios-dev (sau khi Duy duyệt) · Tester: tester
+Trạng thái: done (pm đóng 13/12/2026, P4 dòng 30: Duy duyệt Discoverer A2 ngày 14/11 và cho code; ios-dev dựng A2 14/11; các màn sau đó đi tiếp ở SK-059, SK-070, SK-071, SK-078, SK-080, SK-112. Dòng "chưa code" là trạng thái cũ trước 14/11) · Ngày: 2026-11-13 · Phụ trách: designer → ios-dev (sau khi Duy duyệt) · Tester: tester
 Nguồn: Duy 13/11 ("màn hình game play hiện tại đang nhiều chữ và hình minh hoạ hơi nhỏ … design lại những dạng game play, những loại màn hình quiz chính để t review, chưa code"; chọn "A Sách tranh"); phương án ở `design/play-ui/options/lesson-less-text/`
 
 ## Quyết định

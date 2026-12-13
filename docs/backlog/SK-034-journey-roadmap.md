@@ -1,6 +1,6 @@
 # SK-034 · Bản đồ Hành trình và biểu tượng từng chủ đề
 
-Trạng thái: in_progress · Ngày: 2026-11-10 · Phụ trách: designer (xong thiết kế), ios-dev (dựng) · Tester: tester
+Trạng thái: agent xong, chờ Duy (pm rà 13/12/2026, P4 dòng 30: bản đồ phương án A, icon chủ đề, triện, sao đã dựng 10/11; chặng chia đều ở SK-064, Home iPad ở SK-112 mục A `f3cbd73`; `ScienceKidsTests` gồm `JourneyMapAppTests` xanh trên iPhone 16 ở các lượt sau, gần nhất SK-124 108/108. Còn VoiceOver và Giảm chuyển động trên máy thật → `cho-duy.md` mục 7; iPad giữ A5) · Ngày: 2026-11-10 · Phụ trách: designer (xong thiết kế), ios-dev (dựng) · Tester: tester
 Nguồn: Duy 10/11:
 - "phần road map xấu quá, phải nhìn như road map, mỗi đầu mục sẽ có 1 icon khác nhau";
 - "đã hoàn thành phần Khủng long… nhưng không có dấu hiệu gì là đã xong". Phần dấu đã xong đã làm, ghi ở SK-030 mục "ios-dev 10/11: tiến độ trên hành trình".

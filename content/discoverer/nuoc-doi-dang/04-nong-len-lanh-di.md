@@ -56,8 +56,9 @@ recall_from.lesson: nuoc-doi-dang/bang-tan-nuoc-dong-bang
 prompt.en: Ice and water are the same stuff in two forms.
 prompt.vi: Băng và nước là cùng một thứ, ở hai dạng.
 image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): ice floes river spring thaw
-image.alt.en: Ice floating on a cold lake
-image.alt.vi: Băng nổi trên mặt hồ lạnh
+image.alt.en: Ice floating on a cold river
+image.alt.vi: Băng nổi trên mặt sông lạnh
+> version giữ (SK-170): alt đổi "lake" thành "river" cho khớp ảnh.
 answer: true
 hint.en: Think what happens when ice melts.
 hint.vi: Em nghĩ xem băng tan thì thế nào nhé.
@@ -463,7 +464,7 @@ dok: 2
 prompt.en: Which ones need huge heat to melt?
 prompt.vi: Những thứ nào phải rất rất nóng mới tan chảy?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Chọn đáp án đúng, một hay nhiều.
+instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
 image.brief: Dùng lại hình `explore_melt` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): snowmelt stream spring mountain
 image.alt.en: Melting snow running into a stream
 image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ

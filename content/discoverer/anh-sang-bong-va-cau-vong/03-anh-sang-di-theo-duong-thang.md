@@ -424,10 +424,12 @@ feedback.en: Leaves block the light here. We see no beam.
 feedback.vi: Lá chắn ánh sáng ở đây. Ta không thấy tia nào.
 label.en: a dim forest floor
 label.vi: nền rừng tối mờ
-image.brief: [ảnh, khác `explore_forest` và thẻ Chơi `arrange_floor`/`arrange_shade`] Nền một khu rừng lá rộng râm, ánh sáng tản, khúc gỗ đổ và lá khô, không có vệt nắng hay tia sáng nào, chụp ngang tầm; không người, không lối đi, không chữ. Từ khoá tìm ảnh (EN): shady forest floor no sunbeams fallen wood
-image.alt.en: A shady forest floor with no sunbeams
-image.alt.vi: Nền rừng rợp bóng, không có tia nắng
+image.brief: [hình vẽ] Giấy cắt style E, khung 4:5: nền rừng tối mờ dưới tán cây dày, thân cây sẫm, lá khô, khúc gỗ đổ, dương xỉ; không tia nắng, không mảng trời, không người, không chữ. Khác `explore_forest` và thẻ Chơi `arrange_floor`/`arrange_shade`.
+image.alt.en: A dim forest floor under thick trees
+image.alt.vi: Nền rừng tối mờ dưới tán cây dày
+> version giữ (SK-170): alt/brief theo ảnh giấy cắt mới của designer.
 > Thay "a curly snail shell" (SK-168 B5, K11: vỏ ốc không liên quan ánh sáng, bé gạt được không cần học). Nền rừng tối mờ đã dạy ở ô Dim forest floor: lá chắn ánh sáng nên không có tia nào xuống tới. Ảnh phải không có tia nắng (nếu có thì đáp án thành mơ hồ). `version` của q3: 1 → 2.
+> version giữ (SK-170): chỉ làm rõ brief ảnh (không cháy sáng); chữ, đáp án không đổi.
 
 #### option q3_underwater
 correct: true

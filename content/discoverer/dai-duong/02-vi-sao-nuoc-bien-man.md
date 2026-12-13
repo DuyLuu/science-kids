@@ -547,24 +547,26 @@ image.alt.vi: Muối trắng đọng thành khối bên một vùng biển rất
 ### q5
 id: 0efc9c97-f2b5-42cf-a9bb-78f07fb83dcd
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Let river water dry up. A tiny bit of salt stays.
-prompt.vi: Để nước sông khô đi. Một chút xíu muối còn lại.
+prompt.en: A river flows into the sea. The salt it carries stays there.
+prompt.vi: Một con sông chảy ra biển. Muối sông mang theo ở lại trong biển.
 image.brief: Dùng lại hình `tray_river` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): river boat countryside Vietnam
 image.alt.en: A river with a small boat
 image.alt.vi: Dòng sông có con đò nhỏ
 answer: true
-hint.en: Think about what rivers carry to the sea.
-hint.vi: Em nghĩ xem sông mang gì ra biển nhé.
-explanation_correct.en: Rivers carry a little salt, so drying leaves a bit.
-explanation_correct.vi: Sông mang một chút muối, nên khi khô còn lại một ít.
-explanation_wrong.en: River water has a little salt. Drying leaves it behind.
-explanation_wrong.vi: Nước sông có một chút muối. Nước khô đi thì muối còn lại.
-feedback_false.en: Rivers carry a little salt, even if they taste fresh.
-feedback_false.vi: Sông vẫn mang một chút muối, dù nước có vị ngọt.
-> DOK 2: áp hai ý vào một tình huống mới: ý chính hai (sông mang một chút muối) và bằng chứng ô Khô đi (nước khô đi, muối ở lại). Câu Đúng, để các câu Đúng/Sai của chủ đề không toàn Sai. Bé chỉ nhớ "nước sông ngọt" sẽ chọn Sai.
-> [CẦN KIỂM] Nước sông khô đi để lại cặn khoáng rất mỏng, trong đó có muối.
+hint.en: Think about where the river's salt ends up.
+hint.vi: Em nghĩ xem muối của sông đi về đâu nhé.
+explanation_correct.en: The salt stays, so the sea became salty.
+explanation_correct.vi: Muối ở lại trong biển, nên biển mặn dần.
+explanation_wrong.en: Rivers carry salt to the sea. It stays there.
+explanation_wrong.vi: Sông mang muối ra biển. Muối ở lại đó.
+feedback_false.en: The salt does not leave. It stays in the sea.
+feedback_false.vi: Muối không đi đâu cả. Muối ở lại trong biển.
+> DOK 2: áp ý chính hai và ba vào một tình huống (sông đổ ra biển; muối đi đâu). Câu Đúng, để các câu Đúng/Sai của chủ đề không toàn Sai. Bé chỉ nhớ "nước sông ngọt, ít muối" có thể chọn Sai.
+> version 1 thành 2 (SK-170): đổi điều được hỏi. Trước là "Let river water dry up. A tiny bit of salt stays." (Đúng), cùng ý q4 (nước sông khô còn rất ít muối); nay hỏi ý chính ba (muối ở lại trong biển, ô Muối ở lại ví dụ một), còn q4 hỏi lượng muối khi nước khô. Đáp án giữ Đúng; format `true_false` giữ (R3, `topic_quiz_same_sequence`). Hình `tray_river` giữ (sông đổ ra biển, bé thấy được), không ảnh mới. Hai câu EN sáu và bảy từ. K10: ô Muối ở lại (ví dụ một, hai) và ô Từ đất đá; K13: `explanation_correct` có "so".
+> Bảng Đáp án Đúng/Sai ở `_topic.md`: dòng q5 bài 2 đổi chữ câu.
+> [CẦN KIỂM] Muối sông mang ra không bị nước biển "mang đi" đâu khác: một phần lắng xuống đáy biển, một phần nằm trong nước (độ mặn nay gần như không đổi, ghi ở ý chính ba). Chữ cho trẻ chỉ nói "ở lại trong biển".
 
 ### q6
 id: 13269da9-0e51-4cf5-bdf1-1b5080a149fd

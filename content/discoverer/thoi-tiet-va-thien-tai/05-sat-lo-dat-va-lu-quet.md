@@ -275,10 +275,12 @@ type: sort_into_groups
 version: 2
 prompt.en: Sort each clue: typhoon, flood or landslide?
 prompt.vi: Em xếp từng dấu hiệu: bão, lũ hay sạt lở đất?
-messages.start.en: Look closely at each clue. Which event does it show?
-messages.start.vi: Em nhìn kỹ từng dấu hiệu. Hình này cho thấy hiện tượng nào?
-messages.done.en: Great! You can tell typhoons, floods and landslides apart.
-messages.done.vi: Tuyệt! Em phân biệt được bão, lũ và sạt lở đất rồi.
+messages.start.en: Which event does each clue show?
+messages.start.vi: Mỗi dấu hiệu cho thấy hiện tượng nào?
+messages.done.en: Great! You can tell them apart.
+messages.done.vi: Tuyệt! Em phân biệt được rồi.
+> version giữ (SK-170): rút lời mascot EN để bong bóng vừa không cần thu 85% (bản ghi `first cut` hiển thị 40, cần 61 ký tự). `start` "Look closely at each clue. Which event does it show?" (52 ký tự, hai câu) → "Which event does each clue show?" (32 ký tự, sáu từ, một câu; ý "nhìn kỹ" đã nằm ở nhãn thẻ và `feedback`); `done` "Great! You can tell typhoons, floods and landslides apart." (58 ký tự) → "Great! You can tell them apart." (31 ký tự; ba tên hiện tượng đã ở nhãn ba giỏ ngay trên màn). VI giữ nguyên (không ai báo VI vượt; nếu `fit85` VI còn cắt thì rút tiếp, đề xuất "Hình này cho thấy hiện tượng nào?" và "Tuyệt! Em phân biệt được rồi."). **Cần sinh lại clip EN** `start`, `done`; clip VI giữ.
+> SK-170 (phiên chính): VI rút theo EN — `start` "Em nhìn kỹ từng dấu hiệu. Hình này cho thấy hiện tượng nào?" (57) → "Mỗi dấu hiệu cho thấy hiện tượng nào?" (37); `done` "Tuyệt! Em phân biệt được bão, lũ và sạt lở đất rồi." → "Tuyệt! Em phân biệt được rồi."; version giữ.
 > version 1 thành 2 (SK-169): đổi giỏ (hai giỏ → ba giỏ), đổi thẻ; `id` giữ. `prompt` bảy từ; `start` hai câu bốn và năm từ, không nêu tên giỏ; `done` chín từ ("Great!" không tính). Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, ba nhãn giỏ, tám nhãn thẻ, các `feedback` thẻ mới hay đổi). Tên ba giỏ là ba hiện tượng của chủ đề (bài 3, 4, 5); thẻ không có chữ của tên giỏ.
 > Giỏ `tray_slide` giữ khoá, đổi nhãn; `tray_hold` thôi dùng; thêm `tray_storm`, `tray_flood`.
 
@@ -316,9 +318,10 @@ group: tray_flood
 feedback.en: The stream is rising fast. Where will the water go?
 feedback.vi: Con suối đang dâng nhanh. Nước sẽ chảy đi đâu?
 image.brief: [hình vẽ] Giấy cắt cùng nét giỏ Lũ: một con suối nhỏ nước nâu đục đã dâng đầy gần sát mép bờ cỏ, mưa rơi lất phất làm mặt nước gợn tròn; không có nhà, cầu, người, xe, không có chữ; không có đất đá sạt xuống. Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): rain falling swollen brown stream grass banks
-image.alt.en: Rain falling on a swollen brown stream
-image.alt.vi: Mưa rơi trên con suối nước nâu dâng đầy
+image.alt.en: Rain falling on a wide, muddy stream
+image.alt.vi: Mưa rơi trên con suối rộng nước nâu đục
 > version giữ (SK-169): alt theo ảnh (giữ alt cũ; ảnh là hình vẽ giấy cắt).
+> version giữ (SK-170): designer thay ảnh `tray_stream_rain` theo bảng ảnh: nước nâu đục, lòng suối rộng, hai bờ rõ, cùng bảng màu `tray_river_high`. Brief ở trên đã đúng ý; alt đổi "swollen brown stream" → "wide, muddy stream" (tả cái bé thấy: lòng suối rộng, nước đục; "dâng đầy" là suy ra, không phải điều nhìn thấy). **Designer đối chiếu alt với ảnh cuối cùng**; nếu ảnh khác thì sửa alt, không sửa nhãn.
 > SK-169 vòng 2 (12/12, L1): thay thẻ `tray_hill_rain` ("Rain on far mountains"). Thẻ cũ dùng ảnh mưa phủ mờ đồi, trùng đáp án đúng q1 (mưa lớn làm đồi sạt) mà bé phải bỏ vào giỏ Lũ, nên nhập nhằng với giỏ Sạt lở; ảnh không thấy "xa". Thẻ mới chỉ có dòng nước dâng trong lòng suối: chỉ hợp giỏ Lũ (ô "Flood", ví dụ hai: sông đầy nước), không có đồi, không có đất đổ, không có gió xoáy, không có cảnh hư hại. Khác thẻ `tray_river_high` (sông lớn dâng giữa đồng) bằng cỡ nước (suối nhỏ) và có mưa đang rơi. Phân bố giữ 3 · 3 · 2. Feedback hai câu, năm từ và bảy từ. **Cần designer tìm ảnh/vẽ mới `tray.tray_stream_rain`.** Chữ mới cần clip EN và VI (nhãn, `feedback`, `alt` nếu có tiếng).
 
 #### item tray_bare_hill
@@ -328,8 +331,9 @@ group: tray_slide
 feedback.en: No roots here. What keeps this hillside in place?
 feedback.vi: Ở đây không có rễ cây. Cái gì níu sườn đồi?
 image.brief: [hình vẽ] Giấy cắt cùng nét bảng: một sườn đồi trơ đất nâu, có vài rãnh xói, gần như không còn cây cỏ, chỉ lác đác vài gốc cây thấp, trời xám, nhìn từ xa; không tuyết, không máy móc, người, nhà, không có chữ; chưa có vết sạt lở (khác ảnh ô "Sạt lở đất"). Từ khoá tìm ảnh (EN): bare eroded hillside no trees
-image.alt.en: A bare hillside with no trees
-image.alt.vi: Sườn đồi trọc không có cây
+image.alt.en: A steep, bare hillside with no trees
+image.alt.vi: Sườn đồi dốc trọc, không có cây
+> version giữ (SK-170): designer thay ảnh `tray_bare_hill` theo bảng ảnh: sườn dốc trọc, không còn gò tròn (gò tròn trông như đống đất, không thấy "dốc"). Alt thêm "steep" · "dốc" vì dốc là điều làm đất dễ sạt (ô Học "Landslide"). **Designer đối chiếu alt với ảnh cuối cùng**; nếu ảnh khác thì sửa alt.
 
 #### item tray_typhoon
 label.en: Clouds spinning over the sea

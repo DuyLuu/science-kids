@@ -202,20 +202,12 @@
       "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
     },
     "q3.q3_floor": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Fallen_wood_on_a_hardwood_forest_floor_under_green_canopy,_Potawatomi_State_Park,_Wisconsin.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Fallen_wood_on_a_hardwood_forest_floor_under_green_canopy%2C_Potawatomi_State_Park%2C_Wisconsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Fallen wood on a hardwood forest floor under green canopy, Potawatomi State Park, Wisconsin",
-      "author": "Z3lvs",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.2,
-        "top": 0,
-        "width": 0.6,
-        "height": 1
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang.q3.q3_floor.jpg",
+        "method": "drawn"
       },
-      "note": "SK-168 (designer 12/12): khoá mới q3_floor: nền rừng lá rộng có tán xanh che, ánh sáng tản, không có tia nắng nào; khác explore_forest, arrange_floor, arrange_shade. Cắt dọc 4:5 giữa ảnh (8064×6048, CC0). Không tối hẳn: ảnh trời râm. Alt đề xuất: EN «A shady forest floor with no sunbeams» · VI «Nền rừng rợp bóng, không có tia nắng»."
+      "title": "A dim forest floor under thick trees",
+      "note": "SK-170 (designer 13/12): thay ảnh Commons (nền rừng quá sáng, trời lộ) bằng giấy cắt style E, sk170-r1.mjs, 4:5 800x1000: nền rừng tối mờ, thân cây sẫm, lá khô, khúc gỗ đổ và dương xỉ; không tia nắng, không mảng trời."
     },
     "q3.q3_underwater": {
       "source": "Wikimedia Commons",

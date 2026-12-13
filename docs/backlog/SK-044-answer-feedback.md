@@ -1,6 +1,6 @@
 # SK-044 · Lời giải thích khi chọn sai (để chọn lại) và khi chọn đúng (hiểu thêm), theo lứa tuổi
 
-Trạng thái: in_progress · Ngày: 2026-11-13 · Phụ trách: content-editor, dev, ios-dev · Tester: tester
+Trạng thái: done (pm đóng 13/12/2026, P4 dòng 30: schema/cli 13/11, app 13/11 (`QuizItem` đọc `feedback`, `HintNote`, lời giải thích tự đọc); luật chữ theo tuổi nằm trong `content/TEMPLATE.md` và rubric K1–K16, cả 228 bài đã soạn lại theo đó ở SK-125. Không còn việc agent) · Ngày: 2026-11-13 · Phụ trách: content-editor, dev, ios-dev · Tester: tester
 Nguồn: Duy 13/11 ("phần giải thích khi chọn 1 đáp án sai, cần giải thích để cho trẻ chọn lại … kể cả sau khi chọn đúng … cần có phần giải thích thêm để trẻ hiểu rõ. dùng ngôn ngữ phù hợp vs từng lứa tuổi")
 
 ## Mục tiêu

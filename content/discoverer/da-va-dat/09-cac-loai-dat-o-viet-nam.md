@@ -667,9 +667,10 @@ term.en: red soil
 term.vi: đất đỏ ba-dan
 example.en: Red soil forms from old lava rock.
 example.vi: Đất đỏ ba-dan hình thành từ đá dung nham xưa.
-image.brief: Dùng lại hình `tray_red_soil` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): red soil field Vietnam basalt
-image.alt.en: Red soil on a dirt path
-image.alt.vi: Đất đỏ trên đường đất
+image.brief: [hình vẽ] Giấy cắt style E, khung 4:3: lát cắt cỏ, đất đỏ có hạt vón, dưới là đá gốc sẫm nứt khối. Chỉ khối Từ mới; các chỗ mượn `tray_red_soil` khác giữ.
+image.alt.en: Red soil lying on dark rock
+image.alt.vi: Đất đỏ nằm trên lớp đá sẫm
+> version giữ (SK-170): alt/brief theo ảnh giấy cắt mới của designer.
 > SK-063: câu ví dụ cũ "Coffee grows on red soil in the Central Highlands." nói cây trồng, chỉ có ví dụ Việt Nam; câu mới nói nguồn gốc. Chạy lại `tts`.
 
 ### sandy_soil

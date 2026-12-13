@@ -124,7 +124,7 @@ image.alt.vi: Vỏ cây sần sùi, nứt nẻ chụp gần
 ### explore
 id: 85ecb5dd-b893-4131-af92-faa459a3d467
 type: explore_groups
-version: 2
+version: 3
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -135,8 +135,10 @@ label.vi: Tiếng vọng là gì?
 color: cham
 sentence.en: Sound can bounce off a wall, like a ball.
 sentence.vi: Âm thanh có thể dội lại từ vách, như quả bóng.
-fact.en: A shout in a big, empty room can come back.
-fact.vi: Tiếng hét trong căn phòng lớn, trống trải có thể vọng lại.
+fact.en: A bat's click hits a wall and comes back.
+fact.vi: Tiếng lách cách của dơi chạm vào vách rồi dội lại.
+> SK-170 vòng 2 (13/12): `explore` `version` 2 thành 3 (`fact` đổi nghĩa: từ tiếng hét trong phòng sang tiếng lách cách của dơi). `fact` đổi từ căn phòng sang cảnh trong ảnh giấy cắt (dơi, vòng âm thanh dội về từ vách đá) để chữ và hình cùng một cảnh; ý vẫn là "âm thanh dội lại khi gặp vách cứng". 9 từ EN. Cần clip EN và VI cho `fact` của ô. Không trùng `fact` ô Bat (hàng trăm côn trùng mỗi đêm).
+> [CẦN KIỂM] Dơi ăn côn trùng phát tiếng kêu rất cao (người không nghe), tiếng đó chạm vật cứng rồi dội lại; bài dùng "tiếng lách cách" như ví dụ ô này (Sườn: dơi và cá heo dùng tiếng dội để tìm đường và mồi). Nguồn (chưa mở): Encyclopaedia Britannica, "Echolocation"; BBC Bitesize KS3 "Reflection of sound".
 > SK-168 (C7): `fact` cũ (tiếng dơi quá cao, người không nghe) lệch ý ô (âm thanh dội lại, tiếng vọng). `fact` mới nói đúng ý ô bằng cảnh quen, không trùng ví dụ ô (dơi, bướm đêm) và không trùng bài 7 (hang, núi). Ảnh ô là hình giấy cắt dơi và vách đá; `fact` nói về căn phòng nên không tả ảnh, chấp nhận vì `fact` đứng cạnh câu chính "âm thanh dội lại từ vách". `version` giữ (SK-168): chỉ đổi `fact`.
 > [CẦN KIỂM] Tiếng hét trong căn phòng lớn, trống, tường cứng (hội trường, nhà thờ, phòng tập) dội lại thành tiếng vọng. Nguồn (chưa mở): BBC Bitesize KS3 "Reflection of sound"; Encyclopaedia Britannica, "Echo".
 > [CẦN KIỂM] So sánh mới (K4): âm thanh dội lại từ vách giống quả bóng nảy lại khỏi tường. Chỗ khác thật: âm thanh không phải vật, nhưng cũng "bật" lại khi gặp vách cứng; ví dụ dưới nói rõ đó là tiếng vọng. Nguồn (chưa mở): BBC Bitesize KS3 "Reflection of sound"; Encyclopaedia Britannica, "Echo".

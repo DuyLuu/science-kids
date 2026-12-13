@@ -567,34 +567,34 @@ image.alt.vi: Dòng sông rộng gợn sóng
 ### q6
 id: 203a49f5-15f9-4f0e-bed6-971dabf39c0e
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: sea_turtles_live_on_beach
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: I saw sea turtles on the beach. They must live there.
-statement.vi: Mình thấy rùa biển trên bãi cát. Chắc chúng sống ở đó.
+statement.en: I saw a sea turtle on the beach. Mothers come ashore to lay eggs.
+statement.vi: Mình thấy một con rùa biển trên bãi cát. Rùa mẹ lên bờ để đẻ trứng.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `q4_mother`. Từ khoá tìm ảnh (EN): green sea turtle nesting crawling beach
 image.alt.en: A big turtle crawling up the sand
 image.alt.vi: Con rùa lớn bò lên bãi cát
 hint.en: Think why a turtle would come onto the sand.
 hint.vi: Em nghĩ xem vì sao một con rùa lại lên bãi cát nhé.
-explanation_correct.en: Sea turtles live at sea. So mothers come ashore only to lay eggs.
-explanation_correct.vi: Rùa biển sống ngoài biển. Nên chỉ rùa mẹ lên bờ để đẻ trứng.
-explanation_wrong.en: Sea turtles spend almost all their lives at sea.
-explanation_wrong.vi: Rùa biển sống gần như cả đời ngoài biển.
-feedback_true.en: Those turtles were mothers nesting, or new babies.
-feedback_true.vi: Những con rùa đó là rùa mẹ lên đẻ trứng, hoặc rùa con mới nở.
-> DOK 3: bắt lỗi một suy luận từ điều thấy được (thấy rùa trên bãi cát nên nghĩ rùa sống ở đó). Hình câu hỏi là điều Na thấy (rùa mẹ bò lên bãi cát), không phải bằng chứng bác lời Na.
-> `explanation_correct` đúng chữ `correction` của key ở `_topic.md` (năm và tám từ EN), đứng một mình được. SK-148 vòng 3: cả hai thêm "So" cho có lý do (K13), `version` giữ.
+explanation_correct.en: Na is right. Sea turtles live at sea. So mothers come ashore only to lay eggs.
+explanation_correct.vi: Na nói đúng. Rùa biển sống ngoài biển. Nên chỉ rùa mẹ lên bờ để đẻ trứng.
+explanation_wrong.en: Na is right. Mothers come ashore to lay eggs.
+explanation_wrong.vi: Na nói đúng. Rùa mẹ lên bờ để đẻ trứng.
+feedback_false.en: Those turtles were mothers nesting, or new babies.
+feedback_false.vi: Những con rùa đó là rùa mẹ lên đẻ trứng, hoặc rùa con mới nở.
+> DOK 3: Na nói điều đúng mà bé hay nghĩ sai (SK-170, 13/12): Na thấy rùa trên bãi cát và nói đúng lý do rùa lên bờ (rùa mẹ đẻ trứng). Bé còn giữ ý "rùa thấy trên bãi thì sống ở bãi" sẽ nghĩ Na nói sai và chọn "Na chưa đúng". Hình câu hỏi là điều Na thấy (rùa mẹ bò lên bãi cát), không phải bằng chứng.
+> version 1 thành 2 (SK-170): đổi `answer` false → true; lời Na trước là "I saw sea turtles on the beach. They must live there." (Sai), để Quiz `dai-duong` bớt lệch về Sai. Lời Na hai câu, tám và sáu từ EN. `feedback_true` đổi thành `feedback_false` (cùng chữ, nay hiện khi bé chọn "Na chưa đúng"). `explanation_correct` thêm "Na is right." (K13 giữ: "So" giữ lý do; mỗi câu ≤ 10 từ EN). K11: bỏ "must". Ý đã dạy ở ý chính ba và ô `explore_turtle`; không sự kiện mới.
 
 ## Từ vựng
 
