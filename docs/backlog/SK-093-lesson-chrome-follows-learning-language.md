@@ -1,6 +1,6 @@
 # SK-093 · Chữ khung màn bài học theo chế độ học; nhãn VoiceOver thẻ thưởng song ngữ
 
-Trạng thái: done (13/12; commit HASH) · Ngày: 2026-12-01 · Phụ trách: content-editor (duyệt chuỗi) → dev (`ui-voice` nếu có câu đọc mới) → ios-dev · Tester: tester
+Trạng thái: done (13/12; commit `652e859`) · Ngày: 2026-12-01 · Phụ trách: content-editor (duyệt chuỗi) → dev (`ui-voice` nếu có câu đọc mới) → ios-dev · Tester: tester
 Nguồn: `docs/tasks.md` mục 4 (SK-070 "Nghiệm thu PM lô 1" mục 4: phương án A/B/C, PM đề xuất B); nhãn VoiceOver thẻ thưởng ghép câu VI với tên EN ("Sticker mới: Sunrise…", SK-061, SK-058 n7). Mã SK-092 gộp vào đây.
 
 ## Quyết định (PM 01/12, chế độ tự chạy)
