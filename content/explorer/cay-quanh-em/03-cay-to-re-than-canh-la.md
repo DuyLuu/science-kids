@@ -466,8 +466,8 @@ correct: true
 label.en: branches
 label.vi: cành cây
 image.brief: Dùng lại hình `mango_card` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): mango tree fruit
-image.alt.en: Mangoes on a tree
-image.alt.vi: Những quả xoài trên cây
+image.alt.en: Mangoes hanging among green leaves
+image.alt.vi: Xoài treo lủng lẳng giữa lá xanh
 
 #### option q5_trunk
 correct: false

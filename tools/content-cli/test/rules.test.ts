@@ -310,7 +310,9 @@ describe("content/rules.json", () => {
 
   for (const group of AGE_GROUPS) {
     test(`${group}.authoring trùng bảng Đặc tả của SK-026`, () => {
-      assert.deepEqual(rules![group]!.authoring, AUTHORING[group]);
+      // SK-175: choice_alt_function_words is a word list for the choice_alt_* warnings, not a SK-026 number; tested in age-rules.test.ts.
+      const { choice_alt_function_words: _words, ...table } = rules![group]!.authoring as Record<string, unknown>;
+      assert.deepEqual(table, AUTHORING[group]);
     });
   }
 

@@ -425,8 +425,8 @@ correct: true
 label.en: yellow mango
 label.vi: xoài vàng
 image.brief: [ảnh] Hai quả xoài chín vàng rõ trên nền trắng, chụp gần; không người, không chữ; khác ảnh ô See. Ảnh designer chọn: "Alphonso Ripe Mango from north India" (Wikimedia Commons, umstwit, CC BY 2.0), crop 741×436. Từ khoá tìm ảnh (EN): ripe yellow mangoes white background
-image.alt.en: Two ripe yellow mangoes
-image.alt.vi: Hai quả xoài chín vàng trên nền trắng
+image.alt.en: Two yellow mangoes on a white background
+image.alt.vi: Hai quả xoài màu vàng trên nền trắng
 
 ### q4
 id: 0b7117ae-5db8-40e4-9443-befba9540865

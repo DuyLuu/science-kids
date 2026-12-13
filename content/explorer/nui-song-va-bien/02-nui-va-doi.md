@@ -353,8 +353,8 @@ correct: true
 label.en: mountain
 label.vi: ngọn núi
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
-image.alt.en: A tall, steep mountain
-image.alt.vi: Ngọn núi cao, sườn dốc đứng
+image.alt.en: Tall land with a pointed top and steep sides
+image.alt.vi: Khối đất cao, đỉnh nhọn, sườn dốc đứng
 
 #### option q1_fields
 correct: false

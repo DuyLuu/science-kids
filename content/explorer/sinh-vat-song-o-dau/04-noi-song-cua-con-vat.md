@@ -73,8 +73,8 @@ correct: true
 label.en: dry leaf
 label.vi: lá khô
 image.brief: Dùng lại hình `explore_dead` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
-image.alt.en: A dry fallen leaf
-image.alt.vi: Chiếc lá khô vừa rụng
+image.alt.en: A brown leaf lying on the ground
+image.alt.vi: Lá màu nâu nằm trên đất
 
 ### w2
 id: 916fcc4c-2e37-498f-957c-af8319c95920

@@ -527,7 +527,7 @@ label.en: fennec fox
 label.vi: cáo fennec
 image.brief: Dùng lại hình `explore_fennec`. Từ khoá tìm ảnh (EN): Vulpes zerda
 image.alt.en: A sandy-coloured fox
-image.alt.vi: Con cáo màu cát
+image.alt.vi: Con vật màu cát, đôi tai to
 
 ### q6
 id: 75305184-5957-4458-9eca-0966519ad164

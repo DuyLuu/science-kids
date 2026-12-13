@@ -422,8 +422,8 @@ correct: true
 label.en: cabbage leaf
 label.vi: lá cải
 image.brief: Dùng lại hình `tray_cabbage` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): green cabbage leaf vegetable garden
-image.alt.en: A green cabbage leaf
-image.alt.vi: Lá cải xanh
+image.alt.en: A broad green leaf with pale veins
+image.alt.vi: Một chiếc lá xanh to, có gân nhạt
 
 #### option q3_nest
 correct: false

@@ -61,6 +61,8 @@ export type Authoring = {
   play_message_max_chars?: { en: number; vi: number };
   /** SK-069: alt.en word limit (alt_words_en); absent = ALT_MAX_WORDS_EN (10). */
   alt_max_words_en?: number;
+  /** SK-175: function words left out when choice_alt_reveals_prompt compares alt with prompt (Explorer only); absent = the three choice_alt_* warnings are not checked. */
+  choice_alt_function_words?: BilingualWords;
   /** SK-084: false turns the four hint_* warnings off; absent = on. */
   hint_warnings?: boolean;
   /** SK-069: false turns key_point_picture off; absent = on. */

@@ -503,7 +503,7 @@ label.en: stars
 label.vi: các vì sao
 image.brief: Dùng lại hình `explore_twinkle`. Từ khoá tìm ảnh (EN): bright stars night sky
 image.alt.en: Bright dots on dark purple
-image.alt.vi: Chấm sáng trên nền tím thẫm
+image.alt.vi: Những chấm rực rỡ trên nền tím thẫm
 
 ### q5
 id: f9697546-e111-45be-8dc9-ff16fc3ff112

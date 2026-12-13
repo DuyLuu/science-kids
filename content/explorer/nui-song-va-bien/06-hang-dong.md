@@ -471,7 +471,7 @@ label.en: stalactites
 label.vi: nhũ đá
 image.brief: Dùng lại hình `explore_rock_icicles`. Từ khoá tìm ảnh (EN): stalactites cave
 image.alt.en: Long, pointy rocks pointing down
-image.alt.vi: Những khối đá dài, nhọn chĩa xuống
+image.alt.vi: Những khối đá dài, nhọn, treo lơ lửng
 
 ### q4
 id: 56bc975a-5425-4c43-977c-f214bae7b42c
@@ -544,7 +544,7 @@ label.en: stalactites
 label.vi: nhũ đá
 image.brief: [ảnh] **Ảnh mới (SK-164):** nhũ đá thứ hai, **khác `explore_rock_icicles`** (để q3 và q5 không dùng một ảnh): nhiều khối nhũ đá dài, nhọn rủ từ trần hang, thấy rõ đầu nhọn chĩa xuống, chụp trong hang; không người, không tay, không chữ; CC0, PD hoặc CC BY, không AI. Thẻ hai lựa chọn 17:10. `alt` không có chữ "long", "rocks", "pointing", "down" · "dài", "chĩa", "xuống". Từ khoá tìm ảnh (EN): stalactites cave ceiling; hanging stalactites close up
 image.alt.en: Thin, sharp shapes high in a dark cave
-image.alt.vi: Những khối mảnh, nhọn trên cao trong hang tối
+image.alt.vi: Những mũi nhọn mảnh trên cao trong hang tối
 
 #### option q5_cliff
 correct: false

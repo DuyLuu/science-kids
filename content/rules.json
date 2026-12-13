@@ -37,6 +37,10 @@
       "misconception_items": [1, 1],
       "min_formats": 2,
       "max_words_en": 8,
+      "choice_alt_function_words": {
+        "en": ["a", "an", "the", "this", "that", "these", "those", "is", "are", "was", "were", "be", "been", "being", "am", "of", "in", "on", "at", "to", "for", "from", "with", "without", "by", "as", "and", "or", "but", "if", "then", "than", "so", "too", "also", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "it", "its", "they", "them", "their", "he", "she", "his", "her", "you", "your", "we", "our", "i", "my", "there", "here", "what", "which", "who", "whom", "whose", "when", "where", "why", "how", "can", "could", "will", "would", "shall", "should", "may", "might", "must", "do", "does", "did", "done", "have", "has", "had", "not", "no", "yes", "some", "any", "all", "each", "every", "other", "another", "up", "down", "out", "over", "under", "into", "onto", "off", "about", "around", "near", "next", "picture", "photo", "image", "view", "close", "closeup", "side", "top", "bottom", "left", "right", "front", "back", "look", "looks", "looking"],
+        "vi": ["là", "của", "và", "với", "không", "có", "một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "này", "kia", "đó", "nào", "ở", "trên", "dưới", "trong", "ngoài", "cho", "từ", "đến", "tới", "ra", "vào", "bên", "cạnh", "em", "bé", "mình", "thì", "mà", "nhưng", "hay", "hoặc", "khi", "nếu", "rồi", "đang", "được", "bị", "cái", "chiếc", "những", "các", "ảnh", "hình", "chụp", "nhìn", "thấy", "phía", "góc", "nền", "trước", "sau", "giữa", "con", "gì", "thế", "nhé", "theo", "thứ", "tự", "chạm", "chọn", "đâu", "ai", "cùng", "sao", "vậy", "bộ", "rất", "lớn"]
+      },
       "play_message_max_chars": { "en": 66, "vi": 80 }
     },
     "topic": { "min_play_types": 3, "curve": "rising", "required_formats": ["single_choice", "true_false"] }

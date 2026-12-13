@@ -419,8 +419,8 @@ correct: true
 label.en: mangrove
 label.vi: rừng ngập mặn
 image.brief: Dùng lại hình `explore_mangrove`. Từ khoá tìm ảnh (EN): mangrove forest roots mud Vietnam
-image.alt.en: Mangrove trees in the mud
-image.alt.vi: Rừng cây đước trên bùn
+image.alt.en: Tangled roots under tall green trees
+image.alt.vi: Rễ cây chằng chịt dưới tán cây cao
 
 #### option q3_desert
 correct: false
@@ -467,8 +467,8 @@ correct: true
 label.en: mangrove
 label.vi: rừng ngập mặn
 image.brief: [ảnh] Rễ cây đước ở mép nước, rễ chống cong xuống mặt nước; không người, thuyền, nhà, chữ, con vật; crop 5:2; khác `explore_mangrove` (rễ trên bùn lúc nước ròng) ở câu q3 ngay trước. Ảnh đã chọn: File:Mangrove_roots_in_the_Laguna_de_La_Restinga.jpg (Wilfredo Rodríguez, CC0). Từ khoá tìm ảnh (EN): mangrove roots water edge
-image.alt.en: Mangrove roots in the water
-image.alt.vi: Rễ cây đước trong làn nước
+image.alt.en: Curved mangrove roots reaching down
+image.alt.vi: Những chiếc rễ đước cong vươn xuống
 > SK-162: đổi ảnh đáp án từ `explore_mangrove` sang ảnh mới để q3 và q4 liền nhau không dùng chung một ảnh (`twice_in_run`).
 
 #### option q4_swamp

@@ -67,7 +67,7 @@ label.en: under a stone
 label.vi: dưới hòn đá
 image.brief: Dùng lại hình `explore_stone` ở bài `sinh-vat-song-o-dau/nhung-noi-song-nho-xiu`. Từ khoá tìm ảnh (EN): under a rock soil insects worms
 image.alt.en: Damp soil under a stone
-image.alt.vi: Đất ẩm dưới hòn đá
+image.alt.vi: Chỗ ẩm dưới hòn đá
 
 #### option w1_sea
 correct: false

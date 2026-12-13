@@ -337,7 +337,7 @@ label.en: young bean plant
 label.vi: cây đậu con
 image.brief: Dùng lại hình `soil` ở bài `cay-quanh-em/cay-moc-len-tu-hat`. Từ khoá tìm ảnh (EN): bean seedling soil
 image.alt.en: A young bean plant in the soil
-image.alt.vi: Cây đậu con trên đất
+image.alt.vi: Mầm đậu non mọc trên đất
 
 #### option q1_pods
 correct: false

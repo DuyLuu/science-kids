@@ -68,8 +68,8 @@ correct: true
 label.en: flame tree
 label.vi: hoa phượng
 image.brief: Dùng lại hình `explore_summer` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Delonix regia
-image.alt.en: Red flowers on a big tree
-image.alt.vi: Hoa đỏ trên cây to
+image.alt.en: Red petals covering a big tree
+image.alt.vi: Những cánh đỏ phủ kín cây to
 
 #### option w1_peach
 correct: false

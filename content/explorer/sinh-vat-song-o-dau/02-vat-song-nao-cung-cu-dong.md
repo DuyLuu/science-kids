@@ -353,8 +353,8 @@ correct: true
 label.en: carp
 label.vi: cá chép
 image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
-image.alt.en: A carp swimming
-image.alt.vi: Con cá chép đang bơi
+image.alt.en: A carp seen from the side
+image.alt.vi: Con cá chép nhìn từ bên hông
 > Ba con đều là món Chơi bé vừa chạm.
 
 ### q2
@@ -413,8 +413,8 @@ correct: true
 label.en: vine
 label.vi: dây mướp
 image.brief: Dùng lại hình `explore_slow_plants`. Từ khoá tìm ảnh (EN): gourd vine tendril curling bamboo
-image.alt.en: A vine curling around a stick
-image.alt.vi: Ngọn dây leo quấn quanh thanh tre
+image.alt.en: A thin green stem curling round and round
+image.alt.vi: Thân xanh mảnh cuốn tròn nhiều vòng
 
 #### option q3_seedlings
 correct: false

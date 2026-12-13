@@ -465,8 +465,8 @@ correct: true
 label.en: young plants
 label.vi: cây non
 image.brief: Dùng lại hình `explore_plants` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): young vegetable seedlings soil row
-image.alt.en: Young plants in the soil
-image.alt.vi: Cây non mọc trên đất
+image.alt.en: Small green sprouts in the soil
+image.alt.vi: Mầm xanh nhỏ mọc trên đất
 
 #### option q5_stick
 correct: false

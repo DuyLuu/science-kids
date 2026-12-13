@@ -212,6 +212,16 @@
           "type": "integer",
           "minimum": 1
         },
+        "choice_alt_function_words": {
+          "description": "SK-175: từ chức năng (EN, VI; chữ thường) bỏ qua khi choice_alt_reveals_prompt so alt của lựa chọn đúng với prompt. Chỉ Explorer đọc. Thiếu khoá = không kiểm ba mã choice_alt_missing, choice_alt_duplicate, choice_alt_reveals_prompt. content-editor thêm từ vào đây khi gặp báo nhầm do từ chung",
+          "type": "object",
+          "required": ["en", "vi"],
+          "additionalProperties": false,
+          "properties": {
+            "en": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+            "vi": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+          }
+        },
         "hint_warnings": {
           "description": "SK-084: false tắt bốn cảnh báo hint_missing, hint_reveals_answer, hint_too_long, hint_names_position (gợi ý của câu Khởi động và Quiz, mọi nhóm). Thiếu khoá = true (bật)",
           "type": "boolean"

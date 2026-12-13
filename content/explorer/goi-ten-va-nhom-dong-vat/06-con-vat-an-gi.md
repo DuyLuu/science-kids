@@ -579,7 +579,7 @@ label.en: small fish
 label.vi: cá nhỏ
 image.brief: Dùng lại hình `q4_fish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): small fish swimming shallow water
 image.alt.en: Small fish in water
-image.alt.vi: Cá nhỏ dưới nước
+image.alt.vi: Những con vật nhỏ có vây đang bơi
 > Ba lựa chọn đều là ảnh bé đã gặp (bó cỏ và cá nhỏ ở câu q1 và bài một q4, nải chuối ở bài một). Ba ảnh cùng kiểu chụp từ trên xuống.
 
 ## Từ vựng

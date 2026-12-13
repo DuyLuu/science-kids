@@ -321,8 +321,8 @@ correct: true
 label.en: lotus
 label.vi: hoa sen
 image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
-image.alt.en: A lotus flower on a pond
-image.alt.vi: Bông hoa sen trên mặt ao
+image.alt.en: A pink lotus flower in bloom
+image.alt.vi: Bông sen hồng đang nở
 
 #### option q1_fern
 correct: false

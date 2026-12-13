@@ -456,8 +456,8 @@ correct: true
 label.en: walking outside
 label.vi: đi bộ ngoài trời
 image.brief: Dùng lại hình `tray_school` (ba bạn nhỏ đi bộ trên đường làng, nhìn từ sau). Từ khoá tìm ảnh (EN): children walking village road from behind
-image.alt.en: Children walking outside, from behind
-image.alt.vi: Các bạn nhỏ đi bộ ngoài trời, nhìn từ phía sau
+image.alt.en: Children walking on a village road, from behind
+image.alt.vi: Các bạn nhỏ đi bộ trên đường làng, nhìn từ phía sau
 
 ### q5
 id: 9771d1f4-91d7-41b6-b708-76e2e0ef7a1e

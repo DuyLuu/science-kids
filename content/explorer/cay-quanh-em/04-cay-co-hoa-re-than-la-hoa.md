@@ -361,7 +361,7 @@ label.en: ten o'clock flowers
 label.vi: hoa mười giờ
 image.brief: Dùng lại hình `explore_look`. Từ khoá tìm ảnh (EN): Portulaca grandiflora
 image.alt.en: Bright pink petals
-image.alt.vi: Những cánh hoa hồng tươi
+image.alt.vi: Những cánh màu hồng tươi
 > `alt` riêng ở chỗ này (`alt` gốc có chữ "flowers" của câu hỏi). Ảnh, key, `brief` giữ như hình gốc.
 > Sửa 18/11 (SK-051 quyết định 15): ảnh đã chọn là hoa kép màu hồng, không có màu cam; `alt` bỏ "orange"; `explanation_wrong.vi` bỏ "nhiều màu" cho khớp EN "It is bright." và ảnh.
 

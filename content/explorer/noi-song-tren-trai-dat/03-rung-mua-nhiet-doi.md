@@ -465,7 +465,7 @@ label.en: sloth
 label.vi: con lười
 image.brief: Dùng lại hình `explore_trees` (bản crop 5:2 riêng, mục `q4.q4_sloth`). Từ khoá tìm ảnh (EN): Bradypus sloth
 image.alt.en: A sloth hanging from a branch
-image.alt.vi: Con lười treo trên cành cây
+image.alt.vi: Con lười treo mình trên cành
 
 #### option q4_fox
 correct: false

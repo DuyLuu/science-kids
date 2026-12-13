@@ -367,7 +367,7 @@ label.en: raincoat
 label.vi: áo mưa
 image.brief: Dùng lại hình `tray_raincoat`. Từ khoá tìm ảnh (EN): yellow raincoat with hood
 image.alt.en: A yellow raincoat with a hood
-image.alt.vi: Chiếc áo mưa vàng có mũ
+image.alt.vi: Chiếc áo khoác vàng có mũ
 
 #### option q1_tshirt
 correct: false
@@ -447,8 +447,8 @@ correct: true
 label.en: heavy rain
 label.vi: mưa to
 image.brief: Dùng lại hình `explore_rainy`. Từ khoá tìm ảnh (EN): heavy rain house garden
-image.alt.en: Heavy rain falling
-image.alt.vi: Mưa to đang rơi
+image.alt.en: Many drops of water falling hard
+image.alt.vi: Nhiều hạt nước rơi dày từ trên cao
 
 ### q4
 id: 18617641-84c3-42b1-8d77-2ac19786000f
@@ -484,8 +484,8 @@ correct: true
 label.en: sunny day
 label.vi: ngày nắng
 image.brief: Dùng lại hình `tray_sunny` (ảnh giỏ "Sunny": con đường khô dưới nắng, gốc `explore_dry_season` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`). Từ khoá tìm ảnh (EN): sunny dry road
-image.alt.en: A dry road in the sunshine
-image.alt.vi: Con đường khô dưới nắng
+image.alt.en: A reddish dirt road between green trees
+image.alt.vi: Con đường đất đỏ giữa hàng cây xanh
 > SK-162 (11/12): đổi ảnh khỏi `explore_sunny` (ba lần trong lượt Quiz), theo designer vòng 1.
 
 ### q5

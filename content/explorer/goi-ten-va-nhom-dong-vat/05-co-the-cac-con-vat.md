@@ -444,8 +444,8 @@ correct: true
 label.en: bat
 label.vi: con dơi
 image.brief: Dùng lại hình `bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` (từ vựng `bat`: ảnh dơi quả đang bay, cùng ảnh mục `q5_bat` cũ; SK-161 vòng 3: q5 bài đó nay là `q5_rabbit`).
-image.alt.en: A bat flying with open wings
-image.alt.vi: Con dơi đang bay, dang rộng cánh
+image.alt.en: A bat flying through the air
+image.alt.vi: Con dơi đang bay giữa không trung
 > SK-114 vòng 3 (content-editor 01/12, nháp AI): designer thay ảnh dơi treo (`tray_bat`, ảnh dọc, cánh khép, cắt 5:2 không thấy cánh) bằng ảnh dơi quả đang bay dang cánh da (`q5_bat` bài hai); brief và `alt` sửa theo. Ảnh dơi bay cạnh cò bay: cả hai đều đang bay nên tư thế không báo đáp án; bé phải nhìn cánh da và lông vũ. SK-115 (02/12): giữ ảnh (designer không tìm được ảnh dơi bay thấy rõ lông, hợp lệ); lời giải thích nói cánh da thay vì lông.
 
 #### option q4_egret

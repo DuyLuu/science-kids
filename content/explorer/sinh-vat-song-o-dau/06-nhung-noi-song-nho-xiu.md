@@ -73,8 +73,8 @@ correct: true
 label.en: cactus
 label.vi: xương rồng
 image.brief: Dùng lại hình `explore_dry_plants` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`. Từ khoá tìm ảnh (EN): cactus on sand dunes Vietnam
-image.alt.en: A cactus on the sand
-image.alt.vi: Cây xương rồng trên cát
+image.alt.en: A green cactus with sharp spines
+image.alt.vi: Xương rồng xanh có gai nhọn
 > Ảnh xương rồng thấy cát (bằng chứng nhẹ); chấp nhận vì đây là câu nhớ lại DOK 1, và ảnh sen cũng thấy nước ao.
 
 ### w2

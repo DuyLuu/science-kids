@@ -511,7 +511,7 @@ label.en: green mango
 label.vi: quả xoài xanh
 image.brief: Dùng lại hình `tray_green_mango` ở bài `co-the-cua-em/nem-va-so`. Từ khoá tìm ảnh (EN): green mango whole unripe
 image.alt.en: A green mango
-image.alt.vi: Quả xoài xanh
+image.alt.vi: Xoài màu xanh
 
 #### option q5_mustard
 correct: false

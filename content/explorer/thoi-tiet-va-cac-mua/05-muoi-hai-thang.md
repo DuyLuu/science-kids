@@ -70,7 +70,7 @@ label.en: watering can
 label.vi: bình tưới cây
 image.brief: Dùng lại hình `tray_watering_can` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): watering can
 image.alt.en: A watering can
-image.alt.vi: Bình tưới cây
+image.alt.vi: Bình tưới có vòi
 
 #### option w1_raincoat
 correct: false

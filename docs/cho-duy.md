@@ -259,6 +259,10 @@ Luật chạy 01/12 ghi "một simulator (iPhone 16)". Việc iPad còn mở đ�
 - **Khuyến nghị:** (a). App là universal, beta sẽ có người dùng iPad. Gom các việc trên thành một ticket, chạy một lượt iPad.
 - Team không chờ: đang làm SK-175 (không cần simulator).
 
+### 18. SK-175: cho chạy `import` + `tts` (cache) 10 chủ đề Explorer để build lại gói (13/12)
+
+Alt thẻ lựa chọn Explorer đã sửa (55 vị trí), `validate` sạch, tester đạt phần nội dung. Gói chưa build vì `build` đọc JSON ở `content/.build/tts/**` còn alt cũ; cập nhật cần `import` + `tts` EN rồi VI cho 10 chủ đề Explorer (clip có sẵn trong cache, dự kiến không sinh clip mới; dev đếm cache trước/sau). Lệnh này bị chế độ tự động của phiên chặn nên team không tự chạy. Script: `/private/tmp/claude-501/s/235946646309/scratchpad/S175/run.sh` (thư mục tạm, có thể mất). Duy trả lời "cho chạy" hoặc tự chạy.
+
 ## Xác nhận không chặn (team đã làm theo, Duy đổi được)
 
 ### 10. Lộ trình Scientist 9 chủ đề / 65 bài

@@ -359,7 +359,7 @@ label.en: plain
 label.vi: đồng bằng
 image.brief: Dùng lại hình `explore_plain`. Từ khoá tìm ảnh (EN): Mekong Delta fields aerial
 image.alt.en: Fields stretching far away
-image.alt.vi: Ruộng đồng trải dài tít tắp
+image.alt.vi: Những thửa ruộng trải dài tít tắp
 
 #### option q1_sea
 correct: false

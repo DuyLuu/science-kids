@@ -251,7 +251,7 @@ publish: SK-123, đẩy <pack>/remote của build --split lên Cloudflare R2 (AP
 
 validate: kiểm file topic/lesson JSON bằng content-schema, rồi luật soạn theo nhóm tuổi
      (rules.<age_group>.authoring của --rules, SK-026). Mỗi dòng: <file> <JSON pointer> [<mã>] <thông báo>.
-     Cảnh báo (age_dok_order, quiz_hard_run, quiz_last_item_hardest, age_words_en, format_not_rendered) không làm exit 1. Không ghi gì.
+     Cảnh báo (age_dok_order, quiz_hard_run, quiz_last_item_hardest, age_words_en, choice_alt_missing, choice_alt_duplicate, choice_alt_reveals_prompt, format_not_rendered) không làm exit 1. Không ghi gì.
   --rules <file>       luật, mặc định content/rules.json
   --min-app-version <x.y.z>  bản app thấp nhất, mặc định ${DEFAULT_MIN_APP_VERSION} (format_not_rendered)
 

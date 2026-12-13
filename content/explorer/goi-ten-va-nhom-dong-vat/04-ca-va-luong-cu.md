@@ -459,8 +459,8 @@ correct: true
 label.en: frog eggs
 label.vi: trứng ếch
 image.brief: [ảnh] Cận cảnh một đám trứng ếch trong suốt nổi trên mặt nước nông, chụp chéo từ trên xuống, đủ gần để thấy rõ từng chấm đen tròn nằm trong một hạt thạch trong; không có nòng nọc, không có con vật, không có tay người, không có chữ. Từ khoá tìm ảnh (EN): frog spawn eggs water
-image.alt.en: Frog eggs in water
-image.alt.vi: Trứng ếch dưới nước
+image.alt.en: Many tiny black dots inside clear jelly
+image.alt.vi: Nhiều chấm đen nhỏ nằm trong lớp thạch trong
 > Rà chữ tester 12/11 (n6): thẻ trứng cắt cận để thấy chấm trong hạt thạch. Từ 29/11 tối là lựa chọn (thẻ 5:2) và ô mốc bảng Chơi (vuông).
 
 #### option q4_hen_eggs

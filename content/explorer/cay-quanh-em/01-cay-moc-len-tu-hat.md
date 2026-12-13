@@ -417,8 +417,8 @@ correct: true
 label.en: mango tree
 label.vi: cây xoài
 image.brief: Dùng lại hình `explore_big_tree`. Từ khoá tìm ảnh (EN): mango tree
-image.alt.en: A big tree with fruit
-image.alt.vi: Cây to có quả
+image.alt.en: A big round treetop of green leaves
+image.alt.vi: Tán tròn to đầy lá xanh
 > `alt` riêng ở chỗ này; ảnh, key, `brief` giữ như hình gốc.
 
 #### option q5_lotus

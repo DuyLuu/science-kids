@@ -345,7 +345,7 @@ label.en: zebra
 label.vi: ngựa vằn
 image.brief: Dùng lại hình `tray_zebra`. Từ khoá tìm ảnh (EN): zebra Serengeti
 image.alt.en: A zebra on the plain
-image.alt.vi: Ngựa vằn trên đồng rộng
+image.alt.vi: Ngựa vằn đứng giữa vùng đất rộng
 
 #### option q1_sloth
 correct: false

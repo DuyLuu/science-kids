@@ -457,8 +457,8 @@ correct: true
 label.en: mouse
 label.vi: con chuột
 image.brief: Dùng lại hình `w2` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): rice field rat sitting ground
-image.alt.en: A mouse on the ground
-image.alt.vi: Con chuột trên mặt đất
+image.alt.en: A small animal with brown-gray fur
+image.alt.vi: Con vật nhỏ, lông nâu xám
 
 ### q5
 id: 11a0a219-46e7-4a30-a6f7-1623fffc29d4

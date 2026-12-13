@@ -76,7 +76,7 @@ label.en: mustard greens
 label.vi: rau cải
 image.brief: Dùng lại hình `q3_mustard` ở bài `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay`. Từ khoá tìm ảnh (EN): mustard greens
 image.alt.en: Fresh mustard greens
-image.alt.vi: Bó rau cải xanh
+image.alt.vi: Bó cải xanh tươi
 
 ### w2
 id: fb4c8f04-dd76-4937-95d0-c391e683c015

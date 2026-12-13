@@ -349,7 +349,7 @@ label.en: raincoat
 label.vi: áo mưa
 image.brief: Dùng lại hình `tray_raincoat` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): yellow raincoat with hood
 image.alt.en: A yellow raincoat with a hood
-image.alt.vi: Chiếc áo mưa vàng có mũ
+image.alt.vi: Chiếc áo khoác vàng có mũ
 
 #### option q1_can
 correct: false

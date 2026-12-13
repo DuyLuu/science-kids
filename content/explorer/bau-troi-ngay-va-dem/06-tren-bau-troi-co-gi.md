@@ -401,7 +401,7 @@ label.en: Moon
 label.vi: Mặt Trăng
 image.brief: Dùng lại hình `explore_full` ở bài `bau-troi-ngay-va-dem/mat-trang-doi-hinh`. Từ khoá tìm ảnh (EN): full moon over trees
 image.alt.en: A bright white disc in a dark sky
-image.alt.vi: Đĩa trắng sáng trên trời tối
+image.alt.vi: Đĩa trắng sáng trên nền tối
 
 ### q2
 id: f6c00fc8-d660-4d83-8223-ed6a026992d7
@@ -528,8 +528,8 @@ correct: true
 label.en: sunrise
 label.vi: Mặt Trời mọc
 image.brief: Dùng lại hình `explore_sunrise` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): misty sunrise rice field
-image.alt.en: A pink sky over the fields
-image.alt.vi: Trời hồng trên cánh đồng
+image.alt.en: Pink light behind bamboo over the fields
+image.alt.vi: Ánh hồng sau rặng tre trên cánh đồng
 
 #### option q5_owl
 correct: false

@@ -81,8 +81,8 @@ correct: true
 label.en: flame tree leaf
 label.vi: lá phượng
 image.brief: Dùng lại hình `explore_flame_leaf` ở bài `cay-quanh-em/la-cay-nhieu-hinh-nhieu-co`. Từ khoá tìm ảnh (EN): Delonix regia leaves
-image.alt.en: Feathery green leaves
-image.alt.vi: Lá xanh như lông chim
+image.alt.en: Soft green parts like bird feathers
+image.alt.vi: Những phần xanh mềm như lông chim
 > `alt` riêng ở chỗ này (`alt` gốc "A leaf made of tiny leaves" có chữ của câu hỏi). Ảnh, key, `brief` giữ như hình gốc.
 
 ### w2

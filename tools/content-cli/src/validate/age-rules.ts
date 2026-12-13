@@ -60,6 +60,9 @@ export type IssueCode =
   | "hint_too_long"
   | "hint_names_position"
   | "alt_words_en"
+  | "choice_alt_missing"
+  | "choice_alt_duplicate"
+  | "choice_alt_reveals_prompt"
   | "key_point_picture"
   | "cover_image_unknown"
   | "cover_image_alt_missing"
@@ -149,6 +152,10 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   hint_names_position: "warning",
   // SK-069: VoiceOver text of a picture, and the picture of each key point on Tổng kết.
   alt_words_en: "warning",
+  // SK-175: `alt` of Explorer single_choice cards, which VoiceOver reads before the child answers.
+  choice_alt_missing: "warning",
+  choice_alt_duplicate: "warning",
+  choice_alt_reveals_prompt: "warning",
   key_point_picture: "warning",
   // Topic list thumbnail (design/play-ui/topic-lessons-spec.md 2.4-2.5): frontmatter cover_image names
   // an image key the lesson does not have. An error: build could not fill the asset.
@@ -195,6 +202,9 @@ export const ARCHIVED_SKIPS: ReadonlySet<IssueCode> = new Set([
   "image_reuse_target_missing",
   "play_legacy_tray",
   "alt_words_en",
+  "choice_alt_missing",
+  "choice_alt_duplicate",
+  "choice_alt_reveals_prompt",
   "key_point_picture",
   // SK-084: content-editor fixes hints when a lesson is opened again; archived lessons are not.
   "hint_missing",
@@ -421,6 +431,8 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
     if (authoring && authoring.hint_warnings !== false) for (const lesson of own) checkHints(lesson, authoring?.max_words_en, group, push);
     // SK-069: on by default (rules.json can turn them off); not checked without authoring, like the other age rules.
     if (authoring) for (const doc of [topic, ...own]) checkAltWords(doc, authoring.alt_max_words_en ?? ALT_MAX_WORDS_EN, push);
+    // SK-175: Explorer only, and only when rules.json lists the function words.
+    if (group === "explorer" && authoring?.choice_alt_function_words) for (const lesson of own) checkChoiceAlts(lesson, authoring.choice_alt_function_words, push);
     if (authoring && authoring.key_point_picture !== false) for (const lesson of own) checkKeyPoints(lesson, push);
   }
   return issues;
@@ -1369,6 +1381,90 @@ function checkAltWords(doc: AgeDoc, max: number, push: Push) {
   for (const ref of refsOf(doc)) {
     const n = altWords(ref.image.alt.en);
     if (n > max) push(doc, `${ref.pointer}/alt/en`, "alt_words_en", `alt.en của hình ${ref.key} ${n} từ (từ có gạch nối tính hai), tối đa ${max}: "${ref.image.alt.en}" (SK-069)`);
+  }
+}
+
+type AltEntry = Entry & { image?: { alt?: { en?: string; vi?: string } } };
+
+/** SK-175: alt compared for choice_alt_duplicate: lower case, white space collapsed, no final full stop. */
+const altKey = (text: string) => text.trim().replace(/\s+/g, " ").replace(/\.$/, "").toLowerCase();
+
+/** SK-175: EN content words of a text: whole words of 3+ letters, function words out, plural/-ing cut (stemEn). */
+function contentWordsEn(text: string, stop: ReadonlySet<string>): Set<string> {
+  const out = new Set<string>();
+  for (const raw of text.toLowerCase().replace(/-/g, " ").match(/[a-z']+/g) ?? []) {
+    const word = raw.replace(/^'+|'+$/g, "");
+    if (word.length >= 3 && !stop.has(word)) out.add(stemEn(word));
+  }
+  return out;
+}
+
+/**
+ * SK-175: canonical form so singular and plural meet: -ies -> y, -ves -> f, -fe -> f, -es after s/x/z/ch/sh dropped,
+ * other -s (not -ss, -us, -is) dropped, -ing dropped, then a final silent "e" dropped (house/houses -> hous, leaves/leaf -> leaf).
+ */
+export function stemEn(word: string): string {
+  let w = word;
+  if (w.endsWith("ies") && w.length > 4) w = `${w.slice(0, -3)}y`;
+  else if (w.endsWith("ves") && w.length > 4) w = `${w.slice(0, -3)}f`;
+  else if (/(?:ses|xes|zes|ches|shes)$/.test(w) && w.length > 4) w = w.slice(0, -2);
+  else if (w.endsWith("s") && !/(?:ss|us|is)$/.test(w) && w.length > 3) w = w.slice(0, -1);
+  if (w.endsWith("ing") && w.length > 5) w = w.slice(0, -3);
+  if (w.endsWith("fe") && w.length > 3) w = `${w.slice(0, -2)}f`;
+  else if (w.endsWith("e") && w.length > 3) w = w.slice(0, -1);
+  return w;
+}
+
+/** SK-175: VI units: every syllable of 2+ letters that is not a function word, plus every pair of neighbouring syllables. */
+function unitsVi(text: string, stop: ReadonlySet<string>): Set<string> {
+  const tokens = text.toLowerCase().match(/\p{L}+/gu) ?? [];
+  const out = new Set<string>();
+  for (const token of tokens) if (!stop.has(token) && [...token].length >= 2) out.add(token);
+  for (let i = 0; i + 1 < tokens.length; i++) out.add(`${tokens[i]} ${tokens[i + 1]}`);
+  return out;
+}
+
+/**
+ * SK-175 (SK-054 alt scan): `alt` of the picture of an option of an Explorer single_choice (Khởi động and Quiz);
+ * the app has VoiceOver read it before the child answers (ChoiceAccessibility). Warnings:
+ * - choice_alt_missing: an option with a picture whose alt.en or alt.vi is blank.
+ * - choice_alt_duplicate: two options of one question with the same alt (EN and VI apart, folded by altKey).
+ * - choice_alt_reveals_prompt: the alt of the right option has a content word of the same-language prompt that
+ *   the alt of every wrong option lacks (EN stemmed, VI single syllables and syllable pairs, function words of
+ *   rules authoring.choice_alt_function_words left out).
+ */
+function checkChoiceAlts(lesson: AgeDoc, words: { en: string[]; vi: string[] }, push: Push) {
+  const stop = { en: new Set(words.en.map((w) => w.toLowerCase())), vi: new Set(words.vi.map((w) => w.toLowerCase())) };
+  for (const section of SECTIONS) {
+    ((lesson.data[section.field] ?? []) as (QuizItem & { prompt?: { en?: string; vi?: string } })[]).forEach((item, i) => {
+      if (item.format !== "single_choice" || !item.options) return;
+      const options = item.options as AltEntry[];
+      const where = (j: number, lang: "en" | "vi") => `/${section.field}/${i}/options/${j}/image/alt/${lang}`;
+      const alt = (option: AltEntry, lang: "en" | "vi") => option.image?.alt?.[lang]?.trim() ?? "";
+      for (const lang of ["en", "vi"] as const) {
+        options.forEach((option, j) => {
+          if (option.image !== undefined && alt(option, lang) === "") push(lesson, where(j, lang), "choice_alt_missing", `câu ${item.key} (${section.name}), lựa chọn ${option.key}: thiếu alt.${lang}; VoiceOver đọc alt của thẻ ảnh trước khi bé trả lời (SK-175)`);
+        });
+        const seen = new Map<string, number[]>();
+        options.forEach((option, j) => {
+          const text = alt(option, lang);
+          if (text !== "") seen.set(altKey(text), [...(seen.get(altKey(text)) ?? []), j]);
+        });
+        for (const same of seen.values()) {
+          if (same.length < 2) continue;
+          for (const j of same) push(lesson, where(j, lang), "choice_alt_duplicate", `câu ${item.key} (${section.name}), lựa chọn ${options[j]!.key}: alt.${lang} giống alt của ${same.filter((k) => k !== j).map((k) => options[k]!.key).join(", ")}: "${alt(options[j]!, lang)}"; mỗi thẻ tả điều riêng của hình (SK-175)`);
+        }
+        const prompt = item.prompt?.[lang] ?? "";
+        const promptUnits = lang === "en" ? contentWordsEn(prompt, stop.en) : unitsVi(prompt, stop.vi);
+        const unitsOf = (option: AltEntry) => (lang === "en" ? contentWordsEn(alt(option, lang), stop.en) : unitsVi(alt(option, lang), stop.vi));
+        const wrong = options.filter((option) => option.correct !== true && alt(option, lang) !== "").map(unitsOf);
+        options.forEach((option, j) => {
+          if (option.correct !== true || alt(option, lang) === "") return;
+          const leaked = [...unitsOf(option)].filter((unit) => promptUnits.has(unit) && !wrong.some((other) => other.has(unit))).sort();
+          if (leaked.length > 0) push(lesson, where(j, lang), "choice_alt_reveals_prompt", `câu ${item.key} (${section.name}), lựa chọn đúng ${option.key}: alt.${lang} "${alt(option, lang)}" nói lại chữ của prompt mà alt của lựa chọn sai không có (${leaked.map((unit) => `"${unit}"`).join(", ")}); prompt.${lang}: "${prompt}". Tả điều nhìn thấy, không lặp câu hỏi (SK-175)`);
+        });
+      }
+    });
   }
 }
 

@@ -9,6 +9,7 @@ import path from "node:path";
 import { after, before, describe, test } from "node:test";
 import { validateDocuments } from "@science-kids/content-schema/validate";
 import { imageRefs } from "../src/images/slots.ts";
+import { stemEn } from "../src/validate/age-rules.ts";
 import { loadRules } from "../src/build/rules.ts";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
 import { checkAgeRules, reuseLookupOf, correctSpreadLimit, countWords, EXPLORER_ARRANGE_MAX_SLOTS, labelWords, FACT_NUMBER_RULES, FACT_UNITS_VI, factDegreesVi, factNumbers, factUnits, factUnitsVi, formatIssue, ISSUE_LEVELS, sameWord, sentencesOf, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
@@ -39,7 +40,7 @@ const run = (...args: string[]) => {
 const LESSON1 = [path.relative(CLI_ROOT, TOPIC_FILE), path.relative(CLI_ROOT, LESSON_FILE)];
 
 describe("bảng mã và bảng format → bản app", () => {
-  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033, 1 mã dùng lại hình liên bài (SK-071), 2 mã của SK-047, 5 mã fact của SK-070/SK-076, 6 mã Chơi của SK-071/SK-078/SK-079, 4 mã arrange_board của SK-080, 4 mã hint của SK-084 và 2 mã của SK-069 và 2 mã nhịp quiz của SK-174, đúng mức", () => {
+  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033, 1 mã dùng lại hình liên bài (SK-071), 2 mã của SK-047, 5 mã fact của SK-070/SK-076, 6 mã Chơi của SK-071/SK-078/SK-079, 4 mã arrange_board của SK-080, 4 mã hint của SK-084 và 2 mã của SK-069 và 2 mã nhịp quiz của SK-174 và 3 mã choice_alt_* của SK-175, đúng mức", () => {
     assert.deepEqual(ISSUE_LEVELS, {
       age_rules_missing: "error",
       age_format_not_allowed: "error",
@@ -97,6 +98,9 @@ describe("bảng mã và bảng format → bản app", () => {
       hint_names_position: "warning",
       // SK-069: alt.en length, key point pictures of Tổng kết.
       alt_words_en: "warning",
+      choice_alt_missing: "warning",
+      choice_alt_duplicate: "warning",
+      choice_alt_reveals_prompt: "warning",
       key_point_picture: "warning",
       // Topic list thumbnails (topic-lessons-spec 2.5): cover_image key, two live lessons with one order.
       cover_image_unknown: "error",
@@ -1338,5 +1342,124 @@ describe("SK-174: cảnh báo nhịp quiz quiz_hard_run, quiz_last_item_hardest 
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
+  });
+});
+
+describe("SK-175: choice_alt_missing, choice_alt_duplicate, choice_alt_reveals_prompt (alt thẻ lựa chọn Explorer)", () => {
+  const topicData = JSON.parse(readFileSync(path.join(FIXTURES, "valid", "explorer", "fixture-explorer", "topic.json"), "utf8"));
+  const lessonData = JSON.parse(readFileSync(path.join(FIXTURES, "valid", "explorer", "fixture-explorer", "01-fixture-explorer-lesson.json"), "utf8"));
+  const CODES = new Set(["choice_alt_missing", "choice_alt_duplicate", "choice_alt_reveals_prompt"]);
+  type Opt = { key: string; correct: boolean; en: string | null; vi: string | null };
+  const opt = (key: string, correct: boolean, en: string | null, vi: string | null): Opt => ({ key, correct, en, vi });
+  /** Issues of one explorer lesson whose quiz[0] is a single_choice with this prompt and these options. */
+  const alts = (prompt: { en: string; vi: string }, options: Opt[], extra: { group?: string; archived?: boolean; format?: string; section?: "quiz" | "warmup"; words?: { en: string[]; vi: string[] } | null } = {}) => {
+    const lesson = structuredClone(lessonData);
+    const item = lesson[extra.section ?? "quiz"][0];
+    item.format = extra.format ?? "single_choice";
+    item.prompt = prompt;
+    item.options = options.map((o) => ({
+      key: o.key,
+      label: { en: o.key, vi: o.key },
+      image: { alt: { ...(o.en === null ? {} : { en: o.en }), ...(o.vi === null ? {} : { vi: o.vi }) } },
+      correct: o.correct,
+    }));
+    if (extra.archived) lesson.archived = true;
+    const topic = structuredClone(topicData);
+    topic.age_group = extra.group ?? "explorer";
+    const withRules = structuredClone(rules!) as any;
+    if (extra.words === null) delete withRules.explorer.authoring.choice_alt_function_words;
+    else if (extra.words) withRules.explorer.authoring.choice_alt_function_words = extra.words;
+    const docs = [{ display: "topic.json", data: topic }, { display: "01.json", data: lesson }] as AgeDoc[];
+    return checkAgeRules(docs, withRules, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "x" }).filter((issue) => CODES.has(issue.code));
+  };
+  const at = (issues: Issue[]) => issues.map(({ pointer, code }) => `${code} ${pointer}`);
+  // "Con nào là chim?" (SK-054): the right alt says "chim", the wrong ones do not.
+  const BIRD = { en: "Which one is a bird?", vi: "Con nào là chim?" };
+  const bird = (right: Opt) => [right, opt("q1_cat", false, "A cat sleeping on a sofa", "Mèo ngủ trên ghế"), opt("q1_cow", false, "A cow eating grass", "Bò ăn cỏ")];
+
+  test("ba mã mức cảnh báo; rules.json thật có danh sách từ chức năng EN và VI cho Explorer, nhóm khác không", () => {
+    for (const code of CODES) assert.equal(ISSUE_LEVELS[code as keyof typeof ISSUE_LEVELS], "warning");
+    const authoring = (group: string) => (rules as any)[group].authoring.choice_alt_function_words;
+    assert.ok(authoring("explorer").en.includes("the") && authoring("explorer").vi.includes("con"));
+    assert.equal(authoring("discoverer"), undefined);
+    assert.equal(authoring("scientist"), undefined);
+  });
+
+  test("alt đáp án đúng nói lại chữ của prompt thì báo, đúng chỗ alt.vi; alt tả điều nhìn thấy thì không", () => {
+    const issues = alts(BIRD, bird(opt("q1_penguin", true, "A penguin standing on a rock", "Chim cánh cụt đứng trên tảng đá")));
+    assert.deepEqual(at(issues), ["choice_alt_reveals_prompt /quiz/0/options/0/image/alt/vi"]);
+    assert.equal(issues[0]!.severity, "warning");
+    assert.match(issues[0]!.message, /"chim"/);
+    assert.deepEqual(alts(BIRD, bird(opt("q1_penguin", true, "A penguin standing on a rock", "Cánh cụt đứng trên tảng đá"))), []);
+  });
+
+  test("EN: cắt đuôi -s, -es, -ing, -ies; báo ở alt.en; Khởi động cũng được kiểm", () => {
+    const prompt = { en: "Which one is flying?", vi: "Con nào đang bay?" };
+    const right = (en: string) => [opt("w1_a", true, en, "Có đôi cánh to"), opt("w1_b", false, "A cat on a sofa", "Mèo trên ghế"), opt("w1_c", false, "A cow eating grass", "Bò ăn cỏ")];
+    assert.deepEqual(at(alts(prompt, right("A kite high above the trees"), { section: "warmup" })), []);
+    assert.deepEqual(at(alts(prompt, right("A kite that flies above the trees"), { section: "warmup" })), ["choice_alt_reveals_prompt /warmup/0/options/0/image/alt/en"]);
+    assert.deepEqual(at(alts({ en: "Which one has berries?", vi: "Con nào có quả?" }, right("A bush full of berry"))), ["choice_alt_reveals_prompt /quiz/0/options/0/image/alt/en"]);
+    assert.deepEqual(at(alts({ en: "Which one is running?", vi: "Con nào chạy?" }, right("A dog is run fast"))), []);
+  });
+
+  test("từ của prompt nằm cả ở alt lựa chọn sai thì không báo; chỉ lựa chọn sai có từ đó thì không báo", () => {
+    const both = [opt("q1_a", true, "A penguin and a bird", "Chim cánh cụt"), opt("q1_b", false, "A bird on a roof", "Chim đậu trên mái nhà"), opt("q1_c", false, "A cow eating grass", "Bò ăn cỏ")];
+    assert.deepEqual(alts(BIRD, both), []);
+    const onlyWrong = [opt("q1_a", true, "A penguin standing on a rock", "Cánh cụt đứng trên tảng đá"), opt("q1_b", false, "A bird on a roof", "Chim đậu trên mái nhà"), opt("q1_c", false, "A cow eating grass", "Bò ăn cỏ")];
+    assert.deepEqual(alts(BIRD, onlyWrong), []);
+  });
+
+  test("từ chức năng trong rules.json thì không báo; bỏ khỏi danh sách thì báo (danh sách quyết định)", () => {
+    const prompt = { en: "Which part is for thinking?", vi: "Bộ phận nào để nghĩ?" };
+    const options = [opt("q1_brain", true, "A pink wrinkled organ", "Bộ não màu hồng"), opt("q1_leg", false, "A leg of a runner", "Chân người chạy"), opt("q1_eye", false, "An eye open wide", "Mắt mở to")];
+    assert.deepEqual(alts(prompt, options), []);
+    assert.deepEqual(at(alts(prompt, options, { words: { en: ["the"], vi: ["nào"] } })), ["choice_alt_reveals_prompt /quiz/0/options/0/image/alt/vi"]);
+    // Without the list in rules.json none of the three codes is checked.
+    assert.deepEqual(alts(BIRD, bird(opt("q1_penguin", true, "A bird on a rock", "Chim cánh cụt")), { words: null }), []);
+  });
+
+  test("alt trùng nhau trong một câu: báo cả hai lựa chọn, EN và VI riêng, bỏ qua hoa thường và dấu chấm cuối", () => {
+    const options = [opt("q1_a", true, "A small animal", "Con vật bé"), opt("q1_b", false, "a  small   animal.", "Con vật nhỏ"), opt("q1_c", false, "A cow eating grass", "Bò ăn cỏ")];
+    assert.deepEqual(at(alts({ en: "Which one is big?", vi: "Con nào to?" }, options)), ["choice_alt_duplicate /quiz/0/options/0/image/alt/en", "choice_alt_duplicate /quiz/0/options/1/image/alt/en"]);
+  });
+
+  test("rỗng alt.en / alt.vi (content-schema đã đòi có khoá): choice_alt_missing đúng chỗ, không kèm báo trùng", () => {
+    const options = [opt("q1_a", true, "", "Cánh cụt đứng trên đá"), opt("q1_b", false, "A cat on a sofa", "   "), opt("q1_c", false, "A cow eating grass", "Bò ăn cỏ")];
+    assert.deepEqual(at(alts({ en: "Which one is big?", vi: "Con nào to?" }, options)), ["choice_alt_missing /quiz/0/options/0/image/alt/en", "choice_alt_missing /quiz/0/options/1/image/alt/vi"]);
+  });
+
+  test("Discoverer cùng dữ liệu, bài lưu kho, format khác single_choice: không báo", () => {
+    const right = opt("q1_penguin", true, "A bird standing on a rock", "Chim cánh cụt đứng trên tảng đá");
+    assert.equal(alts(BIRD, bird(right)).length, 2);
+    assert.deepEqual(alts(BIRD, bird(right), { group: "discoverer" }), []);
+    assert.deepEqual(alts(BIRD, bird(right), { archived: true }), []);
+    assert.deepEqual(alts(BIRD, bird(right), { format: "order_sequence" }), []);
+  });
+
+  test("rules.schema.json: choice_alt_function_words cần en và vi là mảng chuỗi", () => {
+    const dir = mkdtempSync(path.join(tmpdir(), "rules-alt-"));
+    try {
+      const file = path.join(dir, "rules.json");
+      for (const bad of [{ en: ["a"] }, { en: ["a"], vi: "con" }, { en: [""], vi: [] }]) {
+        const copy = structuredClone(rules!) as any;
+        copy.explorer.authoring.choice_alt_function_words = bad;
+        writeFileSync(file, JSON.stringify(copy));
+        assert.ok(loadRules(file).errors.some((error) => /choice_alt_function_words/.test(error.pointer)), JSON.stringify(bad));
+      }
+      writeFileSync(file, JSON.stringify(rules));
+      assert.deepEqual(loadRules(file).errors, []);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("SK-175: stemEn gộp số ít và số nhiều", () => {
+  test("các dạng thường gặp", () => {
+    const same = [["leaves", "leaf"], ["houses", "house"], ["knives", "knife"], ["wolves", "wolf"], ["berries", "berry"], ["boxes", "box"], ["buses", "bus"], ["beaches", "beach"], ["dishes", "dish"], ["trees", "tree"], ["roots", "root"], ["flowers", "flower"], ["lives", "life"]];
+    for (const [a, b] of same) assert.equal(stemEn(a!), stemEn(b!), `${a} vs ${b}`);
+    assert.notEqual(stemEn("leaf"), stemEn("lead"));
+    assert.equal(stemEn("grass"), "grass");
+    assert.equal(stemEn("cactus"), "cactus");
   });
 });
