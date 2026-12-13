@@ -1,6 +1,6 @@
 # SK-171 · Chuẩn bị bản Release lên máy thật và TestFlight, phần không cần Duy (tách từ SK-020)
 
-Trạng thái: done (13/12, phần agent; commit HASH; khoá mã hoá và cài máy thật chờ Duy, `cho-duy.md` 2a, 2b) · Ngày: 2026-12-13 · Phụ trách: ios-dev · Tester: tester
+Trạng thái: done (13/12, phần agent; commit `8b76928`; khoá mã hoá và cài máy thật chờ Duy, `cho-duy.md` 2a, 2b) · Ngày: 2026-12-13 · Phụ trách: ios-dev · Tester: tester
 Nguồn: [SK-020](SK-020-ios-device-install.md) mục B3, B4; `docs/autopilot.md` P4 dòng 27; `docs/cho-duy.md` mục 1, 2; `docs/ios-test-build.md` mốc 2; technical-plan.md B7.3 (TestFlight), B12 (App Privacy), B13 (không SDK bên thứ ba); `apps/ios/README.md` mục "Bản thử lên máy thật (tạm, trước SK-020)", "Đổi bundle id, version, team"; SK-113 (cờ tắt tiếng DEBUG), SK-124 (ATS localhost chỉ Debug, `SK_CONTENT_BASE_URL`), SK-094 (cờ `-SKOpenCredits`)
 
 ## Mục tiêu
