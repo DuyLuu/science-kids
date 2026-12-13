@@ -1,6 +1,6 @@
 # SK-055 · Mục cắt khung cho thẻ từ dùng ảnh vuông hoặc lệch khung (chủ đề đã soạn)
 
-Trạng thái: todo · Ngày: 2026-11-19 · Phụ trách: designer · Tester: tester
+Trạng thái: **done, hết hiệu lực** (pm 13/12: mục tiêu đã đạt qua việc khác. SK-164 đưa lệch khung `noi-song-tren-trai-dat` 24 → 0; SK-166 `images check content/images/*/*/` 237 file, **lệch khung 0**, `image_small` 42 → 4. Không còn khoá `vocab.*` nào để cắt; câu hỏi `max_factors.vocab` giữ áp cả hai nhóm như đề xuất PM. Lượt chạm ảnh kế mà máy báo lệch khung lại thì mở ticket mới) · Ngày: 2026-11-19 · Phụ trách: designer · Tester: tester
 Nguồn: SK-053, mục "Rà ảnh (tester 19/11)" B5 và "Ghi chú designer (19/11, lượt 2)"; `tools/content-cli/image-slots.json` (`max_factors.vocab` 1,6, thêm 19/11; Explorer `vocab` 2:1, Discoverer `vocab` 4:3); SK-043 (bảng tỉ lệ khung); SK-048 (*Những nơi sống trên Trái Đất*), SK-045 (*Chuỗi thức ăn*), SK-032, SK-036, SK-039 (Discoverer)
 
 ## Mục tiêu

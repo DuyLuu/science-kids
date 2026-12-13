@@ -1,6 +1,6 @@
 # Đề xuất · Quiz engine: máy lập kế hoạch và kiểm bài quiz cho từng chủ đề
 
-Trạng thái: nháp thiết kế; **Duy 28/11 yêu cầu "chỉ tạo task"** nên SK-082, SK-083 đã mở với phạm vi theo bản này, còn 4 câu ở mục 8 chưa có trả lời (ticket giữ làm "Câu hỏi còn mở") · Ngày: 2026-11-28 · Người viết: phiên chính
+Trạng thái: *(pm 13/12)* SK-083 **lùi** và viết lại bản gọn (bỏ `quiz report` HTML, thêm Scientist); 4 câu mục 8 pm chốt theo khuyến nghị, ghi ở SK-083 mục "Làm mới 13/12"; mở lại khi Duy mở đợt chủ đề mới hoặc CMS GĐ 2. Trước đó: nháp thiết kế; **Duy 28/11 yêu cầu "chỉ tạo task"** nên SK-082, SK-083 đã mở với phạm vi theo bản này, còn 4 câu ở mục 8 chưa có trả lời (ticket giữ làm "Câu hỏi còn mở") · Ngày: 2026-11-28 · Người viết: phiên chính
 Nguồn: Duy 28/11 ("cần thiết kế engine tạo bài quiz cho mỗi topic: learning point cần đạt, từ vựng bé có thể học, template quiz phù hợp; phần tạo engine để tạo bài mới quan trọng"); [quiz-thinking-tools-proposal.md](quiz-thinking-tools-proposal.md) (đã chốt 28/11: `arrange_board`, lộ trình chủ đề R1–R6, độ khó theo nhóm tuổi); [quiz-system-proposal.md](quiz-system-proposal.md) (khung 6 vai); `content/rules.json`; `content/TEMPLATE.md`; cấu trúc `_topic.md` và bài hiện có.
 
 Ký hiệu **(đ)** là đề xuất chưa có nguồn, hiệu chỉnh sau khi chạy thử.

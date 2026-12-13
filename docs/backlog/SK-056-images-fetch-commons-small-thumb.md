@@ -1,6 +1,6 @@
 # SK-056 · `images fetch`: tải bản thumbnail cỡ chuẩn cho ảnh Commons nhỏ để tránh HTTP 429
 
-Trạng thái: todo · Ngày: 2026-11-19 · Phụ trách: dev · Tester: tester
+Trạng thái: **done, thay bằng việc đã làm** (pm 13/12: phần chính đã có trong code từ 23/11, ghi "SK-066" ở `tools/content-cli/src/images/sources.ts`: `COMMONS_SMALL_THUMB_WIDTH = 960`, `commonsSmallThumbWidthFor` xin lại bản 960 px cho ảnh gốc JPEG/PNG/WebP rộng 961–1280 px; `COMMONS_LARGE_WIDTHS` 1920/3840 cho crop nhỏ (SK-069). Phần còn: ảnh gốc ≤ 960 px vẫn tải bản gốc nên vẫn có thể gặp 429; nhận, không làm, vì từ đó tới nay designer đã fetch hàng trăm ảnh qua SK-118, SK-164–SK-170 mà không còn ghi chặn vì 429. Gặp lại thì mở ticket mới) · Ngày: 2026-11-19 · Phụ trách: dev · Tester: tester
 Nguồn: SK-053, mục "Ghi chú designer (19/11)" (chỗ lệch brief 1) và "Ghi chú designer (19/11, lượt 2)" (`q6` bị 429 ba lượt liền); SK-051 mục 11; `tools/content-cli/src/images/sources.ts:69–73` (`COMMONS_THUMB_WIDTH = 1280`), `src/images/fetch.ts:17–19, 269`, `src/images/net.ts:69–76` (throttle và thử lại khi gặp 429/503)
 
 ## Mục tiêu

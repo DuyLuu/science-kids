@@ -1,7 +1,65 @@
 # SK-083 · Quiz engine: topic spec, `quiz plan`, `quiz check`, `quiz report`
 
-Trạng thái: todo (Duy 28/11: chỉ tạo task; thiết kế engine chưa chốt, 4 câu mục 8 còn mở) · Ngày: 2026-11-28 · Phụ trách: dev (spec parser, planner, checker, report); content-editor (spec tay 2 chủ đề mẫu, đối chiếu kế hoạch); designer (bố cục trang report); pm (brief mới cho content-editor) · Tester: tester
+Trạng thái: **lùi** (pm 13/12: làm mới phạm vi, chưa mở; mở lại theo điều kiện ở mục "Làm mới 13/12") · Ngày: 2026-11-28, làm mới 2026-12-13 · Phụ trách khi mở: dev (parser spec, `quiz plan`, `quiz check`); content-editor (spec tay, bảng lệch); tester (vector planner, ca lệch cố ý); ios-dev không có việc (gói không đổi); designer không có việc (bỏ `quiz report` HTML) · Tester: tester
 Nguồn: Duy 28/11 ("thiết kế engine tạo bài quiz cho mỗi topic: learning point cần đạt, từ vựng bé có thể học, template quiz phù hợp; phần tạo engine để tạo bài mới quan trọng"); [docs/quiz-engine-proposal.md](../quiz-engine-proposal.md) mục 2 (topic spec), 3.2–3.4 (ba lệnh), 4 (luồng soạn chủ đề mới), 6 (ảnh hưởng), 7 (bước 2, 3, 4), 8 (câu hỏi cho Duy); [docs/quiz-thinking-tools-proposal.md](../quiz-thinking-tools-proposal.md) mục 2, 10, 11 (bậc, R1–R6, hai lộ trình mẫu, quyết định 12/28/11); [docs/quiz-system-proposal.md](../quiz-system-proposal.md) mục 4.1 (khung 6 vai, DOK theo câu); `content/rules.json`; `syllabus-progression.md` mục 7, 8; `docs/quiz-templates.html` (kiểu trang review); [SK-082](SK-082-quiz-audit-21-chu-de.md) (bước 1 của engine); SK-080 (`arrange_board`, `thinking_tool`), SK-081 (lộ trình chủ đề R1–R6, `rules.json › topic.*`).
+
+## Làm mới 13/12 (pm) · thay phạm vi và tiêu chí bản 28/11
+
+### Quyết định: lùi, chưa mở
+
+Lý do (pm tự quyết theo CLAUDE.md "phạm vi trong ticket, thứ tự làm"; không bỏ ticket, vì engine là yêu cầu của Duy 28/11):
+1. **Không còn bài nào để engine phục vụ trước beta.** Đích Duy 01/12 đã chạm và đã qua đợt viết lại SK-125: 34 chủ đề / 228 bài (Explorer 10/64, Discoverer 14/97, Scientist 9/67), khớp `syllabus.md` mục 1. Engine chỉ có ích khi soạn chủ đề **mới**; hiện không có đợt chủ đề mới nào trong hàng đợi.
+2. **Phần "kiểm" của bản 28/11 phần lớn đã có ở `validate`:** lộ trình R1–R6 và `topic_*` (SK-081, `src/validate/topic-route.ts`), `topic_quiz_same_sequence`, `topic_format_unused`, `warmup_same_format` (SK-169 đưa về 0), `multi_choice_single_correct` (SK-166), rubric K1–K16 và `terms` (SK-128), `dok_mix`, `first_item_dok`, `min_formats` cấp bài. Phần còn thiếu thật chỉ là **độ phủ** (điểm cần đạt được hỏi mấy lần, từ core được ôn ở bài sau) và **lập kế hoạch trước khi viết**.
+3. **Bản 28/11 đã cũ:** viết cho 21 chủ đề, hai chủ đề mẫu đếm ý chính trước đợt viết lại (24 và 21 ý), chưa có Scientist, còn phụ thuộc SK-078/079/080/081 nay đã xong hoặc thay đổi; trang `quiz report` HTML và việc của designer không cần khi Duy chưa có kế hoạch nào để duyệt.
+4. Việc chuẩn bị beta (SK-171, SK-019 đã chạy; SK-020 chờ Duy) và nợ test (SK-173) có giá trị hơn ngay lúc này.
+
+**Mở lại khi** (một trong hai): Duy mở một đợt chủ đề mới (sau beta hoặc bản 1.1), hoặc bắt đầu CMS GĐ 2 cần planner. Khi mở, pm đọc lại mục này, đếm lại số trong tiêu chí bằng máy trên HEAD lúc đó, rồi giao.
+
+**Đã chuyển ra khỏi ticket này:** tham số nhịp của SK-085 (`max_consecutive_hard`, `last_item_easy`, `hint_escalate`) không cần planner; chúng thành cảnh báo `validate` riêng ở ticket con SK-085 (đề xuất SK-174), không chờ SK-083.
+
+**Bốn câu mục 8 của đề xuất, pm chốt theo khuyến nghị** (đổi thì sửa ở đây và ở `docs/quiz-engine-proposal.md`):
+1. Gộp ý chính thành 6–10 điểm cần đạt (LP) cấp chủ đề.
+2. Máy lập kế hoạch; Duy duyệt kế hoạch của **chủ đề mới đầu tiên**, sau đó pm duyệt, Duy chỉ xem bảng.
+3. SK-082 (`quiz audit`) là bước 1: phần dev đã xong 29/11; phần content-editor (819 ô `[?]`, kết luận 21 chủ đề) hết hiệu lực vì bài đã viết lại ở SK-125, không làm nữa.
+4. LP vào gói app để hiện "điểm em đã đạt": sau beta, ngoài ticket này.
+Câu PM 5: `quiz-plan.md` commit vào thư mục chủ đề. Câu 6: dev chốt chỗ đặt `coverage` cạnh `topic.*` khi làm. Câu 7: hết hiệu lực (không sửa bài cũ theo kế hoạch).
+
+### Phạm vi khi mở lại (bản gọn)
+
+Mọi lệnh trong `tools/content-cli` dưới `quiz`, như `quiz audit`. Schema gói, app iOS, `content/rules.json` (trừ khoá `coverage` phiên chính thêm khi pm xác nhận) không đổi.
+
+**A · Spec trong `_topic.md` (dev).** Hai mục tuỳ chọn `## Điểm cần đạt` (`### <lp_key>`: `en`, `vi`, `lessons`, `dok_target`, `thinking_tool`, `misconception`) và `## Từ vựng chủ đề` (bảng `key | en | vi | tier | bài giới thiệu | bài ôn`), cú pháp như bản 28/11 mục dev 1. Kiểm: key trùng, bài không có, misconception không có, `dok_target` vượt mức nhóm (lấy từ `dok_mix` trong `rules.json`, không ghi cứng), `thinking_tool` ngoài enum `ThinkingTool`, từ trong bảng không có ở bài nào (lỗi), từ core của bài thiếu trong bảng (cảnh báo). Chủ đề không có hai mục này: không dòng nào mới. `quiz audit <chủ đề> --draft-spec` ghi nháp vào `content/.build/quiz/<slug>/spec-draft.md`.
+
+**B · `quiz plan <chủ đề> --seed <n>` (dev).** Thứ tự ràng buộc như bản 28/11 mục dev bước 3.1, đọc mọi số từ `rules.json › <nhóm>` (`dok_mix`, `first_item_dok`, `min_formats`, `quiz_formats`, `warmup.*`, `topic.*`) và bảng `## Lộ trình` của SK-081; có cả **Scientist** (format SK-101: đoạn đọc, câu mở; planner chỉ xếp ô quiz, không xếp đoạn đọc). Ra `content/<nhóm>/<slug>/quiz-plan.md`; không thoả thì exit 1 `plan_infeasible` nêu LP hay ràng buộc kẹt.
+
+**C · `quiz check` (dev), chạy trong `validate` khi chủ đề có spec hoặc `quiz-plan.md`.** Chỉ các mã độ phủ chưa có ở `validate`: `plan_mismatch`, `lp_uncovered`, `lp_dok_flat`, `word_untested`, `word_not_reviewed`. Không chép lại `topic_*`, `rubric_*`. Cảnh báo mặc định; lỗi khi `--strict-plan` hoặc `coverage.level: "error"`.
+
+**D · Spec mẫu và bảng lệch (content-editor).** Một chủ đề mỗi nhóm, chép vào scratchpad (không sửa `content/`): Explorer `goi-ten-va-nhom-dong-vat`, Discoverer `song-ho-va-vong-tuan-hoan-nuoc`, một chủ đề Scientist do content-editor chọn. Viết spec tay từ nháp máy, ghi bảng lệch (bài, ô, kế hoạch, hiện có, bên nào đúng) vào ticket. Chủ đề mới đầu tiên của đợt mở lại thì viết spec thật trong `content/` và chạy `--strict-plan`.
+
+**E · Vector và ca lệch (tester).** Vector planner như bản 28/11 (≥ 8 ca, expected viết tay trước khi chạy code; thêm 1 ca Scientist); 6 ca lệch cố ý cho `quiz check`.
+
+**Ngoài phạm vi (bản gọn):** `quiz report` HTML và spec trang của designer (bảng `quiz-plan.md` đủ cho pm/Duy duyệt; làm lại khi CMS cần); `quiz draft` (GĐ 2); sửa bài đã có theo kế hoạch; LP vào gói; app iOS; tham số nhịp SK-085.
+
+**Ràng buộc chạy:** ticket chỉ đụng `tools/content-cli`, `packages/content-schema/test-vectors` (tester), scratchpad. Không cần simulator, không cần `content-cli build` hay `tts`; dev và tester chạy `npm test` được bất cứ lúc nào. Nếu lượt sau có ai cần `build`/`tts` thì không chạy khi ios-dev hoặc tester đang build/test trên simulator (luật chung). Cần `npm test` xanh làm mốc: làm sau SK-173.
+
+### Tiêu chí nghiệm thu (bản gọn; thay mục "Tiêu chí nghiệm thu" bản 28/11)
+
+- [ ] `validate content` trên HEAD sau khi có parser: số lỗi và số cảnh báo theo từng mã **bằng mốc trước khi sửa** (dev ghi mốc vào ticket trước khi code); không chủ đề nào có dòng `quiz check`.
+- [ ] Fixture `_topic.md` có spec: mỗi lỗi ở mục A được báo đúng mã và đúng `<file>:<dòng>`; từ core thiếu trong bảng → cảnh báo; tester đối chiếu bằng test.
+- [ ] `quiz audit --draft-spec` trên ba chủ đề mẫu ghi `spec-draft.md` có đủ mọi từ core của mọi bài (tester đếm so với `## Từ vựng` các bài); không file nào trong `content/` đổi (`git status`).
+- [ ] `quiz plan --seed 1` trên ba spec mẫu: mỗi bài DOK q1–q6 đúng `dok_mix` và `first_item_dok` của nhóm; format chỉ trong `quiz_formats`; ≥ `min_formats` mỗi bài; không hai bài liền nhau cùng dãy q1–q6; mỗi LP ≥ 2 lần, lần sau DOK ≥ lần trước, đạt `dok_target`; Khởi động chỉ lấy LP và từ của bài trước; cột Chơi và q5 trùng `## Lộ trình`. Tester kiểm bằng script đọc `quiz-plan.md`, không đọc tay.
+- [ ] Chạy hai lần cùng seed → hai file giống từng byte; `--seed 2` → vẫn thoả mọi dòng trên.
+- [ ] Rules giả thêm một format mới vào `quiz_formats` → planner dùng được, không đổi code (test).
+- [ ] Spec không thể thoả (ví dụ `dok_target` 3 ở Explorer) → exit 1 `plan_infeasible` nêu đúng LP.
+- [ ] `quiz check`: 6 ca lệch cố ý của tester, mỗi ca đúng một mã, đúng `<file>:<dòng>`, không báo thừa; trên bản chép ba chủ đề mẫu, tập cảnh báo trùng bảng lệch content-editor (khác đều có giải thích trong ticket).
+- [ ] `--strict-plan` hoặc `coverage.level: "error"` → exit 1; mặc định exit 0. `quiz-plan.md` không bị `validate`/`import`/`build` coi là bài (test).
+- [ ] `npm test` ở `tools/content-cli` và `packages/content-schema` xanh trọn (kể cả `test:audio`), ghi số; `npm run typecheck` sạch.
+- [ ] README `tools/content-cli`: cú pháp spec, `quiz plan`, `quiz check`, mã cảnh báo, dòng `>` "theo kế hoạch ô qN". content-editor chép cú pháp vào `content/TEMPLATE.md`.
+- [ ] Ticket có mục "Brief content-editor theo kế hoạch" (pm) cho chủ đề mới đầu tiên.
+
+---
+
+# Bản 28/11 (lưu tham khảo; phạm vi, tiêu chí và thứ tự dưới đây đã thay bằng mục "Làm mới 13/12")
 
 ## Mục tiêu
 

@@ -57,7 +57,7 @@ Tham số ban đầu (đ = đề xuất, chưa có dữ liệu bé thật; sốn
 | Lời mời làm tiếp ở Trang chủ | thẻ "Học tiếp" mở đúng bước dở | như Explorer | như Explorer | Đã có `AttemptStore` | UI test |
 
 Đo: **phương án A làm luôn** (trên máy, `AttemptStore` thêm `abandoned_at_step` + thời lượng, hiện ở Góc phụ huynh, không gửi đi). B (gửi số tổng hợp lên server) và playtest C cần Duy: `docs/cho-duy.md` mục 5.
-Ticket con khi tới lượt (P4, sau SK-083): dev (`quiz_hard_run`, `last_item_easy` cảnh báo, vector `hint_escalate`), ios-dev (đo A, dấu tiến độ nếu thiếu). Nguồn nghiên cứu (tiêu chí 1) PM bổ sung khi có agent web.
+*(pm 13/12)* Ticket con không còn chờ SK-083 (SK-083 lùi; các tham số dưới đây là cảnh báo `validate` và đo trên máy, không cần planner). Số đề xuất: **SK-174**, pm viết khi tới lượt, sau SK-173. Ticket con khi tới lượt (P4): dev (`quiz_hard_run`, `last_item_easy` cảnh báo, vector `hint_escalate`), ios-dev (đo A, dấu tiến độ nếu thiếu). Nguồn nghiên cứu (tiêu chí 1) PM bổ sung khi có agent web.
 
 ## Phụ thuộc · Câu hỏi cho Duy
 - Phụ thuộc: SK-083 (nơi tham số sống), SK-084 (gợi ý). Sau P2.
