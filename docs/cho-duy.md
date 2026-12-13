@@ -17,6 +17,10 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 - Lựa chọn: (a) cá nhân, 99 USD/năm, tên người bán là tên Duy; (b) tổ chức (cần D-U-N-S), tên công ty hiện trên App Store; (c) chưa, tiếp tục Apple ID cá nhân tới beta.
 - **Khuyến nghị:** (b) nếu định bán Premium dưới tên công ty; (c) nếu chưa có pháp nhân. App cho trẻ em (Kids Category) nên dùng tên tổ chức để chính sách quyền riêng tư rõ người chịu trách nhiệm.
 - Team làm trước phần không tốn tiền (scheme Release, privacy manifest, tài liệu bước) ở autopilot dòng 27.
+- **13/12 SK-171 xong phần kỹ thuật:** `apps/ios/scripts/archive.sh` (cách dùng ở `apps/ios/README.md` mục "Lên máy thật và TestFlight"); archive không ký đã chạy được (bundle 98 MB, flat 588 MB). Hai câu cần Duy chốt trước bản cài máy thật:
+  - **2a. Khai báo mã hoá xuất khẩu `ITSAppUsesNonExemptEncryption`.** Gợi ý `NO`: app chỉ dùng HTTPS của hệ điều hành và sha256 kiểm gói, không tự mã hoá. Duy chốt thì ios-dev thêm khoá vào `Info.plist` và lật test `exportComplianceLeftToDuy`. Chưa khai thì mỗi lần upload TestFlight App Store Connect sẽ hỏi.
+  - **2b. Bản cài máy thật đồng bộ lên Supabase nào.** Archive lấy URL/key từ `Local.xcconfig` của máy đóng gói, nên bản cài sẽ gửi tên con và kết quả bài lên project đó. Lựa chọn: (a) staging (khuyến nghị cho thử nội bộ); (b) để trống, app chạy không đồng bộ.
+  - Ghi chú: Team ID đang có trong vài file docs đã commit (mục 1 ở đây, `docs/explorer-device-review.md`, SK-080); không nằm trong `apps/`. Team ID không phải bí mật, nhưng Duy muốn gỡ khỏi repo thì báo.
 
 ### 1b. iPhone 16 Pro của Duy bị tắt khi CoreSimulator chết (06/12, lượt 11)
 - Lúc tester chạy lượt SK-118 trên iPhone 16 (`3E0435D8…`), CoreSimulator chết (Mach error -308, máy thiếu RAM: free swap 0,8–1,0 GB). iPhone 16 Pro `C8DEBDCD-…` trước đó Booted, sau đó Shutdown. Tester không gọi shutdown máy này; nhiều khả năng do CoreSimulator chết kéo theo. Duy kiểm lại phiên test app khác trên máy đó.

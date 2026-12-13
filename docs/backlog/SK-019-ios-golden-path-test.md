@@ -1,6 +1,6 @@
 # SK-019 · Kiểm luồng vàng bản iOS chạy thử trên 5 simulator
 
-Trạng thái: todo · Ngày: 2026-10-28 · Phụ trách: tester · Tester: pm nghiệm thu báo cáo
+Trạng thái: todo (13/12/2026, pm: phạm vi "5 simulator" hết hiệu lực theo luật một simulator ngày 01/12; trước khi tester làm, pm viết lại: luồng vàng ba nhóm tuổi trên iPhone 16 tắt tiếng, iPad một lượt nếu máy đủ RAM, gom các UI test đã có thay vì viết mới; xếp sau SK-171) · Ngày: 2026-10-28 · Phụ trách: tester · Tester: pm nghiệm thu báo cáo
 Nguồn: docs/ios-test-build.md mốc 1 việc T1 và "Đích"; technical-plan.md B7.8 (trợ năng), B7.10 (iPad), B15 (UI test luồng vàng, ma trận thiết bị); `.claude/agents/tester.md`; canvas Discoverer 1, 2, 4, 5, 8–13 và 4 bản iPad
 
 ## Mục tiêu

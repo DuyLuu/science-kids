@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  SK-171: export options for scripts/archive.sh --method development.
+  method "debugging" is the Xcode 15.3+ name (xcodebuild -help, Xcode 16.3). Automatic signing with the
+  archive's DEVELOPMENT_TEAM (Config/Local.xcconfig); no teamID here, never in git.
+  destination is always "export": the script writes a file and never uploads to Apple.
+-->
+<plist version="1.0">
+<dict>
+	<key>method</key>
+	<string>debugging</string>
+	<key>destination</key>
+	<string>export</string>
+	<key>signingStyle</key>
+	<string>automatic</string>
+	<key>stripSwiftSymbols</key>
+	<true/>
+	<key>thinning</key>
+	<string>&lt;none&gt;</string>
+</dict>
+</plist>

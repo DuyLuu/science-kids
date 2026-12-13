@@ -165,22 +165,64 @@ apps/ios/
 
 Phụ thuộc giữa module (technical-plan B7.1): `LessonPlayer` → `DesignSystem`, `ContentModel`, `LessonEngine`, `AudioKit`, `Profiles`; `ContentKit` → `ContentModel`; `Sync` → `Profiles` và supabase-swift (`Auth`, `PostgREST`); `LessonEngine` và `Profiles` không phụ thuộc gì (thuần Foundation). `supabase-swift` là thư viện bên ngoài duy nhất (ios-test-build mục 5).
 
-## Bản thử lên máy thật (tạm, trước SK-020)
+## Lên máy thật và TestFlight (SK-171)
 
-Build Release cho iPhone đã nối cáp, ký tự động bằng profile có sẵn trên máy. Không thêm `-allowProvisioningUpdates`, để không đăng ký bundle id hay thiết bị lên tài khoản Apple. Team ID truyền qua dòng lệnh, không ghi vào file trong git.
+`scripts/archive.sh` làm bản Release: `xcodebuild archive` (Release, `generic/platform=iOS`) rồi `-exportArchive`. Đầu ra ở `build/archive/` (gitignore): `ScienceKids.xcarchive`, `export-<method>/ScienceKids.ipa`. Số build (`CFBundleVersion`) = `git rev-list --count HEAD` lúc chạy; `MARKETING_VERSION` giữ trong `Config/Base.xcconfig`. Script không bao giờ upload lên Apple: upload do Duy tự bấm.
 
-```sh
-xcodebuild build -project ScienceKids.xcodeproj -scheme ScienceKids -configuration Release \
-  -destination 'generic/platform=iOS' DEVELOPMENT_TEAM=<team id>
-xcrun devicectl list devices                     # lấy Identifier của máy
-xcrun devicectl device install app --device <identifier> <DerivedData>/Build/Products/Release-iphoneos/ScienceKids.app
-```
+| Cờ | Ý nghĩa |
+| --- | --- |
+| `--method development \| release-testing \| app-store-connect` | chọn `Config/ExportOptions-<method>.plist` (mặc định `development`, trong file là `debugging`, tên của Xcode 15.3+) |
+| `--pack bundle` (mặc định) | nhúng `content/.build/pack-split/bundle` như bản phát hành (4 chủ đề có sẵn, còn lại tải về) |
+| `--pack flat` | nhúng gói phẳng `content/.build/pack` đủ mọi chủ đề, khi kho tải (R2) chưa có; `.app` khoảng 590 MB |
+| `--skip-export` | chỉ archive (có ký), không ra `.ipa`; cài `.app` trong archive bằng `devicectl` |
+| `--unsigned` | archive với `CODE_SIGNING_ALLOWED=NO`, không export; chỉ để kiểm trên máy không có team, không cài được |
+| `--allow-provisioning` | thêm `-allowProvisioningUpdates`: Xcode được đăng ký bundle id, thiết bị và tạo profile trên tài khoản Apple. Chỉ chủ tài khoản bật |
+| `--dry-run` | in các lệnh, không chạy |
+
+Trước khi chạy (cả hai đường): chép `Config/Local.xcconfig.example` thành `Config/Local.xcconfig` (gitignore), bỏ `//` ở dòng `DEVELOPMENT_TEAM` và điền Team ID (Xcode › Settings › Accounts › chọn team; hoặc developer.apple.com › Membership). Không đưa Team ID vào file nào khác trong git. Gói nội dung phải có sẵn (`tools/content-cli`, không chạy `content-cli build`/`tts` cùng lúc với archive).
+
+### Đường 1: Apple ID miễn phí (Personal Team)
+
+1. Xcode › Settings › Accounts › `+` › Apple ID, đăng nhập. Team hiện là "<tên> (Personal Team)"; Team ID của Personal Team lấy ở cùng chỗ (hoặc trong Xcode › target ScienceKids › Signing & Capabilities sau khi chọn team).
+2. Điền `DEVELOPMENT_TEAM` trong `Config/Local.xcconfig`, chạy `./bootstrap.sh`.
+3. Cắm iPhone/iPad, trên máy bật Settings › Privacy & Security › Developer Mode (iOS 16+), khởi động lại máy khi được hỏi.
+4. Lần đầu cần profile cho máy: mở `ScienceKids.xcodeproj`, chọn máy thật làm đích, bấm Run một lần (Xcode tự đăng ký máy và tạo profile). Hoặc thêm `--allow-provisioning` ở bước 5.
+5. Archive (Personal Team không export được `.ipa` cho mọi trường hợp, nên lấy thẳng `.app`):
+   ```sh
+   scripts/archive.sh --method development --pack flat --skip-export
+   xcrun devicectl list devices                     # lấy Identifier của máy
+   xcrun devicectl device install app --device <identifier> \
+     build/archive/ScienceKids.xcarchive/Products/Applications/ScienceKids.app
+   ```
+6. Trên máy: Settings › General › VPN & Device Management › Developer App › tin cậy Apple ID đó. Mở app.
+7. Giới hạn: bản cài hết hạn sau 7 ngày (app không mở được nữa), tối đa 3 máy mỗi Apple ID. Gia hạn: cắm máy, chạy lại bước 5 (số build tăng theo commit; dữ liệu trong app giữ nguyên khi cài đè).
+
+### Đường 2: Apple Developer Program (TestFlight)
+
+1. Duy tạo app trên App Store Connect (My Apps › `+` › New App) với đúng bundle id ở `SK_BUNDLE_ID` (`Config/Base.xcconfig`, chốt ở SK-020).
+2. Điền `DEVELOPMENT_TEAM` của team trả phí trong `Config/Local.xcconfig`, chạy `./bootstrap.sh`.
+3. Archive và export:
+   ```sh
+   scripts/archive.sh --method app-store-connect                 # gói bundle như bản phát hành
+   # lần đầu chưa có certificate/profile Distribution trên máy: thêm --allow-provisioning
+   ```
+   Ra `build/archive/export-app-store-connect/ScienceKids.ipa`.
+4. Upload (Duy tự bấm, team không upload): `open build/archive/ScienceKids.xcarchive` (Xcode mở archive trong Organizer) › Distribute App › App Store Connect; hoặc kéo `.ipa` vào app Transporter. Câu hỏi tuân thủ xuất khẩu (mã hoá) xem SK-171 "Câu hỏi còn mở".
+5. App Store Connect › TestFlight › Internal Testing › thêm tester nội bộ (người trong team, tối đa 100); họ cài qua app TestFlight. Tester ngoài team cần beta review, ngoài phạm vi.
+6. Cài thử trực tiếp một máy đã đăng ký mà không qua TestFlight: `--method release-testing` (ad hoc), cài `.ipa` bằng `xcrun devicectl device install app --device <identifier> <file.ipa>`.
+
+### Kiểm trên máy thật (Duy, SK-020)
+
+- **Nút gạt im lặng:** gạt sang im lặng, vào bài, chạm nút nghe: ghi có tiếng hay không (session `.ambient` thì im; kết quả để chốt SK-016).
+- **Icon:** giữ màn hình chính › Edit › Customize › thử Dark và Tinted, icon B hiện đúng, không nền trong suốt.
+- **Màn khởi động iPad:** mở app trên iPad, `LaunchMark` canh giữa, đúng cỡ, không méo khi xoay.
+- Chơi trọn một bài có tiếng; với `--pack flat` thử mở một chủ đề ngoài 4 chủ đề có sẵn.
 
 ## Đổi bundle id, version, team
 
 - **Bundle id** chỉ viết ở một dòng: `SK_BUNDLE_ID` trong `Config/Base.xcconfig`. App dùng `$(SK_BUNDLE_ID)`, unit test dùng `$(SK_BUNDLE_ID).tests`. Sửa dòng đó rồi chạy `./bootstrap.sh`. Bundle id hiện là tạm, chốt ở SK-020.
-- **Version:** `MARKETING_VERSION`, `CURRENT_PROJECT_VERSION` trong `Config/Base.xcconfig`.
-- **Team và cấu hình riêng từng máy:** chép `Config/Local.xcconfig.example` thành `Config/Local.xcconfig` (đã gitignore) rồi điền `DEVELOPMENT_TEAM`. `Base.xcconfig` tự `#include?` file này; không có file thì bỏ qua. Ký cho máy thật làm ở SK-020.
+- **Version:** `MARKETING_VERSION`, `CURRENT_PROJECT_VERSION` trong `Config/Base.xcconfig`. `CURRENT_PROJECT_VERSION` ở đó chỉ dùng cho Debug và test; bản archive lấy `git rev-list --count HEAD` (SK-171).
+- **Team và cấu hình riêng từng máy:** chép `Config/Local.xcconfig.example` thành `Config/Local.xcconfig` (đã gitignore) rồi điền `DEVELOPMENT_TEAM`. `Base.xcconfig` tự `#include?` file này; không có file thì bỏ qua. Ký cho máy thật: mục "Lên máy thật và TestFlight (SK-171)".
 
 ## Quy ước
 

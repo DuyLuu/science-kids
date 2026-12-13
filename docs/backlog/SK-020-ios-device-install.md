@@ -1,6 +1,6 @@
 # SK-020 · Bản iOS lên máy thật: ký, icon tạm, cài trực tiếp hoặc TestFlight
 
-Trạng thái: todo · Ngày: 2026-10-28 · Phụ trách: ios-dev (designer làm icon) · Tester: tester
+Trạng thái: todo · chờ Duy (13/12/2026, pm: phần kỹ thuật không cần Duy tách sang [SK-171](SK-171-ios-release-archive-prep.md): `archive.sh`, `ExportOptions`, số build, `ITSAppUsesNonExemptEncryption`, PrivacyInfo, README; Team ID dùng `Config/Local.xcconfig` có sẵn thay cho `Signing.xcconfig` ở mục B3; ticket này còn các tiêu chí của Duy) · Ngày: 2026-10-28 · Phụ trách: ios-dev (designer làm icon) · Tester: tester
 Nguồn: docs/ios-test-build.md mốc 2 việc B1–B4 và mục quyết định 1–2; technical-plan.md B7.3 (TestFlight), B12 (App Privacy), B14 (phát hành); `.claude/agents/ios-dev.md` mục "Ranh giới" (không đụng tài khoản Apple, không upload khi Duy chưa bảo)
 
 ## Mục tiêu

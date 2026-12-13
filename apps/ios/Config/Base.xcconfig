@@ -8,10 +8,11 @@
 SK_BUNDLE_ID = vn.sciencekids.app
 
 MARKETING_VERSION = 0.4.0
+// Debug and test builds only: scripts/archive.sh passes `git rev-list --count HEAD` (SK-171).
 CURRENT_PROJECT_VERSION = 2
 
 // Empty on purpose: simulator builds need no signing team and no Apple ID.
-// Device signing (SK-020) sets DEVELOPMENT_TEAM in Config/Local.xcconfig.
+// Device signing (SK-020, SK-171) sets DEVELOPMENT_TEAM in Config/Local.xcconfig.
 DEVELOPMENT_TEAM =
 CODE_SIGN_STYLE = Automatic
 

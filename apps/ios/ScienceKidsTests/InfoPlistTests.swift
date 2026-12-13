@@ -60,6 +60,30 @@ import UIKit
         #expect(collected.allSatisfy { ($0["NSPrivacyCollectedDataTypePurposes"] as? [String]) == ["NSPrivacyCollectedDataTypePurposeAppFunctionality"] })
     }
 
+    /// SK-171: the required-reason APIs the app calls are declared with their reason: disk space
+    /// (TopicDownloader, SK-124) and system boot time (`systemUptime` in the Play step's tap gate).
+    @Test func privacyManifestDeclaresRequiredReasonAPIs() throws {
+        let url = try #require(Bundle.main.url(forResource: "PrivacyInfo", withExtension: "xcprivacy"))
+        let plist = try #require(try PropertyListSerialization.propertyList(from: Data(contentsOf: url), format: nil) as? [String: Any])
+        let accessed = plist["NSPrivacyAccessedAPITypes"] as? [[String: Any]] ?? []
+        var reasons: [String: [String]] = [:]
+        for entry in accessed {
+            if let type = entry["NSPrivacyAccessedAPIType"] as? String {
+                reasons[type] = entry["NSPrivacyAccessedAPITypeReasons"] as? [String] ?? []
+            }
+        }
+        #expect(reasons == [
+            "NSPrivacyAccessedAPICategoryDiskSpace": ["E174.1"],
+            "NSPrivacyAccessedAPICategorySystemBootTime": ["35F9.1"],
+        ])
+    }
+
+    /// SK-171: ITSAppUsesNonExemptEncryption is the export-compliance answer, Duy's to give (SK-171,
+    /// open question); the app does not set it yet. Flip this test when the key goes in.
+    @Test func exportComplianceLeftToDuy() {
+        #expect(info["ITSAppUsesNonExemptEncryption"] == nil)
+    }
+
     /// SK-022: Info.plist carries the Supabase settings of the build (values never printed here).
     @Test func supabaseSettingsAreWired() {
         #expect(Bundle.main.object(forInfoDictionaryKey: "SKSupabaseURL") is String)

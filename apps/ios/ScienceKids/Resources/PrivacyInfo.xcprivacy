@@ -14,13 +14,21 @@
   - Other Data Types: grade, avatar choice, language mode, voice mode, time zone of the profile.
   To be reviewed with the legal check of B12 before beta (guest progress before parental consent).
 
-  NSPrivacyAccessedAPITypes: SK-124 reads the free disk space
-  (volumeAvailableCapacityForImportantUsage) before downloading a topic, and says how much room
-  is needed when there is not enough: NSPrivacyAccessedAPICategoryDiskSpace, reason E174.1 (check
-  there is room to write files; the value never leaves the device). Nothing else: no UserDefaults,
-  file timestamps (file sizes are read with URLResourceValues.fileSize), boot time or keyboards;
-  supabase-swift's Auth / PostgREST call none; swift-crypto ships its own privacy manifests. Add an
-  entry in the ticket that starts using another one.
+  NSPrivacyAccessedAPITypes (scan of SK-171, 13/12/2026: ScienceKids/ and Packages/SKKit/Sources,
+  plus the sources of supabase-swift and its dependencies):
+  - Disk space: ContentKit/TopicDownloader.swift:118 reads volumeAvailableCapacityForImportantUsage
+    before downloading a topic (SK-124) and says how much room is needed:
+    NSPrivacyAccessedAPICategoryDiskSpace, reason E174.1 (check there is room to write files; the
+    value never leaves the device).
+  - System boot time: LessonPlayer/Views/SortStep.swift:108 and OneBasketSortStep.swift:146 read
+    ProcessInfo.systemUptime to time the gap between a child's touches on the baskets (the tap
+    gate of the Play step): NSPrivacyAccessedAPICategorySystemBootTime, reason 35F9.1 (time
+    elapsed between events in the app; the value never leaves the device).
+  - Not used: UserDefaults / @AppStorage (launch options come from ProcessInfo.arguments, profiles
+    and progress from files in Application Support), file timestamps (file sizes only, URLResourceValues.fileSize),
+    active keyboards. supabase-swift's Auth / PostgREST and their dependencies call none of the
+    above; swift-crypto ships its own privacy manifests. Add an entry in the ticket that starts
+    using another one.
 -->
 <plist version="1.0">
 <dict>
@@ -87,6 +95,14 @@
 			<key>NSPrivacyAccessedAPITypeReasons</key>
 			<array>
 				<string>E174.1</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategorySystemBootTime</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>35F9.1</string>
 			</array>
 		</dict>
 	</array>
