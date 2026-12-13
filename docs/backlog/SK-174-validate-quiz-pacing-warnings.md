@@ -1,6 +1,6 @@
 # SK-174 · Cảnh báo nhịp quiz trong `validate`: `quiz_hard_run`, `quiz_last_item_hardest`
 
-Trạng thái: done (13/12, commit HASH) · Ngày: 2026-12-13 · Phụ trách: dev · Tester: tester
+Trạng thái: done (13/12, commit `8c33a73`) · Ngày: 2026-12-13 · Phụ trách: dev · Tester: tester
 Nguồn: [SK-085](SK-085-quiz-engagement-research.md) mục "Đề xuất PM (01/12/2026)" (bảng tham số, dòng `max_consecutive_hard`, `last_item_easy`); `syllabus-progression.md` mục 7 ("xếp dễ → khó"); `technical-plan.md` dòng 101; `tools/content-cli/src/validate/age-rules.ts` (`age_dok_order`, `age_first_item_dok`); `content/rules.json` (`dok_mix` Explorer 3·3·0, Discoverer 2·3·1, Scientist 1·3·2); `docs/cho-duy.md` mục 5.
 
 ## Mục tiêu
