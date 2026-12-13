@@ -488,9 +488,9 @@ npm run build -- ../../content/.build/tts/discoverer/an-uong-lanh-manh/topic.jso
 
 `tts` và `build` vẫn chỉ đọc JSON. Thư mục chứa `topic.json` phải mang tên slug của chủ đề (content-schema kiểm), nên bản chép ngoài `content/.build` đặt theo `<age_group>/<slug>/`.
 
-**Fixture** (`test/fixtures/markdown/`): `valid/` là bản chép bài 1 và `_topic.md` (test báo khi bản chép lệch `content/`); `expected.json` ghi tay mỗi ca lỗi dưới dạng sửa bản chép (thay một đoạn, cắt, thêm file, đổi tên) và dòng lỗi mong đợi (file, dòng, pointer, mã). Gốc nội dung khi chạy test là thư mục tạm chứa bản chép.
+**Fixture** (`test/fixtures/markdown/`): `valid/` là bản chép bài 1 và `_topic.md` (SK-173: test đọc bản chép này, không đọc `content/`; chủ đề đã lưu kho nên `content/` đổi không làm test đỏ); `expected.json` ghi tay mỗi ca lỗi dưới dạng sửa bản chép (thay một đoạn, cắt, thêm file, đổi tên) và dòng lỗi mong đợi (file, dòng, pointer, mã). Gốc nội dung khi chạy test là thư mục tạm chứa bản chép.
 
-Test chỉ gắn với `content/` qua `_topic.md` và bài 1 (SK-028): bài 2, 3… thêm vào hay đang soạn dở không làm đỏ test. **Đổi `_topic.md` hoặc bài 1 thì dev sinh lại, trong cùng lần sửa:**
+Từ SK-173 test so khớp không đọc `content/` (chỉ còn một test `validate` chạy thẳng trên bài 1 thật): sửa `content/` không làm đỏ test. **Khi muốn bài mẫu theo bản mới của `_topic.md` hoặc bài 1 (không bắt buộc), dev sinh lại trong cùng lần sửa:**
 
 ```sh
 cd tools/content-cli
@@ -500,6 +500,8 @@ cp <tạm>/json/discoverer/an-uong-lanh-manh/*.json ../../packages/content-schem
 cp ../../content/discoverer/an-uong-lanh-manh/{_topic.md,01-thuc-an-cho-ta-nhung-gi.md} test/fixtures/markdown/valid/discoverer/an-uong-lanh-manh/
 npm test && (cd ../../packages/content-schema && npm test)
 ```
+
+SK-173: các test khớp fixture không đọc `content/`, nên bước làm mới trên chỉ cần khi chủ định đổi fixture (không bắt buộc sau mỗi lô sửa `content/`); khi làm, chép `.md` sang `test/fixtures/markdown/valid/` cùng lúc với sinh lại JSON.
 
 Test iOS (`apps/ios/Packages/SKKit/Tests`) cũng đọc fixture này: báo ios-dev khi giá trị trong fixture đổi.
 

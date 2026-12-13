@@ -111,17 +111,16 @@ const mdOptions = (root: string, inputs: string[]) => ({
 });
 const listAll = (dir: string): string[] =>
   existsSync(dir) ? readdirSync(dir, { recursive: true, withFileTypes: true }).filter((entry) => entry.isFile()).map((entry) => path.join(entry.parentPath, entry.name)) : [];
-/** A file of content/ as the fixtures hold it: `archived: true` (SK-062) read as `archived: false`. */
-const unarchived = (text: string) => text.replace(/^archived: true$/m, "archived: false");
-const contentFile = (name: string) => unarchived(readFileSync(path.join(CONTENT_TOPIC, name), "utf8"));
+/** SK-173: the copy under test/fixtures/markdown/valid, not content/ (the topic is archived; content/ edits must not turn these tests red). */
+const fixtureFile = (name: string) => readFileSync(path.join(VALID, TOPIC_REL, name), "utf8");
 
-/** _topic.md + lesson 1 of content/, copied alone into <scratch>/<name>/discoverer/an-uong-lanh-manh/ (content root <scratch>/<name>). */
+/** _topic.md + lesson 1 of the fixture copy, copied alone into <scratch>/<name>/discoverer/an-uong-lanh-manh/ (content root <scratch>/<name>). */
 function lesson1FromContent(name: string): string {
   const root = path.join(scratch, name);
   const dir = path.join(root, TOPIC_REL);
   rmSync(root, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
-  for (const file of ["_topic.md", "01-thuc-an-cho-ta-nhung-gi.md"]) writeFileSync(path.join(dir, file), contentFile(file));
+  for (const file of ["_topic.md", "01-thuc-an-cho-ta-nhung-gi.md"]) writeFileSync(path.join(dir, file), fixtureFile(file));
   return root;
 }
 
@@ -129,7 +128,7 @@ function lesson1FromContent(name: string): string {
 const JSON_WORDS = /misconception_id|topic_id|prerequisite_topic_ids|lesson_id|phần tử|\/(options|bank|items|groups|quiz|warmup|learn|vocab)\/\d/;
 
 describe("bài 1: markdown -> JSON khớp fixture (A1, A2)", () => {
-  test("content/ bài 1 ra đúng từng byte hai fixture của packages/content-schema (A1; _topic.md và bài 1 chép riêng, bài khác không ảnh hưởng)", () => {
+  test("bản chép bài 1 (test/fixtures/markdown/valid) ra đúng từng byte hai fixture của packages/content-schema (A1; _topic.md và bài 1 chép riêng, bài khác không ảnh hưởng)", () => {
     const root = lesson1FromContent("a1");
     const report = checkMarkdown({
       inputs: [path.join(root, TOPIC_REL)],
@@ -146,12 +145,6 @@ describe("bài 1: markdown -> JSON khớp fixture (A1, A2)", () => {
     assert.equal(topic!.lessons.length, 1);
     assert.equal(`${JSON.stringify(topic!.topic.data, null, 2)}\n`, readFileSync(TOPIC_FILE, "utf8"), "topic.json");
     assert.equal(`${JSON.stringify(topic!.lessons[0]!.data, null, 2)}\n`, readFileSync(LESSON_FILE, "utf8"), "01-thuc-an-cho-ta-nhung-gi.json");
-  });
-
-  test("bản chép trong test/fixtures/markdown/valid trùng content/ (sinh lại khi bài 1 đổi; khác duy nhất dòng archived, SK-062)", () => {
-    for (const name of ["_topic.md", "01-thuc-an-cho-ta-nhung-gi.md"]) {
-      assert.equal(readFileSync(path.join(VALID, TOPIC_REL, name), "utf8"), contentFile(name), name);
-    }
   });
 
   // SK-078: the fixture keeps its ### tray (build_tray): read, dropped from the JSON, one play_legacy_tray.
