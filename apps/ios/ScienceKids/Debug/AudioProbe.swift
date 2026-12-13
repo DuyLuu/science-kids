@@ -14,6 +14,8 @@ struct AudioProbe: View {
         let stats: SpeechStats
         /// SK-113: `-SKMuteAudio YES` / `SK_MUTE_AUDIO=1` reached the voice player.
         let muted: Bool
+        /// SK-091: a clip start hung and clips are being skipped.
+        let stuck: Bool
     }
 
     var body: some View {
@@ -31,7 +33,7 @@ struct AudioProbe: View {
     private var json: String {
         let encoder = JSONEncoder()
         encoder.outputFormatting = [.sortedKeys]
-        let data = (try? encoder.encode(Snapshot(speaking: speech.speaking, stats: speech.stats, muted: speech.isMuted))) ?? Data()
+        let data = (try? encoder.encode(Snapshot(speaking: speech.speaking, stats: speech.stats, muted: speech.isMuted, stuck: speech.isAudioStuck))) ?? Data()
         return String(decoding: data, as: UTF8.self)
     }
 }

@@ -31,8 +31,8 @@ public enum AudioSessionPolicy: String, Sendable, Equatable {
     }
 
     /// Sets the shared session's category and activates it. Errors are logged, not thrown: no
-    /// sound is better than a stuck lesson.
-    @MainActor
+    /// sound is better than a stuck lesson. Off the main actor (SK-091: `AVClipBackend` calls it on
+    /// its start queue, so a session that hangs never freezes the screen).
     func activate(log: Logger) {
         let session = AVAudioSession.sharedInstance()
         do {

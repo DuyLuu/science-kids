@@ -47,9 +47,11 @@ import Testing
         for name in ["clip-opus-16k-mono.caf", "clip-aac-64k-mono.m4a"] {
             let data = try Self.fixture(name)
             let fromPlayer = try #require(AVClipBackend().duration(of: data), "\(name)")
-            let fromMuted = try #require(MutedClipBackend.headerDuration(data), "\(name)")
             #expect(fromPlayer > 1.2 && fromPlayer < 1.6, "\(name): \(fromPlayer)")
+            #if DEBUG
+            let fromMuted = try #require(MutedClipBackend.headerDuration(data), "\(name)")
             #expect(fromMuted == fromPlayer, "\(name)")
+            #endif
         }
     }
 }

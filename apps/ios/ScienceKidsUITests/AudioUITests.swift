@@ -230,6 +230,21 @@ final class AudioUITests: XCTestCase {
         Self.englishListenButtons = Set(listened)
     }
 
+    /// SK-091 (from SK-113): a pack whose clips pass their check but are not audio
+    /// (`-SKBreakClips YES`) shows every clip as failed on a muted run too, so the walks above
+    /// (`stats.failed.isEmpty`) cannot pass on broken clips; the lesson still goes on.
+    func testBrokenClipsFailEvenMuted() throws {
+        let app = try launch(extra: ["-SKBreakClips", "YES"])
+        createProfile(app, voice: "en")
+        startLesson(app)
+        try requirePack(app)
+        let broken = waitProbe(app, "broken clips were not listed as failed") { !$0.stats.failed.isEmpty }
+        XCTAssertEqual(broken.muted, true, "the run is muted (SK_MUTE_AUDIO=1)")
+        XCTAssertTrue(broken.stats.heard.isEmpty, "a broken clip counted as heard: \(broken.stats.heard)")
+        print("SK-091 broken clips, muted: failed \(broken.stats.failed.count) \(broken.stats.failed.prefix(3))")
+        app.terminate()
+    }
+
     /// SK-025 criterion 3: voice `vi`, the same walk. Every clip that sounds is Vietnamese, none
     /// fails, there are as many listen buttons as for `en`, and "Từ mới" are buttons. Replaces
     /// `testViPlaysNothingAndKeepsTheText` (SK-016: no VI voice yet, so no listen button and nothing

@@ -82,6 +82,13 @@ struct LaunchOptions: Equatable {
     /// Every UI test sets it (`SKApp.make()`); for a debug run by hand:
     /// `xcrun simctl launch booted vn.sciencekids.app -SKMuteAudio YES`.
     var mutesAudio = false
+    /// `-SKHangAudio YES` or environment `SK_HANG_AUDIO=1` (SK-091): the voice player gets a
+    /// `HangingClipBackend`: every clip start hangs 10 s off the main actor and is skipped after
+    /// `SpeechPlayer.defaultStartTimeout`; nothing sounds. Wins over `mutesAudio`.
+    var hangsAudio = false
+    /// `-SKBreakClips YES` (SK-091): every clip reaches the voice player with its header wiped
+    /// (`BrokenClipsLoader`), after the pack's check: the probe must list them as failed, muted too.
+    var breaksClips = false
     /// `-SKContentBaseURL <url>` or environment `SK_CONTENT_BASE_URL` (SK-124): where topics are
     /// downloaded from, over Info.plist's `SKContentBaseURL`; `none` turns downloads off for the
     /// run. For the UI tests and a tester's run with `python3 -m http.server` without editing
@@ -121,6 +128,8 @@ struct LaunchOptions: Equatable {
         openLesson = Self.value("-SKOpenLesson", in: arguments).flatMap(UUID.init(uuidString:))
         openTopic = Self.value("-SKOpenTopic", in: arguments)
         mutesAudio = AudioMute.isRequested(arguments: arguments, environment: environment)
+        hangsAudio = AudioHang.isRequested(arguments: arguments, environment: environment)
+        breaksClips = Self.flag("-SKBreakClips", in: arguments)
         seedProgress = max(Self.value("-SKSeedProgress", in: arguments).flatMap(Int.init) ?? 0, 0)
         unwrittenTopics = Set((Self.value("-SKUnwrittenTopics", in: arguments) ?? "")
             .split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty })

@@ -95,6 +95,16 @@ import Testing
         #expect(!LaunchOptions(arguments: ["app", "-SKMuteAudio", "NO"], environment: ["SK_MUTE_AUDIO": "0"]).mutesAudio)
     }
 
+    /// SK-091: `-SKHangAudio YES` or `SK_HANG_AUDIO=1` hang every clip start; `-SKBreakClips YES`.
+    @Test func hangAndBreakAudio() {
+        #expect(LaunchOptions(arguments: ["app", "-SKHangAudio", "YES"]).hangsAudio)
+        #expect(LaunchOptions(arguments: ["app"], environment: ["SK_HANG_AUDIO": "1"]).hangsAudio)
+        #expect(!LaunchOptions(arguments: ["app"]).hangsAudio)
+        #expect(!LaunchOptions(arguments: ["app", "-SKHangAudio", "NO"], environment: ["SK_HANG_AUDIO": "0"]).hangsAudio)
+        #expect(LaunchOptions(arguments: ["app", "-SKBreakClips", "YES"]).breaksClips)
+        #expect(!LaunchOptions(arguments: ["app"]).breaksClips)
+    }
+
     /// SK-142: `-SKUnwrittenTopics a,b` lays syllabus topics as not written yet (the "Sắp có" UI
     /// tests); the test host, like the app, has none.
     @Test func unwrittenTopics() {

@@ -60,7 +60,8 @@ public struct SpeechStats: Codable, Sendable, Equatable {
     public var interrupted: [String] = []
     /// Every clip started, as `language:text`.
     public var heard: [String] = []
-    /// Clips that could not play (missing, refused by the pack check, not decodable).
+    /// Clips that could not play (missing, refused by the pack check, not decodable, a start that
+    /// hung past `SpeechPlayer.defaultStartTimeout` or came while one hung, SK-091).
     public var failed: [String] = []
     /// Utterances started by a screen opening, and those not started because VoiceOver is on.
     public var autoplayed: [String] = []
@@ -133,19 +134,43 @@ public final class SpeechPlayer {
     @ObservationIgnored private var endObservers: [ObjectIdentifier: @MainActor (SpeechEnd) -> Void] = [:]
     @ObservationIgnored private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "audio")
 
+    /// SK-091: how long a clip may take to start before it is skipped (the text stays, the
+    /// utterance goes on, Học's arrow opens). Under 1 s so a page whose voice hangs opens within
+    /// 1 s; a healthy start takes a few tens of milliseconds.
+    public static let defaultStartTimeout: Duration = .milliseconds(750)
+    @ObservationIgnored private let startTimeout: Duration
+    /// Starts asked of the backend that have not answered yet, by attempt.
+    @ObservationIgnored private var openStarts: [Int: (clip: Utterance.Clip, token: Int)] = [:]
+    /// Starts given up on (`startTimeout`) that have not answered yet. While there is one, the
+    /// audio is stuck: every clip is skipped at once instead of queuing behind it.
+    @ObservationIgnored private var hungStarts: Set<Int> = []
+    @ObservationIgnored private var attempts = 0
+
     public init(
         loader: (any ClipLoader)? = nil,
         backend: (any ClipBackend)? = nil,
+        startTimeout: Duration = SpeechPlayer.defaultStartTimeout,
         isVoiceOverRunning: @escaping @MainActor () -> Bool = { UIAccessibility.isVoiceOverRunning }
     ) {
         self.loader = loader
         self.backend = backend ?? AVClipBackend()
+        self.startTimeout = startTimeout
         self.isVoiceOverRunning = isVoiceOverRunning
     }
 
-    /// SK-113: the run asked for no sound (`MutedClipBackend`, debug builds only). Clips still
-    /// "play" for their length and end, so the lesson goes on as with sound.
-    public var isMuted: Bool { backend is MutedClipBackend }
+    /// SK-113: the run asked for no sound (`MutedClipBackend`, or SK-091's `HangingClipBackend`,
+    /// debug builds only). Clips still "play" for their length and end (or are skipped when they
+    /// hang), so the lesson goes on as with sound.
+    public var isMuted: Bool {
+        #if DEBUG
+        backend is MutedClipBackend || backend is HangingClipBackend
+        #else
+        false
+        #endif
+    }
+
+    /// SK-091: a start hung past `startTimeout` and has not answered yet: clips are skipped.
+    public var isAudioStuck: Bool { !hungStarts.isEmpty }
 
     // MARK: Playing
 
@@ -271,13 +296,54 @@ public final class SpeechPlayer {
         }
     }
 
+    /// SK-091: the backend starts the clip without holding the main actor and answers once
+    /// (`ClipBackend.start`); a start that has not answered in `startTimeout` is skipped, and
+    /// while one hangs every next clip is skipped at once.
     private func start(_ clip: Utterance.Clip, data: Data, token: Int) {
-        do {
-            try backend.play(data) { [weak self] in self?.clipEnded(token) }
-        } catch {
-            skip(clip, token: token, reason: String(describing: error))
+        guard hungStarts.isEmpty else {
+            skip(clip, token: token, reason: "audio stuck (SK-091)")
             return
         }
+        attempts += 1
+        let attempt = attempts
+        openStarts[attempt] = (clip, token)
+        backend.start(data, onFinish: { [weak self] in self?.clipEnded(token) }) { [weak self] error in
+            self?.startAnswered(attempt, error: error)
+        }
+        guard openStarts[attempt] != nil else { return }  // answered at once
+        let timeout = startTimeout
+        Task { [weak self] in
+            try? await Task.sleep(for: timeout)
+            self?.startTimedOut(attempt)
+        }
+    }
+
+    private func startAnswered(_ attempt: Int, error: (any Error)?) {
+        if hungStarts.remove(attempt) != nil {
+            log.notice("clip start answered after the timeout (SK-091): \(error.map { String(describing: $0) } ?? "started", privacy: .public)")
+            return
+        }
+        guard let (clip, token) = openStarts.removeValue(forKey: attempt) else { return }
+        // Replaced or stopped meanwhile: the backend keeps that start silent (`stop()`).
+        guard token == generation else { return }
+        if let error {
+            skip(clip, token: token, reason: String(describing: error))
+        } else {
+            clipStarted(clip)
+        }
+    }
+
+    private func startTimedOut(_ attempt: Int) {
+        guard let (clip, token) = openStarts.removeValue(forKey: attempt) else { return }
+        hungStarts.insert(attempt)
+        log.error("clip start hung (SK-091), skipped: \(clip.language, privacy: .public) \(clip.hash.prefix(12), privacy: .public)")
+        guard token == generation else { return }
+        // Whatever it does when it answers, it must not sound now.
+        backend.stop()
+        skip(clip, token: token, reason: "start timed out (SK-091)")
+    }
+
+    private func clipStarted(_ clip: Utterance.Clip) {
         if !currentSounded, let current {
             currentSounded = true
             stats.sounded.append(current.id)

@@ -325,6 +325,51 @@ import Testing
         h.driver.detach()
     }
 
+    /// SK-091: the clip backend's start hangs 10 s (Core Audio stuck): within 1 s the page opens
+    /// as heard, and the main actor (taps) never stopped answering.
+    @Test func hangingAudioOpensThePageWithinOneSecond() async throws {
+        #if DEBUG
+        let session = LessonSession(
+            lesson: try Self.explorerLesson(), rules: try ExplorerTests.rules(),
+            context: .init(childId: UUID(), timeZone: TimeZone(identifier: "Asia/Ho_Chi_Minh")!, languageMode: .bilingual,
+                           voiceMode: .both, presentation: .explorer, ageGroup: nil),
+            store: nil
+        )
+        let backend = HangingClipBackend(hang: 10)
+        let player = SpeechPlayer(loader: Loader(), backend: backend, isVoiceOverRunning: { false })
+        player.firstLanguageOnly = "en"
+        let driver = LearnGateDriver(session: session, speech: player, gateOff: false, sleep: Self.never)
+        let group = try #require(session.exploreBlock?.groups.first)
+
+        @MainActor final class Gap { var longest: TimeInterval = 0 }
+        let gap = Gap()
+        let beat = Task { @MainActor in
+            var last = Date()
+            while !Task.isCancelled {
+                try? await Task.sleep(for: .milliseconds(10))
+                gap.longest = max(gap.longest, Date().timeIntervalSince(last))
+                last = Date()
+            }
+        }
+        let began = Date()
+        driver.show(group)
+        #expect(session.learnGate.isLocked, "held while it tries to read")
+        for _ in 0..<400 where session.learnGate.isLocked {
+            try? await Task.sleep(for: .milliseconds(5))
+        }
+        let took = Date().timeIntervalSince(began)
+        beat.cancel()
+
+        #expect(!session.learnGate.isLocked)
+        #expect(session.learnGate.opening == .finished, "skipped clips count as heard (SK-070 rule)")
+        #expect(took <= 1.0, "opened after \(took) s")
+        #expect(gap.longest < 0.25, "the main actor was held \(gap.longest) s")
+        #expect(player.isAudioStuck)
+        #expect(!(player.stats.failed.isEmpty))
+        driver.detach()
+        #endif
+    }
+
     // MARK: Tester 25/11 #6: only a stop with nothing in its place opens; another play does not
 
     @Test func anotherPlayInThePagesPlaceKeepsItHeld() {

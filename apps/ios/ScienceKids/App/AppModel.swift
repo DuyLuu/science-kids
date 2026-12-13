@@ -102,6 +102,10 @@ final class AppModel {
     @ObservationIgnored var contentPack: URL?
     /// Debug (`-SKOpenLesson`): the lesson to open once the content is ready.
     @ObservationIgnored var openLessonAtLaunch: UUID?
+    #if DEBUG
+    /// SK-091: `-SKBreakClips YES`: every clip reaches the voice player broken (`BrokenClipsLoader`).
+    @ObservationIgnored var breaksClipsAtLaunch = false
+    #endif
     /// Debug (`-SKOpenTopic`): the topic whose lesson list opens once the content is ready.
     @ObservationIgnored var openTopicAtLaunch: String?
     /// Debug (`-SKSeedProgress`): how many first lessons of `openTopicAtLaunch` count as done.
@@ -263,6 +267,9 @@ final class AppModel {
     private func use(_ ready: AppContent, now: Date) {
         // SK-059: the app-line clips (`ui-voice/`) first, then the pack's.
         speech.loader = UIVoiceClips(catalog: UIVoiceCatalog.main, next: ready.clips)
+        #if DEBUG
+        if breaksClipsAtLaunch, let loader = speech.loader { speech.loader = BrokenClipsLoader(next: loader) }
+        #endif
         onboarding.worldsWithLessons = Set(Topic.AgeGroup.known.filter { group in
             ready.journey(for: group).contains { $0.firstPlayable != nil }
         }.map(\.rawValue))
@@ -325,8 +332,16 @@ final class AppModel {
             try? FileManager.default.removeItem(at: syncStore.directory)
         }
         #if DEBUG
-        // SK-113: agent and UI-test runs make no sound.
-        let speech = options.mutesAudio ? SpeechPlayer(backend: MutedClipBackend()) : SpeechPlayer()
+        // SK-113: agent and UI-test runs make no sound. SK-091: `-SKHangAudio YES` makes every clip
+        // start hang 10 s (silent too), to check that the lesson goes on without its voice.
+        let speech: SpeechPlayer
+        if options.hangsAudio {
+            speech = SpeechPlayer(backend: HangingClipBackend())
+        } else if options.mutesAudio {
+            speech = SpeechPlayer(backend: MutedClipBackend())
+        } else {
+            speech = SpeechPlayer()
+        }
         #else
         let speech = SpeechPlayer()
         #endif
@@ -351,6 +366,9 @@ final class AppModel {
         model.contentFolder = options.contentFolder.map { URL(filePath: $0, directoryHint: .isDirectory) }
         model.contentPack = options.contentPack.map { URL(filePath: $0, directoryHint: .isDirectory) }
         model.openLessonAtLaunch = options.openLesson
+        #if DEBUG
+        model.breaksClipsAtLaunch = options.breaksClips
+        #endif
         model.openTopicAtLaunch = options.openTopic
         model.seedProgressAtLaunch = options.seedProgress
         #if DEBUG

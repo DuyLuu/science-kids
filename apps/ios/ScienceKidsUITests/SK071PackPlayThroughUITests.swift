@@ -129,6 +129,61 @@ final class SK071PackPlayThroughUITests: XCTestCase {
         shot("pack-d02-nao-dieu-khien-co-the-reward")
     }
 
+    // MARK: - SK-091, the voice hangs
+
+    /// SK-091: every clip start hangs 10 s (`-SKHangAudio YES`, silent). `nao-bo-va-giac-quan/01`
+    /// with Học's listen gate on (no `-SKLearnGateOff`): each page's arrow opens on its own soon
+    /// after the page shows (the hung voice is skipped), taps keep working, and the lesson reaches
+    /// Thưởng. The probe says the audio is stuck and nothing was heard.
+    func testDiscovererLessonToRewardWithHangingAudio() throws {
+        continueAfterFailure = false
+        let lesson = try pack.lesson("nao-dieu-khien-co-the")
+        let app = launch(openLesson: lesson.id, hint: false, gateOff: false, extra: ["-SKHangAudio", "YES", "-SKAudioProbe", "YES"])
+        warmup(lesson, in: app, discoverer: true)
+
+        XCTAssertTrue(element(app, "lesson.learn.page").waitForExistence(timeout: 10), "Học; \(A2Lesson.screenNow(app))")
+        var pages = 0
+        var slowest: TimeInterval = 0
+        while !element(app, "lesson.play.message").exists, pages < 12 {
+            let arrow = app.buttons["lesson.explorer.next"].firstMatch
+            XCTAssertTrue(arrow.waitForExistence(timeout: 5), "Học's arrow; \(A2Lesson.screenNow(app))")
+            // Held, the arrow's value reads "listening"; open, it is empty.
+            let shown = Date()
+            while !((arrow.value as? String) ?? "").isEmpty, Date().timeIntervalSince(shown) < 5 {
+                usleep(50_000)
+            }
+            let waited = Date().timeIntervalSince(shown)
+            slowest = max(slowest, waited)
+            XCTAssertTrue(((arrow.value as? String) ?? "").isEmpty, "page \(pages + 1): the arrow is still held after \(waited) s")
+            if pages == 0 { shot("sk091-hang-learn-open") }
+            arrow.tap()
+            pages += 1
+            _ = element(app, "lesson.play.message").waitForExistence(timeout: 1)
+        }
+        print("SK-091 hanging audio: Học \(pages) page(s), slowest arrow \(String(format: "%.2f", slowest)) s after the page showed (UI polling included)")
+        XCTAssertTrue(element(app, "lesson.play.message").waitForExistence(timeout: 5), "Chơi; \(A2Lesson.screenNow(app))")
+        XCTAssertLessThan(slowest, 2.5, "an arrow waited for the hung voice")
+
+        PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug)
+        A2Lesson.waitQuiz(app)
+        for item in lesson.quiz {
+            answerRight(item, in: app)
+            A2Lesson.next(app)
+        }
+        A2Lesson.throughRecap(app)
+        XCTAssertTrue(element(app, "lesson.reward.title").exists, "Thưởng")
+        shot("sk091-hang-reward")
+
+        let probe = element(app, "debug.audio")
+        XCTAssertTrue(probe.waitForExistence(timeout: 5), "audio probe")
+        let value = probe.value as? String ?? ""
+        // `stuck` drops back to false once the hung start answers (10 s), long before Thưởng,
+        // so check what stays: every clip was skipped, none sounded.
+        XCTAssertFalse(value.contains("\"failed\":[]"), "the hung clips were skipped: \(value.suffix(400))")
+        XCTAssertTrue(value.contains("\"heard\":[]"), "nothing sounded: \(value.suffix(400))")
+        app.terminate()
+    }
+
     /// The Discoverer baskets say their own hint: the first time Chơi opens, `first.sort_discoverer`
     /// (never the Explorer one-basket line); after three big views closed with no card sorted,
     /// `again.sort_discoverer`.
@@ -201,12 +256,13 @@ final class SK071PackPlayThroughUITests: XCTestCase {
 
     /// English interface, Song ngữ test profile, fresh, no server, Reduce Motion; `hint` keeps the
     /// first-time Chơi hint (no `-SKNoPlayHint`).
-    private func launch(openLesson: String, hint: Bool, mode: String = "YES") -> XCUIApplication {
+    /// `gateOff: false` keeps Học's listen gate (SK-070); `extra` goes last (SK-091: `-SKHangAudio YES`).
+    private func launch(openLesson: String, hint: Bool, mode: String = "YES", gateOff: Bool = true, extra: [String] = []) -> XCUIApplication {
         let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", mode, "-SKResetProfile", "YES", "-SKReduceMotion", "YES",
                                "-SKOpenLesson", openLesson]
-            + (hint ? [] : PlayDrag.noHint) + LearnGate.off + PlayDrag.probe
+            + (hint ? [] : PlayDrag.noHint) + (gateOff ? LearnGate.off : []) + PlayDrag.probe + extra
         app.launch()
         return app
     }

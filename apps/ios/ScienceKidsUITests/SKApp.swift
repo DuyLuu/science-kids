@@ -9,7 +9,6 @@ import XCTest
 /// the app, which would drop an argument set here; `launchEnvironment` is left alone.
 @MainActor
 enum SKApp {
-    nonisolated static let muteArguments = ["-SKMuteAudio", "YES"]
     nonisolated static let muteEnvironment = ["SK_MUTE_AUDIO": "1"]
 
     /// SK-124: the app bundles only 4 topics (`content/.build/pack-split/bundle`); the lesson UI

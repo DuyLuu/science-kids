@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import Testing
 @testable import AudioKit
@@ -89,9 +90,50 @@ import Testing
         #expect(speech.stats.maxPlaying == 1)
     }
 
+    /// SK-091 (from SK-113): the default backend reads the clip's header; a clip it cannot read
+    /// does not start, so a broken clip still fails on a muted run.
+    @Test func unreadableClipThrowsWithTheHeaderLength() throws {
+        let backend = MutedClipBackend()
+        #expect(throws: ClipBackendError.didNotStart) {
+            try backend.play(Data("not audio".utf8)) {}
+        }
+        #expect(backend.playingCount == 0)
+        #expect(backend.mutedCount == 0)
+        let good = try ClipDecodeTests.fixture("clip-aac-64k-mono.m4a")
+        #expect(throws: ClipBackendError.didNotStart) {
+            try backend.play(BrokenClipsLoader.broken(good)) {}
+        }
+        try backend.play(good) {}
+        #expect(backend.playingCount == 1, "a real clip still plays muted")
+        backend.stop()
+    }
+
+    /// A pack whose clips are broken (`-SKBreakClips YES`): muted, every clip is listed as failed
+    /// and nothing counts as heard (what `AudioUITests` checks with `stats.failed.isEmpty`).
+    @Test func speechPlayerMutedListsBrokenClipsAsFailed() async throws {
+        let good = try ClipDecodeTests.fixture("clip-aac-64k-mono.m4a")
+        let speech = SpeechPlayer(
+            loader: BrokenClipsLoader(next: BytesLoader(data: good)),
+            backend: MutedClipBackend(),
+            isVoiceOverRunning: { false }
+        )
+        speech.play(SpeechPlayerTests.utterance("q1", "en1", "vi1"))
+        await Self.wait { speech.stats.finished == ["q1"] }
+        #expect(speech.stats.finished == ["q1"], "the lesson still goes on")
+        #expect(speech.stats.failed == ["en:en1", "vi:vi1"])
+        #expect(speech.stats.heard.isEmpty)
+    }
+
     /// Flag off: the old backend (`AVClipBackend` by default, or a test's own).
     @Test func speechPlayerNotMutedByDefault() {
         #expect(!SpeechPlayer(isVoiceOverRunning: { false }).isMuted)
         #expect(!SpeechPlayer(backend: FakeBackend(), isVoiceOverRunning: { false }).isMuted)
     }
 }
+
+/// Every hash gives the same bytes.
+struct BytesLoader: ClipLoader {
+    let data: Data
+    func clipData(for hash: String) async throws -> Data { data }
+}
+#endif
