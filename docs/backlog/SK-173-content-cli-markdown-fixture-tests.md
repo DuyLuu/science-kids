@@ -1,6 +1,6 @@
 # SK-173 · Sửa 3 test đỏ có sẵn ở `markdown.test.ts` để `npm test` content-cli xanh trọn
 
-Trạng thái: done (13/12, commit HASH) · Ngày: 2026-12-13 · Phụ trách: dev · Tester: tester
+Trạng thái: done (13/12, commit `8e63ff5`) · Ngày: 2026-12-13 · Phụ trách: dev · Tester: tester
 Nguồn: [SK-172](SK-172-known-asr-misses.md) mốc HEAD `3f6e779` và góp ý tester (1); `docs/autopilot.md` dòng 27b; `tools/content-cli/test/markdown.test.ts:132`, `:151`, `:185`; `tools/content-cli/package.json` script `test`.
 
 ## Mục tiêu
