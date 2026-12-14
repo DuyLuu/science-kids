@@ -448,8 +448,8 @@ image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-n
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_banana, q4_mouth, q4_stomach
-hint.en: Think where food goes in first.
-hint.vi: Em nghĩ xem thức ăn vào chỗ nào trước tiên nhé.
+hint.en: Think about eating a banana.
+hint.vi: Em nghĩ tới lúc em ăn chuối nhé.
 explanation_correct.en: Yes! Then your stomach mixes the food.
 explanation_correct.vi: Đúng rồi! Rồi dạ dày trộn đều thức ăn.
 explanation_wrong.en: Food enters your mouth, then your stomach.

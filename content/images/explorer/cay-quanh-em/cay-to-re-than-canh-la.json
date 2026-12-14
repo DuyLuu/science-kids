@@ -128,8 +128,8 @@
       "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
     },
     "q1": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q1.q1_leaves": {
       "same_as": "vocab.leaf",
@@ -201,8 +201,8 @@
       "note": "Designer (agent) 18/11, SK-051: bản cắt khung question của thoi-tiet-va-cac-mua/mua-mua-va-mua-kho reward.mango_card."
     },
     "q4": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_trunk": {
       "source": "Wikimedia Commons",
@@ -241,8 +241,8 @@
       }
     },
     "q5": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q6": {
       "source": "Wikimedia Commons",

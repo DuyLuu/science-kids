@@ -711,7 +711,7 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 | 3 | q4 | `q4_stomach`, `q4_banana`, `q4_mouth` | `q4_banana`, `q4_mouth`, `q4_stomach` (quả chuối, miệng, dạ dày) |
 | 4 | q5 | `q5_tongue`, `q5_eye`, `q5_nose` | `q5_eye`, `q5_nose`, `q5_tongue` (mắt, mũi, lưỡi) |
 
-- `hint` mỗi câu chỉ nhắc một đầu dải hoặc một cách so (ví dụ bài 2 "Start with the part on your head." là một đầu; bài 3 "Think where food goes in first."; bài 4 "Think where your eyes are."). `order_sequence` chưa có `feedback`.
+- `hint` mỗi câu chỉ nhắc một đầu dải hoặc một cách so (ví dụ bài 2 "Start with the part on your head." là một đầu; bài 3 "Think about eating a banana."; bài 4 "Think where your eyes are."). `order_sequence` chưa có `feedback`.
 > [CẦN KIỂM] Bài 4 q5: trên khuôn mặt, mắt ở trên mũi, mũi ở trên miệng (lưỡi). Bài 2 q4: khi đứng thẳng, tai ở trên đầu gối, đầu gối ở trên bàn chân.
 
 ### Khởi động (giãn cách)

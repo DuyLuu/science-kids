@@ -102,8 +102,8 @@
       "note": "Designer (agent) 18/11, SK-051: bản cắt khung question của sinh-vat-song-o-dau/noi-song-cua-cay tray.tray_rice."
     },
     "w2": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "w2.w2_marble": {
       "source": "Wikimedia Commons",
@@ -172,8 +172,8 @@
       "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     },
     "q1": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q1.q1_ball": {
       "source": "Openverse/Flickr",
@@ -209,19 +209,19 @@
       }
     },
     "q3": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_drooping": {
       "same_as": "learn.explore.explore_wilt"
     },
     "q5": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q5.q5_young": {
       "same_as": "q5.q5_seedlings",

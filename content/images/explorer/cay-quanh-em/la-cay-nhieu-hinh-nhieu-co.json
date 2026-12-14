@@ -50,8 +50,8 @@
       }
     },
     "w1": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "w1.w1_carrot": {
       "source": "Wikimedia Commons",
@@ -144,8 +144,8 @@
       "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
     },
     "q1": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q1.q1_coconut": {
       "source": "Wikimedia Commons",
@@ -232,8 +232,8 @@
       "note": "Designer (agent) 18/11, SK-051: bản cắt khung question của sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song reward.almond_card."
     },
     "q5": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q5.q5_banana": {
       "source": "Wikimedia Commons",

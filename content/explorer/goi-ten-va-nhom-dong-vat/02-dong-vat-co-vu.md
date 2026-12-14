@@ -505,9 +505,9 @@ dok: 2
 misconception: people_not_animals
 prompt.en: You have hair, so you are a mammal.
 prompt.vi: Em có tóc, vậy em là động vật có vú.
-image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
-image.alt.en: A bamboo fence in a garden
-image.alt.vi: Hàng rào tre trước khu vườn
+image.brief: Dùng lại hình `explore_milk`. Từ khoá tìm ảnh (EN): mother cat nursing kittens
+image.alt.en: A cat feeding her kittens
+image.alt.vi: Mèo mẹ cho mèo con bú
 answer: true
 hint.en: Remember the People picture.
 hint.vi: Em nhớ hình Con người nhé.
@@ -519,7 +519,8 @@ explanation_wrong.vi: Câu này đúng. Em bé bú sữa mẹ, giống mèo con.
 feedback_false.en: People have hair and drink milk as babies.
 feedback_false.vi: Người có tóc, hồi bé cũng bú sữa mẹ.
 > Câu misconception (`people_not_animals`): bé nghe câu nói về chính mình và áp ý "có lông hoặc tóc". Bé nghĩ "người không phải động vật" sẽ chạm ngón cái xuống.
-> Hình câu hỏi (designer 12/11, main session chốt): không có ảnh hợp lệ mái tóc bạn nhỏ từ phía sau (chỉ có ảnh người lớn, lộ mặt, hoặc nguồn ngoài danh sách), nên dùng lại cảnh trung tính góc vườn của bài một. Không dùng ảnh lông thỏ (`explore_fur`): bé nhìn con thỏ có thể chạm ngón cái lên vì "thỏ là động vật có vú" mà không áp vào chính mình, thành lối tắt. Không dùng ảnh bàn tay em bé (`explore_people`): đó là ô Học "People are mammals, too", bằng chứng của đáp án.
+> SK-177 (content-editor 14/12): app luôn hiện ảnh câu `true_false`, nên hàng rào tre giữ chỗ bị bỏ; nay dùng lại `explore_milk` (mèo mẹ cho con bú; ảnh có sẵn của chủ đề, không ảnh mới). `alt` không lộ đáp án. Đánh đổi: ảnh là thú có vú, bé có thể đoán "Đúng" theo ảnh; chấp nhận vì ảnh không phải bàn tay em bé (bằng chứng ô People) và không phải lông thỏ, và hợp ý gợi ý (bú sữa) và giải thích "giống mèo con". Ảnh không còn là "không dùng ở câu hỏi nào" như ghi ở ô Milk.
+> Hình câu hỏi (designer 12/11, main session chốt; đã thay ở trên): không có ảnh hợp lệ mái tóc bạn nhỏ từ phía sau (chỉ có ảnh người lớn, lộ mặt, hoặc nguồn ngoài danh sách), nên dùng lại cảnh trung tính góc vườn của bài một. Không dùng ảnh lông thỏ (`explore_fur`): bé nhìn con thỏ có thể chạm ngón cái lên vì "thỏ là động vật có vú" mà không áp vào chính mình, thành lối tắt. Không dùng ảnh bàn tay em bé (`explore_people`): đó là ô Học "People are mammals, too", bằng chứng của đáp án.
 > DOK 2: áp một đặc điểm vào chính mình (tình huống mới: ô Học nói về em bé, câu này nói về chính bé). Câu EN tám từ, có "so" nối hai vế, vẫn là một câu khẳng định.
 > Gợi ý hướng bé sang dấu hiệu thứ hai (bú sữa), không nói Đúng hay Sai.
 
@@ -608,9 +609,9 @@ image.alt.vi: Con dơi treo trên cành
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ | Hiện trong lượt |
   | --- | --- | --- | --- |
   | `w3_cat` mèo | thẻ Chơi `arrange_cat`, q1_cat, từ `fur` | 3 | 1 |
-  | `con-vat-nuoi-trong-nha/w1` góc vườn | q1 (bị ẩn), q6 | 2 | 1 |
+  | `con-vat-nuoi-trong-nha/w1` góc vườn | q1 (bị ẩn) | 1 | 0 |
   | `explore_fur` thỏ | ô Học, từ `mammal` | 2 | 0 |
-  | `explore_milk` mèo mẹ | ô Học, từ `milk` | 2 | 0 |
+  | `explore_milk` mèo mẹ | ô Học, q6, từ `milk` | 3 | 1 (q6) |
   | `explore_big_small` voi | ô Học | 1 | 0 |
   | `noi-song-tren-trai-dat/dong-co-xavan` `tray_elephant` voi xavan | thẻ ô mốc `arrange_elephant` | 1 | 0 |
   | `con-vat-nuoi-trong-nha/q4` mèo con | q2 | 1 | 1 |

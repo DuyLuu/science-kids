@@ -34,8 +34,8 @@
       "note": "SK-164 (designer 11/12): thay ảnh hoa giấy hồng một màu. Cành hoa giấy trắng và hồng đậm (magenta) cạnh nhau (tester: không có tím rõ, chữ chỉ nói hai màu) giữa lá xanh, không cam, không vàng, không người, không chữ. Crop vuông cho trang Học."
     },
     "w1": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "w1.w1_banana": {
       "source": "Wikimedia Commons",
@@ -155,8 +155,8 @@
       "same_as": "learn.explore.explore_bougainvillea"
     },
     "q1": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q1.q1_lotus": {
       "same_as": "w1.w1_lotus",
@@ -216,8 +216,8 @@
       "note": "SK-164 (designer 11/12): thay ảnh luống hoa (nay là đáp án q5_bed) bằng hoa mười giờ hồng, lá mọng."
     },
     "q4": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_flame": {
       "same_as": "q1.q1_flame",
@@ -244,8 +244,8 @@
       }
     },
     "q5": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q6": {
       "same_as": "learn.explore.explore_plants",

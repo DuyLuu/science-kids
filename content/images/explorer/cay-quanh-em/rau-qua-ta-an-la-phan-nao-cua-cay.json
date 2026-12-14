@@ -138,8 +138,8 @@
       "note": "Designer (agent) 18/11, SK-051: rổ cà rốt đã cắt lá."
     },
     "w1": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "w1.w1_bud": {
       "source": "Wikimedia Commons",
@@ -215,8 +215,8 @@
       "note": "SK-071 (content-editor 29/11 chiều): câu q1 mới true_false \"Eggs come from plants.\" (Sai), thay câu chọn rễ. Ba mục q1.q1_cauliflower, q1.q1_carrot, q1.q1_tomato không còn chỗ trỏ trong .md; giữ vì có thể mục khác same_as tới (designer dọn). Designer xem khung 4:3."
     },
     "q3": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q3.q3_peanuts": {
       "source": "Wikimedia Commons",
@@ -251,8 +251,8 @@
       }
     },
     "q4": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_banana": {
       "same_as": "q4.q4_banana",
@@ -291,8 +291,8 @@
       "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_3 của learn.explore.explore_eat_flowers."
     },
     "q5": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q5.q5_carrot": {
       "source": "Wikimedia Commons",

@@ -390,20 +390,7 @@
       "note": "SK-043 (designer 13/11): crop cho khung sticker Thưởng 1:1, con vật nằm trọn trong khung. Tách khỏi same_as tray.tray_bat vì khung khác tỉ lệ."
     },
     "q6": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bamboo_Fence_-_Agri-Horticultural_Society_of_India_-_Alipore_-_Kolkata_2013-01-05_2371.JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Bamboo_Fence_-_Agri-Horticultural_Society_of_India_-_Alipore_-_Kolkata_2013-01-05_2371.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Bamboo Fence - Agri-Horticultural Society of India - Alipore - Kolkata 2013-01-05 2371",
-      "author": "Biswarup Ganguly",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.0568,
-        "top": 0.0,
-        "width": 0.8865,
-        "height": 1.0
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ảnh câu Đúng/Sai 4:3, con vật nằm trọn trong khung. Tách khỏi same_as w1 (bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) vì khung khác tỉ lệ."
+      "same_as": "learn.explore.explore_milk"
     },
     "arrange.arrange_elephant": {
       "same_as": "tray.tray_elephant",

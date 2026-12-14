@@ -115,8 +115,8 @@
       "note": "Designer (agent) 18/11, SK-051: hình tự vẽ (PM đồng ý, ticket SK-051). bản khung 2:1."
     },
     "w1": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "w1.w1_leaves": {
       "same_as": "learn.explore.explore_alive",
@@ -161,8 +161,8 @@
       "same_as": "q4.q4_pumpkin"
     },
     "q1": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q1.q1_roots": {
       "source": "Wikimedia Commons",
@@ -217,8 +217,8 @@
       "note": "Designer (agent) 18/11, SK-051: bản cắt khung question của learn.explore.explore_stem."
     },
     "q3": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q3.q3_flower": {
       "source": "Wikimedia Commons",
@@ -269,8 +269,8 @@
       }
     },
     "q4": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_flower": {
       "same_as": "tray.tray_pumpkin_flower"
@@ -292,8 +292,8 @@
       }
     },
     "q5": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q5.q5_leaf": {
       "source": "Wikimedia Commons",

@@ -318,7 +318,7 @@ feedback.vi: Em nhìn vây và vảy của nó nhé.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). Không `order_sequence`: các nơi của bài không có thứ tự tự nhiên.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q2, q4; ba lựa chọn), `true_false` (q3 Đúng, q5 Đúng, q6 Sai). Không `order_sequence`: các nơi của bài không có thứ tự tự nhiên.
 > Hình câu `single_choice` là hàng rào tre trung tính (app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình). Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Mỗi câu `single_choice` có lựa chọn sai bé đã gặp ở bài trước; đáp án là ảnh bé vừa xem ở Học, không phải ảnh mới duy nhất.
 
@@ -371,6 +371,54 @@ image.alt.en: A snowy owl on the snow
 image.alt.vi: Cú tuyết trên nền tuyết
 
 ### q2
+id: d6a0a693-8f7a-4269-951f-f759607bb0d3
+format: single_choice
+version: 1
+dok: 1
+prompt.en: Which place is wet and muddy?
+prompt.vi: Nơi nào ướt và đầy bùn?
+> dựa trên ô Mangrove (nhãn "Mangrove", ảnh rễ đước trên bùn ướt) và ô Fiddler crab (câu chính "Fiddler crabs dig holes in the mud.").
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think about where your feet would sink.
+hint.vi: Em nghĩ xem chân em sẽ lún xuống ở đâu nhé.
+> SK-162 (vòng 2: dòng dựa trên chuyển lên ngay trước `image.brief`, tiền tố đúng): hint cũ "Where do crabs dig their holes?" kết thúc "?" và nêu đáp án (K12); hint mới là cách nghĩ về bùn, không gọi tên nơi nào.
+explanation_correct.en: Yes! Mangrove mud is wet and soft.
+explanation_correct.vi: Đúng rồi! Bùn rừng ngập mặn ướt và mềm.
+explanation_wrong.en: The answer is the mangrove. It is muddy.
+explanation_wrong.vi: Đáp án là rừng ngập mặn. Ở đó đầy bùn.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 4 · q3): câu cũ "Which animal digs holes in the mud?" (còng; ý ba, đã hỏi bốn lần) đổi sang ý một (có nơi ướt và đầy bùn), ý chưa có câu nào hỏi; từ core `mud` ở câu hỏi. Giữ ô q3, `single_choice`, DOK 1, ba lựa chọn. Ba lựa chọn là ba cảnh nơi sống của chủ đề, khác nhau rõ bằng mắt: rừng đước trên bùn (ô Học bài này), sa mạc Xa-ha-ra (bài 7), băng tuyết Bắc Cực (bài 1). Bé chưa học bài 7 vẫn nhận ra cảnh sa mạc bằng mắt (cát vàng, không có nước). Đổi cả câu; khoá mới lúc đó `q3_mangrove`, `q3_desert`, `q3_ice`; bỏ `q3_sloth`, `q3_seal`, `q3_crab` (dùng lại ảnh, không chỗ nào trỏ khoá của bài này). Lịch sử: khoá hiện tại là `q2_*` (SK-177, content-editor 14/12), không còn `q3_*`.
+
+#### option q2_mangrove
+correct: true
+label.en: mangrove
+label.vi: rừng ngập mặn
+image.brief: Dùng lại hình `explore_mangrove`. Từ khoá tìm ảnh (EN): mangrove forest roots mud Vietnam
+image.alt.en: Tangled roots under tall green trees
+image.alt.vi: Rễ cây chằng chịt dưới tán cây cao
+
+#### option q2_desert
+correct: false
+feedback.en: A desert is very dry, with sand.
+feedback.vi: Sa mạc rất khô, toàn là cát.
+label.en: desert
+label.vi: sa mạc
+image.brief: Dùng lại hình `explore_sahara` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Sahara sand dunes
+image.alt.en: Big sand dunes in the Sahara
+image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
+
+#### option q2_ice
+correct: false
+feedback.en: The Arctic is icy and cold.
+feedback.vi: Bắc Cực đầy băng và lạnh giá.
+label.en: Arctic ice
+label.vi: băng Bắc Cực
+image.brief: Dùng lại hình `explore_ice` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Arctic sea ice
+image.alt.en: Sea ice on a cold sea
+image.alt.vi: Băng nổi trên biển lạnh
+
+### q3
 id: db17966a-04b8-4744-8beb-caaa634c93d1
 format: true_false
 version: 1
@@ -390,57 +438,10 @@ explanation_wrong.vi: Câu này đúng. Nước đầm lầy ngọt như nước
 feedback_false.en: Lotus plants grow in this fresh water.
 feedback_false.vi: Cây sen mọc trong làn nước ngọt này.
 > dựa trên ô Swamp (câu chính "Swamp water is fresh, like a pond.").
+> SK-177 (content-editor 14/12): câu này đổi chỗ với câu SC "Which place is wet and muddy?" (cũ q3, nay q2; hai câu cùng DOK 1, chữ không đổi) để hai câu có đáp án "mangrove" không liền nhau (nay q2 và q4). Khóa câu đổi theo chỗ (`q2_mangrove`, `q2_desert`, `q2_ice` ở câu SC).
 > SK-162: hình đổi sang cận cảnh lá sen (hình cũ `explore_swamp` đã ở ô, câu q6 và từ `swamp`, `twice_in_run`); lá sen không làm bằng chứng cho nước ngọt hay mặn.
 > DOK 1: nhớ lại câu chính ô "Swamp". Gợi ý trỏ tới cách nghĩ (nước mưa là nước ngọt), không nhắc ô Học. Phản hồi trỏ tới cây sen thấy trong ảnh (bé đã học "sen mọc ở ao" ở *Sinh vật sống ở đâu?* bài năm).
 > [CẦN KIỂM] Sen mọc ở nước ngọt; nước đầm lầy ngọt nhờ mưa và sông.
-
-### q3
-id: d6a0a693-8f7a-4269-951f-f759607bb0d3
-format: single_choice
-version: 1
-dok: 1
-prompt.en: Which place is wet and muddy?
-prompt.vi: Nơi nào ướt và đầy bùn?
-> dựa trên ô Mangrove (nhãn "Mangrove", ảnh rễ đước trên bùn ướt) và ô Fiddler crab (câu chính "Fiddler crabs dig holes in the mud.").
-image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
-image.alt.en: A bamboo fence in a garden
-image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think about where your feet would sink.
-hint.vi: Em nghĩ xem chân em sẽ lún xuống ở đâu nhé.
-> SK-162 (vòng 2: dòng dựa trên chuyển lên ngay trước `image.brief`, tiền tố đúng): hint cũ "Where do crabs dig their holes?" kết thúc "?" và nêu đáp án (K12); hint mới là cách nghĩ về bùn, không gọi tên nơi nào.
-explanation_correct.en: Yes! Mangrove mud is wet and soft.
-explanation_correct.vi: Đúng rồi! Bùn rừng ngập mặn ướt và mềm.
-explanation_wrong.en: The answer is the mangrove. It is muddy.
-explanation_wrong.vi: Đáp án là rừng ngập mặn. Ở đó đầy bùn.
-> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 4 · q3): câu cũ "Which animal digs holes in the mud?" (còng; ý ba, đã hỏi bốn lần) đổi sang ý một (có nơi ướt và đầy bùn), ý chưa có câu nào hỏi; từ core `mud` ở câu hỏi. Giữ ô q3, `single_choice`, DOK 1, ba lựa chọn. Ba lựa chọn là ba cảnh nơi sống của chủ đề, khác nhau rõ bằng mắt: rừng đước trên bùn (ô Học bài này), sa mạc Xa-ha-ra (bài 7), băng tuyết Bắc Cực (bài 1). Bé chưa học bài 7 vẫn nhận ra cảnh sa mạc bằng mắt (cát vàng, không có nước). Đổi cả câu; khoá mới `q3_mangrove`, `q3_desert`, `q3_ice`; bỏ `q3_sloth`, `q3_seal`, `q3_crab` (dùng lại ảnh, không chỗ nào trỏ khoá của bài này).
-
-#### option q3_mangrove
-correct: true
-label.en: mangrove
-label.vi: rừng ngập mặn
-image.brief: Dùng lại hình `explore_mangrove`. Từ khoá tìm ảnh (EN): mangrove forest roots mud Vietnam
-image.alt.en: Tangled roots under tall green trees
-image.alt.vi: Rễ cây chằng chịt dưới tán cây cao
-
-#### option q3_desert
-correct: false
-feedback.en: A desert is very dry, with sand.
-feedback.vi: Sa mạc rất khô, toàn là cát.
-label.en: desert
-label.vi: sa mạc
-image.brief: Dùng lại hình `explore_sahara` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Sahara sand dunes
-image.alt.en: Big sand dunes in the Sahara
-image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
-
-#### option q3_ice
-correct: false
-feedback.en: The Arctic is icy and cold.
-feedback.vi: Bắc Cực đầy băng và lạnh giá.
-label.en: Arctic ice
-label.vi: băng Bắc Cực
-image.brief: Dùng lại hình `explore_ice` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Arctic sea ice
-image.alt.en: Sea ice on a cold sea
-image.alt.vi: Băng nổi trên biển lạnh
 
 ### q4
 id: 3d4245af-7b65-406e-abfd-7a219a4e5b73
@@ -466,10 +467,10 @@ explanation_wrong.vi: Đáp án là rừng ngập mặn. Nước biển tràn v�
 correct: true
 label.en: mangrove
 label.vi: rừng ngập mặn
-image.brief: [ảnh] Rễ cây đước ở mép nước, rễ chống cong xuống mặt nước; không người, thuyền, nhà, chữ, con vật; crop 5:2; khác `explore_mangrove` (rễ trên bùn lúc nước ròng) ở câu q3 ngay trước. Ảnh đã chọn: File:Mangrove_roots_in_the_Laguna_de_La_Restinga.jpg (Wilfredo Rodríguez, CC0). Từ khoá tìm ảnh (EN): mangrove roots water edge
+image.brief: [ảnh] Rễ cây đước ở mép nước, rễ chống cong xuống mặt nước; không người, thuyền, nhà, chữ, con vật; crop 5:2; khác `explore_mangrove` (rễ trên bùn lúc nước ròng) ở câu q2. Ảnh đã chọn: File:Mangrove_roots_in_the_Laguna_de_La_Restinga.jpg (Wilfredo Rodríguez, CC0). Từ khoá tìm ảnh (EN): mangrove roots water edge
 image.alt.en: Curved mangrove roots reaching down
 image.alt.vi: Những chiếc rễ đước cong vươn xuống
-> SK-162: đổi ảnh đáp án từ `explore_mangrove` sang ảnh mới để q3 và q4 liền nhau không dùng chung một ảnh (`twice_in_run`).
+> SK-162: đổi ảnh đáp án từ `explore_mangrove` sang ảnh mới để q2 và q4 (cũ q3 và q4 liền nhau) không dùng chung một ảnh (`twice_in_run`).
 
 #### option q4_swamp
 correct: false
@@ -523,7 +524,7 @@ dok: 2
 misconception: swamps_have_no_life
 prompt.en: Animals stay away from muddy swamps.
 prompt.vi: Con vật tránh xa những đầm lầy đầy bùn.
-image.brief: Dùng lại hình `explore_swamp`. Từ khoá tìm ảnh (EN): freshwater marsh lotus
+image.brief: Dùng lại ảnh cận cảnh lá sen của câu q3 bài này (manifest trỏ `q3`, không phải `explore_swamp`). Từ khoá tìm ảnh (EN): lotus leaves lotus pond close up
 image.alt.en: A swamp with lotus plants
 image.alt.vi: Đầm lầy có cây sen
 answer: false
@@ -615,7 +616,7 @@ image.alt.vi: Con sếu đứng trong nước nông
 - **Ảnh dùng lại:**
   - *Sinh vật sống ở đâu?* bài bốn: `explore_mangrove` (ô Học, w2, q4, từ `mud`), `mudskipper` (kệ Chơi).
   - Bài này của chủ đề: bài 1 `tray_owl` (q1); bài 2 `tray_emperor` (kệ Chơi, q1), `explore_seal` (q3); bài 3 `tray_gibbon` (w1), `explore_ground` (w1), `explore_trees` (q3), `tray_hornbill` (kệ Chơi).
-  - *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3, q4), `ca-va-luong-cu` `q1` ao làng (q4) và `tray_perch` (kệ Chơi), `dong-vat-co-vu` `tray_dolphin` (kệ Chơi).
+  - *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q2, q4), `ca-va-luong-cu` `q1` ao làng (q4) và `tray_perch` (kệ Chơi), `dong-vat-co-vu` `tray_dolphin` (kệ Chơi).
   - *Hô hấp* (Discoverer): `tray_egret` (kệ Chơi).
   - Bài 1 chủ đề này: không còn ảnh cá sấu (SK-162: q5 đổi sang so nước; q5 dùng lại `mudskipper`).
 - **`alt` khác ở chỗ dùng lại:** w1_gibbon ("A gibbon with long arms") và q3_crab ("A fiddler crab with one big claw"), để `alt` của đáp án không chứa chữ câu hỏi; tray_mudskipper ("A mudskipper by the water", 16/11), để khớp ảnh thật. Ảnh vượn bài 3 nên thấy rõ đôi tay; nếu không, báo để sửa `alt`.
@@ -643,8 +644,8 @@ image.alt.vi: Con sếu đứng trong nước nông
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (swamp, mud). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_bird`, `tray_fish`, `tray_crab`, theo thứ tự mở), bốn thẻ (một, hai, một), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`swamps_have_no_life`). Không có `labels` ở câu `true_false`.
-- **Thứ tự lựa chọn trong file** (theo bảng ở `_topic.md`; app xáo trên màn, SK-047): w1 đáp án ở chỗ một, q1 chỗ hai, q3 chỗ ba, q4 chỗ một.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (swamp, mud). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_bird`, `tray_fish`, `tray_crab`, theo thứ tự mở), bốn thẻ (một, hai, một), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q2, q4; ba lựa chọn), `true_false` (q3 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`swamps_have_no_life`). Không có `labels` ở câu `true_false`.
+- **Thứ tự lựa chọn trong file** (theo bảng ở `_topic.md`; app xáo trên màn, SK-047): w1 đáp án ở chỗ một, q1 chỗ hai, q2 chỗ ba, q4 chỗ một.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Bird" mở; chạm Con sếu → giỏ đóng, giỏ "Fish" mở; chạm Con còng → thẻ về kệ, đọc `feedback` ("Look at its big claw and hard shell."); chạm Cá thòi lòi, Cá rô đồng → giỏ đóng, giỏ "Crab" mở; chạm Con còng → `done` và mũi tên sang Quiz.
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/rung-mua-nhiet-doi` (bài 3 phải có id trước khi chạy `ids` bài này); w2 → `sinh-vat-song-o-dau/noi-song-cua-cay` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** mangrove, swamp, muddy, mud, sticky, fiddler crab, claw, crane, egret, gibbon, branch, poison dart frog, lotus, grass roots, emperor penguin, snowy owl, sloth, seal, hornbill, dolphin, climbing perch, mudskipper, shallow, fresh, salty, rivers. Nghe thử giọng EN đọc "fiddler crab", "mudskipper", "egret"; giọng VI đọc "con còng", "sếu đầu đỏ".

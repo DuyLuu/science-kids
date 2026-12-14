@@ -96,8 +96,8 @@
       "note": "Designer (agent) 18/11, SK-051: bản cắt khung question của co-the-cua-em/nem-va-so learn.explore.explore_feel."
     },
     "q1": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q1.q1_leaf": {
       "same_as": "vocab.leaf",
@@ -151,8 +151,8 @@
       "note": "designer 29/11 đêm (SK-082 E2b): hình câu 4:3, bản cắt 4:3 của bean-seeds.jpg (arrange_seeds), brief \"Dùng lại hình arrange_seeds\"."
     },
     "q5": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q5.q5_rice": {
       "same_as": "q5.q5_rice",

@@ -153,6 +153,10 @@
       "lesson": "noi-song-tren-trai-dat/nam-cuc"
     },
     "q2": {
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera_leaves_in_Lotus_Pond_(Shinobazu_Pond)_01.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Nelumbo_nucifera_leaves_in_Lotus_Pond_%28Shinobazu_Pond%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -167,10 +171,6 @@
         "height": 0.6
       },
       "note": "SK-162 (designer 11/12): cận cảnh lá sen xanh trên mặt ao (Shinobazu, Nhật, CC BY 4.0), crop 4:3 bỏ nhà và trời."
-    },
-    "q3": {
-      "same_as": "w1",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4": {
       "same_as": "w1",
@@ -230,7 +230,7 @@
       "note": "SK-048 (designer 16/11): cá sấu Xiêm non hoang dã nằm trên bờ sông bùn, miệng khép (Nakhon Sawan, Thái Lan; iNaturalist 254420162, quan sát hoang dã, CC0, đã đối chiếu ở iNaturalist). Thay ảnh q1_reptiles của Khủng long (miệng há, thấy răng; trái Quy ước hình số 4). Mục gốc ở bac-cuc.json. Crop 4:3 cho hình câu đúng/sai."
     },
     "q6": {
-      "same_as": "q2"
+      "same_as": "q3"
     },
     "vocab.swamp": {
       "source": "Wikimedia Commons",
@@ -319,7 +319,7 @@
       },
       "note": "SK-071 (content-editor 29/11 chiều): ảnh giỏ \"Crab\", chép nguyên mục tray.tray_crab của discoverer/dai-duong/bo-bien-va-vung-trieu (same_as không qua nhóm tuổi). Thay cua đồng trên bùn, giống thẻ con còng. Crop vuông."
     },
-    "q3.q3_mangrove": {
+    "q2.q2_mangrove": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tangled_Mangrove_Roots.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Tangled_Mangrove_Roots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -335,7 +335,7 @@
       },
       "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh sinh-vat-song-o-dau/noi-song-cua-cay tray.tray_mangrove; ghi đủ nguồn vì same_as không mang crop riêng."
     },
-    "q3.q3_desert": {
+    "q2.q2_desert": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Erg_chebbi_sunrise.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Erg_chebbi_sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -351,7 +351,7 @@
       },
       "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh noi-song-tren-trai-dat/sa-mac learn.explore.explore_sahara; ghi đủ nguồn vì same_as không mang crop riêng."
     },
-    "q3.q3_ice": {
+    "q2.q2_ice": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Arctic_ice.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Arctic_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",

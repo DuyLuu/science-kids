@@ -48,7 +48,7 @@ recall_from.kind: lesson
 recall_from.lesson: noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay
 prompt.en: Swamp water is salty, like the sea.
 prompt.vi: Nước đầm lầy mặn như nước biển.
-image.brief: Dùng lại hình `explore_swamp` ở bài `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay`. Từ khoá tìm ảnh (EN): freshwater marsh lotus
+image.brief: Dùng lại ảnh cận cảnh lá sen của câu q3 ở bài `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay` (manifest trỏ `q3`, không phải `explore_swamp`). Từ khoá tìm ảnh (EN): lotus leaves lotus pond close up
 image.alt.en: A swamp with lotus plants
 image.alt.vi: Đầm lầy có cây sen
 answer: false
