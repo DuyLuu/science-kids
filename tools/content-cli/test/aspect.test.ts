@@ -307,7 +307,8 @@ describe("images fetch: kiểm tỉ lệ trên bài markdown (aspect-report.ts)"
     const log = console.log;
     console.log = (...args: unknown[]) => void printed.push(args.join(" "));
     try {
-      assert.equal(runImagesCheck({ inputs: [selection], cacheDir: path.join(root, "image-cache"), display: (file) => path.relative(root, file) }), 0);
+      // SK-178: this manifest only picks q1_rice, q5_rice and a tray item, so the other options of the lesson have no key: exit 1.
+      assert.equal(runImagesCheck({ inputs: [selection], cacheDir: path.join(root, "image-cache"), display: (file) => path.relative(root, file) }), 1);
     } finally {
       console.log = log;
     }
@@ -322,7 +323,7 @@ describe("images fetch: kiểm tỉ lệ trên bài markdown (aspect-report.ts)"
     printed.length = 0;
     console.log = (...args: unknown[]) => void printed.push(args.join(" "));
     try {
-      assert.equal(runImagesCheck({ inputs: [selection], cacheDir: path.join(root, "image-cache"), display: (file) => path.relative(root, file), rulesFile }), 0);
+      assert.equal(runImagesCheck({ inputs: [selection], cacheDir: path.join(root, "image-cache"), display: (file) => path.relative(root, file), rulesFile }), 1); // SK-178: partial manifest, see above
     } finally {
       console.log = log;
     }

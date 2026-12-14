@@ -6,8 +6,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { sha256Bytes } from "../audio.ts";
-import { checkMarkdown } from "../markdown/check.ts";
-import { TOPIC_FILE } from "../markdown/files.ts";
+import { LessonFinder } from "./lessons.ts";
 import { DEFAULT_RULES_FILE } from "../paths.ts";
 import { aspectWarnings, aspectWarningText, loadSlotTable, type AspectSource, type SizedRef, type SlotTable } from "./aspect.ts";
 import { isSourceEntry, type ImageCache, type ImageEntry } from "./cache.ts";
@@ -63,33 +62,18 @@ export function selectionShapeWarnings(
   display: (file: string) => string,
   table: SlotTable = loadSlotTable(),
   rulesFile: string = DEFAULT_RULES_FILE,
+  finder: LessonFinder = new LessonFinder(rulesFile, display),
 ): ShapeReport {
   const report: ShapeReport = { lines: [], byTopic: new Map(), skipped: [], usage: { lines: [], byTopic: new Map(), byReason: new Map(USAGE_REASONS.map((reason) => [reason, 0])) } };
   const sets = new Map<string, SelectionSet>();
-  const topics = new Map<string, ReturnType<typeof checkMarkdown> | undefined>();
   // SK-069 mục 9: rules.<age_group>.authoring.image_max_per_run of rulesFile, if any.
   let rules: ReturnType<typeof loadRules>["rules"] | null = null;
   for (const file of files) {
     const absolute = path.resolve(file);
     if (path.basename(absolute) === TOPIC_SELECTION) continue;
-    const topicDirInImages = path.dirname(absolute);
-    const topicSlug = path.basename(topicDirInImages);
-    const ageGroup = path.basename(path.dirname(topicDirInImages));
-    const root = path.dirname(path.dirname(topicDirInImages));
-    const topicDir = path.join(path.dirname(root), ageGroup, topicSlug);
-    if (!existsSync(path.join(topicDir, TOPIC_FILE))) continue; // no markdown next to this selection root (tests, copies)
-    let markdown = topics.get(topicDir);
-    if (!topics.has(topicDir)) {
-      try {
-        markdown = checkMarkdown({ inputs: [topicDir], rulesFile, minAppVersion: "0.1.0", display, idsCommand: (target) => `ids ${target}` });
-      } catch {
-        markdown = undefined;
-      }
-      topics.set(topicDir, markdown);
-    }
-    const topic = markdown?.ok ? markdown.topics[0] : undefined;
-    const slug = path.basename(absolute, ".json").replace(/^\d{2}-/, "");
-    const lesson = topic && topic.stepReached >= 3 ? topic.lessons.find((candidate) => (candidate.data as { slug?: string }).slug === slug) : undefined;
+    const found = finder.find(absolute);
+    if (!found) continue; // no markdown next to this selection root (tests, copies)
+    const { ageGroup, root, topicSlug, topic, lesson } = found;
     if (!lesson) {
       report.skipped.push(display(absolute));
       continue;
