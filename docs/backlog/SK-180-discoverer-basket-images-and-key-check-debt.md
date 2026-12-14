@@ -89,3 +89,10 @@ Bé Discoverer (nhóm pilot) thấy ảnh trên mọi giỏ của màn Chơi nh�
 ## Chốt (phiên chính 15/12)
 - check-pack phẳng `033d909f87cb`: OK, 5752 ảnh, 160,5 MB, rc=0. check-pack `pack-split/remote` `bc9e18a713fa`: OK, rc=0. check-bundle: lỗi 0, bundle 75 395 892 byte, rc=0. Log: scratchpad `S180/cp-flat.log`, `cp-remote.log`, `cb.log`.
 - Góp ý tester (không chặn): tranh Jeholosaurus lông tơ dày, mỏ giống chim, đứng cạnh `tray_feathered` có thể làm bé nghĩ cùng loại; để content-editor/designer xem khi có lượt rà khung-long sau.
+
+- (dev 15/12) **Gói sau khi bỏ cờ `tray_countries` (giỏ giữ không ảnh như trước ticket, chờ Duy: cho-duy mục 20).**
+  - Manifest `be-mat-trai-dat/cac-chau-luc-va-dai-duong.json` về HEAD (không còn mục `tray.tray_countries`); bản nháp cờ chuyển sang `/private/tmp/claude-501/s/235946646309/scratchpad/S180/flags-draft/`. Không có `same_as` nào trỏ vào giỏ này.
+  - `images check content/images --strict`: exit 0; lỗi 0; `same_as` chết 0; `image_key_missing` cảnh báo 2 (`explore_vietnam`, `tray_countries`); orphan 0; lệch khung 0; `image_small` 0; `image_reused` 309. `validate content/`: 0 lỗi, 642 cảnh báo.
+  - `refresh` (cache-only) 5 chủ đề (`be-mat-trai-dat`, `da-va-dat`, `khung-long`, `noi-song-tren-trai-dat`, `sinh-vat-song-o-dau`): 0 lỗi; cache clip 68 470, không tăng.
+  - **Gói:** phẳng `033d909f87cb` (cũ `9c085bfa909c`), tách `bc9e18a713fa` (cũ `2fb452443221`); 34 chủ đề, 239 bài, asset 54 654, ảnh 5 752 (cũ 5 748, thêm 4). `check-pack` phẳng exit 0 "OK", `remote` exit 0 "OK" (CHECK_PACK_IMAGE_COUNT=5752), `check-bundle` exit 0. Log: `/private/tmp/claude-501/s/235946646309/scratchpad/S180/`.
+  - **Asset hash 4 ảnh mới:** `tray_permeable` `ecfdee8ac1a5d8bf73ed68f804b8102ed8fa1f82940571e2d0206e9d20b0d44b`; `tray_impermeable` `5e56dcdb67820432ae94b239ff304c2e08b778fd11de10ee34b9f413409fde9d`; `tray_small` `e30d151eec0c92c031432397d2edb62df2a0a5d3d26e01f813bea769c5ae9833`; `vocab.wildebeest` (crop 2:1) `a7016bcd89b6b24391e28c520cbe0e49decd377c83909348ed7e961d0a0eb770`.
