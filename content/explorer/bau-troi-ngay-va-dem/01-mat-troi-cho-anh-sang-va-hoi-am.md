@@ -467,7 +467,7 @@ dok: 2
 > SK-164 (R vòng 2, 11/12): dựng lại vì q5 cũ ("On cloudy days, the Sun still shines.") trùng w1 ("The Sun is behind the clouds.") về ý, ảnh `explore_cloudy`, hint, đáp án Đúng, và trượt K10 (ô Light không nói gì về mây). Câu mới hỏi ô khác: Plants need sun, `true_false` Sai, DOK 2 (bé áp câu chính vào một chỗ không có nắng, tủ tối, và nhìn hình để bác). Đổi điều được hỏi và đáp án (Đúng → Sai) nên `version` 1 thành 2. Giữ `id`. Câu này là câu cũ trước E2 29/11 ("Plants grow well in a dark cupboard.") nay có hình đối chứng khác, hint khác hẳn w1.
 prompt.en: Plants grow well in a dark cupboard.
 prompt.vi: Cây lớn tốt trong tủ tối.
-image.brief: [ảnh] Khoá riêng `q5.q5_sunny_plants` (designer, Jernej Furman, CC BY 2.0): ruộng ngô xanh mọc dưới nắng, trời có mây; ảnh nói điều ngược lại với câu, bé nhìn để bác. Từ khoá tìm ảnh (EN): green corn field sunshine
+image.brief: [ảnh] Khoá manifest `q5` (câu `true_false` không có lựa chọn; SK-179 content-editor 15/12: manifest đổi khoá cũ `q5.q5_sunny_plants` thành `q5`) (designer, Jernej Furman, CC BY 2.0): ruộng ngô xanh mọc dưới nắng, trời có mây; ảnh nói điều ngược lại với câu, bé nhìn để bác. Từ khoá tìm ảnh (EN): green corn field sunshine
 image.alt.en: Green corn growing in the sunshine
 image.alt.vi: Cây ngô xanh mọc dưới nắng
 answer: false

@@ -525,6 +525,7 @@ image.brief: Dùng lại hình `explore_herd`. Từ khoá tìm ảnh (EN): wilde
 image.alt.en: Many wildebeest together
 image.alt.vi: Rất nhiều linh dương đầu bò
 > SK-162 (10/12): thay từ `herd` (K14; bài 06 từ 3 xuống 2). Khối `herd` (id `377c325e-2ead-4649-b2fb-4c7f6e7f9087`) bỏ có lý do này; khối mới để trống `id:`.
+> SK-179 (content-editor 15/12): khoá manifest của từ này là `vocab.wildebeest`; mục cũ `vocab.herd` (`same_as learn.explore.explore_herd`) là khoá của từ đã bỏ, dev đổi tên thành `vocab.wildebeest`, giữ nguyên nội dung.
 
 ### zebra
 id: b2c7d6f8-8dd7-4fd6-9361-da7c5deb1b1c

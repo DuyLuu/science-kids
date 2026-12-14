@@ -2,7 +2,7 @@
   "note": "SK-048 bài 5 (Biển và đại dương). Designer (agent) chọn 16/11/2026, chờ Duy duyệt. Ảnh chụp thật, nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc kiểm. Ảnh gốc của chủ đề nằm ở bài phụ trách theo bảng Hình dùng chung (_topic.md); bài khác trỏ same_as + lesson khi khung khớp, không khớp thì mục riêng có crop riêng (đặt ở bài đầu tiên dùng khung đó). Ảnh dùng lại từ chủ đề Explorer khác trỏ thẳng tới mục có crop đúng khung; ảnh của chủ đề Discoverer được chép mục gốc (same_as không sang được nhóm tuổi khác). Ba ảnh mới là hình gốc của cả chủ đề: explore_deep, tray_clownfish, tray_sea_turtle.",
   "images": {
     "w1": {
-      "same_as": "q3",
+      "same_as": "learn.explore.explore_swamp",
       "lesson": "noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay"
     },
     "w2": {

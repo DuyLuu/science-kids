@@ -388,7 +388,7 @@ explanation_correct.en: Yes! Mangrove mud is wet and soft.
 explanation_correct.vi: Đúng rồi! Bùn rừng ngập mặn ướt và mềm.
 explanation_wrong.en: The answer is the mangrove. It is muddy.
 explanation_wrong.vi: Đáp án là rừng ngập mặn. Ở đó đầy bùn.
-> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 4 · q3): câu cũ "Which animal digs holes in the mud?" (còng; ý ba, đã hỏi bốn lần) đổi sang ý một (có nơi ướt và đầy bùn), ý chưa có câu nào hỏi; từ core `mud` ở câu hỏi. Giữ ô q3, `single_choice`, DOK 1, ba lựa chọn. Ba lựa chọn là ba cảnh nơi sống của chủ đề, khác nhau rõ bằng mắt: rừng đước trên bùn (ô Học bài này), sa mạc Xa-ha-ra (bài 7), băng tuyết Bắc Cực (bài 1). Bé chưa học bài 7 vẫn nhận ra cảnh sa mạc bằng mắt (cát vàng, không có nước). Đổi cả câu; khoá mới lúc đó `q3_mangrove`, `q3_desert`, `q3_ice`; bỏ `q3_sloth`, `q3_seal`, `q3_crab` (dùng lại ảnh, không chỗ nào trỏ khoá của bài này). Lịch sử: khoá hiện tại là `q2_*` (SK-177, content-editor 14/12), không còn `q3_*`.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 4 · q3): câu cũ "Which animal digs holes in the mud?" (còng; ý ba, đã hỏi bốn lần) đổi sang ý một (có nơi ướt và đầy bùn), ý chưa có câu nào hỏi; từ core `mud` ở câu hỏi. Giữ ô q3, `single_choice`, DOK 1, ba lựa chọn. Ba lựa chọn là ba cảnh nơi sống của chủ đề, khác nhau rõ bằng mắt: rừng đước trên bùn (ô Học bài này), sa mạc Xa-ha-ra (bài 7), băng tuyết Bắc Cực (bài 1). Bé chưa học bài 7 vẫn nhận ra cảnh sa mạc bằng mắt (cát vàng, không có nước). Đổi cả câu. Lịch sử, không còn hiệu lực: khoá lúc đó là `q3_mangrove`, `q3_desert`, `q3_ice` (bỏ `q3_sloth`, `q3_seal`, `q3_crab`). Khoá hiện tại của ba lựa chọn là `q2_mangrove`, `q2_desert`, `q2_ice` (SK-177 hoán chỗ câu; content-editor 14/12); manifest đã theo `q2_*`, không còn `q3_*` nào cho câu SC.
 
 #### option q2_mangrove
 correct: true
@@ -438,7 +438,7 @@ explanation_wrong.vi: Câu này đúng. Nước đầm lầy ngọt như nước
 feedback_false.en: Lotus plants grow in this fresh water.
 feedback_false.vi: Cây sen mọc trong làn nước ngọt này.
 > dựa trên ô Swamp (câu chính "Swamp water is fresh, like a pond.").
-> SK-177 (content-editor 14/12): câu này đổi chỗ với câu SC "Which place is wet and muddy?" (cũ q3, nay q2; hai câu cùng DOK 1, chữ không đổi) để hai câu có đáp án "mangrove" không liền nhau (nay q2 và q4). Khóa câu đổi theo chỗ (`q2_mangrove`, `q2_desert`, `q2_ice` ở câu SC).
+> SK-177 (content-editor 14/12): câu này đổi chỗ với câu SC "Which place is wet and muddy?" (cũ q3, nay q2; hai câu cùng DOK 1, chữ không đổi) để hai câu có đáp án "mangrove" không liền nhau (nay q2 và q4). Khoá lựa chọn của câu SC đổi theo chỗ thành `q2_mangrove`, `q2_desert`, `q2_ice`; khoá ảnh của câu TF này là `q3` (lá sen), câu q6 trỏ `same_as q3`.
 > SK-162: hình đổi sang cận cảnh lá sen (hình cũ `explore_swamp` đã ở ô, câu q6 và từ `swamp`, `twice_in_run`); lá sen không làm bằng chứng cho nước ngọt hay mặn.
 > DOK 1: nhớ lại câu chính ô "Swamp". Gợi ý trỏ tới cách nghĩ (nước mưa là nước ngọt), không nhắc ô Học. Phản hồi trỏ tới cây sen thấy trong ảnh (bé đã học "sen mọc ở ao" ở *Sinh vật sống ở đâu?* bài năm).
 > [CẦN KIỂM] Sen mọc ở nước ngọt; nước đầm lầy ngọt nhờ mưa và sông.
@@ -524,9 +524,9 @@ dok: 2
 misconception: swamps_have_no_life
 prompt.en: Animals stay away from muddy swamps.
 prompt.vi: Con vật tránh xa những đầm lầy đầy bùn.
-image.brief: Dùng lại ảnh cận cảnh lá sen của câu q3 bài này (manifest trỏ `q3`, không phải `explore_swamp`). Từ khoá tìm ảnh (EN): lotus leaves lotus pond close up
-image.alt.en: A swamp with lotus plants
-image.alt.vi: Đầm lầy có cây sen
+image.brief: Dùng lại ảnh cận cảnh lá sen của câu q3 bài này (manifest `q6` = `same_as q3`, không phải `explore_swamp`). Từ khoá tìm ảnh (EN): lotus leaves lotus pond close up
+image.alt.en: Green lotus leaves on still water
+image.alt.vi: Lá sen xanh nổi trên mặt nước phẳng lặng
 answer: false
 hint.en: Think about the animals you tapped today.
 hint.vi: Em nghĩ tới những con vật em vừa chạm hôm nay nhé.
@@ -538,7 +538,7 @@ feedback_true.en: Cranes and fish find food in swamps.
 feedback_true.vi: Sếu và cá kiếm được thức ăn ở đầm lầy.
 > dựa trên ô Swamp (`fact` "At night, frogs here sing very loudly."), ô Crane (`fact` "Cranes dance and jump in the swamp!") và ô Fiddler crab (câu chính).
 > Câu misconception (`swamps_have_no_life`), bằng hình, DOK 2: bé còn nghĩ "chỗ bùn lầy thì chẳng có gì sống" sẽ chạm ngón cái lên. Bé áp điều đã học (ô "Swamp" với `fact` ếch kêu ban đêm từ SK-070, trước là ví dụ ba; ô "Fiddler crab", ô "Crane", kệ Chơi) để bác câu nói. Câu khẳng định, không có chữ phủ định; chỉ kiểm một việc: con vật có sống ở đầm lầy không.
-> Hình là đầm lầy có sen, không thấy con vật: không làm bằng chứng cho phía nào (cây sen cho thấy nơi này có sự sống, nhưng không phải con vật). Gợi ý trỏ tới các con vật bé vừa gặp, không gọi tên con nào.
+> Hình là lá sen xanh cận cảnh (cùng ảnh câu q3), không thấy con vật: không làm bằng chứng cho phía nào (cây sen xanh tốt cho thấy nơi này có sự sống, nhưng không phải con vật). SK-179 (content-editor 15/12): chọn hướng B, giữ ảnh và đổi `alt` thành đúng `alt` của q3 để VoiceOver khớp ảnh (trước đọc "đầm lầy có cây sen" trên ảnh lá sen cận cảnh); không chọn hướng A vì `explore_swamp` sẽ lên bốn chỗ trong bài và cùng ảnh ở q4 và q6 cách một câu (`twice_in_run`). Cả hai chữ `alt` đã có clip (q3, `swamp`), nên không cần clip mới. Lá sen xanh tốt không làm bằng chứng cho phía Sai. Gợi ý trỏ tới các con vật bé vừa gặp, không gọi tên con nào.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "Animals stay away from muddy swamps." → "Swamps are full of birds, fish and plants." (chữ sửa của key trong `_topic.md`).
 > `prompt.vi` sửa 16/11 (tester N3): "đầm lầy lầy lội" lặp âm, nghe vấp; nay "đầm lầy đầy bùn", khớp chữ "muddy" của EN.
 
@@ -616,14 +616,14 @@ image.alt.vi: Con sếu đứng trong nước nông
 - **Ảnh dùng lại:**
   - *Sinh vật sống ở đâu?* bài bốn: `explore_mangrove` (ô Học, w2, q4, từ `mud`), `mudskipper` (kệ Chơi).
   - Bài này của chủ đề: bài 1 `tray_owl` (q1); bài 2 `tray_emperor` (kệ Chơi, q1), `explore_seal` (q3); bài 3 `tray_gibbon` (w1), `explore_ground` (w1), `explore_trees` (q3), `tray_hornbill` (kệ Chơi).
-  - *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q2, q4), `ca-va-luong-cu` `q1` ao làng (q4) và `tray_perch` (kệ Chơi), `dong-vat-co-vu` `tray_dolphin` (kệ Chơi).
+  - *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu q1, q2, q4 của bài này; câu w1 của bài này là hai ảnh vượn và ếch), `ca-va-luong-cu` `q1` ao làng (q4) và `tray_perch` (kệ Chơi), `dong-vat-co-vu` `tray_dolphin` (kệ Chơi).
   - *Hô hấp* (Discoverer): `tray_egret` (kệ Chơi).
   - Bài 1 chủ đề này: không còn ảnh cá sấu (SK-162: q5 đổi sang so nước; q5 dùng lại `mudskipper`).
 - **`alt` khác ở chỗ dùng lại:** w1_gibbon ("A gibbon with long arms") và q3_crab ("A fiddler crab with one big claw"), để `alt` của đáp án không chứa chữ câu hỏi; tray_mudskipper ("A mudskipper by the water", 16/11), để khớp ảnh thật. Ảnh vượn bài 3 nên thấy rõ đôi tay; nếu không, báo để sửa `alt`.
 - **Một ảnh, nhiều khung:** con còng và con sếu dùng ở khung vuông (Học, kệ Chơi, thẻ) và thẻ ba lựa chọn rất ngang 5:2 (q1, q3; bài 6 còn dùng con còng). Chọn ảnh ngang có khoảng trống quanh con vật; làm mục riêng có `crop` riêng cho từng khung.
 - **Ảnh khó:**
   - sếu đầu đỏ: Commons khoảng mười ba ảnh qua luật (`sarus crane wetland`), ảnh Việt Nam hiếm; ảnh Ấn Độ, Campuchia dùng được nếu không ghi tên nơi; tránh ảnh có vòng chân, ảnh trong vườn chim;
-  - đầm lầy nước ngọt: Tràm Chim khoảng bảy ảnh; phải khác rõ ảnh ao làng (cùng câu q4) và không thấy con vật; ảnh phải trông **xanh tốt, nhiều cây đang sống** (lá sen, cỏ năng dày), không phải bãi bùn trơ hay nước đục vắng vẻ, vì ảnh là hình câu q6 ("Animals stay away from muddy swamps.", đáp án Sai) và không được làm bằng chứng cho phía sai (tester n3, 16/11);
+  - đầm lầy nước ngọt: Tràm Chim khoảng bảy ảnh; phải khác rõ ảnh ao làng (cùng câu q4) và không thấy con vật; ảnh phải trông **xanh tốt, nhiều cây đang sống** (lá sen, cỏ năng dày), không phải bãi bùn trơ hay nước đục vắng vẻ, vì ảnh gốc từng là hình câu q6 (nay q6 dùng lá sen cận cảnh, SK-179; yêu cầu "xanh tốt" vẫn đúng cho cả hai ảnh) ("Animals stay away from muddy swamps.", đáp án Sai) và không được làm bằng chứng cho phía sai (tester n3, 16/11);
   - con còng: khoảng chín ảnh; chọn con đực thấy rõ càng to, không có tay người cầm;
   - cá rô đồng (dùng lại): bài gốc ghi có thể phải đổi sang cá rô phi; khi đó báo để đổi nhãn món Chơi.
 - **Đầm lầy (xong 16/11):** ảnh đã chọn là đầm sen nước ngọt ở Mỹ, xanh tốt, không thấy con vật; Tràm Chim, Láng Sen không có ảnh dùng được, `brief` đã bỏ "ở châu Á".
@@ -640,7 +640,9 @@ image.alt.vi: Con sếu đứng trong nước nông
   | `goi-ten…/tray_perch` cá rô đồng | thẻ | 1 |
   | `explore_crab` con còng | ô Học, thẻ, q3_crab, từ `fiddler_crab` | 4 (quá luật 7 từ trước, không do giỏ; SK-077) |
   | `explore_crane` con sếu | ô Học, thẻ, q1_crane, từ `crane`, thẻ thưởng | 5 (quá luật 7 từ trước; SK-077) |
-  | `explore_mangrove`, `explore_swamp` | ô Học, câu hỏi, từ | 4 và 5 (không dùng ở giỏ; SK-077) |
+  | `explore_mangrove` | ô Học, w2, từ `mud` (q4 và q2 dùng ảnh khác, SK-162) | 3 trong bài này (w2 trỏ bài 4 *Sinh vật sống ở đâu?*) |
+  | `explore_swamp` | ô Học, q4_swamp, từ `swamp` | 3 (SK-179: q3 và q6 dùng ảnh lá sen cận cảnh; hết vượt luật 7; bài 5 w1 và bài 8 dùng lại ở bài khác) |
+  | ảnh lá sen cận cảnh (khoá `q3`) | q3, q6 | 2 |
 
 ## Ghi chú cho dev
 

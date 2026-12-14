@@ -429,7 +429,7 @@ Hình gốc trong chủ đề này:
 | `explore_ground` · 3 | ếch phi tiêu độc trên lá rụng | 3 (`explore_ground`, tray_dart_frog); 4 (w1_dart_frog) |
 | `tray_gibbon` · 3 | vượn đen má vàng trên cây | 3 (tray_gibbon, q4_gibbon, từ `gibbon`); 4 (w1_gibbon) |
 | `tray_hornbill` · 3 | chim hồng hoàng đậu trên cành | 3 (tray_hornbill, q1_hornbill, từ `hornbill`, thẻ); 4 (tray_hornbill); 8 (tray_hornbill) |
-| `explore_swamp` · 4 | đầm lầy nước ngọt có sen, cỏ năng, không thấy con vật | 4 (`explore_swamp`, q2, q4_swamp, q6, từ `swamp`); 5 (w1); 8 (q4_swamp, từ `habitat`) |
+| `explore_swamp` · 4 | đầm lầy nước ngọt có sen, cỏ năng, không thấy con vật | 4 (`explore_swamp` ô Học, q4_swamp, từ `swamp`; SK-179: q3 và q6 dùng ảnh lá sen cận cảnh, không phải `explore_swamp`); 5 (w1, `same_as` bài 4); 8 (q4_swamp, từ `habitat`) |
 | `explore_crab` · 4 | con còng càng to trên bùn | 4 (`explore_crab`, tray_fiddler_crab, q3_crab `alt` riêng, từ `fiddler_crab`); 6 (q3_crab) |
 | `explore_crane` · 4 | sếu đầu đỏ trên đồng ngập nước | 4 (`explore_crane`, tray_crane, q1_crane, từ `crane`, thẻ) |
 | `explore_deep` · 5 | sứa biển sâu trong nước tối | 5 (`explore_deep`, tray_jellyfish, q3_deep, q4_deep, q5_jellyfish, từ `deep_sea`) |
@@ -592,17 +592,17 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w1 | SC · 1 · ôn bài 3 | Which one lives high in the trees? · Con nào sống trên cây cao? | con vượn ✓; ếch phi tiêu độc |
 | w2 | TF · 1 · ôn #2 bài 5 | The sea comes into the mangrove forest. · Nước biển tràn vào rừng ngập mặn. | Đúng · `explore_mangrove` |
 | q1 | SC · 1 | Which bird finds food in the swamp? · Con chim nào kiếm ăn ở đầm lầy? | chim cánh cụt hoàng đế; con sếu ✓; cú tuyết |
-| q2 | TF · 1 | Swamp water is fresh, like a pond. · Nước đầm lầy là nước ngọt, giống nước ao. | Đúng · `explore_swamp` |
-| q3 | SC · 1 | Which animal digs holes in the mud? · Con nào đào hang trong bùn? | con lười; hải cẩu; con còng ✓ |
-| q4 | SC · 2 | Which place has salty water? · Nơi nào có nước mặn? | rừng ngập mặn ✓; đầm lầy; cái ao |
-| q5 | TF · 2 | A crocodile can live in a swamp. · Cá sấu sống được ở đầm lầy. | Đúng · `tray_croc` (bài 1) |
-| q6 | TF · 2 · `swamps_have_no_life` | Animals stay away from muddy swamps. · Con vật tránh xa những đầm lầy đầy bùn. | Sai · `explore_swamp` |
+| q2 | SC · 1 | Which place is wet and muddy? · Nơi nào ướt và đầy bùn? | rừng ngập mặn ✓; sa mạc; băng Bắc Cực |
+| q3 | TF · 1 | Swamp water is fresh, like a pond. · Nước đầm lầy là nước ngọt, giống nước ao. | Đúng · ảnh cận cảnh lá sen (khoá `q3`) |
+| q4 | SC · 2 | Which place has salty water? · Nơi nào có nước mặn? | rừng ngập mặn ✓; đầm lầy (`explore_swamp`); cái ao |
+| q5 | TF · 2 | Mangrove water and swamp water are both salty. · Nước rừng ngập mặn và nước đầm lầy đều mặn. | Sai · `mudskipper` |
+| q6 | TF · 2 · `swamps_have_no_life` | Animals stay away from muddy swamps. · Con vật tránh xa những đầm lầy đầy bùn. | Sai · ảnh cận cảnh lá sen (như q3; SK-179) |
 
 **Bài 5**
 
 | Câu | Dạng · DOK | Câu hỏi EN · VI | Lựa chọn hoặc đáp án · hình |
 | --- | --- | --- | --- |
-| w1 | TF · 1 · ôn bài 4 | Swamp water is salty, like the sea. · Nước đầm lầy mặn như nước biển. | Sai · `explore_swamp` |
+| w1 | TF · 1 · ôn bài 4 | Swamp water is salty, like the sea. · Nước đầm lầy mặn như nước biển. | Sai · `explore_swamp` (manifest `same_as` bài 4; SK-179) |
 | w2 | TF · 1 · ôn #1 bài 2 | A baby dolphin drinks milk from its mum. · Cá heo con bú sữa mẹ. | Đúng · `tray_dolphin` |
 | q1 | SC · 1 | Which one swims in the wide open sea? · Con nào bơi ngoài biển khơi rộng lớn? | cá chép; cá thòi lòi; cá voi ✓ |
 | q2 | TF · 1 | The deep sea is dark and cold. · Biển sâu tối và lạnh. | Đúng · `tray_atlantic` (mặt biển, không phải ảnh biển sâu) |

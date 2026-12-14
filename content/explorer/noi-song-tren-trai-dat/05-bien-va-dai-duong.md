@@ -48,7 +48,7 @@ recall_from.kind: lesson
 recall_from.lesson: noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay
 prompt.en: Swamp water is salty, like the sea.
 prompt.vi: Nước đầm lầy mặn như nước biển.
-image.brief: Dùng lại ảnh cận cảnh lá sen của câu q3 ở bài `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay` (manifest trỏ `q3`, không phải `explore_swamp`). Từ khoá tìm ảnh (EN): lotus leaves lotus pond close up
+image.brief: Dùng lại hình `explore_swamp` ở bài `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay` (đầm sen rộng, xanh tốt; manifest `w1` = `same_as learn.explore.explore_swamp` + `lesson` bài 4; SK-179). Từ khoá tìm ảnh (EN): freshwater marsh lotus
 image.alt.en: A swamp with lotus plants
 image.alt.vi: Đầm lầy có cây sen
 answer: false
@@ -60,6 +60,7 @@ explanation_wrong.en: This is false. Swamp water is fresh.
 explanation_wrong.vi: Câu này sai. Nước đầm lầy là nước ngọt.
 feedback_true.en: Lotus plants grow in fresh swamp water.
 feedback_true.vi: Cây sen mọc trong nước ngọt của đầm lầy.
+> SK-179 (content-editor 15/12): chọn hướng A. Ảnh đầm sen rộng khớp `alt` "A swamp with lotus plants" (trước trỏ lá sen cận cảnh nên VoiceOver đọc lệch ảnh); chữ không đổi, không clip mới. Khác bài 4 nên không tăng số chỗ dùng `explore_swamp` trong bài 5; ảnh xanh tốt, không con vật, không làm bằng chứng cho nước mặn hay ngọt.
 > Ôn ý chính hai của bài 4, từ phía ngược lại (câu bài 4 q2 đáp án Đúng, câu này đáp án Sai). Mở đường cho ý chính một hôm nay: nước biển mặn.
 > `explanation_correct` đứng một mình được (không "Yes!").
 > ôn bài rung-ngap-man-va-dam-lay, ô Swamp (câu chính "Swamp water is fresh, like a pond.")
@@ -630,7 +631,7 @@ image.alt.vi: Rùa biển đang bơi
   - *Gọi tên và nhóm động vật*: `oc-bach-tuoc-va-con-vat-bien` `q3` bãi biển vắng (ô Học, q4); `dong-vat-co-vu` `tray_dolphin` (w2, kệ Chơi); `ca-va-luong-cu` `explore_fish` cá chép (kệ Chơi, q1); `con-vat-nuoi-trong-nha` `w1` hàng rào tre (hình câu q1, q3, q4, q5).
   - *Khủng long* (Discoverer): `q4_frog` (kệ Chơi).
   - *Sinh vật sống ở đâu?* bài bốn: `mudskipper` (q1).
-  - Chủ đề này: bài 1 `explore_ice` (q3), `tray_croc` cá sấu Xiêm (kệ Chơi; từ 16/11 thay `q1_reptiles` của *Khủng long*); bài 4 `explore_swamp` (w1).
+  - Chủ đề này: bài 1 `explore_ice` (q3), `tray_croc` cá sấu Xiêm (kệ Chơi; từ 16/11 thay `q1_reptiles` của *Khủng long*); bài 4 `explore_swamp` (w1; manifest `same_as learn.explore.explore_swamp`, SK-179).
 - **`alt` khác ở chỗ dùng lại:** q1_whale ("A big whale" · "Con cá voi lớn"), để `alt` của đáp án không có chữ "wide" của câu hỏi; q1_mudskipper ("A mudskipper by the water" · "Cá thòi lòi bên mép nước", 16/11), để khớp ảnh thật.
 - **Câu q4 (sắp thứ tự):** ba thẻ vuông cùng cỡ cảnh: bãi biển nông thấy nước trong; rạn san hô dưới nước; nước tối có con sứa. Cắt sao cho bé không xếp theo màu sáng tối của khung cắt mà theo cảnh (cả ba vẫn thấy rõ là biển).
 - **Một ảnh, nhiều khung:** sứa biển sâu, rùa biển, cá hề dùng ở khung vuông (Học, kệ Chơi, thẻ q4, từ, thẻ thưởng) và thẻ ba lựa chọn rất ngang 5:2 (q3, q5). Chọn ảnh ngang có khoảng trống quanh con vật; làm mục `crop` riêng cho từng khung.

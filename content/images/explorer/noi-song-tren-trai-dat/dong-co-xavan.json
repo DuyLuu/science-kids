@@ -264,7 +264,7 @@
       },
       "note": "SK-048 (designer 16/11): đồng cỏ xavan Masai Mara (Kenya) trải tới chân trời thấp, vài cây keo tán phẳng rải rác; không đồi, không rừng rậm, không người, không xe. Ảnh gốc có hai con linh dương (hartebeest) ở phần phải (x từ 0,68): mọi crop dừng ở x 0,66. Hình gốc của chủ đề (thay ảnh Acacia Kenya Savannah sau lượt chạy thử 16/11). Crop 2:1 cho thẻ từ savanna (thẻ từ Explorer trên máy là khung ngang 2:1)."
     },
-    "vocab.herd": {
+    "vocab.wildebeest": {
       "same_as": "learn.explore.explore_herd"
     },
     "vocab.zebra": {
