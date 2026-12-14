@@ -1,6 +1,6 @@
 # SK-175 · `alt` thẻ lựa chọn Explorer không lộ đáp án: luật `validate` và sửa kho
 
-Trạng thái: review (nội dung + luật đạt 13/12, commit `96424ce`; chờ build gói: cần Duy cho chạy import + tts cache 10 chủ đề Explorer, `cho-duy.md` mục 18) · Ngày: 2026-12-13 · Phụ trách: dev (luật `validate`, build gói), content-editor (sửa `alt`) · Tester: tester
+Trạng thái: done (14/12: Duy cho chạy import + tts cache; gói phẳng `bca7bb9b2697`, tách `a8b98d3fdcb2`; tester đạt tiêu chí Gói) · Ngày: 2026-12-13 · Phụ trách: dev (luật `validate`, build gói), content-editor (sửa `alt`) · Tester: tester
 Nguồn: [SK-054](SK-054-explorer-choice-voiceover-label.md) mục "Máy quét `alt` lựa chọn" và "Đề nghị cho dev" (tester 27/11, script `docs/backlog/SK-054-alt-scan.py`, kết quả cũ `SK-054-alt-scan.tsv`); `apps/ios/Packages/SKKit/Sources/LessonPlayer/ChoiceAccessibility.swift` (VoiceOver đọc `alt` của thẻ `single_choice` Explorer trước khi bé trả lời); `tools/content-cli/src/validate/age-rules.ts` (`alt_words_en`, `hint_reveals_answer`); `content/TEMPLATE.md`; `docs/autopilot.md` P0 dòng 6.
 
 ## Mục tiêu
@@ -128,6 +128,14 @@ Sửa đủ 50 dòng trong danh sách dev, ở 33 vị trí thẻ (EN và VI cù
 
 Tester cần để mắt: `q4_eggs` (ảnh có thấy chấm đen trong thạch trong không), `q4_sunny` (có vũng nước hay không, màu đường), `q5_fennec` (tai to), `q5_tree` (tán lá, quả), `q3_cabbage` (gân lá), `q3_mangrove` (nước ròng, rễ), `w1_dry_leaf` (nâu, khô). `alt` mới bám `image.brief`, chưa mở ảnh. Chủ đề `bau-troi`, `cay`, `chuoi`, `co-the`, `goi-ten`, `lon-len`, `noi-song`, `nui`, `sinh-vat`, `thoi-tiet` đều có sửa (đủ 10 chủ đề).
 
+### dev lượt build (14/12, Duy cho chạy import + tts, cho-duy mục 18)
+Không commit, không publish, không simulator. Log và script ở `/private/tmp/claude-501/s/235946646309/scratchpad/S175` (`run.sh`, `run-build.sh`, `progress.txt`, `build/`).
+- **Cache clip: không tăng.** EN 34 315 -> 34 315, VI 34 153 -> 34 153 (import 10 chủ đề Explorer exit 0, `tts` EN rồi VI exit 0, 0 clip mới, không gọi dịch vụ ngoài). Lần chạy đầu của `run.sh` ghi VI đè bản EN trong `content/.build/tts/explorer` (VI đọc JSON gốc), nên `build` báo thiếu `audio.en`; đã chạy lại theo chuỗi (EN từ JSON import, rồi VI đọc đầu ra EN); cache vẫn y nguyên.
+- **Build** (273 file, `--min-app-version 0.4.0 --require-lang en,vi`): phẳng exit 0 (45 s), `--split` exit 0 (45 s); ảnh webp 5 748. `check-pack` phẳng exit 0 (1 228 s), `check-pack` remote exit 0 (1 873 s), cả hai "OK". Không chạy `publish --dry-run`, `check-bundle` (ticket không yêu cầu).
+- **Hash (`content_version`):** phẳng `437d8ccc7dab` -> **`bca7bb9b2697`**; tách `c197e67e6865` -> **`a8b98d3fdcb2`**.
+- **Grep gói mới** (`pack/topics/*/*/pack.json` và `pack-split/remote`): "Xương rồng xanh có gai nhọn" có 1 chỗ; alt mới `Children walking on a village road, from behind` có 1 chỗ (lựa chọn q4 bài `bau-troi/02`). Alt cũ ("Children walking outside, from behind", "Chấm sáng trên nền tím thẫm") **vẫn còn** trong gói nhưng chỉ ở mục `tray.*` (thẻ giỏ, không phải thẻ lựa chọn của câu hỏi; nguồn `.md` vẫn giữ) và ở bài Discoverer `he-mat-troi/05`, đúng phạm vi ticket (chỉ sửa `alt` thẻ lựa chọn `single_choice`).
+- **git status:** sạch (`content/.build`, `content/.audio` bị gitignore; không đổi `variants.json`) ngoài ghi chú này.
+
 ## Thảo luận
 
 ## Câu hỏi còn mở
@@ -190,3 +198,12 @@ Cả 5 EN ≤ 10 từ. Chưa kiểm được crop chính xác từng thẻ (mộ
 **Review diff `stemEn` + test:** đúng. `leaves/leaf`, `houses/house`, `knives/knife` gộp; `grass`, `cactus`, `bus` không bị cắt; `leaf` khác `lead`. Góp ý nhỏ: quy tắc "-ves → f" làm `waves` thành `waf` còn `wave` thành `wav`, không gộp (bỏ sót, không báo nhầm).
 
 **Đánh giá: ĐẠT phần chưa build** (5 ca lỗi vòng 1 đã sửa, `choice_alt_*` 0, mã khác y mốc, npm test xanh). Còn chờ: tiêu chí "Gói" (`images check`, `build`, `check-pack`, grep `alt` trong gói).
+
+### Kết quả tester, tiêu chí "Gói" · 14/12
+Không simulator, không build lại. Script: `/private/tmp/claude-501/s/235946646309/scratchpad/S175/cmp.py` (chạy một lần). Hash đã kiểm: phẳng `bca7bb9b2697`, tách `a8b98d3fdcb2`.
+1. **So alt gói với nguồn `content/explorer/**/*.md`:** khớp theo (id bài, khoá câu, khoá lựa chọn), mọi `single_choice` ở `warmup` + `quiz` của 64 bài Explorer (đủ, 10 `_topic.md` không phải bài). Gói phẳng: 656 lựa chọn đã so, **0 lệch** (EN và VI). `pack-split/remote`: 656 lựa chọn, **0 lệch**; không lựa chọn nào thiếu nguồn hay thiếu alt.
+2. **Alt cũ còn trong gói, xét theo ngữ cảnh:** "Children walking outside, from behind" chỉ ở `ngay-va-dem` `play/items/5` (thẻ giỏ). "Chấm sáng trên nền tím thẫm" ở: `cac-vi-sao` learn, play/items, vocab, quiz/1 (câu `true_false`, ảnh câu, không phải thẻ lựa chọn); `cac-hanh-tinh-da` (Discoverer, play/items); và **`tren-bau-troi-co-gi` quiz/4 (q5) option `q5_stars` VI**, là thẻ lựa chọn `single_choice` Explorer, nguồn `06-tren-bau-troi-co-gi.md:524` cũng còn alt cũ. Đúng với nguồn (0 lệch) và không lộ đáp án (q5 hỏi "bầu trời ban ngày", sao là đáp án sai, VI không nói "sao"); không phải lỗi, nhưng ghi chú dev "chỉ ở tray.*" thiếu chỗ này. Bốn alt cũ khác (xương rồng "nhiều gai", "Cái khô màu nâu", "no puddles", "mangrove forest at low tide", "Thân to, tán lá rộng") không còn trong gói.
+3. **Cache và check-pack:** `progress.txt` cache0 = cache1 = EN 34 315, VI 34 153 (không tăng); `check-pack-flat.log` và `check-pack-remote.log` đều kết thúc "OK", build phẳng/tách exit 0.
+4. **Audio:** quét toàn gói (239 bài, cả hai dạng): mọi chuỗi có `audio` đều có đủ `en` và `vi` (29 559 chuỗi, 0 thiếu); mẫu Explorer `prompt`, `hint`, giải thích, nhãn có hash cả hai ngôn ngữ. Chưa mở từng file clip (check-pack lo phần tồn tại).
+
+**Đánh giá: PASS tiêu chí "Gói".** Góp ý nhỏ: sửa câu mô tả của dev về chỗ còn alt cũ (thêm `q5_stars` bài 06); không chặn.
