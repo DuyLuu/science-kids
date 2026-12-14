@@ -486,6 +486,24 @@ npm run build -- ../../content/.build/tts/discoverer/an-uong-lanh-manh/topic.jso
                  ../../content/.build/tts/discoverer/an-uong-lanh-manh/01-thuc-an-cho-ta-nhung-gi.json
 ```
 
+**Đường chính hằng ngày: `refresh` (SK-176).** Một lệnh làm trọn `import` → `tts --lang en` → `tts --lang vi` cho từng chủ đề, đúng thứ tự và đúng input (bước VI đọc **đầu ra EN**, nên không thể lỡ tay làm mất `audio.en`):
+
+```sh
+cd tools/content-cli
+npm run refresh -- ../../content/explorer/chuoi-thuc-an ../../content/explorer/lon-len         # mặc định --cache-only
+npm run refresh -- ../../content/explorer/chuoi-thuc-an --synth                                # cho phép sinh clip mới
+```
+
+- Mỗi đối số là một thư mục chủ đề (hoặc một `.md` trong đó). Kết quả vào `content/.build/tts/<nhóm>/<slug>/` (đổi bằng `--tts-dir`, `--json-dir`, `--cache`).
+- **Mặc định `--cache-only`:** không nạp model, không gọi Whisper; chỉ gắn `audio.en`, `audio.vi` cho Spoken đã có clip trong `content/.audio` đúng khoá cache hiện hành. Chủ đề nào thiếu clip thì lỗi, liệt kê `<file>#<pointer> · "<chữ>"`. Chỉ đổi thứ không đọc (`alt`, ảnh, thứ tự, id) thì `refresh` chạy xong mà không đụng model. Cần clip mới thì thêm **`--synth`**: `tts` chạy như thường (VI tự kiểm, đổi seed; `--no-self-check`, `--max-variants`, `--check-passes`, `--dtype` đi theo).
+- Chỉ khi cả hai bước của một chủ đề xong thì bản chép mới thay file cũ trong `content/.build/tts`; chủ đề lỗi giữ nguyên file cũ, `refresh` làm tiếp chủ đề khác, thoát 1.
+- **Không tự `build`** (`build` thay cả thư mục gói, chỉ chạy khi không ai dùng simulator). Cuối lệnh in sẵn lệnh `build` phẳng và `--split` cho các chủ đề vừa làm; gói đủ mọi chủ đề thì đưa thêm file của chủ đề khác.
+- `scripts/run-vi.sh` (khoá PID một lượt TTS VI một lúc) vẫn dùng được cho lô lớn `--synth`; đường chính là `refresh`.
+
+**`tts` không làm mất clip thứ tiếng kia (SK-176).** Khi `tts --lang X` ghi đè một file `--out` đã có, mỗi Spoken chưa có `audio.<Y>` (Y là tiếng kia) lấy lại `audio.<Y>` của file cũ **nếu chữ `<Y>` của Spoken đó (cùng con trỏ) giống hệt** giữa input và file cũ. Chữ đã đổi thì không chép (clip cũ đọc chữ khác), mà in `clip <Y> cũ không còn khớp chữ, cần tts --lang <Y>: <file>#<pointer>`. Cuối lệnh có một dòng `Giữ audio.<Y> của file cũ …: giữ N, bỏ M`. So bằng **chuỗi chữ (NFC)**, không bằng khoá cache: file cũ là bản chép của input nên chữ trong nó chính là chữ clip được sinh từ; so khoá cache cần dựng lại chuẩn hoá và giọng của lần chạy cũ. Chữ chuẩn hoá giống mà chữ gốc khác thì bị bỏ, `tts --lang <Y> --cache-only` lấy lại từ cache mà không tốn model.
+
+**`tts --cache-only`:** không nạp model, không gọi Whisper. Spoken có clip trong cache theo đúng khoá hiện hành thì gắn `audio.<lang>` như lần chạy thường (VI: coi như đã qua tự kiểm lúc sinh, không kiểm lại). Thiếu clip nào thì in `<file>#<pointer> · "<chữ>"`, không ghi gì (không file JSON, không `index.json`, không báo cáo, không file nghe thử `review-*`) và exit 1. Không đi cùng `--force`, `--check-all`, `--recheck`, `--pin-variant` (exit 2). Mã thoát của `refresh`: 0 mọi chủ đề xong, 1 có chủ đề lỗi, 2 sai cách gọi.
+
 `tts` và `build` vẫn chỉ đọc JSON. Thư mục chứa `topic.json` phải mang tên slug của chủ đề (content-schema kiểm), nên bản chép ngoài `content/.build` đặt theo `<age_group>/<slug>/`.
 
 **Fixture** (`test/fixtures/markdown/`): `valid/` là bản chép bài 1 và `_topic.md` (SK-173: test đọc bản chép này, không đọc `content/`; chủ đề đã lưu kho nên `content/` đổi không làm test đỏ); `expected.json` ghi tay mỗi ca lỗi dưới dạng sửa bản chép (thay một đoạn, cắt, thêm file, đổi tên) và dòng lỗi mong đợi (file, dòng, pointer, mã). Gốc nội dung khi chạy test là thư mục tạm chứa bản chép.
@@ -1051,7 +1069,7 @@ npm run tts -- --lang vi ../../content/.build/tts/discoverer/an-uong-lanh-manh/t
                --out ../../content/.build/tts/discoverer/an-uong-lanh-manh
 ```
 
-Mỗi `Spoken` có thêm `audio.vi`, `audio.en` giữ nguyên.
+Mỗi `Spoken` có thêm `audio.vi`, `audio.en` giữ nguyên. Từ SK-176 `audio.en` cũng được giữ khi input là JSON gốc chưa có `audio.en` mà `--out` đã có file cùng tên với chữ EN không đổi (xem "tts không làm mất clip thứ tiếng kia" ở mục Markdown); không còn quy tắc "phải chạy `--lang vi` ngay sau `--lang en`". Cách chính vẫn là `refresh`.
 
 **Giọng.** Mặc định `Kim Thanh` (nữ miền Nam, SK-023), dự phòng `--voice "Đức Trí"`. VieNeu v3 Turbo không có tham số tốc độ. Đổi giọng thì mọi khoá VI đổi, phần VI sinh lại toàn bộ, không trộn hai giọng; EN không đụng tới.
 

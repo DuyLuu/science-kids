@@ -161,6 +161,22 @@ audit: đọc markdown các chủ đề (không gọi mạng, không cần ảnh
   --out <thư mục>      nơi ghi, mặc định docs/audit/
   --force              ghi đè cả file .md đã có kết luận`;
 
+const REFRESH_USAGE = `refresh: SK-176, cập nhật JSON đã có tiếng của chủ đề sau khi sửa markdown, đúng thứ tự, một lệnh
+  node src/cli.ts refresh <thư mục chủ đề hoặc .md>... [--synth] [tuỳ chọn]
+  Với mỗi đối số (làm lần lượt): import (vào content/.build/json) → tts --lang en (input là JSON import) → tts --lang vi (input là
+  ĐẦU RA của bước en, nên audio.en không mất) → chép vào content/.build/tts/<nhóm>/<slug>. Chỉ chép khi cả hai bước xong:
+  chủ đề lỗi giữ nguyên file cũ trong content/.build/tts, lệnh làm tiếp chủ đề khác và thoát 1. audio.<tiếng kia> của file cũ được
+  giữ khi chữ không đổi (như tts). refresh KHÔNG tự build: cuối lệnh in sẵn lệnh build (phẳng và --split).
+  --synth              cho phép sinh clip mới (như tts thường, vi có tự kiểm). Mặc định là --cache-only: không bao giờ nạp model,
+                       thiếu clip thì chủ đề đó lỗi, liệt kê pointer + chữ
+  --no-self-check      với --synth: không tự kiểm clip VI mới
+  --max-variants <n>, --check-passes <n>, --dtype <bản>   với --synth, như tts
+  --cache <thư mục>    cache clip, mặc định content/.audio
+  --json-dir <thư mục> nơi import ghi, mặc định content/.build/json
+  --tts-dir <thư mục>  nơi ghi bản cuối, mặc định content/.build/tts
+  --rules <file>, --content-root <thư mục>, --min-app-version <x.y.z>   như import
+  Exit 0 = mọi chủ đề xong, 1 = có chủ đề lỗi, 2 = sai cách gọi.`;
+
 function usage(defaults: { DEFAULT_DTYPE: string; DEFAULT_VOICE: string; DEFAULT_VI_VOICE: string }) {
   const { DEFAULT_DTYPE, DEFAULT_VOICE, DEFAULT_VI_VOICE } = defaults;
   return `Cách dùng:
@@ -168,6 +184,7 @@ function usage(defaults: { DEFAULT_DTYPE: string; DEFAULT_VOICE: string; DEFAULT
   node src/cli.ts import <thư mục hoặc file .md>... [--out <thư mục>]
   node src/cli.ts ids <thư mục hoặc file .md>...
   node src/cli.ts tts <file.json>... --out <thư mục> [tuỳ chọn]
+  node src/cli.ts refresh <thư mục chủ đề hoặc .md>... [--synth]      (import → tts en → tts vi một bước, SK-176, xem dưới)
   node src/cli.ts build <topic.json> <lesson.json>... [--out <thư mục>] [tuỳ chọn]
   node src/cli.ts publish [--dry-run] [--out-dir <thư mục>] [--confirm]                  (SK-123, đẩy gói lên R2)
   node src/cli.ts validate <topic.json> <lesson.json>... [--rules <file>] [--min-app-version <x.y.z>]
@@ -190,9 +207,13 @@ ${TERMS_USAGE}
 
 ${ASR_FLAGS_USAGE}
 
+${REFRESH_USAGE}
+
 tts: sinh clip cho mọi chuỗi Spoken (en hoặc vi) của các file topic/lesson, ghi bản sao có
      audio.<lang> (sha256 của file m4a) vào --out. Bài lẻ thì đưa kèm topic.json của chủ đề.
      --out được trùng thư mục input khi input là bản sao trong content/.build/ (chạy en rồi vi).
+     SK-176: ghi đè file --out đã có thì giữ audio.<tiếng kia> của file cũ (chỉ khi chữ <tiếng kia> của Spoken đó không đổi);
+     chữ đã đổi thì không chép, in pointer "cần tts --lang <tiếng kia>"; cuối lệnh in giữ bao nhiêu, bỏ bao nhiêu.
   --out <thư mục>      nơi ghi bản sao JSON (bắt buộc)
   --lang en|vi         thứ tiếng: en = Kokoro, vi = VieNeu-TTS (mặc định en)
   --force              sinh lại mọi clip, bỏ qua cache
@@ -209,6 +230,9 @@ tts: sinh clip cho mọi chuỗi Spoken (en hoặc vi) của các file topic/les
                        kết quả ghi vào tts-vi/variants.json, kể cả khi seed gốc vẫn tốt nhất
   --pin-variant <chữ=n[:lý do]>  vi: chọn tay biến thể seed n cho chuỗi này (sau khi nghe), ghi vào variants.json
   --check-all          vi: tự kiểm mọi clip của lần chạy, kể cả clip đã có trong cache (kết quả lưu vào index.json)
+  --cache-only         SK-176: không nạp model, không gọi Whisper; chỉ gắn audio.<lang> cho Spoken đã có clip trong cache (đúng khoá hiện hành,
+                       vi coi như đã tự kiểm lúc sinh). Thiếu clip nào: in pointer + chữ, không ghi gì (không file JSON, index.json, báo cáo,
+                       file nghe thử), exit 1. Không đi cùng --force, --check-all, --recheck, --pin-variant (exit 2)
 
 build: gói topic + bài (JSON đầu ra của tts, có audio.en, audio.vi) + clip trong cache + ảnh đã fetch thành thư mục
      catalog/v1/manifest.json, topics/<topic_id>/<version>/pack.json, assets/<sha256>.caf (SK-119: Opus 16 kbps, cắt lặng), assets/<sha256>.webp (SK-120).
@@ -308,6 +332,7 @@ async function main(): Promise<number> {
           recheck: { type: "string", multiple: true, default: [] },
           "pin-variant": { type: "string", multiple: true, default: [] },
           "check-all": { type: "boolean", default: false },
+          "cache-only": { type: "boolean", default: false },
           help: { type: "boolean", short: "h", default: false },
         },
       });
@@ -364,6 +389,79 @@ async function main(): Promise<number> {
       pinVariants: values["pin-variant"],
       checkAll: values["check-all"],
       viNumbers: VI_NUMBER_STYLES[values["vi-numbers"] as keyof typeof VI_NUMBER_STYLES],
+      cacheOnly: values["cache-only"],
+      display: shown,
+    });
+  }
+  if (command === "refresh") {
+    const { DEFAULT_DTYPE } = await ttsDefaults();
+    const { isDtype } = await import("./tts/kokoro-model.ts");
+    const { DEFAULT_VI_NUMBER_STYLE } = await import("./normalize/numbers-vi.ts");
+    let parsed;
+    try {
+      parsed = parseArgs({
+        args: rest,
+        allowPositionals: true,
+        allowNegative: true,
+        options: {
+          synth: { type: "boolean", default: false },
+          "self-check": { type: "boolean", default: true },
+          "max-variants": { type: "string", default: "4" },
+          "check-passes": { type: "string", default: "2" },
+          dtype: { type: "string", default: DEFAULT_DTYPE },
+          cache: { type: "string" },
+          "json-dir": { type: "string" },
+          "tts-dir": { type: "string" },
+          rules: { type: "string" },
+          "content-root": { type: "string" },
+          "min-app-version": { type: "string", default: DEFAULT_MIN_APP_VERSION },
+          help: { type: "boolean", short: "h", default: false },
+        },
+      });
+    } catch (error) {
+      console.error(`${(error as Error).message}\n\n${REFRESH_USAGE}`);
+      return 2;
+    }
+    const { values, positionals } = parsed;
+    if (values.help) {
+      console.log(REFRESH_USAGE);
+      return 0;
+    }
+    if (positionals.length === 0) {
+      console.error(`Thiếu thư mục chủ đề hoặc file .md.\n\n${REFRESH_USAGE}`);
+      return 2;
+    }
+    const maxVariants = Number(values["max-variants"]);
+    const checkPasses = Number(values["check-passes"]);
+    if (!Number.isInteger(maxVariants) || maxVariants < 0 || maxVariants > 20 || !Number.isInteger(checkPasses) || checkPasses < 1 || checkPasses > 8) {
+      console.error("--max-variants (0–20) hoặc --check-passes (1–8) không hợp lệ.");
+      return 2;
+    }
+    if (!isDtype(values.dtype)) {
+      console.error(`--dtype ${values.dtype} không hợp lệ (fp32, fp16, q8).`);
+      return 2;
+    }
+    if (!parseAppVersion(values["min-app-version"])) {
+      console.error(`--min-app-version ${values["min-app-version"]} không hợp lệ (MAJOR.MINOR.PATCH, vd 0.1.0).`);
+      return 2;
+    }
+    const { runRefresh } = await import("./tts/refresh.ts");
+    const { DEFAULT_JSON_DIR } = await import("./markdown/command.ts");
+    return runRefresh({
+      inputs: positionals.map(fromUser),
+      contentRoot: values["content-root"] ? fromUser(values["content-root"]) : undefined,
+      rulesFile: values.rules ? fromUser(values.rules) : DEFAULT_RULES_FILE,
+      minAppVersion: values["min-app-version"],
+      jsonDir: values["json-dir"] ? fromUser(values["json-dir"]) : DEFAULT_JSON_DIR,
+      ttsDir: values["tts-dir"] ? fromUser(values["tts-dir"]) : DEFAULT_REVIEW_DIR,
+      cacheDir: values.cache ? fromUser(values.cache) : DEFAULT_AUDIO_DIR,
+      synth: values.synth,
+      selfCheck: values["self-check"],
+      maxVariants,
+      checkPasses,
+      dtype: values.dtype,
+      viNumbers: DEFAULT_VI_NUMBER_STYLE,
+      cwd: userCwd,
       display: shown,
     });
   }

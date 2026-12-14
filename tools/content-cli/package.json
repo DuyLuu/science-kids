@@ -9,6 +9,7 @@
   },
   "scripts": {
     "tts": "node src/cli.ts tts",
+    "refresh": "node src/cli.ts refresh",
     "build": "node src/cli.ts build",
     "publish": "node src/cli.ts publish",
     "validate": "node src/cli.ts validate",

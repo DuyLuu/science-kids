@@ -14,7 +14,7 @@ import { BLANK, normalizeEn, type Normalized, type NormalizeWarning } from "../n
 import type { ViNumberStyle } from "../normalize/numbers-vi.ts";
 import { normalizeVi } from "../normalize/vi.ts";
 import { REPO_ROOT } from "../paths.ts";
-import { collectSpoken, type ContentKind, type Lang, type SpokenNode } from "../spoken.ts";
+import { collectSpoken, type ContentKind, type Lang, type SpokenNode, type SpokenRef } from "../spoken.ts";
 import type { EngineSpec, Synthesizer } from "./engine.ts";
 import { kokoroEn } from "./kokoro-en.ts";
 import type { Dtype } from "./kokoro-model.ts";
@@ -51,6 +51,16 @@ export type TtsOptions = {
   viNumbers: ViNumberStyle;
   /** Paths are printed relative to this. */
   display: (target: string) => string;
+  /**
+   * SK-176: never load a model or run the ASR. A Spoken whose clip is in the cache under the current key gets audio.<lang>
+   * as in a normal run; any missing clip is listed (pointer + text), nothing is written and the exit code is 1.
+   * No review pack and no report file. Not with force / checkAll / recheck / pinVariants (exit 2).
+   */
+  cacheOnly?: boolean;
+  /** SK-176: where the earlier copy of each output lives, for keeping the other language's audio; default: `out`. */
+  previousDir?: string;
+  /** SK-176: replaces the engine of `lang` (tests: same descriptor, `load` that throws). */
+  engine?: EngineSpec;
 };
 
 export type Input = { path: string; name: string; display: string; text: string; data: Record<string, unknown> & { kind: ContentKind } };
@@ -85,6 +95,52 @@ function seconds(ms: number): string {
   return `${minutes} phút ${(total - minutes * 60).toFixed(1).replace(".", ",")} s`;
 }
 
+/** Cache key of one clip of `engine` (same material as a run of `tts`); tests build fake caches with it. */
+export function clipKeyOf(lang: Lang, engine: EngineSpec, text: string, variant = 0): string {
+  return cacheKey({ lang, text, engine: engine.descriptor, blank: blankStrategy(engine.blankPauseMs), encoding: M4A_ENCODING_ZERO_TIMES, post: postSpec(lang), variant });
+}
+
+/** One Spoken whose earlier clip of the other language could not be kept (its text changed). */
+export type DroppedClip = { file: string; pointer: string };
+
+/**
+ * SK-176: `tts --lang X` writing over an existing copy must not lose audio.<Y> (Y the other language). For every Spoken of
+ * `copy` without audio.<Y>, the same pointer in the earlier file at `previousFile` keeps its audio.<Y> when the Y text of
+ * the two is identical (compared as NFC strings, not cache keys: the earlier file is a copy of an input, so its text is
+ * what the clip was made from). Different text: not carried, reported.
+ */
+export function carryOtherLanguage(copy: Record<string, unknown> & { kind: ContentKind }, previousFile: string, lang: Lang): { kept: number; dropped: string[] } {
+  const none = { kept: 0, dropped: [] as string[] };
+  if (!existsSync(previousFile)) return none;
+  let previous: Record<string, unknown> & { kind?: ContentKind };
+  let before: SpokenRef[];
+  try {
+    previous = JSON.parse(readFileSync(previousFile, "utf8"));
+    if (previous.kind !== copy.kind) return none;
+    before = collectSpoken(copy.kind, previous);
+  } catch {
+    return none;
+  }
+  const other: Lang = lang === "en" ? "vi" : "en";
+  const oldByPointer = new Map(before.map(({ pointer, node }) => [pointer, node]));
+  let kept = 0;
+  const dropped: string[] = [];
+  for (const { pointer, node } of collectSpoken(copy.kind, copy)) {
+    if (node.audio?.[other]) continue;
+    const old = oldByPointer.get(pointer);
+    const hash = old?.audio?.[other];
+    if (!old || !hash) continue;
+    if (old[other].normalize("NFC") !== node[other].normalize("NFC")) {
+      dropped.push(pointer);
+      continue;
+    }
+    const merged = { ...node.audio, [other]: hash };
+    node.audio = { ...(merged.en ? { en: merged.en } : {}), ...(merged.vi ? { vi: merged.vi } : {}) };
+    kept++;
+  }
+  return { kept, dropped };
+}
+
 export async function runTts(options: TtsOptions): Promise<number> {
   const started = performance.now();
   const log = (line: string) => process.stderr.write(`${line}\n`);
@@ -92,6 +148,11 @@ export async function runTts(options: TtsOptions): Promise<number> {
   const normalize: (text: string) => Normalized =
     lang === "en" ? normalizeEn : (text) => normalizeVi(text, { numbers: options.viNumbers, toneStyle: "new" });
   const hasLetters = lang === "en" ? /[A-Za-z]/ : /\p{L}/u;
+  const cacheOnly = options.cacheOnly === true;
+  if (cacheOnly && (options.force || options.checkAll || options.recheck.length > 0 || options.pinVariants.length > 0)) {
+    console.error("--cache-only không đi cùng --force, --check-all, --recheck, --pin-variant (các cờ đó cần sinh hoặc kiểm clip).");
+    return 2;
+  }
 
   // 1. Read + validate the inputs exactly like packages/content-schema/scripts/validate.mjs.
   const inputs: Input[] = [];
@@ -134,7 +195,7 @@ export async function runTts(options: TtsOptions): Promise<number> {
   }
 
   // 2. Spoken strings -> normalised text -> distinct clips.
-  const engine: EngineSpec = lang === "en" ? kokoroEn({ dtype: options.dtype, voice: options.voice }) : vieneuVi({ voice: options.voice });
+  const engine: EngineSpec = options.engine ?? (lang === "en" ? kokoroEn({ dtype: options.dtype, voice: options.voice }) : vieneuVi({ voice: options.voice }));
   // Both languages zero the m4a times since the loudness pass of 1/11 (every EN hash changed then
   // anyway): the same PCM always gives the same bytes. M4A_ENCODING stays exported for the tests.
   const encoding = M4A_ENCODING_ZERO_TIMES;
@@ -144,7 +205,7 @@ export async function runTts(options: TtsOptions): Promise<number> {
   // SK-172: read the known-miss table now so a syntax error stops the run before hours of TTS, not after.
   const missTable: MissTable | undefined = lang === "vi" ? loadMissTable() : undefined;
   const post = postSpec(lang);
-  const keyOf = (text: string, variant: number) => cacheKey({ lang, text, engine: engine.descriptor, blank, encoding, post, variant });
+  const keyOf = (text: string, variant: number) => clipKeyOf(lang, engine, text, variant);
   const pins = new Map<string, { variant: number; note: string }>();
   for (const pin of options.pinVariants) {
     const match = pin.normalize("NFC").match(/^(.+)=(\d{1,2})(?::(.*))?$/s);
@@ -213,6 +274,7 @@ export async function runTts(options: TtsOptions): Promise<number> {
     }
   }
   const todo: Clip[] = [];
+  const missing: Clip[] = [];
   for (const clip of clips.values()) {
     const entry = options.force ? undefined : cache.usable(clip.key);
     if (entry) {
@@ -224,6 +286,10 @@ export async function runTts(options: TtsOptions): Promise<number> {
       continue;
     }
     const file = cache.clipPath(lang, clip.key);
+    if (cacheOnly) {
+      missing.push(clip);
+      continue;
+    }
     if (!options.force && existsSync(file) && !cache.has(clip.key)) {
       // Clip on disk but index.json lost or older: re-read it instead of regenerating.
       const bytes = readFileSync(file);
@@ -233,6 +299,15 @@ export async function runTts(options: TtsOptions): Promise<number> {
       continue;
     }
     todo.push(clip);
+  }
+
+  if (missing.length > 0) {
+    // SK-176 --cache-only: nothing was written (no clip, no index.json, no output, no report); the model was never loaded.
+    for (const clip of missing) {
+      for (const use of clip.uses) log(`thiếu clip ${lang} trong ${options.display(cache.dir)}: ${use.input.display}#${use.pointer} · ${JSON.stringify(use.source)}`);
+    }
+    log(`--cache-only: thiếu ${missing.length} clip ${lang} khác nhau, không ghi gì. Chạy lại không có --cache-only (hoặc refresh --synth) để sinh.`);
+    return 1;
   }
 
   // 4. Generate what is missing (and, for VI, check it and try other seeds where needed).
@@ -305,6 +380,9 @@ export async function runTts(options: TtsOptions): Promise<number> {
   // 5. Output copies with audio.<lang> = sha256 of the clip bytes.
   mkdirSync(outDir, { recursive: true });
   const outputs: { input: Input; file: string; data: Record<string, unknown> }[] = [];
+  const otherLang: Lang = lang === "en" ? "vi" : "en";
+  const previousDir = path.resolve(options.previousDir ?? options.out);
+  const carried = { kept: 0, dropped: [] as DroppedClip[] };
   for (const input of inputs) {
     const copy = structuredClone(input.data);
     for (const clip of clips.values()) {
@@ -317,6 +395,10 @@ export async function runTts(options: TtsOptions): Promise<number> {
       }
     }
     const file = path.join(outDir, input.name);
+    // SK-176: keep the other language's clips of the copy being replaced (same text only).
+    const carry = carryOtherLanguage(copy as Record<string, unknown> & { kind: ContentKind }, path.join(previousDir, input.name), lang);
+    carried.kept += carry.kept;
+    carried.dropped.push(...carry.dropped.map((pointer) => ({ file: input.display, pointer })));
     writeFileSync(file, `${JSON.stringify(copy, null, 2)}\n`);
     outputs.push({ input, file, data: copy });
   }
@@ -334,7 +416,7 @@ export async function runTts(options: TtsOptions): Promise<number> {
   //    VI: every distinct clip in lesson order, the ones the self-check flagged first (SK-024).
   const reviews: { m4a: string; txt: string; duration_ms: number; items: number }[] = [];
   const reviewWarnings: string[] = [];
-  if (options.review) {
+  if (options.review && !cacheOnly) {
     const clipByUse = new Map<string, Clip>();
     for (const clip of clips.values()) for (const use of clip.uses) clipByUse.set(`${use.input.path}#${use.pointer}`, clip);
     for (const input of inputs.filter((item) => item.data.kind === "lesson")) {
@@ -466,8 +548,10 @@ export async function runTts(options: TtsOptions): Promise<number> {
       uses: clip.uses.map((use) => `${use.input.name}#${use.pointer}`),
     })),
   };
-  mkdirSync(cache.dir, { recursive: true });
-  writeFileSync(reportPath, `${JSON.stringify(report, null, 2)}\n`);
+  if (!cacheOnly) {
+    mkdirSync(cache.dir, { recursive: true });
+    writeFileSync(reportPath, `${JSON.stringify(report, null, 2)}\n`);
+  }
 
   const rtf = totals.duration_ms_generated ? genMs / totals.duration_ms_generated : 0;
   const lines = [
@@ -490,7 +574,13 @@ export async function runTts(options: TtsOptions): Promise<number> {
     ...warnings.map((warning) => `  ${warning.file} ${warning.pointer} [${warning.code}] ${warning.message} · "${warning.source}"`),
     `Đầu ra (hợp lệ theo content-schema): ${outputs.map((output) => options.display(output.file)).join(", ")}`,
     `Cache: ${options.display(cache.dir)} (${cache.size} clip trong index.json)`,
-    `Báo cáo: ${options.display(reportPath)}`,
+    ...(cacheOnly ? ["Chế độ --cache-only: không nạp model, không ghi báo cáo hay file nghe thử"] : [`Báo cáo: ${options.display(reportPath)}`]),
+    ...(carried.kept + carried.dropped.length > 0
+      ? [
+          ...carried.dropped.map((item) => `  clip ${otherLang} cũ không còn khớp chữ, cần tts --lang ${otherLang}: ${item.file}#${item.pointer}`),
+          `Giữ audio.${otherLang} của file cũ trong ${options.display(previousDir)}: giữ ${carried.kept}, bỏ ${carried.dropped.length}`,
+        ]
+      : []),
     ...reviews.map((review) => `Nghe thử: ${options.display(review.m4a)} (${review.items} clip, ${seconds(review.duration_ms)}) + ${path.basename(review.txt)}`),
     ...reviewWarnings.map((warning) => `Cảnh báo nghe thử: ${warning}`),
   ];
