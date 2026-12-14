@@ -263,6 +263,13 @@ Luật chạy 01/12 ghi "một simulator (iPhone 16)". Việc iPad còn mở đ�
 
 Alt thẻ lựa chọn Explorer đã sửa (55 vị trí), `validate` sạch, tester đạt phần nội dung. Gói chưa build vì `build` đọc JSON ở `content/.build/tts/**` còn alt cũ; cập nhật cần `import` + `tts` EN rồi VI cho 10 chủ đề Explorer (clip có sẵn trong cache, dự kiến không sinh clip mới; dev đếm cache trước/sau). Lệnh này bị chế độ tự động của phiên chặn nên team không tự chạy. Script: `/private/tmp/claude-501/s/235946646309/scratchpad/S175/run.sh` (thư mục tạm, có thể mất). Duy trả lời "cho chạy" hoặc tự chạy.
 
+### 19. Có mở đợt chủ đề mới ngoài 34 chủ đề không? (pm 14/12, không chặn)
+
+`syllabus.md` mục 3–5 đã soạn đủ 34 chủ đề / 228 bài (Explorer 10, Discoverer 14, Scientist 9), nên quy tắc "xong việc thì tự mở chủ đề Explorer kế" không còn chủ đề để mở. Thêm chủ đề là đổi danh mục Duy đã chốt.
+- Lựa chọn: (a) không mở, team trả nợ chất lượng và chuẩn bị beta; (b) pm đề xuất 2–3 chủ đề Explorer mới (generic về tự nhiên G1–G5) để Duy chọn, rồi mở lại SK-083 (quiz engine) cho đợt đó; (c) mở thêm ở Discoverer/Scientist.
+- **Khuyến nghị:** (a) tới khi có beta; nếu Duy muốn thêm thì (b).
+- Team không chờ: đang làm SK-176, SK-177.
+
 ## Xác nhận không chặn (team đã làm theo, Duy đổi được)
 
 ### 10. Lộ trình Scientist 9 chủ đề / 65 bài
