@@ -526,6 +526,7 @@ image.alt.en: Many wildebeest together
 image.alt.vi: Rất nhiều linh dương đầu bò
 > SK-162 (10/12): thay từ `herd` (K14; bài 06 từ 3 xuống 2). Khối `herd` (id `377c325e-2ead-4649-b2fb-4c7f6e7f9087`) bỏ có lý do này; khối mới để trống `id:`.
 > SK-179 (content-editor 15/12): khoá manifest của từ này là `vocab.wildebeest`; mục cũ `vocab.herd` (`same_as learn.explore.explore_herd`) là khoá của từ đã bỏ, dev đổi tên thành `vocab.wildebeest`, giữ nguyên nội dung.
+> SK-180 (15/12): thẻ từ này không còn `same_as` mà là mục riêng `vocab.wildebeest` cắt từ cùng ảnh gốc với `explore_herd`, crop 2:1 (3888×1944) giữ đàn, sừng, đầu cho vừa khung thẻ từ. `alt` giữ nguyên.
 
 ### zebra
 id: b2c7d6f8-8dd7-4fd6-9361-da7c5deb1b1c

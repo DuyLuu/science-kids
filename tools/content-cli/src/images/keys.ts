@@ -15,10 +15,13 @@
 // store it flags 1531 pictures (1131 with an own picture instead of a same_as, 400 with a same_as elsewhere):
 // briefs keep their first wording after the manifest was re-pointed (SK-078 dropped the tray keys they name),
 // and nothing cheap tells a stale brief from a wrong picture.
+// A key that is the target of a same_as anywhere in the store (same file, or another lesson's file, full or short
+// form, archived lessons included: SK-180) is not an orphan: it is the root of a picture that is still used.
 // tray.* keys are never orphans: SK-078 dropped the play tray from the lesson but its manifest entries stay on
 // purpose (other lessons' same_as and briefs name them).
 // Reads files only. A lesson without a selection file, an archived lesson and a lesson whose markdown does not
 // load are not checked (images check prints the latter as "chưa kiểm").
+import { readdirSync } from "node:fs";
 import path from "node:path";
 import { LessonFinder } from "./lessons.ts";
 import { findKey, isComposed, isSameAs, SelectionSet, TOPIC_SELECTION } from "./selection.ts";
@@ -43,9 +46,42 @@ const tail = (key: string) => key.slice(key.lastIndexOf(".") + 1).replace(/^[qw]
 /** Same picture of a question that moved (q2.q2_river / q3.q3_river), or the same question whose picture changed place (q5 / q5.q5_x). */
 const sameSpot = (a: string, b: string) => a !== b && (tail(a) === tail(b) || a.split(".")[0] === b.split(".")[0]);
 
+/** Every <age_group>/<topic>/<lesson>.json of a root (the files a same_as can come from). */
+function storeFiles(root: string): string[] {
+  const dirs = (dir: string) => readdirSync(dir, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => path.join(dir, e.name));
+  const files: string[] = [];
+  for (const age of dirs(root)) {
+    for (const topic of dirs(age)) {
+      for (const f of readdirSync(topic)) if (f.endsWith(".json") && f !== TOPIC_SELECTION) files.push(path.join(topic, f));
+    }
+  }
+  return files;
+}
+
+/** "<file>\0<key>" of every manifest entry that some same_as of the store lands on (resolved as build does: findKey). */
+function sameAsTargets(set: SelectionSet): Set<string> {
+  const targets = new Set<string>();
+  for (const file of storeFiles(set.root)) {
+    const selection = set.load(file).selection;
+    if (!selection) continue;
+    const ageGroup = path.basename(path.dirname(path.dirname(file)));
+    for (const entry of Object.values(selection.images)) {
+      const refs = isSameAs(entry) ? [entry] : isComposed(entry) ? entry.composed.parts.filter(isSameAs) : [];
+      for (const ref of refs) {
+        const targetFile = ref.lesson === undefined ? file : set.fileOf(ageGroup, ref.lesson);
+        const other = ref.lesson === undefined ? selection : set.load(targetFile).selection;
+        const targetKey = other ? findKey(other.images, ref.same_as) : undefined;
+        if (targetKey !== undefined) targets.add(`${path.resolve(targetFile)}\0${targetKey}`);
+      }
+    }
+  }
+  return targets;
+}
+
 export function keyReport(files: string[], display: (file: string) => string, finder: LessonFinder = new LessonFinder(undefined, display)): KeyReport {
   const report: KeyReport = { missingErrors: [], missingWarnings: [], orphans: [], crossLesson: [] };
   const sets = new Map<string, SelectionSet>();
+  const targetsOf = new Map<string, Set<string>>();
   for (const file of files) {
     const absolute = path.resolve(file);
     if (path.basename(absolute) === TOPIC_SELECTION) continue;
@@ -77,7 +113,9 @@ export function keyReport(files: string[], display: (file: string) => string, fi
     const refs = imageRefs("lesson", lesson.data);
     const known = new Set<string>([...refs.map((ref) => ref.key), ...legacyTrayKeyRefs(lesson.data).map((ref) => ref.key)]);
     const missing: ImageRef[] = refs.filter((ref) => !Object.hasOwn(selection.images, ref.key));
-    const orphans = Object.keys(selection.images).filter((key) => !known.has(key) && !LEGACY_TRAY.test(key));
+    if (!targetsOf.has(root)) targetsOf.set(root, sameAsTargets(set));
+    const targets = targetsOf.get(root)!;
+    const orphans = Object.keys(selection.images).filter((key) => !known.has(key) && !LEGACY_TRAY.test(key) && !targets.has(`${absolute}\0${key}`));
 
     for (const ref of missing) {
       const line = `${md}:${lesson.loc.line(ref.pointer)} ${ref.pointer} / image_key_missing: hình ${ref.key} (alt "${ref.image.alt.en}") không có khoá trong ${where}${missingHint(ref, orphans)}`;

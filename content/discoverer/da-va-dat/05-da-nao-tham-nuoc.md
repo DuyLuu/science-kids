@@ -291,6 +291,7 @@ image.brief: [hình vẽ] Bộ "Bàn tay thử đá": mặt cắt phóng to bên
 image.alt.en: Water going into gaps between grains
 image.alt.vi: Nước len vào khe giữa các hạt
 > [CẦN KIỂM] Sa thạch có nhiều khe rỗng nhỏ nối với nhau giữa các hạt cát, nên nước đi vào được (ghi chú ở Ý chính).
+> **SK-180 (15/12):** đã có hình vẽ tay style E, nguồn `content/images/own/da-va-dat/b05-tray.tray_permeable.svg`, xuất `b05-tray.tray_permeable.jpg` (mục `tray.tray_permeable` trong `da-nao-tham-nuoc.json`, tự vẽ, không vướng giấy phép). `alt` giữ nguyên.
 
 #### group tray_impermeable
 label.en: Impermeable
@@ -300,6 +301,7 @@ image.brief: [hình vẽ] Bộ "Bàn tay thử đá": cùng khung ô tròn với
 image.alt.en: Tight crystals with a drop on top
 image.alt.vi: Tinh thể khít chặt, giọt nước nằm trên mặt
 > [CẦN KIỂM] Tinh thể đá cẩm thạch xếp khít, gần như không có khe rỗng, nên nước gần như không thấm (ghi chú `rocks_never_soak_water`). Màu như ô Học "Không thấm nước" (`do_son`); giỏ kia `cham` như ô "Thấm nước".
+> **SK-180 (15/12):** đã có hình vẽ tay style E cùng bộ với giỏ "Thấm nước", nguồn `content/images/own/da-va-dat/b05-tray.tray_impermeable.svg`, xuất `b05-tray.tray_impermeable.jpg` (mục `tray.tray_impermeable` trong `da-nao-tham-nuoc.json`, tự vẽ). `alt` giữ nguyên.
 
 #### item tray_wet_chalk
 label.en: Drops on chalk

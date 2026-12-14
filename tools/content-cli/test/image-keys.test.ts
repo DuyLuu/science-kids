@@ -133,4 +133,24 @@ describe("images check: khoá manifest so với markdown (SK-178)", () => {
     assert.match(run(false), /same_as_cross_lesson_question 2 \(liệt kê bằng --strict\)/);
     assert.match(run(true), /same_as_cross_lesson_question \(cảnh báo, --strict\): 2/);
   });
+
+  test("SK-180: khoá là đích same_as (bài khác dạng đầy đủ hoặc ngắn + lesson, hay cùng file) không bị báo mồ côi; khoá không ai trỏ vẫn bị báo", () => {
+    const other = selectionFileFor(path.join(root, "content", "images"), "discoverer", TOPIC, "other-lesson");
+    writeFileSync(other, JSON.stringify({ images: {
+      q1: { same_as: "q8.q8_full", lesson: `${TOPIC}/${LESSON}` },
+      "q2.q2_a": { same_as: "q8_short", lesson: `${TOPIC}/${LESSON}` },
+    } }));
+    writeManifest({
+      ...Object.fromEntries(keysOfMarkdown().map((key) => [key, PICK])),
+      "q8.q8_full": PICK,
+      "q8.q8_short": PICK,
+      "q8.q8_same_file": PICK,
+      "q8.q8_pointer": { same_as: "q8_same_file" },
+      "q8.q8_nobody": PICK,
+    });
+    const orphans = report().orphans.map((line) => /:(q8\.\w+) \/ image_key_orphan/.exec(line)?.[1]);
+    // q8_pointer is itself an orphan (nobody points at it); the three targets are not; q8_nobody is.
+    assert.deepEqual(orphans.sort(), ["q8.q8_nobody", "q8.q8_pointer"]);
+    rmSync(other);
+  });
 });

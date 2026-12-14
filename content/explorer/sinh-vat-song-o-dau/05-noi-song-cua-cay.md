@@ -588,7 +588,7 @@ image.alt.vi: Giọt nước trên lá sen
   | `tray_rice` lúa non | thẻ, q5_rice, từ `wet` | 3 |
   | `explore_dry_plants` xương rồng | ô Học, thẻ, q1_cactus, q5_cactus, từ `cactus` | 5 (quá luật 7 từ trước; SK-077) |
   | `tray_fern` dương xỉ | thẻ, q1_fern, q5_fern | 3 |
-  | `explore_mangrove` rừng đước (bài bốn) | ô Học, q3_mangrove (không còn ở Chơi) | 2 |
+  | `explore_mangrove` rừng đước (bài bốn) | ô Học, w2 hoặc chỗ dùng lại khác (q3 nay chỉ còn `q3_sun`, `q3_bottle`; SK-180 bỏ khoá `q3_mangrove`) | 2 |
 
 ## Ghi chú cho dev
 

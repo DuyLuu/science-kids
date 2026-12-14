@@ -490,9 +490,27 @@
       "same_as": "tray.tray_stegosaurus",
       "note": "SK-079 (content-editor 29/11 chiều): tranh khủng long phiến sừng thay ảnh bộ xương (q4), cho giỏ cùng kiểu tranh phục dựng với tám thẻ."
     },
+    "tray.tray_small": {
+      "composed": {
+        "file": "content/images/composed/khung-long/khung-long-la-gi.tray.tray_small.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jeholosaurus_shangyuanensis_reconstruction.png",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Jeholosaurus_shangyuanensis_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Jeholosaurus shangyuanensis reconstruction",
+            "author": "Jeez Luiz art",
+            "license": "CC0 1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "title": "A painting of a small plant-eating dinosaur",
+      "note": "SK-180 (designer 15/12, pm chọn): tranh Jeholosaurus (khủng long nhỏ ăn cỏ đi hai chân, thân xám xanh, cổ cam, chân vàng) của Jeez Luiz art, CC0. Hình ghép một phần như tray_chicken_size: cắt sát vật, đặt giữa ô vuông 1024 nền trắng trơn (bản gốc PNG trong suốt), vật rộng 900 px. Có lớp lông tơ mịn nhưng màu và dáng khác hẳn tray_feathered (nâu đỏ, đuôi vằn) và tray_chicken_size (nâu xám, dáng mảnh); alt giữ nguyên."
+    },
     "tray.tray_not_dinosaurs": {
       "same_as": "w3.w3_lizard",
-      "note": "SK-079 (content-editor 29/11 chiều): TẠM. Brief tranh mới trong .md (cá sấu khổng lồ thời khủng long); designer chọn tranh rồi thay mục này. tray.tray_small chưa có mục (brief tranh mới)."
+      "note": "SK-079 (content-editor 29/11 chiều): TẠM. Brief tranh mới trong .md (cá sấu khổng lồ thời khủng long); designer chọn tranh rồi thay mục này."
     },
     "q2.q2_long": {
       "composed": {

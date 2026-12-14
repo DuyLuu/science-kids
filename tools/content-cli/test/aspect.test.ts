@@ -312,6 +312,7 @@ describe("images fetch: kiểm tỉ lệ trên bài markdown (aspect-report.ts)"
     } finally {
       console.log = log;
     }
+    assert.match(printed.join("\n"), /image_key_missing lỗi [1-9]/);
     assert.match(printed.join("\n"), /image_small 0 · image_reused 1 \(places_in_lesson 0, option_and_card 0, twice_in_run 1\) · cache /);
     // Topic line split by reason too (tester dev round 3).
     assert.match(printed.join("\n"), /^Ảnh nhỏ, ảnh dùng lại \(SK-069\): 1 dòng · an-uong-lanh-manh image_reused 1 \(places_in_lesson 0, option_and_card 0, twice_in_run 1\)$/m);
@@ -327,6 +328,7 @@ describe("images fetch: kiểm tỉ lệ trên bài markdown (aspect-report.ts)"
     } finally {
       console.log = log;
     }
+    assert.match(printed.join("\n"), /image_key_missing lỗi [1-9]/);
     assert.match(printed.join("\n"), /image_small 0 · image_reused 0 \(places_in_lesson 0, option_and_card 0, twice_in_run 0\) · cache /);
     // A --rules file that does not load is an error, not a silent "every lesson not checked".
     printed.length = 0;

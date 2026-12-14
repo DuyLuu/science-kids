@@ -284,10 +284,10 @@ image.alt.vi: Băng trôi trên đại dương lạnh
 label.en: Countries
 label.vi: Quốc gia
 color: do_son
-image.brief: [ảnh] Một hàng cột cờ với nhiều lá cờ quốc gia khác nhau bay trên nền trời xanh, chụp từ xa vừa, thấy rõ ít nhất bốn lá cờ khác nhau; không có cờ Việt Nam, không có cờ Nhật Bản (hai cờ đó là thẻ); chỉ cờ của quốc gia thành viên Liên Hợp Quốc, không có cờ của vùng lãnh thổ đang tranh chấp; không có người, toà nhà có chữ, biểu ngữ, logo hay chữ. Ảnh mới của màn giỏ (SK-079). Từ khoá tìm ảnh (EN): row of national flags flagpoles sky
+image.brief: [chưa có ảnh, chờ Duy] Giỏ này chưa có ảnh. Ý định gốc: nhiều lá cờ quốc gia khác nhau trên cột cờ, nền trời xanh trơn; không có cờ Việt Nam, không có cờ Nhật Bản (hai cờ đó là thẻ); chỉ cờ quốc gia thành viên Liên Hợp Quốc; không có người, toà nhà, biểu ngữ, logo hay chữ. Hình mới của màn giỏ (SK-079, SK-180). Từ khoá tìm ảnh (EN): many national flags flagpoles sky
 image.alt.en: Many different flags on poles
 image.alt.vi: Nhiều lá cờ khác nhau trên cột cờ
-> **Ảnh mới.** Giỏ thật cho misconception `continent_is_country` (câu q6). Ô Học không có ảnh quốc gia nào ngoài bản đồ Việt Nam (`explore_vietnam`): không dùng, vì đó là hình bản đồ duy nhất cần duyệt pháp lý của bài, và bản đồ Việt Nam gợi thẳng thẻ cờ Việt Nam. Ảnh nhiều lá cờ cho bé thấy "quốc gia" là một loại nơi có cờ riêng, có rất nhiều quốc gia. [CẦN KIỂM] Người chọn ảnh kiểm từng lá cờ trong ảnh, PM hoặc Duy duyệt trước khi dùng. Màu đỏ son như ô Việt Nam ở phần Học (nhóm cũ màu vàng hoè).
+> **Ảnh mới.** Giỏ thật cho misconception `continent_is_country` (câu q6). Ô Học không có ảnh quốc gia nào ngoài bản đồ Việt Nam (`explore_vietnam`): không dùng, vì đó là hình bản đồ duy nhất cần duyệt pháp lý của bài, và bản đồ Việt Nam gợi thẳng thẻ cờ Việt Nam. Ảnh nhiều lá cờ cho bé thấy "quốc gia" là một loại nơi có cờ riêng, có rất nhiều quốc gia. **Trạng thái: chưa có ảnh, chờ Duy (`docs/cho-duy.md` mục 20).** Phương án hình ghép từ các file cờ Commons đã bỏ: `content-cli` loại file cờ Commons vì hạn chế về quốc huy, biểu tượng và nhãn hiệu; đây là câu hỏi pháp lý nên Duy quyết. Ảnh chụp hàng cờ cũng không dùng được: ảnh hợp giấy phép duy nhất (Allée des Drapeaux, Geneva) có đủ 193 cờ, trong đó có cờ Việt Nam, và nhiều lá bị che không xác nhận được. `alt` giữ nguyên. Màu đỏ son như ô Việt Nam ở phần Học (nhóm cũ màu vàng hoè).
 > Ba tên giỏ là tên ô Học ("Continents", "Oceans") và từ `country` (số nhiều), mỗi tên dưới hai mươi ký tự.
 
 #### item tray_vietnam

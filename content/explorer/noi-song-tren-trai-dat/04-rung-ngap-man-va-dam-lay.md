@@ -640,7 +640,7 @@ image.alt.vi: Con sếu đứng trong nước nông
   | `goi-ten…/tray_perch` cá rô đồng | thẻ | 1 |
   | `explore_crab` con còng | ô Học, thẻ, q3_crab, từ `fiddler_crab` | 4 (quá luật 7 từ trước, không do giỏ; SK-077) |
   | `explore_crane` con sếu | ô Học, thẻ, q1_crane, từ `crane`, thẻ thưởng | 5 (quá luật 7 từ trước; SK-077) |
-  | `explore_mangrove` | ô Học, w2, từ `mud` (q4 và q2 dùng ảnh khác, SK-162) | 3 trong bài này (w2 trỏ bài 4 *Sinh vật sống ở đâu?*) |
+  | `explore_mangrove` | ô Học, w2, từ `mud` (q4 và q2 dùng ảnh khác, SK-162) | 3 trong bài này (ảnh gốc ở bài này; bài *Sinh vật sống ở đâu?* dùng lại ở bài khác) |
   | `explore_swamp` | ô Học, q4_swamp, từ `swamp` | 3 (SK-179: q3 và q6 dùng ảnh lá sen cận cảnh; hết vượt luật 7; bài 5 w1 và bài 8 dùng lại ở bài khác) |
   | ảnh lá sen cận cảnh (khoá `q3`) | q3, q6 | 2 |
 

@@ -123,6 +123,22 @@
       "title": "A line of bubbles rising from a white rock",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người."
     },
+    "tray.tray_permeable": {
+      "own": {
+        "file": "content/images/own/da-va-dat/b05-tray.tray_permeable.jpg",
+        "method": "drawn"
+      },
+      "title": "Water going into gaps between grains",
+      "note": "SK-180 (designer 15/12): hình vẽ mới cùng bộ «Bàn tay thử đá», mặt cắt phóng to bên trong hòn đá nhìn qua ô tròn (không kính lúp có cán), nền kem, không chữ, không mũi tên, không số, không tay. Vẽ bằng SVG (nguồn content/images/own/da-va-dat/b05-tray.tray_permeable.svg), xuất JPEG 1024×768 (Chrome headless), màu chuyển nhẹ, bóng mềm, không viền đen như các hình tự vẽ cùng bài; vòng ô tròn nằm trọn trong ô vuông giữa khi app cắt 1:1. Hạt cát tròn vàng nâu xếp cạnh nhau, giữa các hạt có khe tối, nước xanh nhạt chảy theo các khe từ ba giọt ở trên xuống."
+    },
+    "tray.tray_impermeable": {
+      "own": {
+        "file": "content/images/own/da-va-dat/b05-tray.tray_impermeable.jpg",
+        "method": "drawn"
+      },
+      "title": "Tight crystals with a drop on top",
+      "note": "SK-180 (designer 15/12): hình vẽ mới cùng bộ «Bàn tay thử đá», mặt cắt phóng to bên trong hòn đá nhìn qua ô tròn (không kính lúp có cán), nền kem, không chữ, không mũi tên, không số, không tay. Vẽ bằng SVG (nguồn content/images/own/da-va-dat/b05-tray.tray_impermeable.svg), xuất JPEG 1024×768 (Chrome headless), màu chuyển nhẹ, bóng mềm, không viền đen như các hình tự vẽ cùng bài; vòng ô tròn nằm trọn trong ô vuông giữa khi app cắt 1:1. Tinh thể trắng xám khít vào nhau, không khe hở, vài vân xám mảnh; một giọt nước tròn nằm trên mặt đá."
+    },
     "tray.tray_wet_sandstone": {
       "own": {
         "file": "content/images/own/da-va-dat/b05-tray.tray_wet_sandstone.jpg",

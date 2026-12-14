@@ -56,7 +56,7 @@ export function runImagesCheck(options: CheckOptions): number {
     for (const line of keys.missingWarnings) console.log(`  ${line}`);
   }
   if (keys.orphans.length > 0) {
-    console.log(`image_key_orphan (cảnh báo: khoá manifest không ứng với hình nào trong bài; khoá tray.* bỏ qua): ${keys.orphans.length}`);
+    console.log(`image_key_orphan (cảnh báo: khoá manifest không ứng với hình nào trong bài; khoá tray.* và khoá là đích same_as bỏ qua): ${keys.orphans.length}`);
     for (const line of keys.orphans) console.log(`  ${line}`);
   }
   if (options.strict && keys.crossLesson.length > 0) {

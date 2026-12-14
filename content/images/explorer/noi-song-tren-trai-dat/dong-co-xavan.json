@@ -265,7 +265,20 @@
       "note": "SK-048 (designer 16/11): đồng cỏ xavan Masai Mara (Kenya) trải tới chân trời thấp, vài cây keo tán phẳng rải rác; không đồi, không rừng rậm, không người, không xe. Ảnh gốc có hai con linh dương (hartebeest) ở phần phải (x từ 0,68): mọi crop dừng ở x 0,66. Hình gốc của chủ đề (thay ảnh Acacia Kenya Savannah sau lượt chạy thử 16/11). Crop 2:1 cho thẻ từ savanna (thẻ từ Explorer trên máy là khung ngang 2:1)."
     },
     "vocab.wildebeest": {
-      "same_as": "learn.explore.explore_herd"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wildebeest_migration_(7513599090).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Wildebeest_migration_%287513599090%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wildebeest migration (7513599090)",
+      "author": "shankar s. from Dubai, united arab emirates",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.19,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-180 (designer 15/12): chép mục gốc learn.explore.explore_herd (cùng ảnh gốc 3888×2592), thay same_as vì explore_herd crop vuông, thẻ từ Explorer là khung ngang 2:1. Crop 2:1 (3888×1944, top 0,19) lấy cả bề ngang đàn: sừng, đầu, thân trên của các con trước, cỏ phía dưới; vài con ngựa vằn nhỏ ở mép trên."
     },
     "vocab.zebra": {
       "source": "Wikimedia Commons",
