@@ -284,10 +284,10 @@ image.alt.vi: Băng trôi trên đại dương lạnh
 label.en: Countries
 label.vi: Quốc gia
 color: do_son
-image.brief: [chưa có ảnh, chờ Duy] Giỏ này chưa có ảnh. Ý định gốc: nhiều lá cờ quốc gia khác nhau trên cột cờ, nền trời xanh trơn; không có cờ Việt Nam, không có cờ Nhật Bản (hai cờ đó là thẻ); chỉ cờ quốc gia thành viên Liên Hợp Quốc; không có người, toà nhà, biểu ngữ, logo hay chữ. Hình mới của màn giỏ (SK-079, SK-180). Từ khoá tìm ảnh (EN): many national flags flagpoles sky
+image.brief: [hình ghép] Năm quốc kỳ phạm vi công cộng trên năm cột cờ, nền trời xanh trơn: Jamaica, Colombia, Kenya, Thuỵ Điển, Ấn Độ (trải năm châu lục); không có cờ Việt Nam, không có cờ Nhật Bản (hai cờ đó là thẻ); chỉ cờ quốc gia thành viên Liên Hợp Quốc, không cờ vùng tranh chấp; không có người, toà nhà, biểu ngữ, logo hay chữ. Hình mới của màn giỏ (SK-079, SK-180, SK-181). Từ khoá tìm ảnh (EN): many national flags flagpoles sky
 image.alt.en: Many different flags on poles
 image.alt.vi: Nhiều lá cờ khác nhau trên cột cờ
-> **Ảnh mới.** Giỏ thật cho misconception `continent_is_country` (câu q6). Ô Học không có ảnh quốc gia nào ngoài bản đồ Việt Nam (`explore_vietnam`): không dùng, vì đó là hình bản đồ duy nhất cần duyệt pháp lý của bài, và bản đồ Việt Nam gợi thẳng thẻ cờ Việt Nam. Ảnh nhiều lá cờ cho bé thấy "quốc gia" là một loại nơi có cờ riêng, có rất nhiều quốc gia. **Trạng thái: chưa có ảnh, chờ Duy (`docs/cho-duy.md` mục 20).** Phương án hình ghép từ các file cờ Commons đã bỏ: `content-cli` loại file cờ Commons vì hạn chế về quốc huy, biểu tượng và nhãn hiệu; đây là câu hỏi pháp lý nên Duy quyết. Ảnh chụp hàng cờ cũng không dùng được: ảnh hợp giấy phép duy nhất (Allée des Drapeaux, Geneva) có đủ 193 cờ, trong đó có cờ Việt Nam, và nhiều lá bị che không xác nhận được. `alt` giữ nguyên. Màu đỏ son như ô Việt Nam ở phần Học (nhóm cũ màu vàng hoè).
+> **Ảnh mới.** Giỏ thật cho misconception `continent_is_country` (câu q6). Ô Học không có ảnh quốc gia nào ngoài bản đồ Việt Nam (`explore_vietnam`): không dùng, vì đó là hình bản đồ duy nhất cần duyệt pháp lý của bài, và bản đồ Việt Nam gợi thẳng thẻ cờ Việt Nam. Ảnh nhiều lá cờ cho bé thấy "quốc gia" là một loại nơi có cờ riêng, có rất nhiều quốc gia. **Trạng thái: đã có hình ghép (Duy cho dùng quốc kỳ 15/12, `docs/cho-duy.md` mục 20a, SK-181).** File: nguồn `content/images/own/be-mat-trai-dat/b02-tray.tray_countries.svg`, xuất `content/images/composed/be-mat-trai-dat/cac-chau-luc-va-dai-duong.tray.tray_countries.jpg`. Năm lá cờ Jamaica, Colombia, Kenya, Thuỵ Điển, Ấn Độ lấy nguyên từ Wikimedia Commons (Public domain, chỉ ghi hạn chế `insignia`), đặt trên cột cờ và đồi giấy cắt tự vẽ; nguồn từng lá ở manifest. Lá Canada bị thay vì file dùng ghi thêm `trademarked`. Không dùng ảnh chụp hàng cờ: ảnh hợp giấy phép duy nhất (Allée des Drapeaux, Geneva) có đủ 193 cờ, trong đó có cờ Việt Nam, và nhiều lá bị che. `alt` giữ nguyên. Màu đỏ son như ô Việt Nam ở phần Học (nhóm cũ màu vàng hoè).
 > Ba tên giỏ là tên ô Học ("Continents", "Oceans") và từ `country` (số nhiều), mỗi tên dưới hai mươi ký tự.
 
 #### item tray_vietnam
@@ -810,7 +810,7 @@ image.alt.vi: Trái Đất với Thái Bình Dương rộng mênh mông
 - **Ảnh cần tìm (hai mươi ba, trong đó một bản đồ):**
   - năm ô ở Học (`explore_continents`, `explore_more_continents`, `explore_oceans`, `explore_more_oceans`, `explore_vietnam`);
   - tám ảnh thẻ ở màn giỏ (trước là kệ khay);
-  - **mới (SK-079):** ảnh giỏ "Quốc gia" `tray_countries` (hàng cột cờ nhiều nước, không có cờ Việt Nam, Nhật Bản; người chọn ảnh kiểm từng lá cờ, PM hoặc Duy duyệt) [CẦN KIỂM];
+  - **mới (SK-079):** ảnh giỏ "Quốc gia" `tray_countries` (hình ghép năm quốc kỳ trên cột cờ, không có cờ Việt Nam, Nhật Bản; Duy cho dùng quốc kỳ 15/12, SK-181; tester kiểm từng lá cờ);
   - bầu trời (w1);
   - núi tuyết châu Á, cối xay gió châu Âu (q2); cửa sổ máy bay, bờ đảo Cát Bà (q4); bãi biển Đà Nẵng, biển khơi Biển Đông (q5);
   - cánh đồng muối (từ `salty`);

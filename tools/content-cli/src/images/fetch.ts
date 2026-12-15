@@ -268,7 +268,7 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
 
   /** Licence at Commons must be accepted and equal to the selection's. */
   function checkCommons(file: CommonsFile, picked: Picked): { license: string; author: string; notes: string[] } {
-    const { verdict, author, title } = commonsCredit(file);
+    const { verdict, author, title } = commonsCredit(file, picked.national_flag === true);
     if (!verdict.ok) throw new Refused(`Commons nay ghi: ${verdict.reason}`);
     if (verdict.license !== picked.license) throw new Refused(`giấy phép ở Commons là ${verdict.license}, file chọn ghi ${picked.license}`);
     if (normalizeUrl(verdict.license_url) !== normalizeUrl(picked.license_url)) throw new Refused(`license_url ở Commons là ${verdict.license_url}, file chọn ghi ${picked.license_url}`);

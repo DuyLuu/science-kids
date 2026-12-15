@@ -33,7 +33,7 @@ export type OwnMethod = (typeof OWN_METHODS)[number];
 
 export type Crop = { left: number; top: number; width: number; height: number };
 export type Credit = { title: string; author: string; license: string; license_url: string; source: string; source_url: string };
-export type Picked = Credit & { openverse_id?: string; file_url: string; crop?: Crop; note?: string };
+export type Picked = Credit & { openverse_id?: string; file_url: string; crop?: Crop; note?: string; /** national flag (Duy 15/12, SK-181): Commons "insignia" alone is accepted */ national_flag?: boolean };
 export type SameAs = { same_as: string; lesson?: string; note?: string };
 /** A picture Science Kids made itself: a file in the repo (content/images/own/<topic>/<name>.jpg). */
 export type Own = { own: { file: string; method: OwnMethod }; title: string; note?: string };

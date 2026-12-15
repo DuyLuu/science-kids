@@ -270,7 +270,7 @@ Alt thẻ lựa chọn Explorer đã sửa (55 vị trí), `validate` sạch, te
 - **Khuyến nghị:** (a) tới khi có beta; nếu Duy muốn thêm thì (b).
 - Team không chờ: đang làm SK-176, SK-177.
 
-### 20. Giỏ "Countries" (Quốc gia) bài *Các châu lục và đại dương* cần hình: có cho dùng quốc kỳ không? (pm 15/12, SK-180, không chặn)
+### 20. ~~Giỏ "Countries" (Quốc gia) bài *Các châu lục và đại dương* cần hình: có cho dùng quốc kỳ không? (pm 15/12, SK-180, không chặn)~~ · **Đã trả lời 15/12: Duy "Cho dùng quốc kỳ" (a)**; làm ở [SK-181](backlog/SK-181-discoverer-countries-basket-flags.md). Ngoại lệ chỉ cho nhãn `insignia`; `trademarked` vẫn loại nên lá Canada đổi.
 
 Màn Chơi xếp giỏ của `content/discoverer/be-mat-trai-dat/02-cac-chau-luc-va-dai-duong.md` có ba giỏ. Hai giỏ "Continents", "Oceans" đã có ảnh, giỏ "Countries" (`tray_countries`) chưa từng có ảnh. `alt` hiện tại: «Many different flags on poles» / «Nhiều lá cờ khác nhau trên cột cờ» (đã có clip). Giỏ này giúp bé tách "quốc gia" khỏi "châu lục" (misconception câu q6). Thẻ cần xếp vào giỏ là ảnh chụp lá cờ Việt Nam và Nhật Bản.
 - Vì sao hỏi Duy: designer đã ghép 5 lá cờ phạm vi công cộng từ Commons (Canada, Colombia, Kenya, Thuỵ Điển, Ấn Độ). `content-cli` loại cả 5 lá vì Commons gắn nhãn hạn chế "insignia" (luật về quốc huy, biểu tượng nhà nước); riêng Canada có thêm "trademarked". Nhãn này không nói về bản quyền mà về việc dùng biểu tượng quốc gia. Dùng cờ trong app trẻ em là câu hỏi pháp lý, nên team không tự vẽ lại cờ để qua máy kiểm. Ảnh chụp hàng cờ hợp giấy phép chỉ có một chỗ là Allée des Drapeaux ở Geneva, nhưng ảnh có cờ Việt Nam và nhiều lá bị che. SK-180 đóng với giỏ này để trống như trước.

@@ -320,6 +320,65 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_as_viewed_from_GOES-18_on_September_23,_2023.jpg"
     },
+    "tray.tray_countries": {
+      "composed": {
+        "file": "content/images/composed/be-mat-trai-dat/cac-chau-luc-va-dai-duong.tray.tray_countries.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Flag_of_Jamaica.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Flag of Jamaica",
+            "author": "SKopp, Zscout370, Madden và những người khác (Wikimedia Commons)",
+            "license": "Public domain",
+            "license_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg",
+            "national_flag": true
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Flag_of_Colombia.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Flag of Colombia",
+            "author": "Nhiều người đóng góp (xem lịch sử tệp Wikimedia Commons)",
+            "license": "Public domain",
+            "license_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg",
+            "national_flag": true
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Flag_of_Kenya.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Flag of Kenya",
+            "author": "Pumbaa80",
+            "license": "Public domain",
+            "license_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+            "national_flag": true
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Flag_of_Sweden.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Flag of Sweden",
+            "author": "Jon Harald Søby và những người khác",
+            "license": "Public domain",
+            "license_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg",
+            "national_flag": true
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_India.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Flag of India",
+            "author": "Chính phủ Ấn Độ",
+            "license": "Public domain",
+            "license_url": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+            "national_flag": true
+          }
+        ]
+      },
+      "title": "Many different flags on poles",
+      "note": "SK-181 (designer 15/12, Duy cho dùng quốc kỳ, cho-duy mục 20a): hình ghép năm lá cờ, mỗi lá một cột cờ giấy cắt tự vẽ, trời xanh trơn và ba lớp đồi, bóng paperE; cờ nhúng nguyên SVG gốc từ Commons nên đúng tỉ lệ và màu. Trái sang phải: Jamaica (Bắc Mỹ), Colombia (Nam Mỹ), Kenya (châu Phi), Thuỵ Điển (châu Âu), Ấn Độ (châu Á). Cả năm file Public domain, Restrictions trên Commons (API extmetadata, kiểm 15/12) chỉ có `insignia`, không có `trademarked`; mỗi phần ghi national_flag. URL: https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg, https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg, https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg, https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg, https://commons.wikimedia.org/wiki/File:Flag_of_India.svg. Không có cờ Việt Nam, Nhật Bản, không chữ. Lá Canada trong bản nháp SK-180 dùng file «Flag of Canada (Pantone).svg» (trademarked|insignia) nên đã đổi sang Jamaica. Nguồn SVG content/images/own/be-mat-trai-dat/b02-tray.tray_countries.svg; vật nằm trong dải giữa ô vuông 1024 (cao 220–440), cột cờ kéo xuống dưới."
+    },
     "tray.tray_continents": {
       "same_as": "learn.explore.explore_more_continents"
     },

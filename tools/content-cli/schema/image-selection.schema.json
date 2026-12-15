@@ -81,6 +81,7 @@
         },
         "license_url": { "$ref": "#/$defs/HttpsUrl" },
         "crop": { "$ref": "#/$defs/Crop" },
+        "national_flag": { "description": "true khi file là quốc kỳ (Commons: Flag of …). Ngoại lệ hẹp (Duy 15/12, cho-duy mục 20a, SK-181): file Commons mà Restrictions chỉ có insignia thì được nhận. trademarked, personality… vẫn loại. Dùng được ở mục ảnh đơn và ở phần của hình ghép", "type": "boolean" },
         "note": { "description": "Ghi chú tự do (vd đã xem trang gốc ngày nào)", "type": "string" }
       },
       "allOf": [

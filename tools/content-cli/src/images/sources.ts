@@ -209,8 +209,8 @@ export function parseCommonsFile(body: unknown): CommonsFile | undefined {
 }
 
 /** Licence + author of a Commons file, as the credit needs them. */
-export function commonsCredit(file: CommonsFile): { verdict: Verdict; author?: string; title: string } {
-  const verdict = classifyCommons(file.meta, file.page_url);
+export function commonsCredit(file: CommonsFile, nationalFlag = false): { verdict: Verdict; author?: string; title: string } {
+  const verdict = classifyCommons(file.meta, file.page_url, nationalFlag);
   const title = plainText(file.meta.ObjectName) || fileLabel(file.title);
   return { verdict, author: verdict.ok ? creditAuthor(file.meta.Artist, verdict.kind) : undefined, title };
 }

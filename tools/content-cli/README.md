@@ -696,6 +696,7 @@ npm --prefix tools/content-cli run images -- fetch content/images/discoverer/be-
 **Quy tắc giấy phép** (SK-033 "Đề xuất" 2; `src/images/license.ts`, cả `search` lẫn `fetch` dùng):
 - Nhận: CC0 1.0; public domain có nhãn trên trang gốc (Commons `Public domain`); PDM 1.0; CC BY mọi phiên bản (kể cả bản port) khi nguồn ghi tác giả.
 - Loại: BY-SA, NC, ND, GFDL và giấy phép copyleft khác; nhãn không rõ ("Attribution", "No restrictions", "Copyrighted free use", không ghi); file Commons có `Restrictions` (personality = người nhận ra được, trademarked, insignia = huy hiệu cơ quan) hoặc `NonFree`; kết quả Openverse đánh dấu `mature`; ảnh nhỏ hơn 600 px cạnh dài; GIF.
+- Ngoại lệ quốc kỳ (Duy 15/12, cho-duy mục 20a, SK-181): mục ảnh Commons đơn hoặc phần ghép (`parts[]`) khai báo `"national_flag": true` thì nhận file có `Restrictions` chỉ gồm `insignia` (Commons gắn nhãn này cho mọi file `Flag of …`). Mọi nhãn khác (`trademarked`, `personality`…) vẫn loại, kể cả đi kèm `insignia`; không khai báo `national_flag` mà có `insignia` vẫn loại. Chỉ `fetch` (có manifest) dùng ngoại lệ; `search` không đổi. Giấy phép (public domain, CC0, CC BY) vẫn phải hợp lệ như mọi ảnh.
 - Ảnh CC0, public domain, PDM được sửa `title` cho trung tính (tên hiện ở màn "Nguồn hình"); ảnh CC BY phải giữ `title` như nguồn ghi (CC BY 2.0, 3.0 yêu cầu), `fetch` báo lỗi nếu khác.
 - Người chọn vẫn phải mở trang gốc: không mặt người nhận ra được (nhất là trẻ em), không logo, nhãn hiệu, huy hiệu NASA/USGS/NOAA, tên gọi Biển Đông, Hoàng Sa, Trường Sa đúng.
 

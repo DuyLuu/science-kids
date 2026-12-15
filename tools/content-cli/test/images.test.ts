@@ -436,6 +436,20 @@ describe("quy tắc giấy phép", () => {
     assert.equal(classifyCommons({ LicenseShortName: "CC0", License: "cc0", NonFree: "true" }, page).ok, false);
   });
 
+  test("quốc kỳ (SK-181): nhận insignia khi khai báo national_flag; loại khi thiếu khai báo hoặc có nhãn khác", () => {
+    const flag = { LicenseShortName: "Public domain", License: "pd", Restrictions: "insignia" };
+    assert.deepEqual(classifyCommons(flag, page, true), { ok: true, kind: "pd", license: "Public domain", license_url: page });
+    assert.deepEqual(classifyCommons({ ...flag, Restrictions: " insignia " }, page, true).ok, true);
+    // không khai báo: loại như cũ
+    assert.match((classifyCommons(flag, page) as { reason: string }).reason, /hạn chế "insignia"/);
+    assert.equal(classifyCommons(flag, page, false).ok, false);
+    // có nhãn khác: loại dù khai báo
+    assert.match((classifyCommons({ ...flag, Restrictions: "trademarked|insignia" }, page, true) as { reason: string }).reason, /hạn chế "trademarked\|insignia"/);
+    assert.equal(classifyCommons({ ...flag, Restrictions: "personality" }, page, true).ok, false);
+    // giấy phép vẫn phải hợp lệ
+    assert.equal(classifyCommons({ LicenseShortName: "CC BY-SA 4.0", License: "cc-by-sa-4.0", Restrictions: "insignia" }, page, true).ok, false);
+  });
+
   test("Openverse: cc0, pdm, by có phiên bản; loại by-sa, nc, nd, mature, by không rõ phiên bản", () => {
     assert.deepEqual(classifyOpenverse({ license: "cc0", license_version: "1.0" }), { ok: true, kind: "cc0", license: "CC0 1.0", license_url: CC0_URL });
     assert.deepEqual(classifyOpenverse({ license: "pdm", license_version: "1.0" }), { ok: true, kind: "pdm", license: "PDM 1.0", license_url: PDM_URL });

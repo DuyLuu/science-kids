@@ -112,15 +112,23 @@ export function flattenExtmetadata(extmetadata: Record<string, { value?: unknown
  * Licence of a Wikimedia Commons file from its extmetadata (LicenseShortName, License,
  * LicenseUrl, Restrictions, NonFree). `pageUrl` is the file page: the licence link of a
  * public-domain file without LicenseUrl (the page shows the public domain tag).
+ *
+ * `nationalFlag`: the selection entry declares the file is a national flag (national_flag: true).
+ * Narrow exception (Duy 15/12, cho-duy mục 20a, SK-181): such a file is accepted when its
+ * Restrictions are only "insignia" (Commons puts it on every "Flag of …" file). Any other label
+ * (trademarked, personality…) still rejects, even next to insignia; insignia without the
+ * declaration still rejects.
  */
-export function classifyCommons(meta: CommonsMeta, pageUrl: string): Verdict {
+export function classifyCommons(meta: CommonsMeta, pageUrl: string, nationalFlag = false): Verdict {
   const short = (meta.LicenseShortName ?? "").trim();
   const code = (meta.License ?? "").trim().toLowerCase();
   const url = httpsUrl(meta.LicenseUrl);
   const name = short || code || "không ghi";
   if ((meta.NonFree ?? "").trim().toLowerCase() === "true") return { ok: false, reason: `Commons ghi NonFree (không tự do): ${name}` };
   const restrictions = plainText(meta.Restrictions);
-  if (restrictions !== "") {
+  const labels = restrictions.split("|").map((label) => label.trim().toLowerCase()).filter((label) => label !== "");
+  const flagException = nationalFlag && labels.length > 0 && labels.every((label) => label === "insignia");
+  if (restrictions !== "" && !flagException) {
     return { ok: false, reason: `Commons ghi hạn chế "${restrictions}" (personality = người nhận ra được, trademarked = nhãn hiệu, insignia = huy hiệu cơ quan…)` };
   }
   const words = `${short} ${code}`.toLowerCase().replace(/[-_/]+/g, " ");
