@@ -8,6 +8,23 @@ struct ProfileSetupScreen: View {
     @Bindable var model: OnboardingModel
     let onBack: () -> Void
     let onCreate: (ChildProfile) throws -> Void
+    /// SK-182: the same screen adds a second profile (`AddProfileScreen`): its own title and
+    /// button, no step squares, avatars already used dimmed, a busy button and the server's answer.
+    var variant = Variant.onboarding
+
+    struct Variant {
+        var title: LocalizedStringKey = "profile.title"
+        var caption: LocalizedStringKey? = "profile.setup_step"
+        var start: LocalizedStringKey = "profile.start"
+        var showsSteps = true
+        /// Avatar ids other profiles of the device use (Q4: dimmed, "Đã dùng", not tappable).
+        var takenAvatars: Set<String> = []
+        var isBusy = false
+        var notice: Text?
+        var noticeIdentifier = "account.add.error"
+
+        static var onboarding: Variant { Variant() }
+    }
 
     @Environment(\.layoutMetrics) private var metrics
     @Environment(\.ageGroup) private var ageGroup
@@ -45,10 +62,14 @@ struct ProfileSetupScreen: View {
     private var header: some View {
         ScreenHeader(
             back: .init(label: Text("profile.back"), action: onBack),
-            title: Text("profile.title"),
-            caption: Text("profile.setup_step")
+            title: Text(variant.title),
+            caption: variant.caption.map { Text($0) }
         ) {
-            ProgressSquares(count: 2, current: 1, accessibilityLabel: Text("profile.step_a11y"))
+            if variant.showsSteps {
+                ProgressSquares(count: 2, current: 1, accessibilityLabel: Text("profile.step_a11y"))
+            } else {
+                ParentChip()
+            }
         }
     }
 
@@ -148,8 +169,11 @@ struct ProfileSetupScreen: View {
                     .foregroundStyle(Tokens.Role.textAccent)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
-            TwoLayerButton("profile.start", icon: .arrowForward, action: create)
-                .disabled(!model.canCreate)
+            if let notice = variant.notice {
+                NoticeSlip(text: notice, identifier: variant.noticeIdentifier)
+            }
+            TwoLayerButton(variant.start, icon: .arrowForward, action: create)
+                .disabled(!model.canCreate || variant.isBusy)
                 .accessibilityIdentifier("profile.start")
                 .frame(maxWidth: isPad ? Tokens.Layout.Ipad.primaryButtonWidth : .infinity)
         }
@@ -208,20 +232,24 @@ struct ProfileSetupScreen: View {
             ) {
                 ForEach(AvatarChoice.allCases) { avatar in
                     let isSelected = model.avatar == avatar
+                    let isTaken = variant.takenAvatars.contains(avatar.rawValue)
                     Button {
                         nameFocused = false
                         model.avatar = avatar
                     } label: {
                         VStack(spacing: Tokens.Space.s2) {
                             AvatarArt(avatar: avatar, size: ScreenMetrics.avatarArt)
-                            Text(avatar.name)
+                            Text(isTaken ? LocalizedStringKey("account.add.avatar_taken") : avatar.name)
                                 .typography(Tokens.Typography.caption, fixedBox: true)
                                 .lineLimit(1)
                                 .minimumScaleFactor(PaperMetrics.labelMinimumScale)
                         }
                         .frame(maxWidth: .infinity, minHeight: ScreenMetrics.avatarCellHeight)
+                        .opacity(isTaken ? 0.38 : 1)
                     }
                     .buttonStyle(PaperChoiceStyle(state: isSelected ? .selected : .idle))
+                    .disabled(isTaken)
+                    .accessibilityLabel(isTaken ? Text(avatar.name) + Text(verbatim: ". ") + Text("account.add.avatar_taken") : Text(avatar.name))
                     .accessibilityIdentifier("profile.avatar.\(avatar.rawValue)")
                     .overlay(alignment: .topTrailing) {
                         if isSelected { ChosenSeal() }

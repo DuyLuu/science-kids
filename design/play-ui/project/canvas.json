@@ -1053,6 +1053,96 @@
       "title": "Discoverer/Scientist · Ráp hình nhãn dài (SK-116): axis 5 so le, kho băng cuộn, stack mặt ngang, bong bóng đủ câu",
       "radius": 24,
       "is_interactive": true
+    },
+    "Account-Gate.dc.html": {
+      "x": 0,
+      "y": 44800,
+      "w": 390,
+      "h": 844,
+      "title": "Tài khoản 1 · Cổng phụ huynh (tweak purpose, state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Email.dc.html": {
+      "x": 470,
+      "y": 44800,
+      "w": 390,
+      "h": 844,
+      "title": "Tài khoản 2 · Nhập email (tweak mode, state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Code.dc.html": {
+      "x": 940,
+      "y": 44800,
+      "w": 390,
+      "h": 844,
+      "title": "Tài khoản 3 · Nhập mã 6 số (tweak state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Who.dc.html": {
+      "x": 1410,
+      "y": 44800,
+      "w": 390,
+      "h": 844,
+      "title": "Tài khoản 4 · Ai đang học? (tweak age, state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-AddProfile.dc.html": {
+      "x": 1880,
+      "y": 44800,
+      "w": 390,
+      "h": 844,
+      "title": "Tài khoản 5 · Thêm hồ sơ thứ hai (tweak state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Parent.dc.html": {
+      "x": 2350,
+      "y": 44800,
+      "w": 390,
+      "h": 844,
+      "title": "Tài khoản 6 · Góc phụ huynh: Tài khoản (tweak state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Dialogs.dc.html": {
+      "x": 2820,
+      "y": 44800,
+      "w": 390,
+      "h": 844,
+      "title": "Tài khoản 7 · Hộp thoại xác nhận (tweak state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Who-iPad.dc.html": {
+      "x": 0,
+      "y": 45800,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Ai đang học? (tweak age, state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Parent-iPad.dc.html": {
+      "x": 900,
+      "y": 45800,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Góc phụ huynh: Tài khoản (tweak state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Code-iPad.dc.html": {
+      "x": 1800,
+      "y": 45800,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Nhập mã 6 số, mẫu cho cổng/email (tweak state)",
+      "radius": 24,
+      "is_interactive": true
     }
   },
   "order": [
@@ -1173,7 +1263,17 @@
     "Scientist-Experiment-iPad-Landscape.dc.html",
     "Scientist-OpenResponse.dc.html",
     "Scientist-OpenResponse-iPad-Portrait.dc.html",
-    "Scientist-OpenResponse-iPad-Landscape.dc.html"
+    "Scientist-OpenResponse-iPad-Landscape.dc.html",
+    "Account-Gate.dc.html",
+    "Account-Email.dc.html",
+    "Account-Code.dc.html",
+    "Account-Who.dc.html",
+    "Account-AddProfile.dc.html",
+    "Account-Parent.dc.html",
+    "Account-Dialogs.dc.html",
+    "Account-Who-iPad.dc.html",
+    "Account-Parent-iPad.dc.html",
+    "Account-Code-iPad.dc.html"
   ],
   "notes": {
     "explorerTitle": {

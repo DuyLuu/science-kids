@@ -13,9 +13,9 @@ public final class SupabaseTransport: SyncTransport {
     /// Keychain service of the session (the app's own name, not the library default).
     public static let keychainService = "vn.sciencekids.auth"
 
-    private let auth: AuthClient
-    private let rest: PostgrestClient
-    private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "sync")
+    let auth: AuthClient
+    let rest: PostgrestClient
+    let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "sync")
 
     public init(config: SyncConfig) {
         let apiKey = ["apikey": config.publishableKey]

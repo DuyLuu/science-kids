@@ -84,8 +84,8 @@ SELECT is(
 
 SELECT is(
   (SELECT array_agg(proname::text ORDER BY proname) FROM app_functions WHERE has_function_privilege('authenticated', oid, 'EXECUTE')),
-  ARRAY['create_child_profile', 'get_home', 'submit_attempts'],
-  'authenticated can execute the 3 RPCs and nothing else'
+  ARRAY['create_child_profile', 'get_home', 'list_child_profiles', 'submit_attempts'],
+  'authenticated can execute the 4 RPCs and nothing else'
 );
 
 SELECT is(
@@ -97,8 +97,8 @@ SELECT is(
 
 SELECT is(
   (SELECT array_agg(proname::text ORDER BY proname) FROM app_functions WHERE prosecdef),
-  ARRAY['create_child_profile', 'get_home', 'submit_attempts'],
-  'the 3 RPCs are SECURITY DEFINER, the helpers are not'
+  ARRAY['create_child_profile', 'get_home', 'is_guest_user', 'list_child_profiles', 'profile_limit_for', 'submit_attempts'],
+  'the 4 RPCs are SECURITY DEFINER; of the helpers only is_guest_user and profile_limit_for (they read auth.users)'
 );
 
 SELECT is(

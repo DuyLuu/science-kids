@@ -41,6 +41,9 @@ struct RootView: View {
             .overlay(alignment: .topLeading) { probe }
             .task {
                 await app.loadContent()
+                // SK-182 (A9): reinstalled with a parent's session in the Keychain → the account's
+                // profiles come back instead of onboarding making a new one.
+                await app.restoreAccountIfNeeded()
                 await app.syncNow()
                 #if DEBUG
                 if options.resendLastAttempt > 0 { await app.resendLastAttempt(times: options.resendLastAttempt) }
@@ -76,7 +79,26 @@ struct RootView: View {
 
     /// No profile: Welcome → Profile. A profile: Home, once the content is open.
     @ViewBuilder private var flow: some View {
-        if let profile = app.profile {
+        accountFlowFree
+            // SK-182: the grown-up flows (gate, sign-up, sign-in, add profile, parents' corner)
+            // over whatever the root shows.
+            .fullScreenCover(item: Binding(get: { app.accountFlow }, set: { app.accountFlow = $0 })) { entry in
+                AccountFlowView(app: app, entry: entry) { app.accountFlow = nil }
+                    .layoutMetricsFromContainer()
+                    .environment(\.locale, AppLocale.interface())
+                    .environment(\.reduceMotionOverride, options.reducesMotion)
+                    .environment(\.speechPlayer, app.speech)
+                    .dynamicTypeSize(...Tokens.Typography.DynamicType.maxCategory)
+            }
+    }
+
+    @ViewBuilder private var accountFlowFree: some View {
+        if app.isRestoring {
+            // SK-182 (A9): the account's profiles are coming down; never flash Welcome.
+            RestoringScreen()
+        } else if app.needsProfilePick, app.profile != nil, case .ready = app.content {
+            WhoIsLearningScreen(app: app)
+        } else if let profile = app.profile {
             switch app.content {
             case .ready:
                 MainFlow(app: app, profile: profile)
@@ -87,7 +109,10 @@ struct RootView: View {
                 ContentErrorScreen { Task { await app.loadContent() } }
             }
         } else {
-            OnboardingFlow(model: app.onboarding) { try app.createProfile($0) }
+            OnboardingFlow(
+                model: app.onboarding,
+                onSignIn: app.account == nil ? nil : { app.accountFlow = .signIn }
+            ) { try app.createProfile($0) }
         }
     }
 }

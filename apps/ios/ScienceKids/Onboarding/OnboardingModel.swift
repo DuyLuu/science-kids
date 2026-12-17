@@ -49,6 +49,16 @@ final class OnboardingModel {
         )
     }
 
+    /// Back to a new device's choices (SK-182 sign-out); the worlds with lessons stay.
+    func reset() {
+        name = ""
+        avatar = nil
+        grade = nil
+        parentChoseVoice = false
+        languageMode = .bilingual
+        suggestVoice()
+    }
+
     private func suggestVoice() {
         guard !parentChoseVoice else { return }
         // Before a grade is chosen, suggest for the trial world (Discoverer).

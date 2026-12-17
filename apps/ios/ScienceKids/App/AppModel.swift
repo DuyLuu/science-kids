@@ -46,7 +46,27 @@ enum HomeTab: String, CaseIterable, Hashable, Sendable {
 @MainActor
 @Observable
 final class AppModel {
-    private(set) var profile: ChildProfile?
+    /// The device's child profiles and the one in use (SK-182: a guest has one, a parent account
+    /// up to the server's `limit`).
+    private(set) var profiles = ProfileLibrary()
+    /// The profile in use; `nil` → Welcome.
+    var profile: ChildProfile? { profiles.active }
+    /// SK-182: the parent account (guest or signed in). `nil` when
+    /// `AppFeatures.parentAccountsEnabled` is off, in tests that do not need it, and without a server.
+    let account: AccountService?
+    /// SK-182: the device has two profiles or more and none was picked since launch (or since they
+    /// came down from the server): "Ai đang học?" shows before Home. Cleared by `switchProfile`.
+    private(set) var needsProfilePick = false
+    /// SK-182: `limit` of the last `list_child_profiles` (never written in the app); `nil` until read.
+    private(set) var profileLimit: Int?
+    /// SK-182: the account's profiles are being read from the server (sign-in, reinstall). Starts
+    /// `true` when the device has no profile and accounts are on, so the root shows the waiting
+    /// screen, not Welcome, until `restoreAccountIfNeeded` has looked at the Keychain.
+    private(set) var isRestoring = false
+    /// SK-182: "Ai đang học?" was opened from Home (avatar): it has a back button.
+    private(set) var pickerCanClose = false
+    /// SK-182: the grown-up flow on screen (gate first), over whatever the root shows.
+    var accountFlow: AccountEntry?
     private(set) var content: ContentState
     /// The voice of the lessons; plays the pack's clips once the pack is open.
     let speech: SpeechPlayer
@@ -75,7 +95,7 @@ final class AppModel {
     /// run of the app only; not observed, Home reads it while drawing.
     @ObservationIgnored private var doneShown: Set<String>?
 
-    @ObservationIgnored private let store: ProfileStore?
+    @ObservationIgnored private let store: ProfileLibraryStore?
     /// Lesson attempts under way and finished (SK-012).
     @ObservationIgnored let attempts: AttemptStore?
     /// Words each child knows on the Từ vựng tab (SK-035), on this device only.
@@ -117,9 +137,9 @@ final class AppModel {
     @ObservationIgnored private var seededStars: [UUID: Int] = [:]
 
     init(
-        store: ProfileStore?, content: ContentState, attempts: AttemptStore? = nil,
+        store: ProfileLibraryStore?, content: ContentState, attempts: AttemptStore? = nil,
         speech: SpeechPlayer = SpeechPlayer(), sync: SyncEngine? = nil, words: WordMemoryStore? = nil,
-        downloads: TopicDownloads? = nil, now: Date = Date()
+        downloads: TopicDownloads? = nil, account: AccountService? = nil, now: Date = Date()
     ) {
         self.downloads = downloads ?? TopicDownloads(downloader: nil)
         self.store = store
@@ -128,8 +148,11 @@ final class AppModel {
         self.words = words
         self.speech = speech
         self.sync = sync
+        self.account = account
         do {
-            profile = try store?.load()
+            // SK-182: `profiles.json`; a build before SK-182 left `child_profile.json`, whose profile
+            // becomes the only one and the one in use (same id: history, queue, links stay its own).
+            profiles = try store?.load() ?? ProfileLibrary()
         } catch {
             // A file that does not decode (SK-011 tester): keep it as `.corrupt-<time>` instead of
             // writing over it, and remember the child of the lessons played so the new profile
@@ -138,8 +161,10 @@ final class AppModel {
             let children = attempts?.childIds(now: now) ?? []
             recoveredChildId = children.count == 1 ? children.first : nil
             log.error("profile file unreadable, kept as \(kept?.lastPathComponent ?? "-", privacy: .public); child id \(self.recoveredChildId == nil ? "not found" : "found", privacy: .public) in the lessons; showing Welcome: \(String(describing: error), privacy: .public)")
-            profile = nil
+            profiles = ProfileLibrary()
         }
+        needsProfilePick = profiles.count >= 2
+        isRestoring = profiles.isEmpty && account != nil
         sync?.onSettled = { [weak self] settled in self?.serverSettled(settled) }
         self.downloads.onInstalled = { [weak self] entry in await self?.topicInstalled(entry) ?? false }
         if let ready = content.ready { use(ready, now: now) }
@@ -155,7 +180,7 @@ final class AppModel {
 
     /// Content already in hand (tests): the fixtures' shape, no pack, no audio.
     convenience init(
-        store: ProfileStore?, library: ContentLibrary, syllabus: Syllabus? = nil, attempts: AttemptStore? = nil,
+        store: ProfileLibraryStore?, library: ContentLibrary, syllabus: Syllabus? = nil, attempts: AttemptStore? = nil,
         words: WordMemoryStore? = nil, now: Date = Date()
     ) {
         self.init(
@@ -314,9 +339,9 @@ final class AppModel {
 
     /// The app as launched: profile file in Application Support, content from the bundle.
     static func live(options: LaunchOptions) -> AppModel {
-        let store: ProfileStore?
+        let store: ProfileLibraryStore?
         do {
-            store = try ProfileStore.applicationSupport()
+            store = try ProfileLibraryStore.applicationSupport()
         } catch {
             Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "profile")
                 .error("no Application Support directory: \(String(describing: error), privacy: .public)")
@@ -326,7 +351,7 @@ final class AppModel {
         let words = try? WordMemoryStore.applicationSupport()
         if options.resetsProfile {
             // As after a fresh install: no profile, no lesson attempts, no known words.
-            try? store?.delete()
+            try? store?.delete() // profiles.json and a left child_profile.json
             if let attempts { try? FileManager.default.removeItem(at: attempts.directory) }
             if let words { try? FileManager.default.removeItem(at: words.directory) }
         }
@@ -362,10 +387,21 @@ final class AppModel {
             guard let contentStore, let base = Self.contentBaseURL(options: options) else { return nil }
             return TopicDownloader(baseURL: base, store: contentStore, bundleRoot: Bundle.main.url(forResource: BundledContent.packFolderName, withExtension: nil))
         }()
+        var transport = Self.transport(options: options)
+        #if DEBUG
+        if options.fakeAccount, let base = try? FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true) {
+            // SK-182 UI tests: the fake server instead of Supabase (sync and account alike).
+            transport = FakeAccountServer(directory: base, reset: options.resetsProfile)
+        }
+        #endif
+        // SK-182: the account uses the same transport (same Keychain session) as the sync.
+        let account = AppFeatures.parentAccountsEnabled
+            ? (transport as? any AccountTransport).map { AccountService(transport: $0) }
+            : nil
         let model = AppModel(
             store: store, content: .loading, attempts: attempts, speech: speech,
-            sync: syncStore.map { SyncEngine(transport: Self.transport(options: options), store: $0) },
-            words: words, downloads: TopicDownloads(downloader: downloader)
+            sync: syncStore.map { SyncEngine(transport: transport, store: $0) },
+            words: words, downloads: TopicDownloads(downloader: downloader), account: account
         )
         model.contentStore = contentStore
         model.contentFolder = options.contentFolder.map { URL(filePath: $0, directoryHint: .isDirectory) }
@@ -441,10 +477,12 @@ final class AppModel {
         return SupabaseTransport(config: config)
     }
 
-    /// Saves the new profile, then shows Home. Throws when the file cannot be written; the
-    /// profile screen stays and says so.
+    /// Saves the first profile of the device (onboarding, offline is fine), then shows Home. Throws
+    /// when the file cannot be written (the profile screen stays and says so), and when the device
+    /// already has a profile: a second one goes through `addProfile` (server first, SK-182 B7).
     func createProfile(_ newProfile: ChildProfile) throws {
         guard let store else { throw CocoaError(.fileWriteUnknown) }
+        guard profiles.isEmpty else { throw AddProfileError.needsServer }
         var made = newProfile
         if let recovered = recoveredChildId {
             made = ChildProfile(
@@ -454,15 +492,24 @@ final class AppModel {
             )
             log.notice("new profile keeps the child id found in the lessons")
         }
-        try store.save(made)
+        var next = profiles
+        next.add(made, makeActive: true)
+        try store.save(next)
         recoveredChildId = nil
+        resetScreens()
+        profiles = next
+        applyVoiceSplit()
+        Task { await syncNow() }
+    }
+
+    /// Back to the top of Home, nothing of the previous child on screen.
+    private func resetScreens() {
         path = []
         homeTab = .journey
         journeyGroup = nil
         doneShown = nil
-        profile = made
-        applyVoiceSplit()
-        Task { await syncNow() }
+        inProgressCache = nil
+        historyCache = nil
     }
 
     #if DEBUG
@@ -486,6 +533,244 @@ final class AppModel {
         }
     }
     #endif
+
+    // MARK: Profiles and account (SK-182)
+
+    /// The child picked a profile on "Ai đang học?" (no parent gate, decision 9): Home and every
+    /// tab show that child from now on; its lessons are recorded under its id.
+    @discardableResult
+    func switchProfile(to id: UUID) -> Bool {
+        guard let store else { return false }
+        var next = profiles
+        guard next.setActive(id) else { return false }
+        if next != profiles {
+            do {
+                try store.save(next)
+            } catch {
+                log.error("profile in use not saved: \(String(describing: error), privacy: .public)")
+                return false
+            }
+        }
+        let changed = profiles.activeId != id
+        profiles = next
+        needsProfilePick = false
+        pickerCanClose = false
+        if changed {
+            resetScreens()
+            speech.stop()
+            applyVoiceSplit()
+            if let profile { sync?.select(ProfilePayload(profile)) }
+            progressVersion += 1
+            Task { await syncNow() }
+        }
+        return true
+    }
+
+    /// Home's avatar (SK-182): "Ai đang học?" over Home, with a way back.
+    func showProfilePicker() {
+        guard canPickProfile else { return }
+        needsProfilePick = true
+        pickerCanClose = true
+    }
+
+    /// Home's avatar is a button (SK-182): accounts on, or more than one profile.
+    var canPickProfile: Bool { account != nil || profiles.count >= 2 }
+
+    /// Back from "Ai đang học?" to Home without changing the profile (only when opened from Home).
+    func closeProfilePicker() {
+        guard pickerCanClose else { return }
+        needsProfilePick = false
+        pickerCanClose = false
+    }
+
+    /// Day streak of any profile on the device ("Ai đang học?" cards): its own history, settled by
+    /// its own kept `get_home` like Home's chip.
+    func streakDays(for profile: ChildProfile, now: Date = Date()) -> Int {
+        HomeProgress.compute(
+            history: history(now: now), childId: profile.id, timeZone: profile.timezone,
+            rules: streakRules(for: profile), server: sync?.cachedHome(childId: profile.id),
+            queued: sync?.queuedCount(childId: profile.id) ?? 0, now: now
+        ).streakDays
+    }
+
+    /// Finished lessons of a profile on this device (the guest card on sign-up, A3).
+    func finishedLessons(of profile: ChildProfile) -> Int {
+        attempts?.history().filter { $0.childId == profile.id }.count ?? 0
+    }
+
+    /// Whether "Thêm hồ sơ" shows: a guest always (it leads to sign-up), a parent while the device
+    /// has fewer profiles than the server's `limit` (A11: nothing written in the app). Before the
+    /// limit is read, a parent gets the tile and the server decides.
+    var canOfferAnotherProfile: Bool {
+        guard let account else { return false }
+        if account.isParent { return profiles.count < (profileLimit ?? Int.max) }
+        return true
+    }
+
+    /// A second (or later) profile, made on the server first (B7, decision 7): saved on the device
+    /// only once `create_child_profile` took it, then it is the profile in use. A guest gets
+    /// `needsAccount` without a call (A2); offline, a full account or a refusal save nothing (A12).
+    func addProfile(_ newProfile: ChildProfile) async throws(AddProfileError) {
+        guard let account, let sync, let store else { throw .unavailable }
+        guard account.isParent else { throw .needsAccount }
+        switch await sync.createProfileNow(ProfilePayload(newProfile)) {
+        case .created:
+            break
+        case .limitReached:
+            profileLimit = profiles.count
+            throw .limitReached
+        case .offline:
+            throw .offline
+        case .notConfigured:
+            throw .unavailable
+        case .refused(let code):
+            log.error("create_child_profile refused the new profile: \(code, privacy: .public)")
+            throw .refused(code)
+        }
+        var next = profiles
+        next.add(newProfile, makeActive: true)
+        do {
+            try store.save(next)
+        } catch {
+            // On the server, not on the device: the next sign-in or relaunch brings it down.
+            log.error("new profile made on the server but not saved: \(String(describing: error), privacy: .public)")
+            throw .saveFailed
+        }
+        resetScreens()
+        profiles = next
+        needsProfilePick = false
+        pickerCanClose = false
+        applyVoiceSplit()
+        speech.stop()
+        sync.select(ProfilePayload(newProfile))
+        progressVersion += 1
+        Task { await syncNow() }
+    }
+
+    /// Launch (A9): no profile on the device but the Keychain keeps a parent's session (the app
+    /// was deleted and installed again): the account's profiles come back from the server instead
+    /// of onboarding making a new one. Nothing happens for a guest or without a session.
+    func restoreAccountIfNeeded() async {
+        guard profiles.isEmpty, let account else {
+            isRestoring = false
+            return
+        }
+        isRestoring = true
+        defer { isRestoring = false }
+        await account.refresh()
+        guard account.isParent else { return }
+        do {
+            try await restoreAccountProfiles()
+        } catch {
+            log.error("account profiles not restored at launch: \(error.description, privacy: .public)")
+        }
+    }
+
+    /// After a sign-in (A7) or at launch (A9): `list_child_profiles`, each profile linked and its
+    /// `get_home` kept, then saved on the device. A profile already on the device keeps its device
+    /// fields (Cài đặt changes only stay on the device, SK-042); one only on the device stays.
+    /// Two profiles or more → "Ai đang học?" first. Returns how many profiles the device has.
+    @discardableResult
+    func restoreAccountProfiles() async throws(AccountError) -> Int {
+        guard let account, let sync, let store else { throw .notConfigured }
+        guard let userId = account.userId else { throw .noSession }
+        let list = try await account.listProfiles()
+        sync.adopt(list.profiles.map(\.serverProfile), userId: userId)
+        for server in list.profiles { await sync.fetchHome(childId: server.id) }
+        var merged = ProfileLibrary()
+        for server in list.profiles {
+            merged.add(profiles.profile(id: server.id) ?? server.childProfile, makeActive: false)
+        }
+        for local in profiles.profiles where merged.profile(id: local.id) == nil {
+            merged.add(local, makeActive: false)
+        }
+        if let active = profiles.activeId { merged.setActive(active) }
+        do {
+            try store.save(merged)
+        } catch {
+            log.error("restored profiles not saved: \(String(describing: error), privacy: .public)")
+            throw .server("save")
+        }
+        profileLimit = list.limit
+        let changed = merged.activeId != profiles.activeId
+        profiles = merged
+        needsProfilePick = merged.count >= 2
+        pickerCanClose = false
+        if changed { resetScreens() }
+        applyVoiceSplit()
+        if let profile { sync.select(ProfilePayload(profile)) }
+        progressVersion += 1
+        return merged.count
+    }
+
+    /// Reads the server's `limit` and the account's profiles count for the account section (A11).
+    func refreshProfileLimit() async {
+        guard let account, account.isParent else { return }
+        if let list = try? await account.listProfiles() { profileLimit = list.limit }
+    }
+
+    /// The guest's data a sign-in to another account would take off this device (decision 6,
+    /// A16/A17): the profile's name and its finished lessons. `nil` when there is nothing.
+    var guestDataAtRisk: GuestData? {
+        guard let account, !account.isParent, let profile else { return nil }
+        let lessons = attempts?.history().filter { $0.childId == profile.id }.count ?? 0
+        return GuestData(name: profile.displayName, lessons: lessons)
+    }
+
+    /// The sign-in code was right (`account.confirm` with `.signIn`): this device's data of the
+    /// guest (or of the last account) gives way to the account's (decision 6, asked before the
+    /// code), then the account's profiles come down (A7).
+    @discardableResult
+    func finishSignIn() async throws(AccountError) -> Int {
+        guard account?.isParent == true else { throw .noSession }
+        await sync?.resetForSignOut()
+        removeAccountData()
+        return try await restoreAccountProfiles()
+    }
+
+    /// Sign-out (B9, decision 8): first everything waiting is sent. Attempts still waiting
+    /// (offline) → `.pending(n)` and nothing changes unless `force` (A14). Then the session ends on
+    /// this device only (`scope: .local`), every file of the account goes (profiles, lesson history,
+    /// queue, kept Home, known words) and the app is a new device on Welcome (A13, A15). Downloaded
+    /// content stays.
+    func signOut(force: Bool = false) async -> SignOutOutcome {
+        guard let account else { return .failed(.notConfigured) }
+        if let sync {
+            await syncNow()
+            let waiting = await sync.sendEverything()
+            if waiting > 0, !force { return .pending(waiting) }
+        }
+        do {
+            try await account.signOut()
+        } catch {
+            log.error("sign-out failed: \(error.description, privacy: .public)")
+            return .failed(error)
+        }
+        await sync?.resetForSignOut()
+        removeAccountData()
+        log.notice("signed out; the account's data left the device")
+        return .signedOut
+    }
+
+    /// Every file of the account on this device, and what the model holds of it. Content stays.
+    private func removeAccountData() {
+        speech.stop()
+        try? store?.delete()
+        if let attempts { try? FileManager.default.removeItem(at: attempts.directory) }
+        if let words { try? FileManager.default.removeItem(at: words.directory) }
+        knownWordsCache = [:]
+        wordsVersion += 1
+        recoveredChildId = nil
+        seededStars = [:]
+        profileLimit = nil
+        needsProfilePick = false
+        pickerCanClose = false
+        resetScreens()
+        profiles = ProfileLibrary()
+        onboarding.reset()
+        applyVoiceSplit()
+        progressVersion += 1
+    }
 
     // MARK: Sync (SK-022)
 
@@ -742,13 +1027,15 @@ final class AppModel {
         updated.languageMode = mode
         updated.voiceMode = .matching(mode)
         guard updated != profile else { return true }
+        var next = profiles
+        next.update(updated)
         do {
-            try store.save(updated)
+            try store.save(next)
         } catch {
             log.error("language not saved: \(String(describing: error), privacy: .public)")
             return false
         }
-        profile = updated
+        profiles = next
         applyVoiceSplit()
         speech.stop()
         return true
@@ -797,4 +1084,36 @@ final class AppModel {
         path = []
         homeTab = tab
     }
+}
+
+/// Why a profile could not be added (SK-182 B7, B8; each has its own line on screen).
+enum AddProfileError: Error, Hashable {
+    /// The device already has a profile: the next one goes through `addProfile`.
+    case needsServer
+    /// A guest: sign up first (A2).
+    case needsAccount
+    /// No network: nothing was made (A12).
+    case offline
+    /// The account has all its profiles (`profile_limit`, A12).
+    case limitReached
+    /// The server said no for another reason.
+    case refused(String)
+    /// Made on the server but the device file could not be written.
+    case saveFailed
+    /// Accounts are off (flag, no server in the build).
+    case unavailable
+}
+
+/// What the sign-out did (B9).
+enum SignOutOutcome: Hashable {
+    case signedOut
+    /// Attempts still wait for the server: nothing was removed; ask to wait or sign out anyway.
+    case pending(Int)
+    case failed(AccountError)
+}
+
+/// The guest's data a sign-in to another account would take off the device (decision 6).
+struct GuestData: Hashable {
+    let name: String
+    let lessons: Int
 }

@@ -117,6 +117,24 @@ UI test mở bài mẫu (`LessonFixture`: từ SK-062 là Discoverer #1 bài 1 "
   ```
 - UI test: `-only-testing:ScienceKidsUITests/SyncUITests` ghi dữ liệu thử lên staging (khách ẩn danh của simulator đó). `xcrun simctl keychain <máy> reset` để có khách mới.
 
+## Tài khoản phụ huynh, hai hồ sơ (SK-182)
+
+- **Mô hình:** khách (ẩn danh) 1 hồ sơ; tài khoản phụ huynh (email + mã 6 số, không mật khẩu) có số hồ sơ server trả trong `list_child_profiles.limit` (hiện 2). Hồ sơ trên máy ở `Application Support/profiles.json` (bản cũ `child_profile.json` tự nâng). Cờ `AppFeatures.parentAccountsEnabled`.
+- **Màn:** `ScienceKids/Account/`: cổng phụ huynh (phép nhân), email, mã (đếm ngược 60 s), xong, "Ai đang học?" (bấm avatar ở Trang chủ, hoặc tự mở khi máy có ≥ 2 hồ sơ), Thêm hồ sơ, Góc phụ huynh (mục Tài khoản, vào qua cổng từ "Ai đang học?"), hộp thoại đăng xuất / hồ sơ khách. Chào mừng có "Đã có tài khoản? Đăng nhập".
+- **Server giả (Debug):** `-SKFakeAccount YES` thay Supabase bằng `Debug/FakeAccountServer.swift` (lưu ở `Application Support/debug-fake-account.json`, `-SKResetProfile YES` xoá). Mã đúng `123456`; `000000` hết hạn; `111111` mất mạng; mã khác là sai. Email `offline@example.com` mất mạng, `busy@example.com` quá nhiều lần. Có sẵn `family@example.com` với 2 hồ sơ (Lan lớp 2, Bin lớp 1) để thử đăng nhập máy mới.
+- **UI test:** `-only-testing:ScienceKidsUITests/AccountUITests` (3 test, server giả, không mạng, tắt tiếng như mọi UI test).
+
+### Thử email thật trên staging (T3, sau khi Duy sửa mẫu email, `docs/cho-duy.md` mục 21a)
+
+1. Supabase staging → Authentication → Email Templates: mẫu **Magic Link** và **Change Email Address** có `{{ .Token }}` (mã 6 số); Providers → Email và Anonymous sign-ins đang bật.
+2. `Config/Local.xcconfig` trỏ staging (URL + publishable key), build bản Debug lên simulator hoặc máy thật, **không** có `-SKFakeAccount` hay `-SKSyncOff`.
+3. Đăng ký: tạo hồ sơ khách → bấm avatar ở Trang chủ → Góc phụ huynh → giải phép nhân → Đăng ký → nhập email thật (với SMTP mặc định của Supabase chỉ email thành viên project nhận được thư) → nhập mã trong thư "Change Email Address" → Xong. Kiểm trên dashboard: Authentication → Users có user đó với email, `is_anonymous` = false, vẫn cùng user id của khách.
+4. Thêm hồ sơ thứ hai từ Góc phụ huynh hoặc ô Thêm ở "Ai đang học?"; lần thứ ba phải báo "Đã đủ 2 hồ sơ".
+5. Máy thứ hai: Chào mừng → "Đã có tài khoản? Đăng nhập" → email → mã trong thư "Magic Link" → hai hồ sơ hiện ở "Ai đang học?". Cho hai máy chơi hai hồ sơ cùng lúc rồi xem tiến độ từng bé.
+6. Đăng xuất một máy (Góc phụ huynh → Đăng xuất): máy về Chào mừng, máy kia vẫn chạy.
+- Mã sai và mã hết hạn GoTrue đều trả `otp_expired`; app báo "hết hạn" khi đã quá 1 giờ kể từ lúc gửi, còn lại báo "chưa đúng". Gửi lại mã sau 60 s; Supabase còn giới hạn số thư mỗi giờ (`over_email_send_rate_limit` → "Bố mẹ thử lại sau ít phút").
+- App không log email (log chỉ ghi mã lỗi).
+
 ## Gallery DesignSystem (SK-008, chỉ bản Debug)
 
 ```sh

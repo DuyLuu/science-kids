@@ -103,6 +103,13 @@ public struct ProfileLink: Codable, Hashable, Sendable {
     public var error: String?
     public var updatedAt: Date
 
+    public init(status: Status, serverId: UUID?, error: String?, updatedAt: Date) {
+        self.status = status
+        self.serverId = serverId
+        self.error = error
+        self.updatedAt = updatedAt
+    }
+
     enum CodingKeys: String, CodingKey {
         case status, error
         case serverId = "server_id"
@@ -228,5 +235,13 @@ public struct SyncStore: Sendable {
         let decoder = JSONDecoder()
         decoder.dateDecodingStrategy = .iso8601
         return decoder
+    }
+}
+
+extension SyncStore {
+    /// Sign-out (SK-182): the state and the queue of the account go; the next launch starts a
+    /// fresh state (new install id), as on a new device.
+    public func removeAll() {
+        try? FileManager.default.removeItem(at: directory)
     }
 }

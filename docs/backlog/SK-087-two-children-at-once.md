@@ -13,3 +13,5 @@ Hai bé trong một nhà muốn chơi cùng lúc thì app hỗ trợ thế nào:
 
 ## Ghi chú
 Không nghiên cứu phương án lúc này (Duy 30/11). Mở lại sau release v1.
+
+**17/12/2026 (pm): Duy mở lại một phần.** Phương án "hai máy cùng một tài khoản phụ huynh, mỗi máy một hồ sơ" và "đổi hồ sơ trên một máy" làm ở [SK-182](SK-182-parent-account-two-profiles.md): khách 1 hồ sơ, tài khoản phụ huynh miễn phí 2 hồ sơ. Ticket này chỉ còn phương án 3 **chơi chung trên một màn**, vẫn để sau release v1.

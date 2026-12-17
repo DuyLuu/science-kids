@@ -100,6 +100,11 @@ struct LaunchOptions: Equatable {
     /// exists), open "Image credits" listing only those pictures (and the other files of the same
     /// picture), so a UI test can shoot cards that sit hundreds of rows down the full list.
     var openCredits: [String] = []
+    /// `-SKFakeAccount YES` (SK-182, debug builds only): the server is `FakeAccountServer`, a fake
+    /// kept in a file of Application Support: guests, parent accounts, code `123456`, limits 1/2,
+    /// a seeded account `family@example.com` with two profiles. For the account UI tests; no
+    /// mailbox, no network. `-SKResetProfile YES` empties it too.
+    var fakeAccount = false
 
     init(arguments: [String], environment: [String: String] = [:]) {
         #if DEBUG
@@ -136,6 +141,7 @@ struct LaunchOptions: Equatable {
         mutesAudio = AudioMute.isRequested(arguments: arguments, environment: environment)
         hangsAudio = AudioHang.isRequested(arguments: arguments, environment: environment)
         breaksClips = Self.flag("-SKBreakClips", in: arguments)
+        fakeAccount = Self.flag("-SKFakeAccount", in: arguments)
         seedProgress = max(Self.value("-SKSeedProgress", in: arguments).flatMap(Int.init) ?? 0, 0)
         unwrittenTopics = Set((Self.value("-SKUnwrittenTopics", in: arguments) ?? "")
             .split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty })

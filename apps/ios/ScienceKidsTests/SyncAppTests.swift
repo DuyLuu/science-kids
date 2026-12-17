@@ -112,10 +112,11 @@ import Testing
     @Test func brokenProfileKeepsTheChildOfTheLessons() throws {
         let dir = FileManager.default.temporaryDirectory.appendingPathComponent("SyncAppTests-\(UUID().uuidString)")
         defer { try? FileManager.default.removeItem(at: dir) }
-        let store = ProfileStore(directory: dir)
+        let store = ProfileLibraryStore(directory: dir)
         let attempts = AttemptStore(directory: dir.appendingPathComponent("lessons"))
         try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
-        try Data("not json".utf8).write(to: store.fileURL)
+        // A build before SK-182 left a broken one-profile file (A18 + SK-011 tester).
+        try Data("not json".utf8).write(to: store.legacy.fileURL)
         try attempts.append(Self.record(day: "2026-11-02", stars: 2))
 
         let model = AppModel(store: store, library: .empty, attempts: attempts)
@@ -128,17 +129,18 @@ import Testing
         try model.createProfile(made)
         #expect(model.profile?.id == Self.child)
         #expect(model.profile?.displayName == "Minh")
-        #expect(try store.load()?.id == Self.child)
+        #expect(try store.load().active?.id == Self.child)
     }
 
     /// Two children in the lessons (should not happen with one profile): nothing is guessed.
     @Test func brokenProfileWithTwoChildrenGuessesNothing() throws {
         let dir = FileManager.default.temporaryDirectory.appendingPathComponent("SyncAppTests-\(UUID().uuidString)")
         defer { try? FileManager.default.removeItem(at: dir) }
-        let store = ProfileStore(directory: dir)
+        let store = ProfileLibraryStore(directory: dir)
         let attempts = AttemptStore(directory: dir.appendingPathComponent("lessons"))
         try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
-        try Data("not json".utf8).write(to: store.fileURL)
+        // A build before SK-182 left a broken one-profile file (A18 + SK-011 tester).
+        try Data("not json".utf8).write(to: store.legacy.fileURL)
         try attempts.append(Self.record(day: "2026-11-02", stars: 2))
         try attempts.append(Self.record(day: "2026-11-02", stars: 2, child: UUID()))
         #expect(AppModel(store: store, library: .empty, attempts: attempts).recoveredChildId == nil)

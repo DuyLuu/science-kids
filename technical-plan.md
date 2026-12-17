@@ -1,6 +1,6 @@
 # Science Kids — Tóm tắt PRD và Technical plan
 
-> **Trạng thái:** bản nháp để review, 28/10/2026, đã qua một vòng review độc lập (các sửa đổi ghi ngày 28/10). Sửa 31/10: giọng tiếng Việt lên ưu tiên, Duy chọn thử VieNeu-TTS giọng Nam (B9, B16, B18 #3, B20). Sửa 1/11: Duy chốt giọng VI Kim Thanh (B9, B16, B18 #3, B20). Sửa 1/11: dạng quiz theo nhóm tuổi (SK-026) (A2, B4.1, B4.2, B4.3, B4.4, B5.3, B8.0, B16). Sửa 2/11: parse markdown kéo lên làm ngay, dev làm, Duy giao SK-027 (B4.2, B8.0, B16). Sửa 9/11: Duy duyệt syllabus mới (45 chủ đề, 384 bài; chủ đề mới đứng đầu rồi unit Oak theo thứ tự Oak; 1 bài = 1 lesson Oak), không khoá bài, gói trả phí tạm tắt, danh mục `content/syllabus.json` (SK-030); phạm vi pilot Duy chốt 9/11 là 6 chủ đề đầu Discoverer, 38 bài (A1, A3, A4, A5, A6, A7, A8, B4.1, B4.3, B4.4, B5.2, B5.5, B7.6, B8.0, B8.1, B8.2, B11, B15, B16, B18). Sửa 16/11: Duy chốt thêm chủ đề Explorer #4 *Những nơi sống trên Trái Đất* (8 bài, SK-048); danh mục nay 46 chủ đề, 394 bài, Explorer 13 / 83 (A1, A5, A7, A8). Sửa 17/11: Duy chốt gộp hai chủ đề mùa Explorer (Oak Y1 *Seasonal changes*) thành chủ đề mới #5 *Thời tiết và các mùa* (6 bài, SK-050); danh mục nay 45 chủ đề, 390 bài, Explorer 12 / 79 (A1, A5, A7, A8). Sửa 19/11: số đếm sau SK-051 (*Cây quanh em* gộp *Growing plants*) và SK-053 (*Sự sống mới* thành *Lớn lên*, 6 bài), Duy chốt 18/11; danh mục nay 44 chủ đề, 383 bài, Explorer 11 / 72 (A1, A5). Sửa 19/11 (lượt 2): Duy chốt lộ trình Explorer theo cách (a), SK-057: bỏ hai chủ đề vật liệu và *Em khoẻ mạnh*, thêm ba chủ đề Trái Đất và bầu trời; khi danh mục đổi: 44 chủ đề, 381 bài, Explorer 11 / 70, bản đồ Explorer 6 chặng (A1, A5). Sửa 19/11 (lượt 3): Duy bỏ *Nước quanh em* khỏi Explorer, *Bầu trời ngày và đêm* thành #10, SK-061; khi danh mục đổi: 43 chủ đề, 375 bài, Explorer 10 / 64, bản đồ vẫn 6 chặng (A1, A5). Sửa 20/11: Duy chốt lộ trình Discoverer theo bản rà "generic về tự nhiên" ([docs/discoverer-review-2026-11-20.md](docs/discoverer-review-2026-11-20.md)), SK-062 (danh mục), SK-063 (sửa 6 chủ đề đã soạn); khi danh mục đổi: 40 chủ đề, 317 bài, Discoverer 14 / 97; pilot còn 37 bài (A1, A5, A7, A8). Sửa 22/11: Duy chốt lượt 3 của bản rà Discoverer: #9 và #10 đổi chỗ, năm bài đổi góc, tiêu chí G5; số đếm không đổi; bản đồ Discoverer 7 chặng nếu giữ luật (A5). Sửa 22/11 (lượt 2): SK-062, SK-063, SK-064 làm xong, chờ Duy review: danh mục 40 chủ đề, 317 bài; pilot 37 bài đã sửa xong; bài mẫu chuẩn chất lượng đổi sang *Đất và nước trên Trái Đất*; chặng bản đồ chia đều tối đa 5 chủ đề, cả ba nhóm (A5, B8.1). Sửa 23/11: Discoverer #7 *Hệ Mặt Trời* soạn xong (SK-065, chờ Duy review); 109 bài có `lesson_id`, Discoverer 45 bài chơi được (A1). Sửa 24/11: Discoverer #8 *Đại dương* soạn xong (SK-066, chờ Duy review); 117 bài có `lesson_id`, Discoverer 53 bài chơi được (A1). Sửa 24/11 (lượt 2): Discoverer #9 *Nước đổi dạng* soạn xong (SK-067); 124 bài có `lesson_id`, Discoverer 60 bài chơi được (A1). Sửa 25/11: Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* soạn xong (SK-068, chờ Duy commit); 131 bài có `lesson_id`, Discoverer 67 bài chơi được, bộ thẻ `rivers_lakes` (A1). Sửa 25/11 (lượt 2): SK-070 lô 0 nghiệm thu: màn Học nghe hết mới sang trang (Explorer, Discoverer), câu "Bé có biết?" `groups[].fact` cho Explorer, làm xong Explorer #4 (B4.1, B4.2). Sửa 27/11: Duy đồng ý thêm "Bé có biết?" cho Discoverer (SK-076; app chưa làm); Discoverer đọc tên, câu chính, `fact` như Explorer, giọng đầu ≤ 14 s (B4.1, B4.2). Sửa 16/11: đóng SK-047 (Quiz Đợt 1), thêm bước Tổng kết bài sau Quiz và nút gợi ý Discoverer; mở gợi ý không đổi điểm, chỉ ghi `hint_used` (A3, B4.4, B7.6). Sửa 6/12: Duy chốt hosting gói tải theo chủ đề là Cloudflare R2; bản cài đóng sẵn 3–4 chủ đề, còn lại tải khi bé mở; `publish` ở MVP đẩy lên R2 (SK-121, SK-123, SK-124) (B4.3, B6, B8.0). Chưa publish artifact; khi chốt sẽ publish như PRD.
+> **Trạng thái:** bản nháp để review, 28/10/2026, đã qua một vòng review độc lập (các sửa đổi ghi ngày 28/10). Sửa 31/10: giọng tiếng Việt lên ưu tiên, Duy chọn thử VieNeu-TTS giọng Nam (B9, B16, B18 #3, B20). Sửa 1/11: Duy chốt giọng VI Kim Thanh (B9, B16, B18 #3, B20). Sửa 1/11: dạng quiz theo nhóm tuổi (SK-026) (A2, B4.1, B4.2, B4.3, B4.4, B5.3, B8.0, B16). Sửa 2/11: parse markdown kéo lên làm ngay, dev làm, Duy giao SK-027 (B4.2, B8.0, B16). Sửa 9/11: Duy duyệt syllabus mới (45 chủ đề, 384 bài; chủ đề mới đứng đầu rồi unit Oak theo thứ tự Oak; 1 bài = 1 lesson Oak), không khoá bài, gói trả phí tạm tắt, danh mục `content/syllabus.json` (SK-030); phạm vi pilot Duy chốt 9/11 là 6 chủ đề đầu Discoverer, 38 bài (A1, A3, A4, A5, A6, A7, A8, B4.1, B4.3, B4.4, B5.2, B5.5, B7.6, B8.0, B8.1, B8.2, B11, B15, B16, B18). Sửa 16/11: Duy chốt thêm chủ đề Explorer #4 *Những nơi sống trên Trái Đất* (8 bài, SK-048); danh mục nay 46 chủ đề, 394 bài, Explorer 13 / 83 (A1, A5, A7, A8). Sửa 17/11: Duy chốt gộp hai chủ đề mùa Explorer (Oak Y1 *Seasonal changes*) thành chủ đề mới #5 *Thời tiết và các mùa* (6 bài, SK-050); danh mục nay 45 chủ đề, 390 bài, Explorer 12 / 79 (A1, A5, A7, A8). Sửa 19/11: số đếm sau SK-051 (*Cây quanh em* gộp *Growing plants*) và SK-053 (*Sự sống mới* thành *Lớn lên*, 6 bài), Duy chốt 18/11; danh mục nay 44 chủ đề, 383 bài, Explorer 11 / 72 (A1, A5). Sửa 19/11 (lượt 2): Duy chốt lộ trình Explorer theo cách (a), SK-057: bỏ hai chủ đề vật liệu và *Em khoẻ mạnh*, thêm ba chủ đề Trái Đất và bầu trời; khi danh mục đổi: 44 chủ đề, 381 bài, Explorer 11 / 70, bản đồ Explorer 6 chặng (A1, A5). Sửa 19/11 (lượt 3): Duy bỏ *Nước quanh em* khỏi Explorer, *Bầu trời ngày và đêm* thành #10, SK-061; khi danh mục đổi: 43 chủ đề, 375 bài, Explorer 10 / 64, bản đồ vẫn 6 chặng (A1, A5). Sửa 20/11: Duy chốt lộ trình Discoverer theo bản rà "generic về tự nhiên" ([docs/discoverer-review-2026-11-20.md](docs/discoverer-review-2026-11-20.md)), SK-062 (danh mục), SK-063 (sửa 6 chủ đề đã soạn); khi danh mục đổi: 40 chủ đề, 317 bài, Discoverer 14 / 97; pilot còn 37 bài (A1, A5, A7, A8). Sửa 22/11: Duy chốt lượt 3 của bản rà Discoverer: #9 và #10 đổi chỗ, năm bài đổi góc, tiêu chí G5; số đếm không đổi; bản đồ Discoverer 7 chặng nếu giữ luật (A5). Sửa 22/11 (lượt 2): SK-062, SK-063, SK-064 làm xong, chờ Duy review: danh mục 40 chủ đề, 317 bài; pilot 37 bài đã sửa xong; bài mẫu chuẩn chất lượng đổi sang *Đất và nước trên Trái Đất*; chặng bản đồ chia đều tối đa 5 chủ đề, cả ba nhóm (A5, B8.1). Sửa 23/11: Discoverer #7 *Hệ Mặt Trời* soạn xong (SK-065, chờ Duy review); 109 bài có `lesson_id`, Discoverer 45 bài chơi được (A1). Sửa 24/11: Discoverer #8 *Đại dương* soạn xong (SK-066, chờ Duy review); 117 bài có `lesson_id`, Discoverer 53 bài chơi được (A1). Sửa 24/11 (lượt 2): Discoverer #9 *Nước đổi dạng* soạn xong (SK-067); 124 bài có `lesson_id`, Discoverer 60 bài chơi được (A1). Sửa 25/11: Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* soạn xong (SK-068, chờ Duy commit); 131 bài có `lesson_id`, Discoverer 67 bài chơi được, bộ thẻ `rivers_lakes` (A1). Sửa 25/11 (lượt 2): SK-070 lô 0 nghiệm thu: màn Học nghe hết mới sang trang (Explorer, Discoverer), câu "Bé có biết?" `groups[].fact` cho Explorer, làm xong Explorer #4 (B4.1, B4.2). Sửa 27/11: Duy đồng ý thêm "Bé có biết?" cho Discoverer (SK-076; app chưa làm); Discoverer đọc tên, câu chính, `fact` như Explorer, giọng đầu ≤ 14 s (B4.1, B4.2). Sửa 16/11: đóng SK-047 (Quiz Đợt 1), thêm bước Tổng kết bài sau Quiz và nút gợi ý Discoverer; mở gợi ý không đổi điểm, chỉ ghi `hint_used` (A3, B4.4, B7.6). Sửa 6/12: Duy chốt hosting gói tải theo chủ đề là Cloudflare R2; bản cài đóng sẵn 3–4 chủ đề, còn lại tải khi bé mở; `publish` ở MVP đẩy lên R2 (SK-121, SK-123, SK-124) (B4.3, B6, B8.0). Sửa 17/12: Duy chốt khách 1 hồ sơ, tài khoản phụ huynh miễn phí 2 hồ sơ cho hai bé chơi cùng lúc trên hai máy; đăng nhập email + mã 6 số; giới hạn ở `app_config.profile_limits`, loại tài khoản đọc từ `auth.users.is_anonymous`; Apple, `merge-guest`, `delete-account`, ẩn hồ sơ sang SK-183 ([SK-182](docs/backlog/SK-182-parent-account-two-profiles.md)) (A3, A4, A8, B5.5, B6, B7.3, B7.6, B7.7, B10, B12, B18, B20). Chưa publish artifact; khi chốt sẽ publish như PRD.
 > **Cách đọc nhãn:** *(PRD)* = đã chốt trong prd.md · *(canvas)* = Duy đã duyệt trên canvas thiết kế nhưng chưa ghi vào PRD · *(đề xuất)* = từ syllabus-progression hoặc plan này, chưa chốt.
 > Nguồn: [prd.md](prd.md) · [syllabus.md](syllabus.md) · [syllabus-progression.md](syllabus-progression.md) · thiết kế [design/play-ui/](design/play-ui/project/) (canvas https://claude.ai/artifact/MLvDKD33FWJ7aTMS7XX3Zk).
 > Quy ước kỹ thuật theo cách bạn đang làm ở ise_center: Supabase CLI migrations, Next.js + TanStack Query + zod, Vercel.
@@ -47,7 +47,7 @@ Trẻ dưới 13 tuổi: không quảng cáo hành vi, dữ liệu tối thiểu
 | Quiz engine | Chọn một, chọn nhiều, đúng/sai, điền từ (ngân hàng từ), câu hình, gắn nhãn, sắp thứ tự; giải thích sau mỗi câu; 1 câu bắt quan niệm sai |
 | Từ vựng | Thẻ lật EN–VI sinh từ keywords của bài, nghe được cả EN lẫn VI |
 | Gamification | PRD: sao, streak, thẻ sưu tầm, huy hiệu theo 6 mạch tính tự động từ tiến độ; không xếp hạng, không loot box, thưởng cho nỗ lực. Mở rộng trên canvas: sao 3 mức *(đề xuất)*, XP, chuỗi ngày có ngày nghỉ. *(đổi 01/12/2026, SK-086)* Không huy hiệu chủ đề (trùng "đủ bộ thẻ"), thử thách tuần ngoài MVP (canvas giữ làm ý tưởng); B18 #8, #13 |
-| Tài khoản | Chế độ khách cho gói free; tài khoản phụ huynh + nhiều hồ sơ con cho Premium |
+| Tài khoản | Chế độ khách 1 hồ sơ; tài khoản phụ huynh miễn phí (email + mã 6 số) 2 hồ sơ, nhiều máy cùng lúc *(PRD, 17/12, SK-182)*; Premium từ 2 hồ sơ trở lên, số chốt khi bật gói |
 | Freemium | Mở khoá cần đăng ký phụ huynh rồi mới thanh toán qua App Store / Google Play. **Tạm tắt từ 9/11:** bản test không có cổng trả phí, mọi nội dung mở; thời điểm bật lại chờ Duy (A8) |
 | Góc phụ huynh | PIN, báo cáo tuần theo từng bé, giới hạn phút mỗi ngày, chế độ ngôn ngữ, quản lý hồ sơ và gói |
 | Media | Hình tĩnh + audio EN và VI ở MVP; animation đầy đủ ở GĐ 2 |
@@ -58,9 +58,9 @@ Trẻ dưới 13 tuổi: không quảng cáo hành vi, dữ liệu tối thiểu
 
 - 1 gia đình = **1 tài khoản phụ huynh + nhiều hồ sơ con**. Hồ sơ con không có email/mật khẩu.
 - Gói free chạy ở **chế độ khách**, không đăng ký, **1 hồ sơ con**. PRD ghi tiến độ khách "lưu theo thiết bị"; plan này đề xuất lưu cả trên server dưới user ẩn danh để nâng cấp không mất dữ liệu (xem B10, B12) — **đây là thay đổi so với PRD, cần Duy chốt**.
-- Hồ sơ con thứ 2 trở đi chỉ có ở Premium.
+- ~~Hồ sơ con thứ 2 trở đi chỉ có ở Premium.~~ *(Đổi 17/12, Duy, SK-182)* **Tài khoản phụ huynh miễn phí** (email + mã 6 số) có **2 hồ sơ con**, đồng bộ nhiều máy; hai bé chơi cùng lúc trên hai máy cùng đăng nhập, mỗi máy một hồ sơ. Premium từ 2 hồ sơ trở lên, số chốt khi bật gói. Giới hạn đọc từ `app_config.profile_limits` (`{"guest": 1, "parent": 2}`).
 - Mở khoá Premium bắt buộc **đăng ký tài khoản phụ huynh trước khi thanh toán**. Hồ sơ và tiến độ của chế độ khách chuyển sang nguyên vẹn.
-- *(9/11)* Gói trả phí tạm tắt: các quy tắc trên giữ để dùng khi bật lại. Trong lúc tắt chưa có đường tạo hồ sơ thứ 2 (`create_child_profile` ở SK-021 chặn hồ sơ thứ 2 khi chưa Premium). Giữ giới hạn này hay nới tạm: chờ Duy (A8).
+- *(9/11)* Gói trả phí tạm tắt: các quy tắc trên giữ để dùng khi bật lại. ~~Trong lúc tắt chưa có đường tạo hồ sơ thứ 2.~~ *(17/12)* Đường tạo hồ sơ thứ 2 là đăng ký tài khoản miễn phí; khách giữ 1 hồ sơ (SK-182).
 
 ## A5. Nội dung và sư phạm
 
@@ -125,15 +125,15 @@ North star: số bài hoàn thành có exit quiz đạt ngưỡng mỗi tuần (
 - ~~Phạm vi gamification MVP: PRD chỉ có sao, streak, huy hiệu; canvas thêm XP, thẻ sưu tầm, thử thách tuần.~~ *(Chốt 01/12/2026, SK-086)* Thẻ sưu tầm + huy hiệu 6 mạch tính tự động; không huy hiệu chủ đề; thử thách tuần ngoài MVP. XP vẫn theo B18 #13.
 - Khi nào nhắc bố mẹ đăng ký để giữ tiến độ (PRD mục 6, câu hỏi mở).
 - *(9/11)* Mốc 16/1/2027 với pilot 38 bài chưa soạn: giữ hay lùi (A5). Phạm vi pilot đã chốt 9/11. *(20/11)* 38 bài đã soạn; pilot nay 37 bài, còn 8 bài soạn mới và 8 bài sửa (SK-063). *(22/11)* Đợt sửa SK-063 xong, chờ Duy review; trước mốc còn người chuyên môn đọc `[CẦN KIỂM]` và Duy nghe clip VI.
-- *(9/11)* Gói trả phí tạm tắt tới khi nào (bản test, beta 50 gia đình, lên store). Trong lúc tắt có giữ giới hạn 1 hồ sơ cho khách không (A4). Chỉ số chuyển đổi trả phí (A7) chỉ đo được khi bật lại.
+- *(9/11)* Gói trả phí tạm tắt tới khi nào (bản test, beta 50 gia đình, lên store). ~~Trong lúc tắt có giữ giới hạn 1 hồ sơ cho khách không (A4).~~ *(17/12: giữ; hồ sơ thứ 2 qua tài khoản miễn phí, SK-182.)* Chỉ số chuyển đổi trả phí (A7) chỉ đo được khi bật lại.
 - *(9/11)* Khởi động khi trẻ học nhảy cóc: [syllabus.md](syllabus.md) mục 6 ghi vẫn ôn bài trước theo thứ tự danh mục, còn B4.4 chọn câu theo lịch giãn cách từ bài đã học và bài đầu của bé không có khởi động. Cần chốt cách ghép hai luật (B4.4).
 - *(9/11)* Khối lượng GĐ 2 "đủ Year 1–6" nay là 384 bài, thay khoảng 201; nhân lực nội dung (1 biên tập + 1 hoạ sĩ) chưa tính lại. *(16/11)* Nay là 394 bài (A5). *(17/11)* Nay là 390 bài (A5, SK-050). *(19/11)* Nay là 383 bài (A5, SK-051, SK-053); khi SK-057 xong là 381 bài; khi SK-061 xong là 375 bài. *(20/11)* Khi SK-062 xong là 317 bài (A5).
 
 - Tên app (bundle id, domain, tên trên store) và phong cách mascot.
 - Giá gói tháng/năm; có dùng thử miễn phí không (PRD đo "dùng thử → trả phí" nhưng thiết kế chưa có dùng thử).
 - Ngưỡng đạt 4/6 hay 5/6, sao 3 mức. (Huy hiệu theo mạch: chốt 01/12/2026, SK-086.)
-- Số hồ sơ con tối đa của Premium; xử lý khi hết hạn Premium mà đang có từ 2 hồ sơ; có mức "đã đăng ký nhưng không trả phí" không.
-- Cách đăng nhập phụ huynh (Apple / Google / email OTP); PIN ở chế độ khách.
+- Số hồ sơ con tối đa của Premium; xử lý khi hết hạn Premium mà đang có nhiều hồ sơ hơn mức miễn phí (từ 3). *(17/12, Duy: có mức "đã đăng ký nhưng không trả phí", 2 hồ sơ.)*
+- ~~Cách đăng nhập phụ huynh (Apple / Google / email OTP).~~ *(17/12)* Email + mã 6 số (SK-182); Apple khi có Developer Program (SK-183); không Google. PIN: SK-182 dùng câu đố cho cả khách và tài khoản, PIN để sau.
 - Đội làm 2 app native (người, thời gian) — xem B17.
 
 ---
@@ -409,9 +409,10 @@ View tổng hợp (security invoker): `child_stats` (tổng sao, XP, chuỗi hi�
 
 | RPC | Việc làm |
 | --- | --- |
-| `create_child_profile(p_display_name, p_avatar, p_grade, p_language_mode)` | Kiểm tra giới hạn: chưa Premium (hoặc anonymous) thì tối đa 1 hồ sơ đang hoạt động; Premium tối đa `rules.max_profiles`. Map lớp → nhóm tuổi |
+| `create_child_profile(p_display_name, p_avatar, p_grade, p_language_mode)` | Kiểm tra giới hạn hồ sơ đang hoạt động theo loại tài khoản. *(17/12, SK-182)* Số lấy từ `app_config.profile_limits` (`{"guest": 1, "parent": 2}`, thiếu khoá thì mặc định 1/2); loại tài khoản đọc từ `auth.users.is_anonymous` (không theo claim JWT, vì JWT cũ còn `is_anonymous = true` tới lần làm mới token sau khi liên kết email). Premium về sau thêm khoá riêng. Vượt → `profile_limit`. Map lớp → nhóm tuổi |
+| `list_child_profiles()` *(17/12, SK-182)* | Hồ sơ đang hoạt động của tài khoản (theo `created_at`), kèm `is_guest`, `limit`; máy thứ hai và màn "Ai đang học?" đọc từ đây, rồi gọi `get_home` cho từng hồ sơ |
 | `update_child_profile(p_child_id, p_patch jsonb)` | Tên, avatar, lớp, chế độ ngôn ngữ, giọng đọc, giới hạn phút |
-| `archive_child_profile(p_child_id)` | Ẩn hồ sơ (giữ dữ liệu); xoá hẳn qua `delete-account` |
+| `archive_child_profile(p_child_id)` | Ẩn hồ sơ (giữ dữ liệu); xoá hẳn qua `delete-account`. *(17/12)* Làm ở SK-183 |
 | `submit_attempts(p_attempts jsonb)` | Nhận 1..n lần làm bài từ hàng đợi offline, idempotent theo `id`. Trong một transaction: ghi attempt + answers → tính lại `lesson_progress` (sao), `activity_days`, chuỗi ngày, XP, thẻ → trả về phần thưởng chốt cho từng attempt. *(đổi 01/12/2026, SK-086)* Bỏ huy hiệu và thử thách tuần khỏi bước ghi: huy hiệu mạch suy ra lúc đọc, không lưu |
 | `get_home(p_child_id)` | Tiến độ cho hành trình (sao từng bài, bài học gần nhất), chuỗi ngày, sao (*(01/12/2026, SK-086)* bỏ thử thách tuần), **số phút đã học hôm nay** (để máy thứ hai áp đúng giới hạn), cờ ôn nhanh, `locked_reason` của hồ sơ. *(9/11)* Không khoá bài theo tiến độ; trước đây ghi "khoá/mở theo thứ tự và quyền". Server chưa có danh mục, nên app ghép danh mục với tiến độ để chọn bài gợi ý tiếp theo (SK-021 đã trả `last_lesson_id` và `lessons[]`, không có `next_lesson_id`). Quyền Premium chỉ dùng khi gói trả phí bật lại |
 | `get_warmup_items(p_child_id, p_lesson_id)` | Chọn 2–3 câu khởi động theo lịch giãn cách (1 ngày · 1 tuần · 1 tháng) từ các bài đã học |
@@ -435,8 +436,8 @@ Gói premium không cần Edge Function riêng: bucket `content-premium` để r
 | Edge Function | Gọi từ | Việc làm |
 | --- | --- | --- |
 | `billing-webhook` | RevenueCat (hoặc App Store Server Notifications v2 + Google RTDN) | Xác thực chữ ký → ghi `billing_events` → cập nhật `billing_entitlements` |
-| `merge-guest` | App | Khi phụ huynh đăng nhập tài khoản đã có trên máy đang có dữ liệu khách: chuyển hồ sơ/tiến độ của user khách sang tài khoản (gộp vào hồ sơ có sẵn hoặc thêm mới nếu còn chỗ) |
-| `delete-account` | App (Góc phụ huynh) | Xoá tài khoản và mọi dữ liệu con (bắt buộc theo App Store); huỷ liên kết RevenueCat |
+| `merge-guest` | App | Khi phụ huynh đăng nhập tài khoản đã có trên máy đang có dữ liệu khách: chuyển hồ sơ/tiến độ của user khách sang tài khoản (gộp vào hồ sơ có sẵn hoặc thêm mới nếu còn chỗ). *(17/12)* Làm ở SK-183; SK-182 tạm hỏi phụ huynh trước khi thay dữ liệu khách trên máy, không gộp |
+| `delete-account` | App (Góc phụ huynh) | Xoá tài khoản và mọi dữ liệu con (bắt buộc theo App Store 5.1.1(v) khi app cho tạo tài khoản); huỷ liên kết RevenueCat. *(17/12)* Làm ở SK-183, trước khi nộp store |
 | `export-data` | App (Góc phụ huynh) | Xuất dữ liệu của gia đình — GĐ 2; MVP xử lý yêu cầu này thủ công qua email hỗ trợ |
 
 Việc của khâu soạn nội dung (publish gói, sinh TTS, soạn nháp bằng Claude) ở MVP là **CLI chạy trên máy Duy** với `service_role` key trong biến môi trường cục bộ; GĐ 2 chuyển vào route handler của CMS. Không bao giờ mở ra cho app.
@@ -485,7 +486,7 @@ Các luật phải cho cùng kết quả trên 2 nền tảng: chấm quiz từn
 - Lưu trữ: SQLite qua GRDB (hàng đợi sync, cache tiến độ); file gói/asset trong `Application Support`.
 - Supabase: `supabase-swift` (Auth, PostgREST, Functions, Storage).
 - Âm thanh: `AVAudioPlayer`/`AVAudioEngine`; session `.ambient` để không cắt nhạc của máy khi không cần.
-- Đăng nhập: Sign in with Apple (AuthenticationServices), Google Sign-In, email OTP.
+- Đăng nhập: Sign in with Apple (AuthenticationServices), Google Sign-In, email OTP. *(17/12, SK-182)* MVP: email + mã 6 số trước (`updateUser` + `verifyOTP` `email_change` để liên kết vào user khách; `signInWithOTP(shouldCreateUser: false)` + `verifyOTP` `email` ở máy thứ hai). Apple khi có Developer Program (SK-183). Không Google.
 - Bí mật: PIN phụ huynh (hash + salt) trong Keychain.
 - Phân phối: TestFlight; Kids Category trên App Store (xem B12).
 
@@ -513,6 +514,7 @@ Các luật phải cho cùng kết quả trên 2 nền tảng: chấm quiz từn
 `Home` → `Topic` → `Lesson(warmup → learn → play → quiz → recap → reward)`; tab `Cards`, `Badges`, `Words`; `Unlock(child → gate) → Signup(account → otp → plans → done)`; avatar → `ProfilePicker`; `ParentArea(pin → report | family)`.
 Thoát giữa bài: lưu điểm dừng theo bước để mở lại đúng chỗ.
 *(16/11, SK-047)* `recap` (Tổng kết bài, 2 màn) nằm giữa câu Quiz cuối và `reward`. Bài được lưu (lịch sử, hàng đợi sync) khi vào `recap`, không phải khi vào `reward`; thoát ở `recap` thì lần mở sau là lượt mới. Câu `warmup` và `quiz` của Discoverer có nút gợi ý; đây không phải bước riêng (B4.4).
+*(17/12, SK-182)* `Welcome` có lối "Đã có tài khoản? Đăng nhập" → `gate → email → otp` → tải hồ sơ → `ProfilePicker` (2 hồ sơ) · `Home` (1) · `ProfileSetup` (0). Nhánh `Signup` không qua `plans` khi gói trả phí tắt. Mục Tài khoản (đăng ký, thêm hồ sơ, đăng xuất) sau cổng phụ huynh; bé đổi hồ sơ ở `ProfilePicker` không qua cổng.
 *(9/11)* `Home` hiện mọi chủ đề của nhóm theo danh mục và cho xem 2 nhóm còn lại; `Topic` hiện mọi bài, bài chưa soạn bấm vào thì báo nhẹ "Chưa có nội dung", không vào `Lesson`. Không có khoá theo tiến độ. Nhánh `Unlock → Signup` chỉ dùng khi gói trả phí bật lại; bản test không có.
 
 ### B7.7 Đồng bộ và offline
@@ -520,7 +522,8 @@ Thoát giữa bài: lưu điểm dừng theo bước để mở lại đúng ch�
 - Mọi lần làm bài tạo `attempt_id` (UUID v4) và ghi SQLite ngay; hàng đợi gửi `submit_attempts` khi có mạng, backoff mũ, gửi lại an toàn vì idempotent.
 - Phần thưởng hiện ngay theo engine local; khi server trả kết quả chốt khác (hiếm), cập nhật lặng lẽ, không thu hồi hiệu ứng đã chạy.
 - Giới hạn phút mỗi ngày: máy cộng đồng hồ phiên với số phút server trả trong `get_home` (đã gồm máy khác), nên hai máy cùng một hồ sơ vẫn chung một giới hạn; hết giờ thì hiện màn "nghỉ thôi" thân thiện, cho học xong bước đang dở.
-- Mở app trên máy mới sau khi đăng nhập: kéo `lesson_progress`, `activity_days`, `child_*`, `vocab_progress` về (các RPC `get_*`); attempt dở dang không đồng bộ giữa máy.
+- Mở app trên máy mới sau khi đăng nhập: kéo `lesson_progress`, `activity_days`, `child_*`, `vocab_progress` về (các RPC `get_*`); attempt dở dang không đồng bộ giữa máy. *(17/12, SK-182)* Server hiện chỉ có `lesson_progress`, `lesson_attempts`, `activity_days`; máy mới gọi `list_child_profiles` rồi `get_home` từng hồ sơ. Phần chỉ có trên máy (ví dụ từ vựng đã nhớ) không sang máy mới; bảng đầy đủ ở SK-182.
+- *(17/12, SK-182)* **Đăng xuất:** gửi hết hàng đợi trước (còn bài chưa gửi thì hỏi), `signOut(scope: .local)` để máy kia vẫn đăng nhập, xoá dữ liệu tài khoản khỏi máy (giữ gói nội dung), về `Welcome` như khách mới.
 - **Gỡ app:** iOS giữ session ẩn danh trong Keychain nên cài lại vẫn thấy tiến độ; Android mất session → tiến độ khách mất (vẫn còn trên server nhưng không có cách nhận lại). Góc phụ huynh ở chế độ khách nói rõ điều này và nhắc đăng ký (PRD mục 6, câu hỏi mở).
 - MVP cần mạng để tải chủ đề lần đầu; GĐ 2 cho tải trước cả chủ đề.
 
@@ -644,10 +647,32 @@ sequenceDiagram
   A->>S: create_child_profile(Su) — được phép vì Premium
 ```
 
-- **Chế độ khách:** Supabase anonymous sign-in. JWT có `is_anonymous = true`; RPC dùng claim này để chặn tính năng cần tài khoản.
+*(17/12, SK-182)* Sơ đồ trên là bản 28/10 (hồ sơ thứ 2 qua Premium). Luồng MVP hiện hành:
+
+```mermaid
+sequenceDiagram
+  autonumber
+  participant P as Bố mẹ
+  participant A1 as Máy 1
+  participant A2 as Máy 2
+  participant S as Supabase Auth/DB
+  P->>A1: Mở app lần đầu
+  A1->>S: signInAnonymously() + create_child_profile(Minh) — khách tối đa 1
+  P->>A1: Thêm hồ sơ → cổng phụ huynh → email
+  A1->>S: updateUser(email) → verifyOTP(email_change, mã 6 số)
+  S-->>A1: Cùng user_id, không còn ẩn danh
+  A1->>S: create_child_profile(Su) — tài khoản tối đa 2 (app_config.profile_limits)
+  P->>A2: Chào mừng → Đã có tài khoản? Đăng nhập
+  A2->>S: signInWithOTP(email, shouldCreateUser: false) → verifyOTP(email)
+  A2->>S: list_child_profiles() → get_home(Minh), get_home(Su)
+  Note over A1,A2: Máy 1 chơi Minh, máy 2 chơi Su cùng lúc; submit_attempts idempotent theo id
+```
+
+- **Chế độ khách:** Supabase anonymous sign-in. JWT có `is_anonymous = true`. *(17/12)* Giới hạn hồ sơ đọc `auth.users.is_anonymous` thay cho claim, vì claim cũ còn tới lần làm mới token sau khi liên kết email.
 - **Nâng cấp không mất dữ liệu:** email dùng `updateUser({ email })` + xác minh OTP, OAuth dùng `linkIdentity` → giữ nguyên `user_id`, nên mọi hồ sơ và tiến độ đi theo. Liên kết OAuth cần bật **Manual Linking** trong Supabase Auth (đang beta, tắt mặc định); trước khi bật phải đọc khuyến cáo bảo mật của Supabase về chiếm tài khoản qua manual linking (mã ANT-2026-7WJV60DR) và xác nhận đã vá.
 - **Spike cần làm sớm:** `supabase-kt` đã có `linkIdentityWithIdToken` (từ 3.2.4); `supabase-swift` có thay đổi tương tự nhưng chưa thấy tài liệu chính thức, nên rủi ro nằm ở iOS. Nếu iOS không liên kết được bằng id token native, đăng nhập tạo user mới rồi gọi `merge-guest` để chuyển dữ liệu (hàm này vẫn cần cho trường hợp đăng nhập tài khoản đã có trên máy mới).
-- **Đăng nhập trên máy thứ hai:** máy mới bắt đầu ở chế độ khách; đăng nhập tài khoản có sẵn → nếu user khách chưa có tiến độ thì bỏ, nếu có thì hỏi "gộp vào hồ sơ nào" → `merge-guest`.
+- **Đăng nhập trên máy thứ hai:** máy mới bắt đầu ở chế độ khách; đăng nhập tài khoản có sẵn → nếu user khách chưa có tiến độ thì bỏ, nếu có thì hỏi "gộp vào hồ sơ nào" → `merge-guest`. *(17/12)* SK-182: màn Chào mừng có lối đăng nhập trước khi tạo hồ sơ khách; máy đã có hồ sơ khách thì hỏi phụ huynh trước khi thay (mặc định Huỷ, xác nhận hai lần nếu hồ sơ đã có bài), chưa gộp. `merge-guest` ở SK-183.
+- **Email OTP và cấu hình Auth (17/12):** mẫu email "Magic Link" và "Change Email Address" phải có `{{ .Token }}` để gửi mã 6 số; mã sống mặc định 1 giờ, gửi lại tối thiểu sau 60 giây. SMTP mặc định của Supabase chỉ gửi tới email thành viên project và vài email mỗi giờ: đủ cho Duy thử, beta cần SMTP riêng (dịch vụ ngoài, Duy quyết; `docs/cho-duy.md` mục 21).
 - **PIN Góc phụ huynh:** lưu theo máy (Keychain/Keystore); quên PIN thì xác thực lại bằng tài khoản phụ huynh, hoặc ở chế độ khách thì qua câu đố + cài lại (câu hỏi còn mở ở PRD mục 6).
 - **Xoá tài khoản:** trong Góc phụ huynh, gọi `delete-account` (bắt buộc theo App Store).
 
@@ -665,9 +690,9 @@ sequenceDiagram
 
 | Hạng mục | Cách làm |
 | --- | --- |
-| Dữ liệu tối thiểu | Hồ sơ con chỉ có tên gọi, avatar có sẵn, lớp, chế độ ngôn ngữ. Không ngày sinh, ảnh, giọng nói, vị trí, danh bạ. Không dùng micro, camera |
+| Dữ liệu tối thiểu | Hồ sơ con chỉ có tên gọi, avatar có sẵn, lớp, chế độ ngôn ngữ. Không ngày sinh, ảnh, giọng nói, vị trí, danh bạ. Không dùng micro, camera. *(17/12, SK-182)* Tài khoản phụ huynh thu email phụ huynh, chỉ nằm ở `auth.users`, không chép sang bảng khác; chính sách quyền riêng tư và App Privacy phải khai báo |
 | Quy định | COPPA (US), GDPR-K (EU), Luật Bảo vệ dữ liệu cá nhân và Nghị định 13/2023/NĐ-CP (VN: dữ liệu trẻ từ 7 tuổi cần đồng ý của cả trẻ và phụ huynh). **Cần luật sư rà**, nhất là việc chế độ khách lưu tiến độ trước khi có đồng ý của phụ huynh |
-| Đồng ý | Lưu `consent_version`, `consent_at` khi đăng ký; trang chính sách quyền riêng tư song ngữ |
+| Đồng ý | Lưu `consent_version`, `consent_at` khi đăng ký; trang chính sách quyền riêng tư song ngữ. *(17/12)* SK-182 chưa ghi đồng ý vì chưa có chính sách; thêm ở SK-183 khi Duy có chính sách |
 | App Store Kids Category | Không quảng cáo, không analytics bên thứ ba; cổng phụ huynh trước link ngoài và mua hàng; xoá tài khoản trong app |
 | Google Play Families | Khai báo đối tượng trẻ em, Data safety form, chỉ dùng SDK tuân thủ chính sách Families |
 | Bảo mật | RLS mọi bảng; RPC `SECURITY DEFINER` + `search_path = ''`; service key chỉ ở Edge Functions, CLI publish (máy Duy) và sau này server CMS; signed URL sống ngắn cho gói premium; rate limit `log_events` và RPC ghi |
@@ -797,7 +822,7 @@ Explorer và Scientist (GĐ 2) chủ yếu là block/mini-game mới (`hotspot_i
 | 6 | Crash/monitoring bên thứ ba | Chưa dùng ở MVP; xem lại sau khi luật sư rà |
 | 7 | Báo cáo phụ huynh trên web | Ngoài MVP; Góc phụ huynh nằm trong app |
 | 8 | Ngưỡng đạt, sao 3 mức, huy hiệu theo mạch | Ngưỡng đạt, sao 3 mức: làm tham số trong `rules` để chốt muộn được. **Huy hiệu chốt 01/12/2026 (SK-086, PM chế độ tự chạy, Duy xem lại):** theo 6 mạch, tính tự động từ tiến độ như app đã làm ở SK-035; không huy hiệu chủ đề, không Big Questions, không bảng `cms_badges`/`child_badges` |
-| 9 | Số hồ sơ tối đa Premium, xử lý khi hết hạn | Chờ PRD mục 6; kỹ thuật đã chừa `locked_reason` |
+| 9 | Số hồ sơ tối đa Premium, xử lý khi hết hạn | Chờ PRD mục 6; kỹ thuật đã chừa `locked_reason`. *(17/12)* Mức miễn phí: khách 1, tài khoản 2 (`app_config.profile_limits`, SK-182); Premium từ 2 trở lên |
 | 10 | Đặt tài liệu vào `docs/` khi bắt đầu code | Đề xuất chuyển `prd.md`, `syllabus*.md`, `technical-plan.md` vào `docs/` |
 | 11 | Tiến độ chế độ khách: chỉ trên máy (PRD) hay cả server dưới user ẩn danh (plan)? | Server, vì nâng cấp không mất dữ liệu và hai máy; đổi lại phải rà pháp lý |
 | 12 | Góc phụ huynh web có trong MVP không? | Không; trong app đủ cho beta |
@@ -823,7 +848,7 @@ Con số là ước lượng để lập ngân sách, cần kiểm lại khi ch�
 
 | Lớp | Chọn | Free? | Điều phải nhớ |
 | --- | --- | --- | --- |
-| Backend | **Supabase** (Postgres, Auth ẩn danh + Apple/Google/email OTP, Storage cho gói premium, Edge Functions, cron), region Singapore | Free tới beta; Pro 25 USD/tháng khi có doanh thu | Tự ping + `pg_dump` lên R2 khi còn free; bật Manual Linking (beta) sau khi kiểm khuyến cáo ANT-2026-7WJV60DR, chỉ link provider trả email đã xác thực; project mới cần GRANT tường minh |
+| Backend | **Supabase** (Postgres, Auth ẩn danh + email OTP (17/12, SK-182; Apple sau ở SK-183, không Google), Storage cho gói premium, Edge Functions, cron), region Singapore | Free tới beta; Pro 25 USD/tháng khi có doanh thu. *(17/12)* Beta cần SMTP riêng cho email mã (dịch vụ ngoài, Duy quyết) | Tự ping + `pg_dump` lên R2 khi còn free; bật Manual Linking (beta) sau khi kiểm khuyến cáo ANT-2026-7WJV60DR, chỉ link provider trả email đã xác thực; project mới cần GRANT tường minh |
 | File tĩnh | **Cloudflare R2** (asset, gói free, backup) + **Cloudflare Pages** (trang chính sách quyền riêng tư) | Free, egress 0, cho phép thương mại | Thay Supabase Storage cho phần nặng; Vercel chỉ dùng khi có CMS ở GĐ 2 |
 | Đã cân nhắc và không chọn | Firebase (Storage/Functions ép lên Blaze kèm thẻ, Auth đặt ở US, Analytics kéo advertising-ID dễ bị Families từ chối); Cloudflare toàn bộ (phải tự ghép auth); Convex (không có Singapore, egress file 1 GB); Appwrite (đóng băng khi chạm quota); Neon/PocketBase (chỉ giải quyết DB) | | |
 | Nội dung | Markdown trong repo + `tools/content-cli` (Node/TS); review bằng PR; CMS Next.js ở GĐ 2 | Free | |

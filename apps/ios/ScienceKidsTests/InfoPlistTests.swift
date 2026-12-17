@@ -55,6 +55,7 @@ import UIKit
         #expect(Set(collected.compactMap { $0["NSPrivacyCollectedDataType"] as? String }) == [
             "NSPrivacyCollectedDataTypeUserID", "NSPrivacyCollectedDataTypeName",
             "NSPrivacyCollectedDataTypeProductInteraction", "NSPrivacyCollectedDataTypeOtherDataTypes",
+            "NSPrivacyCollectedDataTypeEmailAddress", // SK-182: the parent account
         ])
         #expect(collected.allSatisfy { $0["NSPrivacyCollectedDataTypeTracking"] as? Bool == false })
         #expect(collected.allSatisfy { ($0["NSPrivacyCollectedDataTypePurposes"] as? [String]) == ["NSPrivacyCollectedDataTypePurposeAppFunctionality"] })

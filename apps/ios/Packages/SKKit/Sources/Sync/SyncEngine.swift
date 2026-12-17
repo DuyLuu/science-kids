@@ -52,18 +52,18 @@ public final class SyncEngine {
     /// Called on the main actor with every attempt the server stored.
     @ObservationIgnored public var onSettled: (@MainActor ([SettledAttempt]) -> Void)?
 
-    @ObservationIgnored private let transport: (any SyncTransport)?
-    @ObservationIgnored private let store: SyncStore
+    @ObservationIgnored let transport: (any SyncTransport)?
+    @ObservationIgnored let store: SyncStore
     @ObservationIgnored private let backoff: Backoff
     @ObservationIgnored private let now: @Sendable () -> Date
     @ObservationIgnored private let schedulesRetries: Bool
-    @ObservationIgnored private var state: SyncState
-    @ObservationIgnored private var queue: AttemptQueue
+    @ObservationIgnored var state: SyncState
+    @ObservationIgnored var queue: AttemptQueue
     @ObservationIgnored private var child: ProfilePayload?
     @ObservationIgnored private var running = false
     @ObservationIgnored private var rerun = false
     @ObservationIgnored private var retryTask: Task<Void, Never>?
-    @ObservationIgnored private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "sync")
+    @ObservationIgnored let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "sync")
 
     /// The maximum `submit_attempts` takes per call (SK-021).
     public static let batchSize = 50
@@ -144,6 +144,12 @@ public final class SyncEngine {
         await sync(profile: nil, history: [], force: true)
     }
 
+    /// The profile in use changed on the device (SK-182, "Ai đang học?"): its link and kept Home
+    /// show at once, before the next sync.
+    public func select(_ profile: ProfilePayload) {
+        setChild(profile)
+    }
+
     private func setChild(_ profile: ProfilePayload) {
         child = profile
         let key = profile.id.uuidString.lowercased()
@@ -177,16 +183,8 @@ public final class SyncEngine {
         // 1. Session.
         do {
             let user = try await transport.signIn()
-            if let previous = state.userId, previous != user {
-                // Another guest than the one the profile and attempts were sent as: link again.
-                log.error("signed-in user changed; the profile is sent again")
-                state.profiles = [:]
-                state.acknowledged = [:]
-                state.rejected = [:]
-                profileLink = nil
-            }
-            state.userId = user
-            store.save(state)
+            // Another user than the one the profile and attempts were sent as: link again.
+            noteUser(user)
         } catch {
             fail("sign in: \(error)")
             queue.failed(Set(queue.due(now: now(), force: force).map(\.payload.id)), error: "\(error)", now: now(), backoff: backoff)
@@ -332,6 +330,64 @@ public final class SyncEngine {
         } catch {
             fail("get_home: \(error)")
         }
+    }
+
+    // MARK: Account (SK-182)
+
+    var isRunning: Bool { running }
+
+    /// The signed-in user: a different one than before clears the links and what was
+    /// acknowledged (they belonged to the other user).
+    func noteUser(_ user: String) {
+        if let previous = state.userId, previous != user {
+            log.error("signed-in user changed; links to the server start again")
+            state.profiles = [:]
+            state.acknowledged = [:]
+            state.rejected = [:]
+            state.homes = [:]
+            profileLink = nil
+            home = nil
+            homeFetchedAt = nil
+        }
+        state.userId = user
+        store.save(state)
+    }
+
+    /// `childId` of the device is `serverId` on the server.
+    func link(_ childId: UUID, to serverId: UUID) {
+        let key = childId.uuidString.lowercased()
+        let link = ProfileLink(status: .linked, serverId: serverId, error: nil, updatedAt: now())
+        state.profiles[key] = link
+        if child?.id == childId { profileLink = link }
+        store.save(state)
+    }
+
+    func keepHome(_ data: HomeData, for childId: UUID) {
+        let fetched = now()
+        state.homes[childId.uuidString.lowercased()] = .init(data: data, fetchedAt: fetched)
+        store.save(state)
+        if child?.id == childId {
+            home = data
+            homeFetchedAt = fetched
+        }
+    }
+
+    func cancelRetry() {
+        retryTask?.cancel()
+        retryTask = nil
+    }
+
+    /// As on a first launch: a new install id, no user, nothing queued (nothing written: the
+    /// files were removed and are written again on the next change).
+    func resetState() {
+        state = SyncState()
+        queue = AttemptQueue()
+        child = nil
+        queuedCount = 0
+        home = nil
+        homeFetchedAt = nil
+        profileLink = nil
+        phase = transport == nil ? .off : .idle
     }
 
     private func fail(_ reason: String) {

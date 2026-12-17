@@ -9882,6 +9882,2148 @@
           }
         }
       }
+    },
+    "account.add.adding" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adding the profile…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang thêm hồ sơ…"
+          }
+        }
+      }
+    },
+    "account.add.avatar_taken" : {
+      "comment" : "SK-182 · Avatar mờ, chỉ VoiceOver và chú thích (Q4)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already used by another profile"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ khác đang dùng hình này"
+          }
+        }
+      }
+    },
+    "account.add.back_to_list" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Add profile: after profile_limit (canvas).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to the list"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Về danh sách"
+          }
+        }
+      }
+    },
+    "account.add.failed" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The profile could not be added. Please try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa thêm được hồ sơ. Bố mẹ thử lại nhé."
+          }
+        }
+      }
+    },
+    "account.add.limit" : {
+      "comment" : "SK-182 · Khi server trả `profile_limit`",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No more room for profiles on this account."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tài khoản này đã đủ số hồ sơ."
+          }
+        }
+      }
+    },
+    "account.add.need_account.action" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign up"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng ký"
+          }
+        }
+      }
+    },
+    "account.add.need_account.body" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign up with your email. It is free. Your first profile stays as it is."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ đăng ký bằng email, miễn phí. Hồ sơ đầu tiên vẫn giữ nguyên."
+          }
+        }
+      }
+    },
+    "account.add.need_account.title" : {
+      "comment" : "SK-182 · Khách bấm Thêm (A2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A second profile needs an account"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muốn thêm hồ sơ thứ hai, bố mẹ cần có tài khoản"
+          }
+        }
+      }
+    },
+    "account.add.offline" : {
+      "comment" : "SK-182 · A12",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adding a profile needs internet. Connect and try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm hồ sơ cần có mạng. Bố mẹ kết nối mạng rồi thử lại nhé."
+          }
+        }
+      }
+    },
+    "account.add.title" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add a profile"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm hồ sơ cho bé"
+          }
+        }
+      }
+    },
+    "account.email.label" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email"
+          }
+        }
+      }
+    },
+    "account.free" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Parents corner: tag next to the email (canvas).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Free"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Miễn phí"
+          }
+        }
+      }
+    },
+    "account.guest.line" : {
+      "comment" : "SK-182 · Không ép; không \"mất hết\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign up to keep your child's progress and add a second profile."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng ký để giữ tiến độ học của bé và thêm hồ sơ thứ hai."
+          }
+        }
+      }
+    },
+    "account.guest.signin" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng nhập"
+          }
+        }
+      }
+    },
+    "account.guest.signup" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign up"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng ký"
+          }
+        }
+      }
+    },
+    "account.guest.title" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Parents corner: guest card title (canvas).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guest mode"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chế độ khách"
+          }
+        }
+      }
+    },
+    "account.profiles.add" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add a profile"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm hồ sơ"
+          }
+        }
+      }
+    },
+    "account.profiles.count %lld %lld" : {
+      "comment" : "SK-182 · Đọc VI: \"hai trên hai hồ sơ\"; số lấy từ `limit`, không ghi cứng",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld of %2$lld profiles"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld trên %2$lld hồ sơ"
+          }
+        }
+      }
+    },
+    "account.profiles.full" : {
+      "comment" : "SK-182 · Ticket ghi \"Đã đủ 2 hồ sơ\": dùng `%lld` để không ghi cứng, xem `account.profiles.full_n`",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All profiles are in use"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã đủ hồ sơ"
+          }
+        }
+      }
+    },
+    "account.profiles.full_n %lld" : {
+      "comment" : "SK-182 · A11",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All %lld profiles are in use"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã đủ %lld hồ sơ"
+          }
+        }
+      }
+    },
+    "account.profiles.title" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profiles"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ của bé"
+          }
+        }
+      }
+    },
+    "account.signout" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign out"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng xuất"
+          }
+        }
+      }
+    },
+    "account.signout.body" : {
+      "comment" : "SK-182 · Đúng vì dữ liệu bài đã gửi lên server Content-editor reviewed 17/12.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profiles and finished lessons will be removed from this device. They stay in your account. Saved words and unfinished lessons will be lost. You can sign in again any time."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các hồ sơ và bài đã học xong sẽ được gỡ khỏi máy này. Chúng vẫn còn trong tài khoản. Từ vựng đã nhớ và bài đang học dở sẽ mất. Bố mẹ đăng nhập lại lúc nào cũng được."
+          }
+        }
+      }
+    },
+    "account.signout.cancel" : {
+      "comment" : "SK-182 · Mặc định",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Huỷ"
+          }
+        }
+      }
+    },
+    "account.signout.confirm" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign out"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng xuất"
+          }
+        }
+      }
+    },
+    "account.signout.sending" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sending lessons…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang gửi các bài học…"
+          }
+        }
+      }
+    },
+    "account.signout.title" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign out?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng xuất khỏi tài khoản?"
+          }
+        }
+      }
+    },
+    "account.signout.unsent.anyway" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign out anyway"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vẫn đăng xuất"
+          }
+        }
+      }
+    },
+    "account.signout.unsent.body" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "They need internet. If you sign out now, these lessons will be lost."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các bài này cần có mạng để gửi. Nếu đăng xuất bây giờ, các bài này sẽ mất."
+          }
+        }
+      }
+    },
+    "account.signout.unsent.title %lld" : {
+      "comment" : "SK-182 · `[1]`/`[n]`",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lesson is not sent yet"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lessons are not sent yet"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Còn %lld bài chưa gửi đi"
+          }
+        }
+      }
+    },
+    "account.signout.unsent.wait" : {
+      "comment" : "SK-182 · Nút mặc định",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wait"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chờ"
+          }
+        }
+      }
+    },
+    "account.sync.note" : {
+      "comment" : "SK-182 · Chỉ nói bài; không \"mọi thứ\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lessons your child finishes are saved to this account."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các bài bé học xong được lưu vào tài khoản này."
+          }
+        }
+      }
+    },
+    "account.title" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Account"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tài khoản"
+          }
+        }
+      }
+    },
+    "auth.code.boxes_a11y %lld" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Code: VoiceOver value of the six boxes (designer spec). Content-editor reviewed 17/12.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "6-digit code, %lld digits entered"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mã sáu số, đã nhập %lld số"
+          }
+        }
+      }
+    },
+    "auth.code.change_email" : {
+      "comment" : "SK-182 · Không mất gì đã nhập ở bước trước",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a different email"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dùng email khác"
+          }
+        }
+      }
+    },
+    "auth.code.confirm" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirm"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xác nhận"
+          }
+        }
+      }
+    },
+    "auth.code.expired" : {
+      "comment" : "SK-182 · Mã hết hạn; hiện nút gửi lại",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This code has expired. Send a new code."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mã này đã hết hạn. Bố mẹ gửi mã mới nhé."
+          }
+        }
+      }
+    },
+    "auth.code.label" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "6-digit code"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mã sáu số"
+          }
+        }
+      }
+    },
+    "auth.code.resend" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send a new code"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi mã mới"
+          }
+        }
+      }
+    },
+    "auth.code.resend_wait %lld" : {
+      "comment" : "SK-182 · Đếm ngược 60 giây",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send a new code in %lld s"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi mã mới sau %lld giây"
+          }
+        }
+      }
+    },
+    "auth.code.retry" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Code / add profile: retry after no internet (canvas).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try again"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thử lại"
+          }
+        }
+      }
+    },
+    "auth.code.sent %@" : {
+      "comment" : "SK-182 · Gợi ý thêm: xem cả thư rác",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We sent a code to %@. It may take a minute."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chúng tôi đã gửi mã tới %@. Có thể mất một phút."
+          }
+        }
+      }
+    },
+    "auth.code.spam_hint" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not there? Look in your spam folder."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa thấy? Bố mẹ xem cả thư rác nhé."
+          }
+        }
+      }
+    },
+    "auth.code.title" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter the 6-digit code"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập mã sáu số"
+          }
+        }
+      }
+    },
+    "auth.code.wrong" : {
+      "comment" : "SK-182 · Mã sai",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This code is not right. Check it and try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mã này chưa đúng. Bố mẹ kiểm tra rồi nhập lại nhé."
+          }
+        }
+      }
+    },
+    "auth.done.body" : {
+      "comment" : "SK-182 · Đúng với đường đăng ký từ khách (hồ sơ và tiến độ bài đi theo)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your child's profile and lessons are saved to this account."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ và các bài học của bé đã gắn với tài khoản này."
+          }
+        }
+      }
+    },
+    "auth.done.button" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếp tục"
+          }
+        }
+      }
+    },
+    "auth.done.title" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You are signed in"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã đăng nhập xong"
+          }
+        }
+      }
+    },
+    "auth.email.invalid" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This email does not look right. Please check it."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email này chưa đúng dạng. Bố mẹ kiểm tra lại nhé."
+          }
+        }
+      }
+    },
+    "auth.email.label" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parent's email"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email của bố mẹ"
+          }
+        }
+      }
+    },
+    "auth.email.privacy" : {
+      "comment" : "SK-182 · Bỏ phần trong ngoặc vuông khi đưa vào catalog sau khi Duy duyệt; trong lúc chờ, giữ ở `comment` [CẦN DUY DUYỆT pháp lý] (draft kept until approved)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We use your email only to sign you in and keep your child's progress. No ads."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email chỉ dùng để bố mẹ đăng nhập và giữ tiến độ của bé. Không gửi quảng cáo."
+          }
+        }
+      }
+    },
+    "auth.email.prompt" : {
+      "comment" : "SK-182 · Placeholder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "name@example.com"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ten@example.com"
+          }
+        }
+      }
+    },
+    "auth.email.send" : {
+      "comment" : "SK-182 · Nút chính",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send code"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi mã"
+          }
+        }
+      }
+    },
+    "auth.email.sending" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Email: the send button while sending (canvas).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sending…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang gửi…"
+          }
+        }
+      }
+    },
+    "auth.error.generic" : {
+      "comment" : "SK-182 · Lỗi không rõ, không hiện mã lỗi",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Something went wrong. Please try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Có lỗi xảy ra. Bố mẹ thử lại nhé."
+          }
+        }
+      }
+    },
+    "auth.error.offline" : {
+      "comment" : "SK-182 · Không xoá email đã nhập",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No internet. Connect and try again. Your email is still here."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có mạng. Bố mẹ kết nối mạng rồi thử lại nhé. Email vẫn còn đó."
+          }
+        }
+      }
+    },
+    "auth.error.too_many" : {
+      "comment" : "SK-182 · Gửi quá nhiều / nhập sai nhiều",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too many tries. Please wait a few minutes."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã thử quá nhiều lần. Bố mẹ chờ vài phút rồi thử lại nhé."
+          }
+        }
+      }
+    },
+    "auth.exists.action" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng nhập"
+          }
+        }
+      }
+    },
+    "auth.exists.body" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in instead to get your profiles."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ hãy đăng nhập để lấy lại các hồ sơ."
+          }
+        }
+      }
+    },
+    "auth.exists.title" : {
+      "comment" : "SK-182 · Khi đăng ký",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This email already has an account"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email này đã có tài khoản"
+          }
+        }
+      }
+    },
+    "auth.guest.card %@ %lld" : {
+      "comment" : "SK-182 · Sign-up: the guest profile that is kept (canvas Account-Email); EN plural by lessons. Content-editor reviewed 17/12.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %#@lessons@"
+          },
+          "substitutions" : {
+            "lessons" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lesson done"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lessons done"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$lld bài đã học"
+          }
+        }
+      }
+    },
+    "auth.guestwarn.body_empty %@" : {
+      "comment" : "SK-182 · Không cần xác nhận lần hai",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If you sign in, the profile \"%@\" will be removed from this device. It has no lessons yet."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nếu đăng nhập, hồ sơ \"%@\" sẽ bị gỡ khỏi máy này. Hồ sơ chưa có bài học nào."
+          }
+        }
+      }
+    },
+    "auth.guestwarn.body_lessons %@ %lld" : {
+      "comment" : "SK-182 · `[1]` lesson / `[n]` lessons",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If you sign in, \"%1$@\" and %#@lessons@ will no longer be on this device."
+          },
+          "substitutions" : {
+            "lessons" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lesson"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lessons"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nếu đăng nhập, hồ sơ \"%1$@\" và %2$lld bài đã học sẽ không còn trên máy này."
+          }
+        }
+      }
+    },
+    "auth.guestwarn.cancel" : {
+      "comment" : "SK-182 · Nút mặc định, nổi bật",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Huỷ"
+          }
+        }
+      }
+    },
+    "auth.guestwarn.confirm.body %@ %lld" : {
+      "comment" : "SK-182 · `[1]`/`[n]` như trên",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"%1$@\" and %#@lessons@ will be removed from this device. This cannot be undone."
+          },
+          "substitutions" : {
+            "lessons" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lesson"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lessons"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ \"%1$@\" và %2$lld bài đã học sẽ bị gỡ khỏi máy này. Không khôi phục lại được."
+          }
+        }
+      }
+    },
+    "auth.guestwarn.confirm.no" : {
+      "comment" : "SK-182 · Mặc định",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Huỷ"
+          }
+        }
+      }
+    },
+    "auth.guestwarn.confirm.title" : {
+      "comment" : "SK-182 · Bước hai (chỉ khi có bài)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Are you sure?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ chắc chưa?"
+          }
+        }
+      }
+    },
+    "auth.guestwarn.confirm.yes" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yes, sign in"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đúng, đăng nhập"
+          }
+        }
+      }
+    },
+    "auth.guestwarn.continue" : {
+      "comment" : "SK-182 · Nút phụ, không đỏ chói",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in anyway"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vẫn đăng nhập"
+          }
+        }
+      }
+    },
+    "auth.guestwarn.keep" : {
+      "comment" : "SK-182 · Lối sang đường đăng ký (dùng email khác)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save this profile to an account instead"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng ký để giữ hồ sơ này"
+          }
+        }
+      }
+    },
+    "auth.guestwarn.title" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This device has a profile that is not saved to an account"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy này đang có một hồ sơ chưa gắn với tài khoản"
+          }
+        }
+      }
+    },
+    "auth.loading_profiles" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getting your profiles…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang lấy các hồ sơ…"
+          }
+        }
+      }
+    },
+    "auth.missing.action" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign up"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng ký"
+          }
+        }
+      }
+    },
+    "auth.missing.body" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check the email, or sign up to save your child's progress."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ kiểm tra lại email, hoặc đăng ký để giữ tiến độ của bé."
+          }
+        }
+      }
+    },
+    "auth.missing.title" : {
+      "comment" : "SK-182 · Khi đăng nhập",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No account with this email"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có tài khoản với email này"
+          }
+        }
+      }
+    },
+    "auth.newdevice.note" : {
+      "comment" : "SK-182 · Shown after signing in on another device; follows the I10 table (saved words do not move). Content-editor reviewed 17/12.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lessons your child finished will appear. Saved words stay on the old device."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các bài bé đã học sẽ hiện ra. Từ vựng đã nhớ vẫn ở trên máy cũ."
+          }
+        }
+      }
+    },
+    "auth.signin.body" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter the email you signed up with. We will send you a 6-digit code."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập email bố mẹ đã đăng ký. Chúng tôi sẽ gửi một mã sáu số."
+          }
+        }
+      }
+    },
+    "auth.signin.no_account" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Sign-in: next to the Sign up link (canvas).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No account yet?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có tài khoản?"
+          }
+        }
+      }
+    },
+    "auth.signin.title" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng nhập"
+          }
+        }
+      }
+    },
+    "auth.signup.body" : {
+      "comment" : "SK-182 · Không ép; có nút \"Để sau\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign up with your email. It is free. You can then add a second profile."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ đăng ký bằng email, miễn phí. Sau đó có thể thêm hồ sơ thứ hai."
+          }
+        }
+      }
+    },
+    "auth.signup.has_account" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Sign-up: next to the Sign in link (canvas).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already have an account?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã có tài khoản?"
+          }
+        }
+      }
+    },
+    "auth.signup.keeps" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Sign-up: under the guest profile card (canvas).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profile and progress stay as they are"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ và tiến độ được giữ nguyên"
+          }
+        }
+      }
+    },
+    "auth.signup.later" : {
+      "comment" : "SK-182 · Đóng màn, về chỗ cũ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not now"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để sau"
+          }
+        }
+      }
+    },
+    "auth.signup.title" : {
+      "comment" : "SK-182 · Tiêu đề màn đăng ký",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save your child's progress"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giữ tiến độ học của bé"
+          }
+        }
+      }
+    },
+    "gate.answer.label" : {
+      "comment" : "SK-182 · Nhãn ô nhập",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Answer"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kết quả"
+          }
+        }
+      }
+    },
+    "gate.cancel" : {
+      "comment" : "SK-182",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quay lại"
+          }
+        }
+      }
+    },
+    "gate.child_hint" : {
+      "comment" : "SK-182 · K+voice: bé chạm nhầm vào lối của bố mẹ. Câu đọc to số 4",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ask a grown-up to help."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhờ bố mẹ giúp em nhé."
+          }
+        }
+      }
+    },
+    "gate.confirm" : {
+      "comment" : "SK-182 · Canvas",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirm"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xác nhận"
+          }
+        }
+      }
+    },
+    "gate.problem_a11y %lld %lld" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Gate: VoiceOver reading of the sum.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What is %1$lld times %2$lld?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld nhân %2$lld bằng mấy?"
+          }
+        }
+      }
+    },
+    "gate.purpose.add" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Gate: purpose line.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To add a profile."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để thêm hồ sơ cho bé."
+          }
+        }
+      }
+    },
+    "gate.purpose.parent" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Gate: purpose line.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To open the parents' corner."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để vào Góc phụ huynh."
+          }
+        }
+      }
+    },
+    "gate.purpose.signin" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Gate: purpose line.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To sign in."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để đăng nhập."
+          }
+        }
+      }
+    },
+    "gate.purpose.signup" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Gate: what the gate opens (canvas Account-Gate).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To create an account."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để đăng ký tài khoản."
+          }
+        }
+      }
+    },
+    "gate.subtitle" : {
+      "comment" : "SK-182 · Canvas",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solve this to continue."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập kết quả để tiếp tục."
+          }
+        }
+      }
+    },
+    "gate.title" : {
+      "comment" : "SK-182 · Canvas",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For grown-ups"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dành cho bố mẹ"
+          }
+        }
+      }
+    },
+    "gate.wrong" : {
+      "comment" : "SK-182 · Canvas",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not right. Try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa đúng, thử lại nhé."
+          }
+        }
+      }
+    },
+    "parent.chip" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Chip at the top of grown-up screens.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For grown-ups"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dành cho bố mẹ"
+          }
+        }
+      }
+    },
+    "parent.subtitle" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Parents corner caption (canvas Account-Parent).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Account and profiles"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tài khoản và hồ sơ"
+          }
+        }
+      }
+    },
+    "parent.title" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Parents corner title and its entry on Who is learning (D1).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parents' corner"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Góc phụ huynh"
+          }
+        }
+      }
+    },
+    "welcome.signin.button" : {
+      "comment" : "SK-182 · P, nút chữ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng nhập"
+          }
+        }
+      }
+    },
+    "welcome.signin.prompt" : {
+      "comment" : "SK-182 · P, chữ nhỏ cạnh nút",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already have an account?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã có tài khoản?"
+          }
+        }
+      }
+    },
+    "who.add" : {
+      "comment" : "SK-182 · P: ô Thêm; bé chạm thì ra cổng. Không có chữ Premium",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add profile"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm hồ sơ"
+          }
+        }
+      }
+    },
+    "who.add.a11y" : {
+      "comment" : "SK-182 · VoiceOver",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add a profile. For grown-ups."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm hồ sơ. Dành cho bố mẹ."
+          }
+        }
+      }
+    },
+    "who.add.needs_account" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Who is learning: tag on the Add tile for a guest (canvas).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Needs an account"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cần tài khoản"
+          }
+        }
+      }
+    },
+    "who.back" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Who is learning: back to Home.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quay lại"
+          }
+        }
+      }
+    },
+    "who.full" : {
+      "comment" : "SK-182 · Chỉ hiện nếu cần chữ thay ô Thêm; mặc định ẩn ô Thêm",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Both profiles are in use"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cả hai hồ sơ đã có người dùng"
+          }
+        }
+      }
+    },
+    "who.hint.explorer" : {
+      "comment" : "SK-182 · K+voice, nằm trong câu đọc số 1 (đọc liền hai câu)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap your picture."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chạm vào hình của em."
+          }
+        }
+      }
+    },
+    "who.profile.a11y %@ %lld" : {
+      "comment" : "SK-182 · VoiceOver; nói tên, không chỉ avatar",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, grade %2$lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, lớp %2$lld"
+          }
+        }
+      }
+    },
+    "who.room_left %lld" : {
+      "comment" : "SK-182 (ios-dev, from the canvas; for content-editor review) · Who is learning: under the count chip (canvas). Number from the server limit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Room for %lld more profile."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Room for %lld more profiles."
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Còn chỗ cho %lld hồ sơ nữa."
+          }
+        }
+      }
+    },
+    "who.title.discoverer" : {
+      "comment" : "SK-182 · K+voice, Discoverer; số 2 (canvas màn 3) ios-dev: wording adjusted, see ticket I11.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Who's learning today?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hôm nay ai học nào?"
+          }
+        }
+      }
+    },
+    "who.title.explorer" : {
+      "comment" : "SK-182 · K+voice, Explorer 5–7; câu đọc to số 1 ios-dev: wording adjusted, see ticket I11.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Who is learning?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ai đang học nào?"
+          }
+        }
+      }
+    },
+    "who.title.scientist" : {
+      "comment" : "SK-182 · K+voice, Scientist; số 3",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Who is learning today? Pick a profile."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hôm nay ai học? Chọn hồ sơ của em."
+          }
+        }
+      }
+    },
+    "who.you_are" : {
+      "comment" : "SK-182 · Nhãn nhỏ trên hồ sơ đang dùng",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Learning now"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang học"
+          }
+        }
+      }
+    },
+    "home.switch_profile" : {
+      "comment" : "SK-182 (ios-dev; for content-editor review) · VoiceOver hint of Home's avatar: it opens Who is learning.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens the list of profiles."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở danh sách hồ sơ."
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

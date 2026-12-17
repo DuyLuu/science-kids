@@ -61,6 +61,36 @@
       "note": "Chữ chốt content-editor 30/11 (SK-084 mục \"content-editor 30/11 · câu Đúng/Sai\"), theo icon ngón cái lên/xuống Duy đổi 30/11. Phụ đề dưới câu Đúng/Sai đầu tiên của bài Explorer. Thay câu cũ nod/shake; ios-dev chép cùng chữ vào Localizable.xcstrings (app chỉ phát clip khi chữ trùng).",
       "en": "True? Tap the thumbs up. Not true? Tap the thumbs down.",
       "vi": "Đúng thì chạm ngón tay cái chỉ lên, sai thì chạm ngón tay cái chỉ xuống."
+    },
+    "who.title.explorer": {
+      "ticket": "SK-182",
+      "note": "Câu đọc to màn \"Ai đang học?\" / cổng phụ huynh; chữ chép từ Localizable.xcstrings (ios-dev), phải khớp từng ký tự.",
+      "en": "Who is learning?",
+      "vi": "Ai đang học nào?"
+    },
+    "who.hint.explorer": {
+      "ticket": "SK-182",
+      "note": "Câu đọc to màn \"Ai đang học?\" / cổng phụ huynh; chữ chép từ Localizable.xcstrings (ios-dev), phải khớp từng ký tự.",
+      "en": "Tap your picture.",
+      "vi": "Chạm vào hình của em."
+    },
+    "who.title.discoverer": {
+      "ticket": "SK-182",
+      "note": "Câu đọc to màn \"Ai đang học?\" / cổng phụ huynh; chữ chép từ Localizable.xcstrings (ios-dev), phải khớp từng ký tự.",
+      "en": "Who's learning today?",
+      "vi": "Hôm nay ai học nào?"
+    },
+    "who.title.scientist": {
+      "ticket": "SK-182",
+      "note": "Câu đọc to màn \"Ai đang học?\" / cổng phụ huynh; chữ chép từ Localizable.xcstrings (ios-dev), phải khớp từng ký tự.",
+      "en": "Who is learning today? Pick a profile.",
+      "vi": "Hôm nay ai học? Chọn hồ sơ của em."
+    },
+    "gate.child_hint": {
+      "ticket": "SK-182",
+      "note": "Câu đọc to màn \"Ai đang học?\" / cổng phụ huynh; chữ chép từ Localizable.xcstrings (ios-dev), phải khớp từng ký tự.",
+      "en": "Ask a grown-up to help.",
+      "vi": "Nhờ bố mẹ giúp em nhé."
     }
   }
 }

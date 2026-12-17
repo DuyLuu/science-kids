@@ -141,7 +141,7 @@ public struct ChildProfile: Codable, Hashable, Sendable, Identifiable {
 
     /// ISO 8601 with a `Z` or `±hh:mm` offset, with or without milliseconds (a server timestamp
     /// may carry them). A local formatter per call: `ISO8601DateFormatter` is not `Sendable`.
-    static func parseTimestamp(_ string: String) -> Date? {
+    public static func parseTimestamp(_ string: String) -> Date? {
         let formatter = ISO8601DateFormatter()
         formatter.formatOptions = [.withInternetDateTime]
         if let date = formatter.date(from: string) { return date }

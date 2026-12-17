@@ -72,9 +72,9 @@ import UIKit
 
 @MainActor
 @Suite struct AppModelTests {
-    static func tempStore() -> (ProfileStore, URL) {
+    static func tempStore() -> (ProfileLibraryStore, URL) {
         let dir = FileManager.default.temporaryDirectory.appendingPathComponent("AppModelTests-\(UUID().uuidString)")
-        return (ProfileStore(directory: dir), dir)
+        return (ProfileLibraryStore(directory: dir), dir)
     }
 
     static func minh() throws -> ChildProfile {
@@ -136,7 +136,7 @@ import UIKit
         #expect(made.ageGroup == .discoverer)
         #expect(made.languageMode == .bilingual)
         #expect(made.voiceMode == .both)
-        #expect(try store.load() == made, "saved, so a relaunch opens Home")
+        #expect(try store.load().active == made, "saved, so a relaunch opens Home")
 
         let relaunched = AppModel(store: store, library: .empty)
         #expect(!relaunched.makeTestProfileIfNone(languageMode: .enFirst))

@@ -62,6 +62,43 @@ AS $$
   SELECT c.value FROM public.app_config AS c WHERE c.key = 'rules.' || p_age_group
 $$;
 
+-- Guest or parent account, read from auth.users (not from the JWT claim, which stays stale until the
+-- token is refreshed after the email is linked). An unknown user counts as a guest (strictest).
+CREATE FUNCTION public.is_guest_user(p_user_id uuid)
+RETURNS boolean
+LANGUAGE sql
+STABLE
+SECURITY DEFINER
+SET search_path = ''
+AS $$
+  SELECT COALESCE((SELECT u.is_anonymous FROM auth.users AS u WHERE u.id = p_user_id), true)
+$$;
+
+-- Active-profile limit of a user: app_config 'profile_limits' = {"guest": 1, "parent": 2} (SK-182).
+-- A missing key, a missing field or a value that is not a whole number from 1 to 20 falls back to the
+-- defaults guest 1, parent 2.
+CREATE FUNCTION public.profile_limit_for(p_user_id uuid)
+RETURNS integer
+LANGUAGE plpgsql
+STABLE
+SECURITY DEFINER
+SET search_path = ''
+AS $$
+DECLARE
+  c_default_guest constant integer := 1;
+  c_default_parent constant integer := 2;
+  v_guest boolean := public.is_guest_user(p_user_id);
+  v_field text := CASE WHEN v_guest THEN 'guest' ELSE 'parent' END;
+  v_value jsonb;
+BEGIN
+  SELECT c.value -> v_field INTO v_value FROM public.app_config AS c WHERE c.key = 'profile_limits';
+  IF v_value IS NOT NULL AND jsonb_typeof(v_value) = 'number' AND (v_value #>> '{}') ~ '^([1-9]|1[0-9]|20)$' THEN
+    RETURN (v_value #>> '{}')::integer;
+  END IF;
+  RETURN CASE WHEN v_guest THEN c_default_guest ELSE c_default_parent END;
+END;
+$$;
+
 CREATE FUNCTION public.child_profile_json(p_profile public.child_profiles)
 RETURNS jsonb
 LANGUAGE sql
@@ -383,7 +420,9 @@ REVOKE ALL ON FUNCTION
   public.lesson_progress_json(public.lesson_progress),
   public.refresh_lesson_progress(uuid, uuid, jsonb),
   public.refresh_activity_day(uuid, date), -- [optional]
-  public.store_attempt(uuid, jsonb, integer)
+  public.store_attempt(uuid, jsonb, integer),
+  public.is_guest_user(uuid),
+  public.profile_limit_for(uuid)
   FROM PUBLIC, anon, authenticated;
 GRANT EXECUTE ON FUNCTION
   public.rpc_ok(jsonb),
@@ -395,5 +434,7 @@ GRANT EXECUTE ON FUNCTION
   public.lesson_progress_json(public.lesson_progress),
   public.refresh_lesson_progress(uuid, uuid, jsonb),
   public.refresh_activity_day(uuid, date), -- [optional]
-  public.store_attempt(uuid, jsonb, integer)
+  public.store_attempt(uuid, jsonb, integer),
+  public.is_guest_user(uuid),
+  public.profile_limit_for(uuid)
   TO service_role;

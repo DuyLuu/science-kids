@@ -66,7 +66,7 @@ let package = Package(
         // SK-119: real clips (Opus `.caf`, AAC `.m4a`) decoded by the app's player class.
         .testTarget(name: "AudioKitTests", dependencies: ["AudioKit"], resources: [.copy("Fixtures")]),
         .testTarget(name: "ProfilesTests", dependencies: ["Profiles"]),
-        .testTarget(name: "SyncTests", dependencies: ["Sync", "Profiles"]),
+        .testTarget(name: "SyncTests", dependencies: ["Sync", "Profiles", .product(name: "Auth", package: "supabase-swift")]),
     ]
 )
 

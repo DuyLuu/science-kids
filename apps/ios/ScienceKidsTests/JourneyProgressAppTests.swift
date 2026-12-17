@@ -81,10 +81,10 @@ import Testing
     @Test func appModelReadsTheChildsLessons() throws {
         let dir = FileManager.default.temporaryDirectory.appendingPathComponent("JourneyProgressAppTests-\(UUID().uuidString)")
         defer { try? FileManager.default.removeItem(at: dir) }
-        let store = ProfileStore(directory: dir)
+        let store = ProfileLibraryStore(directory: dir)
         let attempts = AttemptStore(directory: dir.appendingPathComponent("lessons"))
         let profile = try AppModelTests.minh()
-        try store.save(profile)
+        try store.save(ProfileLibrary(profiles: [profile]))
         let fixtures = BundledContentTests.fixturesOnTheSyllabus()
         let model = AppModel(store: store, library: fixtures.library, syllabus: fixtures.syllabus, attempts: attempts)
 

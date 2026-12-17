@@ -6,6 +6,8 @@ import SwiftUI
 struct WelcomeScreen: View {
     @Bindable var model: OnboardingModel
     let onNext: () -> Void
+    /// SK-182: "Đã có tài khoản? Đăng nhập" under Tiếp (canvas); `nil` when accounts are off.
+    var onSignIn: (() -> Void)?
     @Environment(\.layoutMetrics) private var metrics
 
     var body: some View {
@@ -92,8 +94,11 @@ struct WelcomeScreen: View {
 
     /// "Tiếp": across the phone frame; 360 at the bottom right on iPad.
     @ViewBuilder private var nextBar: some View {
-        let button = TwoLayerButton("welcome.next", icon: .arrowForward, action: onNext)
-            .accessibilityIdentifier("welcome.next")
+        let button = VStack(spacing: Tokens.Space.s2) {
+            TwoLayerButton("welcome.next", icon: .arrowForward, action: onNext)
+                .accessibilityIdentifier("welcome.next")
+            if let onSignIn { signInLink(onSignIn) }
+        }
         if metrics.ipadZones != nil {
             button
                 .frame(maxWidth: Tokens.Layout.Ipad.primaryButtonWidth)
@@ -110,6 +115,21 @@ struct WelcomeScreen: View {
                 .background(Tokens.Role.bgScreen)
                 .alignedToPaperFrame()
         }
+    }
+
+    /// One link (not two pieces): "Đã có tài khoản? **Đăng nhập**", 48 tall.
+    private func signInLink(_ action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            (Text("welcome.signin.prompt").foregroundStyle(Tokens.Role.textSecondary)
+                + Text(verbatim: " ")
+                + Text("welcome.signin.button").foregroundStyle(Tokens.Role.textAccent).underline())
+                .typography(Tokens.Typography.bodyStrong)
+                .multilineTextAlignment(.center)
+                .frame(maxWidth: .infinity, minHeight: AccountMetrics.parentTarget)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.paperPress)
+        .accessibilityIdentifier("welcome.signin")
     }
 
     private var header: some View {

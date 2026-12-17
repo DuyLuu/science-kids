@@ -188,7 +188,7 @@ private struct IPadHomeSidebar: View {
         GeometryReader { proxy in
             ScrollView(.vertical) {
                 VStack(alignment: .leading, spacing: ScreenMetrics.ipadSidebarGap) {
-                    HomeGreeting(profile: profile, avatarSize: ScreenMetrics.ipadAvatar)
+                    HomeGreeting(profile: profile, avatarSize: ScreenMetrics.ipadAvatar, onAvatar: app.canPickProfile ? { app.showProfilePicker() } : nil)
                         .reveal(order: 0)
                     HStack(spacing: Tokens.Space.s10) {
                         HomeChips(app: app, profile: profile)
@@ -426,7 +426,7 @@ private struct HomeHeader: View {
 
     var body: some View {
         HStack(spacing: Tokens.Space.s10) {
-            HomeGreeting(profile: profile, avatarSize: avatarSize)
+            HomeGreeting(profile: profile, avatarSize: avatarSize, onAvatar: app.canPickProfile ? { app.showProfilePicker() } : nil)
                 .frame(maxWidth: .infinity, alignment: .leading)
             HomeChips(app: app, profile: profile)
             // SK-042: Cài đặt (language of the profile).
@@ -440,14 +440,28 @@ private struct HomeHeader: View {
 private struct HomeGreeting: View {
     let profile: ChildProfile
     let avatarSize: CGFloat
+    /// SK-182: the avatar opens "Ai đang học?" (switch profile, no gate) when accounts are on.
+    var onAvatar: (() -> Void)?
 
     var body: some View {
         HStack(spacing: Tokens.Space.s10) {
-            AvatarArt(
-                avatar: .of(profile.avatar),
-                size: avatarSize,
-                accessibilityLabel: Text("home.avatar_a11y \(profile.displayName)")
-            )
+            if let onAvatar {
+                Button(action: onAvatar) {
+                    AvatarArt(avatar: .of(profile.avatar), size: avatarSize)
+                        .frame(minWidth: Tokens.AgeGroup.discoverer.touchTarget, minHeight: Tokens.AgeGroup.discoverer.touchTarget)
+                        .contentShape(Rectangle())
+                }
+                .buttonStyle(.paperPress)
+                .accessibilityLabel(Text("home.avatar_a11y \(profile.displayName)"))
+                .accessibilityHint(Text("home.switch_profile"))
+                .accessibilityIdentifier("home.avatar")
+            } else {
+                AvatarArt(
+                    avatar: .of(profile.avatar),
+                    size: avatarSize,
+                    accessibilityLabel: Text("home.avatar_a11y \(profile.displayName)")
+                )
+            }
             VStack(alignment: .leading, spacing: 1) {
                 Text("home.greeting \(profile.displayName)")
                     .typography(Tokens.Typography.title)

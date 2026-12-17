@@ -5,8 +5,8 @@
 -- =============================================================================================
 
 -- Creates the child profile of the signed-in user (guest or parent).
--- Free or guest accounts have at most 1 active profile (prd.md section 6); Premium raises the limit
--- in a later migration, together with billing_entitlements.
+-- The limit of active profiles comes from app_config 'profile_limits' (profile_limit_for, SK-182):
+-- a guest (anonymous user) 1, a signed-in parent account 2; Premium changes it later.
 -- p_id (optional): the id the app already gave the profile. With it the call is idempotent: the same
 -- p_id again returns the stored profile with created = false, so a lost response can be retried.
 CREATE FUNCTION public.create_child_profile(
@@ -24,7 +24,7 @@ SECURITY DEFINER
 SET search_path = ''
 AS $$
 DECLARE
-  c_max_active_profiles constant integer := 1;
+  v_max_active_profiles integer;
   v_uid uuid := auth.uid();
   v_name text;
   v_age_group text;
@@ -70,11 +70,12 @@ BEGIN
     END IF;
   END IF;
 
+  v_max_active_profiles := public.profile_limit_for(v_uid);
   SELECT count(*)::integer INTO v_active
   FROM public.child_profiles AS c
   WHERE c.owner_id = v_uid AND c.archived_at IS NULL;
-  IF v_active >= c_max_active_profiles THEN
-    RETURN public.rpc_error('profile_limit', 'this account already has its active profile');
+  IF v_active >= v_max_active_profiles THEN
+    RETURN public.rpc_error('profile_limit', format('this account already has %s active profile(s), its limit', v_active));
   END IF;
 
   INSERT INTO public.child_profiles (id, owner_id, display_name, avatar, grade, age_group, language_mode, voice_mode, timezone)
@@ -270,15 +271,45 @@ BEGIN
 END;
 $$;
 
+-- Active profiles of the signed-in account, oldest first, and the account's limit (SK-182).
+-- data: {is_guest, limit, profiles: [child_profile_json ...]}; archived profiles are left out.
+-- The app reads `limit` instead of hard-coding it; a second device lists the profiles after sign-in.
+CREATE FUNCTION public.list_child_profiles()
+RETURNS jsonb
+LANGUAGE plpgsql
+STABLE
+SECURITY DEFINER
+SET search_path = ''
+AS $$
+DECLARE
+  v_uid uuid := auth.uid();
+BEGIN
+  IF v_uid IS NULL THEN
+    RETURN public.rpc_error('not_authenticated', 'sign in first (an anonymous session is enough)');
+  END IF;
+  RETURN public.rpc_ok(jsonb_build_object(
+    'is_guest', public.is_guest_user(v_uid),
+    'limit', public.profile_limit_for(v_uid),
+    'profiles', COALESCE((
+      SELECT jsonb_agg(public.child_profile_json(c) ORDER BY c.created_at, c.id)
+      FROM public.child_profiles AS c
+      WHERE c.owner_id = v_uid AND c.archived_at IS NULL
+    ), '[]'::jsonb)
+  ));
+END;
+$$;
+
 -- New functions are executable by PUBLIC, and Supabase adds anon and authenticated by default:
 -- revoke everything, then grant the three RPCs to signed-in users (guests included) only.
 REVOKE ALL ON FUNCTION
   public.create_child_profile(text, text, integer, text, text, text, uuid),
   public.submit_attempts(jsonb),
-  public.get_home(uuid)
+  public.get_home(uuid),
+  public.list_child_profiles()
   FROM PUBLIC, anon, authenticated;
 GRANT EXECUTE ON FUNCTION
   public.create_child_profile(text, text, integer, text, text, text, uuid),
   public.submit_attempts(jsonb),
-  public.get_home(uuid)
+  public.get_home(uuid),
+  public.list_child_profiles()
   TO authenticated, service_role;

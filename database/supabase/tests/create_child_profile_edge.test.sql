@@ -2,7 +2,7 @@
 -- parent account, p_id and archived profiles, the per-account lock, cascade delete.
 -- Every user and row is made by this file inside the transaction that db-apply rolls back.
 
-SELECT plan(44);
+SELECT plan(45);
 
 -- Calls create_child_profile for a fresh guest with a name and returns the error_code, or 'ok'.
 CREATE FUNCTION pg_temp.cp_name(p_name text) RETURNS text LANGUAGE sql AS $$
@@ -103,16 +103,21 @@ SELECT is(
   'the valid call after a failed one still creates the profile'
 );
 
--- 6. A parent account (not anonymous) is limited to 1 profile until Premium exists.
+-- 6. A parent account (not anonymous) may have 2 profiles (SK-182; limits in app_config 'profile_limits').
 SELECT is(
   (SELECT pg_temp.rpc(parent, $$SELECT public.create_child_profile('Lan', 'ga', 2, 'bilingual', 'both', 'UTC')$$) -> 'success' FROM t),
   'true'::jsonb,
   'parent account creates the first profile'
 );
 SELECT is(
-  (SELECT pg_temp.rpc(parent, $$SELECT public.create_child_profile('Su', 'meo', 2, 'bilingual', 'both', 'UTC')$$) ->> 'error_code' FROM t),
+  (SELECT pg_temp.rpc(parent, $$SELECT public.create_child_profile('Su', 'meo', 2, 'bilingual', 'both', 'UTC')$$) -> 'success' FROM t),
+  'true'::jsonb,
+  'parent account: second profile is allowed (limit 2)'
+);
+SELECT is(
+  (SELECT pg_temp.rpc(parent, $$SELECT public.create_child_profile('Bo', 'cao', 2, 'bilingual', 'both', 'UTC')$$) ->> 'error_code' FROM t),
   'profile_limit',
-  'parent account without Premium: second profile -> profile_limit'
+  'parent account: third profile -> profile_limit'
 );
 
 -- 7. p_id and archived profiles.

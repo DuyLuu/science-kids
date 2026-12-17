@@ -7,6 +7,12 @@ enum AppFeatures {
     /// back to `true` with the paywall; the tags then follow each topic's `is_free` again.
     static let paidPlanEnabled = false
 
+    /// SK-182: the free parent account (email + 6-digit code) and a second child profile, in Debug
+    /// and Release. `false` makes the app as before SK-182: a guest with one profile, no sign-up,
+    /// sign-in, profile adding or sign-out (`AppModel.account` is `nil`). Kept so Duy can ship a
+    /// trial build before the privacy policy names the parent's email (ticket decision 11).
+    static let parentAccountsEnabled = true
+
     /// The world every screen takes its look from (`\.ageGroup`: corner radius, touch target):
     /// only the Discoverer canvas exists, and only Discoverer has written lessons. The profile
     /// screen tells the parents of other worlds that the child tries it (B18 #14). Home itself
