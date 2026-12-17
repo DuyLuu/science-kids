@@ -199,7 +199,7 @@ import UIKit
 
     /// SK-030: Home opens on the profile's own group; the chips show another one, kept while the
     /// child goes into a topic and back; a new profile starts on its own group again.
-    @Test func journeyGroupDefaultsToTheProfile() throws {
+    @Test func journeyGroupDefaultsToTheProfile() async throws {
         let (store, dir) = Self.tempStore()
         defer { try? FileManager.default.removeItem(at: dir) }
         let content = BundledContentTests.fixturesOnTheSyllabus()
@@ -217,7 +217,10 @@ import UIKit
         #expect(model.journeyTopic(key: "new-moving-earth")?.content == nil)
         model.goBack()
         #expect(model.shownGroup(for: minh) == .scientist)
+        // SK-182: a second profile goes through the server (`addProfile`); here the device's only
+        // profile leaves first (SK-183 `removeChildLocally`), then the new one is the first again.
         let an = try ChildProfile.create(displayName: "An", avatar: "ca", grade: 1, languageMode: .bilingual, voiceMode: .both)
+        await model.removeChildLocally(minh.id)
         try model.createProfile(an)
         #expect(model.shownGroup(for: an) == .explorer)
         #expect(model.journey(for: .explorer).count == 10, "SK-061")

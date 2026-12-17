@@ -22,8 +22,8 @@ WHERE n.nspname = 'public'
 
 SELECT is(
   (SELECT array_agg(relname::text ORDER BY relname) FROM app_tables),
-  ARRAY['activity_days', 'app_config', 'child_profiles', 'lesson_attempts', 'lesson_progress', 'quiz_answers'],
-  'schema public has exactly the 6 app tables'
+  ARRAY['activity_days', 'app_config', 'child_profiles', 'guest_merge_tickets', 'lesson_attempts', 'lesson_progress', 'quiz_answers'],
+  'schema public has exactly the 7 app tables (6 + guest_merge_tickets of SK-183)'
 );
 
 SELECT is(
@@ -48,9 +48,9 @@ SELECT is(
 
 SELECT is(
   (SELECT array_agg(relname::text ORDER BY relname) FROM app_tables
-   WHERE NOT has_table_privilege('authenticated', oid, 'SELECT')),
+   WHERE relname <> 'guest_merge_tickets' AND NOT has_table_privilege('authenticated', oid, 'SELECT')),
   NULL,
-  'authenticated can SELECT every table (RLS filters the rows)'
+  'authenticated can SELECT every table but guest_merge_tickets (RLS filters the rows; the tickets are server-only, SK-183)'
 );
 
 SELECT is(
@@ -71,9 +71,10 @@ SELECT is(
 
 SELECT is(
   (SELECT array_agg(relname::text ORDER BY relname) FROM app_tables AS t
-   WHERE NOT EXISTS (SELECT 1 FROM pg_catalog.pg_policies AS p WHERE p.schemaname = 'public' AND p.tablename = t.relname)),
+   WHERE t.relname <> 'guest_merge_tickets'
+     AND NOT EXISTS (SELECT 1 FROM pg_catalog.pg_policies AS p WHERE p.schemaname = 'public' AND p.tablename = t.relname)),
   NULL,
-  'every table has a policy'
+  'every table but guest_merge_tickets has a policy (that one is for the server only: RLS on, no policy, no client grant)'
 );
 
 SELECT is(
@@ -84,8 +85,9 @@ SELECT is(
 
 SELECT is(
   (SELECT array_agg(proname::text ORDER BY proname) FROM app_functions WHERE has_function_privilege('authenticated', oid, 'EXECUTE')),
-  ARRAY['create_child_profile', 'get_home', 'list_child_profiles', 'submit_attempts'],
-  'authenticated can execute the 4 RPCs and nothing else'
+  ARRAY['archive_child_profile', 'create_child_profile', 'create_merge_ticket', 'delete_child_profile', 'delete_my_account',
+        'get_home', 'list_child_profiles', 'merge_guest', 'restore_child_profile', 'submit_attempts'],
+  'authenticated can execute the 10 RPCs (4 + 6 of SK-183) and nothing else'
 );
 
 SELECT is(
@@ -97,8 +99,10 @@ SELECT is(
 
 SELECT is(
   (SELECT array_agg(proname::text ORDER BY proname) FROM app_functions WHERE prosecdef),
-  ARRAY['create_child_profile', 'get_home', 'is_guest_user', 'list_child_profiles', 'profile_limit_for', 'submit_attempts'],
-  'the 4 RPCs are SECURITY DEFINER; of the helpers only is_guest_user and profile_limit_for (they read auth.users)'
+  ARRAY['account_exists', 'archive_child_profile', 'create_child_profile', 'create_merge_ticket', 'delete_child_profile',
+        'delete_my_account', 'get_home', 'has_recent_email_otp', 'is_guest_user', 'list_child_profiles', 'merge_guest',
+        'profile_limit_for', 'restore_child_profile', 'submit_attempts'],
+  'the 10 RPCs are SECURITY DEFINER; of the helpers only account_exists, has_recent_email_otp, is_guest_user and profile_limit_for (they read auth.users or the JWT)'
 );
 
 SELECT is(

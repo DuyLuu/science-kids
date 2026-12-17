@@ -11015,230 +11015,6 @@
         }
       }
     },
-    "auth.guestwarn.body_empty %@" : {
-      "comment" : "SK-182 · Không cần xác nhận lần hai",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "If you sign in, the profile \"%@\" will be removed from this device. It has no lessons yet."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nếu đăng nhập, hồ sơ \"%@\" sẽ bị gỡ khỏi máy này. Hồ sơ chưa có bài học nào."
-          }
-        }
-      }
-    },
-    "auth.guestwarn.body_lessons %@ %lld" : {
-      "comment" : "SK-182 · `[1]` lesson / `[n]` lessons",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "If you sign in, \"%1$@\" and %#@lessons@ will no longer be on this device."
-          },
-          "substitutions" : {
-            "lessons" : {
-              "argNum" : 2,
-              "formatSpecifier" : "lld",
-              "variations" : {
-                "plural" : {
-                  "one" : {
-                    "stringUnit" : {
-                      "state" : "translated",
-                      "value" : "%arg lesson"
-                    }
-                  },
-                  "other" : {
-                    "stringUnit" : {
-                      "state" : "translated",
-                      "value" : "%arg lessons"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nếu đăng nhập, hồ sơ \"%1$@\" và %2$lld bài đã học sẽ không còn trên máy này."
-          }
-        }
-      }
-    },
-    "auth.guestwarn.cancel" : {
-      "comment" : "SK-182 · Nút mặc định, nổi bật",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancel"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Huỷ"
-          }
-        }
-      }
-    },
-    "auth.guestwarn.confirm.body %@ %lld" : {
-      "comment" : "SK-182 · `[1]`/`[n]` như trên",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "\"%1$@\" and %#@lessons@ will be removed from this device. This cannot be undone."
-          },
-          "substitutions" : {
-            "lessons" : {
-              "argNum" : 2,
-              "formatSpecifier" : "lld",
-              "variations" : {
-                "plural" : {
-                  "one" : {
-                    "stringUnit" : {
-                      "state" : "translated",
-                      "value" : "%arg lesson"
-                    }
-                  },
-                  "other" : {
-                    "stringUnit" : {
-                      "state" : "translated",
-                      "value" : "%arg lessons"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hồ sơ \"%1$@\" và %2$lld bài đã học sẽ bị gỡ khỏi máy này. Không khôi phục lại được."
-          }
-        }
-      }
-    },
-    "auth.guestwarn.confirm.no" : {
-      "comment" : "SK-182 · Mặc định",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancel"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Huỷ"
-          }
-        }
-      }
-    },
-    "auth.guestwarn.confirm.title" : {
-      "comment" : "SK-182 · Bước hai (chỉ khi có bài)",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Are you sure?"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bố mẹ chắc chưa?"
-          }
-        }
-      }
-    },
-    "auth.guestwarn.confirm.yes" : {
-      "comment" : "SK-182",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yes, sign in"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đúng, đăng nhập"
-          }
-        }
-      }
-    },
-    "auth.guestwarn.continue" : {
-      "comment" : "SK-182 · Nút phụ, không đỏ chói",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sign in anyway"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vẫn đăng nhập"
-          }
-        }
-      }
-    },
-    "auth.guestwarn.keep" : {
-      "comment" : "SK-182 · Lối sang đường đăng ký (dùng email khác)",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Save this profile to an account instead"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đăng ký để giữ hồ sơ này"
-          }
-        }
-      }
-    },
-    "auth.guestwarn.title" : {
-      "comment" : "SK-182",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "This device has a profile that is not saved to an account"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Máy này đang có một hồ sơ chưa gắn với tài khoản"
-          }
-        }
-      }
-    },
     "auth.loading_profiles" : {
       "comment" : "SK-182",
       "extractionState" : "manual",
@@ -12021,6 +11797,2122 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mở danh sách hồ sơ."
+          }
+        }
+      }
+    },
+    "account.delete.button" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút ở Góc phụ huynh, dưới Đăng xuất. Chữ gỉ đồng, không đỏ son",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete account"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá tài khoản"
+          }
+        }
+      }
+    },
+    "account.delete.title" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Tiêu đề màn giải thích",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete this account?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá tài khoản này?"
+          }
+        }
+      }
+    },
+    "account.delete.intro" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · [CẦN DUY DUYỆT pháp lý]",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This deletes the account and everything saved in it."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Việc này xoá tài khoản và mọi thứ đã lưu trong đó."
+          }
+        }
+      }
+    },
+    "account.delete.list.title" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Đầu danh sách",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What will be deleted"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Những thứ sẽ bị xoá"
+          }
+        }
+      }
+    },
+    "account.delete.item.profiles %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · [CẦN DUY DUYỆT pháp lý]. %@ = tên các hồ sơ, cách nhau dấu phẩy (ví dụ \"Lan, Bin\"). Chỉ liệt kê hồ sơ đang hoạt động và đã ẩn",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profiles: %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các hồ sơ: %@"
+          }
+        }
+      }
+    },
+    "account.delete.item.lessons" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · [CẦN DUY DUYỆT pháp lý]",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All finished lessons and stars"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mọi bài đã học xong và các sao"
+          }
+        }
+      }
+    },
+    "account.delete.item.streak" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · [CẦN DUY DUYỆT pháp lý]",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Streak days and points"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuỗi ngày học và điểm"
+          }
+        }
+      }
+    },
+    "account.delete.item.devices" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · [CẦN DUY DUYỆT pháp lý]. Nói rõ \"mọi máy\", không chỉ máy này",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On every device that uses this account"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trên mọi máy đang dùng tài khoản này"
+          }
+        }
+      }
+    },
+    "account.delete.item.email" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · [CẦN DUY DUYỆT pháp lý]",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your email address"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Địa chỉ email của bố mẹ"
+          }
+        }
+      }
+    },
+    "account.delete.final" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · [CẦN DUY DUYỆT pháp lý]. Cố ý không nói \"xoá vĩnh viễn khỏi mọi hệ thống\" (bản sao lưu chưa chốt, cho-duy 21c)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This cannot be undone. Deleted lessons cannot be brought back."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Việc này không hoàn lại được. Bài học đã xoá không lấy lại được."
+          }
+        }
+      }
+    },
+    "account.delete.unsent %lld" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Chỉ hiện khi có bài chưa gửi. [1] lesson / [n] lessons. [CẦN DUY DUYỆT pháp lý]",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lesson on this device is not sent yet. It will be lost too."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lessons on this device are not sent yet. They will be lost too."
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy này còn %lld bài chưa gửi đi. Các bài đó cũng sẽ mất."
+          }
+        }
+      }
+    },
+    "account.delete.keep" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút an toàn, mặc định, đứng trên",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep my account"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giữ tài khoản"
+          }
+        }
+      }
+    },
+    "account.delete.send" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút làm mất dữ liệu, không đỏ son",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send a code to delete"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi mã để xoá"
+          }
+        }
+      }
+    },
+    "account.delete.code.title" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Màn mã, purpose = delete",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter the code to delete"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập mã để xoá tài khoản"
+          }
+        }
+      }
+    },
+    "account.delete.code.body %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · %@ = email. Không có chữ \"xác thực\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We sent a 6-digit code to %@. Entering it confirms you want to delete this account."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chúng tôi đã gửi mã sáu số tới %@. Nhập mã là bố mẹ đồng ý xoá tài khoản này."
+          }
+        }
+      }
+    },
+    "account.delete.code.confirm" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút ở màn mã. Nút Huỷ dùng account.delete.keep",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete account"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá tài khoản"
+          }
+        }
+      }
+    },
+    "account.delete.deleting" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleting the account…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang xoá tài khoản…"
+          }
+        }
+      }
+    },
+    "account.delete.offline" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Không xoá gì trên máy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleting needs internet. Nothing was deleted. Connect and try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá tài khoản cần có mạng. Chưa có gì bị xoá. Bố mẹ kết nối mạng rồi thử lại nhé."
+          }
+        }
+      }
+    },
+    "account.delete.offline.retry" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút ở màn mất mạng khi xoá tài khoản; khách xoá dữ liệu dùng chung khoá này",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try again"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thử lại"
+          }
+        }
+      }
+    },
+    "account.delete.done" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Thông báo trên Chào mừng sau khi xoá xong",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The account was deleted."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã xoá tài khoản."
+          }
+        }
+      }
+    },
+    "guest.delete.button" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút ở Góc phụ huynh (khách)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete my child's data"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá dữ liệu của bé"
+          }
+        }
+      }
+    },
+    "guest.delete.title" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete your child's data?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá dữ liệu của bé?"
+          }
+        }
+      }
+    },
+    "guest.delete.body %@ %lld" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · [CẦN DUY DUYỆT pháp lý]. [1] lesson / [n] lessons. Nói cả bản trên máy chủ nhưng không dùng chữ \"máy chủ\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This deletes the profile \"%1$@\" and %#@lessons@ from this device. It also deletes the copy we keep for this profile. This cannot be undone."
+          },
+          "substitutions" : {
+            "lessons" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lesson"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lessons"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Việc này xoá hồ sơ \"%1$@\" và %2$lld bài đã học khỏi máy này. Bản sao chúng tôi giữ cho hồ sơ này cũng bị xoá. Không lấy lại được."
+          }
+        }
+      }
+    },
+    "guest.delete.body_empty %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · [CẦN DUY DUYỆT pháp lý]. Khi chưa có bài nào",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This deletes the profile \"%@\" from this device. It also deletes the copy we keep for this profile. This cannot be undone."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Việc này xoá hồ sơ \"%@\" khỏi máy này. Bản sao chúng tôi giữ cho hồ sơ này cũng bị xoá. Không lấy lại được."
+          }
+        }
+      }
+    },
+    "guest.delete.keep" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút an toàn, mặc định, đứng trên",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep the data"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giữ lại"
+          }
+        }
+      }
+    },
+    "guest.delete.confirm" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút làm mất dữ liệu",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete data"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá dữ liệu"
+          }
+        }
+      }
+    },
+    "guest.delete.deleting" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleting data…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang xoá dữ liệu…"
+          }
+        }
+      }
+    },
+    "guest.delete.offline" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Không xoá gì trên máy, để máy và bản sao không lệch nhau",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleting needs internet. Nothing was deleted. Connect and try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá dữ liệu cần có mạng. Chưa có gì bị xoá. Bố mẹ kết nối mạng rồi thử lại nhé."
+          }
+        }
+      }
+    },
+    "guest.delete.done" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Thông báo trên Chào mừng",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your child's data was deleted."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã xoá dữ liệu của bé."
+          }
+        }
+      }
+    },
+    "account.gone.title" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Account-Gone",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This account is no longer here"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tài khoản này không còn nữa"
+          }
+        }
+      }
+    },
+    "account.gone.body" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "It was deleted on another device, so this device has been signed out. Nothing is wrong."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tài khoản đã được xoá trên một máy khác, nên máy này đã đăng xuất. Mọi thứ vẫn ổn."
+          }
+        }
+      }
+    },
+    "account.gone.next" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can start again or sign up with your email any time."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ có thể bắt đầu lại, hoặc đăng ký bằng email lúc nào cũng được."
+          }
+        }
+      }
+    },
+    "account.gone.button" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Đóng thông báo",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã hiểu"
+          }
+        }
+      }
+    },
+    "merge.title" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Tiêu đề màn chọn",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What should we do with this device's profile?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ muốn làm gì với hồ sơ đang có trên máy này?"
+          }
+        }
+      }
+    },
+    "merge.guest.card %@ %lld" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Thẻ hồ sơ khách. [1] lesson / [n] lessons",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %#@lessons@ done on this device"
+          },
+          "substitutions" : {
+            "lessons" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lesson"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lessons"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$lld bài đã học trên máy này"
+          }
+        }
+      }
+    },
+    "merge.guest.sub %@ %lld" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Dòng phụ ngắn trên thẻ hồ sơ khách ở màn Gộp (designer dùng thay merge.guest.card, không có \"trên máy này\"). [1] lesson / [n] lessons",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %#@lessons@ done"
+          },
+          "substitutions" : {
+            "lessons" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lesson"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lessons"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$lld bài đã học"
+          }
+        }
+      }
+    },
+    "merge.offline.retry" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút ở màn mất mạng khi gộp (merge.offline.*)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try again"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thử lại"
+          }
+        }
+      }
+    },
+    "merge.guest.card_empty %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · no lessons yet"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · chưa có bài nào"
+          }
+        }
+      }
+    },
+    "merge.new" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Chỉ hiện khi tài khoản còn chỗ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add as a new profile"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm thành hồ sơ mới"
+          }
+        }
+      }
+    },
+    "merge.new.note" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Chữ nhỏ dưới nút",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keeps everything, including saved words."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giữ nguyên mọi thứ, kể cả từ vựng đã nhớ."
+          }
+        }
+      }
+    },
+    "merge.into %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Một nút cho mỗi hồ sơ đang hoạt động",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merge into %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gộp vào hồ sơ %@"
+          }
+        }
+      }
+    },
+    "merge.into.warn" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nói trước điều mất, hiện ngay trên màn chọn, không chỉ ở hộp xác nhận",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lessons and stars are added to this profile. Saved words and a lesson in progress on this device will be lost."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bài đã học và các sao được thêm vào hồ sơ này. Từ vựng đã nhớ và bài đang học dở trên máy này sẽ mất."
+          }
+        }
+      }
+    },
+    "merge.discard" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút phụ, không đỏ son. Dẫn tới hộp xác nhận",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do not keep this progress"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không giữ tiến độ trên máy này"
+          }
+        }
+      }
+    },
+    "merge.discard.confirm.title" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove this progress?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bỏ tiến độ này?"
+          }
+        }
+      }
+    },
+    "merge.discard.confirm.body %@ %lld" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · [CẦN DUY DUYỆT pháp lý] (xoá dữ liệu trẻ). [1]/[n]",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"%1$@\" and %#@lessons@ will be deleted. This cannot be undone."
+          },
+          "substitutions" : {
+            "lessons" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lesson"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lessons"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ \"%1$@\" và %2$lld bài đã học sẽ bị xoá. Không lấy lại được."
+          }
+        }
+      }
+    },
+    "merge.discard.confirm.body_empty %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The profile \"%@\" will be deleted. It has no lessons yet."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ \"%@\" sẽ bị xoá. Hồ sơ chưa có bài nào."
+          }
+        }
+      }
+    },
+    "merge.discard.confirm.cancel" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút an toàn, mặc định, đứng trên",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Go back"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quay lại"
+          }
+        }
+      }
+    },
+    "merge.discard.confirm.yes" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yes, remove it"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đúng, bỏ đi"
+          }
+        }
+      }
+    },
+    "merge.full" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Hiện khi không có nút Thêm mới; cũng dùng khi server trả profile_limit lúc gộp",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your account is full, so a new profile cannot be added. You can merge into one you already have."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tài khoản đã đủ hồ sơ, nên chưa thêm hồ sơ mới được. Bố mẹ có thể gộp vào một hồ sơ đã có."
+          }
+        }
+      }
+    },
+    "merge.sending" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Trước khi xác nhận mã: gửi hàng đợi của khách",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sending lessons…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang gửi các bài học…"
+          }
+        }
+      }
+    },
+    "merge.merging" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Đang gọi gộp",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saving to your account…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang lưu vào tài khoản…"
+          }
+        }
+      }
+    },
+    "merge.done.new %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Sau new",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"%@\" is now in your account."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ \"%@\" đã nằm trong tài khoản."
+          }
+        }
+      }
+    },
+    "merge.done.into %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Sau into",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lessons were added to \"%@\"."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các bài học đã được thêm vào hồ sơ \"%@\"."
+          }
+        }
+      }
+    },
+    "merge.done.discard" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Sau discard",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The profile on this device was removed. You are signed in."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ trên máy này đã được bỏ. Bố mẹ đã đăng nhập xong."
+          }
+        }
+      }
+    },
+    "merge.expired.title" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Phiếu hết hạn hoặc không còn (để màn quá 15 phút)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This can no longer be merged"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ này không gộp được nữa"
+          }
+        }
+      }
+    },
+    "merge.expired.body" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Không đổ lỗi; nói đúng điều đã xảy ra",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too much time passed. You are signed in, and the profile on this device was removed."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã quá lâu nên không gộp được. Bố mẹ đã đăng nhập, còn hồ sơ trên máy này đã được gỡ."
+          }
+        }
+      }
+    },
+    "merge.expired.button" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếp tục"
+          }
+        }
+      }
+    },
+    "merge.offline.send" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Lúc bấm Xác nhận mã mà hàng đợi khách chưa gửi được. Hồ sơ trên máy còn nguyên",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sending your child's lessons needs internet. You are not signed in yet. Connect and try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi các bài của bé cần có mạng. Bố mẹ chưa đăng nhập. Hãy kết nối mạng rồi thử lại nhé."
+          }
+        }
+      }
+    },
+    "merge.offline.merge" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Khi gọi gộp bị mất mạng; thử lại dùng cùng phiếu",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No internet. Connect and try again. Nothing was changed."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có mạng. Bố mẹ kết nối mạng rồi thử lại nhé. Chưa có gì bị đổi."
+          }
+        }
+      }
+    },
+    "profile.manage" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Lối ở mỗi hàng hồ sơ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manage"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quản lý"
+          }
+        }
+      }
+    },
+    "profile.manage.title %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Tiêu đề tấm quản lý",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manage %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quản lý hồ sơ %@"
+          }
+        }
+      }
+    },
+    "profile.archive.button" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide this profile"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ẩn hồ sơ này"
+          }
+        }
+      }
+    },
+    "profile.archive.note" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Chữ nhỏ dưới nút",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide a profile to make room for another one."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ẩn hồ sơ để lấy chỗ cho hồ sơ khác."
+          }
+        }
+      }
+    },
+    "profile.archive.title %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide \"%@\"?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ẩn hồ sơ \"%@\"?"
+          }
+        }
+      }
+    },
+    "profile.archive.body" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nói rõ dữ liệu còn, khôi phục được, không tính giới hạn",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The profile will leave the list. Its lessons are kept, and you can bring it back any time if there is room. A hidden profile does not use up a place."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ sẽ rời khỏi danh sách. Các bài đã học vẫn được giữ, và bố mẹ đưa hồ sơ về lúc nào cũng được nếu còn chỗ. Hồ sơ đã ẩn không chiếm chỗ."
+          }
+        }
+      }
+    },
+    "profile.archive.last_warn" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Thêm vào hộp xác nhận ẩn, chỉ khi hồ sơ này là hồ sơ cuối. Hết hồ sơ thì app vào màn tạo hồ sơ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is the last active profile. After hiding it, you will need to add a new profile to keep learning."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đây là hồ sơ đang hoạt động cuối cùng. Ẩn xong, bố mẹ cần tạo một hồ sơ mới để bé học tiếp."
+          }
+        }
+      }
+    },
+    "profile.archive.cancel" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Mặc định, đứng trên",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Huỷ"
+          }
+        }
+      }
+    },
+    "profile.archive.confirm" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ẩn hồ sơ"
+          }
+        }
+      }
+    },
+    "profile.archive.done %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"%@\" is hidden."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã ẩn hồ sơ \"%@\"."
+          }
+        }
+      }
+    },
+    "profile.archive.failed" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The profile could not be hidden. Please try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa ẩn được hồ sơ. Bố mẹ thử lại nhé."
+          }
+        }
+      }
+    },
+    "profile.archive.offline" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiding a profile needs internet. Connect and try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ẩn hồ sơ cần có mạng. Bố mẹ kết nối mạng rồi thử lại nhé."
+          }
+        }
+      }
+    },
+    "profile.hidden.title" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Tiêu đề mục (chỉ hiện khi có)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidden profiles"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ đã ẩn"
+          }
+        }
+      }
+    },
+    "profile.hidden.note" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidden profiles keep their lessons. They do not use up a place."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ đã ẩn vẫn giữ các bài đã học. Chúng không chiếm chỗ."
+          }
+        }
+      }
+    },
+    "profile.restore.button" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút khôi phục",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bring back"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đưa về lại"
+          }
+        }
+      }
+    },
+    "profile.restore.blocked.title" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Tiêu đề tấm restoreBlocked (khôi phục khi đã đủ chỗ). Thân tấm dùng profile.restore.blocked",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No room for this profile yet"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có chỗ cho hồ sơ này"
+          }
+        }
+      }
+    },
+    "profile.restore.blocked.ok" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút đóng tấm restoreBlocked; khoá riêng, không mượn account.gone.button",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Got it"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã hiểu"
+          }
+        }
+      }
+    },
+    "profile.restore.blocked" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Lý do dưới nút khoá khi tài khoản đủ hồ sơ; cũng dùng khi server trả profile_limit lúc khôi phục",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No room right now. Hide another profile first."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiện chưa còn chỗ. Bố mẹ hãy ẩn một hồ sơ khác trước."
+          }
+        }
+      }
+    },
+    "profile.restore.done %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"%@\" is back in your list."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ \"%@\" đã về lại danh sách."
+          }
+        }
+      }
+    },
+    "profile.restore.failed" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The profile could not be brought back. Please try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa đưa được hồ sơ về lại. Bố mẹ thử lại nhé."
+          }
+        }
+      }
+    },
+    "profile.delete.button" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Chỉ ở hồ sơ đã ẩn. Qua cổng phụ huynh rồi hai bước",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete for good"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá hẳn"
+          }
+        }
+      }
+    },
+    "profile.delete.step1.title %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Bước một",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete \"%@\" for good?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá hẳn hồ sơ \"%@\"?"
+          }
+        }
+      }
+    },
+    "profile.delete.step1.body" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · [CẦN DUY DUYỆT pháp lý] (xoá dữ liệu trẻ). Gợi ý: không cần chữ \"vĩnh viễn\" vì đã có \"không lấy lại được\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All lessons, stars and streak days of this profile will be deleted from your account and from every device. This cannot be undone."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mọi bài đã học, sao và chuỗi ngày của hồ sơ này sẽ bị xoá khỏi tài khoản và khỏi mọi máy. Không lấy lại được."
+          }
+        }
+      }
+    },
+    "profile.delete.step1.cancel" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút an toàn, mặc định, đứng trên",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep the profile"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giữ hồ sơ"
+          }
+        }
+      }
+    },
+    "profile.delete.step1.continue" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Nút phụ, không đỏ son",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếp tục"
+          }
+        }
+      }
+    },
+    "profile.delete.step2.title" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Bước hai",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One last check"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kiểm tra lần cuối"
+          }
+        }
+      }
+    },
+    "profile.delete.step2.body %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete \"%@\" for good? There is no way to get it back."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá hẳn hồ sơ \"%@\"? Sẽ không có cách nào lấy lại."
+          }
+        }
+      }
+    },
+    "profile.delete.step2.cancel" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Mặc định, đứng trên",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep the profile"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giữ hồ sơ"
+          }
+        }
+      }
+    },
+    "profile.delete.step2.confirm" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete for good"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá hẳn"
+          }
+        }
+      }
+    },
+    "profile.delete.deleting" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleting the profile…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang xoá hồ sơ…"
+          }
+        }
+      }
+    },
+    "profile.delete.done %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"%@\" was deleted."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã xoá hồ sơ \"%@\"."
+          }
+        }
+      }
+    },
+    "profile.delete.failed" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The profile could not be deleted. Please try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa xoá được hồ sơ. Bố mẹ thử lại nhé."
+          }
+        }
+      }
+    },
+    "profile.delete.offline" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleting needs internet. Nothing was deleted. Connect and try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xoá hồ sơ cần có mạng. Chưa có gì bị xoá. Bố mẹ kết nối mạng rồi thử lại nhé."
+          }
+        }
+      }
+    },
+    "account.error.reauth_required" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Về màn mã, hiện nút gửi lại",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The code was too long ago. Nothing was deleted. Send a new code and try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mã đã nhập cách đây quá lâu. Chưa có gì bị xoá. Bố mẹ gửi mã mới rồi thử lại nhé."
+          }
+        }
+      }
+    },
+    "account.error.ticket_used" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Phiếu dùng rồi với chế độ hoặc đích khác",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This profile was already saved in a different way. Sign in again to see your profiles."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ này đã được lưu theo cách khác rồi. Bố mẹ đăng nhập lại để xem các hồ sơ."
+          }
+        }
+      }
+    },
+    "account.error.ticket_expired" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Ngắn; màn đầy đủ là merge.expired.*",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too much time passed, so this profile can no longer be merged."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã quá lâu nên hồ sơ này không gộp được nữa."
+          }
+        }
+      }
+    },
+    "account.error.ticket_invalid" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Mã không liệt kê trong yêu cầu nhưng ticket có trả; dùng chung màn merge.expired.*",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This profile can no longer be merged."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ này không gộp được nữa."
+          }
+        }
+      }
+    },
+    "account.error.not_guest" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This profile already belongs to an account, so it cannot be merged."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ này đã thuộc về một tài khoản, nên không gộp được."
+          }
+        }
+      }
+    },
+    "account.error.account_not_found" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Khi gặp ngoài đường tự đăng xuất (ví dụ trong lúc gọi ẩn hồ sơ). Luồng bình thường dùng account.gone.*",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This account is no longer here. Nothing is wrong on your side."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tài khoản này không còn nữa. Đây không phải lỗi của bố mẹ."
+          }
+        }
+      }
+    },
+    "account.error.needs_account" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Khách gọi ẩn, khôi phục, xoá hồ sơ hoặc gộp. Có nút Đăng ký (account.guest.signup)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This needs an account. Sign up with your email to use it."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Việc này cần có tài khoản. Bố mẹ đăng ký bằng email để dùng nhé."
+          }
+        }
+      }
+    },
+    "account.error.profile_limit_restore" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Khi khôi phục. Khi thêm hồ sơ dùng account.add.limit",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No room right now. Hide another profile first, then try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiện chưa còn chỗ. Bố mẹ ẩn một hồ sơ khác trước, rồi thử lại nhé."
+          }
+        }
+      }
+    },
+    "account.error.not_archived" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Hiếm gặp (máy khác vừa khôi phục hồ sơ)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only a hidden profile can be deleted for good. Hide it first."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chỉ xoá hẳn được hồ sơ đã ẩn. Bố mẹ hãy ẩn hồ sơ trước."
+          }
+        }
+      }
+    },
+    "account.error.child_not_found" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Máy khác vừa đổi hồ sơ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This profile is no longer here. The list has been refreshed."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ này không còn nữa. Danh sách đã được làm mới."
+          }
+        }
+      }
+    },
+    "account.error.same_user" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Hiếm gặp",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You are already signed in to this account."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ đang đăng nhập đúng tài khoản này rồi."
+          }
+        }
+      }
+    },
+    "account.error.offline" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Lỗi mạng chung cho màn quản lý; màn riêng (xoá, gộp, ẩn) có câu riêng ở trên",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No internet. Connect and try again. Nothing was changed."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có mạng. Bố mẹ kết nối mạng rồi thử lại nhé. Chưa có gì bị đổi."
+          }
+        }
+      }
+    },
+    "account.error.generic" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Bản app cũ gặp mã lạ cũng dùng câu này. Không hiện mã lỗi",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Something went wrong. Nothing was changed. Please try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Có lỗi xảy ra. Chưa có gì bị đổi. Bố mẹ thử lại nhé."
+          }
+        }
+      }
+    },
+    "gate.purpose.delete_account" : {
+      "comment" : "SK-183 (ios-dev, from the Account-Gate canvas; for content-editor review) · Gate: purpose line.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To delete the account."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để xoá tài khoản."
+          }
+        }
+      }
+    },
+    "gate.purpose.delete_guest" : {
+      "comment" : "SK-183 (ios-dev, from the Account-Gate canvas; for content-editor review) · Gate: purpose line.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To delete your child's data."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để xoá dữ liệu của bé."
+          }
+        }
+      }
+    },
+    "gate.purpose.delete_profile" : {
+      "comment" : "SK-183 (ios-dev, from the Account-Gate canvas; for content-editor review) · Gate: purpose line.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To delete a profile for good."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để xoá hẳn hồ sơ."
+          }
+        }
+      }
+    },
+    "account.busy.note" : {
+      "comment" : "SK-183 (ios-dev, from the Account-Delete/Merge canvas, no key in the strings file; for content-editor review) · Under 'Deleting…' / 'Saving…'.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Please keep the app open a little longer."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ để ứng dụng mở thêm một chút nhé."
+          }
+        }
+      }
+    },
+    "account.ended.title" : {
+      "comment" : "SK-183 (content-editor approved, strings file mục 8) · Welcome slip title, session refused.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This device was signed out"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy này đã đăng xuất"
+          }
+        }
+      }
+    },
+    "account.ended.body" : {
+      "comment" : "SK-183 (content-editor approved, strings file mục 8) · Welcome slip when the account's session was refused (deleted or run out, Q3).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This device is no longer signed in to your account. The account may have been deleted, or the sign-in may have run out. Sign in again with your email, or start again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy này không còn đăng nhập vào tài khoản. Có thể tài khoản đã bị xoá, hoặc lần đăng nhập đã hết hạn. Bố mẹ đăng nhập lại bằng email, hoặc bắt đầu lại."
+          }
+        }
+      }
+    },
+    "merge.into.group %@ %@" : {
+      "comment" : "SK-183 (content-editor, content/ui/SK-183-account-manage-strings.md) · Dưới nút gộp. %@ = Explorer, Discoverer hoặc Scientist (tên nhóm lấy từ catalog hiện có). Để bố mẹ thấy hai hồ sơ khác nhóm tuổi (Quyết định 8) · %1$@ world name (world.*), %2$@ age range 5–7 / 7–9 / 9–11 (syllabus.md mục 1).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Group: %1$@ (ages %2$@)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhóm tuổi: %1$@ (%2$@ tuổi)"
           }
         }
       }

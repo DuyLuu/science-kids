@@ -7,7 +7,9 @@ import Sync
 /// Góc phụ huynh, account part only (canvas `Account-Parent`, `Account-Parent-iPad`; D1: the
 /// account lives here, behind the gate, not in the child's Cài đặt). Guest: "Chế độ khách", Đăng ký,
 /// Đăng nhập, the one profile. Signed in: the email, "Miễn phí", the profiles n/limit, Thêm hồ sơ
-/// while there is room (A11, limit from the server), Đăng xuất at the foot.
+/// while there is room (A11, limit from the server), Đăng xuất at the foot. SK-183: "Quản lý" on each
+/// profile row, "Hồ sơ đã ẩn (n)" when there are any, "Xoá tài khoản" under Đăng xuất (seen without
+/// scrolling with two profiles); a guest: "Xoá dữ liệu của bé" under the profile.
 struct ParentCornerScreen: View {
     let app: AppModel
     let onClose: () -> Void
@@ -15,6 +17,10 @@ struct ParentCornerScreen: View {
     let onSignIn: () -> Void
     let onAddProfile: () -> Void
     let onSignOut: () -> Void
+    let onManage: (UUID) -> Void
+    let onHidden: () -> Void
+    let onDeleteAccount: () -> Void
+    let onDeleteGuest: () -> Void
     var signingOut = false
     var notice: Text?
 
@@ -51,14 +57,21 @@ struct ParentCornerScreen: View {
                         .accessibilityElement(children: .combine)
                         .accessibilityIdentifier("account.signout.sending")
                     }
-                    TwoLayerButton("account.signout", role: .secondary, action: onSignOut)
-                        .disabled(signingOut)
-                        .accessibilityIdentifier("account.signout")
-                        .reveal(order: 2)
+                    VStack(alignment: .leading, spacing: Tokens.Space.s10) {
+                        TwoLayerButton("account.signout", role: .secondary, action: onSignOut)
+                            .disabled(signingOut)
+                            .accessibilityIdentifier("account.signout")
+                        DestructiveButton(title: "account.delete.button", identifier: "account.delete.button", action: onDeleteAccount)
+                            .disabled(signingOut)
+                    }
+                    .reveal(order: 2)
                 }
             }
         }
-        .task { await app.refreshProfileLimit() }
+        .task {
+            await app.refreshProfileLimit()
+            await app.refreshArchived()
+        }
     }
 
     @ViewBuilder private var accountCard: some View {
@@ -120,18 +133,33 @@ struct ParentCornerScreen: View {
             }
             ForEach(app.profiles.profiles) { profile in
                 HStack(spacing: Tokens.Space.s12) {
-                    AvatarArt(avatar: .of(profile.avatar), size: AccountMetrics.rowAvatar)
-                    VStack(alignment: .leading, spacing: Tokens.Space.s2) {
-                        Text(verbatim: profile.displayName)
-                            .typography(Tokens.Typography.itemTitle)
-                        Text("home.subtitle \(Text(WorldName.key(.init(rawValue: profile.ageGroup.rawValue)))) \(Grade.ukYear(for: profile.grade))")
-                            .typography(Tokens.Typography.caption)
-                            .foregroundStyle(Tokens.Role.textSecondary)
+                    HStack(spacing: Tokens.Space.s12) {
+                        AvatarArt(avatar: .of(profile.avatar), size: AccountMetrics.rowAvatar)
+                        VStack(alignment: .leading, spacing: Tokens.Space.s2) {
+                            Text(verbatim: profile.displayName)
+                                .typography(Tokens.Typography.itemTitle)
+                            Text("home.subtitle \(Text(WorldName.key(.init(rawValue: profile.ageGroup.rawValue)))) \(Grade.ukYear(for: profile.grade))")
+                                .typography(Tokens.Typography.caption)
+                                .foregroundStyle(Tokens.Role.textSecondary)
+                        }
+                        Spacer(minLength: 0)
                     }
-                    Spacer(minLength: 0)
+                    .accessibilityElement(children: .combine)
+                    .accessibilityIdentifier("account.profile.\(profile.displayName)")
+                    if app.account?.isParent == true {
+                        Button { onManage(profile.id) } label: {
+                            Text("profile.manage")
+                                .typography(Tokens.Typography.bodyStrong)
+                                .foregroundStyle(Tokens.Role.link)
+                                .padding(.horizontal, Tokens.Space.s12)
+                                .frame(minHeight: AccountMetrics.parentTarget)
+                                .paperSurface(Tokens.Role.surfaceSunken, shadow: Tokens.Shadow.sunkenS, cornerRadius: Tokens.Radius.tag)
+                        }
+                        .buttonStyle(.paperPress)
+                        .accessibilityLabel(Text(verbatim: "\(String(localized: "profile.manage")) \(profile.displayName)"))
+                        .accessibilityIdentifier("profile.manage.\(profile.displayName)")
+                    }
                 }
-                .accessibilityElement(children: .combine)
-                .accessibilityIdentifier("account.profile.\(profile.displayName)")
             }
             if app.account?.isParent == true {
                 if app.canOfferAnotherProfile {
@@ -143,11 +171,34 @@ struct ParentCornerScreen: View {
                         .foregroundStyle(Tokens.Role.textSecondary)
                         .accessibilityIdentifier("account.profiles.full")
                 }
+                if !app.archivedProfiles.isEmpty {
+                    Button(action: onHidden) {
+                        HStack(spacing: Tokens.Space.s8) {
+                            Text("profile.hidden.title")
+                                .typography(Tokens.Typography.bodyStrong)
+                            Text(verbatim: "\(app.archivedProfiles.count)")
+                                .typography(Tokens.Typography.number, fixedBox: true)
+                                .padding(.horizontal, Tokens.Space.s8)
+                                .paperSurface(Tokens.Role.surfaceSunken, shadow: Tokens.Shadow.sunkenS, cornerRadius: Tokens.Radius.tag)
+                            Spacer(minLength: 0)
+                            PaperIconView(.arrowForward, size: PaperMetrics.iconGlyphSize, color: Tokens.Role.textSecondary)
+                        }
+                        .foregroundStyle(Tokens.Role.textPrimary)
+                        .frame(minHeight: AccountMetrics.parentTarget)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.paperPress)
+                    .accessibilityLabel(Text(verbatim: "\(String(localized: "profile.hidden.title")) \(app.archivedProfiles.count)"))
+                    .accessibilityIdentifier("profile.hidden.open")
+                }
             } else {
                 Text("account.add.need_account.body")
                     .typography(Tokens.Typography.caption)
                     .foregroundStyle(Tokens.Role.textSecondary)
                     .fixedSize(horizontal: false, vertical: true)
+                if !app.profiles.profiles.isEmpty, app.account != nil {
+                    DestructiveButton(title: "guest.delete.button", identifier: "guest.delete.button", action: onDeleteGuest)
+                }
             }
         }
     }

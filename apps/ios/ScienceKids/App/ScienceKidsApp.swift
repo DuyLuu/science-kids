@@ -41,17 +41,24 @@ struct RootView: View {
             .overlay(alignment: .topLeading) { probe }
             .task {
                 await app.loadContent()
+                // SK-183 (M10): a merge under way when the app was closed → its choice again.
+                await app.resumePendingMerge()
                 // SK-182 (A9): reinstalled with a parent's session in the Keychain → the account's
                 // profiles come back instead of onboarding making a new one.
                 await app.restoreAccountIfNeeded()
                 await app.syncNow()
+                // SK-183 (H7): profiles hidden or deleted on another device leave this one.
+                await app.refreshAccountProfiles()
                 #if DEBUG
                 if options.resendLastAttempt > 0 { await app.resendLastAttempt(times: options.resendLastAttempt) }
                 #endif
             }
             .onChange(of: scenePhase) { _, phase in
                 if phase == .active {
-                    Task { await app.syncNow() }
+                    Task {
+                        await app.syncNow()
+                        await app.refreshAccountProfiles()
+                    }
                 } else {
                     app.speech.stop()
                 }
@@ -111,7 +118,9 @@ struct RootView: View {
         } else {
             OnboardingFlow(
                 model: app.onboarding,
-                onSignIn: app.account == nil ? nil : { app.accountFlow = .signIn }
+                onSignIn: app.account == nil ? nil : { app.accountFlow = .signIn },
+                notice: app.welcomeNotice,
+                onDismissNotice: { app.dismissWelcomeNotice() }
             ) { try app.createProfile($0) }
         }
     }

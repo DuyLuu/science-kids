@@ -27,6 +27,54 @@ actor AppFakeServer: AccountTransport {
     private(set) var rows: [UUID: AttemptPayload] = [:]
     private(set) var createCalls = 0
     private(set) var signOuts = 0
+    // SK-183
+    struct Ticket: Hashable, Sendable {
+        var guestId: String
+        var expired = false
+        var usedBy: String?
+        var usedMode: MergeMode?
+        var usedTarget: UUID?
+        var result: MergeResult?
+    }
+    private(set) var archived: [String: [ServerChildProfile]] = [:]
+    private(set) var goneUsers: Set<String> = []
+    private(set) var tickets: [String: Ticket] = [:]
+    private(set) var reauthed = false
+    private(set) var deleteCalls = 0
+    private(set) var mergeCalls = 0
+    private(set) var ticketCalls = 0
+    var loseNextMergeAnswer = false
+    var sessionRefused = false
+    private var ticketCount = 0
+
+    func expireTickets() { for key in tickets.keys { tickets[key]?.expired = true } }
+    func setLoseNextMergeAnswer(_ value: Bool) { loseNextMergeAnswer = value }
+    func setSessionRefused(_ value: Bool) { sessionRefused = value }
+    func setParentLimit(_ value: Int) { parentLimit = value }
+    /// Another device deleted the user (B4).
+    func deleteElsewhere(_ userId: String) { removeUser(userId) }
+    /// Another device hid a profile (H7).
+    func archiveElsewhere(_ id: UUID, of userId: String) {
+        guard let profile = profiles[userId]?.first(where: { $0.id == id }) else { return }
+        profiles[userId]?.removeAll { $0.id == id }
+        archived[userId, default: []].append(profile)
+    }
+    func hidden(of userId: String) -> [ServerChildProfile] { archived[userId] ?? [] }
+
+    private func live() throws -> Session? {
+        let session = try owner()
+        return goneUsers.contains(session.userId) ? nil : session
+    }
+
+    private func removeUser(_ userId: String, dropTickets: Bool = true) {
+        let ids = Set(((profiles[userId] ?? []) + (archived[userId] ?? [])).map(\.id))
+        rows = rows.filter { !ids.contains($0.value.childId) }
+        profiles[userId] = nil
+        archived[userId] = nil
+        accounts = accounts.filter { $0.value != userId }
+        if dropTickets { tickets = tickets.filter { $0.value.guestId != userId && $0.value.usedBy != userId } }
+        goneUsers.insert(userId)
+    }
 
     func setOffline(_ value: Bool) { offline = value }
     func setSession(_ value: Session?) { session = value }
@@ -38,11 +86,13 @@ actor AppFakeServer: AccountTransport {
     private func owner() throws -> Session {
         if offline { throw SyncError.offline("test") }
         guard let session else { throw SyncError.auth("none") }
+        if sessionRefused, !session.isGuest { throw SyncError.sessionEnded }
         return session
     }
 
     func signIn() async throws -> String {
         if offline { throw SyncError.offline("test") }
+        if let session, sessionRefused, !session.isGuest { throw SyncError.sessionEnded }
         if let session { return session.userId }
         guests += 1
         session = Session(userId: "guest-\(guests)", email: nil, isGuest: true)
@@ -50,7 +100,7 @@ actor AppFakeServer: AccountTransport {
     }
 
     func createChildProfile(_ profile: ProfilePayload) async throws -> RPCResponse<ServerProfile> {
-        let session = try owner()
+        guard let session = try live() else { return .failure("account_not_found") }
         createCalls += 1
         var list = profiles[session.userId] ?? []
         if list.contains(where: { $0.id == profile.id }) { return RPCResponse(success: true, data: ServerProfile(id: profile.id, created: false)) }
@@ -72,8 +122,8 @@ actor AppFakeServer: AccountTransport {
     }
 
     func submitAttempts(_ attempts: [AttemptPayload]) async throws -> RPCResponse<SubmitResult> {
-        let session = try owner()
-        let own = Set((profiles[session.userId] ?? []).map(\.id))
+        guard let session = try live() else { return .failure("account_not_found") }
+        let own = Set(((profiles[session.userId] ?? []) + (archived[session.userId] ?? [])).map(\.id))
         let results = attempts.enumerated().map { index, attempt -> SubmitResult.Item in
             guard own.contains(attempt.childId) else {
                 return .init(index: index, id: attempt.id.uuidString.lowercased(), status: .rejected, errorCode: "child_not_found")
@@ -85,7 +135,7 @@ actor AppFakeServer: AccountTransport {
     }
 
     func getHome(childId: UUID) async throws -> RPCResponse<HomeData> {
-        _ = try owner()
+        guard try live() != nil else { return .failure("account_not_found") }
         let own = rows.values.filter { $0.childId == childId }
         return RPCResponse(success: true, data: HomeData(
             today: "2026-12-17", lessons: own.map { LessonProgress(childId: childId, lessonId: $0.lessonId, stars: 2) },
@@ -101,7 +151,7 @@ actor AppFakeServer: AccountTransport {
         if offline { throw AccountError.offline }
         switch purpose {
         case .linkEmail: if accounts[email] != nil { throw AccountError.emailTaken }
-        case .signIn: if accounts[email] == nil { throw AccountError.noAccount }
+        case .signIn, .deleteAccount: if accounts[email] == nil { throw AccountError.noAccount }
         }
     }
 
@@ -117,6 +167,10 @@ actor AppFakeServer: AccountTransport {
         case .signIn:
             guard let user = accounts[email] else { throw AccountError.noAccount }
             session = Session(userId: user, email: email, isGuest: false)
+        case .deleteAccount:
+            guard let user = accounts[email] else { throw AccountError.noAccount }
+            session = Session(userId: user, email: email, isGuest: false)
+            reauthed = true
         }
         return AccountSnapshot(userId: session!.userId, email: email, isGuest: false)
     }
@@ -127,8 +181,121 @@ actor AppFakeServer: AccountTransport {
     }
 
     func listChildProfiles() async throws -> RPCResponse<ProfileList> {
-        let session = try owner()
-        return RPCResponse(success: true, data: ProfileList(isGuest: session.isGuest, limit: session.isGuest ? 1 : parentLimit, profiles: profiles[session.userId] ?? []))
+        guard let session = try live() else { return .failure("account_not_found") }
+        return RPCResponse(success: true, data: ProfileList(
+            isGuest: session.isGuest, limit: session.isGuest ? 1 : parentLimit, profiles: profiles[session.userId] ?? [],
+            archived: archived[session.userId] ?? []
+        ))
+    }
+
+    // MARK: SK-183
+
+    func deleteMyAccount() async throws -> RPCResponse<IgnoredData> {
+        deleteCalls += 1
+        guard let session = try live() else { return .failure("account_not_found") }
+        if !session.isGuest, !reauthed { return .failure("reauth_required") }
+        removeUser(session.userId)
+        reauthed = false
+        return RPCResponse(success: true, data: IgnoredData())
+    }
+
+    func createMergeTicket() async throws -> RPCResponse<MergeTicket> {
+        ticketCalls += 1
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard session.isGuest else { return .failure("not_guest") }
+        tickets = tickets.filter { $0.value.guestId != session.userId || $0.value.usedBy != nil }
+        ticketCount += 1
+        let token = "ticket-\(ticketCount)"
+        tickets[token] = Ticket(guestId: session.userId)
+        return RPCResponse(success: true, data: MergeTicket(ticket: token, expiresAt: AttemptPayload.timestamp(Date().addingTimeInterval(900))))
+    }
+
+    func mergeGuest(ticket token: String, mode: MergeMode, target: UUID?) async throws -> RPCResponse<MergeResult> {
+        mergeCalls += 1
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        if mode == .into, target == nil { return .failure("invalid_input") }
+        guard var ticket = tickets[token] else { return .failure("ticket_invalid") }
+        if let usedBy = ticket.usedBy {
+            guard usedBy == session.userId, ticket.usedMode == mode, ticket.usedTarget == target, let old = ticket.result else {
+                return .failure("ticket_used")
+            }
+            return RPCResponse(success: true, data: MergeResult(
+                mode: old.mode, already: true, movedProfileIds: old.movedProfileIds, targetChildId: old.targetChildId,
+                attemptsMoved: old.attemptsMoved, profiles: profiles[session.userId] ?? []
+            ))
+        }
+        if ticket.expired { return .failure("ticket_expired") }
+        let guest = ticket.guestId
+        if goneUsers.contains(guest) { return .failure("ticket_invalid") }
+        if guest == session.userId { return .failure("same_user") }
+        let guestProfiles = profiles[guest] ?? []
+        var moved: [UUID] = []
+        var attemptsMoved = 0
+        switch mode {
+        case .new:
+            guard (profiles[session.userId] ?? []).count + guestProfiles.count <= parentLimit else { return .failure("profile_limit") }
+            profiles[session.userId, default: []].append(contentsOf: guestProfiles)
+            profiles[guest] = []
+            moved = guestProfiles.map(\.id)
+            attemptsMoved = rows.values.filter { moved.contains($0.childId) }.count
+        case .into:
+            guard let target, (profiles[session.userId] ?? []).contains(where: { $0.id == target }) else { return .failure("child_not_found") }
+            let from = Set(guestProfiles.map(\.id))
+            for (id, row) in rows where from.contains(row.childId) {
+                var changed = row
+                changed.childId = target
+                rows[id] = changed
+                attemptsMoved += 1
+            }
+        case .discard:
+            break
+        }
+        let result = MergeResult(
+            mode: mode, already: false, movedProfileIds: moved, targetChildId: mode == .into ? target : nil,
+            attemptsMoved: attemptsMoved, profiles: profiles[session.userId] ?? []
+        )
+        ticket.usedBy = session.userId
+        ticket.usedMode = mode
+        ticket.usedTarget = target
+        ticket.result = result
+        tickets[token] = ticket
+        removeUser(guest, dropTickets: false)
+        if loseNextMergeAnswer {
+            loseNextMergeAnswer = false
+            throw SyncError.offline("answer lost")
+        }
+        return RPCResponse(success: true, data: result)
+    }
+
+    func archiveChildProfile(_ id: UUID) async throws -> RPCResponse<ServerChildProfile> {
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        if let hidden = archived[session.userId]?.first(where: { $0.id == id }) { return RPCResponse(success: true, data: hidden) }
+        guard let profile = profiles[session.userId]?.first(where: { $0.id == id }) else { return .failure("child_not_found") }
+        archiveElsewhere(id, of: session.userId)
+        return RPCResponse(success: true, data: profile)
+    }
+
+    func restoreChildProfile(_ id: UUID) async throws -> RPCResponse<ServerChildProfile> {
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        if let active = profiles[session.userId]?.first(where: { $0.id == id }) { return RPCResponse(success: true, data: active) }
+        guard let profile = archived[session.userId]?.first(where: { $0.id == id }) else { return .failure("child_not_found") }
+        guard (profiles[session.userId] ?? []).count < parentLimit else { return .failure("profile_limit") }
+        archived[session.userId]?.removeAll { $0.id == id }
+        profiles[session.userId, default: []].append(profile)
+        return RPCResponse(success: true, data: profile)
+    }
+
+    func deleteChildProfile(_ id: UUID) async throws -> RPCResponse<ProfileDeletion> {
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        if profiles[session.userId]?.contains(where: { $0.id == id }) == true { return .failure("not_archived") }
+        guard archived[session.userId]?.contains(where: { $0.id == id }) == true else { return .failure("child_not_found") }
+        archived[session.userId]?.removeAll { $0.id == id }
+        rows = rows.filter { $0.value.childId != id }
+        return RPCResponse(success: true, data: ProfileDeletion(id: id))
     }
 }
 
@@ -146,7 +313,10 @@ actor AppFakeServer: AccountTransport {
         @MainActor func model(server: AppFakeServer?, accounts: Bool = true) -> AppModel {
             let sync = SyncEngine(transport: server, store: syncStore, schedulesRetries: false)
             let account = accounts ? server.map { AccountService(transport: $0) } : nil
-            return AppModel(store: store, content: .loading, attempts: attempts, sync: sync, words: words, account: account)
+            return AppModel(
+                store: store, content: .loading, attempts: attempts, sync: sync, words: words, account: account,
+                pendingMerges: PendingMergeStore(directory: root)
+            )
         }
 
         func exists(_ path: String) -> Bool {
@@ -391,8 +561,9 @@ actor AppFakeServer: AccountTransport {
         #expect(model.sync?.profileLink?.status == .linked)
     }
 
-    /// A16: the guest's name and lessons are what the dialog names; after the sign-in code the
-    /// guest's data leaves the device and the account's profiles come down (A7).
+    /// SK-182 A7 without a merge ticket store (SK-183 replaced the guest dialog with the merge
+    /// step, `AccountManageAppTests`): after the sign-in code the guest's data leaves the device
+    /// and the account's profiles come down.
     @Test func signInToAnotherAccountReplacesTheGuest() async throws {
         let device = Device()
         defer { device.cleanUp() }
@@ -403,7 +574,6 @@ actor AppFakeServer: AccountTransport {
         try device.attempts.append(SyncAppTests.record(day: "2026-12-16", stars: 2, child: guestKid.id))
         await model.syncNow()
         await model.account?.refresh()
-        #expect(model.guestDataAtRisk == GuestData(name: "Bin", lessons: 1))
 
         let minh = try Self.profile("Minh")
         await server.addAccount(email: "p@b.vn", userId: "parent-1", profiles: [AppFakeServer.server(ProfilePayload(minh))])
@@ -415,7 +585,6 @@ actor AppFakeServer: AccountTransport {
         #expect(model.profile?.id == minh.id && model.profile?.displayName == "Minh")
         #expect(!model.needsProfilePick)
         #expect(device.attempts.history().isEmpty, "the guest's lessons left the device")
-        #expect(model.guestDataAtRisk == nil)
     }
 
     // MARK: A19

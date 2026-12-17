@@ -39,6 +39,7 @@ Khi Duy bật gói trả phí: bé chạm nội dung Premium thì gặp màn kho
 - [ ] pgTAP: app không ghi được `billing_entitlements`; tài khoản không Premium không đọc được object `content-premium`; tạo hồ sơ thứ 2 không Premium → `error_code = profile_limit`.
 - [ ] Không màn mua nào tới được mà không qua cổng phụ huynh (UI test).
 - [ ] Hết hạn: theo quyết định PRD dòng 116.
+- [ ] *(pm 17/12, từ [SK-185](SK-185-parent-report.md))* Thay thân `public.has_premium(p_user_id)` (SK-185 để tạm `false`) bằng đọc `billing_entitlements.status IN ('active','grace')`. pgTAP: `app_config.parent_report_gate = "premium"`, tài khoản có Premium gọi `get_parent_report` → `success`; hết hạn → `premium_required`. Chỉ đổi cờ sang `premium` trên production sau khi mua và khôi phục mua chạy thật (`cho-duy.md` 22d).
 
 ## Câu hỏi cho Duy (dừng, không tự chốt)
 1. Khi nào bật gói trả phí (bản test, hết beta, lên store)? Trong lúc tắt có giữ giới hạn 1 hồ sơ cho khách không? (PRD dòng 121)

@@ -3,7 +3,7 @@
 > Bản copy để review từ artifact (https://claude.ai/artifact/LvMccnKLBikQZFfJYuX2fe).
 > **File này là nguồn review chính — sửa trực tiếp ở đây; khi plan chốt sẽ publish lại artifact.**
 > Syllabus chi tiết: [syllabus.md](syllabus.md), danh sách từng bài [syllabus-lessons.md](syllabus-lessons.md), danh mục app đọc `content/syllabus.json` · Wireframes: [design/wireframes/](design/wireframes/) và https://claude.ai/artifact/1sqc8tNvXN5h14zfLpyXZZ
-> Cập nhật: 28/10/2026 (thêm mục 6 · Tài khoản phụ huynh và hồ sơ con); 1/11/2026 (mục 3: quiz của bé 5–7 làm được bằng nghe và nhìn, không hiện điểm; Duy chốt SK-026); 9/11/2026 (Duy duyệt syllabus mới: 45 chủ đề, 384 bài, chủ đề mới đứng đầu rồi unit Oak theo thứ tự Oak, không khoá bài, gói trả phí tạm tắt; sửa mục 1, 4, 5, 6, 7, 8, 9, 11. Phạm vi pilot GĐ 0: Duy chốt 6 chủ đề đầu Discoverer, 38 bài); 16/11/2026 (thêm chủ đề Explorer #4 *Những nơi sống trên Trái Đất*, 8 bài, Duy chốt, SK-048; danh mục nay 46 chủ đề, 394 bài; sửa mục 1, 9, 11); 16/11/2026 (Quiz Đợt 1, SK-047: thêm bước Tổng kết bài sau quiz và nút gợi ý; sửa mục 5); 17/11/2026 (gộp hai chủ đề mùa của Explorer thành chủ đề mới #5 *Thời tiết và các mùa*, 6 bài, Duy yêu cầu và chốt, SK-050; danh mục nay 45 chủ đề, 390 bài; sửa mục 1, 9, 11); 19/11/2026 (số đếm sau SK-051 *Cây quanh em* và SK-053 *Lớn lên*, Duy chốt 18/11: danh mục nay 44 chủ đề, 383 bài; sửa mục 1, 9, 11); 19/11/2026 (Duy chốt lộ trình Explorer theo cách (a), SK-057: bỏ hai chủ đề vật liệu và *Em khoẻ mạnh*, thêm ba chủ đề Trái Đất và bầu trời; khi danh mục đổi: 44 chủ đề, 381 bài; sửa mục 1, 9, 11); 19/11/2026 (Duy bỏ *Nước quanh em* khỏi Explorer, ý nước để Discoverer đào sâu; *Bầu trời ngày và đêm* thành #10, SK-061; khi danh mục đổi: 43 chủ đề, 375 bài; sửa mục 1, 9, 11); 20/11/2026 (Duy chốt lộ trình Discoverer theo bản rà "generic về tự nhiên", [docs/discoverer-review-2026-11-20.md](docs/discoverer-review-2026-11-20.md), SK-062, SK-063: Discoverer 14 chủ đề, 97 bài; khi danh mục đổi: 40 chủ đề, 317 bài; pilot còn 37 bài; sửa mục 1, 9, 11); 22/11/2026 (Duy chốt lượt 3 của bản rà Discoverer: #9 và #10 đổi chỗ, năm bài đổi góc, tiêu chí G5; số đếm không đổi; sửa mục 1); 22/11/2026 lượt 2 (SK-062, SK-063 làm xong, chờ Duy review: danh mục 40 chủ đề, 317 bài; pilot 37 bài đã sửa xong, chơi được trong app; sửa mục 1, 9, 11); 23/11/2026 (Discoverer #7 *Hệ Mặt Trời* soạn xong, SK-065, ngoài pilot: Discoverer 45 / 97 bài chơi được; sửa mục 9); 24/11/2026 (Discoverer #8 *Đại dương* soạn xong, SK-066, ngoài pilot: Discoverer 53 / 97 bài chơi được; sửa mục 9); 24/11/2026 lượt 2 (Discoverer #9 *Nước đổi dạng* soạn xong, SK-067: Discoverer 60 / 97; sửa mục 9); 25/11/2026 (Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* soạn xong, SK-068, ngoài pilot: Discoverer 67 / 97 bài chơi được; sửa mục 9); 07/12/2026 (Duy: giải thích điều phức tạp như cho học sinh lớp 5, SK-125; sửa mục 3 persona Scientist, mục 4 thêm nguyên tắc); 07/12/2026 lượt 2 (Duy gật giọng viết "Đúng, sửa hàng loạt"; mục 4 bỏ chữ "chờ Duy gật"); 17/12/2026 (Duy: khách 1 hồ sơ, tài khoản đăng nhập 2 hồ sơ cho hai bé chơi cùng lúc; thêm mức tài khoản phụ huynh miễn phí, đăng nhập email + mã 6 số; đóng hai câu "Còn phải quyết"; SK-182; sửa mục 5, 6)
+> Cập nhật: 28/10/2026 (thêm mục 6 · Tài khoản phụ huynh và hồ sơ con); 1/11/2026 (mục 3: quiz của bé 5–7 làm được bằng nghe và nhìn, không hiện điểm; Duy chốt SK-026); 9/11/2026 (Duy duyệt syllabus mới: 45 chủ đề, 384 bài, chủ đề mới đứng đầu rồi unit Oak theo thứ tự Oak, không khoá bài, gói trả phí tạm tắt; sửa mục 1, 4, 5, 6, 7, 8, 9, 11. Phạm vi pilot GĐ 0: Duy chốt 6 chủ đề đầu Discoverer, 38 bài); 16/11/2026 (thêm chủ đề Explorer #4 *Những nơi sống trên Trái Đất*, 8 bài, Duy chốt, SK-048; danh mục nay 46 chủ đề, 394 bài; sửa mục 1, 9, 11); 16/11/2026 (Quiz Đợt 1, SK-047: thêm bước Tổng kết bài sau quiz và nút gợi ý; sửa mục 5); 17/11/2026 (gộp hai chủ đề mùa của Explorer thành chủ đề mới #5 *Thời tiết và các mùa*, 6 bài, Duy yêu cầu và chốt, SK-050; danh mục nay 45 chủ đề, 390 bài; sửa mục 1, 9, 11); 19/11/2026 (số đếm sau SK-051 *Cây quanh em* và SK-053 *Lớn lên*, Duy chốt 18/11: danh mục nay 44 chủ đề, 383 bài; sửa mục 1, 9, 11); 19/11/2026 (Duy chốt lộ trình Explorer theo cách (a), SK-057: bỏ hai chủ đề vật liệu và *Em khoẻ mạnh*, thêm ba chủ đề Trái Đất và bầu trời; khi danh mục đổi: 44 chủ đề, 381 bài; sửa mục 1, 9, 11); 19/11/2026 (Duy bỏ *Nước quanh em* khỏi Explorer, ý nước để Discoverer đào sâu; *Bầu trời ngày và đêm* thành #10, SK-061; khi danh mục đổi: 43 chủ đề, 375 bài; sửa mục 1, 9, 11); 20/11/2026 (Duy chốt lộ trình Discoverer theo bản rà "generic về tự nhiên", [docs/discoverer-review-2026-11-20.md](docs/discoverer-review-2026-11-20.md), SK-062, SK-063: Discoverer 14 chủ đề, 97 bài; khi danh mục đổi: 40 chủ đề, 317 bài; pilot còn 37 bài; sửa mục 1, 9, 11); 22/11/2026 (Duy chốt lượt 3 của bản rà Discoverer: #9 và #10 đổi chỗ, năm bài đổi góc, tiêu chí G5; số đếm không đổi; sửa mục 1); 22/11/2026 lượt 2 (SK-062, SK-063 làm xong, chờ Duy review: danh mục 40 chủ đề, 317 bài; pilot 37 bài đã sửa xong, chơi được trong app; sửa mục 1, 9, 11); 23/11/2026 (Discoverer #7 *Hệ Mặt Trời* soạn xong, SK-065, ngoài pilot: Discoverer 45 / 97 bài chơi được; sửa mục 9); 24/11/2026 (Discoverer #8 *Đại dương* soạn xong, SK-066, ngoài pilot: Discoverer 53 / 97 bài chơi được; sửa mục 9); 24/11/2026 lượt 2 (Discoverer #9 *Nước đổi dạng* soạn xong, SK-067: Discoverer 60 / 97; sửa mục 9); 25/11/2026 (Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* soạn xong, SK-068, ngoài pilot: Discoverer 67 / 97 bài chơi được; sửa mục 9); 07/12/2026 (Duy: giải thích điều phức tạp như cho học sinh lớp 5, SK-125; sửa mục 3 persona Scientist, mục 4 thêm nguyên tắc); 07/12/2026 lượt 2 (Duy gật giọng viết "Đúng, sửa hàng loạt"; mục 4 bỏ chữ "chờ Duy gật"); 17/12/2026 (Duy: khách 1 hồ sơ, tài khoản đăng nhập 2 hồ sơ cho hai bé chơi cùng lúc; thêm mức tài khoản phụ huynh miễn phí, đăng nhập email + mã 6 số; đóng hai câu "Còn phải quyết"; SK-182; sửa mục 5, 6); 17/12/2026 lượt 2 (Duy: báo cáo phụ huynh theo từng hồ sơ, thời gian dùng app và những gì con học, là quyền lợi Premium; làm cổng ngay, tạm mở cho mọi tài khoản phụ huynh trong lúc gói trả phí tắt; "đăng nhập vai phụ huynh" chỉ là mục Báo cáo trong Góc phụ huynh trên máy của bé; SK-185; sửa mục 3, 5, 6, 10)
 
 ## 1. Tổng quan & quyết định đã chốt
 
@@ -34,7 +34,7 @@ Nguồn: https://www.thenational.academy/teachers/programmes/science-primary/uni
 | Bé 5–7 (Explorer) | Chưa đọc thạo, chú ý ngắn | Xem – nghe – chạm, bài 5–7 phút | Audio EN và VI đọc mọi thứ, đáp án bằng hình, ít chữ, nút to. Làm được quiz chỉ bằng nghe và nhìn: lựa chọn, Đúng/Sai và nút không có chữ. Không hiện điểm số hay XP; thưởng bằng sao và sticker (1/11/2026, SK-026) |
 | Bé 7–9 (Discoverer) — **pilot** | Đọc tốt, thích thi đua | Quiz, điểm, huy hiệu, streak | Gamification, flashcard EN–VI (thử thách tuần ngoài MVP, đổi 01/12/2026, SK-086) |
 | Bé 9–11 (Scientist) | Lớp 4–5; thích lý lẽ, nhưng tư duy phần lớn vẫn cụ thể, ý trừu tượng phải neo vào thứ quen (sửa 07/12/2026, SK-125; trước: "Tư duy trừu tượng hơn") | Thử thách, thí nghiệm | Đọc hiểu EN dài hơn, câu hỏi mở; lời giải thích viết sao cho học sinh lớp 5 tự đọc là hiểu, thử thách nằm ở việc nghĩ, không ở chữ khó (Duy 07/12/2026) |
-| Phụ huynh | Bận, muốn con học có định hướng | Theo dõi tiến độ, kiểm soát thời gian | Dashboard + PIN, báo cáo tuần, giới hạn phiên học |
+| Phụ huynh | Bận, muốn con học có định hướng | Theo dõi tiến độ, kiểm soát thời gian | Dashboard + PIN, báo cáo tuần, giới hạn phiên học. *(17/12/2026, SK-185)* Báo cáo theo từng hồ sơ trong Góc phụ huynh (7 hoặc 30 ngày): thời gian dùng app cộng mọi máy và những gì con học; PIN và giới hạn phiên học làm sau |
 | Giáo viên/trung tâm (GĐ 3) | Dạy song ngữ, cần giáo cụ | Giao bài, xem điểm cả lớp | Chế độ lớp học, không nằm trong MVP |
 
 Trẻ dưới 13 tuổi → chuẩn COPPA/GDPR-K: không quảng cáo hành vi, đăng ký qua phụ huynh, dữ liệu tối thiểu.
@@ -70,7 +70,7 @@ Pipeline sản xuất: chốt syllabus ([syllabus.md](syllabus.md)) → Claude A
 | Tài khoản phụ huynh + hồ sơ con | Khách 1 hồ sơ con; tài khoản phụ huynh miễn phí (email + mã 6 số) 2 hồ sơ con, học nhiều máy cùng lúc (17/12/2026); Premium cần tài khoản phụ huynh, từ 2 hồ sơ trở lên (mục 6) | MVP |
 | Freemium unlock | Mở khoá bằng subs tháng/năm, cần đăng ký tài khoản phụ huynh trước khi trả tiền. **Tạm tắt từ 9/11/2026:** bản test mở toàn bộ, không có cổng trả phí; chủ đề miễn phí chọn sau (trước đó: chủ đề đầu mỗi nhóm free) | MVP; thời điểm bật lại chờ Duy |
 | Gamification | Sao, streak, thẻ sưu tầm (mỗi bài một thẻ, đủ bộ = mốc chủ đề), huy hiệu theo 6 mạch tính tự động từ tiến độ (không huy hiệu chủ đề, không huy hiệu Big Questions). Thử thách tuần ngoài MVP (đổi 01/12/2026, SK-086) | MVP |
-| Góc phụ huynh | PIN, báo cáo tuần, giới hạn thời gian, quản lý hồ sơ con và subscription | MVP |
+| Góc phụ huynh | PIN, báo cáo tuần, giới hạn thời gian, quản lý hồ sơ con và subscription. *(17/12/2026, SK-185)* Báo cáo: chỉ tài khoản phụ huynh, quyền lợi Premium khi bật gói (tạm mở cho mọi tài khoản), mục 6c | MVP |
 | Ôn tập ngắt quãng | Spaced repetition từ dữ liệu quiz | GĐ 2 |
 | Chế độ offline | Tải chủ đề về máy | GĐ 2 |
 | Lớp học giáo viên/trung tâm | Giao bài, xem điểm cả lớp | GĐ 3 |
@@ -80,7 +80,7 @@ Gamification thưởng cho nỗ lực và đều đặn, không xếp hạng so 
 
 ## 6. Tài khoản phụ huynh và hồ sơ con
 
-Ghi chú 28/10/2026 để implement; **sửa 17/12/2026 theo quyết định của Duy** (thêm mức tài khoản phụ huynh miễn phí có 2 hồ sơ, [SK-182](docs/backlog/SK-182-parent-account-two-profiles.md)). Các quy tắc đã chốt:
+Ghi chú 28/10/2026 để implement; **sửa 17/12/2026 theo quyết định của Duy** (thêm mức tài khoản phụ huynh miễn phí có 2 hồ sơ, [SK-182](docs/backlog/SK-182-parent-account-two-profiles.md); thêm 17/12/2026 luồng 6a, 6b: gộp hồ sơ khách, ẩn/xoá hồ sơ, xoá tài khoản, [SK-183](docs/backlog/SK-183-account-deletion-merge-guest-apple.md)). Các quy tắc đã chốt:
 
 - **Một gia đình có 1 tài khoản phụ huynh và nhiều hồ sơ con**, vì một nhà có thể có nhiều trẻ. Hồ sơ con không có email, mật khẩu hay đăng nhập riêng; trẻ chọn hồ sơ của mình khi mở app.
 - **Chế độ khách (guest):** không cần đăng ký, tạo được **1 hồ sơ con**.
@@ -88,7 +88,7 @@ Ghi chú 28/10/2026 để implement; **sửa 17/12/2026 theo quyết định c�
 - **Muốn mở khoá nội dung Premium thì phải đăng ký tài khoản phụ huynh** trước khi thanh toán. Số hồ sơ của Premium (từ 2 trở lên) chốt khi bật gói.
 - Giới hạn số hồ sơ đặt ở server, đọc từ cấu hình (`app_config.profile_limits`), nên Premium nâng số được mà không ra bản app.
 
-**9/11/2026:** gói trả phí tạm tắt (mục 1). Trong lúc tắt, mọi nội dung mở cho mọi hồ sơ, không có cổng trả phí. *(17/12/2026)* Khách giữ giới hạn 1 hồ sơ; gia đình nhiều con có đường tạo hồ sơ thứ 2 là đăng ký tài khoản miễn phí, không cần chờ Premium.
+**9/11/2026:** gói trả phí tạm tắt (mục 1). Trong lúc tắt, mọi nội dung mở cho mọi hồ sơ, không có cổng trả phí. *(17/12/2026)* Khách giữ giới hạn 1 hồ sơ; gia đình nhiều con có đường tạo hồ sơ thứ 2 là đăng ký tài khoản miễn phí, không cần chờ Premium. *(17/12/2026, Duy, SK-185)* Báo cáo phụ huynh là quyền lợi Premium nhưng có cổng ngay từ đầu: server kiểm theo cờ `app_config.parent_report_gate`; trong lúc gói tắt cờ để `open`, mọi tài khoản phụ huynh xem được; khi bật gói chỉ đổi cờ sang `premium`, không ra bản app. Khách không có báo cáo.
 
 | | Khách | Tài khoản phụ huynh (miễn phí, 17/12/2026) | Premium (khi bật gói) |
 | --- | --- | --- | --- |
@@ -96,6 +96,7 @@ Ghi chú 28/10/2026 để implement; **sửa 17/12/2026 theo quyết định c�
 | Số hồ sơ con đang hoạt động | 1 | 2 | Từ 2 trở lên, số chốt khi bật gói |
 | Nội dung | Chủ đề miễn phí: chọn sau (9/11/2026; trước đó là chủ đề đầu mỗi nhóm). Trong lúc gói trả phí tạm tắt: toàn bộ | Như khách | Toàn bộ |
 | Tiến độ | Trên máy này; bản sao gửi lên server dưới user khách (đang chạy từ SK-022, để đăng ký không mất dữ liệu; technical-plan B18 #11) | Theo tài khoản, đồng bộ nhiều máy | Theo tài khoản, đồng bộ nhiều máy |
+| Báo cáo phụ huynh (17/12/2026, SK-185) | Không có, mời đăng ký | Trong lúc gói trả phí tạm tắt: có. Khi bật gói: không | Có |
 
 Luồng chính (sửa 17/12/2026):
 
@@ -105,6 +106,9 @@ Luồng chính (sửa 17/12/2026):
 4. Bố mẹ thêm hồ sơ thứ 2. Lần mở app sau, bé chọn hồ sơ ở màn "Ai đang học?"; ở Trang chủ chạm avatar để đổi hồ sơ. Mỗi hồ sơ có nhóm tuổi, chế độ ngôn ngữ và tiến độ riêng.
 5. Máy thứ hai đăng nhập cùng email + mã → tải hồ sơ và tiến độ từ server → mỗi bé học trên một máy cùng lúc.
 6. Đăng xuất (qua cổng phụ huynh) xoá dữ liệu của tài khoản khỏi máy đó, máy kia vẫn đăng nhập.
+6a. *(17/12/2026, SK-183)* Máy đang có hồ sơ khách mà đăng nhập tài khoản đã có: bố mẹ chọn thêm hồ sơ khách thành hồ sơ mới (nếu còn chỗ), gộp tiến độ vào một hồ sơ có sẵn, hoặc bỏ. Không mất tiến độ nếu không chọn bỏ.
+6b. *(17/12/2026, SK-183)* Góc phụ huynh: ẩn một hồ sơ để lấy chỗ (giữ dữ liệu, khôi phục khi còn chỗ), xoá hẳn một hồ sơ đã ẩn; xoá cả tài khoản (nhập lại mã email) xoá mọi hồ sơ và tiến độ trên mọi máy, ngay lập tức. Khách có "Xoá dữ liệu của bé", xoá cả bản sao trên server.
+6c. *(17/12/2026, SK-185)* Bố mẹ qua cổng phụ huynh → Góc phụ huynh › Báo cáo → chọn hồ sơ → xem 7 hoặc 30 ngày qua: thời gian dùng app (cộng mọi máy), bài đã học và sao, mục tiêu "Con đã có thể…", chủ đề và mạch, từ mới, ý nên ôn cùng con, chuỗi ngày, so với kỳ trước. Làm trên máy của bé, không có chế độ riêng cho máy bố mẹ. Khách thấy lời mời đăng ký.
 7. Bé chạm nội dung Premium → cổng phụ huynh → (đăng ký nếu chưa có tài khoản) → chọn gói → thanh toán qua App Store / Google Play. (Chỉ khi gói trả phí bật; từ 9/11/2026 đang tạm tắt.)
 
 Thiết kế (canvas UI/UX học mà chơi, https://claude.ai/artifact/MLvDKD33FWJ7aTMS7XX3Zk): Discoverer màn 3 Chọn hồ sơ, màn 6 Nhờ bố mẹ mở khoá, màn 7 Đăng ký phụ huynh, màn 17 Góc phụ huynh (tab Hồ sơ và gói). Màn 3 và 17 có tweak Gói free / premium. *(17/12/2026)* Luồng SK-182 bỏ chữ Premium khỏi ô "Thêm hồ sơ" và bước chọn gói; designer cập nhật canvas.
@@ -121,11 +125,14 @@ Còn phải quyết:
 - [ ] Số hồ sơ con tối đa của gói Premium (từ 2 trở lên; `cho-duy.md` mục 3d).
 - [ ] Hết hạn Premium khi đang có nhiều hồ sơ hơn mức miễn phí (từ 3 hồ sơ): giữ dữ liệu, nhưng hồ sơ nào còn được học? Đề xuất: bố mẹ chọn 2 hồ sơ học tiếp (mức miễn phí), các hồ sơ khác chỉ xem được, gia hạn thì mở lại.
 - [x] ~~Có mức "đã đăng ký nhưng không Premium" hay không.~~ **Chốt 17/12/2026 (Duy): có.** Tài khoản phụ huynh miễn phí, 2 hồ sơ, đồng bộ nhiều máy.
-- [x] ~~Cách đăng nhập của phụ huynh: email + mã OTP, Apple, Google.~~ **Chốt 17/12/2026:** email + mã 6 số, không mật khẩu (SK-182). Sign in with Apple thêm khi có Apple Developer Program (SK-183). Không làm Google, nên không vướng App Store mục 4.8.
+- [x] ~~Cách đăng nhập của phụ huynh: email + mã OTP, Apple, Google.~~ **Chốt 17/12/2026:** email + mã 6 số, không mật khẩu (SK-182). Sign in with Apple thêm khi có Apple Developer Program (SK-184, tách từ SK-183 ngày 17/12/2026). Không làm Google, nên không vướng App Store mục 4.8.
 - [ ] PIN Góc phụ huynh: SK-182 dùng câu đố cho người lớn cho cả khách và tài khoản; có thêm PIN hay không để sau.
+- [ ] (17/12/2026, SK-185) Giới hạn phút mỗi ngày: chưa làm; SK-185 đã thu số phút dùng app theo ngày (`usage_days`), dùng lại được khi làm.
+- [ ] (17/12/2026, SK-185) Báo cáo tuần qua email: chưa làm, cần SMTP và gửi dữ liệu trẻ ra dịch vụ ngoài (`docs/cho-duy.md` 21b, 22c).
+- [x] ~~(17/12/2026) Báo cáo phụ huynh có cổng Premium không, và "đăng nhập vai phụ huynh" là gì.~~ **Chốt 17/12/2026 (Duy):** có cổng ngay, tạm mở cho mọi tài khoản; chỉ là mục Báo cáo trong Góc phụ huynh trên máy của bé ([SK-185](docs/backlog/SK-185-parent-report.md)). Chính sách quyền riêng tư phải nêu dữ liệu thời gian dùng app (`docs/cho-duy.md` 22a).
 - [ ] Lúc nào nhắc bố mẹ đăng ký để giữ tiến độ ở chế độ khách (đổi máy hoặc xoá app là mất). SK-182 chỉ có lời mời trong mục Tài khoản và khi thêm hồ sơ thứ 2, không nhắc chủ động.
 - [ ] (9/11/2026) Gói trả phí tạm tắt tới khi nào: chỉ bản test, hết beta, hay tới khi lên store? *(17/12/2026: phần "có giữ giới hạn 1 hồ sơ cho khách không" đã chốt: giữ; hồ sơ thứ 2 qua tài khoản miễn phí.)*
-- [ ] (17/12/2026) Xoá tài khoản trong app (bắt buộc App Store 5.1.1(v) khi có tạo tài khoản) và gộp dữ liệu khách khi đăng nhập ở máy đã có hồ sơ khách: làm ở SK-183, trước khi nộp store. Chính sách quyền riêng tư phải nêu việc thu email phụ huynh (Duy, `docs/cho-duy.md` mục 21).
+- [x] ~~(17/12/2026) Xoá tài khoản trong app (bắt buộc App Store 5.1.1(v) khi có tạo tài khoản) và gộp dữ liệu khách khi đăng nhập ở máy đã có hồ sơ khách.~~ **Đang làm 17/12/2026 ở [SK-183](docs/backlog/SK-183-account-deletion-merge-guest-apple.md)** (luồng 6a, 6b ở trên), trước khi nộp store. Còn cho Duy: chính sách quyền riêng tư nêu việc thu email phụ huynh, việc xoá ngay và bản sao lưu (`docs/cho-duy.md` mục 21c). Sign in with Apple và ghi nhận đồng ý: SK-184.
 
 ## 7. Kiến trúc kỹ thuật
 
@@ -187,7 +194,7 @@ North star: **số bài học hoàn thành có exit quiz đạt ≥ 4/6 câu đ�
 | Giữ chân | D7 retention của trẻ | ≥ 35% |
 | Học tập | Điểm exit quiz trung bình | ≥ 4,5/6 |
 | Học tập | Từ vựng "đã nhớ" / trẻ / tháng | ≥ 40 từ |
-| Phụ huynh | Phụ huynh mở báo cáo tuần | ≥ 50% |
+| Phụ huynh | Phụ huynh mở báo cáo tuần (17/12/2026: báo cáo trong app, SK-185; đo được khi có analytics first-party `log_events`) | ≥ 50% |
 | Doanh thu | Chuyển đổi dùng thử → trả phí | ≥ 8% |
 
 Beta (50 gia đình) cần đạt: D7 ≥ 25%, quiz ≥ 4/6, ≥ 3 bài/tuần/trẻ — gate để qua GĐ 2.
@@ -201,7 +208,7 @@ Beta (50 gia đình) cần đạt: D7 ≥ 25%, quiz ≥ 4/6, ≥ 3 bài/tuần/t
 | Không khoá bài: trẻ học nhảy cóc, gặp bài cần kiến thức nền chưa học | Thấp–trung bình | App gợi ý bài tiếp theo theo thứ tự; khởi động ôn bài trước theo thứ tự; chủ đề mới tự giới thiệu ý nền ([syllabus.md](syllabus.md) mục 2, 6) |
 | Chi phí duy trì 2 app native song song | Trung bình | Schema nội dung chung, app chỉ là renderer |
 | Nội dung dậy thì (Human development) | Trung bình | Cờ "nội dung nhạy cảm", phụ huynh bật/tắt |
-| Dữ liệu trẻ em (COPPA/GDPR-K, quy định VN) | Trung bình | Đăng ký qua phụ huynh, data tối thiểu; chế độ khách chỉ lưu tên gọi, hình đại diện, lớp và tiến độ — cần rà lại với luật trước khi launch |
+| Dữ liệu trẻ em (COPPA/GDPR-K, quy định VN) | Trung bình | Đăng ký qua phụ huynh, data tối thiểu; chế độ khách chỉ lưu tên gọi, hình đại diện, lớp và tiến độ — cần rà lại với luật trước khi launch. *(17/12/2026, SK-185)* Tài khoản phụ huynh thêm số giây dùng app theo ngày và máy (không lưu phiên hay giờ cụ thể, giữ 90 ngày) |
 | Mất tiến độ ở chế độ khách khi đổi máy hoặc xoá app | Trung bình | Nhắc bố mẹ đăng ký để giữ tiến độ (nhắc ở Góc phụ huynh, không chặn trẻ đang học) |
 | Thương hiệu: không dùng tên/logo Oak | Thấp | Chỉ ghi "tham khảo khung chương trình" ở about |
 

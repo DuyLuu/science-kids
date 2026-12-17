@@ -105,6 +105,15 @@ struct LaunchOptions: Equatable {
     /// a seeded account `family@example.com` with two profiles. For the account UI tests; no
     /// mailbox, no network. `-SKResetProfile YES` empties it too.
     var fakeAccount = false
+    /// SK-183 with `-SKFakeAccount`: `-SKFakeAccountGone YES` deletes the stored session's user on
+    /// the fake server at launch (deleted on another device: the next call says
+    /// `account_not_found`); `-SKFakeAccountRefused YES` refuses the account's session (refresh
+    /// token gone); `-SKFakeAccountFail a,b` makes calls fail: `delete` (offline), `reauth` (delete
+    /// says `reauth_required` once), `mergeLost` (the first merge's answer is lost), `mergeOffline`,
+    /// `ticketExpired` (tickets are made expired).
+    var fakeAccountGone = false
+    var fakeAccountRefused = false
+    var fakeAccountFail: Set<String> = []
 
     init(arguments: [String], environment: [String: String] = [:]) {
         #if DEBUG
@@ -142,6 +151,10 @@ struct LaunchOptions: Equatable {
         hangsAudio = AudioHang.isRequested(arguments: arguments, environment: environment)
         breaksClips = Self.flag("-SKBreakClips", in: arguments)
         fakeAccount = Self.flag("-SKFakeAccount", in: arguments)
+        fakeAccountGone = Self.flag("-SKFakeAccountGone", in: arguments)
+        fakeAccountRefused = Self.flag("-SKFakeAccountRefused", in: arguments)
+        fakeAccountFail = Set((Self.value("-SKFakeAccountFail", in: arguments) ?? "")
+            .split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty })
         seedProgress = max(Self.value("-SKSeedProgress", in: arguments).flatMap(Int.init) ?? 0, 0)
         unwrittenTopics = Set((Self.value("-SKUnwrittenTopics", in: arguments) ?? "")
             .split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty })

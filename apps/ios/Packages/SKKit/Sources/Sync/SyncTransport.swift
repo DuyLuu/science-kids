@@ -25,6 +25,10 @@ public enum SyncError: Error, Hashable, Sendable, CustomStringConvertible {
     case server(String)
     /// The session could not be made or refreshed.
     case auth(String)
+    /// SK-183 (B4): the stored session was an account's (not a guest's) and the server refused to
+    /// refresh it: the user was deleted, or every session was ended. supabase-swift has already
+    /// removed it from the Keychain. Unlike a guest's, it is never replaced by a new guest.
+    case sessionEnded
 
     public var description: String {
         switch self {
@@ -32,6 +36,7 @@ public enum SyncError: Error, Hashable, Sendable, CustomStringConvertible {
         case .offline(let reason): "offline: \(reason)"
         case .server(let reason): "server: \(reason)"
         case .auth(let reason): "auth: \(reason)"
+        case .sessionEnded: "account session ended"
         }
     }
 }

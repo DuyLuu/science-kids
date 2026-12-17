@@ -1104,7 +1104,7 @@
       "y": 44800,
       "w": 390,
       "h": 844,
-      "title": "Tài khoản 6 · Góc phụ huynh: Tài khoản (tweak state)",
+      "title": "Tài khoản 6 · Góc phụ huynh: Tài khoản (tweak state; SK-183 thêm Xoá, Quản lý, Hồ sơ đã ẩn)",
       "radius": 24,
       "is_interactive": true
     },
@@ -1113,7 +1113,7 @@
       "y": 44800,
       "w": 390,
       "h": 844,
-      "title": "Tài khoản 7 · Hộp thoại xác nhận (tweak state)",
+      "title": "Tài khoản 7 · Hộp thoại xác nhận (tweak state; SK-183: archive, restoreBlocked, deleteProfile1/2)",
       "radius": 24,
       "is_interactive": true
     },
@@ -1141,6 +1141,60 @@
       "w": 820,
       "h": 1180,
       "title": "iPad dọc · Nhập mã 6 số, mẫu cho cổng/email (tweak state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Delete.dc.html": {
+      "x": 0,
+      "y": 46000,
+      "w": 390,
+      "h": 844,
+      "title": "SK-183 · Xoá tài khoản / xoá dữ liệu của bé (tweak who, state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Merge.dc.html": {
+      "x": 470,
+      "y": 46000,
+      "w": 390,
+      "h": 844,
+      "title": "SK-183 · Gộp hồ sơ khách khi đăng nhập (tweak state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-ProfileManage.dc.html": {
+      "x": 940,
+      "y": 46000,
+      "w": 390,
+      "h": 844,
+      "title": "SK-183 · Quản lý hồ sơ: ẩn, hồ sơ đã ẩn (tweak state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Gone.dc.html": {
+      "x": 1410,
+      "y": 46000,
+      "w": 390,
+      "h": 844,
+      "title": "SK-183 · Chào mừng sau khi xoá / tài khoản bị xoá ở máy khác (tweak kind)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Delete-iPad.dc.html": {
+      "x": 0,
+      "y": 47000,
+      "w": 820,
+      "h": 1180,
+      "title": "SK-183 iPad dọc · Xoá tài khoản / dữ liệu (tweak who, state)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Merge-iPad.dc.html": {
+      "x": 900,
+      "y": 47000,
+      "w": 820,
+      "h": 1180,
+      "title": "SK-183 iPad dọc · Gộp hồ sơ khách (tweak state)",
       "radius": 24,
       "is_interactive": true
     }
@@ -1273,7 +1327,13 @@
     "Account-Dialogs.dc.html",
     "Account-Who-iPad.dc.html",
     "Account-Parent-iPad.dc.html",
-    "Account-Code-iPad.dc.html"
+    "Account-Code-iPad.dc.html",
+    "Account-Delete.dc.html",
+    "Account-Merge.dc.html",
+    "Account-ProfileManage.dc.html",
+    "Account-Gone.dc.html",
+    "Account-Delete-iPad.dc.html",
+    "Account-Merge-iPad.dc.html"
   ],
   "notes": {
     "explorerTitle": {

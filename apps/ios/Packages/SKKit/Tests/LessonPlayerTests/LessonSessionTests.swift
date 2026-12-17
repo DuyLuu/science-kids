@@ -582,6 +582,36 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
         #expect(store.childIds() == [record.childId])
     }
 
+    /// SK-183: a profile that leaves the device takes its history and its attempts under way;
+    /// the other child's stay.
+    @Test func removingAChild() throws {
+        let dir = FileManager.default.temporaryDirectory.appendingPathComponent("AttemptStoreTests-\(UUID().uuidString)")
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let store = AttemptStore(directory: dir)
+        let (gone, kept) = (UUID(), UUID())
+        func record(_ child: UUID) -> AttemptRecord {
+            AttemptRecord(
+                id: UUID(), childId: child, lessonId: UUID(), contentVersion: nil, startedAt: Date(timeIntervalSince1970: 0),
+                completedAt: Date(timeIntervalSince1970: 60), score: 6, maxScore: 6, durationS: 60, xp: 90, stars: 2,
+                localDate: "1970-01-01", answers: []
+            )
+        }
+        let keptRecord = record(kept)
+        try store.append(record(gone))
+        try store.append(keptRecord)
+        let now = Date(timeIntervalSince1970: 1_797_472_800)
+        let goneProgress = AttemptProgress(childId: gone, lessonId: UUID(), now: now, firstStep: .quiz(index: 0))
+        let keptProgress = AttemptProgress(childId: kept, lessonId: UUID(), now: now, firstStep: .quiz(index: 0))
+        try store.save(goneProgress)
+        try store.save(keptProgress)
+        try store.removeChild(gone, now: now)
+        #expect(store.history() == [keptRecord])
+        #expect(store.allInProgress(childId: gone, now: now).isEmpty)
+        #expect(store.allInProgress(childId: kept, now: now).map(\.attemptId) == [keptProgress.attemptId])
+        try store.removeChild(UUID(), now: now)
+        #expect(store.history() == [keptRecord])
+    }
+
     /// SK-022: the server's settled stars go into the history quietly; other records stay.
     @Test func settledStarsUpdateTheHistory() throws {
         let dir = FileManager.default.temporaryDirectory.appendingPathComponent("AttemptStoreTests-\(UUID().uuidString)")

@@ -159,7 +159,8 @@ final class AccountUITests: XCTestCase {
 
         typeCode(app, "999999")
         _ = waitFor(app, "auth.error", "no message after a wrong code")
-        XCTAssertEqual(app.textFields["auth.code"].value as? String, "999999", "a wrong code must stay")
+        // The field reads its count to VoiceOver ("Mã sáu số, đã nhập 6 số"): six digits kept.
+        XCTAssertTrue((app.textFields["auth.code"].value as? String)?.contains("6") == true, "a wrong code must stay")
 
         let field = app.textFields["auth.code"]
         field.tap()

@@ -349,6 +349,22 @@ public struct AttemptStore: Sendable {
         try Self.encoder.encode(records).write(to: historyURL, options: [.atomic])
     }
 
+    /// SK-183: a profile left the device (hidden, deleted, merged away): its finished attempts and
+    /// its attempts under way go; other children's stay. Nothing to remove → nothing written.
+    public func removeChild(_ childId: UUID, now: Date = Date()) throws {
+        let files = (try? FileManager.default.contentsOfDirectory(at: inProgressDirectory, includingPropertiesForKeys: nil)) ?? []
+        for url in files where url.pathExtension == "json" {
+            if let data = try? Data(contentsOf: url), let progress = try? Self.decoder.decode(AttemptProgress.self, from: data),
+               progress.childId == childId {
+                try? FileManager.default.removeItem(at: url)
+            }
+        }
+        let records = history(now: now)
+        let kept = records.filter { $0.childId != childId }
+        guard kept.count != records.count else { return }
+        try Self.encoder.encode(kept).write(to: historyURL, options: [.atomic])
+    }
+
     // MARK: JSON
 
     static var encoder: JSONEncoder {

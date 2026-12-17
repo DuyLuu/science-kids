@@ -159,7 +159,7 @@ Bố mẹ đăng ký tài khoản miễn phí bằng email + mã 6 số để c�
 5. **(phiên chính, pm chốt)** Khách đăng ký bằng cách liên kết email vào chính user ẩn danh (`updateUser` + `verifyOTP` `email_change`), giữ `user_id`; hồ sơ và tiến độ đi theo, không chép. Máy thứ hai: `signInWithOTP(shouldCreateUser: false)` + `verifyOTP` `email`, tải hồ sơ và tiến độ đã có ở server.
 6. **(pm chọn, trong SK-182 thay cho `merge-guest`)** Máy đang có hồ sơ khách mà đăng nhập tài khoản khác:
    - Hỏi trước, mặc định Huỷ. Hộp thoại nêu tên hồ sơ khách và số bài sẽ không còn trên máy, gợi ý đăng ký hồ sơ khách thành tài khoản (nếu bố mẹ dùng email khác). Hồ sơ có bài thì cần xác nhận hai lần.
-   - Dữ liệu khách trên server vẫn còn dưới user ẩn danh, nhưng SK-182 không có cách nhận lại. SK-183 thay hộp thoại này bằng `merge-guest`.
+   - Dữ liệu khách trên server vẫn còn dưới user ẩn danh, nhưng SK-182 không có cách nhận lại. SK-183 thay hộp thoại này bằng `merge-guest`. *(pm 17/12)* Đã viết ở [SK-183](SK-183-account-deletion-merge-guest-apple.md) mục B5: phiếu gộp + màn chọn thêm mới / gộp vào / bỏ; tiêu chí A16, A17 ở đây thay bằng M7–M10 của SK-183 khi SK-183 xong.
    - Lý do: brief yêu cầu không mất dữ liệu âm thầm. Chặn hẳn thì máy có hồ sơ khách không bao giờ đăng nhập được, còn "cất" dữ liệu khách để gộp sau thì gần bằng làm `merge-guest`. Lối "Đã có tài khoản? Đăng nhập" ở Chào mừng giúp máy thứ hai tránh tạo hồ sơ khách ngay từ đầu.
 7. **(pm)** Thêm hồ sơ thứ hai cần mạng (server xác nhận trước khi lưu trên máy), để server không từ chối sau một hồ sơ đã tạo offline. Hồ sơ đầu vẫn tạo offline được như cũ.
 8. **(pm)** Đăng xuất dùng `scope: .local` (máy kia vẫn đăng nhập). Gửi hàng đợi trước khi đăng xuất; còn bài chưa gửi thì hỏi. Xoá dữ liệu tài khoản khỏi máy, giữ gói nội dung, về Chào mừng như khách mới.
@@ -268,7 +268,7 @@ Chữ trên canvas là bản nháp; chuỗi chính thức theo content-editor. M
 Tick (đạt bằng pgTAP/test chạy): S1–S10, A1–A19 (qua AccountAppTests, AccountUITests, test unit tương ứng), T1 (trừ SyncUITests), T2 (review diff: không secret, log không có email, không SDK mới, PrivacyInfo có EmailAddress), T3 (README có mục). D1–D3: chỉ kiểm chuỗi (đủ en/vi, không chữ Premium); canvas, vùng chạm 72/56/48 và clip ui-voice phát được chưa kiểm bằng mắt, để pm/designer đối chiếu.
 
 Góp ý không chặn:
-- → ios-dev: `ProfileLibrary.init(from:)` (Profiles/ProfileLibrary.swift) coi `profiles.json` thiếu khoá `profiles` là thư viện rỗng, im lặng; nên ném lỗi để đi đường quarantine, tránh hiện Chào mừng mà mất hồ sơ.
+- → ios-dev: `ProfileLibrary.init(from:)` (Profiles/ProfileLibrary.swift) coi `profiles.json` thiếu khoá `profiles` là thư viện rỗng, im lặng; nên ném lỗi để đi đường quarantine, tránh hiện Chào mừng mà mất hồ sơ. *(pm 17/12: làm ở SK-183 mục B7, tiêu chí K1.)*
 - Số 3 skip và 1 test lỗi-do-test ở trên đã xử lý.
 
 Chờ Duy: gửi email thật và hai máy thật (cho-duy mục 21), lượt iPad (mục 17), duyệt pháp lý câu `auth.email.privacy`, xác nhận chữ "Miễn phí" (`account.free`).

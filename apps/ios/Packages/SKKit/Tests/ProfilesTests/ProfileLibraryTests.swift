@@ -127,4 +127,47 @@ import Testing
         #expect(!FileManager.default.fileExists(atPath: store.legacy.fileURL.path))
         try store.delete() // nothing there: no error
     }
+    // MARK: SK-183
+
+    /// K1: `profiles.json` without `profiles` (or with something else there) throws and is kept
+    /// aside as `.corrupt-<time>`, like a broken file; `{"version":1,"profiles":[]}` is a valid
+    /// empty library.
+    @Test func missingProfilesKeyIsABrokenFile() throws {
+        let dir = Self.temp()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let store = ProfileLibraryStore(directory: dir)
+        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+
+        try Data(#"{"version":1,"active_id":null}"#.utf8).write(to: store.fileURL)
+        #expect(throws: DecodingError.self) { try store.load() }
+        let kept = try #require(try store.quarantineCorruptFile(now: Date(timeIntervalSince1970: 1_797_472_800)))
+        #expect(kept.lastPathComponent == "profiles.json.corrupt-20261217T020000Z")
+        #expect(!FileManager.default.fileExists(atPath: store.fileURL.path))
+
+        try Data(#"{"version":1,"profiles":{"a":1}}"#.utf8).write(to: store.fileURL)
+        #expect(throws: DecodingError.self) { try store.load() }
+
+        try Data(#"{"version":1,"profiles":[]}"#.utf8).write(to: store.fileURL)
+        let empty = try store.load()
+        #expect(empty.isEmpty)
+        #expect(empty.active == nil)
+    }
+
+    /// SK-183: a profile hidden, deleted or merged away leaves the device; the one in use gone →
+    /// the first one left; the last one gone → none.
+    @Test func removingAProfile() throws {
+        let minh = try Self.make("Minh")
+        let su = try Self.make("Su", avatar: "meo")
+        var library = ProfileLibrary(profiles: [minh, su], activeId: su.id)
+        let unknown = library.remove(UUID())
+        #expect(!unknown)
+        let removedSu = library.remove(su.id)
+        #expect(removedSu)
+        #expect(library.profiles == [minh])
+        #expect(library.active == minh)
+        let removedMinh = library.remove(minh.id)
+        #expect(removedMinh)
+        #expect(library.isEmpty)
+        #expect(library.activeId == nil)
+    }
 }

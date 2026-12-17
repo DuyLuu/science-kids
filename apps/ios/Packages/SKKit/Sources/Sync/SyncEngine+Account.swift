@@ -15,6 +15,18 @@ public enum ProfileCreation: Hashable, Sendable {
     case notConfigured
     /// The server said no for another reason (`error_code`).
     case refused(String)
+    /// SK-183: the account is gone (`account_not_found`, or its session refused); `accountLoss`
+    /// is set.
+    case accountGone
+}
+
+/// SK-183 (B4): why the device's account is gone.
+public enum AccountLoss: Hashable, Sendable {
+    /// `account_not_found`: the session's user no longer exists (deleted on another device).
+    case accountNotFound
+    /// The server refused to refresh an account's session (`SyncError.sessionEnded`, Q3): deleted
+    /// after its access token ran out, or every session ended. Not told apart by the server.
+    case sessionEnded
 }
 
 extension SyncEngine {
@@ -27,6 +39,7 @@ extension SyncEngine {
             let user = try await transport.signIn()
             noteUser(user)
             let response = try await transport.createChildProfile(profile)
+            if lostAccount(response.errorCode) { return .accountGone }
             if response.success, let server = response.data {
                 link(profile.id, to: server.id)
                 return .created(server)
@@ -34,6 +47,7 @@ extension SyncEngine {
             if response.errorCode == "profile_limit" { return .limitReached }
             return .refused(response.errorCode ?? "failed")
         } catch let error as SyncError {
+            if lostAccount(error) { return .accountGone }
             if case .notConfigured = error { return .notConfigured }
             if case .offline = error { return .offline }
             log.error("create_child_profile (add): \(String(describing: error), privacy: .public)")
@@ -58,10 +72,12 @@ extension SyncEngine {
         guard let transport, let serverId = state.profiles[Self.key(childId)]?.serverId else { return false }
         do {
             let response = try await transport.getHome(childId: serverId)
+            if lostAccount(response.errorCode) { return false }
             guard response.success, let data = response.data else { return false }
             keepHome(data, for: childId)
             return true
         } catch {
+            if lostAccount(error) { return false }
             log.error("get_home (restore): \(String(describing: error), privacy: .public)")
             return false
         }
@@ -94,6 +110,80 @@ extension SyncEngine {
         store.removeAll()
         resetState()
         log.notice("sync state removed (sign-out)")
+    }
+
+    // MARK: SK-183
+
+    /// Records the loss of the account (once) and tells the app; no retry is scheduled.
+    public func noteAccountLoss(_ loss: AccountLoss) {
+        guard accountLoss == nil else { return }
+        accountLoss = loss
+        cancelRetry()
+        phase = .waiting("account gone")
+        log.error("the account is gone (\(String(describing: loss), privacy: .public)); nothing is sent")
+        onAccountLoss?(loss)
+    }
+
+    /// A guest's loss handled (signed out, a new guest next): syncing works again. The links of
+    /// the old user go at the next sign-in (`noteUser`).
+    public func clearAccountLoss() {
+        accountLoss = nil
+        phase = transport == nil ? .off : .idle
+    }
+
+    /// `true` (and the loss recorded) when `code` is `account_not_found`.
+    func lostAccount(_ code: String?) -> Bool {
+        guard code == "account_not_found" else { return false }
+        noteAccountLoss(.accountNotFound)
+        return true
+    }
+
+    /// `true` (and the loss recorded) when `error` is `SyncError.sessionEnded`.
+    func lostAccount(_ error: any Error) -> Bool {
+        guard let error = error as? SyncError, error == .sessionEnded else { return false }
+        noteAccountLoss(.sessionEnded)
+        return true
+    }
+
+    /// B5: nothing is sent until `release()` (a guest being merged). Waits for a sync under way.
+    public func hold() async {
+        holdNow()
+        await waitUntilIdle()
+    }
+
+    /// `hold()` without waiting (launch: nothing runs yet).
+    public func holdNow() {
+        isHeld = true
+        cancelRetry()
+    }
+
+    public func release() {
+        isHeld = false
+    }
+
+    /// Whether the device profile `childId` is linked to a profile on the server (made there, or
+    /// read from `list_child_profiles`). A profile only on the device is not.
+    public func isLinked(_ childId: UUID) -> Bool {
+        state.profiles[Self.key(childId)]?.serverId != nil
+    }
+
+    /// A profile left the device (hidden, deleted or merged away, B5/B6): its waiting attempts,
+    /// its link, its kept Home and what was acknowledged or refused of it go. The app sends the
+    /// queue first when the attempts should reach the server.
+    public func forget(childId: UUID) async {
+        await waitUntilIdle()
+        let key = Self.key(childId)
+        let dropped = queue.items.filter { $0.payload.childId == childId }.map(\.payload.id)
+        if !dropped.isEmpty {
+            queue.remove(Set(dropped))
+            store.save(queue)
+            queuedCount = queue.items.count
+        }
+        state.profiles[key] = nil
+        state.homes[key] = nil
+        store.save(state)
+        forgetCurrentChild(ifIs: childId)
+        log.notice("profile left the device; \(dropped.count) waiting attempt(s) dropped")
     }
 
     func waitUntilIdle() async {

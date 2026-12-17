@@ -102,16 +102,16 @@ SELECT is((SELECT r ->> 'error_code' FROM s5), NULL, 'S5 not profile_limit');
 SELECT is((SELECT r #>> '{data,display_name}' FROM s5), 'Su', 'S5 the stored profile is returned unchanged');
 
 -- S6. list_child_profiles.
-SELECT is((SELECT (pg_temp.rpc(guest, 'SELECT public.list_child_profiles()') -> 'data') - 'profiles' FROM t), '{"is_guest": true, "limit": 1}'::jsonb, 'S6 guest: is_guest true, limit 1');
+SELECT is((SELECT (pg_temp.rpc(guest, 'SELECT public.list_child_profiles()') -> 'data') - 'profiles' FROM t), '{"is_guest": true, "limit": 1, "archived": []}'::jsonb, 'S6 guest: is_guest true, limit 1');
 SELECT is(
   (SELECT pg_temp.rpc(parent_b, 'SELECT public.list_child_profiles()') -> 'data' FROM t),
-  '{"is_guest": false, "limit": 2, "profiles": []}'::jsonb, 'S6 parent without profile: empty list');
+  '{"is_guest": false, "limit": 2, "profiles": [], "archived": []}'::jsonb, 'S6 parent without profile: empty list');
 CREATE TEMP TABLE s6_mk AS SELECT pg_temp.mk(parent_d, 'Minh') AS a, pg_temp.mk(parent_d, 'Su') AS b FROM t;
 -- Inside one transaction now() is the same: give the second profile a later created_at.
 UPDATE public.child_profiles SET created_at = created_at + interval '1 second' WHERE id = (SELECT (b #>> '{data,id}')::uuid FROM s6_mk);
 CREATE TEMP TABLE s6 AS
 SELECT pg_temp.rpc(parent_d, 'SELECT public.list_child_profiles()') AS r FROM t;
-SELECT is((SELECT (r -> 'data') - 'profiles' FROM s6), '{"is_guest": false, "limit": 2}'::jsonb, 'S6 parent: is_guest false, limit 2');
+SELECT is((SELECT (r -> 'data') - 'profiles' FROM s6), '{"is_guest": false, "limit": 2, "archived": []}'::jsonb, 'S6 parent: is_guest false, limit 2');
 SELECT is(
   (SELECT array_agg(p ->> 'display_name') FROM s6, jsonb_array_elements(r -> 'data' -> 'profiles') AS p),
   ARRAY['Minh', 'Su'], 'S6 two profiles in creation order');

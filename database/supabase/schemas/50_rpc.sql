@@ -35,6 +35,9 @@ BEGIN
   IF v_uid IS NULL THEN
     RETURN public.rpc_error('not_authenticated', 'sign in first (an anonymous session is enough)');
   END IF;
+  IF NOT public.account_exists(v_uid) THEN
+    RETURN public.rpc_error('account_not_found', 'this account no longer exists (it was deleted)');
+  END IF;
 
   v_name := regexp_replace(normalize(COALESCE(p_display_name, ''), NFC), '^\s+|\s+$', '', 'g');
   IF char_length(v_name) NOT BETWEEN 1 AND 40 OR v_name ~ '[[:cntrl:]]' THEN
@@ -110,6 +113,9 @@ DECLARE
 BEGIN
   IF v_uid IS NULL THEN
     RETURN public.rpc_error('not_authenticated', 'sign in first (an anonymous session is enough)');
+  END IF;
+  IF NOT public.account_exists(v_uid) THEN
+    RETURN public.rpc_error('account_not_found', 'this account no longer exists (it was deleted)');
   END IF;
   IF p_attempts IS NULL OR jsonb_typeof(p_attempts) <> 'array' OR jsonb_array_length(p_attempts) = 0 THEN
     RETURN public.rpc_error('invalid_input', 'p_attempts must be a non-empty JSON array');
@@ -212,6 +218,9 @@ BEGIN
   IF v_uid IS NULL THEN
     RETURN public.rpc_error('not_authenticated', 'sign in first (an anonymous session is enough)');
   END IF;
+  IF NOT public.account_exists(v_uid) THEN
+    RETURN public.rpc_error('account_not_found', 'this account no longer exists (it was deleted)');
+  END IF;
   IF p_child_id IS NULL THEN
     RETURN public.rpc_error('invalid_input', 'p_child_id is required');
   END IF;
@@ -272,7 +281,8 @@ END;
 $$;
 
 -- Active profiles of the signed-in account, oldest first, and the account's limit (SK-182).
--- data: {is_guest, limit, profiles: [child_profile_json ...]}; archived profiles are left out.
+-- data: {is_guest, limit, profiles: [child_profile_json ...], archived: [child_profile_json ...]} (SK-183:
+-- `archived` is new; `profiles` keeps its meaning, active profiles only).
 -- The app reads `limit` instead of hard-coding it; a second device lists the profiles after sign-in.
 CREATE FUNCTION public.list_child_profiles()
 RETURNS jsonb
@@ -287,6 +297,9 @@ BEGIN
   IF v_uid IS NULL THEN
     RETURN public.rpc_error('not_authenticated', 'sign in first (an anonymous session is enough)');
   END IF;
+  IF NOT public.account_exists(v_uid) THEN
+    RETURN public.rpc_error('account_not_found', 'this account no longer exists (it was deleted)');
+  END IF;
   RETURN public.rpc_ok(jsonb_build_object(
     'is_guest', public.is_guest_user(v_uid),
     'limit', public.profile_limit_for(v_uid),
@@ -294,6 +307,11 @@ BEGIN
       SELECT jsonb_agg(public.child_profile_json(c) ORDER BY c.created_at, c.id)
       FROM public.child_profiles AS c
       WHERE c.owner_id = v_uid AND c.archived_at IS NULL
+    ), '[]'::jsonb),
+    'archived', COALESCE((
+      SELECT jsonb_agg(public.child_profile_json(c) ORDER BY c.archived_at, c.created_at, c.id)
+      FROM public.child_profiles AS c
+      WHERE c.owner_id = v_uid AND c.archived_at IS NOT NULL
     ), '[]'::jsonb)
   ));
 END;

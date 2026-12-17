@@ -48,7 +48,7 @@ enum HomeTab: String, CaseIterable, Hashable, Sendable {
 final class AppModel {
     /// The device's child profiles and the one in use (SK-182: a guest has one, a parent account
     /// up to the server's `limit`).
-    private(set) var profiles = ProfileLibrary()
+    internal(set) var profiles = ProfileLibrary()
     /// The profile in use; `nil` → Welcome.
     var profile: ChildProfile? { profiles.active }
     /// SK-182: the parent account (guest or signed in). `nil` when
@@ -56,17 +56,30 @@ final class AppModel {
     let account: AccountService?
     /// SK-182: the device has two profiles or more and none was picked since launch (or since they
     /// came down from the server): "Ai đang học?" shows before Home. Cleared by `switchProfile`.
-    private(set) var needsProfilePick = false
+    internal(set) var needsProfilePick = false
     /// SK-182: `limit` of the last `list_child_profiles` (never written in the app); `nil` until read.
-    private(set) var profileLimit: Int?
+    internal(set) var profileLimit: Int?
     /// SK-182: the account's profiles are being read from the server (sign-in, reinstall). Starts
     /// `true` when the device has no profile and accounts are on, so the root shows the waiting
     /// screen, not Welcome, until `restoreAccountIfNeeded` has looked at the Keychain.
     private(set) var isRestoring = false
     /// SK-182: "Ai đang học?" was opened from Home (avatar): it has a back button.
-    private(set) var pickerCanClose = false
+    internal(set) var pickerCanClose = false
     /// SK-182: the grown-up flow on screen (gate first), over whatever the root shows.
     var accountFlow: AccountEntry?
+    /// SK-183: the slip on Welcome after the account left the device (Account-Gone); cleared by
+    /// "Đã hiểu" or by making a profile.
+    var welcomeNotice: WelcomeNotice?
+    /// SK-183 (B6): the account's hidden profiles, from the last `list_child_profiles`.
+    internal(set) var archivedProfiles: [ServerChildProfile] = []
+    /// SK-183 (B5): the choice screen's data while a guest is merged into the account (the code
+    /// was right); `nil` otherwise, or while it is being read.
+    internal(set) var mergeChoice: MergeChoice?
+    /// SK-183 (B4, D9): the account went while a lesson was open: handled when it closes.
+    @ObservationIgnored var pendingAccountLoss: AccountLoss?
+    /// SK-183 (B5): the merge ticket under way (`merge-ticket.json`); `nil` in tests that do not
+    /// need it.
+    @ObservationIgnored let pendingMerges: PendingMergeStore?
     private(set) var content: ContentState
     /// The voice of the lessons; plays the pack's clips once the pack is open.
     let speech: SpeechPlayer
@@ -83,10 +96,10 @@ final class AppModel {
     let sync: SyncEngine?
     /// Bumped when the lesson history changes (a lesson ends, the server settles stars), so Home
     /// reads its stars and streak again.
-    private(set) var progressVersion = 0
+    internal(set) var progressVersion = 0
     /// The child id of a profile file that broke (found in the lesson history): the next profile
     /// made on this device keeps it, so its attempts and its server profile stay its own.
-    @ObservationIgnored private(set) var recoveredChildId: UUID?
+    @ObservationIgnored internal(set) var recoveredChildId: UUID?
     /// Sends the queue when the network comes back (B7.7).
     @ObservationIgnored private var network: NetworkWatcher?
     /// SK-034: topic keys Home has already shown as done, so the seal of a topic done is stamped
@@ -95,21 +108,21 @@ final class AppModel {
     /// run of the app only; not observed, Home reads it while drawing.
     @ObservationIgnored private var doneShown: Set<String>?
 
-    @ObservationIgnored private let store: ProfileLibraryStore?
+    @ObservationIgnored let store: ProfileLibraryStore?
     /// Lesson attempts under way and finished (SK-012).
     @ObservationIgnored let attempts: AttemptStore?
     /// Words each child knows on the Từ vựng tab (SK-035), on this device only.
-    @ObservationIgnored private let words: WordMemoryStore?
+    @ObservationIgnored let words: WordMemoryStore?
     /// The known words read from `words`, by child id: read once per child, written through.
-    @ObservationIgnored private var knownWordsCache: [UUID: Set<UUID>] = [:]
+    @ObservationIgnored var knownWordsCache: [UUID: Set<UUID>] = [:]
     /// Bumped when a child's known words change, so the Từ vựng tab reads them again.
-    private(set) var wordsVersion = 0
+    internal(set) var wordsVersion = 0
     /// The lesson history and the attempts under way as last read, for the `progressVersion`
     /// they were read at (tester 10/11 #16: a screen reads them several times per drawing, and
     /// `history.json` grows with every lesson). Both change only with a bump of the version.
     @ObservationIgnored private var historyCache: (version: Int, records: [AttemptRecord])?
     @ObservationIgnored private var inProgressCache: (version: Int, child: UUID, attempts: [AttemptProgress])?
-    @ObservationIgnored private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "profile")
+    @ObservationIgnored let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "profile")
     /// SK-124: topics downloaded on demand; a downloader only when the build has a content base
     /// URL and no debug content override.
     let downloads: TopicDownloads
@@ -139,8 +152,10 @@ final class AppModel {
     init(
         store: ProfileLibraryStore?, content: ContentState, attempts: AttemptStore? = nil,
         speech: SpeechPlayer = SpeechPlayer(), sync: SyncEngine? = nil, words: WordMemoryStore? = nil,
-        downloads: TopicDownloads? = nil, account: AccountService? = nil, now: Date = Date()
+        downloads: TopicDownloads? = nil, account: AccountService? = nil, pendingMerges: PendingMergeStore? = nil,
+        now: Date = Date()
     ) {
+        self.pendingMerges = pendingMerges
         self.downloads = downloads ?? TopicDownloads(downloader: nil)
         self.store = store
         self.content = content
@@ -163,9 +178,19 @@ final class AppModel {
             log.error("profile file unreadable, kept as \(kept?.lastPathComponent ?? "-", privacy: .public); child id \(self.recoveredChildId == nil ? "not found" : "found", privacy: .public) in the lessons; showing Welcome: \(String(describing: error), privacy: .public)")
             profiles = ProfileLibrary()
         }
+        // SK-183 (decision 32): the account's session was refused and the device kept its files
+        // for when the parent signs in again: Welcome, nothing sent until then.
+        if signedOutAccounts?.load() != nil {
+            profiles = ProfileLibrary()
+            sync?.holdNow()
+        }
         needsProfilePick = profiles.count >= 2
         isRestoring = profiles.isEmpty && account != nil
         sync?.onSettled = { [weak self] settled in self?.serverSettled(settled) }
+        sync?.onAccountLoss = { [weak self] loss in self?.accountLost(loss) }
+        // SK-183 (B5): a guest was being merged when the app closed after the code was right:
+        // nothing is sent until the merge is done (`resumePendingMerge`).
+        if pendingMerges?.load()?.verified == true { sync?.holdNow() }
         self.downloads.onInstalled = { [weak self] entry in await self?.topicInstalled(entry) ?? false }
         if let ready = content.ready { use(ready, now: now) }
         applyVoiceSplit()
@@ -391,9 +416,17 @@ final class AppModel {
         #if DEBUG
         if options.fakeAccount, let base = try? FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true) {
             // SK-182 UI tests: the fake server instead of Supabase (sync and account alike).
-            transport = FakeAccountServer(directory: base, reset: options.resetsProfile)
+            transport = FakeAccountServer(
+                directory: base, reset: options.resetsProfile, goneAtLaunch: options.fakeAccountGone,
+                refusedAtLaunch: options.fakeAccountRefused, failures: options.fakeAccountFail
+            )
         }
         #endif
+        let pendingMerges = try? PendingMergeStore.applicationSupport()
+        if options.resetsProfile {
+            pendingMerges?.delete()
+            if let directory = pendingMerges?.directory { SignedOutAccountStore(directory: directory).delete() }
+        }
         // SK-182: the account uses the same transport (same Keychain session) as the sync.
         let account = AppFeatures.parentAccountsEnabled
             ? (transport as? any AccountTransport).map { AccountService(transport: $0) }
@@ -401,7 +434,8 @@ final class AppModel {
         let model = AppModel(
             store: store, content: .loading, attempts: attempts, speech: speech,
             sync: syncStore.map { SyncEngine(transport: transport, store: $0) },
-            words: words, downloads: TopicDownloads(downloader: downloader), account: account
+            words: words, downloads: TopicDownloads(downloader: downloader), account: account,
+            pendingMerges: pendingMerges
         )
         model.contentStore = contentStore
         model.contentFolder = options.contentFolder.map { URL(filePath: $0, directoryHint: .isDirectory) }
@@ -483,6 +517,15 @@ final class AppModel {
     func createProfile(_ newProfile: ChildProfile) throws {
         guard let store else { throw CocoaError(.fileWriteUnknown) }
         guard profiles.isEmpty else { throw AddProfileError.needsServer }
+        // SK-183 (decision 32): "Bắt đầu lại" after the account's session was refused: the kept
+        // files of that account go now (its waiting lessons too), the sync state below.
+        // The mark goes last (decision 35): the app closed before the sync state is reset → the
+        // mark is still there at the next launch, the device on Welcome again, nothing sent.
+        let startsAgain = signedOutAccounts?.load() != nil
+        if startsAgain {
+            removeAccountFiles(keepingMark: true)
+            log.notice("starting again: the files kept for the signed-out account left the device")
+        }
         var made = newProfile
         if let recovered = recoveredChildId {
             made = ChildProfile(
@@ -496,14 +539,24 @@ final class AppModel {
         next.add(made, makeActive: true)
         try store.save(next)
         recoveredChildId = nil
+        welcomeNotice = nil
         resetScreens()
         profiles = next
         applyVoiceSplit()
-        Task { await syncNow() }
+        Task {
+            if startsAgain {
+                // A session of that account still on the device (its sign-in never finished)
+                // ends here: starting again is a new device.
+                if account?.isParent == true { await account?.accountWasRemoved() }
+                await sync?.resetForSignOut()
+                signedOutAccounts?.delete()
+            }
+            await syncNow()
+        }
     }
 
     /// Back to the top of Home, nothing of the previous child on screen.
-    private func resetScreens() {
+    func resetScreens() {
         path = []
         homeTab = .journey
         journeyGroup = nil
@@ -626,6 +679,9 @@ final class AppModel {
         case .refused(let code):
             log.error("create_child_profile refused the new profile: \(code, privacy: .public)")
             throw .refused(code)
+        case .accountGone:
+            // SK-183 (B4): `accountLoss` is set; `accountLost` clears the device.
+            throw .refused("account_not_found")
         }
         var next = profiles
         next.add(newProfile, makeActive: true)
@@ -653,6 +709,9 @@ final class AppModel {
     func restoreAccountIfNeeded() async {
         guard profiles.isEmpty, let account else {
             isRestoring = false
+            // SK-183: the account's status from the stored session (no network), so the screens
+            // know a parent from a guest from the first frame (limit, Quản lý, merge, delete).
+            await account?.refresh()
             return
         }
         isRestoring = true
@@ -660,6 +719,9 @@ final class AppModel {
         await account.refresh()
         guard account.isParent else { return }
         do {
+            // SK-183 (decision 35): a kept signed-out account with this session's user comes back
+            // here too (a sign-in whose last step failed, then a relaunch).
+            if try await reclaimSignedOutAccount() != nil { return }
             try await restoreAccountProfiles()
         } catch {
             log.error("account profiles not restored at launch: \(error.description, privacy: .public)")
@@ -674,7 +736,18 @@ final class AppModel {
     func restoreAccountProfiles() async throws(AccountError) -> Int {
         guard let account, let sync, let store else { throw .notConfigured }
         guard let userId = account.userId else { throw .noSession }
-        let list = try await account.listProfiles()
+        let list: ProfileList
+        do throws(AccountError) {
+            list = try await account.listProfiles()
+        } catch {
+            if error.meansAccountGone { await handleAccountLoss(error == .accountGone ? .accountNotFound : .sessionEnded) }
+            throw error
+        }
+        archivedProfiles = list.archived
+        // SK-183 (H7): a profile hidden or deleted on another device leaves this one (its waiting
+        // attempts are sent first: a hidden profile still takes them). One only on this device
+        // (never on the server) stays.
+        await dropProfilesGoneFromServer(list)
         sync.adopt(list.profiles.map(\.serverProfile), userId: userId)
         for server in list.profiles { await sync.fetchHome(childId: server.id) }
         var merged = ProfileLibrary()
@@ -709,20 +782,15 @@ final class AppModel {
         if let list = try? await account.listProfiles() { profileLimit = list.limit }
     }
 
-    /// The guest's data a sign-in to another account would take off this device (decision 6,
-    /// A16/A17): the profile's name and its finished lessons. `nil` when there is nothing.
-    var guestDataAtRisk: GuestData? {
-        guard let account, !account.isParent, let profile else { return nil }
-        let lessons = attempts?.history().filter { $0.childId == profile.id }.count ?? 0
-        return GuestData(name: profile.displayName, lessons: lessons)
-    }
-
     /// The sign-in code was right (`account.confirm` with `.signIn`): this device's data of the
     /// guest (or of the last account) gives way to the account's (decision 6, asked before the
     /// code), then the account's profiles come down (A7).
     @discardableResult
     func finishSignIn() async throws(AccountError) -> Int {
-        guard account?.isParent == true else { throw .noSession }
+        guard let account, account.isParent else { throw .noSession }
+        // SK-183 (decision 32): the same account whose session was refused on this device: its
+        // profiles and lessons kept here come back, and what waits is sent.
+        if let count = try await reclaimSignedOutAccount() { return count }
         await sync?.resetForSignOut()
         removeAccountData()
         return try await restoreAccountProfiles()
@@ -753,16 +821,31 @@ final class AppModel {
     }
 
     /// Every file of the account on this device, and what the model holds of it. Content stays.
-    private func removeAccountData() {
-        speech.stop()
+    func removeAccountData() {
+        removeAccountFiles()
+        clearAccountFromScreen()
+    }
+
+    /// The account's files on this device (profiles, lesson history, known words, merge ticket,
+    /// the mark of a signed-out account). The sync state is `SyncEngine.resetForSignOut`'s.
+    func removeAccountFiles(keepingMark: Bool = false) {
         try? store?.delete()
         if let attempts { try? FileManager.default.removeItem(at: attempts.directory) }
         if let words { try? FileManager.default.removeItem(at: words.directory) }
+        pendingMerges?.delete()
+        if !keepingMark { signedOutAccounts?.delete() }
+    }
+
+    /// What the model holds of the account (the files stay): Welcome next.
+    func clearAccountFromScreen() {
+        speech.stop()
         knownWordsCache = [:]
         wordsVersion += 1
         recoveredChildId = nil
         seededStars = [:]
         profileLimit = nil
+        archivedProfiles = []
+        mergeChoice = nil
         needsProfilePick = false
         pickerCanClose = false
         resetScreens()
@@ -807,6 +890,11 @@ final class AppModel {
     /// (an attempt under way is saved without a change of `progressVersion`).
     func lessonClosed() {
         progressVersion += 1
+        // SK-183 (D9): the account went during the lesson; the child finished first.
+        if let loss = pendingAccountLoss {
+            pendingAccountLoss = nil
+            Task { await handleAccountLoss(loss) }
+        }
     }
 
     /// What the child has done on the lessons (`LessonProgressSnapshot.of`): best stars, lessons
@@ -1112,8 +1200,3 @@ enum SignOutOutcome: Hashable {
     case failed(AccountError)
 }
 
-/// The guest's data a sign-in to another account would take off the device (decision 6).
-struct GuestData: Hashable {
-    let name: String
-    let lessons: Int
-}

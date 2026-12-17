@@ -3,14 +3,15 @@ import Profiles
 import SwiftUI
 import Sync
 
-/// A grown-up flow (SK-182), full screen over the root: the parent gate first, then the steps.
+/// A grown-up flow (SK-182, SK-183), full screen over the root: the parent gate first, then the steps.
 ///
 /// - `signUp`: email (`linkEmail`) → code → "Đã đăng nhập xong".
-/// - `signIn`: the guest dialog when the device has a guest profile (decision 6; its data leaves
-///   the device only once the code is right, `AppModel.finishSignIn`) → email (`signIn`) → code →
-///   the account's profiles come down → done. Two profiles → "Ai đang học?" behind.
+/// - `signIn`: email (`signIn`) → code (`AppModel.confirmSignIn`) → with a guest profile on the
+///   device, "Bố mẹ muốn làm gì với hồ sơ…" (merge, B5) → done; without one, the account's
+///   profiles come down → done. Two profiles → "Ai đang học?" behind.
 /// - `addProfile`: a parent → "Thêm hồ sơ"; a guest → "cần tài khoản" → sign-up → then Thêm hồ sơ (A2, A6).
-/// - `parentCorner`: Góc phụ huynh (account, profiles, sign-out with its dialogs).
+/// - `parentCorner`: Góc phụ huynh (account, profiles, sign-out, SK-183 deleting, hiding).
+/// - `merge`: the merge choice again at launch (M10), no gate (passed before the code).
 struct AccountFlowView: View {
     let app: AppModel
     let entry: AccountEntry
@@ -18,11 +19,34 @@ struct AccountFlowView: View {
 
     enum Step: Hashable {
         case email(CodePurpose)
-        case code
+        case code(CodePurpose)
         case done(CodePurpose)
         case needAccount
         case addProfile
         case parentCorner
+        /// SK-183: the gate again before what deletes (D6, D8, H6).
+        case gate(GatePurpose)
+        case deleteAccount
+        case deleteGuest
+        case deleteCode
+        case merge
+        case mergeDone(MergeMode, String)
+        case manageProfile(UUID)
+        case hiddenProfiles
+    }
+
+    enum GatePurpose: Hashable {
+        case deleteAccount
+        case deleteGuest
+        case deleteProfile(UUID, String)
+
+        var line: LocalizedStringKey {
+            switch self {
+            case .deleteAccount: "gate.purpose.delete_account"
+            case .deleteGuest: "gate.purpose.delete_guest"
+            case .deleteProfile: "gate.purpose.delete_profile"
+            }
+        }
     }
 
     @State private var passed = false
@@ -31,8 +55,9 @@ struct AccountFlowView: View {
     @State private var dialog: AccountDialog?
     @State private var signingOut = false
     @State private var cornerNotice: LocalizedStringKey?
-    /// Where the guest dialog leads once accepted.
-    @State private var afterGuestDialog: (() -> Void)?
+    @State private var hiddenNotice: LocalizedStringKey?
+    /// The hidden profile "Xoá hẳn" is about (between the two asks).
+    @State private var deleting: ServerChildProfile?
 
     private var voice: VoiceMode { app.profile?.voiceMode ?? .both }
 
@@ -47,13 +72,16 @@ struct AccountFlowView: View {
                         }
                 }
             } else {
-                ParentGateScreen(entry: entry, voice: voice, speech: app.speech, onPass: start, onCancel: onClose)
+                ParentGateScreen(purpose: entry.purpose, voice: voice, speech: app.speech, onPass: start, onCancel: onClose)
             }
         }
         .sheet(item: $dialog) { shown in
             AccountDialogView(dialog: shown, actions: actions(for: shown))
                 .presentationDetents([.medium, .large])
                 .presentationBackground(Tokens.Role.surfacePaper)
+        }
+        .onAppear {
+            if entry == .merge { start() }
         }
     }
 
@@ -62,11 +90,10 @@ struct AccountFlowView: View {
     private func start() {
         switch entry {
         case .signUp: root = .email(.linkEmail)
-        case .signIn:
-            root = .email(.signIn)
-            askAboutGuest(then: {}, cancel: onClose)
+        case .signIn: root = .email(.signIn)
         case .addProfile: root = app.account?.isParent == true ? .addProfile : .needAccount
         case .parentCorner: root = .parentCorner
+        case .merge: root = .merge
         }
         passed = true
     }
@@ -75,12 +102,12 @@ struct AccountFlowView: View {
         switch step {
         case .email(let purpose):
             AccountEmailScreen(
-                app: app, purpose: purpose, onBack: back, onCodeSent: { path.append(.code) },
+                app: app, purpose: purpose, onBack: back, onCodeSent: { path.append(.code(purpose)) },
                 onSwitch: { switchTo($0) },
                 onLater: purpose == .linkEmail ? onClose : nil
             )
-        case .code:
-            AccountCodeScreen(app: app, onBack: back, onVerified: verified)
+        case .code(let purpose):
+            codeScreen(purpose)
         case .done(let purpose):
             AccountDoneScreen(purpose: purpose) { finish(after: purpose) }
         case .needAccount:
@@ -91,12 +118,69 @@ struct AccountFlowView: View {
             ParentCornerScreen(
                 app: app, onClose: onClose,
                 onSignUp: { path.append(.email(.linkEmail)) },
-                onSignIn: { askAboutGuest(then: { path.append(.email(.signIn)) }, cancel: {}) },
+                onSignIn: { path.append(.email(.signIn)) },
                 onAddProfile: { path.append(.addProfile) },
                 onSignOut: { dialog = .signOut },
+                onManage: { path.append(.manageProfile($0)) },
+                onHidden: { path.append(.hiddenProfiles) },
+                onDeleteAccount: { path.append(.gate(.deleteAccount)) },
+                onDeleteGuest: { path.append(.gate(.deleteGuest)) },
                 signingOut: signingOut,
                 notice: cornerNotice.map { Text($0) }
             )
+        case .gate(let purpose):
+            ParentGateScreen(purpose: purpose.line, voice: voice, speech: app.speech, onPass: { passedGate(purpose) }, onCancel: back)
+        case .deleteAccount:
+            AccountDeleteScreen(app: app, who: .parent, onBack: back, onCodeSent: { path.append(.deleteCode) }, onDeleted: onClose)
+        case .deleteGuest:
+            AccountDeleteScreen(app: app, who: .guest, onBack: back, onCodeSent: {}, onDeleted: onClose)
+        case .deleteCode:
+            AccountCodeScreen(app: app, onBack: back, onVerified: deleteVerified, onKeep: keepAccount)
+        case .merge:
+            MergeScreen(app: app) { mode, name in
+                if let mode {
+                    path = [.mergeDone(mode, name)]
+                } else {
+                    onClose()
+                }
+            }
+        case .mergeDone(let mode, let name):
+            AccountDoneScreen(purpose: .signIn, note: mergeNote(mode, name), onContinue: onClose)
+        case .manageProfile(let id):
+            if let profile = app.profiles.profile(id: id) {
+                ProfileManageScreen(app: app, profile: profile, onBack: back) { name in
+                    cornerNotice = "profile.archive.done \(name)"
+                    path = []
+                }
+            }
+        case .hiddenProfiles:
+            HiddenProfilesScreen(app: app, onBack: back, flowNotice: hiddenNotice) { profile in
+                hiddenNotice = nil
+                path.append(.gate(.deleteProfile(profile.id, profile.displayName)))
+            }
+        }
+    }
+
+    /// The code step: the sign-in goes through `AppModel.confirmSignIn` (merge, B5).
+    @ViewBuilder private func codeScreen(_ purpose: CodePurpose) -> some View {
+        if purpose == .signIn {
+            let merging = app.guestForMerge != nil
+            AccountCodeScreen(
+                app: app, onBack: back, onVerified: verified,
+                submit: { code in try await signedIn(code) },
+                busyNote: merging ? "merge.sending" : nil,
+                offlineNote: merging ? "merge.offline.send" : nil
+            )
+        } else {
+            AccountCodeScreen(app: app, onBack: back, onVerified: verified)
+        }
+    }
+
+    private func mergeNote(_ mode: MergeMode, _ name: String) -> Text {
+        switch mode {
+        case .new: Text("merge.done.new \(name)")
+        case .into: Text("merge.done.into \(name)")
+        case .discard: Text("merge.done.discard")
         }
     }
 
@@ -111,9 +195,11 @@ struct AccountFlowView: View {
         app.account?.cancelCode()
         switch purpose {
         case .signIn:
-            askAboutGuest(then: { replaceTop(with: .email(.signIn)) }, cancel: {})
+            replaceTop(with: .email(.signIn))
         case .linkEmail:
             if app.profile == nil { onClose() } else { replaceTop(with: .email(.linkEmail)) }
+        case .deleteAccount:
+            break
         }
     }
 
@@ -121,15 +207,57 @@ struct AccountFlowView: View {
         if path.isEmpty { root = step } else { path[path.count - 1] = step }
     }
 
-    /// The code was right.
+    /// The code was right (sign-up; the sign-in goes through `signedIn`).
     private func verified(_ purpose: CodePurpose) async throws(AccountError) {
         switch purpose {
         case .linkEmail:
             await app.refreshProfileLimit()
         case .signIn:
             try await app.finishSignIn()
+        case .deleteAccount:
+            try await deleteVerified(purpose)
+            return
         }
         path.append(.done(purpose))
+    }
+
+    /// "Xác nhận" on the sign-in code (B5): straight in, or the merge choice.
+    private func signedIn(_ code: String) async throws(AccountError) {
+        switch try await app.confirmSignIn(code: code) {
+        case .done:
+            path.append(.done(.signIn))
+        case .merge:
+            path = []
+            root = .merge
+        }
+    }
+
+    /// The deletion code was right: delete (B2). `reauth_required` → the code screen says a new
+    /// code is needed ("Gửi mã mới" at once).
+    private func deleteVerified(_ purpose: CodePurpose) async throws(AccountError) {
+        switch await app.deleteAccount() {
+        case .deleted: onClose()
+        case .needsCode: throw .reauthRequired
+        case .offline: throw .offline
+        case .failed(let error): throw error
+        }
+    }
+
+    /// "Giữ tài khoản" on the deletion code: back to Góc phụ huynh, nothing deleted.
+    private func keepAccount() {
+        app.account?.cancelCode()
+        path = []
+    }
+
+    private func passedGate(_ purpose: GatePurpose) {
+        switch purpose {
+        case .deleteAccount: replaceTop(with: .deleteAccount)
+        case .deleteGuest: replaceTop(with: .deleteGuest)
+        case .deleteProfile(let id, let name):
+            path.removeLast()
+            deleting = app.archivedProfiles.first { $0.id == id }
+            dialog = .deleteProfile1(name: name)
+        }
     }
 
     private func finish(after purpose: CodePurpose) {
@@ -145,21 +273,7 @@ struct AccountFlowView: View {
         }
     }
 
-    // MARK: Guest dialog (decision 6)
-
-    /// Before signing in on a device with a guest profile: ask (twice when it has lessons). No
-    /// guest data → `then` at once.
-    private func askAboutGuest(then proceed: @escaping () -> Void, cancel: @escaping () -> Void) {
-        guard let guest = app.guestDataAtRisk else {
-            proceed()
-            return
-        }
-        afterGuestDialog = proceed
-        guestCancel = cancel
-        dialog = guest.lessons > 0 ? .guestConflict(guest) : .guestEmpty(guest)
-    }
-
-    @State private var guestCancel: (() -> Void)?
+    // MARK: Dialogs
 
     private func actions(for shown: AccountDialog) -> AccountDialogActions {
         switch shown {
@@ -167,39 +281,30 @@ struct AccountFlowView: View {
             AccountDialogActions(safe: { dialog = nil }, proceed: { dialog = nil; signOut(force: false) })
         case .unsent:
             AccountDialogActions(safe: { dialog = nil }, proceed: { dialog = nil; signOut(force: true) })
-        case .guestConflict(let guest):
-            AccountDialogActions(
-                safe: cancelGuestDialog,
-                proceed: { dialog = .guestConfirm(guest) },
-                keepAsAccount: keepGuestAsAccount
-            )
-        case .guestConfirm, .guestEmpty:
-            AccountDialogActions(
-                safe: cancelGuestDialog,
-                proceed: {
-                    dialog = nil
-                    afterGuestDialog?()
-                    afterGuestDialog = nil
-                },
-                keepAsAccount: keepGuestAsAccount
-            )
+        case .deleteProfile1(let name):
+            AccountDialogActions(safe: { dialog = nil; deleting = nil }, proceed: { dialog = .deleteProfile2(name: name) })
+        case .deleteProfile2:
+            AccountDialogActions(safe: { dialog = nil; deleting = nil }, proceed: { dialog = nil; deleteProfile() })
+        case .archive, .restoreBlocked, .discardMerge:
+            // Shown by their own screens.
+            AccountDialogActions(safe: { dialog = nil }, proceed: { dialog = nil })
         }
     }
 
-    private func cancelGuestDialog() {
-        dialog = nil
-        afterGuestDialog = nil
-        guestCancel?()
-        guestCancel = nil
-    }
-
-    /// "Đăng ký để giữ hồ sơ này": the sign-up of the guest instead (A3 way).
-    private func keepGuestAsAccount() {
-        dialog = nil
-        afterGuestDialog = nil
-        guestCancel = nil
-        path = []
-        root = .email(.linkEmail)
+    /// "Xoá hẳn" after the two asks (H6).
+    private func deleteProfile() {
+        guard let profile = deleting else { return }
+        deleting = nil
+        hiddenNotice = "profile.delete.deleting"
+        Task {
+            switch await app.deleteProfile(profile.id) {
+            case .done:
+                hiddenNotice = "profile.delete.done \(profile.displayName)"
+                cornerNotice = "profile.delete.done \(profile.displayName)"
+            case .offline: hiddenNotice = "profile.delete.offline"
+            case .limit, .failed: hiddenNotice = "profile.delete.failed"
+            }
+        }
     }
 
     // MARK: Sign-out (B9)

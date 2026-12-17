@@ -8,7 +8,17 @@ struct WelcomeScreen: View {
     let onNext: () -> Void
     /// SK-182: "Đã có tài khoản? Đăng nhập" under Tiếp (canvas); `nil` when accounts are off.
     var onSignIn: (() -> Void)?
+    /// SK-183: the slip after the account left this device (canvas Account-Gone), above the rest.
+    var notice: WelcomeNotice? = nil
+    var onDismissNotice: () -> Void = {}
     @Environment(\.layoutMetrics) private var metrics
+
+    @ViewBuilder private var noticeSlip: some View {
+        if let notice {
+            WelcomeNoticeSlip(notice: notice, onDismiss: onDismissNotice)
+                .frame(maxWidth: Tokens.Layout.paperFrameMax)
+        }
+    }
 
     var body: some View {
         Group {
@@ -26,8 +36,11 @@ struct WelcomeScreen: View {
     private var phoneBody: some View {
         PaperFrame(scrolls: true) {
             VStack(alignment: .leading, spacing: ScreenMetrics.welcomeGap) {
+                noticeSlip
                 header.reveal(order: 0)
-                hero.reveal(order: 1)
+                // SK-183: with the slip the picture steps aside so the modes still show on an
+                // iPhone 16 (the frame scrolls too); "Đã hiểu" brings it back.
+                if notice == nil { hero.reveal(order: 1) }
                 tagline.reveal(order: 2)
                 modes
             }
@@ -67,6 +80,7 @@ struct WelcomeScreen: View {
                             }
                             .frame(width: ScreenMetrics.ipadWelcomeSceneLandscape)
                             VStack(alignment: .leading, spacing: ScreenMetrics.welcomeGap * 2) {
+                                noticeSlip
                                 header.reveal(order: 0)
                                 modes
                             }
@@ -74,6 +88,7 @@ struct WelcomeScreen: View {
                         }
                     } else {
                         VStack(alignment: .center, spacing: Tokens.Space.s20) {
+                            noticeSlip
                             header.reveal(order: 0)
                             heroPicture(width: min(ScreenMetrics.ipadWelcomeScenePortrait, proxy.size.width - 2 * Tokens.Layout.Ipad.marginX)).reveal(order: 1)
                             tagline.reveal(order: 2)

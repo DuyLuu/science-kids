@@ -40,9 +40,9 @@ public final class SyncEngine {
         case waiting(String)
     }
 
-    public private(set) var phase: Phase
+    public internal(set) var phase: Phase
     /// Attempts waiting for the server.
-    public private(set) var queuedCount: Int
+    public internal(set) var queuedCount: Int
     /// Last `get_home` of the current child (cached across launches).
     public private(set) var home: HomeData?
     public private(set) var homeFetchedAt: Date?
@@ -51,6 +51,17 @@ public final class SyncEngine {
 
     /// Called on the main actor with every attempt the server stored.
     @ObservationIgnored public var onSettled: (@MainActor ([SettledAttempt]) -> Void)?
+    /// SK-183 (B4): set when the server says the session's user is gone (`account_not_found`) or
+    /// refuses to refresh an account's session (`SyncError.sessionEnded`). Nothing is sent while
+    /// it is set (no retry loop); the app clears the device (`resetForSignOut`) or, for a guest,
+    /// calls `clearAccountLoss()` and starts over as a new guest.
+    public internal(set) var accountLoss: AccountLoss?
+    /// Called once on the main actor when `accountLoss` is set.
+    @ObservationIgnored public var onAccountLoss: (@MainActor (AccountLoss) -> Void)?
+    /// SK-183 (B5): while a guest is being merged into an account, nothing is sent: the session is
+    /// already the account's but the device still has the guest's profile, which must not be made
+    /// again under the account (`create_child_profile`) before `merge_guest` says what it becomes.
+    public internal(set) var isHeld = false
 
     @ObservationIgnored let transport: (any SyncTransport)?
     @ObservationIgnored let store: SyncStore
@@ -110,7 +121,7 @@ public final class SyncEngine {
     public func sync(profile: ProfilePayload?, history: [AttemptPayload] = [], force: Bool = true) async {
         if let profile { setChild(profile) }
         enqueue(history)
-        guard let transport else { return }
+        guard let transport, accountLoss == nil, !isHeld else { return }
         if running {
             rerun = true
             return
@@ -122,7 +133,7 @@ public final class SyncEngine {
             rerun = false
             await runOnce(transport, force: forced)
             forced = true
-        } while rerun
+        } while rerun && accountLoss == nil && !isHeld
         scheduleRetry()
     }
 
@@ -186,6 +197,7 @@ public final class SyncEngine {
             // Another user than the one the profile and attempts were sent as: link again.
             noteUser(user)
         } catch {
+            if lostAccount(error) { return }
             fail("sign in: \(error)")
             queue.failed(Set(queue.due(now: now(), force: force).map(\.payload.id)), error: "\(error)", now: now(), backoff: backoff)
             store.save(queue)
@@ -194,9 +206,11 @@ public final class SyncEngine {
 
         // 2. Profile.
         if let child { await ensureProfile(child, transport) }
+        if accountLoss != nil { return }
 
         // 3. Queue.
         let sent = await flush(transport, force: force)
+        if accountLoss != nil { return }
 
         // 4. Home.
         if sent, let child, let serverId = state.profiles[child.id.uuidString.lowercased()]?.serverId {
@@ -212,6 +226,7 @@ public final class SyncEngine {
         if let link = state.profiles[key], link.status != .refused { return }
         do {
             let response = try await transport.createChildProfile(profile)
+            if lostAccount(response.errorCode) { return }
             let link: ProfileLink
             if response.success, let server = response.data {
                 link = ProfileLink(status: .linked, serverId: server.id, error: nil, updatedAt: now())
@@ -235,6 +250,7 @@ public final class SyncEngine {
             profileLink = link
             store.save(state)
         } catch {
+            if lostAccount(error) { return }
             fail("create_child_profile: \(error)")
         }
     }
@@ -266,12 +282,14 @@ public final class SyncEngine {
             do {
                 response = try await transport.submitAttempts(batch)
             } catch {
+                if lostAccount(error) { return false }
                 queue.failed(ids, error: "\(error)", now: now(), backoff: backoff)
                 store.save(queue)
                 queuedCount = queue.items.count
                 fail("submit_attempts: \(error)")
                 return false
             }
+            if lostAccount(response.errorCode) { return false }
             guard response.success, let result = response.data else {
                 queue.failed(ids, error: response.errorCode ?? "failed", now: now(), backoff: backoff)
                 store.save(queue)
@@ -316,6 +334,7 @@ public final class SyncEngine {
     private func refreshHome(_ profile: ProfilePayload, serverId: UUID, _ transport: any SyncTransport) async {
         do {
             let response = try await transport.getHome(childId: serverId)
+            if lostAccount(response.errorCode) { return }
             guard response.success, let data = response.data else {
                 log.error("get_home success=false: \(response.errorCode ?? "-", privacy: .public)")
                 return
@@ -328,6 +347,7 @@ public final class SyncEngine {
                 homeFetchedAt = fetched
             }
         } catch {
+            if lostAccount(error) { return }
             fail("get_home: \(error)")
         }
     }
@@ -372,6 +392,15 @@ public final class SyncEngine {
         }
     }
 
+    /// The current child left the device: no link or Home of it shows.
+    func forgetCurrentChild(ifIs childId: UUID) {
+        guard child?.id == childId else { return }
+        child = nil
+        profileLink = nil
+        home = nil
+        homeFetchedAt = nil
+    }
+
     func cancelRetry() {
         retryTask?.cancel()
         retryTask = nil
@@ -380,6 +409,8 @@ public final class SyncEngine {
     /// As on a first launch: a new install id, no user, nothing queued (nothing written: the
     /// files were removed and are written again on the next change).
     func resetState() {
+        accountLoss = nil
+        isHeld = false
         state = SyncState()
         queue = AttemptQueue()
         child = nil

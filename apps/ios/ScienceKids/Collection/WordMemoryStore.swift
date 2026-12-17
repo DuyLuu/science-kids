@@ -46,6 +46,11 @@ struct WordMemoryStore: Sendable {
         }
     }
 
+    /// SK-183: the child's known words leave the device with its profile.
+    func delete(childId: UUID) {
+        try? FileManager.default.removeItem(at: url(childId: childId))
+    }
+
     func save(_ known: Set<UUID>, childId: UUID) throws {
         try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
         let file = File(childId: childId, known: known.sorted { $0.uuidString < $1.uuidString })

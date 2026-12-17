@@ -65,14 +65,28 @@ public struct ProfileLibrary: Codable, Hashable, Sendable {
         return true
     }
 
+    /// Takes `id` off the device (SK-183: a profile hidden, deleted or merged away). The one in use
+    /// gone → the first one left is. Returns `false` when it is not here.
+    @discardableResult
+    public mutating func remove(_ id: UUID) -> Bool {
+        guard let index = profiles.firstIndex(where: { $0.id == id }) else { return false }
+        profiles.remove(at: index)
+        if activeId == id { activeId = profiles.first?.id }
+        return true
+    }
+
     enum CodingKeys: String, CodingKey {
         case version, profiles
         case activeId = "active_id"
     }
 
+    /// SK-183 (K1, tester SK-182): `profiles` must be there and be a list. A file without it (or
+    /// with something else in its place) throws like a broken file, so the app keeps it as
+    /// `.corrupt-<time>` instead of taking it for a device with no profile; `[]` is a valid empty
+    /// library.
     public init(from decoder: any Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
-        let profiles = try c.decodeIfPresent([ChildProfile].self, forKey: .profiles) ?? []
+        let profiles = try c.decode([ChildProfile].self, forKey: .profiles)
         let active = try c.decodeIfPresent(String.self, forKey: .activeId).flatMap(UUID.init(uuidString:))
         self.init(profiles: profiles, activeId: active)
     }

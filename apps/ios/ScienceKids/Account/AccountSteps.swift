@@ -85,6 +85,8 @@ struct NeedAccountScreen: View {
 /// sign-in on another device, what comes and what stays behind (B6 table, ticket I10).
 struct AccountDoneScreen: View {
     let purpose: CodePurpose
+    /// SK-183: what the merge did (`merge.done.*`), in place of the body.
+    var note: Text? = nil
     let onContinue: () -> Void
 
     var body: some View {
@@ -102,7 +104,7 @@ struct AccountDoneScreen: View {
                     .accessibilityAddTraits(.isHeader)
                     .accessibilityIdentifier("auth.done.title")
                     .reveal(order: 1)
-                Text(purpose == .linkEmail ? LocalizedStringKey("auth.done.body") : LocalizedStringKey("auth.newdevice.note"))
+                (note ?? Text(purpose == .linkEmail ? LocalizedStringKey("auth.done.body") : LocalizedStringKey("auth.newdevice.note")))
                     .typography(Tokens.Typography.body)
                     .fixedSize(horizontal: false, vertical: true)
                     .reveal(order: 2)

@@ -9,20 +9,26 @@ enum AccountDialog: Identifiable, Hashable {
     case signOut
     /// n lessons not sent (A14).
     case unsent(Int)
-    /// Sign in with a guest profile that has lessons: first ask (A16).
-    case guestConflict(GuestData)
-    /// … and the second (A16).
-    case guestConfirm(GuestData)
-    /// Sign in with a guest profile without lessons: one ask (A17).
-    case guestEmpty(GuestData)
+    /// SK-183: hide a profile? `last` adds the warning of the last active profile.
+    case archive(name: String, last: Bool)
+    /// SK-183: restore when the account is full (one button).
+    case restoreBlocked
+    /// SK-183: delete a hidden profile for good, first ask …
+    case deleteProfile1(name: String)
+    /// … and the last check.
+    case deleteProfile2(name: String)
+    /// SK-183: drop the guest's progress instead of merging it (asks once more).
+    case discardMerge(name: String, lessons: Int)
 
     var id: String {
         switch self {
         case .signOut: "signOut"
         case .unsent(let n): "unsent\(n)"
-        case .guestConflict: "guestConflict"
-        case .guestConfirm: "guestConfirm"
-        case .guestEmpty: "guestEmpty"
+        case .archive: "archive"
+        case .restoreBlocked: "restoreBlocked"
+        case .deleteProfile1: "deleteProfile1"
+        case .deleteProfile2: "deleteProfile2"
+        case .discardMerge: "discardMerge"
         }
     }
 }
@@ -33,8 +39,6 @@ struct AccountDialogActions {
     let safe: () -> Void
     /// The button that goes on (Đăng xuất, Vẫn đăng nhập…).
     let proceed: () -> Void
-    /// "Đăng ký để giữ hồ sơ này" on the guest dialogs.
-    var keepAsAccount: (() -> Void)?
 }
 
 struct AccountDialogView: View {
@@ -52,24 +56,19 @@ struct AccountDialogView: View {
                 .typography(Tokens.Typography.body)
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityIdentifier("dialog.body")
-            if let guest {
-                HStack(spacing: Tokens.Space.s10) {
-                    PaperIconView(.lock, size: PaperMetrics.iconGlyphSize, color: Tokens.Role.textSecondary)
-                    Text(verbatim: guest.name)
-                        .typography(Tokens.Typography.bodyStrong)
-                    Spacer(minLength: 0)
-                }
-                .padding(Tokens.Space.s12)
-                .paperSurface(Tokens.Role.surfaceSunken, shadow: Tokens.Shadow.sunkenS, cornerRadius: Tokens.Radius.tag)
-                .accessibilityHidden(true)
+            if case .archive(_, true) = dialog {
+                NoticeSlip(text: Text("profile.archive.last_warn"), identifier: "dialog.last_warn")
             }
             VStack(alignment: .leading, spacing: Tokens.Space.s10) {
                 TwoLayerButton(safeTitle, action: actions.safe)
                     .accessibilityIdentifier("dialog.safe")
-                TwoLayerButton(proceedTitle, role: .secondary, action: actions.proceed)
-                    .accessibilityIdentifier("dialog.proceed")
-                if let keep = actions.keepAsAccount, guest != nil, !isSecondStep {
-                    AccountLink(title: Text("auth.guestwarn.keep"), identifier: "dialog.keep", action: keep)
+                if let proceedTitle {
+                    if removesData {
+                        DestructiveButton(title: proceedTitle, glyph: proceedGlyph, identifier: "dialog.proceed", action: actions.proceed)
+                    } else {
+                        TwoLayerButton(proceedTitle, role: .secondary, action: actions.proceed)
+                            .accessibilityIdentifier("dialog.proceed")
+                    }
                 }
             }
         }
@@ -82,21 +81,27 @@ struct AccountDialogView: View {
         .motion(Tokens.Motion.Preset.rise)
     }
 
-    private var guest: GuestData? {
+    /// The last step of something that removes data: the paper button with the strip (decision 15).
+    private var removesData: Bool {
         switch dialog {
-        case .guestConflict(let data), .guestConfirm(let data), .guestEmpty(let data): data
-        case .signOut, .unsent: nil
+        case .archive, .deleteProfile2, .discardMerge: true
+        case .signOut, .unsent, .restoreBlocked, .deleteProfile1: false
         }
     }
 
-    private var isSecondStep: Bool { if case .guestConfirm = dialog { true } else { false } }
+    private var proceedGlyph: DestructiveGlyph {
+        if case .archive = dialog { .archive } else { .trash }
+    }
 
     private var title: LocalizedStringKey {
         switch dialog {
         case .signOut: "account.signout.title"
         case .unsent(let count): "account.signout.unsent.title \(count)"
-        case .guestConflict, .guestEmpty: "auth.guestwarn.title"
-        case .guestConfirm: "auth.guestwarn.confirm.title"
+        case .archive(let name, _): "profile.archive.title \(name)"
+        case .restoreBlocked: "profile.restore.blocked.title"
+        case .deleteProfile1(let name): "profile.delete.step1.title \(name)"
+        case .deleteProfile2: "profile.delete.step2.title"
+        case .discardMerge: "merge.discard.confirm.title"
         }
     }
 
@@ -104,9 +109,12 @@ struct AccountDialogView: View {
         switch dialog {
         case .signOut: Text("account.signout.body")
         case .unsent: Text("account.signout.unsent.body")
-        case .guestConflict(let data): Text("auth.guestwarn.body_lessons \(data.name) \(data.lessons)")
-        case .guestConfirm(let data): Text("auth.guestwarn.confirm.body \(data.name) \(data.lessons)")
-        case .guestEmpty(let data): Text("auth.guestwarn.body_empty \(data.name)")
+        case .archive: Text("profile.archive.body")
+        case .restoreBlocked: Text("profile.restore.blocked")
+        case .deleteProfile1: Text("profile.delete.step1.body")
+        case .deleteProfile2(let name): Text("profile.delete.step2.body \(name)")
+        case .discardMerge(let name, let lessons):
+            lessons > 0 ? Text("merge.discard.confirm.body \(name) \(lessons)") : Text("merge.discard.confirm.body_empty \(name)")
         }
     }
 
@@ -114,17 +122,23 @@ struct AccountDialogView: View {
         switch dialog {
         case .signOut: "account.signout.cancel"
         case .unsent: "account.signout.unsent.wait"
-        case .guestConflict, .guestEmpty: "auth.guestwarn.cancel"
-        case .guestConfirm: "auth.guestwarn.confirm.no"
+        case .archive: "profile.archive.cancel"
+        case .restoreBlocked: "profile.restore.blocked.ok"
+        case .deleteProfile1: "profile.delete.step1.cancel"
+        case .deleteProfile2: "profile.delete.step2.cancel"
+        case .discardMerge: "merge.discard.confirm.cancel"
         }
     }
 
-    private var proceedTitle: LocalizedStringKey {
+    private var proceedTitle: LocalizedStringKey? {
         switch dialog {
         case .signOut: "account.signout.confirm"
         case .unsent: "account.signout.unsent.anyway"
-        case .guestConflict, .guestEmpty: "auth.guestwarn.continue"
-        case .guestConfirm: "auth.guestwarn.confirm.yes"
+        case .archive: "profile.archive.confirm"
+        case .restoreBlocked: nil
+        case .deleteProfile1: "profile.delete.step1.continue"
+        case .deleteProfile2: "profile.delete.step2.confirm"
+        case .discardMerge: "merge.discard.confirm.yes"
         }
     }
 }

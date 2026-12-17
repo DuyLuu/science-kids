@@ -30,7 +30,8 @@ struct GateProblem: Hashable {
 /// Cổng phụ huynh: lock, what it opens, the sum, a number field, Xác nhận. Wrong → a slip and a new
 /// sum. The child line ("Nhờ bố mẹ giúp em nhé") is read aloud once when its clip exists.
 struct ParentGateScreen: View {
-    let entry: AccountEntry
+    /// The purpose line ("Để vào Góc phụ huynh.", SK-183 "Để xoá tài khoản."…).
+    let purpose: LocalizedStringKey
     let voice: VoiceMode
     let speech: SpeechPlayer
     let onPass: () -> Void
@@ -44,7 +45,7 @@ struct ParentGateScreen: View {
     var body: some View {
         PaperFrame(scrolls: true) {
             VStack(alignment: .leading, spacing: Tokens.Space.s20) {
-                AccountHeader(backLabel: "gate.cancel", onBack: onCancel, title: Text("gate.title"), caption: Text(entry.purpose), titleIdentifier: "gate.title")
+                AccountHeader(backLabel: "gate.cancel", onBack: onCancel, title: Text("gate.title"), caption: Text(purpose), titleIdentifier: "gate.title")
                     .reveal(order: 0)
                 HStack(alignment: .center, spacing: Tokens.Space.s16) {
                     PaperIconView(.lock, size: AccountMetrics.lock, color: Tokens.Palette.vangHoe)

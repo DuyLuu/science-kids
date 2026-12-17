@@ -32,6 +32,47 @@ actor FakeAccountServer: AccountTransport {
     private(set) var signOuts = 0
     private(set) var listCalls = 0
 
+    // SK-183
+    struct Ticket: Hashable, Sendable {
+        var guestId: String
+        var expired = false
+        var usedBy: String?
+        var usedMode: MergeMode?
+        var usedTarget: UUID?
+        var result: MergeResult?
+    }
+
+    private(set) var archived: [String: [ServerChildProfile]] = [:]
+    /// Users deleted on the server; a session may still name one (its JWT has not run out).
+    private(set) var goneUsers: Set<String> = []
+    private(set) var tickets: [String: Ticket] = [:]
+    private(set) var deleteCalls = 0
+    private(set) var mergeCalls = 0
+    /// A `deleteAccount` code was verified (the `amr` of the session).
+    private(set) var reauthed = false
+    /// `delete_my_account` says `reauth_required` once even after a code (a clock off).
+    var refuseReauthOnce = false
+    /// The next `merge_guest` is applied but its answer is lost (offline).
+    var loseNextMergeAnswer = false
+    /// The stored account session can no longer be refreshed (`SyncError.sessionEnded`).
+    var sessionRefused = false
+    private var ticketCount = 0
+    /// RPCs that reached the server (SK-183 calls and the four SK-182 ones).
+    private(set) var rpcCalls = 0
+
+    func setRefuseReauthOnce(_ value: Bool) { refuseReauthOnce = value }
+    func setLoseNextMergeAnswer(_ value: Bool) { loseNextMergeAnswer = value }
+    func setSessionRefused(_ value: Bool) { sessionRefused = value }
+    func expireTickets() { for key in tickets.keys { tickets[key]?.expired = true } }
+    /// Another device deleted `userId` (B4): its data goes, a session naming it stays here.
+    func deleteElsewhere(_ userId: String) { removeUser(userId) }
+    /// Another device hid a profile (H7).
+    func archiveElsewhere(_ id: UUID, of userId: String) {
+        guard let profile = profiles[userId]?.first(where: { $0.id == id }) else { return }
+        profiles[userId]?.removeAll { $0.id == id }
+        archived[userId, default: []].append(profile)
+    }
+
     func setOffline(_ value: Bool) { offline = value }
     func setRateLimited(_ value: Bool) { rateLimited = value }
     func setParentLimit(_ value: Int) { parentLimit = value }
@@ -44,7 +85,27 @@ actor FakeAccountServer: AccountTransport {
     private func owner() throws -> Session {
         if offline { throw SyncError.offline("test") }
         guard let session else { throw SyncError.auth("no session") }
+        if sessionRefused, !session.isGuest { throw SyncError.sessionEnded }
         return session
+    }
+
+    /// The session's user, or `account_not_found` when it was deleted.
+    private func live() throws -> Session? {
+        rpcCalls += 1
+        let session = try owner()
+        return goneUsers.contains(session.userId) ? nil : session
+    }
+
+    /// Deletes a user and its children's data. `delete_my_account` also drops its tickets; a merge
+    /// deletes the guest but keeps the used ticket (no foreign key: a repeat call says `already`).
+    private func removeUser(_ userId: String, dropTickets: Bool = true) {
+        let ids = Set(((profiles[userId] ?? []) + (archived[userId] ?? [])).map(\.id))
+        rows = rows.filter { !ids.contains($0.value.childId) }
+        profiles[userId] = nil
+        archived[userId] = nil
+        accounts = accounts.filter { $0.value != userId }
+        if dropTickets { tickets = tickets.filter { $0.value.guestId != userId && $0.value.usedBy != userId } }
+        goneUsers.insert(userId)
     }
 
     private func limit(_ session: Session) -> Int { session.isGuest ? guestLimit : parentLimit }
@@ -53,6 +114,7 @@ actor FakeAccountServer: AccountTransport {
 
     func signIn() async throws -> String {
         if offline { throw SyncError.offline("test") }
+        if let session, sessionRefused, !session.isGuest { throw SyncError.sessionEnded }
         if let session { return session.userId }
         guests += 1
         let made = Session(userId: "guest-\(guests)", email: nil, isGuest: true)
@@ -61,7 +123,7 @@ actor FakeAccountServer: AccountTransport {
     }
 
     func createChildProfile(_ profile: ProfilePayload) async throws -> RPCResponse<ServerProfile> {
-        let session = try owner()
+        guard let session = try live() else { return .failure("account_not_found") }
         var list = profiles[session.userId] ?? []
         if list.contains(where: { $0.id == profile.id }) {
             return RPCResponse(success: true, data: ServerProfile(id: profile.id, created: false))
@@ -82,8 +144,9 @@ actor FakeAccountServer: AccountTransport {
     }
 
     func submitAttempts(_ attempts: [AttemptPayload]) async throws -> RPCResponse<SubmitResult> {
-        let session = try owner()
-        let own = Set((profiles[session.userId] ?? []).map(\.id))
+        guard let session = try live() else { return .failure("account_not_found") }
+        // Decision 12: a hidden profile still takes attempts.
+        let own = Set(((profiles[session.userId] ?? []) + (archived[session.userId] ?? [])).map(\.id))
         var results: [SubmitResult.Item] = []
         for (index, attempt) in attempts.enumerated() {
             let id = attempt.id.uuidString.lowercased()
@@ -99,8 +162,8 @@ actor FakeAccountServer: AccountTransport {
     }
 
     func getHome(childId: UUID) async throws -> RPCResponse<HomeData> {
-        let session = try owner()
-        guard (profiles[session.userId] ?? []).contains(where: { $0.id == childId }) else { return .failure("child_not_found") }
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard ((profiles[session.userId] ?? []) + (archived[session.userId] ?? [])).contains(where: { $0.id == childId }) else { return .failure("child_not_found") }
         let own = rows.values.filter { $0.childId == childId }
         return RPCResponse(success: true, data: HomeData(
             today: "2026-12-17", lessons: own.map { LessonProgress(childId: childId, lessonId: $0.lessonId, stars: 2) },
@@ -123,7 +186,7 @@ actor FakeAccountServer: AccountTransport {
         case .linkEmail:
             guard session != nil else { throw AccountError.noSession }
             if accounts[email] != nil { throw AccountError.emailTaken }
-        case .signIn:
+        case .signIn, .deleteAccount:
             if accounts[email] == nil { throw AccountError.noAccount }
         }
     }
@@ -141,6 +204,10 @@ actor FakeAccountServer: AccountTransport {
         case .signIn:
             guard let user = accounts[email] else { throw AccountError.noAccount }
             session = Session(userId: user, email: email, isGuest: false)
+        case .deleteAccount:
+            guard let user = accounts[email] else { throw AccountError.noAccount }
+            session = Session(userId: user, email: email, isGuest: false)
+            reauthed = true
         }
         return AccountSnapshot(userId: session!.userId, email: email, isGuest: false)
     }
@@ -151,9 +218,128 @@ actor FakeAccountServer: AccountTransport {
     }
 
     func listChildProfiles() async throws -> RPCResponse<ProfileList> {
-        let session = try owner()
+        guard let session = try live() else { return .failure("account_not_found") }
         listCalls += 1
-        return RPCResponse(success: true, data: ProfileList(isGuest: session.isGuest, limit: limit(session), profiles: profiles[session.userId] ?? []))
+        return RPCResponse(success: true, data: ProfileList(
+            isGuest: session.isGuest, limit: limit(session), profiles: profiles[session.userId] ?? [], archived: archived[session.userId] ?? []
+        ))
+    }
+
+    // MARK: SK-183 (contract of the ticket, A2–A6)
+
+    func deleteMyAccount() async throws -> RPCResponse<IgnoredData> {
+        deleteCalls += 1
+        guard let session = try live() else { return .failure("account_not_found") }
+        if !session.isGuest {
+            if refuseReauthOnce {
+                refuseReauthOnce = false
+                reauthed = false
+                return .failure("reauth_required")
+            }
+            guard reauthed else { return .failure("reauth_required") }
+        }
+        removeUser(session.userId)
+        reauthed = false
+        return RPCResponse(success: true, data: IgnoredData())
+    }
+
+    func createMergeTicket() async throws -> RPCResponse<MergeTicket> {
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard session.isGuest else { return .failure("not_guest") }
+        tickets = tickets.filter { $0.value.guestId != session.userId || $0.value.usedBy != nil }
+        ticketCount += 1
+        let token = "ticket-\(ticketCount)"
+        tickets[token] = Ticket(guestId: session.userId)
+        return RPCResponse(success: true, data: MergeTicket(ticket: token, expiresAt: "2026-12-17T02:15:00Z"))
+    }
+
+    func mergeGuest(ticket token: String, mode: MergeMode, target: UUID?) async throws -> RPCResponse<MergeResult> {
+        mergeCalls += 1
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        if mode == .into, target == nil { return .failure("invalid_input") }
+        guard var ticket = tickets[token] else { return .failure("ticket_invalid") }
+        if let usedBy = ticket.usedBy {
+            guard usedBy == session.userId, ticket.usedMode == mode, ticket.usedTarget == target, let old = ticket.result else {
+                return .failure("ticket_used")
+            }
+            return RPCResponse(success: true, data: MergeResult(
+                mode: old.mode, already: true, movedProfileIds: old.movedProfileIds, targetChildId: old.targetChildId,
+                attemptsMoved: old.attemptsMoved, profiles: profiles[session.userId] ?? []
+            ))
+        }
+        if ticket.expired { return .failure("ticket_expired") }
+        let guest = ticket.guestId
+        if goneUsers.contains(guest) { return .failure("ticket_invalid") }
+        if guest == session.userId { return .failure("same_user") }
+        if accounts.values.contains(guest) { return .failure("not_guest") }
+        let guestProfiles = profiles[guest] ?? []
+        var moved: [UUID] = []
+        var attemptsMoved = 0
+        switch mode {
+        case .new:
+            guard (profiles[session.userId] ?? []).count + guestProfiles.count <= parentLimit else { return .failure("profile_limit") }
+            profiles[session.userId, default: []].append(contentsOf: guestProfiles)
+            profiles[guest] = []
+            moved = guestProfiles.map(\.id)
+            attemptsMoved = rows.values.filter { moved.contains($0.childId) }.count
+        case .into:
+            guard let target, (profiles[session.userId] ?? []).contains(where: { $0.id == target }) else { return .failure("child_not_found") }
+            let from = Set(guestProfiles.map(\.id))
+            for (id, row) in rows where from.contains(row.childId) {
+                var changed = row
+                changed.childId = target
+                rows[id] = changed
+                attemptsMoved += 1
+            }
+        case .discard:
+            break
+        }
+        let result = MergeResult(
+            mode: mode, already: false, movedProfileIds: moved, targetChildId: mode == .into ? target : nil,
+            attemptsMoved: attemptsMoved, profiles: profiles[session.userId] ?? []
+        )
+        ticket.usedBy = session.userId
+        ticket.usedMode = mode
+        ticket.usedTarget = target
+        ticket.result = result
+        tickets[token] = ticket
+        removeUser(guest, dropTickets: false)
+        if loseNextMergeAnswer {
+            loseNextMergeAnswer = false
+            throw SyncError.offline("answer lost")
+        }
+        return RPCResponse(success: true, data: result)
+    }
+
+    func archiveChildProfile(_ id: UUID) async throws -> RPCResponse<ServerChildProfile> {
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        if let hidden = archived[session.userId]?.first(where: { $0.id == id }) { return RPCResponse(success: true, data: hidden) }
+        guard let profile = profiles[session.userId]?.first(where: { $0.id == id }) else { return .failure("child_not_found") }
+        archiveElsewhere(id, of: session.userId)
+        return RPCResponse(success: true, data: profile)
+    }
+
+    func restoreChildProfile(_ id: UUID) async throws -> RPCResponse<ServerChildProfile> {
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        if let active = profiles[session.userId]?.first(where: { $0.id == id }) { return RPCResponse(success: true, data: active) }
+        guard let profile = archived[session.userId]?.first(where: { $0.id == id }) else { return .failure("child_not_found") }
+        guard (profiles[session.userId] ?? []).count < parentLimit else { return .failure("profile_limit") }
+        archived[session.userId]?.removeAll { $0.id == id }
+        profiles[session.userId, default: []].append(profile)
+        return RPCResponse(success: true, data: profile)
+    }
+
+    func deleteChildProfile(_ id: UUID) async throws -> RPCResponse<ProfileDeletion> {
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        if profiles[session.userId]?.contains(where: { $0.id == id }) == true { return .failure("not_archived") }
+        guard archived[session.userId]?.contains(where: { $0.id == id }) == true else { return .failure("child_not_found") }
+        archived[session.userId]?.removeAll { $0.id == id }
+        rows = rows.filter { $0.value.childId != id }
+        return RPCResponse(success: true, data: ProfileDeletion(id: id))
     }
 }
 

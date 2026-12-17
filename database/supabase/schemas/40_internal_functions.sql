@@ -438,3 +438,52 @@ GRANT EXECUTE ON FUNCTION
   public.is_guest_user(uuid),
   public.profile_limit_for(uuid)
   TO service_role;
+
+-- =============================================================================================
+-- 4b. SK-183 helpers: does the account still exist, did the JWT prove the email recently.
+-- =============================================================================================
+
+-- True while the auth user is in auth.users. A JWT stays valid up to an hour after the user is deleted,
+-- so every RPC asks this before it reads or writes anything (error_code account_not_found).
+CREATE FUNCTION public.account_exists(p_user_id uuid)
+RETURNS boolean
+LANGUAGE sql
+STABLE
+SECURITY DEFINER
+SET search_path = ''
+AS $$
+  SELECT EXISTS (SELECT 1 FROM auth.users AS u WHERE u.id = p_user_id)
+$$;
+
+-- True when the JWT of this request carries, in `amr`, an email-code login (method otp, or magiclink on
+-- older GoTrue) made within the last p_max_age_seconds. GoTrue writes amr = [{"method": "otp",
+-- "timestamp": <unix seconds>}] after verifyOTP(type: email) and keeps that timestamp when the token
+-- is refreshed (checked on staging 17/12/2026, SK-183 question Q1).
+CREATE FUNCTION public.has_recent_email_otp(p_max_age_seconds integer DEFAULT 600)
+RETURNS boolean
+LANGUAGE sql
+STABLE
+SECURITY DEFINER
+SET search_path = ''
+AS $$
+  SELECT COALESCE((
+    SELECT EXISTS (
+      SELECT 1
+      FROM jsonb_array_elements(CASE WHEN jsonb_typeof(c.claims -> 'amr') = 'array' THEN c.claims -> 'amr' ELSE '[]'::jsonb END) AS e
+      WHERE jsonb_typeof(e) = 'object'
+        AND e ->> 'method' IN ('otp', 'magiclink')
+        AND (e ->> 'timestamp') ~ '^[0-9]{1,12}$'
+        AND (e ->> 'timestamp')::bigint >= extract(epoch FROM now())::bigint - p_max_age_seconds
+    )
+    FROM (SELECT NULLIF(current_setting('request.jwt.claims', true), '')::jsonb AS claims) AS c
+  ), false)
+$$;
+
+REVOKE ALL ON FUNCTION
+  public.account_exists(uuid),
+  public.has_recent_email_otp(integer)
+  FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION
+  public.account_exists(uuid),
+  public.has_recent_email_otp(integer)
+  TO service_role;

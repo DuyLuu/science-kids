@@ -15,6 +15,9 @@ enum AccountEntry: String, Identifiable, Hashable {
     case signIn
     case addProfile
     case parentCorner
+    /// SK-183: the merge step after signing in with a guest profile on the device (B5); reopened
+    /// at launch while a verified merge waits (no gate: the parent just passed it).
+    case merge
 
     var id: String { rawValue }
 
@@ -24,7 +27,7 @@ enum AccountEntry: String, Identifiable, Hashable {
         case .signUp: "gate.purpose.signup"
         case .signIn: "gate.purpose.signin"
         case .addProfile: "gate.purpose.add"
-        case .parentCorner: "gate.purpose.parent"
+        case .parentCorner, .merge: "gate.purpose.parent"
         }
     }
 }
@@ -198,6 +201,18 @@ enum AccountMessage {
         case .emailTaken: "auth.exists.title"
         case .noAccount: "auth.missing.title"
         case .noSession, .notConfigured, .server: "auth.error.generic"
+        case .reauthRequired: "account.error.reauth_required"
+        case .accountGone: "account.error.account_not_found"
+        case .sessionEnded: "account.ended.body"
+        case .ticketExpired: "account.error.ticket_expired"
+        case .ticketInvalid: "account.error.ticket_invalid"
+        case .ticketUsed: "account.error.ticket_used"
+        case .notGuest: "account.error.not_guest"
+        case .needsAccount: "account.error.needs_account"
+        case .sameUser: "account.error.same_user"
+        case .notArchived: "account.error.not_archived"
+        case .profileLimit: "account.error.profile_limit_restore"
+        case .childNotFound: "account.error.child_not_found"
         }
     }
 
