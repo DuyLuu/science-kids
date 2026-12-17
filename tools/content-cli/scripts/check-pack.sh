@@ -14,7 +14,7 @@ trap 'rm -rf "$TMP"' EXIT
 fail=0
 
 # 1. sha256 + size của mọi file thật (trừ manifest) so với manifest (pack.json của từng chủ đề + assets).
-( cd "$PACK" && find . -type f ! -path ./catalog/v1/manifest.json ! -path './topics/*/*/files.json' | sed 's|^\./||' | LC_ALL=C sort | while read -r f; do
+( cd "$PACK" && find . -type f ! -path ./catalog/v1/manifest.json ! -path ./catalog/v1/report-index.json ! -path './topics/*/*/files.json' | sed 's|^\./||' | LC_ALL=C sort | while read -r f; do
     printf '%s %s %s\n' "$(shasum -a 256 "$f" | cut -d' ' -f1)" "$(stat -f %z "$f")" "$f"
   done ) > "$TMP/disk"
 jq -r '(.topics[] | "\(.sha256) \(.size) \(.path)"), (.assets[] | "\(.sha256) \(.size) \(.path)")' "$MANIFEST" | LC_ALL=C sort -k3 > "$TMP/manifest"
@@ -294,6 +294,30 @@ if [ "$IMG_EXT" = webp ] && { command -v dwebp > /dev/null 2>&1 || command -v si
   [ "$decoded" -ge 1 ] && [ "$bad_dec" = 0 ] || fail=1
 fi
 jq -r '.assets[] | select(.kind == "image") | [(if .width > .height then .width else .height end), .size] | @tsv' "$MANIFEST" | awk -F'\t' '{ k = ($1 > 640) ? "641-800" : ($1 > 512 ? "513-640" : "<=512"); n[k]++; b[k] += $2; tn++; tb += $2 } END { for (e in n) printf "  cạnh dài %s: %d ảnh, %.1f MB\n", e, n[e], b[e] / 1e6; printf "  tổng: %d ảnh, %.1f MB\n", tn, tb / 1e6 }' | LC_ALL=C sort
+
+# 5. SK-185: catalog/v1/report-index.json (gói phẳng và bundle/; remote/ không có): cấu trúc, và đúng tập bài chưa archived của các pack.json trong gói.
+RI="$PACK/catalog/v1/report-index.json"
+if [ -f "$RI" ]; then
+  ri_bad=$(jq -r '
+    def bi: (type == "object") and ((.en // "") | type == "string" and length > 0) and ((.vi // "") | type == "string" and length > 0);
+    (if .schema_version != 1 then "schema_version != 1" else empty end),
+    (.lessons | to_entries[] | .key as $id | .value
+      | (if (.topic | type) != "string" then "\($id): thiếu topic" else empty end),
+        (if (.objective | bi | not) then "\($id): objective thiếu en/vi" else empty end),
+        (if ((.vocab | type) != "array") or ([.vocab[] | bi | not] | any) then "\($id): vocab sai" else empty end),
+        (if ((.items | length) == 0) then "\($id): không có câu quiz" else empty end),
+        (.items | to_entries[] | .key as $q | .value
+          | (if (.dok | IN(1, 2, 3) | not) then "\($id)/\($q): dok không phải 1-3" else empty end),
+            (if (.prompt | bi | not) then "\($id)/\($q): prompt thiếu en/vi" else empty end),
+            (if has("misconception") | not then "\($id)/\($q): thiếu misconception" else empty end),
+            (if (.misconception != null) and ((.misconception.wrong | bi | not) or (.misconception.right | bi | not)) then "\($id)/\($q): misconception thiếu wrong/right" else empty end)))
+  ' "$RI" | head -20)
+  find "$PACK/topics" -name pack.json -exec jq -r '.lessons[] | select(.archived != true) | .id' {} + | LC_ALL=C sort > "$TMP/ri-want"
+  jq -r '.lessons | keys[]' "$RI" | LC_ALL=C sort > "$TMP/ri-have"
+  ri_diff=$(diff "$TMP/ri-want" "$TMP/ri-have" | head -10 || true)
+  echo "report-index.json: $(wc -l < "$TMP/ri-have" | tr -d ' ') bài (pack.json có $(wc -l < "$TMP/ri-want" | tr -d ' ') bài chưa archived), $(jq '[.lessons[].items | length] | add' "$RI") câu quiz, $(stat -f %z "$RI") byte"
+  [ -z "$ri_bad" ] && [ -z "$ri_diff" ] || { echo "report-index.json: LỖI"; [ -z "$ri_bad" ] || echo "$ri_bad"; [ -z "$ri_diff" ] || { echo "  tập bài lệch pack.json (< pack.json, > chỉ mục):"; echo "$ri_diff"; }; fail=1; }
+fi
 
 [ "$fail" = 0 ] && echo "OK" || echo "CÓ LỖI"
 exit "$fail"

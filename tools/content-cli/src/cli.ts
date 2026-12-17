@@ -803,6 +803,33 @@ async function main(): Promise<number> {
         console.error("--content-root chỉ dùng với markdown.");
         return 2;
       }
+      // SK-185: report-index.json of a pack (catalog/v1/): structure only; build checks it against the lessons it read.
+      const reportIndexes = json.filter((target) => path.basename(target) === "report-index.json");
+      if (reportIndexes.length > 0) {
+        if (reportIndexes.length !== json.length) {
+          console.error(`report-index.json kiểm riêng, không trộn với file json khác: ${json.join(", ")}.`);
+          return 2;
+        }
+        const { checkReportIndex, issueLine } = await import("./build/report-index.ts");
+        const { readFileSync } = await import("node:fs");
+        let failed = 0;
+        for (const target of reportIndexes.map(fromUser)) {
+          let parsed: unknown;
+          try {
+            parsed = JSON.parse(readFileSync(target, "utf8"));
+          } catch (error) {
+            console.error(`${shown(target)} / không đọc được: ${(error as Error).message}`);
+            failed++;
+            continue;
+          }
+          const issues = checkReportIndex(parsed);
+          for (const issue of issues) console.error(issueLine(shown(target), issue));
+          const lessonCount = Object.keys((parsed as { lessons?: object } | null)?.lessons ?? {}).length;
+          console.log(`${shown(target)}: ${issues.length === 0 ? `hợp lệ · ${lessonCount} bài` : `${issues.length} lỗi`}`);
+          if (issues.length > 0) failed++;
+        }
+        return failed > 0 ? 1 : 0;
+      }
       const syllabus = json.filter((target) => path.basename(target) === "syllabus.json");
       if (syllabus.length > 0) {
         console.error(`${syllabus.join(", ")}: syllabus.json được kiểm khi validate thư mục chứa nó, để đối chiếu id với markdown (vd: validate content).`);

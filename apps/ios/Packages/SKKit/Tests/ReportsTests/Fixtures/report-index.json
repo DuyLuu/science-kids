@@ -1,0 +1,45 @@
+{
+  "87429abc-33e3-403c-a228-4d4510da6e53": {
+    "topic": "new-earth-surface",
+    "objective": { "en": "I can say that most of the Earth is covered by water.", "vi": "Con có thể nói phần lớn Trái Đất được nước bao phủ." },
+    "vocab": [
+      { "en": "ocean", "vi": "đại dương" },
+      { "en": "land", "vi": "đất liền" }
+    ],
+    "items": {
+      "512b4dbe-0da7-4a9b-ada8-54d130e0d6b5": { "dok": 1, "prompt": { "en": "What covers most of the Earth?", "vi": "Thứ gì phủ phần lớn Trái Đất?" }, "misconception": null },
+      "838568dd-ddad-48c1-8f1e-20175fdf1d8d": { "dok": 2, "prompt": { "en": "Which are oceans?", "vi": "Đâu là đại dương?" }, "misconception": null },
+      "5AC973CA-8407-46CE-834E-48FBCC1C4A46": {
+        "dok": 3,
+        "prompt": { "en": "True or false: there is more land than water.", "vi": "Đúng hay sai: đất liền nhiều hơn nước." },
+        "misconception": {
+          "wrong": { "en": "There is more land than water on Earth.", "vi": "Trên Trái Đất đất liền nhiều hơn nước." },
+          "right": { "en": "About seven tenths of the Earth is water.", "vi": "Khoảng bảy phần mười Trái Đất là nước." }
+        }
+      }
+    }
+  },
+  "9a489ced-a28a-42dd-adb4-ad3eaf43d638": {
+    "topic": "new-dinosaurs",
+    "objective": { "en": "I can explain that the Earth is very, very old.", "vi": "Con có thể giải thích Trái Đất đã rất, rất già." },
+    "vocab": [
+      { "en": "Ocean", "vi": "đại dương" },
+      { "en": "fossil", "vi": "hoá thạch" },
+      { "en": 3 }
+    ],
+    "items": {
+      "1b59bdbc-0e18-4a8f-8a85-eb9f4baa02d9": { "dok": 1, "prompt": { "en": "How old is the Earth?", "vi": "Trái Đất bao nhiêu tuổi?" }, "misconception": null },
+      "c78bb220-e6d8-4e44-a7a2-8519c9132610": {
+        "dok": 3,
+        "prompt": { "en": "True or false: people lived with dinosaurs.", "vi": "Đúng hay sai: người sống cùng khủng long." },
+        "misconception": {
+          "wrong": { "en": "People lived at the same time as dinosaurs.", "vi": "Con người sống cùng thời với khủng long." },
+          "right": { "en": "Dinosaurs died out long before people.", "vi": "Khủng long tuyệt chủng rất lâu trước khi có con người." }
+        }
+      },
+      "28c3c10f-53fd-49a5-9a61-78f36f5426ad": { "dok": 7, "prompt": { "en": "Odd item", "vi": "Câu lạ" } }
+    }
+  },
+  "not-a-uuid": { "objective": { "en": "x", "vi": "x" } },
+  "aaaaaaaa-0000-4000-8000-000000000001": "broken"
+}

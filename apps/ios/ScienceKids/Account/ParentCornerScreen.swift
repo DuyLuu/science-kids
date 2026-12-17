@@ -10,6 +10,9 @@ import Sync
 /// while there is room (A11, limit from the server), Đăng xuất at the foot. SK-183: "Quản lý" on each
 /// profile row, "Hồ sơ đã ẩn (n)" when there are any, "Xoá tài khoản" under Đăng xuất (seen without
 /// scrolling with two profiles); a guest: "Xoá dữ liệu của bé" under the profile.
+/// SK-185: two tabs under the title, Báo cáo (first, open by default) and Tài khoản (all of the
+/// above). Báo cáo: a guest's invitation or the account's profiles; iPad regular width shows the
+/// list and the chosen child's report side by side (`ParentReportSplit`).
 struct ParentCornerScreen: View {
     let app: AppModel
     let onClose: () -> Void
@@ -23,48 +26,31 @@ struct ParentCornerScreen: View {
     let onDeleteGuest: () -> Void
     var signingOut = false
     var notice: Text?
+    @Binding var tab: ParentCornerTab
+    /// iPhone: push one child's report.
+    let onOpenReport: (UUID) -> Void
 
     @Environment(\.layoutMetrics) private var metrics
+    /// iPad: the child whose report shows beside the list.
+    @State private var reportChild: UUID?
 
     var body: some View {
-        PaperFrame(scrolls: true) {
-            VStack(alignment: .leading, spacing: Tokens.Space.s20) {
-                AccountHeader(backLabel: "gate.cancel", onBack: onClose, title: Text("parent.title"), caption: Text("parent.subtitle"), titleIdentifier: "parent.title")
-                    .reveal(order: 0)
-                Group {
-                    if metrics.ipadZones != nil {
-                        HStack(alignment: .top, spacing: Tokens.Space.s18) {
-                            accountCard
-                            profilesCard
-                        }
-                    } else {
-                        VStack(alignment: .leading, spacing: Tokens.Space.s16) {
-                            accountCard
-                            profilesCard
-                        }
-                    }
+        Group {
+            if tab == .report, metrics.isRegular {
+                ParentReportSplit(app: app, selected: $reportChild, onSignUp: onSignUp, onLater: onClose) {
+                    header
                 }
-                .reveal(order: 1)
-                if let notice { NoticeSlip(text: notice, identifier: "account.notice") }
-                if app.account?.isParent == true {
-                    if signingOut {
-                        HStack(spacing: Tokens.Space.s10) {
-                            ProgressView().tint(Tokens.Role.textSecondary)
-                            Text("account.signout.sending")
-                                .typography(Tokens.Typography.bodyStrong)
-                                .foregroundStyle(Tokens.Role.textSecondary)
+            } else {
+                PaperFrame(scrolls: true) {
+                    VStack(alignment: .leading, spacing: Tokens.Space.s20) {
+                        header
+                        if tab == .report {
+                            ReportHome(app: app, onSignUp: onSignUp, onLater: onClose, onOpen: onOpenReport)
+                                .reveal(order: 2)
+                        } else {
+                            accountTab
                         }
-                        .accessibilityElement(children: .combine)
-                        .accessibilityIdentifier("account.signout.sending")
                     }
-                    VStack(alignment: .leading, spacing: Tokens.Space.s10) {
-                        TwoLayerButton("account.signout", role: .secondary, action: onSignOut)
-                            .disabled(signingOut)
-                            .accessibilityIdentifier("account.signout")
-                        DestructiveButton(title: "account.delete.button", identifier: "account.delete.button", action: onDeleteAccount)
-                            .disabled(signingOut)
-                    }
-                    .reveal(order: 2)
                 }
             }
         }
@@ -72,6 +58,56 @@ struct ParentCornerScreen: View {
             await app.refreshProfileLimit()
             await app.refreshArchived()
         }
+    }
+
+    private var header: some View {
+        VStack(alignment: .leading, spacing: Tokens.Space.s16) {
+            AccountHeader(
+                backLabel: "gate.cancel", onBack: onClose, title: Text("parent.title"),
+                caption: Text(tab == .report ? LocalizedStringKey("report.entry.hint") : LocalizedStringKey("parent.subtitle")), titleIdentifier: "parent.title"
+            )
+            .reveal(order: 0)
+            ParentCornerTabs(selection: $tab)
+                .reveal(order: 1)
+        }
+    }
+
+    @ViewBuilder private var accountTab: some View {
+            Group {
+                if metrics.ipadZones != nil {
+                    HStack(alignment: .top, spacing: Tokens.Space.s18) {
+                        accountCard
+                        profilesCard
+                    }
+                } else {
+                    VStack(alignment: .leading, spacing: Tokens.Space.s16) {
+                        accountCard
+                        profilesCard
+                    }
+                }
+            }
+            .reveal(order: 1)
+            if let notice { NoticeSlip(text: notice, identifier: "account.notice") }
+            if app.account?.isParent == true {
+                if signingOut {
+                    HStack(spacing: Tokens.Space.s10) {
+                        ProgressView().tint(Tokens.Role.textSecondary)
+                        Text("account.signout.sending")
+                            .typography(Tokens.Typography.bodyStrong)
+                            .foregroundStyle(Tokens.Role.textSecondary)
+                    }
+                    .accessibilityElement(children: .combine)
+                    .accessibilityIdentifier("account.signout.sending")
+                }
+                VStack(alignment: .leading, spacing: Tokens.Space.s10) {
+                    TwoLayerButton("account.signout", role: .secondary, action: onSignOut)
+                        .disabled(signingOut)
+                        .accessibilityIdentifier("account.signout")
+                    DestructiveButton(title: "account.delete.button", identifier: "account.delete.button", action: onDeleteAccount)
+                        .disabled(signingOut)
+                }
+                .reveal(order: 2)
+            }
     }
 
     @ViewBuilder private var accountCard: some View {

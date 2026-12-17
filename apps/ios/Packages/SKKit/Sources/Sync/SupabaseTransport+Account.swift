@@ -107,6 +107,37 @@ extension SupabaseTransport: AccountTransport {
         try await call("delete_child_profile", ChildParams(childId: id))
     }
 
+    // MARK: SK-185 (contract: ticket A4, A5)
+
+    public func submitUsage(_ usage: [UsagePayload]) async throws -> RPCResponse<UsageSubmitResult> {
+        // Minutes are never logged (T3).
+        try await call("submit_usage", UsageParams(usage: usage))
+    }
+
+    public func getParentReport(childId: UUID, range: ReportRange) async throws -> RPCResponse<ParentReport> {
+        try await call("get_parent_report", ReportParams(childId: childId, range: range))
+    }
+
+    struct UsageParams: Encodable, Sendable {
+        let usage: [UsagePayload]
+        enum CodingKeys: String, CodingKey { case usage = "p_usage" }
+    }
+
+    struct ReportParams: Encodable, Sendable {
+        let childId: UUID
+        let range: ReportRange
+        enum CodingKeys: String, CodingKey {
+            case childId = "p_child_id"
+            case range = "p_range"
+        }
+
+        func encode(to encoder: any Encoder) throws {
+            var c = encoder.container(keyedBy: CodingKeys.self)
+            try c.encode(childId.uuidString.lowercased(), forKey: .childId)
+            try c.encode(range.rawValue, forKey: .range)
+        }
+    }
+
     struct MergeParams: Encodable, Sendable {
         let ticket: String
         let mode: MergeMode

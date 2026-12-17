@@ -108,6 +108,8 @@ final class AccountManageUITests: XCTestCase {
         parent.tap()
         passGate(app)
         waitFor(app, "parent.title", "parents' corner did not open")
+        // SK-185: the corner opens on Báo cáo; the account is the second tab.
+        app.buttons["parent.tab.account"].tap()
     }
 
     // MARK: - B2, B3

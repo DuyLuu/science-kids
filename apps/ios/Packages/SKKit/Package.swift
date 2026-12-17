@@ -22,6 +22,7 @@ let package = Package(
         .library(name: "AudioKit", targets: ["AudioKit"]),
         .library(name: "Profiles", targets: ["Profiles"]),
         .library(name: "Sync", targets: ["Sync"]),
+        .library(name: "Reports", targets: ["Reports"]),
     ],
     dependencies: [
         .package(url: "https://github.com/supabase/supabase-swift.git", exact: "2.55.4"),
@@ -57,6 +58,9 @@ let package = Package(
                 .product(name: "PostgREST", package: "supabase-swift"),
             ]
         ),
+        // SK-185: the parent report as the parent reads it: the server's numbers and ids
+        // (`Sync.ParentReport`) with the syllabus and `report-index.json` laid over them. Pure.
+        .target(name: "Reports", dependencies: ["ContentModel", "Sync"]),
 
         .testTarget(name: "DesignSystemTests", dependencies: ["DesignSystem"]),
         .testTarget(name: "ContentModelTests", dependencies: ["ContentModel"]),
@@ -67,11 +71,12 @@ let package = Package(
         .testTarget(name: "AudioKitTests", dependencies: ["AudioKit"], resources: [.copy("Fixtures")]),
         .testTarget(name: "ProfilesTests", dependencies: ["Profiles"]),
         .testTarget(name: "SyncTests", dependencies: ["Sync", "Profiles", .product(name: "Auth", package: "supabase-swift")]),
+        .testTarget(name: "ReportsTests", dependencies: ["Reports", "ContentModel", "Sync"], resources: [.copy("Fixtures")]),
     ]
 )
 
 // SK-166: `SKKIT_PORTABLE=1 swift test` on a Mac runs the modules that use no UIKit (ContentModel,
-// LessonEngine, ContentKit, Profiles, Sync) and their tests. DesignSystem, AudioKit and
+// LessonEngine, ContentKit, Profiles, Sync, Reports) and their tests. DesignSystem, AudioKit and
 // LessonPlayer draw with UIKit / AVAudioSession and are built and tested for iOS only
 // (`xcodebuild … -destination 'generic/platform=iOS Simulator'`). Xcode never sets the variable,
 // so the app's package is unchanged.

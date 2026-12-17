@@ -134,7 +134,8 @@ describe("build (cache giả, không cần model)", () => {
     assert.equal(run.status, 0, run.stderr);
     // 110 distinct EN strings in lesson 1 since SK-047 (15/11, q2 rewritten): 107 before. SK-078: 92 (the tray is gone).
     assert.match(run.stdout, /Chủ đề: 1 · bài: 1 · asset: 92 \(audio en 92\)/);
-    assert.match(run.stdout, /Tổng dung lượng gói: .*94 file/);
+    // SK-185: 94 files before, plus catalog/v1/report-index.json.
+    assert.match(run.stdout, /Tổng dung lượng gói: .*95 file/);
     const manifest = readJsonFile(path.join(outA(), "catalog/v1/manifest.json"));
     assert.deepEqual(Object.keys(manifest), ["schema_version", "generated_at", "content_version", "topics", "rules", "assets"]);
     assert.equal(manifest.schema_version, 1);
@@ -191,6 +192,45 @@ describe("build (cache giả, không cần model)", () => {
     for (const doc of [pack.topic, ...pack.lessons]) for (const { node } of collectSpoken(doc.kind, doc)) used.add(node.audio!.en!);
     assert.equal(used.size, 92);
     for (const hash of used) assert.ok(existsSync(path.join(outA(), "assets", `${hash}.m4a`)), hash);
+  });
+
+  test("SK-185: gói phẳng có catalog/v1/report-index.json (không nằm trong manifest); validate và check-pack.sh bắt chỉ mục hỏng", () => {
+    const out = outA();
+    const file = path.join(out, "catalog/v1/report-index.json");
+    const index = readJsonFile(file);
+    const lessonDoc = readJsonFile(ws.files[1]!);
+    assert.deepEqual(Object.keys(index), ["schema_version", "lessons"]);
+    assert.deepEqual(Object.keys(index.lessons), [lessonDoc.id]);
+    assert.equal(Object.keys(index.lessons[lessonDoc.id].items).length, lessonDoc.quiz.length);
+    assert.equal("report_index" in readJsonFile(path.join(out, "catalog/v1/manifest.json")), false);
+    assert.doesNotMatch(readFileSync(file, "utf8"), /brief|audio/);
+    const validate = (target: string) => spawnSync(process.execPath, [cli, "validate", target], { encoding: "utf8" });
+    const ok = validate(file);
+    assert.equal(ok.status, 0, ok.stdout + ok.stderr);
+    assert.match(ok.stdout, /hợp lệ · 1 bài/);
+    const pack = (dir: string) => spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), dir], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", CHECK_PACK_IMAGE: "jpg" } });
+    const good = pack(out);
+    assert.equal(good.status, 0, good.stdout + good.stderr);
+    assert.match(good.stdout, /report-index\.json: 1 bài \(pack\.json có 1 bài chưa archived\)/);
+    // A lesson missing from the index, then a broken item: both fail check-pack and validate.
+    const broken = path.join(root, "pack-report-broken");
+    cpSync(out, broken, { recursive: true });
+    const brokenFile = path.join(broken, "catalog/v1/report-index.json");
+    const noLesson = { ...index, lessons: {} };
+    writeFileSync(brokenFile, JSON.stringify(noLesson));
+    const missing = pack(broken);
+    assert.equal(missing.status, 1);
+    assert.match(missing.stdout, /tập bài lệch pack\.json/);
+    const itemId = Object.keys(index.lessons[lessonDoc.id].items)[0]!;
+    const badItem = structuredClone(index);
+    badItem.lessons[lessonDoc.id].items[itemId].dok = 7;
+    writeFileSync(brokenFile, JSON.stringify(badItem));
+    const dok = pack(broken);
+    assert.equal(dok.status, 1);
+    assert.match(dok.stdout, /dok không phải 1-3/);
+    const invalid = validate(brokenFile);
+    assert.equal(invalid.status, 1);
+    assert.match(invalid.stderr, /dok cần 1, 2 hoặc 3/);
   });
 
   test("chạy 2 lần: mọi file giống hệt, manifest chỉ khác generated_at", () => {

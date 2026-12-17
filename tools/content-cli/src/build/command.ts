@@ -53,6 +53,7 @@ import { aspectWarnings, aspectWarningText, loadSlotTable, type AspectSource, ty
 import { countUsageWarning, usageCountsText, usedImage } from "../images/aspect-report.ts";
 import { imageMaxPerRun, imageUsageWarnings, usageWarningText, type UsedImage } from "../images/usage.ts";
 import { AGE_GROUPS, authoringOf, loadRules, type Rules } from "./rules.ts";
+import { buildReportIndex, checkReportIndex, issueLine, REPORT_INDEX_PATH, reportIndexText } from "./report-index.ts";
 import { assetHashesIn, buildFilesJson, downloadBytes, filesPathOf, resolveBundleTopics, type FilesJson } from "./split.ts";
 
 export const CATALOG_PATH = "catalog/v1/manifest.json";
@@ -686,6 +687,18 @@ export async function runBuild(options: BuildOptions): Promise<number> {
     return 1;
   }
 
+  // 5a. SK-185: report-index.json (objective, vocabulary, quiz items of every lesson that is not archived), written next to the
+  //     manifest in the flat pack and in bundle/ (the app embeds it; remote/ stays exactly what files.json lists, so publish is unchanged).
+  const reportIndex = buildReportIndex(topics.map((input) => input.data), lessons.map((input) => input.data));
+  const reportIssues = checkReportIndex(reportIndex, lessons.filter((input) => input.data.archived !== true).map((input) => input.data.id));
+  if (reportIssues.length > 0) {
+    for (const issue of reportIssues.slice(0, 50)) console.error(issueLine(REPORT_INDEX_PATH, issue));
+    console.error(`\nreport-index.json không hợp lệ (${reportIssues.length} lỗi): bài thiếu mục tiêu, từ vựng hay câu quiz. Sửa nội dung rồi build lại.`);
+    return 1;
+  }
+  const reportIndexText_ = reportIndexText(reportIndex);
+  const reportIndexFile = { relative: REPORT_INDEX_PATH, data: reportIndexText_, sha256: sha256Bytes(reportIndexText_), size: Buffer.byteLength(reportIndexText_) };
+
   // 5b. SK-123: split. files.json per topic version (pack.json + every asset the topic uses); manifest topics get
   //     bundled, files_path, files_sha256, download_bytes. bundle/ = bundled topics + the audio the manifest itself names.
   const filesJsons = new Map<string, { path: string; text: string; data: FilesJson }>();
@@ -735,14 +748,14 @@ export async function runBuild(options: BuildOptions): Promise<number> {
   const assetFile = (asset: (typeof assetList)[number]): TreeFile => ({ relative: asset.path, data: asset.bytes, sha256: asset.sha256, size: asset.size });
   const trees = new Map<string, TreeFile[]>();
   if (!split) {
-    trees.set("", [...packs.map(packFile), ...assetList.map(assetFile)]);
+    trees.set("", [...packs.map(packFile), ...assetList.map(assetFile), reportIndexFile]);
   } else {
     const filesJsonFile = (pack: (typeof packs)[number]): TreeFile => {
       const entry = filesJsons.get(pack.entry.id)!;
       return { relative: entry.path, data: entry.text, sha256: pack.entry.files_sha256!, size: Buffer.byteLength(entry.text) };
     };
     trees.set("remote", [...packs.map(packFile), ...packs.map(filesJsonFile), ...assetList.map(assetFile)]);
-    trees.set("bundle", [...packs.filter((pack) => bundleTopicIds.has(pack.entry.id)).map(packFile), ...assetList.filter((asset) => bundleAssets.has(asset.sha256)).map(assetFile)]);
+    trees.set("bundle", [...packs.filter((pack) => bundleTopicIds.has(pack.entry.id)).map(packFile), ...assetList.filter((asset) => bundleAssets.has(asset.sha256)).map(assetFile), reportIndexFile]);
   }
   const parent = path.dirname(outDir);
   mkdirSync(parent, { recursive: true });
@@ -812,6 +825,7 @@ export async function runBuild(options: BuildOptions): Promise<number> {
     ...(webpStats.assets > 0
       ? [`WebP (SK-120): ${webpStats.assets} ảnh · JPEG nguồn ${formatBytes(webpStats.jpegBytes)} -> WebP ${formatBytes(webpStats.webpBytes)} · ${[...webpStats.byEdge].sort((a, b) => b[0] - a[0]).map(([edge, t]) => `${edge}px ${t.count} (${formatBytes(t.bytes)})`).join(", ")}`]
       : []),
+    `Chỉ mục báo cáo (SK-185): ${REPORT_INDEX_PATH} · ${Object.keys(reportIndex.lessons).length} bài · ${Object.values(reportIndex.lessons).reduce((sum, lesson) => sum + Object.keys(lesson.items).length, 0)} câu quiz · ${formatBytes(reportIndexFile.size)}${split ? " (trong bundle/, không có trong remote/)" : ""}`,
     `Rules: ${Object.keys(manifest.rules).join(", ")} (từ ${rulesDisplay})`,
     `Tổng dung lượng gói: ${formatBytes(total)} (${nf.format(total)} byte, ${fileCount} file) · asset ${formatBytes(assetBytes)} · manifest ${formatBytes(Buffer.byteLength(manifestText))}`,
     ...(bundleSize

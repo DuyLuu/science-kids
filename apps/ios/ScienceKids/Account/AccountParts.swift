@@ -45,6 +45,7 @@ struct ParentChip: View {
         .padding(.horizontal, Tokens.Space.s10)
         .padding(.vertical, Tokens.Space.s6)
         .paperSurface(Tokens.Role.surfaceSunken, shadow: Tokens.Shadow.sunkenS, cornerRadius: Tokens.Radius.tag)
+        .fixedSize()
         .accessibilityElement(children: .combine)
     }
 }
@@ -213,6 +214,8 @@ enum AccountMessage {
         case .notArchived: "account.error.not_archived"
         case .profileLimit: "account.error.profile_limit_restore"
         case .childNotFound: "account.error.child_not_found"
+        // SK-185: the report shows its own locked screen; a generic line anywhere else.
+        case .premiumRequired: "auth.error.generic"
         }
     }
 

@@ -167,9 +167,10 @@ public struct SyncState: Codable, Hashable, Sendable {
     }
 }
 
-/// `sync/state.json` and `sync/queue.json` in Application Support. A file that does not decode is
-/// kept as `<name>.corrupt-<time>` (log line) and the store starts empty; the attempts are still in
-/// the lesson history, so the next launch queues them again.
+/// `sync/state.json`, `sync/queue.json` and (SK-185) `sync/usage.json` in Application Support.
+/// A file that does not decode is kept as `<name>.corrupt-<time>` (log line) and the store starts
+/// empty; the attempts are still in the lesson history, so the next launch queues them again (the
+/// usage totals of such a file are lost).
 public struct SyncStore: Sendable {
     public let directory: URL
     private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "sync")
@@ -187,6 +188,8 @@ public struct SyncStore: Sendable {
 
     var stateURL: URL { directory.appendingPathComponent("state.json") }
     var queueURL: URL { directory.appendingPathComponent("queue.json") }
+    /// SK-185: usage totals per child and local date (`UsageLedger`).
+    var usageURL: URL { directory.appendingPathComponent("usage.json") }
 
     public func loadState(now: Date = Date()) -> SyncState {
         load(SyncState.self, from: stateURL, now: now) ?? SyncState()
@@ -194,6 +197,17 @@ public struct SyncStore: Sendable {
 
     public func loadQueue(now: Date = Date()) -> AttemptQueue {
         load(AttemptQueue.self, from: queueURL, now: now) ?? AttemptQueue()
+    }
+
+    /// SK-185: the usage totals; days past the retention go at load.
+    public func loadUsage(now: Date = Date()) -> UsageLedger {
+        var ledger = load(UsageLedger.self, from: usageURL, now: now) ?? UsageLedger()
+        ledger.prune(now: now)
+        return ledger
+    }
+
+    public func save(_ usage: UsageLedger) {
+        write(usage, to: usageURL)
     }
 
     public func save(_ state: SyncState) {
@@ -239,8 +253,8 @@ public struct SyncStore: Sendable {
 }
 
 extension SyncStore {
-    /// Sign-out (SK-182): the state and the queue of the account go; the next launch starts a
-    /// fresh state (new install id), as on a new device.
+    /// Sign-out (SK-182): the state and the queue of the account go (SK-185: and its usage
+    /// totals); the next launch starts a fresh state (new install id), as on a new device.
     public func removeAll() {
         try? FileManager.default.removeItem(at: directory)
     }

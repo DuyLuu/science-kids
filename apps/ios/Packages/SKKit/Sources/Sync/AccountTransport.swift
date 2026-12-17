@@ -86,6 +86,12 @@ public enum AccountError: Error, Hashable, Sendable, CustomStringConvertible {
     /// `child_not_found`: not one of the account's (active, for a merge target) profiles.
     case childNotFound
 
+    // SK-185
+
+    /// `premium_required`: the parent report is behind the paid plan (`app_config.parent_report_gate`
+    /// is `premium` and the account has no Premium).
+    case premiumRequired
+
     public var description: String {
         switch self {
         case .invalidEmail: "invalid email"
@@ -110,6 +116,7 @@ public enum AccountError: Error, Hashable, Sendable, CustomStringConvertible {
         case .notArchived: "profile not hidden"
         case .profileLimit: "profile limit"
         case .childNotFound: "child not found"
+        case .premiumRequired: "premium required"
         }
     }
 
@@ -128,6 +135,7 @@ public enum AccountError: Error, Hashable, Sendable, CustomStringConvertible {
         case "not_archived": self = .notArchived
         case "profile_limit": self = .profileLimit
         case "child_not_found": self = .childNotFound
+        case "premium_required": self = .premiumRequired
         default: self = .server(code ?? "failed")
         }
     }
@@ -256,6 +264,14 @@ public protocol AccountTransport: SyncTransport {
     func restoreChildProfile(_ id: UUID) async throws -> RPCResponse<ServerChildProfile>
     /// `delete_child_profile(p_child_id)` (hidden profiles only).
     func deleteChildProfile(_ id: UUID) async throws -> RPCResponse<ProfileDeletion>
+
+    // SK-185 (contract: ticket A4, A5)
+
+    /// `submit_usage(p_usage)`: running totals of this install per child and day (1…62 rows).
+    /// Accounts only: a guest gets `needs_account` (the engine never calls it for a guest).
+    func submitUsage(_ usage: [UsagePayload]) async throws -> RPCResponse<UsageSubmitResult>
+    /// `get_parent_report(p_child_id, p_range)`. Reads only.
+    func getParentReport(childId: UUID, range: ReportRange) async throws -> RPCResponse<ParentReport>
 }
 
 // MARK: - SK-183 payloads (contract in the ticket, A2–A6)

@@ -123,6 +123,7 @@ actor AppFakeServer: AccountTransport {
 
     func submitAttempts(_ attempts: [AttemptPayload]) async throws -> RPCResponse<SubmitResult> {
         guard let session = try live() else { return .failure("account_not_found") }
+        calls.append("submit_attempts")
         let own = Set(((profiles[session.userId] ?? []) + (archived[session.userId] ?? [])).map(\.id))
         let results = attempts.enumerated().map { index, attempt -> SubmitResult.Item in
             guard own.contains(attempt.childId) else {
@@ -296,6 +297,39 @@ actor AppFakeServer: AccountTransport {
         archived[session.userId]?.removeAll { $0.id == id }
         rows = rows.filter { $0.value.childId != id }
         return RPCResponse(success: true, data: ProfileDeletion(id: id))
+    }
+
+    // SK-185
+
+    /// `usage_days` totals (GREATEST per child, day, install), the calls in the order they came.
+    private(set) var usageRows: [String: Int] = [:]
+    private(set) var calls: [String] = []
+    var reportGate = "open"
+    func setReportGate(_ value: String) { reportGate = value }
+
+    func submitUsage(_ usage: [UsagePayload]) async throws -> RPCResponse<UsageSubmitResult> {
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        calls.append("submit_usage")
+        let results = usage.enumerated().map { index, row -> UsageSubmitResult.Item in
+            let key = "\(row.childId)|\(row.localDate)|\(row.installId)"
+            let old = usageRows[key]
+            usageRows[key] = max(old ?? 0, row.secondsTotal)
+            return .init(index: index, status: old == usageRows[key] ? .unchanged : .stored)
+        }
+        return RPCResponse(success: true, data: UsageSubmitResult(results: results))
+    }
+
+    func getParentReport(childId: UUID, range: ReportRange) async throws -> RPCResponse<ParentReport> {
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        calls.append("get_parent_report")
+        guard reportGate == "open" else { return .failure("premium_required") }
+        guard (profiles[session.userId] ?? []).contains(where: { $0.id == childId }) else { return .failure("child_not_found") }
+        return RPCResponse(success: true, data: ParentReport(
+            range: range, today: "2026-12-17", from: range == .week ? "2026-12-11" : "2026-11-18", to: "2026-12-17",
+            days: [], totals: .init(screenMinutes: usageRows.values.reduce(0, +) / 60), previous: .init()
+        ))
     }
 }
 

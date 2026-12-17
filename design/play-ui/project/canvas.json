@@ -1197,6 +1197,24 @@
       "title": "SK-183 iPad dọc · Gộp hồ sơ khách (tweak state)",
       "radius": 24,
       "is_interactive": true
+    },
+    "Account-Report.dc.html": {
+      "x": 0,
+      "y": 48200,
+      "w": 390,
+      "h": 844,
+      "title": "SK-185 · Báo cáo cho phụ huynh (tweak state, kid, part)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Account-Report-iPad.dc.html": {
+      "x": 470,
+      "y": 48200,
+      "w": 820,
+      "h": 1180,
+      "title": "SK-185 iPad dọc · Báo cáo: danh sách | báo cáo (tweak state, kid, part)",
+      "radius": 24,
+      "is_interactive": true
     }
   },
   "order": [
@@ -1333,7 +1351,9 @@
     "Account-ProfileManage.dc.html",
     "Account-Gone.dc.html",
     "Account-Delete-iPad.dc.html",
-    "Account-Merge-iPad.dc.html"
+    "Account-Merge-iPad.dc.html",
+    "Account-Report.dc.html",
+    "Account-Report-iPad.dc.html"
   ],
   "notes": {
     "explorerTitle": {
@@ -1818,6 +1838,14 @@
       "fill": "purple",
       "size": "s",
       "text": "Câu hỏi mở · open_response (tweak state, vi)\n• Vị trí: câu cuối của Quiz, sau 6 câu. Bộ đếm: 6 ô lõm sẫm (không màu đúng sai) + tròn vàng hoè; VoiceOver \"Câu mở, sau 6 câu Quiz\"\n• Nghĩ: thẻ sổ \"Câu hỏi mở · không chấm điểm\" (hình 130 / 150 / 200, câu 19 + loa); \"Gợi ý nghĩ\" 2 mẩu giấy chấm đỏ son; thẻ gấp góc \"Nói to câu trả lời của em cho người lớn nghe\" (hình người lớn + bé). Nút \"Xem câu trả lời mẫu\" luôn bấm được (không bắt chờ)\n• iPad: vùng câu trả lời giữ chỗ bằng ô giấy lõm có tờ gấp + dấu cộng (\"Nghĩ xong rồi mở câu trả lời mẫu\"), để mở ra không xô bố cục\n• Câu mẫu (rise 440): thẻ sổ \"Câu trả lời mẫu\" ≤ 40 từ + loa; \"Em đã nghĩ tới ý nào?\" + chip +10 XP (pop, cố định, không phụ thuộc số ý); 2–3 ý là hàng role checkbox (iPhone 48, iPad 64), đánh dấu = triện đỏ son + lớp vàng hoè. iPhone thu câu hỏi (bỏ hình, bỏ loa, chữ 17), iPad dọc bỏ hình câu hỏi, để vừa khung khi bật VI (lượt 3, chữ thật)\n• Nút \"Tiếp\" bấm được với 0 ý; iPad có dòng phản hồi \"Em đánh dấu 2/3 ý. Suy nghĩ là đã giỏi!\" / \"Chưa nghĩ tới cũng không sao\"\n• Không ô nhập chữ, không ghi âm; chỉ lưu số ý đã đánh dấu trên máy cho Tổng kết\n• Giảm chuyển động: câu mẫu hiện ngay, triện hiện ngay"
+    },
+    "sk185Report": {
+      "x": 1370,
+      "y": 48200,
+      "w": 460,
+      "fill": "pink",
+      "size": "m",
+      "text": "SK-185 · Báo cáo cho phụ huynh (designer 17/12)\n• Lối vào: Góc phụ huynh có hai tab, Báo cáo (mặc định khi có tài khoản) và Tài khoản. Khách thấy thẻ mời ở tab Báo cáo. Cổng phụ huynh → chạm hồ sơ = 2 chạm. Trả lời Q7: tab, không thẻ\n• Artboard Account-Report (390 × 844) và Account-Report-iPad (820 × 1180). Tweak state: guest, list, report7, report30, empty, noUsageYet, offline, locked, loading, usageHelp; kid: minh (Discoverer, ba loại câu) / su (Explorer, hai loại); part: top, learn, review, end (cuộn tới đoạn)\n• Báo cáo một hồ sơ cuộn dọc dưới thanh trên cố định (Về danh sách | avatar tên | Dành cho bố mẹ). Dài nhất (report30, Minh) ≈ 2910 pt nội dung (iPhone), ≈ 2670 pt trong ô phải (iPad); ghi để ios-dev dùng ScrollView\n• Thứ tự: Báo cáo / tên bé · chọn 7|30 ngày + dòng ngày · Thời gian dùng app (số 42 Phudu 900, trung bình, trong đó học bài, nút chữ Con số này đếm gì? cao 44) · 3 ô (bài, ngày, chuỗi) · Số phút mỗi ngày · So với những ngày trước đó · Các bài đã học xong (3 bài + Xem thêm) · Chủ đề · Từ mới · Nên ôn cùng con · Cách con trả lời\n• Biểu đồ giấy cắt: cột chàm #2E4A6E, rãnh điệp thẫm, không viền, không lưới. 7 cột rộng 26 có số trên cột; 30 cột mỏng (lưới 30 cột, khe 2), chỉ ghi số của ngày nhiều nhất, nhãn ngày mỗi 6 cột (Q6: cột mỏng, không gộp tuần). Ngày 0 phút = mẩu giấy 3pt #C9B993; ngày chưa có số liệu = khe lõm cao 78pt #E6D9BC. Có chú giải khi có ngày chưa có số liệu. VoiceOver: một câu tóm tắt trên cả biểu đồ. Giảm chuyển động: tắt e-grow\n• So kỳ trước: hai dải ngang, Lần này chàm, Lần trước #C9B993, kèm số; không màu khen chê. Kỳ trước chưa có số phút (30 ngày) → câu Chưa có gì để so sánh, vẫn so số bài\n• Nên ôn: ý con có thể đang nghĩ = mẩu giấy lõm gấp góc; ý đúng hơn = mảnh giấy điệp có thanh lá tre 6 pt bên trái; chỉ có câu hỏi = một mảnh giấy. Ba loại câu: tên Phudu 16 + một dòng giải thích 13 + rãnh 12 pt, đầy chàm theo số câu đúng ngay lần đầu + dòng chữ số (không %); loại không có câu thì ẩn\n• Tờ giải thích usageHelp: giấy trượt lên từ đáy (iPad: rộng 560 căn giữa), 4 câu, nút Đã hiểu 52. Màn khoá: không giá, không chữ gói, không nút mua; chỉ nút Quay lại\n• Vùng chạm: tab, chọn kỳ 44; hàng hồ sơ 80; nút 52–56; nút chữ 44. iPad: danh sách hồ sơ 250 | báo cáo (khe 20), tab chung ở trên\n• Chữ lấy từ content/ui/SK-185-parent-report-strings.md (report.lessons.can.label, report.compare.this/before). Sinh bằng design/play-ui/ipad-gen/gen_report.py"
     }
   },
   "designSystems": []

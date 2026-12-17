@@ -319,6 +319,20 @@ public final class AccountService {
         _ = try await profileCall { try await $0.deleteChildProfile(id) }
     }
 
+    // MARK: Parent report (SK-185 B3, B4)
+
+    /// `get_parent_report` of one of the account's profiles. Only a parent: a guest gets
+    /// `needsAccount` without a call (R1). `premiumRequired` when the gate is closed;
+    /// `offline`, `accountGone`, `childNotFound`, `server(code)` otherwise. Nothing is kept.
+    public func parentReport(childId: UUID, range: ReportRange) async throws(AccountError) -> ParentReport {
+        guard let transport else { throw .notConfigured }
+        guard case .parent = status else { throw .needsAccount }
+        guard let report = try await rpc({ try await transport.getParentReport(childId: childId, range: range) }) else {
+            throw .server("no report")
+        }
+        return report
+    }
+
     private func profileCall<T: Decodable & Sendable>(
         _ call: @escaping @Sendable (any AccountTransport) async throws -> RPCResponse<T>
     ) async throws(AccountError) -> T? {

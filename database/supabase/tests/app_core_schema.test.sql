@@ -22,8 +22,8 @@ WHERE n.nspname = 'public'
 
 SELECT is(
   (SELECT array_agg(relname::text ORDER BY relname) FROM app_tables),
-  ARRAY['activity_days', 'app_config', 'child_profiles', 'guest_merge_tickets', 'lesson_attempts', 'lesson_progress', 'quiz_answers'],
-  'schema public has exactly the 7 app tables (6 + guest_merge_tickets of SK-183)'
+  ARRAY['activity_days', 'app_config', 'child_profiles', 'guest_merge_tickets', 'lesson_attempts', 'lesson_progress', 'quiz_answers', 'usage_days'],
+  'schema public has exactly the 8 app tables (6 + guest_merge_tickets of SK-183 + usage_days of SK-185)'
 );
 
 SELECT is(
@@ -86,8 +86,8 @@ SELECT is(
 SELECT is(
   (SELECT array_agg(proname::text ORDER BY proname) FROM app_functions WHERE has_function_privilege('authenticated', oid, 'EXECUTE')),
   ARRAY['archive_child_profile', 'create_child_profile', 'create_merge_ticket', 'delete_child_profile', 'delete_my_account',
-        'get_home', 'list_child_profiles', 'merge_guest', 'restore_child_profile', 'submit_attempts'],
-  'authenticated can execute the 10 RPCs (4 + 6 of SK-183) and nothing else'
+        'get_home', 'get_parent_report', 'list_child_profiles', 'merge_guest', 'restore_child_profile', 'submit_attempts', 'submit_usage'],
+  'authenticated can execute the 12 RPCs (4 + 6 of SK-183 + 2 of SK-185) and nothing else'
 );
 
 SELECT is(
@@ -100,9 +100,9 @@ SELECT is(
 SELECT is(
   (SELECT array_agg(proname::text ORDER BY proname) FROM app_functions WHERE prosecdef),
   ARRAY['account_exists', 'archive_child_profile', 'create_child_profile', 'create_merge_ticket', 'delete_child_profile',
-        'delete_my_account', 'get_home', 'has_recent_email_otp', 'is_guest_user', 'list_child_profiles', 'merge_guest',
-        'profile_limit_for', 'restore_child_profile', 'submit_attempts'],
-  'the 10 RPCs are SECURITY DEFINER; of the helpers only account_exists, has_recent_email_otp, is_guest_user and profile_limit_for (they read auth.users or the JWT)'
+        'delete_my_account', 'get_home', 'get_parent_report', 'has_recent_email_otp', 'is_guest_user', 'list_child_profiles', 'merge_guest',
+        'profile_limit_for', 'restore_child_profile', 'submit_attempts', 'submit_usage'],
+  'the 12 RPCs are SECURITY DEFINER; of the helpers only account_exists, has_recent_email_otp, is_guest_user and profile_limit_for (they read auth.users or the JWT)'
 );
 
 SELECT is(

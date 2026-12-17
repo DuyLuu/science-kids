@@ -16,6 +16,11 @@ import Sync
 ///   `one@example.com` with Mai (room for one more) and
 ///   `empty@example.com` with no profile (a merge goes straight to `new`).
 /// - Attempts are stored once by id, only for the account's own profiles.
+/// - SK-185: `submit_usage` (`GREATEST` per child, day and install) and `get_parent_report` from
+///   the attempts, usage and a seed (`FakeReportBuilder`: Lan has 7 days of numbers, Bin none);
+///   `-SKFakeReportGate premium` closes the gate (`premium_required`); `-SKFakeAccountFail
+///   reportOffline` makes the first report call fail offline, `usageOffline` every usage call,
+///   `reportGone` deletes the signed-in user when the report is asked for (`account_not_found`, R6).
 /// - SK-183: deleting (the account needs a `deleteAccount` code first; `222222` verifies but
 ///   the deletion then says `reauth_required`), merge tickets and `merge_guest` (three modes,
 ///   `already` on a repeat), hiding / restoring / deleting a profile, users gone on the server
@@ -62,6 +67,8 @@ actor FakeAccountServer: AccountTransport {
         var reauthed = false
         var staleReauth = false
         var refused = false
+        // SK-185: `usage_days`, "child|date|install" → [seconds_total, seconds_lesson].
+        var usage: [String: [Int]] = [:]
 
         static func seeded() -> State {
             var state = State()
@@ -95,10 +102,16 @@ actor FakeAccountServer: AccountTransport {
     private let url: URL
     private var state: State
     private var failures: Set<String>
+    /// SK-185: `app_config.parent_report_gate` for this launch (`-SKFakeReportGate premium`).
+    private let reportGate: String
 
-    init(directory: URL, reset: Bool, goneAtLaunch: Bool = false, refusedAtLaunch: Bool = false, failures: Set<String> = []) {
+    init(
+        directory: URL, reset: Bool, goneAtLaunch: Bool = false, refusedAtLaunch: Bool = false, failures: Set<String> = [],
+        reportGate: String = "open"
+    ) {
         url = directory.appendingPathComponent(Self.fileName)
         self.failures = failures
+        self.reportGate = reportGate
         if reset { try? FileManager.default.removeItem(at: url) }
         if let data = try? Data(contentsOf: url), let saved = try? JSONDecoder().decode(State.self, from: data) {
             state = saved
@@ -117,6 +130,7 @@ actor FakeAccountServer: AccountTransport {
     private static func remove(_ userId: String, from state: inout State, dropTickets: Bool) {
         let ids = Set(((state.profiles[userId] ?? []) + (state.archived[userId] ?? [])).map(\.id))
         state.rows = state.rows.filter { !ids.contains($0.value.childId) }
+        state.usage = state.usage.filter { entry in !ids.contains { entry.key.hasPrefix($0.uuidString.lowercased()) } }
         state.profiles[userId] = nil
         state.archived[userId] = nil
         state.accounts = state.accounts.filter { $0.value != userId }
@@ -398,8 +412,71 @@ actor FakeAccountServer: AccountTransport {
         guard state.archived[session.userId]?.contains(where: { $0.id == id }) == true else { return .failure("child_not_found") }
         state.archived[session.userId]?.removeAll { $0.id == id }
         state.rows = state.rows.filter { $0.value.childId != id }
+        state.usage = state.usage.filter { !$0.key.hasPrefix(id.uuidString.lowercased()) }
         save()
         return RPCResponse(success: true, data: ProfileDeletion(id: id))
+    }
+
+    // MARK: SK-185
+
+    func submitUsage(_ usage: [UsagePayload]) async throws -> RPCResponse<UsageSubmitResult> {
+        if failures.contains("usageOffline") { throw SyncError.offline("fake") }
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        guard (1...62).contains(usage.count) else { return .failure("invalid_input") }
+        let own = Set(((state.profiles[session.userId] ?? []) + (state.archived[session.userId] ?? [])).map(\.id))
+        var results: [UsageSubmitResult.Item] = []
+        for (index, row) in usage.enumerated() {
+            guard own.contains(row.childId) else {
+                results.append(.init(index: index, status: .rejected, errorCode: "child_not_found"))
+                continue
+            }
+            guard (0...86_400).contains(row.secondsTotal), (0...row.secondsTotal).contains(row.secondsLesson) else {
+                results.append(.init(index: index, status: .rejected, errorCode: "invalid_item"))
+                continue
+            }
+            let key = "\(row.childId.uuidString.lowercased())|\(row.localDate)|\(row.installId.uuidString.lowercased())"
+            let existing = state.usage[key]
+            let old = existing ?? [0, 0]
+            let new = [max(old[0], row.secondsTotal), max(old[1], row.secondsLesson)]
+            state.usage[key] = new
+            results.append(.init(index: index, status: existing == new ? .unchanged : .stored))
+        }
+        save()
+        return RPCResponse(success: true, data: UsageSubmitResult(results: results))
+    }
+
+    func getParentReport(childId: UUID, range: ReportRange) async throws -> RPCResponse<ParentReport> {
+        if failures.contains("reportOffline") {
+            // Offline once: "Thử lại" then gets the report (R6).
+            failures.remove("reportOffline")
+            throw SyncError.offline("fake")
+        }
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        if failures.contains("reportGone") {
+            // The account deleted on another device just before (R6: SK-183's Account-Gone path).
+            failures.remove("reportGone")
+            state.goneUsers.insert(session.userId)
+            save()
+            return .failure("account_not_found")
+        }
+        guard reportGate == "open" else { return .failure("premium_required") }
+        let all = (state.profiles[session.userId] ?? []) + (state.archived[session.userId] ?? [])
+        guard let child = all.first(where: { $0.id == childId }) else { return .failure("child_not_found") }
+        let builder = FakeReportBuilder(timezone: child.timezone, now: Date())
+        let sent = state.rows.values.filter { $0.childId == childId }.compactMap(builder.attempt(from:))
+        var usage = builder.seededSeconds(for: childId)
+        let prefix = childId.uuidString.lowercased() + "|"
+        for (key, value) in state.usage where key.hasPrefix(prefix) {
+            let date = String(key.dropFirst(prefix.count).prefix(10))
+            let old = usage[date] ?? (0, 0)
+            usage[date] = (old.total + value[0], old.lesson + value[1])
+        }
+        let report = builder.report(
+            child: child, range: range, attempts: builder.seededAttempts(for: childId) + sent, usage: usage, gate: reportGate
+        )
+        return RPCResponse(success: true, data: report)
     }
 }
 #endif

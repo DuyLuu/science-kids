@@ -114,6 +114,9 @@ struct LaunchOptions: Equatable {
     var fakeAccountGone = false
     var fakeAccountRefused = false
     var fakeAccountFail: Set<String> = []
+    /// SK-185 with `-SKFakeAccount`: `-SKFakeReportGate premium` closes the parent report's gate on
+    /// the fake server (`premium_required`); anything else, or no flag, leaves it `open`.
+    var fakeReportGate = "open"
 
     init(arguments: [String], environment: [String: String] = [:]) {
         #if DEBUG
@@ -155,6 +158,7 @@ struct LaunchOptions: Equatable {
         fakeAccountRefused = Self.flag("-SKFakeAccountRefused", in: arguments)
         fakeAccountFail = Set((Self.value("-SKFakeAccountFail", in: arguments) ?? "")
             .split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty })
+        fakeReportGate = Self.value("-SKFakeReportGate", in: arguments)?.lowercased() == "premium" ? "premium" : "open"
         seedProgress = max(Self.value("-SKSeedProgress", in: arguments).flatMap(Int.init) ?? 0, 0)
         unwrittenTopics = Set((Self.value("-SKUnwrittenTopics", in: arguments) ?? "")
             .split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty })

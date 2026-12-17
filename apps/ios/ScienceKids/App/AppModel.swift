@@ -102,6 +102,11 @@ final class AppModel {
     @ObservationIgnored internal(set) var recoveredChildId: UUID?
     /// Sends the queue when the network comes back (B7.7).
     @ObservationIgnored private var network: NetworkWatcher?
+    /// SK-185 (B1): counts the child's foreground time per profile and day; its seconds go to
+    /// `sync` (`addUsage`). Fed by `trackUsageContext()`, the scene phase and window touches.
+    @ObservationIgnored let usage: UsageTracker
+    /// SK-185: `report-index.json` of the bundle, read once when the first report opens.
+    @ObservationIgnored var reportIndexCache: ReportIndex?
     /// SK-034: topic keys Home has already shown as done, so the seal of a topic done is stamped
     /// in only the first time Home shows it (back from its last lesson); `nil` until Home first
     /// shows the journey (what is done then is taken as seen: no stamps at launch). Kept for the
@@ -153,8 +158,9 @@ final class AppModel {
         store: ProfileLibraryStore?, content: ContentState, attempts: AttemptStore? = nil,
         speech: SpeechPlayer = SpeechPlayer(), sync: SyncEngine? = nil, words: WordMemoryStore? = nil,
         downloads: TopicDownloads? = nil, account: AccountService? = nil, pendingMerges: PendingMergeStore? = nil,
-        now: Date = Date()
+        usage: UsageTracker = UsageTracker(), now: Date = Date()
     ) {
+        self.usage = usage
         self.pendingMerges = pendingMerges
         self.downloads = downloads ?? TopicDownloads(downloader: nil)
         self.store = store
@@ -194,6 +200,8 @@ final class AppModel {
         self.downloads.onInstalled = { [weak self] entry in await self?.topicInstalled(entry) ?? false }
         if let ready = content.ready { use(ready, now: now) }
         applyVoiceSplit()
+        usage.sink = { [weak self] entries in self?.sync?.addUsage(entries) }
+        trackUsageContext()
     }
 
     /// SK-042 (Duy 13/11): "Cả hai" (`bilingual`) says English by itself and on the main listen
@@ -418,7 +426,8 @@ final class AppModel {
             // SK-182 UI tests: the fake server instead of Supabase (sync and account alike).
             transport = FakeAccountServer(
                 directory: base, reset: options.resetsProfile, goneAtLaunch: options.fakeAccountGone,
-                refusedAtLaunch: options.fakeAccountRefused, failures: options.fakeAccountFail
+                refusedAtLaunch: options.fakeAccountRefused, failures: options.fakeAccountFail,
+                reportGate: options.fakeReportGate
             )
         }
         #endif
@@ -838,6 +847,8 @@ final class AppModel {
 
     /// What the model holds of the account (the files stay): Welcome next.
     func clearAccountFromScreen() {
+        // SK-185: seconds held for the account's children are not handed to the next one.
+        usage.reset()
         speech.stop()
         knownWordsCache = [:]
         wordsVersion += 1

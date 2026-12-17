@@ -66,10 +66,12 @@ public final class SyncEngine {
     @ObservationIgnored let transport: (any SyncTransport)?
     @ObservationIgnored let store: SyncStore
     @ObservationIgnored private let backoff: Backoff
-    @ObservationIgnored private let now: @Sendable () -> Date
+    @ObservationIgnored let now: @Sendable () -> Date
     @ObservationIgnored private let schedulesRetries: Bool
     @ObservationIgnored var state: SyncState
     @ObservationIgnored var queue: AttemptQueue
+    /// SK-185: usage totals of this install per child and local date (`sync/usage.json`).
+    @ObservationIgnored var usage: UsageLedger
     @ObservationIgnored private var child: ProfilePayload?
     @ObservationIgnored private var running = false
     @ObservationIgnored private var rerun = false
@@ -94,6 +96,7 @@ public final class SyncEngine {
         let date = now()
         state = store.loadState(now: date)
         queue = store.loadQueue(now: date)
+        usage = store.loadUsage(now: date)
         queuedCount = queue.items.count
         phase = transport == nil ? .off : .idle
         store.save(state) // keeps the install id from the first launch on
@@ -210,6 +213,10 @@ public final class SyncEngine {
 
         // 3. Queue.
         let sent = await flush(transport, force: force)
+        if accountLoss != nil { return }
+
+        // 3b. Usage (SK-185): accounts only, after the attempts.
+        if sent { await flushUsage(transport) }
         if accountLoss != nil { return }
 
         // 4. Home.
@@ -413,6 +420,7 @@ public final class SyncEngine {
         isHeld = false
         state = SyncState()
         queue = AttemptQueue()
+        usage = UsageLedger()
         child = nil
         queuedCount = 0
         home = nil

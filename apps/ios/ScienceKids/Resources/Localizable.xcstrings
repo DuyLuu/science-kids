@@ -13916,6 +13916,2422 @@
           }
         }
       }
+    },
+    "report.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Tên mục và tiêu đề màn",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reports"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Báo cáo"
+          }
+        }
+      }
+    },
+    "report.entry.hint" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Dòng phụ dưới tên mục",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time in the app and what your child learned"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thời gian dùng app và những gì con đã học"
+          }
+        }
+      }
+    },
+    "report.guest.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Thẻ mời khách",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See what your child learned"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xem con đã học được gì"
+          }
+        }
+      }
+    },
+    "report.guest.body" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Cố ý không ghi \"miễn phí\" ở đây (xem Thảo luận 1). Nút dùng lại account.guest.signup",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign up with your email to see a report for each profile."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ đăng ký bằng email để xem báo cáo cho từng hồ sơ."
+          }
+        }
+      }
+    },
+    "report.guest.later" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Giống auth.signup.later; dùng lại khoá đó nếu muốn, giữ ở đây để màn tự đủ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not now"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để sau"
+          }
+        }
+      }
+    },
+    "report.list.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a profile"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn hồ sơ"
+          }
+        }
+      }
+    },
+    "report.list.subtitle" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nhắc nhẹ: không so các bé",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Each report shows one child."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mỗi báo cáo chỉ nói về một bé."
+          }
+        }
+      }
+    },
+    "report.list.row.a11y %@ %@" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · VoiceOver. %2$@ = \"5–7\", \"7–9\", \"9–11\" (như merge.into.group)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, ages %2$@. Open the report."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@ tuổi. Mở báo cáo."
+          }
+        }
+      }
+    },
+    "report.list.empty" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Hiếm gặp: mọi hồ sơ đều đã ẩn",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No active profiles. Restore a hidden profile to see its report."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có hồ sơ nào đang dùng. Bố mẹ khôi phục hồ sơ đã ẩn để xem báo cáo."
+          }
+        }
+      }
+    },
+    "report.range.7d" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nút chọn kỳ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 days"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 ngày"
+          }
+        }
+      }
+    },
+    "report.range.30d" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nút chọn kỳ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 days"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 ngày"
+          }
+        }
+      }
+    },
+    "report.range.label" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · VoiceOver của bộ chọn",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time period"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khoảng thời gian"
+          }
+        }
+      }
+    },
+    "report.range.dates %@ %@" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Dòng ngày dưới bộ chọn; %@ = ngày theo vùng của máy (\"17 Dec\", \"17 tháng 12\"). Ngày tính theo múi giờ của hồ sơ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ to %2$@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Từ %1$@ đến %2$@"
+          }
+        }
+      }
+    },
+    "report.range.today_included" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Dòng phụ nhỏ cạnh dòng ngày",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Up to today"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tính đến hôm nay"
+          }
+        }
+      }
+    },
+    "report.sum.screen" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nhãn ô lớn",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time in the app"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thời gian dùng app"
+          }
+        }
+      }
+    },
+    "report.sum.screen.value %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [1] minute / [n] minutes. VI không đổi",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minute"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minutes"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld phút"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "report.sum.avg" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nhãn",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Average per day"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trung bình mỗi ngày"
+          }
+        }
+      }
+    },
+    "report.sum.avg.value %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Làm tròn tới phút. Tính trên mọi ngày của kỳ, kể cả ngày 0 phút",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minute"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minutes"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld phút"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "report.sum.lesson" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nhãn. \"Trong đó\" = một phần của tổng",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Of which in lessons"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trong đó học bài"
+          }
+        }
+      }
+    },
+    "report.sum.lesson.value %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minute"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld minutes"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld phút"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "report.sum.lessons" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nhãn",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Different lessons"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Số bài khác nhau"
+          }
+        }
+      }
+    },
+    "report.sum.lessons.value %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [1] lesson / [n] lessons",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lesson"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lessons"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld bài"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "report.sum.days" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nhãn",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Days with a lesson"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Số ngày có học bài"
+          }
+        }
+      }
+    },
+    "report.sum.days.value %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [1] day / [n] days",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld days"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ngày"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "report.sum.streak" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nhãn chuỗi ngày. Không dùng chữ \"streak\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Days in a row"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ngày học liên tiếp"
+          }
+        }
+      }
+    },
+    "report.sum.streak.value %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [1] day / [n] days. Khi 0: dùng report.sum.streak.none",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld days"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ngày"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "report.sum.streak.none" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Thay giá trị khi chuỗi bằng 0; không nói \"đã mất chuỗi\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not started"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa bắt đầu"
+          }
+        }
+      }
+    },
+    "report.sum.minutes_hours %lld %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Dùng khi từ 60 phút trở lên. %1$lld giờ, %2$lld phút; [1] hour / [n] hours cho giờ, [1] minute / [n] minutes cho phút",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%#@hours@ %#@minutes@"
+          },
+          "substitutions" : {
+            "hours" : {
+              "argNum" : 1,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg hour"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg hours"
+                    }
+                  }
+                }
+              }
+            },
+            "minutes" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg minute"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg minutes"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld giờ %2$lld phút"
+          }
+        }
+      }
+    },
+    "report.usage.help" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nút chữ nhỏ. VoiceOver cùng câu",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What does this count?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con số này đếm gì?"
+          }
+        }
+      }
+    },
+    "report.usage.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Tiêu đề tờ giải thích",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About time in the app"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Về thời gian dùng app"
+          }
+        }
+      }
+    },
+    "report.usage.what" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [CẦN DUY DUYỆT pháp lý]",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is the time the app is open on the screen while your child is using a profile."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đây là thời gian app mở trên màn hình khi bé đang dùng một hồ sơ."
+          }
+        }
+      }
+    },
+    "report.usage.devices" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [CẦN DUY DUYỆT pháp lý]",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "It adds up every device that uses this account."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Số này cộng tất cả các máy dùng tài khoản này."
+          }
+        }
+      }
+    },
+    "report.usage.skip" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [CẦN DUY DUYỆT pháp lý]. \"Vài phút\" thay \"năm phút\" để đổi ngưỡng không phải sửa chữ; nếu muốn ghi đúng số, ngưỡng hiện là 5 phút",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time in the Parents' Corner is not counted. Time with no touch for a few minutes is not counted either."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thời gian ở Góc phụ huynh không được tính. Lúc bé không chạm vào máy trong vài phút cũng không được tính."
+          }
+        }
+      }
+    },
+    "report.usage.keeps" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [CẦN DUY DUYỆT pháp lý]. Đúng Quyết định 3: không lưu giờ bắt đầu/kết thúc",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We keep only the total minutes for each day. We do not keep the hours of the day."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chúng tôi chỉ giữ tổng số phút của mỗi ngày. Chúng tôi không giữ giờ nào trong ngày."
+          }
+        }
+      }
+    },
+    "report.usage.close" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Đóng; dùng lại nghĩa của account.gone.button",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã hiểu"
+          }
+        }
+      }
+    },
+    "report.chart.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Tiêu đề biểu đồ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minutes each day"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Số phút mỗi ngày"
+          }
+        }
+      }
+    },
+    "report.chart.a11y %lld %lld %@ %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Một câu VoiceOver tóm tắt cho cả biểu đồ. %3$@ = ngày đọc được (\"thứ Ba\", \"17 tháng 12\"). Khi cả kỳ 0 phút dùng report.chart.a11y_zero. Chỉ nêu ngày nhiều nhất như thông tin, không gắn lời khen",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minutes each day over the last %1$lld days. Total: %2$lld minutes. Most minutes: %4$lld on %3$@."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Số phút mỗi ngày trong %1$lld ngày qua. Tổng cộng %2$lld phút. Nhiều phút nhất là %4$lld phút vào %3$@."
+          }
+        }
+      }
+    },
+    "report.chart.a11y_zero %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minutes each day over the last %lld days. No time in the app."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Số phút mỗi ngày trong %lld ngày qua. Chưa có phút nào."
+          }
+        }
+      }
+    },
+    "report.chart.bar.a11y %@ %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nếu từng cột được đọc. [1] minute / [n] minutes",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %#@minutes@"
+          },
+          "substitutions" : {
+            "minutes" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg minute"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg minutes"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$lld phút"
+          }
+        }
+      }
+    },
+    "report.chart.nodata %@" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Chữ nhỏ dưới biểu đồ khi có ngày trước usage_since. %@ = ngày. Ngày này vẽ khác ngày 0 phút (designer)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No minutes saved before %@."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có số phút trước ngày %@."
+          }
+        }
+      }
+    },
+    "report.chart.nodata.a11y" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · VoiceOver cho cột \"chưa có số liệu\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No minutes were saved on these days."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Những ngày này chưa lưu số phút."
+          }
+        }
+      }
+    },
+    "report.chart.zero_day" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Chú giải của ngày 0 phút, khác \"chưa có số liệu\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "0 minutes"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "0 phút"
+          }
+        }
+      }
+    },
+    "report.compare.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Tiêu đề khối",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compared with the days before"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So với những ngày trước đó"
+          }
+        }
+      }
+    },
+    "report.compare.more %lld %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · %1$lld phút chênh. [1] more minute / [n] more minutes. Không có \"tốt/xấu\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%#@minutes@ than the %2$lld days before."
+          },
+          "substitutions" : {
+            "minutes" : {
+              "argNum" : 1,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg more minute"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg more minutes"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhiều hơn %1$lld phút so với %2$lld ngày trước đó."
+          }
+        }
+      }
+    },
+    "report.compare.less %lld %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [1] fewer minute / [n] fewer minutes",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%#@minutes@ than the %2$lld days before."
+          },
+          "substitutions" : {
+            "minutes" : {
+              "argNum" : 1,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg fewer minute"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg fewer minutes"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ít hơn %1$lld phút so với %2$lld ngày trước đó."
+          }
+        }
+      }
+    },
+    "report.compare.same %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Dùng khi chênh dưới 10% hoặc dưới 5 phút (ios-dev chọn ngưỡng, ghi ở Quyết định)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About the same as the %lld days before."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gần bằng %lld ngày trước đó."
+          }
+        }
+      }
+    },
+    "report.compare.lessons %lld %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Một dòng phụ; hai số cạnh nhau, không có lời nhận xét",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lessons: %1$lld this time, %2$lld before."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Số bài: %1$lld lần này, %2$lld lần trước."
+          }
+        }
+      }
+    },
+    "report.compare.this" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nhãn cột/ô của kỳ đang xem (cạnh report.compare.lessons). Trung tính",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This time"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lần này"
+          }
+        }
+      }
+    },
+    "report.compare.before" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nhãn của kỳ liền trước cùng độ dài",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last time"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lần trước"
+          }
+        }
+      }
+    },
+    "report.compare.this.a11y" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · VoiceOver, nếu cần rõ hơn",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This period"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kỳ này"
+          }
+        }
+      }
+    },
+    "report.compare.before.a11y" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · VoiceOver",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The period before"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kỳ liền trước"
+          }
+        }
+      }
+    },
+    "report.compare.none" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Khi kỳ trước không có dữ liệu (hồ sơ mới)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing to compare yet."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có gì để so sánh."
+          }
+        }
+      }
+    },
+    "report.lessons.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Tiêu đề khối",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lessons finished"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các bài đã học xong"
+          }
+        }
+      }
+    },
+    "report.lessons.count %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [1] lesson / [n] lessons",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lesson in these days"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lessons in these days"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld bài trong kỳ này"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "report.lessons.can.label" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · SỬA 17/12: không còn khung ghép câu. Đây là nhãn nhỏ phía trên câu mục tiêu của từng bài (hoặc tiêu đề khối). Câu mục tiêu hiện nguyên câu sau khi đổi ngôi theo luật cuối mục này",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What your child learned"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con đã học được"
+          }
+        }
+      }
+    },
+    "report.lessons.stars.a11y %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · VoiceOver. [1] star / [n] stars. [CẦN KIỂM] tối đa sao mỗi bài là ba",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld of 3 stars"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld trên ba sao"
+          }
+        }
+      }
+    },
+    "report.lessons.stars.none" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Bài xong nhưng chưa có sao",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No stars yet"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có sao"
+          }
+        }
+      }
+    },
+    "report.lessons.again %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [1] time / [n] times. Chỉ hiện khi từ hai lần; không khen, không chê",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Done %lld time"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Done %lld times"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Đã làm %lld lần"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "report.lessons.name_only" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Bài thiếu trong report-index.json (gói cũ): chỉ có tên bài từ syllabus.json. Không nói \"lỗi\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Details are not available for this lesson on this device."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy này chưa có chi tiết của bài này."
+          }
+        }
+      }
+    },
+    "report.lessons.more %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Khi danh sách dài",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Show %lld more lesson"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Show %lld more lessons"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Xem thêm %lld bài"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "report.topics.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Topics this time"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chủ đề trong kỳ này"
+          }
+        }
+      }
+    },
+    "report.topics.lessons %lld %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · %1$lld bài xong, %2$lld tổng bài chủ đề. Không có \"còn thiếu\". [1]/[n] theo số thứ hai",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld of %#@lessons@ finished"
+          },
+          "substitutions" : {
+            "lessons" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lesson"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg lessons"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xong %1$lld trên %2$lld bài"
+          }
+        }
+      }
+    },
+    "report.strand.plants_animals" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Khoá = strand plants_animals",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plants and animals"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thực vật và động vật"
+          }
+        }
+      }
+    },
+    "report.strand.living_environment" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · living_environment",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Living things and their homes"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sinh vật và môi trường sống"
+          }
+        }
+      }
+    },
+    "report.strand.humans_health" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · humans_health",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The human body and health"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cơ thể người và sức khoẻ"
+          }
+        }
+      }
+    },
+    "report.strand.matter_materials" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [CẦN KIỂM] khoá strand thật của mạch Chất và vật liệu (chưa có chủ đề nào trong content/)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Materials and matter"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chất và vật liệu"
+          }
+        }
+      }
+    },
+    "report.strand.energy_forces" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [CẦN KIỂM] khoá strand thật; hiện chưa có chủ đề nào",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Energy and forces"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Năng lượng và lực"
+          }
+        }
+      }
+    },
+    "report.strand.earth_sky" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · earth_sky",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earth and sky"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trái Đất và bầu trời"
+          }
+        }
+      }
+    },
+    "report.strand.unknown" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Khi strand lạ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Science"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khoa học"
+          }
+        }
+      }
+    },
+    "report.strand.heading" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nhãn nhỏ cạnh tên lĩnh vực",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Area"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lĩnh vực"
+          }
+        }
+      }
+    },
+    "report.words.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New words"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Từ mới"
+          }
+        }
+      }
+    },
+    "report.words.sub" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Words from lessons your child finished for the first time."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Từ của những bài con học xong lần đầu."
+          }
+        }
+      }
+    },
+    "report.words.count %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [1] word / [n] words",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld word"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld words"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld từ"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "report.words.row.a11y %@ %@" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · VoiceOver; %1$@ từ EN, %2$@ nghĩa VI",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ means %2$@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ nghĩa là %2$@"
+          }
+        }
+      }
+    },
+    "report.words.none" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Khi không bài nào xong lần đầu",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No new words in these days."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kỳ này chưa có từ mới."
+          }
+        }
+      }
+    },
+    "report.words.more %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Show %lld more word"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Show %lld more words"
+                }
+              }
+            }
+          }
+        },
+        "vi" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Xem thêm %lld từ"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "report.review.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Tên mục theo ticket (VI); EN không dùng \"review\" như bài kiểm",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Talk about it together"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nên ôn cùng con"
+          }
+        }
+      }
+    },
+    "report.review.sub" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Không nói \"sai\", \"yếu\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ideas your child was not sure about. A short chat is enough."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Những ý con chưa chắc. Trò chuyện ngắn là đủ."
+          }
+        }
+      }
+    },
+    "report.review.wrong.label" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Khung 1, dòng \"ý sai\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your child may think"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con có thể đang nghĩ"
+          }
+        }
+      }
+    },
+    "report.review.right.label" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Khung 1, dòng \"ý đúng\". Không nói \"đáp án\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A better idea"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ý đúng hơn"
+          }
+        }
+      }
+    },
+    "report.review.question.label" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Khung 2",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A question to talk about"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Một câu hỏi để cùng nói chuyện"
+          }
+        }
+      }
+    },
+    "report.review.tip" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Gợi ý dùng được ở cả hai khung",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ask your child to explain it in their own words."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ thử nhờ con giải thích bằng lời của con."
+          }
+        }
+      }
+    },
+    "report.review.from %@" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Tên bài; %@ lấy từ syllabus.json",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "From the lesson: %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Từ bài: %@"
+          }
+        }
+      }
+    },
+    "report.review.none" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Khi không có câu last_points = 0",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing to talk about right now."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiện chưa có ý nào cần ôn."
+          }
+        }
+      }
+    },
+    "report.review.none.sub" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Chỉ hiện khi có câu và đều đúng lần đầu; nếu không có câu nào, bỏ dòng này (xem Thảo luận 3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your child got the recent questions right on the first try."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con trả lời đúng ngay lần đầu các câu gần đây."
+          }
+        }
+      }
+    },
+    "report.kinds.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How your child answers"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cách con trả lời"
+          }
+        }
+      }
+    },
+    "report.kinds.sub" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nối vào ba dòng dưới",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questions are of three kinds."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Câu hỏi có ba loại."
+          }
+        }
+      }
+    },
+    "report.kinds.recall" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Tên loại 1 (DOK 1). Đề xuất của pm: \"Nhớ\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhớ"
+          }
+        }
+      }
+    },
+    "report.kinds.recall.desc" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Một dòng giải thích",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember a fact or a word."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhớ lại một điều đã học hoặc một từ."
+          }
+        }
+      }
+    },
+    "report.kinds.understand" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Loại 2 (DOK 2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Understand and explain"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiểu và giải thích"
+          }
+        }
+      }
+    },
+    "report.kinds.understand.desc" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use an idea to sort, compare or explain."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dùng một ý để phân loại, so sánh hoặc giải thích."
+          }
+        }
+      }
+    },
+    "report.kinds.reason" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Loại 3 (DOK 3). EN \"Think it through\" vì \"Reason\" đứng một mình khó hiểu với bố mẹ; VI giữ \"Suy luận\" theo ticket",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Think it through"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suy luận"
+          }
+        }
+      }
+    },
+    "report.kinds.reason.desc" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use what they know in a new situation, or check someone else's idea."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dùng điều đã biết trong tình huống mới, hoặc kiểm tra ý của người khác."
+          }
+        }
+      }
+    },
+    "report.kinds.row %lld %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · %1$lld số câu đúng lần đầu, %2$lld số câu đã làm. [1]/[n] theo số thứ hai. Không nói \"chỉ\", \"mới\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld of %2$lld right on the first try"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đúng ngay lần đầu: %1$lld trên %2$lld câu"
+          }
+        }
+      }
+    },
+    "report.kinds.row.a11y %@ %lld %lld" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · VoiceOver; %1$@ tên loại",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$lld of %3$lld right on the first try"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: đúng ngay lần đầu %2$lld trên %3$lld câu"
+          }
+        }
+      }
+    },
+    "report.kinds.note" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Chữ nhỏ cuối khối, để bố mẹ không hiểu \"chưa đúng lần đầu\" là \"chưa biết\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questions your child got right on a second try count as learning too."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Câu con trả lời đúng ở lần thứ hai cũng là một bước học."
+          }
+        }
+      }
+    },
+    "report.kinds.none" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Khi không loại nào có câu; thường kèm trạng thái trống",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No questions answered in these days."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kỳ này chưa có câu hỏi nào."
+          }
+        }
+      }
+    },
+    "report.loading" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading the report…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang tải báo cáo…"
+          }
+        }
+      }
+    },
+    "report.empty.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Hồ sơ chưa học trong kỳ. Không nói \"chưa học gì\"",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No lessons in these days"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kỳ này chưa có bài học nào"
+          }
+        }
+      }
+    },
+    "report.empty.body %@" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · %@ tên hồ sơ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When %@ finishes a lesson, it will show up here."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khi %@ học xong một bài, báo cáo sẽ hiện ở đây."
+          }
+        }
+      }
+    },
+    "report.empty.try30" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nút phụ khi đang ở 7 ngày; không hiện khi đã ở 30 ngày",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Look at the last 30 days"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xem 30 ngày qua"
+          }
+        }
+      }
+    },
+    "report.nousage.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Có bài nhưng chưa có số phút (dùng trước khi tính năng có). Khối nhỏ trên biểu đồ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minutes are not saved for these days"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Những ngày này chưa lưu số phút"
+          }
+        }
+      }
+    },
+    "report.nousage.body %@" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · %@ = usage_since",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The report counts minutes only from %@. Lessons are still shown."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Báo cáo chỉ đếm số phút từ ngày %@. Các bài học vẫn được hiện."
+          }
+        }
+      }
+    },
+    "report.nousage.none" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Khi usage_since = null",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minutes will show after your child uses the app with this account."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Số phút sẽ hiện sau khi bé dùng app với tài khoản này."
+          }
+        }
+      }
+    },
+    "report.offline.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Mất mạng; Quyết định 16 (không lưu báo cáo)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The report needs internet"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Báo cáo cần có mạng"
+          }
+        }
+      }
+    },
+    "report.offline.body" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Câu sau là sự thật theo Quyết định 16",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect and try again. Nothing is saved on this device."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bố mẹ kết nối mạng rồi thử lại nhé. Báo cáo không được lưu trên máy này."
+          }
+        }
+      }
+    },
+    "report.retry" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nút. Cùng chữ với account.delete.offline.retry",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try again"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thử lại"
+          }
+        }
+      }
+    },
+    "report.error.generic" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Lỗi chung, invalid_input, rules_missing, mã lạ. Không hiện mã lỗi",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The report could not open. Please try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa mở được báo cáo. Bố mẹ thử lại nhé."
+          }
+        }
+      }
+    },
+    "report.error.child_gone" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · child_not_found; cùng nghĩa account.error.child_not_found, dùng lại khoá đó được",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This profile is no longer here. The list has been refreshed."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hồ sơ này không còn nữa. Danh sách đã được làm mới."
+          }
+        }
+      }
+    },
+    "report.back" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nút ở trạng thái lỗi",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to profiles"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Về danh sách hồ sơ"
+          }
+        }
+      }
+    },
+    "report.locked.title" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [CẦN DUY DUYỆT giá]",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The report is not available"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Báo cáo hiện chưa dùng được"
+          }
+        }
+      }
+    },
+    "report.locked.body" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [CẦN DUY DUYỆT giá]. Không nêu lý do, không nêu cách mở",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The report is not available for this account right now."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tài khoản này hiện chưa xem được báo cáo."
+          }
+        }
+      }
+    },
+    "report.locked.child_ok" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · [CẦN DUY DUYỆT giá]. Đúng: cổng chỉ chặn báo cáo",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your child can keep learning as usual."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con vẫn học bình thường."
+          }
+        }
+      }
+    },
+    "report.locked.back" : {
+      "comment" : "SK-185 (content-editor, content/ui/SK-185-parent-report-strings.md) · Nút duy nhất. Không có nút mua. Dùng lại gate.cancel được",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quay lại"
+          }
+        }
+      }
+    },
+    "parent.tab.label" : {
+      "comment" : "SK-185 (ios-dev, from the canvas Account-Parent; for content-editor review) · VoiceOver name of the two tabs Báo cáo | Tài khoản.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parents' corner sections"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mục trong Góc phụ huynh"
+          }
+        }
+      }
+    },
+    "report.guest.signup" : {
+      "comment" : "SK-185 (ios-dev, from the canvas Account-Report guest card; for content-editor review) · Main button of the guest invitation (strings file says reuse account.guest.signup; the canvas writes the longer label).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign up for an account"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng ký tài khoản"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

@@ -10,7 +10,8 @@ import Sync
 ///   device, "Bố mẹ muốn làm gì với hồ sơ…" (merge, B5) → done; without one, the account's
 ///   profiles come down → done. Two profiles → "Ai đang học?" behind.
 /// - `addProfile`: a parent → "Thêm hồ sơ"; a guest → "cần tài khoản" → sign-up → then Thêm hồ sơ (A2, A6).
-/// - `parentCorner`: Góc phụ huynh (account, profiles, sign-out, SK-183 deleting, hiding).
+/// - `parentCorner`: Góc phụ huynh: SK-185 Báo cáo (the default tab: invitation or profiles →
+///   one child's report) and Tài khoản (account, profiles, sign-out, SK-183 deleting, hiding).
 /// - `merge`: the merge choice again at launch (M10), no gate (passed before the code).
 struct AccountFlowView: View {
     let app: AppModel
@@ -33,6 +34,8 @@ struct AccountFlowView: View {
         case mergeDone(MergeMode, String)
         case manageProfile(UUID)
         case hiddenProfiles
+        /// SK-185: one child's report (iPhone; iPad shows it beside the list).
+        case report(UUID)
     }
 
     enum GatePurpose: Hashable {
@@ -58,6 +61,9 @@ struct AccountFlowView: View {
     @State private var hiddenNotice: LocalizedStringKey?
     /// The hidden profile "Xoá hẳn" is about (between the two asks).
     @State private var deleting: ServerChildProfile?
+    /// SK-185: Góc phụ huynh opens on Báo cáo (decision 18) and keeps the tab while steps come
+    /// and go.
+    @State private var cornerTab: ParentCornerTab = .report
 
     private var voice: VoiceMode { app.profile?.voiceMode ?? .both }
 
@@ -126,7 +132,9 @@ struct AccountFlowView: View {
                 onDeleteAccount: { path.append(.gate(.deleteAccount)) },
                 onDeleteGuest: { path.append(.gate(.deleteGuest)) },
                 signingOut: signingOut,
-                notice: cornerNotice.map { Text($0) }
+                notice: cornerNotice.map { Text($0) },
+                tab: $cornerTab,
+                onOpenReport: { path.append(.report($0)) }
             )
         case .gate(let purpose):
             ParentGateScreen(purpose: purpose.line, voice: voice, speech: app.speech, onPass: { passedGate(purpose) }, onCancel: back)
@@ -152,6 +160,10 @@ struct AccountFlowView: View {
                     cornerNotice = "profile.archive.done \(name)"
                     path = []
                 }
+            }
+        case .report(let id):
+            if let profile = app.profiles.profile(id: id) {
+                ParentReportScreen(app: app, profile: profile, onBack: back)
             }
         case .hiddenProfiles:
             HiddenProfilesScreen(app: app, onBack: back, flowNotice: hiddenNotice) { profile in

@@ -94,8 +94,8 @@ extension SyncEngine {
         return queue.items.filter { $0.payload.childId == childId }.count
     }
 
-    /// Sends everything waiting now, backoff or not (sign-out, A13/A14). Returns how many attempts
-    /// still wait.
+    /// Sends everything waiting now, backoff or not (sign-out, A13/A14), usage totals included
+    /// (SK-185). Returns how many attempts still wait.
     @discardableResult
     public func sendEverything() async -> Int {
         await sync(profile: nil, history: [], force: true)
@@ -182,6 +182,11 @@ extension SyncEngine {
         state.profiles[key] = nil
         state.homes[key] = nil
         store.save(state)
+        // SK-185: its usage totals go too (B2: `into`, `discard`, hidden, deleted).
+        if usage.children[key] != nil {
+            usage.remove(childId: childId)
+            store.save(usage)
+        }
         forgetCurrentChild(ifIs: childId)
         log.notice("profile left the device; \(dropped.count) waiting attempt(s) dropped")
     }

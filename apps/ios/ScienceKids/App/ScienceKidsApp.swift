@@ -26,19 +26,7 @@ struct RootView: View {
     @Environment(\.dynamicTypeSize) private var systemTypeSize
 
     var body: some View {
-        firstScreen
-            .layoutMetricsFromContainer()
-            // SK-052: numbers in the app's own language ("1,666" in English), not the device's
-            // region (an English app on a Vietnamese-region device wrote "1.666").
-            .environment(\.locale, AppLocale.interface())
-            .environment(\.prefersAccessibilityTextLayout, systemTypeSize.isAccessibilitySize)
-            .environment(\.ageGroup, Tokens.AgeGroup(rawValue: AppFeatures.trialWorld.rawValue) ?? .discoverer)
-            .environment(\.reduceMotionOverride, options.reducesMotion)
-            .environment(\.speechPlayer, app.speech)
-            .environment(\.learnListenGateOff, options.learnGateOff)
-            .environment(\.pictureStore, app.content.ready?.pictures)
-            .dynamicTypeSize(...Tokens.Typography.DynamicType.maxCategory)
-            .overlay(alignment: .topLeading) { probe }
+        configured
             .task {
                 await app.loadContent()
                 // SK-183 (M10): a merge under way when the app was closed → its choice again.
@@ -53,6 +41,11 @@ struct RootView: View {
                 if options.resendLastAttempt > 0 { await app.resendLastAttempt(times: options.resendLastAttempt) }
                 #endif
             }
+            // SK-185 (B1, B2): the usage count runs while the scene is active; going to the
+            // background sends it.
+            .onChange(of: scenePhase, initial: true) { _, phase in
+                app.sceneChanged(active: phase == .active, background: phase == .background)
+            }
             .onChange(of: scenePhase) { _, phase in
                 if phase == .active {
                     Task {
@@ -63,6 +56,25 @@ struct RootView: View {
                     app.speech.stop()
                 }
             }
+    }
+
+    /// The first screen with what every screen reads (split from `body` so the type checker keeps up).
+    private var configured: some View {
+        firstScreen
+            .layoutMetricsFromContainer()
+            // SK-052: numbers in the app's own language ("1,666" in English), not the device's
+            // region (an English app on a Vietnamese-region device wrote "1.666").
+            .environment(\.locale, AppLocale.interface())
+            .environment(\.prefersAccessibilityTextLayout, systemTypeSize.isAccessibilitySize)
+            .environment(\.ageGroup, Tokens.AgeGroup(rawValue: AppFeatures.trialWorld.rawValue) ?? .discoverer)
+            .environment(\.reduceMotionOverride, options.reducesMotion)
+            .environment(\.speechPlayer, app.speech)
+            .environment(\.learnListenGateOff, options.learnGateOff)
+            .environment(\.pictureStore, app.content.ready?.pictures)
+            .dynamicTypeSize(...Tokens.Typography.DynamicType.maxCategory)
+            // SK-185 (B1): every touch in the window tells the usage count the child is there.
+            .background { WindowTouchObserver { app.usageTouched() } }
+            .overlay(alignment: .topLeading) { probe }
     }
 
     @ViewBuilder private var probe: some View {

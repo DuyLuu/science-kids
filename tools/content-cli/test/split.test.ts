@@ -157,7 +157,10 @@ describe("build --split (cache giả)", () => {
     assert.equal(total, topic.download_bytes);
     // bundle/ = remote/ without files.json when the only topic is bundled.
     const remoteFiles = listFiles(path.join(out, "remote")).filter((relative) => !relative.endsWith("/files.json"));
-    assert.deepEqual(listFiles(path.join(out, "bundle")), remoteFiles);
+    // SK-185: the report index is in bundle/ only (publish pushes exactly what files.json lists).
+    assert.deepEqual(listFiles(path.join(out, "bundle")).filter((relative) => relative !== "catalog/v1/report-index.json"), remoteFiles);
+    assert.equal(listFiles(path.join(out, "bundle")).includes("catalog/v1/report-index.json"), true);
+    assert.equal(listFiles(path.join(out, "remote")).includes("catalog/v1/report-index.json"), false);
     const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), path.join(out, "remote")], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", CHECK_PACK_IMAGE: "jpg" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
     assert.match(check.stdout, /files\.json: 1 chủ đề/);

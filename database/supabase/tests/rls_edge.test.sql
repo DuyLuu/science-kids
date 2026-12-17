@@ -141,10 +141,11 @@ SELECT is(
    FROM pg_proc AS p
    WHERE p.pronamespace = 'public'::regnamespace AND p.prokind = 'f' AND p.prorettype <> 'event_trigger'::regtype
      AND p.proname NOT IN ('create_child_profile', 'submit_attempts', 'get_home', 'list_child_profiles',
-                           'delete_my_account', 'create_merge_ticket', 'merge_guest', 'archive_child_profile', 'restore_child_profile', 'delete_child_profile')
+                           'delete_my_account', 'create_merge_ticket', 'merge_guest', 'archive_child_profile', 'restore_child_profile', 'delete_child_profile',
+                           'submit_usage', 'get_parent_report')
      AND (has_function_privilege('authenticated', p.oid, 'EXECUTE') OR has_function_privilege('anon', p.oid, 'EXECUTE'))),
   NULL::jsonb,
-  'authenticated and anon can execute only the RPCs of schema public (4 + 6 of SK-183)'
+  'authenticated and anon can execute only the RPCs of schema public (4 + 6 of SK-183 + 2 of SK-185)'
 );
 SELECT is(
   (SELECT jsonb_agg(p.proname ORDER BY p.proname) FROM pg_proc AS p

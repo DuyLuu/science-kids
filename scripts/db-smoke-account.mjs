@@ -11,6 +11,8 @@
  *   2. guest + create_merge_ticket; a parent user (email confirmed, one-time code set by SQL so GoTrue itself
  *      verifies it: no email is sent) logs in with POST /auth/v1/verify (type email) -> merge_guest(new)
  *      -> delete_my_account with that session (amr otp) -> everything 0.
+ *      SK-185: the guest gets needs_account from submit_usage and get_parent_report; the parent sends usage for Lan
+ *      with a real JWT, reads the report (gate open), and the delete removes the usage_days rows too.
  *   3. prints the amr GoTrue wrote after verifyOTP(type: email) (SK-183 question Q1).
  *
  * Reads: database/.env.local (SUPABASE_PROJECT_REF, SUPABASE_DB_URL: session pooler, port 5432, staging ref only)
@@ -74,9 +76,10 @@ function rowsOf(uid, childIds) {
     'answers=' || (select count(*) from public.quiz_answers where attempt_id in (select id from public.lesson_attempts where child_id in (${kids}))),
     'progress=' || (select count(*) from public.lesson_progress where child_id in (${kids})),
     'days=' || (select count(*) from public.activity_days where child_id in (${kids})),
+    'usage=' || (select count(*) from public.usage_days where child_id in (${kids})),
     'tickets=' || (select count(*) from public.guest_merge_tickets where guest_id='${uid}' or used_by='${uid}'))`);
 }
-const ZERO = 'users=0 sessions=0 refresh_tokens=0 identities=0 profiles=0 attempts=0 answers=0 progress=0 days=0 tickets=0';
+const ZERO = 'users=0 sessions=0 refresh_tokens=0 identities=0 profiles=0 attempts=0 answers=0 progress=0 days=0 usage=0 tickets=0';
 
 async function anonymous() {
   const s = await api('/auth/v1/signup', { body: {} });
@@ -95,6 +98,10 @@ try {
   const child = p.data.id;
   const sub = await rpc('submit_attempts', { p_attempts: [attempt(child)] }, g.token);
   check(sub.success && sub.data.results[0].status === 'inserted', 'submit_attempts inserts 1 attempt');
+  const gu = await rpc('submit_usage', { p_usage: [{ child_id: child, local_date: new Date().toISOString().slice(0, 10), install_id: randomUUID(), seconds_total: 60, seconds_lesson: 0 }] }, g.token);
+  check(gu.error_code === 'needs_account', 'guest: submit_usage = needs_account', gu.error_code ?? '');
+  const gr = await rpc('get_parent_report', { p_child_id: child, p_range: '7d' }, g.token);
+  check(gr.error_code === 'needs_account', 'guest: get_parent_report = needs_account', gr.error_code ?? '');
   console.log('  before:', rowsOf(g.id, [child]));
   const del = await rpc('delete_my_account', {}, g.token);
   check(del.success === true && del.data.deleted === true, 'delete_my_account (guest, no code)', del.error_code ?? '');
@@ -131,6 +138,15 @@ try {
   const A = v.body.access_token;
   const lan = await newProfile(A, 'Lan');
   check(lan.success, 'the parent creates Lan');
+  const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10); // Asia/Ho_Chi_Minh
+  const inst = randomUUID();
+  const us = await rpc('submit_usage', { p_usage: [{ child_id: lan.data.id, local_date: today, install_id: inst, seconds_total: 600, seconds_lesson: 300 }] }, A);
+  check(us.success && us.data.results[0].status === 'stored', 'parent: submit_usage(Lan) = stored', us.error_code ?? '');
+  const us2 = await rpc('submit_usage', { p_usage: [{ child_id: lan.data.id, local_date: today, install_id: inst, seconds_total: 600, seconds_lesson: 300 }] }, A);
+  check(us2.data?.results[0].status === 'unchanged', 'parent: the same usage again = unchanged');
+  const rep = await rpc('get_parent_report', { p_child_id: lan.data.id, p_range: '7d' }, A);
+  check(rep.success && rep.data.gate === 'open' && rep.data.days.length === 7 && rep.data.totals.screen_minutes === 10, 'parent: get_parent_report(Lan, 7d): gate open, 7 days, 10 minutes', rep.error_code ?? JSON.stringify(rep.data?.totals));
+  check(sql(`select count(*) from public.usage_days where child_id='${lan.data.id}'`) === '1', 'usage_days has 1 row for Lan before the delete');
   const mg = await rpc('merge_guest', { p_ticket: tk.data.ticket, p_mode: 'new' }, A);
   check(mg.success && mg.data.profiles.length === 2 && mg.data.moved_profile_ids[0] === gchild, 'merge_guest(new): 2 profiles, Minh keeps its id', mg.error_code ?? '');
   check(rowsOf(g2.id, []).startsWith('users=0 sessions=0 refresh_tokens=0 identities=0'), 'the guest user, sessions and tokens are gone');
@@ -143,6 +159,8 @@ try {
   check(after2 === ZERO, 'every table 0 after the delete (parent, Lan, Minh, ticket)', after2);
   const old3 = await rpc('get_home', { p_child_id: gchild }, A);
   check(old3.error_code === 'account_not_found', 'old parent JWT -> get_home = account_not_found');
+  const old4 = await rpc('get_parent_report', { p_child_id: lan.data.id, p_range: '7d' }, A);
+  check(old4.error_code === 'account_not_found', 'old parent JWT -> get_parent_report = account_not_found');
 
   console.log('\n--- 3. GoTrue audit log');
   console.log('  auth.audit_log_entries rows in the whole database:', sql('select count(*) from auth.audit_log_entries'));

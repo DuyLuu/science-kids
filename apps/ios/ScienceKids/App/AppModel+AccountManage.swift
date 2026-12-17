@@ -593,6 +593,8 @@ extension AppModel {
         }
         try? attempts?.removeChild(id)
         words?.delete(childId: id)
+        // SK-185: its usage held in memory too (`sync.forget` below drops its saved days).
+        usage.drop(childId: id)
         knownWordsCache[id] = nil
         wordsVersion += 1
         await sync?.forget(childId: id)

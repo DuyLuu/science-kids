@@ -125,6 +125,8 @@ final class AccountUITests: XCTestCase {
         app.buttons["home.avatar"].tap()
         app.buttons["who.parent"].tap()
         passGate(app)
+        _ = waitFor(app, "parent.tab.account", "parents' corner did not open")
+        app.buttons["parent.tab.account"].tap()  // SK-185: Báo cáo is the first tab
         XCTAssertEqual(waitFor(app, "account.email", "parents' corner did not open").label, "parent@example.com")
         XCTAssertTrue(element(app, "account.profiles.full").exists)
         app.buttons["account.signout"].tap()
@@ -152,6 +154,8 @@ final class AccountUITests: XCTestCase {
         XCTAssertNotEqual(problem.label, first, "the sum did not change")
         passGate(app)
 
+        _ = waitFor(app, "parent.tab.account", "guest parents' corner did not open")
+        app.buttons["parent.tab.account"].tap()  // SK-185: Báo cáo is the first tab
         _ = waitFor(app, "account.guest.signup", "guest parents' corner did not open")
         app.buttons["account.guest.signup"].tap()
         sendEmail(app, "parent@example.com")

@@ -100,6 +100,8 @@ targets:
         product: Profiles
       - package: SKKit
         product: Sync
+      - package: SKKit
+        product: Reports
     settings:
       base:
         PRODUCT_NAME: ScienceKids
@@ -163,8 +165,9 @@ schemes:
     test:
       config: Debug
       # App unit tests, the UI tests (gallery SK-008, onboarding SK-011, lesson SK-012, voice SK-016,
-      # sync SK-022: SyncUITests writes test data to the build's Supabase) and the eight SKKit test
-      # targets, in one `xcodebuild test`. Unit tests only: add -skip-testing:ScienceKidsUITests.
+      # sync SK-022: SyncUITests writes test data to the build's Supabase) and the SKKit test
+      # targets (nine since SK-185 ReportsTests), in one `xcodebuild test`. Unit tests only: add
+      # -skip-testing:ScienceKidsUITests.
       targets:
         - ScienceKidsTests
         - ScienceKidsUITests
@@ -176,6 +179,7 @@ schemes:
         - package: SKKit/AudioKitTests
         - package: SKKit/ProfilesTests
         - package: SKKit/SyncTests
+        - package: SKKit/ReportsTests
     profile:
       config: Release
     analyze:

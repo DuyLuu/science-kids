@@ -113,6 +113,7 @@ actor FakeAccountServer: AccountTransport {
     // MARK: SyncTransport
 
     func signIn() async throws -> String {
+        if let slowSignIn { try await Task.sleep(for: slowSignIn) }
         if offline { throw SyncError.offline("test") }
         if let session, sessionRefused, !session.isGuest { throw SyncError.sessionEnded }
         if let session { return session.userId }
@@ -340,6 +341,78 @@ actor FakeAccountServer: AccountTransport {
         archived[session.userId]?.removeAll { $0.id == id }
         rows = rows.filter { $0.value.childId != id }
         return RPCResponse(success: true, data: ProfileDeletion(id: id))
+    }
+    // MARK: SK-185
+
+    /// `usage_days`: (child, local date, install) → (seconds_total, seconds_lesson), `GREATEST` per column.
+    struct UsageKey: Hashable, Sendable {
+        let childId: UUID
+        let date: String
+        let installId: UUID
+    }
+
+    private(set) var usageRows: [UsageKey: (total: Int, lesson: Int)] = [:]
+    /// Each `submit_usage` call that reached the server, with its rows.
+    private(set) var usageCalls: [[UsagePayload]] = []
+    private(set) var reportCalls: [(UUID, ReportRange)] = []
+    /// The next `submit_usage` is applied but its answer is lost (offline).
+    var loseNextUsageAnswer = false
+    /// `app_config.parent_report_gate`.
+    var reportGate = "open"
+    /// The answer of `get_parent_report` for an own profile (a minimal one when `nil`).
+    var report: ParentReport?
+
+    func setLoseNextUsageAnswer(_ value: Bool) { loseNextUsageAnswer = value }
+    /// SK-185: every sign-in takes this long (a slow server before the report).
+    var slowSignIn: Duration?
+    func setSlowSignIn(_ value: Duration?) { slowSignIn = value }
+    func setReportGate(_ value: String) { reportGate = value }
+    func setReport(_ value: ParentReport?) { report = value }
+    func usageTotal(childId: UUID, date: String) -> Int {
+        usageRows.filter { $0.key.childId == childId && $0.key.date == date }.map(\.value.total).reduce(0, +)
+    }
+
+    func submitUsage(_ usage: [UsagePayload]) async throws -> RPCResponse<UsageSubmitResult> {
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        guard (1...62).contains(usage.count) else { return .failure("invalid_input") }
+        usageCalls.append(usage)
+        let own = Set(((profiles[session.userId] ?? []) + (archived[session.userId] ?? [])).map(\.id))
+        var results: [UsageSubmitResult.Item] = []
+        for (index, row) in usage.enumerated() {
+            guard own.contains(row.childId) else {
+                results.append(.init(index: index, status: .rejected, errorCode: "child_not_found"))
+                continue
+            }
+            guard (0...86_400).contains(row.secondsTotal), (0...row.secondsTotal).contains(row.secondsLesson) else {
+                results.append(.init(index: index, status: .rejected, errorCode: "invalid_item"))
+                continue
+            }
+            let key = UsageKey(childId: row.childId, date: row.localDate, installId: row.installId)
+            let old = usageRows[key]
+            let new = (total: max(old?.total ?? 0, row.secondsTotal), lesson: max(old?.lesson ?? 0, row.secondsLesson))
+            usageRows[key] = new
+            results.append(.init(index: index, status: old.map { $0 == new } == true ? .unchanged : .stored))
+        }
+        if loseNextUsageAnswer {
+            loseNextUsageAnswer = false
+            throw SyncError.offline("answer lost")
+        }
+        return RPCResponse(success: true, data: UsageSubmitResult(results: results))
+    }
+
+    func getParentReport(childId: UUID, range: ReportRange) async throws -> RPCResponse<ParentReport> {
+        guard let session = try live() else { return .failure("account_not_found") }
+        guard !session.isGuest else { return .failure("needs_account") }
+        guard reportGate == "open" else { return .failure("premium_required") }
+        guard ((profiles[session.userId] ?? []) + (archived[session.userId] ?? [])).contains(where: { $0.id == childId }) else {
+            return .failure("child_not_found")
+        }
+        reportCalls.append((childId, range))
+        return RPCResponse(success: true, data: report ?? ParentReport(
+            range: range, today: "2026-12-17", from: "2026-12-11", to: "2026-12-17", days: [],
+            totals: .init(), previous: .init()
+        ))
     }
 }
 

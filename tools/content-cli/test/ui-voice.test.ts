@@ -27,7 +27,7 @@ function tempDir(): string {
 }
 
 describe("ui-voice source (SK-059)", () => {
-  test("content/ui-voice/strings.json is valid: the 5 basket keys of SK-071 step 2, the 2 Discoverer basket hints of SK-079 and the 2 arrange board lines of SK-080, the Explorer true/false line of SK-084 (the 4 tray hints left with SK-078), EN and VI", () => {
+  test("content/ui-voice/strings.json is valid: the 5 basket keys of SK-071 step 2, the 2 Discoverer basket hints of SK-079 and the 2 arrange board lines of SK-080, the Explorer true/false line of SK-084 (the 4 tray hints left with SK-078), the 4 who-is-learning lines and the parent-gate hint of SK-182, EN and VI", () => {
     const { strings, problems } = parseUiVoiceSource(readFileSync(SOURCE, "utf8"));
     assert.deepEqual(problems, []);
     assert.deepEqual(
@@ -37,6 +37,7 @@ describe("ui-voice source (SK-059)", () => {
         "lesson.play.hint.first.sort_discoverer", "lesson.play.hint.again.sort_discoverer",
         "lesson.arrange.revealed", "lesson.arrange.check_partial",
         "lesson.explorer.tf_intro",
+        "who.title.explorer", "who.hint.explorer", "who.title.discoverer", "who.title.scientist", "gate.child_hint",
       ],
     );
     for (const s of strings) {
