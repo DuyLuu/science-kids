@@ -212,6 +212,19 @@ struct PlayBubbleRow: View {
     }
 }
 
+/// SK-186: the VoiceOver label of a Chơi bubble that prints a line and, in "Cả hai", the other
+/// language under it: the first line, then the second when it is on screen ("Cả hai đọc EN rồi
+/// VI", as the reward card since SK-093). The label used to carry the first line only, so the
+/// Vietnamese line under it was text on screen that VoiceOver never reached
+/// (`performAccessibilityAudit` `.elementDetection` "Potentially inaccessible text" on the
+/// Explorer baskets and the Scientist board, SK-019 13/12; found by hiding the VI line, SK-186).
+enum PlayBubbleAccessibility {
+    static func label(_ first: String, then second: String?) -> String {
+        guard let second, !second.isEmpty, second != first else { return first }
+        return "\(first) \(second)"
+    }
+}
+
 /// SK-079 B (designer 28–29/11 §1, canvas `Discoverer-Play-Sort`): the Discoverer message row of
 /// the baskets, its height fixed (`DiscovererSortLayout.messageRow`) so a long line never moves
 /// the baskets: the mascot 52 at the bottom left (it sways while the child plays, stops on a
@@ -371,7 +384,7 @@ struct DiscovererPlayMessageRow: View {
         }
         .buttonStyle(.paperPress)
         .disabled(listen.isEmpty)
-        .accessibilityLabel(Text(verbatim: mode.sentence(text)))
+        .accessibilityLabel(Text(verbatim: PlayBubbleAccessibility.label(mode.sentence(text), then: secondShown ? mode.secondSentence(text) : nil)))
         .accessibilityAddTraits(.startsMediaSession)
         .accessibilityIdentifier(bubbleIdentifier)
     }

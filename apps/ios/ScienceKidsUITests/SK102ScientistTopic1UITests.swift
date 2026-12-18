@@ -88,7 +88,7 @@ final class SK102ScientistTopic1UITests: XCTestCase {
         }
         let card = element(app, "lesson.read.paragraph.\(last)")
         XCTAssertTrue(card.exists, "paragraph \(last); \(A2Lesson.screenNow(app))")
-        usleep(800_000) // the picture refits (150 → 104) once the page is measured
+        usleep(800_000) // the picture refits (150 → 88) once the page is measured
         let vi = element(app, "lesson.read.vi")
         let next = app.buttons["lesson.read.next"].firstMatch
         XCTAssertTrue(vi.exists && next.exists)
@@ -483,7 +483,7 @@ enum PackPlay {
                 break
             }
             if let wanted, !wanted.contains(number) { continue }
-            usleep(800_000) // the picture refits (150 → 104) once the page is measured
+            usleep(800_000) // the picture refits (150 → 88) once the page is measured
             let vi = element(app, "lesson.read.vi")
             let next = app.buttons["lesson.read.next"].firstMatch
             guard vi.exists, next.exists else {

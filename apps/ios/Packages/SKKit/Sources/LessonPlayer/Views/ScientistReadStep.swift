@@ -15,7 +15,7 @@ import SwiftUI
 ///   the arrow (last paragraph: "Từ vựng"; Dừng lại nghĩ: "Đọc tiếp"; Từ vựng: on to the next step).
 /// - "Did you know?" (designer lượt 3): iPhone, a vàng hoè tag on the folder card's tab row that
 ///   opens a slip at the bottom like the word slip; iPad, the note under the paragraph.
-/// - iPhone: the paragraph picture gives way (150 → 104) so the page fits; the words never
+/// - iPhone: the paragraph picture gives way (150 → 88, SK-186) so the page fits; the words never
 ///   shrink. iPad portrait: the picture is 300–560 high by what the paragraph leaves.
 /// - Pages `slide`; the slip `rise`; a pick `stamp`. Reduce Motion: every change at once.
 /// - Nothing on these pages is scored or saved (D6).
@@ -249,7 +249,7 @@ struct ScientistReadStep: View {
         }
     }
 
-    /// The paragraph picture's height: phone `150` down to `104`; iPad portrait `560` down to `300`.
+    /// The paragraph picture's height: phone `150` down to `88`; iPad portrait `560` down to `300`.
     private func fittedPicture(regular: Bool) -> CGFloat {
         let range = Self.pictureRange(regular: regular)
         return min(max(pictureHeight ?? range.upperBound, range.lowerBound), range.upperBound)

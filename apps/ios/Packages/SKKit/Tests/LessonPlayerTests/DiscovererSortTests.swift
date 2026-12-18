@@ -33,6 +33,23 @@ struct DiscovererSortTests {
         while session.step != .play { session.advance() }
     }
 
+    /// SK-186: the Discoverer test lesson without `play` (`fixture-discoverer-noplay`, played by
+    /// `SK071RealLessonUITests.testLessonsWithoutPlayGoFromLearnToQuiz` now that every pack
+    /// Discoverer lesson has Chơi) decodes and goes Khởi động · Học · Quiz.
+    @Test func noPlayFixtureGoesFromLearnToQuiz() throws {
+        let url = Repo.find("apps/ios/TestContent/discoverer/fixture-discoverer-noplay/01-fixture-discoverer-noplay-lesson.json")
+        let lesson = try ContentDecoder().decodeLesson(from: Data(contentsOf: url))
+        #expect(lesson.play == nil)
+        let session = LessonSession(
+            lesson: lesson, rules: try Repo.rules(),
+            context: .init(childId: UUID(), timeZone: TimeZone(identifier: "Asia/Ho_Chi_Minh")!,
+                           languageMode: .bilingual, voiceMode: .both, presentation: .discoverer),
+            store: AttemptStore(directory: directory)
+        )
+        #expect(!session.hasPlay)
+        #expect(session.phases == [.warmup, .learn, .quiz])
+    }
+
     @Test func fixtureIsThreeBasketsOfEightCards() throws {
         let lesson = try Self.lesson()
         guard case .sortIntoGroups(let sort) = lesson.play else {

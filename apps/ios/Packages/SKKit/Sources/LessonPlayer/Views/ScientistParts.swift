@@ -30,9 +30,12 @@ enum ScientistMetrics {
     static func materialPicture(regular: Bool) -> CGFloat { regular ? 112 : 54 }
     static func materialIcon(regular: Bool) -> CGFloat { regular ? 96 : 48 }
     /// Đọc iPhone (designer lượt 3): the paragraph picture shrinks from `150`
-    /// (`layout.scientist.read_picture_height`) down to `104` when the page would not fit; the
+    /// (`layout.scientist.read_picture_height`) down to `88` when the page would not fit; the
     /// words never shrink. iPad portrait: `300`–`560` (`layout.ipad.read_picture_max_height_portrait`).
-    static let readPictureMinHeight: CGFloat = 104
+    /// SK-186: `104` → `88`. SK-019 vòng 2 let the header's "topic · Lesson n/N" take a second
+    /// line (16 pt), so the longest paragraphs with VI on ran 4 pt under the bottom row on
+    /// iPhone 16; the picture gives those 16 pt back, the words stay as they are.
+    static let readPictureMinHeight: CGFloat = 88
     static let readPictureMinHeightPortrait: CGFloat = 300
     /// Đọc iPhone: a paragraph bar is `18 × 8` when the passage has 5 paragraphs or more (else
     /// `28 × 8`), so the bottom row fits 390.

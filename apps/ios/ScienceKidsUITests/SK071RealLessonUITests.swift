@@ -283,9 +283,21 @@ final class SK071RealLessonUITests: XCTestCase {
             print("SK-078: every Explorer lesson has Chơi; the Explorer half has nothing to open")
         }
 
-        let river = try XCTUnwrap(try firstWithoutPlay("discoverer"), "no Discoverer lesson without play in the pack")
-        print("SK-078: Discoverer lesson without Chơi: \(river.slug)")
-        let opened = launch(openLesson: river.id, reduceMotion: true)
+        // SK-186: since SK-179/180/181 every Discoverer lesson of the pack has Chơi, so when the
+        // pack has none left the Discoverer half plays the iOS test lesson without `play`
+        // (`TestContent/discoverer/fixture-discoverer-noplay`, from the repo's folder with
+        // `-SKContentFolder`: no audio, stand-in pictures). A pack lesson without Chơi, when one
+        // comes back, is played first.
+        let river: Pack.Lesson
+        let folder: String?
+        if let fromPack = try firstWithoutPlay("discoverer") {
+            (river, folder) = (fromPack, nil)
+        } else {
+            (river, folder) = (try Self.noPlayFixture(), SK071SortUITests.contentFolder())
+        }
+        print("SK-078: Discoverer lesson without Chơi: \(river.slug)\(folder == nil ? " (pack)" : " (TestContent)")")
+        XCTAssertFalse(river.hasPlay, "\(river.slug) has no play")
+        let opened = launch(openLesson: river.id, reduceMotion: true, contentFolder: folder)
         warmupAndLearn(river, in: opened, toQuiz: true)
         A2Lesson.waitQuiz(opened)
         XCTAssertFalse(element(opened, "lesson.play.message").exists, "no Chơi")
@@ -301,6 +313,15 @@ final class SK071RealLessonUITests: XCTestCase {
         print("SK-078 \(river.slug) reward: xp '\(xp)', expected +\(expected)")
         XCTAssertTrue(xp.hasPrefix("+\(expected)"), "XP without xp_game_complete: '\(xp)', expected +\(expected)")
         shot(opened, "sk078-03-discoverer-reward")
+    }
+
+    /// SK-186: the Discoverer test lesson without `play` (`apps/ios/TestContent`, read through
+    /// `#filePath` as `SK071SortUITests.contentFolder()`).
+    private static func noPlayFixture() throws -> Pack.Lesson {
+        let url = URL(fileURLWithPath: SK071SortUITests.contentFolder())
+            .appendingPathComponent("discoverer/fixture-discoverer-noplay/01-fixture-discoverer-noplay-lesson.json")
+        let raw = try XCTUnwrap(try JSONSerialization.jsonObject(with: Data(contentsOf: url)) as? [String: Any], "\(url.path)")
+        return Pack.Lesson(raw: raw)
     }
 
     /// `xp_per_correct` and `xp_lesson_complete` of Discoverer in `content/rules.json`.
@@ -376,12 +397,13 @@ final class SK071RealLessonUITests: XCTestCase {
         return app
     }
 
-    private func launch(openLesson: String?, reduceMotion: Bool) -> XCUIApplication {
+    private func launch(openLesson: String?, reduceMotion: Bool, contentFolder: String? = nil) -> XCUIApplication {
         let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKAudioProbe", "YES"]
             + PlayDrag.noHint + LearnGate.off + PlayDrag.probe + PlayDrag.allAtOnce + (reduceMotion ? ["-SKReduceMotion", "YES"] : [])
         if let openLesson { app.launchArguments += ["-SKOpenLesson", openLesson] }
+        if let contentFolder { app.launchArguments += ["-SKContentFolder", contentFolder] }
         app.launch()
         return app
     }

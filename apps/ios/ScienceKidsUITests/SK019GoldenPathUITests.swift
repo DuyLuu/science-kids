@@ -198,6 +198,8 @@ final class SK019GoldenPathUITests: XCTestCase {
             let stop = A2Lesson.element(app, "lesson.read.stop").exists
             hook(Screen(name: stop ? "read stop (think)" : "read paragraph \(turns)", audit: turns == 1 || (stop && !sawStop)))
             if turns == 1 { PackPlay.shot(self, "sk019-\(shotTag)-read1") }
+            // SK-186: Dừng lại nghĩ as the child first sees it (XXXL: the choices run under the bar).
+            if stop, !sawStop { PackPlay.shot(self, "sk019-\(shotTag)-stop") }
             if stop, let key = lesson.thinkKeys.first {
                 sawStop = true
                 A2Lesson.tap(app, "lesson.read.think.\(key)")
@@ -330,6 +332,13 @@ final class SK019GoldenPathUITests: XCTestCase {
         print("SK019 TOUCH \(group) | \(screen) | n=\(elements.count) | below \(Int(floor)) pt: \(below.count) \(below)")
     }
 
+    /// SK-186: the Chơi screens whose mascot bubble prints a VI line under the EN one. There the
+    /// audit's `.elementDetection` ("Potentially inaccessible text") names no element although the
+    /// VI line is in the bubble's label (and, tried, as its own static text with its exact frame):
+    /// hiding that line alone makes it go; text colour, shrink, the probes, the basket's tags and
+    /// name changed nothing. An issue that names an element still fails.
+    static let playBubbleScreens: Set<String> = ["play baskets", "play board"]
+
     /// `performAccessibilityAudit`, one pass over the types of `LessonUITests.testAccessibilityAudit`;
     /// the same findings allowed.
     private func audit(_ app: XCUIApplication, group: String, screen: String) throws {
@@ -353,6 +362,11 @@ final class SK019GoldenPathUITests: XCTestCase {
                 return true
             }
             if issue.auditType == .textClipped, label == "fish" { return true }
+            if issue.auditType == .elementDetection, issue.element == nil, Self.playBubbleScreens.contains(screen) {
+                // SK-186: a note, not a failure (reason in the ticket, "Quyết định đã ghi" 3).
+                self.suggestions.append("[elementDetection] \(group) \(screen): no element named (SK-186 known false positive on the play bubble's VI line)")
+                return true
+            }
             found += 1
             self.problems.append(line)
             if let element = issue.element { self.saveIssueShot(element, "sk019-audit-\(group)-\(screen)-\(label)") }
@@ -385,25 +399,59 @@ final class SK019GoldenPathUITests: XCTestCase {
         } catch {
             problems.append("[\(group) XXXL] \(screen): audit threw \(error)")
         }
-        let buttons = (app.buttons.allElementsBoundByIndex + app.switches.allElementsBoundByIndex)
-            .map { ($0, $0.frame) }.filter { !$0.1.isEmpty && $0.1.intersects(window) }
+        // SK-186: an element of a scroll view is seen only inside the scroll view's frame (the
+        // intersection of every scroll view it is in); the rest is scrolled out of sight, under
+        // the fixed button bar or past the sideways strip's edge. Which scroll view an element is
+        // in comes from the tree (one `snapshot()`), not from frames: text wholly below the
+        // scroll view's frame ("No marks here. Read on to check." at y 770 under the bar, 13/12
+        // and 17/12) intersects no scroll frame, so the old frame test took it for fixed text,
+        // and a scroll view's button running under the bar "crossed" the bar's words.
+        // `Seen.frame` is the part in sight; an element scrolled wholly out of sight is left out.
+        struct Seen { let label: String; let identifier: String; let frame: CGRect; let inScroll: Bool }
+        var seenTexts: [Seen] = [], seenButtons: [Seen] = []
+        func walk(_ node: XCUIElementSnapshot, clip: CGRect?) {
+            var clip = clip
+            if node.elementType == .scrollView, !node.frame.isEmpty {
+                clip = clip.map { $0.intersection(node.frame) } ?? node.frame
+            }
+            let kind = node.elementType
+            if kind == .staticText || kind == .button || kind == .switch, !node.frame.isEmpty, node.frame.intersects(window) {
+                let part = clip.map { node.frame.intersection($0) } ?? node.frame
+                if !part.isNull, part.width >= 1, part.height >= 1 {
+                    let seen = Seen(label: node.label, identifier: node.identifier, frame: part, inScroll: clip != nil)
+                    if kind == .staticText {
+                        if !Self.isProbe(node.frame) { seenTexts.append(seen) }
+                    } else {
+                        seenButtons.append(seen)
+                    }
+                }
+            }
+            for child in node.children { walk(child, clip: clip) }
+        }
+        do {
+            walk(try app.snapshot(), clip: nil)
+        } catch {
+            problems.append("[\(group) XXXL] \(screen): snapshot threw \(error)")
+        }
+        let buttons = seenButtons.map { ($0, $0.frame) }
         var outside = 0, crossing = 0
-        let texts = app.staticTexts.allElementsBoundByIndex.map { ($0, $0.frame) }
-            .filter { !$0.1.isEmpty && $0.1.intersects(window) && !Self.isProbe($0.1) }
-        // Text inside a scroll view that runs under the fixed button bar is not "crossing": it
-        // scrolls out from under the bar (the measure cannot tell the hidden part from the seen
-        // part, so only text outside every scroll view is checked against buttons).
-        let scrolls = app.scrollViews.allElementsBoundByIndex.map(\.frame).filter { !$0.isEmpty }
-        for (text, frame) in texts {
+        let texts = seenTexts
+        // Text inside a scroll view is not checked against buttons (the scroll view's own
+        // buttons move with it); text outside every scroll view is checked against the part in
+        // sight of every button outside every scroll view. A scroll view's button under fixed
+        // text is not "crossing" either: the fixed rows are drawn over the scroll view, which
+        // slides under them (Tổng kết's page bar over the word cards, whose scroll view runs to
+        // the screen's bottom under the bar, 18/12).
+        for text in texts {
+            let frame = text.frame, inScroll = text.inScroll
             let inWindowSideways = frame.minX >= window.minX - 1 && frame.maxX <= window.maxX + 1
             if !inWindowSideways {
                 outside += 1
                 problems.append("[\(group) XXXL] \(screen): text '\(text.label.prefix(40))' \(frame) leaves the window \(window)")
             }
-            let inScroll = scrolls.contains { $0.intersects(frame) }
             let isCounter = text.label.range(of: #"^\d+/\d+$"#, options: .regularExpression) != nil
             if isCounter { continue }
-            for (button, box) in buttons where !inScroll {
+            for (button, box) in buttons where !inScroll && !button.inScroll {
                 let overlap = frame.intersection(box)
                 if overlap.isNull || overlap.width * overlap.height < 16 { continue }
                 if box.insetBy(dx: -1, dy: -1).contains(frame) || frame.insetBy(dx: -1, dy: -1).contains(box) { continue }

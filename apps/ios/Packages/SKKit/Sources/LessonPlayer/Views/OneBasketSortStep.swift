@@ -420,7 +420,7 @@ struct OneBasketSortStep<Header: View>: View {
             }
             .buttonStyle(.paperPress)
             .disabled(lineUtterance.isEmpty)
-            .accessibilityLabel(Text(verbatim: bubbleAccessibility))
+            .accessibilityLabel(Text(verbatim: PlayBubbleAccessibility.label(bubbleAccessibility, then: bubbleSecondLine)))
             .accessibilityAddTraits(.startsMediaSession)
             .accessibilityIdentifier(hint == nil ? "lesson.play.message" : "lesson.play.hint")
         }
@@ -495,6 +495,15 @@ struct OneBasketSortStep<Header: View>: View {
         case .pickGroup(let group)?: "\(mode.sentence(group.label)). \(mode.sentence(SortAppLine.pickGroup()))"
         case .line(let spoken)?: mode.sentence(spoken)
         case nil: ""
+        }
+    }
+
+    /// SK-186: the bubble's second line as drawn (`OneBasketBubbleText`, "Cả hai"), for its label.
+    private var bubbleSecondLine: String? {
+        guard showsSecond, let line else { return nil }
+        switch line {
+        case .pickGroup(let group): return OneBasketBubbleText.secondLine(SortAppLine.pickGroup(), name: group, mode: mode)
+        case .line(let spoken): return OneBasketBubbleText.secondLine(spoken, name: nil, mode: mode)
         }
     }
 
