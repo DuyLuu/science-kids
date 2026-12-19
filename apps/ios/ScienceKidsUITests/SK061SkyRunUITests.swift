@@ -6,6 +6,12 @@ import XCTest
 /// Thưởng (the order question; SK-078: no Chơi any more, its tray left the pack), the card in the
 /// "Sky cards" set, and lesson 2 going from Học to the quiz.
 ///
+/// SK-187 (ios-dev 19/12): the lessons got their Chơi back since SK-078. Lesson 3 plays an
+/// Explorer `arrange_board` (a day in order, `row`, one place at a time) and lesson 2 sorts its
+/// pictures into two baskets (`sort_into_groups`), so both runs now go Học → Chơi → quiz. The
+/// Chơi kind and its cards are read from the pack (`Pack.Lesson.arrangeCards`, `sortCards`), not
+/// written here; a lesson whose Chơi left the pack again goes straight from Học to the quiz.
+///
 /// A run with screenshots, not part of the normal suite: skipped unless `SK_SHOT_DIR` is set
 /// (`TEST_RUNNER_SK_SHOT_DIR=<dir> xcodebuild test … -only-testing:ScienceKidsUITests/SK061SkyRunUITests`).
 @MainActor
@@ -82,8 +88,8 @@ final class SK061SkyRunUITests: XCTestCase {
             turns += 1
         }
         record("learn pages: \(turns)")
-        // SK-078: no Chơi (the lesson's tray left the pack): Học goes to the quiz.
-        XCTAssertFalse(element(app, "lesson.play.message").waitForExistence(timeout: 2), "no Chơi since SK-078; \(screenNow(app))")
+        // SK-187: Chơi as the pack has it (lesson 3: the `arrange_board`), then the quiz.
+        play(lesson, in: app, shots: "08-play")
         // Quiz.
         record("quiz formats: \(lesson.quiz.map { "\($0.key):\($0.format)" })")
         for (index, item) in lesson.quiz.enumerated() {
@@ -140,10 +146,42 @@ final class SK061SkyRunUITests: XCTestCase {
             again.buttons["lesson.explorer.next"].firstMatch.tap()
             turns += 1
         }
-        // SK-078: lesson 2 had only its shelf to show; its tray left the pack, Học goes to the quiz.
-        XCTAssertFalse(element(again, "lesson.play.message").waitForExistence(timeout: 2), "no Chơi since SK-078; \(screenNow(again))")
-        record("lesson 2: no Chơi since SK-078")
-        shot(again, "18-lesson2-quiz")
+        // SK-187: lesson 2's Chơi (the baskets since SK-078 took its shelf), then its quiz.
+        play(lesson2, in: again, shots: "18-lesson2-play")
+        ExplorerBatch.waitQuiz(again, lesson2.slug)
+        record("lesson 2: Chơi \(lesson2.sortCards.isEmpty ? (lesson2.arrangeCards.isEmpty ? "none" : "arrange_board") : "sort_into_groups"), then the quiz")
+        shot(again, "19-lesson2-quiz")
+    }
+
+    /// SK-187: Chơi of an Explorer lesson as the pack has it: the `arrange_board` one place at a
+    /// time, or every card into its basket, then the arrow; without `play`, Học went to the quiz.
+    /// Shots `<shots>-start` (the Chơi screen) and, for a board, `<shots>-done`.
+    private func play(_ lesson: Pack.Lesson, in app: XCUIApplication, shots: String) {
+        guard lesson.hasPlay else {
+            XCTAssertFalse(element(app, "lesson.play.message").waitForExistence(timeout: 2), "\(lesson.slug): no Chơi in the pack; \(screenNow(app))")
+            record("\(lesson.slug): no Chơi")
+            return
+        }
+        XCTAssertTrue(element(app, "lesson.play.message").waitForExistence(timeout: 10), "\(lesson.slug): Chơi; \(screenNow(app))")
+        if !lesson.arrangeCards.isEmpty {
+            let first = app.buttons["lesson.arrange.card.\(lesson.arrangeCards[0])"].firstMatch
+            XCTAssertTrue(first.waitForExistence(timeout: 10), "\(lesson.slug): the board; \(screenNow(app))")
+            usleep(PlayDrag.settle)
+            shot(app, "\(shots)-start")
+            PlayDrag.arrangeAll(app, lesson.arrangeCards, slug: lesson.slug, tapDone: false)
+            usleep(PlayDrag.settle)
+            shot(app, "\(shots)-done")
+            record("\(lesson.slug): Chơi arrange_board \(lesson.arrangeCards)")
+            let done = app.buttons["lesson.play.done"].firstMatch
+            if done.waitForExistence(timeout: 5) { done.tap() }
+        } else {
+            let groups = Set(lesson.sortCards.map(\.group))
+            XCTAssertTrue(ExplorerBatch.waitAnyBasket(app, groups), "\(lesson.slug): a basket of \(groups.sorted()); \(screenNow(app))")
+            usleep(PlayDrag.settle)
+            shot(app, "\(shots)-start")
+            record("\(lesson.slug): Chơi sort_into_groups \(lesson.sortCards.map(\.key))")
+            PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug)
+        }
     }
 
     // MARK: - Helpers (as in SK047FlowUITests)

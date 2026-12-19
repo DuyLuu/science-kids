@@ -389,6 +389,12 @@ final class SK047FlowUITests: XCTestCase {
     /// no *Ăn uống lành mạnh*; the new
     /// lessons of #3, #4, #5 open on their pictures; #6 lesson 14 played to Thưởng; the Explorer map in 2 stages. Vietnamese interface, Song ngữ.
     ///
+    /// SK-187 (ios-dev 19/12): #11–#14 have every lesson in the pack now (SK-095…SK-098), so no
+    /// Discoverer stop is "Sắp có" any more. The rule stays, read from the pack instead of a
+    /// count: a stop reads "Sắp có" exactly when its topic has no lesson in the pack, and every
+    /// lesson of every topic with lessons is a playable row, none "Sắp có" (97 on the 18/12 pack;
+    /// the expected number is the pack's, `Pack.lessons(ofTopic:)`).
+    ///
     /// Skipped unless `SK_SHOT_DIR` is set, like `SK061SkyRunUITests`
     /// (`TEST_RUNNER_SK_SHOT_DIR=<dir> xcodebuild test … -only-testing:ScienceKidsUITests/SK047FlowUITests/testSK062RunThrough`).
     func testSK062RunThrough() throws {
@@ -430,14 +436,19 @@ final class SK047FlowUITests: XCTestCase {
             let label = labels[topic.key] ?? "<not on the map>"
             print("SK-062 run-through stop \(index + 1) \(topic.key): \(label)")
             XCTAssertNotEqual(label, "<not on the map>", topic.key)
-            XCTAssertEqual(label.contains("Sắp có"), index >= 10, "\(topic.key): '\(label)'")
+            // SK-187: "Sắp có" only for a topic without a lesson in the pack (none since SK-098).
+            XCTAssertEqual(label.contains("Sắp có"), pack.lessons(ofTopic: topic.key).isEmpty, "\(topic.key): '\(label)'")
             XCTAssertFalse(label.contains("?."), "\(topic.key): '\(label)'")
         }
         XCTAssertFalse(app.buttons["home.topic.healthy-eating"].exists || app.buttons["home.topic.an-uong-lanh-manh"].exists, "Ăn uống lành mạnh on the map")
 
-        // #1–#10: every lesson of the syllabus is a playable row, none "Sắp có".
+        // Every topic with lessons in the pack (SK-187: all 14): every lesson of the syllabus is a
+        // playable row, none "Sắp có".
         var playable = 0
-        for topic in discoverer.prefix(10) {
+        let withLessons = discoverer.filter { !pack.lessons(ofTopic: $0.key).isEmpty }
+        let expected = withLessons.reduce(0) { $0 + pack.lessons(ofTopic: $1.key).count }
+        for topic in withLessons {
+            XCTAssertEqual(pack.lessons(ofTopic: topic.key).count, topic.lessons, "\(topic.key): every syllabus lesson in the pack")
             openTopicOnMap(topic.key, in: app)
             for number in 1...topic.lessons {
                 let row = app.buttons["topic.lesson.\(number)"].firstMatch
@@ -450,7 +461,8 @@ final class SK047FlowUITests: XCTestCase {
             app.buttons["header.back"].firstMatch.tap()
             XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5))
         }
-        XCTAssertEqual(playable, 67, "#1–#10 playable lessons (SK-068)")
+        print("SK-062 run-through playable: \(playable) of \(expected) in \(withLessons.count) topics")
+        XCTAssertEqual(playable, expected, "playable lessons = the pack's lessons of the Discoverer topics")
 
         // Explorer: two stages of five (SK-064).
         app.buttons["home.group.explorer"].firstMatch.tap()
@@ -515,7 +527,8 @@ final class SK047FlowUITests: XCTestCase {
     private func openTopicOnMap(_ key: String, in app: XCUIApplication) {
         let topic = app.buttons["home.topic.\(key)"].firstMatch
         var swipes = 0
-        while !(topic.exists && topic.isHittable), swipes < 14 {
+        // SK-187: up to 13 swipes up after the 7 down, so #11–#14 at the map's end are reached too.
+        while !(topic.exists && topic.isHittable), swipes < 20 {
             swipes < 7 ? app.swipeDown(velocity: .slow) : app.swipeUp(velocity: .slow)
             swipes += 1
         }

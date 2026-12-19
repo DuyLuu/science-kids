@@ -256,8 +256,23 @@ enum A2Lesson {
                       "\(what): no result sheet; on screen: \(screenNow(app))", file: file, line: line)
     }
 
+    /// The result sheet's arrow, then the sheet gone.
+    ///
+    /// SK-187: once the arrow is taken the sheet leaves at once (the next step has no result
+    /// sheet until it is answered), so a sheet still on screen 3 s after the tap means the tap was
+    /// lost: SK-186's full run had one, `testLesson3RebuiltAxisToReward` (the sheet of w1 on
+    /// screen, its arrow enabled and hittable, the synthesized tap on the arrow's centre, and no
+    /// change for 20 s). The arrow is tapped again then (twice at most), each time only if the
+    /// sheet is still there, so a slow step can never be skipped.
     static func next(_ app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
         tap(app, "lesson.result.next", timeout: 10, file: file, line: line)
+        let arrow = app.buttons["lesson.result.next"].firstMatch
+        var again = 0
+        while again < 2, !arrow.waitForNonExistence(timeout: 3), arrow.exists, arrow.isHittable {
+            again += 1
+            print("A2Lesson.next: the result sheet is still on screen 3 s after its arrow was tapped; tap \(again + 1) (SK-187)")
+            arrow.tap()
+        }
     }
 
     /// SK-078: Học of a lesson without Chơi: turns every page; the last page's arrow (VoiceOver
