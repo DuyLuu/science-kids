@@ -258,6 +258,272 @@ examples.3.vi: ở trong nhà tới khi cơn giông qua hẳn
 > Ô "Cùng người lớn" (G3; SK-063 Quyết định 4 cho bài này một ô như vậy). Câu an toàn chỉ ở đây; không câu Khởi động, Quiz nào hỏi về an toàn. Ô không nhắc sấm (sấm chỉ một câu ở ô "Tia sét").
 > [CẦN KIỂM] Lời khuyên khi có giông sét cho trẻ theo khuyến cáo hiện hành của cơ quan phòng chống thiên tai Việt Nam: vào nhà kiên cố, không trú dưới cây cao đứng một mình, lên khỏi mặt nước, chờ giông tan hẳn mới ra ngoài. Biên tập nhớ cơ quan khí tượng Mỹ khuyên chờ ba mươi phút sau tiếng sấm cuối; chữ cho trẻ không đưa số.
 
+### scene
+id: e2fa2cfb-f9d3-4171-993f-92c2a6cf5582
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_tall
+title.en: Inside a storm cloud
+title.vi: Bên trong đám mây giông
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 11
+axis.label.en: Inside the storm cloud
+axis.label.vi: Trong đám mây giông
+predict.question.en: What makes lightning in a storm cloud?
+predict.question.vi: Cái gì tạo ra sét trong đám mây giông?
+predict.explanation_correct.en: Yes! Bits of ice bump and make electricity. Then a giant spark hits the tall pole.
+predict.explanation_correct.vi: Đúng rồi! Hạt băng va vào nhau và tạo ra điện. Rồi một tia lửa điện khổng lồ đánh vào cột cao.
+predict.explanation_wrong.en: Not quite, and that is fine. Watch it again. Bits of ice bump and make electricity, not fire.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Mình xem lại nhé. Hạt băng va vào nhau tạo ra điện, không phải lửa.
+> SK-188 (content-editor, 20/12, nháp AI): cảnh động thứ ba, **một trang trong Học đứng sau ô Tall things**. Hình theo `design/illustrations/motion-scene/storm/spec.json`: trong mây giông, hạt băng bị gió tung, va nhau; chấm sáng (điện) dồn lại; một tia sét loé một lần, đánh xuống cột cao, không đánh nhà thấp và bụi thấp.
+> Luật bài giữ trong cảnh: **không sấm, không "thấy chớp trước, nghe sấm sau", không đếm giây, không tiếng** (bài này chỉ có một câu về sấm, ở ví dụ ba ô Lightning; ý chớp trước, sấm sau thuộc *Âm thanh quanh ta* bài 4). Không "bị sét đánh", không cháy, không hại người (G3). Chữ "hay" · "often" giữ ở chỗ nói về vật cao; cảnh chỉ cho một lần đánh, nên không có ý "sét đánh nhiều lần vào một chỗ" (câu q6). Cột, nhà thấp, bụi thấp khác ba lựa chọn q3 (cây đứng một mình, tháp trên đồi, đỉnh núi) như spec của designer.
+> Câu đoán không tính điểm. Ba lựa chọn: băng va nhau (đúng; ô Ice inside), lửa trong mây (quan niệm quen "lửa trời"; q5 bác lại sau), mưa to rơi (bé có thể nghĩ mưa là nguồn sét). Không có lựa chọn "hai đám mây va nhau" để không nuôi ý đó (ghi chú ô Ice inside). Lời giải thích nối hai nửa của cảnh: băng va nhau tạo điện; tia lửa đánh vào cột cao (ô Tall things).
+> Lời đọc: mỗi mốc một ý, EN ≤ 9 từ, ≤ 55 ký tự. Mốc 3 nói "tạo ra điện" ngay lúc hình hiện chấm sáng đầu tiên (K3: điện được tả bằng chấm sáng trước, tên giữ như ô Ice inside); so sánh bóng bay cọ lên tóc đã ở ô Ice inside, không lặp ở cảnh để mỗi mốc còn một ý. Mốc cuối nói vì sao cột bị đánh bằng một câu ("gần đám mây nhất", khớp ví dụ ba ô Tall things).
+> [CẦN KIỂM] Chấm sáng chỉ là cách vẽ "điện dồn lại trong mây", không phải ánh sáng thật nhìn thấy trong mây trước khi có sét. Vì vậy lời đọc (`say`) chỉ nói "điện", không nói "chấm sáng"; "chấm sáng" chỉ ở `alt` để tả hình cho VoiceOver.
+
+#### predict guess_fire
+label.en: Fire in the cloud
+label.vi: Lửa trong đám mây
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1: một đám mây giông xám chàm, trong bụng mây có một ngọn lửa giấy đỏ cam; không có tia sét, không mũi tên, không chữ, không số.
+image.alt.en: A storm cloud with a flame inside
+image.alt.vi: Đám mây giông có một ngọn lửa bên trong
+
+#### predict guess_ice
+label.en: Bits of ice bumping
+label.vi: Hạt băng va vào nhau
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1: bên trong một đám mây giông, hai nhóm hạt băng hình thoi giấy sáng đang va vào nhau ở giữa, vài chấm vàng hoè nhỏ quanh chỗ va; không có tia sét, không mũi tên, không chữ, không số.
+image.alt.en: Bits of ice bumping together inside a cloud
+image.alt.vi: Các hạt băng va vào nhau trong đám mây
+correct: true
+
+#### predict guess_rain
+label.en: Heavy rain falling
+label.vi: Mưa to rơi xuống
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1: một đám mây giông xám chàm, dưới chân mây là màn mưa giấy xám xanh rơi xiên; không có tia sét, không mũi tên, không chữ, không số.
+image.alt.en: A storm cloud with heavy rain falling
+image.alt.vi: Đám mây giông với mưa to đang rơi
+
+#### layer bg_storm
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung 360 × 300, nền trong suốt ngoài một tờ trời giông xám chàm; không chữ, không số, không tia sét.
+image.alt.en: A grey-blue stormy sky
+image.alt.vi: Bầu trời giông xám chàm
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer cloud
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: một đám mây giông cao, đỉnh xoè phẳng, đáy tối (đáy mây ở y = 124 u); không có hạt băng, không tia sét, không chữ.
+image.alt.en: A tall, dark storm cloud
+image.alt.vi: Đám mây giông cao và tối
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer ice_a
+image.brief: [hình vẽ] Giấy cắt style E, hình 72 × 56 u, nền trong suốt: một nhóm tám mẩu hình thoi bằng giấy sáng (hạt băng), bóng giấy nhẹ, không viền; không chữ.
+image.alt.en: A group of bits of ice
+image.alt.vi: Một nhóm hạt băng
+x: 150
+y: 88
+w: 72
+h: 56
+opacity: 0
+
+#### layer ice_b
+image.brief: [hình vẽ] Giấy cắt style E, hình 72 × 56 u, nền trong suốt: nhóm tám mẩu hình thoi bằng giấy sáng thứ hai (hạt băng), sắp xếp khác `ice_a`; không chữ.
+image.alt.en: A second group of bits of ice
+image.alt.vi: Nhóm hạt băng thứ hai
+x: 210
+y: 82
+w: 72
+h: 56
+opacity: 0
+
+#### layer charge
+shape: glow_dots
+color: vang_hoe
+x: 190
+y: 102
+w: 180
+h: 44
+fill: 0
+dots: 18
+dot_size: 6
+
+#### layer ground_field
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: bãi đất trống nâu xanh ở chân khung, không cây, không đường, không người.
+image.alt.en: An open field
+image.alt.vi: Một bãi đất trống
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer hut_low
+image.brief: [hình vẽ] Giấy cắt style E, hình 44 × 48 u, nền trong suốt: một ngôi nhà thấp mái ngói, nguyên vẹn; không người, không chữ.
+image.alt.en: A low house
+image.alt.vi: Một ngôi nhà thấp
+x: 96
+y: 238
+w: 44
+h: 48
+
+#### layer bush_low
+image.brief: [hình vẽ] Giấy cắt style E, hình 40 × 28 u, nền trong suốt: một bụi cây thấp xanh lá, thấp hơn nhà; không chữ.
+image.alt.en: A low bush
+image.alt.vi: Một bụi cây thấp
+x: 170
+y: 246
+w: 40
+h: 28
+
+#### layer pole_tall
+image.brief: [hình vẽ] Giấy cắt style E, hình 36 × 100 u, nền trong suốt: một cột cao bằng thép đứng giữa bãi đất trống, cao hơn hẳn nhà và bụi, đỉnh cột gần đáy mây hơn (theo bố cục designer); không dây, không chữ.
+image.alt.en: A tall pole
+image.alt.vi: Một cột cao
+x: 252
+y: 211
+w: 36
+h: 100
+
+#### layer bolt_halo
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: quầng hẹp bằng giấy vàng hoè nhạt quanh đường đi của tia sét, chỉ một mảnh hẹp, không toả sáng cả màn, không nhấp nháy.
+image.alt.en: A pale yellow glow around the bolt
+image.alt.vi: Quầng vàng nhạt quanh tia sét
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer bolt
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: một tia sét ngoằn ngoèo bằng giấy vàng hoè sáng từ đáy mây xuống đỉnh cột cao, có độ dày và bóng giấy nhẹ; không chạm nhà thấp hay bụi thấp, không chữ.
+image.alt.en: A zigzag bolt hits the top of the pole
+image.alt.vi: Tia sét ngoằn ngoèo đánh vào đỉnh cột
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### track ice_a_opacity
+layer: ice_a
+prop: opacity
+kf.1: 0 | 0
+kf.2: 1 | 1
+kf.3: 11 | 1
+
+#### track ice_b_opacity
+layer: ice_b
+prop: opacity
+kf.1: 0 | 0
+kf.2: 1 | 1
+kf.3: 11 | 1
+
+#### track ice_a_y
+layer: ice_a
+prop: y
+kf.1: 0 | 88 | ease_in_out
+kf.2: 1.5 | 70 | ease_in_out
+kf.3: 3 | 100 | ease_in_out
+kf.4: 4.5 | 72 | ease_in_out
+kf.5: 6 | 86
+kf.6: 11 | 86
+
+#### track ice_b_y
+layer: ice_b
+prop: y
+kf.1: 0 | 82 | ease_in_out
+kf.2: 1.5 | 100 | ease_in_out
+kf.3: 3 | 70 | ease_in_out
+kf.4: 4.5 | 98 | ease_in_out
+kf.5: 6 | 86
+kf.6: 11 | 86
+
+#### track ice_a_x
+layer: ice_a
+prop: x
+kf.1: 0 | 150 | ease_in_out
+kf.2: 6 | 176
+kf.3: 11 | 176
+
+#### track ice_b_x
+layer: ice_b
+prop: x
+kf.1: 0 | 210 | ease_in_out
+kf.2: 6 | 184
+kf.3: 11 | 184
+
+#### track charge_fill
+layer: charge
+prop: fill
+kf.1: 0 | 0
+kf.2: 4.5 | 0
+kf.3: 6 | 0.22
+kf.4: 9 | 1
+kf.5: 11 | 0.33
+
+#### track bolt_halo_opacity
+layer: bolt_halo
+prop: opacity
+kf.1: 0 | 0
+kf.2: 10.6 | 0
+kf.3: 10.8 | 1
+kf.4: 11 | 1
+
+#### track bolt_opacity
+layer: bolt
+prop: opacity
+kf.1: 0 | 0
+kf.2: 10.6 | 0
+kf.3: 10.8 | 1
+kf.4: 11 | 1
+
+#### cue c_cloud
+t: 0
+say.en: Look inside a tall, dark storm cloud.
+say.vi: Em nhìn vào bên trong đám mây giông cao và tối.
+alt.en: A tall, dark storm cloud over an open field. A low house, a low bush and a tall pole stand below it.
+alt.vi: Một đám mây giông cao và tối trên bãi đất trống. Bên dưới có ngôi nhà thấp, bụi cây thấp và một cột cao.
+
+#### cue c_ice_toss
+t: 3
+run_seconds: 3
+say.en: Wind tosses bits of ice up and down.
+say.vi: Gió tung những hạt băng lên xuống.
+alt.en: Inside the cloud, bits of ice move up and down. The left group is low and the right group is high.
+alt.vi: Trong mây, các hạt băng chuyển động lên xuống. Nhóm bên trái ở thấp, nhóm bên phải ở cao.
+
+#### cue c_bump
+t: 6
+run_seconds: 3
+say.en: The ice bumps together and makes electricity.
+say.vi: Hạt băng va vào nhau và tạo ra điện.
+alt.en: The two groups of ice meet and bump in the middle of the cloud. A few glowing dots appear.
+alt.vi: Hai nhóm hạt băng gặp nhau và va vào nhau giữa đám mây. Vài chấm sáng đầu tiên hiện ra.
+
+#### cue c_charged
+t: 9
+run_seconds: 3
+say.en: More and more electricity builds up in the cloud.
+say.vi: Điện dồn lại trong mây ngày càng nhiều.
+alt.en: The cloud is full of glowing dots. The bits of ice stay still.
+alt.vi: Đám mây đầy chấm sáng. Các hạt băng đứng yên.
+
+#### cue c_strike
+t: 11
+run_seconds: 2
+say.en: Lightning hits the tall pole, closest to the cloud.
+say.vi: Sét đánh vào cột cao, nơi gần đám mây nhất.
+alt.en: A bright zigzag bolt goes from the cloud down to the top of the tall pole. The low house and the low bush are not hit. Only a few dots still glow.
+alt.vi: Một tia sét ngoằn ngoèo sáng loé từ đám mây xuống đỉnh cột cao. Nhà thấp và bụi cây thấp không bị đánh. Chỉ còn vài chấm sáng trong mây.
+
 ### new_words
 id: 7206476c-59f5-4fd0-a864-52a096879e8a
 type: word_list

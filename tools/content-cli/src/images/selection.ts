@@ -357,6 +357,15 @@ export function selectionFilesOf(inputs: string[]): { files: string[]; missing: 
 
 /** How fetch turns a source file into the pack JPEG (part of the cache key; README "images fetch"). */
 export const PROCESS = { max_edge: 1024, format: "jpeg", quality: 82, mozjpeg: true, colourspace: "srgb", alpha_background: "#ffffff", metadata: "none" } as const;
+/**
+ * SK-188: layers of a motion_scene are paper cut-outs on a transparent ground. An own picture whose file is
+ * .svg, .png or .webp keeps its alpha: rendered (SVG at 144 dpi = 2 px per u of the 360 × 300 frame), longest
+ * edge at most 1440 px (never enlarged), sRGB, WebP lossy colour + lossless alpha, no metadata. The cache keeps
+ * that WebP as it is and build ships it as it is (no JPEG, no second WebP step).
+ */
+export const ALPHA_PROCESS = { max_edge: 1440, format: "webp", quality: 90, alpha_quality: 100, effort: 4, svg_density: 144, colourspace: "srgb", metadata: "none" } as const;
+export const ALPHA_EXTENSIONS = [".svg", ".png", ".webp"] as const;
+export const isAlphaFile = (file: string): boolean => ALPHA_EXTENSIONS.some((extension) => file.toLowerCase().endsWith(extension));
 export const IMAGE_CACHE_FORMAT = "science-kids/image@1";
 
 /** Cache key of a picked image: same file, same crop, same processing -> same processed JPEG. */
@@ -371,5 +380,5 @@ export function composedCacheKey(fileSha256: string): string {
 
 /** Cache key of an own picture: its file in the repo (own.file), the bytes of that file, the processing. */
 export function ownCacheKey(file: string, fileSha256: string): string {
-  return sha256Bytes(canonicalJson({ format: IMAGE_CACHE_FORMAT, own_file: file, own_sha256: fileSha256, process: PROCESS }));
+  return sha256Bytes(canonicalJson({ format: IMAGE_CACHE_FORMAT, own_file: file, own_sha256: fileSha256, process: isAlphaFile(file) ? ALPHA_PROCESS : PROCESS }));
 }

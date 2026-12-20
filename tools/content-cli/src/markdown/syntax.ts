@@ -59,6 +59,10 @@ export const CHILD_ARRAYS: Readonly<Record<string, string>> = {
   step: "steps",
   observe: "observe/options",
   point: "points",
+  // SK-188: motion_scene (#### predict = an option of the guess, as in home_experiment).
+  layer: "layers",
+  track: "tracks",
+  cue: "cues",
 };
 /** Single-block sections: the ### is the object itself, not an element of an array. */
 const SINGLE_POINTER: Partial<Record<SectionKind, string>> = { play: "/play", reward: "/reward/collectible", experiment: "/experiment", open: "/open_response" };
@@ -402,7 +406,7 @@ function contentStart(spec: SectionSpec, sections: Section[], misplaced: { line:
   const value = (block: Block, name: string) => block.fields.find((field) => field.name === name)?.value;
   const belongs: Partial<Record<SectionKind, (block: Block) => boolean>> = {
     quiz: (block) => value(block, "format") !== undefined && (spec.json === "warmup") === (value(block, "recall_from.kind") !== undefined),
-    learn: (block) => ["explore_groups", "sentence_card", "word_list"].includes(value(block, "type") ?? ""),
+    learn: (block) => ["explore_groups", "sentence_card", "word_list", "read_passage", "motion_scene"].includes(value(block, "type") ?? ""),
     play: (block) => ["build_tray", "sort_into_groups", "arrange_board"].includes(value(block, "type") ?? ""),
     vocab: (block) => value(block, "term.en") !== undefined || value(block, "term.vi") !== undefined,
     reward: (block) => value(block, "set") !== undefined || value(block, "fact.en") !== undefined,

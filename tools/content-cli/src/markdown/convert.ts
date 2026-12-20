@@ -17,7 +17,7 @@ import { didYouMean, NEEDS_CHECK, suggest, type MdIssue } from "./source.ts";
 import type { Block, Child, Field, ParsedMd, Section } from "./syntax.ts";
 
 export const QUIZ_FORMATS_MD = ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart", "arrange_board"] as const;
-export const LEARN_TYPES = ["explore_groups", "sentence_card", "word_list", "read_passage"] as const;
+export const LEARN_TYPES = ["explore_groups", "sentence_card", "word_list", "read_passage", "motion_scene"] as const;
 /** SK-101: the ### of ## Thí nghiệm and of ## Câu hỏi mở. */
 export const EXPERIMENT_TYPES = ["home_experiment"] as const;
 export const OPEN_TYPES = ["open_response"] as const;
@@ -262,6 +262,27 @@ class Reader {
     }
     if (out.length > 0) this.ctx.loc.mark(pointer, Math.min(...[...numbers.values()]), prefix);
     return out;
+  }
+
+  /**
+   * SK-188: `<prefix>.<n>: a | b | c` lines (n = 1, 2, 3… with no gap), in number order, each as its
+   * cells (trimmed, split at "|"). The caller reads the cells; `pointer` of each row is `<pointer>/<index>`.
+   */
+  rows(prefix: string, pointer: string): { cells: string[]; line: number; pointer: string }[] {
+    const pattern = new RegExp(`^${prefix.replace(/\./g, "\\.")}\\.(\\d+)$`);
+    this.patterns.push({ pattern, example: `${prefix}.1` });
+    const found = this.fields.flatMap((field) => {
+      const match = pattern.exec(field.name);
+      return match ? [{ n: Number(match[1]), field }] : [];
+    });
+    found.sort((a, b) => a.n - b.n);
+    const gap = found.findIndex((entry, i) => entry.n !== i + 1);
+    if (gap !== -1) this.bad(found[gap]!.field, pointer, `${prefix}.<n> đánh số liền từ 1 (1, 2, 3…); đang có ${found.map((entry) => entry.n).join(", ")}`);
+    return found.map(({ field }, i) => {
+      const at = `${pointer}/${i}`;
+      this.ctx.loc.mark(at, field.line, field.name);
+      return { cells: field.value.split("|").map((cell) => cell.trim()), line: field.line, pointer: at };
+    });
   }
 
   /** `<prefix>.<key>.en|vi` -> { key: Spoken } in line order. */
@@ -965,6 +986,115 @@ function quizItem(ctx: Ctx, block: Block, topic: TopicRef, lookup: Lookup): Json
 
 type VocabCheck = (vocabKeys: () => string[], vocab: () => Json[]) => void;
 
+/** SK-188: both languages of a scene text, or scene_lang_missing when only one is written (the schema alone says "thiếu trường bắt buộc"). */
+function sceneText(ctx: Ctx, reader: Reader, prefix: string, pointer: string, code = "scene_lang_missing"): Spoken | undefined {
+  const value = reader.pair(prefix, pointer);
+  if (value === undefined) return undefined;
+  const missing = (["en", "vi"] as const).filter((lang) => !value[lang]);
+  if (missing.length > 0) report(ctx, ctx.loc.line(pointer), pointer, code, `${prefix}: thiếu ${missing.map((lang) => `${prefix}.${lang}`).join(" và ")}; mọi chữ trong cảnh có cả EN và VI`);
+  return value;
+}
+
+/** Marks `pointer` (an object made of several lines) at the first line of the given child pointers. */
+function markFirst(ctx: Ctx, pointer: string, children: string[], name: string) {
+  const lines = children.filter((at) => ctx.loc.has(at)).map((at) => ctx.loc.line(at));
+  if (lines.length > 0) ctx.loc.mark(pointer, Math.min(...lines), name);
+}
+
+const SCENE_NUMBER = /^[+-]?(\d+(\.\d+)?|\.\d+)$/;
+
+/** SK-188: `#### layer <key>`: `shape:` (primitive) or `image.*` (image layer), colours, position and size, start values, `orbit.*`. */
+const sceneLayer: ChildBuilder = (ctx, child, reader) => {
+  const p = child.pointer;
+  const kindLine = reader.str("kind", `${p}/kind`);
+  if (kindLine === "label") {
+    // SK-188 (nhãn): `kind: label`, `label.en|vi`, `x`, `y`, `anchor`, `tone`, `opacity` (optional); no image/shape/size.
+    // Fields a label cannot have are still read (so no md_unknown_field) and left to the schema, which rejects them.
+    const label = sceneText(ctx, reader, "label", `${p}/label`, "scene_label_lang_missing");
+    const num = (name: string) => reader.num(name, `${p}/${name}`);
+    const [x, y, opacity] = ["x", "y", "opacity"].map(num);
+    const anchor = reader.str("anchor", `${p}/anchor`);
+    const tone = reader.str("tone", `${p}/tone`);
+    const extras = Object.fromEntries(["w", "h", "rotation", "scale"].map((name) => [name, num(name)]));
+    const shape = reader.str("shape", `${p}/shape`);
+    const image = reader.image("image", `${p}/image`);
+    return assemble([["key", child.key], ["kind", "label"], ["image", image], ["shape", shape], ["label", label], ["x", x], ["y", y], ["w", extras.w], ["h", extras.h], ["rotation", extras.rotation], ["scale", extras.scale], ["anchor", anchor], ["tone", tone], ["opacity", opacity]]);
+  }
+  const shape = reader.str("shape", `${p}/shape`);
+  const image = reader.image("image", `${p}/image`);
+  ctx.loc.mark(`${p}/kind`, child.line, "kind");
+  const color = reader.str("color", `${p}/color`);
+  const darkColor = reader.str("dark_color", `${p}/dark_color`);
+  const num = (name: string) => reader.num(name, `${p}/${name}`);
+  const [x, y, w, h, rotation, opacity, scale, angle, radius, fill] = ["x", "y", "w", "h", "rotation", "opacity", "scale", "angle", "radius", "fill"].map(num);
+  const orbitParts = ["cx", "cy", "radius"].map((name) => reader.num(`orbit.${name}`, `${p}/orbit/${name}`));
+  markFirst(ctx, `${p}/orbit`, ["cx", "cy", "radius"].map((name) => `${p}/orbit/${name}`), "orbit");
+  const orbit = orbitParts.some((part) => part !== undefined) ? assemble([["cx", orbitParts[0]], ["cy", orbitParts[1]], ["radius", orbitParts[2]]]) : undefined;
+  const orbitAngle = num("orbit_angle");
+  const thickness = num("thickness");
+  const dots = reader.int("dots", `${p}/dots`);
+  const dotSize = num("dot_size");
+  return assemble([
+    ["key", child.key],
+    ["kind", kindLine ?? (shape !== undefined ? "primitive" : "image")],
+    ["image", image],
+    ["shape", shape],
+    ["color", color],
+    ["dark_color", darkColor],
+    ["x", x], ["y", y], ["w", w], ["h", h],
+    ["rotation", rotation], ["opacity", opacity], ["scale", scale], ["angle", angle], ["radius", radius], ["fill", fill],
+    ["orbit", orbit],
+    ["orbit_angle", orbitAngle],
+    ["thickness", thickness],
+    ["dots", dots],
+    ["dot_size", dotSize],
+  ]);
+};
+
+/** SK-188: `#### track <key>`: `layer:`, `prop:`, `kf.<n>: <t> | <value> | <ease>` (ease optional, default linear). */
+const sceneTrack: ChildBuilder = (ctx, child, reader) => {
+  const p = child.pointer;
+  const layer = reader.str("layer", `${p}/layer`);
+  const prop = reader.str("prop", `${p}/prop`);
+  const frames = reader.rows("kf", `${p}/frames`).map((row) => {
+    const [t, v, ease] = row.cells;
+    const bad = (why: string) => report(ctx, row.line, row.pointer, "md_bad_value", `kf: ${why}; viết "kf.<n>: <t> | <giá trị> | <easing>" (easing có thể bỏ), số viết bằng dấu chấm, vd "kf.2: 29.5 | 360 | ease_in_out"; đang là "${row.cells.join(" | ")}"`);
+    if (row.cells.length < 2 || row.cells.length > 3 || !SCENE_NUMBER.test(t ?? "") || !SCENE_NUMBER.test(v ?? "") || (row.cells.length === 3 && !ease)) {
+      bad("mỗi mốc có 2 hoặc 3 ô (t, giá trị, easing), t và giá trị là số");
+      return undefined;
+    }
+    ctx.loc.mark(`${row.pointer}/t`, row.line, "kf");
+    ctx.loc.mark(`${row.pointer}/v`, row.line, "kf");
+    if (ease !== undefined) ctx.loc.mark(`${row.pointer}/ease`, row.line, "kf");
+    return assemble([["t", Number(t)], ["v", Number(v)], ["ease", ease]]);
+  });
+  return assemble([
+    ["key", child.key],
+    ["layer", layer],
+    ["prop", prop],
+    ["frames", frames.length > 0 ? frames.filter((frame) => frame !== undefined) : undefined],
+  ]);
+};
+
+/** SK-188: `#### cue <key>`: `t:`, `run_seconds:` (optional), `say.en|vi` (subtitle and clip), `alt.en|vi` (VoiceOver). */
+const sceneCue: ChildBuilder = (ctx, child, reader) => {
+  const p = child.pointer;
+  const t = reader.num("t", `${p}/t`);
+  const runSeconds = reader.num("run_seconds", `${p}/run_seconds`);
+  const say = sceneText(ctx, reader, "say", `${p}/say`);
+  const alt = sceneText(ctx, reader, "alt", `${p}/alt`);
+  return assemble([["key", child.key], ["t", t], ["run_seconds", runSeconds], ["say", say], ["alt", alt]]);
+};
+
+/** SK-188: `#### predict <key>` (an option of the guess): `label.*`, `image.*`, `correct: true` on the right one. */
+const sceneOption: ChildBuilder = (ctx, child, reader) => {
+  const p = child.pointer;
+  const label = sceneText(ctx, reader, "label", `${p}/label`);
+  const image = reader.image("image", `${p}/image`);
+  const correct = reader.bool("correct", `${p}/correct`);
+  return assemble([["key", child.key], ["label", label], ["image", image], ["correct", correct]]);
+};
+
 function lessonBlock(ctx: Ctx, block: Block, allowedTypes: readonly string[], sectionName: string, later: (check: VocabCheck) => void): Json {
   const p = block.pointer;
   const reader = blockStart(ctx, block);
@@ -1078,6 +1208,36 @@ function lessonBlock(ctx: Ctx, block: Block, allowedTypes: readonly string[], se
     extra = [
       ["paragraphs", paragraphs],
       ["stop_and_think", choicePrompt(ctx, `${p}/stop_and_think`, question, children.get("think")!, [["after_paragraph", after]])],
+    ];
+  } else if (type === "motion_scene") {
+    // SK-188: after_group, title, frame.*, axis.*, predict.*; children #### layer, track, cue, predict.
+    const afterGroup = reader.str("after_group", `${p}/after_group`);
+    const title = sceneText(ctx, reader, "title", `${p}/title`);
+    const width = reader.int("frame.width", `${p}/frame/width`);
+    const height = reader.int("frame.height", `${p}/frame/height`);
+    markFirst(ctx, `${p}/frame`, [`${p}/frame/width`, `${p}/frame/height`], "frame");
+    const unit = reader.str("axis.unit", `${p}/axis/unit`);
+    const min = reader.num("axis.min", `${p}/axis/min`);
+    const max = reader.num("axis.max", `${p}/axis/max`);
+    const axisLabel = sceneText(ctx, reader, "axis.label", `${p}/axis/label`);
+    markFirst(ctx, `${p}/axis`, ["unit", "min", "max", "label"].map((name) => `${p}/axis/${name}`), "axis");
+    const question = sceneText(ctx, reader, "predict.question", `${p}/predict/question`);
+    const explanationCorrect = sceneText(ctx, reader, "predict.explanation_correct", `${p}/predict/explanation_correct`);
+    const explanationWrong = sceneText(ctx, reader, "predict.explanation_wrong", `${p}/predict/explanation_wrong`);
+    const children = readChildren(ctx, block, owner, { layer: sceneLayer, track: sceneTrack, cue: sceneCue, predict: sceneOption }, reader.suspectMerged);
+    markFirst(ctx, `${p}/predict`, ["question", "explanation_correct", "explanation_wrong"].map((name) => `${p}/predict/${name}`), "predict");
+    const options = children.get("predict")!;
+    const predict = question === undefined && explanationCorrect === undefined && explanationWrong === undefined && options.length === 0 ? undefined : assemble([["question", question], ["options", options.length > 0 ? options : undefined], ["explanation_correct", explanationCorrect], ["explanation_wrong", explanationWrong]]);
+    const nonEmpty = (list: Json[]) => (list.length > 0 ? list : undefined);
+    extra = [
+      ["after_group", afterGroup],
+      ["title", title],
+      ["frame", width === undefined && height === undefined ? undefined : assemble([["width", width], ["height", height]])],
+      ["axis", unit === undefined && min === undefined && max === undefined && axisLabel === undefined ? undefined : assemble([["unit", unit], ["min", min], ["max", max], ["label", axisLabel]])],
+      ["layers", nonEmpty(children.get("layer")!)],
+      ["tracks", nonEmpty(children.get("track")!)],
+      ["cues", nonEmpty(children.get("cue")!)],
+      ["predict", predict],
     ];
   } else if (type === "home_experiment") {
     // SK-101: Chuẩn bị (minutes, title, goal, safety, #### material), Dự đoán (predict.question, #### predict),

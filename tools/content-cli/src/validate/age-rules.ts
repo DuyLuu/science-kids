@@ -13,6 +13,7 @@ import { displayPointer, getAt } from "../json-pointer.ts";
 import { collectSpoken, locateCommon, type ContentKind } from "../spoken.ts";
 import { blockFirstAppVersion, firstAppVersion, playFirstAppVersion } from "./format-renderers.ts";
 import { charsOf, checkExperimentTopic, checkScientistLesson, scientistBlocks } from "./scientist-rules.ts";
+import { checkSceneLesson, sceneBlocks } from "./scene-rules.ts";
 import { keyPointPictures, keyPointScores, keyPointWarnings, type KeyPointGroup } from "./key-points.ts";
 
 export type Severity = "error" | "warning";
@@ -83,7 +84,26 @@ export type IssueCode =
   | "experiment_topic_count"
   | "open_response_count"
   | "open_response_words"
-  | "open_response_point_words";
+  | "open_response_point_words"
+  | "scene_axis_range"
+  | "scene_t_out_of_range"
+  | "scene_cue_not_increasing"
+  | "scene_keyframe_not_increasing"
+  | "scene_cue_count"
+  | "scene_say_too_long"
+  | "scene_layer_missing"
+  | "scene_track_prop_invalid"
+  | "scene_track_duplicate"
+  | "scene_flash_rate"
+  | "scene_primitive_unknown"
+  | "scene_image_missing"
+  | "scene_after_group_missing"
+  | "scene_predict_no_answer"
+  | "scene_predict_many_answers"
+  | "scene_option_image_missing"
+  | "scene_label_too_long"
+  | "scene_label_count"
+  | "scene_layer_count";
 
 /** Level of each code. format_not_rendered: error in build, warning in validate. */
 export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, validate: warning">> = {
@@ -187,6 +207,27 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   open_response_count: "error",
   open_response_words: "error",
   open_response_point_words: "warning",
+  // SK-188: motion_scene (validate/scene-rules.ts). scene_image_missing: the layer picture is still to come
+  // while writing (warning in validate); build refuses a scene layer without a picture (error, build/command.ts).
+  scene_axis_range: "error",
+  scene_t_out_of_range: "error",
+  scene_cue_not_increasing: "error",
+  scene_keyframe_not_increasing: "error",
+  scene_cue_count: "error",
+  scene_say_too_long: "error",
+  scene_layer_missing: "error",
+  scene_track_prop_invalid: "error",
+  scene_track_duplicate: "error",
+  scene_flash_rate: "error",
+  scene_primitive_unknown: "error",
+  scene_image_missing: "build: error, validate: warning",
+  scene_after_group_missing: "error",
+  scene_predict_no_answer: "error",
+  scene_predict_many_answers: "error",
+  scene_option_image_missing: "error",
+  scene_label_too_long: "error",
+  scene_label_count: "error",
+  scene_layer_count: "error",
 };
 
 /** SK-033 codes: build folds them into one count line per file instead of one line each. */
@@ -407,6 +448,16 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
         }
       }
       checkScientistLesson(lesson, authoring, group, push);
+      // SK-188: motion_scene needs an app that draws it; an older app skips the block (the Học page is simply missing).
+      for (const { pointer } of sceneBlocks(lesson.data)) {
+        const first = blockFirstAppVersion("motion_scene");
+        if (first !== undefined && (first === null || compareAppVersions(first, appVersion) > 0)) {
+          const since = first === null ? "chưa bản app nào vẽ được cảnh chuyển động" : `app vẽ được từ ${first}, cần --min-app-version ${first} trở lên`;
+          const effect = options.mode === "build" ? "app cũ sẽ bỏ trang cảnh" : "build sẽ báo lỗi";
+          push(lesson, `${pointer}/type`, "format_not_rendered", `motion_scene chưa hiện được ở app ${appVersion}: ${since}; ${effect}`, options.mode === "build" ? "error" : "warning");
+        }
+      }
+      checkSceneLesson(lesson, authoring?.scene, options.mode, push);
       if ((lesson.data.play as { type?: string } | undefined)?.type === "arrange_board") checkArrange(lesson, lesson.data.play as ArrangeBoard, "/play", "Chơi", authoring, group, push);
       checkLayoutMismatch(lesson, push);
       if (authoring?.play_message_max_chars) checkPlayMessages(lesson, authoring.play_message_max_chars, group, (rules as Record<string, { arrange_mode?: string } | undefined>)[group]?.arrange_mode, push);
@@ -446,7 +497,7 @@ function refsOf(doc: AgeDoc): ReturnType<typeof imageRefs> {
   return refs;
 }
 
-export type Push = (doc: AgeDoc, pointer: string, code: IssueCode, message: string) => void;
+export type Push = (doc: AgeDoc, pointer: string, code: IssueCode, message: string, severity?: Severity) => void;
 
 function checkItem(doc: AgeDoc, item: QuizItem, pointer: string, sectionName: string, allowed: string[], authoring: Authoring, group: string, push: Push) {
   if (!allowed.includes(item.format)) {

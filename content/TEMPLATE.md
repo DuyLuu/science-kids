@@ -793,6 +793,76 @@ image.brief: …                   (image.* không bắt buộc)
 image.alt.en: …
 image.alt.vi: …
 
+### scene                         (cảnh chuyển động `motion_scene`, SK-188; chỉ Discoverer, tối đa một cảnh mỗi bài, đứng giữa `### explore` và `### new_words`; mục này viết chữ, phần hình do designer, nhờ dev khi cần hình nguyên thuỷ mới)
+id:                              (bài mới để trống)
+type: motion_scene
+version: 1
+min_app_version: 0.5.0           (app vẽ được cảnh từ bản này; app cũ bỏ trang cảnh)
+after_group: explore_moon_orbit  (key của một `#### group` trong `### explore` của bài; trang cảnh đứng ngay sau ô đó)
+title.en: …                      (tên cảnh, VoiceOver đọc làm nhãn; một cụm danh từ)
+title.vi: …
+frame.width: 360                 (khung logic của designer; 1 đơn vị = 1 pt, gốc ở góc trên trái; không viết khác nếu designer không đổi)
+frame.height: 300
+axis.unit: day                   (tên nội bộ của biến `t`: day · second · stage; trẻ không thấy)
+axis.min: 0
+axis.max: 29.5                   (`t` của mọi mốc và keyframe nằm trong [min, max])
+axis.label.en: …                 (nhãn dưới thanh kéo; **không số, không "ngày", không đơn vị đo**: ví dụ "One trip, about a month")
+axis.label.vi: …
+predict.question.en: …           (câu đoán hỏi trước khi cảnh mở; một câu hỏi bằng lời quen, không thuật ngữ chưa dạy)
+predict.question.vi: …
+predict.explanation_correct.en: …   (hiện sau mốc cuối khi bé đoán đúng: "Yes! …" + ý chính của cảnh, 2 câu, nói vì sao, không chép câu chính của ô)
+predict.explanation_correct.vi: …
+predict.explanation_wrong.en: …     (khi bé đoán chưa đúng: "Not quite, and that is fine. Watch it again." + chính ý đó; không "sai", không "wrong"; không trỏ tên lựa chọn bé đã chọn, vì chỉ có một bản cho mọi lựa chọn sai)
+predict.explanation_wrong.vi: …
+> Câu đoán không tính sao, XP, không vào điểm quiz. 2–3 lựa chọn: đúng một, các lựa chọn sai là ý bé có thể nghĩ thật (quan niệm sai của bài, nếu có), không vô lý, không lựa chọn nào cùng nghĩa với lựa chọn khác.
+#### predict guess_shadow          (2–3 lựa chọn; mỗi lựa chọn có hình như mọi lựa chọn khác: image.brief + image.alt, hình vuông 1:1; đúng một lựa chọn `correct: true`)
+label.en: …                      (≤ 8 từ EN, cụm danh từ hoặc một mệnh đề ngắn; cùng dạng với các lựa chọn khác)
+label.vi: …
+image.brief: …
+image.alt.en: …
+image.alt.vi: …
+correct: true                    (chỉ lựa chọn đúng; bỏ dòng này ở lựa chọn sai)
+#### layer bg_panels               (lớp hình, thứ tự trong file = thứ tự vẽ, lớp trên cùng ở cuối; mỗi cảnh ≤ 12 lớp hình, không tính nhãn)
+image.brief: …                   (lớp ảnh giấy cắt có nền trong suốt; sau khi chọn ảnh cần mục `learn.scene.<key lớp>` trong file chọn ảnh của bài; hai lớp dùng một hình thì lớp sau viết "Dùng lại hình `<key lớp trước>`.")
+image.alt.en: …
+image.alt.vi: …
+x: 180                           (TÂM lớp trong khung logic; lớp đầy khung là x 180, y 150, w 360, h 300)
+y: 150
+w: 360
+h: 300
+opacity: 0                       (không bắt buộc: giá trị lúc đầu của lớp, 0..1; track có thể đổi)
+#### layer moon_lit               (hình nguyên thuỷ thay cho ảnh: `shape:` thay cho `image.*`; có `lit_disc`, `wave_ring`, `glow_dots`; hình mới cần dev thêm)
+shape: lit_disc
+color: giay                      (khoá token màu; `dark_color` cho lit_disc; `wave_ring` thêm `angle`, `thickness`, `radius`; `glow_dots` thêm `dots`, `dot_size`, `fill`)
+dark_color: cham_deep
+x: 278
+y: 104
+w: 96
+h: 96
+angle: 0
+#### layer lbl_above               (nhãn chữ trên khung: `kind: label` thay cho `image.*` và `shape:`; đặt SAU CÙNG trong danh sách lớp để nằm trên hình; key đặt `lbl_…`; tối đa 4 nhãn mỗi cảnh, không tính vào 12 lớp hình; nhãn không có tiếng đọc; theo ghi chú dev trong ticket SK-188 nếu khác; chỉ dùng từ bài đã dạy)
+kind: label
+label.en: From above             (EN ≤ 16 ký tự và ≤ 3 từ)
+label.vi: Nhìn từ trên           (VI ≤ 20 ký tự)
+x: 14                            (đường cơ sở dòng EN trong khung 360 × 300; dòng VI nằm dưới 12 u; `center` canh giữa từng dòng)
+y: 24
+anchor: leading                  (leading | center)
+tone: light                      (light = chữ sáng cho nền tối; dark = chữ tối cho nền sáng)
+opacity: 1                       (tuỳ chọn, 0–1)
+#### track moon_lit_angle          (keyframe một thuộc tính theo `t`; không biểu thức, không script; mỗi cặp lớp + thuộc tính một track)
+layer: moon_lit                  (key của một `#### layer`)
+prop: angle                      (x · y · scale · rotation · opacity cho ảnh; nhãn chỉ x · y · opacity; thêm angle cho lit_disc, radius cho wave_ring, fill cho glow_dots)
+kf.1: 0 | 0                      (`<t> | <giá trị>` hoặc `<t> | <giá trị> | <easing>`; số viết bằng dấu chấm; `t` tăng dần; easing có thể bỏ, mặc định đều: ví dụ `kf.2: 29.5 | 360 | ease_in_out`)
+kf.2: 29.5 | 360
+#### cue c_new                     (3–6 mốc lời đọc, `t` tăng dần; key đặt `c_…` để khỏi trùng key lớp)
+t: 0
+run_seconds: 3                   (từ mốc thứ hai trở đi; 1–4, mặc định 3: số giây app chạy đoạn từ mốc trước tới mốc này khi bé bấm Chạy; mỗi đoạn ≤ 4 s; mốc đầu bỏ dòng này)
+say.en: …                        (lời đọc và phụ đề của mốc; **một ý một mốc**, EN ≤ 10 từ và ≤ 60 ký tự, VI ≤ 70 ký tự; viết đúng điều hình đang cho thấy ở mốc đó, câu ngắn, không thuật ngữ chưa dạy; số trong VI viết bằng chữ; không ký hiệu)
+say.vi: …
+alt.en: …                        (VoiceOver: tả trạng thái hình đang thấy, 1–3 câu, không nhắc lại điều chỉ nghe được)
+alt.vi: …
+> Luật chữ của cảnh: (1) mốc đầu là điều bé nhìn thấy, mốc cuối là ý chính của cảnh, câu cuối có thể trùng một ý chính của bài; (2) tuân "Không dạy" của bài và K1–K16 như ô Học; (3) không số đo bé khó hình dung, không con số tính ngày; (4) lời giải thích sai cũng nói ý đúng, giọng "không sao, mình xem lại nhé"; (5) mọi chữ có đủ EN và VI (thiếu một thì `scene_lang_missing`).
+
 ### new_words
 type: word_list
 title.en: New words              (không bắt buộc)

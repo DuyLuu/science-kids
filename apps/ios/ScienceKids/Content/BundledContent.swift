@@ -166,6 +166,33 @@ struct PackClips: ClipLoader {
 
 /// The pack's images for `PictureStore` (SK-033): only assets of `kind: "image"`, each checked
 /// first (size, sha256), like the clips.
+/// Debug (`-SKContentFolder`, SK-188): the pictures of a content folder, `<hash>.webp` (or
+/// `.png`, `.jpg`) named by their sha256 like a pack's. Not checked against a manifest: the folder
+/// is the tester's own fixture on the Mac.
+struct FolderPictures: PictureLoader {
+    let files: [String: URL]
+
+    init(root: URL) {
+        let names = (try? FileManager.default.contentsOfDirectory(at: root, includingPropertiesForKeys: nil)) ?? []
+        var files: [String: URL] = [:]
+        for url in names where ["webp", "png", "jpg", "jpeg"].contains(url.pathExtension.lowercased()) {
+            files[url.deletingPathExtension().lastPathComponent.lowercased()] = url
+        }
+        self.files = files
+    }
+
+    var isEmpty: Bool { files.isEmpty }
+
+    func hasPicture(_ hash: String) -> Bool {
+        files[hash.lowercased()] != nil
+    }
+
+    func pictureData(for hash: String) async throws -> Data {
+        guard let url = files[hash.lowercased()] else { throw CocoaError(.fileNoSuchFile) }
+        return try Data(contentsOf: url)
+    }
+}
+
 struct PackPictures: PictureLoader {
     let pack: ContentPack
 
@@ -314,12 +341,15 @@ enum BundledContent {
     }
 
     /// Debug (`-SKContentFolder`): the content files of a folder, read like the fixtures (no
-    /// pack, no audio), with the bundle's rules and syllabus.
+    /// pack, no audio), with the bundle's rules and syllabus. SK-188: pictures from the folder's
+    /// `assets/<sha256>.webp` (the motion scene fixture's layers), none when it has no such folder.
     static func folder(_ root: URL, bundle: Bundle = .main) -> AppContent {
         log.notice("playing the content folder \(root.path, privacy: .public) (launch argument)")
+        let assets = FolderPictures(root: root.appendingPathComponent("assets", isDirectory: true))
         return AppContent(
             library: LocalContentLibrary.load(from: root).library, source: .fixtures,
-            rulesData: bundledRules(bundle: bundle), pack: nil, syllabus: bundledSyllabus(bundle: bundle)
+            rulesData: bundledRules(bundle: bundle), pack: nil, syllabus: bundledSyllabus(bundle: bundle),
+            pictures: assets.isEmpty ? nil : PictureStore(loader: assets)
         )
     }
 

@@ -52,6 +52,17 @@ const CONTRACT = {
   ExperimentStep: "key text adult? image?",
   OpenResponse: `${BLOCK_BASE} dok prompt image? hints sample_answer points`,
   OpenPoint: "key text",
+  // SK-188: motion_scene (Học of Discoverer).
+  MotionScene: `${BLOCK_BASE} after_group title frame axis layers tracks cues predict`,
+  SceneFrame: "width height",
+  SceneAxis: "unit min max label",
+  SceneOrbit: "cx cy radius",
+  SceneLayer: "key kind image? shape? color? dark_color? label? anchor? tone? x y w? h? rotation? opacity? scale? angle? radius? fill? orbit? orbit_angle? thickness? dots? dot_size?",
+  SceneKeyframe: "t v ease?",
+  SceneTrack: "key layer prop frames",
+  SceneCue: "key t run_seconds? say alt",
+  SceneOption: "key label image? correct?",
+  ScenePredict: "question options explanation_correct explanation_wrong",
   QuizBase: QUIZ_BASE,
   ChoiceOption: "key label image? correct feedback?",
   SingleChoice: `${QUIZ_BASE} options`,
@@ -74,9 +85,9 @@ const CONTRACT = {
 const UNIONS = {
   QuizItem: ["format", ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart", "arrange_board"]],
   RecallFrom: ["kind", ["prior_knowledge", "lesson"]],
-  LearnBlock: ["type", ["explore_groups", "sentence_card", "word_list", "read_passage"]], // SK-101: read_passage
+  LearnBlock: ["type", ["explore_groups", "sentence_card", "word_list", "read_passage", "motion_scene"]], // SK-101: read_passage; SK-188: motion_scene
   PlayBlock: ["type", ["sort_into_groups", "arrange_board"]], // SK-078: build_tray removed; SK-080: arrange_board
-  Block: ["type", ["explore_groups", "sentence_card", "word_list", "sort_into_groups", "arrange_board", "read_passage", "home_experiment", "open_response"]],
+  Block: ["type", ["explore_groups", "sentence_card", "word_list", "sort_into_groups", "arrange_board", "read_passage", "home_experiment", "open_response", "motion_scene"]],
 };
 
 const ENUMS = {
@@ -88,10 +99,11 @@ const ENUMS = {
 };
 const ARRANGE_LAYOUTS = ["row", "cycle", "axis", "stack"]; // SK-080 wave 1
 const THINKING_TOOLS = ["sequence", "cluster", "feedback_loop", "spectrum", "layer", "comparison", "timeline", "causal_chain", "hierarchy", "tension", "constellation", "open_field"];
+const SCENE_COLORS = ["giay", "diep", "diep_tham", "giay_lom", "than_tre", "chu_phu", "do_son", "vang_hoe", "vang_hoe_light", "gi_dong", "la_tre", "cham", "cham_deep", "nau_dat", "muc_bong"]; // SK-188: keys of color.palette
 const COLOR_TOKENS = ["do_son", "vang_hoe", "gi_dong", "cham", "nau_dat"];
 
 // Not part of the field table: scalar types, rule wrappers around QuizItem.
-const NOT_IN_TABLE = ["NonEmptyString", "AssetHash", "Uuid", "Key", "Slug", "AppVersion", "ColorToken", "SchemaVersion", "WarmupItem", "LessonQuizItem", "ThinkingTool", "ArrangeLayout"];
+const NOT_IN_TABLE = ["NonEmptyString", "AssetHash", "Uuid", "Key", "Slug", "AppVersion", "ColorToken", "SchemaVersion", "WarmupItem", "LessonQuizItem", "ThinkingTool", "ArrangeLayout", "SceneColor"];
 
 const defs = Object.assign({}, ...loadSchemas().map((schema) => schema.$defs));
 const parse = (spec) => {
@@ -145,6 +157,8 @@ test("enum values match the contract in JSON Schema and zod", () => {
   }
   assert.deepEqual(defs.ColorToken.enum, COLOR_TOKENS);
   assert.deepEqual(zod.ColorToken.options, COLOR_TOKENS);
+  assert.deepEqual(defs.SceneColor.enum, SCENE_COLORS);
+  assert.deepEqual(zod.SceneColor.options, SCENE_COLORS);
   assert.deepEqual(defs.ArrangeLayout.enum, ARRANGE_LAYOUTS);
   assert.deepEqual(zod.ArrangeLayout.options, ARRANGE_LAYOUTS);
   assert.deepEqual(defs.ThinkingTool.enum, THINKING_TOOLS);

@@ -2191,6 +2191,25 @@
           ],
           "chosen_at": "2026-12-08T05:14:43.273Z"
         },
+        "Bóng Trái Đất che trăng": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bóng trái đất che trăng",
+            "bóng trái đất che trăng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-20T16:55:31.844Z"
+        },
         "Bóng bay chứa đầy hơi. Nhưng nó có phải vật sống?": {
           "variant": 1,
           "flags_before": [
@@ -41060,6 +41079,25 @@
           ],
           "chosen_at": "2026-12-08T23:00:23.406Z"
         },
+        "Gió tung những hạt băng lên xuống.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gió tung những hạt băng lên xuống",
+            "gió tung những hạt băng lên xuống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-20T16:59:59.733Z"
+        },
         "Gió tác dụng một lực mạnh lên con diều.": {
           "variant": 0,
           "flags_before": [
@@ -54467,6 +54505,25 @@
           ],
           "chosen_at": "2026-12-10T21:11:34.372Z"
         },
+        "Lửa trong đám mây": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lửa trong đám mây",
+            "lửa trong đám mây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-20T16:59:59.736Z"
+        },
         "Lửa tạo ra khói, mà khói làm hại phổi em.": {
           "variant": 0,
           "flags_before": [
@@ -56374,6 +56431,25 @@
             4
           ],
           "chosen_at": "2026-12-03T01:25:16.850Z"
+        },
+        "Mây che mất một phần trăng": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mây che mất một phần trăng",
+            "mây che mất một phần trăng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-20T16:55:31.845Z"
         },
         "Mây chồng chất": {
           "variant": 0,
@@ -81237,6 +81313,25 @@
           ],
           "chosen_at": "2026-11-22T11:44:53.396Z"
         },
+        "Sét đánh vào cột cao, nơi gần đám mây nhất.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "xét đánh vào cột cao nơi gần đám mây nhất",
+            "xét đánh vào cột cao nơi gần đám mây nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-20T16:59:59.734Z"
+        },
         "Sói là con săn mồi, giống linh miêu.": {
           "variant": 1,
           "flags_before": [
@@ -90723,6 +90818,25 @@
             4
           ],
           "chosen_at": "2026-12-08T15:46:32.142Z"
+        },
+        "Trăng non. Nửa sáng của trăng quay đi, ta không thấy.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trăng non nửa sáng của trăng quay đi ta không thấy",
+            "trăng non nửa sáng của trăng quay đi ta không thấy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-20T16:55:31.842Z"
         },
         "Trăng nửa vầng": {
           "variant": 0,

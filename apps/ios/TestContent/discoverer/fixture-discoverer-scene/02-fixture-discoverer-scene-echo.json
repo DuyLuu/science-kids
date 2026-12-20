@@ -1,0 +1,1596 @@
+{
+  "kind": "lesson",
+  "schema_version": 1,
+  "id": "00000000-0000-4000-8000-000000018802",
+  "topic_id": "00000000-0000-4000-8000-0000000188b1",
+  "slug": "fixture-discoverer-scene-echo",
+  "order": 2,
+  "stage": "review",
+  "title": {
+    "en": "Echoes in caves and mountains",
+    "vi": "Tiếng vọng trong hang và trong núi"
+  },
+  "objective": {
+    "en": "I can explain where echoes are loud or fade away.",
+    "vi": "Em giải thích được ở đâu tiếng vọng to, ở đâu tiếng vọng mất dần."
+  },
+  "key_points": [
+    {
+      "en": "Hard, flat walls like cliffs bounce sound back as echoes.",
+      "vi": "Vách cứng và phẳng như vách núi hắt âm thanh lại thành tiếng vọng."
+    },
+    {
+      "en": "A far wall makes the echo come back later.",
+      "vi": "Vách càng xa thì tiếng vọng càng về muộn."
+    },
+    {
+      "en": "Soft snow and leaves soak up sound. Echoes fade.",
+      "vi": "Tuyết mềm và lá cây hút bớt âm thanh. Tiếng vọng mất dần."
+    }
+  ],
+  "est_minutes": 10,
+  "sensitive": false,
+  "archived": false,
+  "ai_draft": true,
+  "thinking_tool": "causal_chain",
+  "warmup": [
+    {
+      "id": "0ee877f6-1886-441b-8081-83da87b0ce4d",
+      "key": "w1",
+      "format": "true_false",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "Dolphins use echoes to find fish.",
+        "vi": "Cá heo dùng tiếng vọng để tìm cá."
+      },
+      "image": {
+        "alt": {
+          "en": "Dolphins swimming under the sea",
+          "vi": "Đàn cá heo bơi dưới biển"
+        },
+        "brief": "Dùng lại hình `explore_dolphin` ở bài `am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh`. Từ khoá tìm ảnh (EN): bottlenose dolphins underwater wild"
+      },
+      "hint": {
+        "en": "Remember the clicks in muddy water.",
+        "vi": "Em nhớ tiếng lách cách trong nước đục."
+      },
+      "explanation_correct": {
+        "en": "Yes! Clicks bounce off fish, so dolphins hear echoes.",
+        "vi": "Đúng rồi! Tiếng lách cách dội lại từ cá, nên cá heo nghe được tiếng vọng."
+      },
+      "explanation_wrong": {
+        "en": "True. Echoes come back from fish, so dolphins find them.",
+        "vi": "Câu này đúng. Tiếng vọng dội lại từ cá, nên cá heo tìm ra chúng."
+      },
+      "recall_from": {
+        "kind": "lesson",
+        "lesson_id": "be0a9e44-5b78-400b-8f75-502b2e204c10"
+      },
+      "answer": true,
+      "feedback_false": {
+        "en": "Eyes see little in mud. What helps a dolphin?",
+        "vi": "Trong nước đục mắt thấy rất ít. Điều gì giúp cá heo?"
+      }
+    },
+    {
+      "id": "18f618d0-5e02-41f3-b877-96360f706601",
+      "key": "w2",
+      "format": "single_choice",
+      "version": 2,
+      "dok": 1,
+      "prompt": {
+        "en": "Which picture shows a deep canyon?",
+        "vi": "Hình nào là một hẻm núi sâu?"
+      },
+      "image": {
+        "alt": {
+          "en": "Clear water flowing over smooth, round stones",
+          "vi": "Nước trong chảy qua những hòn đá tròn nhẵn"
+        },
+        "brief": "Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): smooth round pebbles stream bed clear water"
+      },
+      "hint": {
+        "en": "Look for steep rock walls on both sides.",
+        "vi": "Em tìm hai vách đá dựng đứng hai bên."
+      },
+      "explanation_correct": {
+        "en": "Yes! A river cut it, so it has steep walls.",
+        "vi": "Đúng rồi! Dòng sông đã cắt ra nó, nên hai bên có vách dựng đứng."
+      },
+      "explanation_wrong": {
+        "en": "The deep canyon. A river cut its steep rock walls.",
+        "vi": "Đáp án là hẻm núi sâu. Dòng sông đã cắt nên vách đá dựng đứng."
+      },
+      "recall_from": {
+        "kind": "lesson",
+        "lesson_id": "4df3f5b6-98be-40af-ad96-53e74aa46d33"
+      },
+      "options": [
+        {
+          "key": "w2_gorge",
+          "label": {
+            "en": "a deep canyon",
+            "vi": "hẻm núi sâu"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "A narrow, deep canyon with a river far below",
+              "vi": "Hẻm núi hẹp, sâu, dòng sông tít dưới đáy"
+            },
+            "brief": "Dùng lại hình `tray_gorge` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): narrow deep gorge river below cliffs"
+          }
+        },
+        {
+          "key": "w2_falls",
+          "label": {
+            "en": "a waterfall",
+            "vi": "thác nước"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "A waterfall pouring over a cliff",
+              "vi": "Thác nước đổ xuống vách đá"
+            },
+            "brief": "Dùng lại hình `tray_forest_falls` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): waterfall forest cliff"
+          },
+          "feedback": {
+            "en": "This is a waterfall. The water drops down.",
+            "vi": "Đây là thác nước. Nước đổ từ trên xuống."
+          }
+        },
+        {
+          "key": "w2_rapids",
+          "label": {
+            "en": "a rushing stream",
+            "vi": "suối chảy xiết"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "White, bubbly water rushing over rocks",
+              "vi": "Nước suối sủi bọt trắng chảy qua đá"
+            },
+            "brief": "Dùng lại hình `q1_rapids` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): white water stream foam rapids rocks"
+          },
+          "feedback": {
+            "en": "This stream rushes over rocks. There are no deep walls.",
+            "vi": "Suối này chảy xiết qua đá. Không có vách sâu."
+          }
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "8dd72e38-f258-48f7-8b8b-b1be1c661510",
+      "key": "explore",
+      "type": "explore_groups",
+      "version": 1,
+      "prompt": {
+        "en": "Tap each picture",
+        "vi": "Chạm từng hình"
+      },
+      "groups": [
+        {
+          "key": "explore_cliffs",
+          "label": {
+            "en": "Cliffs",
+            "vi": "Vách núi"
+          },
+          "color": "nau_dat",
+          "sentence": {
+            "en": "Hard, flat walls like cliffs bounce sound back as echoes.",
+            "vi": "Vách cứng và phẳng như vách núi hắt âm thanh lại thành tiếng vọng."
+          },
+          "image": {
+            "alt": {
+              "en": "Tall rock cliffs on both sides of a valley",
+              "vi": "Vách đá cao dựng đứng hai bên thung lũng"
+            },
+            "brief": "[ảnh] Thung lũng Yosemite: hai vách đá granit cao dựng đứng hai bên (El Capitan bên trái), cây rừng ở đáy thung lũng (Commons CC BY 2.0); không người leo núi, không đường, không xe, không chữ. Khác ảnh hẻm núi `tray_gorge`, `explore_canyon` của *Thác nước và hẻm núi*. Hình câu q1 và từ `wall` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): tall granite cliffs valley no people"
+          },
+          "examples": [
+            {
+              "en": "a wolf howls near a cliff",
+              "vi": "con sói tru gần vách núi"
+            },
+            {
+              "en": "hard rock bounces the howl, like a ball",
+              "vi": "đá cứng hắt tiếng tru lại, như quả bóng"
+            },
+            {
+              "en": "the wolf hears the same howl again",
+              "vi": "con sói nghe lại đúng tiếng tru ấy"
+            }
+          ],
+          "fact": {
+            "en": "In deep canyons, one call can echo back several times.",
+            "vi": "Trong hẻm núi sâu, một tiếng gọi có thể vọng lại nhiều lần."
+          }
+        },
+        {
+          "key": "explore_own",
+          "label": {
+            "en": "Your own sound",
+            "vi": "Tiếng của chính mình"
+          },
+          "color": "cham",
+          "sentence": {
+            "en": "An echo is your own sound bouncing back.",
+            "vi": "Tiếng vọng là âm thanh của chính em dội ngược lại."
+          },
+          "image": {
+            "alt": {
+              "en": "A wolf's howl bouncing back from a cliff",
+              "vi": "Tiếng tru của sói dội lại từ vách núi"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E (SK-097), khung Học, chạng vạng tím: con sói xám đứng trên mỏm đá bên trái, ngửa cổ tru; vách núi nâu đất bên phải; vòng cung giấy vàng hoe từ miệng sói tới vách, vòng cung chàm nhỏ hơn quay về phía sói (cùng màu với bài 6). Không chữ, không mũi tên, không số. Từ `fade` dùng lại (hai chỗ)."
+          },
+          "examples": [
+            {
+              "en": "the cliff makes no sound of its own",
+              "vi": "vách núi không tự phát ra tiếng"
+            },
+            {
+              "en": "it only sends your sound back",
+              "vi": "nó chỉ gửi trả lại tiếng của em"
+            },
+            {
+              "en": "a clap comes back as a clap",
+              "vi": "tiếng vỗ tay vọng lại vẫn là tiếng vỗ tay"
+            }
+          ],
+          "fact": {
+            "en": "An echo sounds just like the call, only quieter.",
+            "vi": "Tiếng vọng nghe giống hệt tiếng gọi, chỉ nhỏ hơn."
+          }
+        },
+        {
+          "key": "explore_cave",
+          "label": {
+            "en": "Big caves",
+            "vi": "Hang lớn"
+          },
+          "color": "gi_dong",
+          "sentence": {
+            "en": "A far wall makes the echo come back later.",
+            "vi": "Vách càng xa thì tiếng vọng càng về muộn."
+          },
+          "image": {
+            "alt": {
+              "en": "A big rock cave with a beam of sunlight",
+              "vi": "Hang đá lớn có một cột nắng rọi vào"
+            },
+            "brief": "[ảnh] Lòng hang ống dung nham Sentinel (Lava Beds) vòm cao, một cột nắng rọi từ lỗ trần xuống, chụp rộng (Flickr CC BY 2.0, đã cắt bỏ người cầm điện thoại); không người, không đèn điện, không lối đi, lan can, không chữ. Khác ảnh `q3_cave_beam` của *Ánh sáng đi theo đường thẳng*. Lựa chọn `q3_cave` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): Sentinel Cave sun beam lava tube"
+          },
+          "examples": [
+            {
+              "en": "a near wall sends a quick echo",
+              "vi": "vách gần gửi tiếng vọng về nhanh"
+            },
+            {
+              "en": "a far wall sends a slow echo",
+              "vi": "vách xa gửi tiếng vọng về chậm"
+            },
+            {
+              "en": "big caves have hard walls, so they echo",
+              "vi": "hang lớn có vách cứng nên vang tiếng vọng"
+            }
+          ],
+          "fact": {
+            "en": "Cave swiftlets and oilbirds use echoes inside dark caves.",
+            "vi": "Chim yến hang và chim dầu dùng tiếng vọng trong hang tối."
+          }
+        },
+        {
+          "key": "explore_soft",
+          "label": {
+            "en": "Soft places",
+            "vi": "Nơi mềm xốp"
+          },
+          "color": "do_son",
+          "sentence": {
+            "en": "Soft snow and leaves soak up sound. Echoes fade.",
+            "vi": "Tuyết mềm và lá cây hút bớt âm thanh. Tiếng vọng mất dần."
+          },
+          "image": {
+            "alt": {
+              "en": "Spruce trees covered in fresh snow",
+              "vi": "Rừng vân sam phủ tuyết mới"
+            },
+            "brief": "[ảnh] Rừng vân sam phủ tuyết mới ở Denali, tuyết đang rơi, chụp ngang (NPS, phạm vi công cộng); không người, không dấu chân, không đường, không chữ. Khác ảnh tuyết rơi `q3_snow` của bài 4. Thẻ từ `q2_fade` dùng lại (hai chỗ); `q4_snow` là ảnh riêng. Từ khoá tìm ảnh (EN): Denali first snow spruce forest"
+          },
+          "examples": [
+            {
+              "en": "where does an echo go in deep snow?",
+              "vi": "trong tuyết dày, tiếng vọng đi đâu?"
+            },
+            {
+              "en": "like a sponge, soft snow soaks up sound",
+              "vi": "như miếng bọt biển, tuyết mềm hút bớt âm thanh"
+            },
+            {
+              "en": "thick moss and leaves do it too",
+              "vi": "rêu dày và lá cây cũng vậy"
+            }
+          ],
+          "fact": {
+            "en": "Fresh snow makes a forest sound very quiet.",
+            "vi": "Tuyết mới rơi làm khu rừng trở nên rất yên tĩnh."
+          }
+        }
+      ],
+      "complete_when": "all_seen"
+    },
+    {
+      "id": "daa0151c-0f11-4452-aeb4-0b9a17bb275a",
+      "key": "scene",
+      "type": "motion_scene",
+      "version": 1,
+      "min_app_version": "0.5.0",
+      "after_group": "explore_cave",
+      "title": {
+        "en": "Near wall, far wall",
+        "vi": "Vách gần, vách xa"
+      },
+      "frame": {
+        "width": 360,
+        "height": 300
+      },
+      "axis": {
+        "unit": "second",
+        "min": 0,
+        "max": 10,
+        "label": {
+          "en": "Time after the clap",
+          "vi": "Thời gian sau tiếng vỗ tay"
+        }
+      },
+      "layers": [
+        {
+          "key": "bg_lanes",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "Two lanes of a dusky valley",
+              "vi": "Hai làn của một thung lũng lúc chạng vạng"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung 360 × 300, nền trong suốt ngoài hai làn giấy chạng vạng tím xếp chồng (làn trên cao 8 tới 146 u, làn dưới 154 tới 292 u), vệt cam nhạt ở chân trời, vài sao; làn dưới có đồi xa nhạt (gợi \"xa\" bằng không khí mờ); không chữ, không số.",
+            "asset": "bc3bb099bc13d2228490414a8fa0eb7f3ab0e8d03cc68dc213a97620ef1da6e3"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "ring_out_a",
+          "kind": "primitive",
+          "shape": "wave_ring",
+          "color": "vang_hoe",
+          "x": 52,
+          "y": 90,
+          "w": 120,
+          "h": 120,
+          "opacity": 0.9,
+          "angle": 0,
+          "radius": 0,
+          "thickness": 4
+        },
+        {
+          "key": "ring_back_a",
+          "kind": "primitive",
+          "shape": "wave_ring",
+          "color": "cham",
+          "x": 196,
+          "y": 90,
+          "w": 120,
+          "h": 120,
+          "opacity": 0,
+          "angle": 180,
+          "radius": 0,
+          "thickness": 4
+        },
+        {
+          "key": "ring_out_b",
+          "kind": "primitive",
+          "shape": "wave_ring",
+          "color": "vang_hoe",
+          "x": 52,
+          "y": 236,
+          "w": 120,
+          "h": 120,
+          "opacity": 0.9,
+          "angle": 0,
+          "radius": 0,
+          "thickness": 4
+        },
+        {
+          "key": "ring_back_b",
+          "kind": "primitive",
+          "shape": "wave_ring",
+          "color": "cham",
+          "x": 332,
+          "y": 236,
+          "w": 120,
+          "h": 120,
+          "opacity": 0,
+          "angle": 180,
+          "radius": 0,
+          "thickness": 4
+        },
+        {
+          "key": "cliff_near",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A near rock wall",
+              "vi": "Một vách đá ở gần"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: vách gần bằng đá nâu đất, cứng, phẳng, mặt vách ở x = 196 u, cao tới mép làn trên; không chữ, không người.",
+            "asset": "3e4d33ff0315fa584f773b17c64c71c253739c8de1accf568b09ef2bdc2118b5"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "cliff_far",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A far rock wall",
+              "vi": "Một vách đá ở xa"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: vách xa cùng loại đá, phai xanh vì ở xa (giảm tương phản), mặt vách ở x = 332 u, cao tới mép làn dưới; không chữ, không người.",
+            "asset": "239896dabc5f7e75055e8aa9812577ad0b391d2ae38038776ba0fc4a08b24308"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "ground_lanes",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "Dark ground in both lanes",
+              "vi": "Mặt đất nâu sẫm ở cả hai làn"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: đất nâu sẫm ở chân mỗi làn (mặt đất ở y = 120 u và y = 266 u); không chữ, không người.",
+            "asset": "f1df495d63497a5a64bdc9c29ba6bb244fd0b7c06904120dab95da9c51236520"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "caller_call_a",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A child clapping hands",
+              "vi": "Bạn nhỏ đang vỗ tay"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, hình nhỏ 40 × 52 u, nền trong suốt: một bạn nhỏ áo đỏ son nhìn sang phải, hai tay vỗ vào nhau trước ngực, miệng ngậm; chân đứng ở 22 u dưới tâm hình. (G3: vỗ tay, không gọi, không hét.)",
+            "asset": "ff7d71d5282da41523c89f41049eebbd7148826a079e746360157bbb0d551ef3"
+          },
+          "x": 50,
+          "y": 102,
+          "w": 40,
+          "h": 52
+        },
+        {
+          "key": "caller_hear_a",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "The child listening with a hand behind the ear",
+              "vi": "Bạn nhỏ đặt tay sau tai để nghe"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, hình nhỏ 40 × 52 u, nền trong suốt: cùng bạn nhỏ áo đỏ son ở `caller_call_a`, tay đặt sau tai, miệng ngậm, đang nghe.",
+            "asset": "be030f1f39ba05b87d42f045ede2b2c322b869d87dc8a55929d7707e863264b1"
+          },
+          "x": 50,
+          "y": 102,
+          "w": 40,
+          "h": 52,
+          "opacity": 0
+        },
+        {
+          "key": "caller_call_b",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A child clapping hands",
+              "vi": "Bạn nhỏ đang vỗ tay"
+            },
+            "brief": "Dùng lại hình `caller_call_a`.",
+            "asset": "ff7d71d5282da41523c89f41049eebbd7148826a079e746360157bbb0d551ef3"
+          },
+          "x": 50,
+          "y": 248,
+          "w": 40,
+          "h": 52
+        },
+        {
+          "key": "caller_hear_b",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "The child listening with a hand behind the ear",
+              "vi": "Bạn nhỏ đặt tay sau tai để nghe"
+            },
+            "brief": "Dùng lại hình `caller_hear_a`.",
+            "asset": "be030f1f39ba05b87d42f045ede2b2c322b869d87dc8a55929d7707e863264b1"
+          },
+          "x": 50,
+          "y": 248,
+          "w": 40,
+          "h": 52,
+          "opacity": 0
+        }
+      ],
+      "tracks": [
+        {
+          "key": "ring_out_a_radius",
+          "layer": "ring_out_a",
+          "prop": "radius",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 2.57,
+              "v": 144
+            },
+            {
+              "t": 2.82,
+              "v": 158
+            }
+          ]
+        },
+        {
+          "key": "ring_out_a_opacity",
+          "layer": "ring_out_a",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0.9
+            },
+            {
+              "t": 2.57,
+              "v": 0.9
+            },
+            {
+              "t": 2.82,
+              "v": 0
+            }
+          ]
+        },
+        {
+          "key": "ring_back_a_radius",
+          "layer": "ring_back_a",
+          "prop": "radius",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 2.57,
+              "v": 0
+            },
+            {
+              "t": 5.14,
+              "v": 144
+            },
+            {
+              "t": 5.39,
+              "v": 158
+            }
+          ]
+        },
+        {
+          "key": "ring_back_a_opacity",
+          "layer": "ring_back_a",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 2.57,
+              "v": 0
+            },
+            {
+              "t": 2.72,
+              "v": 0.8
+            },
+            {
+              "t": 5.14,
+              "v": 0.6
+            },
+            {
+              "t": 5.39,
+              "v": 0
+            }
+          ]
+        },
+        {
+          "key": "ring_out_b_radius",
+          "layer": "ring_out_b",
+          "prop": "radius",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 5,
+              "v": 280
+            },
+            {
+              "t": 5.25,
+              "v": 294
+            }
+          ]
+        },
+        {
+          "key": "ring_out_b_opacity",
+          "layer": "ring_out_b",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0.9
+            },
+            {
+              "t": 5,
+              "v": 0.9
+            },
+            {
+              "t": 5.25,
+              "v": 0
+            }
+          ]
+        },
+        {
+          "key": "ring_back_b_radius",
+          "layer": "ring_back_b",
+          "prop": "radius",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 5,
+              "v": 0
+            },
+            {
+              "t": 10,
+              "v": 280
+            }
+          ]
+        },
+        {
+          "key": "ring_back_b_opacity",
+          "layer": "ring_back_b",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 5,
+              "v": 0
+            },
+            {
+              "t": 5.15,
+              "v": 0.6
+            },
+            {
+              "t": 10,
+              "v": 0.45
+            }
+          ]
+        },
+        {
+          "key": "caller_call_a_opacity",
+          "layer": "caller_call_a",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 1
+            },
+            {
+              "t": 4.89,
+              "v": 1
+            },
+            {
+              "t": 5.14,
+              "v": 0
+            }
+          ]
+        },
+        {
+          "key": "caller_hear_a_opacity",
+          "layer": "caller_hear_a",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 4.89,
+              "v": 0
+            },
+            {
+              "t": 5.14,
+              "v": 1
+            }
+          ]
+        },
+        {
+          "key": "caller_call_b_opacity",
+          "layer": "caller_call_b",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 1
+            },
+            {
+              "t": 9.75,
+              "v": 1
+            },
+            {
+              "t": 10,
+              "v": 0
+            }
+          ]
+        },
+        {
+          "key": "caller_hear_b_opacity",
+          "layer": "caller_hear_b",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 9.75,
+              "v": 0
+            },
+            {
+              "t": 10,
+              "v": 1
+            }
+          ]
+        }
+      ],
+      "cues": [
+        {
+          "key": "c_call",
+          "t": 0,
+          "say": {
+            "en": "Two claps start together, near wall and far wall.",
+            "vi": "Hai tiếng vỗ tay cùng bắt đầu, một vách gần và một vách xa."
+          },
+          "alt": {
+            "en": "Two lanes. In each lane a child claps, and yellow sound waves leave the hands. The top wall is near. The bottom wall is far.",
+            "vi": "Hai làn. Ở mỗi làn có một bạn nhỏ đang vỗ tay, sóng âm màu vàng rời khỏi đôi tay. Vách ở làn trên gần. Vách ở làn dưới xa."
+          }
+        },
+        {
+          "key": "c_near_hit",
+          "t": 2.57,
+          "run_seconds": 2.6,
+          "say": {
+            "en": "The upper clap hits the near wall.",
+            "vi": "Tiếng vỗ tay ở làn trên chạm vách gần."
+          },
+          "alt": {
+            "en": "In the top lane, the sound wave hits the near wall. In the bottom lane, the wave is still on its way.",
+            "vi": "Ở làn trên, sóng âm chạm vách gần. Ở làn dưới, sóng âm vẫn đang đi."
+          }
+        },
+        {
+          "key": "c_near_back",
+          "t": 5.14,
+          "run_seconds": 2.6,
+          "say": {
+            "en": "The near wall's echo comes back first.",
+            "vi": "Tiếng vọng từ vách gần về tới trước."
+          },
+          "alt": {
+            "en": "In the top lane, the echo reaches the child, who puts a hand to the ear. In the bottom lane, the wave has just hit the far wall.",
+            "vi": "Ở làn trên, tiếng vọng về tới bạn nhỏ, bạn đưa tay lên tai. Ở làn dưới, sóng âm vừa chạm vách xa."
+          }
+        },
+        {
+          "key": "c_far_wait",
+          "t": 7.8,
+          "run_seconds": 2.7,
+          "say": {
+            "en": "The far echo is still on its way.",
+            "vi": "Tiếng vọng từ vách xa vẫn đang trên đường về."
+          },
+          "alt": {
+            "en": "The top lane is quiet now. In the bottom lane, the blue echo is halfway back to the child.",
+            "vi": "Làn trên đã yên. Ở làn dưới, tiếng vọng màu chàm đang ở giữa đường về với bạn nhỏ."
+          }
+        },
+        {
+          "key": "c_far_back",
+          "t": 10,
+          "run_seconds": 2.2,
+          "say": {
+            "en": "A far wall makes the echo come back later.",
+            "vi": "Vách càng xa thì tiếng vọng càng về muộn."
+          },
+          "alt": {
+            "en": "In the bottom lane, the echo reaches the child. It came back much later than in the top lane.",
+            "vi": "Ở làn dưới, tiếng vọng về tới bạn nhỏ. Nó về muộn hơn nhiều so với ở làn trên."
+          }
+        }
+      ],
+      "predict": {
+        "question": {
+          "en": "Which wall's echo comes back first?",
+          "vi": "Tiếng vọng từ vách nào về trước?"
+        },
+        "options": [
+          {
+            "key": "guess_near",
+            "label": {
+              "en": "The near wall",
+              "vi": "Vách gần"
+            },
+            "image": {
+              "alt": {
+                "en": "A child standing close to a rock wall",
+                "vi": "Bạn nhỏ đứng gần một vách đá"
+              },
+              "brief": "[hình vẽ] Giấy cắt style E, thẻ vuông 1:1, chạng vạng tím: một bạn nhỏ đứng gần một vách đá nâu đất ở bên phải (khoảng cách ngắn), hai vòng cung giấy vàng hoe giữa bạn nhỏ và vách; không mũi tên, không chữ, không số.",
+              "asset": "e5697b41ce15b2709cfbd4a8a8f4c0ddd10857682a3e2a5bdedb430a1d5727fb"
+            },
+            "correct": true
+          },
+          {
+            "key": "guess_far",
+            "label": {
+              "en": "The far wall",
+              "vi": "Vách xa"
+            },
+            "image": {
+              "alt": {
+                "en": "A child standing far from a rock wall",
+                "vi": "Bạn nhỏ đứng xa một vách đá"
+              },
+              "brief": "[hình vẽ] Giấy cắt style E, thẻ vuông 1:1, cùng cảnh và cùng bạn nhỏ như `guess_near`: vách đá phai xanh vì ở xa, khoảng cách dài hơn hẳn giữa bạn nhỏ và vách, ba vòng cung vàng hoe thưa dần; không mũi tên, không chữ, không số.",
+              "asset": "a7a100af483cc4ff03cdc9d696a347f3b04bf9be8931619b76106b176cf6c1aa"
+            }
+          },
+          {
+            "key": "guess_same",
+            "label": {
+              "en": "Both together",
+              "vi": "Cả hai cùng lúc"
+            },
+            "image": {
+              "alt": {
+                "en": "Two echoes reaching two children at once",
+                "vi": "Hai tiếng vọng cùng tới hai bạn nhỏ một lúc"
+              },
+              "brief": "[hình vẽ] Giấy cắt style E, thẻ vuông 1:1, cùng cảnh: hai vách đá, một gần một xa, hai bạn nhỏ cùng đưa tay lên tai; hai vòng cung chàm chạm tai cùng lúc; không mũi tên, không chữ, không số.",
+              "asset": "671fbd3e417e1200330d51871e21f1062a87c59d6fb1543d6d9c38eed4b894bf"
+            }
+          }
+        ],
+        "explanation_correct": {
+          "en": "Yes! A far wall is a longer trip. Its echo comes back later.",
+          "vi": "Đúng rồi! Vách xa thì đường đi dài hơn. Nên tiếng vọng về muộn hơn."
+        },
+        "explanation_wrong": {
+          "en": "Not quite, and that is fine. Watch it again. A far wall is a longer trip. Its echo comes back later.",
+          "vi": "Chưa đúng, không sao. Mình xem lại nhé. Vách xa thì đường đi dài hơn. Nên tiếng vọng về muộn hơn."
+        }
+      }
+    },
+    {
+      "id": "448327d6-b407-4c21-8574-704dcd955d2f",
+      "key": "new_words",
+      "type": "word_list",
+      "version": 1,
+      "title": {
+        "en": "New words",
+        "vi": "Từ mới"
+      },
+      "term_keys": [
+        "wall",
+        "soak_up",
+        "fade"
+      ]
+    }
+  ],
+  "play": {
+    "id": "e2571d65-5740-49ff-9b61-79c816abda0c",
+    "key": "arrange",
+    "type": "arrange_board",
+    "version": 1,
+    "prompt": {
+      "en": "How does the wolf hear its own echo?",
+      "vi": "Con sói nghe được tiếng vọng của chính nó như thế nào?"
+    },
+    "layout": "row",
+    "slots": [
+      {
+        "key": "arrange_s1",
+        "answer": "arrange_throat"
+      },
+      {
+        "key": "arrange_s2",
+        "answer": "arrange_out"
+      },
+      {
+        "key": "arrange_s3",
+        "answer": "arrange_hit"
+      },
+      {
+        "key": "arrange_s4",
+        "answer": "arrange_bounce"
+      },
+      {
+        "key": "arrange_s5",
+        "answer": "arrange_back"
+      },
+      {
+        "key": "arrange_s6",
+        "answer": "arrange_hear"
+      }
+    ],
+    "cards": [
+      {
+        "key": "arrange_throat",
+        "label": {
+          "en": "A wolf's throat shakes",
+          "vi": "Cổ họng sói rung"
+        },
+        "image": {
+          "alt": {
+            "en": "A howling wolf, small rings by its throat",
+            "vi": "Con sói đang tru, vòng nhỏ quanh cổ họng"
+          },
+          "brief": "[hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1: con sói xám trên mỏm đá bên trái, ngửa cổ tru; hai vòng cung giấy mảnh sát quanh cổ họng; vách núi nâu đất bên phải, chưa có vòng nào gần vách. Không chữ, không mũi tên, không số."
+        }
+      },
+      {
+        "key": "arrange_back",
+        "label": {
+          "en": "It goes back, quieter",
+          "vi": "Tiếng đi về, nhỏ dần"
+        },
+        "image": {
+          "alt": {
+            "en": "Faint echo rings halfway back to the wolf",
+            "vi": "Vòng tiếng vọng mờ dần, đi được nửa đường về sói"
+          },
+          "brief": "[hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1, cùng cảnh: vài vòng cung chàm mảnh và nhạt dần ở khoảng giữa vách và sói, chưa chạm sói. Không chữ, không mũi tên, không số."
+        },
+        "feedback": {
+          "en": "The echo is on its way. Has it arrived yet?",
+          "vi": "Tiếng vọng đang trên đường về. Nó đã tới chưa?"
+        }
+      },
+      {
+        "key": "arrange_hit",
+        "label": {
+          "en": "It hits the cliff",
+          "vi": "Tiếng chạm vách núi"
+        },
+        "image": {
+          "alt": {
+            "en": "Big sound rings touching the cliff",
+            "vi": "Vòng âm thanh lớn chạm vào vách núi"
+          },
+          "brief": "[hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1, cùng cảnh: vòng cung vàng hoe lớn nhất chạm vào mặt vách núi bên phải; chưa có vòng chàm nào. Không chữ, không mũi tên, không số."
+        },
+        "feedback": {
+          "en": "The howl must reach something hard first. Where is it?",
+          "vi": "Tiếng tru phải chạm vật cứng trước. Vật đó ở đâu?"
+        }
+      },
+      {
+        "key": "arrange_hear",
+        "label": {
+          "en": "The wolf hears itself",
+          "vi": "Sói nghe tiếng mình"
+        },
+        "image": {
+          "alt": {
+            "en": "A faint echo ring reaching the wolf's ear",
+            "vi": "Vòng tiếng vọng nhạt chạm tới tai sói"
+          },
+          "brief": "[hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1, cùng cảnh: con sói đã ngậm miệng, tai dựng; một vòng cung chàm nhỏ, nhạt chạm tai sói. Không chữ, không mũi tên, không số."
+        },
+        "feedback": {
+          "en": "Is this the start of the trip, or the end?",
+          "vi": "Đây là lúc tiếng tru mới bắt đầu, hay lúc đã về?"
+        }
+      },
+      {
+        "key": "arrange_out",
+        "label": {
+          "en": "The howl spreads out",
+          "vi": "Tiếng tru lan ra"
+        },
+        "image": {
+          "alt": {
+            "en": "Sound rings spreading from the wolf toward the cliff",
+            "vi": "Vòng âm thanh lan từ sói về phía vách núi"
+          },
+          "brief": "[hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1, cùng cảnh: vòng cung vàng hoe to dần ở khoảng giữa sói và vách, chưa chạm vách. Không chữ, không mũi tên, không số."
+        },
+        "feedback": {
+          "en": "Right after the throat shakes, what moves out?",
+          "vi": "Ngay sau khi cổ họng rung, cái gì lan ra?"
+        }
+      },
+      {
+        "key": "arrange_bounce",
+        "label": {
+          "en": "It bounces back",
+          "vi": "Tiếng dội lại"
+        },
+        "image": {
+          "alt": {
+            "en": "Echo rings starting back from the cliff",
+            "vi": "Vòng tiếng vọng bắt đầu dội ra từ vách núi"
+          },
+          "brief": "[hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1, cùng cảnh: sát mặt vách núi có vài vòng cung chàm đầu tiên quay ngược về phía sói, còn rõ màu. Không chữ, không mũi tên, không số."
+        },
+        "feedback": {
+          "en": "The howl reached the cliff. What does hard rock do?",
+          "vi": "Tiếng tru đã chạm vách. Đá cứng làm gì với nó?"
+        }
+      }
+    ],
+    "fixed": [
+      "arrange_s1"
+    ],
+    "messages": {
+      "start": {
+        "en": "The wolf's throat is set. Build the whole trip.",
+        "vi": "Cổ họng sói đã đặt sẵn. Em ghép cả đường đi của tiếng tru."
+      },
+      "done": {
+        "en": "Great! The howl went out, bounced, and came back.",
+        "vi": "Tuyệt! Tiếng tru đi ra, dội lại, rồi quay về."
+      }
+    }
+  },
+  "quiz": [
+    {
+      "id": "471a6594-b40e-480f-9174-1ba928b9fdeb",
+      "key": "q1",
+      "format": "true_false",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "An echo is a sound that bounces back.",
+        "vi": "Tiếng vọng là âm thanh dội ngược lại."
+      },
+      "image": {
+        "alt": {
+          "en": "Tall rock cliffs on both sides of a valley",
+          "vi": "Vách đá cao dựng đứng hai bên thung lũng"
+        },
+        "brief": "Dùng lại hình `explore_cliffs`. Từ khoá tìm ảnh (EN): tall granite cliffs valley no people"
+      },
+      "hint": {
+        "en": "Remember the wolf and the cliff.",
+        "vi": "Em nhớ con sói và vách núi."
+      },
+      "explanation_correct": {
+        "en": "Yes! Hard walls bounce sound, so we hear it again.",
+        "vi": "Đúng rồi! Vách cứng hắt âm thanh lại, nên ta nghe thấy lần nữa."
+      },
+      "explanation_wrong": {
+        "en": "True. A hard wall bounces sound, so it comes back.",
+        "vi": "Câu này đúng. Vách cứng hắt âm thanh lại nên âm thanh quay về."
+      },
+      "answer": true,
+      "feedback_false": {
+        "en": "Think of the bat's clicks. What came back?",
+        "vi": "Em nghĩ tới tiếng lách cách của dơi. Cái gì quay về?"
+      }
+    },
+    {
+      "id": "1e5b9c17-6ccd-445e-bb7b-68fbcd0144a7",
+      "key": "q2",
+      "format": "fill_blank_bank",
+      "version": 2,
+      "dok": 1,
+      "prompt": {
+        "en": "Pick the missing word",
+        "vi": "Chọn từ còn thiếu"
+      },
+      "image": {
+        "alt": {
+          "en": "A bat flying at night with its mouth open",
+          "vi": "Con dơi bay trong đêm, miệng hé mở"
+        },
+        "brief": "Dùng lại hình `explore_bat` ở bài `am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh`. Từ khoá tìm ảnh (EN): bat flying at night mouth open echolocating"
+      },
+      "hint": {
+        "en": "Think of a sponge soaking up water.",
+        "vi": "Em nghĩ tới miếng bọt biển thấm nước."
+      },
+      "explanation_correct": {
+        "en": "Yes! Soft snow soaks up sound, so echoes fade.",
+        "vi": "Đúng rồi! Tuyết mềm hút âm thanh, nên tiếng vọng mất dần."
+      },
+      "explanation_wrong": {
+        "en": "Fade. Snow soaks up sound, so the echo gets weak.",
+        "vi": "Đáp án là mất dần. Tuyết hút bớt âm thanh nên tiếng vọng yếu đi."
+      },
+      "sentence": {
+        "en": "In a snowy forest, echoes quickly {1}.",
+        "vi": "Trong rừng tuyết, tiếng vọng nhanh chóng {1}."
+      },
+      "bank": [
+        {
+          "key": "q2_fade",
+          "label": {
+            "en": "fade",
+            "vi": "mất dần"
+          },
+          "image": {
+            "alt": {
+              "en": "Spruce trees covered in fresh snow",
+              "vi": "Rừng vân sam phủ tuyết mới"
+            },
+            "brief": "Dùng lại hình `explore_soft`. Từ khoá tìm ảnh (EN): Denali first snow spruce forest"
+          }
+        },
+        {
+          "key": "q2_bounce",
+          "label": {
+            "en": "bounce",
+            "vi": "dội lại"
+          },
+          "image": {
+            "alt": {
+              "en": "A rough, layered sandstone cliff by the sea",
+              "vi": "Vách đá cát nhiều lớp sần sùi bên bờ biển"
+            },
+            "brief": "Dùng lại hình `explore_everything` ở bài `anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu`. Từ khoá tìm ảnh (EN): layered sandstone sea cliff rough"
+          },
+          "feedback": {
+            "en": "Snow is soft. Hard rock bounces sound best.",
+            "vi": "Tuyết mềm. Đá cứng mới hắt âm thanh tốt nhất."
+          }
+        },
+        {
+          "key": "q2_grow",
+          "label": {
+            "en": "grow",
+            "vi": "lớn lên"
+          },
+          "image": {
+            "alt": {
+              "en": "Sunflowers growing tall in a field",
+              "vi": "Hướng dương cao mọc trên ruộng"
+            },
+            "brief": "Dùng lại hình `tray_sunflower` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): single sunflower plant growing field soil"
+          },
+          "feedback": {
+            "en": "Snow soaks up sound, so echoes do not grow.",
+            "vi": "Tuyết hút bớt âm thanh nên tiếng vọng không lớn lên."
+          }
+        }
+      ],
+      "answers": [
+        "q2_fade"
+      ]
+    },
+    {
+      "id": "417fbfc4-6bc6-4cd6-8a3d-692080477245",
+      "key": "q3",
+      "format": "multi_choice",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "Where would a wolf's howl make a strong echo?",
+        "vi": "Ở đâu tiếng tru của sói sẽ vọng lại rõ?"
+      },
+      "instruction": {
+        "en": "Pick all the right answers.",
+        "vi": "Chọn tất cả đáp án đúng"
+      },
+      "image": {
+        "alt": {
+          "en": "A tiny wolf howling in a wide, snowy valley",
+          "vi": "Con sói nhỏ xíu tru giữa thung lũng tuyết rộng"
+        },
+        "brief": "Dùng lại hình `explore_far` ở bài `am-thanh-quanh-ta/to-va-nho-gan-va-xa`. Từ khoá tìm ảnh (EN): howling wolf Blacktail Deer Plateau"
+      },
+      "hint": {
+        "en": "Think of where a ball would bounce back.",
+        "vi": "Em nghĩ xem quả bóng nảy lại ở đâu."
+      },
+      "explanation_correct": {
+        "en": "Yes! Both have hard rock walls, so sound bounces back.",
+        "vi": "Đúng rồi! Cả hai có vách đá cứng nên âm thanh dội lại."
+      },
+      "explanation_wrong": {
+        "en": "Canyon and cave. Hard walls bounce sound, so they echo.",
+        "vi": "Đáp án là hẻm núi và hang. Vách cứng hắt âm thanh nên vang tiếng vọng."
+      },
+      "options": [
+        {
+          "key": "q3_canyon",
+          "label": {
+            "en": "a deep canyon",
+            "vi": "hẻm núi sâu"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "A deep canyon with a green river far below",
+              "vi": "Hẻm núi sâu, dòng sông xanh tít dưới đáy"
+            },
+            "brief": "Dùng lại hình `explore_canyon` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): Grand Canyon Colorado River from rim NPS"
+          }
+        },
+        {
+          "key": "q3_field",
+          "label": {
+            "en": "a wide, flat field",
+            "vi": "cánh đồng phẳng rộng"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "A clear sky over a flat, grassy field",
+              "vi": "Bầu trời trong trên cánh đồng cỏ phẳng"
+            },
+            "brief": "Dùng lại hình `explore_sky` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): clear blue sky flat grassy field"
+          },
+          "feedback": {
+            "en": "A flat, open field has no walls to bounce sound.",
+            "vi": "Cánh đồng phẳng, trống trải không có vách để hắt âm thanh."
+          }
+        },
+        {
+          "key": "q3_cave",
+          "label": {
+            "en": "a big cave",
+            "vi": "hang lớn"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "A big rock cave with a beam of sunlight",
+              "vi": "Hang đá lớn có một cột nắng rọi vào"
+            },
+            "brief": "Dùng lại hình `explore_cave`. Từ khoá tìm ảnh (EN): Sentinel Cave sun beam lava tube"
+          }
+        },
+        {
+          "key": "q3_desert",
+          "label": {
+            "en": "an open desert",
+            "vi": "sa mạc trống trải"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "A dry desert with a few yellow flowers",
+              "vi": "Sa mạc khô có vài khóm hoa vàng"
+            },
+            "brief": "Dùng lại hình `explore_recall` ở bài `cay-song-the-nao/cay-thich-nghi-voi-noi-kho`. Từ khoá tìm ảnh (EN): dry desert few yellow flowers"
+          },
+          "feedback": {
+            "en": "The sound spreads out. There is no wall nearby.",
+            "vi": "Âm thanh toả ra khắp nơi. Gần đó không có vách nào."
+          }
+        }
+      ]
+    },
+    {
+      "id": "6ede9ee0-f6f9-422e-9f5c-640a4c757308",
+      "key": "q4",
+      "format": "order_sequence",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "Order these places from strongest echo to weakest.",
+        "vi": "Em xếp các nơi này từ tiếng vọng rõ nhất tới yếu nhất."
+      },
+      "image": {
+        "alt": {
+          "en": "A woodpecker clinging to a branch with lichen",
+          "vi": "Chim gõ kiến bám trên cành cây có địa y"
+        },
+        "brief": "Dùng lại hình `explore_wood` ở bài `am-thanh-quanh-ta/am-thanh-di-toi-tai`. Từ khoá tìm ảnh (EN): woodpecker clinging to branch lichen"
+      },
+      "hint": {
+        "en": "Think of a ball hitting hard things and soft things.",
+        "vi": "Em nghĩ tới quả bóng đập vào vật cứng và vật mềm."
+      },
+      "explanation_correct": {
+        "en": "Yes! Hard rock bounces most, and snow soaks up most.",
+        "vi": "Đúng rồi! Đá cứng hắt lại nhiều nhất, còn tuyết hút nhiều nhất."
+      },
+      "explanation_wrong": {
+        "en": "Rock bounces most, leaves soak some, snow soaks most.",
+        "vi": "Đá hắt lại nhiều nhất, lá hút bớt một phần, tuyết hút nhiều nhất."
+      },
+      "items": [
+        {
+          "key": "q4_snow",
+          "label": {
+            "en": "Snowy forest",
+            "vi": "Rừng tuyết"
+          },
+          "image": {
+            "alt": {
+              "en": "A forest of snowy trees in winter",
+              "vi": "Khu rừng cây phủ tuyết mùa đông"
+            },
+            "brief": "[ảnh] Rừng cây phủ tuyết mùa đông gần lối vào vườn quốc gia Denali (NPS, phạm vi công cộng), ảnh riêng: không dùng lại `explore_soft` vì thẻ từ `q2_fade` đã hiện ảnh đó trong cùng lượt Quiz. Không người, không chữ. Từ khoá tìm ảnh (EN): Denali entrance forest winter scene"
+          }
+        },
+        {
+          "key": "q4_rock",
+          "label": {
+            "en": "Bare rock wall",
+            "vi": "Vách đá trơ"
+          },
+          "image": {
+            "alt": {
+              "en": "A bare, smooth rock wall",
+              "vi": "Vách đá trơ, nhẵn"
+            },
+            "brief": "[ảnh] Vách đá trơ dựng đứng ở hẻm Santa Elena (Big Bend, phạm vi công cộng), cắt phần trên, bỏ xuồng và người; không người leo, không dây, không chữ khắc. Khác ảnh `explore_cliffs` (thung lũng hai vách). Từ khoá tìm ảnh (EN): bare smooth rock cliff face no vegetation"
+          }
+        },
+        {
+          "key": "q4_forest",
+          "label": {
+            "en": "Leafy forest",
+            "vi": "Rừng nhiều lá"
+          },
+          "image": {
+            "alt": {
+              "en": "Tall trees and dim light inside a rainforest",
+              "vi": "Cây cao và ánh sáng lờ mờ trong rừng mưa"
+            },
+            "brief": "Dùng lại hình `explore_forest` ở bài `anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang`. Từ khoá tìm ảnh (EN): dense rainforest interior dim light tall trunks"
+          }
+        }
+      ],
+      "answer": [
+        "q4_rock",
+        "q4_forest",
+        "q4_snow"
+      ]
+    },
+    {
+      "id": "1bdae233-4776-42d2-a8b2-51338af94196",
+      "key": "q5",
+      "format": "true_false",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "Fresh snow makes echoes stronger.",
+        "vi": "Tuyết mới rơi làm tiếng vọng mạnh hơn."
+      },
+      "image": {
+        "alt": {
+          "en": "A snowy mountain peak shining in the sun",
+          "vi": "Đỉnh núi tuyết sáng loá dưới nắng"
+        },
+        "brief": "Dùng lại hình `tray_snow` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien`. Từ khoá tìm ảnh (EN): snowy mountain peak bright sunshine blue sky"
+      },
+      "hint": {
+        "en": "Think of a sponge.",
+        "vi": "Em nghĩ tới miếng bọt biển."
+      },
+      "explanation_correct": {
+        "en": "Yes! Snow is soft, so it soaks up sound.",
+        "vi": "Đúng rồi! Tuyết mềm nên hút bớt âm thanh."
+      },
+      "explanation_wrong": {
+        "en": "It is false. Snow soaks up sound, so echoes fade.",
+        "vi": "Câu này sai. Tuyết hút âm thanh, nên tiếng vọng mất dần."
+      },
+      "answer": false,
+      "feedback_true": {
+        "en": "The rocks are hard. But what covers them now?",
+        "vi": "Đá thì cứng. Nhưng giờ thứ gì phủ lên đá?"
+      }
+    },
+    {
+      "id": "1e3c7461-9fa8-4ece-84dd-4af2ab1a91ef",
+      "key": "q6",
+      "format": "true_false",
+      "version": 1,
+      "dok": 3,
+      "prompt": {
+        "en": "Is Na right?",
+        "vi": "Na nói đúng không?"
+      },
+      "instruction": {
+        "en": "Challenge: check Na's idea",
+        "vi": "Thử thách: kiểm tra ý của Na"
+      },
+      "image": {
+        "alt": {
+          "en": "A grey wolf howling with its head up",
+          "vi": "Con sói xám ngửa cổ tru"
+        },
+        "brief": "Dùng lại hình `tray_wolf` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): grey wolf howling side view"
+      },
+      "hint": {
+        "en": "Whose howl was it in the first place?",
+        "vi": "Lúc đầu, tiếng tru ấy là của ai?"
+      },
+      "explanation_correct": {
+        "en": "An echo is your own sound bouncing back.",
+        "vi": "Tiếng vọng là âm thanh của chính em dội ngược lại."
+      },
+      "explanation_wrong": {
+        "en": "The wolf howled, so the cliff only bounced it back.",
+        "vi": "Sói đã tru, nên vách núi chỉ hắt tiếng tru lại."
+      },
+      "misconception_id": "f0713080-323e-4594-905e-233e101d8a98",
+      "answer": false,
+      "statement": {
+        "en": "The cliff sent back a howl. So cliffs make sounds.",
+        "vi": "Vách núi gửi lại một tiếng tru. Vậy vách núi tự tạo ra âm thanh."
+      },
+      "speaker": "na",
+      "labels": {
+        "true": {
+          "en": "Yes",
+          "vi": "Na đúng"
+        },
+        "false": {
+          "en": "No",
+          "vi": "Na chưa đúng"
+        }
+      },
+      "feedback_true": {
+        "en": "A cliff cannot shake alone, so it makes no sound.",
+        "vi": "Vách núi không tự rung được nên không tự phát ra tiếng."
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "1b794c72-4c2d-4c21-95e7-c3458828335c",
+      "key": "wall",
+      "term": {
+        "en": "wall",
+        "vi": "vách đá"
+      },
+      "example": {
+        "en": "Sound bounces off a hard rock wall.",
+        "vi": "Âm thanh dội lại từ vách đá cứng."
+      },
+      "image": {
+        "alt": {
+          "en": "Tall rock cliffs on both sides of a valley",
+          "vi": "Vách đá cao dựng đứng hai bên thung lũng"
+        },
+        "brief": "Dùng lại hình `explore_cliffs`. Từ khoá tìm ảnh (EN): tall granite cliffs valley no people"
+      },
+      "tier": "core"
+    },
+    {
+      "id": "0742410c-0ae1-4747-98d5-b6c0ad47f3de",
+      "key": "soak_up",
+      "term": {
+        "en": "soak up",
+        "vi": "hút, thấm (hút bớt)"
+      },
+      "example": {
+        "en": "Thick moss soaks up sound.",
+        "vi": "Lớp rêu dày hút bớt âm thanh."
+      },
+      "image": {
+        "alt": {
+          "en": "A soft green cushion of moss on a rock",
+          "vi": "Đệm rêu xanh mềm trên hòn đá"
+        },
+        "brief": "Dùng lại hình `explore_moss` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): soft green moss cushion on rock"
+      },
+      "tier": "core"
+    },
+    {
+      "id": "d42b6bd0-1e61-494b-b952-4c9aef117699",
+      "key": "fade",
+      "term": {
+        "en": "fade",
+        "vi": "mất dần, nhạt dần"
+      },
+      "example": {
+        "en": "The echo fades as it travels back.",
+        "vi": "Tiếng vọng nhỏ dần trên đường quay về."
+      },
+      "image": {
+        "alt": {
+          "en": "A wolf's howl bouncing back from a cliff",
+          "vi": "Tiếng tru của sói dội lại từ vách núi"
+        },
+        "brief": "Dùng lại hình `explore_own`. Từ khoá tìm ảnh (EN): paper cut wolf howl bouncing off cliff"
+      },
+      "tier": "core"
+    },
+    {
+      "id": "ea7a1b82-1db4-4aaf-b4a6-80100d70efbb",
+      "key": "howl",
+      "term": {
+        "en": "howl",
+        "vi": "tiếng tru; tru"
+      },
+      "example": {
+        "en": "The wolf's howl came back as an echo.",
+        "vi": "Tiếng tru của sói vọng lại thành tiếng vọng."
+      },
+      "image": {
+        "alt": {
+          "en": "A grey wolf howling with its head up",
+          "vi": "Con sói xám ngửa cổ tru"
+        },
+        "brief": "Dùng lại hình `tray_wolf` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): grey wolf howling side view"
+      },
+      "tier": "extra"
+    }
+  ],
+  "reward": {
+    "collectible": {
+      "id": "046f9e00-9902-4f7a-9055-f60c74e188dd",
+      "key": "singing_dunes_card",
+      "set": "nature_sounds",
+      "name": {
+        "en": "Singing dunes",
+        "vi": "Cồn cát biết hát"
+      },
+      "tag": {
+        "en": "A rare desert song",
+        "vi": "Tiếng hát hiếm có của sa mạc"
+      },
+      "image": {
+        "alt": {
+          "en": "Sand sliding down the steep side of a dune",
+          "vi": "Cát trượt xuống sườn dốc của cồn cát"
+        },
+        "brief": "[ảnh] Một cồn cát cao, sườn dốc, cát chảy thành vệt xuống từ đỉnh, nắng chiều, chụp ngang (ví dụ cồn cát Kelso, Mỹ, hay cồn cát ở Ma-rốc, Ô-man); không người, không xe, không dấu chân, không chữ. Thẻ vuông. Khác ảnh đồi cát `w2_desert` của bài 3. Từ khoá tìm ảnh (EN): sand avalanche on steep dune slip face Kelso dunes"
+      },
+      "fact": {
+        "en": "When sand slides down some dunes, they boom like drums.",
+        "vi": "Khi cát trượt xuống sườn vài cồn cát, cồn cát kêu ù ù như tiếng trống."
+      },
+      "rarity": "rare"
+    }
+  },
+  "min_app_version": "0.5.0"
+}

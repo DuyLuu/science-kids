@@ -202,7 +202,7 @@ describe("luật rules.json › scientist (mỗi mã bật bằng một chỗ s�
   });
 
   test("format_not_rendered: app 0.3.0 chưa vẽ ba block (build: lỗi; validate: cảnh báo)", () => {
-    assert.deepEqual(BLOCK_FIRST_APP_VERSION, { read_passage: "0.4.0", home_experiment: "0.4.0", open_response: "0.4.0" });
+    assert.deepEqual(BLOCK_FIRST_APP_VERSION, { read_passage: "0.4.0", home_experiment: "0.4.0", open_response: "0.4.0", motion_scene: "0.5.0" }); // SK-188: motion_scene
     const build = ageIssues([lessonJson], { minAppVersion: "0.3.0", mode: "build" }).filter((issue) => issue.code === "format_not_rendered");
     assert.deepEqual(build.map((issue) => `${issue.severity} ${issue.pointer}`), ["error /learn/0/type", "error /experiment/type", "error /open_response/type"]);
     const validate = ageIssues([lessonJson], { minAppVersion: "0.3.0" }).filter((issue) => issue.code === "format_not_rendered");

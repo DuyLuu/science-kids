@@ -67,7 +67,7 @@ import Testing
     /// by name.
     @Test(.enabled(if: TestPack.builtPack != nil)) func builtPackEveryLessonDecodes() async throws {
         let root = try #require(TestPack.builtPack)
-        let opened = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.4.0")
+        let opened = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: MarketingVersion.current)
         #expect(opened.rejected.isEmpty, "\(opened.rejected)")
         let decoder = ContentDecoder()
         var decoded = 0
@@ -131,7 +131,7 @@ import Testing
     /// none is left on the old `build_tray`. 97 lessons at least (a floor, the pack grows).
     @Test(.enabled(if: TestPack.builtPack != nil)) func builtPackDiscovererHasNoBuildTray() async throws {
         let root = try #require(TestPack.builtPack)
-        let opened = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.4.0")
+        let opened = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: MarketingVersion.current)
         var shown = 0
         var trays: [String] = []
         var playTypes: [String: Int] = [:]
@@ -159,7 +159,7 @@ import Testing
         // E4 30/11: the pack `68a72d33ba4c` needs app 0.3.0 (SK-080 `arrange_board`). SK-101: the pack
         // `2159434a3473` is built with `--min-app-version 0.4.0` (Scientist blocks), the app's version;
         // lượt 6 pack `3d5e5f925b61` (SK-102 Scientist #1, SK-095 Discoverer #11) the same.
-        let pack = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.4.0")
+        let pack = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: MarketingVersion.current)
         #expect(pack.rejected.isEmpty, "\(pack.rejected)")
         let topic = try #require(pack.library.topic(id: sample.topicID))
         #expect(topic.topic.title.vi == sample.topicTitleVI)

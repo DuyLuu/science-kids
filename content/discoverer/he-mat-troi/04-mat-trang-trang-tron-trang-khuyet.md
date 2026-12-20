@@ -22,7 +22,7 @@ vi: Em giải thích được vì sao trăng lúc tròn, lúc khuyết.
 > G1–G5: tên bài, Mục tiêu, ý chính chỉ nói về Mặt Trăng. Ví dụ Trung thu ở Việt Nam đứng cạnh ví dụ ngắm trăng tròn mùa thu ở Hàn Quốc, Nhật Bản; không dùng chữ "rằm", không lịch âm (G2).
 > Kế thừa: ô Học đầu nhắc lại Explorer #10 bài 4 (trăng có hôm tròn, có hôm khuyết, có hôm thấy ban ngày), một câu, rồi đào sâu.
 > Không dạy: lịch âm, ngày rằm; tên đủ tám pha (chỉ trăng non, trăng lưỡi liềm, trăng bán nguyệt, trăng tròn; SK-144: không còn thẻ "trăng gần tròn" ở câu q4); hố trên trăng, đá Mặt Trăng (SK-144: bỏ ô "Đá Mặt Trăng", "hố va chạm" do bài 07 dạy, `cho-duy.md` 13b); thuỷ triều; trọng lực; "phản chiếu" như một khái niệm (bài này nói "ánh Mặt Trời chiếu vào"); vì sao ta luôn thấy một mặt của trăng; tên người, tên chương trình bay.
-> "Bóng" chỉ là từ đời thường, ở câu q6 (SK-065 luật chung bốn, Quyết định 8); không dạy bóng hình thành thế nào, không làm từ vựng.
+> "Bóng" chỉ là từ đời thường, ở câu q6 (SK-065 luật chung bốn, Quyết định 8); không dạy bóng hình thành thế nào, không làm từ vựng. SK-188 (20/12): chữ "bóng" nay còn ở giải thích q5 ("thường không vào bóng Trái Đất") và ở cảnh động (lựa chọn đoán "bóng Trái Đất che trăng", lời giải thích khi đoán chưa đúng); vẫn là từ đời thường, không dạy bóng hình thành thế nào.
 
 ## Ý chính
 1.en: The Moon is not a lamp. Sunlight makes it shine.
@@ -240,6 +240,329 @@ examples.3.vi: ta thấy trọn nửa sáng, đó là trăng tròn
 > [CẦN KIỂM] Ở vị trí trăng tròn, trăng thường đi hơi cao hoặc hơi thấp hơn bóng Trái Đất (quỹ đạo trăng lệch một chút), nên không tháng nào cũng có nguyệt thực; bài tám nói "hiếm". Chữ cho trẻ không nói "nghiêng".
 
 > SK-144: bỏ ô thứ năm `explore_moon_rock` "Đá Mặt Trăng" (bản mẫu 2.2, Duy gật 07/12, `cho-duy.md` 13b). Lý do: ô mở bốn ý rời nhau không trả lời câu hỏi trục (K2, K5, K15) và kéo hai thuật ngữ (crater, Moon rock; K14). Ý "đá từ vũ trụ tạo hố" do bài 07 dạy. Ảnh `explore_moon_rock` bỏ (→ designer).
+
+### scene
+id: 3568827c-c86e-4a82-b7eb-c648560aa202
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_moon_orbit
+title.en: The Moon in one trip
+title.vi: Mặt Trăng trong một vòng
+frame.width: 360
+frame.height: 300
+axis.unit: day
+axis.min: 0
+axis.max: 29.5
+axis.label.en: One trip, about a month
+axis.label.vi: Một vòng, khoảng một tháng
+predict.question.en: Why does the Moon change shape?
+predict.question.vi: Vì sao trăng đổi hình?
+predict.explanation_correct.en: Yes! The Sun always lights half of the Moon. We see more or less of that half.
+predict.explanation_correct.vi: Đúng rồi! Mặt Trời luôn chiếu sáng một nửa Mặt Trăng. Ta thấy nửa sáng đó lúc nhiều, lúc ít.
+predict.explanation_wrong.en: Not quite, and that is fine. Watch it again. A shadow or a cloud is not the reason. We see more or less of the lit half.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Mình xem lại nhé. Không phải bóng hay mây đâu. Ta thấy nửa sáng của trăng lúc nhiều, lúc ít.
+> SK-188 (content-editor, 20/12, nháp AI): cảnh động đầu tiên của bài, **một trang trong Học đứng sau ô Quanh Trái Đất** (Quyết định 8 của ticket), trước ô Phần sáng ta thấy. Hình theo `design/illustrations/motion-scene/moon/spec.json`: bên trái sơ đồ nhìn từ trên (nắng từ trái), bên phải "Bé nhìn lên trời thấy"; phần sáng bên phải tính từ góc lệch. Không bóng Trái Đất ở đâu trong hình.
+> Luật bài giữ trong cảnh: không "âm lịch", không "rằm", **không số ngày** (trục chỉ có nhãn "Một vòng, khoảng một tháng", số chỉ là nội bộ); chỉ bốn tên pha bài đã dạy (trăng non, trăng lưỡi liềm, trăng bán nguyệt, trăng tròn); pha khuyết dần dùng lại "bán nguyệt". Pha do ta thấy nhiều hay ít phần được Mặt Trời chiếu sáng, không do bóng Trái Đất (lỗi này là quan niệm sai của q6). Không dạy "trăng quay quanh mình", "thuỷ triều", "trọng lực".
+> Câu đoán không tính điểm. Ba lựa chọn: một ý đúng (ý chính ba) và hai ý bé có thể nghĩ thật (bóng Trái Đất che; mây che). Lời giải thích có hai bản vì app hiện đúng một bản sau mốc cuối: bản đúng nhắc lại ý chính ba; bản chưa đúng mở bằng "Chưa đúng, không sao. Mình xem lại nhé", gạt cả hai ý sai bằng một câu ("bóng hay mây") rồi nhắc ý đúng. Bé xem lại được bằng nút ◀ và thanh kéo.
+> Lời đọc: mỗi mốc một ý, câu EN ≤ 10 từ, ≤ 60 ký tự; đi từ "không thấy" tới "thấy ít", "nhiều hơn", "trọn", rồi khuyết dần (khớp ý chính ba và vòng ở màn Chơi). Mốc cuối chỉ nói hết một vòng, không nói số ngày. K14: không thuật ngữ mới (trăng non, trăng lưỡi liềm, trăng bán nguyệt, trăng tròn đều có ở Từ mới hoặc đã dạy).
+> [CẦN KIỂM] Ở hình nhìn từ trên (trăng đi ngược chiều kim đồng hồ, Mặt Trời bên trái), phần sáng của trăng trên trời hiện bên phải khi trăng đang tròn dần, bên trái khi đang khuyết dần (nhìn từ nửa phía bắc Trái Đất); khớp ghi chú ở màn Chơi.
+
+#### predict guess_shadow
+label.en: Earth's shadow covers it
+label.vi: Bóng Trái Đất che trăng
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1: Trái Đất tròn nhỏ ở bên trái (nửa trái sáng, nửa phải chàm), một dải bóng chàm sẫm thuôn dần kéo từ Trái Đất sang phải phủ lên Mặt Trăng ở bên phải; không mũi tên, không chữ, không số. Cùng nét với hình lựa chọn của designer trong artboard `Discoverer-Scene`.
+image.alt.en: Earth's dark shadow falling on the Moon
+image.alt.vi: Bóng tối của Trái Đất phủ lên Mặt Trăng
+
+#### predict guess_lit
+label.en: We see more or less of its lit half
+label.vi: Ta thấy nửa sáng lúc nhiều, lúc ít
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1: một Mặt Trăng tròn chia hai nửa, nửa phải sáng (giấy sáng) và nửa trái chàm sẫm; một phần của nửa sáng được tô nổi hơn để gợi "thấy một phần"; không mũi tên, không chữ, không số.
+image.alt.en: A Moon with a bright half and a dark half
+image.alt.vi: Mặt Trăng có một nửa sáng và một nửa tối
+correct: true
+
+#### predict guess_cloud
+label.en: Clouds hide part of it
+label.vi: Mây che mất một phần trăng
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1: một Mặt Trăng tròn sáng trên nền trời đêm chàm, một dải mây giấy xám che ngang phần dưới của trăng; không mũi tên, không chữ, không số.
+image.alt.en: A cloud hiding part of the Moon
+image.alt.vi: Đám mây che một phần Mặt Trăng
+
+#### layer bg_panels
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung 360 × 300, nền trong suốt ngoài hai tờ giấy nền cạnh nhau: bên trái tờ sơ đồ nhìn từ trên xuống (chàm sẫm, vài sao bốn cánh), bên phải tờ trời đêm của bé; không chữ, không số, không mũi tên.
+image.alt.en: Two panels: a view from above and the night sky
+image.alt.vi: Hai tờ nền: hình nhìn từ trên xuống và bầu trời đêm
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer sun_arc
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: Mặt Trời là một cung vàng hoè lớn ở mép trái tờ sơ đồ, không vẽ mặt, tia nắng song song đi sang phải, không mũi tên.
+image.alt.en: Sunlight coming from the left
+image.alt.vi: Ánh nắng chiếu từ bên trái tới
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer orbit_band
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: dải đường đi của Mặt Trăng, mảnh, màu kem nhạt, khép kín, hơi lệch (không tròn đều); không mũi tên, không chữ.
+image.alt.en: The path of the Moon around Earth
+image.alt.vi: Đường đi của Mặt Trăng quanh Trái Đất
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer earth_top
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: Trái Đất nhìn từ trên xuống, tâm ở (118, 150), bán kính 20 u, biển xanh, vài mảng đất xanh lá méo không giống châu lục nào, nửa trái (quay về Mặt Trời) sáng, nửa phải chàm sẫm; không chữ.
+image.alt.en: Earth seen from above
+image.alt.vi: Trái Đất nhìn từ trên xuống
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer marker_dot
+image.brief: [hình vẽ] Giấy cắt style E, hình nhỏ 12 × 12 u, nền trong suốt: một chấm vàng hoè tròn, bóng giấy nhẹ, không viền.
+image.alt.en: A small yellow dot facing the Moon
+image.alt.vi: Chấm vàng nhỏ quay về phía Mặt Trăng
+x: 99.1
+y: 151.96
+w: 12
+h: 12
+
+#### layer moon_top
+image.brief: [hình vẽ] Giấy cắt style E, hình nhỏ 28 × 28 u, nền trong suốt: Mặt Trăng nhìn từ trên xuống, bán kính 10 u, nửa trái giấy sáng (luôn quay về Mặt Trời), nửa phải chàm sẫm; chỉ dịch chuyển, không xoay.
+image.alt.en: The Moon seen from above
+image.alt.vi: Mặt Trăng nhìn từ trên xuống
+x: 60
+y: 156
+w: 28
+h: 28
+
+#### layer hills_sky
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: hai dải đồi chàm ở chân tờ trời đêm bên phải; không nhà, không người, không chữ.
+image.alt.en: Dark hills under the night sky
+image.alt.vi: Hai dải đồi tối dưới bầu trời đêm
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer kid_back
+image.brief: [hình vẽ] Giấy cắt style E, hình nhỏ 36 × 52 u, nền trong suốt: một bạn nhỏ nhìn từ phía sau lưng, ngẩng đầu nhìn lên, áo đỏ son, đứng trên đồi; không vẽ mặt.
+image.alt.en: A child looking up at the sky
+image.alt.vi: Bạn nhỏ ngẩng đầu nhìn lên trời
+x: 278
+y: 262
+w: 36
+h: 52
+
+#### layer moon_lit
+shape: lit_disc
+color: giay
+dark_color: cham_deep
+x: 278
+y: 104
+w: 96
+h: 96
+angle: 0
+
+#### layer moon_sky_marks
+image.brief: [hình vẽ] Giấy cắt style E, hình 108 × 108 u, nền trong suốt: vài mảng sẫm nhạt trên mặt trăng (độ mờ 55%), cùng tâm với đĩa trăng, chỉ để trăng không phẳng; không hố to, không mặt người.
+image.alt.en: Faint dark patches on the Moon
+image.alt.vi: Vài mảng sẫm nhạt trên mặt trăng
+x: 278
+y: 104
+w: 108
+h: 108
+
+#### layer lbl_above
+kind: label
+label.en: From above
+label.vi: Nhìn từ trên
+x: 14
+y: 24
+anchor: leading
+tone: light
+
+#### layer lbl_we_see
+kind: label
+label.en: We see
+label.vi: Bé thấy
+x: 210
+y: 24
+anchor: leading
+tone: light
+
+#### track moon_lit_angle
+layer: moon_lit
+prop: angle
+kf.1: 0 | 0
+kf.2: 29.5 | 360
+
+#### track moon_top_x
+layer: moon_top
+prop: x
+kf.1: 0 | 60
+kf.2: 1.28 | 62.15
+kf.3: 2.57 | 68.44
+kf.4: 3.85 | 78.41
+kf.5: 5.13 | 91.32
+kf.6: 6.41 | 106.2
+kf.7: 7.7 | 121.96
+kf.8: 8.98 | 137.42
+kf.9: 10.26 | 151.45
+kf.10: 11.54 | 162.99
+kf.11: 12.83 | 171.2
+kf.12: 14.11 | 175.46
+kf.13: 15.39 | 175.46
+kf.14: 16.67 | 171.2
+kf.15: 17.96 | 162.99
+kf.16: 19.24 | 151.45
+kf.17: 20.52 | 137.42
+kf.18: 21.8 | 121.96
+kf.19: 23.09 | 106.2
+kf.20: 24.37 | 91.32
+kf.21: 25.65 | 78.41
+kf.22: 26.93 | 68.44
+kf.23: 28.22 | 62.15
+kf.24: 29.5 | 60
+
+#### track moon_top_y
+layer: moon_top
+prop: y
+kf.1: 0 | 156
+kf.2: 1.28 | 171.43
+kf.3: 2.57 | 185.26
+kf.4: 3.85 | 196.48
+kf.5: 5.13 | 204.26
+kf.6: 6.41 | 208.01
+kf.7: 7.7 | 207.46
+kf.8: 8.98 | 202.64
+kf.9: 10.26 | 193.92
+kf.10: 11.54 | 181.95
+kf.11: 12.83 | 167.6
+kf.12: 14.11 | 151.95
+kf.13: 15.39 | 136.16
+kf.14: 16.67 | 121.39
+kf.15: 17.96 | 108.74
+kf.16: 19.24 | 99.16
+kf.17: 20.52 | 93.34
+kf.18: 21.8 | 91.73
+kf.19: 23.09 | 94.43
+kf.20: 24.37 | 101.26
+kf.21: 25.65 | 111.71
+kf.22: 26.93 | 124.99
+kf.23: 28.22 | 140.13
+kf.24: 29.5 | 156
+
+#### track marker_dot_x
+layer: marker_dot
+prop: x
+kf.1: 0 | 99.1
+kf.2: 1.28 | 100.26
+kf.3: 2.57 | 102.52
+kf.4: 3.85 | 105.68
+kf.5: 5.13 | 109.62
+kf.6: 6.41 | 114.21
+kf.7: 7.7 | 119.31
+kf.8: 8.98 | 124.58
+kf.9: 10.26 | 129.51
+kf.10: 11.54 | 133.49
+kf.11: 12.83 | 136.04
+kf.12: 14.11 | 136.99
+kf.13: 15.39 | 136.47
+kf.14: 16.67 | 134.73
+kf.15: 17.96 | 132
+kf.16: 19.24 | 128.44
+kf.17: 20.52 | 124.16
+kf.18: 21.8 | 119.29
+kf.19: 23.09 | 114.05
+kf.20: 24.37 | 108.88
+kf.21: 25.65 | 104.34
+kf.22: 26.93 | 101.04
+kf.23: 28.22 | 99.29
+kf.24: 29.5 | 99.1
+
+#### track marker_dot_y
+layer: marker_dot
+prop: y
+kf.1: 0 | 151.96
+kf.2: 1.28 | 156.81
+kf.3: 2.57 | 161.02
+kf.4: 3.85 | 164.47
+kf.5: 5.13 | 167.05
+kf.6: 6.41 | 168.62
+kf.7: 7.7 | 168.96
+kf.8: 8.98 | 167.83
+kf.9: 10.26 | 165.12
+kf.10: 11.54 | 161
+kf.11: 12.83 | 155.97
+kf.12: 14.11 | 150.65
+kf.13: 15.39 | 145.55
+kf.14: 16.67 | 141
+kf.15: 17.96 | 137.16
+kf.16: 19.24 | 134.13
+kf.17: 20.52 | 132.03
+kf.18: 21.8 | 131.04
+kf.19: 23.09 | 131.41
+kf.20: 24.37 | 133.33
+kf.21: 25.65 | 136.79
+kf.22: 26.93 | 141.44
+kf.23: 28.22 | 146.69
+kf.24: 29.5 | 151.96
+
+#### cue c_new
+t: 0
+say.en: New Moon. Its lit half faces away from us.
+say.vi: Trăng non. Nửa sáng của trăng quay đi, ta không thấy.
+alt.en: The Moon is between Earth and the Sun, left of Earth. In the sky view, we see only a dark disc.
+alt.vi: Mặt Trăng ở giữa Trái Đất và Mặt Trời, bên trái Trái Đất. Trên bầu trời, bé chỉ thấy một đĩa tối.
+
+#### cue c_crescent
+t: 4.51
+run_seconds: 3
+say.en: Crescent Moon. A thin part of the lit half shows.
+say.vi: Trăng lưỡi liềm. Ta thấy một phần mảnh của nửa sáng.
+alt.en: The Moon is a little below Earth. In the sky, a thin bright curve shows on the right.
+alt.vi: Mặt Trăng hơi lệch xuống dưới Trái Đất. Trên bầu trời, một sợi sáng mảnh hiện bên phải.
+
+#### cue c_half
+t: 7.38
+run_seconds: 2
+say.en: Half Moon. Now we see more of the lit half.
+say.vi: Trăng bán nguyệt. Ta thấy thêm nhiều phần của nửa sáng.
+alt.en: The Moon is right below Earth. In the sky, the right half of the Moon shines.
+alt.vi: Mặt Trăng ở ngay dưới Trái Đất. Trên bầu trời, nửa vầng trăng bên phải sáng.
+
+#### cue c_full
+t: 14.75
+run_seconds: 4
+say.en: Full Moon. We see all of the lit half.
+say.vi: Trăng tròn. Ta thấy trọn nửa sáng của trăng.
+alt.en: The Moon is right of Earth, a little higher, far from the Sun. In the sky, the whole Moon shines.
+alt.vi: Mặt Trăng ở bên phải Trái Đất, hơi cao hơn, xa Mặt Trời nhất. Trên bầu trời, cả vầng trăng sáng.
+
+#### cue c_half_waning
+t: 22.13
+run_seconds: 4
+say.en: Half Moon again. Less of the lit half shows.
+say.vi: Lại là trăng bán nguyệt. Phần sáng ta thấy ít dần.
+alt.en: The Moon is above Earth. In the sky, the left half of the Moon shines.
+alt.vi: Mặt Trăng ở phía trên Trái Đất. Trên bầu trời, nửa vầng trăng bên trái sáng.
+
+#### cue c_new_again
+t: 29.5
+run_seconds: 4
+say.en: Back to the start. One trip takes about a month.
+say.vi: Trăng về chỗ cũ. Một vòng mất khoảng một tháng.
+alt.en: The Moon is back between Earth and the Sun. The sky view is a dark disc again.
+alt.vi: Mặt Trăng về lại giữa Trái Đất và Mặt Trời. Trên bầu trời lại chỉ có một đĩa tối.
 
 ### new_words
 id: aef75fce-5387-4d31-a649-775986d338e3
@@ -529,8 +852,9 @@ image.alt.en: Earth with an empty path around it
 image.alt.vi: Trái Đất với đường đi trống quanh nó
 hint.en: Think of walking around a ball lit by a lamp.
 hint.vi: Em nghĩ tới việc đi vòng quanh quả bóng được đèn chiếu sáng nhé.
-explanation_correct.en: Earth is between the Sun and the Moon. So we look straight at its lit side.
-explanation_correct.vi: Trái Đất ở giữa Mặt Trời và Mặt Trăng. Nên ta nhìn thẳng vào phía được chiếu sáng của trăng.
+explanation_correct.en: Earth is between the Sun and the Moon. So we look straight at its lit side. The Moon's path is a little off. It usually misses Earth's shadow.
+explanation_correct.vi: Trái Đất ở giữa Mặt Trời và Mặt Trăng. Nên ta nhìn thẳng vào phía được chiếu sáng của trăng. Mặt Trăng đi hơi lệch. Nên thường không vào bóng Trái Đất.
+> SK-188 (content-editor, 20/12): thêm câu thứ ba "đi hơi lệch, nên thường không vào bóng Trái Đất" (bản rà 20/12 mục 4, `04:532`): trước đây bé nghe "Trái Đất ở giữa" mà không nghe vì sao trăng tròn không bị bóng Trái Đất phủ, nên mâu thuẫn ngầm với q6 và bài 08. Khớp cảnh (quỹ đạo vẽ hơi lệch, trăng tròn đi hơi cao) và `explore_phases` [CẦN KIỂM] bên trên. Chỉ nói "hơi lệch", không nói "nghiêng", không nói vì sao có nguyệt thực hiếm (bài 08 chỉ nói "không phải tháng nào cũng có"; câu này là lý do ngắn cho đúng điều đó, xem Thảo luận ở ticket SK-188). "Bóng" vẫn là từ đời thường (đã ở q6).
 explanation_wrong.en: The answer is the far side of Earth. Then the Moon's lit side faces us.
 explanation_wrong.vi: Đáp án là phía bên kia Trái Đất. Lúc đó phía sáng của trăng quay về phía ta.
 > DOK 2: đọc sơ đồ ô Quanh Trái Đất (bản cuối, rõ nhất, là trăng tròn ở phía bên kia) và ghép với ví dụ bốn ô Phần sáng ta thấy. Ba lựa chọn là ba hình giấy cắt cùng khung hình câu hỏi, mỗi hình có đúng một Mặt Trăng (nửa trái sáng), dựng từ bản bốn vị trí của designer (bản dành cho ô nhỏ, thẻ 5:2); cả ba vị trí đều có trên sơ đồ `explore_moon_orbit`, nên đáp án không là hình duy nhất bé đã thấy. Gợi ý trỏ sơ đồ (bằng chứng), không trỏ ví dụ của ô.

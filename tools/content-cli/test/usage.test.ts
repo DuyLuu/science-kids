@@ -36,6 +36,11 @@ describe("image_small, image_reused (SK-069)", () => {
     assert.match(usageWarningText("01-x", warnings[0]!), /\[image_small\] cảnh báo: bài 01-x · hình q1\.q1_a: ảnh 599×449/);
   });
 
+  test("image_small: lớp motion_scene (/learn/N/layers/J/image) được miễn, lựa chọn câu đoán thì không (SK-188)", () => {
+    const warnings = run([at("learn.scene.marker_dot", "/learn/3/layers/0/image", "m", 48), at("learn.scene.guess_a", "/learn/3/predict/options/0/image", "n", 48)]);
+    assert.deepEqual(warnings.map((w) => [w.code, w.key]), [["image_small", "learn.scene.guess_a"]]);
+  });
+
   test("twice_in_run: một ảnh ở w3 và q6, cả hai là true_false (ca giả lập của tiêu chí)", () => {
     const warnings = run([at("w3", "/warmup/2/image", "c"), at("q6", "/quiz/5/image", "c")]);
     assert.deepEqual(warnings.map((w) => (w.code === "image_reused" ? [w.reason, w.places.map((p) => p.key)] : w.code)), [["twice_in_run", ["w3", "q6"]]]);

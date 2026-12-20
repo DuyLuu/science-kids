@@ -20,7 +20,7 @@ en: I can describe solar and lunar eclipses.
 vi: Em mô tả được nhật thực và nguyệt thực.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-065 mục B, bài 8, ngày 23/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` theo thứ tự `_topic.md`, bài 1 … bài 8 (Khởi động trỏ bài 7, 1, 3).
 > Bài ôn (`review`) ghép Mặt Trời, Trái Đất, Mặt Trăng của bài 1 tới 4 (SK-065 Quyết định 14): Khởi động ôn bài 7, bài 1 (hỏi lại câu "Em nghĩ sao?"), bài 3; câu q5 ôn bài 4 (trăng tròn); ô Học đầu nhắc lại bài 3, 4.
-> Không dạy: vì sao không tháng nào cũng có nhật thực, nguyệt thực (chỉ nói "không phải tháng nào cũng có"); tính ngày nhật thực; bóng hình thành thế nào (Discoverer #12 bài 5); truyện dân gian, điềm báo (SK-065 mục B bài 8, luật 5). "Bóng" là từ đời thường (luật chung 4, Quyết định 8): từ `shadow` là từ `extra`, không phải `core`.
+> Không dạy: vì sao không tháng nào cũng có nhật thực, nguyệt thực (chỉ nói "không phải tháng nào cũng có"; bài này chỉ nhắc "đi hơi lệch" giống bài 4 q5, không giải thích sâu hơn); tính ngày nhật thực; bóng hình thành thế nào (Discoverer #12 bài 5); truyện dân gian, điềm báo (SK-065 mục B bài 8, luật 5). "Bóng" là từ đời thường (luật chung 4, Quyết định 8): từ `shadow` là từ `extra`, không phải `core`.
 > An toàn chỉ ở ô "Cùng người lớn" (nhóm cuối của khối `explore`); không câu Khởi động, Quiz nào hỏi về an toàn (SK-065 mục D, Quyết định 9).
 
 ## Ý chính

@@ -1,0 +1,1870 @@
+{
+  "kind": "lesson",
+  "schema_version": 1,
+  "id": "00000000-0000-4000-8000-000000018801",
+  "topic_id": "00000000-0000-4000-8000-0000000188b1",
+  "slug": "fixture-discoverer-scene-moon",
+  "order": 1,
+  "stage": "core",
+  "title": {
+    "en": "The Moon: full and crescent",
+    "vi": "Mặt Trăng: trăng tròn, trăng khuyết"
+  },
+  "objective": {
+    "en": "I can explain why the Moon changes shape.",
+    "vi": "Em giải thích được vì sao trăng lúc tròn, lúc khuyết."
+  },
+  "key_points": [
+    {
+      "en": "The Moon is not a lamp. Sunlight makes it shine.",
+      "vi": "Mặt Trăng không phải cái đèn. Ánh Mặt Trời làm trăng sáng lên."
+    },
+    {
+      "en": "The Moon goes around Earth in about a month.",
+      "vi": "Mặt Trăng đi một vòng quanh Trái Đất mất khoảng một tháng."
+    },
+    {
+      "en": "Half of the Moon is always lit. We see more or less of that half.",
+      "vi": "Lúc nào Mặt Trăng cũng có một nửa được chiếu sáng. Ta thấy nửa sáng đó lúc nhiều, lúc ít."
+    }
+  ],
+  "est_minutes": 8,
+  "sensitive": false,
+  "archived": false,
+  "ai_draft": true,
+  "warmup": [
+    {
+      "id": "884b2627-0432-4974-ab3f-a54171be859c",
+      "key": "w1",
+      "format": "single_choice",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "Which star is nearest to Earth?",
+        "vi": "Ngôi sao nào gần Trái Đất nhất?"
+      },
+      "image": {
+        "alt": {
+          "en": "Hills under a dark blue sky",
+          "vi": "Đồi dưới bầu trời xanh thẫm"
+        },
+        "brief": "Dùng lại hình `q3_night` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): night falls hills first stars dusk"
+      },
+      "hint": {
+        "en": "The nearest star looks the biggest and brightest.",
+        "vi": "Ngôi sao gần nhất trông to và sáng nhất."
+      },
+      "explanation_correct": {
+        "en": "Our nearest star, the Sun, also lights the Moon.",
+        "vi": "Ngôi sao gần ta nhất là Mặt Trời, cũng là thứ làm trăng sáng."
+      },
+      "explanation_wrong": {
+        "en": "The Sun is the star nearest to Earth.",
+        "vi": "Mặt Trời là ngôi sao gần Trái Đất nhất."
+      },
+      "recall_from": {
+        "kind": "lesson",
+        "lesson_id": "a9b9be2b-275d-4274-a01f-0d520252d839"
+      },
+      "options": [
+        {
+          "key": "w1_moon",
+          "label": {
+            "en": "the Moon",
+            "vi": "Mặt Trăng"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "A bright full Moon in a black sky",
+              "vi": "Trăng tròn sáng trên nền trời đen"
+            },
+            "brief": "Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA"
+          },
+          "feedback": {
+            "en": "The Moon is not a star; it is rock.",
+            "vi": "Mặt Trăng không phải sao, Mặt Trăng là đá."
+          }
+        },
+        {
+          "key": "w1_sun",
+          "label": {
+            "en": "the Sun",
+            "vi": "Mặt Trời"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "The bright sun in the sky",
+              "vi": "Mặt Trời chói sáng trên trời"
+            },
+            "brief": "Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky"
+          }
+        },
+        {
+          "key": "w1_night_star",
+          "label": {
+            "en": "a star at night",
+            "vi": "ngôi sao ban đêm"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "Countless stars above dark hills",
+              "vi": "Vô số ngôi sao trên dãy đồi tối"
+            },
+            "brief": "Dùng lại hình `explore_far_suns` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): starry night sky hills"
+          },
+          "feedback": {
+            "en": "Night stars are much farther than the Sun.",
+            "vi": "Sao ban đêm ở xa hơn Mặt Trời rất nhiều."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2e1c6641-4cb7-4f93-a88f-94ceeaa81d48",
+      "key": "w2",
+      "format": "true_false",
+      "version": 2,
+      "dok": 1,
+      "prompt": {
+        "en": "One trip around the Sun takes Earth a whole year.",
+        "vi": "Trái Đất đi trọn một vòng quanh Mặt Trời mất cả một năm."
+      },
+      "image": {
+        "alt": {
+          "en": "Earth at four places on a path around the Sun",
+          "vi": "Trái Đất ở bốn chỗ trên đường đi quanh Mặt Trời"
+        },
+        "brief": "Dùng lại hình `explore_orbit` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`."
+      },
+      "hint": {
+        "en": "Think of how often your birthday comes.",
+        "vi": "Em nghĩ xem bao lâu thì tới sinh nhật em nhé."
+      },
+      "explanation_correct": {
+        "en": "A trip all the way round takes Earth a year. The Moon goes round Earth, too.",
+        "vi": "Đi trọn một vòng quanh Mặt Trời, Trái Đất mất một năm. Mặt Trăng cũng đi một vòng quanh Trái Đất."
+      },
+      "explanation_wrong": {
+        "en": "One trip round the Sun takes a whole year.",
+        "vi": "Một vòng quanh Mặt Trời mất trọn một năm."
+      },
+      "recall_from": {
+        "kind": "lesson",
+        "lesson_id": "4185216d-9992-4c80-bdde-8ffb9cda5671"
+      },
+      "answer": true,
+      "feedback_false": {
+        "en": "That trip is long: a whole year.",
+        "vi": "Chuyến đi ấy rất dài: trọn một năm."
+      }
+    },
+    {
+      "id": "db624fe5-1d92-4891-83bf-10484bf7dff5",
+      "key": "w3",
+      "format": "true_false",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "Some nights the Moon looks round, some nights thin.",
+        "vi": "Có đêm trăng tròn, có đêm trăng mảnh."
+      },
+      "image": {
+        "alt": {
+          "en": "A bright full Moon in a black sky",
+          "vi": "Trăng tròn sáng trên nền trời đen"
+        },
+        "brief": "Dùng lại hình `q4_full` của bài này (trăng tròn nền đen). Từ khoá tìm ảnh (EN): full moon sharp black sky NASA"
+      },
+      "hint": {
+        "en": "Think of the Moon on different nights.",
+        "vi": "Em nghĩ tới trăng vào những đêm khác nhau nhé."
+      },
+      "explanation_correct": {
+        "en": "Today you will find out why it changes.",
+        "vi": "Hôm nay em sẽ biết vì sao trăng đổi hình."
+      },
+      "explanation_wrong": {
+        "en": "The Moon's shape changes from night to night.",
+        "vi": "Hình dạng của trăng đổi từ đêm này sang đêm khác."
+      },
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "note": {
+          "en": "Prior knowledge. The Moon looks round some nights and thin on others.",
+          "vi": "Kiến thức nền. Trăng có đêm tròn, có đêm mảnh."
+        }
+      },
+      "answer": true,
+      "feedback_false": {
+        "en": "Look up on different nights: the shape changes.",
+        "vi": "Em nhìn trăng vào nhiều đêm khác nhau, hình trăng thay đổi."
+      }
+    }
+  ],
+  "learn": [
+    {
+      "id": "954c2a67-4421-44f1-8caa-f5a43f850dc9",
+      "key": "explore",
+      "type": "explore_groups",
+      "version": 2,
+      "prompt": {
+        "en": "Tap each picture",
+        "vi": "Chạm từng hình"
+      },
+      "groups": [
+        {
+          "key": "explore_shapes",
+          "label": {
+            "en": "Shapes",
+            "vi": "Hình dạng"
+          },
+          "color": "cham",
+          "sentence": {
+            "en": "The Moon can look thin, half or round.",
+            "vi": "Trăng có hôm mảnh, có hôm nửa vầng, có hôm tròn."
+          },
+          "image": {
+            "alt": {
+              "en": "A thin curve of Moon at dusk",
+              "vi": "Vầng trăng mảnh lúc chạng vạng"
+            },
+            "brief": "[ảnh] Trăng lưỡi liềm mảnh lúc chạng vạng, thấp trên đường chân trời (đồi, hàng cây hay mặt biển in bóng tối), phần sáng ở phía dưới bên phải (trăng đầu tháng nhìn từ nửa phía bắc Trái Đất), trời xanh thẫm chuyển cam ở chân trời; không có người, nhà gần, chữ. Câu w3, q6 (hình câu hỏi), thẻ `q4_crescent` dùng lại. Từ khoá tìm ảnh (EN): crescent moon dusk evening sky"
+          },
+          "examples": [
+            {
+              "en": "each shape of the Moon is a phase",
+              "vi": "mỗi hình dạng của trăng là một pha"
+            },
+            {
+              "en": "a round Moon at Mid-Autumn in Vietnam",
+              "vi": "trăng tròn đêm Trung thu ở Việt Nam"
+            },
+            {
+              "en": "Korea and Japan watch the full Moon, too",
+              "vi": "ở Hàn Quốc, Nhật Bản, người ta cũng ngắm trăng tròn"
+            },
+            {
+              "en": "today: why does it change?",
+              "vi": "hôm nay, vì sao trăng đổi hình?"
+            }
+          ]
+        },
+        {
+          "key": "explore_sunlit",
+          "label": {
+            "en": "Sunlight",
+            "vi": "Nhờ ánh Mặt Trời"
+          },
+          "color": "vang_hoe",
+          "sentence": {
+            "en": "The Moon is not a lamp; sunlight makes it shine.",
+            "vi": "Mặt Trăng không phải cái đèn; ánh Mặt Trời làm trăng sáng lên."
+          },
+          "image": {
+            "alt": {
+              "en": "Half of the Moon, bright on one side",
+              "vi": "Nửa vầng trăng sáng một bên"
+            },
+            "brief": "[ảnh] Trăng bán nguyệt đầu tháng (nửa bên phải sáng, đúng nửa hình tròn) chụp rõ nét trên nền trời đen, thấy những hố nổi rõ dọc đường ranh sáng tối, nửa còn lại chìm hẳn vào nền đen; ưu tiên ảnh public domain của NASA; không có chữ, logo. Thẻ `q4_half`, từ `half_moon` dùng lại. Từ khoá tìm ảnh (EN): first quarter moon half lit"
+          },
+          "examples": [
+            {
+              "en": "like a ball lit by a torch",
+              "vi": "như quả bóng được đèn pin chiếu vào"
+            },
+            {
+              "en": "one half is always bright, the other dark",
+              "vi": "một nửa luôn sáng, nửa kia tối"
+            },
+            {
+              "en": "Earth is lit by the Sun, too",
+              "vi": "Trái Đất cũng được Mặt Trời chiếu sáng"
+            }
+          ]
+        },
+        {
+          "key": "explore_moon_orbit",
+          "label": {
+            "en": "Around Earth",
+            "vi": "Quanh Trái Đất"
+          },
+          "color": "do_son",
+          "sentence": {
+            "en": "The Moon goes around Earth in about a month.",
+            "vi": "Mặt Trăng đi một vòng quanh Trái Đất mất khoảng một tháng."
+          },
+          "image": {
+            "alt": {
+              "en": "The Moon at eight places around Earth",
+              "vi": "Mặt Trăng ở tám chỗ quanh Trái Đất"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E (SK-065), **sơ đồ mẫu trăng đổi hình, bản tám vị trí** (designer dựng 23/11, phiên chính đã duyệt cho ô Học; ticket mục \"Ghi chú designer\" và \"Phiên chính xem mẫu\"). Nhìn từ trên xuống, không đúng tỉ lệ, dựng từ bộ mảnh chung: nền vũ trụ chàm sẫm có vài chấm sao; cung Mặt Trời lớn vàng hoè ở mép trái, không vẽ mặt; giữa khung là Trái Đất (biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng), nửa trái sáng, nửa phải chàm sẫm; quanh Trái Đất là dải quỹ đạo mảnh màu kem nhạt, khép kín, gần tròn. Mặt Trăng (quả cầu nhỏ màu xám bạc, cỡ khoảng một phần tư Trái Đất) ở tám chỗ dọc dải; mỗi bản có nửa quay về Mặt Trời tô giấy sáng, nửa kia chàm sẫm. Các bản đi trước mờ dần (giấy trong mờ, mục E cách hai), theo chiều đi thật (ngược chiều kim đồng hồ khi nhìn từ trên cực Bắc); bản cuối, rõ nhất, là trăng tròn ở phía bên kia Trái Đất so với Mặt Trời. Không vẽ hình pha trăng ở vòng ngoài. Không mũi tên, không chữ, không số, không mặt người. Hình câu hỏi `q5` dùng cùng bố cục (bỏ hết trăng)."
+          },
+          "examples": [
+            {
+              "en": "like a runner going round a field",
+              "vi": "như người chạy vòng quanh một sân"
+            },
+            {
+              "en": "the same trip, again and again",
+              "vi": "cứ đi mãi một vòng như vậy"
+            },
+            {
+              "en": "the real Moon is much farther away",
+              "vi": "Mặt Trăng thật ở xa hơn hình vẽ rất nhiều"
+            }
+          ]
+        },
+        {
+          "key": "explore_phases",
+          "label": {
+            "en": "Lit half",
+            "vi": "Phần sáng ta thấy"
+          },
+          "color": "gi_dong",
+          "sentence": {
+            "en": "We see more or less of the Moon's lit half.",
+            "vi": "Ta thấy nửa sáng của trăng lúc nhiều, lúc ít."
+          },
+          "image": {
+            "alt": {
+              "en": "Thin, half and full Moons side by side",
+              "vi": "Trăng mảnh, trăng bán nguyệt, trăng tròn đặt cạnh nhau"
+            },
+            "brief": "[sơ đồ ghép ảnh] Ba ảnh trăng thật đặt thành một hàng ngang trên nền chàm sẫm trơn, cùng cỡ trăng, cách nhau đều: `explore_shapes` (cắt khung vuông, chỉ lấy vầng trăng lưỡi liềm trên nền trời thẫm), `explore_sunlit` (trăng bán nguyệt), `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam` (trăng tròn); thứ tự từ trái sang phải: lưỡi liềm, bán nguyệt, tròn; phần sáng của cả ba ở bên phải (nhìn từ nửa phía bắc). Không chữ, không số, không mũi tên, không đường nối. Từ `phase` dùng lại."
+          },
+          "examples": [
+            {
+              "en": "walk around a ball lit by a lamp",
+              "vi": "như đi vòng quanh quả bóng được đèn chiếu sáng"
+            },
+            {
+              "en": "we see none of it: new Moon",
+              "vi": "ta không thấy chút nào, đó là trăng non"
+            },
+            {
+              "en": "we see all of it: full Moon",
+              "vi": "ta thấy trọn nửa sáng, đó là trăng tròn"
+            }
+          ]
+        }
+      ],
+      "complete_when": "all_seen"
+    },
+    {
+      "id": "3568827c-c86e-4a82-b7eb-c648560aa202",
+      "key": "scene",
+      "type": "motion_scene",
+      "version": 1,
+      "min_app_version": "0.5.0",
+      "after_group": "explore_moon_orbit",
+      "title": {
+        "en": "The Moon in one trip",
+        "vi": "Mặt Trăng trong một vòng"
+      },
+      "frame": {
+        "width": 360,
+        "height": 300
+      },
+      "axis": {
+        "unit": "day",
+        "min": 0,
+        "max": 29.5,
+        "label": {
+          "en": "One trip, about a month",
+          "vi": "Một vòng, khoảng một tháng"
+        }
+      },
+      "layers": [
+        {
+          "key": "bg_panels",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "Two panels: a view from above and the night sky",
+              "vi": "Hai tờ nền: hình nhìn từ trên xuống và bầu trời đêm"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung 360 × 300, nền trong suốt ngoài hai tờ giấy nền cạnh nhau: bên trái tờ sơ đồ nhìn từ trên xuống (chàm sẫm, vài sao bốn cánh), bên phải tờ trời đêm của bé; không chữ, không số, không mũi tên.",
+            "asset": "dac3139698dc2fae91c32dc4d2a64d5bc4135f2e9b53f83a6aa4c67d87d11628"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "sun_arc",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "Sunlight coming from the left",
+              "vi": "Ánh nắng chiếu từ bên trái tới"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: Mặt Trời là một cung vàng hoè lớn ở mép trái tờ sơ đồ, không vẽ mặt, tia nắng song song đi sang phải, không mũi tên.",
+            "asset": "ee6b57d43f38190b1d98addee909afe261b868ec01188cdf1eaefd9ef8fe8e63"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "orbit_band",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "The path of the Moon around Earth",
+              "vi": "Đường đi của Mặt Trăng quanh Trái Đất"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: dải đường đi của Mặt Trăng, mảnh, màu kem nhạt, khép kín, hơi lệch (không tròn đều); không mũi tên, không chữ.",
+            "asset": "f4e754bcf578cfa78ef45cfeb5315502627829f7c9671b002517a261c108f758"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "earth_top",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "Earth seen from above",
+              "vi": "Trái Đất nhìn từ trên xuống"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: Trái Đất nhìn từ trên xuống, tâm ở (118, 150), bán kính 20 u, biển xanh, vài mảng đất xanh lá méo không giống châu lục nào, nửa trái (quay về Mặt Trời) sáng, nửa phải chàm sẫm; không chữ.",
+            "asset": "18a89676d2c7b262caf13cc4ff7c9aa3a516a2762688f6c7eaf592848d3d9fb4"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "marker_dot",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A small yellow dot facing the Moon",
+              "vi": "Chấm vàng nhỏ quay về phía Mặt Trăng"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, hình nhỏ 12 × 12 u, nền trong suốt: một chấm vàng hoè tròn, bóng giấy nhẹ, không viền.",
+            "asset": "6bde2c197f406306df55247e2e6cbf8e5b690f74778e61ebaa25e1152a739367"
+          },
+          "x": 99.1,
+          "y": 151.96,
+          "w": 12,
+          "h": 12
+        },
+        {
+          "key": "moon_top",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "The Moon seen from above",
+              "vi": "Mặt Trăng nhìn từ trên xuống"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, hình nhỏ 28 × 28 u, nền trong suốt: Mặt Trăng nhìn từ trên xuống, bán kính 10 u, nửa trái giấy sáng (luôn quay về Mặt Trời), nửa phải chàm sẫm; chỉ dịch chuyển, không xoay.",
+            "asset": "4f066beb75e1804cc661f6f9a63c3d6b070659df1a601ce56c6fc74a7aec8a97"
+          },
+          "x": 60,
+          "y": 156,
+          "w": 28,
+          "h": 28
+        },
+        {
+          "key": "hills_sky",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "Dark hills under the night sky",
+              "vi": "Hai dải đồi tối dưới bầu trời đêm"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: hai dải đồi chàm ở chân tờ trời đêm bên phải; không nhà, không người, không chữ.",
+            "asset": "a15270b9ad6ec043e47bfaafb7567e8fe715ae02133dfb30cb29605733792bf3"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "kid_back",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A child looking up at the sky",
+              "vi": "Bạn nhỏ ngẩng đầu nhìn lên trời"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, hình nhỏ 36 × 52 u, nền trong suốt: một bạn nhỏ nhìn từ phía sau lưng, ngẩng đầu nhìn lên, áo đỏ son, đứng trên đồi; không vẽ mặt.",
+            "asset": "7fb23a6a664d8576230b71ac36eb16626ae6383d698c5732b8ca49a2c49276f4"
+          },
+          "x": 278,
+          "y": 262,
+          "w": 36,
+          "h": 52
+        },
+        {
+          "key": "moon_lit",
+          "kind": "primitive",
+          "shape": "lit_disc",
+          "color": "giay",
+          "dark_color": "cham_deep",
+          "x": 278,
+          "y": 104,
+          "w": 96,
+          "h": 96,
+          "angle": 0
+        },
+        {
+          "key": "moon_sky_marks",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "Faint dark patches on the Moon",
+              "vi": "Vài mảng sẫm nhạt trên mặt trăng"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, hình 108 × 108 u, nền trong suốt: vài mảng sẫm nhạt trên mặt trăng (độ mờ 55%), cùng tâm với đĩa trăng, chỉ để trăng không phẳng; không hố to, không mặt người.",
+            "asset": "f1ca42d07c72c6adb72dc3dc086b8accb8131860bf06be15b67bea1627671127"
+          },
+          "x": 278,
+          "y": 104,
+          "w": 108,
+          "h": 108
+        },
+        {
+          "key": "lbl_above",
+          "kind": "label",
+          "label": {
+            "en": "From above",
+            "vi": "Nhìn từ trên"
+          },
+          "x": 14,
+          "y": 24,
+          "anchor": "leading",
+          "tone": "light"
+        },
+        {
+          "key": "lbl_we_see",
+          "kind": "label",
+          "label": {
+            "en": "We see",
+            "vi": "Bé thấy"
+          },
+          "x": 210,
+          "y": 24,
+          "anchor": "leading",
+          "tone": "light"
+        }
+      ],
+      "tracks": [
+        {
+          "key": "moon_lit_angle",
+          "layer": "moon_lit",
+          "prop": "angle",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 29.5,
+              "v": 360
+            }
+          ]
+        },
+        {
+          "key": "moon_top_x",
+          "layer": "moon_top",
+          "prop": "x",
+          "frames": [
+            {
+              "t": 0,
+              "v": 60
+            },
+            {
+              "t": 1.28,
+              "v": 62.15
+            },
+            {
+              "t": 2.57,
+              "v": 68.44
+            },
+            {
+              "t": 3.85,
+              "v": 78.41
+            },
+            {
+              "t": 5.13,
+              "v": 91.32
+            },
+            {
+              "t": 6.41,
+              "v": 106.2
+            },
+            {
+              "t": 7.7,
+              "v": 121.96
+            },
+            {
+              "t": 8.98,
+              "v": 137.42
+            },
+            {
+              "t": 10.26,
+              "v": 151.45
+            },
+            {
+              "t": 11.54,
+              "v": 162.99
+            },
+            {
+              "t": 12.83,
+              "v": 171.2
+            },
+            {
+              "t": 14.11,
+              "v": 175.46
+            },
+            {
+              "t": 15.39,
+              "v": 175.46
+            },
+            {
+              "t": 16.67,
+              "v": 171.2
+            },
+            {
+              "t": 17.96,
+              "v": 162.99
+            },
+            {
+              "t": 19.24,
+              "v": 151.45
+            },
+            {
+              "t": 20.52,
+              "v": 137.42
+            },
+            {
+              "t": 21.8,
+              "v": 121.96
+            },
+            {
+              "t": 23.09,
+              "v": 106.2
+            },
+            {
+              "t": 24.37,
+              "v": 91.32
+            },
+            {
+              "t": 25.65,
+              "v": 78.41
+            },
+            {
+              "t": 26.93,
+              "v": 68.44
+            },
+            {
+              "t": 28.22,
+              "v": 62.15
+            },
+            {
+              "t": 29.5,
+              "v": 60
+            }
+          ]
+        },
+        {
+          "key": "moon_top_y",
+          "layer": "moon_top",
+          "prop": "y",
+          "frames": [
+            {
+              "t": 0,
+              "v": 156
+            },
+            {
+              "t": 1.28,
+              "v": 171.43
+            },
+            {
+              "t": 2.57,
+              "v": 185.26
+            },
+            {
+              "t": 3.85,
+              "v": 196.48
+            },
+            {
+              "t": 5.13,
+              "v": 204.26
+            },
+            {
+              "t": 6.41,
+              "v": 208.01
+            },
+            {
+              "t": 7.7,
+              "v": 207.46
+            },
+            {
+              "t": 8.98,
+              "v": 202.64
+            },
+            {
+              "t": 10.26,
+              "v": 193.92
+            },
+            {
+              "t": 11.54,
+              "v": 181.95
+            },
+            {
+              "t": 12.83,
+              "v": 167.6
+            },
+            {
+              "t": 14.11,
+              "v": 151.95
+            },
+            {
+              "t": 15.39,
+              "v": 136.16
+            },
+            {
+              "t": 16.67,
+              "v": 121.39
+            },
+            {
+              "t": 17.96,
+              "v": 108.74
+            },
+            {
+              "t": 19.24,
+              "v": 99.16
+            },
+            {
+              "t": 20.52,
+              "v": 93.34
+            },
+            {
+              "t": 21.8,
+              "v": 91.73
+            },
+            {
+              "t": 23.09,
+              "v": 94.43
+            },
+            {
+              "t": 24.37,
+              "v": 101.26
+            },
+            {
+              "t": 25.65,
+              "v": 111.71
+            },
+            {
+              "t": 26.93,
+              "v": 124.99
+            },
+            {
+              "t": 28.22,
+              "v": 140.13
+            },
+            {
+              "t": 29.5,
+              "v": 156
+            }
+          ]
+        },
+        {
+          "key": "marker_dot_x",
+          "layer": "marker_dot",
+          "prop": "x",
+          "frames": [
+            {
+              "t": 0,
+              "v": 99.1
+            },
+            {
+              "t": 1.28,
+              "v": 100.26
+            },
+            {
+              "t": 2.57,
+              "v": 102.52
+            },
+            {
+              "t": 3.85,
+              "v": 105.68
+            },
+            {
+              "t": 5.13,
+              "v": 109.62
+            },
+            {
+              "t": 6.41,
+              "v": 114.21
+            },
+            {
+              "t": 7.7,
+              "v": 119.31
+            },
+            {
+              "t": 8.98,
+              "v": 124.58
+            },
+            {
+              "t": 10.26,
+              "v": 129.51
+            },
+            {
+              "t": 11.54,
+              "v": 133.49
+            },
+            {
+              "t": 12.83,
+              "v": 136.04
+            },
+            {
+              "t": 14.11,
+              "v": 136.99
+            },
+            {
+              "t": 15.39,
+              "v": 136.47
+            },
+            {
+              "t": 16.67,
+              "v": 134.73
+            },
+            {
+              "t": 17.96,
+              "v": 132
+            },
+            {
+              "t": 19.24,
+              "v": 128.44
+            },
+            {
+              "t": 20.52,
+              "v": 124.16
+            },
+            {
+              "t": 21.8,
+              "v": 119.29
+            },
+            {
+              "t": 23.09,
+              "v": 114.05
+            },
+            {
+              "t": 24.37,
+              "v": 108.88
+            },
+            {
+              "t": 25.65,
+              "v": 104.34
+            },
+            {
+              "t": 26.93,
+              "v": 101.04
+            },
+            {
+              "t": 28.22,
+              "v": 99.29
+            },
+            {
+              "t": 29.5,
+              "v": 99.1
+            }
+          ]
+        },
+        {
+          "key": "marker_dot_y",
+          "layer": "marker_dot",
+          "prop": "y",
+          "frames": [
+            {
+              "t": 0,
+              "v": 151.96
+            },
+            {
+              "t": 1.28,
+              "v": 156.81
+            },
+            {
+              "t": 2.57,
+              "v": 161.02
+            },
+            {
+              "t": 3.85,
+              "v": 164.47
+            },
+            {
+              "t": 5.13,
+              "v": 167.05
+            },
+            {
+              "t": 6.41,
+              "v": 168.62
+            },
+            {
+              "t": 7.7,
+              "v": 168.96
+            },
+            {
+              "t": 8.98,
+              "v": 167.83
+            },
+            {
+              "t": 10.26,
+              "v": 165.12
+            },
+            {
+              "t": 11.54,
+              "v": 161
+            },
+            {
+              "t": 12.83,
+              "v": 155.97
+            },
+            {
+              "t": 14.11,
+              "v": 150.65
+            },
+            {
+              "t": 15.39,
+              "v": 145.55
+            },
+            {
+              "t": 16.67,
+              "v": 141
+            },
+            {
+              "t": 17.96,
+              "v": 137.16
+            },
+            {
+              "t": 19.24,
+              "v": 134.13
+            },
+            {
+              "t": 20.52,
+              "v": 132.03
+            },
+            {
+              "t": 21.8,
+              "v": 131.04
+            },
+            {
+              "t": 23.09,
+              "v": 131.41
+            },
+            {
+              "t": 24.37,
+              "v": 133.33
+            },
+            {
+              "t": 25.65,
+              "v": 136.79
+            },
+            {
+              "t": 26.93,
+              "v": 141.44
+            },
+            {
+              "t": 28.22,
+              "v": 146.69
+            },
+            {
+              "t": 29.5,
+              "v": 151.96
+            }
+          ]
+        }
+      ],
+      "cues": [
+        {
+          "key": "c_new",
+          "t": 0,
+          "say": {
+            "en": "New Moon. Its lit half faces away from us.",
+            "vi": "Trăng non. Nửa sáng của trăng quay đi, ta không thấy."
+          },
+          "alt": {
+            "en": "The Moon is between Earth and the Sun, left of Earth. In the sky view, we see only a dark disc.",
+            "vi": "Mặt Trăng ở giữa Trái Đất và Mặt Trời, bên trái Trái Đất. Trên bầu trời, bé chỉ thấy một đĩa tối."
+          }
+        },
+        {
+          "key": "c_crescent",
+          "t": 4.51,
+          "run_seconds": 3,
+          "say": {
+            "en": "Crescent Moon. A thin part of the lit half shows.",
+            "vi": "Trăng lưỡi liềm. Ta thấy một phần mảnh của nửa sáng."
+          },
+          "alt": {
+            "en": "The Moon is a little below Earth. In the sky, a thin bright curve shows on the right.",
+            "vi": "Mặt Trăng hơi lệch xuống dưới Trái Đất. Trên bầu trời, một sợi sáng mảnh hiện bên phải."
+          }
+        },
+        {
+          "key": "c_half",
+          "t": 7.38,
+          "run_seconds": 2,
+          "say": {
+            "en": "Half Moon. Now we see more of the lit half.",
+            "vi": "Trăng bán nguyệt. Ta thấy thêm nhiều phần của nửa sáng."
+          },
+          "alt": {
+            "en": "The Moon is right below Earth. In the sky, the right half of the Moon shines.",
+            "vi": "Mặt Trăng ở ngay dưới Trái Đất. Trên bầu trời, nửa vầng trăng bên phải sáng."
+          }
+        },
+        {
+          "key": "c_full",
+          "t": 14.75,
+          "run_seconds": 4,
+          "say": {
+            "en": "Full Moon. We see all of the lit half.",
+            "vi": "Trăng tròn. Ta thấy trọn nửa sáng của trăng."
+          },
+          "alt": {
+            "en": "The Moon is right of Earth, a little higher, far from the Sun. In the sky, the whole Moon shines.",
+            "vi": "Mặt Trăng ở bên phải Trái Đất, hơi cao hơn, xa Mặt Trời nhất. Trên bầu trời, cả vầng trăng sáng."
+          }
+        },
+        {
+          "key": "c_half_waning",
+          "t": 22.13,
+          "run_seconds": 4,
+          "say": {
+            "en": "Half Moon again. Less of the lit half shows.",
+            "vi": "Lại là trăng bán nguyệt. Phần sáng ta thấy ít dần."
+          },
+          "alt": {
+            "en": "The Moon is above Earth. In the sky, the left half of the Moon shines.",
+            "vi": "Mặt Trăng ở phía trên Trái Đất. Trên bầu trời, nửa vầng trăng bên trái sáng."
+          }
+        },
+        {
+          "key": "c_new_again",
+          "t": 29.5,
+          "run_seconds": 4,
+          "say": {
+            "en": "Back to the start. One trip takes about a month.",
+            "vi": "Trăng về chỗ cũ. Một vòng mất khoảng một tháng."
+          },
+          "alt": {
+            "en": "The Moon is back between Earth and the Sun. The sky view is a dark disc again.",
+            "vi": "Mặt Trăng về lại giữa Trái Đất và Mặt Trời. Trên bầu trời lại chỉ có một đĩa tối."
+          }
+        }
+      ],
+      "predict": {
+        "question": {
+          "en": "Why does the Moon change shape?",
+          "vi": "Vì sao trăng đổi hình?"
+        },
+        "options": [
+          {
+            "key": "guess_shadow",
+            "label": {
+              "en": "Earth's shadow covers it",
+              "vi": "Bóng Trái Đất che trăng"
+            },
+            "image": {
+              "alt": {
+                "en": "Earth's dark shadow falling on the Moon",
+                "vi": "Bóng tối của Trái Đất phủ lên Mặt Trăng"
+              },
+              "brief": "[hình vẽ] Giấy cắt style E, thẻ vuông 1:1: Trái Đất tròn nhỏ ở bên trái (nửa trái sáng, nửa phải chàm), một dải bóng chàm sẫm thuôn dần kéo từ Trái Đất sang phải phủ lên Mặt Trăng ở bên phải; không mũi tên, không chữ, không số. Cùng nét với hình lựa chọn của designer trong artboard `Discoverer-Scene`.",
+              "asset": "2adbba95aecacd3b8988239f049b514db39b235dc70e5fcc2fff46b473e7197e"
+            }
+          },
+          {
+            "key": "guess_lit",
+            "label": {
+              "en": "We see more or less of its lit half",
+              "vi": "Ta thấy nửa sáng lúc nhiều, lúc ít"
+            },
+            "image": {
+              "alt": {
+                "en": "A Moon with a bright half and a dark half",
+                "vi": "Mặt Trăng có một nửa sáng và một nửa tối"
+              },
+              "brief": "[hình vẽ] Giấy cắt style E, thẻ vuông 1:1: một Mặt Trăng tròn chia hai nửa, nửa phải sáng (giấy sáng) và nửa trái chàm sẫm; một phần của nửa sáng được tô nổi hơn để gợi \"thấy một phần\"; không mũi tên, không chữ, không số.",
+              "asset": "8581536958eb03f6d5517faf017ced64b09a4f929be046d304de15abe40ae60c"
+            },
+            "correct": true
+          },
+          {
+            "key": "guess_cloud",
+            "label": {
+              "en": "Clouds hide part of it",
+              "vi": "Mây che mất một phần trăng"
+            },
+            "image": {
+              "alt": {
+                "en": "A cloud hiding part of the Moon",
+                "vi": "Đám mây che một phần Mặt Trăng"
+              },
+              "brief": "[hình vẽ] Giấy cắt style E, thẻ vuông 1:1: một Mặt Trăng tròn sáng trên nền trời đêm chàm, một dải mây giấy xám che ngang phần dưới của trăng; không mũi tên, không chữ, không số.",
+              "asset": "39d7674a776f562a6204d08cca23fd56fba15107bc95b674bb633962cf8fa281"
+            }
+          }
+        ],
+        "explanation_correct": {
+          "en": "Yes! The Sun always lights half of the Moon. We see more or less of that half.",
+          "vi": "Đúng rồi! Mặt Trời luôn chiếu sáng một nửa Mặt Trăng. Ta thấy nửa sáng đó lúc nhiều, lúc ít."
+        },
+        "explanation_wrong": {
+          "en": "Not quite, and that is fine. Watch it again. A shadow or a cloud is not the reason. We see more or less of the lit half.",
+          "vi": "Chưa đúng, không sao. Mình xem lại nhé. Không phải bóng hay mây đâu. Ta thấy nửa sáng của trăng lúc nhiều, lúc ít."
+        }
+      }
+    },
+    {
+      "id": "aef75fce-5387-4d31-a649-775986d338e3",
+      "key": "new_words",
+      "type": "word_list",
+      "version": 2,
+      "title": {
+        "en": "New words",
+        "vi": "Từ mới"
+      },
+      "term_keys": [
+        "new_moon",
+        "phase"
+      ]
+    }
+  ],
+  "play": {
+    "id": "85a57089-bbae-488d-9c87-54218a46dc19",
+    "key": "arrange",
+    "type": "arrange_board",
+    "version": 1,
+    "prompt": {
+      "en": "Follow the Moon's shapes through one month.",
+      "vi": "Em theo các hình dạng của trăng trong một tháng."
+    },
+    "layout": "cycle",
+    "slots": [
+      {
+        "key": "arrange_s1",
+        "answer": "tray_full_sea"
+      },
+      {
+        "key": "arrange_s2",
+        "answer": "arrange_shrinking"
+      },
+      {
+        "key": "arrange_s3",
+        "answer": "tray_crescent_dawn"
+      },
+      {
+        "key": "arrange_s4",
+        "answer": "tray_half_day"
+      }
+    ],
+    "cards": [
+      {
+        "key": "tray_half_day",
+        "label": {
+          "en": "Growing Moon",
+          "vi": "Trăng đang tròn dần"
+        },
+        "image": {
+          "alt": {
+            "en": "A half Moon in the evening sky",
+            "vi": "Nửa vầng trăng trên trời chạng vạng"
+          },
+          "brief": "[ảnh] Trăng bán nguyệt trên nền trời xanh chạng vạng, rõ đúng nửa hình tròn, **nửa sáng ở bên phải** (trăng đầu tháng nhìn từ nửa phía bắc); không có người, máy bay, chữ. Thẻ vuông 1:1. Ảnh đã chọn: trăng bán nguyệt đầu tháng ở Ecclefechan (James Johnstone, CC BY 2.0), thay ảnh cũ sáng sai phía. Từ khoá tìm ảnh (EN): first quarter moon evening sky"
+        },
+        "feedback": {
+          "en": "We see more each night. What comes after it?",
+          "vi": "Mỗi đêm ta thấy phần sáng nhiều hơn. Sau đó là trăng gì?"
+        }
+      },
+      {
+        "key": "tray_full_sea",
+        "label": {
+          "en": "Full Moon",
+          "vi": "Trăng tròn"
+        },
+        "image": {
+          "alt": {
+            "en": "A full Moon above the night sea",
+            "vi": "Trăng tròn trên mặt biển đêm"
+          },
+          "brief": "[ảnh] Trăng tròn sáng trên mặt biển ban đêm, có một vệt sáng lấp lánh trên sóng; không có thuyền gần, người, chữ. Khác ảnh thẻ `full_moon_card` (trăng vừa mọc lúc chạng vạng). *Đại dương* bài 3 và Scientist *Mặt Trăng và thuỷ triều* dùng lại. Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): full moon over sea night"
+        }
+      },
+      {
+        "key": "arrange_shrinking",
+        "label": {
+          "en": "Shrinking Moon",
+          "vi": "Trăng đang khuyết"
+        },
+        "image": {
+          "alt": {
+            "en": "A half Moon lit on the left",
+            "vi": "Nửa vầng trăng sáng ở bên trái"
+          },
+          "brief": "[ảnh] Trăng hạ huyền cuối tháng, đúng nửa hình tròn (half Moon, lit on the left), **nửa sáng ở bên trái** (nhìn từ nửa phía bắc), chụp rõ nét trên nền trời đen; không chữ, logo, người. Phải khác `explore_sunlit` (sáng bên phải): ảnh này sáng bên trái (`q4_gibbous` đã bỏ ở SK-144). Thẻ vuông 1:1. Ảnh đã chọn: \"Last Quarter 3-27-19\" (StephenGA, CC0). Từ khoá tìm ảnh (EN): last quarter moon"
+        },
+        "feedback": {
+          "en": "Right after full, do we see more or less?",
+          "vi": "Ngay sau trăng tròn, ta thấy phần sáng nhiều hơn hay ít hơn?"
+        }
+      },
+      {
+        "key": "tray_crescent_dawn",
+        "label": {
+          "en": "Thin crescent",
+          "vi": "Trăng lưỡi liềm"
+        },
+        "image": {
+          "alt": {
+            "en": "A thin Moon in the pink dawn sky",
+            "vi": "Trăng mảnh trên trời rạng sáng hồng"
+          },
+          "brief": "[ảnh] Trăng lưỡi liềm mảnh trên trời rạng sáng, phần sáng ở phía dưới bên trái (trăng cuối tháng nhìn từ nửa phía bắc), chân trời ửng hồng, cây hoặc đồi tối ở dưới; không có người, chữ. Thẻ vuông 1:1, vầng trăng ở giữa khung. Từ khoá tìm ảnh (EN): waning crescent moon dawn"
+        },
+        "feedback": {
+          "en": "We see only a little lit half. When is that?",
+          "vi": "Ta chỉ thấy một chút nửa sáng. Đó là lúc nào?"
+        }
+      }
+    ],
+    "fixed": [
+      "arrange_s1"
+    ],
+    "messages": {
+      "start": {
+        "en": "The full Moon is set. What does it look like next?",
+        "vi": "Trăng tròn đã đặt sẵn. Sau đó trăng trông thế nào?"
+      },
+      "done": {
+        "en": "Great! Each month, the Moon shrinks and grows again.",
+        "vi": "Tuyệt! Tháng nào trăng cũng khuyết dần rồi lại tròn."
+      }
+    }
+  },
+  "quiz": [
+    {
+      "id": "8c992dda-9995-48b7-bf73-a6af86fd3216",
+      "key": "q1",
+      "format": "single_choice",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "Where does the Moon's light come from?",
+        "vi": "Ánh sáng của trăng từ đâu mà có?"
+      },
+      "image": {
+        "alt": {
+          "en": "A bright full Moon in a black sky",
+          "vi": "Trăng tròn sáng trên nền trời đen"
+        },
+        "brief": "Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA"
+      },
+      "hint": {
+        "en": "Think of a torch lighting a ball in the dark.",
+        "vi": "Em nghĩ tới đèn pin chiếu vào quả bóng trong phòng tối nhé."
+      },
+      "explanation_correct": {
+        "en": "Like a ball in torchlight, the Moon shines with sunlight.",
+        "vi": "Như quả bóng dưới đèn pin, trăng sáng nhờ ánh Mặt Trời."
+      },
+      "explanation_wrong": {
+        "en": "The Moon shines with light from the Sun.",
+        "vi": "Trăng sáng nhờ ánh sáng của Mặt Trời."
+      },
+      "options": [
+        {
+          "key": "q1_earth",
+          "label": {
+            "en": "Earth",
+            "vi": "Trái Đất"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "Earth seen from space",
+              "vi": "Trái Đất nhìn từ vũ trụ"
+            },
+            "brief": "Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa"
+          },
+          "feedback": {
+            "en": "Earth makes no light of its own.",
+            "vi": "Trái Đất không tự phát sáng."
+          }
+        },
+        {
+          "key": "q1_sun",
+          "label": {
+            "en": "the Sun",
+            "vi": "Mặt Trời"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "The bright sun in the sky",
+              "vi": "Mặt Trời chói sáng trên trời"
+            },
+            "brief": "Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky"
+          }
+        },
+        {
+          "key": "q1_stars",
+          "label": {
+            "en": "the stars",
+            "vi": "các vì sao"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "Countless stars above dark hills",
+              "vi": "Vô số ngôi sao trên dãy đồi tối"
+            },
+            "brief": "Dùng lại hình `explore_far_suns` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): starry night sky hills"
+          },
+          "feedback": {
+            "en": "The stars are much too far away.",
+            "vi": "Các vì sao ở quá xa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2ad29c0-88b1-4b4f-a2a8-52979c21b01b",
+      "key": "q2",
+      "format": "fill_blank_bank",
+      "version": 2,
+      "dok": 1,
+      "prompt": {
+        "en": "Pick the missing word",
+        "vi": "Chọn từ còn thiếu"
+      },
+      "image": {
+        "alt": {
+          "en": "A bright full Moon in a black sky",
+          "vi": "Trăng tròn sáng trên nền trời đen"
+        },
+        "brief": "Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA"
+      },
+      "hint": {
+        "en": "Look at the thin, half and round Moons.",
+        "vi": "Em nhìn lại trăng mảnh, trăng nửa vầng và trăng tròn nhé."
+      },
+      "explanation_correct": {
+        "en": "The Moon looks different each night. Each look is a phase.",
+        "vi": "Mỗi đêm trăng một vẻ. Mỗi vẻ đó gọi là một pha."
+      },
+      "explanation_wrong": {
+        "en": "The shapes of the Moon are called phases.",
+        "vi": "Các hình dạng của trăng gọi là các pha."
+      },
+      "sentence": {
+        "en": "Each shape of the Moon is a {1}.",
+        "vi": "Mỗi hình dạng của trăng là một {1}."
+      },
+      "bank": [
+        {
+          "key": "q2_star",
+          "label": {
+            "en": "star",
+            "vi": "ngôi sao"
+          },
+          "image": {
+            "alt": {
+              "en": "Stars over a dark mountain and lake",
+              "vi": "Sao trên ngọn núi tối và mặt hồ"
+            },
+            "brief": "Dùng lại hình `arrange_far_stars` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): starry sky over lake pine forest night"
+          },
+          "feedback": {
+            "en": "A star is a far-away sun, not a Moon shape.",
+            "vi": "Ngôi sao là một mặt trời ở xa, không phải hình dạng của trăng."
+          }
+        },
+        {
+          "key": "q2_cloud",
+          "label": {
+            "en": "cloud",
+            "vi": "đám mây"
+          },
+          "image": {
+            "alt": {
+              "en": "Small white clouds in a blue sky",
+              "vi": "Mấy đám mây trắng nhỏ trên trời xanh"
+            },
+            "brief": "Dùng lại hình `q1_white` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): fair weather cumulus clouds"
+          },
+          "feedback": {
+            "en": "A cloud can hide the Moon. It is not a shape.",
+            "vi": "Mây có thể che trăng. Mây không phải hình dạng của trăng."
+          }
+        },
+        {
+          "key": "q2_phase",
+          "label": {
+            "en": "phase",
+            "vi": "pha"
+          },
+          "image": {
+            "alt": {
+              "en": "Thin, half and full Moons side by side",
+              "vi": "Trăng mảnh, trăng bán nguyệt, trăng tròn đặt cạnh nhau"
+            },
+            "brief": "Dùng lại hình `explore_phases`."
+          }
+        }
+      ],
+      "answers": [
+        "q2_phase"
+      ]
+    },
+    {
+      "id": "e547357e-3c40-4c5d-85bb-4bf86b18d2d6",
+      "key": "q3",
+      "format": "multi_choice",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "Which ones are bright because sunlight falls on them?",
+        "vi": "Những thứ nào sáng vì ánh Mặt Trời chiếu vào?"
+      },
+      "instruction": {
+        "en": "Pick all the right answers.",
+        "vi": "Chọn tất cả đáp án đúng"
+      },
+      "image": {
+        "alt": {
+          "en": "Hills under a dark blue sky",
+          "vi": "Đồi dưới bầu trời xanh thẫm"
+        },
+        "brief": "Dùng lại hình `q3_night` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): night falls hills first stars dusk"
+      },
+      "hint": {
+        "en": "Think of the torch and the ball in the dark.",
+        "vi": "Em nghĩ tới đèn pin và quả bóng trong bóng tối nhé."
+      },
+      "explanation_correct": {
+        "en": "The Moon and Earth are like the ball. The Sun is the torch.",
+        "vi": "Mặt Trăng và Trái Đất giống quả bóng. Mặt Trời là cái đèn pin."
+      },
+      "explanation_wrong": {
+        "en": "The answer is the Moon and Earth. Sunlight falls on them.",
+        "vi": "Đáp án là Mặt Trăng và Trái Đất. Ánh Mặt Trời chiếu vào chúng."
+      },
+      "options": [
+        {
+          "key": "q3_sun",
+          "label": {
+            "en": "the Sun",
+            "vi": "Mặt Trời"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "The bright sun in the sky",
+              "vi": "Mặt Trời chói sáng trên trời"
+            },
+            "brief": "Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky"
+          },
+          "feedback": {
+            "en": "The Sun is like the torch. It makes its own light.",
+            "vi": "Mặt Trời giống cái đèn pin. Nó tự tạo ra ánh sáng."
+          }
+        },
+        {
+          "key": "q3_moon",
+          "label": {
+            "en": "the Moon",
+            "vi": "Mặt Trăng"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "A bright full Moon in a black sky",
+              "vi": "Trăng tròn sáng trên nền trời đen"
+            },
+            "brief": "Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA"
+          }
+        },
+        {
+          "key": "q3_stars",
+          "label": {
+            "en": "the stars",
+            "vi": "các vì sao"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "Stars over a dark mountain and lake",
+              "vi": "Sao trên ngọn núi tối và mặt hồ"
+            },
+            "brief": "Dùng lại hình `arrange_far_stars` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): starry sky over lake pine forest night"
+          },
+          "feedback": {
+            "en": "A star is like the torch, too. It makes its own light.",
+            "vi": "Ngôi sao cũng giống cái đèn pin. Nó tự tạo ra ánh sáng."
+          }
+        },
+        {
+          "key": "q3_earth",
+          "label": {
+            "en": "Earth",
+            "vi": "Trái Đất"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "Earth seen from space",
+              "vi": "Trái Đất nhìn từ vũ trụ"
+            },
+            "brief": "Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "68ecfc4d-12f8-4154-bbe3-be4ab12d01a8",
+      "key": "q4",
+      "format": "order_sequence",
+      "version": 2,
+      "dok": 2,
+      "prompt": {
+        "en": "Put the Moon's shapes in order as it grows.",
+        "vi": "Xếp các hình dạng của trăng theo thứ tự trăng lớn dần."
+      },
+      "image": {
+        "alt": {
+          "en": "Hills under a dark blue sky",
+          "vi": "Đồi dưới bầu trời xanh thẫm"
+        },
+        "brief": "Dùng lại hình `q3_night` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): night falls hills first stars dusk"
+      },
+      "hint": {
+        "en": "Start with the thinnest bright curve.",
+        "vi": "Em bắt đầu từ vệt sáng mảnh nhất nhé."
+      },
+      "explanation_correct": {
+        "en": "Like the ball, more of its lit half shows.",
+        "vi": "Như quả bóng, ta thấy thêm nửa sáng của trăng."
+      },
+      "explanation_wrong": {
+        "en": "Crescent, half, then full.",
+        "vi": "Lưỡi liềm, bán nguyệt, rồi tròn."
+      },
+      "items": [
+        {
+          "key": "q4_full",
+          "label": {
+            "en": "full Moon",
+            "vi": "trăng tròn"
+          },
+          "image": {
+            "alt": {
+              "en": "A bright full Moon in a black sky",
+              "vi": "Trăng tròn sáng trên nền trời đen"
+            },
+            "brief": "Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA"
+          }
+        },
+        {
+          "key": "q4_crescent",
+          "label": {
+            "en": "thin crescent",
+            "vi": "trăng lưỡi liềm"
+          },
+          "image": {
+            "alt": {
+              "en": "A thin curve of Moon at dusk",
+              "vi": "Vầng trăng mảnh lúc chạng vạng"
+            },
+            "brief": "Dùng lại hình `explore_shapes`. Từ khoá tìm ảnh (EN): crescent moon dusk evening sky"
+          }
+        },
+        {
+          "key": "q4_half",
+          "label": {
+            "en": "half Moon",
+            "vi": "trăng bán nguyệt"
+          },
+          "image": {
+            "alt": {
+              "en": "Half of the Moon, bright on one side",
+              "vi": "Nửa vầng trăng sáng một bên"
+            },
+            "brief": "Dùng lại hình `explore_sunlit`. Từ khoá tìm ảnh (EN): first quarter moon half lit"
+          }
+        }
+      ],
+      "answer": [
+        "q4_crescent",
+        "q4_half",
+        "q4_full"
+      ]
+    },
+    {
+      "id": "64419cae-ba2e-4e46-a386-5bfe33e23ef0",
+      "key": "q5",
+      "format": "single_choice",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "Where is the Moon when we see a full Moon?",
+        "vi": "Khi ta thấy trăng tròn, Mặt Trăng đang ở đâu?"
+      },
+      "image": {
+        "alt": {
+          "en": "Earth with an empty path around it",
+          "vi": "Trái Đất với đường đi trống quanh nó"
+        },
+        "brief": "[hình vẽ] Giấy cắt style E (SK-065), cùng bố cục `explore_moon_orbit`: nền vũ trụ chàm sẫm có vài chấm sao, cung Mặt Trời lớn vàng hoè ở mép trái, Trái Đất ở giữa (bộ mảnh chung, nửa trái sáng, nửa phải chàm), dải quỹ đạo kem nhạt quanh Trái Đất; chưa có Mặt Trăng. Không mũi tên, không chữ, không số."
+      },
+      "hint": {
+        "en": "Think of walking around a ball lit by a lamp.",
+        "vi": "Em nghĩ tới việc đi vòng quanh quả bóng được đèn chiếu sáng nhé."
+      },
+      "explanation_correct": {
+        "en": "Earth is between the Sun and the Moon. So we look straight at its lit side. The Moon's path is a little off. It usually misses Earth's shadow.",
+        "vi": "Trái Đất ở giữa Mặt Trời và Mặt Trăng. Nên ta nhìn thẳng vào phía được chiếu sáng của trăng. Mặt Trăng đi hơi lệch. Nên thường không vào bóng Trái Đất."
+      },
+      "explanation_wrong": {
+        "en": "The answer is the far side of Earth. Then the Moon's lit side faces us.",
+        "vi": "Đáp án là phía bên kia Trái Đất. Lúc đó phía sáng của trăng quay về phía ta."
+      },
+      "options": [
+        {
+          "key": "q5_between",
+          "label": {
+            "en": "between Earth and the Sun",
+            "vi": "ở giữa Trái Đất và Mặt Trời"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "The Moon between Earth and the Sun",
+              "vi": "Mặt Trăng ở giữa Trái Đất và Mặt Trời"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E (SK-065), cùng khung hình câu hỏi `q5`; thêm một Mặt Trăng (xám bạc, nửa trái sáng, nửa phải chàm) trên dải quỹ đạo, bên trái Trái Đất, giữa Trái Đất và Mặt Trời. Không mũi tên, không chữ, không số. Từ `new_moon` dùng lại."
+          },
+          "feedback": {
+            "en": "Imagine a ball between you and the lamp. You see its dark side.",
+            "vi": "Em hình dung quả bóng nằm giữa em và ngọn đèn. Em thấy phía tối của nó."
+          }
+        },
+        {
+          "key": "q5_far_side",
+          "label": {
+            "en": "on the far side of Earth",
+            "vi": "ở phía bên kia Trái Đất"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "The Moon on the far side of Earth",
+              "vi": "Mặt Trăng ở phía bên kia Trái Đất"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E (SK-065), cùng khung hình câu hỏi `q5`; thêm một Mặt Trăng (xám bạc, nửa trái sáng, nửa phải chàm) trên dải quỹ đạo, bên phải Trái Đất, phía bên kia so với Mặt Trời. Không mũi tên, không chữ, không số."
+          }
+        },
+        {
+          "key": "q5_side",
+          "label": {
+            "en": "off to one side of Earth",
+            "vi": "ở một bên Trái Đất"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "The Moon below Earth on its path",
+              "vi": "Mặt Trăng ở phía dưới Trái Đất trên đường đi"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E (SK-065), cùng khung hình câu hỏi `q5`; thêm một Mặt Trăng (xám bạc, nửa trái sáng, nửa phải chàm) trên dải quỹ đạo, phía dưới Trái Đất. Không mũi tên, không chữ, không số."
+          },
+          "feedback": {
+            "en": "From there, we see only half of the lit side.",
+            "vi": "Từ đó, ta chỉ thấy một nửa phần được chiếu sáng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "f9d1305b-67e3-40a7-9e9d-177d3fe847bb",
+      "key": "q6",
+      "format": "true_false",
+      "version": 1,
+      "dok": 3,
+      "prompt": {
+        "en": "Is Na right?",
+        "vi": "Na nói đúng không?"
+      },
+      "instruction": {
+        "en": "Challenge: check Na's idea",
+        "vi": "Thử thách: kiểm tra ý của Na"
+      },
+      "image": {
+        "alt": {
+          "en": "The Moon at eight places around Earth",
+          "vi": "Mặt Trăng ở tám chỗ quanh Trái Đất"
+        },
+        "brief": "Dùng lại hình `explore_moon_orbit` của bài này (sơ đồ giấy cắt Mặt Trăng quanh Trái Đất)."
+      },
+      "hint": {
+        "en": "Think of a lamp lighting a ball from the side.",
+        "vi": "Em nghĩ tới ngọn đèn chiếu vào quả bóng từ một bên nhé."
+      },
+      "explanation_correct": {
+        "en": "A thin Moon is still half lit. We see only a small part of it.",
+        "vi": "Trăng mảnh vẫn được chiếu sáng một nửa. Ta chỉ thấy một phần nhỏ của nửa đó."
+      },
+      "explanation_wrong": {
+        "en": "We see only part of the lit half. That is why it looks thin.",
+        "vi": "Ta chỉ thấy một phần của nửa sáng. Vì vậy trăng trông mảnh."
+      },
+      "misconception_id": "9018defe-757c-49d1-b98f-d80799187d0f",
+      "answer": false,
+      "statement": {
+        "en": "The Moon looks thin because Earth's shadow covers it.",
+        "vi": "Trăng trông mảnh vì bóng Trái Đất che mất."
+      },
+      "speaker": "na",
+      "labels": {
+        "true": {
+          "en": "Yes",
+          "vi": "Na đúng"
+        },
+        "false": {
+          "en": "No",
+          "vi": "Na chưa đúng"
+        }
+      },
+      "feedback_true": {
+        "en": "The dark part is just the side without sunlight.",
+        "vi": "Phần tối chỉ là phía không có ánh Mặt Trời."
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "2bd60744-98c6-46a7-9909-54b986869e97",
+      "key": "new_moon",
+      "term": {
+        "en": "new Moon",
+        "vi": "trăng non"
+      },
+      "example": {
+        "en": "At new Moon, its lit half faces away from us.",
+        "vi": "Lúc trăng non, nửa sáng của trăng quay đi, ta không thấy trăng."
+      },
+      "image": {
+        "alt": {
+          "en": "The Moon between Earth and the Sun",
+          "vi": "Mặt Trăng ở giữa Trái Đất và Mặt Trời"
+        },
+        "brief": "Dùng lại hình `q5_between`."
+      },
+      "tier": "core"
+    },
+    {
+      "id": "90cb976f-b41d-420f-9ea8-3e410e409f85",
+      "key": "half_moon",
+      "term": {
+        "en": "half Moon",
+        "vi": "trăng bán nguyệt"
+      },
+      "example": {
+        "en": "A half Moon looks like half a circle.",
+        "vi": "Trăng bán nguyệt trông như nửa hình tròn."
+      },
+      "image": {
+        "alt": {
+          "en": "Half of the Moon, bright on one side",
+          "vi": "Nửa vầng trăng sáng một bên"
+        },
+        "brief": "Dùng lại hình `explore_sunlit`. Từ khoá tìm ảnh (EN): first quarter moon half lit"
+      },
+      "tier": "extra"
+    },
+    {
+      "id": "7233cd85-58fd-47c3-b63a-3e8af5cb6448",
+      "key": "crescent",
+      "term": {
+        "en": "crescent",
+        "vi": "trăng lưỡi liềm"
+      },
+      "example": {
+        "en": "A crescent Moon looks like a thin curve.",
+        "vi": "Trăng lưỡi liềm trông như một đường cong mảnh."
+      },
+      "image": {
+        "alt": {
+          "en": "A thin Moon in the pink dawn sky",
+          "vi": "Trăng mảnh trên trời rạng sáng hồng"
+        },
+        "brief": "Dùng lại hình `tray_crescent_dawn` của bài này (thẻ Chơi, trăng mảnh rạng sáng). Từ khoá tìm ảnh (EN): waning crescent moon dawn"
+      },
+      "tier": "extra"
+    },
+    {
+      "id": "3899c048-baca-4267-aa1c-7e3a0af75fd1",
+      "key": "phase",
+      "term": {
+        "en": "phase",
+        "vi": "pha của trăng"
+      },
+      "example": {
+        "en": "Each shape of the Moon is called a phase.",
+        "vi": "Mỗi hình dạng của trăng gọi là một pha."
+      },
+      "image": {
+        "alt": {
+          "en": "Thin, half and full Moons side by side",
+          "vi": "Trăng mảnh, trăng bán nguyệt, trăng tròn đặt cạnh nhau"
+        },
+        "brief": "Dùng lại hình `explore_phases`."
+      },
+      "tier": "core"
+    }
+  ],
+  "reward": {
+    "collectible": {
+      "id": "a929f737-4dba-4d93-bf50-faf12689860c",
+      "key": "full_moon_card",
+      "set": "solar_system",
+      "name": {
+        "en": "Full Moon",
+        "vi": "Trăng tròn"
+      },
+      "tag": {
+        "en": "All of the lit half",
+        "vi": "Trọn nửa sáng"
+      },
+      "image": {
+        "alt": {
+          "en": "An orange full Moon rising at dusk",
+          "vi": "Trăng tròn vàng cam mọc lúc chạng vạng"
+        },
+        "brief": "[ảnh] Trăng tròn vừa mọc, màu vàng cam, sát chân trời lúc chạng vạng trên đồi hoặc mặt biển, trời còn ửng hồng; không có người, nhà gần, chữ. Khác ảnh `tray_full_sea` (trăng đã lên cao, trời tối hẳn). Từ khoá tìm ảnh (EN): full moon rising dusk horizon"
+      },
+      "fact": {
+        "en": "The full Moon rises in the east at sunset.",
+        "vi": "Trăng tròn mọc ở phía đông đúng lúc Mặt Trời lặn."
+      },
+      "rarity": "common"
+    }
+  },
+  "min_app_version": "0.5.0"
+}

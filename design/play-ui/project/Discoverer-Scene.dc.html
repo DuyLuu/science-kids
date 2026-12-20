@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Discoverer · Học: trang cảnh chuyển động (SK-188, tuần trăng)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Phudu:wght@500;700;900&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#A93A27}a:hover{color:#1E1B18}
+@keyframes eLay { from { opacity: 0; translate: 0 -12px; scale: 1.03; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes eRise { from { translate: 0 105%; } to { translate: 0 0; } }
+@keyframes eStamp { 0% { opacity: 0; scale: 1.7; } 55% { opacity: 1; scale: 0.9; } 78% { scale: 1.06; } 100% { opacity: 1; scale: 1; } }
+@keyframes ePop { 0% { opacity: 0; scale: 0.4; } 70% { opacity: 1; scale: 1.12; } 100% { opacity: 1; scale: 1; } }
+@keyframes eSlide { from { opacity: 0; translate: 28px 0; } to { opacity: 1; translate: 0 0; } }
+.e-lay { animation: eLay 460ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-rise { animation: eRise 440ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-stamp { animation: eStamp 520ms cubic-bezier(.3, .7, .3, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-pop { animation: ePop 380ms cubic-bezier(.3, .7, .3, 1.2) backwards; animation-delay: var(--d, 0ms); }
+.e-slide { animation: eSlide 360ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-svg { transform-box: fill-box; transform-origin: 50% 50%; }
+.e-press { transition: translate 120ms ease, box-shadow 160ms ease, background-color 160ms ease; }
+.e-press:active { translate: 0 3px; }
+input.e-range { -webkit-appearance: none; appearance: none; width: 100%; height: 44px; margin: 0; background: transparent; cursor: pointer; }
+input.e-range::-webkit-slider-runnable-track { height: 12px; border-radius: 4px; background: #E2D4B4; box-shadow: inset 0 2px 3px rgba(91, 59, 23, 0.35); }
+input.e-range::-moz-range-track { height: 12px; border-radius: 4px; background: #E2D4B4; box-shadow: inset 0 2px 3px rgba(91, 59, 23, 0.35); }
+input.e-range::-webkit-slider-thumb { -webkit-appearance: none; width: 26px; height: 40px; margin-top: -14px; border: none; border-radius: 3px; background: #A93A27; box-shadow: 0 3px 0 #6E2216, 0 4px 5px rgba(91, 59, 23, 0.35); }
+input.e-range::-moz-range-thumb { width: 26px; height: 40px; border: none; border-radius: 3px; background: #A93A27; box-shadow: 0 3px 0 #6E2216, 0 4px 5px rgba(91, 59, 23, 0.35); }
+input.e-range:focus-visible { outline: 3px solid #E2A52A; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .e-lay, .e-rise, .e-stamp, .e-pop, .e-slide { animation: none !important; }
+  .e-press { transition: none !important; }
+}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #F0E6CF; font-family: 'Be Vietnam Pro', 'Segoe UI', sans-serif; color: #1E1B18">
+  <svg width="0" height="0" aria-hidden="true" style="position: absolute">
+    <defs>
+      <filter id="paperE" x="-10%" y="-10%" width="120%" height="135%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"></feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="t" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"></feDisplacementMap>
+        <feDropShadow in="d" dx="0" dy="2.5" stdDeviation="1.8" flood-color="#5B3B17" flood-opacity="0.32"></feDropShadow>
+      </filter>
+<filter id="paperD" x="-12%" y="-12%" width="124%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="1.6" xChannelSelector="R" yChannelSelector="G" result="d"/><feDropShadow in="d" dx="0" dy="1.6" stdDeviation="1.3" flood-color="#06080D" flood-opacity="0.5"/></filter>
+<filter id="paperCut" x="-12%" y="-12%" width="124%" height="124%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="1.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+    </defs>
+  </svg>
+
+  <svg width="390" height="844" aria-hidden="true" style="position: absolute; left: 0; top: 0; z-index: 0">
+    <filter id="fiberE" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.02 0.5" numOctaves="2" seed="4"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.35  0 0 0 0 0.2  0 0 0 0.9 -0.35"></feColorMatrix></filter>
+    <filter id="diepE" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="1" seed="21"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 11 -7.2"></feColorMatrix></filter>
+    <rect width="390" height="844" filter="url(#fiberE)" opacity="0.25"></rect>
+    <rect width="390" height="844" filter="url(#diepE)" opacity="0.8"></rect>
+  </svg>
+
+  <div style="position: relative; z-index: 1; height: 844px; box-sizing: border-box; padding: 16px 20px 18px 20px; display: flex; flex-direction: column; gap: 10px">
+    <div class="e-lay" style="display: flex; align-items: center; gap: 12px">
+      <a href="Discoverer-Home.dc.html" class="e-press" aria-label="Về hành trình" style="width: 56px; height: 56px; flex-shrink: 0; display: block">
+        <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><g filter="url(#paperE)"><circle cx="28" cy="27" r="25" fill="#FBF6EA"></circle></g><g transform="translate(41.8 13.2) scale(-1.15 1.15)"><path d="M4 10.5h10.2l-4.1-4.1 2.1-2.1L20 12l-7.8 7.7-2.1-2.1 4.1-4.1H4z" fill="#1E1B18"></path></g></svg>
+      </a>
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 2px">
+        <span style="font-family: 'Phudu', sans-serif; font-size: 21px; font-weight: 900; line-height: 1.1">Trăng tròn, trăng khuyết</span>
+        <span style="font-size: 13px; font-weight: 600; color: #4E4336">Hệ Mặt Trời · Bài 4/8 · Trang 3/5</span>
+      </div>
+    </div>
+
+    <svg class="e-lay" width="350" height="40" viewBox="0 0 350 40" role="img" aria-label="Bước 2 trên 4: Học" style="--d: 60ms; display: block; flex-shrink: 0">
+      <g filter="url(#paperE)">
+        <rect x="33" y="2" width="22" height="22" rx="2" fill="#3F7A33"></rect>
+        <rect x="120" y="2" width="22" height="22" rx="2" fill="#E2A52A"></rect>
+        <rect x="208" y="2" width="22" height="22" rx="2" fill="#E2D4B4"></rect>
+        <rect x="295" y="2" width="22" height="22" rx="2" fill="#E2D4B4"></rect>
+      </g>
+      <path d="M39 13.5l3.6 3.6 6.6-7.2" fill="none" stroke="#FBF6EA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+      <g font-family="'Be Vietnam Pro', sans-serif" font-size="12" text-anchor="middle">
+        <text x="44" y="38" font-weight="600" fill="#4E4336">Khởi động</text>
+        <text x="131" y="38" font-weight="700" fill="#1E1B18">Học</text>
+        <text x="219" y="38" font-weight="600" fill="#4E4336">Chơi</text>
+        <text x="306" y="38" font-weight="600" fill="#4E4336">Quiz</text>
+      </g>
+    </svg>
+
+    <!-- ===== ĐOÁN TRƯỚC: cảnh chưa mở ===== -->
+    <sc-if value="{{isPredict}}" hint-placeholder-val="{{false}}">
+      <div style="display: flex; flex-direction: column; gap: 10px; flex: 1">
+        <div class="e-lay" style="--d: 120ms; background: #FBF6EA; border-radius: 3px; box-shadow: 0 2px 3px rgba(91, 59, 23, 0.28); padding: 10px 12px; display: flex; align-items: flex-start; gap: 10px">
+          <span aria-hidden="true" style="width: 7px; height: 7px; margin-top: 8px; flex-shrink: 0; border-radius: 50%; background: #A93A27"></span>
+          <div style="display: flex; flex-direction: column; gap: 2px">
+            <span style="font-size: 17px; font-weight: 700; line-height: 1.3">What makes the Moon change shape?</span>
+            <span style="font-size: 14px; line-height: 1.35; color: #4E4336">Theo em, vì sao trăng đổi hình? Đoán trước, rồi xem.</span>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px; padding-right: 5px">
+          <sc-for list="{{opts}}" as="o" hint-placeholder-count="3">
+            <button onClick="{{o.pick}}" class="e-lay e-press" style="--d: 180ms; min-height: 76px; box-sizing: border-box; border: none; border-radius: 10px; background: #FBF6EA; cursor: pointer; padding: 8px 12px 8px 10px; font-family: inherit; color: #1E1B18; display: flex; align-items: center; gap: 12px; text-align: left; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.22)">
+              <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" style="flex-shrink: 0">
+                <g filter="url(#paperE)"><rect x="2" y="2" width="52" height="50" rx="4" fill="#1A2437"></rect></g>
+                {{o.pic}}
+              </svg>
+              <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 700; line-height: 1.2">{{o.en}}</span><span style="font-size: 13px; font-weight: 600; line-height: 1.3; color: #4E4336">{{o.vi}}</span></span>
+            </button>
+          </sc-for>
+        </div>
+        <div class="e-lay" style="--d: 260ms; padding: 12px 14px; background: #E2D4B4; border-radius: 3px; box-shadow: inset 0 2px 3px rgba(91, 59, 23, 0.3); display: flex; align-items: center; gap: 10px">
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex-shrink: 0"><path d="M7 11V8a5 5 0 0 1 10 0v3h1.5v10h-13V11zm2.2 0h5.6V8a2.8 2.8 0 0 0-5.6 0z" fill="#4E4336"></path></svg>
+          <span style="font-size: 14px; font-weight: 600; line-height: 1.35; color: #4E4336">Pick one to open the scene · Chọn một ý để mở cảnh</span>
+        </div>
+        <div style="flex: 1"></div>
+        <button disabled aria-disabled="true" style="position: relative; display: block; height: 66px; flex-shrink: 0; border: none; padding: 0; background: transparent; font-family: 'Phudu', sans-serif; font-size: 23px; font-weight: 800; letter-spacing: 0.5px; color: #4E4336; cursor: default">
+          <svg width="100%" height="100%" viewBox="0 0 350 66" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; top: 0"><g filter="url(#paperE)"><rect x="4" y="10" width="342" height="52" rx="10" fill="#C9B993"></rect></g><g filter="url(#paperE)"><rect x="4" y="3" width="342" height="52" rx="10" fill="#E2D4B4"></rect></g></svg>
+          <span style="position: relative; display: block; line-height: 58px">Trang sau · Next page</span>
+        </button>
+      </div>
+    </sc-if>
+
+    <!-- ===== CẢNH ===== -->
+    <sc-if value="{{isScene}}" hint-placeholder-val="{{true}}">
+      <div style="display: flex; flex-direction: column; gap: 10px; flex: 1">
+        <sc-if value="{{showStrip}}" hint-placeholder-val="{{true}}">
+        <div class="e-lay" style="--d: 100ms; filter: drop-shadow(0 2px 3px rgba(91, 59, 23, 0.3))">
+          <div style="position: relative; background: #FBF6EA; padding: 9px 14px 9px 12px; display: flex; align-items: center; gap: 10px; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%)">
+            <span aria-hidden="true" style="width: 7px; height: 7px; flex-shrink: 0; border-radius: 50%; background: #A93A27"></span>
+            <div style="flex: 1; display: flex; flex-direction: column; gap: 1px">
+              <span style="font-size: 12px; font-weight: 600; line-height: 1.3; color: #4E4336">Em đoán · You guessed<sc-if value="{{showWrong}}" hint-placeholder-val="{{false}}"> · chưa đúng, không sao</sc-if></span>
+              <span style="font-size: 14px; font-weight: 700; line-height: 1.3">{{guess.en}}</span>
+            </div>
+            <sc-if value="{{showRight}}" hint-placeholder-val="{{false}}"><svg class="e-stamp" width="26" height="26" viewBox="0 0 24 24" role="img" aria-label="Đúng" style="flex-shrink: 0; border-radius: 3px; background: #3F7A33; transform: rotate(-8deg); box-shadow: 0 2px 2px rgba(91, 59, 23, 0.3)"><path d="M3.5 12.5l2.4-2.4 3.9 3.9 8.3-8.3 2.4 2.4L9.8 18.8z" transform="translate(3.6 3.6) scale(0.7)" fill="#FBF6EA"></path></svg></sc-if>
+            <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" style="position: absolute; right: 0; bottom: 0"><path d="M0 0 L14 0 L0 14 Z" fill="#C9B993"></path></svg>
+          </div>
+        </div>
+        </sc-if>
+
+        <div class="e-lay" style="--d: 160ms; flex-shrink: 0; display: flex; justify-content: center">
+          <svg width="{{sceneW}}" height="{{sceneH}}" viewBox="0 0 360 300" role="img" aria-label="{{sceneAlt}}" style="display: block">
+<g filter="url(#paperD)"><rect x="6" y="8" width="188" height="284" rx="6" fill="#1A2437"/><rect x="202" y="8" width="152" height="284" rx="6" fill="#222F43"/></g><g filter="url(#paperD)"><path d="M26 64 Q27.08 68.92 32 70 Q27.08 71.08 26 76 Q24.92 71.08 20 70 Q24.92 68.92 26 64 Z" fill="#F6EBC4"/><path d="M170 19 Q170.9 23.1 175 24 Q170.9 24.9 170 29 Q169.1 24.9 165 24 Q169.1 23.1 170 19 Z" fill="#F6EBC4"/><path d="M60 256 Q61.08 260.92 66 262 Q61.08 263.08 60 268 Q58.92 263.08 54 262 Q58.92 260.92 60 256 Z" fill="#F6EBC4"/><path d="M170 245 Q170.9 249.1 175 250 Q170.9 250.9 170 255 Q169.1 250.9 165 250 Q169.1 249.1 170 245 Z" fill="#F6EBC4"/><path d="M24 116 Q24.72 119.28 28 120 Q24.72 120.72 24 124 Q23.28 120.72 20 120 Q23.28 119.28 24 116 Z" fill="#F6EBC4"/><path d="M182 76 Q182.72 79.28 186 80 Q182.72 80.72 182 84 Q181.28 80.72 178 80 Q181.28 79.28 182 76 Z" fill="#F6EBC4"/><path d="M336 21 Q336.9 25.1 341 26 Q336.9 26.9 336 31 Q335.1 26.9 331 26 Q335.1 25.1 336 21 Z" fill="#F6EBC4"/><path d="M338 146 Q338.72 149.28 342 150 Q338.72 150.72 338 154 Q337.28 150.72 334 150 Q337.28 149.28 338 146 Z" fill="#F6EBC4"/><path d="M214 166 Q214.72 169.28 218 170 Q214.72 170.72 214 174 Q213.28 170.72 210 170 Q213.28 169.28 214 166 Z" fill="#F6EBC4"/><path d="M250 210 Q250.72 213.28 254 214 Q250.72 214.72 250 218 Q249.28 214.72 246 214 Q249.28 213.28 250 210 Z" fill="#F6EBC4"/><path d="M222 71 Q222.9 75.1 227 76 Q222.9 76.9 222 81 Q221.1 76.9 217 76 Q221.1 75.1 222 71 Z" fill="#F6EBC4"/></g><defs><clipPath id="cp"><rect x="6" y="8" width="188" height="284" rx="6"/></clipPath></defs><g clip-path="url(#cp)"><g filter="url(#paperE)"><path d="M5.09 94.7 L21.57 93.63 L14.4 108.52 Z" fill="#E2A52A"/><path d="M14.64 108.96 L31.01 111.15 L21.07 124.34 Z" fill="#E2A52A"/><path d="M21.21 124.82 L36.83 130.19 L24.49 141.16 Z" fill="#E2A52A"/><path d="M24.54 141.67 L38.8 150 L24.54 158.33 Z" fill="#E2A52A"/><path d="M24.49 158.84 L36.83 169.81 L21.21 175.18 Z" fill="#E2A52A"/><path d="M21.07 175.66 L31.01 188.85 L14.64 191.04 Z" fill="#E2A52A"/><path d="M14.4 191.48 L21.57 206.37 L5.09 205.3 Z" fill="#E2A52A"/></g><g filter="url(#paperE)"><circle cx="-62" cy="150" r="84" fill="#E2A52A"/></g><g filter="url(#paperE)"><circle cx="-64" cy="149" r="75.6" fill="#F0C873"/></g><g filter="url(#paperE)"><circle cx="-65" cy="148" r="65.52" fill="#F7DD94"/></g></g><g filter="url(#paperD)"><path d="M57.97 156.21 C57.97 159.68 58.28 163.18 58.88 166.54 C59.49 169.9 60.4 173.22 61.59 176.37 C62.78 179.51 64.28 182.56 66.01 185.39 C67.75 188.22 69.78 190.91 72.01 193.34 C74.25 195.77 76.75 198.02 79.41 199.98 C82.08 201.94 84.98 203.67 87.99 205.09 C90.99 206.52 94.2 207.68 97.47 208.53 C100.73 209.38 104.15 209.95 107.58 210.2 C111 210.45 114.53 210.39 118 210.03 C121.47 209.67 125 209 128.42 208.04 C131.85 207.08 135.27 205.81 138.53 204.29 C141.8 202.76 145.01 200.93 148.01 198.88 C151.02 196.83 153.92 194.5 156.59 191.99 C159.25 189.49 161.75 186.72 163.99 183.83 C166.22 180.94 168.25 177.83 169.99 174.64 C171.72 171.45 173.22 168.08 174.41 164.7 C175.6 161.31 176.51 157.79 177.12 154.31 C177.72 150.82 178.03 147.26 178.03 143.79 C178.03 140.32 177.72 136.82 177.12 133.46 C176.51 130.1 175.6 126.78 174.41 123.63 C173.22 120.49 171.72 117.44 169.99 114.61 C168.25 111.78 166.22 109.09 163.99 106.66 C161.75 104.23 159.25 101.98 156.59 100.02 C153.92 98.06 151.02 96.33 148.02 94.91 C145.01 93.48 141.8 92.32 138.53 91.47 C135.27 90.62 131.85 90.05 128.42 89.8 C125 89.55 121.47 89.61 118 89.97 C114.53 90.33 111 91 107.58 91.96 C104.15 92.92 100.73 94.19 97.47 95.71 C94.2 97.24 90.99 99.07 87.99 101.12 C84.98 103.17 82.08 105.5 79.41 108.01 C76.75 110.51 74.25 113.28 72.01 116.17 C69.78 119.06 67.75 122.17 66.01 125.36 C64.28 128.55 62.78 131.92 61.59 135.3 C60.4 138.69 59.49 142.21 58.88 145.69 C58.28 149.18 57.97 152.74 57.97 156.21 Z M62.03 155.79 C62.03 159.03 62.32 162.29 62.88 165.42 C63.44 168.55 64.3 171.65 65.41 174.58 C66.51 177.51 67.91 180.36 69.53 183 C71.15 185.64 73.04 188.15 75.12 190.41 C77.21 192.68 79.54 194.77 82.02 196.6 C84.5 198.42 87.21 200.04 90.02 201.37 C92.82 202.7 95.81 203.78 98.86 204.57 C101.9 205.37 105.09 205.89 108.28 206.13 C111.47 206.36 114.76 206.31 118 205.97 C121.24 205.63 124.53 205.01 127.72 204.11 C130.91 203.22 134.1 202.04 137.14 200.61 C140.19 199.19 143.18 197.49 145.99 195.58 C148.79 193.67 151.5 191.49 153.98 189.15 C156.46 186.81 158.79 184.24 160.88 181.54 C162.96 178.84 164.85 175.94 166.47 172.97 C168.09 170 169.49 166.86 170.59 163.7 C171.7 160.54 172.56 157.27 173.12 154.02 C173.68 150.77 173.97 147.45 173.97 144.21 C173.97 140.97 173.68 137.71 173.12 134.58 C172.56 131.45 171.7 128.35 170.59 125.42 C169.49 122.49 168.09 119.64 166.47 117 C164.85 114.36 162.96 111.85 160.88 109.59 C158.79 107.32 156.46 105.23 153.98 103.4 C151.5 101.58 148.79 99.96 145.99 98.63 C143.18 97.3 140.19 96.22 137.14 95.43 C134.1 94.63 130.91 94.11 127.72 93.87 C124.53 93.64 121.24 93.69 118 94.03 C114.76 94.37 111.47 94.99 108.28 95.89 C105.09 96.78 101.9 97.96 98.86 99.39 C95.81 100.81 92.82 102.51 90.02 104.42 C87.21 106.33 84.5 108.51 82.02 110.85 C79.54 113.19 77.21 115.76 75.12 118.46 C73.04 121.16 71.15 124.06 69.53 127.03 C67.91 130 66.51 133.14 65.41 136.3 C64.3 139.46 63.44 142.73 62.88 145.98 C62.32 149.23 62.03 152.55 62.03 155.79 Z" fill="#E2D4B4" fill-rule="evenodd" opacity="0.3"/></g><g filter="url(#paperD)"><circle cx="118" cy="150" r="20" fill="#2F5F80"/></g><g filter="url(#paperE)"><circle cx="117.5" cy="149.4" r="19.1" fill="#467FA3"/></g><defs><clipPath id="ce"><circle cx="118" cy="150" r="19.099999999999998"/></clipPath></defs><g clip-path="url(#ce)"><g filter="url(#paperE)"><path d="M113.83 147.8 C113.49 149.1 112.47 150.07 111.67 151.01 C110.86 151.95 110.11 153.35 109.03 153.47 C107.94 153.59 106 152.81 105.14 151.73 C104.27 150.64 104.01 148.11 103.84 146.94 C103.68 145.77 103.7 145.75 104.17 144.7 C104.63 143.66 105.54 141.15 106.64 140.69 C107.75 140.24 109.59 141.56 110.77 141.98 C111.95 142.41 113.23 142.27 113.74 143.24 C114.25 144.21 114.18 146.51 113.83 147.8 Z" fill="#6E9A45"/><path d="M131.54 143.71 C131.73 144.8 132.44 147.27 131.63 148.03 C130.81 148.79 128.02 148.68 126.65 148.29 C125.28 147.89 123.97 146.48 123.39 145.68 C122.82 144.87 123.06 144.68 123.21 143.45 C123.35 142.22 123.5 139.06 124.27 138.29 C125.04 137.52 126.82 138.29 127.85 138.83 C128.89 139.36 129.86 140.68 130.48 141.49 C131.09 142.31 131.35 142.62 131.54 143.71 Z" fill="#6E9A45"/><path d="M120.88 159.5 C120.68 160.59 121.08 162.03 120.42 162.48 C119.75 162.93 118.11 162.3 116.86 162.22 C115.61 162.14 113.43 162.59 112.92 161.99 C112.41 161.38 113.52 159.77 113.8 158.61 C114.08 157.46 114 155.63 114.62 155.05 C115.25 154.47 116.37 154.97 117.53 155.12 C118.69 155.27 121.03 155.21 121.59 155.94 C122.14 156.67 121.07 158.41 120.88 159.5 Z" fill="#6E9A45"/></g><g filter="url(#paperE)"><circle cx="103.58" cy="155.07" r="2.2" fill="#FBF6EA"/><circle cx="105.11" cy="156.36" r="3" fill="#FBF6EA"/><circle cx="106.64" cy="157.64" r="3" fill="#FBF6EA"/><circle cx="108.17" cy="158.93" r="2.2" fill="#FBF6EA"/><circle cx="113.79" cy="141.12" r="2.2" fill="#FBF6EA"/><circle cx="115.67" cy="140.44" r="3" fill="#FBF6EA"/><circle cx="117.55" cy="139.76" r="3" fill="#FBF6EA"/><circle cx="119.43" cy="139.07" r="2.2" fill="#FBF6EA"/></g><g filter="url(#paperE)"><path d="M118 129.2 A20.8 20.8 0 0 1 118 170.8 Z" fill="#16223A" opacity="0.74"/></g></g><g transform="{{kt}}"><g filter="url(#paperD)"><circle cx="0" cy="0" r="3.6" fill="#B97F16"/></g><g filter="url(#paperE)"><circle cx="-0.3" cy="-0.4" r="2.4" fill="#E2A52A"/></g></g><g transform="{{mt}}"><g filter="url(#paperD)"><circle cx="0" cy="0" r="10" fill="#294264"/></g><g filter="url(#paperE)"><path d="M0 -10 A10 10 0 0 0 0 10 Z" fill="#FBF6EA"/></g><g filter="url(#paperCut)"><circle cx="-4.2" cy="-3" r="2.2" fill="#E2D4B4"/><circle cx="-3" cy="4.5" r="1.3" fill="#E2D4B4"/></g></g><defs><clipPath id="cs"><rect x="202" y="8" width="152" height="284" rx="6"/></clipPath></defs><g clip-path="url(#cs)"><g filter="url(#paperD)"><path d="M190 262 C196 253 213 247.67 226 246 C239 244.33 253 253 268 252 C283 251 299.67 240.33 316 240 C332.33 239.67 357.67 240 366 250 C374.33 260 395.33 291.67 366 300 C336.67 308.33 219.33 306.33 190 300 C160.67 293.67 184 271 190 262 Z" fill="#24395A"/></g><g filter="url(#paperD)"><path d="M190 280 C198.33 274.33 223 267 240 266 C257 265 275.33 274 292 274 C308.67 274 327.67 266.33 340 266 C352.33 265.67 361.67 266.33 366 272 C370.33 277.67 395.33 295.33 366 300 C336.67 304.67 219.33 303.33 190 300 C160.67 296.67 181.67 285.67 190 280 Z" fill="#212A39"/></g></g><g transform="translate(278 262)"><g filter="url(#paperD)"><rect x="-7" y="6" width="5.4" height="13" rx="1.5" fill="#293C54"/><rect x="1.6" y="6" width="5.4" height="13" rx="1.5" fill="#293C54"/></g><g filter="url(#paperE)"><path d="M-9.5 8 C-9.5 -2 -7 -7 0 -7 C7 -7 9.5 -2 9.5 8 Z" fill="#A93A27"/></g><g filter="url(#paperE)"><rect x="-14" y="-4" width="4.6" height="9" rx="2" fill="#D9A877"/><rect x="9.4" y="-4" width="4.6" height="9" rx="2" fill="#D9A877"/></g><g filter="url(#paperE)"><circle cx="0" cy="-13.5" r="7" fill="#D9A877"/></g><g filter="url(#paperE)"><path d="M-7.4 -14 C-7 -22 7 -22 7.4 -14 C4 -17 -4 -17 -7.4 -14 Z" fill="#5B3B17"/></g></g><g filter="url(#paperD)"><circle cx="278" cy="104" r="48" fill="#24395A"></circle></g><g filter="url(#paperE)"><path d="{{litD}}" fill="#FBF6EA"></path></g><g transform="translate(278 104)"><g filter="url(#paperCut)"><path d="M-14.31 -17.83 C-12.99 -20.43 -7.23 -21.95 -3.93 -21.62 C-0.63 -21.29 3.56 -18.43 5.46 -15.86 C7.36 -13.3 8.72 -8.94 7.48 -6.23 C6.25 -3.53 1.28 0.34 -1.95 0.37 C-5.17 0.41 -9.81 -2.99 -11.87 -6.03 C-13.93 -9.06 -15.64 -15.23 -14.31 -17.83 Z" fill="#E2D4B4" opacity="0.55"/><circle cx="16" cy="18" r="4.5" fill="#E2D4B4" opacity="0.55"/><circle cx="-20" cy="14" r="3" fill="#E2D4B4" opacity="0.55"/></g></g><g font-family="'Be Vietnam Pro', sans-serif" font-size="11" font-weight="700" fill="#F6EBC4"><text x="14" y="24">From above</text><text x="14" y="36" font-weight="600" fill="#C9B993">Nhìn từ trên</text><text x="210" y="24">We see</text><text x="210" y="36" font-weight="600" fill="#C9B993">Bé thấy</text></g>
+          </svg>
+        </div>
+
+        <div class="e-lay" style="--d: 220ms; display: flex; flex-direction: column; gap: 0">
+          <div style="display: flex; align-items: baseline; gap: 10px">
+            <div style="flex: 1; display: flex; flex-direction: column; gap: 0">
+              <span style="font-size: 14px; font-weight: 700; line-height: 1.3">One trip, about a month</span>
+              <span style="font-size: 12px; font-weight: 600; line-height: 1.3; color: #4E4336">Một vòng, khoảng một tháng</span>
+            </div>
+            <span style="font-family: 'Phudu', sans-serif; font-size: 17px; font-weight: 700; color: #4E4336">{{cueNo}}/6</span>
+          </div>
+          <input class="e-range" type="range" min="0" max="29.5" step="0.1" value="{{t}}" onInput="{{onSlide}}" aria-label="Một vòng của Mặt Trăng" aria-valuetext="{{sceneAlt}}">
+        </div>
+
+        <div class="e-lay" style="--d: 280ms; display: flex; align-items: center; gap: 10px">
+          <button onClick="{{prevCue}}" aria-label="Mốc trước" class="e-press" style="width: 56px; height: 56px; flex-shrink: 0; padding: 0; border: none; background: transparent; cursor: pointer">
+            <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><g filter="url(#paperE)"><circle cx="28" cy="27" r="25" fill="#FBF6EA"></circle></g><g transform="translate(41.8 13.2) scale(-1.15 1.15)"><path d="M4 10.5h10.2l-4.1-4.1 2.1-2.1L20 12l-7.8 7.7-2.1-2.1 4.1-4.1H4z" fill="#1E1B18"></path></g></svg>
+          </button>
+          <button onClick="{{togglePlay}}" class="e-press" style="flex: 1; position: relative; height: 56px; border: none; padding: 0; background: transparent; cursor: pointer; font-family: 'Phudu', sans-serif; font-size: 20px; font-weight: 800; letter-spacing: 0.4px; color: #1E1B18">
+            <svg width="100%" height="100%" viewBox="0 0 200 56" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; top: 0"><g filter="url(#paperE)"><rect x="3" y="3" width="194" height="48" rx="10" fill="#E2A52A"></rect></g></svg>
+            <span style="position: relative; display: flex; align-items: center; justify-content: center; gap: 8px; height: 52px">{{playLabel}}</span>
+          </button>
+          <button onClick="{{nextCue}}" aria-label="Mốc sau" class="e-press" style="width: 56px; height: 56px; flex-shrink: 0; padding: 0; border: none; background: transparent; cursor: pointer">
+            <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><g filter="url(#paperE)"><circle cx="28" cy="27" r="25" fill="#FBF6EA"></circle></g><g transform="translate(14.2 13.2)"><path d="M4 10.5h10.2l-4.1-4.1 2.1-2.1L20 12l-7.8 7.7-2.1-2.1 4.1-4.1H4z" fill="#1E1B18"></path></g></svg>
+          </button>
+        </div>
+
+        <sc-if value="{{atEnd}}" hint-placeholder-val="{{false}}">
+          <div class="e-lay" style="--d: 340ms; filter: drop-shadow(0 3px 3px rgba(91, 59, 23, 0.3))">
+            <div style="background: #FBF6EA; padding: 14px 14px 10px 14px; clip-path: polygon(0 6px, 6% 1px, 12% 5px, 19% 0, 27% 4px, 35% 1px, 43% 6px, 52% 2px, 60% 5px, 68% 0, 77% 4px, 85% 1px, 93% 5px, 100% 2px, 100% 100%, 0 100%); display: flex; flex-direction: column; gap: 6px">
+              <div style="display: flex; align-items: center; gap: 8px">
+                <span aria-hidden="true" style="width: 7px; height: 7px; flex-shrink: 0; border-radius: 50%; background: #A93A27"></span>
+                <span style="flex: 1; font-size: 12px; font-weight: 600; line-height: 1.3; color: #4E4336">Em đoán · You guessed: <b style="color: #1E1B18">{{guess.en}}</b><sc-if value="{{showWrong}}" hint-placeholder-val="{{false}}"> · chưa đúng, không sao</sc-if></span>
+                <sc-if value="{{showRight}}" hint-placeholder-val="{{false}}"><svg class="e-stamp" width="26" height="26" viewBox="0 0 24 24" role="img" aria-label="Đúng" style="flex-shrink: 0; border-radius: 3px; background: #3F7A33; transform: rotate(-8deg); box-shadow: 0 2px 2px rgba(91, 59, 23, 0.3)"><path d="M3.5 12.5l2.4-2.4 3.9 3.9 8.3-8.3 2.4 2.4L9.8 18.8z" transform="translate(3.6 3.6) scale(0.7)" fill="#FBF6EA"></path></svg></sc-if>
+                <button aria-label="Nghe lại" class="e-press" style="width: 56px; height: 40px; flex-shrink: 0; padding: 0; border: none; background: transparent; cursor: pointer"><svg width="40" height="40" viewBox="0 0 56 56" aria-hidden="true" style="display: block; margin: 0 auto"><g filter="url(#paperE)"><circle cx="28" cy="27" r="25" fill="#F0E6CF"></circle></g><g transform="translate(16 15)"><path d="M3 9.5h4.2L13 4.8v14.4l-5.8-4.7H3z" fill="#1E1B18"></path></g></svg></button>
+              </div>
+              <span style="font-size: 15px; font-weight: 700; line-height: 1.35">{{explain.en}}</span>
+              <span style="font-size: 13px; line-height: 1.4; color: #4E4336">{{explain.vi}}</span>
+            </div>
+          </div>
+        </sc-if>
+        <sc-if value="{{notEnd}}" hint-placeholder-val="{{true}}">
+        <div class="e-lay" style="--d: 340ms; filter: drop-shadow(0 3px 3px rgba(91, 59, 23, 0.3))">
+          <div style="background: #FBF6EA; padding: 12px 14px 10px 14px; clip-path: polygon(0 6px, 6% 1px, 12% 5px, 19% 0, 27% 4px, 35% 1px, 43% 6px, 52% 2px, 60% 5px, 68% 0, 77% 4px, 85% 1px, 93% 5px, 100% 2px, 100% 100%, 0 100%); display: flex; align-items: center; gap: 10px">
+            <div style="flex: 1; display: flex; flex-direction: column; gap: 3px; min-height: 66px; justify-content: center">
+              <span style="font-size: 17px; font-weight: 700; line-height: 1.3">{{cue.en}}</span>
+              <span style="font-size: 14px; line-height: 1.4; color: #4E4336">{{cue.vi}}</span>
+            </div>
+            <button aria-label="Nghe lại" class="e-press" style="width: 56px; height: 56px; flex-shrink: 0; padding: 0; border: none; background: transparent; cursor: pointer">
+              <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><g filter="url(#paperE)"><circle cx="28" cy="27" r="25" fill="#F0E6CF"></circle></g><g transform="translate(16 15)"><path d="M3 9.5h4.2L13 4.8v14.4l-5.8-4.7H3z" fill="#1E1B18"></path><path d="M16.2 8.6a4.6 4.6 0 0 1 0 6.8M18.8 6a8.4 8.4 0 0 1 0 12" fill="none" stroke="#1E1B18" stroke-width="2.4" stroke-linecap="round"></path></g></svg>
+            </button>
+          </div>
+        </div>
+        </sc-if>
+
+        <div style="flex: 1"></div>
+        <button aria-disabled="{{nextLocked}}" class="e-lay e-press" style="--d: 400ms; position: relative; display: block; height: 66px; flex-shrink: 0; border: none; padding: 0; background: transparent; cursor: pointer; font-family: 'Phudu', sans-serif; font-size: 23px; font-weight: 800; letter-spacing: 0.5px; color: {{nextInk}}">
+          <svg width="100%" height="100%" viewBox="0 0 350 66" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; top: 0"><g filter="url(#paperE)"><rect x="4" y="10" width="342" height="52" rx="10" fill="{{nextDeep}}"></rect></g><g filter="url(#paperE)"><rect x="4" y="3" width="342" height="52" rx="10" fill="{{nextFace}}"></rect></g></svg>
+          <span style="position: relative; display: flex; align-items: center; justify-content: center; gap: 10px; height: 58px">Trang sau · Next page</span>
+        </button>
+      </div>
+    </sc-if>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"stage":{"editor":"select","options":["predict","run","done"],"default":"run"},"reduceMotion":{"editor":"boolean","default":false},"$preview":{"width":390,"height":844}}'>
+const SHADOW = `<g><rect x="0" y="0" width="200" height="200" rx="0" fill="#1A2437"/></g><g filter="url(#paperD)"><path d="M22 18 Q23.08 22.92 28 24 Q23.08 25.08 22 30 Q20.92 25.08 16 24 Q20.92 22.92 22 18 Z" fill="#F6EBC4"/><path d="M176 25 Q176.9 29.1 181 30 Q176.9 30.9 176 35 Q175.1 30.9 171 30 Q175.1 29.1 176 25 Z" fill="#F6EBC4"/><path d="M30 171 Q30.9 175.1 35 176 Q30.9 176.9 30 181 Q29.1 176.9 25 176 Q29.1 175.1 30 171 Z" fill="#F6EBC4"/><path d="M170 164 Q171.08 168.92 176 170 Q171.08 171.08 170 176 Q168.92 171.08 164 170 Q168.92 168.92 170 164 Z" fill="#F6EBC4"/><path d="M100 10 Q100.72 13.28 104 14 Q100.72 14.72 100 18 Q99.28 14.72 96 14 Q99.28 13.28 100 10 Z" fill="#F6EBC4"/></g><g filter="url(#paperE)"><path d="M48 76 L142 60 L142 140 L48 124 Z" fill="#2E4A6E" opacity="0.5"/></g><g filter="url(#paperE)"><circle cx="142" cy="100" r="46" fill="#FBF6EA"/></g><g filter="url(#paperCut)"><path d="M127 81 C128.5 78.17 134.5 76.67 138 77 C141.5 77.33 146 80.17 148 83 C150 85.83 151.33 91.17 150 94 C148.67 96.83 143.5 100 140 100 C136.5 100 131.17 97.17 129 94 C126.83 90.83 125.5 83.83 127 81 Z" fill="#E2D4B4" opacity="0.6"/><circle cx="159" cy="119" r="5" fill="#E2D4B4" opacity="0.6"/></g><defs><clipPath id="gm"><circle cx="142" cy="100" r="46"/></clipPath></defs><g clip-path="url(#gm)"><g filter="url(#paperE)"><circle cx="90" cy="100" r="62" fill="#24395A" opacity="0.92"/></g></g><defs><clipPath id="ge"><circle cx="40" cy="100" r="25"/></clipPath></defs><g filter="url(#paperD)"><circle cx="40" cy="100" r="26" fill="#2F5F80"/></g><g filter="url(#paperE)"><circle cx="39.4" cy="99.4" r="25" fill="#467FA3"/></g><g clip-path="url(#ge)"><g filter="url(#paperE)"><path d="M34.58 97.15 C34.13 98.83 32.81 100.09 31.76 101.31 C30.72 102.54 29.75 104.35 28.33 104.51 C26.92 104.66 24.4 103.66 23.28 102.24 C22.15 100.83 21.81 97.55 21.6 96.03 C21.39 94.5 21.41 94.47 22.02 93.12 C22.62 91.76 23.81 88.49 25.24 87.9 C26.67 87.31 29.06 89.02 30.6 89.58 C32.14 90.13 33.79 89.95 34.46 91.22 C35.12 92.48 35.03 95.46 34.58 97.15 Z" fill="#6E9A45"/><path d="M57.6 91.82 C57.85 93.23 58.77 96.45 57.71 97.44 C56.65 98.43 53.03 98.28 51.25 97.77 C49.47 97.26 47.76 95.43 47.01 94.38 C46.27 93.33 46.58 93.09 46.77 91.49 C46.96 89.89 47.14 85.78 48.15 84.78 C49.16 83.77 51.46 84.78 52.81 85.47 C54.15 86.17 55.42 87.88 56.22 88.94 C57.02 90 57.35 90.4 57.6 91.82 Z" fill="#6E9A45"/></g></g>`, LIT = `<g><rect x="0" y="0" width="200" height="200" rx="0" fill="#1A2437"/></g><g filter="url(#paperD)"><path d="M22 18 Q23.08 22.92 28 24 Q23.08 25.08 22 30 Q20.92 25.08 16 24 Q20.92 22.92 22 18 Z" fill="#F6EBC4"/><path d="M176 25 Q176.9 29.1 181 30 Q176.9 30.9 176 35 Q175.1 30.9 171 30 Q175.1 29.1 176 25 Z" fill="#F6EBC4"/><path d="M30 171 Q30.9 175.1 35 176 Q30.9 176.9 30 181 Q29.1 176.9 25 176 Q29.1 175.1 30 171 Z" fill="#F6EBC4"/><path d="M170 164 Q171.08 168.92 176 170 Q171.08 171.08 170 176 Q168.92 171.08 164 170 Q168.92 168.92 170 164 Z" fill="#F6EBC4"/><path d="M100 10 Q100.72 13.28 104 14 Q100.72 14.72 100 18 Q99.28 14.72 96 14 Q99.28 13.28 100 10 Z" fill="#F6EBC4"/></g><g filter="url(#paperD)"><circle cx="100" cy="100" r="54" fill="#294264"/></g><g filter="url(#paperE)"><path d="M100 46 A54 54 0 0 1 100 154 Z" fill="#FBF6EA"/></g><g filter="url(#paperCut)"><path d="M97.5 83.1 C99.15 79.98 105.75 78.33 109.6 78.7 C113.45 79.07 118.4 82.18 120.6 85.3 C122.8 88.42 124.27 94.28 122.8 97.4 C121.33 100.52 115.65 104 111.8 104 C107.95 104 102.08 100.88 99.7 97.4 C97.32 93.92 95.85 86.22 97.5 83.1 Z" fill="#E2D4B4" opacity="0.6"/><circle cx="132.7" cy="124.9" r="5.5" fill="#E2D4B4" opacity="0.6"/></g>`, CLOUD = `<g><rect x="0" y="0" width="200" height="200" rx="0" fill="#1A2437"/></g><g filter="url(#paperD)"><path d="M22 18 Q23.08 22.92 28 24 Q23.08 25.08 22 30 Q20.92 25.08 16 24 Q20.92 22.92 22 18 Z" fill="#F6EBC4"/><path d="M176 25 Q176.9 29.1 181 30 Q176.9 30.9 176 35 Q175.1 30.9 171 30 Q175.1 29.1 176 25 Z" fill="#F6EBC4"/><path d="M30 171 Q30.9 175.1 35 176 Q30.9 176.9 30 181 Q29.1 176.9 25 176 Q29.1 175.1 30 171 Z" fill="#F6EBC4"/><path d="M170 164 Q171.08 168.92 176 170 Q171.08 171.08 170 176 Q168.92 171.08 164 170 Q168.92 168.92 170 164 Z" fill="#F6EBC4"/><path d="M100 10 Q100.72 13.28 104 14 Q100.72 14.72 100 18 Q99.28 14.72 96 14 Q99.28 13.28 100 10 Z" fill="#F6EBC4"/></g><g filter="url(#paperE)"><circle cx="100" cy="92" r="50" fill="#FBF6EA"/></g><g filter="url(#paperCut)"><path d="M77.5 59.1 C79.15 55.98 85.75 54.33 89.6 54.7 C93.45 55.07 98.4 58.18 100.6 61.3 C102.8 64.42 104.27 70.28 102.8 73.4 C101.33 76.52 95.65 80 91.8 80 C87.95 80 82.08 76.88 79.7 73.4 C77.32 69.92 75.85 62.22 77.5 59.1 Z" fill="#E2D4B4" opacity="0.6"/><circle cx="112.7" cy="100.9" r="5.5" fill="#E2D4B4" opacity="0.6"/></g><g filter="url(#paperE)"><circle cx="86.2" cy="145.16" r="18.92" fill="#9FB0C2"/><circle cx="112" cy="136.56" r="25.8" fill="#9FB0C2"/><circle cx="139.52" cy="143.44" r="20.64" fill="#9FB0C2"/><rect x="69" y="146.88" width="89.44" height="17.2" rx="8.6" fill="#9FB0C2"/></g><g filter="url(#paperE)"><circle cx="71" cy="154.2" r="15.4" fill="#BFC9D0"/><circle cx="92" cy="147.2" r="21" fill="#BFC9D0"/><circle cx="114.4" cy="152.8" r="16.8" fill="#BFC9D0"/><rect x="57" y="155.6" width="72.8" height="14" rx="7" fill="#BFC9D0"/></g>`;
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { guess: null, t: null, playing: false, seenEnd: false };
+    this.timer = null;
+  }
+  renderVals() {
+    const stage = this.props.stage || 'run';
+    const s = this.state;
+    const guessId = s.guess || (stage === 'predict' ? null : 'half');
+    const t = s.t != null ? s.t : stage === 'done' ? 29.5 : stage === 'run' ? 14.75 : 0;
+    const reduce = !!this.props.reduceMotion || (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    const seenEnd = s.seenEnd || t >= 29.4 || stage === 'done';
+    const D = Math.PI / 180;
+    const MC = { cx: 118, cy: 150, R: 58, tilt: 6, sx: 278, sy: 104, sr: 48, er: 20 };
+    const e = (t / 29.5) * 360, c = Math.cos(e * D), sn = Math.sin(e * D);
+    const mx = MC.cx - MC.R * c, my = MC.cy + MC.R * sn + MC.tilt * c;
+    const dl = Math.hypot(mx - MC.cx, my - MC.cy);
+    const kx = MC.cx + ((mx - MC.cx) / dl) * (MC.er - 1), ky = MC.cy + ((my - MC.cy) / dl) * (MC.er - 1);
+    const r = MC.sr, rx = Math.abs(r * c), eo = ((e % 360) + 360) % 360, waxing = eo <= 180;
+    const sweep = waxing ? (c > 0 ? 0 : 1) : (c < 0 ? 0 : 1);
+    const litD = (eo < 0.01 || eo > 359.99) ? '' : 'M' + MC.sx + ' ' + (MC.sy - r) + ' A' + r + ' ' + r + ' 0 0 ' + (waxing ? 1 : 0) + ' ' + MC.sx + ' ' + (MC.sy + r) + ' A' + rx.toFixed(2) + ' ' + r + ' 0 0 ' + sweep + ' ' + MC.sx + ' ' + (MC.sy - r) + ' Z';
+    const cues = [
+      { t: 0, en: 'New Moon: we see its dark side.', vi: 'Trăng non: ta nhìn nửa tối của trăng.', alt: 'Mặt Trăng nằm giữa Trái Đất và Mặt Trời. Bé không thấy phần sáng nào' },
+      { t: 4.51, en: 'A thin curve of light: a crescent Moon.', vi: 'Một sợi sáng mảnh: trăng lưỡi liềm.', alt: 'Mặt Trăng lệch xuống dưới Trái Đất. Bé thấy một sợi sáng mảnh bên phải' },
+      { t: 7.38, en: 'We see half of the lit side: a half Moon.', vi: 'Ta thấy nửa phần sáng: trăng bán nguyệt.', alt: 'Mặt Trăng ở bên dưới Trái Đất. Bé thấy một nửa vầng trăng sáng' },
+      { t: 14.75, en: 'We see all of the lit side: a full Moon.', vi: 'Ta thấy trọn phần sáng: trăng tròn.', alt: 'Mặt Trăng ở bên phải Trái Đất, xa Mặt Trời nhất. Bé thấy cả vầng trăng sáng' },
+      { t: 22.13, en: 'Now the light shrinks: a half Moon again.', vi: 'Giờ phần sáng nhỏ dần: lại trăng bán nguyệt.', alt: 'Mặt Trăng ở phía trên Trái Đất. Bé thấy nửa vầng trăng sáng bên trái' },
+      { t: 29.5, en: 'One trip is done: the Moon is new again.', vi: 'Hết một vòng: trăng lại là trăng non.', alt: 'Mặt Trăng về chỗ cũ. Bé lại không thấy phần sáng nào' }
+    ];
+    let ci = 0; cues.forEach((q, i) => { if (t >= q.t - 0.05) ci = i; });
+    const stop = () => { if (this.timer) { clearInterval(this.timer); this.timer = null; } };
+    const setT = (v) => this.setState({ t: Math.max(0, Math.min(29.5, v)), seenEnd: s.seenEnd || v >= 29.4 });
+    const goCue = (i) => { stop(); const j = Math.max(0, Math.min(5, i)); this.setState({ t: cues[j].t, playing: false, seenEnd: s.seenEnd || j === 5 }); };
+    const pic = {
+      shadow: '<g transform="translate(2 2) scale(0.26)">'+SHADOW+'</g>',
+      half: '<g transform="translate(2 2) scale(0.26)">'+LIT+'</g>',
+      cloud: '<g transform="translate(2 2) scale(0.26)">'+CLOUD+'</g>'
+    };
+    const picOld = {
+      shadow: '<g filter="url(#paperE)"><circle cx="24" cy="27" r="13" fill="#FBF6EA"></circle></g><g filter="url(#paperE)"><circle cx="34" cy="27" r="13" fill="#24395A" opacity="0.92"></circle></g>',
+      half: '<g filter="url(#paperE)"><circle cx="28" cy="27" r="15" fill="#2B3C5C"></circle></g><g filter="url(#paperE)"><path d="M28 12 A15 15 0 0 1 28 42 Z" fill="#FBF6EA"></path></g>',
+      cloud: '<g filter="url(#paperE)"><circle cx="28" cy="25" r="14" fill="#FBF6EA"></circle></g><g filter="url(#paperE)"><circle cx="20" cy="33" r="8" fill="#9FB0C2"></circle><circle cx="30" cy="31" r="10" fill="#9FB0C2"></circle><circle cx="39" cy="34" r="7" fill="#9FB0C2"></circle></g>'
+    };
+    const optData = [
+      { id: 'shadow', en: "Earth's shadow covers it", vi: 'Bóng Trái Đất che trăng', pic: pic.shadow },
+      { id: 'half', en: 'We see more or less of its lit half', vi: 'Ta thấy nửa sáng lúc nhiều, lúc ít', pic: pic.half },
+      { id: 'cloud', en: 'Clouds hide part of it', vi: 'Mây che mất một phần trăng', pic: pic.cloud }
+    ];
+    const opts = optData.map((o) => ({ ...o, pick: () => this.setState({ guess: o.id, t: 0 }) }));
+    const g = optData.find((o) => o.id === guessId) || optData[1];
+    const locked = !(seenEnd || this.props.stage === 'done');
+    const atEnd = t >= 29.4;
+    const sceneW = atEnd ? 300 : 350, sceneH = atEnd ? 250 : 292;
+    const explain = g.id === 'half'
+      ? { en: 'Yes! The Sun always lights half of the Moon. We see more or less of that half.', vi: 'Đúng rồi! Mặt Trời luôn chiếu sáng một nửa Mặt Trăng. Ta thấy nửa sáng đó lúc nhiều, lúc ít.' }
+      : { en: 'Not quite, and that is fine. Watch it again. A shadow or a cloud is not the reason. We see more or less of the lit half.', vi: 'Chưa đúng, không sao. Mình xem lại nhé. Không phải bóng hay mây đâu. Ta thấy nửa sáng của trăng lúc nhiều, lúc ít.' };
+    const label = reduce ? 'Bước kế · Next step' : (s.playing ? 'Dừng · Pause' : 'Chạy · Play');
+    const playIcon = '';
+    return {
+      isPredict: stage === 'predict' && !s.guess,
+      isScene: !(stage === 'predict' && !s.guess),
+      atEnd, notEnd: !atEnd, showStrip: !atEnd, sceneW, sceneH, explain,
+      opts,
+      guess: g,
+      showRight: seenEnd && g.id === 'half',
+      showWrong: seenEnd && g.id !== 'half',
+      mt: 'translate(' + mx.toFixed(2) + ' ' + my.toFixed(2) + ')',
+      kt: 'translate(' + kx.toFixed(2) + ' ' + ky.toFixed(2) + ')',
+      litD,
+      t: t.toFixed(1),
+      cueNo: ci + 1,
+      cue: cues[ci],
+      sceneAlt: cues[ci].alt,
+      playLabel: label,
+      nextLocked: locked ? 'true' : 'false',
+      nextInk: locked ? '#4E4336' : '#FBF6EA',
+      nextFace: locked ? '#E2D4B4' : '#A93A27',
+      nextDeep: locked ? '#C9B993' : '#6E2216',
+      onSlide: (ev) => { stop(); const v = parseFloat(ev.target.value); this.setState({ t: v, playing: false, seenEnd: s.seenEnd || v >= 29.4 }); },
+      prevCue: () => goCue(ci > 0 && t - cues[ci].t > 0.05 ? ci : ci - 1),
+      nextCue: () => goCue(ci + 1),
+      togglePlay: () => {
+        if (reduce) { goCue(ci + 1); return; }
+        if (s.playing) { stop(); this.setState({ playing: false }); return; }
+        let cur = t >= 29.4 ? 0 : t;
+        this.setState({ t: cur, playing: true });
+        this.timer = setInterval(() => { cur += 0.12; if (cur >= 29.5) { stop(); this.setState({ t: 29.5, playing: false, seenEnd: true }); } else this.setState({ t: cur }); }, 50);
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

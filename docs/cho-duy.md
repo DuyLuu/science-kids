@@ -76,6 +76,7 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
   - (b) Có, Duy tổ chức qua người quen, không quay mặt bé.
   - (c) Làm cùng lúc với (b): chỉ trên máy, phụ huynh xoá được.
   - (d) Giữ dễ → khó tới khi có số từ playtest. Lý do: chưa có bằng chứng bé bỏ ở câu khó cuối, còn sắp xếp lại 228 quiz thì tốn công.
+- *(21/12, SK-188)* Nếu có playtest (b), nên thử luôn 3 cảnh động mới (tuần trăng Discoverer *Hệ Mặt Trời* bài 4, tiếng vọng *Âm thanh quanh ta* bài 7, sét *Thời tiết và thiên tai* bài 2). Nên đo ba điều: bé có tự kéo thanh không, câu đoán trước có làm bé chú ý hơn không, và một tuần sau bé còn giải thích được không. Cách đo này giống kế hoạch đo trong `docs/content-review-2026-12-20.md`.
 
 ### 6. Openverse: 4 cảnh báo tác giả
 - Bốn ảnh Openverse thiếu hoặc lệch tên tác giả (CC BY bắt buộc ghi công). Lựa chọn: (a) designer thay bằng ảnh khác rõ tác giả; (b) Duy xác nhận dùng với ghi "Unknown author".

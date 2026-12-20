@@ -65,7 +65,7 @@ Pipeline sản xuất: chốt syllabus ([syllabus.md](syllabus.md)) → Claude A
 | Hành trình học (9/11/2026) | Trang chủ hiện đủ chủ đề của nhóm theo thứ tự syllabus, màn chủ đề hiện đủ bài. Không khoá bài: app gợi ý bài tiếp theo và đánh dấu bài đã học; bài chưa soạn hiện tên và báo chưa có nội dung | MVP |
 | Vòng lặp bài học | Khởi động (ôn bài cũ) → nội dung → exit quiz 6 câu → Tổng kết bài → phần thưởng. Tổng kết (16/11/2026, SK-047): 2 màn, bé xem lại 3 ý chính, ý sai → ý đúng, từ mới và mục tiêu "I can…"; không chấm, bỏ qua được; có bản cho bé 5–7 (Explorer) và bé 7–9 (Discoverer). Bé 7–9 có nút gợi ý ở mỗi câu, mở được cả trước khi trả lời mà vẫn được điểm; bé 5–7 không có nút, nghe gợi ý sau lần sai | MVP |
 | Quiz engine | MCQ, true/false, multi-select, điền từ, câu hình; giải thích sau mỗi câu | MVP |
-| Media bài học | MVP: hình minh hoạ tĩnh + audio EN và VI; animation đầy đủ ở GĐ 2 | MVP |
+| Media bài học | MVP: hình minh hoạ tĩnh + audio EN và VI; animation đầy đủ ở GĐ 2. *(20/12/2026)* Duy cho làm thử trước 3 cảnh chuyển động Discoverer (SK-188); đây là bản thử, phạm vi MVP không đổi | MVP |
 | Flashcards từ vựng EN–VI | Sinh từ keywords mỗi bài; nghe được cả từ EN lẫn nghĩa VI | MVP |
 | Tài khoản phụ huynh + hồ sơ con | Khách 1 hồ sơ con; tài khoản phụ huynh miễn phí (email + mã 6 số) 2 hồ sơ con, học nhiều máy cùng lúc (17/12/2026); Premium cần tài khoản phụ huynh, từ 2 hồ sơ trở lên (mục 6) | MVP |
 | Freemium unlock | Mở khoá bằng subs tháng/năm, cần đăng ký tài khoản phụ huynh trước khi trả tiền. **Tạm tắt từ 9/11/2026:** bản test mở toàn bộ, không có cổng trả phí; chủ đề miễn phí chọn sau (trước đó: chủ đề đầu mỗi nhóm free) | MVP; thời điểm bật lại chờ Duy |

@@ -1215,6 +1215,15 @@
       "title": "SK-185 iPad dọc · Báo cáo: danh sách | báo cáo (tweak state, kid, part)",
       "radius": 24,
       "is_interactive": true
+    },
+    "Discoverer-Scene.dc.html": {
+      "x": 0,
+      "y": 49400,
+      "w": 390,
+      "h": 844,
+      "title": "Discoverer 9b · Học · Cảnh chuyển động (SK-188, tuần trăng)",
+      "radius": 24,
+      "is_interactive": true
     }
   },
   "order": [
@@ -1263,6 +1272,7 @@
     "Discoverer-Words.dc.html",
     "Discoverer-Parent.dc.html",
     "Discoverer-Home-iPad.dc.html",
+    "Discoverer-Scene.dc.html",
     "Discoverer-Learn-iPad.dc.html",
     "Discoverer-Play-iPad.dc.html",
     "Discoverer-QuizFill-iPad.dc.html",

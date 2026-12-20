@@ -25,7 +25,8 @@ public enum LessonCovers {
             case .readPassage(let read):
                 // SK-101: a Scientist lesson's Đọc, its paragraphs' pictures in reading order.
                 pictures += read.paragraphs.compactMap { $0.image?.asset }
-            case .wordList, .unknown:
+            case .wordList, .unknown, .motionScene:
+                // SK-188: a scene's layers are cut-out pieces with no background, never a cover.
                 break
             }
         }

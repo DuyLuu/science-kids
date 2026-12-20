@@ -16332,6 +16332,240 @@
           }
         }
       }
+    },
+    "lesson.scene.cue_a11y %lld %lld" : {
+      "comment" : "Motion scene page (SK-188): VoiceOver label of the moment counter, e.g. 'Moment 2 of 5'.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moment %1$lld of %2$lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mốc %1$lld trên %2$lld"
+          }
+        }
+      }
+    },
+    "lesson.scene.listen" : {
+      "comment" : "Motion scene page (SK-188): VoiceOver label of the speaker beside the scene's subtitle.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to this moment"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe mốc này"
+          }
+        }
+      }
+    },
+    "lesson.scene.locked" : {
+      "comment" : "Motion scene page (SK-188): VoiceOver value of the next-page arrow while it waits for the guess and the scene's end.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Locked"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang khoá"
+          }
+        }
+      }
+    },
+    "lesson.scene.locked_hint" : {
+      "comment" : "Motion scene page (SK-188): VoiceOver hint of the locked next-page arrow.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick a guess and watch the scene to the end first"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn một ý đoán và xem hết cảnh trước"
+          }
+        }
+      }
+    },
+    "lesson.scene.next_cue" : {
+      "comment" : "Motion scene page (SK-188): VoiceOver label of the button that jumps to the next moment.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next moment"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mốc sau"
+          }
+        }
+      }
+    },
+    "lesson.scene.not_yet" : {
+      "comment" : "Motion scene page (SK-188): mark on the guess strip when the guess was not right (shown at the last cue; no red, no cross).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not quite"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa đúng"
+          }
+        }
+      }
+    },
+    "lesson.scene.pause" : {
+      "comment" : "Motion scene page (SK-188): button that stops the running scene.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dừng"
+          }
+        }
+      }
+    },
+    "lesson.scene.pick_to_open" : {
+      "comment" : "Motion scene page (SK-188): strip under the guess choices; the scene opens once a choice is picked.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick one to open the scene"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn một ý để mở cảnh"
+          }
+        }
+      }
+    },
+    "lesson.scene.play" : {
+      "comment" : "Motion scene page (SK-188): button that runs the scene.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chạy"
+          }
+        }
+      }
+    },
+    "lesson.scene.prev_cue" : {
+      "comment" : "Motion scene page (SK-188): VoiceOver label of the button that jumps to the previous moment.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Previous moment"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mốc trước"
+          }
+        }
+      }
+    },
+    "lesson.scene.right" : {
+      "comment" : "Motion scene page (SK-188): mark on the guess strip when the guess was right (shown at the last cue).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Right"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đúng"
+          }
+        }
+      }
+    },
+    "lesson.scene.step" : {
+      "comment" : "Motion scene page (SK-188): the run button with Reduce Motion on; jumps to the next moment of the scene.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next step"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bước kế"
+          }
+        }
+      }
+    },
+    "lesson.scene.you_guessed" : {
+      "comment" : "Motion scene page (SK-188): small label over the child's guess once picked.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You guessed"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em đoán"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

@@ -387,6 +387,71 @@
         "height": 1
       },
       "note": "SK-169 (designer 12/12): cánh đồng phủ tuyết dưới trời xám."
+    },
+    "learn.scene.bg_storm": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.bg_storm.svg", "method": "drawn" },
+      "title": "A grey-blue stormy sky",
+      "note": "SK-188 (content-editor đăng ký 20/12, nguồn SVG: design/illustrations/motion-scene/storm/svg/bg_storm.svg, script scenes.mjs). Lớp cảnh động có alpha (WebP @2x, 720 × 600 px), khung logic 360 × 300 u; designer xuất file, dev mở nhánh own cho định dạng có alpha."
+    },
+    "learn.scene.cloud": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.cloud.svg", "method": "drawn" },
+      "title": "A tall, dark storm cloud",
+      "note": "SK-188. Lớp có alpha, nguồn design/illustrations/motion-scene/storm/svg/cloud.svg."
+    },
+    "learn.scene.ice_a": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.ice_a.svg", "method": "drawn" },
+      "title": "A group of bits of ice",
+      "note": "SK-188. Sprite 72 × 56 u có alpha, nguồn design/illustrations/motion-scene/storm/svg/ice_a.svg."
+    },
+    "learn.scene.ice_b": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.ice_b.svg", "method": "drawn" },
+      "title": "A second group of bits of ice",
+      "note": "SK-188. Sprite 72 × 56 u có alpha, nguồn design/illustrations/motion-scene/storm/svg/ice_b.svg."
+    },
+    "learn.scene.ground_field": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.ground_field.svg", "method": "drawn" },
+      "title": "An open field",
+      "note": "SK-188. Lớp có alpha, nguồn design/illustrations/motion-scene/storm/svg/ground_field.svg."
+    },
+    "learn.scene.hut_low": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.hut_low.svg", "method": "drawn" },
+      "title": "A low house",
+      "note": "SK-188. Sprite 44 × 48 u có alpha, nguồn design/illustrations/motion-scene/storm/svg/hut_low.svg."
+    },
+    "learn.scene.bush_low": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.bush_low.svg", "method": "drawn" },
+      "title": "A low bush",
+      "note": "SK-188. Sprite 40 × 28 u có alpha, nguồn design/illustrations/motion-scene/storm/svg/bush_low.svg."
+    },
+    "learn.scene.pole_tall": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.pole_tall.svg", "method": "drawn" },
+      "title": "A tall pole",
+      "note": "SK-188. Sprite 36 × 100 u có alpha, nguồn design/illustrations/motion-scene/storm/svg/pole_tall.svg."
+    },
+    "learn.scene.bolt_halo": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.bolt_halo.svg", "method": "drawn" },
+      "title": "A pale yellow glow around the bolt",
+      "note": "SK-188. Lớp có alpha, nguồn design/illustrations/motion-scene/storm/svg/bolt_halo.svg. Quầng hẹp, hiện một lần, không nhấp nháy."
+    },
+    "learn.scene.bolt": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.bolt.svg", "method": "drawn" },
+      "title": "A zigzag bolt from the cloud to the top of the pole",
+      "note": "SK-188. Lớp có alpha, nguồn design/illustrations/motion-scene/storm/svg/bolt.svg. Hiện một lần rồi giữ."
+    },
+    "learn.scene.guess_fire": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.guess_fire.svg", "method": "drawn" },
+      "title": "A storm cloud with a flame inside",
+      "note": "SK-188 (content-editor 20/12). Hình lựa chọn câu đoán, thẻ vuông 1:1, SVG giấy cắt (designer đã dựng, 20/12). Không tia sét trong hình."
+    },
+    "learn.scene.guess_ice": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.guess_ice.svg", "method": "drawn" },
+      "title": "Bits of ice bumping together inside a cloud",
+      "note": "SK-188 (content-editor 20/12). Hình lựa chọn câu đoán (đáp án đúng), thẻ vuông 1:1, SVG giấy cắt (designer đã dựng, 20/12); không tia sét trong hình."
+    },
+    "learn.scene.guess_rain": {
+      "own": { "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.scene.guess_rain.svg", "method": "drawn" },
+      "title": "A storm cloud with heavy rain falling",
+      "note": "SK-188 (content-editor 20/12). Hình lựa chọn câu đoán, thẻ vuông 1:1, SVG giấy cắt (designer đã dựng, 20/12); không tia sét trong hình."
     }
   }
 }

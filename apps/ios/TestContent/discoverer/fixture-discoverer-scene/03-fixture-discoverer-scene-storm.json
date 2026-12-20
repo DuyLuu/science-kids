@@ -1,0 +1,1644 @@
+{
+  "kind": "lesson",
+  "schema_version": 1,
+  "id": "00000000-0000-4000-8000-000000018803",
+  "topic_id": "00000000-0000-4000-8000-0000000188b1",
+  "slug": "fixture-discoverer-scene-storm",
+  "order": 3,
+  "stage": "core",
+  "title": {
+    "en": "Thunderstorms and lightning",
+    "vi": "Giông, sấm và sét"
+  },
+  "objective": {
+    "en": "I can explain lightning and where it strikes.",
+    "vi": "Em giải thích được sét là gì và sét hay đánh vào đâu."
+  },
+  "key_points": [
+    {
+      "en": "Thunderstorm clouds are very tall and dark.",
+      "vi": "Mây giông cao vút và tối sẫm."
+    },
+    {
+      "en": "A giant spark of electricity flashes in the sky. We call it lightning.",
+      "vi": "Một tia lửa điện khổng lồ loé lên trên trời. Ta gọi đó là sét."
+    },
+    {
+      "en": "Lightning often strikes the tallest thing around.",
+      "vi": "Sét hay đánh vào vật cao nhất ở xung quanh."
+    }
+  ],
+  "est_minutes": 8,
+  "sensitive": false,
+  "archived": false,
+  "ai_draft": true,
+  "warmup": [
+    {
+      "id": "d3346025-3241-4ec0-ad7d-b54dabf3ea99",
+      "key": "w1",
+      "format": "true_false",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "Clouds are made of smoke.",
+        "vi": "Mây được làm từ khói."
+      },
+      "image": {
+        "alt": {
+          "en": "White and grey clouds over the fields",
+          "vi": "Mây trắng và mây xám trên cánh đồng"
+        },
+        "brief": "Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside"
+      },
+      "hint": {
+        "en": "Think of the fog on cold glass.",
+        "vi": "Em nghĩ tới lớp mờ trên mặt kính lạnh nhé."
+      },
+      "explanation_correct": {
+        "en": "Clouds are tiny water drops, like fog on glass.",
+        "vi": "Mây là giọt nước li ti, giống lớp mờ trên mặt kính."
+      },
+      "explanation_wrong": {
+        "en": "Clouds are tiny water drops that can fall as rain.",
+        "vi": "Mây là những giọt nước li ti, có thể rơi thành mưa."
+      },
+      "recall_from": {
+        "kind": "lesson",
+        "lesson_id": "3d33c7af-b287-4dea-8174-3a0f8e2bf879"
+      },
+      "answer": false,
+      "feedback_true": {
+        "en": "Smoke comes from fires, and it brings no rain.",
+        "vi": "Khói bay lên từ lửa, khói không mang mưa tới."
+      }
+    },
+    {
+      "id": "19490c41-34d4-4c15-b34d-045280047254",
+      "key": "w2",
+      "format": "true_false",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "Nerves carry a message from your skin to your brain.",
+        "vi": "Dây thần kinh mang tin từ da em về não."
+      },
+      "image": {
+        "alt": {
+          "en": "Raindrops on an arm",
+          "vi": "Giọt mưa trên cánh tay"
+        },
+        "brief": "Dùng lại hình `q3_rain` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`. Từ khoá tìm ảnh (EN): raindrops on arm skin close up"
+      },
+      "hint": {
+        "en": "Remember the mosquito on your arm.",
+        "vi": "Em nhớ lại con muỗi đậu trên tay nhé."
+      },
+      "explanation_correct": {
+        "en": "Nerves tell your brain about the cool wind before rain.",
+        "vi": "Dây thần kinh báo cho não biết về làn gió mát trước cơn mưa."
+      },
+      "explanation_wrong": {
+        "en": "Skin sends messages to your brain along nerves.",
+        "vi": "Da gửi tin về não theo dây thần kinh."
+      },
+      "recall_from": {
+        "kind": "lesson",
+        "lesson_id": "b0670c67-af33-41f5-a065-50acb79f9add"
+      },
+      "answer": true,
+      "feedback_false": {
+        "en": "That is how you feel a mosquito land.",
+        "vi": "Nhờ vậy em thấy ngay khi muỗi đậu."
+      }
+    },
+    {
+      "id": "f9d6e560-5eb2-4bf6-a213-fa4e44a3d358",
+      "key": "w3",
+      "format": "single_choice",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "What comes out when a volcano erupts?",
+        "vi": "Núi lửa phun trào thì thứ gì trào ra?"
+      },
+      "image": {
+        "alt": {
+          "en": "A quiet volcano",
+          "vi": "Núi lửa đang yên lặng"
+        },
+        "brief": "Dùng lại hình `q1` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano cone quiet landscape"
+      },
+      "hint": {
+        "en": "Remember what flows down the side of a volcano.",
+        "vi": "Em nhớ lại thứ chảy xuống sườn núi lửa nhé."
+      },
+      "explanation_correct": {
+        "en": "Underground heat melts rock, so it pours out.",
+        "vi": "Sức nóng dưới lòng đất làm đá chảy, nên đá trào ra."
+      },
+      "explanation_wrong": {
+        "en": "A volcano pours out hot melted rock called lava.",
+        "vi": "Núi lửa trào ra đá nóng chảy, gọi là dung nham."
+      },
+      "recall_from": {
+        "kind": "lesson",
+        "lesson_id": "6f34422b-c0fb-4ce7-8a6e-7114ac0d3cf3"
+      },
+      "options": [
+        {
+          "key": "w3_rock",
+          "label": {
+            "en": "hot melted rock",
+            "vi": "đá nóng chảy"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "Red-hot lava on a volcano",
+              "vi": "Dung nham đỏ rực trên sườn núi lửa"
+            },
+            "brief": "Dùng lại hình `q4_slope` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava flow volcano slope"
+          }
+        },
+        {
+          "key": "w3_ice",
+          "label": {
+            "en": "ice",
+            "vi": "nước đá"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "Ice in a glass",
+              "vi": "Nước đá trong cốc"
+            },
+            "brief": "Dùng lại hình `q1_ice` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): ice cubes glass"
+          },
+          "feedback": {
+            "en": "Ice is frozen water, but a volcano is very hot.",
+            "vi": "Nước đá thì lạnh, còn núi lửa rất nóng."
+          }
+        },
+        {
+          "key": "w3_fire",
+          "label": {
+            "en": "burning wood",
+            "vi": "củi đang cháy"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "A wood fire burning",
+              "vi": "Đống lửa củi đang cháy"
+            },
+            "brief": "[ảnh] Một đống lửa củi đang cháy, ngọn lửa vàng cam, chụp gần trên nền tối; không có người, không có chữ. SK-169 (11/12): hình gốc chuyển về đây từ `q3_fire` của *Núi lửa* (lựa chọn đó đã bỏ); không bài nào khác dùng lại. Designer chuyển mục chọn ảnh `q3_fire` của *Núi lửa* sang `w3.w3_fire` của bài này. Từ khoá tìm ảnh (EN): campfire flames wood"
+          },
+          "feedback": {
+            "en": "A volcano has melted rock, not burning wood.",
+            "vi": "Núi lửa có đá nóng chảy, không có củi cháy."
+          }
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "0904121c-d55c-4d66-9ac8-466f3ff5b06c",
+      "key": "explore",
+      "type": "explore_groups",
+      "version": 1,
+      "prompt": {
+        "en": "Tap each picture",
+        "vi": "Chạm từng hình"
+      },
+      "groups": [
+        {
+          "key": "explore_cloud",
+          "label": {
+            "en": "Storm clouds",
+            "vi": "Mây giông"
+          },
+          "color": "nau_dat",
+          "sentence": {
+            "en": "Thunderstorm clouds are very tall and dark.",
+            "vi": "Mây giông cao vút và tối sẫm."
+          },
+          "image": {
+            "alt": {
+              "en": "A very tall storm cloud",
+              "vi": "Đám mây giông cao vút"
+            },
+            "brief": "[ảnh] Một đám mây giông khổng lồ (mây vũ tích) chụp từ rất xa: thân mây trắng xám vươn cao như cái tháp, đỉnh xoè phẳng như cái đe, chân mây tối sẫm, có thể thấy màn mưa xám dưới chân mây; trời xanh hai bên; mặt đất hay mặt biển chỉ là một dải mỏng ở mép dưới; không có tia sét, không có người, không có nhà gần, không có chữ; ưu tiên ảnh public domain của NOAA hoặc NASA. Món kệ `tray_tall_cloud`, câu q1 (đáp án), câu q2 (hình câu hỏi), từ thunderstorm; câu w1 và thẻ q2_thunderstorm của bài ba dùng lại ảnh này. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower"
+          },
+          "examples": [
+            {
+              "en": "rainy seasons often bring afternoon storms",
+              "vi": "mùa mưa hay có mưa giông buổi chiều"
+            },
+            {
+              "en": "they grow on hot, wet days",
+              "vi": "mây giông lớn lên vào những ngày nóng ẩm"
+            },
+            {
+              "en": "some grow taller than the highest mountain",
+              "vi": "có đám cao hơn cả ngọn núi cao nhất"
+            }
+          ]
+        },
+        {
+          "key": "explore_ice",
+          "label": {
+            "en": "Ice inside",
+            "vi": "Băng trong mây"
+          },
+          "color": "cham",
+          "sentence": {
+            "en": "Bits of ice in the cloud bump and make electricity.",
+            "vi": "Hạt băng trong mây va vào nhau, tạo ra điện."
+          },
+          "image": {
+            "alt": {
+              "en": "Hailstones on the grass",
+              "vi": "Hạt mưa đá trên bãi cỏ"
+            },
+            "brief": "[ảnh] Những hạt mưa đá trắng đục to cỡ hạt đậu nằm rải trên bãi cỏ xanh ngay sau cơn giông, chụp gần; vài hạt đang tan; không có người, không có tay, không có thước đo hay đồng xu để so cỡ, không có chữ. Thẻ q2_hail của câu q2, món kệ `tray_hail` và từ hail dùng lại ảnh này. Từ khoá tìm ảnh (EN): hailstones on green grass"
+          },
+          "examples": [
+            {
+              "en": "wind tosses the ice up and down",
+              "vi": "gió trong mây tung hạt băng lên xuống"
+            },
+            {
+              "en": "like rubbing a balloon on your hair",
+              "vi": "như khi em cọ quả bóng bay lên tóc"
+            },
+            {
+              "en": "some ice falls as hail",
+              "vi": "có khi băng rơi xuống thành mưa đá"
+            }
+          ]
+        },
+        {
+          "key": "explore_lightning",
+          "label": {
+            "en": "Lightning",
+            "vi": "Tia sét"
+          },
+          "color": "vang_hoe",
+          "sentence": {
+            "en": "Lightning is a giant spark of electricity.",
+            "vi": "Sét là một tia lửa điện khổng lồ."
+          },
+          "image": {
+            "alt": {
+              "en": "A lightning bolt in the night sky",
+              "vi": "Tia sét trên bầu trời đêm"
+            },
+            "brief": "[ảnh] Một tia sét ngoằn ngoèo từ đám mây đen đánh xuống một cánh đồng trống hoặc mặt biển, lúc chạng vạng hay ban đêm, chụp từ rất xa; không thấy chỗ sét chạm vào là cây, nhà hay cột (để khác ô \"Vật cao\"); không có người, không có nhà gần, không có chữ, không có dấu bản quyền in trên ảnh; ưu tiên ảnh public domain của NOAA. Thẻ q2_lightning của câu q2, món kệ `tray_bolt` và từ lightning dùng lại ảnh này. Từ khoá tìm ảnh (EN): lightning bolt night sky field"
+          },
+          "examples": [
+            {
+              "en": "like a sweater's tiny crackle, but huge",
+              "vi": "như tia lửa lách tách ở áo len, nhưng khổng lồ"
+            },
+            {
+              "en": "thunder is the sound lightning makes",
+              "vi": "tiếng sấm là tiếng nổ do tia sét tạo ra"
+            },
+            {
+              "en": "most lightning stays inside the clouds",
+              "vi": "phần lớn tia sét chỉ loé trong mây"
+            }
+          ]
+        },
+        {
+          "key": "explore_tall",
+          "label": {
+            "en": "Tall things",
+            "vi": "Vật cao"
+          },
+          "color": "gi_dong",
+          "sentence": {
+            "en": "Lightning often strikes the tallest thing around.",
+            "vi": "Sét hay đánh vào vật cao nhất ở xung quanh."
+          },
+          "image": {
+            "alt": {
+              "en": "Lightning hitting the top of a tall tower",
+              "vi": "Tia sét đánh vào đỉnh một ngọn tháp cao"
+            },
+            "brief": "[ảnh] Tia sét đánh trúng đỉnh một ngọn tháp ăng-ten cao đứng giữa vùng đất thấp, chụp từ rất xa lúc trời tối; thấy rõ tia sét chạm vào đỉnh tháp; không có chữ, logo, người; không thấy cháy nổ; tháp không phải công trình nổi tiếng có tên (để ảnh không thành ảnh về một địa danh). Từ khoá tìm ảnh (EN): lightning strike tower top night"
+          },
+          "examples": [
+            {
+              "en": "so where does the spark go?",
+              "vi": "vậy tia lửa ấy sẽ đi tới đâu?"
+            },
+            {
+              "en": "a tall pole in an open field",
+              "vi": "cây cột cao giữa bãi đất trống"
+            },
+            {
+              "en": "tall things are closer to the cloud",
+              "vi": "vật cao ở gần đám mây hơn"
+            }
+          ]
+        },
+        {
+          "key": "explore_grown_up",
+          "label": {
+            "en": "With grown-ups",
+            "vi": "Cùng người lớn"
+          },
+          "color": "do_son",
+          "sentence": {
+            "en": "When a thunderstorm comes, go inside with a grown-up.",
+            "vi": "Khi có giông, em cùng người lớn vào trong nhà."
+          },
+          "image": {
+            "alt": {
+              "en": "A child and a grown-up going inside",
+              "vi": "Bạn nhỏ cùng người lớn vào nhà"
+            },
+            "brief": "[hình vẽ] Một bạn nhỏ nắm tay một người lớn đi vào cửa một ngôi nhà, vẽ cả hai từ phía sau, không vẽ nét mặt; xa xa sau lưng là cánh đồng dưới đám mây giông đen kịt, chưa có sét, chưa mưa; nhà cửa nguyên vẹn; không có chữ. Cùng nét các hình vẽ có trẻ của chủ đề (hình `explore_inside`, `tray_dry` ở bài lưu kho `an-toan-khi-co-bao-lu`)."
+          },
+          "examples": [
+            {
+              "en": "keep away from trees, even a row of them",
+              "vi": "tránh xa cây cao, kể cả một hàng cây"
+            },
+            {
+              "en": "get out of pools, lakes and the sea",
+              "vi": "đang tắm ao, hồ, biển thì lên bờ"
+            },
+            {
+              "en": "stay inside until the storm has passed",
+              "vi": "ở trong nhà tới khi cơn giông qua hẳn"
+            }
+          ]
+        }
+      ],
+      "complete_when": "all_seen"
+    },
+    {
+      "id": "e2fa2cfb-f9d3-4171-993f-92c2a6cf5582",
+      "key": "scene",
+      "type": "motion_scene",
+      "version": 1,
+      "min_app_version": "0.5.0",
+      "after_group": "explore_tall",
+      "title": {
+        "en": "Inside a storm cloud",
+        "vi": "Bên trong đám mây giông"
+      },
+      "frame": {
+        "width": 360,
+        "height": 300
+      },
+      "axis": {
+        "unit": "stage",
+        "min": 0,
+        "max": 11,
+        "label": {
+          "en": "Inside the storm cloud",
+          "vi": "Trong đám mây giông"
+        }
+      },
+      "layers": [
+        {
+          "key": "bg_storm",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A grey-blue stormy sky",
+              "vi": "Bầu trời giông xám chàm"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung 360 × 300, nền trong suốt ngoài một tờ trời giông xám chàm; không chữ, không số, không tia sét.",
+            "asset": "4b99ee3bd73309c3be8c0e5c4bd730882fb2bea73d74f87a63af6524e0745854"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "cloud",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A tall, dark storm cloud",
+              "vi": "Đám mây giông cao và tối"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: một đám mây giông cao, đỉnh xoè phẳng, đáy tối (đáy mây ở y = 124 u); không có hạt băng, không tia sét, không chữ.",
+            "asset": "d8697db8f06d60d65e8c09ea6cb56b93c1980d0d1e5eabda2e6ef31f1fa0bef6"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "ice_a",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A group of bits of ice",
+              "vi": "Một nhóm hạt băng"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, hình 72 × 56 u, nền trong suốt: một nhóm tám mẩu hình thoi bằng giấy sáng (hạt băng), bóng giấy nhẹ, không viền; không chữ.",
+            "asset": "2870a8e417fc80d21d09b44bc6f0e9f5d94e34c737b715d16d8a2f73d3dac6ef"
+          },
+          "x": 150,
+          "y": 88,
+          "w": 72,
+          "h": 56,
+          "opacity": 0
+        },
+        {
+          "key": "ice_b",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A second group of bits of ice",
+              "vi": "Nhóm hạt băng thứ hai"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, hình 72 × 56 u, nền trong suốt: nhóm tám mẩu hình thoi bằng giấy sáng thứ hai (hạt băng), sắp xếp khác `ice_a`; không chữ.",
+            "asset": "1e47dd240945b0d3887f7a2abe218b9168e10d7551ddae394ace131357713dd8"
+          },
+          "x": 210,
+          "y": 82,
+          "w": 72,
+          "h": 56,
+          "opacity": 0
+        },
+        {
+          "key": "charge",
+          "kind": "primitive",
+          "shape": "glow_dots",
+          "color": "vang_hoe",
+          "x": 190,
+          "y": 102,
+          "w": 180,
+          "h": 44,
+          "fill": 0,
+          "dots": 18,
+          "dot_size": 6
+        },
+        {
+          "key": "ground_field",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "An open field",
+              "vi": "Một bãi đất trống"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: bãi đất trống nâu xanh ở chân khung, không cây, không đường, không người.",
+            "asset": "57e1b181d407cb701eeb08d9f2a18cc0c28a6dc504e0d818c00b0531914ef9eb"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300
+        },
+        {
+          "key": "hut_low",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A low house",
+              "vi": "Một ngôi nhà thấp"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, hình 44 × 48 u, nền trong suốt: một ngôi nhà thấp mái ngói, nguyên vẹn; không người, không chữ.",
+            "asset": "42d964afceb11d1d4a0c2c0334306ffd449366f21f80b0e172026dc58de56862"
+          },
+          "x": 96,
+          "y": 238,
+          "w": 44,
+          "h": 48
+        },
+        {
+          "key": "bush_low",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A low bush",
+              "vi": "Một bụi cây thấp"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, hình 40 × 28 u, nền trong suốt: một bụi cây thấp xanh lá, thấp hơn nhà; không chữ.",
+            "asset": "ecfbc6b139bbd9395ffd2430af4f97b523bdd7563d0064a919e7bd227061f6b3"
+          },
+          "x": 170,
+          "y": 246,
+          "w": 40,
+          "h": 28
+        },
+        {
+          "key": "pole_tall",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A tall pole",
+              "vi": "Một cột cao"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, hình 36 × 100 u, nền trong suốt: một cột cao bằng thép đứng giữa bãi đất trống, cao hơn hẳn nhà và bụi, đỉnh cột gần đáy mây hơn (theo bố cục designer); không dây, không chữ.",
+            "asset": "478153f4c6c860ea29575f27652ab3d5995a0c5b76f2e178f9ddb79a8e194c98"
+          },
+          "x": 252,
+          "y": 211,
+          "w": 36,
+          "h": 100
+        },
+        {
+          "key": "bolt_halo",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A pale yellow glow around the bolt",
+              "vi": "Quầng vàng nhạt quanh tia sét"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: quầng hẹp bằng giấy vàng hoè nhạt quanh đường đi của tia sét, chỉ một mảnh hẹp, không toả sáng cả màn, không nhấp nháy.",
+            "asset": "94129470f724f4c74cb2c65c490cb9855816d31af1ac200cf318aee25c88c259"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300,
+          "opacity": 0
+        },
+        {
+          "key": "bolt",
+          "kind": "image",
+          "image": {
+            "alt": {
+              "en": "A zigzag bolt hits the top of the pole",
+              "vi": "Tia sét ngoằn ngoèo đánh vào đỉnh cột"
+            },
+            "brief": "[hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: một tia sét ngoằn ngoèo bằng giấy vàng hoè sáng từ đáy mây xuống đỉnh cột cao, có độ dày và bóng giấy nhẹ; không chạm nhà thấp hay bụi thấp, không chữ.",
+            "asset": "84e08fac305cc341bcb0c489042e6ce035126a15815b0c5fe0242139258433b2"
+          },
+          "x": 180,
+          "y": 150,
+          "w": 360,
+          "h": 300,
+          "opacity": 0
+        }
+      ],
+      "tracks": [
+        {
+          "key": "ice_a_opacity",
+          "layer": "ice_a",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 1,
+              "v": 1
+            },
+            {
+              "t": 11,
+              "v": 1
+            }
+          ]
+        },
+        {
+          "key": "ice_b_opacity",
+          "layer": "ice_b",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 1,
+              "v": 1
+            },
+            {
+              "t": 11,
+              "v": 1
+            }
+          ]
+        },
+        {
+          "key": "ice_a_y",
+          "layer": "ice_a",
+          "prop": "y",
+          "frames": [
+            {
+              "t": 0,
+              "v": 88,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 1.5,
+              "v": 70,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 3,
+              "v": 100,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 4.5,
+              "v": 72,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 6,
+              "v": 86
+            },
+            {
+              "t": 11,
+              "v": 86
+            }
+          ]
+        },
+        {
+          "key": "ice_b_y",
+          "layer": "ice_b",
+          "prop": "y",
+          "frames": [
+            {
+              "t": 0,
+              "v": 82,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 1.5,
+              "v": 100,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 3,
+              "v": 70,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 4.5,
+              "v": 98,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 6,
+              "v": 86
+            },
+            {
+              "t": 11,
+              "v": 86
+            }
+          ]
+        },
+        {
+          "key": "ice_a_x",
+          "layer": "ice_a",
+          "prop": "x",
+          "frames": [
+            {
+              "t": 0,
+              "v": 150,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 6,
+              "v": 176
+            },
+            {
+              "t": 11,
+              "v": 176
+            }
+          ]
+        },
+        {
+          "key": "ice_b_x",
+          "layer": "ice_b",
+          "prop": "x",
+          "frames": [
+            {
+              "t": 0,
+              "v": 210,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 6,
+              "v": 184
+            },
+            {
+              "t": 11,
+              "v": 184
+            }
+          ]
+        },
+        {
+          "key": "charge_fill",
+          "layer": "charge",
+          "prop": "fill",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 4.5,
+              "v": 0
+            },
+            {
+              "t": 6,
+              "v": 0.22
+            },
+            {
+              "t": 9,
+              "v": 1
+            },
+            {
+              "t": 11,
+              "v": 0.33
+            }
+          ]
+        },
+        {
+          "key": "bolt_halo_opacity",
+          "layer": "bolt_halo",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 10.6,
+              "v": 0
+            },
+            {
+              "t": 10.8,
+              "v": 1
+            },
+            {
+              "t": 11,
+              "v": 1
+            }
+          ]
+        },
+        {
+          "key": "bolt_opacity",
+          "layer": "bolt",
+          "prop": "opacity",
+          "frames": [
+            {
+              "t": 0,
+              "v": 0
+            },
+            {
+              "t": 10.6,
+              "v": 0
+            },
+            {
+              "t": 10.8,
+              "v": 1
+            },
+            {
+              "t": 11,
+              "v": 1
+            }
+          ]
+        }
+      ],
+      "cues": [
+        {
+          "key": "c_cloud",
+          "t": 0,
+          "say": {
+            "en": "Look inside a tall, dark storm cloud.",
+            "vi": "Em nhìn vào bên trong đám mây giông cao và tối."
+          },
+          "alt": {
+            "en": "A tall, dark storm cloud over an open field. A low house, a low bush and a tall pole stand below it.",
+            "vi": "Một đám mây giông cao và tối trên bãi đất trống. Bên dưới có ngôi nhà thấp, bụi cây thấp và một cột cao."
+          }
+        },
+        {
+          "key": "c_ice_toss",
+          "t": 3,
+          "run_seconds": 3,
+          "say": {
+            "en": "Wind tosses bits of ice up and down.",
+            "vi": "Gió tung những hạt băng lên xuống."
+          },
+          "alt": {
+            "en": "Inside the cloud, bits of ice move up and down. The left group is low and the right group is high.",
+            "vi": "Trong mây, các hạt băng chuyển động lên xuống. Nhóm bên trái ở thấp, nhóm bên phải ở cao."
+          }
+        },
+        {
+          "key": "c_bump",
+          "t": 6,
+          "run_seconds": 3,
+          "say": {
+            "en": "The ice bumps together and makes electricity.",
+            "vi": "Hạt băng va vào nhau và tạo ra điện."
+          },
+          "alt": {
+            "en": "The two groups of ice meet and bump in the middle of the cloud. A few glowing dots appear.",
+            "vi": "Hai nhóm hạt băng gặp nhau và va vào nhau giữa đám mây. Vài chấm sáng đầu tiên hiện ra."
+          }
+        },
+        {
+          "key": "c_charged",
+          "t": 9,
+          "run_seconds": 3,
+          "say": {
+            "en": "More and more electricity builds up in the cloud.",
+            "vi": "Điện dồn lại trong mây ngày càng nhiều."
+          },
+          "alt": {
+            "en": "The cloud is full of glowing dots. The bits of ice stay still.",
+            "vi": "Đám mây đầy chấm sáng. Các hạt băng đứng yên."
+          }
+        },
+        {
+          "key": "c_strike",
+          "t": 11,
+          "run_seconds": 2,
+          "say": {
+            "en": "Lightning hits the tall pole, closest to the cloud.",
+            "vi": "Sét đánh vào cột cao, nơi gần đám mây nhất."
+          },
+          "alt": {
+            "en": "A bright zigzag bolt goes from the cloud down to the top of the tall pole. The low house and the low bush are not hit. Only a few dots still glow.",
+            "vi": "Một tia sét ngoằn ngoèo sáng loé từ đám mây xuống đỉnh cột cao. Nhà thấp và bụi cây thấp không bị đánh. Chỉ còn vài chấm sáng trong mây."
+          }
+        }
+      ],
+      "predict": {
+        "question": {
+          "en": "What makes lightning in a storm cloud?",
+          "vi": "Cái gì tạo ra sét trong đám mây giông?"
+        },
+        "options": [
+          {
+            "key": "guess_fire",
+            "label": {
+              "en": "Fire in the cloud",
+              "vi": "Lửa trong đám mây"
+            },
+            "image": {
+              "alt": {
+                "en": "A storm cloud with a flame inside",
+                "vi": "Đám mây giông có một ngọn lửa bên trong"
+              },
+              "brief": "[hình vẽ] Giấy cắt style E, thẻ vuông 1:1: một đám mây giông xám chàm, trong bụng mây có một ngọn lửa giấy đỏ cam; không có tia sét, không mũi tên, không chữ, không số.",
+              "asset": "99cba0dc4f4dd7dd583f7fd49842df83994c3482eec37593ced4712e257826a4"
+            }
+          },
+          {
+            "key": "guess_ice",
+            "label": {
+              "en": "Bits of ice bumping",
+              "vi": "Hạt băng va vào nhau"
+            },
+            "image": {
+              "alt": {
+                "en": "Bits of ice bumping together inside a cloud",
+                "vi": "Các hạt băng va vào nhau trong đám mây"
+              },
+              "brief": "[hình vẽ] Giấy cắt style E, thẻ vuông 1:1: bên trong một đám mây giông, hai nhóm hạt băng hình thoi giấy sáng đang va vào nhau ở giữa, vài chấm vàng hoè nhỏ quanh chỗ va; không có tia sét, không mũi tên, không chữ, không số.",
+              "asset": "7fc10a4907c6f1cb3644b1510109f722744cf5fb7f3222e89312eb24309306e0"
+            },
+            "correct": true
+          },
+          {
+            "key": "guess_rain",
+            "label": {
+              "en": "Heavy rain falling",
+              "vi": "Mưa to rơi xuống"
+            },
+            "image": {
+              "alt": {
+                "en": "A storm cloud with heavy rain falling",
+                "vi": "Đám mây giông với mưa to đang rơi"
+              },
+              "brief": "[hình vẽ] Giấy cắt style E, thẻ vuông 1:1: một đám mây giông xám chàm, dưới chân mây là màn mưa giấy xám xanh rơi xiên; không có tia sét, không mũi tên, không chữ, không số.",
+              "asset": "32b0efea6ed23c21564a9c7625ec475a094b2dd2a79e1614a4dd4d3a583695a7"
+            }
+          }
+        ],
+        "explanation_correct": {
+          "en": "Yes! Bits of ice bump and make electricity. Then a giant spark hits the tall pole.",
+          "vi": "Đúng rồi! Hạt băng va vào nhau và tạo ra điện. Rồi một tia lửa điện khổng lồ đánh vào cột cao."
+        },
+        "explanation_wrong": {
+          "en": "Not quite, and that is fine. Watch it again. Bits of ice bump and make electricity, not fire.",
+          "vi": "Chưa đúng, không sao. Mình xem lại nhé. Hạt băng va vào nhau tạo ra điện, không phải lửa."
+        }
+      }
+    },
+    {
+      "id": "7206476c-59f5-4fd0-a864-52a096879e8a",
+      "key": "new_words",
+      "type": "word_list",
+      "version": 1,
+      "title": {
+        "en": "New words",
+        "vi": "Từ mới"
+      },
+      "term_keys": [
+        "thunderstorm",
+        "lightning",
+        "spark"
+      ]
+    }
+  ],
+  "play": {
+    "id": "c9ce5e4a-7ce3-4661-85fc-47b3e20a8027",
+    "key": "arrange",
+    "type": "arrange_board",
+    "version": 2,
+    "prompt": {
+      "en": "Order the pictures from the hot day to the flash.",
+      "vi": "Em xếp các hình từ ngày nóng tới tia sét."
+    },
+    "layout": "row",
+    "slots": [
+      {
+        "key": "arrange_s1",
+        "answer": "arrange_hot"
+      },
+      {
+        "key": "arrange_s2",
+        "answer": "arrange_tall"
+      },
+      {
+        "key": "arrange_s3",
+        "answer": "arrange_spark"
+      }
+    ],
+    "cards": [
+      {
+        "key": "arrange_hot",
+        "label": {
+          "en": "A hot, wet day",
+          "vi": "Ngày nóng ẩm"
+        },
+        "image": {
+          "alt": {
+            "en": "A hot sun over a wet green field",
+            "vi": "Nắng gắt trên cánh đồng xanh còn ẩm nước"
+          },
+          "brief": "[ảnh] Một cánh đồng lúa hay ruộng rau xanh, mặt ruộng còn ẩm nước, giữa buổi chiều nắng gắt; hơi nước mờ mờ trên mặt ruộng, trời xanh, chưa có mây giông, chưa mưa; chụp ngang từ xa; không có người, nhà, xe, không có chữ. Thẻ vuông 1:1, cùng kiểu ảnh chụp với hai thẻ còn lại. Từ khoá tìm ảnh (EN): hot sunny afternoon wet rice field haze"
+        },
+        "feedback": {
+          "en": "The sun warms wet ground. What grows next?",
+          "vi": "Nắng sưởi ấm mặt đất ẩm. Rồi điều gì lớn lên?"
+        }
+      },
+      {
+        "key": "arrange_tall",
+        "label": {
+          "en": "A dark cloud tower",
+          "vi": "Tháp mây xám cao"
+        },
+        "image": {
+          "alt": {
+            "en": "A very tall storm cloud",
+            "vi": "Đám mây giông cao vút"
+          },
+          "brief": "Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower"
+        },
+        "feedback": {
+          "en": "Tall and dark like a tower. What can it bring?",
+          "vi": "Cao và tối như cái tháp. Đám mây này mang tới điều gì?"
+        }
+      },
+      {
+        "key": "arrange_spark",
+        "label": {
+          "en": "A bright zigzag",
+          "vi": "Vệt sáng ngoằn ngoèo"
+        },
+        "image": {
+          "alt": {
+            "en": "A lightning bolt in the night sky",
+            "vi": "Tia sét trên bầu trời đêm"
+          },
+          "brief": "Dùng lại hình `explore_lightning`. Từ khoá tìm ảnh (EN): lightning bolt night sky field"
+        },
+        "feedback": {
+          "en": "A giant spark lights the sky. What makes it?",
+          "vi": "Một tia lửa điện khổng lồ làm sáng trời. Điều gì tạo ra nó?"
+        }
+      }
+    ],
+    "messages": {
+      "start": {
+        "en": "Think about how a storm grows. What comes first?",
+        "vi": "Em nghĩ xem cơn giông lớn lên thế nào. Hình nào có trước?"
+      },
+      "done": {
+        "en": "Great! Hot, wet days grow tall clouds. Then lightning flashes.",
+        "vi": "Tuyệt! Ngày nóng ẩm dựng nên mây cao. Rồi sét loé lên."
+      }
+    }
+  },
+  "quiz": [
+    {
+      "id": "35153339-fa7d-4417-ace1-558505beef3e",
+      "key": "q1",
+      "format": "single_choice",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "Which cloud can bring a thunderstorm?",
+        "vi": "Đám mây nào có thể mang giông tới?"
+      },
+      "image": {
+        "alt": {
+          "en": "A blue sky",
+          "vi": "Bầu trời xanh"
+        },
+        "brief": "Dùng lại hình `w1_sky` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): sky blue clear clouds"
+      },
+      "hint": {
+        "en": "Think of the clouds on hot, wet afternoons.",
+        "vi": "Em nghĩ tới những đám mây chiều nóng ẩm nhé."
+      },
+      "explanation_correct": {
+        "en": "Tall clouds have much water and ice, so storms form.",
+        "vi": "Mây cao có nhiều nước và băng, nên giông hình thành."
+      },
+      "explanation_wrong": {
+        "en": "A tall, dark cloud holds the water and ice.",
+        "vi": "Đám mây cao, tối sẫm chứa nhiều nước và băng."
+      },
+      "options": [
+        {
+          "key": "q1_tall",
+          "label": {
+            "en": "a tall, dark cloud",
+            "vi": "đám mây cao, tối sẫm"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "A dark storm cloud pouring rain",
+              "vi": "Đám mây giông tối sẫm đang trút mưa"
+            },
+            "brief": "Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower"
+          }
+        },
+        {
+          "key": "q1_white",
+          "label": {
+            "en": "a small white cloud",
+            "vi": "đám mây trắng nhỏ"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "Small white clouds in a blue sky",
+              "vi": "Mấy đám mây trắng nhỏ trên trời xanh"
+            },
+            "brief": "[ảnh] Vài đám mây trắng nhỏ, xốp, rời nhau trên nền trời xanh ngày nắng đẹp; mây thấp, dẹt, không vươn cao thành tháp, chân mây không tối; mặt đất chỉ là dải mỏng ở mép dưới hoặc không thấy; không có chữ. Cùng ảnh đã chọn cho món Chơi cũ `tray_white_cloud` (SK-079 bỏ món đó; giữ mục chọn ảnh cũ). Từ khoá tìm ảnh (EN): fair weather cumulus clouds"
+          },
+          "feedback": {
+            "en": "A small white cloud is too small for a storm.",
+            "vi": "Đám mây trắng nhỏ quá bé, chưa thành giông."
+          }
+        },
+        {
+          "key": "q1_thin",
+          "label": {
+            "en": "a thin, high cloud",
+            "vi": "đám mây mỏng trên cao"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "Thin, wispy clouds high in the sky",
+              "vi": "Mây mỏng như sợi tơ trên cao"
+            },
+            "brief": "[ảnh] Những dải mây ti mỏng như sợi lông trắng trên nền trời xanh cao, không có mây dày nào; không thấy mặt đất hoặc chỉ dải mỏng ở mép dưới; không có máy bay, vệt khói máy bay, không có chữ. Từ khoá tìm ảnh (EN): cirrus clouds thin wispy blue sky"
+          },
+          "feedback": {
+            "en": "A thin, high cloud is too thin for a storm.",
+            "vi": "Mây mỏng trên cao quá mỏng, không thành giông."
+          }
+        }
+      ]
+    },
+    {
+      "id": "23261cb3-7956-444f-832b-aa34171b19d2",
+      "key": "q2",
+      "format": "fill_blank_bank",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "Pick the missing word",
+        "vi": "Chọn từ còn thiếu"
+      },
+      "image": {
+        "alt": {
+          "en": "A very tall storm cloud",
+          "vi": "Đám mây giông cao vút"
+        },
+        "brief": "Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower"
+      },
+      "hint": {
+        "en": "Think of the bright flash in a storm.",
+        "vi": "Em nghĩ tới vệt sáng chói trong cơn giông nhé."
+      },
+      "explanation_correct": {
+        "en": "Like a sweater's crackle, but huge, it lights the sky.",
+        "vi": "Giống tiếng lách tách của áo len, nhưng khổng lồ, nó làm sáng cả bầu trời."
+      },
+      "explanation_wrong": {
+        "en": "Lightning is the spark, while hail and rain fall.",
+        "vi": "Sét là tia lửa điện, còn mưa đá và mưa thì rơi xuống."
+      },
+      "sentence": {
+        "en": "In a storm, {1} is a giant spark of electricity.",
+        "vi": "Trong cơn giông, {1} là tia lửa điện khổng lồ."
+      },
+      "bank": [
+        {
+          "key": "q2_lightning",
+          "label": {
+            "en": "lightning",
+            "vi": "tia sét"
+          },
+          "image": {
+            "alt": {
+              "en": "A lightning bolt in the night sky",
+              "vi": "Tia sét trên bầu trời đêm"
+            },
+            "brief": "Dùng lại hình `explore_lightning`. Từ khoá tìm ảnh (EN): lightning bolt night sky field"
+          }
+        },
+        {
+          "key": "q2_hail",
+          "label": {
+            "en": "hail",
+            "vi": "mưa đá"
+          },
+          "image": {
+            "alt": {
+              "en": "Hailstones on the grass",
+              "vi": "Hạt mưa đá trên bãi cỏ"
+            },
+            "brief": "Dùng lại hình `explore_ice`. Từ khoá tìm ảnh (EN): hailstones on green grass"
+          },
+          "feedback": {
+            "en": "Hail is balls of ice falling from the cloud.",
+            "vi": "Mưa đá là những viên băng rơi từ mây xuống."
+          }
+        },
+        {
+          "key": "q2_rain",
+          "label": {
+            "en": "rain",
+            "vi": "mưa"
+          },
+          "image": {
+            "alt": {
+              "en": "Heavy rain falling",
+              "vi": "Mưa to đang rơi"
+            },
+            "brief": "Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden"
+          },
+          "feedback": {
+            "en": "Rain is drops of water, not a spark.",
+            "vi": "Mưa là giọt nước, không phải tia lửa điện."
+          }
+        }
+      ],
+      "answers": [
+        "q2_lightning"
+      ]
+    },
+    {
+      "id": "02cd7a1a-491f-48a1-bc2f-6d5c13fcf322",
+      "key": "q3",
+      "format": "multi_choice",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "Where does lightning often strike?",
+        "vi": "Sét hay đánh vào những chỗ nào?"
+      },
+      "instruction": {
+        "en": "Pick all the right answers.",
+        "vi": "Chọn tất cả đáp án đúng"
+      },
+      "image": {
+        "alt": {
+          "en": "Dark clouds rolling in",
+          "vi": "Mây đen ùn ùn kéo tới"
+        },
+        "brief": "[ảnh] Một dải mây đen dày, dài, sà thấp (mây thềm trước cơn giông) đang kéo tới trên một cánh đồng trống hoặc mặt biển, phía trước còn trời sáng; chưa thấy tia sét; không có người, xe, nhà gần, không có chữ. SK-169: brief gốc chuyển từ thẻ Chơi cũ `tray_dark_base` xuống đây (ảnh, `alt` không đổi); designer chuyển mục chọn ảnh `tray.tray_dark_base` sang `q3` của bài này (SK-169 đồng bộ 11/12); câu q3 bài 05 dùng lại hình `q3` này. Từ khoá tìm ảnh (EN): shelf cloud storm approaching field"
+      },
+      "hint": {
+        "en": "Think of what stands closest to the cloud.",
+        "vi": "Em nghĩ xem thứ gì đứng gần đám mây nhất nhé."
+      },
+      "explanation_correct": {
+        "en": "Each stands tallest, so it is closest to the cloud.",
+        "vi": "Mỗi thứ đứng cao nhất, nên gần đám mây nhất."
+      },
+      "explanation_wrong": {
+        "en": "The lone tree, tower and peak stand tallest.",
+        "vi": "Cây đứng một mình, ngọn tháp và đỉnh núi cao nhất."
+      },
+      "options": [
+        {
+          "key": "q3_tree",
+          "label": {
+            "en": "a lone tree in a field",
+            "vi": "cây đứng một mình giữa đồng"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "A lone tree in a field",
+              "vi": "Cây đứng một mình giữa đồng"
+            },
+            "brief": "[ảnh] Một cây to đứng một mình giữa cánh đồng cỏ hay ruộng rộng, trời quang, chụp ngang từ xa; quanh cây không có cây, nhà hay cột nào cao hơn; thân cây không có vết sét; không có người, con vật, chữ. Câu w1 bài ba dùng lại ảnh này. Từ khoá tìm ảnh (EN): lone tree field"
+          }
+        },
+        {
+          "key": "q3_tower",
+          "label": {
+            "en": "a tall tower on a hill",
+            "vi": "tháp cao trên đồi"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "A tall tower on a hill",
+              "vi": "Ngọn tháp cao trên đồi"
+            },
+            "brief": "[ảnh] Một ngọn tháp ăng-ten bằng thép đứng trên đỉnh một ngọn đồi, chụp từ xa, trời xanh; không có biển, logo, chữ, không có người; không có tia sét. Từ khoá tìm ảnh (EN): antenna tower on hilltop"
+          }
+        },
+        {
+          "key": "q3_peak",
+          "label": {
+            "en": "a mountain top",
+            "vi": "đỉnh núi"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "A green mountain",
+              "vi": "Ngọn núi xanh"
+            },
+            "brief": "Dùng lại hình `q1_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak"
+          }
+        },
+        {
+          "key": "q3_bush",
+          "label": {
+            "en": "a bush under tall trees",
+            "vi": "bụi cây dưới hàng cây cao"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "A small bush under tall trees",
+              "vi": "Bụi cây nhỏ dưới hàng cây cao"
+            },
+            "brief": "[ảnh] Một bụi cây thấp mọc dưới tán mấy cây cao trong vườn hay ven rừng, chụp ngang, thấy cả bụi cây và thân cây cao phía trên; không có người, chữ. Câu w1 bài ba dùng lại ảnh này. Từ khoá tìm ảnh (EN): small bush under tall trees"
+          },
+          "feedback": {
+            "en": "The tall trees beside it are closer to the cloud.",
+            "vi": "Hàng cây cao bên cạnh gần đám mây hơn."
+          }
+        },
+        {
+          "key": "q3_flowers",
+          "label": {
+            "en": "a garden between tall houses",
+            "vi": "vườn nhỏ giữa những nhà cao"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "A small garden between tall houses",
+              "vi": "Khu vườn nhỏ giữa những nhà cao"
+            },
+            "brief": "[ảnh] Một khu vườn nhỏ (luống hoa, bụi cây, vài cây thấp) trên khoảng sân hẹp giữa hai dãy nhà nhiều tầng, chụp ngang thấy cả vườn và nhà cao hai bên; không có biển hiệu, chữ, số nhà, người. Câu w1 bài ba dùng lại ảnh này. Từ khoá tìm ảnh (EN): flower bed between tall buildings"
+          },
+          "feedback": {
+            "en": "The tall houses around are closer to the cloud.",
+            "vi": "Những ngôi nhà cao xung quanh gần đám mây hơn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "828bc504-d0b6-4122-be19-26ead1c7ca40",
+      "key": "q4",
+      "format": "multi_choice",
+      "version": 2,
+      "dok": 2,
+      "prompt": {
+        "en": "What can a thunderstorm bring?",
+        "vi": "Cơn giông có thể mang tới những gì?"
+      },
+      "instruction": {
+        "en": "Pick all the right answers.",
+        "vi": "Chọn tất cả đáp án đúng"
+      },
+      "image": {
+        "alt": {
+          "en": "A storm cloud over an open field",
+          "vi": "Đám mây giông trên cánh đồng"
+        },
+        "brief": "[ảnh] Một đám mây giông lớn ở phía xa trên một cánh đồng trống vào buổi chiều; thân mây cao, chân mây xám tối, chưa có mưa, chưa có sét; mặt đất chỉ là dải mỏng ở mép dưới; không có người, nhà gần, chữ. Khác `explore_cloud` (không có đỉnh hình đe), khác `q3`. Từ khoá tìm ảnh (EN): thunderstorm cloud building over open field afternoon"
+      },
+      "hint": {
+        "en": "Think of what falls from a tall, dark cloud.",
+        "vi": "Em nghĩ xem từ đám mây cao, tối sẫm rơi xuống những gì nhé."
+      },
+      "explanation_correct": {
+        "en": "The cloud holds water and ice, so both can fall.",
+        "vi": "Mây giông chứa nước và băng, nên cả hai có thể rơi xuống."
+      },
+      "explanation_wrong": {
+        "en": "A thunderstorm drops rain and hail.",
+        "vi": "Cơn giông làm rơi mưa và mưa đá."
+      },
+      "options": [
+        {
+          "key": "q4_rain",
+          "label": {
+            "en": "heavy rain",
+            "vi": "mưa to"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "Rain on a roof",
+              "vi": "Mưa rơi trên mái nhà"
+            },
+            "brief": "Dùng lại hình `tray_rain_roof` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rain on corrugated metal roof close up"
+          }
+        },
+        {
+          "key": "q4_hail",
+          "label": {
+            "en": "balls of ice",
+            "vi": "những viên băng"
+          },
+          "correct": true,
+          "image": {
+            "alt": {
+              "en": "Hailstones on green leaves",
+              "vi": "Hạt mưa đá trên mấy chiếc lá xanh"
+            },
+            "brief": "[ảnh] Cận cảnh những viên mưa đá trắng đục nằm trên mặt đất sẫm hay trên mấy chiếc lá xanh, vài viên đang tan; chụp gần; không có tay, người, thước đo, đồng xu, không có chữ. Khác ảnh `explore_ice` (bãi cỏ). Từ khoá tìm ảnh (EN): hailstones on leaves close up"
+          }
+        },
+        {
+          "key": "q4_dry",
+          "label": {
+            "en": "a dry, cracked field",
+            "vi": "ruộng khô nứt nẻ"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "Dry, cracked ground",
+              "vi": "Mặt đất khô nứt nẻ"
+            },
+            "brief": "Dùng lại hình `q2` ở bài `be-mat-trai-dat/dong-dat-va-song-than` (đất khô nứt nẻ). Từ khoá tìm ảnh (EN): dry cracked soil drought"
+          },
+          "feedback": {
+            "en": "A cracked field has had no rain for long.",
+            "vi": "Ruộng nứt nẻ là ruộng đã lâu không có mưa."
+          }
+        },
+        {
+          "key": "q4_snow",
+          "label": {
+            "en": "snow on the ground",
+            "vi": "tuyết phủ trên mặt đất"
+          },
+          "correct": false,
+          "image": {
+            "alt": {
+              "en": "A field covered in snow",
+              "vi": "Cánh đồng phủ tuyết trắng"
+            },
+            "brief": "[ảnh] Một cánh đồng phủ tuyết dày dưới trời xám nhạt, chụp ngang từ xa; không có người, nhà, xe, dấu chân, không có chữ. Cùng cỡ cảnh với ba ảnh lựa chọn còn lại. Từ khoá tìm ảnh (EN): snow covered field winter"
+          },
+          "feedback": {
+            "en": "Storms grow in warm, wet air, so it rains.",
+            "vi": "Giông hình thành trong không khí ấm và ẩm, nên rơi mưa chứ không có tuyết."
+          }
+        }
+      ]
+    },
+    {
+      "id": "f3271b98-0ae3-4fb6-988f-6bbf60fb2cdd",
+      "key": "q5",
+      "format": "true_false",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "Lightning is fire falling from the sky.",
+        "vi": "Sét là lửa từ trên trời rơi xuống."
+      },
+      "image": {
+        "alt": {
+          "en": "A cloud lit up by lightning",
+          "vi": "Đám mây sáng rực vì sét"
+        },
+        "brief": "[ảnh] Ban đêm, cả một đám mây sáng rực từ bên trong vì sét, không thấy tia sét chạm đất; không có đèn thành phố gần, không có người, không có chữ. SK-169: brief gốc chuyển từ thẻ Chơi cũ `tray_cloud_flash` xuống đây (ảnh, `alt` không đổi); giữ mục chọn ảnh `tray.tray_cloud_flash`. Từ khoá tìm ảnh (EN): intracloud lightning cloud glowing night"
+      },
+      "hint": {
+        "en": "Think of the tiny crackle of a wool sweater.",
+        "vi": "Em nghĩ tới tiếng lách tách của áo len nhé."
+      },
+      "explanation_correct": {
+        "en": "It is a spark like the sweater's crackle, not fire.",
+        "vi": "Sét là tia lửa như tiếng lách tách ở áo len, không phải lửa."
+      },
+      "explanation_wrong": {
+        "en": "Lightning is a giant spark, not burning fire.",
+        "vi": "Sét là tia lửa khổng lồ, không phải lửa đang cháy."
+      },
+      "answer": false,
+      "feedback_true": {
+        "en": "Lightning glows like fire, but it is electricity.",
+        "vi": "Sét sáng như lửa, nhưng sét là điện."
+      }
+    },
+    {
+      "id": "bbee32e9-ea8e-4842-8da7-402b920fb440",
+      "key": "q6",
+      "format": "true_false",
+      "version": 1,
+      "dok": 3,
+      "prompt": {
+        "en": "Is Na right?",
+        "vi": "Na nói đúng không?"
+      },
+      "instruction": {
+        "en": "Challenge: check Na's idea",
+        "vi": "Thử thách: kiểm tra ý của Na"
+      },
+      "image": {
+        "alt": {
+          "en": "A big tree with a dark scar on its trunk",
+          "vi": "Cây to có vết sẹo sẫm trên thân"
+        },
+        "brief": "[ảnh] Một cây to đứng một mình giữa bãi cỏ hay cánh đồng, trên thân có vết sẹo do sét đánh (hốc cháy sẫm hay rãnh bong vỏ dọc thân), cây vẫn sống, trời quang sau cơn giông; quanh cây không có gì cao hơn; không có lửa, khói, người, chữ. Khác cây của lựa chọn q3_tree. Từ khoá tìm ảnh (EN): lightning scar tree trunk"
+      },
+      "hint": {
+        "en": "Look at how tall the tree is in the field.",
+        "vi": "Em nhìn xem cây này cao thế nào giữa cánh đồng nhé."
+      },
+      "explanation_correct": {
+        "en": "This tree is still tall, so lightning can return.",
+        "vi": "Cây này vẫn còn cao, nên sét có thể đánh lại."
+      },
+      "explanation_wrong": {
+        "en": "It was hit once, but it is still the tallest.",
+        "vi": "Cây từng bị đánh một lần, nhưng vẫn là cây cao nhất."
+      },
+      "misconception_id": "0ac1646a-94d6-40ae-b216-e55f7e6eee20",
+      "answer": true,
+      "statement": {
+        "en": "Lightning can hit this tall tree again, like before.",
+        "vi": "Sét có thể đánh lại cây cao này, như lần trước."
+      },
+      "speaker": "na",
+      "labels": {
+        "true": {
+          "en": "Yes",
+          "vi": "Na đúng"
+        },
+        "false": {
+          "en": "No",
+          "vi": "Na chưa đúng"
+        }
+      },
+      "feedback_false": {
+        "en": "A tall tree stays tall after lightning hits it.",
+        "vi": "Bị sét đánh xong, cây vẫn cao như cũ."
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "2529b97f-0b44-4aff-a420-e1e2c412047e",
+      "key": "thunderstorm",
+      "term": {
+        "en": "thunderstorm",
+        "vi": "cơn giông"
+      },
+      "example": {
+        "en": "A thunderstorm brings rain, wind and lightning.",
+        "vi": "Cơn giông mang mưa, gió và sét tới."
+      },
+      "image": {
+        "alt": {
+          "en": "A very tall storm cloud",
+          "vi": "Đám mây giông cao vút"
+        },
+        "brief": "Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower"
+      },
+      "tier": "core"
+    },
+    {
+      "id": "819f4fe9-76ac-4e80-bf62-fa8ac0a56a3f",
+      "key": "lightning",
+      "term": {
+        "en": "lightning",
+        "vi": "tia sét"
+      },
+      "example": {
+        "en": "Lightning lights up the dark sky.",
+        "vi": "Tia sét làm sáng rực bầu trời tối."
+      },
+      "image": {
+        "alt": {
+          "en": "A lightning bolt in the night sky",
+          "vi": "Tia sét trên bầu trời đêm"
+        },
+        "brief": "Dùng lại hình `explore_lightning`. Từ khoá tìm ảnh (EN): lightning bolt night sky field"
+      },
+      "tier": "core"
+    },
+    {
+      "id": "d3764d99-0548-4d4b-a7dc-283fd7582282",
+      "key": "spark",
+      "term": {
+        "en": "spark",
+        "vi": "tia lửa điện"
+      },
+      "example": {
+        "en": "A wool sweater can make a tiny spark.",
+        "vi": "Áo len có thể tạo ra một tia lửa điện nhỏ xíu."
+      },
+      "image": {
+        "alt": {
+          "en": "Tiny sparks from a wool sweater",
+          "vi": "Tia lửa nhỏ xíu từ áo len"
+        },
+        "brief": "[hình vẽ] Cận cảnh hai bàn tay đang kéo một chiếc áo len trơn ra trong phòng tối, vài tia lửa xanh nhỏ xíu loé giữa các sợi len; chỉ thấy tay, không thấy mặt; không có chữ, nhãn hiệu, hoa văn thành chữ. Không có ảnh chụp hợp lệ cho cảnh này (tia lửa quá nhỏ, chụp khó), nên vẽ."
+      },
+      "tier": "core"
+    },
+    {
+      "id": "9bab0fd8-d11a-4ef7-9963-de9a1b74e402",
+      "key": "hail",
+      "term": {
+        "en": "hail",
+        "vi": "mưa đá"
+      },
+      "example": {
+        "en": "Hail is ice that falls from storm clouds.",
+        "vi": "Mưa đá là băng rơi xuống từ mây giông."
+      },
+      "image": {
+        "alt": {
+          "en": "Hailstones on the grass",
+          "vi": "Hạt mưa đá trên bãi cỏ"
+        },
+        "brief": "Dùng lại hình `explore_ice`. Từ khoá tìm ảnh (EN): hailstones on green grass"
+      },
+      "tier": "extra"
+    }
+  ],
+  "reward": {
+    "collectible": {
+      "id": "5e362abe-06c9-4048-8338-e2abe1bb65f1",
+      "key": "lightning_lake",
+      "set": "weather",
+      "name": {
+        "en": "Lightning lake",
+        "vi": "Hồ sét"
+      },
+      "tag": {
+        "en": "Lightning",
+        "vi": "Tia sét"
+      },
+      "image": {
+        "alt": {
+          "en": "Lightning over a lake at night",
+          "vi": "Sét loé trên hồ nước ban đêm"
+        },
+        "brief": "[ảnh] Sét loé trên một hồ nước rộng lúc đêm, chụp từ bờ ở rất xa; ưu tiên ảnh sét Catatumbo trên hồ Maracaibo; không có người, không có thuyền gần, không có chữ, logo hay dấu bản quyền in trên ảnh. Từ khoá tìm ảnh (EN): Catatumbo lightning lake night"
+      },
+      "fact": {
+        "en": "A lake in Venezuela gets more lightning than anywhere else. Storms flash there on many nights.",
+        "vi": "Một hồ nước ở Vê-nê-xu-ê-la có nhiều sét nhất thế giới. Ở đó, nhiều đêm trời loé sét liên hồi."
+      },
+      "rarity": "common"
+    }
+  },
+  "min_app_version": "0.5.0"
+}

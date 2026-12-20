@@ -14,6 +14,8 @@ public enum LearnBlock: Codable, Hashable, Sendable {
     case wordList(WordList)
     /// SK-101: Đọc of a Scientist lesson.
     case readPassage(ReadPassage)
+    /// SK-188: a motion scene, a page of Học after one group's page (Discoverer).
+    case motionScene(MotionScene)
     /// A `type` this app version cannot render (for example `hotspot_image`), or a play block placed in `learn`.
     case unknown(type: String, id: UUID?)
 
@@ -23,6 +25,7 @@ public enum LearnBlock: Codable, Hashable, Sendable {
         case .sentenceCard: "sentence_card"
         case .wordList: "word_list"
         case .readPassage: "read_passage"
+        case .motionScene: MotionScene.type
         case .unknown(let type, _): type
         }
     }
@@ -33,6 +36,7 @@ public enum LearnBlock: Codable, Hashable, Sendable {
         case .sentenceCard(let block): block.id
         case .wordList(let block): block.id
         case .readPassage(let block): block.id
+        case .motionScene(let block): block.id
         case .unknown(_, let id): id
         }
     }
@@ -55,6 +59,15 @@ public enum LearnBlock: Codable, Hashable, Sendable {
             } else {
                 self = .unknown(type: type, id: try? c.decodeIfPresent(UUID.self, forKey: .id))
             }
+        case MotionScene.type:
+            // SK-188: a scene of a newer version, or one this build cannot play (no cue, an empty
+            // axis, a field that does not decode), is an unknown block: the lesson plays without
+            // that page (B4.2), never fails.
+            if let block = try? MotionScene(from: decoder), block.isPlayable {
+                self = .motionScene(block)
+            } else {
+                self = .unknown(type: type, id: try? c.decodeIfPresent(UUID.self, forKey: .id))
+            }
         default: self = .unknown(type: type, id: try? c.decodeIfPresent(UUID.self, forKey: .id))
         }
     }
@@ -67,6 +80,7 @@ public enum LearnBlock: Codable, Hashable, Sendable {
         case .sentenceCard(let block): try block.encode(to: encoder)
         case .wordList(let block): try block.encode(to: encoder)
         case .readPassage(let block): try block.encode(to: encoder)
+        case .motionScene(let block): try block.encode(to: encoder)
         case .unknown(_, let id): try c.encodeIfPresent(id, forKey: .id)
         }
     }

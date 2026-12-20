@@ -1,0 +1,488 @@
+{
+ "scene": "echo",
+ "lesson": "am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui",
+ "after_group": "explore_cave",
+ "frame": {
+  "width": 360,
+  "height": 300
+ },
+ "axis": {
+  "unit": "second",
+  "min": 0,
+  "max": 10,
+  "label": {
+   "en": "Time after the call",
+   "vi": "Thời gian sau tiếng gọi"
+  }
+ },
+ "poster_t": 7.8,
+ "layers": [
+  {
+   "key": "bg_lanes",
+   "kind": "image",
+   "image": "bg_lanes",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "ring_out_a",
+   "kind": "primitive",
+   "shape": "wave_ring",
+   "x": 52,
+   "y": 90,
+   "w": 120,
+   "h": 120,
+   "color": "vang_hoe",
+   "angle": 0,
+   "thickness": 4,
+   "radius": 0,
+   "opacity": 0.9
+  },
+  {
+   "key": "ring_back_a",
+   "kind": "primitive",
+   "shape": "wave_ring",
+   "x": 196,
+   "y": 90,
+   "w": 120,
+   "h": 120,
+   "color": "giay",
+   "angle": 180,
+   "thickness": 4,
+   "radius": 0,
+   "opacity": 0
+  },
+  {
+   "key": "ring_out_b",
+   "kind": "primitive",
+   "shape": "wave_ring",
+   "x": 52,
+   "y": 236,
+   "w": 120,
+   "h": 120,
+   "color": "vang_hoe",
+   "angle": 0,
+   "thickness": 4,
+   "radius": 0,
+   "opacity": 0.9
+  },
+  {
+   "key": "ring_back_b",
+   "kind": "primitive",
+   "shape": "wave_ring",
+   "x": 332,
+   "y": 236,
+   "w": 120,
+   "h": 120,
+   "color": "giay",
+   "angle": 180,
+   "thickness": 4,
+   "radius": 0,
+   "opacity": 0
+  },
+  {
+   "key": "cliff_near",
+   "kind": "image",
+   "image": "cliff_near",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "cliff_far",
+   "kind": "image",
+   "image": "cliff_far",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "ground_lanes",
+   "kind": "image",
+   "image": "ground_lanes",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "caller_call_a",
+   "kind": "image",
+   "image": "caller_call",
+   "x": 50,
+   "y": 102,
+   "w": 40,
+   "h": 52
+  },
+  {
+   "key": "caller_hear_a",
+   "kind": "image",
+   "image": "caller_hear",
+   "x": 50,
+   "y": 102,
+   "w": 40,
+   "h": 52,
+   "opacity": 0
+  },
+  {
+   "key": "caller_call_b",
+   "kind": "image",
+   "image": "caller_call",
+   "x": 50,
+   "y": 248,
+   "w": 40,
+   "h": 52
+  },
+  {
+   "key": "caller_hear_b",
+   "kind": "image",
+   "image": "caller_hear",
+   "x": 50,
+   "y": 248,
+   "w": 40,
+   "h": 52,
+   "opacity": 0
+  }
+ ],
+ "tracks": [
+  {
+   "key": "ring_out_a_radius",
+   "layer": "ring_out_a",
+   "prop": "radius",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 2.57,
+     "v": 144
+    },
+    {
+     "t": 2.82,
+     "v": 158
+    }
+   ],
+   "note": "cung ±16° quanh hướng angle, hai dải cách 9 u; bán kính tăng 56 u mỗi giây ở mọi làn"
+  },
+  {
+   "key": "ring_out_a_opacity",
+   "layer": "ring_out_a",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0.9
+    },
+    {
+     "t": 2.57,
+     "v": 0.9
+    },
+    {
+     "t": 2.82,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "key": "ring_back_a_radius",
+   "layer": "ring_back_a",
+   "prop": "radius",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 2.57,
+     "v": 0
+    },
+    {
+     "t": 5.14,
+     "v": 144
+    },
+    {
+     "t": 5.39,
+     "v": 158
+    }
+   ],
+   "note": "tâm đặt đúng mặt vách (196, 90): vọng đi ngược về người gọi"
+  },
+  {
+   "key": "ring_back_a_opacity",
+   "layer": "ring_back_a",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 2.57,
+     "v": 0
+    },
+    {
+     "t": 2.72,
+     "v": 0.8
+    },
+    {
+     "t": 5.14,
+     "v": 0.6
+    },
+    {
+     "t": 5.39,
+     "v": 0
+    }
+   ],
+   "note": "vọng nhạt hơn tiếng gọi (giống hệt, chỉ nhỏ hơn)"
+  },
+  {
+   "key": "ring_out_b_radius",
+   "layer": "ring_out_b",
+   "prop": "radius",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 5,
+     "v": 280
+    },
+    {
+     "t": 5.25,
+     "v": 294
+    }
+   ]
+  },
+  {
+   "key": "ring_out_b_opacity",
+   "layer": "ring_out_b",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0.9
+    },
+    {
+     "t": 5,
+     "v": 0.9
+    },
+    {
+     "t": 5.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "key": "ring_back_b_radius",
+   "layer": "ring_back_b",
+   "prop": "radius",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 5,
+     "v": 0
+    },
+    {
+     "t": 10,
+     "v": 280
+    }
+   ]
+  },
+  {
+   "key": "ring_back_b_opacity",
+   "layer": "ring_back_b",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 5,
+     "v": 0
+    },
+    {
+     "t": 5.15,
+     "v": 0.6
+    },
+    {
+     "t": 10,
+     "v": 0.45
+    }
+   ],
+   "note": "vọng xa nhạt hơn vọng gần"
+  },
+  {
+   "key": "caller_call_a_opacity",
+   "layer": "caller_call_a",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 4.89,
+     "v": 1
+    },
+    {
+     "t": 5.14,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "key": "caller_hear_a_opacity",
+   "layer": "caller_hear_a",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 4.89,
+     "v": 0
+    },
+    {
+     "t": 5.14,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "key": "caller_call_b_opacity",
+   "layer": "caller_call_b",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 9.75,
+     "v": 1
+    },
+    {
+     "t": 10,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "key": "caller_hear_b_opacity",
+   "layer": "caller_hear_b",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 9.75,
+     "v": 0
+    },
+    {
+     "t": 10,
+     "v": 1
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "key": "call",
+   "t": 0,
+   "state": "Hai người cùng gọi một lúc: hai vòng vàng hoè rời miệng; làn trên vách gần, làn dưới vách xa"
+  },
+  {
+   "key": "near_hit",
+   "t": 2.57,
+   "state": "Vòng vàng hoè làn trên chạm vách gần; làn dưới còn đang đi"
+  },
+  {
+   "key": "near_back",
+   "t": 5.14,
+   "state": "Vọng (vòng kem) làn trên về tới người gọi, người đưa tay lên tai; làn dưới: vòng vàng hoè vừa chạm vách xa, chưa có vọng"
+  },
+  {
+   "key": "far_wait",
+   "t": 7.8,
+   "state": "Làn trên đã yên; làn dưới: vòng kem đang đi về, còn giữa đường"
+  },
+  {
+   "key": "far_back",
+   "t": 10,
+   "state": "Vọng làn dưới về tới người gọi: vách xa thì vọng về muộn"
+  }
+ ],
+ "static_frame": {
+  "t": 7.8,
+  "why": "một khung thấy cả hai làn: trên đã có vọng, dưới còn đang đợi"
+ },
+ "assets": [
+  {
+   "image": "bg_lanes",
+   "file": "svg/bg_lanes.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "hai làn giấy chạng vạng tím (làn trên 8–146, làn dưới 154–292), vệt cam nhạt ở chân trời, vài sao; làn dưới có đồi xa nhạt (gợi 'xa' bằng không khí mờ)"
+  },
+  {
+   "image": "cliff_near",
+   "file": "svg/cliff_near.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "vách gần: đá nâu đất, cứng, phẳng, mặt vách tại x≈196, cao tới mép làn"
+  },
+  {
+   "image": "cliff_far",
+   "file": "svg/cliff_far.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "vách xa: cùng đá nhưng phai xanh vì xa (hạ độ tương phản), mặt vách tại x≈332"
+  },
+  {
+   "image": "ground_lanes",
+   "file": "svg/ground_lanes.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "đất nâu sẫm ở chân mỗi làn (mặt đất y=120 và y=266)"
+  },
+  {
+   "image": "caller_call",
+   "file": "svg/caller_call.svg",
+   "size_pt": [
+    40,
+    52
+   ],
+   "note": "bạn nhìn sang phải, VỖ TAY (hai bàn tay chạm nhau trước ngực, vài mảnh vàng hoè quanh tay), miệng cười ngậm, không há miệng (G3); chân đứng ở y=+22 so với tâm sprite"
+  },
+  {
+   "image": "caller_hear",
+   "file": "svg/caller_hear.svg",
+   "size_pt": [
+    40,
+    52
+   ],
+   "note": "cùng người, tay đặt sau tai, miệng ngậm: đang nghe"
+  }
+ ]
+}

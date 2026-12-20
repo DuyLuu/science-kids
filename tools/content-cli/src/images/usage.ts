@@ -1,7 +1,8 @@
 // SK-069 mục 1, 2: how a lesson uses its pictures, once every Image has its processed picture
 // (build: the asset it gets; `images check` / `images fetch`: the cached picture its selection
 // entry resolves to, through same_as, another lesson, a composed or own picture).
-//   image_small   the processed picture's long edge is under IMAGE_SMALL_PX (one line per place).
+//   image_small   the processed picture's long edge is under IMAGE_SMALL_PX (one line per place);
+//     motion_scene layers (SK-188) are exempt.
 //   image_reused  one picture (same sha256, or same source_url: two crops of one photo) is
 //     places_in_lesson  declared at IMAGE_REUSE_MAX_PLACES + 1 places or more in the lesson, hidden
 //                       question pictures included (SK-068 decision 21, TEMPLATE luật 2);
@@ -41,6 +42,12 @@ export type UsageWarning =
   | { code: "image_reused"; reason: UsageReason; key: string; pointer: string; places: { key: string; pointer: string; hidden?: boolean }[]; maxPerRun?: number };
 
 const RUN = /^\/(warmup|quiz)\//;
+/**
+ * SK-188 quyết định 24: lớp của motion_scene (`/learn/N/layers/J/image`, khoá `learn.<cảnh>.<lớp>`) là hình
+ * giấy cắt đặt theo u của khung cảnh, nhỏ là bình thường: miễn image_small (luật cạnh dài >= 600 px là của ảnh thẻ).
+ * Ảnh lựa chọn của câu đoán (`/learn/N/predict/options/J/image`) vẫn theo luật.
+ */
+const SCENE_LAYER = /^\/learn\/\d+\/layers\/\d+\/image$/;
 /** "/quiz/2/options/1/image" → item "/quiz/2", role option; items/bank/cards (SK-080) → card. */
 const RUN_ROLE = /^(\/(?:warmup|quiz)\/\d+)\/(options|items|bank|cards)\/\d+\/image$/;
 
@@ -77,6 +84,7 @@ function samePicture(used: UsedImage[]): UsedImage[][] {
 export function imageUsageWarnings(doc: unknown, ageGroup: string, used: UsedImage[], table: SlotTable, maxPerRun: number = imageMaxPerRun(ageGroup)): UsageWarning[] {
   const out: UsageWarning[] = [];
   for (const ref of used) {
+    if (SCENE_LAYER.test(ref.pointer)) continue;
     if (Math.max(ref.width, ref.height) < IMAGE_SMALL_PX) out.push({ code: "image_small", key: ref.key, pointer: ref.pointer, width: ref.width, height: ref.height });
   }
   for (const group of samePicture(used)) {

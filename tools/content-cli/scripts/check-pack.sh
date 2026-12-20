@@ -159,11 +159,13 @@ LICENSE_RE='^(CC0 1\.0|Public domain|PDM 1\.0|CC BY [1-4]\.[05]( [a-z]{2,}(-[a-z
 OWN='Science Kids'
 OWN_METHODS='["drawn"]'
 bad_images=0
+# SK-188: lớp ảnh của motion_scene (/learn/*/layers/*/image, WebP có alpha, SVG rasterize 2 px mỗi u) có trần 1440.
 # Trần cạnh dài theo vai trò (độc lập với code build): đường JSON của mỗi Image trong pack.json -> trần; mỗi hash lấy max.
 # Trần của cover_image (có asset, không có alt) là 800.
 for p in $(jq -r '.topics[].path' "$MANIFEST"); do
   jq -r '
-    def edge: if . == "/learn/*/groups/*/image" or . == "/learn/*/paragraphs/*/image" or . == "/experiment/steps/*/image" or . == "/open_response/image" or . == "/play/background_image" then 800
+    def edge: if . == "/learn/*/layers/*/image" or . == "/lessons/*/learn/*/layers/*/image" then 1440
+      elif . == "/learn/*/groups/*/image" or . == "/learn/*/paragraphs/*/image" or . == "/experiment/steps/*/image" or . == "/open_response/image" or . == "/play/background_image" then 800
       elif . == "/quiz/*/image" or . == "/warmup/*/image" or . == "/quiz/*/options/*/image" or . == "/warmup/*/options/*/image" or . == "/learn/*/stop_and_think/options/*/image" or . == "/experiment/predict/options/*/image" or . == "/experiment/observe/options/*/image" or . == "/play/items/*/image" or . == "/reward/collectible/image" then 640
       elif . == "/vocab/*/image" or . == "/play/cards/*/image" or . == "/play/groups/*/image" or . == "/quiz/*/bank/*/image" or . == "/warmup/*/bank/*/image" or . == "/quiz/*/items/*/image" or . == "/quiz/*/cards/*/image" or . == "/quiz/*/chart/bars/*/image" then 512
       else 800 end;

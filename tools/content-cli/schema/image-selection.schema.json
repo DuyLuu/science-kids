@@ -152,9 +152,9 @@
           "additionalProperties": false,
           "properties": {
             "file": {
-              "description": "File trong repo: content/images/own/<slug chủ đề>/<tên>.jpg (JPEG, cạnh dài ≤ 1024 px, sRGB, không metadata; fetch xử lý lại theo hợp đồng nếu cần)",
+              "description": "File trong repo: content/images/own/<slug chủ đề>/<tên>.jpg (JPEG, cạnh dài ≤ 1024 px, sRGB, không metadata; fetch xử lý lại theo hợp đồng nếu cần). SK-188: lớp giấy cắt của cảnh chuyển động dùng .svg, .png hoặc .webp có nền trong suốt; fetch giữ kênh alpha (WebP, cạnh dài ≤ 1440 px, SVG vẽ 144 dpi) và build đưa vào gói đúng như vậy",
               "type": "string",
-              "pattern": "^content/images/own/[a-z0-9]+(?:-[a-z0-9]+)*/[a-z0-9][a-z0-9._-]*\\.jpe?g$"
+              "pattern": "^content/images/own/[a-z0-9]+(?:-[a-z0-9]+)*/[a-z0-9][a-z0-9._-]*\\.(?:jpe?g|svg|png|webp)$"
             },
             "method": {
               "description": "drawn: designer hoặc agent vẽ (kể cả vẽ bằng AI). Sau có thể thêm photo (tự chụp)",

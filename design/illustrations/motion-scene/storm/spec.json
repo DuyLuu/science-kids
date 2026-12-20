@@ -1,0 +1,478 @@
+{
+ "scene": "storm",
+ "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set",
+ "after_group": "explore_tall",
+ "frame": {
+  "width": 360,
+  "height": 300
+ },
+ "axis": {
+  "unit": "stage",
+  "min": 0,
+  "max": 11,
+  "label": {
+   "en": "Inside the storm cloud",
+   "vi": "Trong đám mây giông"
+  }
+ },
+ "poster_t": 0,
+ "layers": [
+  {
+   "key": "bg_storm",
+   "kind": "image",
+   "image": "bg_storm",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "cloud",
+   "kind": "image",
+   "image": "cloud",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "ice_a",
+   "kind": "image",
+   "image": "ice_a",
+   "x": 150,
+   "y": 88,
+   "w": 72,
+   "h": 56,
+   "opacity": 0
+  },
+  {
+   "key": "ice_b",
+   "kind": "image",
+   "image": "ice_b",
+   "x": 210,
+   "y": 82,
+   "w": 72,
+   "h": 56,
+   "opacity": 0
+  },
+  {
+   "key": "charge",
+   "kind": "primitive",
+   "shape": "glow_dots",
+   "x": 190,
+   "y": 102,
+   "w": 180,
+   "h": 44,
+   "color": "vang_hoe",
+   "dots": 18,
+   "dot_size": 6,
+   "fill": 0
+  },
+  {
+   "key": "ground_field",
+   "kind": "image",
+   "image": "ground_field",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "hut_low",
+   "kind": "image",
+   "image": "hut_low",
+   "x": 96,
+   "y": 238,
+   "w": 44,
+   "h": 48
+  },
+  {
+   "key": "bush_low",
+   "kind": "image",
+   "image": "bush_low",
+   "x": 170,
+   "y": 246,
+   "w": 40,
+   "h": 28
+  },
+  {
+   "key": "pole_tall",
+   "kind": "image",
+   "image": "pole_tall",
+   "x": 252,
+   "y": 211,
+   "w": 36,
+   "h": 100
+  },
+  {
+   "key": "bolt_halo",
+   "kind": "image",
+   "image": "bolt_halo",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300,
+   "opacity": 0
+  },
+  {
+   "key": "bolt",
+   "kind": "image",
+   "image": "bolt",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300,
+   "opacity": 0
+  }
+ ],
+ "tracks": [
+  {
+   "key": "ice_a_opacity",
+   "layer": "ice_a",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 1,
+     "v": 1
+    },
+    {
+     "t": 11,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "key": "ice_b_opacity",
+   "layer": "ice_b",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 1,
+     "v": 1
+    },
+    {
+     "t": 11,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "key": "ice_a_y",
+   "layer": "ice_a",
+   "prop": "y",
+   "frames": [
+    {
+     "t": 0,
+     "v": 88,
+     "ease": "ease_in_out"
+    },
+    {
+     "t": 1.5,
+     "v": 70,
+     "ease": "ease_in_out"
+    },
+    {
+     "t": 3,
+     "v": 100,
+     "ease": "ease_in_out"
+    },
+    {
+     "t": 4.5,
+     "v": 72,
+     "ease": "ease_in_out"
+    },
+    {
+     "t": 6,
+     "v": 86
+    },
+    {
+     "t": 11,
+     "v": 86
+    }
+   ],
+   "note": "nhóm trái: lên, xuống, lên, rồi gặp nhau ở y=86 tại t=6"
+  },
+  {
+   "key": "ice_b_y",
+   "layer": "ice_b",
+   "prop": "y",
+   "frames": [
+    {
+     "t": 0,
+     "v": 82,
+     "ease": "ease_in_out"
+    },
+    {
+     "t": 1.5,
+     "v": 100,
+     "ease": "ease_in_out"
+    },
+    {
+     "t": 3,
+     "v": 70,
+     "ease": "ease_in_out"
+    },
+    {
+     "t": 4.5,
+     "v": 98,
+     "ease": "ease_in_out"
+    },
+    {
+     "t": 6,
+     "v": 86
+    },
+    {
+     "t": 11,
+     "v": 86
+    }
+   ],
+   "note": "nhóm phải ngược pha"
+  },
+  {
+   "key": "ice_a_x",
+   "layer": "ice_a",
+   "prop": "x",
+   "frames": [
+    {
+     "t": 0,
+     "v": 150,
+     "ease": "ease_in_out"
+    },
+    {
+     "t": 6,
+     "v": 176
+    },
+    {
+     "t": 11,
+     "v": 176
+    }
+   ]
+  },
+  {
+   "key": "ice_b_x",
+   "layer": "ice_b",
+   "prop": "x",
+   "frames": [
+    {
+     "t": 0,
+     "v": 210,
+     "ease": "ease_in_out"
+    },
+    {
+     "t": 6,
+     "v": 184
+    },
+    {
+     "t": 11,
+     "v": 184
+    }
+   ]
+  },
+  {
+   "key": "charge_fill",
+   "layer": "charge",
+   "prop": "fill",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 4.5,
+     "v": 0
+    },
+    {
+     "t": 6,
+     "v": 0.22
+    },
+    {
+     "t": 9,
+     "v": 1
+    },
+    {
+     "t": 11,
+     "v": 0.33
+    }
+   ],
+   "note": "tỉ lệ số chấm sáng đang hiện (0..1 của 18 chấm); 11: đã xả bớt"
+  },
+  {
+   "key": "bolt_halo_opacity",
+   "layer": "bolt_halo",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 10.6,
+     "v": 0
+    },
+    {
+     "t": 10.8,
+     "v": 1
+    },
+    {
+     "t": 11,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "key": "bolt_opacity",
+   "layer": "bolt",
+   "prop": "opacity",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 10.6,
+     "v": 0
+    },
+    {
+     "t": 10.8,
+     "v": 1
+    },
+    {
+     "t": 11,
+     "v": 1
+    }
+   ],
+   "note": "tia hiện một lần trong 0,2 rồi GIỮ: không nháy, không loé cả màn"
+  }
+ ],
+ "cues": [
+  {
+   "key": "cloud",
+   "t": 0,
+   "state": "Mây giông cao, đáy tối; chưa có hạt băng; bãi đất trống với nhà thấp, bụi thấp, một cột cao"
+  },
+  {
+   "key": "ice_toss",
+   "t": 3,
+   "state": "Hạt băng hiện trong mây, nhóm trái ở thấp, nhóm phải ở cao (đang bị gió tung lên xuống)"
+  },
+  {
+   "key": "bump",
+   "t": 6,
+   "state": "Hai nhóm hạt băng gặp nhau giữa mây (va vào nhau); vài chấm sáng đầu tiên xuất hiện"
+  },
+  {
+   "key": "charged",
+   "t": 9,
+   "state": "Mười tám chấm sáng dày trong mây; hạt băng đứng yên"
+  },
+  {
+   "key": "strike",
+   "t": 11,
+   "state": "Tia sét từ đáy mây xuống đỉnh cột cao; nhà thấp và bụi không bị đánh; chấm sáng còn ít (đã xả bớt)"
+  }
+ ],
+ "static_frame": {
+  "t": 11,
+  "why": "một khung đủ ý 'sét đánh vật cao nhất'"
+ },
+ "assets": [
+  {
+   "image": "bg_storm",
+   "file": "svg/bg_storm.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "tờ trời giông xám chàm"
+  },
+  {
+   "image": "cloud",
+   "file": "svg/cloud.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "đám mây giông cao, đỉnh xoè phẳng, chân tối; ba tờ giấy chồng; đáy mây y≈124"
+  },
+  {
+   "image": "ice_a",
+   "file": "svg/ice_a.svg",
+   "size_pt": [
+    72,
+    56
+   ],
+   "note": "tám mẩu hạt băng nhỏ (hình thoi giấy sáng), nhóm trái; đi lên xuống ngược pha với ice_b"
+  },
+  {
+   "image": "ice_b",
+   "file": "svg/ice_b.svg",
+   "size_pt": [
+    72,
+    56
+   ],
+   "note": "tám mẩu hạt băng, nhóm phải"
+  },
+  {
+   "image": "ground_field",
+   "file": "svg/ground_field.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "bãi đất trống thấp, hai dải; mặt đất y≈252"
+  },
+  {
+   "image": "hut_low",
+   "file": "svg/hut_low.svg",
+   "size_pt": [
+    44,
+    48
+   ],
+   "note": "nhà nhỏ thấp, đỉnh y≈214 khi tâm sprite đặt tại (96,238)"
+  },
+  {
+   "image": "bush_low",
+   "file": "svg/bush_low.svg",
+   "size_pt": [
+    40,
+    28
+   ],
+   "note": "bụi cây thấp, đỉnh y≈236 khi tâm sprite đặt tại (170,246)"
+  },
+  {
+   "image": "pole_tall",
+   "file": "svg/pole_tall.svg",
+   "size_pt": [
+    36,
+    100
+   ],
+   "note": "cột cao giữa bãi trống (cột thép), đỉnh y≈170 khi tâm sprite đặt tại (252,211); không dây, không biển, không chữ"
+  },
+  {
+   "image": "bolt_halo",
+   "file": "svg/bolt_halo.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "quầng giấy vàng hoè nhạt rộng hơn tia (không toả sáng cả màn, không gradient)"
+  },
+  {
+   "image": "bolt",
+   "file": "svg/bolt.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "tia sét ngoằn ngoèo giấy vàng nhạt từ đáy mây tới đỉnh cột (252,169); không chạm nhà, bụi"
+  }
+ ]
+}

@@ -19,7 +19,7 @@ export const DEFAULT_IMAGE_CACHE_DIR = path.join(REPO_ROOT, "content", ".images"
 export type Change = "cropped" | "resized" | "composed" | OwnMethod;
 
 type EntryBase = {
-  /** "<sha256>.jpg", relative to the cache dir. */
+  /** "<sha256>.jpg" ("<sha256>.webp" when alpha), relative to the cache dir. */
   file: string;
   sha256: string;
   bytes: number;
@@ -27,6 +27,8 @@ type EntryBase = {
   height: number;
   changes: Change[];
   fetched_at: string;
+  /** SK-188: a scene layer with transparency: `file` is a ".webp" that build ships as it is. */
+  alpha?: true;
 };
 
 /** A picture downloaded from its source. */

@@ -124,6 +124,26 @@ describe("bảng mã và bảng format → bản app", () => {
       open_response_count: "error",
       open_response_words: "error",
       open_response_point_words: "warning",
+      // SK-188: motion_scene (test/scene.test.ts has the per-code tests).
+      scene_axis_range: "error",
+      scene_t_out_of_range: "error",
+      scene_cue_not_increasing: "error",
+      scene_keyframe_not_increasing: "error",
+      scene_label_count: "error",
+      scene_label_too_long: "error",
+      scene_layer_count: "error",
+      scene_cue_count: "error",
+      scene_say_too_long: "error",
+      scene_layer_missing: "error",
+      scene_track_prop_invalid: "error",
+      scene_track_duplicate: "error",
+      scene_flash_rate: "error",
+      scene_primitive_unknown: "error",
+      scene_image_missing: "build: error, validate: warning",
+      scene_after_group_missing: "error",
+      scene_predict_no_answer: "error",
+      scene_predict_many_answers: "error",
+      scene_option_image_missing: "error",
     });
   });
 

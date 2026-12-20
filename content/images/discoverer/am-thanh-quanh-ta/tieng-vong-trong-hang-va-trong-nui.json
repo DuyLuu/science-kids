@@ -288,6 +288,57 @@
         "height": 1
       },
       "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; cồn cát Kelso (Mojave), sườn trượt có vệt cát chảy, không người. Nguồn 6022x4019."
+    },
+    "learn.scene.bg_lanes": {
+      "own": { "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.learn.scene.bg_lanes.svg", "method": "drawn" },
+      "title": "Two lanes of a dusky valley",
+      "note": "SK-188 (content-editor đăng ký 20/12, nguồn SVG: design/illustrations/motion-scene/echo/svg/bg_lanes.svg, script scenes.mjs). Lớp cảnh động có alpha (WebP @2x, 720 × 600 px), khung logic 360 × 300 u; designer xuất file, dev mở nhánh own cho định dạng có alpha."
+    },
+    "learn.scene.cliff_near": {
+      "own": { "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.learn.scene.cliff_near.svg", "method": "drawn" },
+      "title": "A near rock wall",
+      "note": "SK-188. Lớp có alpha, nguồn design/illustrations/motion-scene/echo/svg/cliff_near.svg."
+    },
+    "learn.scene.cliff_far": {
+      "own": { "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.learn.scene.cliff_far.svg", "method": "drawn" },
+      "title": "A far rock wall",
+      "note": "SK-188. Lớp có alpha, nguồn design/illustrations/motion-scene/echo/svg/cliff_far.svg."
+    },
+    "learn.scene.ground_lanes": {
+      "own": { "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.learn.scene.ground_lanes.svg", "method": "drawn" },
+      "title": "Dark ground in both lanes",
+      "note": "SK-188. Lớp có alpha, nguồn design/illustrations/motion-scene/echo/svg/ground_lanes.svg."
+    },
+    "learn.scene.caller_call_a": {
+      "own": { "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.learn.scene.caller_call_a.svg", "method": "drawn" },
+      "title": "A child calling with hands by the mouth",
+      "note": "SK-188. Sprite 40 × 52 u có alpha, nguồn design/illustrations/motion-scene/echo/svg/caller_call.svg."
+    },
+    "learn.scene.caller_hear_a": {
+      "own": { "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.learn.scene.caller_hear_a.svg", "method": "drawn" },
+      "title": "The child listening with a hand behind the ear",
+      "note": "SK-188. Sprite 40 × 52 u có alpha, nguồn design/illustrations/motion-scene/echo/svg/caller_hear.svg."
+    },
+    "learn.scene.caller_call_b": {
+      "same_as": "learn.scene.caller_call_a"
+    },
+    "learn.scene.caller_hear_b": {
+      "same_as": "learn.scene.caller_hear_a"
+    },
+    "learn.scene.guess_near": {
+      "own": { "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.learn.scene.guess_near.svg", "method": "drawn" },
+      "title": "A child standing close to a rock wall",
+      "note": "SK-188 (content-editor 20/12). Hình lựa chọn câu đoán (đáp án đúng), thẻ vuông 1:1, SVG giấy cắt (designer đã dựng, 20/12)"
+    },
+    "learn.scene.guess_far": {
+      "own": { "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.learn.scene.guess_far.svg", "method": "drawn" },
+      "title": "A child standing far from a rock wall",
+      "note": "SK-188 (content-editor 20/12). Hình lựa chọn câu đoán, thẻ vuông 1:1, SVG giấy cắt (designer đã dựng, 20/12); cùng cảnh và cùng bạn nhỏ với guess_near."
+    },
+    "learn.scene.guess_same": {
+      "own": { "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.learn.scene.guess_same.svg", "method": "drawn" },
+      "title": "Two echoes reaching two children at once",
+      "note": "SK-188 (content-editor 20/12). Hình lựa chọn câu đoán, thẻ vuông 1:1, SVG giấy cắt (designer đã dựng, 20/12); cùng cảnh với guess_near."
     }
   }
 }

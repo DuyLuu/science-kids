@@ -7,7 +7,7 @@
 // and run ./bootstrap.sh again.
 SK_BUNDLE_ID = vn.sciencekids.app
 
-MARKETING_VERSION = 0.4.0
+MARKETING_VERSION = 0.5.0
 // Debug and test builds only: scripts/archive.sh passes `git rev-list --count HEAD` (SK-171).
 CURRENT_PROJECT_VERSION = 2
 

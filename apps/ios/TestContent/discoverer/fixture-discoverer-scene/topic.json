@@ -1,0 +1,337 @@
+{
+  "kind": "topic",
+  "schema_version": 1,
+  "id": "00000000-0000-4000-8000-0000000188b1",
+  "slug": "fixture-discoverer-scene",
+  "age_group": "discoverer",
+  "order": 93,
+  "title": {
+    "en": "Motion scene test",
+    "vi": "Thử cảnh chuyển động"
+  },
+  "strand": "earth_sky",
+  "level": 1,
+  "difficulty": {
+    "abstraction": 1,
+    "prior_knowledge": 1,
+    "misconception": 1,
+    "vocabulary": 1,
+    "science_skill": 1
+  },
+  "prerequisite_topic_ids": [],
+  "is_free": true,
+  "misconceptions": [
+    {
+      "id": "d6b6e4f9-9b0d-4dba-91ba-3f5a5d34b0f1",
+      "key": "sun_moves_around_earth",
+      "statement": {
+        "en": "The Sun goes around Earth every day.",
+        "vi": "Mỗi ngày, Mặt Trời đi một vòng quanh Trái Đất."
+      },
+      "correction": {
+        "en": "Earth spins, so the Sun only seems to move.",
+        "vi": "Trái Đất tự quay nên Mặt Trời chỉ như đang di chuyển."
+      },
+      "note": "Bài một (*Trái Đất tự quay: ngày và đêm*): ý chính hai, ba; ô Học `explore_seems` (ngồi tàu thấy hàng cây như chạy); câu q6 gắn key (Na chưa đúng: \"The Sun crosses our sky, so it goes around Earth.\"). `explanation_correct` câu q6 đúng chữ `correction`. Bài tám hỏi lại câu \"Em nghĩ sao?\" của bài một ở Khởi động. Khác key Explorer `sun_stays_still` (mức thấy: Mặt Trời mọc, lên cao, lặn). Nháp AI 23/11/2026."
+    },
+    {
+      "id": "d39c37f7-18b3-4d76-9755-5f972f34ce72",
+      "key": "seasons_from_distance",
+      "statement": {
+        "en": "Summer is hot because Earth is closer to the Sun.",
+        "vi": "Mùa hè nóng là vì Trái Đất ở gần Mặt Trời hơn."
+      },
+      "correction": {
+        "en": "Distance does not make summer. North and south have opposite seasons at once.",
+        "vi": "Mùa hè không do Trái Đất ở gần Mặt Trời. Cùng một lúc, nửa bắc và nửa nam Trái Đất có hai mùa ngược nhau."
+      },
+      "note": "Bài hai (*Trái Đất quay quanh Mặt Trời: một năm*): ô Học `explore_opposite` (châu Âu, Nhật Bản, miền Bắc Việt Nam mùa hè thì nước Úc mùa đông), câu q4 (áp dụng), câu q6 gắn key (Na chưa đúng: \"Summer is hot because Earth is closer to the Sun.\"). Không nói trục, nghiêng, vì sao có mùa (Scientist \"Hệ Mặt Trời và trọng lực\" bài 4). Câu `correction` hai câu, mỗi câu tối đa mười từ (năm và tám từ). Nháp AI 23/11/2026."
+    },
+    {
+      "id": "ce72a7b3-575e-496a-8c34-c35a3ba27847",
+      "key": "sun_not_a_star",
+      "statement": {
+        "en": "The Sun is not a star. Stars are tiny.",
+        "vi": "Mặt Trời không phải là ngôi sao. Sao thì bé tí."
+      },
+      "correction": {
+        "en": "The Sun is a star. Other stars only look tiny from far away.",
+        "vi": "Mặt Trời là một ngôi sao. Các sao khác chỉ trông nhỏ vì ở rất xa."
+      },
+      "note": "Bài ba (*Mặt Trời là ngôi sao gần ta nhất*): ý chính một, ba (SK-144 đổi thứ tự ý chính 2, 3); ô `explore_star`, `explore_far_suns`; kệ Chơi (ngôi sao của ta, các ngôi sao ở xa); câu q1, q3; câu q6 gắn key (Na chưa đúng: \"Stars are tiny dots. The Sun is too big to be one.\"). Explorer #10 có key `stars_are_tiny` (mức thấy: sao to nhưng ở xa); bài này đi tiếp: các ngôi sao là những mặt trời ở xa. Nháp AI 23/11/2026."
+    },
+    {
+      "id": "9018defe-757c-49d1-b98f-d80799187d0f",
+      "key": "moon_phases_earth_shadow",
+      "statement": {
+        "en": "The Moon looks thin because Earth's shadow covers it.",
+        "vi": "Trăng trông mảnh vì bóng Trái Đất che mất."
+      },
+      "correction": {
+        "en": "A thin Moon is still half lit. We see only a small part of it.",
+        "vi": "Trăng mảnh vẫn được chiếu sáng một nửa. Ta chỉ thấy một phần nhỏ của nửa đó."
+      },
+      "note": "Bài bốn (*Mặt Trăng: trăng tròn, trăng khuyết*): ý chính một, ba; ô `explore_sunlit`, `explore_moon_orbit` (sơ đồ tám vị trí), `explore_phases` (ba ảnh trăng thật); kệ Chơi; câu q5 (trăng tròn thì trăng ở đâu); câu q6 gắn key (Na chưa đúng). \"Bóng\" là từ đời thường (SK-065 luật chung bốn), không dạy bóng hình thành thế nào. Bài tám nối lại: nguyệt thực mới là bóng Trái Đất phủ lên trăng, và hiếm. Nháp AI 23/11/2026."
+    },
+    {
+      "id": "3087c893-136b-4099-b92e-7302ca2fe1cf",
+      "key": "venus_is_a_star",
+      "statement": {
+        "en": "The bright Morning Star is a real star.",
+        "vi": "Sao Mai sáng rực là một ngôi sao thật."
+      },
+      "correction": {
+        "en": "The Morning Star is Venus, a planet lit by sunlight.",
+        "vi": "Sao Mai là Sao Kim, một hành tinh sáng nhờ Mặt Trời."
+      },
+      "note": "Bài năm (*Các hành tinh đá*): ô Học có Sao Mai (ví dụ Việt Nam) đứng cạnh \"Morning Star\" của tiếng Anh (G5; SK-144 bỏ ví dụ Sao Hôm, K15); câu q6 gắn key, lời Na là tình huống \"That bright light at dawn must be a star.\" (Sai), `explanation_correct` theo `correction`. Nháp AI 23/11/2026."
+    },
+    {
+      "id": "87e754eb-f320-4ada-a06c-c77fd19473bd",
+      "key": "pluto_is_a_planet",
+      "statement": {
+        "en": "There are nine planets. Pluto is the ninth.",
+        "vi": "Có chín hành tinh. Diêm Vương là hành tinh thứ chín."
+      },
+      "correction": {
+        "en": "There are eight planets. Pluto is a dwarf planet.",
+        "vi": "Có tám hành tinh. Diêm Vương là một hành tinh lùn."
+      },
+      "note": "Bài sáu (*Các hành tinh khổng lồ*): ô Học \"Diêm Vương nay là hành tinh lùn, nhỏ hơn cả Mặt Trăng\"; câu q6 gắn key, lời Na là lập luận \"Pluto circles the Sun, so it is a planet.\" (Sai); bằng chứng ở mức biết: nhiều khối đá băng đi chung đường với Diêm Vương (ví dụ ba ô Hành tinh lùn sau SK-144; tester lượt 1 mục 3 bỏ tiêu chí \"cỡ\"). Không dạy chữ \"dọn sạch quỹ đạo\". Sách, đồ chơi cũ còn ghi chín hành tinh nên trẻ dễ gặp ý này. Nháp AI 23/11/2026."
+    },
+    {
+      "id": "b81cd974-e885-4e33-a20f-9f635984ab81",
+      "key": "shooting_star_is_a_star",
+      "statement": {
+        "en": "A shooting star is a star falling down.",
+        "vi": "Sao băng là một ngôi sao rơi xuống."
+      },
+      "correction": {
+        "en": "A shooting star is a tiny rock glowing hot.",
+        "vi": "Sao băng là một hòn đá nhỏ từ vũ trụ, nóng sáng trong không khí."
+      },
+      "note": "Bài bảy (*Sao chổi, thiên thạch và sao băng*): ý chính hai; câu q6 gắn key, **Na nói đúng** (\"Shooting stars cannot be stars. Real stars are huge suns.\", đáp án Đúng): bé còn giữ ý sai sẽ chọn \"Na chưa đúng\", nên câu vẫn bắt quan niệm này (như #6 bài 13 q6). Không nói chuyện ước khi thấy sao băng (luật chung năm). Nháp AI 23/11/2026."
+    },
+    {
+      "id": "4dbcf620-1cea-4187-94ea-6e3fc1b5a699",
+      "key": "moon_too_small_to_block_sun",
+      "statement": {
+        "en": "The Moon is too small to hide the Sun.",
+        "vi": "Mặt Trăng nhỏ quá, không che được Mặt Trời."
+      },
+      "correction": {
+        "en": "The Moon is much closer. So it can cover the Sun.",
+        "vi": "Mặt Trăng ở gần ta hơn rất nhiều nên che được Mặt Trời."
+      },
+      "note": "Bài tám (*Nhật thực và nguyệt thực*): ý chính ba; bằng chứng quen: ngón tay giơ gần mắt che được cả ngọn đèn ở xa; câu q6 gắn key, lời Na \"The small Moon cannot cover the huge Sun.\" (Sai; rút từ mười một xuống tám từ EN 23/11), `explanation_correct` đúng chữ `correction`. Nháp AI 23/11/2026."
+    },
+    {
+      "id": "533abbad-14a4-4bc4-8556-881f741c2457",
+      "key": "sound_without_vibration",
+      "statement": {
+        "en": "Some sounds happen without anything shaking.",
+        "vi": "Có những âm thanh sinh ra mà không có gì rung cả."
+      },
+      "correction": {
+        "en": "Every sound comes from something vibrating.",
+        "vi": "Mọi âm thanh đều sinh ra từ một vật đang rung."
+      },
+      "note": "Bài một (*Âm thanh sinh ra từ rung động*): ý chính hai; câu q6 gắn key (Na chưa đúng: \"This cricket sits still. So nothing shakes when it chirps.\"), `explanation_correct` đúng chữ `correction`. Bài hai câu w1 hỏi lại (Đúng, không gắn key). Nháp AI 03/12/2026."
+    },
+    {
+      "id": "8a3082cf-04cd-4955-b45d-0d381f259169",
+      "key": "sound_only_in_air",
+      "statement": {
+        "en": "Sound can only travel through air.",
+        "vi": "Âm thanh chỉ đi được qua không khí."
+      },
+      "correction": {
+        "en": "Sound travels through air, water and solids like wood.",
+        "vi": "Âm thanh đi qua không khí, nước và vật rắn như gỗ."
+      },
+      "note": "Bài hai (*Âm thanh đi tới tai*): ý chính một, hai; câu q6 gắn key, **Na nói đúng** (\"A woodpecker drums on wood. The tree carries the sound.\", đáp án Đúng): bé còn giữ ý sai sẽ chọn \"Na chưa đúng\". Bài ba câu w1 hỏi lại. Nháp AI 03/12/2026."
+    },
+    {
+      "id": "9c72dbec-bb19-41cd-94cc-87fff311501b",
+      "key": "sea_is_silent",
+      "statement": {
+        "en": "The deep sea is a silent place.",
+        "vi": "Biển sâu là nơi im lặng."
+      },
+      "correction": {
+        "en": "The sea is full of sounds. Sound travels well in water.",
+        "vi": "Biển đầy âm thanh. Âm thanh đi tốt trong nước."
+      },
+      "note": "Bài ba (*Âm thanh dưới nước*): ý chính một, ba; câu q6 gắn key (Na chưa đúng: \"Whales live deep in the sea. So they live in silence.\"). Bài bốn câu w1 hỏi lại. Nháp AI 03/12/2026."
+    },
+    {
+      "id": "03727fc0-03a2-4f04-be9f-09423b9e1c5d",
+      "key": "thunder_comes_later",
+      "statement": {
+        "en": "Thunder happens after lightning.",
+        "vi": "Tiếng sấm xảy ra sau tia chớp."
+      },
+      "correction": {
+        "en": "Lightning and thunder happen together. Light reaches us first.",
+        "vi": "Tia chớp và tiếng sấm xảy ra cùng lúc. Ánh sáng tới chỗ ta trước."
+      },
+      "note": "Bài bốn (*To và nhỏ, gần và xa*): ý chính ba; câu q6 gắn key (Na chưa đúng: \"We hear thunder after the flash. So thunder starts later.\"). Nháp AI 03/12/2026."
+    },
+    {
+      "id": "d477eb93-fe02-4540-99a1-74d69c746cb9",
+      "key": "high_means_loud",
+      "statement": {
+        "en": "A high sound is always a loud sound.",
+        "vi": "Tiếng cao lúc nào cũng là tiếng to."
+      },
+      "correction": {
+        "en": "High or low is different from loud or quiet.",
+        "vi": "Cao hay thấp khác với to hay nhỏ."
+      },
+      "note": "Bài năm (*Âm cao và âm thấp*): ô Học \"High is not loud\" (sấm to mà trầm, muỗi nhỏ mà cao; SK-159, K10); câu q6 gắn key, **Na nói đúng** (\"That bird is far away. Its song is high but quiet.\", đáp án Đúng). Bài sáu câu w1 hỏi lại (Sai, không gắn key). Nháp AI 03/12/2026."
+    },
+    {
+      "id": "82670320-7fcc-48bb-9579-778d3982827d",
+      "key": "bats_are_blind",
+      "statement": {
+        "en": "Bats are blind.",
+        "vi": "Dơi bị mù."
+      },
+      "correction": {
+        "en": "Bats can see. Echoes help them hunt in the dark.",
+        "vi": "Dơi nhìn thấy được. Tiếng vọng giúp dơi săn mồi trong bóng tối."
+      },
+      "note": "Bài sáu (*Dơi và cá heo \"nhìn\" bằng âm thanh*): ý chính một; ô Bats ví dụ một nói dơi nhìn thấy được (SK-159, K10); câu q6 gắn key (Na chưa đúng: \"Bats hunt with sound. So bats must be blind.\"), hình câu là dơi ăn quả mắt to. Nháp AI 03/12/2026."
+    },
+    {
+      "id": "f0713080-323e-4594-905e-233e101d8a98",
+      "key": "echo_is_new_sound",
+      "statement": {
+        "en": "An echo is a new sound made by the wall.",
+        "vi": "Tiếng vọng là tiếng mới do vách đá tạo ra."
+      },
+      "correction": {
+        "en": "An echo is your own sound bouncing back.",
+        "vi": "Tiếng vọng là âm thanh của chính em dội ngược lại."
+      },
+      "note": "Bài bảy (*Tiếng vọng trong hang và trong núi*): ô `explore_own` (câu ô là đúng chữ `correction`); câu q6 gắn key (Na chưa đúng: \"The cliff sent back a howl. So cliffs make sounds.\"). Nháp AI 03/12/2026."
+    },
+    {
+      "id": "a4a10947-67cc-4fcd-854c-aefe10460203",
+      "key": "trees_make_wind",
+      "statement": {
+        "en": "Trees make the wind by waving their branches.",
+        "vi": "Cây tạo ra gió bằng cách vẫy cành."
+      },
+      "correction": {
+        "en": "Wind is moving air. It pushes the trees. Wind blows over the sea, too.",
+        "vi": "Gió là không khí đang chuyển động. Gió đẩy cây lay động. Ngoài biển không có cây vẫn có gió."
+      },
+      "note": "Trẻ thấy cây lay động cùng lúc với gió thổi nên đảo ngược nguyên nhân. Sửa ở bài một: ý chính hai, ô Học \"Trời có gió\", câu q5 (diều cần gió), câu q6 gắn key này (Na chưa đúng). Bài ba hỏi lại ở Khởi động w3 dạng Đúng/Sai (đáp án Sai), không gắn key. Thêm 11/11/2026, nháp AI."
+    },
+    {
+      "id": "9d895ee1-de31-48b6-800b-90ec3b89b419",
+      "key": "clouds_are_smoke",
+      "statement": {
+        "en": "Clouds are made of smoke or cotton.",
+        "vi": "Mây được làm từ khói hoặc từ bông."
+      },
+      "correction": {
+        "en": "Clouds are made of tiny drops of water. Rain falls from them.",
+        "vi": "Mây gồm rất nhiều giọt nước nhỏ li ti. Mưa rơi xuống từ mây."
+      },
+      "note": "Tranh truyện vẽ mây như cục bông, khói bếp, khói rơm bay lên trông giống mây. Không gắn key ở câu nào. Sửa ở bài một: ý chính ba, ô Học \"Trời nhiều mây\", câu q2 (thẻ khói, thẻ bông là thẻ sai). Bài hai hỏi lại ở Khởi động w1 (\"Clouds are made of smoke.\", Sai; SK-063); bài bốn ôn ở w3 (\"Rain is water that falls from clouds.\", Đúng). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 11/11/2026, nháp AI."
+    },
+    {
+      "id": "9cbe5cd2-9c0b-4c62-be13-2873d77c16e9",
+      "key": "feel_tells_temperature",
+      "statement": {
+        "en": "How hot I feel shows how hot the air is.",
+        "vi": "Mình thấy nóng tới đâu thì không khí nóng tới đó."
+      },
+      "correction": {
+        "en": "How we feel can change, for example after running. A thermometer measures the air.",
+        "vi": "Cảm giác nóng lạnh của mình có thể thay đổi, ví dụ sau khi chạy. Nhiệt kế mới đo được không khí."
+      },
+      "note": "Chỉ dùng ở bài lưu kho `do-thoi-tiet` (câu q6; SK-062 lưu kho 20/11). Giữ key vì bài lưu kho vẫn qua `validate`; không bài đang chơi nào gắn key này. Ý nhiệt kế chuyển sang *Nước đổi dạng* bài 4 (Discoverer #9); chủ đề đó soạn thì xét có dùng lại key không. Thêm 11/11/2026, nháp AI."
+    },
+    {
+      "id": "65ac75ad-286b-466b-ac82-3373683ea176",
+      "key": "calm_means_storm_over",
+      "statement": {
+        "en": "When the wind stops, the storm is over.",
+        "vi": "Gió lặng là bão đã qua."
+      },
+      "correction": {
+        "en": "The calm middle of a storm can pass over you. Then strong wind comes back.",
+        "vi": "Vùng lặng gió ở giữa cơn bão có thể đi qua chỗ mình. Sau đó gió mạnh lại thổi tới."
+      },
+      "note": "Trẻ (và cả người lớn) thấy gió lặng thì nghĩ bão đã qua. Sửa ở bài ba: ô Học \"Mắt bão\" (mắt bão ở giữa, lặng gió, vòng gió mạnh nhất quanh mắt) và ô \"Vào đất liền\" (bão di chuyển); câu q6 gắn key này (lời Na: \"The wind has stopped, so the typhoon is over.\" · \"Gió đã lặng rồi, vậy là bão đã qua.\"; Na chưa đúng). SK-063 (22/11): câu q6 cũ hỏi việc làm (\"vẫn ở yên trong nhà\", Na đúng) là câu an toàn, trái G3, nên đổi thành câu về tự nhiên; ô \"Mắt bão\" bỏ ví dụ \"rồi gió mạnh lại thổi tới\" để câu q6 là việc suy luận. Thêm 11/11/2026, nháp AI."
+    },
+    {
+      "id": "7ef9b3fb-ca1a-47e4-9faf-1ab45df44f50",
+      "key": "flood_only_where_it_rains",
+      "statement": {
+        "en": "A river can only flood when it rains right here.",
+        "vi": "Sông chỉ dâng lũ khi trời mưa ngay tại chỗ mình."
+      },
+      "correction": {
+        "en": "Rain in the mountains can flow down rivers. It can flood places far away.",
+        "vi": "Mưa trên núi có thể theo sông chảy về. Lũ có thể đến ở những nơi rất xa."
+      },
+      "note": "Misconception chính của chủ đề. Bài một đề xuất câu \"Em nghĩ sao?\" về ý này (Ghi chú cho dev bài một). Sửa ở bài bốn: ý chính ba, ô Học \"Mưa ở nơi xa\", câu q4, câu q6 gắn key này (Na nói đúng). Bài năm (SK-063) hỏi lại ở Khởi động w1 (câu giống `statement`, đáp án Sai, không gắn key) và đưa sang lũ quét ở câu q5 (\"A flash flood can rush down on a sunny day.\", Đúng, không gắn key). Thêm 11/11/2026, nháp AI."
+    },
+    {
+      "id": "d1eddb98-63ec-4b0f-9701-98c90cdb5ad6",
+      "key": "drought_is_one_hot_day",
+      "statement": {
+        "en": "A drought is one very hot day.",
+        "vi": "Hạn hán là một ngày nắng rất nóng."
+      },
+      "correction": {
+        "en": "A drought is a long time with too little rain.",
+        "vi": "Hạn hán là khi trời mưa quá ít trong một thời gian dài."
+      },
+      "note": "Trẻ lẫn hạn hán với nắng nóng. Không gắn key ở câu nào. Sửa ở bài bốn: ý chính hai, ô Học \"Hạn hán\", câu q2. Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 11/11/2026, nháp AI."
+    },
+    {
+      "id": "e288e7ae-e6b5-43f4-9ec8-2dd283dd4580",
+      "key": "shallow_floodwater_safe",
+      "statement": {
+        "en": "Shallow flood water is safe to play in.",
+        "vi": "Nước lũ nông thì chơi trong đó cũng an toàn."
+      },
+      "correction": {
+        "en": "Flood water can be fast and dirty. It can hide holes and wires. Stay out of it.",
+        "vi": "Nước lũ có thể chảy xiết và rất bẩn, có thể che giấu hố sâu và dây điện. Em tránh xa nước lũ."
+      },
+      "note": "Chỉ gắn key ở bài lưu kho `an-toan-khi-co-bao-lu` (câu q6; SK-062 lưu kho 20/11). Giữ key vì bài lưu kho vẫn qua `validate`. SK-063: ý này nay là ví dụ một, hai của ô \"Cùng người lớn\" bài bốn (\"keep out of flood water, deep or shallow\"), không thành câu Khởi động, Quiz (G3). Thêm 11/11/2026, nháp AI."
+    },
+    {
+      "id": "0ac1646a-94d6-40ae-b216-e55f7e6eee20",
+      "key": "lightning_never_strikes_twice",
+      "statement": {
+        "en": "Lightning never strikes the same place twice.",
+        "vi": "Sét không bao giờ đánh hai lần vào cùng một chỗ."
+      },
+      "correction": {
+        "en": "Lightning often hits tall things, again and again.",
+        "vi": "Sét hay đánh vào vật cao, có khi đánh nhiều lần."
+      },
+      "note": "Câu nói quen, cả trẻ lẫn người lớn tin. Sửa ở bài hai: ý chính ba, ô Học \"Vật cao\" (sét hay đánh vào vật cao nhất), câu q3 (sét hay đánh vào đâu); câu q6 gắn key này (lời Na: \"Lightning can hit this tall tree again, like before.\" · \"Sét có thể đánh lại cây cao này, như lần trước.\"; Na nói đúng). Ô Học không nói \"đánh nhiều lần\", để câu q6 là việc suy luận. Bài ba hỏi lại ý chính ba ở Khởi động w1, không gắn key. Thêm 22/11/2026 (SK-063), nháp AI."
+    },
+    {
+      "id": "b34ee512-fda6-420f-b751-11a06b56ba84",
+      "key": "trees_make_hills_slide",
+      "statement": {
+        "en": "Heavy trees make a hill slide more easily.",
+        "vi": "Cây nặng làm đồi dễ sạt hơn."
+      },
+      "correction": {
+        "en": "Tree roots hold soil together. Bare hills slide more easily.",
+        "vi": "Rễ cây giữ đất lại với nhau. Đồi trọc dễ sạt hơn."
+      },
+      "note": "Trẻ lập luận theo sức nặng (\"bỏ cây đi đồi nhẹ hơn\") và không nghĩ tới phần rễ dưới đất. Sửa ở bài năm: ý chính ba, ô Học \"Rễ cây\", phần Chơi (SK-079: rễ cây, rừng trên đồi, đồi phủ kín cỏ là ba thẻ giỏ \"Giữ đất lại\", xếp cạnh giỏ \"Làm đất dễ sạt lở\"; trước là ba món \"Không gây sạt lở\" của khay); câu q6 gắn key này (lời Na: \"Without heavy trees, this hill will slide less.\" · \"Bỏ bớt cây nặng đi, đồi này sẽ ít sạt hơn.\"; Na chưa đúng). Ô Học không nói \"đồi trọc dễ sạt hơn\". Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 22/11/2026 (SK-063), nháp AI."
+    }
+  ]
+}

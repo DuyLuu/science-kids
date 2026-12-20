@@ -77,10 +77,14 @@ export type Authoring = {
   open_response?: OpenResponseRules;
   /** SK-069 mục 9: times one picture may be shown in one run of Khởi động + Quiz; absent = IMAGE_MAX_PER_RUN_BY_AGE of src/images/usage.ts. */
   image_max_per_run?: number;
+  /** SK-188: limits of motion_scene (Học); absent = SCENE_DEFAULTS of src/validate/scene-rules.ts. */
+  scene?: SceneRules;
 };
 
 /** schema/rules.schema.json#/$defs/ReadPassageRules (SK-101). */
 export type ReadPassageRules = { paragraph_count: Range; words_total: Range; paragraph_max_words: number; stop_question_max_words: number; stop_option_max_words: number; max_facts: number; paragraph_max_chars?: { en: number; vi: number } };
+/** schema/rules.schema.json#/$defs/SceneRules (SK-188). */
+export type SceneRules = { cue_count: Range; say_max_chars: { en: number; vi: number }; say_max_words_en: number };
 export type BilingualWords = { en: string[]; vi: string[] };
 /** schema/rules.schema.json#/$defs/HomeExperimentRules (SK-101). */
 export type HomeExperimentRules = {
@@ -138,6 +142,7 @@ function authoringErrors(rules: Rules): RulesError[] {
       ...Object.entries(authoring.option_count).map(([format, range]) => [`${base}/option_count/${format}`, range!] as [string, Range]),
       [`${base}/misconception_items`, authoring.misconception_items],
       ...(["sort_group_count", "sort_item_count", "arrange_card_count"] as const).filter((key) => authoring[key] !== undefined).map((key) => [`${base}/${key}`, authoring[key]!] as [string, Range]),
+      ...(authoring.scene ? [[`${base}/scene/cue_count`, authoring.scene.cue_count] as [string, Range]] : []),
       ...(authoring.read_passage ? (["paragraph_count", "words_total"] as const).map((key) => [`${base}/read_passage/${key}`, authoring.read_passage![key]] as [string, Range]) : []),
     ];
     for (const [pointer, [min, max]] of ranges) {

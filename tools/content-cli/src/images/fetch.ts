@@ -38,13 +38,14 @@ import {
   type Http,
   type Sleep,
 } from "./net.ts";
-import { processImage } from "./process.ts";
+import { processAlpha, processImage } from "./process.ts";
 import { rulesFileProblems, selectionShapeWarnings, usageCountsText } from "./aspect-report.ts";
 import {
   composedCacheKey,
   composedCredit,
   creditOf,
   imageCacheKey,
+  isAlphaFile,
   isOwn,
   isPicked,
   isSameAs,
@@ -397,6 +398,34 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
       console.log(`${label}: đã có hình tự vẽ ${existing.sha256.slice(0, 12)}… ${existing.width}×${existing.height} (bỏ qua; --force để xử lý lại)`);
       ownCount.kept++;
       ownUsable.set(job.path, cacheKey);
+      continue;
+    }
+    if (isAlphaFile(job.path)) {
+      // SK-188: transparent scene layer (svg, png, webp): keep alpha, cache the WebP as it is.
+      try {
+        const processed = await processAlpha(bytes, job.path.toLowerCase().endsWith(".svg"));
+        const sha256 = sha256Bytes(processed.webp);
+        const entry: OwnEntry = {
+          file: `${sha256}.webp`,
+          sha256,
+          bytes: processed.webp.length,
+          width: processed.width,
+          height: processed.height,
+          credit: job.credit,
+          changes: [job.own.own.method],
+          own: { file: job.own.own.file, file_sha256: fileSha256, method: job.own.own.method, original: { ...processed.original, bytes: bytes.length }, notes: [] },
+          fetched_at: now().toISOString(),
+          alpha: true,
+        };
+        cache.put(cacheKey, entry, processed.webp);
+        cache.save();
+        ownCount.fresh++;
+        ownUsable.set(job.path, cacheKey);
+        console.log(`${label}: OK hình tự vẽ có nền trong suốt ${sha256.slice(0, 12)}… ${processed.width}×${processed.height} · WebP alpha · ${job.credit.license} · ${job.own.own.method}`);
+      } catch (error) {
+        errors++;
+        console.log(`${label}: KHÔNG DÙNG hình tự vẽ ${shownFile}, lỗi: ${(error as Error).message}`);
+      }
       continue;
     }
     try {

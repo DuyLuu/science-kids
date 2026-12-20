@@ -21,7 +21,8 @@
             "arrange_board",
             "read_passage",
             "home_experiment",
-            "open_response"
+            "open_response",
+            "motion_scene"
           ]
         }
       },
@@ -145,11 +146,26 @@
           "then": {
             "$ref": "#/$defs/OpenResponse"
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "motion_scene"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "$ref": "#/$defs/MotionScene"
+          }
         }
       ]
     },
     "LearnBlock": {
-      "description": "Block dùng ở lesson.learn. SK-101: read_passage (Đọc của Scientist)",
+      "description": "Block dùng ở lesson.learn. SK-101: read_passage (Đọc của Scientist); SK-188: motion_scene (cảnh chuyển động giải thích khái niệm, Discoverer)",
       "type": "object",
       "required": [
         "type"
@@ -161,7 +177,8 @@
             "explore_groups",
             "sentence_card",
             "word_list",
-            "read_passage"
+            "read_passage",
+            "motion_scene"
           ]
         }
       },
@@ -224,6 +241,21 @@
           },
           "then": {
             "$ref": "#/$defs/ReadPassage"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "motion_scene"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "$ref": "#/$defs/MotionScene"
           }
         }
       ]
@@ -917,6 +949,518 @@
         "text"
       ],
       "additionalProperties": false
+    },
+    "SceneColor": {
+      "description": "SK-188: màu của hình nguyên thuỷ trong cảnh; tên khoá của color.palette trong packages/design-tokens/tokens.json (app tra token, không có hex trong nội dung)",
+      "type": "string",
+      "enum": [
+        "giay",
+        "diep",
+        "diep_tham",
+        "giay_lom",
+        "than_tre",
+        "chu_phu",
+        "do_son",
+        "vang_hoe",
+        "vang_hoe_light",
+        "gi_dong",
+        "la_tre",
+        "cham",
+        "cham_deep",
+        "nau_dat",
+        "muc_bong"
+      ]
+    },
+    "SceneFrame": {
+      "description": "SK-188: khung cảnh theo đơn vị logic u. Gốc (0,0) ở góc trên trái, x sang phải, y xuống dưới. App co đều (aspect-fit) vào chiều ngang trang; khuyến nghị 360 × 300",
+      "type": "object",
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 1000
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 1000
+        }
+      },
+      "required": [
+        "width",
+        "height"
+      ],
+      "additionalProperties": false
+    },
+    "SceneAxis": {
+      "description": "SK-188: biến tiến trình t của cảnh. unit là tên đơn vị (day, second, stage: chỉ để mô tả, app không đổi nghĩa); t chạy từ min tới max (min < max, content-cli validate: scene_axis_range). label = chú thích thanh kéo (chữ, không đọc thành tiếng)",
+      "type": "object",
+      "properties": {
+        "unit": {
+          "type": "string",
+          "enum": [
+            "day",
+            "second",
+            "stage"
+          ]
+        },
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "label": {
+          "$ref": "common.schema.json#/$defs/Text"
+        }
+      },
+      "required": [
+        "unit",
+        "min",
+        "max",
+        "label"
+      ],
+      "additionalProperties": false
+    },
+    "SceneOrbit": {
+      "description": "SK-188: lớp đi trên đường tròn tâm (cx, cy) bán kính radius (u). Có orbit thì vị trí = (cx + radius·cos a, cy − radius·sin a) với a = orbit_angle độ, 0° là bên phải tâm, tăng ngược chiều kim đồng hồ trên màn; x, y bị bỏ qua",
+      "type": "object",
+      "properties": {
+        "cx": {
+          "type": "number"
+        },
+        "cy": {
+          "type": "number"
+        },
+        "radius": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "required": [
+        "cx",
+        "cy",
+        "radius"
+      ],
+      "additionalProperties": false
+    },
+    "SceneLayer": {
+      "description": "SK-188: một lớp của cảnh, vẽ theo thứ tự mảng (đầu mảng ở dưới cùng). kind image: ảnh giấy cắt (image, asset theo pipeline ảnh); kind primitive: hình nguyên thuỷ shape do app vẽ bằng màu token. (x, y) = tâm lớp, (w, h) = cỡ khung của lớp, đơn vị u. Giá trị ở đây là giá trị tĩnh; track đè lên theo t. Mặc định: rotation 0, opacity 1, scale 1, angle 0, radius 0, fill 0, orbit_angle 0, thickness 6, dots 12, dot_size 5. SK-188 nhãn: kind label = chữ Text do app vẽ (không TTS): label {en, vi}, (x, y) = điểm neo trong khung u, anchor leading (x là mép trái) | center, tone light | dark (chữ sáng trên nền tối / chữ tối trên nền sáng); không có image, shape, w, h, màu, rotation, scale. Track chỉ x, y, opacity (validate: scene_track_prop_invalid)",
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "image",
+            "primitive",
+            "label"
+          ]
+        },
+        "image": {
+          "$ref": "common.schema.json#/$defs/Image"
+        },
+        "shape": {
+          "description": "Tên hình nguyên thuỷ do app vẽ: lit_disc, wave_ring, glow_dots (content-cli validate: scene_primitive_unknown). Để kiểu Key mở: thêm hình mới không đổi schema, block mới đi kèm min_app_version",
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{0,39}$"
+        },
+        "color": {
+          "$ref": "#/$defs/SceneColor"
+        },
+        "dark_color": {
+          "$ref": "#/$defs/SceneColor"
+        },
+        "label": {
+          "$ref": "common.schema.json#/$defs/Text"
+        },
+        "anchor": {
+          "type": "string",
+          "enum": [
+            "leading",
+            "center"
+          ]
+        },
+        "tone": {
+          "type": "string",
+          "enum": [
+            "light",
+            "dark"
+          ]
+        },
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "w": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "h": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "rotation": {
+          "type": "number"
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "scale": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "angle": {
+          "type": "number"
+        },
+        "radius": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fill": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "orbit": {
+          "$ref": "#/$defs/SceneOrbit"
+        },
+        "orbit_angle": {
+          "type": "number"
+        },
+        "thickness": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "dots": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 24
+        },
+        "dot_size": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "required": [
+        "key",
+        "kind",
+        "x",
+        "y"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "image"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "image"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "primitive"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "shape"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "image",
+                  "primitive"
+                ]
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "w",
+              "h"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "label"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "label",
+              "anchor",
+              "tone"
+            ],
+            "properties": {
+              "image": false,
+              "shape": false,
+              "color": false,
+              "dark_color": false,
+              "w": false,
+              "h": false,
+              "rotation": false,
+              "scale": false,
+              "angle": false,
+              "radius": false,
+              "fill": false,
+              "orbit": false,
+              "orbit_angle": false,
+              "thickness": false,
+              "dots": false,
+              "dot_size": false
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "SceneKeyframe": {
+      "description": "SK-188: một mốc giá trị của track. t trong [axis.min, axis.max], tăng dần chặt trong track (validate: scene_keyframe_not_increasing, scene_t_out_of_range). ease = kiểu nội suy của đoạn từ mốc này tới mốc kế (mặc định linear): linear; ease_in (u²); ease_out (1−(1−u)²); ease_in_out (3u²−2u³); hold (giữ v tới mốc kế rồi nhảy). Trước mốc đầu và sau mốc cuối giữ nguyên giá trị mốc đó",
+      "type": "object",
+      "properties": {
+        "t": {
+          "type": "number"
+        },
+        "v": {
+          "type": "number"
+        },
+        "ease": {
+          "type": "string",
+          "enum": [
+            "linear",
+            "ease_in",
+            "ease_out",
+            "ease_in_out",
+            "hold"
+          ]
+        }
+      },
+      "required": [
+        "t",
+        "v"
+      ],
+      "additionalProperties": false
+    },
+    "SceneTrack": {
+      "description": "SK-188: keyframe của một thuộc tính (prop) của một lớp (layer = key của lớp, validate: scene_layer_missing). prop dùng được tuỳ lớp (validate: scene_track_prop_invalid): ảnh x y scale rotation opacity; lit_disc x y scale rotation opacity angle; wave_ring x y opacity radius angle; glow_dots x y opacity fill; lớp có orbit thêm orbit_angle. Mỗi cặp (layer, prop) có tối đa một track, tối đa 48 keyframe mỗi track",
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "layer": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "prop": {
+          "type": "string",
+          "enum": [
+            "x",
+            "y",
+            "scale",
+            "rotation",
+            "opacity",
+            "angle",
+            "radius",
+            "fill",
+            "orbit_angle"
+          ]
+        },
+        "frames": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SceneKeyframe"
+          },
+          "minItems": 2,
+          "maxItems": 48
+        }
+      },
+      "required": [
+        "key",
+        "layer",
+        "prop",
+        "frames"
+      ],
+      "additionalProperties": false
+    },
+    "SceneCue": {
+      "description": "SK-188: một mốc lời đọc. Tại t, app dừng ở trạng thái của cảnh, hiện phụ đề say (EN, VI) và đọc clip say.audio theo giọng bé chọn. alt = mô tả trạng thái đang thấy cho VoiceOver (EN, VI), không có audio. t tăng dần chặt (validate: scene_cue_not_increasing); 3–6 mốc (scene_cue_count)",
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "t": {
+          "type": "number"
+        },
+        "run_seconds": {
+          "description": "Thời gian (giây, 1–4) app chạy đoạn từ mốc trước tới mốc này khi bé bấm Chạy; mặc định 3. Mốc đầu: không dùng. Đoạn dài theo t (7 ngày) hay ngắn (3 ngày) đều chạy trong chừng ấy giây, nên tốc độ theo t đổi từng đoạn",
+          "type": "number",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "say": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "alt": {
+          "$ref": "common.schema.json#/$defs/Text"
+        }
+      },
+      "required": [
+        "key",
+        "t",
+        "say",
+        "alt"
+      ],
+      "additionalProperties": false
+    },
+    "SceneOption": {
+      "description": "SK-188: lựa chọn của câu đoán. image: chính sách hình, mọi lựa chọn có hình (validate: scene_option_image_missing). correct: đúng một lựa chọn (validate: scene_predict_no_answer, scene_predict_many_answers). Không chấm điểm, không gửi server",
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "label": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "image": {
+          "$ref": "common.schema.json#/$defs/Image"
+        },
+        "correct": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "key",
+        "label"
+      ],
+      "additionalProperties": false
+    },
+    "ScenePredict": {
+      "description": "SK-188: câu đoán trước khi xem (POE), không tính sao, XP, điểm quiz, không gửi server. explanation_correct hiện khi bé đoán đúng, explanation_wrong khi chưa đúng (giọng 'chưa đúng, không sao')",
+      "type": "object",
+      "properties": {
+        "question": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SceneOption"
+          },
+          "minItems": 2,
+          "maxItems": 3
+        },
+        "explanation_correct": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "explanation_wrong": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        }
+      },
+      "required": [
+        "question",
+        "options",
+        "explanation_correct",
+        "explanation_wrong"
+      ],
+      "additionalProperties": false
+    },
+    "MotionScene": {
+      "description": "SK-188: cảnh chuyển động giải thích một khái niệm (Học của Discoverer): lớp hình + keyframe theo một biến t + mốc lời đọc EN/VI + câu đoán trước. Nội dung chỉ khai báo số, không biểu thức hay script. Là một trang của Học, đứng ngay sau trang của nhóm after_group (key của một group trong một explore_groups của cùng bài; validate: scene_after_group_missing). App cũ không biết type này thì bỏ qua block. Hợp đồng chi tiết: docs/backlog/SK-188-motion-scene-pilot.md",
+      "$ref": "#/$defs/BlockBase",
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "motion_scene"
+        },
+        "after_group": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "title": {
+          "$ref": "common.schema.json#/$defs/Text"
+        },
+        "frame": {
+          "$ref": "#/$defs/SceneFrame"
+        },
+        "axis": {
+          "$ref": "#/$defs/SceneAxis"
+        },
+        "layers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SceneLayer"
+          },
+          "minItems": 1,
+          "maxItems": 16
+        },
+        "tracks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SceneTrack"
+          },
+          "minItems": 1,
+          "maxItems": 24
+        },
+        "cues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SceneCue"
+          },
+          "minItems": 1,
+          "maxItems": 12
+        },
+        "predict": {
+          "$ref": "#/$defs/ScenePredict"
+        }
+      },
+      "required": [
+        "after_group",
+        "title",
+        "frame",
+        "axis",
+        "layers",
+        "tracks",
+        "cues",
+        "predict"
+      ],
+      "unevaluatedProperties": false
     }
   }
 }

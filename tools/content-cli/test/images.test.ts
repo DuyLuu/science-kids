@@ -710,7 +710,7 @@ describe("file chọn ảnh", () => {
       const lines = errorsOf(images).map((error) => `${error.pointer} ${error.message}`);
       assert.ok(lines.some((line) => line.startsWith(`${pointer} `) && (!message || message.test(line))), `${pointer}\n${lines.join("\n")}`);
     };
-    for (const file of ["content/images/globe.jpg", "content/images/composed/t/globe.jpg", "content/images/own/t/globe.png", "content/images/own/t/sub/globe.jpg", "content/images/own/T/globe.jpg", "content/images/own/t/../globe.jpg", "/abs/content/images/own/t/globe.jpg"]) {
+    for (const file of ["content/images/globe.jpg", "content/images/composed/t/globe.jpg", "content/images/own/t/globe.gif", "content/images/own/t/sub/globe.jpg", "content/images/own/T/globe.jpg", "content/images/own/t/../globe.jpg", "/abs/content/images/own/t/globe.jpg"]) {
       has({ k: OWN(file) }, "/images/k/own/file");
     }
     const { title: _title, ...noTitle } = OWN();

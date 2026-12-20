@@ -135,7 +135,8 @@ export type ComposedImageCredit = { title: string; author: string; license: stri
  */
 export type OwnImageCredit = OwnCredit & { changes: Change[] };
 type ImageSource = { file: string; kind: "real" | "drawn" };
-type ImageAsset = { sha256: string; size: number; kind: "image"; path: string; width: number; height: number; credit: ImageCredit | ComposedImageCredit | OwnImageCredit; bytes: Buffer };
+/** `alpha` (SK-188): a transparent scene layer, already a WebP in the cache; it skips the JPEG -> WebP step. */
+type ImageAsset = { sha256: string; size: number; kind: "image"; path: string; width: number; height: number; credit: ImageCredit | ComposedImageCredit | OwnImageCredit; bytes: Buffer; alpha?: true };
 type Asset = AudioAsset | ImageAsset;
 type WithoutBytes<T> = T extends unknown ? Omit<T, "bytes"> : never;
 
@@ -475,7 +476,14 @@ export async function runBuild(options: BuildOptions): Promise<number> {
           : isOwnEntry(entry)
             ? { ...ownCredit(entry.credit.title), changes: entry.changes }
             : { ...creditOf(entry.credit), changes: entry.changes };
-        assets.set(entry.sha256, { sha256: entry.sha256, size: bytes.length, kind: "image", path: `assets/${entry.sha256}.jpg`, width: entry.width, height: entry.height, credit, bytes });
+        assets.set(entry.sha256, { sha256: entry.sha256, size: bytes.length, kind: "image", path: `assets/${entry.sha256}.${entry.alpha ? "webp" : "jpg"}`, width: entry.width, height: entry.height, credit, bytes, ...(entry.alpha ? { alpha: true as const } : {}) });
+      }
+    }
+    // SK-188: a scene layer is a paper cut-out the scene cannot do without: no picture in the pack is an error
+    // (--require-assets or not), unlike a picture of a card that the app replaces with a placeholder.
+    for (const ref of refs) {
+      if (/^\/learn\/\d+\/layers\/\d+\/image$/.test(ref.pointer) && ref.image.asset === undefined && !chosen.has(ref.pointer)) {
+        problems.push({ file: input.display, pointer: ref.pointer, message: `[scene_image_missing] lớp ảnh ${ref.key} của cảnh chưa có ảnh trong gói: designer xuất SVG/PNG có nền trong suốt vào content/images/own/…, thêm mục own vào ${selectionDisplay} rồi chạy content-cli images fetch` });
       }
     }
     if (input.data.kind === "lesson") {
@@ -567,7 +575,7 @@ export async function runBuild(options: BuildOptions): Promise<number> {
   // 4d. SK-120: source JPEG (content/.images, read only) -> WebP by role, derived cache keyed by the JPEG sha256 + size + quality.
   //     One asset, one size: the largest edge over every role that refers to it (the lesson cover counts as a learn picture).
   const imageRewrite = new Map<string, string>();
-  const imageAssets = [...assets.values()].filter((asset): asset is ImageAsset => asset.kind === "image");
+  const imageAssets = [...assets.values()].filter((asset): asset is ImageAsset => asset.kind === "image" && !asset.alpha);
   const webpStats = { assets: 0, jpegBytes: 0, webpBytes: 0, byEdge: new Map<number, { count: number; bytes: number }>() };
   if ((options.imageFormat ?? "webp") === "webp" && imageAssets.length > 0) {
     for (const input of inputs) {

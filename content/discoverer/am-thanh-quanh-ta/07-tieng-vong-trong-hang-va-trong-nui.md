@@ -209,6 +209,322 @@ examples.3.vi: rêu dày và lá cây cũng vậy
 > [CẦN KIỂM] So sánh mới (K4, K3): vật mềm, xốp hút âm giống bọt biển hút nước (ví dụ hai, đặt sau câu chính có "soak up"; phiên chính 10/12 sửa ghi chú theo tester vòng 2). Chỗ khác thật: âm thanh không biến thành nước; phần năng lượng của nó thành rất ít nhiệt trong vật xốp, bé không cần biết. Nguồn (chưa mở): BBC Bitesize KS3 "Reflection and absorption of sound"; U.S. National Park Service, "Soundscapes: snow".
 > K5: ví dụ một là câu hỏi dẫn, ví dụ hai trả lời bằng so sánh. Câu hỏi nằm trước ví dụ trả lời (ví dụ hai).
 
+### scene
+id: daa0151c-0f11-4452-aeb4-0b9a17bb275a
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_cave
+title.en: Near wall, far wall
+title.vi: Vách gần, vách xa
+frame.width: 360
+frame.height: 300
+axis.unit: second
+axis.min: 0
+axis.max: 10
+axis.label.en: Time after the clap
+axis.label.vi: Thời gian sau tiếng vỗ tay
+predict.question.en: Which wall's echo comes back first?
+predict.question.vi: Tiếng vọng từ vách nào về trước?
+predict.explanation_correct.en: Yes! A far wall is a longer trip. Its echo comes back later.
+predict.explanation_correct.vi: Đúng rồi! Vách xa thì đường đi dài hơn. Nên tiếng vọng về muộn hơn.
+predict.explanation_wrong.en: Not quite, and that is fine. Watch it again. A far wall is a longer trip. Its echo comes back later.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Mình xem lại nhé. Vách xa thì đường đi dài hơn. Nên tiếng vọng về muộn hơn.
+> SK-188 (content-editor, 20/12, nháp AI): cảnh động thứ hai, **một trang trong Học đứng sau ô Big caves** (ý chính hai), hình theo `design/illustrations/motion-scene/echo/spec.json`: hai làn cùng một lúc, làn trên vách gần, làn dưới vách xa, cùng một bạn nhỏ vỗ tay ở hai làn. Vòng vàng hoe là tiếng vỗ tay đi ra, vòng kem sáng là tiếng vọng đi về (đổi từ chàm ở vòng 2, 21/12, vì chàm chìm trên nền tối; các thẻ `guess_*` và ô Your own sound vẫn chàm).
+> Luật bài giữ trong cảnh: **không số, không "giây", không tốc độ âm thanh**; trục chỉ có nhãn "Time after the clap · Thời gian sau tiếng vỗ tay". Cảnh chỉ nói "vách xa thì vọng về muộn", cùng điều ô Big caves; không nói vì sao vật mềm hút âm (ô Soft places), không nói tên "canyon", "cliff" như từ vựng.
+> Câu đoán: ba lựa chọn "vách gần", "vách xa", "cả hai cùng lúc" (ý bé có thể nghĩ thật: tiếng đi nhanh nên không khác gì). Giải thích nói vì sao bằng "đường đi dài hơn" (K13), không so tốc độ: hai vòng đi cùng nhịp, chỉ khác quãng đường; hình đã vẽ như vậy.
+> Lời đọc: EN ≤ 9 từ, ≤ 50 ký tự mỗi mốc. Mốc cuối đúng chữ ý chính hai (K9), nên bé nghe lại ý chính ngay khi cảnh dừng.
+> **An toàn (G3), → pm, designer:** bài này chọn sói và tiếng vỗ tay để không rủ bé hét trong hang hay trên núi (dòng 24 và dòng 615: "không ai đang hét"). Phiên chính thay pm chốt 20/12: giữ bạn nhỏ nhưng bạn **vỗ tay**, không gọi hay hét, khớp lựa chọn vỗ tay của bài.
+
+#### predict guess_near
+label.en: The near wall
+label.vi: Vách gần
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, chạng vạng tím: một bạn nhỏ đứng gần một vách đá nâu đất ở bên phải (khoảng cách ngắn), hai vòng cung giấy vàng hoe giữa bạn nhỏ và vách; không mũi tên, không chữ, không số.
+image.alt.en: A child standing close to a rock wall
+image.alt.vi: Bạn nhỏ đứng gần một vách đá
+correct: true
+
+#### predict guess_far
+label.en: The far wall
+label.vi: Vách xa
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, cùng cảnh và cùng bạn nhỏ như `guess_near`: vách đá phai xanh vì ở xa, khoảng cách dài hơn hẳn giữa bạn nhỏ và vách, ba vòng cung vàng hoe thưa dần; không mũi tên, không chữ, không số.
+image.alt.en: A child standing far from a rock wall
+image.alt.vi: Bạn nhỏ đứng xa một vách đá
+
+#### predict guess_same
+label.en: Both together
+label.vi: Cả hai cùng lúc
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, cùng cảnh: hai vách đá, một gần một xa, hai bạn nhỏ cùng đưa tay lên tai; hai vòng cung chàm chạm tai cùng lúc; không mũi tên, không chữ, không số.
+image.alt.en: Two echoes reaching two children at once
+image.alt.vi: Hai tiếng vọng cùng tới hai bạn nhỏ một lúc
+
+#### layer bg_lanes
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung 360 × 300, nền trong suốt ngoài hai làn giấy chạng vạng tím xếp chồng (làn trên cao 8 tới 146 u, làn dưới 154 tới 292 u), vệt cam nhạt ở chân trời, vài sao; làn dưới có đồi xa nhạt (gợi "xa" bằng không khí mờ); không chữ, không số.
+image.alt.en: Two lanes of a dusky valley
+image.alt.vi: Hai làn của một thung lũng lúc chạng vạng
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer ring_out_a
+shape: wave_ring
+color: vang_hoe
+x: 52
+y: 90
+w: 120
+h: 120
+angle: 0
+thickness: 4
+radius: 0
+opacity: 0.9
+
+#### layer ring_back_a
+shape: wave_ring
+color: giay
+x: 196
+y: 90
+w: 120
+h: 120
+angle: 180
+thickness: 4
+radius: 0
+opacity: 0
+
+#### layer ring_out_b
+shape: wave_ring
+color: vang_hoe
+x: 52
+y: 236
+w: 120
+h: 120
+angle: 0
+thickness: 4
+radius: 0
+opacity: 0.9
+
+#### layer ring_back_b
+shape: wave_ring
+color: giay
+x: 332
+y: 236
+w: 120
+h: 120
+angle: 180
+thickness: 4
+radius: 0
+opacity: 0
+
+#### layer cliff_near
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: vách gần bằng đá nâu đất, cứng, phẳng, mặt vách ở x = 196 u, cao tới mép làn trên; không chữ, không người.
+image.alt.en: A near rock wall
+image.alt.vi: Một vách đá ở gần
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer cliff_far
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: vách xa cùng loại đá, phai xanh vì ở xa (giảm tương phản), mặt vách ở x = 332 u, cao tới mép làn dưới; không chữ, không người.
+image.alt.en: A far rock wall
+image.alt.vi: Một vách đá ở xa
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer ground_lanes
+image.brief: [hình vẽ] Giấy cắt style E, lớp đầy khung, nền trong suốt: đất nâu sẫm ở chân mỗi làn (mặt đất ở y = 120 u và y = 266 u); không chữ, không người.
+image.alt.en: Dark ground in both lanes
+image.alt.vi: Mặt đất nâu sẫm ở cả hai làn
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer caller_call_a
+image.brief: [hình vẽ] Giấy cắt style E, hình nhỏ 40 × 52 u, nền trong suốt: một bạn nhỏ áo đỏ son nhìn sang phải, hai tay vỗ vào nhau trước ngực, miệng ngậm; chân đứng ở 22 u dưới tâm hình. (G3: vỗ tay, không gọi, không hét.)
+image.alt.en: A child clapping hands
+image.alt.vi: Bạn nhỏ đang vỗ tay
+x: 50
+y: 102
+w: 40
+h: 52
+
+#### layer caller_hear_a
+image.brief: [hình vẽ] Giấy cắt style E, hình nhỏ 40 × 52 u, nền trong suốt: cùng bạn nhỏ áo đỏ son ở `caller_call_a`, tay đặt sau tai, miệng ngậm, đang nghe.
+image.alt.en: The child listening with a hand behind the ear
+image.alt.vi: Bạn nhỏ đặt tay sau tai để nghe
+x: 50
+y: 102
+w: 40
+h: 52
+opacity: 0
+
+#### layer caller_call_b
+image.brief: Dùng lại hình `caller_call_a`.
+image.alt.en: A child clapping hands
+image.alt.vi: Bạn nhỏ đang vỗ tay
+x: 50
+y: 248
+w: 40
+h: 52
+
+#### layer caller_hear_b
+image.brief: Dùng lại hình `caller_hear_a`.
+image.alt.en: The child listening with a hand behind the ear
+image.alt.vi: Bạn nhỏ đặt tay sau tai để nghe
+x: 50
+y: 248
+w: 40
+h: 52
+opacity: 0
+
+#### layer lbl_near
+kind: label
+label.en: Near wall
+label.vi: Vách gần
+x: 150
+y: 24
+anchor: center
+tone: light
+
+#### layer lbl_far
+kind: label
+label.en: Far wall
+label.vi: Vách xa
+x: 270
+y: 170
+anchor: center
+tone: light
+
+#### track ring_out_a_radius
+layer: ring_out_a
+prop: radius
+kf.1: 0 | 0
+kf.2: 2.57 | 144
+kf.3: 2.82 | 158
+
+#### track ring_out_a_opacity
+layer: ring_out_a
+prop: opacity
+kf.1: 0 | 0.9
+kf.2: 2.57 | 0.9
+kf.3: 2.82 | 0
+
+#### track ring_back_a_radius
+layer: ring_back_a
+prop: radius
+kf.1: 0 | 0
+kf.2: 2.57 | 0
+kf.3: 5.14 | 144
+kf.4: 5.39 | 158
+
+#### track ring_back_a_opacity
+layer: ring_back_a
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.57 | 0
+kf.3: 2.72 | 0.8
+kf.4: 5.14 | 0.6
+kf.5: 5.39 | 0
+
+#### track ring_out_b_radius
+layer: ring_out_b
+prop: radius
+kf.1: 0 | 0
+kf.2: 5 | 280
+kf.3: 5.25 | 294
+
+#### track ring_out_b_opacity
+layer: ring_out_b
+prop: opacity
+kf.1: 0 | 0.9
+kf.2: 5 | 0.9
+kf.3: 5.25 | 0
+
+#### track ring_back_b_radius
+layer: ring_back_b
+prop: radius
+kf.1: 0 | 0
+kf.2: 5 | 0
+kf.3: 10 | 280
+
+#### track ring_back_b_opacity
+layer: ring_back_b
+prop: opacity
+kf.1: 0 | 0
+kf.2: 5 | 0
+kf.3: 5.15 | 0.6
+kf.4: 10 | 0.45
+
+#### track caller_call_a_opacity
+layer: caller_call_a
+prop: opacity
+kf.1: 0 | 1
+kf.2: 4.89 | 1
+kf.3: 5.14 | 0
+
+#### track caller_hear_a_opacity
+layer: caller_hear_a
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4.89 | 0
+kf.3: 5.14 | 1
+
+#### track caller_call_b_opacity
+layer: caller_call_b
+prop: opacity
+kf.1: 0 | 1
+kf.2: 9.75 | 1
+kf.3: 10 | 0
+
+#### track caller_hear_b_opacity
+layer: caller_hear_b
+prop: opacity
+kf.1: 0 | 0
+kf.2: 9.75 | 0
+kf.3: 10 | 1
+
+#### cue c_call
+t: 0
+say.en: Two claps start together, near wall and far wall.
+say.vi: Hai tiếng vỗ tay cùng bắt đầu, một vách gần và một vách xa.
+alt.en: Two lanes. In each lane a child claps, and yellow sound waves leave the hands. The top wall is near. The bottom wall is far.
+alt.vi: Hai làn. Ở mỗi làn có một bạn nhỏ đang vỗ tay, sóng âm màu vàng rời khỏi đôi tay. Vách ở làn trên gần. Vách ở làn dưới xa.
+
+#### cue c_near_hit
+t: 2.57
+run_seconds: 2.6
+say.en: The upper clap hits the near wall.
+say.vi: Tiếng vỗ tay ở làn trên chạm vách gần.
+alt.en: In the top lane, the sound wave hits the near wall. In the bottom lane, the wave is still on its way.
+alt.vi: Ở làn trên, sóng âm chạm vách gần. Ở làn dưới, sóng âm vẫn đang đi.
+
+#### cue c_near_back
+t: 5.14
+run_seconds: 2.6
+say.en: The near wall's echo comes back first.
+say.vi: Tiếng vọng từ vách gần về tới trước.
+alt.en: In the top lane, the echo reaches the child, who puts a hand to the ear. In the bottom lane, the wave has just hit the far wall.
+alt.vi: Ở làn trên, tiếng vọng về tới bạn nhỏ, bạn đưa tay lên tai. Ở làn dưới, sóng âm vừa chạm vách xa.
+
+#### cue c_far_wait
+t: 7.8
+run_seconds: 2.7
+say.en: The far echo is still on its way.
+say.vi: Tiếng vọng từ vách xa vẫn đang trên đường về.
+alt.en: The top lane is quiet now. In the bottom lane, the pale echo is halfway back to the child.
+alt.vi: Làn trên đã yên. Ở làn dưới, tiếng vọng màu kem đang ở giữa đường về với bạn nhỏ.
+
+#### cue c_far_back
+t: 10
+run_seconds: 2.2
+say.en: A far wall makes the echo come back later.
+say.vi: Vách càng xa thì tiếng vọng càng về muộn.
+alt.en: In the bottom lane, the echo reaches the child. It came back much later than in the top lane.
+alt.vi: Ở làn dưới, tiếng vọng về tới bạn nhỏ. Nó về muộn hơn nhiều so với ở làn trên.
+
 ### new_words
 id: 448327d6-b407-4c21-8574-704dcd955d2f
 type: word_list

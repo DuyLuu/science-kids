@@ -239,6 +239,7 @@
           "type": "integer",
           "minimum": 1
         },
+        "scene": { "$ref": "#/$defs/SceneRules" },
         "read_passage": { "$ref": "#/$defs/ReadPassageRules" },
         "home_experiment": { "$ref": "#/$defs/HomeExperimentRules" },
         "open_response": { "$ref": "#/$defs/OpenResponseRules" },
@@ -246,6 +247,23 @@
           "description": "SK-047 (đề xuất quiz 4.6, 4.7): true = câu Từ mới phải dùng một từ trong vocab của bài, thiếu thì cảnh báo vocab_item_uses_lesson_word. Đợt 1: câu Từ mới là mọi fill_blank_bank ở Quiz, đạt khi ít nhất một từ trong answers có label.en trùng term.en của một từ vựng tier core, từ mới của bài (không phân biệt hoa thường, nhận biến thể -s, -es, -ed, -ing). Đợt 2 thêm câu có skill vocab. Thiếu khoá = false",
           "type": "boolean"
         }
+      }
+    },
+    "SceneRules": {
+      "description": "SK-188: cảnh chuyển động motion_scene (Học). Luật áp cho mọi bài có block này; thiếu khoá = mặc định của content-cli (SCENE_DEFAULTS: 3–6 mốc, say.en ≤ 60 ký tự, say.vi ≤ 70 ký tự, say.en ≤ 10 từ). Vượt thì lỗi scene_cue_count, scene_say_too_long",
+      "type": "object",
+      "required": ["cue_count", "say_max_chars", "say_max_words_en"],
+      "additionalProperties": false,
+      "properties": {
+        "cue_count": { "description": "[min, max] số mốc lời đọc (#### cue) của một cảnh", "$ref": "#/$defs/Range" },
+        "say_max_chars": {
+          "description": "Số ký tự tối đa lời đọc của một mốc, EN và VI riêng (ký tự Unicode sau NFC, kể cả dấu cách và dấu câu)",
+          "type": "object",
+          "required": ["en", "vi"],
+          "additionalProperties": false,
+          "properties": { "en": { "type": "integer", "minimum": 1 }, "vi": { "type": "integer", "minimum": 1 } }
+        },
+        "say_max_words_en": { "description": "Số từ EN tối đa lời đọc của một mốc (đếm như age_words_en)", "type": "integer", "minimum": 1 }
       }
     },
     "ReadPassageRules": {

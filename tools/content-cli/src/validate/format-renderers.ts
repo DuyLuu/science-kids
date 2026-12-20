@@ -91,6 +91,8 @@ export const BLOCK_FIRST_APP_VERSION: Readonly<Record<string, string | null>> = 
   read_passage: "0.4.0",
   home_experiment: "0.4.0",
   open_response: "0.4.0",
+  // SK-188 (dev 20/12): motion_scene, the next MARKETING_VERSION after 0.4.0; ios-dev confirms when the renderer ships.
+  motion_scene: "0.5.0",
 };
 
 /** First app version of a block type; undefined = not tracked (drawn since 0.1.0). */

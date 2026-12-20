@@ -453,6 +453,9 @@ struct ExplorerNextButton: View {
     var listening: (id: String, clips: Int)?
     /// SK-084: `false` while another piece is the screen's loop (the strong hint of a question).
     var nudges = true
+    /// SK-188: what holds it. A scene page waits for the guess and the last cue, not for a voice:
+    /// a padlock before the arrow and its own VoiceOver value and hint.
+    var heldReason: HeldReason = .listening
     let action: () -> Void
     @Environment(\.ageGroup) private var ageGroup
     @ReducedMotion private var reduced
@@ -463,7 +466,7 @@ struct ExplorerNextButton: View {
         Button(action: action) {
             HStack(spacing: held ? look.iconGap : 0) {
                 if held {
-                    PaperIconView(.speaker, size: look.speaker, color: Tokens.Role.textOnDisabled)
+                    PaperIconView(heldReason.icon, size: look.speaker, color: Tokens.Role.textOnDisabled)
                 }
                 PaperIconView(.arrowForward, size: held ? look.heldArrow : look.arrow, color: held ? Tokens.Role.textOnDisabled : Tokens.Role.textOnAccent)
                     .keyframeAnimator(initialValue: CGFloat(1), trigger: opens) { view, scale in
@@ -493,9 +496,20 @@ struct ExplorerNextButton: View {
             if was, !now, !reduced { opens += 1 }
         }
         .accessibilityLabel(Text(label, bundle: .main))
-        .accessibilityValue(held ? Text("lesson.learn.listening", bundle: .main) : Text(verbatim: ""))
-        .accessibilityHint(held ? Text("lesson.learn.locked_hint", bundle: .main) : Text(verbatim: ""))
+        .accessibilityValue(held ? Text(heldReason.value, bundle: .main) : Text(verbatim: ""))
+        .accessibilityHint(held ? Text(heldReason.hint, bundle: .main) : Text(verbatim: ""))
         .accessibilityIdentifier("lesson.explorer.next")
+    }
+
+    enum HeldReason {
+        /// SK-070: the page's voice.
+        case listening
+        /// SK-188: the scene's guess and last cue.
+        case scene
+
+        var icon: PaperIcon { self == .scene ? .lock : .speaker }
+        var value: LocalizedStringKey { self == .scene ? "lesson.scene.locked" : "lesson.learn.listening" }
+        var hint: LocalizedStringKey { self == .scene ? "lesson.scene.locked_hint" : "lesson.learn.locked_hint" }
     }
 }
 

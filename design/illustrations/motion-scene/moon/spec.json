@@ -1,0 +1,671 @@
+{
+ "scene": "moon",
+ "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet",
+ "after_group": "explore_moon_orbit",
+ "frame": {
+  "width": 360,
+  "height": 300
+ },
+ "axis": {
+  "unit": "day",
+  "min": 0,
+  "max": 29.5,
+  "label": {
+   "en": "One trip, about a month",
+   "vi": "Một vòng, khoảng một tháng"
+  }
+ },
+ "poster_t": 14.75,
+ "layers": [
+  {
+   "key": "bg_panels",
+   "kind": "image",
+   "image": "bg_panels",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "sun_arc",
+   "kind": "image",
+   "image": "sun_arc",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "orbit_band",
+   "kind": "image",
+   "image": "orbit_band",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "earth_top",
+   "kind": "image",
+   "image": "earth_top",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "marker_dot",
+   "kind": "image",
+   "image": "marker_dot",
+   "x": 99.10085591729552,
+   "y": 151.9550838706246,
+   "w": 12,
+   "h": 12
+  },
+  {
+   "key": "moon_top",
+   "kind": "image",
+   "image": "moon_top",
+   "x": 60,
+   "y": 156,
+   "w": 28,
+   "h": 28
+  },
+  {
+   "key": "hills_sky",
+   "kind": "image",
+   "image": "hills_sky",
+   "x": 180,
+   "y": 150,
+   "w": 360,
+   "h": 300
+  },
+  {
+   "key": "kid_back",
+   "kind": "image",
+   "image": "kid_back",
+   "x": 278,
+   "y": 262,
+   "w": 36,
+   "h": 52
+  },
+  {
+   "key": "moon_lit",
+   "kind": "primitive",
+   "shape": "lit_disc",
+   "x": 278,
+   "y": 104,
+   "w": 96,
+   "h": 96,
+   "color": "giay",
+   "dark_color": "cham_deep",
+   "angle": 0
+  },
+  {
+   "key": "moon_sky_marks",
+   "kind": "image",
+   "image": "moon_sky_marks",
+   "x": 278,
+   "y": 104,
+   "w": 108,
+   "h": 108
+  }
+ ],
+ "tracks": [
+  {
+   "key": "moon_lit_angle",
+   "layer": "moon_lit",
+   "prop": "angle",
+   "frames": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 29.5,
+     "v": 360
+    }
+   ],
+   "note": "góc lệch e = t/29,5 × 360; sáng dần bên phải khi 0 < e < 180 (nhìn từ nửa phía bắc), mất dần bên phải khi 180 < e < 360; phần phân cách là nửa elip rx = r|cos e| (hàm litDiscPath trong scenes.mjs)"
+  },
+  {
+   "key": "moon_top_x",
+   "layer": "moon_top",
+   "prop": "x",
+   "frames": [
+    {
+     "t": 0,
+     "v": 60
+    },
+    {
+     "t": 1.28,
+     "v": 62.15
+    },
+    {
+     "t": 2.57,
+     "v": 68.44
+    },
+    {
+     "t": 3.85,
+     "v": 78.41
+    },
+    {
+     "t": 5.13,
+     "v": 91.32
+    },
+    {
+     "t": 6.41,
+     "v": 106.2
+    },
+    {
+     "t": 7.7,
+     "v": 121.96
+    },
+    {
+     "t": 8.98,
+     "v": 137.42
+    },
+    {
+     "t": 10.26,
+     "v": 151.45
+    },
+    {
+     "t": 11.54,
+     "v": 162.99
+    },
+    {
+     "t": 12.83,
+     "v": 171.2
+    },
+    {
+     "t": 14.11,
+     "v": 175.46
+    },
+    {
+     "t": 15.39,
+     "v": 175.46
+    },
+    {
+     "t": 16.67,
+     "v": 171.2
+    },
+    {
+     "t": 17.96,
+     "v": 162.99
+    },
+    {
+     "t": 19.24,
+     "v": 151.45
+    },
+    {
+     "t": 20.52,
+     "v": 137.42
+    },
+    {
+     "t": 21.8,
+     "v": 121.96
+    },
+    {
+     "t": 23.09,
+     "v": 106.2
+    },
+    {
+     "t": 24.37,
+     "v": 91.32
+    },
+    {
+     "t": 25.65,
+     "v": 78.41
+    },
+    {
+     "t": 26.93,
+     "v": 68.44
+    },
+    {
+     "t": 28.22,
+     "v": 62.15
+    },
+    {
+     "t": 29.5,
+     "v": 60
+    }
+   ],
+   "note": "x = 118 − 58 cos e; 24 khoá cách đều 360/23 độ, lệch dây cung < 0,55 pt"
+  },
+  {
+   "key": "moon_top_y",
+   "layer": "moon_top",
+   "prop": "y",
+   "frames": [
+    {
+     "t": 0,
+     "v": 156
+    },
+    {
+     "t": 1.28,
+     "v": 171.43
+    },
+    {
+     "t": 2.57,
+     "v": 185.26
+    },
+    {
+     "t": 3.85,
+     "v": 196.48
+    },
+    {
+     "t": 5.13,
+     "v": 204.26
+    },
+    {
+     "t": 6.41,
+     "v": 208.01
+    },
+    {
+     "t": 7.7,
+     "v": 207.46
+    },
+    {
+     "t": 8.98,
+     "v": 202.64
+    },
+    {
+     "t": 10.26,
+     "v": 193.92
+    },
+    {
+     "t": 11.54,
+     "v": 181.95
+    },
+    {
+     "t": 12.83,
+     "v": 167.6
+    },
+    {
+     "t": 14.11,
+     "v": 151.95
+    },
+    {
+     "t": 15.39,
+     "v": 136.16
+    },
+    {
+     "t": 16.67,
+     "v": 121.39
+    },
+    {
+     "t": 17.96,
+     "v": 108.74
+    },
+    {
+     "t": 19.24,
+     "v": 99.16
+    },
+    {
+     "t": 20.52,
+     "v": 93.34
+    },
+    {
+     "t": 21.8,
+     "v": 91.73
+    },
+    {
+     "t": 23.09,
+     "v": 94.43
+    },
+    {
+     "t": 24.37,
+     "v": 101.26
+    },
+    {
+     "t": 25.65,
+     "v": 111.71
+    },
+    {
+     "t": 26.93,
+     "v": 124.99
+    },
+    {
+     "t": 28.22,
+     "v": 140.13
+    },
+    {
+     "t": 29.5,
+     "v": 156
+    }
+   ],
+   "note": "y = 150 + 58 sin e + 6 cos e (quỹ đạo hơi lệch: trăng tròn đi hơi cao, trăng non hơi thấp)"
+  },
+  {
+   "key": "marker_dot_x",
+   "layer": "marker_dot",
+   "prop": "x",
+   "frames": [
+    {
+     "t": 0,
+     "v": 99.1
+    },
+    {
+     "t": 1.28,
+     "v": 100.26
+    },
+    {
+     "t": 2.57,
+     "v": 102.52
+    },
+    {
+     "t": 3.85,
+     "v": 105.68
+    },
+    {
+     "t": 5.13,
+     "v": 109.62
+    },
+    {
+     "t": 6.41,
+     "v": 114.21
+    },
+    {
+     "t": 7.7,
+     "v": 119.31
+    },
+    {
+     "t": 8.98,
+     "v": 124.58
+    },
+    {
+     "t": 10.26,
+     "v": 129.51
+    },
+    {
+     "t": 11.54,
+     "v": 133.49
+    },
+    {
+     "t": 12.83,
+     "v": 136.04
+    },
+    {
+     "t": 14.11,
+     "v": 136.99
+    },
+    {
+     "t": 15.39,
+     "v": 136.47
+    },
+    {
+     "t": 16.67,
+     "v": 134.73
+    },
+    {
+     "t": 17.96,
+     "v": 132
+    },
+    {
+     "t": 19.24,
+     "v": 128.44
+    },
+    {
+     "t": 20.52,
+     "v": 124.16
+    },
+    {
+     "t": 21.8,
+     "v": 119.29
+    },
+    {
+     "t": 23.09,
+     "v": 114.05
+    },
+    {
+     "t": 24.37,
+     "v": 108.88
+    },
+    {
+     "t": 25.65,
+     "v": 104.34
+    },
+    {
+     "t": 26.93,
+     "v": 101.04
+    },
+    {
+     "t": 28.22,
+     "v": 99.29
+    },
+    {
+     "t": 29.5,
+     "v": 99.1
+    }
+   ]
+  },
+  {
+   "key": "marker_dot_y",
+   "layer": "marker_dot",
+   "prop": "y",
+   "frames": [
+    {
+     "t": 0,
+     "v": 151.96
+    },
+    {
+     "t": 1.28,
+     "v": 156.81
+    },
+    {
+     "t": 2.57,
+     "v": 161.02
+    },
+    {
+     "t": 3.85,
+     "v": 164.47
+    },
+    {
+     "t": 5.13,
+     "v": 167.05
+    },
+    {
+     "t": 6.41,
+     "v": 168.62
+    },
+    {
+     "t": 7.7,
+     "v": 168.96
+    },
+    {
+     "t": 8.98,
+     "v": 167.83
+    },
+    {
+     "t": 10.26,
+     "v": 165.12
+    },
+    {
+     "t": 11.54,
+     "v": 161
+    },
+    {
+     "t": 12.83,
+     "v": 155.97
+    },
+    {
+     "t": 14.11,
+     "v": 150.65
+    },
+    {
+     "t": 15.39,
+     "v": 145.55
+    },
+    {
+     "t": 16.67,
+     "v": 141
+    },
+    {
+     "t": 17.96,
+     "v": 137.16
+    },
+    {
+     "t": 19.24,
+     "v": 134.13
+    },
+    {
+     "t": 20.52,
+     "v": 132.03
+    },
+    {
+     "t": 21.8,
+     "v": 131.04
+    },
+    {
+     "t": 23.09,
+     "v": 131.41
+    },
+    {
+     "t": 24.37,
+     "v": 133.33
+    },
+    {
+     "t": 25.65,
+     "v": 136.79
+    },
+    {
+     "t": 26.93,
+     "v": 141.44
+    },
+    {
+     "t": 28.22,
+     "v": 146.69
+    },
+    {
+     "t": 29.5,
+     "v": 151.96
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "key": "new",
+   "t": 0,
+   "word": "trăng non",
+   "state": "Trăng ở giữa Trái Đất và Mặt Trời (bên trái Trái Đất); nửa sáng quay hẳn về Mặt Trời nên ta nhìn mặt tối; trời đêm chỉ có đĩa tối mờ"
+  },
+  {
+   "key": "crescent",
+   "t": 4.51,
+   "word": "trăng lưỡi liềm",
+   "state": "Trăng lệch xuống dưới Trái Đất; ta thấy một sợi sáng mảnh bên phải"
+  },
+  {
+   "key": "half",
+   "t": 7.38,
+   "word": "trăng bán nguyệt",
+   "state": "Trăng ở ngay dưới Trái Đất (nhìn từ trên); ta thấy đúng nửa vầng sáng bên phải"
+  },
+  {
+   "key": "full",
+   "t": 14.75,
+   "word": "trăng tròn",
+   "state": "Trăng ở bên phải Trái Đất, đối diện Mặt Trời, hơi cao hơn đường nối; ta thấy trọn nửa sáng"
+  },
+  {
+   "key": "half_waning",
+   "t": 22.13,
+   "word": "trăng bán nguyệt",
+   "state": "Trăng ở phía trên Trái Đất; nửa vầng sáng nằm bên TRÁI (phần sáng nhỏ dần từ bên phải)"
+  },
+  {
+   "key": "new_again",
+   "t": 29.5,
+   "word": "trăng non",
+   "state": "Trăng về chỗ cũ giữa Trái Đất và Mặt Trời: hết một vòng, trở lại trăng non"
+  }
+ ],
+ "static_frame": {
+  "t": 14.75,
+  "why": "trăng tròn: một khung đủ ý 'nửa sáng quay về Mặt Trời, ta thấy trọn nó'"
+ },
+ "assets": [
+  {
+   "image": "bg_panels",
+   "file": "svg/bg_panels.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "hai tờ giấy nền: sơ đồ nhìn từ trên (chàm sẫm), trời đêm của bé; vài sao bốn cánh"
+  },
+  {
+   "image": "sun_arc",
+   "file": "svg/sun_arc.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "Mặt Trời là cung ở mép trái sơ đồ, không mặt; tia nắng song song đi sang phải (không vẽ mũi tên)"
+  },
+  {
+   "image": "orbit_band",
+   "file": "svg/orbit_band.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "dải quỹ đạo mảnh màu kem nhạt, khép kín, hơi lệch"
+  },
+  {
+   "image": "earth_top",
+   "file": "svg/earth_top.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "Trái Đất tâm (118,150) bán kính 20; nửa trái (quay về Mặt Trời) sáng, nửa phải chàm sẫm"
+  },
+  {
+   "image": "moon_top",
+   "file": "svg/moon_top.svg",
+   "size_pt": [
+    28,
+    28
+   ],
+   "note": "Mặt Trăng nhìn từ trên, r=10: nửa trái giấy sáng (luôn quay về Mặt Trời), nửa phải chàm; chỉ dịch chuyển, không xoay"
+  },
+  {
+   "image": "marker_dot",
+   "file": "svg/marker_dot.svg",
+   "size_pt": [
+    12,
+    12
+   ],
+   "note": "chấm vàng hoè trên mép Trái Đất, luôn ở phía Mặt Trăng; nối sơ đồ với tờ trời đêm"
+  },
+  {
+   "image": "moon_sky_marks",
+   "file": "svg/moon_sky_marks.svg",
+   "size_pt": [
+    108,
+    108
+   ],
+   "note": "vài mảng sẫm nhạt trên mặt trăng, đứng TRÊN lit_disc (cùng tâm), chỉ để trăng không phẳng; mờ 55% nên vùng tối gần như không thấy"
+  },
+  {
+   "image": "hills_sky",
+   "file": "svg/hills_sky.svg",
+   "size_pt": [
+    360,
+    300
+   ],
+   "note": "hai dải đồi chàm ở chân tờ trời đêm"
+  },
+  {
+   "image": "kid_back",
+   "file": "svg/kid_back.svg",
+   "size_pt": [
+    36,
+    52
+   ],
+   "note": "bé nhìn từ sau lưng, ngẩng đầu, áo đỏ son, đứng trên đồi tại (278,262); thân cao ~38 pt; không mặt"
+  }
+ ]
+}

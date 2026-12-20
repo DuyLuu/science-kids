@@ -249,6 +249,16 @@ final class LearnGateDriver {
         }
     }
 
+    /// SK-188: opens a scene page. Its own rule holds the arrow (the guess and the last cue,
+    /// `LessonSession.sceneOpens`), not the voice; `opening` plays when there is one (the guess
+    /// before the pick), else the page is silent.
+    func showScene(opening: Utterance?) {
+        timer?.cancel()
+        timer = nil
+        session.learnGate.openUnheld()
+        if let opening { speech?.autoplay(opening) } else { speech?.stop() }
+    }
+
     /// Opens "Từ mới": not held, silent (it does not read itself).
     func showWords() {
         timer?.cancel()

@@ -86,7 +86,8 @@
       "arrange_label_max_word_chars_en": 10,
       "play_message_max_chars": { "en": 78, "vi": 100 },
       "multi_choice_correct_spread": 0.5,
-      "vocab_item_uses_lesson_word": true
+      "vocab_item_uses_lesson_word": true,
+      "scene": { "cue_count": [3, 6], "say_max_chars": { "en": 60, "vi": 70 }, "say_max_words_en": 10 }
     },
     "topic": { "min_play_types": 3, "curve": "rising", "required_formats": ["single_choice", "true_false", "fill_blank_bank", "order_sequence"] }
   },

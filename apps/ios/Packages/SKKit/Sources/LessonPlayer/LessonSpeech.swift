@@ -175,6 +175,11 @@ extension LessonSession {
                 // the Explorer groups without a fact.
                 for group in explore.groups { spoken += [group.label, group.sentence] + group.examples + [group.fact].compactMap { $0 } }
             }
+            // SK-188: the scenes' guess, choices, explanations and cues (their clips read ahead).
+            for scene in scenes {
+                spoken += [scene.predict.question] + scene.predict.options.map(\.label)
+                spoken += [scene.predict.explanationCorrect, scene.predict.explanationWrong] + scene.cues.map(\.say)
+            }
             if let list = wordList {
                 if let title = list.title { spoken.append(title) }
                 spoken += list.termKeys.compactMap { key in lesson.vocab.first { $0.key == key }?.term }
@@ -392,6 +397,23 @@ extension LessonSession {
     /// SK-070 (Quyết định 11): a group with a `fact` says the name, the sentence, then the fact,
     /// and no longer the examples (kept in the data), in the age groups where `LearnFact` is on:
     /// Explorer, and Discoverer since SK-076 (Quyết định 2). Scientist does not change.
+    /// SK-188: the scene page's guess, read when the page opens before the pick.
+    public func sceneQuestionUtterance(_ scene: MotionScene) -> Utterance {
+        utterance("learn.scene.\(scene.key).question", scene.predict.question)
+    }
+
+    /// SK-188: what cue `index` says: its `say`; on the last cue once the guess is picked, the
+    /// explanation for that guess after it (right or "not quite, that is fine").
+    public func sceneCueUtterance(_ scene: MotionScene, cue index: Int) -> Utterance {
+        guard scene.cues.indices.contains(index) else { return Utterance(id: "learn.scene.\(scene.key).none", clips: []) }
+        let cue = scene.cues[index]
+        var spoken: [Spoken] = [cue.say]
+        if index == scene.cues.count - 1, let guess = sceneGuess(scene) {
+            spoken.append(scene.predict.explanation(for: guess))
+        }
+        return utterance("learn.scene.\(scene.key).cue.\(cue.key)", list: spoken)
+    }
+
     public func explorerGroupUtterance(_ group: ExploreGroup) -> Utterance {
         utterance("learn.explore.\(group.key)", list: Self.groupSpoken(group, readsFact: showsLearnFact))
     }

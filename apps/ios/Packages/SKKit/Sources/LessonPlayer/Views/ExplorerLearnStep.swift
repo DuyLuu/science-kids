@@ -24,6 +24,8 @@ struct ExplorerLearnStep: View {
 
     enum Page: Hashable {
         case group(ExploreGroup)
+        /// SK-188: a motion scene, right after the page of the group it explains (Discoverer).
+        case scene(MotionScene)
         case words(WordList)
     }
 
@@ -43,15 +45,20 @@ struct ExplorerLearnStep: View {
     init(session: LessonSession, onBack: @escaping () -> Void) {
         self.session = session
         self.onBack = onBack
-        let groups = session.exploreBlock?.groups ?? []
-        _page = State(initialValue: groups.firstIndex { $0.key == session.progress.exploreSelected } ?? 0)
+        // The page of the group last opened (SK-188: counted in the pages, scene pages included).
+        let selected = session.progress.exploreSelected
+        _page = State(initialValue: Self.pages(of: session).firstIndex { if case .group(let g) = $0 { g.key == selected } else { false } } ?? 0)
     }
 
     private var mode: LanguageMode { session.languageMode }
 
     /// The pages of the lesson's Học, in order.
     static func pages(of session: LessonSession) -> [Page] {
-        var pages = (session.exploreBlock?.groups ?? []).map(Page.group)
+        var pages: [Page] = []
+        for group in session.exploreBlock?.groups ?? [] {
+            pages.append(.group(group))
+            if let scene = session.scene(afterGroup: group.key) { pages.append(.scene(scene)) }
+        }
         if let list = session.wordList, !list.termKeys.isEmpty { pages.append(.words(list)) }
         return pages
     }
@@ -102,13 +109,15 @@ struct ExplorerLearnStep: View {
             // Simultaneous: a page that scrolls (SK-070, large text) still turns on a swipe, and so
             // does a swipe that starts on a button (the bubble, a speaker, the VI chip: tester
             // 25/11 #7). Forward still waits for the page's voice (`swipeAction`).
+            // SK-188 vòng 2: not on a scene page, whose slider and scene take the horizontal drag
+            // (the page's own gesture is masked off, its subviews' stay); the arrows turn it.
             .simultaneousGesture(DragGesture(minimumDistance: Tokens.Space.s20 * 2).onEnded { drag in
                 guard let direction = Self.swipeDirection(drag.translation) else { return }
                 // After the touch's other actions: a button the swipe started on and ended over
                 // may still fire its tap (it says its page again); the page turns after it, so the
                 // new page's voice is the one that plays, and the tap never plays the page left.
                 Task { @MainActor in swipe(direction, pages: pages) }
-            })
+            }, including: Self.swipes(on: pages, current: current) ? .all : .subviews)
         }
         .safeAreaInset(edge: .bottom, spacing: 0) {
             BottomBar {
@@ -128,13 +137,13 @@ struct ExplorerLearnStep: View {
     /// quiz. Both wait for the page's voice (SK-070).
     @ViewBuilder private func nextButton(pages: [Page], current: Int) -> some View {
         if current < pages.count - 1 {
-            ExplorerNextButton(label: "lesson.learn.next_page", held: held, listening: listening) {
+            ExplorerNextButton(label: "lesson.learn.next_page", held: held, listening: listening, heldReason: heldReason) {
                 forwardOrHold { turn(to: current + 1, pages: pages) }
             }
             .modifier(HeldShake(trigger: heldTaps, reduced: reduced))
         } else if session.learnComplete {
             // A lesson without "Từ mới" ends on a group page: that arrow waits too.
-            ExplorerNextButton(label: !session.hasPlay ? "lesson.explorer.play.next" : "lesson.explorer.learn.next", held: held, listening: listening) {
+            ExplorerNextButton(label: !session.hasPlay ? "lesson.explorer.play.next" : "lesson.explorer.learn.next", held: held, listening: listening, heldReason: heldReason) {
                 forwardOrHold(session.advance)
             }
             .modifier(HeldShake(trigger: heldTaps, reduced: reduced))
@@ -156,6 +165,23 @@ struct ExplorerLearnStep: View {
                 ExplorerStepHeader(session: session, backLabel: Text("lesson.back"), onBack: onBack,
                                    title: session.isExplorer ? nil : mode.name(session.lesson.title))
                     .reveal(order: 0)
+                if case .scene(let scene) = shown {
+                    let layout = ScenePageLayout.ipad(metrics, aspect: CGFloat(scene.frame.aspect))
+                    ScenePage(session: session, scene: scene, ipad: layout) {
+                        // Two columns: the controls' column is narrow (~376), so the page turning
+                        // sits over the arrow; one column: side by side as on the other pages.
+                        if layout?.twoColumns == true {
+                            VStack(alignment: .leading, spacing: Tokens.Space.s12) {
+                                nav
+                                nextButton(pages: pages, current: current)
+                            }
+                        } else {
+                            IPadPrimarySlot { nav } button: { nextButton(pages: pages, current: current) }
+                        }
+                    }
+                    .id(current)
+                    .transition(transition)
+                } else {
                 IPadZonesStack(zones: zones) {
                     if let shown {
                         ipadLead(shown, zones: zones)
@@ -179,12 +205,13 @@ struct ExplorerLearnStep: View {
                         nextButton(pages: pages, current: current)
                     }
                 }
+                }
             }
             .contentShape(Rectangle())
             .simultaneousGesture(DragGesture(minimumDistance: Tokens.Space.s20 * 2).onEnded { drag in
                 guard let direction = Self.swipeDirection(drag.translation) else { return }
                 Task { @MainActor in swipe(direction, pages: pages) }
-            })
+            }, including: Self.swipes(on: pages, current: current) ? .all : .subviews)
         }
     }
 
@@ -216,6 +243,8 @@ struct ExplorerLearnStep: View {
             }
         case .words:
             IPadLeadSpeech(zones: zones, appLine: "lesson.explorer.learn.words_intro", mode: mode, showsSecond: false)
+        case .scene:
+            EmptyView()
         }
     }
 
@@ -237,6 +266,8 @@ struct ExplorerLearnStep: View {
             .accessibilityIdentifier("lesson.learn.group.\(group.key)")
         case .words(let list):
             ipadWords(list)
+        case .scene:
+            EmptyView()
         }
     }
 
@@ -303,8 +334,22 @@ struct ExplorerLearnStep: View {
         )
     }
 
-    /// The page shown waits for its voice (SK-070).
-    private var held: Bool { session.learnGate.isLocked }
+    /// The page shown waits for its voice (SK-070); a scene page for its guess and its last cue
+    /// (SK-188), unless `-SKLearnGateOff`.
+    private var held: Bool {
+        if case .scene(let scene) = shownPage { return !gateOff && !session.sceneOpens(scene) }
+        return session.learnGate.isLocked
+    }
+
+    private var heldReason: ExplorerNextButton.HeldReason {
+        if case .scene = shownPage { return .scene }
+        return .listening
+    }
+
+    private var shownPage: Page? {
+        let pages = Self.pages(of: session)
+        return pages.indices.contains(page) ? pages[page] : nil
+    }
 
     /// The play the held arrow's strip follows.
     private var listening: (id: String, clips: Int)? {
@@ -339,9 +384,20 @@ struct ExplorerLearnStep: View {
         return translation.width < 0 ? .forward : .back
     }
 
+    /// SK-188 vòng 2 (tester lỗi 1): whether a swipe turns page `current`. Not on a scene page,
+    /// either way (back too): its slider and scene are dragged sideways; ◀ and ▶ of the bottom
+    /// bar turn it.
+    static func swipes(on pages: [Page], current: Int) -> Bool {
+        guard pages.indices.contains(current) else { return true }
+        if case .scene = pages[current] { return false }
+        return true
+    }
+
     /// What a swipe does on page `current` of `pageCount`: back is never held; forward waits for
     /// the page's voice like the arrow (SK-070 A2), even past the last page (the arrow shakes).
-    static func swipeAction(_ direction: SwipeDirection, current: Int, pageCount: Int, held: Bool) -> SwipeAction {
+    /// `onScene`: a scene page, where a swipe does nothing (`swipes(on:current:)`).
+    static func swipeAction(_ direction: SwipeDirection, current: Int, pageCount: Int, held: Bool, onScene: Bool = false) -> SwipeAction {
+        if onScene { return .stay }
         switch direction {
         case .back:
             return current > 0 ? .turn(to: current - 1) : .stay
@@ -353,7 +409,7 @@ struct ExplorerLearnStep: View {
 
     private func swipe(_ direction: SwipeDirection, pages: [Page]) {
         let current = min(page, max(pages.count - 1, 0))
-        switch Self.swipeAction(direction, current: current, pageCount: pages.count, held: held) {
+        switch Self.swipeAction(direction, current: current, pageCount: pages.count, held: held, onScene: !Self.swipes(on: pages, current: current)) {
         case .turn(let index): turn(to: index, pages: pages)
         case .hold: shakeHeld()
         case .stay: break
@@ -379,6 +435,16 @@ struct ExplorerLearnStep: View {
             } else {
                 speech?.autoplay(session.explorerGroupUtterance(group))
             }
+        case .scene(let scene):
+            // Before the pick the page reads its question; after it, the scene's cues speak.
+            let opening = session.sceneGuess(scene) == nil ? session.sceneQuestionUtterance(scene) : nil
+            if let driver {
+                driver.showScene(opening: opening)
+            } else if let opening {
+                speech?.autoplay(opening)
+            } else {
+                speech?.stop()
+            }
         case .words:
             if let driver { driver.showWords() } else { speech?.stop() }
         }
@@ -390,6 +456,8 @@ struct ExplorerLearnStep: View {
         switch page {
         case .group(let group):
             if session.isExplorer { groupPage(group) } else { discovererGroupPage(group) }
+        case .scene(let scene):
+            ScenePage(session: session, scene: scene)
         case .words(let list):
             if session.isExplorer { wordsPage(list) } else { discovererWordsPage(list) }
         }
@@ -620,6 +688,8 @@ extension ExplorerLearnStep.Page {
     var color: Color {
         switch self {
         case .group(let group): group.color.color
+        // SK-188: the scene's mark on the page bar, chàm (the scene pages' colour on the canvas).
+        case .scene: Tokens.Palette.cham
         case .words: Tokens.Role.actionPrimary
         }
     }

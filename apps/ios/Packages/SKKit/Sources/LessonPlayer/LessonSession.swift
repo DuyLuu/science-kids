@@ -123,6 +123,9 @@ public final class LessonSession {
     /// SK-101: Đọc (`read_passage`), the home experiment and the open question (Scientist);
     /// `nil` when the lesson has none.
     public let readPassage: ReadPassage?
+    /// SK-188: Học's motion scenes (Discoverer), in content order: the ones this build can play
+    /// whose `after_group` is a group of the lesson; each is a page after that group's page.
+    public let scenes: [MotionScene]
     public let experiment: HomeExperiment?
     public let openResponse: OpenResponse?
     /// Every step of this lesson, in order.
@@ -163,6 +166,11 @@ public final class LessonSession {
     public internal(set) var experimentPrediction: String?
     public internal(set) var experimentObservation: String?
     public internal(set) var openChecked: Set<String> = []
+    /// SK-188 (in memory only, ticket decision 3): the guess of each scene by scene key, and the
+    /// scenes whose last cue was reached. Never scored, never saved, never sent: the stars, the
+    /// XP and `submit_attempts` do not change with them.
+    public internal(set) var sceneGuesses: [String: String] = [:]
+    public internal(set) var scenesFinished: Set<String> = []
 
     /// SK-071: the baskets when Chơi opened, and the moves since; the engine replays them, so the
     /// wrong counts start from 0 each time Chơi opens (PM decision 12).
@@ -208,6 +216,11 @@ public final class LessonSession {
             if case .readPassage(let read) = block, !read.paragraphs.isEmpty { return read }
             return nil
         }.first
+        let groupKeys = Set(exploreBlock?.groups.map(\.key) ?? [])
+        scenes = context.presentation == .explorer ? [] : lesson.learn.compactMap { block -> MotionScene? in
+            if case .motionScene(let scene) = block, groupKeys.contains(scene.afterGroup) { return scene }
+            return nil
+        }
         experiment = context.presentation == .explorer ? nil : lesson.experiment.flatMap { $0.predict.options.isEmpty || $0.observe.options.isEmpty ? nil : $0 }
         openResponse = context.presentation == .explorer ? nil : lesson.openResponse.flatMap { $0.points.isEmpty ? nil : $0 }
         if case .sortIntoGroups(let block) = lesson.play, block.isPlayable { sort = block } else { sort = nil }
@@ -280,6 +293,15 @@ public final class LessonSession {
         if arrange != nil {
             restoreArrange()
             openArrange()
+        }
+        for block in lesson.learn {
+            guard case .motionScene(let scene) = block else { continue }
+            if !scenes.contains(scene) {
+                log.notice("motion_scene \(scene.key, privacy: .public): no page for it (after_group \(scene.afterGroup, privacy: .public) not in Học, or an Explorer lesson)")
+            }
+            for shape in scene.unknownShapes {
+                log.notice("motion_scene \(scene.key, privacy: .public): shape \(shape, privacy: .public) unknown to this build, layer left out")
+            }
         }
         for item in (lesson.warmup + lesson.quiz) where !item.answer.hasRenderer(for: context.presentation) {
             log.notice("question \(item.key, privacy: .public) (\(item.format, privacy: .public)) has no \(context.presentation.rawValue, privacy: .public) screen: left out")
@@ -564,6 +586,36 @@ public final class LessonSession {
         // SK-101: Đọc is complete once its last page is reached (the screen's own arrow).
         guard readPassage == nil, let explore = exploreBlock else { return true }
         return Set(explore.groups.map(\.key)).isSubset(of: Set(progress.exploreSeen))
+    }
+
+    // MARK: Học · motion scenes (SK-188)
+
+    /// The scene whose page comes right after the page of group `key`, if any.
+    public func scene(afterGroup key: String) -> MotionScene? {
+        scenes.first { $0.afterGroup == key }
+    }
+
+    /// The child's guess on `scene`, `nil` before the pick.
+    public func sceneGuess(_ scene: MotionScene) -> String? {
+        sceneGuesses[scene.key]
+    }
+
+    /// The guess is picked once: a second pick is ignored (designer Q1: no guessing again).
+    /// Memory only: nothing in `progress`, nothing saved or sent (decision 3).
+    public func guessScene(_ scene: MotionScene, option key: String) {
+        guard sceneGuesses[scene.key] == nil, scene.predict.option(key) != nil else { return }
+        sceneGuesses[scene.key] = key
+    }
+
+    /// The scene reached its last cue (running, dragging or jumping).
+    public func markSceneFinished(_ scene: MotionScene) {
+        scenesFinished.insert(scene.key)
+    }
+
+    /// The scene page's arrow opens once the guess is picked and the last cue was reached
+    /// (ticket "Mở nút sang trang", SK-070's rule for Học).
+    public func sceneOpens(_ scene: MotionScene) -> Bool {
+        sceneGuesses[scene.key] != nil && scenesFinished.contains(scene.key)
     }
 
     // MARK: Chơi · sort into baskets (SK-071)
