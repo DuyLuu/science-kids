@@ -103,6 +103,7 @@ export type IssueCode =
   | "scene_option_image_missing"
   | "scene_label_too_long"
   | "scene_label_count"
+  | "scene_wave_ring_no_backdrop"
   | "scene_layer_count";
 
 /** Level of each code. format_not_rendered: error in build, warning in validate. */
@@ -227,6 +228,7 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   scene_option_image_missing: "error",
   scene_label_too_long: "error",
   scene_label_count: "error",
+  scene_wave_ring_no_backdrop: "warning",
   scene_layer_count: "error",
 };
 

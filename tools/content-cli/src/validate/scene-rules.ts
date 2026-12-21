@@ -23,6 +23,10 @@
 //   scene_label_too_long           a label.en over 16 characters or 3 words, or label.vi over 20 characters (SK-188 label layer)
 //   scene_layer_count               more than 12 layers that are not labels
 //   scene_label_count               more than 4 label layers in one scene
+//   scene_wave_ring_no_backdrop     (warning, SK-189) a wave_ring layer, but the first non-label layer is not an image covering the whole frame
+//                                   (centre x = frame.width/2, y = frame.height/2, w >= frame.width, h >= frame.height, static values, 0.5 u slack).
+//                                   Contract: the app draws wave_ring only on the paper of that first image (alpha >= 0.9) and clips it to the
+//                                   frame's rounded corners (6 u); without the backdrop the ring has no paper to sit on.
 // scene_lang_missing (EN or VI left out of a scene text) is reported by the markdown converter,
 // because the schema only says "thiếu trường bắt buộc" there; scene_label_lang_missing is the same check for a label layer.
 import type { SceneRules } from "../build/rules.ts";
@@ -50,10 +54,11 @@ export const SCENE_MAX_FLASHES = 3;
 export const SCENE_DEFAULTS: Required<SceneRules> = { cue_count: [3, 6], say_max_chars: { en: 60, vi: 70 }, say_max_words_en: 10 };
 
 type Spoken = { en: string; vi: string };
-type Layer = { key: string; kind: "image" | "primitive" | "label"; shape?: string; label?: Spoken; image?: { asset?: string }; orbit?: unknown };
+type Layer = { key: string; kind: "image" | "primitive" | "label"; shape?: string; x?: number; y?: number; w?: number; h?: number; label?: Spoken; image?: { asset?: string }; orbit?: unknown };
 type Scene = {
   type: "motion_scene";
   after_group: string;
+  frame?: { width: number; height: number };
   axis: { min: number; max: number };
   layers: Layer[];
   tracks: { layer: string; prop: string; frames: { t: number; v: number }[] }[];
@@ -80,6 +85,14 @@ export function checkSceneLesson(lesson: AgeDoc, rules: Partial<SceneRules> | un
     const labels = block.layers.filter((layer) => layer.kind === "label").length;
     if (labels > SCENE_LABEL_MAX_COUNT) push(lesson, `${p}/layers`, "scene_label_count", `cảnh có ${labels} lớp nhãn (kind: label); tối đa ${SCENE_LABEL_MAX_COUNT} (nhãn gọi tên vùng của hình, không chép lại lời đọc)`);
     if (block.layers.length - labels > SCENE_MAX_LAYERS) push(lesson, `${p}/layers`, "scene_layer_count", `cảnh có ${block.layers.length - labels} lớp hình (image, primitive); tối đa ${SCENE_MAX_LAYERS} (nhãn không tính, có trần ${SCENE_LABEL_MAX_COUNT} riêng)`);
+    const rings = block.layers.findIndex((layer) => layer.kind === "primitive" && layer.shape === "wave_ring");
+    if (rings >= 0) {
+      const frame = block.frame ?? { width: 360, height: 300 };
+      const first = block.layers.find((layer) => layer.kind !== "label");
+      const slack = 0.5;
+      const covers = first?.kind === "image" && Math.abs((first.x ?? NaN) - frame.width / 2) <= slack && Math.abs((first.y ?? NaN) - frame.height / 2) <= slack && (first.w ?? 0) >= frame.width - slack && (first.h ?? 0) >= frame.height - slack;
+      if (!covers) push(lesson, `${p}/layers/${rings}`, "scene_wave_ring_no_backdrop", `lớp ${block.layers[rings]!.key} là wave_ring nhưng lớp hình đầu tiên${first ? ` (${first.key})` : ""} không phải ảnh phủ cả khung (x ${frame.width / 2}, y ${frame.height / 2}, w ${frame.width}, h ${frame.height}); app chỉ vẽ wave_ring trên phần giấy của ảnh nền đó (alpha >= 0.9), nên đặt ảnh nền phủ khung làm lớp đầu`, "warning");
+    }
     const layers = new Map<string, Layer>();
     block.layers.forEach((layer, j) => {
       layers.set(layer.key, layer);

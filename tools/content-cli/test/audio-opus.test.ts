@@ -203,7 +203,28 @@ describe("cafFramesPerPacket (header)", () => {
 describe("so với mẫu Duy đã nghe (docs/audio-samples, chỉ đọc; bỏ qua nếu không có)", () => {
   const dir = path.resolve(import.meta.dirname, "../../../docs/audio-samples");
   const have = existsSync(path.join(dir, "1-vi-goc64.m4a"));
+  // SK-189 #6: the exact PCM MD5 depends on the tool versions (libopus in ffmpeg, AAC decode of afconvert by macOS
+  // version): same code gave 17/20 on one machine and 20/20 on another. Equal MD5 passes at once; otherwise the two
+  // decoded signals must have the same length and a relative RMS error under 5% (a different tool version moves the
+  // samples by rounding, a real change in trim/bitrate/pitch moves them far more).
   const decodedMd5 = (file: string) => spawnSync("ffmpeg", ["-v", "error", "-i", file, "-f", "md5", "-"], { encoding: "utf8" }).stdout.trim();
+  const pcm = (file: string) => {
+    const raw = spawnSync("ffmpeg", ["-v", "error", "-i", file, "-f", "s16le", "-ac", "1", "-"], { maxBuffer: 1 << 28 }).stdout;
+    return new Int16Array(raw.buffer, raw.byteOffset, Math.floor(raw.length / 2));
+  };
+  const relRmsError = (a: Int16Array, b: Int16Array) => {
+    let diff = 0;
+    let ref = 0;
+    for (let i = 0; i < a.length; i++) {
+      diff += (a[i]! - b[i]!) ** 2;
+      ref += b[i]! ** 2;
+    }
+    return Math.sqrt(diff / Math.max(ref, 1));
+  };
+  before(() => {
+    const first = (cmd: string, args: string[]) => (spawnSync(cmd, args, { encoding: "utf8" }).stdout || "").split("\n")[0];
+    console.log(`# tools: ${first("ffmpeg", ["-version"])} | macOS ${first("sw_vers", ["-productVersion"])}`);
+  });
   const seconds = (file: string) => Number(spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", file], { encoding: "utf8" }).stdout);
   for (const [n, lang] of [[1, "vi"], [2, "vi"], [3, "vi"], [4, "en"], [5, "en"], [6, "en"]] as const) {
     test(`mẫu ${n} ${lang}: cùng thời lượng với opus16 của Duy${lang === "vi" ? ", cùng PCM giải mã" : ""}`, { skip: !have }, async () => {
@@ -212,7 +233,21 @@ describe("so với mẫu Duy đã nghe (docs/audio-samples, chỉ đọc; bỏ q
         await transcodeClip(path.join(dir, `${n}-${lang}-goc64.m4a`), path.join(out, "a.ogg"), path.join(out, "a.caf"));
         const sample = path.join(dir, `${n}-${lang}-opus16.ogg`);
         assert.ok(Math.abs(seconds(path.join(out, "a.ogg")) - seconds(sample)) < 0.001);
-        if (lang === "vi") assert.equal(decodedMd5(path.join(out, "a.ogg")), decodedMd5(sample));
+        if (lang === "vi") {
+          const mine = path.join(out, "a.ogg");
+          const md5Mine = decodedMd5(mine);
+          const md5Sample = decodedMd5(sample);
+          assert.ok(md5Mine && md5Sample, "ffmpeg không giải mã được (MD5 rỗng)");
+          if (md5Mine !== md5Sample) {
+            const a = pcm(mine);
+            const b = pcm(sample);
+            assert.ok(a.length > 0, "PCM rỗng");
+            assert.equal(a.length, b.length, "PCM khác độ dài");
+            const err = relRmsError(a, b);
+            console.log(`# mẫu ${n}: MD5 PCM lệch (công cụ khác phiên bản), sai số RMS tương đối ${(err * 100).toFixed(2)}%`);
+            assert.ok(err < 0.05, `sai số RMS ${err}`);
+          }
+        }
       } finally {
         rmSync(out, { recursive: true, force: true });
       }

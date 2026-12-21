@@ -1063,7 +1063,7 @@
           "$ref": "common.schema.json#/$defs/Image"
         },
         "shape": {
-          "description": "Tên hình nguyên thuỷ do app vẽ: lit_disc, wave_ring, glow_dots (content-cli validate: scene_primitive_unknown). Để kiểu Key mở: thêm hình mới không đổi schema, block mới đi kèm min_app_version",
+          "description": "Tên hình nguyên thuỷ do app vẽ: lit_disc, wave_ring, glow_dots (content-cli validate: scene_primitive_unknown). Quy ước wave_ring (SK-189): lớp hình đầu tiên của cảnh (không tính nhãn) phải là ảnh phủ cả khung (tâm = frame/2, w và h >= frame); wave_ring chỉ vẽ trên phần giấy của ảnh đó (alpha >= 0.9) và bị cắt theo khung bo góc 6 u; không có ảnh nền thì validate cảnh báo scene_wave_ring_no_backdrop. Để kiểu Key mở: thêm hình mới không đổi schema, block mới đi kèm min_app_version",
           "type": "string",
           "pattern": "^[a-z][a-z0-9_]{0,39}$"
         },
@@ -1403,7 +1403,7 @@
       "additionalProperties": false
     },
     "MotionScene": {
-      "description": "SK-188: cảnh chuyển động giải thích một khái niệm (Học của Discoverer): lớp hình + keyframe theo một biến t + mốc lời đọc EN/VI + câu đoán trước. Nội dung chỉ khai báo số, không biểu thức hay script. Là một trang của Học, đứng ngay sau trang của nhóm after_group (key của một group trong một explore_groups của cùng bài; validate: scene_after_group_missing). App cũ không biết type này thì bỏ qua block. Hợp đồng chi tiết: docs/backlog/SK-188-motion-scene-pilot.md",
+      "description": "SK-188: cảnh chuyển động giải thích một khái niệm (Học của Discoverer): lớp hình + keyframe theo một biến t + mốc lời đọc EN/VI + câu đoán trước. Nội dung chỉ khai báo số, không biểu thức hay script. Là một trang của Học, đứng ngay sau trang của nhóm after_group (key của một group trong một explore_groups của cùng bài; validate: scene_after_group_missing). App cũ không biết type này thì bỏ qua block. Lớp đầu tiên (không tính nhãn) là ảnh phủ cả khung nếu cảnh có wave_ring (validate: scene_wave_ring_no_backdrop, cảnh báo). Hợp đồng chi tiết: docs/backlog/SK-188-motion-scene-pilot.md",
       "$ref": "#/$defs/BlockBase",
       "type": "object",
       "properties": {

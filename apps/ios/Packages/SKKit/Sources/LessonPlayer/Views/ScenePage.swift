@@ -206,16 +206,38 @@ struct ScenePage<Footer: View>: View {
     /// the page is the scrolling layout and, when the sheet appears (or the page turns into the
     /// scrolling layout with the sheet on it), it scrolls so the sheet is on screen from its top,
     /// as much of it as fits (all of it at the default text size). Nothing is cut, no text shrinks.
+    ///
+    /// SK-189 mục 2: in that scrolling layout the scene is pinned (`pinnedSceneColumn`): the guess
+    /// strip and the scene at its least stay put, only the controls and the subtitle or the
+    /// explanation scroll under them. So the scene's labels ("From above", "We see") and the
+    /// explanation the child reads about them are on screen together.
     private var phoneSceneBody: some View {
         ViewThatFits(in: .vertical) {
             sceneColumn
+            pinnedSceneColumn
+        }
+    }
+
+    /// The scrolling layout: strip and scene (`minSceneHeight`) at the top, never scrolled away;
+    /// under them the controls and the subtitle or the explanation in a `ScrollView`, which goes
+    /// to the explanation sheet when it appears.
+    private var pinnedSceneColumn: some View {
+        VStack(alignment: .leading, spacing: Tokens.Space.s10) {
+            if !explaining { guessStrip }
+            flexibleScene
+                .frame(height: ScenePageMetrics.minSceneHeight)
             ScrollViewReader { proxy in
-                ScrollView(.vertical) { sceneColumn }
-                    .scrollIndicators(.hidden)
-                    .onAppear { showExplanation(proxy) }
-                    .onChange(of: explaining) { showExplanation(proxy) }
+                ScrollView(.vertical) {
+                    VStack(alignment: .leading, spacing: Tokens.Space.s10) { controls }
+                        .frame(maxWidth: .infinity, alignment: .topLeading)
+                }
+                .scrollIndicators(.hidden)
+                .onAppear { showExplanation(proxy) }
+                .onChange(of: explaining) { showExplanation(proxy) }
             }
         }
+        .padding(.trailing, metrics.gridTrailingInset)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
     }
 
     /// Scrolls the explanation sheet into view once it is laid out (anchor `.top`: when the sheet

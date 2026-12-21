@@ -21,6 +21,65 @@ final class SK188RealPackScenesUITests: XCTestCase {
     func testEchoRealSceneWrong() throws { try play(slug: "tieng-vong-trong-hang-va-trong-nui", tag: "echo-wrong", pickWrong: true, reduce: true) }
     func testStormRealSceneWrong() throws { try play(slug: "giong-sam-va-set", tag: "storm-wrong", pickWrong: true, reduce: true) }
 
+    /// SK-189 mục 3: Reduce Motion on and a wrong guess on the Moon (the longest sheet, the page
+    /// that scrolls on 844 pt). The scene does not run by itself after the pick; at the last cue
+    /// the page shows the sheet by itself (no scroll by hand), with no movement (its frame is the
+    /// same from the first look on), the scene and its labels whole above it (mục 2).
+    func testMoonWrongReduceMotion() throws {
+        let pack = try Pack.load()
+        let lesson = try pack.lesson("mat-trang-trang-tron-trang-khuyet")
+        let scene = try XCTUnwrap(lesson.learn.first { $0["type"] as? String == "motion_scene" })
+        let cues = scene["cues"] as? [[String: Any]] ?? []
+        let predict = scene["predict"] as? [String: Any] ?? [:]
+        let options = predict["options"] as? [[String: Any]] ?? []
+        let label = { (option: [String: Any]) in ((option["label"] as? [String: Any])?["en"] as? String ?? "").count }
+        let key = try XCTUnwrap(options.filter { $0["correct"] as? Bool != true }.max { label($0) < label($1) }?["key"] as? String)
+        let wrongEN = try XCTUnwrap((predict["explanation_wrong"] as? [String: Any])?["en"] as? String)
+        let labels = (scene["layers"] as? [[String: Any]] ?? []).filter { $0["kind"] as? String == "label" }
+            .compactMap { ($0["label"] as? [String: Any])?["en"] as? String }
+        XCTAssertFalse(labels.isEmpty, "the pack's Moon scene has its labels (kind: label)")
+
+        let app = launch(lesson.id, reduce: true)
+        PackPlay.warmup(lesson, in: app)
+        try toScene(app)
+        A2Lesson.tap(app, "lesson.scene.option.\(key)")
+        let canvas = app.sliders["lesson.scene.canvas"].firstMatch
+        XCTAssertTrue(canvas.waitForExistence(timeout: 5), "the scene after the pick")
+        sleep(3)
+        XCTAssertTrue(probe(app).hasPrefix("t=0.00 cue=0") && probe(app).contains("playing=0"), "Reduce Motion: nothing ran: \(probe(app))")
+        XCTAssertEqual(app.buttons["lesson.scene.play"].label, "Next step")
+        for label in labels {
+            XCTAssertTrue(canvas.label.contains(label), "the scene's name has its label \(label): \(canvas.label)")
+        }
+
+        for _ in 1..<cues.count { A2Lesson.tap(app, "lesson.scene.next") }
+        let sheet = A2Lesson.element(app, "lesson.scene.explained")
+        XCTAssertTrue(sheet.waitForExistence(timeout: 3), "the explanation at the last cue")
+        XCTAssertTrue(A2Lesson.element(app, "lesson.scene.mark.not_yet").exists, "the not-right mark")
+        XCTAssertTrue(A2Lesson.element(app, "lesson.scene.explanation").label.contains(wrongEN), A2Lesson.element(app, "lesson.scene.explanation").label)
+        // No movement: the sheet's place, looked at for 1.5 s from 0.2 s after it appears (the
+        // page goes to it 80 ms after it is laid out), never changes; with motion on the sheet
+        // rises for 0.44 s and the page slides to it until about 0.44 s.
+        usleep(200_000)
+        let first = sheet.frame
+        var frames = [first]
+        for _ in 0..<6 {
+            usleep(250_000)
+            frames.append(sheet.frame)
+        }
+        for frame in frames {
+            XCTAssertEqual(frame.minY, first.minY, accuracy: 0.5, "the sheet does not move: \(frames)")
+            XCTAssertEqual(frame.height, first.height, accuracy: 0.5, "\(frames)")
+        }
+        XCTAssertTrue(probe(app).contains("playing=0"), "still nothing runs: \(probe(app))")
+        let readable = SK188MotionSceneUITests.explanationReadable(app)
+        XCTAssertTrue(readable.ok, readable.detail)
+        XCTAssertEqual(readable.drags, 0, "the page went to the sheet by itself: \(readable.detail)")
+        let count = A2Lesson.element(app, "lesson.scene.cue_count").frame
+        print("SK189 moon reduce: sheet \(first), scene \(canvas.frame), axis row top \(count.minY) (above scene bottom + gap = scrolled)")
+        PackPlay.shot(self, "sk189-real-moon-wrong-reduce-last", probe: probe(app))
+    }
+
     /// The echo scene running by itself (Reduce Motion off): shots while it runs.
     func testEchoRealSceneRunning() throws {
         let pack = try Pack.load()

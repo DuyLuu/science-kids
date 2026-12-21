@@ -130,6 +130,7 @@ describe("bảng mã và bảng format → bản app", () => {
       scene_cue_not_increasing: "error",
       scene_keyframe_not_increasing: "error",
       scene_label_count: "error",
+      scene_wave_ring_no_backdrop: "warning",
       scene_label_too_long: "error",
       scene_layer_count: "error",
       scene_cue_count: "error",

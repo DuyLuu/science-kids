@@ -30,6 +30,15 @@ xcodebuild test  -project ScienceKids.xcodeproj -scheme ScienceKids \
 
 Scheme `ScienceKids` chạy 10 bundle test trong một lệnh: `ScienceKidsTests` (app), `ScienceKidsUITests` (gallery SK-008, luồng mở app SK-011, bài học SK-012, giọng đọc SK-016, đồng bộ SK-022) và 8 target của SKKit. Chỉ chạy unit test (nhanh, khoảng 2 phút mỗi máy): thêm `-skip-testing:ScienceKidsUITests`. Chỉ chạy UI test của luồng mở app: `-only-testing:ScienceKidsUITests/OnboardingUITests` (khoảng 3 phút). Unit test dùng Swift Testing (`import Testing`); UI test dùng XCTest. Trong UI test, `testGalleryScreenshots` và `OnboardingUITests.testScreenshots` bị skip trừ khi có `TEST_RUNNER_SK_SCREENSHOT_DIR=<thư mục>` (lưu ảnh gallery dọc, và ngang trên iPad; ảnh 4 màn SK-011 tên `<máy>-<màn>.png`); `testReplayDoesNothingWithSystemReduceMotion` bị skip trừ khi simulator đang bật Reduce Motion.
 
+Unit test của SKKit chạy qua scheme app, `-only-testing:` ghi **tên target SKKit**, không phải `ScienceKidsTests` (SK-189): ví dụ test cảnh động `-only-testing:LessonPlayerTests/MotionSceneSessionTests` (khoảng 1 phút, có simulator). Viết `-only-testing:ScienceKidsTests/MotionSceneSessionTests` thì xcodebuild vẫn báo thành công nhưng chạy 0 test. Scheme `SKKit-Package` (Xcode tự sinh cho Swift package) hiện lỗi nội bộ Xcode trên máy này lúc nạp workspace (`INTERNAL ERROR … DVTCoreDevice deviceSupportsBuildable`, exit 134; không phải lỗi biên dịch), nên không dùng scheme đó; phần chạy được trên Mac thì dùng `cd Packages/SKKit && SKKIT_PORTABLE=1 swift test`.
+
+```sh
+xcodebuild test -project ScienceKids.xcodeproj -scheme ScienceKids \
+  -destination 'platform=iOS Simulator,name=iPhone 16' \
+  -only-testing:LessonPlayerTests/MotionSceneSessionTests \
+  -only-testing:ScienceKidsUITests/SK188MotionSceneUITests   # UI test tự tắt tiếng qua SKApp.make()
+```
+
 `TEST_RUNNER_SK_SCREENSHOT_DIR` phải là **biến môi trường của tiến trình `xcodebuild`**, đặt trước lệnh: `TEST_RUNNER_SK_SCREENSHOT_DIR=/đường/dẫn xcodebuild test …`. Viết sau `xcodebuild` như một build setting (`xcodebuild test … TEST_RUNNER_SK_SCREENSHOT_DIR=…`) thì test runner không nhận và không ra ảnh nào (tester SK-035).
 
 UI test mở bài mẫu (`LessonFixture`: từ SK-062 là Discoverer #1 bài 1 "Đất và nước trên Trái Đất", đọc từ gói đã build `content/.build/pack`; trước đó là "Thức ăn cho ta những gì?" của fixture, chủ đề này đã lưu kho) qua màn Chủ đề của nó (`LessonFixture.open(in:)`, vị trí đọc từ `content/syllabus.json`), không qua nút "Học tiếp": nút đó mở bài đã soạn đầu tiên của hành trình, bài này đổi mỗi khi có nội dung mới (SK-035). Vì vậy UI test bài học cần gói đã build.

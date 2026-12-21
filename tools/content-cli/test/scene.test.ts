@@ -32,7 +32,7 @@ const sha = (data: string | Buffer) => createHash("sha256").update(data).digest(
 const SCENE_CODES = [
   "scene_axis_range", "scene_t_out_of_range", "scene_cue_not_increasing", "scene_keyframe_not_increasing", "scene_cue_count", "scene_say_too_long", "scene_layer_missing",
   "scene_track_prop_invalid", "scene_track_duplicate", "scene_flash_rate", "scene_primitive_unknown", "scene_image_missing", "scene_after_group_missing", "scene_predict_no_answer", "scene_predict_many_answers",
-  "scene_option_image_missing", "scene_label_too_long", "scene_label_count", "scene_layer_count",
+  "scene_option_image_missing", "scene_label_too_long", "scene_label_count", "scene_layer_count", "scene_wave_ring_no_backdrop",
 ] as const;
 
 let scratch: string;
@@ -98,8 +98,8 @@ describe("markdown → JSON (SK-188 hợp đồng)", () => {
     assert.equal(issues.filter((issue) => issue.severity === "error").length, 0, JSON.stringify(issues.filter((issue) => issue.severity === "error")));
   });
 
-  test("bảng mức: 19 mã scene_*, scene_image_missing build lỗi / validate cảnh báo, 18 mã còn lại là lỗi; app 0.4.0 chưa vẽ motion_scene (build: lỗi, validate: cảnh báo)", () => {
-    assert.deepEqual(Object.fromEntries(SCENE_CODES.map((code) => [code, ISSUE_LEVELS[code]])), { ...Object.fromEntries(SCENE_CODES.map((code) => [code, "error"])), scene_image_missing: "build: error, validate: warning" });
+  test("bảng mức: 20 mã scene_*, scene_image_missing build lỗi / validate cảnh báo, scene_wave_ring_no_backdrop cảnh báo, 18 mã còn lại là lỗi; app 0.4.0 chưa vẽ motion_scene (build: lỗi, validate: cảnh báo)", () => {
+    assert.deepEqual(Object.fromEntries(SCENE_CODES.map((code) => [code, ISSUE_LEVELS[code]])), { ...Object.fromEntries(SCENE_CODES.map((code) => [code, "error"])), scene_image_missing: "build: error, validate: warning", scene_wave_ring_no_backdrop: "warning" });
     assert.equal(BLOCK_FIRST_APP_VERSION.motion_scene, "0.5.0");
     const lesson = structuredClone(lessonJson);
     delete lesson.learn[1].min_app_version;
@@ -119,6 +119,19 @@ describe("markdown → JSON (SK-188 hợp đồng)", () => {
 
 describe("mã lỗi của validate (JSON, mỗi mã một chỉnh sửa)", () => {
   const only = (lesson: Record<string, any>, code: IssueCode) => sceneCodes(ageIssues(lesson).filter((issue) => issue.code === code));
+
+  test("scene_wave_ring_no_backdrop (cảnh báo): wave_ring cần lớp hình đầu là ảnh phủ cả khung 360x300 (tâm 180,150); đúng thì im", () => {
+    const ring = { key: "ring", kind: "primitive", shape: "wave_ring", x: 100, y: 100, w: 120, h: 120 };
+    const backdrop = { key: "bg", kind: "image", image: { asset: "a.webp", alt: { en: "a", vi: "b" } }, x: 180, y: 150, w: 360, h: 300 };
+    const run = (layers: unknown[]) => only(editScene((scene) => { scene.layers = layers; scene.tracks = [{ key: "t1", layer: "ring", prop: "radius", frames: [{ t: 0, v: 0 }, { t: 1, v: 50 }] }]; }), "scene_wave_ring_no_backdrop");
+    assert.deepEqual(run([backdrop, ring]), []);
+    assert.deepEqual(run([{ ...backdrop, w: 380, h: 320 }, ring]), []);
+    assert.deepEqual(run([{ key: "lbl", kind: "label", label: { en: "A", vi: "B" }, x: 1, y: 1, anchor: "leading", tone: "light" }, backdrop, ring]), [], "nhãn không tính là lớp đầu");
+    assert.deepEqual(run([ring, backdrop]), [`scene_wave_ring_no_backdrop warning ${SCENE}/layers/0`]);
+    assert.deepEqual(run([{ ...backdrop, w: 200 }, ring]), [`scene_wave_ring_no_backdrop warning ${SCENE}/layers/1`]);
+    assert.deepEqual(run([{ ...backdrop, x: 100 }, ring]), [`scene_wave_ring_no_backdrop warning ${SCENE}/layers/1`]);
+    assert.deepEqual(run([{ key: "bg", kind: "primitive", shape: "lit_disc", x: 180, y: 150, w: 360, h: 300 }, ring]), [`scene_wave_ring_no_backdrop warning ${SCENE}/layers/1`]);
+  });
 
   test("scene_cue_not_increasing: mốc 3 có t = 5 sau mốc 2 có t = 7.4; trùng t cũng lỗi", () => {
     assert.deepEqual(only(editScene((scene) => { scene.cues[2].t = 5; }), "scene_cue_not_increasing"), [`scene_cue_not_increasing error ${SCENE}/cues/2/t`]);

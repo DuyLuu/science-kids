@@ -248,19 +248,99 @@ final class SK188MotionSceneUITests: XCTestCase {
         }
     }
 
+    /// SK-189 mục 4: a sideways swipe turns nothing on the scene page (before the guess, on the
+    /// scene, on the subtitle), and turns the plain Học page right after it both ways: back to
+    /// the scene page, forward to the page after (the page's own gesture is `.all` again there).
+    func testSK189SwipeTurnsPagesAroundTheScene() throws {
+        let scene = try Scene.load()
+        let app = launch(reduceMotion: true)
+        toScene(app, warmup: scene.warmup)
+        let bar = element(app, "lesson.learn.page")
+        let scenePage = try XCTUnwrap(Self.pageNumber(bar.label), bar.label)
+
+        // Đoán trước: a swipe either way on the question stays.
+        swipe(app, on: element(app, "lesson.scene.question"), forward: true)
+        swipe(app, on: element(app, "lesson.scene.question"), forward: false)
+        XCTAssertTrue(element(app, "lesson.scene.page").exists, "before the guess: no page turn; \(A2Lesson.screenNow(app))")
+        XCTAssertEqual(Self.pageNumber(bar.label), scenePage, bar.label)
+
+        A2Lesson.tap(app, "lesson.scene.option.\(scene.rightOption)")
+        XCTAssertTrue(element(app, "lesson.scene.canvas").waitForExistence(timeout: 5))
+        // Xem: on the scene and on the subtitle, either way.
+        for target in ["lesson.scene.canvas", "lesson.scene.subtitle"] {
+            swipe(app, on: element(app, target), forward: true)
+            swipe(app, on: element(app, target), forward: false)
+            XCTAssertTrue(element(app, "lesson.scene.page").exists, "\(target): no page turn; \(A2Lesson.screenNow(app))")
+            XCTAssertEqual(Self.pageNumber(bar.label), scenePage, "\(target): \(bar.label)")
+        }
+        XCTAssertTrue(probe(app).hasPrefix("t=0.00 cue=0"), "the swipes moved nothing of the scene: \(probe(app))")
+
+        for _ in 1..<scene.cueCount { A2Lesson.tap(app, "lesson.scene.next") }
+        XCTAssertTrue(waitProbe(app, timeout: 3) { $0.contains("opens=1") }, probe(app))
+        let arrow = app.buttons["lesson.explorer.next"].firstMatch
+        arrow.tap()
+        XCTAssertTrue(element(app, "lesson.scene.page").waitForNonExistence(timeout: 5), "the arrow turns the scene page")
+        XCTAssertEqual(Self.pageNumber(bar.label), scenePage + 1, bar.label)
+
+        // The plain page after the scene: a swipe back turns to the scene page.
+        swipe(app, on: app.windows.firstMatch, forward: false, y: 0.45)
+        XCTAssertTrue(element(app, "lesson.scene.page").waitForExistence(timeout: 3), "swipe back from the page after: the scene page; \(A2Lesson.screenNow(app))")
+        XCTAssertEqual(Self.pageNumber(bar.label), scenePage, bar.label)
+        shot(app, "sk189-swipe-back-to-scene")
+
+        // Again past the scene (its arrow stays open), then a swipe forward on the plain page.
+        arrow.tap()
+        XCTAssertTrue(element(app, "lesson.scene.page").waitForNonExistence(timeout: 5))
+        swipe(app, on: app.windows.firstMatch, forward: true, y: 0.45)
+        let turned = waitFor(timeout: 3) { Self.pageNumber(bar.label) == scenePage + 2 }
+        XCTAssertTrue(turned, "swipe forward on the page after the scene: \(bar.label); \(A2Lesson.screenNow(app))")
+        shot(app, "sk189-swipe-forward-after-scene")
+    }
+
+    /// "Page 5 of 6" → 5.
+    static func pageNumber(_ label: String) -> Int? {
+        label.split(separator: " ").compactMap { Int($0) }.first
+    }
+
+    /// A slow sideways drag across `element`'s middle (from 80 % to 20 % of its width forward,
+    /// the other way back), longer than the page's 40 pt threshold.
+    private func swipe(_ app: XCUIApplication, on element: XCUIElement, forward: Bool, y: CGFloat = 0.5) {
+        let from = element.coordinate(withNormalizedOffset: CGVector(dx: forward ? 0.8 : 0.2, dy: y))
+        let to = element.coordinate(withNormalizedOffset: CGVector(dx: forward ? 0.2 : 0.8, dy: y))
+        from.press(forDuration: 0.05, thenDragTo: to)
+        usleep(700_000)
+    }
+
+    private func waitFor(timeout: TimeInterval, _ test: () -> Bool) -> Bool {
+        let end = Date().addingTimeInterval(timeout)
+        repeat {
+            if test() { return true }
+            usleep(150_000)
+        } while Date() < end
+        return test()
+    }
+
     /// Whether the explanation's words lie whole in what the child sees: in the window, in the
     /// scene page (the scrolling layout's viewport) and above the arrow's bar. When not, the page
     /// is scrolled up from the sheet (at most three times) and looked at again.
-    static func explanationReadable(_ app: XCUIApplication) -> (ok: Bool, detail: String) {
+    ///
+    /// SK-189 mục 2: and the scene whole on screen with it, above the sheet (its labels, "From
+    /// above" and "We see" on the Moon, are at the frame's top): the scrolling layout pins the
+    /// scene, so the sheet never scrolls under it nor the scene off the top. `drags`: the scrolls
+    /// it took (0 = the page showed the sheet by itself).
+    static func explanationReadable(_ app: XCUIApplication) -> (ok: Bool, detail: String, drags: Int) {
         let explanation = A2Lesson.element(app, "lesson.scene.explanation")
         let page = A2Lesson.element(app, "lesson.scene.page")
+        let canvas = A2Lesson.element(app, "lesson.scene.canvas")
         let arrow = app.buttons["lesson.explorer.next"].firstMatch
         let window = app.windows.firstMatch.frame
         func visible() -> (Bool, String) {
             let frame = explanation.frame
-            let shown = window.intersection(page.frame)
-            let ok = shown.insetBy(dx: -0.5, dy: -0.5).contains(frame) && frame.maxY <= arrow.frame.minY + 0.5
-            return (ok, "explanation \(frame), page \(page.frame), arrow top \(arrow.frame.minY)")
+            let scene = canvas.frame
+            let shown = window.intersection(page.frame).insetBy(dx: -0.5, dy: -0.5)
+            let ok = shown.contains(frame) && frame.maxY <= arrow.frame.minY + 0.5
+                && shown.contains(scene) && scene.maxY <= frame.minY + 0.5
+            return (ok, "explanation \(frame), scene \(scene), page \(page.frame), arrow top \(arrow.frame.minY)")
         }
         var (ok, detail) = visible()
         var drags = 0
@@ -272,7 +352,7 @@ final class SK188MotionSceneUITests: XCTestCase {
             drags += 1
             (ok, detail) = visible()
         }
-        return (ok, detail + " after \(drags) scroll(s)")
+        return (ok, detail + " after \(drags) scroll(s)", drags)
     }
 
     // MARK: Helpers
