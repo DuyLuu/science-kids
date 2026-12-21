@@ -107,8 +107,8 @@ complete_when: all_seen
 label.en: Full Moon
 label.vi: Trăng tròn
 color: vang_hoe
-sentence.en: A full Moon is big and round.
-sentence.vi: Trăng tròn to và tròn vành vạnh.
+sentence.en: A full Moon is round and bright.
+sentence.vi: Trăng tròn thì tròn vành vạnh và sáng.
 fact.en: We can see dark patches on it.
 fact.vi: Trên trăng, mình thấy những vệt sẫm.
 > SK-163 vòng 2 (Z2, 11/12): `fact` cũ "The Moon always shows us the same face." bỏ (bé không thấy được điều đó trong một hình; ý chưa dạy ở bài). Thay bằng điều thấy trong ảnh trăng tròn (vệt sẫm); không nói vệt sẫm là gì. Câu rất quen (người ta nhìn trăng thấy vệt sẫm), không cần nguồn riêng. Dòng nguồn tidal locking bên dưới là của câu cũ, giữ làm lịch sử. Chỉ đổi `fact` ô Học (không có `version`); không câu Quiz nào dựa trên câu cũ.
@@ -384,8 +384,8 @@ explanation_correct.en: Yes! Families watch the bright Moon together.
 explanation_correct.vi: Đúng rồi! Cả nhà cùng ngắm trăng sáng.
 explanation_wrong.en: This is true. The Mid-Autumn Moon is round.
 explanation_wrong.vi: Câu này đúng. Trăng Trung thu tròn.
-feedback_false.en: This Moon is big and round.
-feedback_false.vi: Vầng trăng này to và tròn.
+feedback_false.en: This Moon is round and bright.
+feedback_false.vi: Vầng trăng này tròn và sáng.
 > DOK 1: nhớ lại ô Mid-Autumn. Hình là đúng cảnh được nói tới.
 
 ### q4
@@ -498,19 +498,19 @@ misconception: moon_only_at_night
 > K13 miễn (SK-163): `explanation_correct` đúng câu `correction` ở `_topic.md` để thẻ Tổng kết dùng (pm chốt 11/12).
 prompt.en: We can only see the Moon at night.
 prompt.vi: Chỉ ban đêm mới thấy được trăng.
-image.brief: Dùng lại hình `explore_day_moon`. Từ khoá tìm ảnh (EN): moon in daytime blue sky
-image.alt.en: A pale white shape in a blue sky
-image.alt.vi: Vầng trắng mờ trên trời xanh
+image.brief: Dùng lại hình `explore_light` ở bài `bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am` (cảnh ban ngày, không có trăng; SK-190: ảnh cũ là trăng trên trời xanh, tự nó đã trả lời câu hỏi).
+image.alt.en: Bright rays through green leaves
+image.alt.vi: Tia sáng xuyên qua tán lá xanh
 answer: false
-hint.en: Look at the colour of this sky.
-hint.vi: Em nhìn màu của bầu trời này nhé.
+hint.en: Look up on a sunny morning.
+hint.vi: Em nhìn lên trời vào một buổi sáng nắng nhé.
 explanation_correct.en: Sometimes we see the Moon by day, too.
 explanation_correct.vi: Có hôm, ban ngày mình cũng thấy trăng.
-explanation_wrong.en: This is false. See this daytime Moon.
-explanation_wrong.vi: Câu này sai. Em nhìn trăng ban ngày này nhé.
-feedback_true.en: The Moon is in this blue sky.
-feedback_true.vi: Trăng đang ở trên bầu trời xanh này.
-> Câu misconception (`moon_only_at_night`), bằng hình, DOK 2: bé chỉ quen thấy trăng ban đêm sẽ chạm ngón cái lên. Câu chỉ kiểm một việc. Hình trăng trên trời xanh là đúng vật được nói tới. "only" là câu khẳng định (không chữ phủ định). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
+explanation_wrong.en: This is false. The Moon can show in the day sky.
+explanation_wrong.vi: Câu này sai. Trăng có thể hiện ra trên trời ban ngày.
+feedback_true.en: The Moon can be in the day sky.
+feedback_true.vi: Trăng cũng có thể ở trên trời ban ngày.
+> Câu misconception (`moon_only_at_night`), bằng hình, DOK 2: bé chỉ quen thấy trăng ban đêm sẽ chạm ngón cái lên. Câu chỉ kiểm một việc. SK-190: hình là cảnh nắng ban ngày, không có trăng, để hình không tự trả lời; tạm trùng hình w2, chờ ảnh trời xanh (ticket SK-190, Thảo luận → designer). "only" là câu khẳng định (không chữ phủ định). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > [CẦN KIỂM] Quan niệm `moon_only_at_night` (mục Misconceptions ở `_topic.md`).
 
 ## Từ vựng

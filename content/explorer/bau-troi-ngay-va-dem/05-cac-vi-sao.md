@@ -62,8 +62,8 @@ explanation_wrong.vi: Đáp án là vầng trăng cong và mảnh.
 
 #### option w1_full
 correct: false
-feedback.en: This Moon is big and round.
-feedback.vi: Vầng trăng này to và tròn.
+feedback.en: This Moon is round and bright.
+feedback.vi: Vầng trăng này tròn và sáng.
 label.en: full Moon
 label.vi: trăng tròn
 image.brief: Dùng lại hình `explore_full` ở bài `bau-troi-ngay-va-dem/mat-trang-doi-hinh`. Từ khoá tìm ảnh (EN): full moon over trees

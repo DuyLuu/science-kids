@@ -528,46 +528,46 @@ image.alt.vi: Tảng băng nằm trên bãi cát đen
 ### q4
 id: 7077bf0d-a652-4df6-a6f9-ebff488c5037
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Rain fills a hole in a rock. The water takes the hole's shape.
-prompt.vi: Mưa đổ đầy một hốc đá. Nước có hình dạng của cái hốc.
-image.brief: [ảnh] Một hốc tròn trên mặt tảng đá lớn ngoài trời (hốc do nước bào mòn), lúc trời khô, trong hốc chưa có nước, chụp chéo từ trên xuống; không người, chữ, rác. Từ `shape` dùng lại. Từ khoá tìm ảnh (EN): pothole hollow in rock dry
-image.alt.en: An empty, round hollow in a rock
-image.alt.vi: Một hốc tròn, chưa có nước, trên mặt đá
+prompt.en: Air spreads out to fill a whole bubble. So the air inside is a gas.
+prompt.vi: Không khí lan ra đầy cả cái bọt. Vậy không khí bên trong là chất khí.
+image.brief: Dùng lại hình `explore_gas` (bọt khí nổi trong nước trong; hình câu q2 cũng là hình này nhưng app ẩn hình câu q2, nên chỉ hiện một lần). SK-190: thay hình hốc đá khô. Từ khoá tìm ảnh (EN): air bubbles underwater rising clear water
+image.alt.en: Bubbles rising through clear water
+image.alt.vi: Bọt khí nổi lên trong làn nước trong
 answer: true
-hint.en: Think of water in a pond, then in a puddle.
-hint.vi: Em nghĩ tới nước trong ao, rồi nước trong vũng nhé.
-explanation_correct.en: The water fills the hole, so it is round too.
-explanation_correct.vi: Nước lấp đầy cái hốc, nên nước cũng có hình tròn.
-explanation_wrong.en: Water flows into every corner, so it fits the hole.
-explanation_wrong.vi: Nước chảy vào mọi góc, nên vừa khít cái hốc.
-feedback_false.en: Water flows to fill every part of the hole.
-feedback_false.vi: Nước chảy lấp đầy mọi chỗ trong hốc.
-> dựa trên ô Liquids (ví dụ một "in a pond, water takes the pond's shape").
-> SK-152: `explanation_*` có lý do, không chép câu chính (K13). DOK 2: áp ý chính hai vào một tình huống tự nhiên mới (hốc đá đọng nước mưa). Hình là hốc đá **khô** (tình huống trước khi mưa), không phải bằng chứng.
+hint.en: Think about how air fills the inside of a bubble.
+hint.vi: Em nghĩ xem không khí lấp đầy bên trong cái bọt thế nào.
+explanation_correct.en: Air fills the whole bubble, so it is a gas.
+explanation_correct.vi: Không khí lấp đầy cả bọt, nên nó là chất khí.
+explanation_wrong.en: Air spreads out to fill the whole bubble. That is how a gas acts.
+explanation_wrong.vi: Không khí lan ra đầy cả bọt. Chất khí là như vậy.
+feedback_false.en: Look at the bubble. The air fills all of it.
+feedback_false.vi: Em nhìn cái bọt. Không khí lấp đầy cả bên trong.
+> dựa trên ô Gases (câu chính "A gas spreads out to fill any space."; ví dụ hai "a bubble holds air, and air is a gas"). SK-190 mục 8: mục tiêu "sort into solids, liquids and gases" nhưng quiz chưa câu nào hỏi thể khí; thay câu hốc đá (nước theo hình hốc, ý chất lỏng đã được q1, q5 hỏi). "Only a gas" ở `explanation_wrong` chỉ hơn "liquid" ở bài này (chất lỏng cũng lấp đầy hốc nhưng có mặt thoáng); [CẦN KIỂM] nếu thấy tuyệt đối thì đổi "That is how a gas acts."
+> SK-190 (tester T3): câu gần với ví dụ bọt khí của ô Gases nên thực chất gần DOK 1; giữ nhãn DOK 2 vì luật phân bổ 2·3·1 của Discoverer, đổi sang tình huống mới ở lượt sửa quiz theo lô. `explanation_*` có lý do, không chép câu chính (K13).
 
 ### q5
 id: 49fd9cdc-b05c-4775-bfe8-7994a12fd399
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Red-hot lava flows down a volcano. Lava is a liquid.
-prompt.vi: Dung nham đỏ rực chảy xuống sườn núi lửa. Dung nham là chất lỏng.
+prompt.en: Red-hot lava moves down a volcano. It keeps its own shape.
+prompt.vi: Dung nham đỏ rực đi xuống sườn núi lửa. Nó giữ nguyên hình dạng của mình.
 image.brief: Dùng lại hình `q4_slope` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava flow volcano slope
 image.alt.en: Red-hot lava on a volcano
 image.alt.vi: Dung nham đỏ rực trên sườn núi lửa
-answer: true
-hint.en: Think how lava moves down the slope.
-hint.vi: Em nghĩ xem dung nham di chuyển thế nào xuống sườn núi nhé.
-explanation_correct.en: Lava flows like a stream, so it is a liquid.
-explanation_correct.vi: Dung nham chảy như dòng suối, nên là chất lỏng.
-explanation_wrong.en: It runs downhill like water, so it is a liquid.
-explanation_wrong.vi: Nó chảy xuống dốc như nước, nên là chất lỏng.
-feedback_false.en: Lava flows downhill, just like water does.
-feedback_false.vi: Dung nham chảy xuống dốc, giống hệt nước.
+answer: false
+hint.en: Does the lava keep one shape?
+hint.vi: Dung nham có giữ một hình dạng không?
+explanation_correct.en: Lava runs downhill, so it is a liquid.
+explanation_correct.vi: Dung nham chảy xuống dốc, nên nó là chất lỏng.
+explanation_wrong.en: This is false. Lava runs downhill like water, so its shape keeps changing.
+explanation_wrong.vi: Câu này sai. Dung nham chảy xuống dốc như nước, nên hình dạng của nó cứ đổi.
+feedback_true.en: A solid stays put. Lava runs downhill and spreads out.
+feedback_true.vi: Vật rắn đứng yên một chỗ. Dung nham chảy xuống dốc và loang ra.
 > dựa trên ô Liquids (ví dụ ba "lava is melted rock that flows").
-> SK-152: hint không còn "compare with a stream" (lộ đáp án, K4); `explanation_correct` bỏ "cools into a solid" (kiến thức bài 3, K10). DOK 2: xếp một thứ bé biết từ *Núi lửa* vào nhóm mới (chất lỏng) bằng tính chất "chảy được". Giải thích khi đúng báo trước bài 3 (dung nham nguội thành vật rắn).
+> SK-152: hint không còn "compare with a stream" (lộ đáp án, K4); `explanation_correct` bỏ "cools into a solid" (kiến thức bài 3, K10). DOK 2: xếp một thứ bé biết từ *Núi lửa* vào nhóm mới (chất lỏng) bằng tính chất "chảy được". SK-190: câu đổi thành "giữ nguyên hình dạng" (đáp án Sai) để không còn lộ đáp án.
 > [CẦN KIỂM] Dung nham là đá nóng chảy ở thể lỏng (xem ô Chất lỏng).
 
 ### q6

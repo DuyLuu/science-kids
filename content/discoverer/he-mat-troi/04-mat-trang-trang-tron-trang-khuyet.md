@@ -209,8 +209,9 @@ image.alt.en: The Moon at eight places around Earth
 image.alt.vi: Mặt Trăng ở tám chỗ quanh Trái Đất
 examples.1.en: like a runner going round a field
 examples.1.vi: như người chạy vòng quanh một sân
-examples.2.en: the same trip, again and again
-examples.2.vi: cứ đi mãi một vòng như vậy
+examples.2.en: at full Moon, Earth is between Sun and Moon
+examples.2.vi: lúc trăng tròn, Trái Đất ở giữa Mặt Trời và Mặt Trăng
+> SK-190 mục 15: ví dụ hai cũ "the same trip, again and again" thay bằng vị trí trăng lúc trăng tròn. Câu q5 hỏi "Where is the Moon when we see a full Moon?" mà không ô Học nào nói điều đó bằng chữ (chỉ có trên hình sơ đồ). Ô này không có `fact` nên app đọc `examples`. Khớp `explanation_correct` q5 ("Earth is between the Sun and the Moon") và bài 08 (ý chính hai: bóng Trái Đất có thể phủ trăng vì cùng ba vật thẳng hàng, nhưng đường đi hơi lệch).
 examples.3.en: the real Moon is much farther away
 examples.3.vi: Mặt Trăng thật ở xa hơn hình vẽ rất nhiều
 > SK-144 (bản mẫu 2.2): ví dụ một là so sánh người chạy quanh sân (K4); bỏ "from one full Moon to the next: about a month", "the half facing the Sun is always lit" (đã chuyển sang ô Nhờ ánh Mặt Trời) và "it travels around the Sun with Earth" (K2, mở ý thứ hai; chỗ nối bài hai nay ở câu w2). Ví dụ ba: hình không đúng tỉ lệ (sơ đồ đặt trăng rất gần Trái Đất). Nửa quay về Mặt Trời luôn sáng vẫn đọc được trên sơ đồ.

@@ -195,8 +195,8 @@ image.alt.vi: Mưa lớn và mây thấp phủ những ngọn đồi xanh
 > [CẦN KIỂM] Mùa mưa gió mùa ở Ấn Độ khoảng tháng Sáu tới tháng Chín; Tây Phi khoảng tháng Sáu tới tháng Chín; nhiều nơi ở Việt Nam (Bắc Bộ, Tây Nguyên, Nam Bộ) mưa nhiều vào mùa hè do gió mùa tây nam. Duyên hải miền Trung mưa nhiều vào thu đông, khác kiểu này: chữ cho trẻ nói "much of Vietnam" để không sai với miền Trung. Nguồn (chưa mở): India Meteorological Department, "Southwest monsoon"; Trung tâm Dự báo khí tượng thuỷ văn quốc gia, đặc điểm khí hậu Việt Nam. Việt Nam chỉ nhắc một lần trong bài (pm 03/12).
 
 #### paragraph read_p5
-text.en: In winter, the land cools faster, so the dry wind turns around. We say the monsoon **reverses**. Now it blows out to sea. Dry air brings little rain: the dry season. That is why a monsoon brings rain in summer, not winter.
-text.vi: Mùa đông, đất liền nguội nhanh hơn, nên gió khô quay ngược lại. Ta nói gió mùa đổi chiều. Giờ gió thổi ra biển. Không khí khô mang rất ít mưa: đó là mùa khô. Vì vậy gió mùa mang mưa vào mùa hè, không phải mùa đông.
+text.en: In winter, the land cools faster, so the dry wind turns around. We say the monsoon **reverses**. Now it blows out to sea. Dry air brings little rain: the dry season. That is why many monsoon places have wet summers and dry winters.
+text.vi: Mùa đông, đất liền nguội nhanh hơn, nên gió khô quay ngược lại. Ta nói gió mùa đổi chiều. Giờ gió thổi ra biển. Không khí khô mang rất ít mưa: đó là mùa khô. Vì vậy nhiều nơi có gió mùa mưa nhiều vào mùa hè và khô vào mùa đông.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2, cùng sơ đồ đất–biển với đoạn ba: Mặt Trời nhỏ ở thấp, đất liền bên trái ngả màu xanh lơ nhạt, đồng cỏ vàng khô; hai dải gió kem khô (không giọt nước) đi từ đất liền ra biển, bản mờ phía sau chỉ chiều; trời trong không mây. Không mũi tên, không chữ, không số, không bản đồ. Từ khoá tìm ảnh (EN): winter monsoon land sea diagram dry wind illustration
 image.alt.en: Dry wind blowing from cool land out to sea
 image.alt.vi: Gió khô thổi từ đất liền mát ra biển
@@ -580,8 +580,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: Dry wind blowing from cool land out to sea
 image.alt.vi: Gió khô thổi từ đất liền mát ra biển
-sentence.en: In winter, the monsoon {1} and blows the other way.
-sentence.vi: Mùa đông, gió mùa {1} và thổi theo chiều ngược lại.
+sentence.en: In winter, the land cools faster, so the monsoon {1}.
+sentence.vi: Mùa đông, đất liền nguội nhanh hơn, nên gió mùa {1}.
 answers: q4_reverses
 hint.en: Think about what the wind does when winter comes.
 hint.vi: Em nghĩ xem gió làm gì khi mùa đông tới.
@@ -725,8 +725,8 @@ id: 877e7cdd-d0b0-481b-b0a7-ec71202a905b
 type: open_response
 version: 1
 dok: 3
-prompt.en: Why does the monsoon bring rain in summer but not in winter?
-prompt.vi: Vì sao gió mùa mang mưa tới vào mùa hè mà không mang mưa vào mùa đông?
+prompt.en: Why do many monsoon places get rain in summer but not in winter?
+prompt.vi: Vì sao nhiều nơi có gió mùa nhận mưa vào mùa hè mà không nhận mưa vào mùa đông?
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 5:2, hai nửa cạnh nhau cùng sơ đồ đất–biển: nửa trái mùa hè (đất cam, gió ẩm từ biển vào, mây mưa), nửa phải mùa đông (đất xanh lơ nhạt, gió khô ra biển, trời trong). Không mũi tên, không chữ, không dấu hỏi. Từ khoá tìm ảnh (EN): summer and winter monsoon side by side illustration
 image.alt.en: Summer sea wind and winter land wind, side by side
 image.alt.vi: Gió biển mùa hè và gió đất mùa đông, cạnh nhau

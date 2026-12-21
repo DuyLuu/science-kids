@@ -366,15 +366,15 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `tray_sunflower` ở bài `cay-song-the-nao/re-hut-nuoc` (thẻ Chơi `arrange_sunflower`). Từ khoá tìm ảnh (EN): tall sunflower growing field
 image.alt.en: A tall sunflower growing in a field
 image.alt.vi: Cây hướng dương cao mọc trên ruộng
-sentence.en: A cactus has sharp {1}, not wide, flat leaves.
-sentence.vi: Cây xương rồng có những {1} nhọn, không có lá to bản.
+sentence.en: A cactus's leaves are thin, sharp {1}.
+sentence.vi: Lá của cây xương rồng là những {1} mảnh và nhọn.
 answers: q2_spines
 hint.en: Look closely at a cactus. Do not touch!
 hint.vi: Em nhìn kỹ cây xương rồng. Đừng chạm vào nhé!
 explanation_correct.en: Yes! Its leaves are thin spines. They lose little water.
 explanation_correct.vi: Đúng rồi! Lá của nó là gai mảnh. Gai làm mất ít nước.
-explanation_wrong.en: The answer is spines. A cactus's leaves are spines.
-explanation_wrong.vi: Đáp án là gai. Lá của cây xương rồng là gai.
+explanation_wrong.en: Look at the sharp points on a cactus. Those spines are its leaves.
+explanation_wrong.vi: Em nhìn những mũi nhọn trên xương rồng. Những chiếc gai đó chính là lá của nó.
 > Câu Từ mới (SK-047): ô trống là từ core `spine` (số nhiều). Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ số nhiều, cùng ảnh chụp cận. Gợi ý nhắc không chạm (mục An toàn). Hình câu hỏi app ẩn.
 
 #### bank q2_petals

@@ -337,23 +337,23 @@ feedback.vi: Những thứ này có thể mọc thành gì?
 ### q1
 id: 6754fe1b-9702-4956-92a6-e286243109b2
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Roots (câu chính "A carrot is the root of a plant.": rau củ từ cây) và bài goi-ten-va-nhom-dong-vat/chim-va-bo-sat, ô Birds (chim đẻ trứng; hình ổ trứng trong rơm)
-prompt.en: Eggs come from plants.
-prompt.vi: Trứng lấy từ cây.
-image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest
-image.alt.en: Eggs in a nest of straw
-image.alt.vi: Trứng trong ổ rơm
+> dựa trên ô Fruits and seeds ("A tomato is a fruit with seeds inside.") và ô Roots ("A carrot is the root of a plant."). SK-190: thay câu "Eggs come from plants." (bài không dạy) bằng câu cùng ranh giới (phần nào của cây ta ăn: quả hay rễ); giữ `id`, `version` 2.
+prompt.en: A tomato is a root.
+prompt.vi: Quả cà chua là rễ của cây.
+image.brief: Dùng lại hình `explore_eat_fruits` (cà chua trên cây; SK-190: câu cũ hỏi trứng, bài không dạy). Từ khoá tìm ảnh (EN): tomatoes on the plant
+image.alt.en: Tomatoes on the plant
+image.alt.vi: Cà chua trên cây
 answer: false
-hint.en: Look at where the eggs are.
-hint.vi: Em nhìn xem trứng nằm ở đâu nhé.
-explanation_correct.en: A hen lays eggs. Eggs come from animals.
-explanation_correct.vi: Gà mái đẻ trứng. Trứng có từ con vật.
-explanation_wrong.en: This is false. Hens lay eggs.
-explanation_wrong.vi: Câu này sai. Gà mái đẻ ra trứng.
-feedback_true.en: Look! These eggs sit in a straw nest.
-feedback_true.vi: Em nhìn xem, trứng nằm trong ổ rơm đấy.
+hint.en: Look at where the tomatoes hang.
+hint.vi: Em nhìn xem cà chua treo ở đâu nhé.
+explanation_correct.en: A tomato is a fruit, not a root.
+explanation_correct.vi: Cà chua là quả, không phải rễ.
+explanation_wrong.en: This is false. A tomato is a fruit with seeds inside.
+explanation_wrong.vi: Câu này sai. Cà chua là quả có hạt bên trong.
+feedback_true.en: Roots grow under the soil. These tomatoes hang above it.
+feedback_true.vi: Rễ mọc dưới đất. Những quả cà chua này treo ở trên.
 > **Câu mới 29/11 chiều** (Duy 29/11 sáng: theo đề xuất PM; SK-071 Quyết định 37). Ý chính một "Vegetables and fruit come from plants." có ranh giới ở nhóm bẫy "From animals" (trứng, cá) của khay cũ, mất khi đổi sang giỏ; bảng audit `docs/audit/quiz-cay-quanh-em.md` ghi ý 5.1 được hỏi **0** lần chắc. Câu này hỏi đúng ranh giới đó, đúng chữ Duy duyệt.
 > **Câu bị thay:** q1 cũ "Which one is a root we eat?" (`single_choice`, DOK 1, đáp án cà rốt; id `7a153058-b6cb-493b-9d17-f330c470d37e`). Lý do chọn: cùng vai (câu đầu, DOK 1, nhớ lại), và ý "ta ăn rễ" đang được hỏi nhiều nhất bài: q1 (cà rốt), q4 (củ cải trắng, DOK 2), q6 (cà rốt, `food_not_from_plants`); ảnh cà rốt đang ở bốn câu (q1, q3, q5, q6). Không thay q2 (câu duy nhất hỏi thân cây, ý chính hai) hay q6 (câu misconception). **Lệch nhỏ (PM xem):** vị trí một đổi format từ `single_choice` sang `true_false` (Explorer cho phép cả hai; `dok_mix` 3·3·0, `first_item_dok` 1 giữ). Nay hai format: `single_choice` (q3, q4, q5), `true_false` (q1, q2, q6). Câu mới cần `id` mới (chạy `ids`).
 > DOK 1: nhớ lại *Gọi tên và nhóm động vật* bài 3 (chim đẻ trứng; ô "Birds", ảnh ổ trứng gà này) và ý chính một hôm nay (rau, quả có từ cây). Câu khẳng định, không chữ phủ định; đáp án Sai. Hình là ổ trứng trong rơm (vật được nói tới), không thấy gà, không làm bằng chứng mạnh; `feedback_true` trỏ vào ổ rơm (ổ của gà), không nói thẳng đáp án. Ảnh không có chỗ nào khác trong bài.
@@ -628,7 +628,7 @@ image.alt.vi: Những cây mía tím
   | --- | --- | --- |
   | `explore_eat_roots` cà rốt | ô Học, thẻ, q3, q5, từ `carrot` | 5 (29/11 chiều: q1 bị thay, trước là 6; SK-077) |
   | `explore_eat_flowers` súp lơ | ô Học, thẻ, q4, từ `plant_part` | 4 (29/11 chiều: q1 bị thay, trước là 5; SK-077) |
-  | `chim-va-bo-sat/explore_eggs` ổ trứng | hình câu q1 (mới 29/11 chiều) | 1 |
+  | `explore_eat_fruits` cà chua | ô Học, hình câu q1 (SK-190, thay ảnh ổ trứng `chim-va-bo-sat/explore_eggs`; câu q1 không còn dùng ảnh bài khác) | cộng 1 so với trước |
   | `tray_radish` củ cải trắng | thẻ, q4 | 2 |
   | `tray_peanuts` hạt lạc | thẻ, q3 | 2 |
   | `tray_lotus_seeds` hạt sen | thẻ | 1 |

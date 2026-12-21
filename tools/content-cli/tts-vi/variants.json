@@ -18325,6 +18325,27 @@
           ],
           "chosen_at": "2026-12-05T23:52:48.943Z"
         },
+        "Câu này sai. Dung nham chảy xuống dốc như nước, nên hình dạng của nó cứ đổi.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "câu này sai dung nham chảy xuống dốc như nước nên hình dạng của nó cứ đổi",
+            "câu này sai dùng nham chảy xuống dốc như nước nên hình dạng của nó cứ đổi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:35:07.405Z"
+        },
         "Câu này sai. Dơi có lông mao, chim có lông vũ, còn ong có sáu chân.": {
           "variant": 1,
           "flags_before": [
@@ -21045,6 +21066,27 @@
             4
           ],
           "chosen_at": "2026-12-10T01:13:02.934Z"
+        },
+        "Cây giữ các-bon trong gỗ, lá và rễ. Lá hút khí các-bô-níc, một loại khí có chứa các-bon. Nhờ ánh nắng, cây biến các-bon ấy thành đường, rồi thành gỗ. Nơi giữ lại nhiều các-bon hơn lượng thải ra gọi là bể chứa các-bon. Còn nơi nào giữ các-bon nữa?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cây giữ carbon trong gỗ lá và rễ lá hút khí carbonic một loại khí có chứa carbon nhờ ánh nắng cây biến carbon ấy thành đường rồi thành gỗ nơi giữ lại nhiều carbon hơn lượng thải ra gọi là bể chứa carbon còn nơi nào giữ carbon nữa",
+            "cây giữ carbon trong gỗ lá và rễ lá hút khí carbonic một loại khí có chứa carbon nhờ ánh nắng cây biến carbon ấy thành đường rồi thành gỗ nơi giữ lại nhiều carbon hơn lượng thải ra gọi là bể chứa carbon còn nơi nào giữ carbon nữa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:28:44.755Z"
         },
         "Cây giữ các-bon trong gỗ, lá và rễ. Lá hút khí các-bô-níc. Nhờ ánh nắng, cây biến các-bon ấy thành đường, rồi thành gỗ. Nơi giữ lại nhiều các-bon hơn lượng thải ra gọi là bể chứa các-bon. Còn nơi nào giữ các-bon nữa?": {
           "variant": 2,
@@ -26097,6 +26139,27 @@
           ],
           "chosen_at": "2026-11-24T09:21:38.593Z"
         },
+        "Dung nham chảy xuống dốc, nên nó là chất lỏng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dung nham chảy xuống dốc nên nó là chất lỏng",
+            "dùng nham chảy xuống dốc nên nó là chất lỏng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:35:07.402Z"
+        },
         "Dung nham chảy xuống sườn núi hoặc xuống biển.": {
           "variant": 3,
           "flags_before": [
@@ -26115,6 +26178,27 @@
             4
           ],
           "chosen_at": "2026-11-14T12:05:54.018Z"
+        },
+        "Dung nham có giữ một hình dạng không?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dùng nham có giữ một hình dạng không",
+            "dung nham có giữ một hình dạng không"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:35:07.398Z"
         },
         "Dung nham không phải phù sa của sông, nên không bồi nên châu thổ.": {
           "variant": 1,
@@ -45791,6 +45875,27 @@
           ],
           "chosen_at": "2026-12-10T01:13:02.917Z"
         },
+        "Hạt chứa một cây con. Lông hút nhỏ li ti mới hút nước từ đất.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "hạt chứa một cây con lông hút nhỏ ly ti mới hút nước từ đất",
+            "hạt chứa một cây con lông hút nhỏ ly ti mới hút nước từ đất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:23:51.028Z"
+        },
         "Hạt cát to hơn, nên sờ thấy ráp.": {
           "variant": 0,
           "flags_before": [
@@ -58169,6 +58274,48 @@
             4
           ],
           "chosen_at": "2026-12-08T11:00:27.886Z"
+        },
+        "Mùa đông, đất liền nguội nhanh hơn, nên gió khô quay ngược lại. Ta nói gió mùa đổi chiều. Giờ gió thổi ra biển. Không khí khô mang rất ít mưa: đó là mùa khô. Vì vậy nhiều nơi có gió mùa mưa nhiều vào mùa hè và khô vào mùa đông.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mùa đông đất liền ngủi nhanh hơn nên gió khô quay ngược lại ta nói gió mùa đổi chiều giờ gió thổi ra biển không khí khô mang rất ít mưa đó là mùa khô vì vậy nhiều nơi có gió mùa mưa nhiều vào mùa hè và khô vào mùa đông",
+            "mùa đông đất liền ngủi nhanh hơn nên gió khô quay ngược lại ta nói gió mùa đổi chiều giờ gió thổi ra biển không khí khô mang rất ít mưa đó là mùa khô vì vậy nhiều nơi có gió mùa mưa nhiều vào mùa hè và khô vào mùa đông"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:21:40.868Z"
+        },
+        "Mùa đông, đất liền nguội nhanh hơn, nên gió mùa …": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mùa đông đất liền nguội nhanh hơn nên gió mùa",
+            "mùa đông đất liền ngủi nhanh hơn nên gió mùa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:21:40.874Z"
         },
         "Mùi hôi của nó gọi ruồi tới, ruồi mang phấn đi.": {
           "variant": 1,
@@ -90918,6 +91065,25 @@
           ],
           "chosen_at": "2026-11-19T23:59:10.956Z"
         },
+        "Trăng tròn thì tròn vành vạnh và sáng.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trăng tròn thì tròn vành vạnh và sáng",
+            "trăng tròn thì tròn vành vạnh và sáng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:30:15.022Z"
+        },
         "Trăng tròn to và tròn vành vạnh.": {
           "variant": 3,
           "flags_before": [
@@ -91913,6 +92079,27 @@
             4
           ],
           "chosen_at": "2026-12-02T22:10:02.086Z"
+        },
+        "Tuyết rơi khi không khí lạnh buốt. Giông hình thành trong không khí ấm và ẩm. Giông rơi mưa hoặc mưa đá.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "tuyết rơi khi không khí lạnh bút dông hình thành trong không khí ấm và ẩm dông rơi mưa hoặc mưa đá",
+            "tuyết rơi khi không khí lạnh buốt dông hình thành trong không khí ấm và ẩm dông rơi mưa hoặc mưa đá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:25:18.077Z"
         },
         "Tuyết rơi thì nhẹ và xốp. Băng nén chặt thì cứng và nặng.": {
           "variant": 0,
@@ -98471,6 +98658,25 @@
           ],
           "chosen_at": "2026-12-04T12:43:10.082Z"
         },
+        "Vì sao nhiều nơi có gió mùa nhận mưa vào mùa hè mà không nhận mưa vào mùa đông?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vì sao nhiều nơi có gió mùa nhận mưa vào mùa hè mà không nhận mưa vào mùa đông",
+            "vì sao nhiều nơi có gió mùa nhận mưa vào mùa hè mà không nhận mưa vào mùa đông"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:21:40.874Z"
+        },
         "Vì sao năm này qua năm khác, sông vẫn chảy và vẫn có năng lượng?": {
           "variant": 1,
           "flags_before": [
@@ -99333,6 +99539,27 @@
           ],
           "chosen_at": "2026-11-28T21:45:11.655Z"
         },
+        "Vầng trăng này tròn và sáng.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vận chăn này tròn và sáng",
+            "vần chăn này tròn và sáng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:30:15.024Z"
+        },
         "Vầng trăng này ở tít trên rặng cây.": {
           "variant": 2,
           "flags_before": [
@@ -99509,6 +99736,27 @@
             4
           ],
           "chosen_at": "2026-12-03T06:57:27.271Z"
+        },
+        "Vật rắn đứng yên một chỗ. Dung nham chảy xuống dốc và loang ra.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vật rắn đứng yên một chỗ dùng nham chảy xuống dốc và loan ra",
+            "vật rắn đứng yên một chỗ dung nham chảy xuống dốc và loan ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-21T04:35:07.407Z"
         },
         "Vật sống lớn lên và thay đổi thế nào?": {
           "variant": 1,

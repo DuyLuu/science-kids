@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review cảnh động · Science Kids</title>
+<style>
+  :root { --diep:#F0E6CF; --giay:#FBF6EA; --lom:#E2D4B4; --than:#1E1B18; --phu:#4E4336; --son:#A93A27; --hoe:#E2A52A; --cham:#2E4A6E; --la:#3F7A33; }
+  * { box-sizing: border-box; } [hidden] { display:none !important; }
+  body { margin:0; background:var(--diep); color:var(--than); font-family:"Be Vietnam Pro", -apple-system, "Segoe UI", system-ui, sans-serif; }
+  header { padding:20px 28px 8px; display:flex; flex-wrap:wrap; gap:12px 24px; align-items:baseline; }
+  header h1 { margin:0; font-size:22px; }
+  header .meta { color:var(--phu); font-size:13px; }
+  .bar { display:flex; gap:8px; flex-wrap:wrap; align-items:center; padding:0 28px 12px; font-size:14px; }
+  .bar label { display:flex; gap:6px; align-items:center; background:var(--giay); padding:6px 10px; border-radius:8px; cursor:pointer; }
+  nav { display:flex; gap:8px; padding:0 28px 16px; flex-wrap:wrap; }
+  nav button { border:0; background:var(--giay); padding:8px 14px; border-radius:10px; font:inherit; font-size:14px; cursor:pointer; box-shadow:0 2px 0 var(--lom); }
+  nav button.on { background:var(--son); color:var(--giay); box-shadow:0 2px 0 #6E2216; }
+  main { padding:0 28px 40px; }
+  .scene { display:grid; grid-template-columns:minmax(320px, 560px) minmax(300px, 1fr); gap:24px; align-items:start; }
+  @media (max-width: 900px) { .scene { grid-template-columns:1fr; } }
+  .card { background:var(--giay); border-radius:12px; padding:16px; box-shadow:0 2px 0 var(--lom); }
+  .where { font-size:13px; color:var(--phu); margin-bottom:4px; }
+  h2 { margin:0 0 2px; font-size:20px; }
+  .vi { color:var(--phu); }
+  canvas { width:100%; height:auto; display:block; border-radius:8px; background:#16223A; touch-action:none; }
+  .axis { display:flex; justify-content:space-between; font-size:13px; color:var(--phu); margin:10px 0 4px; }
+  input[type=range] { width:100%; accent-color:var(--son); }
+  .controls { display:flex; gap:8px; margin-top:8px; align-items:center; }
+  .controls button { border:0; border-radius:10px; font:inherit; font-weight:700; padding:10px 14px; cursor:pointer; background:var(--diep); box-shadow:0 2px 0 var(--lom); }
+  .controls button.main { flex:1; background:var(--hoe); box-shadow:0 2px 0 #B97F16; }
+  .controls .count { font-variant-numeric:tabular-nums; color:var(--phu); min-width:48px; text-align:right; }
+  .sub { margin-top:12px; min-height:64px; }
+  .sub .en { font-weight:700; font-size:17px; }
+  .sub .alt { margin-top:6px; font-size:12px; color:var(--phu); }
+  .predict .q { font-weight:700; }
+  .opts { display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; margin:10px 0; }
+  .opt { border:3px solid transparent; background:var(--diep); border-radius:10px; padding:6px; cursor:pointer; text-align:center; font:inherit; font-size:13px; }
+  .opt img { width:100%; aspect-ratio:1; object-fit:contain; display:block; }
+  .opt.picked { border-color:var(--hoe); }
+  .opt .ok { color:var(--la); font-weight:700; font-size:12px; }
+  .expl { font-size:14px; margin-top:6px; padding:8px 10px; border-radius:8px; background:var(--diep); }
+  .expl.hit { outline:3px solid var(--hoe); }
+  .expl b { display:block; font-size:12px; color:var(--phu); }
+  table { width:100%; border-collapse:collapse; font-size:13px; margin-top:8px; }
+  td { padding:6px 4px; border-top:1px solid var(--lom); vertical-align:top; }
+  tr.cue { cursor:pointer; }
+  tr.cue.on { background:#F3DFA8; }
+  td.t { font-variant-numeric:tabular-nums; color:var(--phu); white-space:nowrap; }
+  .side > .card + .card { margin-top:16px; }
+  .note { font-size:12px; color:var(--phu); margin-top:10px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Review cảnh động</h1>
+  <span class="meta" id="meta"></span>
+</header>
+<div class="bar">
+  <label><input type="checkbox" id="optAudio" checked> Đọc lời mỗi mốc</label>
+  <label>Giọng <select id="optVoice"><option value="en">EN</option><option value="vi">VI</option></select></label>
+  <label>Nhãn trên cảnh <select id="optLang"><option value="both">Song ngữ</option><option value="en">EN</option><option value="vi">VI</option></select></label>
+  <label><input type="checkbox" id="optChain" checked> Chạy liền các mốc</label>
+  <label>Tốc độ <select id="optSpeed"><option value="1">1×</option><option value="0.5">0,5×</option><option value="2">2×</option></select></label>
+</div>
+<nav id="nav"></nav>
+<main id="main"></main>
+<script>
+/*DATA*/
+
+// ---------- engine (port của SceneEngine.swift / MotionSceneCanvas.swift, SK-188) ----------
+const EASE = { linear:u=>u, ease_in:u=>u*u, ease_out:u=>1-(1-u)*(1-u), ease_in_out:u=>3*u*u-2*u*u*u, hold:()=>0 };
+function tv(frames, t) {
+  if (!frames.length) return null;
+  const first = frames[0], last = frames[frames.length-1];
+  if (t <= first.t) return first.v;
+  if (t >= last.t) return last.v;
+  for (let i = 0; i < frames.length-1; i++) {
+    const a = frames[i], b = frames[i+1];
+    if (!(a.t <= t && t < b.t)) continue;
+    const span = b.t - a.t; if (span <= 0) return b.v;
+    return a.v + (b.v - a.v) * (EASE[a.ease] || EASE.linear)((t - a.t) / span);
+  }
+  return last.v;
+}
+const clamp = (v, lo, hi) => Math.min(Math.max(v, lo), hi);
+function stateOf(sc, l, t) {
+  const val = (prop, own, fb) => { const tr = sc.tracks.find(k => k.layer === l.key && k.prop === prop); if (tr) { const v = tv(tr.frames, t); if (v != null) return v; } return own ?? fb; };
+  let x = val("x", l.x, l.x), y = val("y", l.y, l.y);
+  if (l.orbit) { const a = val("orbit_angle", l.orbit_angle, 0) * Math.PI/180; x = l.orbit.cx + l.orbit.radius*Math.cos(a); y = l.orbit.cy - l.orbit.radius*Math.sin(a); }
+  return { x, y, w:l.w, h:l.h, rotation:val("rotation", l.rotation, 0), opacity:clamp(val("opacity", l.opacity, 1),0,1), scale:val("scale", l.scale, 1),
+           angle:val("angle", l.angle, 0), radius:val("radius", l.radius, 0), fill:clamp(val("fill", l.fill, 0),0,1) };
+}
+const TOL = 1e-6;
+const cueIndex = (sc, t) => { let i = 0; sc.cues.forEach((c, k) => { if (c.t <= t + TOL) i = k; }); return i; };
+const nextCue = (sc, t) => { const i = sc.cues.findIndex(c => c.t > t + TOL); return i < 0 ? null : i; };
+const prevCue = (sc, t) => { const s = cueIndex(sc, t); if (t > sc.cues[s].t + TOL) return s; return s > 0 ? s-1 : null; };
+const runSeconds = (sc, i) => clamp(sc.cues[i].run_seconds ?? 3, 1, 4);
+const stretchStart = (sc, i) => i > 0 ? sc.cues[i-1].t : sc.axis.min;
+const speedTo = (sc, i) => (sc.cues[i].t - stretchStart(sc, i)) / runSeconds(sc, i);
+
+function litOutline(angle, r, n = 48) {
+  let e = angle % 360; if (e < 0) e += 360;
+  const side = e <= 180 ? 1 : -1, c = Math.cos(e*Math.PI/180);
+  if ((1 - c)/2 < 1e-6 || r <= 0) return [];
+  const pts = [];
+  for (let i = 0; i <= n; i++) { const a = -Math.PI/2 + Math.PI*i/n; pts.push([side*r*Math.cos(a), r*Math.sin(a)]); }
+  for (let i = 1; i < n; i++) { const a = Math.PI/2 - Math.PI*i/n; pts.push([side*c*r*Math.cos(a), r*Math.sin(a)]); }
+  return pts;
+}
+function glowPoints(x, y, w, h, dots) {
+  let s = 77; const next = () => { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; };
+  const pts = []; let rej = 0;
+  while (pts.length < Math.max(dots, 0)) {
+    const px = x - w/2 + next()*w, py = y - h/2 + next()*h;
+    if (rej < 500 && pts.some(p => Math.hypot(p[0]-px, p[1]-py) < 11)) { rej++; continue; }
+    rej = 0; pts.push([px, py]);
+  }
+  return pts;
+}
+const color = k => PALETTE[k] || PALETTE.giay_lom;
+
+const IMG = {};
+function img(hash) { if (!hash) return null; if (!IMG[hash]) { const i = new Image(); i.src = MEDIA[hash] || ""; IMG[hash] = i; i.onload = () => redrawAll(); } return IMG[hash].complete && IMG[hash].naturalWidth ? IMG[hash] : null; }
+
+function sheetIndex(sc) {
+  const f = sc.layers[0]; if (!f || f.kind !== "image") return null;
+  const fr = sc.frame;
+  return Math.abs(f.x - fr.width/2) < .5 && Math.abs(f.y - fr.height/2) < .5 && f.w >= fr.width - .5 && f.h >= fr.height - .5 ? 0 : null;
+}
+const MASKS = {};
+function sheetMask(sc, layer, st, unit, W, H) {
+  const im = img(layer.image?.asset); if (!im) return null;
+  const key = layer.image.asset + "@" + W;
+  if (MASKS[key]) return MASKS[key];
+  const c = document.createElement("canvas"); c.width = W; c.height = H;
+  const g = c.getContext("2d");
+  g.drawImage(im, (st.x - st.w/2)*unit, (st.y - st.h/2)*unit, st.w*unit, st.h*unit);
+  const d = g.getImageData(0, 0, W, H);
+  for (let i = 3; i < d.data.length; i += 4) d.data[i] = d.data[i] >= 0.9*255 ? 255 : 0;
+  g.putImageData(d, 0, 0);
+  return MASKS[key] = c;
+}
+
+function drawScene(cv, sc, t, langs) {
+  const W = cv.width, H = cv.height, unit = W / sc.frame.width;
+  const g = cv.getContext("2d");
+  g.save(); g.clearRect(0, 0, W, H);
+  g.beginPath(); g.roundRect(0, 0, W, H, 6*unit); g.clip();
+  const sheet = sheetIndex(sc);
+  sc.layers.forEach((l, i) => {
+    const st = stateOf(sc, l, t);
+    if (st.opacity <= 0) return;
+    if (l.shape === "wave_ring" && sheet != null && sheet < i) {
+      const mask = sheetMask(sc, sc.layers[sheet], stateOf(sc, sc.layers[sheet], t), unit, W, H);
+      if (mask) {
+        const off = document.createElement("canvas"); off.width = W; off.height = H;
+        const og = off.getContext("2d");
+        drawLayer(og, l, st, unit, langs);
+        og.globalCompositeOperation = "destination-in"; og.drawImage(mask, 0, 0);
+        g.drawImage(off, 0, 0); return;
+      }
+    }
+    drawLayer(g, l, st, unit, langs);
+  });
+  g.restore();
+}
+function drawLayer(g, l, st, unit, langs) {
+  g.save();
+  g.globalAlpha = st.opacity;
+  g.translate(st.x*unit, st.y*unit);
+  g.rotate(st.rotation*Math.PI/180);
+  const w = st.w*st.scale*unit, h = st.h*st.scale*unit;
+  if (l.kind === "label") drawLabel(g, l, st.scale, unit, langs);
+  else if (l.kind === "image" || !l.shape) { const im = img(l.image?.asset); if (im) g.drawImage(im, -w/2, -h/2, w, h); }
+  else if (l.shape === "lit_disc") {
+    const r = Math.min(w, h)/2;
+    g.save(); g.shadowColor = "rgba(91,59,23,0.3)"; g.shadowBlur = 3*unit; g.shadowOffsetY = 1.5*unit;
+    g.fillStyle = color(l.dark_color || "cham_deep"); g.beginPath(); g.arc(0, 0, r, 0, Math.PI*2); g.fill(); g.restore();
+    const pts = litOutline(st.angle, r);
+    if (pts.length > 2) { g.fillStyle = color(l.color || "giay"); g.beginPath(); g.moveTo(...pts[0]); pts.slice(1).forEach(p => g.lineTo(...p)); g.closePath(); g.fill(); }
+  } else if (l.shape === "wave_ring") {
+    if (st.radius > 0) {
+      const depth = Math.max(l.thickness ?? 6, 0);
+      g.fillStyle = color(l.color || "giay");
+      for (const outer of [st.radius, st.radius - 9]) {
+        if (outer <= 0) continue;
+        const inner = Math.max(outer - depth, 0);
+        const P = (r, a) => [r*unit*Math.cos(a*Math.PI/180), -r*unit*Math.sin(a*Math.PI/180)];
+        g.beginPath();
+        for (let i = 0; i <= 12; i++) { const a = st.angle - 16 + 32*i/12; const p = P(outer, a); i ? g.lineTo(...p) : g.moveTo(...p); }
+        for (let i = 12; i >= 0; i--) { const a = st.angle - 16 + 32*i/12; g.lineTo(...P(inner, a)); }
+        g.closePath(); g.fill();
+      }
+    }
+  } else if (l.shape === "glow_dots") {
+    const dots = l.dots ?? 12, lit = clamp(Math.round(dots*st.fill), 0, dots);
+    const size = l.dot_size ?? 5;
+    glowPoints(0, 0, st.w, st.h, dots).slice(0, lit).forEach(([px, py]) => {
+      const cx = px*unit, cy = py*unit;
+      g.save(); g.globalAlpha *= 0.45; g.fillStyle = color(l.color || "vang_hoe"); g.beginPath(); g.arc(cx, cy, size*0.95*unit, 0, Math.PI*2); g.fill(); g.restore();
+      g.fillStyle = PALETTE.vang_hoe_light; g.beginPath(); g.arc(cx, cy, size/2*unit, 0, Math.PI*2); g.fill();
+    });
+  }
+  g.restore();
+}
+function drawLabel(g, l, scale, unit, langs) {
+  const size = 11*unit*scale, light = (l.tone || "light") === "light";
+  const cols = light ? [PALETTE.giay, PALETTE.giay_lom] : [PALETTE.than_tre, PALETTE.chu_phu];
+  g.textAlign = l.anchor === "center" ? "center" : "left"; g.textBaseline = "alphabetic";
+  const fam = '"Be Vietnam Pro", -apple-system, system-ui, sans-serif';
+  g.font = `700 ${size}px ${fam}`; g.fillStyle = cols[0]; g.fillText(l.label[langs[0]], 0, 0);
+  if (langs[1]) { g.font = `600 ${size}px ${fam}`; g.fillStyle = cols[1]; g.fillText(l.label[langs[1]], 0, 12*unit*scale); }
+}
+
+// ---------- UI ----------
+const $ = s => document.querySelector(s);
+const opt = { get audio(){return $("#optAudio").checked}, get voice(){return $("#optVoice").value}, get chain(){return $("#optChain").checked}, get speed(){return +$("#optSpeed").value},
+  get langs(){ const v = $("#optLang").value; return v === "both" ? ["en","vi"] : [v]; } };
+$("#meta").textContent = `${SCENES.length} cảnh · lấy từ content/.build/pack (gói build ${BUILT}) · vẽ theo đúng hợp đồng motion_scene như app`;
+let views = [];
+let audio = null;
+function say(textObj, after) {
+  if (audio) { audio.pause(); audio = null; }
+  const h = textObj?.audio?.[opt.voice];
+  if (!opt.audio || !h || !MEDIA[h]) { if (after) setTimeout(after, 500); return; }
+  audio = new Audio(MEDIA[h]); audio.onended = () => after && setTimeout(after, 350);
+  audio.play().catch(() => after && setTimeout(after, 500));
+}
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function fmt(v) { return (Math.round(v*100)/100).toString().replace(".", ","); }
+
+function build() {
+  const nav = $("#nav"), main = $("#main");
+  SCENES.forEach((S, i) => {
+    const b = document.createElement("button");
+    b.textContent = `${S.topic?.vi ?? ""} · ${S.scene.title.vi}`;
+    b.onclick = () => show(i); nav.appendChild(b);
+    const sc = S.scene;
+    const el = document.createElement("section"); el.className = "scene"; el.hidden = true;
+    el.innerHTML = `
+      <div>
+        <div class="card">
+          <div class="where">${esc(S.topic?.vi)} · bài ${esc(S.order)}: ${esc(S.lesson?.vi)} · sau ô <code>${esc(sc.after_group)}</code></div>
+          <h2>${esc(sc.title.en)}</h2><div class="vi">${esc(sc.title.vi)}</div>
+          <div style="margin-top:12px"><canvas width="1080" height="${Math.round(1080*sc.frame.height/sc.frame.width)}"></canvas></div>
+          <div class="axis"><span>${esc(sc.axis.label.en)} · <span class="vi">${esc(sc.axis.label.vi)}</span></span><span class="tval"></span></div>
+          <input type="range" min="${sc.axis.min}" max="${sc.axis.max}" step="0.01" value="${sc.axis.min}">
+          <div class="controls"><button class="prev" title="Mốc trước">◀</button><button class="main play">Chạy</button><button class="next" title="Mốc sau">▶</button><span class="count"></span></div>
+          <div class="sub"><div class="en"></div><div class="vi"></div><div class="alt"></div></div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="card predict">
+          <div class="where">Câu đoán trước (không tính sao)</div>
+          <div class="q">${esc(sc.predict?.question.en)}</div><div class="vi">${esc(sc.predict?.question.vi)}</div>
+          <div class="opts">${(sc.predict?.options||[]).map((o,k)=>`<button class="opt" data-k="${k}"><img src="${MEDIA[o.image?.asset]||""}" alt="${esc(o.image?.alt?.vi)}"><div>${esc(o.label.en)}</div><div class="vi">${esc(o.label.vi)}</div>${o.correct?'<div class="ok">✓ đáp án đúng</div>':''}</button>`).join("")}</div>
+          <div class="expl ec"><b>Khi đoán đúng</b>${esc(sc.predict?.explanation_correct.en)}<div class="vi">${esc(sc.predict?.explanation_correct.vi)}</div></div>
+          <div class="expl ew"><b>Khi đoán chưa đúng</b>${esc(sc.predict?.explanation_wrong.en)}<div class="vi">${esc(sc.predict?.explanation_wrong.vi)}</div></div>
+        </div>
+        <div class="card">
+          <div class="where">Các mốc (bấm để nhảy tới)</div>
+          <table>${sc.cues.map((c,k)=>`<tr class="cue" data-k="${k}"><td class="t">${fmt(c.t)}${c.run_seconds?`<br>${fmt(c.run_seconds)} s`:''}</td><td><b>${esc(c.say.en)}</b><div class="vi">${esc(c.say.vi)}</div><div class="note">${esc(c.alt?.vi)}</div></td></tr>`).join("")}</table>
+          <div class="note">${sc.layers.length} lớp · ${sc.tracks.length} track · ${sc.cues.length} mốc. Chạy theo run_seconds của từng mốc (mặc định 3 s). Lời đọc là bản TTS trong gói.</div>
+        </div>
+      </div>`;
+    main.appendChild(el);
+    const v = { S, sc, el, t: sc.axis.min, raf: null, target: null, canvas: el.querySelector("canvas"), slider: el.querySelector("input"), picked: null };
+    views.push(v);
+    v.slider.oninput = () => { stop(v); v.t = +v.slider.value; render(v); };
+    el.querySelector(".play").onclick = () => v.raf ? stop(v) : play(v);
+    el.querySelector(".next").onclick = () => { stop(v); const n = nextCue(sc, v.t); if (n != null) { v.t = sc.cues[n].t; render(v); say(sc.cues[n].say); } };
+    el.querySelector(".prev").onclick = () => { stop(v); const p = prevCue(sc, v.t); if (p != null) { v.t = sc.cues[p].t; render(v); say(sc.cues[p].say); } };
+    el.querySelectorAll("tr.cue").forEach(tr => tr.onclick = () => { stop(v); const k = +tr.dataset.k; v.t = sc.cues[k].t; render(v); say(sc.cues[k].say); });
+    el.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+      el.querySelectorAll(".opt").forEach(x => x.classList.remove("picked")); b.classList.add("picked");
+      const o = sc.predict.options[+b.dataset.k]; v.picked = o;
+      el.querySelector(".ec").classList.toggle("hit", !!o.correct); el.querySelector(".ew").classList.toggle("hit", !o.correct);
+      say(o.label);
+    });
+    render(v);
+  });
+  show(0);
+}
+function show(i) {
+  views.forEach((v, k) => { v.el.hidden = k !== i; if (k !== i) stop(v); });
+  document.querySelectorAll("nav button").forEach((b, k) => b.classList.toggle("on", k === i));
+  render(views[i]);
+}
+function render(v) {
+  drawScene(v.canvas, v.sc, v.t, opt.langs);
+  v.slider.value = v.t;
+  const ci = cueIndex(v.sc, v.t), c = v.sc.cues[ci];
+  v.el.querySelector(".tval").textContent = `${v.sc.axis.unit} ${fmt(v.t)} / ${fmt(v.sc.axis.max)}`;
+  v.el.querySelector(".count").textContent = `${ci+1}/${v.sc.cues.length}`;
+  v.el.querySelector(".sub .en").textContent = c.say.en;
+  v.el.querySelector(".sub .vi").textContent = c.say.vi;
+  v.el.querySelector(".sub .alt").textContent = "VoiceOver: " + (c.alt?.vi ?? "");
+  v.el.querySelectorAll("tr.cue").forEach((tr, k) => tr.classList.toggle("on", k === ci));
+  v.el.querySelector(".play").textContent = v.raf ? "Dừng" : (nextCue(v.sc, v.t) == null ? "Chạy lại" : "Chạy");
+}
+function stop(v) { if (v.raf) cancelAnimationFrame(v.raf); v.raf = null; v.target = null; if (audio) { audio.pause(); audio = null; } if (v.el && !v.el.hidden) render(v); }
+function play(v) {
+  if (nextCue(v.sc, v.t) == null) { v.t = v.sc.axis.min; render(v); }
+  const step = () => {
+    const n = nextCue(v.sc, v.t);
+    if (n == null) { stop(v); return; }
+    const sp = speedTo(v.sc, n) * opt.speed; let last = performance.now();
+    const tick = now => {
+      v.t = Math.min(v.t + sp * (now - last) / 1000, v.sc.cues[n].t); last = now; render(v);
+      if (v.t >= v.sc.cues[n].t - TOL) {
+        v.raf = 0; render(v);
+        say(v.sc.cues[n].say, () => { if (v.raf === 0 && opt.chain && nextCue(v.sc, v.t) != null) { v.raf = requestAnimationFrame(() => step()); } else if (v.raf === 0) { v.raf = null; render(v); } });
+        return;
+      }
+      v.raf = requestAnimationFrame(tick);
+    };
+    v.raf = requestAnimationFrame(tick);
+  };
+  if (v.t <= v.sc.axis.min + TOL) { v.raf = 0; render(v); say(v.sc.cues[0].say, () => { if (v.raf === 0) step(); }); }
+  else step();
+}
+function redrawAll() { views.forEach(v => { if (!v.el.hidden) render(v); }); }
+["#optLang"].forEach(s => $(s).onchange = redrawAll);
+build();
+</script>
+</body>
+</html>

@@ -72,8 +72,8 @@ version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui
-prompt.en: Which picture shows a deep canyon?
-prompt.vi: Hình nào là một hẻm núi sâu?
+prompt.en: A river cut into rock for a very long time. Which picture shows what it made?
+prompt.vi: Một dòng sông cắt vào đá rất lâu. Hình nào cho thấy thứ nó tạo ra?
 image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): smooth round pebbles stream bed clear water
 image.alt.en: Clear water flowing over smooth, round stones
 image.alt.vi: Nước trong chảy qua những hòn đá tròn nhẵn
@@ -803,24 +803,23 @@ image.alt.vi: Cây cao và ánh sáng lờ mờ trong rừng mưa
 ### q5
 id: 1bdae233-4776-42d2-a8b2-51338af94196
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Fresh snow makes echoes stronger.
-prompt.vi: Tuyết mới rơi làm tiếng vọng mạnh hơn.
-image.brief: Dùng lại hình `tray_snow` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien`. Từ khoá tìm ảnh (EN): snowy mountain peak bright sunshine blue sky
-image.alt.en: A snowy mountain peak shining in the sun
-image.alt.vi: Đỉnh núi tuyết sáng loá dưới nắng
+prompt.en: A far wall sends the echo back quickly.
+prompt.vi: Vách ở xa gửi tiếng vọng về rất nhanh.
+image.brief: Dùng lại hình `explore_cave` (hang lớn có cột nắng; ô Học, lựa chọn q3_cave, hình câu này: ba chỗ). SK-190: thay hình đỉnh núi tuyết `tray_snow`. Từ khoá tìm ảnh (EN): Sentinel Cave sun beam lava tube
+image.alt.en: A big rock cave with a beam of sunlight
+image.alt.vi: Hang đá lớn có một cột nắng rọi vào
 answer: false
-hint.en: Think of a sponge.
-hint.vi: Em nghĩ tới miếng bọt biển.
-explanation_correct.en: Yes! Snow is soft, so it soaks up sound.
-explanation_correct.vi: Đúng rồi! Tuyết mềm nên hút bớt âm thanh.
-explanation_wrong.en: It is false. Snow soaks up sound, so echoes fade.
-explanation_wrong.vi: Câu này sai. Tuyết hút âm thanh, nên tiếng vọng mất dần.
-feedback_true.en: The rocks are hard. But what covers them now?
-feedback_true.vi: Đá thì cứng. Nhưng giờ thứ gì phủ lên đá?
-> dựa trên ô Soft places (câu chính; ví dụ hai: như bọt biển; fact: tuyết mới làm rừng rất yên). K13: `explanation_correct` có "so" (cũ chép câu hỏi). `version` giữ 1.
-> DOK 2: áp ý ba vào cảnh mới (núi đá phủ tuyết): bé phải nhận ra tuyết phủ lên đá cứng. Năm từ EN.
+hint.en: Think about how far the sound must travel.
+hint.vi: Em nghĩ xem âm thanh phải đi xa bao nhiêu.
+explanation_correct.en: A far wall is far away. The echo takes longer.
+explanation_correct.vi: Vách xa ở rất xa. Tiếng vọng mất nhiều thời gian hơn.
+explanation_wrong.en: This is false. Sound travels farther. The echo comes later.
+explanation_wrong.vi: Câu này sai. Âm thanh đi xa hơn. Tiếng vọng về muộn hơn.
+feedback_true.en: The sound must go there and come back. A far wall is a long trip.
+feedback_true.vi: Âm thanh phải đi tới đó rồi quay về. Vách xa là một chặng đường dài.
+> dựa trên ô Big caves (câu chính "A far wall makes the echo come back later."; ý chính 2). SK-190 mục 9: ý chính 2 chưa có câu quiz nào, trong khi ý tuyết bị hỏi ba lần (q2, q4, q5); thay câu tuyết q5 bằng câu hỏi ý vách xa. `fact` ô này không dính câu hỏi (app đọc câu chính). Đáp án Sai, đổi lại chiều "later" thành "quickly" để bé phải nghĩ về quãng đường, không chỉ khớp chữ. DOK 2: áp ý vào tình huống. `version` 2 (đổi điều hỏi).
 
 ### q6
 id: 1e3c7461-9fa8-4ece-84dd-4af2ab1a91ef

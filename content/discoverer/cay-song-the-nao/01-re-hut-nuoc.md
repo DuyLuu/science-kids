@@ -437,8 +437,8 @@ image.alt.vi: Rễ cây con phủ lớp lông trắng mịn
 #### bank q2_seeds
 label.en: seeds
 label.vi: hạt
-feedback.en: Seeds are not the part that soaks up water.
-feedback.vi: Hạt không phải phần hút nước vào cây.
+feedback.en: A seed holds a baby plant. Tiny root hairs soak up water from the soil.
+feedback.vi: Hạt chứa một cây con. Lông hút nhỏ li ti mới hút nước từ đất.
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), cùng bộ với `q2_hairs`, `q2_leaves`: một nhúm hạt khô trên nền trơn; không tay, không bao bì, không chữ. (Bài 4 `q3_seeds` và bài 5 `q2_seeds` không dùng lại hình này nữa, dùng ảnh hạt đậu xanh.)
 image.alt.en: A small pile of dry seeds
 image.alt.vi: Một nhúm hạt khô

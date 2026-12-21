@@ -814,8 +814,8 @@ image.alt.vi: Mặt đất khô nứt nẻ
 
 #### option q4_snow
 correct: false
-feedback.en: Storms grow in warm, wet air, so it rains.
-feedback.vi: Giông hình thành trong không khí ấm và ẩm, nên rơi mưa chứ không có tuyết.
+feedback.en: Snow falls in freezing air. Storms grow in warm, wet air. They drop rain or hail.
+feedback.vi: Tuyết rơi khi không khí lạnh buốt. Giông hình thành trong không khí ấm và ẩm. Giông rơi mưa hoặc mưa đá.
 label.en: snow on the ground
 label.vi: tuyết phủ trên mặt đất
 image.brief: [ảnh] Một cánh đồng phủ tuyết dày dưới trời xám nhạt, chụp ngang từ xa; không có người, nhà, xe, dấu chân, không có chữ. Cùng cỡ cảnh với ba ảnh lựa chọn còn lại. Từ khoá tìm ảnh (EN): snow covered field winter

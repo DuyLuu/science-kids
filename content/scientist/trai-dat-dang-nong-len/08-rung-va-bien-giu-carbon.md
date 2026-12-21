@@ -166,8 +166,8 @@ stop.question.en: An old tree falls and rots on the forest floor. Where does its
 stop.question.vi: Một cây già đổ xuống và mục đi trên nền rừng. Các-bon của nó đi đâu?
 
 #### paragraph read_p1
-text.en: Trees store carbon in their wood, leaves and roots. Leaves take in carbon dioxide. With sunlight, a tree turns that carbon into sugar, then wood. Places that hold more carbon than they let out are **carbon sinks**{carbon_sink}. Where else is carbon kept?
-text.vi: Cây giữ các-bon trong gỗ, lá và rễ. Lá hút khí các-bô-níc. Nhờ ánh nắng, cây biến các-bon ấy thành đường, rồi thành gỗ. Nơi giữ lại nhiều các-bon hơn lượng thải ra gọi là bể chứa các-bon. Còn nơi nào giữ các-bon nữa?
+text.en: Trees store carbon in their wood, leaves and roots. Leaves take in carbon dioxide, a gas that contains carbon. With sunlight, a tree turns that carbon into sugar, then wood. Places that hold more carbon than they let out are **carbon sinks**{carbon_sink}. Where else is carbon kept?
+text.vi: Cây giữ các-bon trong gỗ, lá và rễ. Lá hút khí các-bô-níc, một loại khí có chứa các-bon. Nhờ ánh nắng, cây biến các-bon ấy thành đường, rồi thành gỗ. Nơi giữ lại nhiều các-bon hơn lượng thải ra gọi là bể chứa các-bon. Còn nơi nào giữ các-bon nữa?
 > K5 (SK-167 vòng 2, I, 11/12): thêm câu hỏi dẫn cuối đoạn một, "Where else is carbon kept?", đoạn hai (biển), ba (đất, đầm lầy, cỏ biển) trả lời; để vừa chữ, câu hai rút từ "A tree takes in carbon dioxide through its leaves" xuống "Leaves take in carbon dioxide." và câu ba đổi chủ ngữ "it" thành "a tree". EN khoảng 237 ký tự, VI khoảng 215. Chỉ đổi lời, `version` giữ 1; câu đầu giữ nên ghép ý chính một không đổi.
 image.brief: [ảnh] Một khu rừng già ẩm, những thân cây to phủ rêu xanh, nắng xuyên qua tán lá, chụp ngang tầm thấy cả thân và tán; không người, không lối đi có biển, không chữ. Commons CC0 hay CC BY. Cắt khung 3:2 (khung `read_paragraph`). Từ khoá tìm ảnh (EN): old growth forest mossy trunks sunlight
 image.alt.en: Tall old trees with mossy trunks in sunlight
