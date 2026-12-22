@@ -97,6 +97,7 @@ Mỗi đợt tester kiểm một lượt cho mọi ticket trong đợt, nhưng *
 ## 9. Luật chạy song song
 
 - Mỗi ticket chỉ sửa thư mục của mình (ghi trong ticket). SK-200 tạo sẵn mọi file dùng chung, sau đợt 0 các file này **khoá**: `src/features/lesson/registry.ts`, `src/audio/types.ts`, `src/progress/types.ts`, `src/content/*`, `src/i18n/*`, `src/ui/*`, `src/app/**`, `package.json`, `next.config`. Cần đổi thì ghi vào Thảo luận của SK-200, phiên chính giao một người sửa.
+- **Ai làm gì trong một bước (chốt 22/12 sau lượt tester SK-200):** vỏ bài (SK-204) vẽ đầu trang, chọn renderer, nạp nguồn âm thanh xong rồi mới vẽ renderer. Renderer của bước **tự đọc lúc mở** bằng hook chung trong `features/lesson` và **tự vẽ nút đi tiếp** của mình; vỏ bài không đọc thay. Màn dẫn vào bài (`/home`, `/topic`) gọi `speech.unlock()` ngay trong cú bấm.
 - Không ticket nào khác SK-200 chạy `npm install` thêm gói. Không ticket web nào sửa `tools/content-cli/`, `apps/ios/`, bài học trong `content/`, hay chạy `content-cli build`/`tts`. Hai ngoại lệ, đều ở SK-202: file chữ mới `content/ui/SK-202-web-strings.md` và `Tokens.swift` do script sinh lại khi thêm token.
 - Mỗi agent chạy Next ở cổng và thư mục build riêng: `PORT=32<số ticket>` (SK-204 → 3204), `SK_DIST_DIR=.next-<số ticket>`. Server nội dung chung cổng 4100, đang chạy thì dùng lại.
 - Test vector là của tester; thấy vector sai thì ghi vào ticket, không sửa.

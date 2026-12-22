@@ -26,7 +26,7 @@ Khởi động, Quiz, Tổng kết (SK-205), Chơi (SK-206), Thưởng (SK-207),
 - [ ] Ba chế độ giọng (EN, VI, cả hai) đọc đúng danh sách clip của `lesson-engine`; nút tiếng thứ hai chỉ có ở "cả hai".
 - [ ] Khoá nghe: nút sang trang mở khi clip kết thúc; chặn file clip (trả 404) thì nút vẫn mở và bài đi tiếp.
 - [ ] Ép trình duyệt không nhận Ogg (test giả `canPlayType`) thì tải `.caf`. **Chạy thật một bài trên Safari của máy này** và ghi phiên bản Safari, file đã tải.
-- [ ] Tải lại trang giữa bài: quay lại đúng bước, đúng trang; thoát rồi vào lại cũng vậy.
+- [ ] Tải lại trang giữa bài: quay lại đúng bước; trong Học thì về đúng trang nhóm, còn trang "Từ mới", trang cảnh động và trang Đọc thì về trang nhóm gần nhất hoặc đầu bước, như engine và iOS lưu. Thoát rồi vào lại cũng vậy.
 - [ ] Màn Học của một bài Explorer và một bài Discoverer khớp canvas ở 390 × 844, 820 × 1180, 1280 × 640; nút sang trang luôn thấy.
 - [ ] Mọi bài Explorer và Discoverer (161 bài) mở được bước Học không lỗi console (script chạy bằng `&step=learn`).
 - [ ] Giảm chuyển động: lật trang không trượt. Tắt tiếng khi test (`--mute-audio`).
@@ -37,6 +37,8 @@ SK-200 (đủ C), SK-201, SK-202 mục 1–2 và artboard nút bắt đầu, H�
 ## Quyết định đã ghi
 - (22/12, pm) Khởi động chuyển sang SK-205: trên iOS Khởi động và Quiz dùng chung một màn câu hỏi, tách ra hai ticket là viết hai lần.
 - (22/12, pm) Web không dò được trình đọc màn hình nên thay luật "VoiceOver bật thì không tự đọc" bằng công tắc Tự đọc, mặc định bật.
+- (22/12, phiên chính, tester SK-200 nêu) Tiêu chí tải lại theo đúng những gì iOS lưu; không thêm trường vào `AttemptProgress` vì trường này sẽ đẩy lên `submit_attempts` cùng dạng với iOS, mà đọc lại một trang không mất kết quả nào.
+- (22/12, phiên chính) Vỏ bài chỉ vẽ đầu trang và chọn renderer; renderer của bước tự đọc lúc mở và tự vẽ nút đi tiếp, theo quy ước ở đầu `registry.ts` và `web-plan.md` mục 9.
 
 ## Câu hỏi còn mở
 Dùng thẻ `audio` hay Web Audio: dev chọn, ghi lý do. Yêu cầu là không có khoảng lặng nghe thấy được giữa hai clip và mở khoá được bằng một chạm trên iPhone Safari.

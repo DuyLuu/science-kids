@@ -28,7 +28,7 @@ Quiz, Chơi, Thưởng của Scientist (SK-205, 206, 207), chấm câu trả l�
 - [ ] Đoạn dài nhất trong kho (EN + VI) không bị cắt ở 390 × 844, 820 × 1180, 1280 × 640 và khi phóng chữ 200%.
 - [ ] Từ mới mở và đóng bằng chuột, chạm, Enter và Esc; đọc được bằng trình đọc màn hình.
 - [ ] Thí nghiệm: chưa đánh dấu "Em làm cùng người lớn" thì không sang được Dự đoán. "Làm sau": bài vẫn xong, XP không cộng phần đó; làm thì cộng đúng một lần kể cả khi quay lại.
-- [ ] Câu hỏi mở: không ô nhập chữ nào trên màn; ý đã đánh dấu còn sau khi tải lại.
+- [ ] Câu hỏi mở: không ô nhập chữ nào trên màn; tải lại trang giữa bước này thì mở lại đúng bước, các ý đánh dấu lại từ đầu như iOS, XP không cộng hai lần.
 - [ ] Trọn một bài Scientist từ Khởi động tới Thưởng bằng Playwright (sau khi SK-207 xong thì chạy lại phần Thưởng).
 
 ## Phụ thuộc

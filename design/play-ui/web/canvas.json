@@ -1,0 +1,216 @@
+{
+  "boards": {
+    "Web-Start-Explorer-1280x720.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "title": "Web · Nút bắt đầu · Explorer · 1280×720",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Start-Explorer-390x844.dc.html": {
+      "x": 1380,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "Web · Nút bắt đầu · Explorer · 390×844",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Start-Discoverer-1280x720.dc.html": {
+      "x": 1870,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "title": "Web · Nút bắt đầu · Discoverer · 1280×720",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Start-Discoverer-390x844.dc.html": {
+      "x": 3250,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "Web · Nút bắt đầu · Discoverer · 390×844",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Start-Scientist-1280x720.dc.html": {
+      "x": 3740,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "title": "Web · Nút bắt đầu · Scientist · 1280×720",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Start-Scientist-390x844.dc.html": {
+      "x": 0,
+      "y": 1004,
+      "w": 390,
+      "h": 844,
+      "title": "Web · Nút bắt đầu · Scientist · 390×844",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Learn-1280x640.dc.html": {
+      "x": 490,
+      "y": 1004,
+      "w": 1280,
+      "h": 640,
+      "title": "Web · Học · 1280×640",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Quiz-Discoverer-1280x640.dc.html": {
+      "x": 1870,
+      "y": 1004,
+      "w": 1280,
+      "h": 640,
+      "title": "Web · Quiz chọn ảnh, focus bàn phím · Discoverer · 1280×640",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Quiz-Explorer-1280x640.dc.html": {
+      "x": 3250,
+      "y": 1004,
+      "w": 1280,
+      "h": 640,
+      "title": "Web · Quiz chọn ảnh, focus bàn phím · Explorer · 1280×640",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Quiz-Text-1280x640.dc.html": {
+      "x": 0,
+      "y": 2008,
+      "w": 1280,
+      "h": 640,
+      "title": "Web · Quiz chọn chữ, phiếu kết quả · 1280×640",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Play-Sort-1280x640.dc.html": {
+      "x": 1380,
+      "y": 2008,
+      "w": 1280,
+      "h": 640,
+      "title": "Web · Chơi mọi giỏ, focus trên thẻ · 1280×640",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Play-SortZoom-1280x640.dc.html": {
+      "x": 2760,
+      "y": 2008,
+      "w": 1280,
+      "h": 640,
+      "title": "Web · Chơi mọi giỏ, tờ xem to, focus trên giỏ · 1280×640",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Play-OneBasket-1280x640.dc.html": {
+      "x": 0,
+      "y": 2808,
+      "w": 1280,
+      "h": 640,
+      "title": "Web · Chơi một giỏ Explorer, focus trên thẻ · 1280×640",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Play-Arrange-1280x640.dc.html": {
+      "x": 1380,
+      "y": 2808,
+      "w": 1280,
+      "h": 640,
+      "title": "Web · Bảng sắp xếp, đang nhấc thẻ bằng bàn phím · 1280×640",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Home-1280x720.dc.html": {
+      "x": 2760,
+      "y": 2808,
+      "w": 1280,
+      "h": 720,
+      "title": "Web · Trang chủ · 1280×720",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Settings-1280x720.dc.html": {
+      "x": 0,
+      "y": 3688,
+      "w": 1280,
+      "h": 720,
+      "title": "Web · Cài đặt · 1280×720",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Settings-390x1500.dc.html": {
+      "x": 1380,
+      "y": 3688,
+      "w": 390,
+      "h": 1500,
+      "title": "Web · Cài đặt · điện thoại 390, cả trang cuộn",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Delete-Step1-1280x720.dc.html": {
+      "x": 1870,
+      "y": 3688,
+      "w": 1280,
+      "h": 720,
+      "title": "Web · Xoá dữ liệu bước 1 · 1280×720",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Delete-Step2-390x844.dc.html": {
+      "x": 3250,
+      "y": 3688,
+      "w": 390,
+      "h": 844,
+      "title": "Web · Xoá dữ liệu bước 2 · 390×844",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-Gate-1280x640.dc.html": {
+      "x": 3740,
+      "y": 3688,
+      "w": 1280,
+      "h": 640,
+      "title": "Web · Cổng phụ huynh trước khi xoá · 1280×640",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Web-States-1280x1100.dc.html": {
+      "x": 0,
+      "y": 5348,
+      "w": 1280,
+      "h": 1100,
+      "title": "Web · Trạng thái mới: rê chuột, focus, nhấc thẻ, tải, lỗi",
+      "radius": 24,
+      "is_interactive": true
+    }
+  },
+  "order": [
+    "Web-Start-Explorer-1280x720.dc.html",
+    "Web-Start-Explorer-390x844.dc.html",
+    "Web-Start-Discoverer-1280x720.dc.html",
+    "Web-Start-Discoverer-390x844.dc.html",
+    "Web-Start-Scientist-1280x720.dc.html",
+    "Web-Start-Scientist-390x844.dc.html",
+    "Web-Learn-1280x640.dc.html",
+    "Web-Quiz-Discoverer-1280x640.dc.html",
+    "Web-Quiz-Explorer-1280x640.dc.html",
+    "Web-Quiz-Text-1280x640.dc.html",
+    "Web-Play-Sort-1280x640.dc.html",
+    "Web-Play-SortZoom-1280x640.dc.html",
+    "Web-Play-OneBasket-1280x640.dc.html",
+    "Web-Play-Arrange-1280x640.dc.html",
+    "Web-Home-1280x720.dc.html",
+    "Web-Settings-1280x720.dc.html",
+    "Web-Settings-390x1500.dc.html",
+    "Web-Delete-Step1-1280x720.dc.html",
+    "Web-Delete-Step2-390x844.dc.html",
+    "Web-Gate-1280x640.dc.html",
+    "Web-States-1280x1100.dc.html"
+  ]
+}
