@@ -495,8 +495,8 @@ explanation_wrong.vi: Quả bóng rơi về phía tâm Trái Đất, vì ở nư
 
 #### option q3_centre
 correct: true
-label.en: Towards the centre of Earth
-label.vi: Về phía tâm Trái Đất
+label.en: To Earth's centre
+label.vi: Về tâm Trái Đất
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng sơ đồ câu hỏi: từ chấm đỏ ở phía dưới quả cầu, quả bóng vàng nhỏ có ba bản nối nhau đi **lên trang**, về phía mặt đất của quả cầu (bản xa quả cầu mờ nhất, bản sát mặt đất đậm nhất). Không mũi tên, không chữ. Bốn lựa chọn cùng khung.
 image.alt.en: A ball falling up the page onto Earth's lower side
 image.alt.vi: Quả bóng rơi ngược lên trang, về mặt dưới Trái Đất
@@ -608,7 +608,7 @@ explanation_wrong.vi: Hai vật chạm đất cùng lúc, vì trên Mặt Trăng
 
 #### option q5_together
 correct: true
-label.en: They land at the same time
+label.en: They land together
 label.vi: Chạm đất cùng lúc
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), mặt đất Mặt Trăng xám có vài hố nhỏ, trời đen: một cái búa và một chiếc lông chim trắng nằm cạnh nhau trên mặt đất. Không người, không tay, không chữ, không mũi tên. Bốn lựa chọn cùng khung, cùng búa, cùng lông.
 image.alt.en: A hammer and a feather lying side by side
@@ -648,21 +648,21 @@ image.alt.vi: Búa và lông chim cùng treo lơ lửng
 ### q6
 id: d62a2022-d89e-4b53-b5e5-8dc859a6cd2d
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: no_gravity_in_space
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Astronauts float in the space station because there is no gravity in space.
-statement.vi: Phi hành gia lơ lửng trong trạm vũ trụ vì ngoài vũ trụ không có trọng lực.
+statement.en: Earth's gravity still pulls on astronauts floating in the space station.
+statement.vi: Phi hành gia đang lơ lửng trên trạm vũ trụ vẫn bị Trái Đất kéo.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `read_p5`. Từ khoá tìm ảnh (EN): International Space Station above Earth NASA
 image.alt.en: A space station high above Earth's clouds
 image.alt.vi: Trạm vũ trụ bay cao trên mây của Trái Đất
@@ -670,11 +670,11 @@ hint.en: Think about what keeps the Moon near Earth.
 hint.vi: Em nghĩ xem điều gì giữ Mặt Trăng ở gần Trái Đất.
 explanation_correct.en: Gravity still pulls the astronauts. They and the station keep falling, so they float.
 explanation_correct.vi: Trọng lực vẫn kéo phi hành gia. Họ và trạm cứ rơi mãi, nên họ lơ lửng.
-explanation_wrong.en: Gravity still holds the Moon near Earth, so it pulls the astronauts too.
-explanation_wrong.vi: Trọng lực vẫn giữ Mặt Trăng ở gần Trái Đất, nên nó cũng kéo phi hành gia.
-feedback_true.en: If space had no gravity, the Moon would drift away from Earth.
-feedback_true.vi: Nếu vũ trụ không có trọng lực, Mặt Trăng đã trôi xa khỏi Trái Đất.
-> K10: dựa trên đoạn năm (trọng lực vươn xa vào vũ trụ, giữ Mặt Trăng; phi hành gia lơ lửng vì rơi quanh Trái Đất). DOK 3: bắt lỗi lời Na (ý sai `no_gravity_in_space`). Gợi ý trỏ một bằng chứng (Mặt Trăng ở gần), không trỏ câu phán quyết của đoạn năm. `explanation_correct` hai câu, sáu và chín từ, đứng một mình được (thẻ ôn).
+explanation_wrong.en: It is true. Gravity holds the Moon, so it reaches the astronauts too.
+explanation_wrong.vi: Câu này đúng. Trọng lực còn giữ được Mặt Trăng, nên nó cũng kéo phi hành gia.
+feedback_false.en: If space had no gravity, the Moon would drift away from Earth.
+feedback_false.vi: Nếu vũ trụ không có trọng lực, Mặt Trăng đã trôi xa khỏi Trái Đất.
+> K10: dựa trên đoạn năm (trọng lực vươn xa vào vũ trụ, giữ Mặt Trăng; phi hành gia lơ lửng vì rơi quanh Trái Đất). DOK 3: kiểm ý của Na (ý sai `no_gravity_in_space`). SK-192: Na nói đúng, `version` 2. Gợi ý trỏ một bằng chứng (Mặt Trăng ở gần), không trỏ câu phán quyết của đoạn năm. `explanation_correct` hai câu, sáu và chín từ, đứng một mình được (thẻ ôn).
 
 ## Câu hỏi mở
 

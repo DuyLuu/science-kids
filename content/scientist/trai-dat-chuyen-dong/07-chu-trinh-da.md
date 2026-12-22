@@ -420,13 +420,13 @@ version: 1
 dok: 2
 prompt.en: Which of these can turn one kind of rock into another?
 prompt.vi: Những điều nào có thể biến loại đá này thành loại đá khác?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: A volcano, mountains, river and sea, with layers below
 image.alt.vi: Núi lửa, dãy núi, sông và biển, bên dưới là các lớp đá
-hint.en: Think about the paths in the rock cycle, and how long they take.
-hint.vi: Em nghĩ tới các con đường trong chu trình đá, và chúng mất bao lâu.
+hint.en: Think about what changes rock, and how long it takes.
+hint.vi: Em nghĩ xem điều gì làm đá thay đổi, và việc đó mất bao lâu.
 explanation_correct.en: Yes. Melting, squeezing and settling all change old rock, so they make new kinds.
 explanation_correct.vi: Đúng rồi. Nóng chảy, bị ép và lắng thành lớp đều làm đá cũ đổi thay, nên tạo ra loại đá mới.
 explanation_wrong.en: Melting, squeezing and settling make new kinds. Polishing only shines rock, so nothing new.
@@ -497,8 +497,8 @@ explanation_wrong.vi: Sọc là các lớp, vì mảnh vụn lắng từng đợ
 
 #### option q4_layers
 correct: true
-label.en: Layers settled one on top of another
-label.vi: Các lớp lắng chồng lên nhau
+label.en: Layers settled one by one
+label.vi: Các lớp lần lượt lắng xuống
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung tròn nền xanh nước: các lớp mỏng theo bộ màu trầm tích chung lắng chồng dưới đáy, lớp trên cùng còn đang rơi lấm tấm. Bốn lựa chọn cùng khung tròn. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sediment layers settling underwater illustration
 image.alt.en: Thin layers settling one on another underwater
 image.alt.vi: Những lớp mỏng lắng chồng lên nhau dưới nước
@@ -554,8 +554,8 @@ explanation_wrong.vi: Các mảng nâng nó lên. Rồi thời tiết bào mòn 
 
 #### option q5_lifted
 correct: true
-label.en: Lifted by plates, then uncovered by weather
-label.vi: Được mảng nâng lên, rồi thời tiết làm lộ ra
+label.en: Lifted by plates, then uncovered
+label.vi: Được các mảng nâng lên, rồi lộ ra
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), mẫu `graniteMountain` khung dọc 4:5: mặt cắt một ngọn núi, khối đá hoa cương lốm đốm hồng, trắng, đen làm phần đỉnh, lộ ra trời; trên đỉnh có bản mờ rất nhạt của lớp đá trầm tích đã mất (bộ màu chung, mờ như bóng), dưới chân núi là đống mảnh vụn. Bốn lựa chọn cùng khung, cùng ngọn núi. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): granite uplift exhumation erosion diagram
 image.alt.en: Granite at a peak, its old cover worn away
 image.alt.vi: Đá hoa cương ở đỉnh núi, lớp phủ cũ đã mòn mất
@@ -593,33 +593,33 @@ image.alt.vi: Những tinh thể khổng lồ chĩa lên từ đỉnh núi
 ### q6
 id: df1ba5fc-4f8c-40c4-861a-a9804ea34bfb
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: rock_cycle_one_path
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Every rock goes round the cycle in the same order.
-statement.vi: Hòn đá nào cũng đi quanh chu trình theo đúng một thứ tự.
+statement.en: The rock cycle has shortcuts, not just one loop.
+statement.vi: Chu trình đá có đường tắt, không chỉ có một vòng.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `arrange_worn`.
 image.alt.en: Rain and ice breaking a mountain top into bits
 image.alt.vi: Mưa và băng làm đỉnh núi vỡ thành mảnh vụn
 hint.en: Think about what rain does to a mountain, and what heat does deep down.
 hint.vi: Em nghĩ xem mưa làm gì với một ngọn núi, và sức nóng làm gì ở sâu dưới đất.
-explanation_correct.en: Right. Any rock can be worn away, squeezed or melted, so rocks can skip steps.
-explanation_correct.vi: Đúng vậy. Đá nào cũng có thể bị bào mòn, bị ép hay nóng chảy, nên đá có thể bỏ qua bước.
-explanation_wrong.en: Not always. Heat and rain can change any rock, so it can skip steps.
-explanation_wrong.vi: Không phải lúc nào cũng vậy. Sức nóng và mưa có thể làm đổi bất kỳ loại đá nào, nên nó có thể bỏ qua bước.
-feedback_true.en: The game showed one path. Real rocks can take many different paths.
-feedback_true.vi: Trò chơi chỉ cho thấy một con đường. Đá thật có thể đi nhiều đường khác nhau.
-> DOK 3: bắt lỗi lời Na (ý sai `rock_cycle_one_path`; Chơi vừa ráp một vòng một chiều nên ý này dễ sinh ra ngay trong bài). Vòng 2 (08/12): gợi ý trỏ cảnh quen (mưa với núi, sức nóng dưới sâu), không nêu loại đá hay hai đường tắt (SK-047); lời Na bỏ câu "It can't skip a step" (chữ tuyệt đối báo trước đáp án, K11); giải thích có "so". `explanation_correct` đứng một mình (thẻ ôn), mười một từ. Hình câu hỏi là cảnh đá bị bào mòn ở đỉnh núi (không lộ đáp án).
+explanation_correct.en: Any rock can be worn away, squeezed or melted, so steps get skipped.
+explanation_correct.vi: Đá nào cũng có thể bị bào mòn, bị ép hay nóng chảy, nên có thể bỏ bước.
+explanation_wrong.en: It is true. Buried igneous rock can change without first becoming sedimentary rock.
+explanation_wrong.vi: Câu này đúng. Đá mác-ma bị vùi sâu có thể biến đổi mà chưa từng thành đá trầm tích.
+feedback_false.en: The game showed one path. Real rocks can take shortcuts.
+feedback_false.vi: Trò chơi chỉ cho thấy một con đường. Đá thật có thể đi đường tắt.
+> DOK 3: kiểm tra lời Na. SK-192 (22/12): Na nói đúng; bé tin đá đi đúng vòng một chiều của Chơi (ý sai `rock_cycle_one_path`) phải cãi lại. Gợi ý trỏ cảnh quen (mưa với núi, sức nóng dưới sâu), không nêu đường tắt (SK-047). `explanation_correct` đứng một mình (thẻ ôn). Hình câu hỏi là cảnh đá bị bào mòn ở đỉnh núi (không lộ đáp án).
 
 ## Câu hỏi mở
 

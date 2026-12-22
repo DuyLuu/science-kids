@@ -460,7 +460,7 @@ dok: 2
 prompt.en: Which of these gave out the first oxygen?
 prompt.vi: Những sinh vật nào dưới đây đã thải ra ô-xi đầu tiên?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Chọn đáp án đúng, một hay nhiều.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: An old seafloor with sponges and shelled animals
 image.alt.vi: Đáy biển xưa có bọt biển và con vật có vỏ
@@ -470,7 +470,7 @@ explanation_correct.en: Yes. Tiny sea life used sunlight and gave out oxygen, lo
 explanation_correct.vi: Đúng rồi. Sinh vật tí hon trong biển dùng ánh nắng và thải ra ô-xi, từ rất lâu trước khi có cây.
 explanation_wrong.en: Only one is right: tiny sea life using sunlight. Animals breathe oxygen in.
 explanation_wrong.vi: Chỉ một đáp án đúng: sinh vật tí hon trong biển dùng ánh nắng. Con vật hít ô-xi vào.
-> dựa trên đoạn 4 (cây xanh dùng nắng và thải ô-xi, sinh vật tí hon làm vậy, con vật thở ô-xi) và đoạn 1, 5 (chưa có cỏ, cây; con vật có vỏ, bọt biển xuất hiện sau). SK-151: thay lựa chọn sai `q4_volcano` (núi lửa không có trong đoạn) bằng `q4_trees` ("Grass and trees": đoạn một nói chưa có cỏ, cây); đổi phản hồi `q4_sponge` (bỏ "filters food", đoạn không nói); `version` 1 → 2; một hình mới. DOK 2: áp ý "dùng nắng thì thải ô-xi, con vật thở ô-xi vào" (đoạn bốn). `multi_choice` **một** đáp án đúng (`_topic.md`); `instruction` giữ "Pick all" (SK-047). Bốn hình giấy cắt cùng khung dọc 4:5, cùng nền nước biển. Hình câu hỏi là hình đoạn năm; app ẩn.
+> dựa trên đoạn 4 (cây xanh dùng nắng và thải ô-xi, sinh vật tí hon làm vậy, con vật thở ô-xi) và đoạn 1, 5 (chưa có cỏ, cây; con vật có vỏ, bọt biển xuất hiện sau). SK-151: thay lựa chọn sai `q4_volcano` (núi lửa không có trong đoạn) bằng `q4_trees` ("Grass and trees": đoạn một nói chưa có cỏ, cây); đổi phản hồi `q4_sponge` (bỏ "filters food", đoạn không nói); `version` 1 → 2; một hình mới. DOK 2: áp ý "dùng nắng thì thải ô-xi, con vật thở ô-xi vào" (đoạn bốn). `multi_choice` **một** đáp án đúng (`_topic.md`); SK-192: `instruction` dùng lời dặn chung "Pick the right answer or answers.". Bốn hình giấy cắt cùng khung dọc 4:5, cùng nền nước biển. Hình câu hỏi là hình đoạn năm; app ẩn.
 
 #### option q4_tiny_life
 correct: true

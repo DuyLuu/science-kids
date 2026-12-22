@@ -572,8 +572,8 @@ version: 1
 dok: 2
 prompt.en: Your hemisphere leans towards the Sun. What happens there?
 prompt.vi: Bán cầu của em đang ngả về phía Mặt Trời. Ở đó có những điều gì?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: Earth at two points of its orbit, tilted one way
 image.alt.vi: Trái Đất ở hai chỗ trên quỹ đạo, trục nghiêng về cùng một phía
@@ -651,7 +651,7 @@ explanation_wrong.vi: Đáp án là mùa mưa và mùa khô. Ở đó Mặt Tr�
 
 #### option q4_wet_dry
 correct: true
-label.en: A rainy season and a dry season
+label.en: Rainy and dry seasons
 label.vi: Mùa mưa và mùa khô
 image.brief: Dùng lại hình `read_p5`. Từ khoá tìm ảnh (EN): monsoon rain rice field tropical
 image.alt.en: Rain clouds over flooded rice fields
@@ -710,7 +710,7 @@ explanation_wrong.vi: Độ ngả là lý do, vì tháng Bảy nửa phía nam n
 
 #### option q5_lean
 correct: true
-label.en: The southern half leans away from the Sun
+label.en: The south leans away from the Sun
 label.vi: Nửa phía nam ngả ra xa Mặt Trời
 image.brief: [hình vẽ] Giấy cắt style E (SK-101), nền chàm sẫm, góc đĩa Mặt Trời ở mép trái, một Trái Đất (bộ mảnh chung) có que trục nghiêng: nửa trên ngả về phía Mặt Trời (tô sáng), nửa dưới ngả ra xa (chàm trong mờ). Không chữ, không mũi tên, không bản đồ.
 image.alt.en: Earth with its bottom half leaning away from the Sun

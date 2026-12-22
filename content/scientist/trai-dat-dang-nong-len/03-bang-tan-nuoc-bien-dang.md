@@ -462,8 +462,8 @@ explanation_wrong.vi: Đáp án là sông băng. Đó là băng trên đất li�
 
 #### option q2_glacier
 correct: true
-label.en: A glacier in a mountain valley
-label.vi: Sông băng trong thung lũng núi
+label.en: A mountain glacier
+label.vi: Sông băng trên núi
 image.brief: [ảnh] Một dòng sông băng trắng xanh trải dài giữa thung lũng núi đá, chụp từ xa ban ngày (Commons CC0, CC BY, hoặc NPS, USGS phạm vi công cộng); khác ảnh `read_p2` (toàn cảnh thung lũng, không thấy suối nước). Không người, không lều, không chữ. Từ khoá tìm ảnh (EN): valley glacier between rocky mountains
 image.alt.en: A long glacier in a rocky mountain valley
 image.alt.vi: Sông băng dài trong thung lũng núi đá
@@ -562,8 +562,8 @@ version: 1
 dok: 2
 prompt.en: Which of these help calm waves along a coast?
 prompt.vi: Những thứ nào giúp làm dịu sóng dọc bờ biển?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `coastShield`, khung ngang 4:3: một bờ biển thấp, sóng trắng từ ngoài khơi đang đổ vào, bờ còn trống chưa có gì. Không người, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): low coast waves rolling in empty shore illustration
 image.alt.en: Waves rolling in towards a low, empty shore
 image.alt.vi: Sóng đổ vào một bờ biển thấp còn trống
@@ -637,7 +637,7 @@ explanation_wrong.vi: Đáp án là nước biển ấm đã chiếm nhiều ch�
 #### option q5_warm
 correct: true
 label.en: Warm sea water took up more room
-label.vi: Nước biển ấm chiếm nhiều chỗ hơn
+label.vi: Nước biển ấm chiếm thêm chỗ
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung dọc 4:5, nền kem: hai cốc nhựa trong giống hệt nhau, cốc trái nước xanh lạnh, cốc phải nước ửng cam ấm và mặt nước cao hơn một chút. Bốn lựa chọn cùng nền. Không tay, không mũi tên, không chữ, không vạch số. Từ khoá tìm ảnh (EN): two cups cool blue water warm orange water slightly higher illustration
 image.alt.en: Two cups: the warm one's water sits a little higher
 image.alt.vi: Hai cốc: cốc nước ấm có mặt nước cao hơn chút

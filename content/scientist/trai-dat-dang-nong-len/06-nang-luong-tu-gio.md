@@ -287,7 +287,7 @@ explanation_wrong.vi: Đáp án là không khí chuyển động. Em cảm thấ
 #### option q1_air
 correct: true
 label.en: Moving air
-label.vi: Không khí chuyển động
+label.vi: Không khí di chuyển
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `whatWind` khung tròn nền kem: cùng ngọn đồi, vài dải khí kem mảnh lướt ngang, cỏ và lá cây nghiêng theo. Bốn lựa chọn cùng khung tròn, cùng ngọn đồi. Không mũi tên, không chữ.
 image.alt.en: Ribbons of air sweeping over a hill
 image.alt.vi: Những dải khí lướt qua ngọn đồi
@@ -297,7 +297,7 @@ correct: false
 feedback.en: Clouds are tiny water drops. Wind can push them, but they are not wind.
 feedback.vi: Mây là những giọt nước li ti. Gió đẩy được mây, nhưng mây không phải là gió.
 label.en: Drifting clouds
-label.vi: Mây trôi
+label.vi: Những đám mây đang trôi
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: cùng ngọn đồi, ba đám mây trắng trên trời, không dải khí. Không mũi tên, không chữ.
 image.alt.en: White clouds above a hill
 image.alt.vi: Mây trắng trên ngọn đồi
@@ -412,7 +412,7 @@ dok: 2
 prompt.en: Which of these seeds travel using wind energy?
 prompt.vi: Những hạt nào đi xa nhờ năng lượng của gió?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang nền kem: một bãi cỏ mở có vài khóm cây non mới mọc rải rác, không hạt, không con vật. Không mũi tên, không chữ.
 image.alt.en: An open meadow with a few young plants
 image.alt.vi: Bãi cỏ trống có vài cây non mới mọc
@@ -422,8 +422,8 @@ explanation_correct.en: Yes. Only the dandelion seeds ride the moving air.
 explanation_correct.vi: Đúng rồi. Chỉ hạt bồ công anh cưỡi trên không khí chuyển động.
 explanation_wrong.en: Only one is right: dandelion seeds. Their fluffy tops catch the wind.
 explanation_wrong.vi: Chỉ có một đáp án đúng: hạt bồ công anh. Chùm lông của hạt hứng được gió.
-> version giữ 1 (SK-167): chỉ đổi `instruction` thành "Pick the right answer or answers." / "Em chọn đáp án đúng (có thể nhiều hơn một)." vì dạng `multi_choice` một đáp án là cố ý (`_topic.md` Lộ trình: bài 2 và bài 6 một đáp án, để bé không đoán số đáp án); luật `multi_choice_single_correct` về 0.
-> DOK 2: phân loại cách hạt đi xa theo nguồn năng lượng (gió, con vật, trọng lực, quả tự bung). `multi_choice` bốn lựa chọn, **một** đáp án đúng (giữ `instruction` "Pick all the right answers.", SK-047). Bốn lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn. Phát tán hạt đã học ở Discoverer *Cây sống thế nào?* bài 7; câu này hỏi góc năng lượng.
+> version giữ 1 (SK-167, SK-192): chỉ đổi `instruction` thành "Pick the right answer or answers." / "Chọn đáp án đúng, có thể hơn một." vì dạng `multi_choice` một đáp án là cố ý (`_topic.md` Lộ trình: bài 2 và bài 6 một đáp án, để bé không đoán số đáp án); luật `multi_choice_single_correct` về 0.
+> DOK 2: phân loại cách hạt đi xa theo nguồn năng lượng (gió, con vật, trọng lực, quả tự bung). `multi_choice` bốn lựa chọn, **một** đáp án đúng (`instruction` chung, SK-192). Bốn lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn. Phát tán hạt đã học ở Discoverer *Cây sống thế nào?* bài 7; câu này hỏi góc năng lượng.
 
 #### option q4_dandelion
 correct: true
@@ -487,8 +487,8 @@ explanation_wrong.vi: Dấu hiệu rõ nhất là gió bắt đầu ở nơi M�
 
 #### option q5_afternoon
 correct: true
-label.en: Wind starts where the Sun heats the ground
-label.vi: Gió bắt đầu ở nơi Mặt Trời sưởi nóng đất
+label.en: Wind starts over warmed ground
+label.vi: Gió nổi lên từ đất nóng
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `beachClues` khung tròn nền kem: cùng bãi biển lúc chiều nắng gắt, Mặt Trời hơi chếch, cỏ biển rạp mạnh, vài dải gió kem lướt từ biển vào. Bốn lựa chọn cùng khung tròn, cùng bãi biển. Không mũi tên, không chữ.
 image.alt.en: Beach grass bent hard on a sunny afternoon
 image.alt.vi: Cỏ biển rạp mạnh trong buổi chiều nắng
@@ -497,8 +497,8 @@ image.alt.vi: Cỏ biển rạp mạnh trong buổi chiều nắng
 correct: false
 feedback.en: Bending trees shows wind has energy. It does not show where it came from.
 feedback.vi: Cây bị uốn cho thấy gió có năng lượng. Nó không cho biết năng lượng từ đâu.
-label.en: Strong wind can bend tall trees
-label.vi: Gió mạnh uốn được cây cao
+label.en: Strong wind can bend even very tall trees
+label.vi: Gió mạnh uốn cong được cả cây rất cao
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng khung tròn: cùng bãi biển, một cây dừa cao cong vút theo gió. Không mũi tên, không chữ.
 image.alt.en: A tall palm tree bending in the wind
 image.alt.vi: Cây dừa cao cong mình theo gió
@@ -528,33 +528,33 @@ image.alt.vi: Bãi biển trời mây xám, cỏ hơi nghiêng
 ### q6
 id: 3de433ba-fecf-4aa5-8a9f-5eb6baafaea8
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: trees_make_wind
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Trees make the wind by waving their branches.
-statement.vi: Cây tạo ra gió bằng cách vẫy cành.
+statement.en: Strong winds blow over the open sea, where no trees grow.
+statement.vi: Gió mạnh thổi trên biển khơi, nơi không có cây nào mọc.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
-image.brief: [hình vẽ] Giấy cắt style E (SK-110), vẽ thay vì không có ảnh CC0/PD/CC BY đúng cảnh: một hàng cây xanh cành lá nghiêng hẳn về một phía trong cơn gió mạnh, trời mây; nhìn từ xa thấy cả hàng cây; không dải gió (để không lộ đáp án), không người, không xe, không nhà đổ, không thiệt hại, không mũi tên, không chữ. Cảnh làm Na nghĩ "cây vẫy nên có gió". Từ khoá tìm ảnh (EN): row of trees blowing in strong wind illustration
-image.alt.en: A row of trees bending in a strong wind
-image.alt.vi: Hàng cây nghiêng mình trong cơn gió mạnh
+answer: true
+image.brief: Dùng lại hình `q5`.
+image.alt.en: An empty beach under the Sun
+image.alt.vi: Bãi biển vắng dưới Mặt Trời
 hint.en: Think about where the energy to move the air comes from.
 hint.vi: Em nghĩ xem năng lượng làm không khí chuyển động đến từ đâu.
-explanation_correct.en: Wind is air moved by the Sun's uneven warming. Trees only sway in it.
-explanation_correct.vi: Gió là không khí chuyển động vì nắng sưởi không đều. Cây chỉ lay theo gió.
-explanation_wrong.en: Na is not right. The Sun's uneven warming makes wind, and trees just bend.
-explanation_wrong.vi: Na chưa đúng. Nắng sưởi không đều tạo ra gió, còn cây chỉ nghiêng theo.
-feedback_true.en: Strong winds blow over open oceans and deserts, where there are no trees.
-feedback_true.vi: Gió mạnh vẫn thổi trên đại dương và sa mạc, nơi không có cây nào.
-> DOK 3: bắt lỗi lời Na (ý sai `trees_make_wind`), dùng bằng chứng gió trên biển, sa mạc. `explanation_correct` đứng một mình (thẻ ôn), hai câu chín và năm từ. Lời Na tám từ.
+explanation_correct.en: The Sun's uneven warming makes wind, so wind needs no trees.
+explanation_correct.vi: Nắng sưởi không đều tạo ra gió, nên gió không cần đến cây.
+explanation_wrong.en: It is true. Wind comes from uneven warming, so trees are not needed.
+explanation_wrong.vi: Câu này đúng. Gió có vì nắng sưởi không đều, nên không cần có cây.
+feedback_false.en: Trees just bend in the wind. Uneven warming is what moves the air.
+feedback_false.vi: Cây chỉ nghiêng theo gió. Nắng sưởi không đều mới làm không khí chuyển động.
+> DOK 3: kiểm ý sai `trees_make_wind`. SK-192: lời Na đổi sang câu Đúng (bé mang ý sai sẽ cãi "không có cây thì không có gió"). Hình bãi biển của q5 (trung tính, không cây): khớp lời Na, không lộ đáp án. `version` 2. Lời Na mười một từ.
 
 > q6 dựa trên đoạn 1, 3 (cây chỉ lay theo gió; nắng sưởi không đều tạo gió).
 
@@ -659,7 +659,7 @@ image.alt.vi: Hải âu trắng lượn sát sóng biển
 
 ## Ghi chú cho hoạ sĩ
 
-- **Ảnh thật mới:** `read_p1` (lau sậy rạp theo gió), `read_p2` (cò trắng sải cánh lượn), `read_p5` (tua-bin gió trắng trên đỉnh đồi cỏ khô, chụp xa, không đọc được logo), thẻ thưởng `wandering_albatross`. `q2` (ruộng vừa cày cạnh hồ) và `q6` (hàng cây nghiêng trong gió mạnh) nay là giấy cắt vẽ thay (không có ảnh hợp giấy phép). Không CC BY-SA, không ảnh AI, không rawpixel; không người, không tay, không chữ, không logo.
+- **Ảnh thật mới:** `read_p1` (lau sậy rạp theo gió), `read_p2` (cò trắng sải cánh lượn), `read_p5` (tua-bin gió trắng trên đỉnh đồi cỏ khô, chụp xa, không đọc được logo), thẻ thưởng `wandering_albatross`. `q2` (ruộng vừa cày cạnh hồ) nay là giấy cắt vẽ thay (không có ảnh hợp giấy phép). `q6` dùng lại hình câu `q5` (bãi biển vắng), không cần hình hàng cây nữa (SK-192). Không CC BY-SA, không ảnh AI, không rawpixel; không người, không tay, không chữ, không logo.
 - **Mẫu giấy cắt của bài (đề xuất tên trong kit chủ đề):**
   - Quy ước màu dải khí của cả bài: kem cam là khí ấm, xanh nhạt là khí mát. Chiều đi bằng bản mờ phía sau, không mũi tên.
   - `riseThink`: ba `think` khung tròn cùng mảng đất nắng (dải khí ấm; hàng cây lay cành; hai con chim vỗ cánh).
@@ -682,7 +682,7 @@ image.alt.vi: Hải âu trắng lượn sát sóng biển
 | `read_p3` | đoạn ba, từ `uneven` | 2 |
 | `read_p4` | đoạn bốn, từ `trade_wind` | 2 |
 | `read_p5` | đoạn năm, từ `wind_turbine` | 2 |
-| `q6` | câu q6 (hiện), từ `gust` | 2 |
+| `q5` | câu q6 (hiện; q5 ẩn hình câu hỏi) | 1 |
 | còn lại | một chỗ | 1 |
 
 - Trong lượt, ảnh hiện: w1, w2 (mượn), bốn lựa chọn q1, `q2`, bốn thẻ q3, bốn lựa chọn q4, bốn lựa chọn q5, `q6`, hình vẽ 5:2 cùng cảnh đoạn ba (câu hỏi mở). Không ảnh nào hiện hai lần.

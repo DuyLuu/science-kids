@@ -530,8 +530,8 @@ version: 2
 dok: 2
 prompt.en: Which of these do ocean currents do?
 prompt.vi: Dòng hải lưu làm được những điều nào?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: A big, shiny brown seed on wet sand
 image.alt.vi: Một hạt cây to, nâu bóng trên cát ướt
@@ -571,8 +571,8 @@ image.alt.vi: Những hạt cây nâu trôi trên biển rộng
 correct: false
 feedback.en: Winds keep blowing, so currents keep moving all year.
 feedback.vi: Gió cứ thổi mãi, nên dòng hải lưu cũng chảy suốt quanh năm.
-label.en: Stay in the same place all year
-label.vi: Đứng yên một chỗ quanh năm
+label.en: Stay in one place
+label.vi: Đứng yên một chỗ
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn: một mặt biển phẳng lặng như tấm gương, không gợn. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): flat still sea illustration
 image.alt.en: A flat, still sea like a mirror
 image.alt.vi: Mặt biển phẳng lặng như gương
@@ -653,8 +653,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The water in the sea stays in one place. Only the waves move.
-statement.vi: Nước biển cứ ở yên một chỗ. Chỉ có sóng là chuyển động.
+statement.en: Sea water stays in the same place, while waves travel across it.
+statement.vi: Nước biển đứng yên một chỗ, còn sóng chạy lướt qua trên mặt.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -666,8 +666,8 @@ image.alt.en: A calm blue sea stretching to the horizon
 image.alt.vi: Mặt biển xanh phẳng lặng trải tới chân trời
 hint.en: Think about the seeds that washed up in Norway.
 hint.vi: Em nghĩ tới những hạt cây dạt vào Na Uy.
-explanation_correct.en: Na is wrong. Seeds reached Norway, so the water carrying them moved too.
-explanation_correct.vi: Na chưa đúng. Hạt cây tới được Na Uy, nên nước chở chúng cũng phải chuyển động.
+explanation_correct.en: Seeds reached Norway, so the water carrying them moved too.
+explanation_correct.vi: Hạt cây tới được Na Uy, nên nước chở chúng cũng phải chuyển động.
 explanation_wrong.en: Seeds float across oceans, so the water carrying them must move.
 explanation_wrong.vi: Hạt cây trôi qua các đại dương, nên nước chở chúng phải chuyển động.
 feedback_true.en: A river looks calm too, yet its water moves. So does the sea.

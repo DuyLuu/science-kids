@@ -317,8 +317,8 @@ image.alt.vi: Chiếc lá dày, mọng đầy nước
 correct: false
 feedback.en: Some plants climb trunks to reach the sun. A leaf tip is not for that.
 feedback.vi: Có cây leo thân để lên chỗ nắng. Chóp lá không dùng để làm việc đó.
-label.en: Hold on to a tree
-label.vi: Bám vào thân cây
+label.en: Hold on tight to a tree
+label.vi: Bám thật chắc vào thân cây to
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: tua cuốn xanh của một dây leo quấn chặt quanh một thân cây nâu. Không mũi tên, không chữ.
 image.alt.en: A green curly stem wrapped around a brown trunk
 image.alt.vi: Tua cuốn xanh quấn quanh thân cây nâu
@@ -407,8 +407,8 @@ version: 1
 dok: 2
 prompt.en: Which features help a plant get more light in a dark forest?
 prompt.vi: Những đặc điểm nào giúp cây lấy được nhiều ánh sáng hơn trong rừng tối?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung ngang 4:3 nền kem: nền rừng tối, một vệt nắng mảnh rọi xuống giữa các thân cây. Không cây nào giống lựa chọn, không mũi tên, không chữ.
 image.alt.en: A thin sunbeam shining into a dark forest
 image.alt.vi: Một vệt nắng mảnh rọi vào rừng tối
@@ -482,12 +482,12 @@ explanation_correct.vi: Đúng rồi. Cây có mũi nhỏ giọt mọc tốt và
 explanation_wrong.en: Plants with drip tips made more seeds, and their young had drip tips too.
 explanation_wrong.vi: Cây có mũi nhỏ giọt cho nhiều hạt hơn, và cây con cũng có mũi nhỏ giọt.
 > dựa trên đoạn 2 (mưa chảy khỏi lá) và đoạn 5 (cây hợp cho nhiều hạt; hạt nhận đặc điểm từ cây bố mẹ; nhiều thế hệ). SK-154: feedback ba lựa chọn sai chỉ dùng chữ hai đoạn ấy (bỏ "dry or cold places", "pull a leaf"). `version` giữ.
-> DOK 3 "chọn lý do đúng nhất": nối đoạn hai (mũi nhỏ giọt có ích khi mưa nhiều) với đoạn năm (cây hợp nơi sống cho nhiều hạt, đặc điểm truyền qua hạt). Lựa chọn `q5_grew` bắt ý sai cùng họ với q6 nhưng ở dạng khác (cây tự mọc đặc điểm khi bị ướt); câu này không gắn key. Câu hỏi hai câu, chín và năm từ. Bốn lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn.
+> DOK 3 "chọn lý do đúng nhất": nối đoạn hai (mũi nhỏ giọt có ích khi mưa nhiều) với đoạn năm (cây hợp nơi sống cho nhiều hạt, đặc điểm truyền qua hạt). Lựa chọn `q5_grew` bắt ý sai cùng họ với q6 nhưng ở dạng khác (cây tự mọc đặc điểm khi bị ướt); câu này không gắn key. Câu hỏi hai câu, chín và năm từ. Bốn lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn. SK-192: rút nhãn đúng, bỏ "Every" ở lựa chọn sai.
 
 #### option q5_seeds
 correct: true
-label.en: Drip-tip plants made more seeds over generations
-label.vi: Cây có mũi nhỏ giọt cho nhiều hạt hơn qua nhiều thế hệ
+label.en: Plants with drip tips made more seeds
+label.vi: Cây có mũi nhỏ giọt cho nhiều hạt hơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), mẫu `tipWhy` khung tròn nền kem: một cây mẹ lá chóp dài, quanh gốc là nhiều cây con cùng dáng lá chóp dài. Bốn lựa chọn cùng khung tròn, cùng nền đất rừng. Không mũi tên, không chữ.
 image.alt.en: A drip-tip plant with many young plants like it
 image.alt.vi: Cây lá chóp dài cùng nhiều cây con giống nó
@@ -516,8 +516,8 @@ image.alt.vi: Mưa xiên rơi lên một chiếc lá tròn
 correct: false
 feedback.en: Drip tips suit a rainy home. Plants in other homes have other features.
 feedback.vi: Mũi nhỏ giọt hợp với nơi nhiều mưa. Cây ở nơi khác có đặc điểm khác.
-label.en: Every plant on Earth has drip tips
-label.vi: Cây nào trên Trái Đất cũng có mũi nhỏ giọt
+label.en: Drip tips grow on plants in any place
+label.vi: Cây ở nơi nào cũng có mũi nhỏ giọt
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: ba cây nhỏ đứng cạnh nhau (một cây lá kim, một cây cỏ, một cây lá chóp dài). Không mũi tên, không chữ.
 image.alt.en: A needle-leaved tree, grass and a drip-tip plant
 image.alt.vi: Cây lá kim, cây cỏ và cây lá chóp dài

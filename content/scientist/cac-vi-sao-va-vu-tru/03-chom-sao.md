@@ -499,8 +499,8 @@ version: 1
 dok: 2
 prompt.en: Which of these happen because Earth spins?
 prompt.vi: Những điều nào xảy ra vì Trái Đất tự quay?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang nền chàm sẫm: Trái Đất (bộ mảnh chung của Discoverer #7) ở giữa, có một que mảnh màu kem xuyên qua hai cực, xung quanh rải sao nhỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): Earth axis through poles illustration
 image.alt.en: Earth with a thin rod through its poles, among stars
 image.alt.vi: Trái Đất có que mảnh xuyên qua hai cực, giữa các vì sao
@@ -549,10 +549,10 @@ image.alt.vi: Hai nửa bầu trời với hai nhóm sao khác nhau
 ### q3
 id: a1b39bb9-c22f-4259-9840-cb93228b0c85
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Orion is high in the evening in January. When is it high in the evening again?
-prompt.vi: Tháng Một, chòm Lạp Hộ ở cao trên trời buổi tối. Khi nào nó lại ở cao như thế lúc buổi tối?
+prompt.en: On a January evening, Orion is high. At that hour, week by week, it sits farther west, then hides. When is it high at that hour again?
+prompt.vi: Một tối tháng Một, chòm Lạp Hộ ở cao. Tuần này qua tuần khác, vào giờ ấy nó lệch dần về tây, rồi khuất. Bao lâu nữa thì vào giờ ấy nó lại ở cao?
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: Orion above trees in a pink evening sky
 image.alt.vi: Chòm Lạp Hộ trên rặng cây, trời chiều ửng hồng
@@ -560,44 +560,44 @@ hint.en: Think of walking around the lamp. When do you face the same view again?
 hint.vi: Em nghĩ tới việc đi quanh cây đèn. Khi nào em lại hướng về cảnh cũ?
 explanation_correct.en: Yes. After one full orbit, our night side faces Orion again.
 explanation_correct.vi: Đúng rồi. Sau đúng một vòng quanh Mặt Trời, phía ban đêm của ta lại hướng về Lạp Hộ.
-explanation_wrong.en: The answer is next January. Earth must go all the way around the Sun.
-explanation_wrong.vi: Đáp án là tháng Một năm sau. Trái Đất phải đi trọn một vòng quanh Mặt Trời.
-> DOK 2: áp đoạn bốn, năm vào vị trí Trái Đất trên quỹ đạo. Bốn lựa chọn là cùng một sơ đồ nhìn từ trên (Mặt Trời, dải quỹ đạo), chỉ khác chỗ của Trái Đất: bé nối tháng với chỗ trên vòng. Hình câu hỏi app ẩn; `alt` không nói đáp án.
+explanation_wrong.en: The answer is after one year. Earth must go all the way around the Sun.
+explanation_wrong.vi: Đáp án là sau một năm. Trái Đất phải đi trọn một vòng quanh Mặt Trời.
+> DOK 2: áp đoạn bốn, năm vào vị trí Trái Đất trên quỹ đạo. Bốn lựa chọn là cùng một sơ đồ nhìn từ trên (Mặt Trời, dải quỹ đạo), chỉ khác chỗ của Trái Đất: bé nối khoảng thời gian với chỗ trên vòng. Hình câu hỏi app ẩn; `alt` không nói đáp án. SK-192: nhãn đổi từ tên tháng sang khoảng thời gian, để câu hỏi không chứa chữ của đáp án; key lựa chọn giữ.
 
 #### option q3_january
 correct: true
-label.en: Next January
-label.vi: Tháng Một năm sau
+label.en: After one year
+label.vi: Sau một năm
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), nhìn từ trên xuống, nền chàm: Mặt Trời vàng hoè ở giữa, dải quỹ đạo kem khép kín; Trái Đất (bộ mảnh chung) ở đỉnh dải; một nhóm sao hình đồng hồ cát ở mép trên khung, ngay phía nửa tối của Trái Đất. Không mũi tên, không chữ, không số. Bốn lựa chọn cùng sơ đồ, cùng nhóm sao, chỉ khác chỗ của Trái Đất. Từ khoá tìm ảnh (EN): Earth orbit constellation visible at night diagram
 image.alt.en: Earth at the top of its orbit, facing Orion
 image.alt.vi: Trái Đất ở đỉnh quỹ đạo, hướng về chòm Lạp Hộ
 
 #### option q3_june
 correct: false
-feedback.en: In June, Earth is on the far side. Orion is hidden in the Sun's glare.
-feedback.vi: Tháng Sáu, Trái Đất ở phía bên kia. Lạp Hộ bị ánh chói Mặt Trời che mất.
-label.en: In June
-label.vi: Tháng Sáu
+feedback.en: Half a year later, Earth is on the far side. The Sun's glare hides Orion.
+feedback.vi: Nửa năm sau, Trái Đất ở phía bên kia. Lạp Hộ bị ánh chói Mặt Trời che mất.
+label.en: After half a year
+label.vi: Sau nửa năm
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng sơ đồ: Trái Đất ở đáy dải, Mặt Trời nằm giữa Trái Đất và nhóm sao. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): Sun between Earth and constellation diagram
 image.alt.en: Earth at the bottom of its orbit, Sun in between
 image.alt.vi: Trái Đất ở đáy quỹ đạo, Mặt Trời nằm ở giữa
 
 #### option q3_april
 correct: false
-feedback.en: By April, Orion has slid west. It sets soon after the Sun.
-feedback.vi: Tới tháng Tư, Lạp Hộ đã trượt về tây. Nó lặn ngay sau Mặt Trời.
-label.en: In April
-label.vi: Tháng Tư
+feedback.en: Three months later, Orion has slid west. It sets soon after the Sun.
+feedback.vi: Ba tháng sau, Lạp Hộ đã trượt về tây. Nó lặn ngay sau Mặt Trời.
+label.en: After three months
+label.vi: Sau ba tháng
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng sơ đồ: Trái Đất ở cạnh phải dải. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): Earth orbit position diagram
 image.alt.en: Earth a quarter of the way around its orbit
 image.alt.vi: Trái Đất đi được một phần tư quỹ đạo
 
 #### option q3_october
 correct: false
-feedback.en: In October, Orion rises late at night, not in the evening.
-feedback.vi: Tháng Mười, Lạp Hộ mọc lúc khuya, không phải lúc đầu tối.
-label.en: In October
-label.vi: Tháng Mười
+feedback.en: Nine months later, Orion rises late at night, not in the evening.
+feedback.vi: Chín tháng sau, Lạp Hộ mọc lúc khuya, không phải lúc đầu tối.
+label.en: After nine months
+label.vi: Sau chín tháng
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng sơ đồ: Trái Đất ở cạnh trái dải. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): Earth orbit position diagram
 image.alt.en: Earth three quarters of the way around its orbit
 image.alt.vi: Trái Đất đi được ba phần tư quỹ đạo
@@ -637,8 +637,8 @@ image.alt.en: Five cups spread near and far on a floor
 image.alt.vi: Năm chiếc cốc đặt rải gần xa trên sàn
 hint.en: Think about what changed when you walked to the side.
 hint.vi: Em nghĩ xem điều gì đã đổi khi em đi sang một bên.
-explanation_correct.en: Yes. The W only appears from one viewpoint, just as constellations appear from Earth.
-explanation_correct.vi: Đúng rồi. Chữ W chỉ hiện ra từ một chỗ nhìn, như chòm sao chỉ hiện ra khi nhìn từ Trái Đất.
+explanation_correct.en: Yes. Move away from that spot, and the W breaks up.
+explanation_correct.vi: Đúng rồi. Em rời khỏi chỗ đó thì chữ W tan ra.
 explanation_wrong.en: You must look from the same spot. Move, and the near and far cups no longer line up.
 explanation_wrong.vi: Em phải nhìn từ cùng một chỗ. Đổi chỗ thì cốc gần và cốc xa không còn xếp hàng.
 > DOK 3 "điều gì phải giữ nguyên": câu tự đủ, bé chưa làm thí nghiệm ("Làm sau") vẫn trả lời được nhờ đoạn ba ("They only line up when seen from Earth"). Bốn lựa chọn giấy cắt cùng phòng, cùng năm cốc. Hình câu hỏi app ẩn.
@@ -653,10 +653,10 @@ image.alt.vi: Năm chiếc cốc và một chấm đỏ đánh dấu chỗ nhìn
 
 #### option q5_distance
 correct: false
-feedback.en: The cups are at different distances, like the stars. That is the point of the model.
-feedback.vi: Các cốc ở xa gần khác nhau, như các ngôi sao. Đó chính là ý của mô hình.
-label.en: Every cup at the same distance
-label.vi: Mọi cốc cách em như nhau
+feedback.en: This model is built with cups near and far. Look again.
+feedback.vi: Mô hình này được xếp bằng cốc gần và cốc xa. Em xem lại nhé.
+label.en: Cups equally far from you
+label.vi: Cốc cách em xa như nhau
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng phòng: năm cốc xếp thành một hàng ngang thẳng tắp, cách mép gần khung bằng nhau. Không chữ, không mũi tên. Từ khoá tìm ảnh (EN): cups in a straight row
 image.alt.en: Five cups in one straight row
 image.alt.vi: Năm chiếc cốc xếp thành một hàng thẳng
@@ -665,8 +665,8 @@ image.alt.vi: Năm chiếc cốc xếp thành một hàng thẳng
 correct: false
 feedback.en: The colour of the stars does not change where they appear to sit.
 feedback.vi: Màu của ngôi sao không làm đổi chỗ chúng như đang đứng.
-label.en: All stars the same colour
-label.vi: Mọi ngôi sao cùng màu
+label.en: The colour of the stars
+label.vi: Màu của các ngôi sao
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng phòng: năm cốc dán sao, mỗi ngôi sao một màu khác (đỏ, vàng, xanh lam, cam, trắng). Không chữ, không mũi tên. Từ khoá tìm ảnh (EN): cups with colourful paper stars
 image.alt.en: Five cups with stars of different colours
 image.alt.vi: Năm chiếc cốc dán sao khác màu nhau
@@ -675,8 +675,8 @@ image.alt.vi: Năm chiếc cốc dán sao khác màu nhau
 correct: false
 feedback.en: The W shows in daylight too. Light does not decide the shape.
 feedback.vi: Ban ngày vẫn thấy chữ W. Ánh sáng không quyết định hình.
-label.en: The room must be dark
-label.vi: Phòng phải tối
+label.en: The dark in the room
+label.vi: Độ tối của căn phòng
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng phòng nhưng tối, tường chàm sẫm, năm cốc dán sao mờ trong bóng tối. Không chữ, không mũi tên. Từ khoá tìm ảnh (EN): dark room cups
 image.alt.en: Five cups in a dark room
 image.alt.vi: Năm chiếc cốc trong căn phòng tối
@@ -684,33 +684,33 @@ image.alt.vi: Năm chiếc cốc trong căn phòng tối
 ### q6
 id: 8c2d32a2-fdd6-4eb5-a7d4-95359f5e5ec8
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: constellation_stars_close
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The stars of Orion look close together, so they must be close together in space.
-statement.vi: Các ngôi sao của chòm Lạp Hộ trông gần nhau, nên chắc chúng ở gần nhau trong vũ trụ.
+statement.en: Orion looks flat, but its stars are spread deep into space.
+statement.vi: Chòm Lạp Hộ trông phẳng, nhưng các sao của nó rải sâu vào vũ trụ.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `arrange_high`.
 image.alt.en: Orion high in a dark night sky
 image.alt.vi: Chòm Lạp Hộ ở cao trên trời đêm
 hint.en: Think about the cups that lined up from just one spot.
 hint.vi: Em nghĩ tới những chiếc cốc chỉ xếp hàng khi nhìn từ một chỗ.
-explanation_correct.en: Like street lamps in a row, Orion's stars only look close.
-explanation_correct.vi: Giống hàng đèn đường, các sao của Lạp Hộ chỉ trông gần nhau.
-explanation_wrong.en: They only look close. Rigel, for example, is much farther away than Betelgeuse.
-explanation_wrong.vi: Chúng chỉ trông gần nhau. Ví dụ, sao Ri-gen ở xa hơn sao Bê-tên-giơ rất nhiều.
-feedback_true.en: Looking close is not being close. Some of Orion's stars are far behind others.
-feedback_true.vi: Trông gần chưa chắc là ở gần. Có sao của Lạp Hộ nằm xa phía sau sao khác.
-> DOK 3: bắt lỗi lời Na (ý sai `constellation_stars_close`): Na lấy điều thấy được để kết luận về khoảng cách. Gợi ý trỏ bằng chứng (mô hình cốc), không trỏ câu phán quyết đoạn ba. Hình câu hỏi là thẻ Chơi ô mốc (tình huống: Lạp Hộ như Na thấy); thẻ Chơi không nằm trong lượt, không là lựa chọn câu nào, nên hiện một lần. `explanation_correct` đứng một mình (thẻ ôn).
+explanation_correct.en: Like street lamps in a row, Orion's stars only look close together.
+explanation_correct.vi: Giống hàng đèn đường, các sao của Lạp Hộ chỉ trông như ở gần nhau.
+explanation_wrong.en: It is true. Rigel, for example, is much farther away than Betelgeuse.
+explanation_wrong.vi: Câu này đúng. Ví dụ, sao Ri-gen ở xa hơn sao Bê-tên-giơ rất nhiều.
+feedback_false.en: Looking close is not being close. Think of the cups again.
+feedback_false.vi: Trông gần chưa chắc là ở gần. Em nghĩ lại mấy chiếc cốc nhé.
+> DOK 3: kiểm ý của Na (ý sai `constellation_stars_close`). SK-192: Na nói đúng, là điều bé tin "sao trong chòm ở gần nhau" sẽ cãi; `version` 2. Gợi ý trỏ bằng chứng (mô hình cốc). Hình câu hỏi là thẻ Chơi ô mốc (tình huống: Lạp Hộ như Na thấy); thẻ Chơi không nằm trong lượt, không là lựa chọn câu nào, nên hiện một lần. `explanation_correct` đứng một mình (thẻ ôn).
 
 ## Câu hỏi mở
 

@@ -70,8 +70,8 @@ image.alt.vi: Chó mẹ, chó bố và chó con
 correct: false
 feedback.en: The father passes on features too, not just the mother.
 feedback.vi: Chó bố cũng truyền đặc điểm cho con, không chỉ chó mẹ.
-label.en: From its mother only
-label.vi: Chỉ từ mẹ
+label.en: From its mother alone
+label.vi: Từ riêng mẹ
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: chỉ một chó mẹ đứng một mình. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): mother dog standing alone illustration
 image.alt.en: A mother dog standing alone
 image.alt.vi: Một chó mẹ đứng một mình
@@ -542,21 +542,21 @@ image.alt.vi: Chậu hướng dương trong một chiếc hộp tối
 ### q6
 id: f6c8d686-28c3-427c-9e7c-dfe776108046
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: acquired_traits_inherited
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: A tree bent by strong wind will make seeds that grow into bent trees.
-statement.vi: Cây bị gió mạnh uốn cong sẽ cho hạt mọc thành cây cong.
+statement.en: Seeds from a wind-bent tree grow into straight trees in calm places.
+statement.vi: Hạt của cây bị gió uốn cong, gieo nơi lặng gió, sẽ mọc thành cây thẳng.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Một cây đơn độc trên đồi trống hay bờ biển, thân và tán nghiêng hẳn về một phía vì gió (Commons CC0, CC BY). Không người, không hàng rào, không biển chữ. Từ khoá tìm ảnh (EN): windswept tree bent by wind hill
 image.alt.en: A lone tree bent over by the wind
 image.alt.vi: Một cây đơn độc bị gió uốn nghiêng
@@ -564,11 +564,11 @@ hint.en: Think of the horse with a scar. What did its foal get?
 hint.vi: Em nghĩ tới con ngựa có sẹo. Ngựa con của nó nhận được gì?
 explanation_correct.en: Wind bent this tree during its life, so the bend is not passed on.
 explanation_correct.vi: Gió uốn cong cây này trong đời nó, nên chỗ cong không truyền sang con.
-explanation_wrong.en: It is false. Seeds carry the parents' information, not a bend made by wind.
-explanation_wrong.vi: Câu này sai. Hạt mang thông tin của bố mẹ, không mang chỗ cong do gió.
-feedback_true.en: The wind bent this tree during its life. Its seeds were never bent.
-feedback_true.vi: Gió đã uốn cong cây này trong đời nó. Hạt của nó chưa từng bị uốn.
-> dựa trên đoạn 4 (sẹo ngựa không truyền; đặc điểm có được trong đời không truyền sang con). SK-154: gợi ý trỏ ví dụ đoạn bốn (K12); giải thích có "nên". DOK 3: bắt lỗi lời Na (ý sai `acquired_traits_inherited`) bằng ví dụ mới, khác hai bằng chứng của đoạn bốn. `statement` mười bốn từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu tám và bảy từ. Ảnh tả vật được nói tới, không lộ đáp án.
+explanation_wrong.en: It is true. Seeds carry the parents' information, not a bend made by wind.
+explanation_wrong.vi: Câu này đúng. Hạt mang thông tin của bố mẹ, không mang chỗ cong do gió.
+feedback_false.en: The wind bent the parent tree during its life. Its seeds carry no bend.
+feedback_false.vi: Gió uốn cong cây mẹ trong đời nó. Hạt của cây không mang chỗ cong ấy.
+> dựa trên đoạn 4 (sẹo ngựa không truyền; đặc điểm có được trong đời không truyền sang con). SK-154: gợi ý trỏ ví dụ đoạn bốn (K12); giải thích có "nên". DOK 3: bắt lỗi lời Na (ý sai `acquired_traits_inherited`) bằng ví dụ mới, khác hai bằng chứng của đoạn bốn. SK-192: lời Na đổi thành câu đúng (bé mang ý sai sẽ cãi là cây con cũng cong), `answer` true, `version` 1 → 2. `statement` mười hai từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu tám và bảy từ. Ảnh tả vật được nói tới, không lộ đáp án.
 > [CẦN KIỂM] Hạt của cây bị gió uốn, trồng ở chỗ kín gió, mọc thẳng (cùng loài). Nguồn như `_topic.md` mục Misconceptions.
 
 ## Câu hỏi mở

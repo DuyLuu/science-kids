@@ -496,8 +496,8 @@ version: 1
 dok: 2
 prompt.en: Which of these are clues left by early humans?
 prompt.vi: Những thứ nào là dấu vết người cổ để lại?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang nền kem: một hố đào nông trên sườn đồi khô, đất nâu nhiều lớp, vài chiếc bàn chải và xẻng nhỏ đặt bên mép hố (không người, không tay). Không mũi tên, không chữ.
 image.alt.en: A shallow dig with small brushes beside it
 image.alt.vi: Hố đào nông, bên cạnh có bàn chải nhỏ
@@ -558,8 +558,8 @@ id: 17bf6149-2b77-4872-940f-d8ff40f16fa1
 format: single_choice
 version: 2
 dok: 3
-prompt.en: Which find best shows that its maker planned its shape?
-prompt.vi: Vật nào cho thấy rõ nhất người làm ra nó đã tính trước hình dạng?
+prompt.en: Which find best shows that a person made it on purpose?
+prompt.vi: Vật nào cho thấy rõ nhất có người cố ý làm ra nó?
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang nền kem: một bãi sỏi đá bên lòng suối cạn, nhiều hòn đá đủ hình (gợi "đá nào do người làm?"). Không người, không mũi tên, không chữ.
 image.alt.en: Many stones on a dry stream bed
 image.alt.vi: Nhiều hòn đá trên lòng suối cạn
@@ -614,32 +614,33 @@ image.alt.vi: Hòn đá có một vết sứt thô ở góc
 ### q6
 id: e40961da-447e-4fd4-98dd-882711bc8f0d
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: only_one_kind_of_human
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: There has only ever been one kind of human: our kind.
-statement.vi: Từ trước tới nay chỉ từng có một loại người: loài người chúng ta.
+statement.en: Early people like us were not the only humans on Earth.
+statement.vi: Thời xưa, loài người chúng ta không phải loại người duy nhất.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Cửa một hang đá vôi lớn nhìn từ bên ngoài, có cây xanh quanh miệng hang, ánh sáng ban ngày; không người, không cầu thang, không biển chữ, không đèn. Đây là cảnh "nơi người từng sống", không lộ đáp án. Commons CC0 hay CC BY (không CC BY-SA), hoặc NPS. Từ khoá tìm ảnh (EN): limestone cave entrance trees daylight
 image.alt.en: The wide entrance of a limestone cave
 image.alt.vi: Miệng một hang đá vôi rộng
 hint.en: Think about what old skulls show about who lived long ago.
 hint.vi: Em nghĩ xem các hộp sọ cổ cho biết gì về những ai từng sống thuở xưa.
-explanation_correct.en: Several kinds of people once lived, some at the same time. Only our kind is left.
-explanation_correct.vi: Từng có nhiều loại người, có loại sống cùng thời. Nay chỉ còn loại người của chúng ta.
-explanation_wrong.en: Na is not right. Old fossils show that several kinds of people once lived.
-explanation_wrong.vi: Na chưa đúng. Hoá thạch cổ cho thấy từng có nhiều loại người.
-feedback_true.en: Some old skulls differ from ours. Those people lived long ago, alongside our kind.
-feedback_true.vi: Một số hộp sọ cổ khác hộp sọ của ta. Những người ấy từng sống rất xưa, cùng thời với loại người của ta.
+explanation_correct.en: Old skulls show several kinds of people. Some lived when people like us did.
+explanation_correct.vi: Hộp sọ cổ cho thấy có nhiều loại người. Có loại sống cùng thời với người như ta.
+explanation_wrong.en: Na is right. Our kind once shared the world with other kinds of people.
+explanation_wrong.vi: Na nói đúng. Loài người chúng ta từng sống cùng thời với những loại người khác.
+feedback_false.en: Some old skulls differ from ours. When did those people live?
+feedback_false.vi: Một số hộp sọ cổ khác hộp sọ của ta. Những người ấy sống vào lúc nào?
+> SK-192 (22/12): lời Na đổi sang ý đúng, `answer: true`, `version` 2 (nguồn như đoạn ba).
 > dựa trên đoạn 3 ("Fossil skulls show that several kinds of people once lived. Some lived at the same time as people like us… only our kind is left"). SK-151: bỏ "Europe/Indonesia/Neanderthal/species" (ngoài đoạn); `explanation_correct` khớp `correction` mới ở `_topic.md`; `version` giữ. DOK 3: bắt lỗi lời Na bằng bằng chứng đoạn hai, ba. `explanation_correct` đứng một mình (thẻ ôn), hai câu mười và sáu từ. Lời Na mười từ. Giọng trung tính: "loại người", không nói loại nào hơn loại nào.
 > [CẦN KIỂM] Nguồn như đoạn ba. Câu không nói lai giống, không nói "tổ tiên".
 

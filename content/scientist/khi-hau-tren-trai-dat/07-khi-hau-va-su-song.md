@@ -455,8 +455,8 @@ version: 1
 dok: 2
 prompt.en: You climb a tall mountain near the equator. Which of these is true?
 prompt.vi: Em leo một ngọn núi cao gần xích đạo. Điều nào dưới đây là đúng?
-instruction.en: Pick the answer that is true.
-instruction.vi: Chọn đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: A mountain with grassland, cloud forest, bushes, rock and ice
 image.alt.vi: Ngọn núi có đồng cỏ, rừng mây mù, bụi cây, đá và băng
@@ -490,8 +490,8 @@ image.alt.vi: Đỉnh núi ánh cam ấm
 correct: false
 feedback.en: The climate changes as you climb, so the plants change too.
 feedback.vi: Khí hậu đổi khi em leo lên, nên cây cối cũng đổi theo.
-label.en: The same plants grow all the way up
-label.vi: Cùng một loại cây mọc suốt từ chân tới đỉnh
+label.en: The plants stay the same as you climb
+label.vi: Lên cao, cây cối vẫn y như cũ
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn: cả ngọn núi phủ một loại cây xanh giống nhau từ chân tới đỉnh. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): mountain covered in one kind of tree illustration
 image.alt.en: One kind of tree covering the whole mountain
 image.alt.vi: Một loại cây phủ kín cả ngọn núi
@@ -583,8 +583,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Hot places always have lots of plants and animals. Heat is all they need.
-statement.vi: Nơi nóng thì lúc nào cũng nhiều cây cối và con vật. Chỉ cần nóng là đủ.
+statement.en: Plants grow thick in a hot place, even a place without rain.
+statement.vi: Nơi nóng thì cây mọc um tùm, kể cả khi nơi đó không có mưa.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

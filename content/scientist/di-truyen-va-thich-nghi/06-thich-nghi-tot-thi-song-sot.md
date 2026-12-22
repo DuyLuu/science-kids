@@ -605,8 +605,8 @@ version: 2
 dok: 2
 prompt.en: Which of these are examples of natural selection?
 prompt.vi: Đâu là những ví dụ về chọn lọc tự nhiên?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung ngang 4:3 nền kem: một đồng cỏ có cây, bụi, vài con vật nhỏ khác nhau (chim, bướm, bọ), không con nào giống lựa chọn. Không mũi tên, không chữ.
 image.alt.en: A meadow with small birds, moths and beetles
 image.alt.vi: Đồng cỏ có chim nhỏ, bướm và bọ
@@ -722,8 +722,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: In nature, only the biggest and strongest animals survive.
-statement.vi: Trong tự nhiên, chỉ những con vật to nhất, khoẻ nhất mới sống sót.
+statement.en: In nature, the biggest and strongest animals are the ones that survive.
+statement.vi: Trong tự nhiên, con to nhất, khoẻ nhất mới là con sống sót.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -742,7 +742,7 @@ explanation_wrong.vi: Na chưa đúng. Một con bọ nhỏ ẩn mình có thể
 feedback_true.en: Big and strong does not help if birds can spot you easily.
 feedback_true.vi: To và khoẻ cũng không giúp gì nếu chim dễ nhìn thấy mình.
 > dựa trên đoạn 3 ("not always the biggest or strongest. A small hidden one can do better"). SK-154: `explanation_correct` ≤ 14 từ, chữ đoạn ba; `version` giữ.
-> DOK 3: bắt lỗi lời Na (ý sai `fittest_means_strongest`), áp cho con bọ to trong ảnh. `explanation_correct` đứng một mình (thẻ ôn), hai câu tám và bảy từ. Lời Na chín từ. "Bọ hung tê giác" là con vật quen với bé Việt Nam, đứng cạnh ví dụ ở nơi khác của bài (G5).
+> DOK 3: bắt lỗi lời Na (ý sai `fittest_means_strongest`), áp cho con bọ to trong ảnh. `explanation_correct` đứng một mình (thẻ ôn), hai câu tám và bảy từ. SK-192: bỏ chữ tuyệt đối "only", "chỉ" khỏi lời Na. Lời Na mười hai từ. "Bọ hung tê giác" là con vật quen với bé Việt Nam, đứng cạnh ví dụ ở nơi khác của bài (G5).
 > [CẦN KIỂM] Bọ hung tê giác *Xylotrupes gideon* phân bố Đông Nam Á, có ở Việt Nam. Nguồn (chưa mở): Encyclopaedia Britannica, "Rhinoceros beetle"; Australian Museum, "Rhinoceros beetle".
 
 ## Câu hỏi mở

@@ -63,8 +63,8 @@ explanation_wrong.vi: Đáp án là dấu chân trên đá. Một con vật đã
 
 #### option w1_footprint
 correct: true
-label.en: A dinosaur footprint in rock
-label.vi: Dấu chân khủng long trên đá
+label.en: A footprint in rock
+label.vi: Dấu chân trên đá
 image.brief: [ảnh] Một dấu chân khủng long ba ngón in trên mặt đá phẳng ngoài trời, chụp từ trên xuống (Commons CC0, CC BY, hoặc NPS, BLM phạm vi công cộng); khác ảnh dấu chân đã dùng ở Discoverer *Khủng long* bài 3 nếu được. Không người, không thước, không biển chữ, không vạch sơn. Từ khoá tìm ảnh (EN): dinosaur footprint rock three toes
 image.alt.en: A three-toed dinosaur footprint in flat rock
 image.alt.vi: Dấu chân khủng long ba ngón trên đá phẳng
@@ -610,8 +610,8 @@ version: 2
 dok: 2
 prompt.en: What can the fossil record tell scientists?
 prompt.vi: Hồ sơ hoá thạch cho các nhà khoa học biết những gì?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: Two faraway cliffs with fossils in the same order
 image.alt.vi: Hai vách đá xa nhau, hoá thạch cùng thứ tự
@@ -719,15 +719,15 @@ image.alt.vi: Hoá thạch bọ ba thuỳ lơ lửng giữa các lớp đá
 ### q6
 id: 8f486ade-bb4b-4738-b2f8-545cdc3057d4
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: all_fossils_same_age
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: All the fossils in one cliff lived at the same time.
-statement.vi: Mọi hoá thạch trong một vách đá đều sống cùng một thời.
+statement.en: The fossils in one cliff are animals from the same time.
+statement.vi: Các hoá thạch trong một vách đá là của những con vật sống cùng một thời.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

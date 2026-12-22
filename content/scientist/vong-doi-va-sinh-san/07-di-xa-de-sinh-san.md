@@ -344,8 +344,8 @@ version: 1
 dok: 2
 prompt.en: Which of these is true about salmon?
 prompt.vi: Điều nào dưới đây đúng về cá hồi?
-instruction.en: Pick the answer that is true.
-instruction.vi: Chọn đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `arrange_sea`.
 image.alt.en: Big silver salmon swimming in the open sea
 image.alt.vi: Cá hồi bạc to bơi giữa biển khơi
@@ -397,8 +397,8 @@ image.alt.vi: Hai cá hồi to dẫn một đàn cá nhỏ
 
 #### option q2_sea_eggs
 correct: false
-feedback.en: Salmon eggs need cool stream water. The sea is too salty.
-feedback.vi: Trứng cá hồi cần nước suối mát. Nước biển quá mặn.
+feedback.en: Salmon swim home and lay their eggs in streams.
+feedback.vi: Cá hồi bơi về nhà và đẻ trứng ở suối.
 label.en: They lay their eggs in salty sea water
 label.vi: Chúng đẻ trứng trong nước biển mặn
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng khung tròn: một ổ trứng cam trôi giữa biển xanh sẫm, cạnh một con cá hồi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): fish eggs floating in sea illustration
@@ -446,8 +446,8 @@ explanation_wrong.vi: Biển có nhiều thức ăn, nên cá hồi con ra đó 
 
 #### option q4_food
 correct: true
-label.en: The sea has plenty of food to grow big
-label.vi: Biển có nhiều thức ăn để lớn
+label.en: They find more food there
+label.vi: Ở đó có nhiều thức ăn hơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung tròn nền xanh biển: một con cá hồi bạc giữa nhiều cá nhỏ và sinh vật nhỏ trôi nổi. Bốn lựa chọn cùng khung tròn, cùng con cá. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): salmon among plenty of small prey sea illustration
 image.alt.en: A salmon surrounded by lots of small sea food
 image.alt.vi: Cá hồi giữa rất nhiều thức ăn nhỏ ngoài biển
@@ -542,21 +542,21 @@ image.alt.vi: Nắng gắt trên rừng khô, con cóc nép mình
 ### q6
 id: 9dcd6070-1b84-40fe-bfaf-25fe3ab96f15
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: breeding_place_any
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Salmon could lay their eggs anywhere in the sea. The long swim home is pointless.
-statement.vi: Cá hồi đẻ trứng ở đâu ngoài biển cũng được. Bơi về nhà xa xôi là vô ích.
+statement.en: Salmon eggs laid out in the sea would have little chance to survive.
+statement.vi: Trứng cá hồi mà đẻ ngoài biển thì rất khó sống sót.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Một con cá hồi đang nhảy vọt lên khỏi mặt nước vượt một thác nhỏ hay ghềnh đá. Ảnh U.S. Fish and Wildlife Service, NPS hay NOAA (phạm vi công cộng; đọc dòng credit) hay Commons CC0, CC BY; **không gấu**, không chim, không người, không lưới, không chữ. **Khác** ảnh đoạn ba (đàn cá bơi suối nông). Đây là cảnh làm Na nghĩ vậy (chuyến đi vất vả), không lộ đáp án. Từ khoá tìm ảnh (EN): salmon leaping up waterfall
 image.alt.en: A salmon leaping up a small waterfall
 image.alt.vi: Cá hồi nhảy vọt qua thác nhỏ
@@ -564,10 +564,11 @@ hint.en: Think about what salmon eggs need, and what the sea is like.
 hint.vi: Em nghĩ xem trứng cá hồi cần gì, và biển thì thế nào.
 explanation_correct.en: Eggs need cool, clean stream water. The sea is too salty and has egg-eaters.
 explanation_correct.vi: Trứng cần nước suối mát, sạch. Biển quá mặn và có nhiều loài ăn trứng.
-explanation_wrong.en: The trip has a reason. Only a cool, clean stream keeps the eggs safe.
-explanation_wrong.vi: Chuyến đi có lý do. Chỉ suối mát, sạch mới giữ trứng an toàn.
-feedback_true.en: In the sea, salmon eggs would not survive. The stream is their safe place.
-feedback_true.vi: Ngoài biển, trứng cá hồi không sống được. Con suối là nơi an toàn của trứng.
+explanation_wrong.en: Na is right. The sea is too salty for the eggs and full of egg-eaters.
+explanation_wrong.vi: Na nói đúng. Biển quá mặn với trứng và đầy loài ăn trứng.
+feedback_false.en: Salmon swim very far to reach a stream. Why do they bother?
+feedback_false.vi: Cá hồi bơi rất xa để về suối. Chúng mất công thế để làm gì?
+> SK-192 (22/12): lời Na đổi sang ý đúng, `answer: true`, `version` 2 (nguồn như đoạn bốn).
 > DOK 3: bắt lỗi lời Na (ý sai `breeding_place_any`: thấy chuyến đi vất vả nên nghĩ nơi đẻ nào cũng như nhau). Gợi ý trỏ điều trứng cần, không trỏ câu đầu đoạn bốn. `explanation_correct` đứng một mình (thẻ ôn), hai câu, tám và mười từ.
 
 ## Câu hỏi mở

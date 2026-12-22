@@ -421,10 +421,10 @@ image.alt.vi: Con cú lẫn vào thân cây
 
 #### option q3_grew
 correct: false
-feedback.en: No animal grows a new body part just because it needs one.
-feedback.vi: Không con vật nào mọc bộ phận mới chỉ vì nó cần.
-label.en: A new body part it grew
-label.vi: Một bộ phận mới nó mọc ra
+feedback.en: The lizard is moving the feet it has. Moving is something it does.
+feedback.vi: Thằn lằn đang cử động đôi chân sẵn có. Cử động là việc nó làm.
+label.en: A new body part that it grew
+label.vi: Một bộ phận mới mà nó mọc ra
 image.brief: [hình vẽ, MỚI SK-154] Giấy cắt style E, cùng nền kem, khung dọc 4:5: một con thằn lằn nhỏ trên cát có thêm một đôi chân phụ màu nhạt hơn, dáng dễ thương, không đáng sợ, như vừa mọc ra. Bốn lựa chọn cùng nền. Không mũi tên, không chữ, không người. Từ khoá tìm ảnh (EN): cute lizard with extra pair of pale legs on sand illustration
 image.alt.en: A lizard with an extra pair of legs
 image.alt.vi: Thằn lằn có thêm một đôi chân
@@ -437,8 +437,8 @@ version: 2
 dok: 2
 prompt.en: Which features suit a very cold home?
 prompt.vi: Những đặc điểm nào hợp với nơi sống rất lạnh?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung ngang 4:3: một vùng lãnh nguyên phủ tuyết, gió thổi tuyết bay, không cây cao, không con vật. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): snowy windy tundra no trees illustration
 image.alt.en: A snowy, windy land with no trees
 image.alt.vi: Vùng đất tuyết lộng gió, không có cây
@@ -516,16 +516,16 @@ explanation_wrong.vi: Đáp án là cái nóng. Lông dày và lớp mỡ sẽ g
 
 #### option q5_heat
 correct: true
-label.en: Its thick fur and fat would trap too much heat
-label.vi: Lông dày và lớp mỡ sẽ giữ quá nhiều nhiệt
+label.en: Its thick fur and fat trap too much heat
+label.vi: Lông dày và mỡ giữ quá nhiều nhiệt
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung dọc 4:5, nền kem: mặt cắt thân gấu Bắc Cực, thấy lớp lông dày và lớp mỡ màu kem, phía ngoài là những vệt nắng đỏ cam bao quanh. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): polar bear cutaway fur fat surrounded by heat illustration
 image.alt.en: A bear's thick fur and fat wrapped in heat
 image.alt.vi: Lông dày và lớp mỡ của gấu giữa cái nóng
 
 #### option q5_grow_thin
 correct: false
-feedback.en: No animal grows new parts just because it needs them.
-feedback.vi: Không con vật nào mọc bộ phận mới chỉ vì nó cần.
+feedback.en: A bear's coat comes from its parents. Hot days do not swap it.
+feedback.vi: Bộ lông của gấu là do bố mẹ truyền cho. Trời nóng không đổi được nó.
 label.en: It would quickly grow thin fur to cope
 label.vi: Nó sẽ mọc nhanh bộ lông mỏng để chịu được
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: một gấu trắng lông mỏng ngắn đứng trên cát, như vừa đổi bộ lông. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): white bear short thin fur on sand illustration
@@ -581,7 +581,7 @@ explanation_wrong.en: It is false. A fish cannot grow legs just because it needs
 explanation_wrong.vi: Câu này sai. Con cá không thể mọc chân chỉ vì nó cần.
 feedback_true.en: No fish grows legs because it needs them. Features pass from parents to young.
 feedback_true.vi: Không con cá nào mọc chân vì nó cần. Đặc điểm truyền từ bố mẹ sang con.
-> dựa trên đoạn 5 (không con vật nào mọc bộ phận mới vì cần; đặc điểm thừa hưởng; nhiều thế hệ). SK-154: giải thích, phản hồi ≤ 15 từ, có "because"; `version` 1 → 2. DOK 3: bắt lỗi lời Na (ý sai `adapt_by_wanting`) bằng ví dụ mới (đoạn năm nói chung "không con vật nào mọc bộ phận mới vì cần"). `statement` mười ba từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu tám và bốn từ. Ảnh ao cạn tả tình huống, không cá chết (`_topic.md` An toàn).
+> dựa trên đoạn 5 (không con vật nào mọc bộ phận mới vì cần; đặc điểm thừa hưởng; nhiều thế hệ). SK-154: giải thích, phản hồi ≤ 15 từ, có "because"; `version` 1 → 2. DOK 3: bắt lỗi lời Na (ý sai `adapt_by_wanting`) bằng ví dụ mới (đoạn năm nói chung "không con vật nào mọc bộ phận mới vì cần"). SK-192: phản hồi q3 (`q3_grew`) và q5 (`q5_grow_thin`) không còn nói gần nguyên văn điều làm lời Na sai. `statement` mười ba từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu tám và bốn từ. Ảnh ao cạn tả tình huống, không cá chết (`_topic.md` An toàn).
 
 ## Câu hỏi mở
 

@@ -110,8 +110,8 @@ explanation_wrong.vi: Mặt Trời sưởi các nơi không đều. Việc đó 
 
 #### option w3_sun
 correct: true
-label.en: The Sun warms some places more
-label.vi: Mặt Trời sưởi nơi này nhiều hơn nơi khác
+label.en: Uneven warming by the Sun
+label.vi: Nắng sưởi không đều
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `windCause`, khung dọc 4:5, nền kem: một cánh đồng ven hồ, nửa cánh đồng ngập nắng vàng có làn khí ấm mờ bốc lên, mặt hồ bên cạnh mát hơn trong bóng mây. Bốn lựa chọn cùng cánh đồng, cùng hồ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sunny field beside shaded lake warm air rising illustration
 image.alt.en: Sun warming a field more than the lake beside it
 image.alt.vi: Mặt Trời sưởi cánh đồng nhiều hơn mặt hồ bên cạnh
@@ -585,8 +585,8 @@ version: 1
 dok: 2
 prompt.en: Which of these get their energy from the Sun?
 prompt.vi: Những thứ nào lấy năng lượng từ Mặt Trời?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang nền kem: một vùng ven biển nhìn ngang có núi, sông, biển và bầu trời, Mặt Trời và Mặt Trăng mờ cùng ở trên trời. Không mũi tên, không chữ.
 image.alt.en: A coast with mountains, a river and the sea
 image.alt.vi: Vùng ven biển có núi, sông và biển
@@ -655,8 +655,8 @@ explanation_wrong.vi: Đáp án là dòng suối dốc. Nước ở đó chảy 
 
 #### option q5_steep
 correct: true
-label.en: The steep one, because its water moves faster
-label.vi: Dòng dốc, vì nước chảy nhanh hơn
+label.en: The steep one, because its water is faster
+label.vi: Dòng dốc, vì nước nhanh hơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `twoStreams` khung tròn nền kem: cùng quả đồi, dòng suối dốc tô sáng, nước nhiều bọt trắng, một hòn đá to đang lăn theo dòng. Bốn lựa chọn cùng quả đồi. Không mũi tên, không chữ.
 image.alt.en: The steep, foamy stream rolling a big stone
 image.alt.vi: Dòng suối dốc sủi bọt lăn hòn đá to

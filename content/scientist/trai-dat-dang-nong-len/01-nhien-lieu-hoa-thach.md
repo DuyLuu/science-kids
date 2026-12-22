@@ -93,7 +93,7 @@ image.alt.vi: Các lớp bùn đầm lầy, một lớp giữa sáng lên
 correct: false
 feedback.en: Each layer settled at a different time, so they differ in age.
 feedback.vi: Mỗi lớp lắng xuống vào một thời khác nhau, nên tuổi khác nhau.
-label.en: All the same age
+label.en: They are the same age
 label.vi: Cùng một tuổi
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng cảnh: cả bốn lớp cùng sáng như nhau. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): swamp mud layers all highlighted illustration
 image.alt.en: Swamp mud layers, all lit up the same
@@ -449,8 +449,8 @@ version: 1
 dok: 2
 prompt.en: What does burning fossil fuels give out?
 prompt.vi: Đốt nhiên liệu hoá thạch sinh ra những gì?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: Glowing coal giving off grey smoke
 image.alt.vi: Than cháy đỏ toả khói xám

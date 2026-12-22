@@ -450,8 +450,8 @@ version: 2
 dok: 2
 prompt.en: Which of these helped fill Earth's first oceans?
 prompt.vi: Những điều nào dưới đây giúp lấp đầy các đại dương đầu tiên của Trái Đất?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: A young Sun inside a flat, spinning disc of dust
 image.alt.vi: Mặt Trời non giữa một đĩa bụi dẹt đang quay
@@ -521,7 +521,7 @@ explanation_wrong.vi: Đáp án là Mặt Trăng hình thành từ mảnh của 
 #### option q5_from_earth
 correct: true
 label.en: The Moon formed from bits of young Earth
-label.vi: Mặt Trăng hình thành từ mảnh của Trái Đất non
+label.vi: Mặt Trăng sinh ra từ mảnh Trái Đất non
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung dọc 4:5, nền vũ trụ: Trái Đất non màu cam ở dưới, một dải mảnh đá mảnh nối từ nó lên một Mặt Trăng tròn nhỏ ở trên. Bốn lựa chọn cùng nền, cùng cỡ Mặt Trăng. Không mũi tên (dải mảnh thay mũi tên), không chữ. Từ khoá tìm ảnh (EN): moon forming from earth debris band illustration
 image.alt.en: A trail of rock bits linking Earth and the Moon
 image.alt.vi: Một dải mảnh đá nối Trái Đất với Mặt Trăng

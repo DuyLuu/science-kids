@@ -309,8 +309,8 @@ image.alt.vi: Trái Đất cắt một góc, nhân trong sáng lên
 
 #### option q1_mantle
 correct: false
-feedback.en: The mantle is rock, and it is almost all solid.
-feedback.vi: Lớp manti là đá, và gần như toàn ở thể rắn.
+feedback.en: The mantle is made of rock, not metal.
+feedback.vi: Lớp manti làm từ đá, không phải kim loại.
 label.en: The mantle
 label.vi: Lớp manti
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng hình gốc: chỉ lớp manti đỏ cam đất sáng rõ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): Earth mantle highlighted diagram
@@ -410,8 +410,8 @@ version: 1
 dok: 2
 prompt.en: Which of these are solid?
 prompt.vi: Những thứ nào ở thể rắn?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `arrange_inner`.
 image.alt.en: A glowing ball of solid metal
 image.alt.vi: Một quả cầu kim loại rắn sáng rực
@@ -481,8 +481,8 @@ explanation_wrong.vi: Sức nóng giữ cho lớp manti chuyển động. Không
 
 #### option q5_stop
 correct: true
-label.en: They would slowly stop moving
-label.vi: Chúng sẽ dần dần ngừng chuyển động
+label.en: They would slowly stop
+label.vi: Chúng sẽ dần dừng lại
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung dọc 4:5: mặt cắt như `read_p5`, nhưng lớp manti màu xám xanh lạnh, không có dải vòng; hai tấm mảng nằm sát nhau, đứng yên. Bốn lựa chọn cùng mặt cắt. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cold still mantle plates diagram
 image.alt.en: Plates sitting still on cold, grey rock
 image.alt.vi: Các mảng nằm yên trên lớp đá xám lạnh

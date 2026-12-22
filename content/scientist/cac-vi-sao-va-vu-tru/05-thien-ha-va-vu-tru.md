@@ -379,7 +379,7 @@ explanation_wrong.vi: Đáp án là khối bầu dục trơn. Thiên hà elip tr
 #### option q2_elliptical
 correct: true
 label.en: A smooth oval, like an egg
-label.vi: Một khối bầu dục trơn, như quả trứng
+label.vi: Bầu dục trơn, như quả trứng
 image.brief: [ảnh] Thiên hà elip ESO 325-G004 chụp bằng Hubble (NASA, ESA, Hubble Heritage Team; phạm vi công cộng): khối bầu dục trơn vàng cam, sáng dần vào giữa, không nhánh; không chữ. Bốn lựa chọn đều là ảnh chụp vũ trụ, khung 4:5 của ô bốn lựa chọn. Từ khoá tìm ảnh (EN): ESO 325-G004 elliptical galaxy Hubble
 image.alt.en: A smooth, glowing oval galaxy
 image.alt.vi: Một thiên hà bầu dục trơn, phát sáng
@@ -421,8 +421,8 @@ version: 2
 dok: 2
 prompt.en: Which of these hold many galaxies?
 prompt.vi: Những thứ nào dưới đây chứa nhiều thiên hà?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p3`. Từ khoá tìm ảnh (EN): Stephan's Quintet Webb
 image.alt.en: Five galaxies close together, two of them colliding
 image.alt.vi: Năm thiên hà ở sát nhau, hai thiên hà đang va vào nhau
@@ -512,7 +512,7 @@ explanation_wrong.vi: Mảng trời nào cũng vậy, nên vũ trụ có vô s�
 
 #### option q5_countless
 correct: true
-label.en: The universe holds countless galaxies
+label.en: Space holds countless galaxies
 label.vi: Vũ trụ có vô số thiên hà
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung tròn nền chàm sẫm: sáu ô vuông nhỏ rải khắp khung như sáu mảng trời, ô nào cũng chật kín thiên hà nhỏ xíu. Không mũi tên, không chữ. Bốn lựa chọn cùng khung tròn, cùng nền. Từ khoá tìm ảnh (EN): deep field patches full of galaxies
 image.alt.en: Six small patches, each packed with galaxies
@@ -532,8 +532,8 @@ image.alt.vi: Các thiên hà dừng lại trước một bức tường xám
 correct: false
 feedback.en: Other patches are full of galaxies too. They are everywhere.
 feedback.vi: Những mảng trời khác cũng đầy thiên hà. Thiên hà ở khắp nơi.
-label.en: All galaxies crowd into that one spot
-label.vi: Mọi thiên hà dồn vào đúng chỗ đó
+label.en: Galaxies crowd into that one spot
+label.vi: Các thiên hà dồn vào đúng chỗ đó
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng khung tròn: chỉ một ô vuông nhỏ ở giữa đầy thiên hà, phần còn lại của khung trống trơn. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small patch of galaxies in empty space
 image.alt.en: One crowded square in an empty circle
 image.alt.vi: Một ô đầy thiên hà giữa khung trống
@@ -542,8 +542,8 @@ image.alt.vi: Một ô đầy thiên hà giữa khung trống
 correct: false
 feedback.en: Those specks lie far beyond our galaxy, not inside it.
 feedback.vi: Những chấm đó ở rất xa bên ngoài thiên hà của ta, không ở trong nó.
-label.en: They are all inside the Milky Way
-label.vi: Chúng đều nằm trong dải Ngân Hà
+label.en: They are inside the Milky Way
+label.vi: Chúng nằm trong dải Ngân Hà
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng khung tròn: một thiên hà xoắn ốc lớn kín khung, các thiên hà nhỏ xíu nằm lẫn trong các nhánh của nó. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): large spiral galaxy close-up
 image.alt.en: Tiny galaxies tucked inside one big spiral
 image.alt.vi: Những thiên hà nhỏ xíu nằm lẫn trong một thiên hà xoắn ốc lớn
@@ -558,8 +558,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The Milky Way is the whole universe. Nothing is out beyond it.
-statement.vi: Dải Ngân Hà là toàn bộ vũ trụ. Bên ngoài nó chẳng có gì cả.
+statement.en: The Milky Way is the whole universe, with empty space outside.
+statement.vi: Dải Ngân Hà là toàn bộ vũ trụ, bên ngoài nó là khoảng trống.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

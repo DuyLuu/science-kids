@@ -341,20 +341,7 @@
       "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
     },
     "q6": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sunflower_microgreens_02.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Sunflower_microgreens_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sunflower microgreens 02",
-      "author": "Pannet",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0,
-        "top": 0.04,
-        "width": 1,
-        "height": 0.916
-      },
-      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0. Khay cây con hướng dương vừa nhú, còn vỏ hạt trên lá mầm."
+      "same_as": "learn.read.read_p5"
     },
     "open_response.open": {
       "same_as": "learn.read.read_p5"

@@ -299,6 +299,12 @@
       "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
     },
     "q6": {
+      "same_as": "learn.read.read_p5"
+    },
+    "open_response.open": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.arid": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Sossusvlei_Dunes_Namib.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Sossusvlei_Dunes_Namib.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -308,12 +314,6 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC0. Đồi cát cam Sossusvlei (Na-míp) dưới trời xanh không mây, không người, không xe; khác ảnh Xa-ha-ra ở đoạn một."
     },
-    "open_response.open": {
-      "same_as": "learn.read.read_p5"
-    },
-    "vocab.arid": {
-      "same_as": "q6"
-    },
     "vocab.rain_shadow": {
       "same_as": "learn.read.read_p2"
     },
@@ -321,7 +321,7 @@
       "same_as": "learn.read.read_p3"
     },
     "vocab.polar_desert": {
-      "same_as": "learn.read.read_p5"
+      "same_as": "q1.q1_polar_desert"
     },
     "reward.atacama": {
       "source": "Wikimedia Commons",

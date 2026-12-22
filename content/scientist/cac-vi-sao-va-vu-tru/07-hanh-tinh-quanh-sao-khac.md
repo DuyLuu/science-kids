@@ -479,8 +479,8 @@ version: 1
 dok: 2
 prompt.en: What can a repeating dip in starlight tell scientists?
 prompt.vi: Một lần mờ cứ lặp lại của ánh sáng sao cho các nhà khoa học biết những gì?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: A strip of light dipping three times, evenly spaced
 image.alt.vi: Một dải sáng trũng xuống ba lần, cách đều nhau
@@ -578,8 +578,8 @@ explanation_wrong.vi: Ngoại hành tinh nhỏ và mờ, nên ánh chói của n
 
 #### option q4_faint
 correct: true
-label.en: They are faint beside bright stars
-label.vi: Chúng mờ bên cạnh ngôi sao sáng
+label.en: Their star is far brighter
+label.vi: Ngôi sao chủ sáng lấn át chúng
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung tròn nền chàm: một ngôi sao vàng có quầng chói rất lớn, sát mép quầng là một chấm hành tinh xám nhỏ xíu gần như lẫn mất. Không mũi tên, không chữ. Bốn lựa chọn cùng khung tròn. Từ khoá tìm ảnh (EN): bright star glare faint planet
 image.alt.en: A tiny planet lost in a star's glare
 image.alt.vi: Hành tinh nhỏ xíu lẫn trong ánh chói của ngôi sao
@@ -588,8 +588,8 @@ image.alt.vi: Hành tinh nhỏ xíu lẫn trong ánh chói của ngôi sao
 correct: false
 feedback.en: Planets are there all the time. Their star's glare hides them.
 feedback.vi: Hành tinh lúc nào cũng ở đó. Ánh chói của ngôi sao che lấp chúng.
-label.en: They only come out by day
-label.vi: Chúng chỉ hiện ra ban ngày
+label.en: They come out by day
+label.vi: Chúng hiện ra vào ban ngày
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng khung tròn nhưng nền trời xanh nhạt ban ngày, dãy đồi xanh ở đáy, một Mặt Trời vàng hoè ở góc. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): blue daytime sky green hills sun
 image.alt.en: A blue daytime sky over green hills
 image.alt.vi: Trời xanh ban ngày trên đồi xanh
@@ -598,8 +598,8 @@ image.alt.vi: Trời xanh ban ngày trên đồi xanh
 correct: false
 feedback.en: Clouds come and go. The real problem is the star's glare.
 feedback.vi: Mây đến rồi đi. Khó khăn thật sự là ánh chói của ngôi sao.
-label.en: Earth's clouds always cover them
-label.vi: Mây trên Trái Đất luôn che chúng
+label.en: Clouds on Earth cover them
+label.vi: Mây trên Trái Đất che chúng
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng khung tròn nền chàm, dãy đồi tối ở đáy: nhiều đám mây xám dày che kín trời đêm. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): thick clouds night sky
 image.alt.en: Thick grey clouds covering the night sky
 image.alt.vi: Mây xám dày che kín trời đêm
@@ -628,15 +628,15 @@ hint.en: Think about what keeps Earth's water liquid.
 hint.vi: Em nghĩ xem điều gì giữ cho nước trên Trái Đất ở thể lỏng.
 explanation_correct.en: Yes. Not too hot, not too cold: water can stay liquid there.
 explanation_correct.vi: Đúng rồi. Không quá nóng, không quá lạnh: nước có thể giữ thể lỏng ở đó.
-explanation_wrong.en: The best choice is rocky, at a mild distance, where water can stay liquid.
+explanation_wrong.en: The best choice is rocky, not too close or far, for liquid water.
 explanation_wrong.vi: Nơi tốt nhất là hành tinh đá, ở khoảng cách vừa phải, nơi nước giữ được thể lỏng.
 > DOK 3 "chọn lý do đúng nhất": ghép đoạn năm bài này với Scientist #1 bài 8 (khoảng cách vừa phải, mặt đất để nước đọng). Ba lựa chọn sai mỗi cái thiếu một điều kiện (không mặt đất, quá nóng, quá lạnh). Bốn lựa chọn giấy cắt cùng bố cục: góc ngôi sao vàng ở mép trái, hành tinh ở các khoảng cách khác nhau. Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Hành tinh khí khổng lồ không có bề mặt rắn; nước lỏng trên bề mặt cần hành tinh đá trong vùng ở được (đơn giản hoá: mặt trăng của hành tinh khí vẫn có thể có nước). Nguồn (chưa mở): NASA, "The Habitable Zone".
 
 #### option q5_mild
 correct: true
-label.en: Rocky, at a mild distance from its star
-label.vi: Hành tinh đá, cách ngôi sao vừa phải
+label.en: Rocky, not too close or far
+label.vi: Hành tinh đá, không gần cũng không xa
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung dọc 4:5 của ô bốn lựa chọn, nền chàm: góc đĩa sao vàng ở mép trái; một hành tinh đá xanh lam có mây trắng ở khoảng giữa khung. Không mũi tên, không chữ, không số. Bốn lựa chọn cùng khung, cùng góc sao, hành tinh cùng cỡ. Từ khoá tìm ảnh (EN): rocky blue planet habitable zone illustration
 image.alt.en: A rocky blue planet a fair way from its star
 image.alt.vi: Hành tinh đá xanh ở cách ngôi sao vừa phải
@@ -681,8 +681,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Planets around other stars are all just like Earth.
-statement.vi: Hành tinh quanh những ngôi sao khác đều giống hệt Trái Đất.
+statement.en: Planets around other stars are just like Earth.
+statement.vi: Hành tinh quanh những ngôi sao khác giống hệt Trái Đất.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

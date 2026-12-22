@@ -421,7 +421,7 @@ dok: 2
 prompt.en: Which of these helped a finch survive the drought?
 prompt.vi: Điều nào đã giúp chim sẻ sống sót qua năm hạn hán?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Chọn đáp án đúng (có thể một hoặc nhiều).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung ngang 4:3 nền kem: mặt đất đảo khô nứt, vài bụi cây trụi lá, rải rác hạt to có gai, không chim. Khác hình đoạn bốn (không chim, bố cục khác). Không mũi tên, không chữ.
 image.alt.en: Dry, cracked island ground with a few spiky seeds
 image.alt.vi: Đất đảo khô nứt, rải rác vài hạt có gai
@@ -512,8 +512,8 @@ image.alt.vi: Đàn chim sẻ, con nào cũng mỏ rất to
 
 #### option q5_shrink
 correct: false
-feedback.en: Finches are born with their beaks, so one finch does not shrink its own.
-feedback.vi: Chim sẻ sinh ra đã có mỏ, nên một con không tự thu nhỏ mỏ của nó.
+feedback.en: Change happens over many generations, from parents to young.
+feedback.vi: Thay đổi diễn ra qua nhiều đời, từ bố mẹ sang con.
 label.en: Each finch's beak would shrink
 label.vi: Mỏ của từng con sẽ teo nhỏ lại
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền, cùng khung tròn: một chú chim sẻ mỏ dày, bên cạnh chính nó (cùng lông, cùng đốm) với mỏ nhỏ hơn. Không mũi tên, không chữ.
@@ -533,34 +533,35 @@ image.alt.vi: Chim bố mẹ mỏ dày bên chim non mỏ đủ kiểu
 ### q6
 id: 4213b21e-5fc4-4e59-b092-3d89aae43c01
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: beaks_grew_in_drought
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: In the drought, each finch's beak grew bigger so it could crack hard seeds.
-statement.vi: Trong năm hạn hán, mỏ của từng con chim sẻ to ra để bổ được hạt cứng.
+statement.en: A grown finch's beak stays the same size, even in a drought.
+statement.vi: Mỏ chim sẻ trưởng thành vẫn giữ cỡ cũ, dù trời hạn hán.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Cận cảnh đầu một chú chim sẻ đất (*Geospiza*) mỏ dày, khoẻ, nhìn nghiêng, nền mờ; không người, không vòng chân, không tay, không chữ. Commons CC0 hay CC BY (không CC BY-SA). Khác ảnh đoạn một và câu q1 (cận cảnh đầu). Cảnh làm Na nghĩ "mỏ nó lớn lên cho vừa hạt", không lộ đáp án. Từ khoá tìm ảnh (EN): Darwin's finch close up thick beak
 image.alt.en: Close-up of a finch with a strong, deep beak
 image.alt.vi: Cận cảnh chim sẻ có mỏ dày, khoẻ
-hint.en: Think about which finches found enough food in the dry year.
-hint.vi: Em nghĩ xem những chim sẻ nào tìm đủ thức ăn trong năm khô hạn.
+hint.en: Think about where a finch gets its beak from.
+hint.vi: Em nghĩ xem chim sẻ có cái mỏ của mình từ đâu.
 explanation_correct.en: Beaks did not grow to fit the food. Finches born with bigger beaks survived and passed them on.
 explanation_correct.vi: Mỏ không tự lớn cho hợp thức ăn. Chim sẻ sinh ra đã có mỏ to hơn thì sống sót và truyền lại cho con.
-explanation_wrong.en: Na is not right. Bigger-beaked finches survived; no finch grew a new beak.
-explanation_wrong.vi: Na chưa đúng. Chim sẻ mỏ to hơn sống sót; không con nào tự mọc mỏ mới.
-feedback_true.en: Finches are born with their beaks. The bigger-beaked ones survived.
-feedback_true.vi: Chim sẻ sinh ra đã có mỏ. Những con mỏ to hơn thì sống sót.
+explanation_wrong.en: It is true. Bigger-beaked finches survived, and no finch grew a new beak.
+explanation_wrong.vi: Câu này đúng. Chim sẻ mỏ to hơn sống sót, không con nào tự mọc mỏ mới.
+feedback_false.en: Finches are born with their beaks. The bigger-beaked ones survived.
+feedback_false.vi: Chim sẻ sinh ra đã có mỏ. Những con mỏ to hơn thì sống sót.
 > dựa trên đoạn 4 ("Finches born with slightly bigger beaks could crack them") và đoạn 5. SK-154: feedback_true bỏ "A grown finch keeps the beak it has" (không ở đoạn); `explanation_correct` giữ nguyên chữ của `correction` ở `_topic.md` (miễn K13, như lô 7).
-> DOK 3: bắt lỗi lời Na (ý sai `beaks_grew_in_drought`: thích nghi xảy ra trong một đời, ở từng con). `explanation_correct` đứng một mình (thẻ ôn), hai câu tám và chín từ. Lời Na mười bốn từ.
+> DOK 3: bắt lỗi lời Na (ý sai `beaks_grew_in_drought`: thích nghi xảy ra trong một đời, ở từng con). `explanation_correct` đứng một mình (thẻ ôn), hai câu tám và chín từ. SK-192: lời Na đổi thành câu đúng (bé mang ý sai sẽ cãi là mỏ to ra), `answer` true, `version` 1 → 2. Lời Na mười hai từ.
+> [CẦN KIỂM] Cỡ mỏ của một con chim sẻ đất trưởng thành không đổi vì hạn hán (lớp sừng mỏ vẫn mọc và mòn, nhưng cỡ mỏ giữ nguyên). Nguồn (chưa mở): Boag và Grant, *Science* 1981; HHMI BioInteractive.
 
 ## Câu hỏi mở
 

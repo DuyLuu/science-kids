@@ -563,8 +563,8 @@ version: 2
 dok: 2
 prompt.en: Which of these belong to the animal kingdom?
 prompt.vi: Những sinh vật nào dưới đây thuộc giới động vật?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: A coral reef crowded with many kinds of life
 image.alt.vi: Một rạn san hô đông đúc nhiều loài sinh vật
@@ -654,8 +654,8 @@ image.alt.vi: Một con mèo rừng đứng nhìn nghiêng
 correct: false
 feedback.en: Many furry animals live in hot places, like lions and monkeys.
 feedback.vi: Nhiều con vật có lông sống ở nơi nóng, như sư tử và khỉ.
-label.en: It lives in a cold place
-label.vi: Nó sống ở nơi lạnh
+label.en: It must live somewhere very cold
+label.vi: Nó hẳn sống ở nơi rất lạnh
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng nền: một sườn núi tuyết trắng có vài cây thông phủ tuyết, không con vật. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): snowy mountain slope pines illustration
 image.alt.en: A snowy slope with a few pine trees
 image.alt.vi: Sườn núi tuyết có vài cây thông
@@ -681,8 +681,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Bats, birds and bees can all fly, so they belong in one group.
-statement.vi: Dơi, chim và ong đều biết bay, nên chúng thuộc cùng một nhóm.
+statement.en: Bats, birds and bees fly, so they belong in one group.
+statement.vi: Dơi, chim và ong biết bay, nên chúng thuộc cùng một nhóm.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -700,7 +700,7 @@ explanation_wrong.en: It is false. A bat has fur, a bird has feathers, and a bee
 explanation_wrong.vi: Câu này sai. Dơi có lông mao, chim có lông vũ, còn ong có sáu chân.
 feedback_true.en: Flying is only one skill. A bat has fur, and a bee has six legs.
 feedback_true.vi: Biết bay chỉ là một việc làm được. Dơi có lông mao, còn ong có sáu chân.
-> DOK 3: bắt lỗi lời Na (ý sai `flying_animals_one_group`). Câu `statement` mười hai từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu mười hai và năm từ. Ảnh ong bay: tả một con vật được nói tới, không lộ đáp án; khác ảnh đoạn ba (dơi).
+> DOK 3: bắt lỗi lời Na (ý sai `flying_animals_one_group`). SK-192: bỏ chữ tuyệt đối "all", "đều" khỏi lời Na. Câu `statement` mười một từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu mười hai và năm từ. Ảnh ong bay: tả một con vật được nói tới, không lộ đáp án; khác ảnh đoạn ba (dơi).
 
 ## Câu hỏi mở
 

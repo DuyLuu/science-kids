@@ -464,8 +464,8 @@ id: f86968ec-3876-4310-b342-4a277000d97b
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Why can a dry seed stay alive for years?
-prompt.vi: Vì sao hạt khô sống được nhiều năm?
+prompt.en: Why can a dry seed wait for years and still sprout?
+prompt.vi: Vì sao hạt khô chờ nhiều năm mà vẫn nảy mầm được?
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: Many kinds of dry seeds laid out side by side
 image.alt.vi: Nhiều loại hạt khô xếp cạnh nhau
@@ -479,8 +479,8 @@ explanation_wrong.vi: Hạt khô có rất ít nước, nên hầu như không t
 
 #### option q3_little_water
 correct: true
-label.en: It has little water, so it uses hardly any food
-label.vi: Hạt có rất ít nước, nên hầu như không tiêu thức ăn
+label.en: It barely uses its stored food
+label.vi: Hạt hầu như không tiêu thức ăn dự trữ
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung tròn nền kem: một hạt đậu khô bổ đôi, kho thức ăn kem vàng gần như đầy nguyên, không có giọt nước. Bốn lựa chọn cùng khung tròn, cùng hạt. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dry seed full food store illustration
 image.alt.en: A dry, split seed with a full food store
 image.alt.vi: Hạt khô bổ đôi, kho thức ăn còn đầy
@@ -522,8 +522,8 @@ version: 1
 dok: 2
 prompt.en: What does a bean seed need to start to germinate?
 prompt.vi: Hạt đậu cần gì để bắt đầu nảy mầm?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `arrange_rest`.
 image.alt.en: A small, dry, wrinkled bean in dry soil
 image.alt.vi: Hạt đậu nhỏ, khô, nhăn trong đất khô
@@ -631,8 +631,8 @@ image.alt.vi: Hộp ấm nổi rõ, đọng nhiều giọt nước to
 correct: false
 feedback.en: Storage matters. Water and warmth wake seeds; cold and dryness keep them resting.
 feedback.vi: Cách cất có ảnh hưởng. Nước và hơi ấm đánh thức hạt; lạnh và khô giữ hạt nằm nghỉ.
-label.en: Both the same: seeds never change
-label.vi: Như nhau: hạt không bao giờ thay đổi
+label.en: Both the same: the box does not matter
+label.vi: Như nhau: hộp nào cũng thế
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng hai hộp: cả hai hộp nổi rõ như nhau. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two equal seed boxes illustration
 image.alt.en: Both boxes standing out just the same
 image.alt.vi: Cả hai hộp nổi rõ như nhau
@@ -648,7 +648,7 @@ prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
 statement.en: Dry seeds in a bag are dead. They are just hard little bits.
-statement.vi: Hạt khô trong túi là hạt chết. Chúng chỉ là những mẩu nhỏ cứng.
+statement.vi: Hạt khô trong túi là hạt chết, như những mẩu nhỏ cứng.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

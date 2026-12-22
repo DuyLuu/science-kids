@@ -116,8 +116,8 @@ image.alt.vi: Mặt biển nhô lên ngay dưới Mặt Trăng to
 correct: false
 feedback.en: Light does not pull water. The Moon's gravity does.
 feedback.vi: Ánh sáng không kéo được nước. Trọng lực của Mặt Trăng mới kéo được.
-label.en: Bright moonlight
-label.vi: Ánh trăng sáng
+label.en: The Moon's bright light
+label.vi: Ánh sáng rực của Mặt Trăng
 image.brief: Dùng lại hình `q5_bright` ở bài `he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu`.
 image.alt.en: A big, bright full Moon
 image.alt.vi: Trăng tròn to và rất sáng
@@ -735,33 +735,33 @@ image.alt.vi: Một cung vàng khổng lồ và hai chấm li ti
 ### q6
 id: d5b28e6b-97ab-41d9-9c56-ba4ceaae6a78
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: planets_close_together
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The planets are close together, just like in my book.
-statement.vi: Các hành tinh ở gần nhau, y như trong sách của tớ.
+statement.en: The gaps between planets are far bigger than the planets.
+statement.vi: Khoảng trống giữa các hành tinh lớn hơn chính chúng rất nhiều.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
-image.brief: [hình vẽ] Giấy cắt style E (SK-102), kiểu hình trong sách: nền chàm, Mặt Trời vàng hoè to ở mép trái, tám hành tinh tròn to, đủ màu, xếp sát nhau thành một hàng ngang. Vẽ khác khung trái của `read_p5` (thứ tự cỡ khác, hành tinh xếp hơi vồng lên). Không chữ, không số, không mũi tên.
-image.alt.en: A picture with the Sun and planets close together
-image.alt.vi: Hình Mặt Trời và các hành tinh nằm sát nhau
+answer: true
+image.brief: Dùng lại hình `read_p4`.
+image.alt.en: Ball and dot at opposite ends of a long pool
+image.alt.vi: Quả bóng và chấm nhỏ ở hai đầu một bể bơi dài
 hint.en: Think about how far away the football had to go.
 hint.vi: Em nghĩ xem quả bóng đá đã phải đặt xa tới đâu.
 explanation_correct.en: The planets are very far apart. A book squeezes them together so they fit on one page.
 explanation_correct.vi: Các hành tinh ở rất xa nhau. Sách ép chúng lại gần để vừa một trang giấy.
-explanation_wrong.en: A page is small, so books squeeze the planets together. Really, they are very far apart.
-explanation_wrong.vi: Trang giấy nhỏ, nên sách ép các hành tinh lại gần. Thật ra chúng ở rất xa nhau.
-feedback_true.en: In a true model, the Sun sits a whole pool away. So there is lots of empty space.
-feedback_true.vi: Trong mô hình đúng, Mặt Trời cách cả một bể bơi, nên có rất nhiều khoảng trống.
-> DOK 3: bắt lỗi một lời nói dựa trên bằng chứng sai (hình trong sách). `explanation_correct` đứng một mình được (thẻ ôn).
+explanation_wrong.en: It is true. Books squeeze the planets together to fit a page.
+explanation_wrong.vi: Câu này đúng. Sách ép các hành tinh lại gần cho vừa trang giấy.
+feedback_false.en: In a true model, the Sun sits a whole pool away. So there is lots of empty space.
+feedback_false.vi: Trong mô hình đúng, Mặt Trời cách cả một bể bơi, nên có rất nhiều khoảng trống.
+> DOK 3: kiểm ý của Na (ý sai `planets_close_together`). SK-192: Na nói đúng, `version` 2; hình câu hỏi dùng lại `read_p4` (tester T7). `explanation_correct` đứng một mình được (thẻ ôn).
 
 ## Câu hỏi mở
 
@@ -885,7 +885,7 @@ image.alt.vi: Trái Đất nhô lên trên mép xám của Mặt Trăng
 | còn lại | một chỗ | 1 |
 
 - Trong lượt Khởi động cộng Quiz, ảnh hiện: `explore_size` (w1), `read_p1` bài 4 (w2), bốn lựa chọn w3 (mượn bài 5, thêm 02/12), `read_p4` (hình câu q1), bốn thẻ q1, bốn lựa chọn q2, bốn lựa chọn q3, bốn lựa chọn q4, bốn lựa chọn q5, hình câu q6. Không ảnh nào hiện hai lần; không ảnh nào vừa là lựa chọn vừa là thẻ từ. Thẻ Chơi dùng ảnh mượn, không trùng ảnh nào của lượt.
-- **Số hình cần làm:** ảnh thật mới 4 (`read_p1`, `arrange_cloud`, hình câu q2, `earthrise`); hình vẽ giấy cắt mới 37 (đoạn hai tới năm 4, Dừng lại nghĩ 3, Dự đoán 3, bước 5, thẻ q1 2, lựa chọn q2 4, hình câu q3 1, lựa chọn q3 4, hình câu q4 1, lựa chọn q4 4, lựa chọn q5 4, `q6` 1, câu hỏi mở 1); mượn 9.
+- **Số hình cần làm:** ảnh thật mới 4 (`read_p1`, `arrange_cloud`, hình câu q2, `earthrise`); hình vẽ giấy cắt mới 36 (đoạn hai tới năm 4, Dừng lại nghĩ 3, Dự đoán 3, bước 5, thẻ q1 2, lựa chọn q2 4, hình câu q3 1, lựa chọn q3 4, hình câu q4 1, lựa chọn q4 4, lựa chọn q5 4, câu hỏi mở 1); mượn 9. Hình câu q6 dùng lại `read_p4` (SK-192).
 
 ## Ghi chú cho dev
 

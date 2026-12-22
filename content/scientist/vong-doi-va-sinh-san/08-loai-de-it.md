@@ -499,8 +499,8 @@ image.alt.vi: Ếch lớn ôm một nòng nọc trên lá súng
 correct: false
 feedback.en: If every egg grew up, ponds would overflow with frogs. Most do not survive.
 feedback.vi: Nếu trứng nào cũng lớn thành ếch, ao sẽ tràn ngập ếch. Phần lớn không sống sót.
-label.en: Every egg grows into an adult frog
-label.vi: Trứng nào cũng lớn thành ếch
+label.en: Eggs grow safely into adult frogs
+label.vi: Trứng đều an toàn lớn thành ếch
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng khung tròn: góc ao đầy chật ếch lớn, ếch ngồi kín mọi lá súng. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): pond crowded with frogs illustration
 image.alt.en: A pond corner crowded with adult frogs
 image.alt.vi: Góc ao chật kín ếch lớn
@@ -535,8 +535,8 @@ explanation_wrong.vi: Là chim trắng. Nó sinh sản muộn và chậm, nên c
 
 #### option q5_white
 correct: true
-label.en: The white bird: it replaces losses very slowly
-label.vi: Chim trắng: nó bù lại số mất rất chậm
+label.en: The white bird: it breeds late and slowly
+label.vi: Chim trắng: nó đẻ muộn và đẻ thưa
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung dọc 4:5, cùng hai vách đá `twoSeabirds` vài năm sau: vách phải (chim trắng) nổi rõ, vẫn còn nhiều bóng nhạt; vách trái nhạt đi, đã đông lại. Bốn lựa chọn cùng hai vách đá, chỉ khác phần nổi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): white seabird colony still half empty illustration
 image.alt.en: The white birds' cliff, still half empty years later
 image.alt.vi: Vách đá chim trắng, nhiều năm sau vẫn vắng một nửa
@@ -582,7 +582,7 @@ prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
 statement.en: If elephants are left in peace, their numbers will be back in a year.
-statement.vi: Nếu voi được yên ổn, chỉ một năm là số voi sẽ đông lại như cũ.
+statement.vi: Nếu voi được yên ổn, một năm sau số voi đã đông lại như cũ.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

@@ -307,12 +307,7 @@
       "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
     },
     "q6": {
-      "own": {
-        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q6.jpg",
-        "method": "drawn"
-      },
-      "title": "A row of trees bending in a strong wind",
-      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/. Brief xin [ảnh] nhưng không tìm được ảnh CC0/PD/CC BY đúng cảnh (đã tìm Commons và Openverse) nên vẽ thay; ghi ở Quyết định đã ghi SK-110."
+      "same_as": "q5"
     },
     "open_response.open": {
       "own": {

@@ -81,7 +81,7 @@ image.alt.vi: Dung nham đỏ chảy xuống sườn ngoài núi lửa
 correct: false
 feedback.en: Ash is tiny bits of rock blown into the sky.
 feedback.vi: Tro là những mẩu đá rất nhỏ bị thổi lên trời.
-label.en: ash
+label.en: volcanic ash
 label.vi: tro núi lửa
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng mặt cắt: một đám tro xám bốc lên từ miệng núi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): volcanic ash cloud illustration
 image.alt.en: A grey cloud of ash above a volcano
@@ -340,8 +340,8 @@ image.alt.vi: Chấm đỏ tụ ở giữa mỗi mảng
 correct: false
 feedback.en: The poles have few volcanoes. Most are where plates meet.
 feedback.vi: Vùng cực có rất ít núi lửa. Phần lớn ở nơi các mảng gặp nhau.
-label.en: Only near the North and South Poles
-label.vi: Chỉ ở gần Bắc Cực và Nam Cực
+label.en: Near the North and South Poles
+label.vi: Gần Bắc Cực và Nam Cực
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng quả cầu: chấm đỏ cam chỉ ở chóp trên và chóp dưới quả cầu. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dots at poles globe illustration
 image.alt.en: Red dots only at the top and bottom
 image.alt.vi: Chấm đỏ chỉ ở chóp trên và chóp dưới
@@ -364,7 +364,7 @@ dok: 2
 prompt.en: Which picture shows subduction?
 prompt.vi: Hình nào cho thấy sự hút chìm?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ 1 (SK-167): chỉ đổi `instruction` (câu có một đáp án đúng, không báo trước số đáp án); lựa chọn, đáp án, điều hỏi giữ nguyên.
 image.brief: Dùng lại hình `read_think_ocean`.
 image.alt.en: The dark ocean plate bending down under the land
@@ -509,12 +509,12 @@ explanation_correct.en: Yes. A sinking plate makes the trench, and helps rock me
 explanation_correct.vi: Đúng rồi. Mảng đang chìm tạo ra rãnh, và giúp đá nóng chảy cho núi lửa.
 explanation_wrong.en: An ocean plate is sinking there. That makes both the trench and the volcanoes.
 explanation_wrong.vi: Ở đó một mảng đại dương đang chìm. Việc đó tạo ra cả rãnh lẫn núi lửa.
-> DOK 3 "chọn lời giải thích đúng nhất cho một bằng chứng": bé nối hai dấu hiệu (rãnh, hàng núi lửa) với một nguyên nhân (đoạn ba, bốn) và loại nhầm lẫn với sống núi (bài 2). Bốn lựa chọn giấy cắt khung dọc 4:5, cùng mặt cắt một bờ biển có hàng núi lửa và rãnh, chỉ khác điều xảy ra bên dưới. Hình câu hỏi app ẩn. Câu hỏi hai câu, mười bốn và năm từ.
+> DOK 3 "chọn lời giải thích đúng nhất cho một bằng chứng": bé nối hai dấu hiệu (rãnh, hàng núi lửa) với một nguyên nhân (đoạn ba, bốn) và loại nhầm lẫn với sống núi (bài 2). Bốn lựa chọn giấy cắt khung dọc 4:5, cùng mặt cắt một bờ biển có hàng núi lửa và rãnh, chỉ khác điều xảy ra bên dưới. Hình câu hỏi app ẩn. Câu hỏi hai câu, mười bốn và năm từ. SK-192 (22/12): rút nhãn đáp án đúng.
 
 #### option q5_sinking
 correct: true
-label.en: An ocean plate is sinking under the land
-label.vi: Một mảng đại dương đang chìm xuống dưới đất liền
+label.en: An ocean plate is sinking
+label.vi: Mảng đại dương đang chìm
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung dọc 4:5, mặt cắt: biển và rãnh sâu bên trái, đất liền có hàng núi lửa nhỏ bên phải; bên dưới, mảng đại dương xám xanh chúi xuống dưới đất liền, phía trên nó có giọt cam dâng lên về phía núi lửa. Bốn lựa chọn cùng mặt cắt phía trên mặt đất. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): subduction volcanic arc cross-section illustration
 image.alt.en: A sinking plate under a coast with volcanoes
 image.alt.vi: Mảng đang chìm dưới một bờ biển có núi lửa
@@ -560,7 +560,7 @@ prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
 statement.en: Volcanoes and earthquakes can pop up anywhere on Earth, just by chance.
-statement.vi: Núi lửa và động đất có thể xuất hiện ở bất cứ đâu trên Trái Đất, hoàn toàn ngẫu nhiên.
+statement.vi: Núi lửa và động đất có thể xuất hiện ở bất cứ đâu trên Trái Đất, do tình cờ thôi.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

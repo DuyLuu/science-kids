@@ -460,8 +460,8 @@ version: 2
 dok: 2
 prompt.en: Which of these show living things reacting to a warmer world?
 prompt.vi: Những điều nào cho thấy sinh vật phản ứng với Trái Đất ấm hơn?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `warmWorld`, khung ngang 4:3: cùng cảnh ba tầng như `read_p1` nhưng thu gọn, không có bướm và cá. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): simple nature scene sea meadow slope warm sun illustration
 image.alt.en: A sea, meadow and slope under a warm sun
 image.alt.vi: Biển, đồng cỏ và sườn núi dưới nắng ấm
@@ -533,8 +533,8 @@ explanation_wrong.vi: Đáp án hợp nhất: hai bên lỡ nhau, nên chim non 
 
 #### option q5_late
 correct: true
-label.en: The chicks hatch after most caterpillars are gone
-label.vi: Chim non nở khi phần lớn sâu đã hết
+label.en: Chicks hatch too late for most caterpillars
+label.vi: Chim non nở muộn, lỡ mất mùa sâu
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `nestTree`, khung dọc 4:5: cùng cành sồi, lá đã già sẫm, chỉ còn một con sâu nhỏ; trong tổ ba chim non há mỏ. Bốn lựa chọn cùng cành. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): nest chicks beaks open oak leaves few caterpillars illustration
 image.alt.en: Chicks in the nest, with only one caterpillar left
 image.alt.vi: Chim non trong tổ, chỉ còn một con sâu
@@ -553,8 +553,8 @@ image.alt.vi: Chim non cạnh tán lá đầy sâu
 correct: false
 feedback.en: Caterpillars follow the warmth, not the birds. They do not wait.
 feedback.vi: Sâu non theo hơi ấm, không theo chim. Sâu không chờ đợi.
-label.en: The caterpillars wait for the chicks
-label.vi: Sâu non chờ chim non nở
+label.en: The caterpillars wait for the chicks to hatch
+label.vi: Sâu non chờ tới khi chim non nở mới ra
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng cành: sâu non xếp hàng trên cành, tổ vẫn còn trứng. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): caterpillars lined up on branch nest with eggs illustration
 image.alt.en: Caterpillars lined up beside a nest of eggs
 image.alt.vi: Sâu non xếp hàng cạnh tổ còn trứng
@@ -563,8 +563,8 @@ image.alt.vi: Sâu non xếp hàng cạnh tổ còn trứng
 correct: false
 feedback.en: The caterpillars came out earlier. That changes things for the chicks.
 feedback.vi: Sâu non đã ra sớm hơn. Điều đó làm đổi mọi thứ với chim non.
-label.en: Nothing changes for the chicks
-label.vi: Chim non không bị ảnh hưởng gì
+label.en: Things stay the same for chicks
+label.vi: Chim non vẫn ăn uống như cũ
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng cành: tổ có ba quả trứng, lá xanh vừa, không sâu, không chim. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): nest three eggs green oak leaves illustration
 image.alt.en: A nest of eggs on a leafy branch
 image.alt.vi: Tổ có trứng trên cành lá xanh
@@ -572,21 +572,21 @@ image.alt.vi: Tổ có trứng trên cành lá xanh
 ### q6
 id: 6e6db43c-1e8f-4d25-bc5f-e63714b98b98
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: bleached_coral_dead
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: A coral that has turned white is already dead.
-statement.vi: San hô đã chuyển màu trắng là đã chết rồi.
+statement.en: A coral that turned white today is not dead yet.
+statement.vi: San hô vừa chuyển trắng hôm nay thì chưa chết.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Cận cảnh một cụm san hô trắng bệch bị tẩy trắng dưới nước trong, nhìn rõ các pô-líp vẫn còn (Commons CC0, CC BY, hoặc NOAA phạm vi công cộng); khác ảnh `read_p2` (chỉ một cụm, không có san hô màu bên cạnh). Không người lặn, không chữ. Từ khoá tìm ảnh (EN): bleached white coral close up polyps
 image.alt.en: A close-up of white, bleached coral
 image.alt.vi: Cận cảnh san hô trắng bị tẩy trắng
@@ -594,12 +594,12 @@ hint.en: Think about what the coral pushed out, and what can come back.
 hint.vi: Em nghĩ xem san hô đã đẩy gì ra, và điều gì có thể quay lại.
 explanation_correct.en: A bleached coral is still alive. If the sea cools in time, it can recover.
 explanation_correct.vi: San hô bị tẩy trắng vẫn còn sống. Nếu biển mát lại kịp, nó có thể hồi phục.
-explanation_wrong.en: It is false. White coral has lost its algae, but it is still alive.
-explanation_wrong.vi: Câu này sai. San hô trắng đã mất tảo, nhưng vẫn còn sống.
-feedback_true.en: White means the algae left. The coral itself is pale and hungry, not dead.
-feedback_true.vi: Màu trắng nghĩa là tảo đã rời đi. San hô nhợt nhạt và đói, chứ chưa chết.
+explanation_wrong.en: It is true. White coral has lost its algae, but it is still alive.
+explanation_wrong.vi: Câu này đúng. San hô trắng đã mất tảo, nhưng vẫn còn sống.
+feedback_false.en: White means the algae left. The coral itself is pale and hungry, not dead.
+feedback_false.vi: Màu trắng nghĩa là tảo đã rời đi. San hô nhợt nhạt và đói, chứ chưa chết.
 > q6: dựa trên đoạn 2 (san hô tẩy trắng đói nhưng còn sống) và đoạn 5 (nước mát lại thì nhiều san hô hồi phục).
-> DOK 3: bắt lỗi lời Na (ý sai `bleached_coral_dead`). Câu `statement` chín từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu, sáu và chín từ. Giữ sự thật: nếu nóng quá lâu, san hô có thể chết; đó là lý do câu ghi "if the sea cools in time".
+> DOK 3: kiểm ý sai `bleached_coral_dead`. SK-192: lời Na đổi sang câu Đúng (bé mang ý sai sẽ cãi "trắng là chết rồi"); `version` 2. Câu `statement` mười từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu, sáu và chín từ. Giữ sự thật: nếu nóng quá lâu, san hô có thể chết; đó là lý do câu ghi "if the sea cools in time".
 
 ## Câu hỏi mở
 

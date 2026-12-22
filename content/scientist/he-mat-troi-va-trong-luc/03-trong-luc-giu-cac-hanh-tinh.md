@@ -383,7 +383,7 @@ dok: 2
 prompt.en: Which of these does Earth's gravity hold in orbit around Earth?
 prompt.vi: Trọng lực Trái Đất giữ vật nào trên quỹ đạo quanh Trái Đất?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ 1 (SK-167): chỉ đổi `instruction` (câu có một đáp án đúng, không báo trước số đáp án); lựa chọn, đáp án, điều hỏi giữ nguyên.
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: Earth on its path around the Sun
@@ -394,7 +394,7 @@ explanation_correct.en: Yes. Only the Moon circles Earth, so only it is held by 
 explanation_correct.vi: Đúng rồi. Chỉ Mặt Trăng đi quanh Trái Đất, nên chỉ Mặt Trăng bị trọng lực Trái Đất giữ.
 explanation_wrong.en: The answer is only the Moon, because the other three do not circle Earth.
 explanation_wrong.vi: Đáp án chỉ có Mặt Trăng, vì ba vật còn lại không đi quanh Trái Đất.
-> K10: dựa trên đoạn năm ("It holds the Moon and spacecraft in orbit"; Mặt Trời đi quanh tâm thiên hà) và đoạn bốn (hành tinh đi quanh Mặt Trời). Một đáp án đúng, được gọi tên: Mặt Trăng. DOK 2: phân loại theo "đi quanh cái gì" (đoạn năm, Chơi). **Một đáp án đúng** trong bốn (giữ `instruction` "Pick all…" như luật SK-047; chủ đề có câu ba đúng ở bài 1, hai đúng ở bài 4). Bốn ảnh NASA cùng kiểu: vật thấy trọn trên nền đen. Hình câu hỏi app ẩn; `alt` không gọi tên đáp án.
+> K10: dựa trên đoạn năm ("It holds the Moon and spacecraft in orbit"; Mặt Trời đi quanh tâm thiên hà) và đoạn bốn (hành tinh đi quanh Mặt Trời). Một đáp án đúng, được gọi tên: Mặt Trăng. DOK 2: phân loại theo "đi quanh cái gì" (đoạn năm, Chơi). **Một đáp án đúng** trong bốn (SK-192: `instruction` "Pick the right answer or answers."; chủ đề có câu ba đúng ở bài 1, hai đúng ở bài 4). Bốn ảnh NASA cùng kiểu: vật thấy trọn trên nền đen. Hình câu hỏi app ẩn; `alt` không gọi tên đáp án.
 
 #### option q3_moon
 correct: true
@@ -505,8 +505,8 @@ explanation_wrong.vi: Đáp án là nó ở gần hơn, nên lực kéo của M�
 
 #### option q5_closer
 correct: true
-label.en: It is closer, where the Sun pulls harder
-label.vi: Nó ở gần hơn, nơi Mặt Trời kéo mạnh hơn
+label.en: Nearer the Sun, pulled harder
+label.vi: Gần Mặt Trời hơn, bị kéo mạnh hơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng khung câu hỏi: trên dải trong là Sao Thuỷ nhỏ màu xám, trên dải ngoài là Trái Đất (bộ mảnh chung). Không mũi tên, không chữ. Bốn lựa chọn cùng khung.
 image.alt.en: Mercury on the inner path, Earth on the outer
 image.alt.vi: Sao Thuỷ ở đường trong, Trái Đất ở đường ngoài
@@ -544,21 +544,21 @@ image.alt.vi: Sao Thuỷ một mình, Trái Đất có Mặt Trăng
 ### q6
 id: 4fc76966-4c54-4309-902e-46241e907f97
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: gravity_one_way
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The Sun pulls on Earth, but Earth does not pull on the Sun.
-statement.vi: Mặt Trời kéo Trái Đất, nhưng Trái Đất không kéo Mặt Trời.
+statement.en: The giant Sun feels a pull from little Earth.
+statement.vi: Mặt Trời khổng lồ cũng bị Trái Đất bé nhỏ kéo.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: Earth's path bending around the Sun
 image.alt.vi: Đường đi của Trái Đất uốn cong quanh Mặt Trời
@@ -566,11 +566,11 @@ hint.en: Think of a tug-of-war rope. Does it pull one way only?
 hint.vi: Em nghĩ tới sợi dây kéo co. Nó chỉ kéo về một phía thôi sao?
 explanation_correct.en: Both pull. The Sun hardly moves because it has far more mass than Earth.
 explanation_correct.vi: Cả hai đều kéo. Mặt Trời gần như không nhúc nhích vì nó có khối lượng lớn hơn Trái Đất rất nhiều.
-explanation_wrong.en: They pull each other, but the Sun has more mass, so it hardly moves.
-explanation_wrong.vi: Hai bên kéo lẫn nhau, nhưng Mặt Trời có khối lượng lớn hơn nhiều, nên gần như không dời chỗ.
-feedback_true.en: Earth has mass, and everything with mass pulls on other things.
-feedback_true.vi: Trái Đất có khối lượng, mà mọi vật có khối lượng đều kéo vật khác.
-> K10: dựa trên đoạn bốn ("Earth pulls the Sun too, but the Sun has far more mass") và w1 (mọi vật đều kéo mọi vật khác). DOK 3: bắt lỗi lời Na (ý sai `gravity_one_way`), nối bài 2 (mọi vật có khối lượng đều kéo, câu w1) với đoạn bốn. Gợi ý hỏi ngược để bé tự suy. `explanation_correct` hai câu, sáu và chín từ, đứng một mình được (thẻ ôn). Hình câu hỏi hiện (câu `true_false`), lần duy nhất trong lượt.
+explanation_wrong.en: It is true. They pull each other, but the Sun hardly moves.
+explanation_wrong.vi: Câu này đúng. Hai bên kéo lẫn nhau, nhưng Mặt Trời gần như không dời chỗ.
+feedback_false.en: The Sun hardly moves, but Earth is still pulling on it.
+feedback_false.vi: Mặt Trời gần như không nhúc nhích, nhưng Trái Đất vẫn đang kéo nó.
+> K10: dựa trên đoạn bốn ("Earth pulls the Sun too, but the Sun has far more mass") và w1 (mọi vật đều kéo mọi vật khác). DOK 3: kiểm ý của Na (ý sai `gravity_one_way`; SK-192: Na nói đúng, `version` 2), nối bài 2 (mọi vật có khối lượng đều kéo, câu w1) với đoạn bốn. Gợi ý hỏi ngược để bé tự suy. `explanation_correct` hai câu, sáu và chín từ, đứng một mình được (thẻ ôn). Hình câu hỏi hiện (câu `true_false`), lần duy nhất trong lượt.
 > [CẦN KIỂM] Lực hút giữa Trái Đất và Mặt Trời bằng nhau về độ lớn (định luật ba Niu-tơn); Mặt Trời chỉ lắc rất nhẹ quanh khối tâm chung. Nguồn (chưa mở): NASA Space Place, "What Is Gravity?"; NASA Science, "Orbits and Kepler's Laws".
 
 ## Câu hỏi mở

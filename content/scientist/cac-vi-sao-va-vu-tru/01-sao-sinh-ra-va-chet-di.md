@@ -115,8 +115,8 @@ image.alt.vi: Trăng tròn sáng trên nền trời đen
 correct: false
 feedback.en: Jupiter is far, but it still circles our own Sun.
 feedback.vi: Sao Mộc ở xa, nhưng vẫn đi quanh Mặt Trời của chúng ta.
-label.en: Jupiter
-label.vi: Sao Mộc
+label.en: The planet Jupiter
+label.vi: Hành tinh Sao Mộc
 image.brief: [ảnh] Chép nguyên ảnh `tray_jupiter` của Discoverer bài `he-mat-troi/cac-hanh-tinh-da`, giữ crop và credit: Sao Mộc màu thật chụp từ tàu Cassini (NASA, phạm vi công cộng), thấy Vết Đỏ Lớn. Từ khoá tìm ảnh (EN): Jupiter Cassini true colour
 image.alt.en: A huge striped planet with a red spot
 image.alt.vi: Hành tinh rất lớn có sọc và một vết đỏ
@@ -543,8 +543,8 @@ image.alt.vi: Hai vòng khí mờ, không sao nào sáng
 correct: false
 feedback.en: Every star runs low on fuel in the end.
 feedback.vi: Ngôi sao nào rồi cũng sắp hết nhiên liệu.
-label.en: Neither: stars never run out of fuel
-label.vi: Không sao nào: sao không bao giờ hết nhiên liệu
+label.en: Neither: their fuel lasts forever
+label.vi: Không sao nào: nhiên liệu của chúng còn mãi
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng khung: hai ngôi sao vẫn sáng y như hình câu hỏi, không còn đám mây. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two shining stars
 image.alt.en: Both stars still shining side by side
 image.alt.vi: Cả hai ngôi sao vẫn sáng cạnh nhau
@@ -561,8 +561,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The stars look the same every night, so stars never change.
-statement.vi: Đêm nào các ngôi sao cũng trông y như cũ, nên sao không bao giờ thay đổi.
+statement.en: The stars look the same each night, so they do not change.
+statement.vi: Đêm nào các ngôi sao cũng trông y như cũ, nên sao không thay đổi đâu.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

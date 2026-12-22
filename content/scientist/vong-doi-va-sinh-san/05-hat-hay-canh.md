@@ -400,8 +400,8 @@ version: 1
 dok: 2
 prompt.en: Which of these grow into exact copies of one parent plant?
 prompt.vi: Những thứ nào mọc thành cây giống hệt một cây mẹ?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: A young strawberry plant rooting in the soil
 image.alt.vi: Cây dâu tây con đang bén rễ xuống đất
@@ -533,8 +533,8 @@ image.alt.vi: Cả hai luống héo nâu như nhau
 correct: false
 feedback.en: A new disease can harm any plant. But only copies all share one weakness.
 feedback.vi: Bệnh mới có thể hại bất kỳ cây nào. Nhưng chỉ các bản sao mới cùng chung một điểm yếu.
-label.en: Neither patch: strawberries never get sick
-label.vi: Không luống nào: dâu tây không bao giờ bị bệnh
+label.en: Neither patch: strawberries stay healthy
+label.vi: Không luống nào: dâu tây không bị bệnh
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng hai luống: cả hai luống đều xanh tốt, có quả đỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two healthy strawberry patches illustration
 image.alt.en: Both patches green and healthy, with red berries
 image.alt.vi: Cả hai luống xanh tốt, có quả đỏ
@@ -542,33 +542,34 @@ image.alt.vi: Cả hai luống xanh tốt, có quả đỏ
 ### q6
 id: d5902321-3458-43c8-ae40-c0dd7f4d313e
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: plants_only_from_seeds
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Every new plant has to grow from a seed. There is no other way.
-statement.vi: Cây mới nào cũng phải mọc từ hạt. Không có cách nào khác.
+statement.en: A potato in the soil makes a new plant without seeds.
+statement.vi: Củ khoai tây trong đất mọc ra cây mới mà không cần hạt.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
-image.brief: [ảnh] Một khay hay luống đất có nhiều cây con vừa nhú từ hạt, còn thấy vỏ hạt trên vài lá mầm. Commons CC0 hay CC BY (không CC BY-SA); không tay, không người, không nhãn, không chữ. Đây là cảnh làm Na nghĩ vậy, không lộ đáp án. Từ khoá tìm ảnh (EN): seedlings emerging from soil seed coats
-image.alt.en: Tiny seedlings pushing up through the soil
-image.alt.vi: Những cây con nhỏ nhú lên khỏi mặt đất
-hint.en: Think about how strawberries and potatoes make new plants.
-hint.vi: Em nghĩ xem dâu tây và khoai tây làm ra cây mới thế nào.
-explanation_correct.en: Plants can also grow from pieces of themselves, with just one parent.
-explanation_correct.vi: Cây còn có thể mọc từ một phần của chính nó, chỉ với một cây mẹ.
-explanation_wrong.en: A strawberry stem or a potato eye can grow a new plant too.
-explanation_wrong.vi: Thân dâu tây hay mắt khoai tây cũng mọc ra cây mới được.
-feedback_true.en: Seeds are one way. A piece of a plant can grow too, as an exact copy.
-feedback_true.vi: Hạt là một cách. Một phần của cây cũng mọc được, thành cây giống hệt.
-> DOK 3: bắt lỗi lời Na (ý sai `plants_only_from_seeds`: chỉ thấy cây mọc từ hạt). Hình là cây con từ hạt (cảnh làm Na nghĩ vậy). Gợi ý trỏ ví dụ, không trỏ câu đầu đoạn bốn. `explanation_correct` đứng một mình (thẻ ôn), mười ba từ.
+answer: true
+image.brief: Dùng lại hình `read_p5`.
+image.alt.en: Copies close to a parent, seeds drifting far away
+image.alt.vi: Cây con sát cây mẹ, hạt bay đi thật xa
+hint.en: Think about an old potato left in a cupboard.
+hint.vi: Em nghĩ tới củ khoai tây cất lâu trong bếp.
+explanation_correct.en: Its eyes grow into a new plant, with just one parent.
+explanation_correct.vi: Mắt củ khoai mọc thành cây mới, chỉ với một cây mẹ.
+explanation_wrong.en: Na is right. A potato grows new plants from its eyes.
+explanation_wrong.vi: Na nói đúng. Khoai tây mọc cây mới từ các mắt của nó.
+feedback_false.en: Picture an old potato. What grows out of its eyes?
+feedback_false.vi: Em hình dung củ khoai tây để lâu. Từ mắt nó mọc ra gì?
+> SK-192 (22/12): lời Na đổi sang ý đúng, `answer: true`, `version` 2 (nguồn như đoạn bốn). Lời dâu tây đã bỏ vì q5 nói sẵn (luật 9).
+> DOK 3: bắt lỗi lời Na (ý sai `plants_only_from_seeds`: chỉ thấy cây mọc từ hạt). Hình dùng lại đoạn năm (cả hai cách, không lộ đáp án). `explanation_correct` đứng một mình (thẻ ôn), mười một từ.
 
 ## Câu hỏi mở
 
@@ -671,7 +672,7 @@ image.alt.vi: Rừng cây dương thân trắng, lá vàng
 
 ## Ghi chú cho hoạ sĩ
 
-- **Ảnh thật mới:** `read_p1` (hoa loa kèn vàng thấy rõ nhị nâu, đầu nhuỵ), `read_p4` (dâu tây con ghim xuống đất bén rễ; thân bò không lộ rõ), năm lựa chọn q3 (tép tỏi mọc mầm, khoai lang mọc mầm, hạt hướng dương đen trơn, quả đậu Hà Lan tách đôi, quả sồi), `q6` (cây con nhú từ hạt), thẻ thưởng (rừng Pando). Không CC BY-SA, không ảnh AI, không người, không tay.
+- **Ảnh thật mới:** `read_p1` (hoa loa kèn vàng thấy rõ nhị nâu, đầu nhuỵ), `read_p4` (dâu tây con ghim xuống đất bén rễ; thân bò không lộ rõ), năm lựa chọn q3 (tép tỏi mọc mầm, khoai lang mọc mầm, hạt hướng dương đen trơn, quả đậu Hà Lan tách đôi, quả sồi), thẻ thưởng (rừng Pando). SK-192: q6 nay dùng lại `read_p5`, không còn cần ảnh cây con nhú từ hạt. Không CC BY-SA, không ảnh AI, không người, không tay.
 - **Mẫu giấy cắt của bài (đề xuất tên trong kit chủ đề):**
   - `flowerSection`: mặt cắt dọc bông hoa đơn giản (cánh hồng, nhị vàng, vòi nhuỵ xanh nhạt, đầu nhuỵ bóng, bầu nhuỵ tròn xanh lá có ba noãn kem; ống phấn vàng nhạt). Dùng cho `read_p2` (khung ngang), bốn lựa chọn q1 (khung tròn, mỗi lựa chọn sáng một bộ phận).
   - `plantCycle`: một cây trên cùng mặt đất, sáu chặng (hạt trong đất, cây con, cây ra hoa, phấn trên đầu nhuỵ, quả non có hạt, quả chín hạt rơi). Dùng cho sáu thẻ Chơi (thẻ vuông) và hình nền 5:6 (chỉ nền và sáu đốm trống).
@@ -681,7 +682,7 @@ image.alt.vi: Rừng cây dương thân trắng, lá vàng
   - `twoPatches`: hai luống dâu (giống hệt / khác nhau); hình câu q5 và bốn lựa chọn khung dọc 4:5.
 - **Không vẽ bộ phận hoa có chữ, nhãn, mũi tên.** Ống phấn là dải giấy vàng nhạt mảnh.
 - **Chuỗi cùng cảnh (luật khung 8):** ba `think` cùng khung tròn, cùng mặt đất; sáu thẻ Chơi cùng cây; bốn lựa chọn q1 cùng bông hoa; bốn thẻ q2 cùng khung ngang nền kem; năm lựa chọn q3 cùng là ảnh cận một vật; bốn lựa chọn q5 cùng hai luống.
-- **Số hình cần làm:** ảnh thật mới chín (`read_p1`, `read_p4`, năm lựa chọn q3, `q6`, thẻ thưởng); hình vẽ giấy cắt mới hai mươi tám (w1, w2, `read_p2`, `read_p3`, `read_p5`, ba `think`, sáu thẻ Chơi, hình nền Chơi, bốn lựa chọn q1, ba thẻ q2, hình câu q5 và bốn lựa chọn q5).
+- **Số hình cần làm:** ảnh thật mới tám (`read_p1`, `read_p4`, năm lựa chọn q3, thẻ thưởng); hình vẽ giấy cắt mới hai mươi tám (w1, w2, `read_p2`, `read_p3`, `read_p5`, ba `think`, sáu thẻ Chơi, hình nền Chơi, bốn lựa chọn q1, ba thẻ q2, hình câu q5 và bốn lựa chọn q5).
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; trong lượt mỗi ảnh hiện một lần):
 
 | Ảnh | Chỗ dùng | Số chỗ |
@@ -691,12 +692,12 @@ image.alt.vi: Rừng cây dương thân trắng, lá vàng
 | `arrange_flower` | thẻ Chơi, hình câu q1 (ẩn) | 2 |
 | `read_p3` | đoạn ba, hình câu q4 (hiện) | 2 |
 | `read_p4` | đoạn bốn, hình câu q3 (ẩn) | 2 |
-| `read_p5` | đoạn năm, câu hỏi mở (hiện) | 2 |
+| `read_p5` | đoạn năm, q6, câu hỏi mở (hiện) | 3 |
 | `arrange_fertilise` | thẻ Chơi, hình câu q2 (ẩn), từ `ovary` | 3 |
 | `q2_stigma` | thẻ q2 (hiện), từ `stigma` (thẻ từ 4:3 gần khung 3:2 hơn `q1_stigma` 4:5) | 2 |
 | còn lại | một chỗ | 1 |
 
-- Trong lượt, ảnh hiện: w1, w2, bốn lựa chọn q1, bốn thẻ q2 (`read_p2` qua `q2_ovule`, ba thẻ mới), năm lựa chọn q3, `read_p3` (q4), bốn lựa chọn q5, `q6`, `read_p5` (câu hỏi mở). Không ảnh nào hiện hai lần.
+- Trong lượt, ảnh hiện: w1, w2, bốn lựa chọn q1, bốn thẻ q2 (`read_p2` qua `q2_ovule`, ba thẻ mới), năm lựa chọn q3, `read_p3` (q4), bốn lựa chọn q5, `read_p5` (q6 và câu hỏi mở; SK-192 dùng lại hình này).
 
 ## Ghi chú cho dev
 

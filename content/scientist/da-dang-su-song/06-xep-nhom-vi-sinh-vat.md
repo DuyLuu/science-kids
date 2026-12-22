@@ -442,8 +442,8 @@ version: 1
 dok: 2
 prompt.en: Which of these jobs do microorganisms really do?
 prompt.vi: Vi sinh vật thật sự làm những việc nào?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: A tree, a cow and a bird among microbes
 image.alt.vi: Cây, con bò và con chim giữa nhiều vi sinh vật tí hon
@@ -520,8 +520,8 @@ explanation_wrong.vi: Lá rụng sẽ chất đống, và đất dần mất ch�
 
 #### option q5_pile
 correct: true
-label.en: Dead leaves pile up, and the soil loses nutrients
-label.vi: Lá rụng chất đống, và đất mất chất dinh dưỡng
+label.en: Dead leaves pile up, so soil gets poorer
+label.vi: Lá rụng chất đống, đất bạc màu dần
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung dọc 4:5, cùng khu rừng ba cây: lá rụng chất cao tới gốc cây, lá trên cành thưa và nhạt màu hơn. Bốn lựa chọn cùng khu rừng. Không mũi tên, không chữ.
 image.alt.en: Leaves piled high round pale, thin trees
 image.alt.vi: Lá chất cao quanh những cây nhạt, thưa lá
@@ -530,8 +530,8 @@ image.alt.vi: Lá chất cao quanh những cây nhạt, thưa lá
 correct: false
 feedback.en: Trees need nutrients from rotted leaves. Without bacteria and fungi, those nutrients stay locked in.
 feedback.vi: Cây cần chất dinh dưỡng từ lá mục. Không có vi khuẩn và nấm, chất ấy bị giữ lại trong lá.
-label.en: Trees grow faster with no one to share food
-label.vi: Cây lớn nhanh hơn vì không ai tranh thức ăn
+label.en: Trees grow faster as fewer share the food
+label.vi: Cây lớn nhanh hơn vì bớt được kẻ tranh ăn
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng khu rừng: ba cây cao vọt, tán xanh rậm, nền rừng sạch lá. Không mũi tên, không chữ.
 image.alt.en: Three tall trees with thick green crowns
 image.alt.vi: Ba cây cao vọt, tán xanh rậm
@@ -540,8 +540,8 @@ image.alt.vi: Ba cây cao vọt, tán xanh rậm
 correct: false
 feedback.en: Most oxygen comes from plants and tiny algae, not from the forest's bacteria and fungi.
 feedback.vi: Phần lớn ô-xi đến từ cây và tảo tí hon, không từ vi khuẩn và nấm trong rừng.
-label.en: All the oxygen in the air is gone at once
-label.vi: Toàn bộ ô-xi trong không khí mất ngay
+label.en: Oxygen in the air runs out at once
+label.vi: Ô-xi trong không khí mất ngay
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng khu rừng: trời chuyển màu xám tối, cây vẫn như cũ. Không mũi tên, không chữ.
 image.alt.en: The same forest under a grey, dark sky
 image.alt.vi: Khu rừng ấy dưới bầu trời xám tối
@@ -550,8 +550,8 @@ image.alt.vi: Khu rừng ấy dưới bầu trời xám tối
 correct: false
 feedback.en: Tiny does not mean unimportant. Bacteria and fungi recycle every dead leaf.
 feedback.vi: Tí hon không có nghĩa là không quan trọng. Vi khuẩn và nấm tái chế mọi chiếc lá rụng.
-label.en: Nothing, because they are too tiny to matter
-label.vi: Không có gì, vì chúng nhỏ quá nên không quan trọng
+label.en: The forest stays the same, as they are tiny
+label.vi: Rừng vẫn vậy, vì chúng quá nhỏ
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng khu rừng: cảnh giống hệt hình câu hỏi. Không mũi tên, không chữ.
 image.alt.en: The forest looking just the same as before
 image.alt.vi: Khu rừng trông y như trước
@@ -566,8 +566,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Every microorganism harms the living things around it.
-statement.vi: Vi sinh vật nào cũng làm hại những sinh vật quanh nó.
+statement.en: Most microorganisms harm the living things around them.
+statement.vi: Phần lớn vi sinh vật làm hại các sinh vật quanh chúng.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -579,13 +579,13 @@ image.alt.en: A bowl of thick white yoghurt on a table
 image.alt.vi: Bát sữa chua trắng đặc trên bàn
 hint.en: Think about what turns milk into yoghurt, and what clears away fallen leaves.
 hint.vi: Em nghĩ xem điều gì biến sữa thành sữa chua, và điều gì dọn sạch lá rụng.
-explanation_correct.en: Not all. Algae give out oxygen and bacteria make yoghurt, so many are helpful.
-explanation_correct.vi: Không phải tất cả. Tảo thải ra ô-xi và vi khuẩn làm sữa chua, nên nhiều loài có ích.
+explanation_correct.en: Most do no harm. Algae give out oxygen and some bacteria make yoghurt.
+explanation_correct.vi: Phần lớn không gây hại. Tảo thải ra ô-xi, có vi khuẩn làm sữa chua.
 explanation_wrong.en: Most microorganisms are harmless. Many recycle dead things, make oxygen or make yoghurt.
 explanation_wrong.vi: Phần lớn vi sinh vật vô hại. Nhiều loài tái chế xác sinh vật, làm ra ô-xi hay làm sữa chua.
 feedback_true.en: Bacteria make yoghurt and algae make oxygen. They do no harm.
 feedback_true.vi: Vi khuẩn làm ra sữa chua và tảo làm ra ô-xi. Chúng không làm hại ai.
-> DOK 3: bắt lỗi lời Na (ý sai `all_microbes_harmful`: nghe "vi khuẩn" là nghĩ tới bệnh). Gợi ý trỏ hai việc có ích, không trỏ câu đầu đoạn năm. `explanation_correct` đứng một mình (thẻ ôn), hai câu, bảy và sáu từ. Sửa 09/12: bỏ "germs", "ill", "ốm", "mầm bệnh" khỏi lời Na và giải thích (luật vi sinh vật: "gây bệnh" tối đa một câu, ở đoạn năm); `version` không đổi (đáp án Sai, nghĩa giữ).
+> DOK 3: bắt lỗi lời Na (ý sai `all_microbes_harmful`: nghe "vi khuẩn" là nghĩ tới bệnh). Gợi ý trỏ hai việc có ích, không trỏ câu đầu đoạn năm. `explanation_correct` đứng một mình (thẻ ôn), hai câu, bảy và sáu từ. Sửa 09/12: bỏ "germs", "ill", "ốm", "mầm bệnh" khỏi lời Na và giải thích (luật vi sinh vật: "gây bệnh" tối đa một câu, ở đoạn năm); `version` không đổi (đáp án Sai, nghĩa giữ). SK-192: bỏ chữ tuyệt đối "Every", "nào cũng" khỏi lời Na; giải thích đứng một mình đổi theo.
 
 ## Câu hỏi mở
 

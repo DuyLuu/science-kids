@@ -117,8 +117,8 @@ image.alt.vi: Bốn lớp đá, một lớp ở giữa sáng lên
 correct: false
 feedback.en: Layers settle one after another, so they cannot all be the same age.
 feedback.vi: Các lớp lắng xuống lần lượt, nên không thể cùng tuổi.
-label.en: All the same age
-label.vi: Mọi lớp cùng tuổi
+label.en: They are the same age
+label.vi: Các lớp cùng tuổi
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng vách: cả bốn lớp cùng sáng như nhau. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cliff four layers all highlighted illustration
 image.alt.en: Four rock layers, all lit up the same
 image.alt.vi: Bốn lớp đá, tất cả sáng như nhau
@@ -391,8 +391,8 @@ hint.en: Think back to the causes of the great extinctions.
 hint.vi: Em nhớ lại những nguyên nhân gây ra các lần tuyệt chủng lớn.
 explanation_correct.en: Volcanoes and ice caused some, so a space rock was not the only cause.
 explanation_correct.vi: Núi lửa và băng giá gây ra một số lần, nên đá vũ trụ không phải nguyên nhân duy nhất.
-explanation_wrong.en: It is false. Only the last one was a space rock. Others came from volcanoes or ice.
-explanation_wrong.vi: Câu này sai. Chỉ lần gần nhất là do đá vũ trụ. Những lần khác do núi lửa hay băng giá.
+explanation_wrong.en: It is false. Volcanoes or ice caused some of the great extinctions.
+explanation_wrong.vi: Câu này sai. Một số lần tuyệt chủng lớn do núi lửa hay băng giá.
 feedback_true.en: The worst one came from giant volcanoes, not from a space rock.
 feedback_true.vi: Lần tệ nhất do núi lửa khổng lồ, không phải do đá vũ trụ.
 > dựa trên đoạn 3 (câu một: núi lửa, băng, đá vũ trụ; "The worst began when giant volcanoes poured out lava and gas") và đoạn 4 (băng lan; đá vũ trụ đâm xuống). SK-151: đổi hint (bỏ hai mốc triệu năm), `explanation_correct` (dùng nguyên câu ý hai), `feedback_true` (bỏ "thousands of years" và "erupted"); câu hỏi giữ; `version` giữ. DOK 2: so các nguyên nhân (đoạn ba, bốn). Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn), một câu mười một từ. Hình đá vũ trụ tả vật được nói tới.
@@ -521,8 +521,8 @@ explanation_wrong.vi: Đáp án là con vật nhỏ đào hang. Nó ăn hạt ha
 
 #### option q5_burrower
 correct: true
-label.en: A small burrowing animal that eats seeds or bugs
-label.vi: Con vật nhỏ đào hang, ăn hạt hay côn trùng
+label.en: A small animal that burrows and eats seeds
+label.vi: Con vật nhỏ đào hang, ăn hạt
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung dọc 4:5, nền kem: một con thú nhỏ giống chuột chù ngồi ở miệng hang dưới đất, cạnh vài hạt và một con bọ. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small mammal at burrow seeds beetle illustration
 image.alt.en: A small mammal by its burrow with seeds
 image.alt.vi: Con thú nhỏ bên miệng hang có hạt
@@ -560,32 +560,33 @@ image.alt.vi: Cây cao lá rộng dưới bầu trời xám
 ### q6
 id: 1e341639-4d54-42e4-a388-22dc86f6fb24
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: extinction_only_once
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Many kinds vanished only once, when the dinosaurs vanished.
-statement.vi: Nhiều loài biến mất chỉ một lần, khi khủng long biến mất.
+statement.en: A mass extinction happened long before the dinosaurs vanished.
+statement.vi: Đã có tuyệt chủng hàng loạt từ lâu trước khi khủng long biến mất.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Một bộ xương khủng long dựng đứng trong sảnh bảo tàng, chụp nghiêng thấy cả bộ xương (Commons CC0, CC BY, hoặc Smithsonian CC0 Open Access); không thấy biển tên, bảng chữ, người. Không chữ, không logo. Ảnh thật: bệ trưng bày có hai tấm biển rất nhỏ, không đọc được ở cỡ hiển thị, không người; chấp nhận (designer 1, 05/12). Từ khoá tìm ảnh (EN): dinosaur skeleton museum hall
 image.alt.en: A dinosaur skeleton standing in a museum hall
 image.alt.vi: Bộ xương khủng long dựng trong sảnh bảo tàng
-hint.en: How many great disasters do the rock layers show?
-hint.vi: Các lớp đá cho thấy bao nhiêu thảm hoạ lớn?
+hint.en: Think about how many great disasters the rock layers show.
+hint.vi: Em nghĩ xem các lớp đá cho thấy mấy thảm hoạ lớn.
 explanation_correct.en: Rock layers show five great disasters. The dinosaurs vanished in the last one.
 explanation_correct.vi: Các lớp đá cho thấy năm thảm hoạ lớn. Khủng long biến mất trong lần gần nhất.
-explanation_wrong.en: It is false. Rock layers show five great disasters, with different causes.
-explanation_wrong.vi: Câu này sai. Các lớp đá cho thấy năm thảm hoạ lớn, với nguyên nhân khác nhau.
-feedback_true.en: The worst one came from giant volcanoes, not from a space rock.
-feedback_true.vi: Lần tệ nhất do núi lửa khổng lồ, không phải do đá vũ trụ.
+explanation_wrong.en: Na is right. The dinosaurs vanished in the last of five great disasters.
+explanation_wrong.vi: Na nói đúng. Khủng long biến mất trong lần cuối của năm thảm hoạ lớn.
+feedback_false.en: The dinosaurs vanished in the last great disaster. Were there earlier ones?
+feedback_false.vi: Khủng long biến mất ở thảm hoạ lớn gần nhất. Trước đó còn lần nào không?
+> SK-192 (22/12): lời Na đổi sang ý đúng, `answer: true`, `version` 2. Không cần nguồn mới (nguồn như đoạn một, hai, bốn).
 > dựa trên đoạn 1 ("five great disasters"), đoạn 3 (lần tệ nhất do núi lửa), đoạn 4 ("In this last great extinction, the dinosaurs vanished"). SK-151: đổi chữ câu Na (die out → vanished; cùng nghĩa), hint (bỏ "dark lines"), `explanation_*` ("at least five" → "five great disasters", dùng chữ đoạn một), `feedback_true` (bỏ "long before dinosaurs even existed": đoạn không nói); `version` giữ. DOK 3: bắt lỗi lời Na (ý sai `extinction_only_once`). Câu `statement` mười ba từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu bảy và sáu từ. Ảnh bộ xương khủng long tả vật được nói tới, không lộ đáp án.
 
 ## Câu hỏi mở

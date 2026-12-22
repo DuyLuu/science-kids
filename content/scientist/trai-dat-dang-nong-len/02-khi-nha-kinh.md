@@ -63,8 +63,8 @@ explanation_wrong.vi: Đáp án là đất sẫm màu. Bề mặt sáng hắt l�
 
 #### option w1_soil
 correct: true
-label.en: Dark, freshly dug soil
-label.vi: Đất sẫm mới cày
+label.en: Dark, bare soil
+label.vi: Đất trần sẫm màu
 image.brief: [ảnh] Một thửa ruộng đất nâu sẫm vừa cày, luống đất rõ, dưới nắng (Commons CC0, CC BY). Không người, không máy cày, không chữ. Từ khoá tìm ảnh (EN): dark ploughed field soil sunny
 image.alt.en: A dark brown ploughed field in the sun
 image.alt.vi: Ruộng đất nâu sẫm vừa cày dưới nắng
@@ -334,8 +334,8 @@ image.alt.vi: Một phần hơi nóng dội lại từ trên cao
 correct: false
 feedback.en: A blanket does not make heat. These gases do not make heat either.
 feedback.vi: Tấm chăn không tự làm ra hơi ấm. Những khí này cũng vậy.
-label.en: Make brand-new heat
-label.vi: Tự làm ra hơi nóng mới
+label.en: Make new heat of their own
+label.vi: Tự mình làm ra hơi nóng mới
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng cảnh: màn khí trên cao đỏ rực như một tấm sưởi, tự toả các dải đỏ xuống. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sky layer glowing red like heater illustration
 image.alt.en: The sky layer glowing red like a heater
 image.alt.vi: Màn khí đỏ rực như tấm sưởi
@@ -344,8 +344,8 @@ image.alt.vi: Màn khí đỏ rực như tấm sưởi
 correct: false
 feedback.en: Sunlight passes through these gases and reaches the ground.
 feedback.vi: Ánh nắng đi xuyên qua những khí này và tới được mặt đất.
-label.en: Block all the sunlight
-label.vi: Chặn hết ánh nắng
+label.en: Block the sunlight
+label.vi: Chặn ánh nắng
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), cùng cảnh: màn khí trên cao dày sẫm, các dải nắng dừng lại trên màn, đồng cỏ bên dưới tối. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): thick dark sky layer stopping sunlight illustration
 image.alt.en: A thick dark layer stopping the sunlight
 image.alt.vi: Màn dày sẫm chặn ánh nắng lại
@@ -445,8 +445,8 @@ version: 1
 dok: 2
 prompt.en: Which change would trap more heat near the ground?
 prompt.vi: Thay đổi nào sẽ giữ thêm hơi nóng ở gần mặt đất?
-instruction.en: Pick the right answer.
-instruction.vi: Chọn đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, khung ngang 4:3: một hộp trong suốt có bốn quả bóng xám xanh đứng một mình trên nền kem (SK-167). Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one clear box four grey balls illustration
 image.alt.en: One air sample with four grey balls
 image.alt.vi: Một mẫu không khí có bốn quả bóng xám
@@ -521,8 +521,8 @@ explanation_wrong.vi: Đáp án là thêm khí. Khí các-bô-níc thêm vào gi
 
 #### option q5_gas
 correct: true
-label.en: More carbon dioxide traps more heat
-label.vi: Thêm khí các-bô-níc thì giữ thêm hơi nóng
+label.en: The added gas traps more heat
+label.vi: Khí tăng thêm giữ thêm hơi nóng
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `heatBlanket`, khung dọc 4:5, nền kem: màn khí trên cao dày hơn bình thường, nhiều dải hơi nóng đỏ cam dội ngược xuống đất. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): thicker sky layer more heat bouncing back illustration
 image.alt.en: A thicker sky layer sending more heat back
 image.alt.vi: Màn khí dày hơn dội lại nhiều hơi nóng hơn
@@ -561,34 +561,34 @@ image.alt.vi: Hai ngọn núi lửa phun tro xám
 ### q6
 id: 0f9f9816-f981-4c76-8fac-0eb0a3e270b2
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: greenhouse_gases_all_bad
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Greenhouse gases are always bad for Earth.
-statement.vi: Khí nhà kính lúc nào cũng có hại cho Trái Đất.
+statement.en: Greenhouse gases help make Earth a home for living things.
+statement.vi: Khí nhà kính giúp Trái Đất thành nơi sinh vật sống được.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Một thung lũng xanh tươi có sông uốn khúc, đồi cỏ và rừng; khung cắt không cần trời (Commons CC0, CC BY). Không người, không nhà, không đường, không chữ. Từ khoá tìm ảnh (EN): green valley winding river forest
 image.alt.en: A green valley with a winding river
 image.alt.vi: Một thung lũng xanh có dòng sông uốn khúc
 hint.en: Think about a cold night with no blanket at all.
 hint.vi: Em nghĩ tới một đêm lạnh mà không có chăn nào.
-explanation_correct.en: Earth would be freezer-cold without them, so some gas is helpful.
-explanation_correct.vi: Không có chúng, Trái Đất sẽ lạnh như tủ đá, nên một ít khí là có ích.
-explanation_wrong.en: It is false. Some gas keeps Earth warm enough, so life can live here.
-explanation_wrong.vi: Câu này sai. Một ít khí giữ Trái Đất đủ ấm, nên sự sống có thể sống ở đây.
-feedback_true.en: Without them, Earth would be as cold as a freezer, too cold for most life.
-feedback_true.vi: Không có chúng, Trái Đất sẽ lạnh như tủ đá, quá lạnh với hầu hết sự sống.
-> q6: dựa trên đoạn 3 (không có tấm chăn khí thì lạnh như tủ đá, hầu hết sự sống không sống được; rắc rối khi quá nhiều). Câu `statement` giữ "always" vì chính chữ tuyệt đối là quan niệm sai (K11); `explanation_correct` đứng một mình (thẻ ôn): một câu mười một từ.
-> DOK 3: bắt lỗi lời Na (ý sai `greenhouse_gases_all_bad`). Câu `statement` bảy từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu mười và năm từ. Ảnh thung lũng xanh tả "Trái Đất đủ ấm cho sự sống", không lộ đáp án bằng chữ.
+explanation_correct.en: Without them Earth would be freezer-cold, so they help. Too much is trouble.
+explanation_correct.vi: Không có chúng, Trái Đất lạnh như tủ đá, nên chúng có ích. Quá nhiều mới rắc rối.
+explanation_wrong.en: It is true. Some gas keeps Earth warm enough, so life can live here.
+explanation_wrong.vi: Câu này đúng. Một ít khí giữ Trái Đất đủ ấm, nên sự sống có thể sống ở đây.
+feedback_false.en: Without them, Earth would be as cold as a freezer, too cold for most life.
+feedback_false.vi: Không có chúng, Trái Đất sẽ lạnh như tủ đá, quá lạnh với hầu hết sự sống.
+> q6: dựa trên đoạn 3 (không có tấm chăn khí thì lạnh như tủ đá, hầu hết sự sống không sống được; rắc rối khi quá nhiều).
+> DOK 3: kiểm ý sai `greenhouse_gases_all_bad`. SK-192: lời Na đổi sang câu Đúng (bé mang ý sai sẽ cãi "khí nhà kính chỉ gây hại"). `explanation_correct` giữ cả hai vế: có ích, quá nhiều thì rắc rối. `version` 2.
 
 ## Câu hỏi mở
 

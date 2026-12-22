@@ -335,7 +335,7 @@ feedback.vi: Động vật có xương sống là con vật có xương sống. 
 
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 2, 2, 2, 3, 3 (Scientist 1·3·2). Bốn format: `true_false` (q1; q6 lời Na), `fill_blank_bank` (q2, câu Từ mới), `order_sequence` (q3, năm thẻ), `single_choice` bốn lựa chọn (q4, q5). Không `multi_choice`. Một câu misconception: q6 `all_species_known` (đề xuất thêm vào `_topic.md`).
 > Dãy format tf · fbb · os · sc · sc · tf. Khác bài 7 (tf · os · fbb · mc · sc · tf). Trùng bài 3 của người A (không kề nhau).
-> Kiểu hình: q1, q6 ảnh chụp (một hình mỗi câu); q2, q3, q4, q5 toàn giấy cắt.
+> Kiểu hình: q1 ảnh chụp; q2, q3, q4, q5, q6 toàn giấy cắt (q6 dùng lại thẻ `arrange_living`, SK-192).
 
 ### q1
 id: 8ea3db71-6026-4b4f-b7b9-75ae1f3c94ec
@@ -556,8 +556,8 @@ image.alt.vi: Con nhện nâu và bọ cạp nhỏ trên đá
 correct: false
 feedback.en: Insects have six legs, and many have wings. This animal has eight legs.
 feedback.vi: Côn trùng có sáu chân, nhiều loài có cánh. Con vật này có tám chân.
-label.en: Insects, like beetles
-label.vi: Côn trùng, như bọ cánh cứng
+label.en: Insects, like bees or beetles
+label.vi: Côn trùng, như ong, bọ cánh cứng
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng khung, cùng nền đá: một con bọ cánh cứng và một con ong. Không chữ, không mũi tên.
 image.alt.en: A beetle and a bee on a rock
 image.alt.vi: Bọ cánh cứng và con ong trên đá
@@ -585,33 +585,33 @@ image.alt.vi: Con dơi nâu treo ngược trên trần đá
 ### q6
 id: 020e14e1-c10f-4537-b82e-9aea6815fba1
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: all_species_known
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Scientists have already found and named every kind of living thing.
-statement.vi: Các nhà khoa học đã tìm ra và đặt tên mọi loài sinh vật rồi.
+statement.en: Right now, there are living things on Earth with no name.
+statement.vi: Ngay lúc này, trên Trái Đất có sinh vật chưa được đặt tên.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
-image.brief: [ảnh] Một con bướm quen thuộc (bướm cải trắng hay bướm vàng) đậu trên bông hoa trong vườn, chụp cận ngoài trời. Commons CC0 hay CC BY (không CC BY-SA); không người, không tay, không chữ. Đây là cảnh quen làm Na nghĩ "loài nào cũng biết rồi", không lộ đáp án. Từ khoá tìm ảnh (EN): cabbage white butterfly on garden flower
-image.alt.en: A white butterfly on a garden flower
-image.alt.vi: Con bướm trắng đậu trên bông hoa trong vườn
+answer: true
+image.brief: Dùng lại hình `arrange_living`.
+image.alt.en: A tree, mushroom, microbes, fish, bird and saola
+image.alt.vi: Cây, nấm, vi sinh vật, cá, chim và sao la
 hint.en: Think about the frog smaller than a fingernail.
 hint.vi: Em nghĩ tới chú ếch nhỏ hơn móng tay.
 explanation_correct.en: Many species are still unknown, so scientists keep finding and naming new ones.
 explanation_correct.vi: Nhiều loài vẫn chưa ai biết, nên các nhà khoa học cứ tìm ra và đặt tên loài mới.
-explanation_wrong.en: Na is not right. Scientists still find new species every year.
-explanation_wrong.vi: Na chưa đúng. Mỗi năm các nhà khoa học vẫn tìm ra loài mới.
-feedback_true.en: The saola was found only recently. More are still out there.
-feedback_true.vi: Sao la mới được tìm ra cách đây không lâu. Còn nhiều loài nữa ngoài kia.
-> DOK 3: bắt lỗi lời Na (ý sai `all_species_known`). `explanation_correct` đứng một mình (thẻ ôn), mười bốn từ. Lời Na mười một từ.
+explanation_wrong.en: It is true. Rainforests and deep seas still hide unnamed living things.
+explanation_wrong.vi: Câu này đúng. Rừng mưa và biển sâu còn giấu nhiều sinh vật chưa có tên.
+feedback_false.en: The saola was found not long ago. More are still out there.
+feedback_false.vi: Sao la mới được tìm ra cách đây không lâu. Còn nhiều loài nữa ngoài kia.
+> DOK 3: bắt lỗi lời Na (ý sai `all_species_known`). `explanation_correct` đứng một mình (thẻ ôn), mười bốn từ. SK-192: lời Na đổi thành câu đúng (bé nghĩ loài nào cũng có tên rồi sẽ cãi), `answer` true, `version` 1 → 2. Lời Na mười một từ.
 > [CẦN KIỂM] Ước tính số loài trên Trái Đất lớn hơn nhiều số đã đặt tên (khoảng hai triệu loài đã mô tả; ước tính tổng từ vài triệu tới hàng chục triệu, chưa kể vi sinh vật). Nguồn (chưa mở): Mora và cộng sự (2011), PLOS Biology, "How many species are there on Earth and in the ocean?"; Natural History Museum (London). Chữ cho trẻ không nêu số.
 
 ## Câu hỏi mở
@@ -713,7 +713,7 @@ image.alt.vi: Chồn olinguito lông nâu cam xù trên cành cây
 
 ## Ghi chú cho hoạ sĩ
 
-- **Ảnh thật mới:** `read_p1` (rừng mưa rậm có sương), `q6` (bướm trắng trên hoa vườn), thẻ thưởng (olinguito). Không CC BY-SA, không ảnh AI, không rawpixel; không người, không tay.
+- **Ảnh thật mới:** `read_p1` (rừng mưa rậm có sương), thẻ thưởng (olinguito). Không CC BY-SA, không ảnh AI, không rawpixel; không người, không tay.
 - **Không bản đồ** nơi tìm ra sao la, mang lớn, ếch (luật bản đồ của repo); không cờ.
 - **Mẫu giấy cắt của bài (đề xuất tên trong kit chủ đề):**
   - `newFinds`: ba ô cùng nền rừng (sao la; mang lớn; ếch tí hon trên lá bên quả sồi) (đoạn hai). Sao la vẽ theo ảnh tham khảo của tổ chức bảo tồn (chỉ để đúng hình dáng: sừng dài thẳng, vệt trắng trên mặt), không chép ảnh.

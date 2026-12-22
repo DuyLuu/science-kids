@@ -87,7 +87,7 @@ correct: false
 feedback.en: People have burned lots of coal, oil and gas. That added more gas.
 feedback.vi: Con người đã đốt rất nhiều than, dầu và khí đốt. Việc đó thêm khí vào không khí.
 label.en: It has stayed the same
-label.vi: Vẫn như cũ
+label.vi: Vẫn y như trước
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, cùng khung: một hộp trong suốt có bốn quả bóng xám xanh (bằng hộp ngày xưa của `read_p4`). Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one clear box four grey balls illustration
 image.alt.en: A clear box with four grey balls
 image.alt.vi: Hộp trong suốt có bốn quả bóng xám
@@ -96,8 +96,8 @@ image.alt.vi: Hộp trong suốt có bốn quả bóng xám
 correct: false
 feedback.en: Carbon dioxide is still in the air. Plants need it to make sugar.
 feedback.vi: Khí các-bô-níc vẫn còn trong không khí. Cây cần khí này để làm ra đường.
-label.en: It has all gone
-label.vi: Đã hết sạch
+label.en: It has gone away
+label.vi: Đã biến mất
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `airJars`, cùng khung: một hộp trong suốt rỗng, không quả bóng nào. Không chữ, không số, không mũi tên. Từ khoá tìm ảnh (EN): one empty clear box illustration
 image.alt.en: An empty clear box
 image.alt.vi: Hộp trong suốt rỗng
@@ -516,8 +516,8 @@ version: 1
 dok: 2
 prompt.en: Which of these keep carbon away from the air for a long time?
 prompt.vi: Những nơi nào giữ các-bon tránh xa không khí trong thời gian dài?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [ảnh] Một vùng ven biển hoang sơ nhìn từ trên đồi: đầm lầy cỏ, cồn cát, mặt biển và bầu trời có mây; không người, không nhà, không đường, không chữ. Commons CC0 hay CC BY. Từ khoá tìm ảnh (EN): wild coast marsh dunes sea aerial
 image.alt.en: A wild coast with marsh, dunes, sea and sky
 image.alt.vi: Vùng ven biển hoang sơ có đầm lầy, cồn cát, biển và trời
@@ -598,7 +598,7 @@ image.alt.vi: Bóng khí xám xanh bay lên từ đầm lầy ẩm
 
 #### option q5_locked
 correct: true
-label.en: It stays locked in the mud for ages
+label.en: It stays in the mud for ages
 label.vi: Nằm yên trong bùn rất lâu
 image.brief: [hình vẽ] Giấy cắt style E (SK-110, SK-167), mẫu `wetBog`, cùng khung tròn: mặt cắt đầm lầy ẩm, rêu xanh bên trên, bên dưới trong lớp than bùn nâu vài quả bóng xám xanh nằm yên, không quả nào bay lên. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): peat bog cutaway grey balls resting inside mud illustration
 image.alt.en: Grey-blue balls lying still inside wet peat
@@ -636,8 +636,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Only trees store carbon. The sea and the soil cannot.
-statement.vi: Chỉ có cây mới giữ được các-bon. Biển và đất thì không.
+statement.en: Trees store carbon, but the sea and the soil do not.
+statement.vi: Cây giữ được các-bon, còn biển và đất thì không.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -655,7 +655,7 @@ explanation_wrong.en: Na is not right. The ocean and the soil store huge amounts
 explanation_wrong.vi: Na chưa đúng. Biển và đất giữ một lượng các-bon rất lớn.
 feedback_true.en: Plankton carry carbon down to the seabed. Is plankton a tree?
 feedback_true.vi: Phù du đưa các-bon xuống đáy biển. Phù du có phải là cây không?
-> DOK 3: bắt lỗi lời Na (ý sai `only_trees_store_carbon`), bằng chứng từ đoạn hai, ba. `explanation_correct` đứng một mình (thẻ ôn), hai câu sáu và tám từ. Lời Na hai câu, bốn và năm từ.
+> DOK 3: bắt lỗi lời Na (ý sai `only_trees_store_carbon`), bằng chứng từ đoạn hai, ba. `explanation_correct` đứng một mình (thẻ ôn), hai câu sáu và tám từ. Lời Na một câu, mười một từ (SK-192: bỏ "only", "chỉ").
 > [CẦN KIỂM] Đại dương giữ lượng các-bon lớn hơn khí quyển nhiều lần; đất giữ nhiều các-bon hơn cả thực vật và khí quyển cộng lại. Chữ không đưa số. Nguồn (chưa mở): NASA Earth Observatory, "The carbon cycle"; FAO, "Soil organic carbon: the hidden potential" (2017).
 
 > q6 dựa trên đoạn 1, 2, 3 (cây, biển, đất, đầm lầy đều giữ các-bon).

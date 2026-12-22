@@ -420,8 +420,8 @@ version: 1
 dok: 2
 prompt.en: Which of these stars are hotter than the Sun?
 prompt.vi: Những ngôi sao nào nóng hơn Mặt Trời?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang nền chàm sẫm: một đĩa Mặt Trời vàng nhạt có quầng ở giữa, quanh là bốn chấm sao nhỏ chưa tô màu (xám nhạt). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): Sun among small grey stars
 image.alt.en: The Sun among four small grey stars
 image.alt.vi: Mặt Trời giữa bốn ngôi sao nhỏ màu xám

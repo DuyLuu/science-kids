@@ -360,8 +360,8 @@ version: 1
 dok: 2
 prompt.en: Which of these are true for both birds and mammals?
 prompt.vi: Những điều nào đúng với cả chim lẫn thú?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: A cat family and a bird family side by side
 image.alt.vi: Gia đình mèo và gia đình chim cạnh nhau
@@ -518,7 +518,7 @@ explanation_wrong.vi: Vịt con theo mẹ rời đi được, nên chúng bỏ l
 #### option q5_follow
 correct: true
 label.en: They can follow their mother away at once
-label.vi: Chúng theo mẹ rời đi được ngay
+label.vi: Chúng theo mẹ đi được ngay
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung dọc 4:5, nền ven ao: vịt mẹ bơi ra giữa ao, ba vịt con bơi theo sau thành hàng; tổ trống trên bờ. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): ducklings following mother across pond illustration
 image.alt.en: Ducklings swimming after their mother across a pond
 image.alt.vi: Vịt con bơi theo mẹ ra giữa ao
@@ -537,8 +537,8 @@ image.alt.vi: Vịt con nằm trong tổ dưới đất, con cáo ở xa
 correct: false
 feedback.en: Ducklings still need food each day, so they find it themselves.
 feedback.vi: Vịt con vẫn cần ăn mỗi ngày, nên chúng tự đi kiếm.
-label.en: They will never need any food
-label.vi: Chúng không bao giờ cần ăn
+label.en: They do not need any food
+label.vi: Chúng chẳng cần ăn gì
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền: ba vịt con đứng cạnh một cái đĩa trống. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): ducklings beside empty dish illustration
 image.alt.en: Ducklings beside an empty dish
 image.alt.vi: Vịt con đứng cạnh cái đĩa trống
@@ -552,37 +552,38 @@ label.vi: Bố mẹ thôi không cần chăm chúng nữa
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền: vịt mẹ bay đi xa trên trời, ba vịt con đứng một mình trên bờ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): mother duck flying away ducklings alone illustration
 image.alt.en: A mother duck flying away from her ducklings
 image.alt.vi: Vịt mẹ bay đi xa khỏi đàn vịt con
-> Lựa chọn `q5_no_food` còn chữ tuyệt đối "never" nhưng là ý sai tự nhiên (K11: bé có thể nghĩ "đi được thì khỏi cần ăn"); đáp án đúng không có chữ tuyệt đối. [CẦN KIỂM] Vịt trời làm tổ trên mặt đất gần nước, vịt con rời tổ theo mẹ trong vòng một ngày sau khi nở; vịt mẹ dẫn và trông con nhiều tuần. Nguồn (chưa mở): Cornell Lab of Ornithology, "Mallard"; RSPB, "Mallard".
+> SK-192 (22/12): `q5_no_food` bỏ chữ "never" (lộ là sai); ý sai giữ nguyên. [CẦN KIỂM] Vịt trời làm tổ trên mặt đất gần nước, vịt con rời tổ theo mẹ trong vòng một ngày sau khi nở; vịt mẹ dẫn và trông con nhiều tuần. Nguồn (chưa mở): Cornell Lab of Ornithology, "Mallard"; RSPB, "Mallard".
 
 ### q6
 id: e0025ae2-f0ac-4c79-bec6-8bcfbc5ee4b6
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: every_egg_hatches
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Any egg from a hen will hatch if you keep it warm.
-statement.vi: Quả trứng gà nào cũng sẽ nở nếu mình giữ ấm cho nó.
+statement.en: A hen's egg needs more than warmth to become a chick.
+statement.vi: Muốn thành gà con, quả trứng gà cần nhiều hơn là hơi ấm.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: Brown eggs lying in a straw nest
 image.alt.vi: Những quả trứng nâu nằm trong ổ rơm
 hint.en: Think about the eggs that people buy to eat.
 hint.vi: Em nghĩ tới những quả trứng người ta mua để ăn.
-explanation_correct.en: Only a fertilised egg that is kept warm hatches. Most eggs we eat never could.
-explanation_correct.vi: Chỉ quả trứng đã thụ tinh và được giữ ấm mới nở. Phần lớn trứng ta ăn không bao giờ nở được.
-explanation_wrong.en: It is false. Warmth helps only a fertilised egg, so most eggs we eat never hatch.
-explanation_wrong.vi: Câu này sai. Hơi ấm chỉ giúp trứng đã thụ tinh, nên phần lớn trứng ta ăn không nở.
-feedback_true.en: Many hen eggs are not fertilised, so no chick can grow in them.
-feedback_true.vi: Nhiều quả trứng gà không được thụ tinh, nên không có gà con nào lớn được trong đó.
+explanation_correct.en: The egg must be fertilised too. Most eggs we eat are not.
+explanation_correct.vi: Quả trứng còn phải được thụ tinh. Phần lớn trứng ta ăn thì không.
+explanation_wrong.en: Na is right. Warmth helps a chick grow only in a fertilised egg.
+explanation_wrong.vi: Na nói đúng. Hơi ấm chỉ giúp gà con lớn trong trứng đã thụ tinh.
+feedback_false.en: Think about the eggs people eat. Would warmth turn them into chicks?
+feedback_false.vi: Em nghĩ tới trứng mình hay ăn. Giữ ấm thì chúng có nở thành gà không?
+> SK-192 (22/12): lời Na đổi sang ý đúng, `answer: true`, `version` 2 (nguồn như đoạn hai).
 > Dựa trên đoạn hai và ba. DOK 3: bắt lỗi lời Na (ý sai `every_egg_hatches`). Câu `statement` mười một từ. `explanation_correct` đứng một mình (thẻ ôn), mười lăm từ. Ảnh đoạn hai: chỉ q6 hiện trong lượt.
 
 ## Câu hỏi mở

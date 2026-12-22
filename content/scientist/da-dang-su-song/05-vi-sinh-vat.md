@@ -309,8 +309,8 @@ explanation_wrong.vi: Vi sinh vật trong dạ dày bò làm việc đó. Chúng
 
 #### option q2_microbes
 correct: true
-label.en: Microorganisms living in its stomach
-label.vi: Vi sinh vật sống trong dạ dày bò
+label.en: Tiny living things in its stomach
+label.vi: Sinh vật tí hon trong dạ dày
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung tròn nền kem: hình đơn giản một con bò nâu nhìn nghiêng, bụng là một túi tròn màu hồng kem nhìn xuyên vào, bên trong có cỏ xanh vụn và rất nhiều chấm cam li ti. Bốn lựa chọn cùng khung tròn, cùng con bò. Không mũi tên, không chữ, không chi tiết nội tạng khác.
 image.alt.en: A cow's stomach full of grass and tiny dots
 image.alt.vi: Dạ dày bò đầy cỏ và những chấm li ti
@@ -319,8 +319,8 @@ image.alt.vi: Dạ dày bò đầy cỏ và những chấm li ti
 correct: false
 feedback.en: Teeth grind grass into small bits, but they cannot break it down fully.
 feedback.vi: Răng nghiền cỏ thành mẩu nhỏ, nhưng không phân giải hết được cỏ.
-label.en: Its teeth, all on their own
-label.vi: Chỉ một mình bộ răng
+label.en: Its teeth, on their own
+label.vi: Riêng bộ răng của nó
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng khung tròn, cùng con bò: miệng bò đang nhai một nắm cỏ, thấy hàm răng phẳng. Không mũi tên, không chữ.
 image.alt.en: A cow chewing grass with flat teeth
 image.alt.vi: Con bò nhai cỏ bằng hàm răng phẳng
@@ -407,8 +407,8 @@ version: 1
 dok: 2
 prompt.en: Which of these show that a bacterium is alive?
 prompt.vi: Những điều nào cho thấy vi khuẩn đang sống?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `arrange_bacterium`.
 image.alt.en: A few tiny rod-shaped bacteria, one with a tail
 image.alt.vi: Vài vi khuẩn hình que tí hon, một con có đuôi
@@ -486,8 +486,8 @@ explanation_wrong.vi: Bằng chứng tốt nhất là tế bào xanh lớn lên 
 
 #### option q5_split
 correct: true
-label.en: Its green cells grow and split each day
-label.vi: Tế bào xanh lớn lên và tách đôi mỗi ngày
+label.en: Its green cells grow and split
+label.vi: Tế bào xanh lớn lên và tách đôi
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung dọc 4:5 nền kem: phía trên là lọ nhựa trong đựng nước ao xanh; phía dưới là một vòng tròn sáng có vài tế bào xanh tròn, một tế bào đang thắt lại tách đôi. Bốn lựa chọn cùng lọ nước. Không mũi tên, không chữ, không kính hiển vi.
 image.alt.en: Green cells splitting in two, seen up close
 image.alt.vi: Tế bào xanh đang tách đôi, nhìn thật gần

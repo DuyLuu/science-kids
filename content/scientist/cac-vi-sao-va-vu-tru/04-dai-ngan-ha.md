@@ -61,7 +61,7 @@ explanation_wrong.vi: Đáp án là tâm dải Ngân Hà. Trọng lực giữ M�
 
 #### option w1_centre
 correct: true
-label.en: The centre of the Milky Way
+label.en: Our galaxy's centre
 label.vi: Tâm dải Ngân Hà
 image.brief: Dùng lại hình `arrange_centre` ở bài `he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh`. Từ khoá tìm ảnh (EN): Milky Way galactic centre night sky
 image.alt.en: The bright middle of the Milky Way at night
@@ -91,8 +91,8 @@ image.alt.vi: Trăng tròn trên nền trời đen
 correct: false
 feedback.en: Jupiter is a planet. It circles the Sun, like Earth does.
 feedback.vi: Sao Mộc là một hành tinh. Nó đi quanh Mặt Trời, như Trái Đất.
-label.en: Jupiter
-label.vi: Sao Mộc
+label.en: The planet Jupiter
+label.vi: Hành tinh Sao Mộc
 image.brief: [ảnh] Chép nguyên ảnh `tray_jupiter` của Discoverer bài `he-mat-troi/cac-hanh-tinh-da`, giữ crop và credit (`same_as` không sang nhóm tuổi khác): Sao Mộc màu thật chụp từ tàu Cassini (NASA, phạm vi công cộng), thấy Vết Đỏ Lớn. Từ khoá tìm ảnh (EN): Jupiter Cassini true colour
 image.alt.en: A huge striped planet with a red spot
 image.alt.vi: Hành tinh rất lớn có sọc và một vết đỏ
@@ -511,8 +511,8 @@ explanation_wrong.vi: Đáp án là bụi. Những đám mây bụi khổng lồ
 
 #### option q3_dust
 correct: true
-label.en: Clouds of dust block starlight
-label.vi: Mây bụi chắn ánh sáng sao
+label.en: Dust blocks the light
+label.vi: Bụi chắn mất ánh sáng
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung dọc 4:5 của ô bốn lựa chọn: dải sao dày vắt ngang trời đêm trên đồi tối; một lớp giấy nâu sẫm hình đám mây nằm **trước** dải, che một đoạn, mép mây có vài sao mờ lấp ló. Không mũi tên, không chữ. Bốn lựa chọn cùng khung, cùng dải sao. Từ khoá tìm ảnh (EN): dust cloud blocking Milky Way
 image.alt.en: A brown dust cloud in front of the stars
 image.alt.vi: Đám mây bụi nâu nằm trước dải sao
@@ -555,7 +555,7 @@ dok: 2
 prompt.en: Which picture shows where we live in the Milky Way?
 prompt.vi: Hình nào cho thấy chỗ chúng ta sống trong dải Ngân Hà?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ 1 (SK-167): chỉ đổi `instruction` (câu có một đáp án đúng, không báo trước số đáp án); lựa chọn, đáp án, điều hỏi giữ nguyên.
 image.brief: Dùng lại hình `arrange_galaxy`.
 image.alt.en: A spiral galaxy seen from above
@@ -627,8 +627,8 @@ explanation_wrong.vi: Máy ảnh phải ở bên ngoài thiên hà ta. Chưa tà
 
 #### option q5_outside
 correct: true
-label.en: No camera has been outside our galaxy
-label.vi: Chưa máy ảnh nào ra khỏi thiên hà ta
+label.en: No camera has left our galaxy
+label.vi: Máy ảnh chưa ra khỏi thiên hà ta
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung tròn nền chàm: thiên hà nhìn ngang (đĩa mỏng), một tàu vũ trụ nhỏ màu kem nằm trong đĩa, gần chỗ Mặt Trời. Không mũi tên, không chữ, không cờ. Bốn lựa chọn cùng khung tròn, cùng nền. Từ khoá tìm ảnh (EN): spacecraft inside galaxy disc illustration
 image.alt.en: A tiny spacecraft still inside the galaxy's disc
 image.alt.vi: Một tàu vũ trụ nhỏ vẫn ở trong đĩa thiên hà
@@ -658,7 +658,7 @@ correct: false
 feedback.en: Cameras photograph stars every night. Where the camera is matters.
 feedback.vi: Máy ảnh chụp sao mỗi đêm. Điều quan trọng là máy ảnh ở đâu.
 label.en: Cameras cannot photograph stars
-label.vi: Máy ảnh không chụp được sao
+label.vi: Máy ảnh không chụp được các ngôi sao
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng khung: một máy ảnh giấy cắt màu xám (không nhãn hiệu, không chữ) hướng lên trời sao. Không mũi tên, không người. Từ khoá tìm ảnh (EN): camera pointing at night sky
 image.alt.en: A camera pointing up at the stars
 image.alt.vi: Máy ảnh hướng lên trời sao
@@ -666,33 +666,33 @@ image.alt.vi: Máy ảnh hướng lên trời sao
 ### q6
 id: 6782f166-b8ec-4606-908e-f9f7081f0a48
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: milky_way_only_band
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The Milky Way is just that misty band. The other stars in the sky are not part of it.
-statement.vi: Dải Ngân Hà chỉ là dải sáng mờ kia. Những ngôi sao khác trên trời không thuộc về nó.
+statement.en: Stars far from that misty band are part of the Milky Way too.
+statement.vi: Những ngôi sao nằm xa dải sáng mờ kia cũng thuộc dải Ngân Hà.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: A misty band of stars arching across the night sky
 image.alt.vi: Dải sao mờ vắt thành vòng cung ngang trời đêm
-hint.en: Think about the stars you see when you look out of the disc.
-hint.vi: Em nghĩ tới những ngôi sao em thấy khi nhìn ra ngoài đĩa.
-explanation_correct.en: Every star you see at night is in the Milky Way, not just the band.
-explanation_correct.vi: Mọi ngôi sao em thấy ban đêm đều ở trong dải Ngân Hà, không chỉ dải sáng.
-explanation_wrong.en: The band is where we look along the disc. The other stars are in our galaxy too.
-explanation_wrong.vi: Dải sáng là chỗ ta nhìn dọc theo đĩa. Những ngôi sao khác cũng ở trong thiên hà ta.
-feedback_true.en: Looking out of the disc, we still see stars of our own galaxy, just fewer.
-feedback_true.vi: Nhìn ra ngoài đĩa, ta vẫn thấy sao của chính thiên hà mình, chỉ thưa hơn.
-> DOK 3: bắt lỗi lời Na (ý sai `milky_way_only_band`). Gợi ý trỏ cách nghĩ (nhìn ra ngoài đĩa), không trỏ câu phán quyết đoạn hai. `explanation_correct` đứng một mình (thẻ ôn), mười bốn từ (sửa 03/12: bản cũ mười sáu từ, quá giới hạn mười lăm). Hình câu hỏi là dải sáng Na đang nói tới.
+hint.en: Think about standing in a forest and looking all around you.
+hint.vi: Em nghĩ tới lúc đứng giữa rừng và nhìn ra xung quanh.
+explanation_correct.en: We live inside our galaxy, so the stars around us belong to it.
+explanation_correct.vi: Ta sống bên trong thiên hà, nên những ngôi sao quanh ta thuộc về nó.
+explanation_wrong.en: It is true. The band is just where we look along the disc.
+explanation_wrong.vi: Câu này đúng. Dải sáng chỉ là chỗ ta nhìn dọc theo cái đĩa.
+feedback_false.en: Looking out of the disc, we still see stars of our own galaxy.
+feedback_false.vi: Nhìn ra ngoài đĩa, ta vẫn thấy sao của chính thiên hà mình.
+> DOK 3: kiểm ý của Na (ý sai `milky_way_only_band`). SK-192: Na nói đúng, là điều bé nghĩ "Ngân Hà chỉ là dải sáng" sẽ cãi; `version` 2. Gợi ý trỏ so sánh cái rừng ở đoạn bốn. `explanation_correct` đứng một mình (thẻ ôn). Hình câu hỏi là dải sáng Na đang nói tới.
 
 ## Câu hỏi mở
 

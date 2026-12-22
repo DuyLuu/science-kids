@@ -348,8 +348,8 @@ version: 2
 dok: 2
 prompt.en: Which of these can help make a place a desert?
 prompt.vi: Những điều nào có thể làm một nơi thành sa mạc?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_think_dry`.
 image.alt.en: Thin, pale wind over dry land and a clear sky
 image.alt.vi: Gió mảnh, nhạt thổi qua đất khô dưới trời trong
@@ -427,8 +427,8 @@ explanation_wrong.vi: Gió mất nước trên đường dài, nên rất ít m�
 
 #### option q4_trip
 correct: true
-label.en: Winds lose their water before they get there
-label.vi: Gió mất hết hơi nước trước khi tới nơi
+label.en: It is very far from the sea
+label.vi: Nơi đó ở rất xa biển
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung tròn nền kem: một dải gió trắng đi qua đồng bằng và đồi, càng đi càng mảnh, nhạt; vài đám mây nhỏ rơi lại phía sau. Bốn lựa chọn cùng khung tròn. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): wind getting thinner over long land journey illustration
 image.alt.en: A wind growing thinner as it crosses the land
 image.alt.vi: Dải gió mảnh dần khi đi qua đất liền
@@ -455,8 +455,8 @@ image.alt.vi: Đám mây như đang chìm vào đồi cát
 
 #### option q4_always_hot
 correct: false
-feedback.en: Hot or cold, a desert gets very little rain.
-feedback.vi: Nóng hay lạnh, sa mạc cũng chỉ có rất ít mưa.
+feedback.en: Heat does not explain it. Think about the wind's long trip.
+feedback.vi: Nóng không phải là lý do. Em nghĩ tới chặng đường dài của gió.
 label.en: It is hot all year round
 label.vi: Nơi đó nóng quanh năm
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn: đồi cát cam dưới Mặt Trời gay gắt, vài làn hơi nóng uốn lượn trên mặt cát. Không mũi tên, không chữ, không nhiệt kế. Từ khoá tìm ảnh (EN): scorching sun over sand dunes heat shimmer illustration
@@ -514,8 +514,8 @@ image.alt.vi: Ngôi sao trên sườn núi đón gió
 correct: false
 feedback.en: Mountains make rain fall on one side, so the sides differ.
 feedback.vi: Núi làm mưa rơi ở một phía, nên hai phía khác nhau.
-label.en: It is just as wet everywhere
-label.vi: Chỗ nào cũng ẩm như nhau
+label.en: The whole island is equally wet
+label.vi: Cả đảo ẩm như nhau
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng hòn đảo: ba ngôi sao vàng nhỏ ở ba chỗ (bờ phải, đỉnh núi, đất bên trái). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): island three markers illustration
 image.alt.en: Three stars spread across the whole island
 image.alt.vi: Ba ngôi sao rải khắp hòn đảo
@@ -523,33 +523,33 @@ image.alt.vi: Ba ngôi sao rải khắp hòn đảo
 ### q6
 id: 9708ea79-f541-4b7c-bbf8-9aa64d26cd77
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: deserts_always_hot
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Deserts are always hot and sandy. A cold place cannot be a desert.
-statement.vi: Sa mạc lúc nào cũng nóng và đầy cát. Nơi lạnh không thể là sa mạc.
+statement.en: The thick ice of Antarctica sits in a desert.
+statement.vi: Lớp băng dày ở châu Nam Cực nằm trong một sa mạc.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
-image.brief: [ảnh] Những đồi cát cam nhấp nhô dưới trời xanh không mây, chụp từ xa (ví dụ sa mạc Na-míp hay Xa-ha-ra; khác ảnh trên của đoạn một). Commons CC0, CC BY hay NASA; không người, không lạc đà, không xe, không dấu chân rõ, không chữ. Đây là cảnh làm Na nghĩ vậy, không lộ đáp án. Từ khoá tìm ảnh (EN): orange sand dunes clear sky Namib
-image.alt.en: Orange sand dunes under a clear blue sky
-image.alt.vi: Đồi cát cam dưới trời xanh trong
-hint.en: Think about icy Antarctica and how much snow it gets.
-hint.vi: Em nghĩ tới châu Nam Cực phủ băng và lượng tuyết ở đó.
-explanation_correct.en: Na is wrong. A desert is dry, not always hot, so icy Antarctica counts.
-explanation_correct.vi: Na chưa đúng. Sa mạc là nơi khô, không phải lúc nào cũng nóng, nên châu Nam Cực cũng tính.
-explanation_wrong.en: Antarctica is icy but gets almost no snow, so it is a desert.
-explanation_wrong.vi: Châu Nam Cực phủ băng nhưng gần như không có tuyết rơi, nên nó là sa mạc.
-feedback_true.en: Very little rain makes a desert, not heat. So icy Antarctica is a desert too.
-feedback_true.vi: Rất ít mưa mới làm nên sa mạc, chứ không phải nóng. Vì thế châu Nam Cực phủ băng cũng là sa mạc.
-> DOK 3: dựa trên đoạn một, năm (K10), bắt lỗi lời Na (ý sai `deserts_always_hot`: thấy ảnh sa mạc toàn cát nóng nên nghĩ sa mạc phải nóng). Gợi ý trỏ cảnh Nam Cực, không hỏi "nóng hay mưa" (K12, SK-047). `explanation_correct` đứng một mình (thẻ ôn), một câu mười ba từ.
+answer: true
+image.brief: Dùng lại hình `read_p5`.
+image.alt.en: Flat white ice stretching far under a blue sky
+image.alt.vi: Mặt băng trắng phẳng trải dài dưới trời xanh
+hint.en: Think about how much rain or snow Antarctica gets.
+hint.vi: Em nghĩ xem châu Nam Cực có bao nhiêu mưa hay tuyết.
+explanation_correct.en: Antarctica gets very little snow, so its icy land is a desert.
+explanation_correct.vi: Châu Nam Cực có rất ít tuyết rơi, nên vùng đất băng ấy là sa mạc.
+explanation_wrong.en: It is true. Very little snow falls there, so it is a desert.
+explanation_wrong.vi: Câu này đúng. Ở đó có rất ít tuyết rơi, nên đó là sa mạc.
+feedback_false.en: The thick ice piled up over ages. Very little new snow falls.
+feedback_false.vi: Băng dày là do tuyết dồn lại qua rất lâu. Tuyết mới rơi rất ít.
+> DOK 3: dựa trên đoạn một, năm (K10), kiểm ý sai `deserts_always_hot`. SK-192: lời Na đổi sang câu Đúng (bé mang ý sai sẽ cãi "nơi đóng băng không phải sa mạc"). Ảnh mặt băng `read_p5` khớp lời Na, không lộ đáp án; câu hỏi mở nói tiếp về đúng cảnh này nên dùng chung ảnh.
 
 ## Câu hỏi mở
 
@@ -596,7 +596,7 @@ term.en: arid
 term.vi: khô hạn
 example.en: An arid land gets very little rain all year.
 example.vi: Vùng đất khô hạn có rất ít mưa suốt cả năm.
-image.brief: Dùng lại hình `q6`.
+image.brief: [ảnh] Những đồi cát cam nhấp nhô dưới trời xanh không mây, chụp từ xa (ví dụ sa mạc Na-míp hay Xa-ha-ra; khác ảnh trên của đoạn một). Commons CC0, CC BY hay NASA; không người, không lạc đà, không xe, không dấu chân rõ, không chữ. Từ khoá tìm ảnh (EN): orange sand dunes clear sky Namib
 image.alt.en: Orange sand dunes under a clear blue sky
 image.alt.vi: Đồi cát cam dưới trời xanh trong
 
@@ -629,9 +629,9 @@ term.en: polar desert
 term.vi: sa mạc vùng cực
 example.en: Antarctica is the biggest polar desert on Earth.
 example.vi: Châu Nam Cực là sa mạc vùng cực lớn nhất Trái Đất.
-image.brief: Dùng lại hình `read_p5`.
-image.alt.en: Flat white ice stretching far under a blue sky
-image.alt.vi: Mặt băng trắng phẳng trải dài dưới trời xanh
+image.brief: Dùng lại hình `q1_polar_desert`.
+image.alt.en: A flat white ice plain under a pale sky
+image.alt.vi: Mặt băng trắng phẳng dưới bầu trời nhạt
 
 ## Thưởng
 
@@ -654,7 +654,7 @@ image.alt.vi: Đồi đá đỏ nâu trơ trụi dưới trời xanh thẳm
 ## Ghi chú cho hoạ sĩ
 
 - **Không bản đồ.** Dải sa mạc, dải mưa vẽ trên quả cầu giấy cắt tượng trưng (bộ mảnh chung Discoverer #7, không châu lục thật, không bờ biển châu Á, không lưới kinh vĩ). Không ảnh vệ tinh có châu Á, Đông Nam Á.
-- **Ảnh thật mới:** `read_p1` (hình ghép trên dưới: đồi cát Xa-ha-ra; thung lũng khô McMurdo, châu Nam Cực), `read_p5` (cao nguyên băng Nam Cực), `q6` (đồi cát cam, khác ảnh Xa-ha-ra ở đoạn một), thẻ thưởng (A-ta-ca-ma). Ưu tiên NASA, NOAA, USAP (phạm vi công cộng), ESO chỉ khi trang ghi CC BY 4.0, Commons CC0, CC BY. Không CC BY-SA, không ảnh AI, không người, không lạc đà, không xe.
+- **Ảnh thật mới:** `read_p1` (hình ghép trên dưới: đồi cát Xa-ha-ra; thung lũng khô McMurdo, châu Nam Cực), `read_p5` (cao nguyên băng Nam Cực), từ `arid` (đồi cát cam, khác ảnh Xa-ha-ra ở đoạn một), thẻ thưởng (A-ta-ca-ma). Ưu tiên NASA, NOAA, USAP (phạm vi công cộng), ESO chỉ khi trang ghi CC BY 4.0, Commons CC0, CC BY. Không CC BY-SA, không ảnh AI, không người, không lạc đà, không xe.
 - **Mẫu giấy cắt của bài (đề xuất tên trong kit chủ đề):**
   - `rainShadow`: mặt cắt nhìn ngang, biển trái, dãy núi giữa có đỉnh tuyết, sườn trái rừng xanh có mây mưa, sườn phải và đất phía sau màu cát khô; gió là dải giấy trắng mờ thuôn đầu (dày, ẩm bên trái; mảnh, nhạt bên phải). Dùng cho `read_p2` (khung ngang), năm thẻ Chơi (thẻ vuông, mỗi thẻ làm nổi một chặng, phần khác nhạt đi).
   - `airBelts`: quả cầu ba dải (giữa xanh có mây mưa, hai bên màu cát trời trong), dải khí bốc lên ở giữa, toả hai bên, hạ xuống trên dải cát. Dùng cho `read_p4`; lựa chọn `q3_equator` là một phần quả cầu này.
@@ -662,7 +662,7 @@ image.alt.vi: Đồi đá đỏ nâu trơ trụi dưới trời xanh thẳm
 - **Gió, không khí** vẽ bằng dải giấy trắng mờ thuôn đầu, dày khi ẩm, mảnh và nhạt khi khô; không mũi tên. Không chữ, không số, không nhiệt kế.
 - **Chuỗi cùng cảnh (luật khung 8):** năm thẻ Chơi cùng cảnh `rainShadow`; ba `think` cùng khung tròn, cùng mặt đất; bốn thẻ q1 cùng khung ngang; năm lựa chọn q3 cùng khung tròn nền kem; bốn lựa chọn q4 cùng khung tròn; bốn lựa chọn q5 cùng hòn đảo.
 - **Gô-bi (`read_p3`) là hình vẽ giấy cắt** (đổi 04/12, không có ảnh thật hợp giấy phép chụp trên mặt đất): đồi cát, tuyết mỏng loang lổ, núi thấp xa, trời nhạt.
-- **Số hình cần làm:** ảnh thật mới bốn (`read_p1` hình ghép hai ảnh, `read_p5`, `q6`, thẻ thưởng); hình vẽ giấy cắt mới ba mươi tư (w1, w2, `read_p2`, `read_p3`, `read_p4`, ba `think`, năm thẻ Chơi, ba thẻ q1, năm lựa chọn q3, bốn lựa chọn q4, hình câu q5 và bốn lựa chọn q5).
+- **Số hình cần làm:** ảnh thật mới bốn (`read_p1` hình ghép hai ảnh, `read_p5`, ảnh từ `arid`, thẻ thưởng); hình vẽ giấy cắt mới ba mươi tư (w1, w2, `read_p2`, `read_p3`, `read_p4`, ba `think`, năm thẻ Chơi, ba thẻ q1, năm lựa chọn q3, bốn lựa chọn q4, hình câu q5 và bốn lựa chọn q5).
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; trong lượt mỗi ảnh hiện một lần):
 
 | Ảnh | Chỗ dùng | Số chỗ |
@@ -670,14 +670,14 @@ image.alt.vi: Đồi đá đỏ nâu trơ trụi dưới trời xanh thẳm
 | `read_p2` | đoạn hai, thẻ `q1_rain_shadow` (hiện), từ `rain_shadow` | 3 |
 | `read_p3` | đoạn ba, hình câu q4 (ẩn), từ `inland` | 3 |
 | `read_p4` | đoạn bốn, hình câu q2 (hiện) | 2 |
-| `read_p5` | đoạn năm, câu hỏi mở (hiện), từ `polar_desert` | 3 |
+| `read_p5` | đoạn năm, hình câu q6 (hiện), câu hỏi mở (hiện) | 3 |
 | `arrange_desert` | thẻ Chơi, hình câu q1 (ẩn) | 2 |
 | `read_think_dry` | Dừng lại nghĩ, hình câu q3 (ẩn) | 2 |
-| `q6` | hình câu q6 (hiện), từ `arid` | 2 |
+| `read_p1` | đoạn một | 1 |
 | còn lại | một chỗ | 1 |
 
 - **Ảnh mới SK-138 (giấy cắt, → designer):** `q1_polar_desert`, `q1_monsoon`, `q1_climate_zone` (brief ở ba bank q1) và lựa chọn `q3_climbing` (brief ở option); gỡ ba hình `q1_glacier`, `q1_valley`, `q1_canyon` và `q3_trees` (bài 7 w2 không còn mượn chúng).
-- Trong lượt, ảnh hiện: w1, w2, bốn thẻ q1 (`read_p2` qua `q1_rain_shadow`), `read_p4` (q2), năm lựa chọn q3, bốn lựa chọn q4, bốn lựa chọn q5, `q6`, `read_p5` (câu hỏi mở). Không ảnh nào hiện hai lần.
+- Trong lượt, ảnh hiện: w1, w2, bốn thẻ q1 (`read_p2` qua `q1_rain_shadow`), `read_p4` (q2), năm lựa chọn q3, bốn lựa chọn q4, bốn lựa chọn q5, `read_p5` (q6 và câu hỏi mở, hai màn liền nhau; chấp nhận vì cùng nói về hoang mạc cực). Ngoài ra không ảnh nào hiện hai lần.
 
 ## Ghi chú cho dev
 

@@ -360,8 +360,8 @@ version: 2
 dok: 2
 prompt.en: Which of these would you find in a temperate zone?
 prompt.vi: Em sẽ gặp những điều nào ở một đới ôn hoà?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `arrange_temperate`.
 image.alt.en: Green meadow with broad-leaved trees
 image.alt.vi: Đồng cỏ xanh có cây lá rộng
@@ -399,20 +399,20 @@ image.alt.vi: Lá cam phủ kín nền rừng
 
 #### option q2_ice
 correct: false
-feedback.en: Ice that never melts fits the polar zone, so it is not temperate.
-feedback.vi: Băng không bao giờ tan hợp với đới cực, nên không phải ôn hoà.
-label.en: Ice that never melts
-label.vi: Băng không bao giờ tan
+feedback.en: Thick summer ice fits the polar zone, so it is not temperate.
+feedback.vi: Băng dày giữa mùa hè hợp với đới cực, nên không phải ôn hoà.
+label.en: Thick ice in summer
+label.vi: Mùa hè băng vẫn dày
 image.brief: [ảnh] Một tấm băng dày trắng trải tới chân trời ở Grin-len hay Nam Cực (NASA, NOAA phạm vi công cộng). Không người, không trạm, không chữ. Từ khoá tìm ảnh (EN): ice sheet Greenland NASA
 image.alt.en: A thick ice sheet stretching far away
 image.alt.vi: Một tấm băng dày trải ra rất xa
 
 #### option q2_hot
 correct: false
-feedback.en: Hot days in every month fit the tropical zone, not the temperate zone.
-feedback.vi: Tháng nào cũng nóng hợp với đới nhiệt đới, không phải đới ôn hoà.
-label.en: Hot days in every month
-label.vi: Tháng nào cũng có ngày nóng
+feedback.en: A hot winter fits the tropical zone, not the temperate zone.
+feedback.vi: Mùa đông mà vẫn nóng thì hợp với đới nhiệt đới, không phải ôn hoà.
+label.en: Hot days in winter
+label.vi: Mùa đông vẫn nóng
 image.brief: [ảnh] Hàng dừa trên bãi cát nhiệt đới dưới nắng gắt, trời xanh (Commons CC0, CC BY). Không người, không ghế, không thuyền, không chữ. Từ khoá tìm ảnh (EN): palm trees tropical beach bright sun
 image.alt.en: Palm trees under a hot, bright sky
 image.alt.vi: Hàng dừa dưới bầu trời nắng gắt
@@ -557,34 +557,35 @@ image.alt.vi: Rừng mưa xanh dày trong mưa
 ### q6
 id: 5e92144c-11a0-402c-a8e8-65fc80fdf46d
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: same_latitude_same_climate
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Places at the same distance from the equator always have the same climate.
-statement.vi: Những nơi cách xích đạo bằng nhau thì luôn có khí hậu giống nhau.
+statement.en: A seaside town and an inland town just as far north have different winters.
+statement.vi: Một thị trấn ven biển và một thị trấn xa biển cùng vĩ độ có mùa đông khác nhau.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
-image.brief: Dùng lại hình `read_p5`. Từ khoá tìm ảnh (EN): Cotopaxi snow volcano
-image.alt.en: A snowy volcano near the equator, above dry land
-image.alt.vi: Núi lửa phủ tuyết gần xích đạo, chân núi là đất khô
-hint.en: Think about a tall mountain and a seaside town.
-hint.vi: Em nghĩ tới một ngọn núi cao và một thị trấn ven biển.
-explanation_correct.en: Mountains and seas bend the pattern, so places at one latitude can differ.
-explanation_correct.vi: Núi và biển làm lệch quy luật, nên những nơi cùng một vĩ độ có thể khác nhau.
-explanation_wrong.en: It is false. A snowy peak and a warm valley can share one latitude, because height matters.
-explanation_wrong.vi: Câu này sai. Một đỉnh núi tuyết và một thung lũng ấm có thể cùng một vĩ độ, vì độ cao có ảnh hưởng.
-> Soát K10: dựa trên đoạn 5 (núi, biển, độ cao); "latitude" đã học ở bài 2.
-feedback_true.en: Height and the sea can make two places at one latitude very different.
-feedback_true.vi: Độ cao và biển có thể làm hai nơi cùng vĩ độ rất khác nhau.
-> DOK 3: bắt lỗi lời Na (ý sai `same_latitude_same_climate`). Ảnh núi tuyết gần xích đạo là bằng chứng. `explanation_correct` đứng một mình (thẻ ôn), hai câu sáu và tám từ.
+answer: true
+image.brief: Dùng lại hình `read_p4`.
+image.alt.en: Three climate graphs: tropical, dry and polar
+image.alt.vi: Ba biểu đồ khí hậu: nhiệt đới, khô và vùng cực
+hint.en: Think about what the sea does to a town beside it.
+hint.vi: Em nghĩ xem biển làm gì cho một thị trấn nằm sát bên.
+explanation_correct.en: Seaside winters are milder than inland ones, so towns just as far north can differ.
+explanation_correct.vi: Mùa đông ven biển dịu hơn nơi xa biển, nên cùng vĩ độ vẫn khác nhau.
+explanation_wrong.en: It is true. The sea makes winters milder, so latitude is not the whole story.
+explanation_wrong.vi: Câu này đúng. Biển làm mùa đông dịu hơn, nên vĩ độ không quyết định hết.
+> Soát K10: dựa trên đoạn 5 (nơi ven biển có mùa đông dịu hơn nơi sâu trong đất liền); "latitude" đã học ở bài 2.
+feedback_false.en: Think about the sea. It makes winters milder for places beside it.
+feedback_false.vi: Em nghĩ tới biển. Biển làm mùa đông ở nơi sát bên dịu hơn.
+> DOK 3: kiểm ý sai `same_latitude_same_climate`. SK-192: lời Na đổi sang câu Đúng (bé mang ý sai sẽ cãi "cùng vĩ độ thì mùa đông như nhau"). Ba biểu đồ `read_p4`: trung tính, không lộ đáp án. `version` 2.
+> [CẦN KIỂM] Ở cùng vĩ độ, mùa đông ven biển thường dịu hơn sâu trong đất liền; lời Na nói về một cặp thị trấn điển hình và viết là "khác nhau" không kèm "thường".
 
 ## Câu hỏi mở
 
@@ -698,8 +699,8 @@ image.alt.vi: Ngọn núi rộng đỉnh phủ tuyết trên đồng cỏ khô
 | --- | --- | --- |
 | `read_p1` | đoạn một, hình câu q5 (ẩn), từ `climate_zone` | 3 |
 | `read_p2` | đoạn hai, hình câu q1 (ẩn) | 2 |
-| `read_p4` | đoạn bốn, hình câu w2 (ẩn) | 2 |
-| `read_p5` | đoạn năm, hình câu q6 (hiện), từ `altitude` | 3 |
+| `read_p4` | đoạn bốn, hình câu w2 (ẩn), hình câu q6 (hiện) | 3 |
+| `read_p5` | đoạn năm, từ `altitude` | 2 |
 | `arrange_polar`, `arrange_dry`, `arrange_tropical` | thẻ Chơi, lựa chọn q5 | 2 mỗi hình |
 | `arrange_temperate` | thẻ Chơi, hình câu q2 (ẩn), lựa chọn q5 | 3 |
 | `arrange_cold` | thẻ Chơi, hình câu q3 (ẩn) | 2 |
@@ -707,7 +708,7 @@ image.alt.vi: Ngọn núi rộng đỉnh phủ tuyết trên đồng cỏ khô
 | `q1_temperate` | thẻ từ q1, từ `temperate` | 2 |
 | còn lại | một chỗ | 1 |
 
-- Trong lượt, ảnh hiện: hình w1 (mượn bài 2), bốn lựa chọn w2, bốn thẻ q1, năm lựa chọn q2, bốn lựa chọn q3, biểu đồ q4, bốn lựa chọn q5 (thẻ Chơi), `read_p5` (q6). Không ảnh nào hiện hai lần. `arrange_temperate` là hình câu q2 (ẩn) và lựa chọn q5 (hiện): hiện một lần; thẻ Chơi không phải "thẻ" trong lượt (luật 7 về lựa chọn và thẻ chỉ tính thẻ từ, thẻ xếp thứ tự của Quiz). Nếu máy báo `option_and_card`, đổi hình câu q2 sang `read_p3`.
+- Trong lượt, ảnh hiện: hình w1 (mượn bài 2), bốn lựa chọn w2, bốn thẻ q1, năm lựa chọn q2, bốn lựa chọn q3, biểu đồ q4, bốn lựa chọn q5 (thẻ Chơi), `read_p4` (q6). Không ảnh nào hiện hai lần. `arrange_temperate` là hình câu q2 (ẩn) và lựa chọn q5 (hiện): hiện một lần; thẻ Chơi không phải "thẻ" trong lượt (luật 7 về lựa chọn và thẻ chỉ tính thẻ từ, thẻ xếp thứ tự của Quiz). Nếu máy báo `option_and_card`, đổi hình câu q2 sang `read_p3`.
 
 ## Ghi chú cho dev
 

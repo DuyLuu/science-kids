@@ -320,8 +320,8 @@ version: 1
 dok: 2
 prompt.en: Which of these help explain two high tides a day?
 prompt.vi: Những điều nào giúp giải thích vì sao mỗi ngày có hai lần triều lên?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `q6`.
 image.alt.en: Earth and the Moon seen from above
 image.alt.vi: Trái Đất và Mặt Trăng nhìn từ trên cao
@@ -400,8 +400,8 @@ explanation_wrong.vi: Mỗi ngày bờ biển có hai lần triều lên, mỗi 
 
 #### option q3_half_day
 correct: true
-label.en: In about half a day
-label.vi: Chừng nửa ngày nữa
+label.en: Half a day later
+label.vi: Nửa ngày sau
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm, nhìn từ trên cao: Trái Đất (bộ mảnh chung) với lớp nước bầu dục, Mặt Trăng nhỏ ở mép phải; dấu "chỗ em đứng" đỏ son ở chỗ phồng phía xa Mặt Trăng (bên trái Trái Đất). Không chữ, không số, không mũi tên, không đồng hồ.
 image.alt.en: A beach in the bulge away from the Moon
 image.alt.vi: Bờ biển ở khối nước phồng phía xa Mặt Trăng
@@ -410,8 +410,8 @@ image.alt.vi: Bờ biển ở khối nước phồng phía xa Mặt Trăng
 correct: false
 feedback.en: After about six hours, the beach is between the bulges. That is low tide.
 feedback.vi: Chừng sáu tiếng sau, bờ biển ở giữa hai khối nước phồng. Đó là lúc triều xuống.
-label.en: In about six hours
-label.vi: Chừng sáu tiếng nữa
+label.en: About six hours later
+label.vi: Chừng sáu tiếng sau
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng sơ đồ; dấu "chỗ em đứng" ở mép trên Trái Đất, chỗ giữa hai khối nước phồng. Không chữ, không số, không mũi tên, không đồng hồ.
 image.alt.en: A beach between the two bulges
 image.alt.vi: Bờ biển ở giữa hai khối nước phồng
@@ -420,8 +420,8 @@ image.alt.vi: Bờ biển ở giữa hai khối nước phồng
 correct: false
 feedback.en: In one day, the beach passes both bulges, so it gets two high tides.
 feedback.vi: Trong một ngày, bờ biển đi qua cả hai khối nước, nên có hai lần triều lên.
-label.en: In about one day
-label.vi: Chừng một ngày nữa
+label.en: One day later
+label.vi: Một ngày sau
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng sơ đồ; dấu "chỗ em đứng" ở chỗ phồng gần Mặt Trăng (bên phải Trái Đất), Mặt Trăng lệch lên một chút trên dải quỹ đạo mờ. Không chữ, không số, không mũi tên, không đồng hồ.
 image.alt.en: A beach back in the bulge facing the Moon
 image.alt.vi: Bờ biển quay lại khối nước phồng hướng về Mặt Trăng
@@ -430,8 +430,8 @@ image.alt.vi: Bờ biển quay lại khối nước phồng hướng về Mặt 
 correct: false
 feedback.en: A month is far too long. High tides come twice every day.
 feedback.vi: Một tháng lâu quá. Mỗi ngày triều lên hai lần cơ mà.
-label.en: In about one month
-label.vi: Chừng một tháng nữa
+label.en: One month later
+label.vi: Một tháng sau
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng sơ đồ nhưng Mặt Trăng hiện ở tám chỗ mờ dần quanh dải quỹ đạo kem; dấu "chỗ em đứng" ở chỗ phồng gần Mặt Trăng đậm nhất. Không chữ, không số, không mũi tên, không đồng hồ.
 image.alt.en: The Moon at many places around Earth
 image.alt.vi: Mặt Trăng ở nhiều chỗ quanh Trái Đất
@@ -470,27 +470,27 @@ image.alt.en: A beach with very high and very low water
 image.alt.vi: Bãi biển lúc nước lên rất cao và rút rất xa
 hint.en: Look for a reason that works at new Moon as well as full Moon.
 hint.vi: Em tìm lý do đúng cả lúc trăng non lẫn lúc trăng tròn.
-explanation_correct.en: Yes. The Sun and Moon pull together then, like two friends with a cart. So their tides add up.
-explanation_correct.vi: Đúng rồi. Lúc trăng non và trăng tròn, Mặt Trời và Mặt Trăng cùng kéo, như hai bạn kéo một xe. Nên triều của chúng cộng lại.
-explanation_wrong.en: The answer is the line-up. The Sun and Moon pull together then, so their tides add up.
-explanation_wrong.vi: Đáp án là thẳng hàng. Khi đó Mặt Trời và Mặt Trăng cùng kéo, nên triều của chúng cộng lại.
+explanation_correct.en: Yes. The Sun and Moon line up then, so their pulls add up.
+explanation_correct.vi: Đúng rồi. Lúc ấy Mặt Trời và Mặt Trăng thẳng hàng, nên lực kéo cộng lại.
+explanation_wrong.en: The answer is the line-up. When they line up, their tides add up.
+explanation_wrong.vi: Đáp án là thẳng hàng. Khi hai bên thẳng hàng, triều của chúng cộng lại.
 > DOK 3: "chọn lý do đúng nhất"; bé phải kiểm từng lý do với cả hai lúc (trăng non thì không sáng, nên lý do "trăng sáng" hỏng). Lựa chọn `q5_only_moon` là ý sai `sun_no_tides` (chỉ Mặt Trăng làm ra thuỷ triều). Mỗi `feedback` bác bằng một bằng chứng, không nói đáp án.
 > Hình câu hỏi ẩn; `alt` tả kết quả (triều lớn), không tả lý do.
 
 #### option q5_line_up
 correct: true
-label.en: The Sun and Moon line up, so their pulls add up
-label.vi: Mặt Trời và Mặt Trăng thẳng hàng, lực kéo cộng lại
+label.en: The Sun and Moon line up
+label.vi: Mặt Trời, Mặt Trăng thẳng hàng
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm sẫm: đĩa Mặt Trời vàng hoè ở mép trái, Trái Đất (bộ mảnh chung) ở giữa, Mặt Trăng ở bên phải, ba vật trên một đường thẳng; không lớp nước phồng (khác `read_p4`), không chữ, không mũi tên.
 image.alt.en: The Sun, Earth and Moon in a straight line
 image.alt.vi: Mặt Trời, Trái Đất và Mặt Trăng trên một đường thẳng
 
 #### option q5_only_moon
 correct: false
-feedback.en: The Sun makes tides too. Big tides come when the Sun and Moon pull together.
-feedback.vi: Mặt Trời cũng tạo ra thuỷ triều. Triều lớn đến khi Mặt Trời và Mặt Trăng cùng kéo.
-label.en: Only the Moon makes tides
-label.vi: Chỉ Mặt Trăng làm ra thuỷ triều
+feedback.en: The Sun makes tides too. Big tides come when both line up.
+feedback.vi: Mặt Trời cũng tạo ra thuỷ triều. Triều lớn đến khi hai bên thẳng hàng.
+label.en: The Moon alone makes tides
+label.vi: Một mình Mặt Trăng làm ra thuỷ triều
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm sẫm: Trái Đất (bộ mảnh chung) và một Mặt Trăng nhỏ ở hai bên khung, cách nhau vừa phải; không Mặt Trời, không lớp nước phồng, không chữ, không mũi tên. (Vòng 2, 08/12: đổi ý lựa chọn từ "ở gần nhất" sang "chỉ Mặt Trăng" nên hình cũ "Mặt Trăng rất sát Trái Đất" không còn khớp; → designer vẽ lại.)
 image.alt.en: Earth and the Moon alone in space
 image.alt.vi: Trái Đất và Mặt Trăng đứng riêng trong vũ trụ
@@ -526,8 +526,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The Moon pulls only our side, so there is one high tide a day.
-statement.vi: Mặt Trăng chỉ kéo phía bên mình, nên mỗi ngày chỉ có một lần triều lên.
+statement.en: The Moon cannot pull the far side, so one high tide comes daily.
+statement.vi: Mặt Trăng không kéo tới phía bên kia, nên mỗi ngày triều lên một lần.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

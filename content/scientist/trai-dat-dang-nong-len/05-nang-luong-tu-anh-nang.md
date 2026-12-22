@@ -411,8 +411,8 @@ version: 1
 dok: 2
 prompt.en: Which of these hold energy that first came from the Sun?
 prompt.vi: Những thứ nào chứa năng lượng ban đầu đến từ Mặt Trời?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), khung ngang nền kem: một tấm khay gỗ trống trên mặt bàn, nắng nhẹ chiếu xiên. Không vật nào trên khay, không mũi tên, không chữ.
 image.alt.en: An empty wooden tray in soft sunlight
 image.alt.vi: Khay gỗ trống dưới nắng nhẹ
@@ -483,8 +483,8 @@ explanation_wrong.vi: Dơi ăn côn trùng ở bên ngoài. Côn trùng ấy ăn
 
 #### option q5_insects
 correct: true
-label.en: Insects they catch outside, which ate plants
-label.vi: Côn trùng dơi bắt bên ngoài, vốn ăn cây
+label.en: Insects that ate plants
+label.vi: Côn trùng từng ăn cây cỏ
 image.brief: [hình vẽ] Giấy cắt style E (SK-110), mẫu `batCave` khung tròn nền kem: cửa hang lúc chập tối, một con dơi bay ra về phía mấy con bướm đêm nhỏ bay gần một bụi cây. Bốn lựa chọn cùng khung tròn, cùng vòm hang. Không cảnh bắt mồi cận, không mũi tên, không chữ.
 image.alt.en: A bat flying out towards moths near a bush
 image.alt.vi: Con dơi bay ra phía mấy con bướm đêm gần bụi cây

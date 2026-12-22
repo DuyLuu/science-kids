@@ -77,15 +77,15 @@ hint.en: Think about how clouds are made.
 hint.vi: Em nghĩ xem mây được tạo ra thế nào.
 explanation_correct.en: Yes. High air is cold, so the water turns into tiny drops that make clouds.
 explanation_correct.vi: Đúng rồi. Không khí trên cao lạnh, nên nước biến thành giọt nhỏ tạo nên mây.
-explanation_wrong.en: The answer is cloud drops, because cold air turns the water into tiny drops.
-explanation_wrong.vi: Đáp án là giọt nước trong mây, vì không khí lạnh biến nước thành giọt nhỏ.
-> Soát K10: dựa trên đoạn 4 ("Moist air rises over the land, and it cools. The water in it turns into huge clouds."), ôn Discoverer *Vòng tuần hoàn của nước*. Version 2: câu hỏi nói "moist air", "water", nhãn đúng "It turns into cloud drops" (bỏ vapour, condense: K14).
+explanation_wrong.en: It forms clouds, because cold air turns the water into tiny drops.
+explanation_wrong.vi: Nước tạo thành mây, vì không khí lạnh biến nước thành giọt nhỏ.
+> Soát K10: dựa trên đoạn 4 ("Moist air rises over the land, and it cools. The water in it turns into huge clouds."), ôn Discoverer *Vòng tuần hoàn của nước*. Version 2: câu hỏi nói "moist air", "water", nhãn đúng (bỏ vapour, condense: K14). SK-192: nhãn rút thành "It forms clouds", nghĩa không đổi.
 > Bốn lựa chọn giấy cắt cùng khung dọc 4:5, cùng nền trời xanh nhạt trên một dải đất mỏng. Hình câu hỏi là hình đoạn năm (bài chưa đọc tới, nhưng app ẩn nên không lộ gì).
 
 #### option w2_cloud
 correct: true
-label.en: It turns into cloud drops
-label.vi: Biến thành giọt nước trong mây
+label.en: It forms clouds
+label.vi: Tạo thành mây
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung dọc 4:5: vài dải hơi nước kem mờ bốc lên từ dải đất và gom lại thành một đám mây trắng xám ở trên. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): water vapour rising forming cloud illustration
 image.alt.en: Faint mist rising and gathering into a cloud
 image.alt.vi: Hơi nước mờ bốc lên và gom thành mây
@@ -114,8 +114,8 @@ image.alt.vi: Một quầng cam nóng giữa trời
 correct: false
 feedback.en: Water never just disappears. It changes form and stays around.
 feedback.vi: Nước không tự biến mất. Nước chỉ đổi dạng và vẫn còn đó.
-label.en: It disappears forever
-label.vi: Biến mất mãi mãi
+label.en: It disappears
+label.vi: Biến mất
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng nền: bầu trời xanh trống trơn, không mây, không gió. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): empty clear sky illustration
 image.alt.en: An empty, clear blue sky
 image.alt.vi: Bầu trời xanh trống trơn
@@ -508,8 +508,8 @@ version: 3
 dok: 2
 prompt.en: Which of these happens during the summer monsoon?
 prompt.vi: Điều nào xảy ra trong mùa gió mùa mùa hè?
-instruction.en: Pick the answer that is true.
-instruction.vi: Chọn đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: Warm air rising over land as sea wind blows in
 image.alt.vi: Không khí ấm bốc lên trên đất liền, gió biển thổi vào
@@ -668,8 +668,8 @@ image.alt.vi: Những dải gió dày và mây mưa khổng lồ
 correct: false
 feedback.en: The monsoon depends on the land getting hotter. Without that, it changes.
 feedback.vi: Gió mùa cần đất liền nóng hơn. Thiếu điều đó, gió mùa sẽ khác đi.
-label.en: Nothing would change
-label.vi: Không có gì thay đổi
+label.en: It would stay the same
+label.vi: Gió mùa vẫn như cũ
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng sơ đồ: hai dải gió vừa phải có giọt nước từ biển vào, mây xám vừa, đất liền cam ấm như thẻ `arrange_sea_wind`. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): normal monsoon land sea diagram illustration
 image.alt.en: A normal sea wind with rain clouds
 image.alt.vi: Gió biển bình thường kèm mây mưa
@@ -694,8 +694,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: A monsoon is just one big storm that passes by in a day.
-statement.vi: Gió mùa chỉ là một cơn bão lớn đi qua trong một ngày.
+statement.en: A monsoon is one big storm that passes by in a day.
+statement.vi: Gió mùa là một cơn bão lớn đi qua trong một ngày.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

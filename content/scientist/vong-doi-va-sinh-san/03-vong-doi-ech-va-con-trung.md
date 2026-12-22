@@ -435,8 +435,8 @@ version: 1
 dok: 2
 prompt.en: Which of these insects go through a pupa stage?
 prompt.vi: Những côn trùng nào dưới đây có trải qua chặng nhộng?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: A young grasshopper with no wings on a leaf
 image.alt.vi: Châu chấu non chưa có cánh đậu trên lá
@@ -521,8 +521,8 @@ image.alt.vi: Con bướm đậu trên cành cây
 
 #### option q5_dragonfly
 correct: false
-feedback.en: Dragonflies skip the pupa, so they leave no pupa case.
-feedback.vi: Chuồn chuồn bỏ qua chặng nhộng, nên chúng không để lại vỏ nhộng.
+feedback.en: Only insects with four life stages make a pupa case.
+feedback.vi: Chỉ côn trùng có bốn chặng mới để lại vỏ nhộng.
 label.en: A dragonfly grew up here
 label.vi: Một con chuồn chuồn đã lớn lên ở đây
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền, cùng cành cây: một chuồn chuồn xanh lam đậu trên cành. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dragonfly perched on twig illustration
@@ -541,8 +541,8 @@ image.alt.vi: Con ếch nhỏ ngồi trên cành cây
 
 #### option q5_grasshopper
 correct: false
-feedback.en: Grasshoppers skip the pupa, so they never leave a pupa case.
-feedback.vi: Châu chấu bỏ qua chặng nhộng, nên chúng không để lại vỏ nhộng.
+feedback.en: Only insects with four life stages make a pupa case.
+feedback.vi: Chỉ côn trùng có bốn chặng mới để lại vỏ nhộng.
 label.en: A grasshopper grew up here
 label.vi: Một con châu chấu đã lớn lên ở đây
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền, cùng cành cây: một con châu chấu xanh đậu trên cành. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): grasshopper perched on twig illustration
@@ -552,15 +552,16 @@ image.alt.vi: Con châu chấu đậu trên cành cây
 ### q6
 id: c3e5b942-e410-4708-9e07-e540d4cd865c
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: every_insect_has_pupa
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Every insect changes inside a pupa, just like a butterfly.
-statement.vi: Côn trùng nào cũng đổi hình bên trong một cái nhộng, giống con bướm.
+statement.en: A young dragonfly rests inside a pupa before it gets wings.
+statement.vi: Chuồn chuồn non phải qua chặng nhộng rồi mới có cánh.
+> SK-192 (22/12): đổi lời Na để bỏ chữ "Every"; cùng ý sai, `answer` giữ.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

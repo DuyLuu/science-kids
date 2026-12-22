@@ -60,8 +60,8 @@ explanation_wrong.vi: Đáp án là đá manti. Các mảng nằm trên nó khi 
 
 #### option w1_mantle
 correct: true
-label.en: Mantle rock that creeps slowly
-label.vi: Đá manti bò chậm
+label.en: Hot mantle rock
+label.vi: Đá manti nóng
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung dọc 4:5: hai tấm mảng (vỏ nâu đất trên lớp xanh rêu xám) nằm trên lớp đá đỏ cam đất có dải vòng mờ. Bốn lựa chọn cùng khung, cùng hai tấm mảng, chỉ khác lớp dưới. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): tectonic plates on mantle diagram
 image.alt.en: Plates resting on red-orange flowing rock
 image.alt.vi: Các mảng nằm trên lớp đá đỏ cam đang chảy
@@ -409,23 +409,23 @@ image.alt.vi: Hai mảnh giấy xé nằm cách xa nhau
 ### q1
 id: 525237b4-a62e-4146-9682-ec65d830509b
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: Earth's plates are still moving today.
-prompt.vi: Ngày nay các mảng của Trái Đất vẫn đang chuyển động.
+prompt.en: The small animal in the fossils could swim across a wide ocean.
+prompt.vi: Con vật nhỏ trong hoá thạch có thể bơi qua đại dương rộng.
 image.brief: Dùng lại hình `arrange_ocean`.
 image.alt.en: A wide ocean with underwater mountains in the middle
 image.alt.vi: Đại dương rộng có dãy núi ngầm ở giữa
-answer: true
-hint.en: Think about how fast your fingernails grow.
-hint.vi: Em nghĩ xem móng tay em mọc dài nhanh cỡ nào.
-explanation_correct.en: Yes. The plates drift a little every year, so the ocean grows wider.
-explanation_correct.vi: Đúng rồi. Mỗi năm các mảng trôi một chút, nên đại dương rộng thêm.
-explanation_wrong.en: It is true. The plates drift a few centimetres a year, so they have not stopped.
-explanation_wrong.vi: Câu này đúng. Các mảng trôi vài xăng-ti-mét mỗi năm, nên chúng chưa dừng lại.
-> Soát K10: dựa trên đoạn bốn. Soát K13: "so". Đếm từ EN: đúng 1 · 12; sai 3 · 13. Cùng ý nên giữ `version`.
-feedback_false.en: They have not stopped. They drift a little every year.
-feedback_false.vi: Chúng chưa dừng lại. Mỗi năm chúng trôi đi một chút.
+answer: false
+hint.en: Think about how wide and deep that ocean is.
+hint.vi: Em nghĩ xem đại dương ấy rộng và sâu cỡ nào.
+explanation_correct.en: A small animal cannot swim that far, so the lands were joined.
+explanation_correct.vi: Con vật nhỏ không bơi xa thế được, nên hai vùng đất từng nối liền.
+explanation_wrong.en: It is false. That ocean is too big for such a small animal.
+explanation_wrong.vi: Câu này sai. Đại dương ấy quá rộng với một con vật nhỏ như vậy.
+> Soát K10: dựa trên đoạn hai ("It could not swim across a wide, deep ocean."). SK-192 (22/12): câu cũ "plates are still moving today" trùng ý với lời Na ở q6, nên đổi câu hỏi (`version` 1 → 2).
+feedback_true.en: That ocean is very wide. A small animal could not cross it.
+feedback_true.vi: Đại dương ấy rất rộng. Một con vật nhỏ không vượt qua được.
 
 ### q2
 id: 62818416-444d-42f6-9919-cd99219b52ab
@@ -489,8 +489,8 @@ version: 1
 dok: 2
 prompt.en: Which clues show that the continents were once joined?
 prompt.vi: Những manh mối nào cho thấy các châu lục từng nối liền?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: The fossil skeleton of a small reptile in stone
 image.alt.vi: Hoá thạch bộ xương một loài bò sát nhỏ trong đá
@@ -615,8 +615,8 @@ explanation_wrong.vi: Đáy biển mới sinh ra ở sống núi rồi trải r�
 
 #### option q5_spread
 correct: true
-label.en: New sea floor forms at the ridge and spreads out
-label.vi: Đáy biển mới sinh ra ở sống núi rồi trải ra
+label.en: Sea floor is spreading outwards
+label.vi: Đáy biển đang lan rộng ra
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung dọc 4:5, mặt cắt đại dương: sống núi ở giữa, các dải đáy biển đối xứng sáng ở giữa, sẫm dần ra hai bờ; hai bờ đất ở hai mép, mỗi bờ có một bản mờ nằm sát phía trong như vừa lùi ra. Bốn lựa chọn cùng mặt cắt. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): seafloor spreading bands diagram
 image.alt.en: New rock at the ridge, pushing the coasts apart
 image.alt.vi: Đá mới ở sống núi đẩy hai bờ xa nhau
@@ -645,8 +645,8 @@ image.alt.vi: Sông đổ cát ra biển từ mỗi bờ
 correct: false
 feedback.en: Rock of different ages shows the sea floor has been changing.
 feedback.vi: Đá có tuổi khác nhau cho thấy đáy biển vẫn luôn thay đổi.
-label.en: The sea floor never changes
-label.vi: Đáy biển không bao giờ thay đổi
+label.en: The sea floor has stayed the same
+label.vi: Đáy biển từ trước tới nay vẫn vậy
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng mặt cắt nhưng đáy biển một màu đều, không dải, không sống núi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): flat uniform seafloor diagram
 image.alt.en: A flat sea floor all one colour
 image.alt.vi: Đáy biển phẳng một màu
@@ -654,34 +654,34 @@ image.alt.vi: Đáy biển phẳng một màu
 ### q6
 id: 94926ce5-5bf5-4fe9-a4ba-fd53304a039f
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: continents_never_move
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The continents have always been where they are now. They never move.
-statement.vi: Các châu lục xưa nay vẫn nằm đúng chỗ bây giờ. Chúng không bao giờ di chuyển.
+statement.en: The ground under our school moves a little every year.
+statement.vi: Mặt đất dưới trường mình năm nào cũng dịch đi một chút.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: South America and Africa with matching coastlines
 image.alt.vi: Nam Mỹ và châu Phi có bờ biển khớp nhau
-hint.en: Think about the coasts that fit and the fossils on both sides.
-hint.vi: Em nghĩ tới hai bờ biển khớp nhau và hoá thạch ở cả hai bên.
-explanation_correct.en: The continents ride on drifting plates, so they move. Long ago, most land was joined.
-explanation_correct.vi: Các châu lục nằm trên những mảng đang trôi, nên chúng di chuyển. Rất lâu trước đây, gần hết đất liền nối liền.
-> Soát K10: dựa trên đoạn một tới ba ("carry the continents with them"). Soát K13: "so". Đếm từ EN: đúng 9 · 6; sai 3 · 9; feedback 9; hint 12.
-explanation_wrong.en: It is false. Coasts, fossils and rocks show the continents have moved.
-explanation_wrong.vi: Câu này sai. Bờ biển, hoá thạch và đá cho thấy các châu lục đã di chuyển.
-feedback_true.en: They only seem still because they move so slowly.
-feedback_true.vi: Chúng chỉ có vẻ đứng yên vì di chuyển quá chậm.
-> DOK 3: bắt lỗi lời Na (ý sai `continents_never_move`), dùng bằng chứng của đoạn một, hai. `explanation_correct` đứng một mình (thẻ ôn), mười hai từ.
+hint.en: Think about what lies far below your school.
+hint.vi: Em nghĩ xem sâu bên dưới trường em là gì.
+explanation_correct.en: A school sits on a plate, and the plate drifts each year.
+explanation_correct.vi: Trường học nằm trên một mảng, mà mảng ấy mỗi năm đều trôi đi.
+> Soát K10: dựa trên đoạn ba ("carry the continents with them") và đoạn bốn ("Plates still drift slowly today"). Đếm từ EN: lời Na 10; đúng 12; sai 3 · 10; feedback 12; hint 8. SK-192 luật 9: lời Na áp ý vào chỗ bé đứng, vì q4, q5 đã nói các mảng trôi.
+explanation_wrong.en: It is true. The school rides on a plate that moves very slowly.
+explanation_wrong.vi: Câu này đúng. Ngôi trường đi theo một mảng đang trôi rất chậm.
+feedback_false.en: We cannot see it move, but the plate under the school does.
+feedback_false.vi: Mình không thấy nó nhúc nhích, nhưng mảng dưới trường vẫn đang trôi.
+> DOK 3: kiểm tra lời Na. SK-192 (22/12): Na nói đúng; bé còn nghĩ đất liền đứng yên (ý sai `continents_never_move`) phải cãi lại. `explanation_correct` đứng một mình (thẻ ôn).
 
 ## Câu hỏi mở
 

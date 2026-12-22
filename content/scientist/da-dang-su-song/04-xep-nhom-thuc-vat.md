@@ -47,8 +47,8 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/cay-co-hoa-re-than-la-hoa
-prompt.en: Which part of a flowering plant makes seeds?
-prompt.vi: Bộ phận nào của cây có hoa tạo ra hạt?
+prompt.en: Which part of a mango tree makes its seeds?
+prompt.vi: Bộ phận nào của cây xoài tạo ra hạt?
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: Sunflowers with big yellow heads in a field
 image.alt.vi: Những bông hướng dương vàng to trên cánh đồng
@@ -437,7 +437,7 @@ dok: 2
 prompt.en: Which of these plants make spores, not seeds?
 prompt.vi: Những cây nào dưới đây tạo bào tử, không tạo hạt?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ 1 (SK-167): chỉ đổi `instruction` (câu có một đáp án đúng, không báo trước số đáp án); lựa chọn, đáp án, điều hỏi giữ nguyên.
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: Thick moss covering a rock by a stream
@@ -502,16 +502,16 @@ image.alt.en: A fern leaf with brown dots underneath
 image.alt.vi: Lá dương xỉ có chấm nâu ở mặt dưới
 hint.en: Some plants just flower later. Which clue would never change?
 hint.vi: Có cây chỉ ra hoa muộn. Dấu hiệu nào không bao giờ đổi?
-explanation_correct.en: Yes. Spore dots show the plant makes spores, so it never needs flowers.
-explanation_correct.vi: Đúng rồi. Chấm bào tử cho thấy cây tạo bào tử, nên nó không cần hoa.
+explanation_correct.en: Yes. Spore dots show how this plant makes new plants: with spores.
+explanation_correct.vi: Đúng rồi. Chấm bào tử cho thấy cây này tạo cây mới bằng bào tử.
 explanation_wrong.en: The best clue is the spore dots. Having no flowers today proves nothing.
 explanation_wrong.vi: Dấu hiệu tốt nhất là chấm bào tử. Hôm nay không có hoa thì chưa chứng minh được gì.
 > DOK 3 "bằng chứng nào tốt nhất": phân biệt dấu hiệu bền (cách tạo cây mới) với dấu hiệu nhất thời (hôm nay chưa nở). Lựa chọn "no flowers today" là bẫy của ý sai `every_plant_has_flowers` theo chiều ngược lại. Câu hỏi hai câu, bảy và tám từ. Bốn lựa chọn giấy cắt cùng khung dọc 4:5, cùng một cây dương xỉ của phần Dừng lại nghĩ, nền đất rừng. Hình câu hỏi là hình `think` (giấy cắt); app ẩn.
 
 #### option q5_spores
 correct: true
-label.en: Brown spore dots under its leaves
-label.vi: Có chấm bào tử nâu dưới lá
+label.en: Spores under its leaves
+label.vi: Có bào tử dưới lá
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung dọc 4:5, nền đất rừng: cây dương xỉ có một lá lật lên, mặt dưới thấy hai hàng chấm nâu. Bốn lựa chọn cùng cây, cùng nền. Không mũi tên, không chữ, không kính lúp. Từ khoá tìm ảnh (EN): fern with one leaf turned up showing brown dots illustration
 image.alt.en: A fern leaf turned up to show brown dots
 image.alt.vi: Lá dương xỉ lật lên thấy chấm nâu
@@ -557,8 +557,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Every plant grows flowers. This fern just has not bloomed yet.
-statement.vi: Cây nào cũng ra hoa. Cây dương xỉ này chỉ là chưa nở hoa thôi.
+statement.en: This fern will grow flowers when it is older.
+statement.vi: Cây dương xỉ này lớn thêm sẽ ra hoa.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -574,9 +574,9 @@ explanation_correct.en: A fern never grows flowers. It makes new ferns from spor
 explanation_correct.vi: Dương xỉ không bao giờ ra hoa. Nó tạo cây mới từ bào tử.
 explanation_wrong.en: It is false. Ferns, mosses and conifers never grow flowers.
 explanation_wrong.vi: Câu này sai. Dương xỉ, rêu và cây lá kim không bao giờ ra hoa.
-feedback_true.en: A fern can wait for years, and still no flower will come.
-feedback_true.vi: Dương xỉ chờ bao nhiêu năm cũng không ra hoa.
-> DOK 3: bắt lỗi lời Na (ý sai `every_plant_has_flowers`), có thêm vế "chưa nở" làm lời giải thích nghe hợp lý. Câu `statement` mười một từ (hai câu). `explanation_correct` đứng một mình (thẻ ôn). Ảnh đầu lá cuộn: trông như nụ, khớp lời Na, nhưng là lá non.
+feedback_true.en: A fern makes spores, so it does not grow flowers as it ages.
+feedback_true.vi: Dương xỉ tạo bào tử, nên lớn thêm cũng không ra hoa.
+> DOK 3: bắt lỗi lời Na (ý sai `every_plant_has_flowers`), vế "lớn thêm" làm lời Na nghe hợp lý. SK-192: bỏ chữ tuyệt đối "Every", "nào cũng" khỏi lời Na. Câu `statement` chín từ. `explanation_correct` đứng một mình (thẻ ôn). Ảnh đầu lá cuộn: trông như nụ, khớp lời Na, nhưng là lá non.
 > [CẦN KIỂM] Đầu lá dương xỉ non cuộn tròn (fiddlehead, "đầu vĩ cầm") là lá, không phải nụ hoa. Nguồn: Royal Botanic Gardens Kew, "Ferns and lycophytes".
 
 ## Câu hỏi mở

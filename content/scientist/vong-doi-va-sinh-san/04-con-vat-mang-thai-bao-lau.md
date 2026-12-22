@@ -326,8 +326,8 @@ explanation_wrong.vi: Đó là thời gian ở trong bụng mẹ, vì con non l�
 
 #### option q1_inside
 correct: true
-label.en: The time a baby grows inside its mother
-label.vi: Thời gian con non lớn trong bụng mẹ
+label.en: The time a baby is inside its mother
+label.vi: Thời gian con non ở trong bụng mẹ
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung dọc 4:5, nền kem: dáng hươu cao cổ mẹ nhìn nghiêng, bụng tròn, bên trong là bóng hươu con cuộn tròn màu kem mờ, không chi tiết cơ thể. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): mother giraffe with calf shape inside illustration
 image.alt.en: A giraffe mother with a faint calf shape inside
 image.alt.vi: Hươu cao cổ mẹ với bóng hươu con mờ bên trong
@@ -515,8 +515,8 @@ prompt.vi: Ngựa vằn mang thai khoảng một năm. Thỏ thì khoảng một
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: A very young elephant calf beside its mother
 image.alt.vi: Voi con rất nhỏ đứng cạnh voi mẹ
-hint.en: Two of these are true facts. Which one explains the time?
-hint.vi: Có hai lựa chọn là điều có thật. Điều nào giải thích được thời gian?
+hint.en: Some choices are true facts. Which one explains the time?
+hint.vi: Có lựa chọn là điều có thật. Điều nào giải thích được thời gian?
 explanation_correct.en: Yes. A zebra is much bigger, so its baby needs more time to grow.
 explanation_correct.vi: Đúng rồi. Ngựa vằn to hơn nhiều, nên con non cần nhiều thời gian hơn để lớn.
 explanation_wrong.en: The best reason is size, because a bigger body takes longer to grow.
@@ -526,8 +526,8 @@ explanation_wrong.vi: Lý do đúng nhất là cỡ cơ thể, vì cơ thể to 
 
 #### option q5_size
 correct: true
-label.en: A zebra has a much bigger body to build
-label.vi: Ngựa vằn có cơ thể to hơn nhiều để lớn lên
+label.en: A bigger body takes longer to grow
+label.vi: Cơ thể to hơn cần lâu hơn để lớn
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung dọc 4:5, nền đồng cỏ vàng nhạt: một ngựa vằn to đứng cạnh một con thỏ nâu nhỏ xíu, thấy rõ chênh lệch cỡ. Bốn lựa chọn cùng nền, cùng hai con vật. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): big zebra beside small rabbit illustration
 image.alt.en: A big zebra beside a tiny rabbit
 image.alt.vi: Ngựa vằn to đứng cạnh con thỏ nhỏ xíu
@@ -565,15 +565,16 @@ image.alt.vi: Cận cảnh sọc đen trắng của ngựa vằn
 ### q6
 id: 0256288c-1dac-426c-b0b5-d2397b09e7e2
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: every_newborn_helpless
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Every newborn mammal is helpless and cannot walk for a long time.
-statement.vi: Con thú nào mới sinh cũng yếu ớt và rất lâu sau mới đi được.
+statement.en: A newborn wildebeest is as helpless as a newborn mouse.
+statement.vi: Linh dương đầu bò mới sinh cũng yếu ớt như chuột mới sinh.
+> SK-192 (22/12): đổi lời Na để bỏ chữ "Every", và đổi gợi ý cho khỏi lộ; `answer` giữ.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -583,8 +584,8 @@ answer: false
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: Pink, newborn mice huddled in a nest
 image.alt.vi: Chuột nhắt mới sinh da hồng nằm sát nhau trong ổ
-hint.en: Think about the baby wildebeest running with its herd.
-hint.vi: Em nhớ lại linh dương đầu bò con chạy theo đàn.
+hint.en: Think about where each of these babies spends its first days.
+hint.vi: Em nghĩ xem mỗi con non này sống những ngày đầu ở đâu.
 explanation_correct.en: Giraffe and wildebeest calves stand soon after birth, so not all newborns are helpless.
 explanation_correct.vi: Hươu cao cổ con và linh dương đầu bò con đứng được ngay sau khi sinh, nên không phải con non nào cũng yếu ớt.
 explanation_wrong.en: It is false. Wildebeest calves run soon after birth, so not all newborns are helpless.

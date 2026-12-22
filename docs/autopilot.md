@@ -220,6 +220,7 @@ Ticket SK-095–SK-098 tạo khi tới lượt (mẫu SK-068). Ticket chủ đ�
 | 34f | [SK-189](backlog/SK-189-motion-scene-followups.md) | Việc không chặn sau SK-188: mặt nạ `wave_ring` vào hợp đồng + cảnh báo validate, UI test đoán sai + Giảm chuyển động, nhãn trăng bị cuộn khi tờ giải thích dài, UI test vuốt trang Học sau trang cảnh, `test:audio` lệch máy, hướng dẫn chạy test, kiểm tay VoiceOver/iPad | ios-dev, dev, designer → tester | **done** (21/12, tester PASS có điều kiện 1 vòng: iPhone 16 31/31, `swift test` 297, content-cli 901 + audio 20; VoiceOver tay và iPad chờ máy thật) |
 | 34g | [SK-190](backlog/SK-190-content-fact-fixes.md) | **Duy 21/12 "Sửa nội dung":** sửa lỗi dữ kiện và câu lộ đáp án theo bản rà 20/12 (mục 4, 3.3, 3.6), 10 bài ở 9 chủ đề | content-editor, tester | **done** (21/12, tester PASS có điều kiện 1 vòng, T1 đã sửa; validate 0 lỗi, TTS 9 chủ đề, build + check-pack OK). Để sau: T2, T5, ảnh trời xanh q6 |
 | 34h | [SK-191](backlog/SK-191-quiz-lint-rules.md) | **Duy 22/12 "Làm bước 2":** năm luật kiểm quiz trong `validate` (cảnh báo) và danh sách câu cần sửa `docs/quiz-lint-2026-12-22.md` trên 228 bài | dev, tester | **done** (22/12, tester PASS vòng 2; vòng 1 FAIL ở luật "hỏi ý app không đọc", luật này đã bỏ). Chưa sửa bài nào |
+| 34i | [SK-192](backlog/SK-192-scientist-quiz-rework.md) | **Duy 22/12 "Sửa Scientist", "Sửa tiếp":** sửa quiz 67 bài Scientist để bé không đoán theo quy luật (Na đúng 27/67 bài, đáp án đúng không còn hay dài nhất, lời dặn chung cho câu chọn nhiều) | content-editor, tester | **done** (22/12, tester PASS vòng 3; TTS, build, check-pack OK). Dữ kiện mới chờ chuyên môn duyệt |
 | 35 | [SK-184](backlog/SK-184-sign-in-with-apple-parent-consent.md) | Sign in with Apple (liên kết vào khách, thu hồi token Apple khi xoá tài khoản), ghi nhận đồng ý `parent_accounts.consent_*` | dev, ios-dev, designer, content-editor → tester | **chờ Duy, khung**: Apple chờ `cho-duy.md` 2, đồng ý chờ `cho-duy.md` 21c |
 | 99 | SK-087 | Hai bé cùng lúc | pm | **sau release v1 (Duy 30/11), không làm.** *(17/12)* Phần hai máy và đổi hồ sơ làm ở SK-182 (dòng 33); còn lại chỉ phương án chơi chung một màn |
 
@@ -326,4 +327,4 @@ Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web
 | 3 | [SK-213](backlog/SK-213-multi-choice-double-check.md) | iOS: bấm đúp Kiểm tra ở câu chọn nhiều mất cả hai lượt | ios-dev → tester | todo |
 | 4 | [SK-209](backlog/SK-209-web-release-prep.md) | Chuẩn bị đưa lên mạng; đưa lên thật thì chờ `cho-duy.md` 23 | dev → Duy | todo |
 
-SK-192 → SK-199 để trống cho việc sau SK-191.
+SK-193 → SK-199 để trống cho việc sau SK-192.

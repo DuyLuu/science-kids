@@ -469,7 +469,7 @@ dok: 2
 prompt.en: Which clues show that horses have changed over a very long time?
 prompt.vi: Những dấu hiệu nào cho thấy ngựa đã thay đổi qua một thời gian rất dài?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Chọn đáp án đúng, một hay nhiều.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang nền kem: một đàn ngựa nhiều màu gặm cỏ trên đồng cỏ rộng. Không người, không mũi tên, không chữ.
 image.alt.en: A herd of horses of many colours grazing
 image.alt.vi: Đàn ngựa nhiều màu đang gặm cỏ
@@ -579,32 +579,33 @@ image.alt.vi: Hai hoá thạch gần giống nằm cạnh nhau cùng một lớp
 ### q6
 id: 9ca321cb-fa69-4cb6-a197-e83f3e2be8c2
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: species_never_change
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Every kind of living thing has always looked the way it does today.
-statement.vi: Loài sinh vật nào cũng luôn trông giống như bây giờ.
+statement.en: Living things are still changing today, not just long ago.
+statement.vi: Ngày nay sinh vật vẫn đang thay đổi, không riêng thời xa xưa.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Một con cá voi lưng gù nhảy lên khỏi mặt biển (breaching), thấy rõ thân và vây ngực dài; không tàu, không người, không chữ. NOAA (PD, có giấy phép nghiên cứu) hay Commons CC0. Cảnh quen làm Na nghĩ "cá voi vẫn luôn như vậy", không lộ đáp án. Từ khoá tìm ảnh (EN): humpback whale breaching NOAA
 image.alt.en: A humpback whale leaping out of the sea
 image.alt.vi: Cá voi lưng gù nhảy lên khỏi mặt biển
-hint.en: Think about the oldest whale fossils.
-hint.vi: Em nghĩ tới những hoá thạch cá voi cổ nhất.
-explanation_correct.en: Fossils show that living things have changed slowly over a very long time.
-explanation_correct.vi: Hoá thạch cho thấy sinh vật đã thay đổi chậm qua một thời gian rất dài.
-explanation_wrong.en: Na is not right. Early whales had four legs, and early horses were fox-sized.
-explanation_wrong.vi: Na chưa đúng. Cá voi thuở đầu có bốn chân, ngựa thuở đầu nhỏ cỡ con cáo.
-feedback_true.en: The oldest whale fossils had legs for walking. Whales today have none.
-feedback_true.vi: Hoá thạch cá voi cổ nhất có chân để đi. Cá voi ngày nay không có chân.
+hint.en: Think about a young animal and its parents.
+hint.vi: Em nghĩ tới một con non và bố mẹ của nó.
+explanation_correct.en: Young animals still differ a little from parents, so groups keep changing.
+explanation_correct.vi: Con non ngày nay vẫn hơi khác bố mẹ, nên các nhóm vẫn dần đổi thay.
+explanation_wrong.en: Na is right. The changes are small, and they add up over generations.
+explanation_wrong.vi: Na nói đúng. Thay đổi rất nhỏ, và cộng lại qua nhiều thế hệ.
+feedback_false.en: Young animals born today differ from their parents. What happens over generations?
+feedback_false.vi: Con non sinh ra ngày nay vẫn khác bố mẹ. Qua nhiều thế hệ thì sao?
+> SK-192 (22/12): lời Na đổi sang ý đúng, `answer: true`, `version` 2; dựa trên đoạn 4 (con non hơi khác bố mẹ, khác biệt cộng lại) và đoạn 5. [CẦN KIỂM] tiến hoá vẫn đang diễn ra ở các loài ngày nay (nguồn chưa mở: Natural History Museum, "Is evolution still happening?").
 > dựa trên đoạn 2, 3 (ngựa nhỏ cỡ con cáo bốn ngón; cá voi cổ nhất có bốn chân) và đoạn 1 (hoá thạch cho thấy đổi thay). SK-151: `explanation_correct` đổi "millions of years" → "a very long time" (khớp `correction` mới ở `_topic.md`); `version` giữ. DOK 3: bắt lỗi lời Na (ý sai `species_never_change`), áp cho cá voi trong ảnh. `explanation_correct` đứng một mình (thẻ ôn), mười hai từ. Lời Na mười hai từ.
 
 ## Câu hỏi mở

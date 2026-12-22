@@ -82,8 +82,8 @@ explanation_wrong.vi: Đáp án là bị ép. Các lớp chồng lên và bị n
 
 #### option w2_pressed
 correct: true
-label.en: They are pressed together over a long time
-label.vi: Chúng bị ép chặt vào nhau trong thời gian dài
+label.en: They are squeezed for a long time
+label.vi: Chúng bị ép chặt suốt thời gian dài
 image.brief: [ảnh] Vách đá trầm tích nhiều lớp nằm ngang màu kem, nâu, đỏ, chụp thẳng (NPS hay USGS, phạm vi công cộng; ví dụ vách đá ở một vườn quốc gia miền tây nước Mỹ). Không người, không chữ. **Khác** ảnh Grand Canyon của bài 1 w1. Từ khoá tìm ảnh (EN): sedimentary rock layers cliff NPS
 image.alt.en: A cliff made of many flat layers of rock
 image.alt.vi: Vách đá gồm nhiều lớp đá phẳng
@@ -481,8 +481,8 @@ explanation_wrong.vi: Đá hình thành dưới biển. Rồi các mảng đẩy
 
 #### option q2_lifted
 correct: true
-label.en: Sea floor rock was pushed up into mountains
-label.vi: Đá đáy biển bị đẩy lên thành núi
+label.en: Plates pushed the sea floor up
+label.vi: Các mảng đẩy đáy biển lên cao
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung dọc 4:5: một sườn núi tuyết cắt lộ các lớp đá trầm tích, trong một lớp gần đỉnh có vài vỏ sò kem nhỏ; dưới chân núi có một dải biển xanh lam mờ như ký ức. Bốn lựa chọn cùng sườn núi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): seashell fossils in mountain rock layers illustration
 image.alt.en: Shells inside rock layers high on a mountain
 image.alt.vi: Vỏ sò nằm trong lớp đá trên cao sườn núi
@@ -520,23 +520,23 @@ image.alt.vi: Một chiếc ba lô cam trên tuyết, cạnh vài vỏ sò
 ### q3
 id: 3ed3dae0-9d6b-4401-bb82-9ffc1562f0e7
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: The Himalayas are still rising today.
-prompt.vi: Ngày nay dãy Hi-ma-lay-a vẫn đang cao thêm.
-image.brief: Dùng lại hình `read_p1`.
-image.alt.en: Tall, sharp, snowy peaks of the Himalayas
-image.alt.vi: Những đỉnh núi cao, nhọn, phủ tuyết của dãy Hi-ma-lay-a
-answer: true
-hint.en: Is the plate carrying India still pushing into Asia?
-hint.vi: Mảng mang Ấn Độ có còn đẩy vào châu Á không?
-explanation_correct.en: Yes. The plates still push, so the Himalayas keep rising, a little each year.
-explanation_correct.vi: Đúng rồi. Các mảng vẫn đẩy, nên dãy Hi-ma-lay-a mỗi năm vẫn cao thêm một chút.
-explanation_wrong.en: It is true. The plates are still pushing, so the mountains still rise.
-explanation_wrong.vi: Câu này đúng. Các mảng vẫn đang đẩy, nên núi vẫn cao thêm.
-feedback_false.en: They have not stopped. The plates are still pushing them up.
-feedback_false.vi: Núi chưa ngừng cao. Các mảng vẫn đang đẩy núi lên.
-> DOK 2: suy ra từ "các mảng vẫn đang trôi" (bài 2) và đoạn ba. Hình câu q2 (ẩn) và q3 (hiện) là cùng ảnh; trong lượt chỉ hiện một lần.
+prompt.en: Flat rock layers fold when two plates pull apart.
+prompt.vi: Các lớp đá phẳng uốn nếp khi hai mảng tách xa nhau.
+image.brief: Dùng lại hình `read_p4`.
+image.alt.en: A long chain of snowy peaks in the Andes
+image.alt.vi: Một dãy dài đỉnh núi tuyết của dãy An-đét
+answer: false
+hint.en: Think about the paper towels and the two books.
+hint.vi: Em nghĩ tới xấp khăn giấy và hai quyển sách.
+explanation_correct.en: Rock layers fold when two plates push together and squeeze them.
+explanation_correct.vi: Các lớp đá uốn nếp khi hai mảng đẩy vào nhau và ép chúng lại.
+explanation_wrong.en: It is false. Folds form when plates push together, not apart.
+explanation_wrong.vi: Câu này sai. Nếp uốn hình thành khi các mảng đẩy vào nhau, không phải khi tách ra.
+feedback_true.en: Pulling apart stretches rock. Folding needs a push from both sides.
+feedback_true.vi: Tách ra thì đá bị kéo giãn. Muốn uốn nếp phải có lực đẩy từ hai phía.
+> DOK 2: áp đoạn hai và thí nghiệm khăn giấy vào câu đúng sai. SK-192 luật 9 (22/12): câu cũ "The Himalayas are still rising today" nói sẵn đáp án q6, nên đổi (`version` 1 → 2).
 
 ### q4
 id: 70db6612-e0ed-4ccf-b5cb-54e9ce29b9a4
@@ -607,8 +607,8 @@ explanation_wrong.vi: Núi B già hơn. Nó đã bị bào mòn lâu hơn rất 
 
 #### option q5_older
 correct: true
-label.en: B is much older, so it has worn down longer
-label.vi: B già hơn nhiều, nên đã bị mòn lâu hơn
+label.en: B is older, so it has worn down more
+label.vi: B già hơn, nên đã bị mòn nhiều hơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung dọc 4:5: hai ngọn núi cạnh nhau, A nhọn có tuyết, B thấp tròn phủ rừng; trên B có vài giọt mưa xanh và một dải gió kem mảnh. Bốn lựa chọn cùng hai ngọn núi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): young and old mountains weathering illustration
 image.alt.en: Rain and wind on the low, rounded mountain
 image.alt.vi: Mưa và gió trên ngọn núi thấp, tròn
@@ -625,10 +625,10 @@ image.alt.vi: Một mầm cây nhỏ dưới chân ngọn núi thấp
 
 #### option q5_same
 correct: false
-feedback.en: Mountains change. They grow, then rain, ice and wind wear them down.
-feedback.vi: Núi có thay đổi. Núi cao lên, rồi mưa, băng và gió bào mòn núi.
-label.en: They were made that way and never change
-label.vi: Chúng sinh ra đã vậy và không đổi
+feedback.en: Mountain shapes change. Rain, ice and wind keep wearing them down.
+feedback.vi: Hình dáng núi có thay đổi. Mưa, băng và gió cứ bào mòn núi.
+label.en: Both formed with these shapes
+label.vi: Hai núi sinh ra đã vậy
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng hai ngọn núi, không thêm gì, trời trong lặng gió. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two mountains still calm illustration
 image.alt.en: The two mountains under a calm, clear sky
 image.alt.vi: Hai ngọn núi dưới bầu trời trong, lặng gió
@@ -646,34 +646,34 @@ image.alt.vi: Mặt Trời to ngay trên ngọn núi nhọn
 ### q6
 id: f3d6c5da-257a-48fc-be69-53b747f72e9a
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: mountains_never_change
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Mountains have always looked the same. They never grow or shrink.
-statement.vi: Núi xưa nay vẫn trông như vậy. Núi không bao giờ cao lên hay thấp đi.
+statement.en: The Himalayas stopped growing a long time ago.
+statement.vi: Dãy Hi-ma-lay-a đã thôi cao lên từ lâu lắm rồi.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: false
-image.brief: Dùng lại hình `read_p4`.
-image.alt.en: A long chain of snowy peaks in the Andes
-image.alt.vi: Một dãy dài đỉnh núi tuyết của dãy An-đét
-hint.en: Think about the rising Himalayas and the old, rounded hills.
-hint.vi: Em nghĩ tới dãy Hi-ma-lay-a đang cao thêm và những ngọn đồi già, tròn.
-explanation_correct.en: Mountains grow when plates push, and they slowly wear down over time.
-explanation_correct.vi: Núi cao lên khi các mảng đẩy, và từ từ mòn thấp đi theo thời gian.
-explanation_wrong.en: It is false. Mountains grow as plates push and shrink as weather wears them.
-explanation_wrong.vi: Câu này sai. Núi cao lên khi các mảng đẩy và thấp đi khi bị mưa gió bào mòn.
-feedback_true.en: They only seem the same, because the changes take millions of years.
-feedback_true.vi: Núi chỉ có vẻ như không đổi, vì thay đổi mất hàng triệu năm.
-> Soát K10: dựa trên đoạn ba (Hi-ma-lay-a vẫn đang cao) và đoạn năm (núi già mòn thấp). Đếm từ EN: lời Na 11; hint 10; đúng 12; sai 14; feedback 11.
-> DOK 3: bắt lỗi lời Na (ý sai `mountains_never_change`), dùng hai ví dụ trái chiều (núi đang cao lên, núi đã mòn). `explanation_correct` đứng một mình (thẻ ôn), mười hai từ. Hình câu hỏi là ảnh An-đét (khác ảnh câu q3, q5).
+image.brief: Dùng lại hình `read_p1`.
+image.alt.en: Tall, sharp, snowy peaks of the Himalayas
+image.alt.vi: Những đỉnh núi cao, nhọn, phủ tuyết của dãy Hi-ma-lay-a
+hint.en: Think about the plate carrying India. What does it do now?
+hint.vi: Em nghĩ xem mảng mang Ấn Độ bây giờ đang làm gì.
+explanation_correct.en: India's plate still pushes into Asia, so the Himalayas keep rising.
+explanation_correct.vi: Mảng mang Ấn Độ vẫn đẩy vào châu Á, nên dãy Hi-ma-lay-a vẫn cao thêm.
+explanation_wrong.en: It is false. The plates still push, so the Himalayas still rise.
+explanation_wrong.vi: Câu này sai. Các mảng vẫn đẩy, nên dãy Hi-ma-lay-a vẫn đang cao lên.
+feedback_true.en: The growth is too slow to see, but the push goes on.
+feedback_true.vi: Núi cao lên chậm quá nên không thấy, nhưng lực đẩy vẫn còn.
+> Soát K10: dựa trên đoạn ba ("They are still rising today"). Đếm từ EN: lời Na 8; hint 11; đúng 11; sai 3 · 9; feedback 11.
+> DOK 3: bắt lỗi lời Na (ý sai `mountains_never_change`, vế "núi không cao thêm"). SK-192 luật 9 (22/12): vế "núi không thấp đi" đã bị q5 nói sẵn. `explanation_correct` đứng một mình (thẻ ôn). Hình câu hỏi là ảnh Hi-ma-lay-a.
 
 ## Câu hỏi mở
 
@@ -788,10 +788,10 @@ image.alt.vi: Một đỉnh núi tuyết nhọn dưới bầu trời hồng
 
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
-| `read_p1` | đoạn một, hình câu q2 (ẩn), hình câu q3 (hiện) | 3 |
+| `read_p1` | đoạn một, hình câu q2 (ẩn), hình câu q6 (hiện) | 3 |
 | `read_p2` | đoạn hai, hình câu q4 (ẩn), từ `fold` | 3 |
 | `read_p3` | đoạn ba, thẻ từ `q1_collide`, từ `collide` | 3 |
-| `read_p4` | đoạn bốn, hình câu q6 (hiện), từ `mountain_range` | 3 |
+| `read_p4` | đoạn bốn, hình câu q3 (hiện), từ `mountain_range` | 3 |
 | `read_p5` | đoạn năm, hình câu q5 (ẩn) | 2 |
 | `arrange_tight` | thẻ Chơi, thẻ từ `q1_fold` | 2 |
 | `arrange_peaks` | thẻ Chơi, thẻ từ `q1_uplift`, từ `uplift` | 3 |
@@ -800,7 +800,7 @@ image.alt.vi: Một đỉnh núi tuyết nhọn dưới bầu trời hồng
 | `exp_s2` | bước hai, hình câu q1 (ẩn) | 2 |
 | còn lại | một chỗ | 1 |
 
-- Trong lượt, ảnh hiện: `read_p5` bài 2 (w1), bốn lựa chọn w2, bốn thẻ q1 (một mượn bài 2), bốn lựa chọn q2, `read_p1` (q3), bốn thẻ q4, bốn lựa chọn q5, `read_p4` (q6). Không ảnh nào hiện hai lần.
+- Trong lượt, ảnh hiện: `read_p5` bài 2 (w1), bốn lựa chọn w2, bốn thẻ q1 (một mượn bài 2), bốn lựa chọn q2, `read_p4` (q3), bốn thẻ q4, bốn lựa chọn q5, `read_p1` (q6). Không ảnh nào hiện hai lần.
 
 ## Ghi chú cho dev
 

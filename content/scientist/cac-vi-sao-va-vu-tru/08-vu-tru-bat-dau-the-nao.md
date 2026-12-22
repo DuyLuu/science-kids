@@ -62,8 +62,8 @@ explanation_wrong.vi: Sao mới hình thành trong tinh vân, những đám mây
 
 #### option w1_nebula
 correct: true
-label.en: In clouds of gas and dust
-label.vi: Trong những đám mây khí và bụi
+label.en: In a nebula
+label.vi: Trong tinh vân
 image.brief: Dùng lại hình `read_p2` ở bài `cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di`.
 image.alt.en: Tall clouds of gas and dust in space
 image.alt.vi: Những cột mây khí và bụi cao vút trong vũ trụ
@@ -405,8 +405,8 @@ image.alt.vi: Hai quả bóng bay to y như nhau
 #### bank q2_exploding
 label.en: exploding
 label.vi: nổ tung
-feedback.en: Nothing is blowing apart from one spot. Space itself is stretching.
-feedback.vi: Không có gì nổ tung ra từ một chỗ. Chính không gian đang giãn ra.
+feedback.en: Look at the balloon model. It grows, but it does not burst.
+feedback.vi: Em nhìn mô hình quả bóng bay. Bóng to dần chứ không vỡ.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng nền kem: một quả bóng bay xanh lam vỡ thành nhiều mảnh giấy văng ra từ một điểm. Không tay, không người, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): balloon bursting pieces
 image.alt.en: A balloon bursting into pieces
 image.alt.vi: Quả bóng bay vỡ thành nhiều mảnh
@@ -419,7 +419,7 @@ dok: 2
 prompt.en: Which describes the universe soon after the Big Bang?
 prompt.vi: Điều nào tả đúng vũ trụ ngay sau Vụ Nổ Lớn?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ 1 (SK-167): chỉ đổi `instruction` (câu có một đáp án đúng, không báo trước số đáp án); lựa chọn, đáp án, điều hỏi giữ nguyên.
 image.brief: Dùng lại hình `read_think_hotter`.
 image.alt.en: An even brighter, whiter glow
@@ -546,8 +546,8 @@ explanation_wrong.vi: Ánh sáng cũ là bằng chứng. Ánh sáng từ rất x
 
 #### option q5_light
 correct: true
-label.en: Old light from far away shows the past
-label.vi: Ánh sáng cũ từ rất xa cho thấy quá khứ
+label.en: Old light shows the past
+label.vi: Ánh sáng cũ kể chuyện xưa
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung tròn nền chàm sẫm: một thiên hà nhỏ ánh đỏ cam ở mép trên, một dải sáng kem rất dài, mảnh chạy từ nó xuống tới Trái Đất nhỏ (bộ mảnh chung) ở mép dưới. Không mũi tên, không chữ. Bốn lựa chọn cùng khung tròn. Từ khoá tìm ảnh (EN): light from distant galaxy reaching Earth
 image.alt.en: A long light strip from a far galaxy to Earth
 image.alt.vi: Dải sáng rất dài từ một thiên hà xa tới Trái Đất
@@ -576,8 +576,8 @@ image.alt.vi: Một vách đá có nhiều lớp
 correct: false
 feedback.en: It is not a guess. It comes from evidence, like moving galaxies.
 feedback.vi: Đó không phải đoán bừa. Nó đến từ bằng chứng, như các thiên hà đang rời xa.
-label.en: It is only a wild guess
-label.vi: Chỉ là đoán bừa
+label.en: It is a wild guess
+label.vi: Đó là đoán bừa
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng khung tròn: một đồng xu vàng đang xoay giữa không trung trên nền chàm. Không mũi tên, không chữ, không số trên đồng xu. Từ khoá tìm ảnh (EN): spinning coin in the air
 image.alt.en: A coin spinning in the air
 image.alt.vi: Đồng xu đang xoay trên không
@@ -586,21 +586,21 @@ image.alt.vi: Đồng xu đang xoay trên không
 ### q6
 id: 0edf053c-37b1-43df-879f-899b667ca55b
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: big_bang_explosion
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The Big Bang was a giant bomb that exploded at one spot in empty space.
-statement.vi: Vụ Nổ Lớn là một quả bom khổng lồ nổ tung ở một chỗ giữa khoảng không trống rỗng.
+statement.en: The Big Bang happened across the whole of space at once.
+statement.vi: Vụ Nổ Lớn xảy ra trên khắp không gian cùng một lúc.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: A hot, bright glow filling everywhere, with no centre
 image.alt.vi: Một vùng sáng nóng phủ khắp nơi, không có tâm
@@ -608,11 +608,11 @@ hint.en: Think about the dots on the balloon. Is any dot the centre?
 hint.vi: Em nghĩ tới những chấm trên quả bóng bay. Có chấm nào là chính giữa không?
 explanation_correct.en: The Big Bang was space itself stretching everywhere, not a blast in empty space.
 explanation_correct.vi: Vụ Nổ Lớn là chính không gian giãn ra ở mọi nơi, không phải một vụ nổ giữa khoảng trống.
-explanation_wrong.en: There was no empty space outside. Space itself began stretching, everywhere at once.
-explanation_wrong.vi: Không có khoảng trống nào ở bên ngoài. Chính không gian bắt đầu giãn ra, ở mọi nơi cùng lúc.
-feedback_true.en: No dot on the balloon is the centre. Space stretches everywhere at once.
-feedback_true.vi: Không chấm nào trên quả bóng là chính giữa. Không gian giãn ra ở mọi nơi cùng lúc.
-> DOK 3: bắt lỗi lời Na (ý sai `big_bang_explosion`, cái tên "Big Bang" gợi ra ý này). Gợi ý trỏ mô hình quả bóng (không chấm nào là tâm), không trỏ câu cuối đoạn ba. `explanation_correct` đứng một mình (thẻ ôn), mười ba từ. Hình câu hỏi là vùng sáng đều khắp, không tâm (đúng điều Na chưa đúng), không phải hình vụ nổ.
+explanation_wrong.en: It is true. Space itself began stretching, with no empty space outside.
+explanation_wrong.vi: Câu này đúng. Chính không gian bắt đầu giãn ra, bên ngoài không có khoảng trống nào.
+feedback_false.en: No dot on the balloon is the centre. Space stretched the same way.
+feedback_false.vi: Không chấm nào trên quả bóng là chính giữa. Không gian cũng giãn ra như thế.
+> DOK 3: kiểm ý của Na (ý sai `big_bang_explosion`, cái tên "Big Bang" gợi ra ý này). SK-192: Na nói đúng; `version` 2. Gợi ý trỏ mô hình quả bóng (không chấm nào là tâm), không trỏ câu cuối đoạn ba. `explanation_correct` đứng một mình (thẻ ôn), mười ba từ. Hình câu hỏi là vùng sáng đều khắp, không tâm (đúng điều Na chưa đúng), không phải hình vụ nổ.
 
 ## Câu hỏi mở
 

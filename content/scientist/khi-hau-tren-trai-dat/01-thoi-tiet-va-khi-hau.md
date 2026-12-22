@@ -84,7 +84,7 @@ explanation_wrong.vi: Đáp án là không khí đang chuyển động. Vì th�
 #### option w2_air
 correct: true
 label.en: Air that is moving
-label.vi: Không khí đang chuyển động
+label.vi: Không khí di chuyển
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung dọc 4:5: đồi cỏ xanh có một cái cây; vài dải giấy kem thuôn đầu lướt ngang qua đồi, mỗi dải có hai bản mờ phía sau; cỏ và tán cây rạp về một phía. Bốn lựa chọn cùng đồi, cùng cây. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): wind ribbons over grassy hill illustration
 image.alt.en: Ribbons of moving air sweeping over a hill
 image.alt.vi: Những dải không khí chuyển động lướt qua ngọn đồi
@@ -114,7 +114,7 @@ correct: false
 feedback.en: Sunlight warms the land, but light itself is not wind.
 feedback.vi: Nắng làm đất ấm lên, nhưng bản thân ánh sáng không phải là gió.
 label.en: Light from the Sun
-label.vi: Ánh sáng Mặt Trời
+label.vi: Ánh sáng từ Mặt Trời
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng đồi: Mặt Trời vàng hoè ở góc trên, vài dải nắng vàng kem chiếu xuống đồi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sunbeams over hill illustration
 image.alt.en: Sunbeams shining down on a hill
 image.alt.vi: Những tia nắng chiếu xuống ngọn đồi

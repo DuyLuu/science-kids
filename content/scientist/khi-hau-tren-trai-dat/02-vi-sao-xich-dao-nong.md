@@ -84,17 +84,17 @@ explanation_wrong.vi: Đáp án là kiểu thời tiết quen thuộc qua nhiề
 #### option w2_usual
 correct: true
 label.en: The usual weather over many years
-label.vi: Kiểu thời tiết quen thuộc qua nhiều năm
+label.vi: Thời tiết quen thuộc qua nhiều năm
 image.brief: Dùng lại hình `arrange_climate` ở bài `khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau`. Từ khoá tìm ảnh (EN): huge grid of weather squares pattern illustration
 image.alt.en: A huge grid of tiny sky squares in a pattern
 image.alt.vi: Một lưới rất lớn các ô bầu trời li ti thành một kiểu lặp
 
 #### option w2_now
 correct: false
-feedback.en: The weather right now is weather. Climate covers many years.
-feedback.vi: Thời tiết lúc này là thời tiết. Khí hậu tính qua nhiều năm.
-label.en: The weather right now
-label.vi: Thời tiết ngay lúc này
+feedback.en: One day's weather is weather. Climate covers many years.
+feedback.vi: Thời tiết một ngày là thời tiết. Khí hậu tính qua nhiều năm.
+label.en: The weather on one day
+label.vi: Thời tiết của một ngày
 image.brief: Dùng lại hình `arrange_today` ở bài `khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau`. Từ khoá tìm ảnh (EN): one day weather square illustration
 image.alt.en: One sky square, sunny then cloudy
 image.alt.vi: Một ô bầu trời, nắng rồi có mây
@@ -409,8 +409,8 @@ version: 1
 dok: 2
 prompt.en: Which of these help keep the poles cold?
 prompt.vi: Những điều nào giúp hai cực luôn lạnh?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: Low sunbeams spreading over ice and bouncing off
 image.alt.vi: Những tia nắng thấp trải trên băng rồi bật ngược lên
@@ -521,8 +521,8 @@ image.alt.vi: Băng dày chất cao hơn nữa
 correct: false
 feedback.en: Dark ground bounces back less light than white ice, so something would change.
 feedback.vi: Đất sẫm hắt lại ít nắng hơn băng trắng, nên sẽ có điều thay đổi.
-label.en: Nothing would change
-label.vi: Không có gì thay đổi
+label.en: The poles would stay the same
+label.vi: Hai cực vẫn lạnh như cũ
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: mặt băng trắng như bình thường, Mặt Trời thấp. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): white polar ice low sun illustration
 image.alt.en: White ice, just as it is now
 image.alt.vi: Băng trắng, y như bây giờ
@@ -540,33 +540,33 @@ image.alt.vi: Đất sẫm, Mặt Trời ở cao trên đầu
 ### q6
 id: 3e6b3ff6-fe76-4cd4-86e3-a4a743699dd4
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: equator_closer_to_sun
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The equator is hot because it is closer to the Sun.
-statement.vi: Xích đạo nóng vì nó ở gần Mặt Trời hơn.
+statement.en: The equator and the poles are about the same distance from the Sun.
+statement.vi: Xích đạo và hai cực cách Mặt Trời gần như bằng nhau.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Trái Đất tròn chụp từ vũ trụ, nửa được chiếu sáng, thấy châu Phi hay châu Mỹ và biển (NASA, phạm vi công cộng, ví dụ ảnh "Blue Marble" phía châu Phi hay châu Mỹ); **không thấy Đông Nam Á, Biển Đông**, kể cả ở mép ảnh. Không chữ, không khung, không vệ tinh. Từ khoá tìm ảnh (EN): Earth from space NASA Africa Blue Marble
 image.alt.en: Earth seen from space, round and sunlit
 image.alt.vi: Trái Đất nhìn từ vũ trụ, tròn và được nắng chiếu
-hint.en: Think about where on Earth the sunlight comes in straight.
-hint.vi: Em nghĩ xem nắng chiếu thẳng xuống ở chỗ nào trên Trái Đất.
-explanation_correct.en: All of Earth is about the same distance from the Sun. The equator is hot because sunlight hits it directly.
-explanation_correct.vi: Mọi nơi trên Trái Đất cách Mặt Trời gần như bằng nhau. Xích đạo nóng vì nắng chiếu thẳng xuống đó.
-explanation_wrong.en: It is false. Straight-on sunlight, not distance, makes the equator hot.
-explanation_wrong.vi: Câu này sai. Nắng chiếu thẳng, chứ không phải khoảng cách, làm xích đạo nóng.
-feedback_true.en: The Sun is so far away that every place is about equally close.
-feedback_true.vi: Mặt Trời ở xa tới mức mọi nơi đều gần nó như nhau.
-> DOK 3: bắt lỗi lời Na (ý sai `equator_closer_to_sun`). Đoạn ba đã nói ngắn; câu này cần bé lấy lý do từ đoạn một, hai. `explanation_correct` đứng một mình (thẻ ôn), hai câu mười một và mười từ.
+hint.en: Compare how far away the Sun is with how big Earth is.
+hint.vi: Em so xem Mặt Trời ở xa cỡ nào, còn Trái Đất to cỡ nào.
+explanation_correct.en: The Sun is very far, so distance is not why the equator is hot.
+explanation_correct.vi: Mặt Trời ở rất xa, nên khoảng cách không phải là lý do xích đạo nóng.
+explanation_wrong.en: It is true. The equator is hot because sunlight hits it straight on.
+explanation_wrong.vi: Câu này đúng. Xích đạo nóng vì nắng chiếu thẳng xuống, không phải vì gần hơn.
+feedback_false.en: If the Sun were a lamp, Earth would be a pea far away.
+feedback_false.vi: Nếu Mặt Trời là ngọn đèn, Trái Đất chỉ là hạt đậu ở rất xa.
+> DOK 3: kiểm ý sai `equator_closer_to_sun`. SK-192: lời Na đổi sang câu Đúng (bé mang ý sai sẽ cãi "xích đạo gần hơn"); lý do lấy từ đoạn ba (đèn và hạt đậu). `version` 2.
 > Ảnh Trái Đất từ vũ trụ: designer kiểm cả ảnh (kể cả mép, mây che) không thấy Đông Nam Á, Biển Đông (luật cứng bản đồ). Không có thì vẽ quả cầu giấy cắt theo bộ mảnh chung và đổi cả câu thành một kiểu hình (câu `true_false` chỉ có một hình, nên đổi được).
 
 ## Câu hỏi mở

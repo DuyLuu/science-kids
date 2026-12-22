@@ -317,8 +317,8 @@ explanation_correct.en: Yes. A mammal mother makes milk, so her baby has food af
 explanation_correct.vi: Đúng rồi. Thú mẹ có sữa, nên con non có thức ăn ngay sau khi ra đời.
 explanation_wrong.en: It is true. Mammal mothers make milk, so babies have food after birth.
 explanation_wrong.vi: Câu này đúng. Thú mẹ có sữa, nên con non có thức ăn sau khi ra đời.
-feedback_false.en: Kittens, calves and baby platypuses all drink milk, because their mothers make it.
-feedback_false.vi: Mèo con, bê con và cả thú mỏ vịt con đều bú sữa, vì mẹ chúng có sữa.
+feedback_false.en: Kittens and calves drink milk, because their mothers make it.
+feedback_false.vi: Mèo con và bê con đều bú sữa, vì mẹ chúng có sữa.
 > Dựa trên đoạn ba (và bốn cho thú mỏ vịt). Ảnh đoạn một (mèo mẹ nằm nghỉ với một mèo con mới sinh): tả vật được hỏi. Giải thích mười hai và mười một từ; `feedback_false` mười hai từ.
 
 ### q2
@@ -548,21 +548,21 @@ image.alt.vi: Bê con nằm, mắt nhắm
 ### q6
 id: d8643f01-3b46-49c9-9e0c-7fd05886360d
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: all_mammals_give_birth
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: A platypus lays eggs, so it cannot be a mammal.
-statement.vi: Thú mỏ vịt đẻ trứng, nên nó không thể là con vật có vú.
+statement.en: A platypus lays eggs, and it is still a mammal.
+statement.vi: Thú mỏ vịt đẻ trứng, mà nó vẫn là con vật có vú.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Một con thú mỏ vịt bơi gần mặt nước hay nằm trên bờ suối, thấy rõ mỏ dẹt và lông nâu (Commons CC0, CC BY); khác ảnh thẻ thưởng. Không trứng, không con non, không người, không tay, không chữ. Từ khoá tìm ảnh (EN): platypus swimming stream
 image.alt.en: A platypus swimming in a stream
 image.alt.vi: Thú mỏ vịt bơi trong suối
@@ -570,10 +570,11 @@ hint.en: Think about what makes an animal a mammal.
 hint.vi: Em nghĩ xem điều gì làm một con vật là thú.
 explanation_correct.en: A platypus has hair and feeds its babies milk, so it is a mammal.
 explanation_correct.vi: Thú mỏ vịt có lông và nuôi con bằng sữa, nên nó là thú.
-explanation_wrong.en: It is false. A platypus has hair and makes milk, so it is a mammal.
-explanation_wrong.vi: Câu này sai. Thú mỏ vịt có lông và có sữa, nên nó là thú.
-feedback_true.en: Baby platypuses drink their mother's milk, so they belong with mammals.
-feedback_true.vi: Thú mỏ vịt con bú sữa mẹ, nên chúng thuộc nhóm thú.
+explanation_wrong.en: Na is right. It has hair and makes milk, so it is a mammal.
+explanation_wrong.vi: Na nói đúng. Nó có lông và có sữa, nên nó là thú.
+feedback_false.en: Its babies drink milk. Which group of animals does that?
+feedback_false.vi: Con non của nó bú sữa. Nhóm con vật nào làm như vậy?
+> SK-192 (22/12): lời Na đổi sang ý đúng, `answer: true`, `version` 2.
 > Dựa trên đoạn bốn ("But a platypus lays eggs! Its babies drink milk too") và đoạn một (thú: có lông, nuôi con bằng sữa). DOK 3: bắt lỗi lời Na (ý sai `all_mammals_give_birth`). Câu `statement` mười từ. `explanation_correct` đứng một mình (thẻ ôn): mười ba từ. Ảnh thú mỏ vịt bơi: tả con vật được nói tới, không tả trứng.
 
 ## Câu hỏi mở

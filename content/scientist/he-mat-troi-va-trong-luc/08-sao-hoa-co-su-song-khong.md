@@ -395,8 +395,8 @@ version: 1
 dok: 2
 prompt.en: Which of these help keep Earth's water liquid?
 prompt.vi: Những điều nào giúp nước trên Trái Đất giữ ở thể lỏng?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `arrange_liquid`.
 image.alt.en: A stream of water flowing between green banks
 image.alt.vi: Dòng suối chảy giữa hai bờ cỏ xanh
@@ -460,8 +460,8 @@ id: ec79c06d-c434-42b6-a317-68887c03c24f
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Rovers found rocks on Mars that formed in water. What does this tell us?
-prompt.vi: Xe tự hành tìm thấy trên Sao Hoả những tảng đá hình thành trong nước. Điều này cho ta biết gì?
+prompt.en: Rovers found Mars rocks that formed in water. What does this show?
+prompt.vi: Xe tự hành thấy đá Sao Hoả hình thành trong nước. Điều này cho biết gì?
 image.brief: Dùng lại hình `read_think_ice`.
 image.alt.en: White ice on red rocky ground
 image.alt.vi: Băng trắng trên mặt đất đá đỏ
@@ -469,14 +469,14 @@ hint.en: Think about what water leaves behind, even after it is gone.
 hint.vi: Em nghĩ xem nước để lại dấu vết gì, kể cả khi nước đã hết.
 explanation_correct.en: Yes. Rocks that formed in water show water was there. So Mars was wetter long ago.
 explanation_correct.vi: Đúng rồi. Đá hình thành trong nước cho thấy từng có nước ở đó, nên xưa kia Sao Hoả ẩm ướt hơn.
-explanation_wrong.en: Rocks that formed in water show that Mars once had liquid water.
-explanation_wrong.vi: Đá hình thành trong nước cho thấy Sao Hoả từng có nước lỏng.
+explanation_wrong.en: Rocks that formed in water show that Mars was once much wetter.
+explanation_wrong.vi: Đá hình thành trong nước cho thấy Sao Hoả từng ẩm ướt hơn nhiều.
 > DOK 2: rút kết luận đúng mức từ một bằng chứng (đá thành trong nước cho biết nước **đã từng** có, không cho biết nay có nước, cũng không chứng tỏ có sự sống). Bốn hình cùng một cảnh đất đỏ, cùng bố cục, chỉ khác một chi tiết (luật khung 8).
 
 #### option q3_once_water
 correct: true
-label.en: Mars once had liquid water
-label.vi: Sao Hoả từng có nước lỏng
+label.en: Mars was once much wetter
+label.vi: Sao Hoả từng ẩm ướt hơn nhiều
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cảnh đất đá đỏ cam dưới trời hồng nhạt: một lòng sông khô màu nhạt uốn lượn giữa cảnh, hai bên có đá xếp lớp; không nước, không người, không xe, không chữ, không mũi tên.
 image.alt.en: A dry, winding riverbed on red ground
 image.alt.vi: Lòng sông khô uốn lượn trên đất đỏ
@@ -531,8 +531,8 @@ explanation_wrong.vi: Đáp án là quá nóng, vì Sao Kim ở gần Mặt Tr�
 
 #### option q4_too_hot
 correct: true
-label.en: Too hot for liquid water
-label.vi: Quá nóng, không có nước lỏng
+label.en: Too hot for seas
+label.vi: Quá nóng nên không có biển
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm sẫm: một hành tinh màu cam đỏ rực, bề mặt có những vệt sáng như nung, không thấy nước, không mây trắng. Không chữ, không mũi tên.
 image.alt.en: A glowing orange planet with no water
 image.alt.vi: Hành tinh cam đỏ rực, không có nước
@@ -570,26 +570,27 @@ image.alt.vi: Hành tinh xám có đá trôi lơ lửng ra xa
 ### q5
 id: 17ceb236-5f9c-4158-876c-d49f18b3b6c2
 format: single_choice
-version: 1
+version: 2
 dok: 3
-prompt.en: What is the best reason most water on Mars is frozen?
-prompt.vi: Lý do nào đúng nhất giải thích vì sao phần lớn nước trên Sao Hoả đã đóng băng?
+prompt.en: Why is it hard for water to stay liquid on Mars?
+prompt.vi: Vì sao nước trên Sao Hoả khó ở được thể lỏng?
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: The Sun with Venus, Earth and Mars on their paths
 image.alt.vi: Mặt Trời với Sao Kim, Trái Đất và Sao Hoả trên đường đi của chúng
 hint.en: Put together what you know about distance and air.
 hint.vi: Em ghép điều đã biết về khoảng cách và về không khí.
-explanation_correct.en: Yes. Mars is far from the Sun and has thin air. So it is cold and its water freezes.
-explanation_correct.vi: Đúng rồi. Sao Hoả ở xa Mặt Trời và có không khí loãng. Nên nơi đó lạnh và nước đóng băng.
-explanation_wrong.en: The answer is distance and thin air. Together they make Mars very cold, so its water freezes.
-explanation_wrong.vi: Đáp án là khoảng cách và không khí loãng. Hai điều đó làm Sao Hoả rất lạnh, nên nước đóng băng.
+explanation_correct.en: Yes. Mars is far from the Sun with thin air. So it is very cold, and water cannot stay liquid.
+explanation_correct.vi: Đúng rồi. Sao Hoả ở xa Mặt Trời và có không khí loãng. Nên nơi đó rất lạnh, nước khó ở thể lỏng.
+explanation_wrong.en: The answer is distance and thin air. Mars gets so cold that water cannot stay liquid.
+explanation_wrong.vi: Đáp án là khoảng cách và không khí loãng. Sao Hoả lạnh tới mức nước khó ở thể lỏng.
+> SK-192: câu hỏi và hai lời giải thích không còn nói nước Sao Hoả đã đóng băng, để không nói sẵn điều câu q6 kiểm; `version` 2.
 > DOK 3 (capstone): "chọn lý do đúng nhất", ghép hai mạch của chủ đề (khoảng cách tới Mặt Trời ở bài 3, 6; khí quyển và trọng lực ở bài 2) thành một lý do. Ba lý do sai đều chạm một điều có thật (màu đỏ, trọng lực, ngày Sao Hoả); `feedback` sửa điều đó, không nói đáp án. Hình câu hỏi ẩn.
 > Lựa chọn `q5_no_gravity` gần ý sai `no_gravity_in_space` của bài 2 nhưng khác câu (nói về một hành tinh, không về phi hành gia trong trạm), nên không gắn key; pm muốn gắn thì thêm `misconception: no_gravity_in_space` (Scientist cho tới hai câu).
 
 #### option q5_far_thin
 correct: true
-label.en: It is far from the Sun and has thin air
-label.vi: Nó ở xa Mặt Trời và có không khí loãng
+label.en: Far from the Sun, thin air
+label.vi: Ở xa Mặt Trời, không khí loãng
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm sẫm: góc Mặt Trời nhỏ ở mép trái rất xa, Sao Hoả đỏ cam ở mép phải với một vành khí mỏng mảnh gần như trong suốt, chỏm cực trắng. Không chữ, không mũi tên.
 image.alt.en: Mars far from the Sun, with a thin air layer
 image.alt.vi: Sao Hoả ở xa Mặt Trời, có lớp khí mỏng
@@ -599,7 +600,7 @@ correct: false
 feedback.en: Its red colour comes from rusty dust. That does not freeze water.
 feedback.vi: Màu đỏ là do bụi bị gỉ. Màu đó không làm nước đóng băng.
 label.en: Its red colour reflects the heat away
-label.vi: Màu đỏ của nó hắt hơi nóng đi
+label.vi: Màu đỏ của nó hắt hết hơi nóng đi
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm sẫm: Sao Hoả đỏ thật đậm ở giữa khung, quanh viền có vài tia giấy vàng nhạt toả ra như ánh hắt; không Mặt Trời, không chữ, không mũi tên.
 image.alt.en: A very red Mars with light bouncing off
 image.alt.vi: Sao Hoả rất đỏ, ánh sáng hắt ra
@@ -608,8 +609,8 @@ image.alt.vi: Sao Hoả rất đỏ, ánh sáng hắt ra
 correct: false
 feedback.en: Mars has gravity. It is just weaker than Earth's.
 feedback.vi: Sao Hoả có trọng lực. Chỉ là yếu hơn trọng lực Trái Đất.
-label.en: It has no gravity at all
-label.vi: Nó hoàn toàn không có trọng lực
+label.en: It has no gravity
+label.vi: Nó không có trọng lực
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm sẫm: Sao Hoả đỏ cam, vài hòn đá và mẩu băng nhỏ lơ lửng trôi ra xa bề mặt. Khác `q4_no_gravity` (hành tinh xám). Không chữ, không mũi tên.
 image.alt.en: Mars with rocks and ice drifting away
 image.alt.vi: Sao Hoả có đá và băng trôi ra xa
@@ -635,8 +636,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Mars is a dry desert, so there is no water on Mars at all.
-statement.vi: Sao Hoả là sa mạc khô, nên trên Sao Hoả không có chút nước nào.
+statement.en: Mars is a dry desert, so it has no water.
+statement.vi: Sao Hoả là sa mạc khô, nên nơi đó không có nước.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

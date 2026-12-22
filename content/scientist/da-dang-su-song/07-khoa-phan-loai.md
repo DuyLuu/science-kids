@@ -600,8 +600,8 @@ version: 1
 dok: 2
 prompt.en: Which question would split a frog from a lizard?
 prompt.vi: Câu hỏi nào tách được con ếch và con thằn lằn?
-instruction.en: Pick the question that works.
-instruction.vi: Chọn câu hỏi tách được.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung ngang nền kem: một con ếch xanh và một con thằn lằn nâu cùng ngồi trên một hòn đá. Không mũi tên, không chữ.
 image.alt.en: A frog and a lizard sitting on one rock
 image.alt.vi: Con ếch và con thằn lằn ngồi trên cùng hòn đá
@@ -611,7 +611,7 @@ explanation_correct.en: Yes. A lizard has dry, scaly skin; a frog has smooth, da
 explanation_correct.vi: Đúng rồi. Thằn lằn có da khô, có vảy; ếch có da trơn, ẩm.
 explanation_wrong.en: Only one question works: dry, scaly skin. Lizards have it; frogs do not.
 explanation_wrong.vi: Chỉ một câu hỏi tách được: da khô có vảy. Thằn lằn có; ếch thì không.
-> DOK 2: áp đoạn hai, bốn (câu hỏi phải chia nhóm làm hai) vào một cặp mới; nối bài 2 (lưỡng cư và bò sát). `multi_choice` năm lựa chọn, **một** đáp án đúng (vòng 3, 09/12: `instruction` đổi từ "Pick all the right answers." thành "Pick the question that works." vì chỉ một đáp án đúng, K11; `format` giữ `multi_choice`, `version` giữ). Bốn lựa chọn sai: hai con đều có xương sống, đều bốn chân, đều có mắt; màu không rõ (cả hai đều có con xanh). Năm lựa chọn giấy cắt khung tròn nền kem, mỗi lựa chọn làm nổi một bộ phận trên cùng cặp ếch và thằn lằn. Hình câu hỏi app ẩn.
+> DOK 2: áp đoạn hai, bốn (câu hỏi phải chia nhóm làm hai) vào một cặp mới; nối bài 2 (lưỡng cư và bò sát). `multi_choice` năm lựa chọn, **một** đáp án đúng (vòng 3, 09/12: `instruction` đổi từ "Pick all the right answers." thành "Pick the question that works." vì chỉ một đáp án đúng, K11; `format` giữ `multi_choice`, `version` giữ; SK-192: `instruction` đổi sang câu chung của `multi_choice`). Bốn lựa chọn sai: hai con đều có xương sống, đều bốn chân, đều có mắt; màu không rõ (cả hai đều có con xanh). Năm lựa chọn giấy cắt khung tròn nền kem, mỗi lựa chọn làm nổi một bộ phận trên cùng cặp ếch và thằn lằn. Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Thằn lằn (bò sát) có da khô phủ vảy sừng; ếch (lưỡng cư) có da trơn, ẩm, không vảy. Nguồn (chưa mở): Encyclopaedia Britannica, "Reptile", "Amphibian"; San Diego Zoo Wildlife Alliance, "Amphibians", "Reptiles".
 
 #### option q4_scales
@@ -723,33 +723,33 @@ image.alt.vi: Con nhện đen và bọ cạp đen nổi rõ
 ### q6
 id: 6cee50eb-a7bb-45f6-b57a-6bb3c040a608
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: only_one_key
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: There is only one correct key for any group of living things.
-statement.vi: Mỗi nhóm sinh vật chỉ có đúng một khoá phân loại đúng.
+statement.en: For these four leaves, there is more than one good key.
+statement.vi: Với bốn chiếc lá này, có hơn một khoá đúng.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [hình vẽ] Giấy cắt style E (SK-107): bốn chiếc lá rụng khác hình nhau (tròn, dài răng cưa, xẻ thuỳ, hình kim hay lá nhỏ) xếp cách đều trên nền gỗ, nhìn thẳng từ trên xuống; không tay, không giấy có chữ, không chữ. Đổi sang giấy cắt 05/12 vì không có ảnh hợp giấy phép. Đây là cảnh làm Na nghĩ vậy, không lộ đáp án. Từ khoá tìm ảnh (EN): four different fallen leaves flat lay illustration
 image.alt.en: Four different fallen leaves laid out flat
 image.alt.vi: Bốn chiếc lá rụng khác nhau xếp phẳng
-hint.en: Think about the different questions you could ask about the same four leaves.
-hint.vi: Em nghĩ tới những câu hỏi khác nhau em có thể hỏi về cùng bốn chiếc lá.
-explanation_correct.en: Many keys can work, because different clear features can split the same group.
-explanation_correct.vi: Nhiều khoá đều dùng được, vì những đặc điểm rõ ràng khác nhau đều chia được cùng một nhóm.
-explanation_wrong.en: Many keys can work. Each one just needs clear yes-or-no questions.
-explanation_wrong.vi: Nhiều khoá đều dùng được. Mỗi khoá chỉ cần những câu hỏi có hay không rõ ràng.
-feedback_true.en: You could split leaves by edge first, or by shape first. Both keys can work.
-feedback_true.vi: Em có thể tách lá theo mép trước, hay theo hình trước. Cả hai khoá đều dùng được.
-> DOK 3: bắt lỗi lời Na (ý sai `only_one_key`: nghĩ khoá như đáp án có sẵn, chỉ một cách đúng). Gợi ý trỏ hình bốn lá, không trỏ câu cuối đoạn năm. `explanation_correct` đứng một mình (thẻ ôn), mười lăm từ. Lời Na mười hai từ.
+hint.en: Think about which features you could use for these four leaves.
+hint.vi: Em nghĩ xem có thể dùng những đặc điểm nào của bốn chiếc lá.
+explanation_correct.en: Different clear features can split the same group, so keys can differ.
+explanation_correct.vi: Những đặc điểm rõ ràng khác nhau đều chia được một nhóm, nên khoá có thể khác nhau.
+explanation_wrong.en: It is true. Edge and shape can each split these four leaves.
+explanation_wrong.vi: Câu này đúng. Mép lá hay hình lá đều tách được bốn chiếc lá.
+feedback_false.en: You could split leaves by edge first, or by shape first.
+feedback_false.vi: Em có thể tách lá theo mép trước, hay theo hình trước.
+> DOK 3: bắt lỗi lời Na (ý sai `only_one_key`: nghĩ khoá như đáp án có sẵn, chỉ một cách đúng). Gợi ý trỏ hình bốn lá, không trỏ câu cuối đoạn năm. `explanation_correct` đứng một mình (thẻ ôn), mười hai từ. SK-192: lời Na đổi thành câu đúng (bé nghĩ chỉ có một khoá sẽ cãi), `answer` true, `version` 1 → 2. Lời Na mười một từ.
 
 ## Câu hỏi mở
 

@@ -62,7 +62,7 @@ explanation_wrong.vi: Đáp án là một thiên hà. Vô số ngôi sao của n
 #### option w1_galaxy
 correct: true
 label.en: A whole galaxy of stars
-label.vi: Cả một thiên hà đầy sao
+label.vi: Một thiên hà đầy sao
 image.brief: Dùng lại hình `q1_galaxy` ở bài `cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di`.
 image.alt.en: A spiral galaxy with a bright yellow middle
 image.alt.vi: Thiên hà xoắn ốc có lõi vàng sáng
@@ -378,8 +378,8 @@ id: f6596f12-08c3-4fa7-8731-0f4d5fa92340
 format: single_choice
 version: 1
 dok: 2
-prompt.en: A star is ten light-years away. What does that number tell you?
-prompt.vi: Một ngôi sao cách ta mười năm ánh sáng. Con số đó cho em biết điều gì?
+prompt.en: A star card says ten light-years. What does that number tell you?
+prompt.vi: Thẻ của một ngôi sao ghi mười năm ánh sáng. Con số ấy cho em biết điều gì?
 image.brief: Dùng lại hình `arrange_shine`.
 image.alt.en: A yellow star giving out light
 image.alt.vi: Một ngôi sao vàng đang toả sáng
@@ -394,7 +394,7 @@ explanation_wrong.vi: Nó cho biết khoảng cách. Ánh sáng của ngôi sao 
 #### option q3_far
 correct: true
 label.en: How far away the star is
-label.vi: Ngôi sao ở cách ta bao xa
+label.vi: Ngôi sao ở xa cỡ nào
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung tròn nền chàm: một ngôi sao vàng ở mép trái, Trái Đất nhỏ (bộ mảnh chung) ở mép phải, giữa là một dải kem dài nối hai vật. Không mũi tên, không chữ, không số. Bốn lựa chọn cùng khung tròn, cùng nền, cùng ngôi sao vàng. Từ khoá tìm ảnh (EN): distance from star to Earth diagram
 image.alt.en: A star and Earth joined by a long strip
 image.alt.vi: Ngôi sao và Trái Đất nối bằng một dải dài

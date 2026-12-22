@@ -356,8 +356,8 @@ image.alt.vi: Khúc gỗ cắt ngang thấy vòng vân
 correct: false
 feedback.en: Plastic is made by people. Rocks form in nature.
 feedback.vi: Nhựa do con người làm ra. Đá hình thành trong tự nhiên.
-label.en: Plastic
-label.vi: Nhựa
+label.en: Plastic beads
+label.vi: Những hạt nhựa
 image.brief: [ảnh] Một nắm hạt nhựa nhiều màu trên nền trơn sáng, không chữ, không bao bì. Ảnh CC0. Từ khoá tìm ảnh (EN): colourful plastic pellets white background
 image.alt.en: A handful of colourful plastic beads
 image.alt.vi: Một nắm hạt nhựa nhiều màu
@@ -425,7 +425,7 @@ dok: 2
 prompt.en: Which of these is a mineral?
 prompt.vi: Thứ nào trong số này là một khoáng vật?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ 1 (SK-167): chỉ đổi `instruction` (câu có một đáp án đúng, không báo trước số đáp án); lựa chọn, đáp án, điều hỏi giữ nguyên.
 image.brief: Dùng lại hình `arrange_grains`.
 image.alt.en: Pink, white, grey and black grains fitted together
@@ -558,33 +558,34 @@ image.alt.vi: Ngôi sao trong lớp bùn dưới đáy hồ
 ### q6
 id: 514100b3-363d-40e2-8195-6dec1e6443bc
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: crystals_only_gems
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Crystals are rare gems. Ordinary rocks don't have any crystals.
-statement.vi: Tinh thể là đá quý hiếm. Đá bình thường chẳng có tinh thể nào.
+statement.en: The pink, white and black specks in granite are crystals.
+statement.vi: Những đốm hồng, trắng và đen trong đá hoa cương là tinh thể.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: Close-up of granite with pink, white and black grains
 image.alt.vi: Đá hoa cương chụp gần, có hạt hồng, trắng và đen
-hint.en: Think about the grains in granite, and the salt on your table.
-hint.vi: Em nghĩ tới những hạt trong đá hoa cương, và muối trên bàn ăn.
-explanation_correct.en: Crystals are everywhere: most rocks are made of mineral crystals, and so is salt.
-explanation_correct.vi: Tinh thể có ở khắp nơi: phần lớn các loại đá gồm tinh thể khoáng vật, muối cũng vậy.
-explanation_wrong.en: Ordinary rocks like granite are made of crystals, and so is salt.
-explanation_wrong.vi: Đá bình thường như đá hoa cương được tạo nên từ tinh thể, muối cũng vậy.
-feedback_true.en: Look at granite's grains: each one is a crystal. Salt grains are crystals too.
-feedback_true.vi: Nhìn những hạt trong đá hoa cương: mỗi hạt là một tinh thể. Hạt muối cũng là tinh thể.
-> Soát K10: dựa trên đoạn một, ba. DOK 3: bắt lỗi lời Na (ý sai `crystals_only_gems`: tinh thể chỉ là đá quý lấp lánh trong cửa hàng). Gợi ý trỏ hai ví dụ phản bác. `explanation_correct` đứng một mình (thẻ ôn), mười bốn từ. Hình câu hỏi là đá hoa cương bình thường (điều Na chưa đúng), không phải hốc tinh thể lấp lánh.
+hint.en: Think about how granite's little grains formed.
+hint.vi: Em nghĩ xem các hạt nhỏ trong đá hoa cương hình thành ra sao.
+explanation_correct.en: Granite's specks are mineral grains that grew as crystals in cooling magma.
+explanation_correct.vi: Các đốm trong đá hoa cương là hạt khoáng vật, lớn thành tinh thể khi mác-ma nguội.
+explanation_wrong.en: It is true. Each speck is a crystal, even if it looks dull.
+explanation_wrong.vi: Câu này đúng. Mỗi đốm là một tinh thể, dù trông xỉn màu.
+feedback_false.en: Crystals are not just shiny gems. The grains in granite are crystals.
+feedback_false.vi: Tinh thể không phải chỉ là đá quý lấp lánh. Hạt trong đá hoa cương cũng là tinh thể.
+> Soát K10: dựa trên đoạn một, ba ("Most mineral grains are built this way. We call them crystals."). DOK 3: kiểm tra lời Na. SK-192 (22/12): Na nói đúng; bé còn nghĩ tinh thể là đá quý (ý sai `crystals_only_gems`) phải cãi lại. `explanation_correct` đứng một mình (thẻ ôn). Hình câu hỏi là đá hoa cương, một hòn đá bình thường.
+> [CẦN KIỂM] Đá hoa cương kết tinh hoàn toàn: các hạt hồng (fen-spát), trắng hay xám (thạch anh, fen-spát), đen (mi-ca, hoóc-blen) đều là tinh thể. Lời Na nói riêng về đá hoa cương trong hình nên không cần "can". Nguồn (chưa mở): USGS, "What is granite?".
 
 ## Câu hỏi mở
 

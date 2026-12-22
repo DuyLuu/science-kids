@@ -508,8 +508,8 @@ image.alt.vi: Chó con đang ăn trong bát
 correct: false
 feedback.en: The puppy has its mother's ears and its father's fur, so both gave features.
 feedback.vi: Chó con có tai của mẹ và lông của bố, nên cả hai bên đều cho đặc điểm.
-label.en: It got all its features from one parent
-label.vi: Nó nhận mọi đặc điểm từ một bên bố hoặc mẹ
+label.en: It got its features from one parent alone
+label.vi: Nó nhận đặc điểm từ riêng một bên bố mẹ
 image.brief: [hình vẽ, MỚI SK-154] Giấy cắt style E, cùng nền kem, khung dọc 4:5: một chó mẹ và một chó con đứng cạnh nhau, chỉ có hai con, chó con giống hệt chó mẹ; không có chó bố. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): mother dog and puppy only illustration
 image.alt.en: A mother dog beside her puppy
 image.alt.vi: Chó mẹ đứng cạnh chó con
@@ -577,8 +577,8 @@ version: 2
 dok: 2
 prompt.en: Which of these are examples of variation?
 prompt.vi: Những điều nào dưới đây là ví dụ về biến dị?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung ngang 4:3, nền kem: bốn con chim cánh cụt cùng loài đứng thành hàng, cùng dáng, mảng trắng trên ngực mỗi con hơi khác. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): four penguins in a row slightly different chests illustration
 image.alt.en: Four penguins of one kind standing in a row
 image.alt.vi: Bốn chim cánh cụt cùng loài đứng thành hàng
@@ -650,8 +650,8 @@ explanation_wrong.vi: Đáp án là kiểu pha trộn riêng của mỗi hạt. 
 
 #### option q5_mix
 correct: true
-label.en: Each seed got a slightly different mix from its parents
-label.vi: Mỗi hạt nhận một kiểu pha trộn hơi khác từ bố mẹ
+label.en: Each seed got its own mix from both parents
+label.vi: Mỗi hạt nhận kiểu pha trộn riêng từ bố mẹ
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung dọc 4:5, nền kem: một bông hướng dương to nhìn chính diện, phía dưới năm hạt hướng dương xếp hàng, mỗi hạt sọc hơi khác (rộng, hẹp, sẫm, nhạt). Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sunflower head five slightly different seeds illustration
 image.alt.en: A sunflower above five slightly different seeds
 image.alt.vi: Bông hướng dương và năm hạt hơi khác nhau
@@ -660,8 +660,8 @@ image.alt.vi: Bông hướng dương và năm hạt hơi khác nhau
 correct: false
 feedback.en: Each plant gets features from both parents, not from one parent only.
 feedback.vi: Mỗi cây nhận đặc điểm từ cả hai bên bố mẹ, không phải chỉ từ một bên.
-label.en: Each seed got its features from its mother only
-label.vi: Mỗi hạt chỉ nhận đặc điểm từ cây mẹ
+label.en: Each seed got features from its mother alone
+label.vi: Mỗi hạt nhận đặc điểm từ riêng cây mẹ
 image.brief: [hình vẽ, MỚI SK-154 vòng 2; thay `q5_water`] Giấy cắt style E (SK-109), cùng nền kem, khung dọc 4:5: một bông hướng dương to ở giữa, một dải giấy mảnh nối bông ấy với một hạt hướng dương nhỏ phía dưới; chỉ có một bông, không có bông thứ hai. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): one sunflower head and one seed illustration
 image.alt.en: One sunflower head linked to one seed
 image.alt.vi: Một bông hướng dương nối với một hạt
@@ -696,8 +696,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Kittens from the same two parents always look exactly alike.
-statement.vi: Mèo con của cùng một cặp bố mẹ lúc nào cũng giống hệt nhau.
+statement.en: Kittens born to the same two parents look exactly alike.
+statement.vi: Mèo con của cùng một cặp bố mẹ trông giống hệt nhau.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -715,7 +715,7 @@ explanation_wrong.en: It is false. Each kitten gets its own mix, so they look a 
 explanation_wrong.vi: Câu này sai. Mỗi mèo con nhận một kiểu pha trộn riêng, nên trông hơi khác nhau.
 feedback_true.en: Kittens born on one day still differ, because each gets its own mix.
 feedback_true.vi: Mèo con sinh cùng một ngày vẫn khác nhau, vì mỗi con nhận một kiểu pha trộn riêng.
-> dựa trên đoạn 3, 5 (con cùng bố mẹ khác nhau; mỗi con một nắm hạt riêng). SK-154: DOK 3, bắt lỗi lời Na (ý sai `offspring_identical`), bé phải dùng ý chính một và hai. `statement` mười từ. `explanation_correct` đứng một mình (thẻ ôn): một câu mười lăm từ, có "so". Phản hồi 12 từ, có "because". Ảnh một con mèo trưởng thành, không có mèo con, nên không lộ đáp án.
+> dựa trên đoạn 3, 5 (con cùng bố mẹ khác nhau; mỗi con một nắm hạt riêng). SK-154: DOK 3, bắt lỗi lời Na (ý sai `offspring_identical`), bé phải dùng ý chính một và hai. SK-192: bỏ chữ tuyệt đối "always", "lúc nào cũng" khỏi lời Na. `statement` mười từ. `explanation_correct` đứng một mình (thẻ ôn): một câu mười lăm từ, có "so". Phản hồi 12 từ, có "because". Ảnh một con mèo trưởng thành, không có mèo con, nên không lộ đáp án.
 
 ## Câu hỏi mở
 

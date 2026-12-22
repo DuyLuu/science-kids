@@ -79,14 +79,14 @@ hint.en: The biggest group holds all the other groups inside it.
 hint.vi: Nhóm lớn nhất chứa mọi nhóm kia ở bên trong.
 explanation_correct.en: Yes. The animal kingdom holds mammals, birds, cats and every other animal.
 explanation_correct.vi: Đúng rồi. Giới động vật chứa thú, chim, mèo và mọi con vật khác.
-explanation_wrong.en: The answer is the animal kingdom. Every other group here sits inside it.
-explanation_wrong.vi: Đáp án là giới động vật. Mọi nhóm còn lại đều nằm trong nó.
+explanation_wrong.en: The answer is animals, the animal kingdom. The other groups sit inside it.
+explanation_wrong.vi: Đáp án là động vật, tức giới động vật. Các nhóm kia đều nằm trong nó.
 > Bốn lựa chọn giấy cắt cùng khung dọc 4:5, nền kem; mỗi hình là một chùm con vật, số con và số loại ít dần. Hình câu hỏi là hình đoạn một (giấy cắt); app ẩn.
 
 #### option w2_animals
 correct: true
-label.en: Animal kingdom
-label.vi: Giới động vật
+label.en: Animals
+label.vi: Động vật
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung dọc 4:5, nền kem: một chùm nhiều con vật rất khác nhau: ốc sên, con ong, con cá, con chim, con mèo, con sao biển. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): many different animals group illustration
 image.alt.en: A snail, bee, fish, bird, cat and starfish
 image.alt.vi: Ốc sên, ong, cá, chim, mèo và sao biển
@@ -377,8 +377,8 @@ version: 1
 dok: 2
 prompt.en: Which of these animals are warm-blooded?
 prompt.vi: Những con vật nào dưới đây là động vật hằng nhiệt?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: A lizard warming itself on a sunny rock
 image.alt.vi: Con thằn lằn sưởi nắng trên tảng đá
@@ -520,8 +520,8 @@ explanation_wrong.vi: Đáp án là sữa. Dơi mẹ nuôi con bằng sữa, gi�
 
 #### option q5_milk
 correct: true
-label.en: It feeds its babies milk
-label.vi: Nó nuôi con bằng sữa
+label.en: Its babies drink mother's milk
+label.vi: Con nó bú sữa mẹ
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung dọc 4:5, nền xanh đêm: dơi mẹ treo ngược trên cành, một dơi con nhỏ bám sát ngực mẹ. Bốn lựa chọn cùng dáng dơi, cùng nền. Không mũi tên, không chữ, không chi tiết cơ thể. Từ khoá tìm ảnh (EN): mother bat with baby hanging illustration
 image.alt.en: A mother bat with a baby clinging on
 image.alt.vi: Dơi mẹ có dơi con bám sát
@@ -560,33 +560,34 @@ image.alt.vi: Dơi ngủ treo ngược trên cành
 ### q6
 id: a8300030-8b80-4874-a24c-85f84107cb23
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: whales_are_fish
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: A whale lives in the sea and swims with fins, so it is a fish.
-statement.vi: Cá voi sống ở biển và bơi bằng vây, nên cá voi là cá.
+statement.en: A whale belongs in the same group as a cow, not a shark.
+statement.vi: Cá voi cùng nhóm với con bò, không cùng nhóm với cá mập.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Đuôi một con cá voi lưng gù nhô lên khỏi mặt biển khi lặn xuống (NOAA phạm vi công cộng, Commons CC0, CC BY); khác ảnh cá voi lưng gù của Discoverer *Đại dương*. Không thuyền, không người, không chữ. Từ khoá tìm ảnh (EN): humpback whale tail fluke above sea
 image.alt.en: A whale's tail rising out of the sea
 image.alt.vi: Đuôi cá voi nhô lên khỏi mặt biển
 hint.en: Think about how a whale breathes, and what its calf drinks.
 hint.vi: Em nghĩ xem cá voi thở thế nào, và cá voi con uống gì.
-explanation_correct.en: A whale breathes air and feeds its calf milk, so it is a mammal.
-explanation_correct.vi: Cá voi thở không khí và nuôi con bằng sữa, nên cá voi là thú.
-explanation_wrong.en: It is false. A whale breathes air with lungs, so it is a mammal.
-explanation_wrong.vi: Câu này sai. Cá voi thở không khí bằng phổi, nên cá voi là thú.
-feedback_true.en: Fins and a sea home are not enough. A whale comes up to breathe air.
-feedback_true.vi: Có vây và sống ở biển là chưa đủ. Cá voi phải ngoi lên thở không khí.
-> DOK 3: bắt lỗi lời Na (ý sai `whales_are_fish`), dùng luật "xem nhiều đặc điểm cùng lúc" (ý chính ba) cho con vật khác đoạn bốn (cá voi thay cá heo). Câu `statement` mười bốn từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu chín và bảy từ. Ảnh đuôi cá voi: tả con vật được nói tới, không tả bằng chứng (không cảnh phun nước, không cá voi con bú).
+explanation_correct.en: Whales and cows are mammals that feed their young milk. Sharks are fish.
+explanation_correct.vi: Cá voi và bò là thú, nuôi con bằng sữa. Cá mập là cá.
+explanation_wrong.en: It is true. A whale feeds its calf milk, so it is a mammal.
+explanation_wrong.vi: Câu này đúng. Cá voi nuôi con bằng sữa, nên là thú như con bò.
+feedback_false.en: Fins and a sea home are not enough. A whale comes up to breathe air.
+feedback_false.vi: Có vây và sống ở biển là chưa đủ. Cá voi phải ngoi lên thở không khí.
+> DOK 3: bắt lỗi lời Na (ý sai `whales_are_fish`), dùng luật "xem nhiều đặc điểm cùng lúc" (ý chính ba) cho con vật khác đoạn bốn (cá voi thay cá heo). SK-192: lời Na đổi thành câu đúng (bé nghĩ cá voi là cá sẽ cãi), `answer` true, `version` 1 → 2. Câu `statement` mười ba từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu chín và ba từ. Ảnh đuôi cá voi: tả con vật được nói tới, không tả bằng chứng (không cảnh phun nước, không cá voi con bú).
+> [CẦN KIỂM] Cá voi và bò đều là thú; cá mập là cá. Nguồn (chưa mở): Encyclopaedia Britannica, "Cetacean", "Shark".
 
 ## Câu hỏi mở
 

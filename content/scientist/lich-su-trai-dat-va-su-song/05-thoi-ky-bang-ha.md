@@ -87,8 +87,8 @@ explanation_wrong.vi: Đáp án là dòng băng nằm trong thung lũng núi.
 
 #### option w2_glacier
 correct: true
-label.en: A river of ice in a valley
-label.vi: Dòng băng trong thung lũng
+label.en: A river of ice
+label.vi: Một dòng băng
 image.brief: [ảnh] Một sông băng dài chảy giữa hai sườn núi đá, mặt băng có vệt sọc, chụp từ trên cao hay từ xa; không người, không thuyền, không chữ. NPS (Alaska) hay Commons CC0, CC BY. Khác ảnh `read_p1`, `q6`. Từ khoá tìm ảnh (EN): valley glacier between mountains Alaska
 image.alt.en: A long glacier filling a valley between mountains
 image.alt.vi: Sông băng dài nằm giữa hai sườn núi
@@ -614,8 +614,8 @@ version: 1
 dok: 2
 prompt.en: Which features helped woolly mammoths stay warm?
 prompt.vi: Những đặc điểm nào giúp voi ma mút lông xoăn giữ ấm?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang nền kem: một con voi ma mút đứng giữa trận tuyết rơi. Không mũi tên, không chữ.
 image.alt.en: A woolly mammoth standing in falling snow
 image.alt.vi: Voi ma mút đứng giữa tuyết rơi
@@ -669,8 +669,8 @@ id: 42fd7116-4834-48a0-8fc6-90ea498f8a34
 format: single_choice
 version: 1
 dok: 3
-prompt.en: A valley with no ice today has scratched rocks and a wide U shape. What does this show?
-prompt.vi: Một thung lũng nay không có băng, nhưng có đá bị cào xước và hình chữ U rộng. Điều này cho thấy gì?
+prompt.en: This valley has scratched rocks and a wide U shape. What happened here?
+prompt.vi: Thung lũng này có đá bị cào xước và hình chữ U rộng. Chuyện gì đã xảy ra ở đây?
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang nền kem: một thung lũng rộng hai vách dốc, đáy phẳng có cỏ xanh và dòng suối nhỏ; trên một tảng đá xám ở đáy có những vệt xước thẳng song song. Không băng, không người, không mũi tên, không chữ.
 image.alt.en: A green valley with scratched grey rocks
 image.alt.vi: Thung lũng xanh có tảng đá xám bị cào xước
@@ -678,15 +678,15 @@ hint.en: Think about what could leave long scratches in a hard rock.
 hint.vi: Em nghĩ xem thứ gì có thể để lại vệt xước dài trên đá cứng.
 explanation_correct.en: Yes. Moving ice scraped the rocks and carved the valley into a U shape.
 explanation_correct.vi: Đúng rồi. Băng trôi đã cào xước đá và tạc thung lũng thành hình chữ U.
-explanation_wrong.en: The answer is that ice once filled this valley. Moving ice leaves these marks.
-explanation_wrong.vi: Đáp án là băng từng lấp đầy thung lũng này. Băng trôi để lại những dấu ấy.
+explanation_wrong.en: The answer is that thick ice once slid through here. It left these marks.
+explanation_wrong.vi: Đáp án là băng dày từng trượt qua đây. Băng để lại những dấu ấy.
 > dựa trên đoạn 5 ("Moving ice scratched rocks and carved wide, U-shaped valleys"). DOK 3 "dùng bằng chứng để suy": bé đọc dấu vết ở một thung lũng nay không còn băng. Câu hỏi hai câu, mười bốn và bốn từ. Bốn lựa chọn giấy cắt khung tròn nền kem cùng thung lũng, mỗi hình một "câu chuyện". Hình câu hỏi app ẩn. SK-151: `feedback` hai lựa chọn sai bỏ "chữ V", "vật rất nặng" (ngoài đoạn); `version` giữ (cùng hỏi, cùng đáp án). "Ice" ở đáp án đúng và `explanation` dùng "moving ice" của đoạn năm.
 > [CẦN KIỂM] Sông thường tạc thung lũng hẹp hình chữ V; sông băng tạc thung lũng chữ U và để lại vết xước (striation) trên đá gốc. Nguồn (chưa mở): USGS, "Glacial landforms"; National Park Service, "Glacial Landforms".
 
 #### option q5_ice
 correct: true
-label.en: Ice once filled this valley
-label.vi: Băng từng lấp đầy thung lũng
+label.en: Thick ice once slid through it
+label.vi: Băng dày từng trượt qua nơi này
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `valleyFour` khung tròn nền kem: cùng thung lũng chữ U, một khối băng trắng xanh lấp đầy lòng thung lũng. Bốn lựa chọn cùng thung lũng, cùng góc. Không mũi tên, không chữ.
 image.alt.en: The same valley filled with white ice
 image.alt.vi: Cùng thung lũng, lấp đầy băng trắng

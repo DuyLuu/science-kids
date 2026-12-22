@@ -207,6 +207,25 @@
           ],
           "chosen_at": "2026-12-03T08:03:08.466Z"
         },
+        "B già hơn, nên đã bị mòn nhiều hơn": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "b già hơn nên đã bị mòn nhiều hơn",
+            "b già hơn nên đã bị mòn nhiều hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.309Z"
+        },
         "B trẻ hơn và chưa kịp cao": {
           "variant": 1,
           "flags_before": [
@@ -7100,6 +7119,27 @@
           ],
           "chosen_at": "2026-12-03T13:10:48.272Z"
         },
+        "Chu trình đá có đường tắt, không chỉ có một vòng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "chua trình đá có đường tắt không chỉ có một vòng",
+            "chu trình đá có đường tắt không chỉ có một vòng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.320Z"
+        },
         "Chum hứng nước mưa": {
           "variant": 0,
           "flags_before": [
@@ -7887,6 +7927,25 @@
             4
           ],
           "chosen_at": "2026-11-24T18:06:46.502Z"
+        },
+        "Chòm Lạp Hộ trông phẳng, nhưng các sao của nó rải sâu vào vũ trụ.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tròm lạp hộ trông phẳng nhưng các sao của nó rải sâu vào vũ trụ",
+            "tròm lạp hộ trông phẳng nhưng các sao của nó rải sâu vào vũ trụ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:50:39.467Z"
         },
         "Chòm sao giữ nguyên hình suốt một đời người. Cả hình sao cùng di chuyển ngang bầu trời.": {
           "variant": 0,
@@ -12947,6 +13006,25 @@
           ],
           "chosen_at": "2026-12-10T05:57:29.442Z"
         },
+        "Con vật nhỏ trong hoá thạch có thể bơi qua đại dương rộng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con vật nhỏ trong hóa thạch có thể bơi qua đại dương rộng",
+            "con vật nhỏ trong hóa thạch có thể bơi qua đại dương rộng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.300Z"
+        },
         "Con vật nào có chân giống chân khủng long?": {
           "variant": 0,
           "flags_before": [
@@ -14014,6 +14092,25 @@
           ],
           "chosen_at": "2026-12-10T05:57:29.533Z"
         },
+        "Cá hồi bơi về nhà và đẻ trứng ở suối.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cá hồi bơi về nhà và đẻ trứng ở suối",
+            "cá hồi bơi về nhà và đẻ trứng ở suối"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:38:07.545Z"
+        },
         "Cá hồi con phải ra tới biển rồi mới kiếm ăn ở đó được.": {
           "variant": 1,
           "flags_before": [
@@ -14991,6 +15088,25 @@
           ],
           "chosen_at": "2026-12-09T06:04:11.728Z"
         },
+        "Cá voi và bò là thú, nuôi con bằng sữa. Cá mập là cá.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cá voi và bò là thú nuôi con bằng sữa cá mập là cá",
+            "cá voi và bò là thú nuôi con bằng sữa cá mập là cá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:04:52.654Z"
+        },
         "Cá voi và cá heo cũng hít thở không khí, giống như em.": {
           "variant": 2,
           "flags_before": [
@@ -15462,6 +15578,25 @@
             4
           ],
           "chosen_at": "2026-12-05T05:37:50.481Z"
+        },
+        "Các lớp đá phẳng uốn nếp khi hai mảng tách xa nhau.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các lớp đá phẳng uống nếp khi hai mảng tách xa nhau",
+            "các lớp đá phẳng uống nếp khi hai mảng tách xa nhau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.303Z"
         },
         "Các lớp đá ở hẻm núi Grand Canyon giữ câu chuyện gần hai tỉ năm của Trái Đất!": {
           "variant": 0,
@@ -16577,6 +16712,25 @@
             4
           ],
           "chosen_at": "2026-11-14T22:28:07.938Z"
+        },
+        "Các đốm trong đá hoa cương là hạt khoáng vật, lớn thành tinh thể khi mác-ma nguội.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các đốm trong đá hoa cương là hạt khoáng vật lớn thành tinh thể khi mát ma nguội",
+            "các đốm trong đá hoa cương là hạt khoáng vật lớn thành tinh thể khi mát ma nguội"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.318Z"
         },
         "Các đới theo vĩ độ": {
           "variant": 2,
@@ -18249,6 +18403,27 @@
           ],
           "chosen_at": "2026-12-03T09:30:14.122Z"
         },
+        "Câu này sai. Các mảng vẫn đẩy, nên dãy Hi-ma-lay-a vẫn đang cao lên.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "câu này sai các mãng vẫn đẩy nên dãy himalaya vẫn đang cao lên",
+            "câu này sai các mãng vẫn đẩy nên dãy himalaya vẫn đang cao lên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.312Z"
+        },
         "Câu này sai. Cây cần nắng.": {
           "variant": 1,
           "flags_before": [
@@ -18777,6 +18952,25 @@
             4
           ],
           "chosen_at": "2026-11-19T23:12:23.945Z"
+        },
+        "Câu này sai. Nếp uốn hình thành khi các mảng đẩy vào nhau, không phải khi tách ra.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "câu này sai nếp uống hình thành khi các mảng đẩy vào nhau không phải khi tách ra",
+            "câu này sai nếp uống hình thành khi các mảng đẩy vào nhau không phải khi tách ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.306Z"
         },
         "Câu này sai. Rễ sen cắm trong bùn ao.": {
           "variant": 4,
@@ -19533,6 +19727,46 @@
           ],
           "chosen_at": "2026-12-03T08:42:52.925Z"
         },
+        "Câu này đúng. Dải sáng chỉ là chỗ ta nhìn dọc theo cái đĩa.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "câu này đúng giải sáng chỉ là chỗ ta nhìn dọc theo cái đĩa",
+            "câu này đúng giải sáng chỉ là chỗ ta nhìn dọc theo cái đĩa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:50:39.469Z"
+        },
+        "Câu này đúng. Gió có vì nắng sưởi không đều, nên không cần có cây.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "câu này đúng gió có vì nắng sưỡi không đều nên không cần có cây",
+            "câu này đúng gió có vì nắng sửi không đều nên không cần có cây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:23:44.533Z"
+        },
         "Câu này đúng. Gió đẩy cánh diều bay lên cao.": {
           "variant": 0,
           "flags_before": [
@@ -19789,6 +20023,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.996Z"
+        },
+        "Câu này đúng. Mỗi đốm là một tinh thể, dù trông xỉn màu.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "câu này đúng mỗi đốm là một tinh thể dù trông xỉn màu",
+            "câu này đúng mỗi đốm là một tinh thể dù trong xỉn màu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.320Z"
         },
         "Câu này đúng. Nghé con bú sữa mẹ.": {
           "variant": 0,
@@ -20254,6 +20509,27 @@
             4
           ],
           "chosen_at": "2026-12-10T14:04:52.960Z"
+        },
+        "Câu này đúng. Ví dụ, sao Ri-gen ở xa hơn sao Bê-tên-giơ rất nhiều.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "câu này đúng ví dụ sao richen ở xa hơn sao b tên dơ rất nhiều",
+            "câu này đúng ví dụ sao richen ở xa hơn sao b tên dơ rất nhiều"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:50:39.462Z"
         },
         "Câu này đúng. Vảy khô và trứng đẻ trên cạn cho biết trăn là bò sát.": {
           "variant": 0,
@@ -20724,6 +21000,27 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:45.031Z"
+        },
+        "Cây chỉ nghiêng theo gió. Nắng sưởi không đều mới làm không khí chuyển động.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cây chỉ nghiêng theo gió nắng sưỡi không đều mới làm không khí chuyển động",
+            "cây chỉ nghiêng theo gió nắng sửi không đều mới làm không khí chuyển động"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:23:44.534Z"
         },
         "Cây con khác nhau, có cây sống sót": {
           "variant": 0,
@@ -21306,6 +21603,25 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:48.917Z"
+        },
+        "Cây lớn nhanh hơn vì bớt được kẻ tranh ăn": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cây lớn nhanh hơn vì bớt được kẻ tranh ăn",
+            "cây lớn nhanh hơn vì bớt được kẻ tranh ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:04:52.657Z"
         },
         "Cây mới mọc từ cành giâm trông khác cây mẹ.": {
           "variant": 0,
@@ -23569,6 +23885,27 @@
           ],
           "chosen_at": "2026-12-05T23:52:49.024Z"
         },
+        "Côn trùng, như ong, bọ cánh cứng": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "côn trùng như ong bọ cánh cứng",
+            "côn trùng như ong bỏ cánh cứng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:04:52.672Z"
+        },
         "Côn trùng, vỏ ốc và dấu chân đều có từ con vật.": {
           "variant": 1,
           "flags_before": [
@@ -24402,6 +24739,25 @@
             4
           ],
           "chosen_at": "2026-12-02T13:51:25.449Z"
+        },
+        "Cả đảo ẩm như nhau": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cả đảo ẩm như nhau",
+            "cả đảo ẩm như nhau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:16:31.594Z"
         },
         "Cầu vồng": {
           "variant": 0,
@@ -27361,6 +27717,27 @@
             4
           ],
           "chosen_at": "2026-11-24T09:21:38.685Z"
+        },
+        "Dãy Hi-ma-lay-a đã thôi cao lên từ lâu lắm rồi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dãy himalaya đã thôi cao lên từ lâu lắm rồi",
+            "dãy himalaya đã thôi cao lên từ lâu lắm rồi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.312Z"
         },
         "Dãy núi cao phủ tuyết": {
           "variant": 0,
@@ -30913,6 +31290,25 @@
           ],
           "chosen_at": "2026-12-04T06:43:28.287Z"
         },
+        "Em nghĩ tới biển. Biển làm mùa đông ở nơi sát bên dịu hơn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ tới biển biển làm mùa đông ở nơi sát bên dịu hơn",
+            "em nghĩ tới biển biển làm mùa đông ở nơi sát bên dịu hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:16:31.592Z"
+        },
         "Em nghĩ tới bàn tay che ngọn đèn nhé.": {
           "variant": 1,
           "flags_before": [
@@ -33037,6 +33433,27 @@
             4
           ],
           "chosen_at": "2026-11-24T09:21:38.610Z"
+        },
+        "Em nghĩ tới xấp khăn giấy và hai quyển sách.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "em nghĩ tới sắp khăn giấy và hai quyển sách",
+            "em nghĩ tới sắp khăn giấy và hai quyển sách"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.303Z"
         },
         "Em nghĩ tới ánh nắng đang sưởi ấm da em lúc này.": {
           "variant": 0,
@@ -41201,6 +41618,25 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.418Z"
         },
+        "Gió uốn cong cây mẹ trong đời nó. Hạt của cây không mang chỗ cong ấy.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gió uống cong cây mẹ trong đời nó hạt của cây không mang chỗ cong ấy",
+            "gió uống cong cây mẹ trong đời nó hạt của cây không mang chỗ cong ấy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:09:33.292Z"
+        },
         "Gió và ong mang … đi giữa các bông hoa.": {
           "variant": 4,
           "flags_before": [
@@ -44174,6 +44610,25 @@
           ],
           "chosen_at": "2026-12-03T01:01:14.660Z"
         },
+        "Hình dáng núi có thay đổi. Mưa, băng và gió cứ bào mòn núi.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hình dáng núi có thay đổi mưa băng và gió cứ bào mòn núi",
+            "hình dáng núi có thay đổi mưa băng và gió cứ bào mòn núi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.311Z"
+        },
         "Hình nào cho thấy sự hút chìm?": {
           "variant": 2,
           "flags_before": [
@@ -45954,6 +46409,25 @@
             4
           ],
           "chosen_at": "2026-12-04T12:43:10.055Z"
+        },
+        "Hạt của cây bị gió uốn cong, gieo nơi lặng gió, sẽ mọc thành cây thẳng.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hạt của cây bị gió uống cong gieo nơi lặn gió sẽ mọc thành cây thẳng",
+            "hạt của cây bị gió uống cong gieo nơi lặn gió sẽ mọc thành cây thẳng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:09:33.292Z"
         },
         "Hạt khô nên sự sống gần như dừng lại. Hạt chỉ dùng một chút xíu thức ăn trong kho. Lớp vỏ cứng giữ hạt an toàn tới khi nước đánh thức nó.": {
           "variant": 1,
@@ -48495,6 +48969,25 @@
           ],
           "chosen_at": "2026-12-03T10:47:14.340Z"
         },
+        "Khoảng trống giữa các hành tinh lớn hơn chính chúng rất nhiều.": {
+          "variant": 1,
+          "flags_before": [
+            "cut_end"
+          ],
+          "flags_after": [],
+          "heard": [
+            "khoảng trống giữa các hành tinh lớn hơn chính chúng rất nhiều",
+            "khoảng trống giữa các hành tinh lớn hơn chính chúng rất nhiều"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:58:03.975Z"
+        },
         "Khuôn mặt giúp cú nghe được những tiếng rất nhỏ.": {
           "variant": 1,
           "flags_before": [
@@ -49890,6 +50383,27 @@
             4
           ],
           "chosen_at": "2026-12-08T17:48:46.510Z"
+        },
+        "Không luống nào: dâu tây không bị bệnh": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "không luống nào dâu tay không bị bệnh",
+            "không luống nào dâu tay không bị bệnh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:38:07.542Z"
         },
         "Không phải con vật có vú nào cũng bắt đầu cuộc đời giống nhau. Thú có túi, như chuột túi, sinh ra rất nhỏ rồi bò vào túi của mẹ. Chúng bú sữa trong túi suốt nhiều tháng. Thú mỏ vịt và thú lông nhím còn đẻ trứng! Con non nở ra, rồi cũng bú sữa.": {
           "variant": 0,
@@ -54263,6 +54777,25 @@
             4
           ],
           "chosen_at": "2026-12-03T06:57:27.284Z"
+        },
+        "Lớp manti làm từ đá, không phải kim loại.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lớp manti làm từ đá không phải kim loại",
+            "lớp manti làm từ đá không phải kim loại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.290Z"
         },
         "Lớp manti nằm dưới lớp vỏ, sâu bên dưới.": {
           "variant": 3,
@@ -59205,6 +59738,27 @@
           ],
           "chosen_at": "2026-12-08T05:02:37.277Z"
         },
+        "Mảng mang Ấn Độ vẫn đẩy vào châu Á, nên dãy Hi-ma-lay-a vẫn cao thêm.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mãng mang ấn độ vẫn đẩy vào châu á nên dãy himalaya vẫn cao thêm",
+            "mãng mang ấn độ vẫn đẩy vào châu á nên dãy himalaya vẫn cao thêm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.311Z"
+        },
         "Mảng đang chìm mang nước xuống sâu, làm đá nóng chảy, và mác-ma dâng lên.": {
           "variant": 2,
           "flags_before": [
@@ -61130,6 +61684,25 @@
           ],
           "chosen_at": "2026-12-09T06:29:23.985Z"
         },
+        "Mỗi hạt nhận kiểu pha trộn riêng từ bố mẹ": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mỗi hạt nhận kiểu pha trộn riêng từ bố mẹ",
+            "mỗi hạt nhận kiểu pha trộn riêng từ bố mẹ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:09:33.290Z"
+        },
         "Mỗi khối san hô gồm rất nhiều con vật tí hon gọi là pô-líp.": {
           "variant": 1,
           "flags_before": [
@@ -62915,6 +63488,25 @@
           ],
           "chosen_at": "2026-12-05T06:40:33.141Z"
         },
+        "Một tháng sau": {
+          "variant": 1,
+          "flags_before": [
+            "engine_retry"
+          ],
+          "flags_after": [],
+          "heard": [
+            "một tháng sau",
+            "một tháng sau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:58:03.972Z"
+        },
         "Một thìa đất": {
           "variant": 3,
           "flags_before": [
@@ -62956,6 +63548,25 @@
             10
           ],
           "chosen_at": "2026-12-04T23:06:32.082Z"
+        },
+        "Một thị trấn ven biển và một thị trấn xa biển cùng vĩ độ có mùa đông khác nhau.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "một thị trấn ven biển và một thị trấn xa biển cùng vĩ độ có mùa đông khác nhau",
+            "một thị trấn ven biển và một thị trấn xa biển cùng vĩ độ có mùa đông khác nhau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:16:31.590Z"
         },
         "Một tia lửa điện khổng lồ loé lên trên trời. Ta gọi đó là sét.": {
           "variant": 1,
@@ -63016,6 +63627,27 @@
             4
           ],
           "chosen_at": "2026-12-04T03:46:17.353Z"
+        },
+        "Một tối tháng Một, chòm Lạp Hộ ở cao. Tuần này qua tuần khác, vào giờ ấy nó lệch dần về tây, rồi khuất. Bao lâu nữa thì vào giờ ấy nó lại ở cao?": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "một tối tháng một tròm lạp hộ ở cao tuần này qua tuần khác vào giờ ấy nó lệch dần về tây rồi khuất bao lâu nữa thì vào giờ ấy nó lại ở cao",
+            "một tối tháng một tròm lạp hộ ở cao tuần này qua tuần khác vào giờ ấy nó lệch dần về tay rồi khuất bao lâu nữa thì vào giờ ấy nó lại ở cao"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:50:39.461Z"
         },
         "Một vi khuẩn chỉ là một tế bào, và nó đang sống.": {
           "variant": 0,
@@ -64197,6 +64829,25 @@
           ],
           "chosen_at": "2026-10-31T17:43:00.817Z"
         },
+        "Na nói đúng. Biển quá mặn với trứng và đầy loài ăn trứng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "na nói đúng biển quá mặn với trứng và đầy loài ăn trứng",
+            "na nói đúng biển quá mặn với trứng và đầy loài ăn trứng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:38:07.546Z"
+        },
         "Na nói đúng. Bụi đã lan ra khắp Trái Đất.": {
           "variant": 0,
           "flags_before": [
@@ -64330,6 +64981,48 @@
           ],
           "chosen_at": "2026-12-03T11:28:26.801Z"
         },
+        "Na nói đúng. Hơi ấm chỉ giúp gà con lớn trong trứng đã thụ tinh.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "na nói đúng hơi ấm chỉ giúp gà con lớn trong trứng đã thụ tinh",
+            "nà nói đúng hơi ấm chỉ giúp gà con lớn trong trứng đã thụ tinh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:38:07.540Z"
+        },
+        "Na nói đúng. Khoai tây mọc cây mới từ các mắt của nó.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nà nói đúng khoai tây mọc cây mới từ các mắt của nó",
+            "nà nói đúng khoai tây mọc cây mới từ các mắt của nó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:38:07.542Z"
+        },
         "Na nói đúng. Không khí đi xuống khí quản, vào phổi.": {
           "variant": 2,
           "flags_before": [
@@ -64370,6 +65063,27 @@
           ],
           "chosen_at": "2026-11-10T02:15:02.149Z"
         },
+        "Na nói đúng. Khủng long biến mất trong lần cuối của năm thảm hoạ lớn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "là nói đúng khủng long biến mất trong lần cuối của năm thảm họa lớn",
+            "là nói đúng khủng long biến mất trong lần cuối của năm thảm họa lớn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:30:27.517Z"
+        },
         "Na nói đúng. Lan rừng bị hái quá nhiều.": {
           "variant": 1,
           "flags_before": [
@@ -64407,6 +65121,27 @@
             4
           ],
           "chosen_at": "2026-12-10T09:24:49.106Z"
+        },
+        "Na nói đúng. Loài người chúng ta từng sống cùng thời với những loại người khác.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "na nói đúng loài người chúng ta từng sống cùng thời với những loài người khác",
+            "na nói đúng loài người chúng ta từng sống cùng thời với những loại người khác"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:30:27.524Z"
         },
         "Na nói đúng. Mình đào giếng trong đất rắn, nên vỏ Trái Đất là rắn.": {
           "variant": 1,
@@ -64940,6 +65675,25 @@
             4
           ],
           "chosen_at": "2026-12-05T15:05:34.668Z"
+        },
+        "Ngay lúc này, trên Trái Đất có sinh vật chưa được đặt tên.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ngay lúc này trên trái đất có sinh vật chưa được đặt tên",
+            "ngay lúc này trên trái đất có sinh vật chưa được đặt tên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:04:52.674Z"
         },
         "Ngay ngày đầu tiên, gà con đã biết đi và biết mổ.": {
           "variant": 0,
@@ -68775,6 +69529,25 @@
             4
           ],
           "chosen_at": "2026-12-02T23:59:57.345Z"
+        },
+        "Những ngôi sao nằm xa dải sáng mờ kia cũng thuộc dải Ngân Hà.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "những ngôi sao nằm xa dải sáng mờ kia cũng thuộc dải ngân hà",
+            "những ngôi sao nằm xa giải sáng mờ kia cũng thuộc giải ngân hà"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:50:39.469Z"
         },
         "Những người leo núi trên dãy Hi-ma-lay-a tìm thấy hoá thạch vỏ sò biển trong đá. Sinh vật biển không thể sống ở độ cao ấy. Vậy làm sao đá từ đáy biển lại lên cao như thế? Câu trả lời là các mảng chuyển động.": {
           "variant": 4,
@@ -73427,6 +74200,48 @@
           ],
           "chosen_at": "2026-12-05T23:52:49.053Z"
         },
+        "Nắng sưởi không đều": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nắng sưỡi không đều",
+            "nắng rưỡi không đều"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:23:44.534Z"
+        },
+        "Nắng sưởi không đều tạo ra gió, nên gió không cần đến cây.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nắng sưỡi không đều tạo ra gió nên gió không cần đến cây",
+            "nắng sửa không đều tạo ra gió nên gió không cần đến cây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:23:44.531Z"
+        },
         "Nắng sưởi không đều, nên không khí bắt đầu chuyển động.": {
           "variant": 0,
           "flags_before": [
@@ -73800,6 +74615,25 @@
             4
           ],
           "chosen_at": "2026-11-17T19:16:41.917Z"
+        },
+        "Nếu Mặt Trời là ngọn đèn, Trái Đất chỉ là hạt đậu ở rất xa.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nếu mặt trời là ngọn đèn trái đất chỉ là hạt đậu ở rất xa",
+            "nếu mặt trời là ngọn đèn trái đất chỉ là hạt đậu ở rất xa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:16:31.590Z"
         },
         "Nếu nước lạnh chảy qua một bờ biển thì sao? Một dòng nước lạnh chảy lên phía bắc dọc bờ tây Nam Mỹ. Nó làm lạnh không khí phía trên. Không khí lạnh giữ ít hơi nước, nên ít mây mưa. Ta gọi nó là dòng hải lưu lạnh. Bên cạnh nó là sa mạc A-ta-ca-ma.": {
           "variant": 0,
@@ -74836,6 +75670,25 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.419Z"
         },
+        "Phi hành gia đang lơ lửng trên trạm vũ trụ vẫn bị Trái Đất kéo.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "phi hành gia đang lơ lửng trên chạm vũ trụ vẫn bị trái đất kéo",
+            "phi hành gia đang lơ lửng trên chạm vũ trụ vẫn bị trái đất kéo"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:58:03.954Z"
+        },
         "Phim hoạt hình là chuyện tưởng tượng.": {
           "variant": 1,
           "flags_before": [
@@ -75593,6 +76446,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.880Z"
+        },
+        "Phần lớn không gây hại. Tảo thải ra ô-xi, có vi khuẩn làm sữa chua.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "phần lớn không gây hại tảo thải ra oxy có vi khuẩn làm sữa chua",
+            "phần lớn không gây hại tạo thải ra oxy có vi khuẩn làm sữa chua"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:04:52.669Z"
         },
         "Phần lớn nòng nọc ăn cây cỏ, còn ếch ăn côn trùng.": {
           "variant": 3,
@@ -79551,6 +80425,25 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.485Z"
         },
+        "Sao Hoả là sa mạc khô, nên nơi đó không có nước.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sao hỏa là sa mạc khô nên nơi đó không có nước",
+            "sao hỏa là sa mạc khô nên nơi đó không có nước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:58:03.978Z"
+        },
         "Sao Hoả lạnh và khô. Nước ở đó là băng.": {
           "variant": 0,
           "flags_before": [
@@ -81284,6 +82177,25 @@
             4
           ],
           "chosen_at": "2026-12-10T14:35:33.073Z"
+        },
+        "Sâu non chờ tới khi chim non nở mới ra": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sâu non chờ tới khi chim non nở mới ra",
+            "sâu non chờ tới khi chim non nở mới ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:23:44.526Z"
         },
         "Sâu non của nó trông y hệt một cành cây nhỏ, nên chim bay ngang qua mà không thấy!": {
           "variant": 0,
@@ -85041,6 +85953,25 @@
           ],
           "chosen_at": "2026-12-04T05:57:33.673Z"
         },
+        "Thung lũng này có đá bị cào xước và hình chữ U rộng. Chuyện gì đã xảy ra ở đây?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "thun lũng này có đá bị cào sước và hình chữ u rộng chuyện gì đã xảy ra ở đây",
+            "thun lũng này có đá bị cào sước và hình chữ u rộng chuyện gì đã xảy ra ở đây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:30:27.522Z"
+        },
         "Thuỷ cung nuôi những con vật đang sống.": {
           "variant": 1,
           "flags_before": [
@@ -86434,6 +87365,25 @@
           ],
           "chosen_at": "2026-12-05T15:05:34.721Z"
         },
+        "Thẻ của một ngôi sao ghi mười năm ánh sáng. Con số ấy cho em biết điều gì?": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "thẻ của một ngôi sao ghi mười năm ánh sáng con số ấy cho em biết điều gì",
+            "thẻ của một ngôi sao ghi mười năm ánh sáng con số ấy cho em biết điều gì"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:50:39.472Z"
+        },
         "Thẻ nhiều thỏ đã đặt sẵn. Tiếp theo là gì?": {
           "variant": 1,
           "flags_before": [
@@ -86915,6 +87865,27 @@
             4
           ],
           "chosen_at": "2026-12-04T03:46:17.356Z"
+        },
+        "Thời xưa, loài người chúng ta không phải loại người duy nhất.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "thời xưa loài người chúng ta không phải loài người duy nhất",
+            "thời xưa loài người chúng ta không phải loại người duy nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:30:27.526Z"
         },
         "Thợ lặn không thể ngừng thở, nên mang theo không khí.": {
           "variant": 1,
@@ -93379,6 +94350,25 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.977Z"
         },
+        "Tách ra thì đá bị kéo giãn. Muốn uốn nếp phải có lực đẩy từ hai phía.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tách ra thì đá bị kéo giãn muốn uống nếp phải có lực đẩy từ hai phía",
+            "tách ra thì đá bị kéo giãn muốn uống nếp phải có lực đẩy từ hai phía"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.306Z"
+        },
         "Tâm thiên hà của ta ở trên cùng. Cái gì đi quanh nó?": {
           "variant": 2,
           "flags_before": [
@@ -98618,6 +99608,25 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.912Z"
         },
+        "Vì sao hạt khô chờ nhiều năm mà vẫn nảy mầm được?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vì sao hạt khô chờ nhiều năm mà vẫn nảy mầm được",
+            "vì sao hạt khô chờ nhiều năm mà vẫn nảy mầm được"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T03:38:07.545Z"
+        },
         "Vì sao khó vẽ Mặt Trời và Trái Đất đúng tỉ lệ trên một trang giấy?": {
           "variant": 0,
           "flags_before": [
@@ -100980,6 +101989,25 @@
             4
           ],
           "chosen_at": "2026-12-03T03:08:02.091Z"
+        },
+        "Vụ Nổ Lớn xảy ra trên khắp không gian cùng một lúc.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vụ nổ lớn xảy ra trên khắp không gian cùng một lúc",
+            "vụ nổ lớn xảy ra trên khắp không gian cùng một lúc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:50:39.472Z"
         },
         "Xa Mặt Trời": {
           "variant": 0,
@@ -123185,6 +124213,27 @@
           ],
           "chosen_at": "2026-12-03T09:30:14.140Z"
         },
+        "Đá cong lại, tích năng lượng nhiều năm, rồi bung ra trong vài giây.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đá công lại tích năng lượng nhiều năm rồi bung ra trong vài giây",
+            "đá cong lại tích năng lượng nhiều năm rồi bung ra trong vài giây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.316Z"
+        },
         "Đá cong tích năng lượng": {
           "variant": 0,
           "flags_before": [
@@ -123813,6 +124862,25 @@
             4
           ],
           "chosen_at": "2026-12-03T06:57:27.290Z"
+        },
+        "Đá manti nóng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đá manti nóng",
+            "đá manti nóng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:38:09.293Z"
         },
         "Đá manti nóng tới mức có thể bò chậm, như một dòng sông băng. Sức nóng từ nhân làm ấm đá ở dưới đáy. Đá ấm dâng lên, nguội đi rồi lại chìm xuống.": {
           "variant": 4,
@@ -126740,6 +127808,25 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.435Z"
         },
+        "Đáp án là khoảng cách và không khí loãng. Sao Hoả lạnh tới mức nước khó ở thể lỏng.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đáp án là khoảng cách và không khí loãng sao hỏa lạnh tới mức nước khó ở thể lỏng",
+            "đáp án là khoảng cách và không khí loãng sao hỏa lạnh tới mức nước khó ở thể lỏng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:58:03.978Z"
+        },
         "Đáp án là khuỷu tay. Cánh tay gập lại ở đó.": {
           "variant": 4,
           "flags_before": [
@@ -129386,6 +130473,25 @@
             4
           ],
           "chosen_at": "2026-12-02T23:59:57.358Z"
+        },
+        "Đêm nào các ngôi sao cũng trông y như cũ, nên sao không thay đổi đâu.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đêm nào các ngôi sao cũng trông y như cũ nên sao không thay đổi đâu",
+            "đêm nào các ngôi sao cũng trông y như cũ nên sao không thay đổi đâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:50:39.395Z"
         },
         "Đêm trời quang và tối, phần lớn các ngôi sao trông như những chấm trắng nhỏ. Nhìn kỹ, em sẽ thấy vài sao có màu. Sao Bê-tên-giơ sáng màu đỏ cam. Sao Ri-gen sáng màu trắng xanh. Các ngôi sao thật sự có nhiều màu.": {
           "variant": 2,
@@ -135863,6 +136969,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.988Z"
+        },
+        "Đúng rồi. Em rời khỏi chỗ đó thì chữ W tan ra.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi em rời khỏi chỗ đó thì chữ v kép tan ra",
+            "đúng rồi em rời khỏi chỗ đó thì chữ v kép tan ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-22T02:50:39.461Z"
         },
         "Đúng rồi. Ghè đều cả hai mặt cần có tính toán. Sông, băng giá hay đá rơi không làm được.": {
           "variant": 1,

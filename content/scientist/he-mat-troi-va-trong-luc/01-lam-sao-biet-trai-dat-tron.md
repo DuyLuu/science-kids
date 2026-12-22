@@ -426,8 +426,8 @@ version: 1
 dok: 2
 prompt.en: Which clues show that Earth is round?
 prompt.vi: Những dấu hiệu nào cho thấy Trái Đất tròn?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `read_p5`. Từ khoá tìm ảnh (EN): whole Earth from space DSCOVR Americas
 image.alt.en: The whole round Earth seen from space
 image.alt.vi: Cả quả Trái Đất tròn nhìn từ vũ trụ
@@ -502,12 +502,12 @@ explanation_correct.vi: Nước Úc nhìn ra một phần khác của bầu tr�
 explanation_wrong.en: The answer is new stars. Earth is curved, so each place faces a different part of the sky.
 explanation_wrong.vi: Đáp án là những vì sao mới. Trái Đất cong, nên mỗi nơi nhìn ra một phần khác của bầu trời.
 > DOK 2: áp đoạn bốn vào một chuyến đi cụ thể. Bốn lựa chọn cùng khung giấy cắt "bầu trời đêm trên dải đồi". Hình câu hỏi là ảnh (app ẩn).
-> K10: dựa trên đoạn 4 ("When you travel north or south, you see new stars"; Úc, Ca-na-đa). K11: `q4_none` ("No stars at all") giữ nguyên, vì thay phải vẽ hình mới; người duyệt cân nhắc (xem Thảo luận). K12: gợi ý trỏ bằng chứng của bài (chòm Nam Thập Tự), không nói đáp án. K13: có "so". Chữ cùng nghĩa, `version` giữ.
+> K10: dựa trên đoạn 4 ("When you travel north or south, you see new stars"; Úc, Ca-na-đa). K11: `q4_none` (bầu trời không sao) giữ ý, vì thay phải vẽ hình mới; SK-192 đổi nhãn thành "A sky with no stars" để bỏ chữ tuyệt đối. K12: gợi ý trỏ bằng chứng của bài (chòm Nam Thập Tự), không nói đáp án. K13: có "so". Chữ cùng nghĩa, `version` giữ.
 
 #### option q4_new
 correct: true
-label.en: Stars they never saw at home
-label.vi: Những vì sao ở nhà chưa từng thấy
+label.en: Stars new to them
+label.vi: Những vì sao lạ với họ
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), khung "bầu trời đêm trên dải đồi" chung của q4: một nhóm sao giấy vàng nhạt lạ, xếp thành hình con diều nghiêng, ở thấp trên đồi phía bên phải, vài sao nhỏ rải. Khác bố cục `q3_stars` (không hình chữ thập). Không đường nối sao, không chữ.
 image.alt.en: An unfamiliar group of stars low over hills
 image.alt.vi: Một nhóm sao lạ ở thấp trên dãy đồi
@@ -526,8 +526,8 @@ image.alt.vi: Bảy ngôi sao xếp hình cái gáo
 correct: false
 feedback.en: Clear nights have stars everywhere, so the trip does not take them away.
 feedback.vi: Đêm trời quang ở đâu cũng đầy sao, nên chuyến đi không làm sao biến mất.
-label.en: No stars at all
-label.vi: Không có ngôi sao nào
+label.en: A sky with no stars
+label.vi: Bầu trời không có sao
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng khung: bầu trời đêm chàm sẫm trống, không có sao, không mây. Không chữ.
 image.alt.en: An empty dark sky over hills
 image.alt.vi: Bầu trời tối trống trên dãy đồi
@@ -563,8 +563,8 @@ explanation_wrong.vi: Đáp án là nguyệt thực nào bóng cũng cong. Cái 
 
 #### option q5_every
 correct: true
-label.en: Earth's shadow is curved in every eclipse
-label.vi: Lần nguyệt thực nào bóng Trái Đất cũng cong
+label.en: The shadow is curved every time
+label.vi: Lần nào mép bóng cũng cong
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền đêm chàm sẫm, ba Mặt Trăng nhỏ xếp một hàng ngang, mỗi Mặt Trăng có một mảng bóng đỏ sẫm mép cong ở một phía khác nhau (trái, trên, phải). Không chữ, không mũi tên. Bốn lựa chọn q5 cùng nền.
 image.alt.en: Three Moons with curved shadows on different sides
 image.alt.vi: Ba Mặt Trăng, mỗi cái có bóng mép cong ở một phía khác
@@ -573,8 +573,8 @@ image.alt.vi: Ba Mặt Trăng, mỗi cái có bóng mép cong ở một phía kh
 correct: false
 feedback.en: The Moon is round, but the shadow's edge shows Earth's shape.
 feedback.vi: Mặt Trăng tròn, nhưng mép bóng mới cho thấy hình Trái Đất.
-label.en: The Moon itself is round
-label.vi: Bản thân Mặt Trăng tròn
+label.en: The Moon itself is round like a ball
+label.vi: Bản thân Mặt Trăng tròn như quả bóng
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng nền đêm: một trăng tròn trắng sáng trọn vẹn, không bóng. Không chữ, không mũi tên.
 image.alt.en: A bright full Moon with no shadow
 image.alt.vi: Trăng tròn sáng, không có bóng

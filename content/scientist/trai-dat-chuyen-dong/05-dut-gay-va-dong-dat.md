@@ -513,8 +513,8 @@ version: 2
 dok: 2
 prompt.en: Which of these are true about seismic waves?
 prompt.vi: Những điều nào đúng về sóng địa chấn?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `arrange_waves`.
 image.alt.en: Rings spreading out from a spot deep in the rock
 image.alt.vi: Vòng sóng lan ra từ một điểm sâu trong đá
@@ -631,15 +631,15 @@ image.alt.vi: Hàng cây chỉ hơi cong một chút
 ### q6
 id: f9b5b87d-ec20-470e-aead-780cee183b1e
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: quake_without_buildup
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Earthquakes come out of nowhere. Nothing builds up before one.
-statement.vi: Động đất tự dưng xảy ra. Trước đó chẳng có gì tích lại cả.
+statement.en: The energy for an earthquake builds up in just a few seconds.
+statement.vi: Năng lượng cho một trận động đất tích lại trong vài giây thôi.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -649,15 +649,15 @@ answer: false
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: A wooden fence split and shifted across a field
 image.alt.vi: Hàng rào gỗ bị tách đôi, lệch nhau trên đồng cỏ
-hint.en: Think about what the rocks were doing for years before the slip.
-hint.vi: Em nghĩ xem nhiều năm trước cú trượt, đá đã làm gì.
-explanation_correct.en: The slip is sudden, but rocks bend like a ruler for years first.
-explanation_correct.vi: Cú trượt thì đột ngột, nhưng trước đó nhiều năm, đá đã cong dần như cây thước.
-explanation_wrong.en: Before a quake, rocks bend like a ruler and store energy for years.
-explanation_wrong.vi: Trước một trận động đất, đá cong như cây thước và tích năng lượng suốt nhiều năm.
-feedback_true.en: The shaking is sudden. The build-up before it is very slow.
-feedback_true.vi: Rung lắc thì đột ngột. Còn sự tích năng lượng trước đó thì rất chậm.
-> Soát K10: dựa trên đoạn hai, ba. DOK 3: bắt lỗi lời Na (ý sai `quake_without_buildup`: thấy động đất bất ngờ nên nghĩ không có gì gây ra). Gợi ý trỏ thời gian trước cú trượt, không trỏ câu đầu đoạn hai. `explanation_correct` đứng một mình (thẻ ôn), mười một từ. Hình câu hỏi là kết quả cú trượt (không lộ đáp án).
+hint.en: Think about the ruler. When does it fill up with energy?
+hint.vi: Em nghĩ tới cây thước. Nó tích năng lượng vào lúc nào?
+explanation_correct.en: Rocks bend and store energy for years, then let it go in seconds.
+explanation_correct.vi: Đá cong lại, tích năng lượng nhiều năm, rồi bung ra trong vài giây.
+explanation_wrong.en: It is false. The slip takes seconds, but the energy builds for years.
+explanation_wrong.vi: Câu này sai. Cú trượt mất vài giây, còn năng lượng thì tích suốt nhiều năm.
+feedback_true.en: The slip takes seconds. Storing the energy takes far longer.
+feedback_true.vi: Cú trượt mất vài giây. Việc tích năng lượng lâu hơn rất nhiều.
+> Soát K10: dựa trên đoạn hai ("Year after year, they store more energy") và đoạn ba ("in seconds"). DOK 3: bắt lỗi lời Na (ý sai `quake_without_buildup`). SK-192 (22/12): lời mới lẫn thời gian trượt (vài giây) với thời gian tích năng lượng (nhiều năm), không có chữ tuyệt đối. `explanation_correct` đứng một mình (thẻ ôn). Hình câu hỏi là kết quả cú trượt (không lộ đáp án).
 
 ## Câu hỏi mở
 
