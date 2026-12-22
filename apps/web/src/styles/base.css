@@ -1,0 +1,44 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  /* Paper with fibre and shell flakes, baked from the tokens (scripts/paper-texture.mjs). */
+  background: var(--sk-color-role-bg-screen) url('./paper.webp');
+  color: var(--sk-color-role-text-primary);
+  font-family: var(--sk-typography-body-family);
+  font-size: var(--sk-typography-body-size);
+  line-height: var(--sk-typography-body-line-height);
+  -webkit-text-size-adjust: 100%;
+}
+
+h1, h2, h3, h4, p, figure { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+a { color: var(--sk-color-role-link); }
+
+button {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Keyboard focus: two layers of paper, no drawn line (web-layout-spec 3.2). The transparent
+   outline keeps it visible in Windows high-contrast mode. */
+:focus-visible {
+  outline: 3px solid transparent;
+  box-shadow: var(--sk-shadow-focus-ring) !important;
+}
+[aria-pressed='true']:focus-visible,
+[aria-checked='true']:focus-visible { box-shadow: var(--sk-shadow-focus-ring-selected) !important; }
+
+.sk-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

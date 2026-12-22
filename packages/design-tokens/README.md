@@ -8,8 +8,9 @@ Nguồn: CSS trong 21 file `design/play-ui/project/Discoverer-*.dc.html` (17 mà
 packages/design-tokens/
   tokens.json                  # nguồn duy nhất
   README.md                    # file này
-  package.json                 # npm run export:swift | check:swift | test
+  package.json                 # npm run export:swift | check:swift | export:css | check:css | test
   scripts/export-swift.mjs     # tokens.json → Tokens.swift (SK-007), xem mục "Xuất Swift"
+  scripts/export-css.mjs       # tokens.json → apps/web/src/styles/tokens.css (SK-200), xem mục "Xuất CSS"
   test/export-swift.test.mjs   # test của script (node:test)
 ```
 
@@ -141,6 +142,19 @@ let quizGrid = Tokens.Layout.Grid.Quiz.regular    // 3 cột, ô 150, gap 14/12
 ```
 
 Lưu ý khi viết code quanh `Tokens`: trong `extension Tokens…`, tên `Shape` và `Layout` trỏ tới `Tokens.Shape`, `Tokens.Layout`; cần protocol của SwiftUI thì viết `SwiftUI.Shape`, `SwiftUI.Layout`.
+
+## Xuất CSS (web)
+
+`scripts/export-css.mjs` (SK-200) biến `tokens.json` thành `apps/web/src/styles/tokens.css` (commit cùng lúc). Chạy theo `$type` nên token mới không phải sửa script.
+
+```sh
+npm run export:css    # ghi tokens.css; không đổi gì thì không ghi lại
+npm run check:css     # exit 1 và nêu tên biến nếu file lệch tokens.json
+```
+
+- Tên biến: `--sk-<đường dẫn token, "." và "_" thành "-">`, ví dụ `--sk-color-role-bg-screen`.
+- `typography` ra các biến con và lớp `.sk-type-<tên>`; `shadow` ra `box-shadow` và biến `-drop` cho `filter`; `keyframeAnimation` ra `@keyframes sk-<tên>` và lớp `.sk-motion-<tên>`, chỉ trong `prefers-reduced-motion: no-preference`.
+- Nhóm tuổi: thuộc tính `data-age` đổi `--sk-age-radius`, `--sk-age-touch-target`, `--sk-age-color`.
 
 ## Số token theo nhóm
 

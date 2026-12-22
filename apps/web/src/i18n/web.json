@@ -1,0 +1,12 @@
+{
+  "web.loading.lesson": {"en": "Getting your lesson…", "vi": "Đang mở bài cho em…"},
+  "web.loading.page": {"en": "Loading…", "vi": "Đang tải…"},
+  "web.error.body": {"en": "Something went wrong. Tap Try again.", "vi": "Có lỗi rồi. Em bấm Thử lại nhé."},
+  "web.notfound.lesson.title": {"en": "We can't find this lesson", "vi": "Không tìm thấy bài này"},
+  "web.notfound.page.title": {"en": "We can't find this page", "vi": "Không tìm thấy trang này"},
+  "web.notfound.body": {"en": "Let's pick another lesson.", "vi": "Mình chọn bài khác nhé."},
+  "web.image.missing": {"en": "The picture did not load", "vi": "Hình chưa hiện được"},
+  "web.browser.old.title": {"en": "This browser is too old", "vi": "Trình duyệt này đã cũ quá"},
+  "web.browser.old.body": {"en": "Ask a grown-up to update it, or to use a newer browser.", "vi": "Em nhờ bố mẹ cập nhật, hoặc mở bằng trình duyệt mới hơn nhé."},
+  "web.browser.nojs": {"en": "Please turn on JavaScript to use Science Kids.", "vi": "Bố mẹ hãy bật JavaScript để dùng Science Kids."}
+}

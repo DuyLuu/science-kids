@@ -1,0 +1,41 @@
+# @science-kids/web
+
+Bản web của Science Kids (kế hoạch: `docs/web-plan.md`, ticket SK-200 trở đi). Next.js xuất tĩnh, không server; nội dung tách khỏi app. Node 24, npm.
+
+```sh
+npm install
+npm run dev          # http://localhost:3000 + server nội dung http://localhost:4100
+npm run build        # out/ (đặt SK_DIST_DIR thì ra thư mục đó)
+npm run preview      # phục vụ bản đã build + nội dung
+npm test             # node:test
+npm run typecheck
+npm run test:e2e     # Playwright với Google Chrome của máy, tắt tiếng
+```
+
+`npm run dev` cần `content/.build/pack`, `content/.audio-opus`, `content/.build/ui-voice` đã có (do `tools/content-cli` tạo); thiếu `.content/` thì tự chạy `npm run content`. Gói đổi thì chạy lại `npm run content`.
+
+| Biến | Ý nghĩa |
+| --- | --- |
+| `PORT` | cổng web (3000). Chạy song song: `32<số ticket>` |
+| `SK_DIST_DIR` | thư mục build riêng, ví dụ `.next-204` |
+| `SK_CONTENT_PORT` | cổng nội dung (4100), đang chạy thì dùng lại |
+| `NEXT_PUBLIC_CONTENT_BASE_URL` | nơi app đọc nội dung |
+| `NEXT_PUBLIC_SK_DEBUG=1` | bật `/dev/*`, `&step=`, kiểm bài bằng zod |
+
+Sinh file (được commit): `npm run strings` (từ `Localizable.xcstrings`), `npm run art`, `npm run texture` (nền giấy `src/styles/paper.webp` từ token `illustration.background_*`), và `npm run export:css` trong `packages/design-tokens`. Kiểm: `npm run check:strings`; `npm run check:css` chạy trong `packages/design-tokens`.
+
+## Chỗ cắm của các ticket
+
+| Việc | File |
+| --- | --- |
+| Màn của một route | `src/features/<tên>/index.tsx` |
+| Chữ mới | `src/features/<tên>/strings.json`, dạng `{"khoá": {"en": "…", "vi": "…"}}`, tham số `{0}` |
+| Renderer trong bài | `src/features/<tên>/register.ts` (hợp đồng ở `features/lesson/registry.ts`) |
+| Âm thanh thật | `createSpeech` trong `src/audio/index.ts` (hợp đồng `audio/types.ts`) |
+| Lưu thật | `createProgressStore` trong `src/progress/index.ts` (hợp đồng `progress/types.ts`) |
+
+Trong một bài: vỏ bài vẽ đầu trang và chọn renderer; renderer của bước tự đọc lúc mở bằng `useOpeningSpeech` (`features/lesson/use-opening-speech.ts`) và tự vẽ nút đi tiếp (đầu `registry.ts`).
+
+Khoá sau SK-200: `registry.ts`, `use-opening-speech.ts`, `audio/types.ts`, `progress/types.ts`, `src/content/*`, `src/i18n/*`, `src/ui/*`, `src/services.tsx`, `src/app/**`, `package.json`, `next.config.ts`.
+
+Trong màn: màu, chữ, bóng lấy từ biến `--sk-…` (`styles/tokens.css`), lớp chữ `sk-type-*`; mảnh giấy ở `src/ui`; chuyển động đặt trong `@media (prefers-reduced-motion: no-preference)`. Đặt `data-age` để đổi cỡ vùng chạm và bo góc (`PaperFrame age=…`).
