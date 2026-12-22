@@ -89,7 +89,7 @@ test('học xong một bài (qua vỏ bài) rồi về hành trình: trạm, sao
   await expect(other.getByTestId('stars').filter({ visible: true })).toHaveText(stars);
   await expect(other.getByTestId('streak').filter({ visible: true })).toHaveText('1');
 
-  await page.getByRole('button', { name: /Back to the journey|Về hành trình/ }).click();
+  await page.getByRole('button', { name: /Back to the lesson list|Về danh sách bài/ }).click();
   await expect(page).toHaveURL(/\/topic\//);
   await expect(page.getByTestId('topic-progress')).toContainText(`1/${topic.lessons.length}`);
   await page.getByRole('button', { name: /Về trang chủ|Về hành trình|Quay lại/ }).first().click();
@@ -152,7 +152,7 @@ test('xoá ở tab này khi tab kia đang học dở: không dữ liệu nào s�
   await lessonTab.keyboard.press('ArrowRight');
   await lessonTab.waitForTimeout(1000);
   console.log('tab đang học sau khi xoá:', lessonTab.url(), 'còn màn bài:', await step(lessonTab).count());
-  await lessonTab.getByRole('button', { name: /Back to the journey|Về hành trình/ }).click();
+  await lessonTab.getByRole('button', { name: /Back to the lesson list|Về danh sách bài/ }).click();
   await lessonTab.waitForTimeout(1500);
   console.log('sau khi thoát:', lessonTab.url());
   expect(await counts(page)).toEqual([0, 0, 0, 0, 0, 0, 0]);

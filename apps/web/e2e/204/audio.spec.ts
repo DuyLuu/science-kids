@@ -159,7 +159,7 @@ test('ẩn tab và rời bài thì dừng', async ({ page }) => {
   await page.evaluate(() => Object.defineProperty(document, 'hidden', { value: false, configurable: true }));
   await page.getByRole('button', { name: /^(Nghe|Listen)$/ }).first().click();
   await expect.poll(async () => (await sources(page)).now).toBe(1);
-  await page.getByRole('button', { name: /Back to the journey|Về hành trình/ }).click();
+  await page.getByRole('button', { name: /Back to the lesson list|Về danh sách bài/ }).click();
   await expect(page).toHaveURL(/\/topic\//);
   await expect.poll(async () => (await sources(page)).now).toBe(0);
 });

@@ -320,7 +320,7 @@ Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web
 | 1 | [SK-204](backlog/SK-204-web-lesson-shell-audio-learn.md) | Khung bài, âm thanh, Học | dev → tester | **done** (22/12, tester PASS 2 vòng; 161 bài, 839 trang Học không lỗi; còn chờ Duy mở thử một bài trên Safari) |
 | 1 | [SK-205](backlog/SK-205-web-questions-recap.md) | Khởi động, Quiz, gợi ý, Tổng kết | dev → tester | **done** (22/12, tester PASS có điều kiện, 6 lỗi đã sửa qua 3 vòng; 1.916 câu của 228 bài vẽ được, e2e/205 106 đạt) |
 | 1 | [SK-206](backlog/SK-206-web-play.md) | Chơi: xếp giỏ, bảng sắp xếp | dev → tester | **done** (22/12, tester PASS có điều kiện, ba lỗi đã sửa ở vòng 2) |
-| 2 | [SK-207](backlog/SK-207-web-reward-collection.md) | Thưởng, Thẻ, Huy hiệu, Từ vựng | dev → tester | todo |
+| 2 | [SK-207](backlog/SK-207-web-reward-collection.md) | Thưởng, Thẻ, Huy hiệu, Từ vựng | dev → tester | **done** (22/12, tester 2 vòng, PASS có điều kiện; hai lỗi còn lại đã sửa ở vòng 3) |
 | 2 | [SK-210](backlog/SK-210-web-scientist-steps.md) | Đọc, Thí nghiệm, Câu hỏi mở (Scientist) | dev → tester | todo |
 | 2 | [SK-211](backlog/SK-211-web-motion-scene.md) | Cảnh động (3 bài) | dev → tester | todo |
 | 3 | [SK-208](backlog/SK-208-web-full-check.md) | Kiểm 228 bài, ba cỡ màn, bàn phím, trợ năng, riêng tư | tester → dev | todo |

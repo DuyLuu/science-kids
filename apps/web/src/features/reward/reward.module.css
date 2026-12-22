@@ -1,0 +1,176 @@
+/* Thưởng. The words, the card and the numbers scroll if they must; the ways on stay in sight. */
+.reward { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; gap: var(--sk-space-s12); }
+.confetti { position: absolute; inset: 0 0 auto; height: 230px; pointer-events: none; z-index: 0; }
+.confetti > span { position: absolute; }
+.confetti > span > span { display: block; box-shadow: var(--sk-shadow-paper-1); }
+.strip { border-radius: 1px; }
+.triangle { clip-path: polygon(0 0, 100% 50%, 15% 100%); }
+
+.body {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sk-layout-section-gap);
+  /* Room for the shadows inside the scrolling box. */
+  padding: 12px;
+  margin: -12px;
+}
+.body > * { flex-shrink: 0; }
+.praise { display: flex; flex-direction: column; align-items: center; gap: var(--sk-space-s8); text-align: center; }
+.mascot { display: none; }
+.words { display: flex; flex-direction: column; align-items: center; gap: var(--sk-space-s8); }
+.title { color: var(--sk-color-role-text-accent); }
+.explorer .title { color: var(--sk-color-role-text-primary); }
+.soft { color: var(--sk-color-role-text-secondary); }
+.lesson { display: none; }
+.stars { display: flex; align-items: flex-end; gap: var(--sk-space-s10); }
+.star { display: grid; filter: drop-shadow(0 2px 2px color-mix(in srgb, var(--sk-color-role-shadow-ink) 18%, transparent)); }
+.star:nth-child(1) { transform: rotate(-8deg); }
+.star:nth-child(2) { transform: scale(1.15); transform-origin: 50% 100%; }
+.star:nth-child(3) { transform: rotate(8deg); }
+
+.cardZone { display: flex; flex-direction: column; align-items: center; gap: var(--sk-space-s10); width: 100%; text-align: center; }
+.card.card { width: min(100%, 336px); }
+.card :global([data-side]) { align-items: center; justify-content: center; text-align: center; }
+.picture { align-self: stretch; box-shadow: none !important; }
+.factTag { color: var(--sk-color-role-text-accent); }
+.under { display: flex; align-items: center; gap: var(--sk-space-s12); }
+/* The two speakers side by side; the written hint beside them or, when it does not fit, under. */
+.under { flex-wrap: wrap; justify-content: center; }
+.under > span:first-child:not(:last-child) { flex-direction: row; }
+/* Phone: no written hint, so that the card keeps the room. */
+@media (max-width: 743px) {
+  .under > span:last-child:not(:first-child) { display: none; }
+  .picture { height: 150px !important; }
+  .others > button > svg { display: none; }
+}
+
+.sticker {
+  position: relative;
+  width: min(64vw, 260px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-offset-accent);
+  rotate: var(--sk-shape-tilt-tag);
+  cursor: pointer;
+}
+.stickerArt { width: 74% !important; border-radius: 50% !important; box-shadow: none !important; }
+.stuck { position: absolute; top: 0; right: 0; }
+
+.stats { display: flex; gap: var(--sk-space-s10); width: min(100%, 420px); }
+.tile {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sk-space-s2);
+  padding: var(--sk-space-s10) var(--sk-space-s6);
+  border-radius: var(--sk-age-radius);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+  text-align: center;
+}
+.value { display: inline-flex; align-items: center; gap: var(--sk-space-s4); }
+
+.foot { flex-shrink: 0; display: flex; flex-direction: column; gap: var(--sk-space-s12); }
+.others { display: flex; flex-wrap: wrap; gap: var(--sk-space-s12); }
+.others > button { flex: 1 1 140px; min-height: var(--sk-age-touch-target); }
+.main { width: 100%; }
+
+/* A short phone: the card is lower, so that more is in sight above the ways on. */
+@media (max-width: 743px) and (max-height: 759px) {
+  .body { gap: var(--sk-space-s12); }
+  .stars svg { width: 48px; height: 48px; }
+  .picture { height: 140px !important; }
+  .sticker { width: min(48vw, 200px); }
+}
+@media (min-width: 744px) {
+  .mascot { display: block; width: 96px; height: 96px; }
+  .lesson { display: block; }
+  .praise { flex-direction: row; text-align: left; gap: var(--sk-space-s20); }
+  .words { align-items: flex-start; }
+  .others { flex-wrap: nowrap; }
+  .others > button { flex: 0 0 auto; padding-inline: var(--sk-space-s20); }
+  .card.card { width: min(100%, 380px); }
+}
+/* Tablet upright: the arrow's corner at the bottom right (`iPad-Reward-Portrait`). Three buttons
+   do not fit beside each other, so the two ways aside have their row above it. */
+@media (min-width: 744px) and (max-width: 1023px) {
+  .foot { align-items: flex-end; }
+  .main { width: var(--sk-layout-ipad-primary-button-width); }
+  /* The sticker takes the height the words and the buttons leave; its name and speaker 172 px. */
+  .explorer .cardZone { flex: 1 0 300px; container-type: size; }
+  .explorer .sticker { flex-shrink: 0; width: min(52vw, 400px, 100cqh - 172px); }
+}
+/* A phone on its side: the card beside the words, the three ways on in one row. */
+@media (min-width: 744px) and (max-width: 1023px) and (max-height: 639px) {
+  .body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto 1fr; align-items: start; }
+  .praise, .stats { grid-column: 1; }
+  .cardZone { grid-column: 2; grid-row: 1 / -1; }
+  .mascot { display: none; }
+  .picture { height: 140px !important; }
+  .explorer .cardZone { container-type: normal; }
+  .explorer .sticker { width: 150px; }
+  .foot { flex-direction: row; align-items: stretch; }
+  .main { flex: 1; width: auto; }
+}
+/* Landscape (`iPad-Reward-Landscape`): words, numbers and the ways on in the left column, the new
+   card or sticker in the middle of the rest. */
+@media (min-width: 1024px) {
+  .reward {
+    display: grid;
+    grid-template-columns: clamp(340px, min(31.5vw, 403px), 420px) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto auto;
+    column-gap: calc(var(--sk-space-s32) + var(--sk-space-s24));
+  }
+  .body { display: contents; }
+  .praise { grid-column: 1; grid-row: 1; align-self: start; flex-direction: column; align-items: flex-start; }
+  .stats { grid-column: 1; grid-row: 2; width: 100%; }
+  /* The main button across the column, the two ways aside in one row under it. */
+  .foot { grid-column: 1; grid-row: 3; flex-direction: column-reverse; }
+  /* Shared by the length of the labels, so that the longer one keeps to one line. */
+  .others > button { flex: 1 1 auto; min-width: 0; padding-inline: var(--sk-space-s10); }
+  .cardZone {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    justify-content: safe center;
+    min-height: 0;
+    overflow: hidden auto;
+    /* Room for the shadows inside the scrolling box. */
+    padding: 12px;
+    margin: -12px;
+    width: calc(100% + 24px);
+  }
+}
+/* The sticker is as big as the room beside the words allows. */
+@media (min-width: 1024px) and (min-height: 640px) {
+  .explorer .cardZone { container-type: size; }
+  .explorer .sticker { flex-shrink: 0; width: min(400px, 100cqw - 24px, 100cqh - 170px); }
+}
+@media (min-width: 1024px) and (min-height: 760px) {
+  .picture { height: 300px !important; }
+}
+@media (min-width: 1024px) and (max-height: 759px) {
+  .mascot { width: 80px; height: 80px; }
+  .stars svg { width: 48px; height: 48px; }
+  .tile { min-height: 64px; padding-block: var(--sk-space-s6); }
+  .picture { height: 260px !important; }
+}
+@media (min-width: 744px) and (max-height: 639px) {
+  .body { overflow: visible; }
+  .reward { grid-template-rows: auto auto auto; }
+  .cardZone { overflow: visible; }
+}
+/* A left column under 403: the icons give their room to the words. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .others > button > svg { display: none; }
+}

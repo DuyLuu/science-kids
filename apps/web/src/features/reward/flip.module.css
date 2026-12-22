@@ -1,0 +1,25 @@
+.holder { width: 100%; perspective: 1200px; }
+.card { display: block; width: 100%; border-radius: var(--sk-age-radius); text-align: left; cursor: pointer; }
+.turn { display: grid; transform-style: preserve-3d; }
+.face {
+  grid-area: 1 / 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sk-space-s10);
+  padding: var(--sk-space-s12);
+  border-radius: var(--sk-age-radius);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.back { rotate: y 180deg; }
+.card[data-flipped='true'] .turn { rotate: y 180deg; }
+.face[aria-hidden='true'] { visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .turn { transition: rotate var(--sk-motion-preset-flip-duration) var(--sk-motion-preset-flip-easing); }
+  /* The side turning away stays drawn until the turn is over. */
+  .face { transition: visibility 0s linear var(--sk-motion-preset-flip-duration); }
+  .face[aria-hidden='false'] { transition-delay: 0s; }
+}

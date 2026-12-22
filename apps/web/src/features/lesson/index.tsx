@@ -31,7 +31,10 @@ const debug = process.env.NEXT_PUBLIC_SK_DEBUG === '1';
 export function Lesson() {
   const params = useSearchParams();
   const id = params.get('id') ?? '';
-  const startAt = debug ? parseStep(params.get('step')) : undefined;
+  const at = params.get('step');
+  // The same object until the address changes: a new one would open the session anew, and
+  // `history` moves of our own (`useBackToLearn`) draw this again.
+  const startAt = useMemo(() => (debug ? parseStep(at) : undefined), [at]);
   const skipStart = !!startAt && params.get('start') !== '1';
   const content = useContent(`lesson/${id}`, async () => Promise.all([loadLesson(id), loadIndex()]));
   if (content.status !== 'ready') {
@@ -42,7 +45,7 @@ export function Lesson() {
     );
   }
   const [file, index] = content.data;
-  return <Loaded key={`${id}/${params.get('step') ?? ''}`} file={file} index={index} startAt={startAt} skipStart={skipStart} />;
+  return <Loaded key={`${id}/${at ?? ''}`} file={file} index={index} startAt={startAt} skipStart={skipStart} />;
 }
 
 type Profile = Pick<LessonContext, 'languageMode' | 'voiceMode'> & { childId: string };
@@ -193,28 +196,38 @@ function Loaded({ file, index, startAt, skipStart }: { file: LessonFile; index: 
 
 /**
  * In Chơi the back button returns to Học, and the browser's Back does the same: an extra history
- * entry stands for "in the game". Left behind when the game is left forward, it is stepped over.
+ * entry stands for "in the game". It is there only while the game is open.
  */
 function useBackToLearn(inGame: boolean, back: () => void) {
-  const pushed = useRef(false);
+  /** Our own `history.back()` is on its way. */
+  const dropping = useRef(false);
   const latest = useRef({ inGame, back });
   latest.current = { inGame, back };
   useEffect(() => {
-    if (inGame && !pushed.current) {
-      pushed.current = true;
-      history.pushState({ ...history.state, skGame: true }, '');
-    }
-  }, [inGame]);
-  useEffect(() => {
+    const push = () => {
+      if (!history.state?.skGame) history.pushState({ ...history.state, skGame: true }, '');
+    };
+    // The extra entry goes as soon as the game is left forwards, or `router.replace` would later
+    // replace only it and leave the lesson underneath. Also an entry that outlived a reload.
+    const drop = () => {
+      if (dropping.current || !history.state?.skGame) return;
+      dropping.current = true;
+      history.back();
+    };
     const popped = () => {
-      if (!pushed.current || history.state?.skGame) return;
-      pushed.current = false;
-      if (latest.current.inGame) latest.current.back();
-      else history.back();
+      if (dropping.current) {
+        dropping.current = false;
+        if (latest.current.inGame) push();
+      } else if (history.state?.skGame) {
+        // The browser's Forward onto an entry of a game that is not open.
+        if (!latest.current.inGame) drop();
+      } else if (latest.current.inGame) latest.current.back();
     };
     window.addEventListener('popstate', popped);
+    if (inGame) push();
+    else drop();
     return () => window.removeEventListener('popstate', popped);
-  }, []);
+  }, [inGame]);
 }
 
 const onlineChanges = (changed: () => void) => {
@@ -275,7 +288,8 @@ function Player({
           topic={file.topic.title}
           position={where}
           cover={where.cover}
-          backLabel={t('lesson.back')}
+          // Leaving a lesson opens its topic, not the journey.
+          backLabel={t('lesson.scientist.back')}
           onBack={exit}
           onStart={begin}
         />
@@ -284,7 +298,7 @@ function Player({
           <LessonHeader
             ctx={ctx}
             position={where}
-            backLabel={t(inGame ? 'lesson.play.back' : 'lesson.back')}
+            backLabel={t(inGame ? 'lesson.play.back' : 'lesson.scientist.back')}
             // Through the browser's history, so that its entry for the game goes with it.
             onBack={inGame ? () => history.back() : exit}
           />

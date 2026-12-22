@@ -1,7 +1,7 @@
 // SK-206 / SK-208 (tester): đi trọn bài đầu tiên của bản web, từ /welcome tới Tổng kết rồi về
 // hành trình, bấm thật từng câu (không &step=, không nạp sẵn tiến độ). Chạy được cả trên bản dev
-// lẫn bản xuất tĩnh. Bước chưa có renderer (Thưởng: SK-207; Đọc, Thí nghiệm, Câu hỏi mở: SK-210)
-// đi qua bằng thẻ giữ chỗ và được ghi ra log.
+// lẫn bản xuất tĩnh. Bước chưa có renderer (Đọc, Thí nghiệm, Câu hỏi mở: SK-210) đi qua bằng thẻ
+// giữ chỗ và được ghi ra log. Thưởng (SK-207): kiểm sao rồi về hành trình.
 import { expect, test, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { countSources, lessons, sources, stats, watch, type Sample } from '../204/helpers.ts';
@@ -105,9 +105,9 @@ async function walk(page: Page, sample: Sample) {
     const later = page.getByRole('button', { name: 'Sau', exact: true });
     const sau = page.getByTestId('lesson-step').getByRole('button', { name: 'Trước', exact: true });
     await page.waitForTimeout(250);
+    if (step === 'reward') return { seen, placeholders };
     if (await sau.count()) {
       placeholders.push(`${step}: ${(await page.getByTestId('lesson-step').innerText()).replace(/\s+/g, ' ').slice(0, 120)} | Sau ${(await later.isEnabled()) ? 'bật' : 'tắt'}`);
-      if (step === 'reward') return { seen, placeholders };
       await later.click();
       await expect.poll(() => stepName(page)).not.toBe(step);
     } else if (step.startsWith('warmup') || step.startsWith('quiz')) {
@@ -175,9 +175,16 @@ for (const [age, width, height] of runs) {
     const speech = (await stats(page)) as Awaited<ReturnType<typeof stats>> | undefined;
     console.log('  nguồn âm', JSON.stringify(await sources(page)), 'player max', speech?.maxPlaying ?? '-', 'failed', speech?.failed.length ?? '-');
 
-    // Out of the reward card, back to the topic, then the journey.
-    await page.getByRole('button', { name: /^(Back to the lesson|Quay lại bài học|Back|Quay lại|Về)/ }).first().click();
-    await expect(page).toHaveURL(new RegExp(`/topic/\\?key=${topic}`));
+    // Thưởng: the stars of the record; Explorer without XP or a count. Then back to the journey.
+    await expect(page.getByTestId('reward')).toBeVisible();
+    await expect(page.getByTestId('reward-stars')).toHaveAttribute('data-stars', String(records[0]!.stars));
+    await expect(page.getByTestId('reward-xp')).toHaveCount(age === 'explorer' ? 0 : 1);
+    await expect(page.getByTestId('reward-score')).toHaveCount(age === 'explorer' ? 0 : 1);
+    await page.waitForTimeout(PAUSE);
+    const home = page.getByTestId('reward-home');
+    await ((await home.count()) ? home : page.getByTestId('lesson-next')).click();
+    await expect(page).toHaveURL(/\/home\//);
+    await page.goto(`/topic/?key=${topic}`);
     const row = page.locator(`[data-lesson="${number}"]`);
     console.log('  topic:', (await page.getByTestId('topic-progress').innerText()).replace(/\s+/g, ' '), '|', await row.getAttribute('aria-label'));
     await page.goto('/home/');

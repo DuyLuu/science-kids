@@ -39,7 +39,7 @@ test('tải lại và thoát rồi vào lại: đúng bước, đúng trang nhó
   await start(page);
   await expect(step(page)).toHaveAttribute('data-step', 'learn');
   expect((await pageNumber(page))[0]).toBe(2);
-  await page.getByRole('button', { name: /Back to the journey|Về hành trình/ }).click();
+  await page.getByRole('button', { name: /Back to the lesson list|Về danh sách bài/ }).click();
   await expect(page).toHaveURL(/\/topic\//);
   await page.goto(`/lesson/?id=${explorer.id}`);
   await start(page);
