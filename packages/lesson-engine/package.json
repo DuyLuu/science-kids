@@ -1,0 +1,24 @@
+{
+  "name": "@science-kids/lesson-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Science Kids lesson rules and lesson session: pure TypeScript port of the iOS engine (SK-201)",
+  "type": "module",
+  "engines": {
+    "node": "^22.18.0 || >=23.6.0"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@science-kids/content-schema": "file:../content-schema"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.2"
+  }
+}

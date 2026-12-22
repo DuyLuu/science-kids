@@ -1,0 +1,1559 @@
+{
+ "kind": "lesson",
+ "schema_version": 1,
+ "id": "8a682955-d1ef-4b79-9a3e-b23ccbe81568",
+ "topic_id": "f41bf481-4f09-4be4-a185-38a809f7ce4d",
+ "slug": "chim-va-bo-sat",
+ "order": 3,
+ "stage": "core",
+ "title": {
+  "en": "Naming birds and reptiles",
+  "vi": "Chim và bò sát",
+  "audio": {
+   "en": "8fafc942a527102dd09a52a30996a61b085b261fc693bd64ec31d3a10f1ad491",
+   "vi": "6d234071f65dda0cbdcad10aaf9589b6918f2b6670609779946fade1653c9625"
+  }
+ },
+ "objective": {
+  "en": "I can name birds and reptiles.",
+  "vi": "Em gọi tên được các loài chim và bò sát.",
+  "audio": {
+   "en": "82cb73fd715a47addeab0bf52b6634599dcd27efcd8d392e42e3d9a56970650b",
+   "vi": "5d535faa4a362f2e1cb79d1bf4d3d8851b48d36327be47e0daeba04015ff339c"
+  }
+ },
+ "key_points": [
+  {
+   "en": "Birds have feathers, wings and a beak.",
+   "vi": "Chim có lông vũ, có cánh và có mỏ.",
+   "audio": {
+    "en": "bee7cf07714bfd55b2fc021448426051b6286c281b6c262d0c468e29dd908868",
+    "vi": "785cc5befaac33cc2918ba8318c5dba9a6144f5cd9cc134885829bdd82141c43"
+   }
+  },
+  {
+   "en": "Reptiles have dry skin with scales.",
+   "vi": "Bò sát có da khô phủ vảy.",
+   "audio": {
+    "en": "da149ff9a71c4728f9b7e0badc7566fc206a929885a48de1baa0bbf6e4de35c7",
+    "vi": "e66a96d4d9bd001b55c476c7079f57a981a4853eb2084847fee26455d89ba5ed"
+   }
+  },
+  {
+   "en": "Birds lay eggs. Most reptiles do, too.",
+   "vi": "Chim đẻ trứng. Phần lớn bò sát cũng đẻ trứng.",
+   "audio": {
+    "en": "b2df2e8fe2e78a2560d98c38cbab337e6eb2008fb94dd0b95f7db09f7e707c68",
+    "vi": "9fa2865e0cee1b58f6615c4cdb42f0b7d08f82374ae70c47f3bdd20a60a2ca2b"
+   }
+  }
+ ],
+ "est_minutes": 6,
+ "sensitive": false,
+ "archived": false,
+ "ai_draft": true,
+ "warmup": [
+  {
+   "id": "5f7d659b-7974-490c-8055-c5d4aebefed7",
+   "key": "w1",
+   "format": "single_choice",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "Which baby drinks milk?",
+    "vi": "Con non nào bú sữa mẹ?",
+    "audio": {
+     "en": "6f4eb39fce423a540492db078b599071658acba261739133f627bf3c800a583b",
+     "vi": "35959c5c2a79b5e3fa0d685a91784841abdefe50a242253583ece8a8cd828235"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "Wind blowing over a rice field",
+     "vi": "Gió thổi trên cánh đồng lúa"
+    },
+    "asset": "cd436208165e4d54a61ec152d1b867b83c8eabed3b01c1d871d57681d0fc4a6a"
+   },
+   "hint": {
+    "en": "Remember the Milk picture.",
+    "vi": "Em nhớ hình Sữa nhé.",
+    "audio": {
+     "en": "b82440b024f87376b073e80c56f6838344883e531a05ee8ea93a7b15558d0f09",
+     "vi": "110e084a1533a633b3b99a1a98aa7ce27c90f6045c11151394970823dfb214ab"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes! Kittens drink their mother's milk.",
+    "vi": "Đúng rồi! Mèo con bú sữa của mèo mẹ.",
+    "audio": {
+     "en": "ef0a9f6556b659e185aaf85d63c8ff07d86285f8655c3c30f0f581801108dc2c",
+     "vi": "a6cd26938cab299e997afde464a0c6ce0aba87f31b667786a272626009e3d56b"
+    }
+   },
+   "explanation_wrong": {
+    "en": "The answer is the kitten. A kitten drinks its mother's milk.",
+    "vi": "Đáp án là mèo con. Mèo con bú sữa của mèo mẹ.",
+    "audio": {
+     "en": "34c82b1163103cf371993e3afb072c1cebb039e46302ef550f65610c054c096e",
+     "vi": "23db209bcf198302edff9f5b6094995606a54b6c10f04433e865bda3fb09ccbf"
+    }
+   },
+   "recall_from": {
+    "kind": "lesson",
+    "lesson_id": "59d9d765-e3f1-4349-be51-58423e32bc46"
+   },
+   "options": [
+    {
+     "key": "w1_kitten",
+     "label": {
+      "en": "kitten",
+      "vi": "mèo con",
+      "audio": {
+       "en": "34071f43b4fe32c8d9575dec6c63f4d7abb2316d1436d8a38b21a9fecf803384",
+       "vi": "6ce559ea0cb2821e3e97019ef2d9d0e1157795d748261047225a44aab0d95c92"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A kitten looking up",
+       "vi": "Mèo con ngẩng đầu nhìn lên"
+      },
+      "asset": "795d158aadc90ccb84a1ae2012c9fa4f97ace2da3e72b062d193f40005d165c8"
+     }
+    },
+    {
+     "key": "w1_chick",
+     "label": {
+      "en": "chick",
+      "vi": "gà con",
+      "audio": {
+       "en": "9c6595ad5b676fbbffa6330a2875fb6d041d0cadd11a0db7d711f29aececa95a",
+       "vi": "8175c5b14998aa9181ec08792817e09e1b43c814d89fdeec38ded323475b7535"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A yellow chick",
+       "vi": "Gà con lông vàng"
+      },
+      "asset": "56e9db2ca9a7e26b9fd2b7369a094896c7312c81b76571ff915d422361f58c91"
+     },
+     "feedback": {
+      "en": "A chick eats seeds, not milk.",
+      "vi": "Gà con ăn thóc, không bú sữa.",
+      "audio": {
+       "en": "abc19131950e9eff323efa25f3606710fb594f6dbc673e0c18d0d87dd9097d06",
+       "vi": "1e07952e0ab293c6f03b7366a6dbf3b3753619aeb84d1e2a5cae56ee88fd95d7"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "f4e1b3b7-472c-4bcf-87a4-5921e6d6bca3",
+   "key": "w2",
+   "format": "true_false",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "A douc in the forest is a pet.",
+    "vi": "Con voọc trong rừng là thú cưng.",
+    "audio": {
+     "en": "02daa0834f71d08263bb07995050aa0e110207158351b83fccf308a590a376e5",
+     "vi": "e99ebeadf93e01f573d2d0fa70212ed98f24a1758b791916bb70afa401948884"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A douc in a tree",
+     "vi": "Con voọc trên cây"
+    },
+    "asset": "ab3c9791ab4ec8d1c794010d60537ea49cc20ac5c4bf1e1bb39c013a251e7963"
+   },
+   "hint": {
+    "en": "Look where the douc lives.",
+    "vi": "Em nhìn xem con voọc sống ở đâu nhé.",
+    "audio": {
+     "en": "4c4d904c8447034bc17ed828f29701c28a991c43325915e357822cfece588296",
+     "vi": "97eab34aa7a443aaafb3638b674e2b565953ae67653ea66e3c30196cb524592c"
+    }
+   },
+   "explanation_correct": {
+    "en": "A douc is wild. It lives free.",
+    "vi": "Voọc là động vật hoang dã. Voọc sống tự do.",
+    "audio": {
+     "en": "2706ba187ef35d74756925f40b31b5b808c7c6615165027c65b34aa7182d9090",
+     "vi": "799874eaa722f52626db5204a3359d0564ad0d2a4fc654e54a0ee15d18ef87f2"
+    }
+   },
+   "explanation_wrong": {
+    "en": "This is false. A douc lives free in the forest.",
+    "vi": "Câu này sai. Voọc sống tự do trong rừng.",
+    "audio": {
+     "en": "15b025987bf8a836db5682ec7c2f69dbed648bef27c8ceb84078cc5a0b1e3eb0",
+     "vi": "3931656e1c3aaa874e579563dd261d750255bd4f231c9db770a0ef20d3867f4a"
+    }
+   },
+   "recall_from": {
+    "kind": "lesson",
+    "lesson_id": "f8d6eae8-494f-4f54-938f-2f02a7e54b36"
+   },
+   "answer": false,
+   "feedback_true": {
+    "en": "A douc lives free, far from homes.",
+    "vi": "Voọc sống tự do, xa nhà của người.",
+    "audio": {
+     "en": "6628de408467ff60fdffa728e941e335ddd8e31c78f372e5d61f56d75786374c",
+     "vi": "23b606f1f181785d1c86a1dbd31904e6d7e079a5596b4b122891629f07ba14f4"
+    }
+   }
+  }
+ ],
+ "learn": [
+  {
+   "id": "f8d87a9a-f3df-48d4-aa44-e073e47296a7",
+   "key": "explore",
+   "type": "explore_groups",
+   "version": 1,
+   "prompt": {
+    "en": "Tap each picture",
+    "vi": "Chạm từng hình",
+    "audio": {
+     "en": "3e9e93b9cac332fc416eb74fb6b7844c0e2f3265295e40c6b95b81db934f37d7",
+     "vi": "e91ce747a4591c323cf54c2f4b36fad1778533ee1cde97f36cd0d491de5223e0"
+    }
+   },
+   "groups": [
+    {
+     "key": "explore_birds",
+     "label": {
+      "en": "Birds",
+      "vi": "Chim",
+      "audio": {
+       "en": "e1747bd5cb161ce31323b17b50e107e8165ef085ae83d16b4ddb2711b542fe79",
+       "vi": "b9f10dd415ce53168f4522e8e5101878d3267038a2c4f3edb5526d2ab330799c"
+      }
+     },
+     "color": "vang_hoe",
+     "sentence": {
+      "en": "Birds have feathers, wings and a beak.",
+      "vi": "Chim có lông vũ, có cánh và có mỏ.",
+      "audio": {
+       "en": "bee7cf07714bfd55b2fc021448426051b6286c281b6c262d0c468e29dd908868",
+       "vi": "785cc5befaac33cc2918ba8318c5dba9a6144f5cd9cc134885829bdd82141c43"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A duck standing on the grass",
+       "vi": "Con vịt đứng trên bãi cỏ"
+      },
+      "asset": "2571317c275ead43c4493e9d9630d77946eb547528b9e7e77d008f46c427108d"
+     },
+     "examples": [
+      {
+       "en": "a hen in the yard",
+       "vi": "con gà trong sân",
+       "audio": {
+        "en": "8e4733d0abb19e137ad06831511c622178467c4c6331ec1c040087b5175340fc",
+        "vi": "16421c0227cd62dc5482839df912fc09fd3b45a67c27378248c78dd837a69ae6"
+       }
+      },
+      {
+       "en": "a duck on the pond",
+       "vi": "con vịt dưới ao",
+       "audio": {
+        "en": "17580c35109945835d1d4d906b4c648779656cd10b0df0a10c7a3f203901eb06",
+        "vi": "b0af8b2564dacc409cc30b0152c622dac83ae5ebab8fdf7161b5bdbe6bc89cb6"
+       }
+      },
+      {
+       "en": "a sparrow on a branch",
+       "vi": "chim sẻ trên cành",
+       "audio": {
+        "en": "71a53962fda64308c706f9e561a994d853cbfd8658784e5eec2a52c3022de3e7",
+        "vi": "a491e102f55f3fddc8915d7c4de10ed4d94c8fb8bab0908ff415faae04bb5167"
+       }
+      },
+      {
+       "en": "an egret in the rice field",
+       "vi": "con cò ngoài ruộng",
+       "audio": {
+        "en": "a27a1019b92542bb40fa7e7ca6fd684f82fa229d1b053f760ee1932dcc068b56",
+        "vi": "f18a7811a232a010abdf57b6b2d6c3bca75533f4fa864cb39d2632162c6c1a46"
+       }
+      }
+     ],
+     "fact": {
+      "en": "Ducks spread oil on feathers to stay dry.",
+      "vi": "Vịt chải dầu lên lông để giữ mình khô ráo.",
+      "audio": {
+       "en": "1b1b6a19aee049b5b44e02ca95c35fd120a6b321aea8d4999e777ec09d14834e",
+       "vi": "e0820075a2b2558fcdd9dcaf60b79fe0fde22a543e1f6804b9677efd04b3403f"
+      }
+     }
+    },
+    {
+     "key": "explore_no_fly",
+     "label": {
+      "en": "Some birds cannot fly",
+      "vi": "Có chim không biết bay",
+      "audio": {
+       "en": "8dc67dc1affec1992fe2841b3820db1d4b668eb8cb4aee2d2a9854c710aebe30",
+       "vi": "fb9721043e4bbc94f7b51ae64b664ecf5bad2ef419be1cd8f3794c7eefae5d3e"
+      }
+     },
+     "color": "cham",
+     "sentence": {
+      "en": "A penguin is a bird that swims.",
+      "vi": "Chim cánh cụt là loài chim biết bơi rất giỏi.",
+      "audio": {
+       "en": "4d1c617dd75514df830b0517e8db5bbc0f1156ec2378aff84c52351cdb1c69e4",
+       "vi": "d4ec6b924afcf59f4a70cbace4872b3136dba77d21a297972135b104768a43f7"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A penguin swimming",
+       "vi": "Chim cánh cụt đang bơi"
+      },
+      "asset": "42fe748e57fbaad1ac33978127f168fca11c55c603e9c3097ffbfb4115793e4d"
+     },
+     "examples": [
+      {
+       "en": "it has feathers",
+       "vi": "có lông vũ",
+       "audio": {
+        "en": "04b4bcb9892bf4cc269e6549f2bf2b01a18b3ee6c16c868767dc90534a92f3e1",
+        "vi": "f7368350875a40e6e4be77378b651990d6ca893a40f31d897002141046ff6905"
+       }
+      },
+      {
+       "en": "its wings help it swim",
+       "vi": "cánh giúp nó bơi",
+       "audio": {
+        "en": "327b66179b16374afe6508ab0d1807f5ac71bbc6b862bcdcb2c07fe6eac137ac",
+        "vi": "3f194b3e60880f554de271b22b6de98a1e421e918fa9444b3810ad8320443021"
+       }
+      },
+      {
+       "en": "it lays eggs",
+       "vi": "đẻ trứng",
+       "audio": {
+        "en": "bea8dbd73b1c6b49ab96a1e719049fb260981b37d68eb47aed5f2267dad4838b",
+        "vi": "7021b8466753f1f535e1280da774b101135e51c3dae77439d4b33172b889599a"
+       }
+      },
+      {
+       "en": "an ostrich runs very fast",
+       "vi": "đà điểu chạy rất nhanh",
+       "audio": {
+        "en": "3524638492fbd8a16058564a76fd5a8fdc3f313dd7e248a776d4a815dbfc67a5",
+        "vi": "643f4232e49fd7f14ef1a7cb8dc6ab6406c2623670b17535bef0ff2e77917119"
+       }
+      }
+     ],
+     "fact": {
+      "en": "Its wings work like paddles in water.",
+      "vi": "Cánh chim cánh cụt như mái chèo dưới nước.",
+      "audio": {
+       "en": "29df69ef87f91ddd5ace6085442dfc5ccd7271b96b66fca98c0b45788d29bb43",
+       "vi": "261ffdcc26667009f7209533f5ee72cef4acb60f6ab2e98e48a5f248ae8e1fdc"
+      }
+     }
+    },
+    {
+     "key": "explore_reptiles",
+     "label": {
+      "en": "Reptiles",
+      "vi": "Bò sát",
+      "audio": {
+       "en": "246be446dfba2e810b649ba9e6cbca4a088dc95214cac346e22f4441d03d0cdf",
+       "vi": "5eebdce776a24d7b28d4f02a32bfc92b312ab06883f97188cd63bc6f4f78d3e5"
+      }
+     },
+     "color": "nau_dat",
+     "sentence": {
+      "en": "Reptiles have dry skin with scales.",
+      "vi": "Bò sát có da khô phủ vảy.",
+      "audio": {
+       "en": "da149ff9a71c4728f9b7e0badc7566fc206a929885a48de1baa0bbf6e4de35c7",
+       "vi": "e66a96d4d9bd001b55c476c7079f57a981a4853eb2084847fee26455d89ba5ed"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A lizard on a rock",
+       "vi": "Con thằn lằn trên hòn đá"
+      },
+      "asset": "176cbdd23237777a72f89c72d12d530482514db73b91ea49a52d99e2b4ed6254"
+     },
+     "examples": [
+      {
+       "en": "a gecko on the wall",
+       "vi": "thạch sùng trên tường",
+       "audio": {
+        "en": "2caa0ea09557ca33135d3dec53047b0eccc6619c9d4a3a9474db805b6bf8cb5e",
+        "vi": "7ce3a4524b032533476fc93a48dea83b2dcac66d41a33205ed7beddacb150ddb"
+       }
+      },
+      {
+       "en": "a snake in the grass",
+       "vi": "con rắn trong bụi cỏ",
+       "audio": {
+        "en": "e767add06e60a52113735d6c65453d25288737320db5c93f41d4e19c6ec04c68",
+        "vi": "6ce3139895d6322981f810ddd7b75f685bbe47da21754bcfb54c17c60f52b790"
+       }
+      },
+      {
+       "en": "a turtle with a hard shell",
+       "vi": "con rùa có mai cứng",
+       "audio": {
+        "en": "effa169898be246f5a3f42cfe13436e4090aef66f47fc747efadb22661207de6",
+        "vi": "b9c8b421200604e80b2faf50681993263c083b5ddae42511eb420a75faf7735e"
+       }
+      },
+      {
+       "en": "a crocodile by the river",
+       "vi": "cá sấu bên bờ sông",
+       "audio": {
+        "en": "a8c00541758b0770cd78316eaaaaf08643d9348a0a956b90e6d6a38c5fa951e5",
+        "vi": "a15d741d4928ad6f632f1e7ff645a4c0f9ac75ef17ff3e5e39c04122b3e9d355"
+       }
+      }
+     ],
+     "fact": {
+      "en": "Crocodiles are reptiles with big, tough scales.",
+      "vi": "Cá sấu là bò sát, có lớp vảy to và cứng.",
+      "audio": {
+       "en": "34217517e9ac053e77210baacdabbd94db82cb7b47c3252d410b2619d652e99a",
+       "vi": "a5036cdd803154038f693ec66752dedff753faaf9e37147573357fe09f9c8fcf"
+      }
+     }
+    },
+    {
+     "key": "explore_eggs",
+     "label": {
+      "en": "Eggs",
+      "vi": "Trứng",
+      "audio": {
+       "en": "8644275d267eb93741a99c32a83f234602a1988eb4fadd2bb38e04794b834788",
+       "vi": "469b82066ace04c820da034b653941a55250111f41caabb9137effb1dc4bc1db"
+      }
+     },
+     "color": "do_son",
+     "sentence": {
+      "en": "Birds lay eggs. Most reptiles do, too.",
+      "vi": "Chim đẻ trứng. Phần lớn bò sát cũng đẻ trứng.",
+      "audio": {
+       "en": "b2df2e8fe2e78a2560d98c38cbab337e6eb2008fb94dd0b95f7db09f7e707c68",
+       "vi": "9fa2865e0cee1b58f6615c4cdb42f0b7d08f82374ae70c47f3bdd20a60a2ca2b"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "Eggs in a nest of straw",
+       "vi": "Trứng trong ổ rơm"
+      },
+      "asset": "aab83cedf85cc22a3f9362366b75315d94041754680ed707bad851254e1b4131"
+     },
+     "examples": [
+      {
+       "en": "a hen lays eggs in straw",
+       "vi": "gà đẻ trứng trong ổ rơm",
+       "audio": {
+        "en": "0dacb3337f5054077677e0fd7be82998153fc79663d49a6bbf3afad62d86db47",
+        "vi": "5fb2f2390cbb6597a5a39ff1c09c85eea0a851d120069ac5267c82ca4055638e"
+       }
+      },
+      {
+       "en": "a turtle lays eggs in sand",
+       "vi": "rùa đẻ trứng trong cát",
+       "audio": {
+        "en": "05a6a4333c672efef9f9b484d4476d4c6e971396c03a6eae5ca9feabc09f73b8",
+        "vi": "82b698eaf1756a63c6dd6cf193f91cc15a7625cb0115d3cb5313b1285b6174dd"
+       }
+      },
+      {
+       "en": "a chick comes out of an egg",
+       "vi": "gà con chui ra từ quả trứng",
+       "audio": {
+        "en": "cc94a4fc5c89ccd8b11cce74098b8d1f808a71b4d0ea7e4855a5ef9e6c4a5e71",
+        "vi": "2cb48e860c222f588c62008ab6fdd70d5ad6d3a743fd502fe7e0f325054b45af"
+       }
+      }
+     ],
+     "fact": {
+      "en": "Chicks peck their way out of eggs.",
+      "vi": "Gà con tự mổ vỏ trứng để chui ra.",
+      "audio": {
+       "en": "4c50e0788aaa7deef660dc6f8b2cb82ea73ac793114274a386d27d81c30d5be2",
+       "vi": "7812dde3ebe93583d3ed1c41124aafbacc13ad871167f391c5598a67367c699e"
+      }
+     }
+    }
+   ],
+   "complete_when": "all_seen"
+  },
+  {
+   "id": "5e5d5c94-662b-43c9-8908-471ae11503d3",
+   "key": "new_words",
+   "type": "word_list",
+   "version": 1,
+   "title": {
+    "en": "New words",
+    "vi": "Từ mới",
+    "audio": {
+     "en": "84a3c7e506ae5d3bffe2ff40bf802a627e1a3ab32fd203b5019f48938c6f50a2",
+     "vi": "3d2478738fac781957787497206c8337bc263a70ac2f407e7a60b79ea2cbfaa4"
+    }
+   },
+   "term_keys": [
+    "bird",
+    "reptile",
+    "feathers"
+   ]
+  }
+ ],
+ "play": {
+  "id": "5517b6e5-f3e3-46c7-b910-64cc8c3fd412",
+  "key": "tray",
+  "type": "sort_into_groups",
+  "version": 1,
+  "prompt": {
+   "en": "Put each animal in its basket.",
+   "vi": "Em xếp mỗi con vật vào đúng giỏ nhé.",
+   "audio": {
+    "en": "f71cc7bf6e3ba33cc802af3052cadb63b77856552dc8f2c1f6d75ebcbdb8fd8c",
+    "vi": "144d133ef66d02080a377ece41b254e6f320fb368c2987f1f2112fddc71c00e9"
+   }
+  },
+  "groups": [
+   {
+    "key": "tray_bird",
+    "label": {
+     "en": "Bird",
+     "vi": "Chim",
+     "audio": {
+      "en": "dea450060aea033af033d645108e909fe67ce65cf89c37cbf26e40cacf507c80",
+      "vi": "b9f10dd415ce53168f4522e8e5101878d3267038a2c4f3edb5526d2ab330799c"
+     }
+    },
+    "color": "vang_hoe",
+    "image": {
+     "alt": {
+      "en": "A duck standing on the grass",
+      "vi": "Con vịt đứng trên bãi cỏ"
+     },
+     "asset": "2571317c275ead43c4493e9d9630d77946eb547528b9e7e77d008f46c427108d"
+    }
+   },
+   {
+    "key": "tray_reptile",
+    "label": {
+     "en": "Reptile",
+     "vi": "Bò sát",
+     "audio": {
+      "en": "c35e21e831b162287d9a6d44b53d1bb4e98772394f36cd79c7d9404e43368008",
+      "vi": "5eebdce776a24d7b28d4f02a32bfc92b312ab06883f97188cd63bc6f4f78d3e5"
+     }
+    },
+    "color": "nau_dat",
+    "image": {
+     "alt": {
+      "en": "A crocodile on a riverbank",
+      "vi": "Con cá sấu trên bờ sông"
+     },
+     "asset": "b148cd81ce0870ae1484d7e7cb8fdc017a1a1a53bbcfd3745e9c1d1c52b4ebc9"
+    }
+   }
+  ],
+  "items": [
+   {
+    "key": "tray_sparrow",
+    "label": {
+     "en": "Sparrow",
+     "vi": "Chim sẻ",
+     "audio": {
+      "en": "332cc2a9fa55de39dbd0fc284246fefcce9252cf1633ba0aee714e2d6f95aae2",
+      "vi": "72a273741d1a58e4a7dcdedd119113c075ed7455e74e95407fa1e1c5d9368b9f"
+     }
+    },
+    "group": "tray_bird",
+    "image": {
+     "alt": {
+      "en": "A sparrow on a branch",
+      "vi": "Chim sẻ đậu trên cành"
+     },
+     "asset": "374c5e9341980c843f254eb3b0e8f5ad82ac540a911fb797ef939a70525c039e"
+    },
+    "feedback": {
+     "en": "Look for feathers and a beak.",
+     "vi": "Em tìm lông vũ và cái mỏ nhé.",
+     "audio": {
+      "en": "b77c681dbab958f2d1ef079f58029be1d518e3790c6e22b0e0884f3ebab0bcdd",
+      "vi": "c512d163c6b423e5fa666ce8a76935ecaa07460a0fea722697b0b6817d21a5c5"
+     }
+    }
+   },
+   {
+    "key": "tray_gecko",
+    "label": {
+     "en": "Gecko",
+     "vi": "Thạch sùng",
+     "audio": {
+      "en": "b631b83b2715cea527c3d3cd9cbcf7518d962bbedc9533193402b661bc376369",
+      "vi": "d5cbd5f8823184aa3b1dee8e7339e752c687a7564e0db460f50dbca1cb75a651"
+     }
+    },
+    "group": "tray_reptile",
+    "image": {
+     "alt": {
+      "en": "A gecko on a wall",
+      "vi": "Con thạch sùng trên tường"
+     },
+     "asset": "bf9b860b1a684bc54dac374d9971083a4018f2e1f3db11b82486003de6e2f9e0"
+    },
+    "feedback": {
+     "en": "Look at its skin. Any feathers?",
+     "vi": "Em nhìn da của nó. Có lông vũ không?",
+     "audio": {
+      "en": "539c1669e7efceec5cafcae748238e2831c16e2d8cd621f8aac9b9309358e087",
+      "vi": "a956781f055b22bbb7f46214464736fe7801ca0886fcf77a37097b14891e4f44"
+     }
+    }
+   },
+   {
+    "key": "tray_egret",
+    "label": {
+     "en": "Egret",
+     "vi": "Con cò",
+     "audio": {
+      "en": "b2ee3adc6c2b705aeb02ba130ae962b5ecbc0e093fac44de825e3f73bd219b96",
+      "vi": "5e4443eae7b78f1e7bd7de7508fa7a4be101864d4794ae8e9d9d99d995a3d546"
+     }
+    },
+    "group": "tray_bird",
+    "image": {
+     "alt": {
+      "en": "An egret flying over the grass",
+      "vi": "Con cò bay trên bãi cỏ"
+     },
+     "asset": "f45d1873dc09e09be3676b9b9357cf04f41241da5ec815cde730784741ed4cee"
+    },
+    "feedback": {
+     "en": "Look at its wings and long beak.",
+     "vi": "Em nhìn đôi cánh và cái mỏ dài của nó nhé.",
+     "audio": {
+      "en": "465a212a90b6f1e83a05467e37dfa94c6b613022942f2c36af4a8a837d58446d",
+      "vi": "3ecf2e2bf4bed8a0cc98e417da514ca6018e5325e750bdfd7a6baa2a57d9f458"
+     }
+    }
+   },
+   {
+    "key": "tray_penguin",
+    "label": {
+     "en": "Penguin",
+     "vi": "Chim cánh cụt",
+     "audio": {
+      "en": "a03d8b96ffdb27aa780d73ad42dfebcb59e7ed23078ef350f4a47a5db2ebf611",
+      "vi": "c09894efcccfdad1171a599805072aea203f495509b89dce93b10d0df09d406b"
+     }
+    },
+    "group": "tray_bird",
+    "image": {
+     "alt": {
+      "en": "A penguin on a rock",
+      "vi": "Chim cánh cụt đứng trên tảng đá"
+     },
+     "asset": "130281978bfcadca15b23528d428269e06ebe193540bcdd260b32d17721b110c"
+    },
+    "feedback": {
+     "en": "Look! Does it have feathers and a beak?",
+     "vi": "Em nhìn xem, nó có lông vũ và có mỏ không?",
+     "audio": {
+      "en": "35444b9eff70c65867e939c669e0ec5c75379e8ffaddbb9fda400261df2c133d",
+      "vi": "840cfd24d8c2d120eff550c359578b1d2bd854701185693634948ce99d93f02a"
+     }
+    }
+   },
+   {
+    "key": "tray_turtle",
+    "label": {
+     "en": "Turtle",
+     "vi": "Con rùa",
+     "audio": {
+      "en": "d9732a1136c57eebe446a5b5ca9322e0d6f7682ee217b9011e87bcf1fefa8d58",
+      "vi": "5d8e660655b93f72bedf49bfdce2e4542b945ce604bf08c77ab13107466804c3"
+     }
+    },
+    "group": "tray_reptile",
+    "image": {
+     "alt": {
+      "en": "A turtle walking",
+      "vi": "Con rùa đang bò"
+     },
+     "asset": "658b898a397874ebd5921f13a72cee4fe585ff1d5a1ff51692d182ee64761f32"
+    },
+    "feedback": {
+     "en": "Look at its legs. Any feathers?",
+     "vi": "Em nhìn chân của nó. Có lông vũ không?",
+     "audio": {
+      "en": "dccf26a4f4817a6b70f9c78ee2e345f77e7c7c3abb3d89e57eb2396cda02ece7",
+      "vi": "51baef96bec0520af8884560b786484aeaa0da1789acd007b95c8106ac5a1905"
+     }
+    }
+   }
+  ],
+  "messages": {
+   "start": {
+    "en": "Is it a bird or a reptile?",
+    "vi": "Con này là chim hay bò sát nhỉ?",
+    "audio": {
+     "en": "fd2f09d4a9405dedf206a2fce68b1eb3e67dec133fc8ce48e461d787591a75eb",
+     "vi": "8814fac95f075c980c715deaee931297f2a6e74cd64a16a8642aab0ad3502d87"
+    }
+   },
+   "done": {
+    "en": "Great! Birds have feathers. Reptiles have scales.",
+    "vi": "Tuyệt! Chim có lông vũ. Bò sát có vảy.",
+    "audio": {
+     "en": "aa57b3246016616b9fafdbbc73b87117aefb659ff78d69a1cbc9a4331bcef15e",
+     "vi": "870dc9b1f9f7c15a25f72437064de446d3acd33ccd2d57c22af7516ab208a94e"
+    }
+   }
+  }
+ },
+ "quiz": [
+  {
+   "id": "ed297633-215b-4272-80e2-661da7670d42",
+   "key": "q1",
+   "format": "single_choice",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "Which one has feathers?",
+    "vi": "Con nào có lông vũ?",
+    "audio": {
+     "en": "b68abb3811c48b90643da2aa700a9ca7efbaa173064da77c035c2fd87e98e666",
+     "vi": "b734303a5fc1e4fe47790fdb4e896456cabdbbdcaa2109b2568c026dc8493ee0"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A bamboo fence in a garden",
+     "vi": "Hàng rào tre trước khu vườn"
+    },
+    "asset": "ecbffe416e6d9794e3f8c255e26d697309018e3a46d17251837efd1cb2e8b7ed"
+   },
+   "hint": {
+    "en": "Look for wings and a beak.",
+    "vi": "Em tìm con có cánh và có mỏ nhé.",
+    "audio": {
+     "en": "3855a033c46824c6cab14c4fc8ce5ad144bb0a6c34c08cc6a9a34867f988e944",
+     "vi": "6b8ade1628fe1a1e7f0adf600ace33b016851e0077811c58584fc21c555e3b22"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes! A sparrow has feathers and a beak.",
+    "vi": "Đúng rồi! Chim sẻ có lông vũ và có mỏ.",
+    "audio": {
+     "en": "15fcf121323938ed81728f2c9dd322fb34c0df90c30f9e2002b4144817b784e0",
+     "vi": "9d3a4760b10c59fd30bdd515fb9976c45ac0e21e7abd91df61bc1e3d7bed4d67"
+    }
+   },
+   "explanation_wrong": {
+    "en": "The answer is the sparrow. It has feathers and a beak.",
+    "vi": "Đáp án là chim sẻ. Chim sẻ có lông vũ và có mỏ.",
+    "audio": {
+     "en": "d62119cca1175618a68f11c86cc4d25f4fd20f1531b574d7f9d378507f776dd3",
+     "vi": "e87c8616a71608afc37b40328e2e880c5a32631749819e1f4ada23019ac19991"
+    }
+   },
+   "options": [
+    {
+     "key": "q1_cat",
+     "label": {
+      "en": "cat",
+      "vi": "con mèo",
+      "audio": {
+       "en": "780783afb586def0676cd5b816014ba456f9f0cd9f4694488047797d293da537",
+       "vi": "86d502510f1668b50df1390c70ac8f7609f9264526a1381e3e876c13549d7252"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A cat on a step",
+       "vi": "Con mèo trên bậc thềm"
+      },
+      "asset": "989cbf133daa0d8eb2178f595058b2bf875678249a14da8be7f26036cd6ed58a"
+     },
+     "feedback": {
+      "en": "A cat has soft fur, not feathers.",
+      "vi": "Mèo có lông mềm, không có lông vũ.",
+      "audio": {
+       "en": "c7518529804110410cfe2e1b8e2117d60aa78e89a5fb7cd43e16248cc3d87d99",
+       "vi": "bff80f8ee98eafb34df2073841807b74f8be55dc5e8c2fe3b9ef6690a9f0c290"
+      }
+     }
+    },
+    {
+     "key": "q1_sparrow",
+     "label": {
+      "en": "sparrow",
+      "vi": "chim sẻ",
+      "audio": {
+       "en": "332cc2a9fa55de39dbd0fc284246fefcce9252cf1633ba0aee714e2d6f95aae2",
+       "vi": "21aa78e35fe9bb49468e965d8652619ce62db774c34aa3efd1d019b65158e82a"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A sparrow on a branch",
+       "vi": "Chim sẻ đậu trên cành"
+      },
+      "asset": "20254a6b39fd2be3ef2b575fbe4e038419925890e912eff20dc645bb35084208"
+     }
+    },
+    {
+     "key": "q1_frog",
+     "label": {
+      "en": "frog",
+      "vi": "con ếch",
+      "audio": {
+       "en": "ca123fc706bf9dfcf2ca104ee75fb8ceb7d48fd52911b6e54ce49f0f852b3dfe",
+       "vi": "c378bd35aa7cf44efc84869c29b61820daae9f2fd2ffaa968d9358f984d7a640"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A frog seen from the front",
+       "vi": "Con ếch nhìn từ phía trước"
+      },
+      "asset": "5a7b9976c7cf3353a3aba7ad4b9e895d37644bf0d7e97943da2f7ccc161b93e8"
+     },
+     "feedback": {
+      "en": "A frog has smooth skin, no feathers.",
+      "vi": "Ếch có da trơn, không có lông vũ.",
+      "audio": {
+       "en": "44243368b286fa3a11bf543d3f3d02e6a75fe7acc288d7e384d5a003e9bc9731",
+       "vi": "0773c120ce49fe073705209c475a5c4df7b900bd5bd354f6e55fa278501e3aa8"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cdfd252a-7797-4cb3-a5e4-357806f2b98b",
+   "key": "q2",
+   "format": "true_false",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "A crocodile lays eggs.",
+    "vi": "Cá sấu đẻ trứng.",
+    "audio": {
+     "en": "42b354369b4b5122a67ab46e8aaefd054a19400206d9a9c4f252a471d6217d18",
+     "vi": "4a4e15aad23c7cd4afe10b951f285a5b70f699cb5907e5d378a9d60301366e63"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A crocodile on a riverbank",
+     "vi": "Con cá sấu trên bờ sông"
+    },
+    "asset": "b148cd81ce0870ae1484d7e7cb8fdc017a1a1a53bbcfd3745e9c1d1c52b4ebc9"
+   },
+   "hint": {
+    "en": "Remember the Eggs picture.",
+    "vi": "Em nhớ hình Trứng nhé.",
+    "audio": {
+     "en": "b4257bdb002249d0def955d35b78a97c086ef21f05099bea1b25cfd6456947b6",
+     "vi": "7913e55797c8e02cdc99d13f0acd8fe907f589fd5209d732d5d6153662c8803d"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes! Crocodiles lay eggs, like birds.",
+    "vi": "Đúng rồi! Cá sấu đẻ trứng, giống loài chim.",
+    "audio": {
+     "en": "5a977fe52396ba1b0836e252df4d7d2411930d8e18b81fabefb1ac18ac050d9a",
+     "vi": "05517c35fc5426b67408c326158639ff6c59024ee85ff352bb9603a0b9f61a92"
+    }
+   },
+   "explanation_wrong": {
+    "en": "This is true. Most reptiles lay eggs, too.",
+    "vi": "Câu này đúng. Phần lớn bò sát cũng đẻ trứng.",
+    "audio": {
+     "en": "818acdcfe36b5decb023e12761af578f36018f44de91e87011960bb665ae76b1",
+     "vi": "0f5b8cf5bf642c2a47fa8fec4ed95880d15b9bd1350e0e6b83d34d2a221fb5b9"
+    }
+   },
+   "answer": true,
+   "feedback_false": {
+    "en": "A mother crocodile lays eggs on land.",
+    "vi": "Cá sấu mẹ đẻ trứng trên bờ.",
+    "audio": {
+     "en": "888ede1cbb3e34fc814bf5f7363017fcc6f553ac33a80c721c9aab484debc679",
+     "vi": "891e244cac5deb41a3ae16e35dd25bba686209b357757f236f3bfbcf58f15bd4"
+    }
+   }
+  },
+  {
+   "id": "d31a4264-47e4-4a4d-8c44-8ec983ba61bc",
+   "key": "q3",
+   "format": "single_choice",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "Which one is a reptile?",
+    "vi": "Con nào là bò sát?",
+    "audio": {
+     "en": "d82bbb4c9ba52a579aa66f4eb207b370637076ace8315441a15620b16fd4fdd0",
+     "vi": "3331d31b72cba87afab42c32bf18ee874eb0c6a74b9b5b00e458e8b1aedfbe71"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "The evening sky over the trees",
+     "vi": "Trời chiều trên rặng cây"
+    },
+    "asset": "ba0d4039193711fd0ee3f5c8e424d45a59ba4c44e898f61505c70c6bd07da1f0"
+   },
+   "hint": {
+    "en": "Look for scales on the skin.",
+    "vi": "Em tìm con có vảy trên da nhé.",
+    "audio": {
+     "en": "fac42396f898f4dbb0987f70f81c13465371fe07f6a3086cf773d708c9da3258",
+     "vi": "157e227680aa7c5a7c33fd54a6f54ddf492d20bce01cf2b33a25afc3ba801182"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes! A gecko has dry, scaly skin.",
+    "vi": "Đúng rồi! Thạch sùng có da khô phủ vảy nhỏ.",
+    "audio": {
+     "en": "93cd4620dffe3bcd5d9758bb46a135a708dbc6888722c50766cccb6d6bad9e79",
+     "vi": "74f38c21b260de19910a887792900f2236bd731896910a97c3877f9f023cc649"
+    }
+   },
+   "explanation_wrong": {
+    "en": "The answer is the gecko. It has scales.",
+    "vi": "Đáp án là thạch sùng. Thạch sùng có vảy.",
+    "audio": {
+     "en": "7b09966cf01ea48bd4a5f1f7e7eca4ac86a5e4727f89e85b93c135edf0f81919",
+     "vi": "a8cc2191e426bd30dc3405e7180cd3f4061755ec4782c406094353135de67fb4"
+    }
+   },
+   "options": [
+    {
+     "key": "q3_gecko",
+     "label": {
+      "en": "gecko",
+      "vi": "thạch sùng",
+      "audio": {
+       "en": "b631b83b2715cea527c3d3cd9cbcf7518d962bbedc9533193402b661bc376369",
+       "vi": "f27c7c19268e74a7e41566120fee2fb03dfaeedc39315dd7e998fcd06925281a"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A gecko on a wall",
+       "vi": "Con thạch sùng trên tường"
+      },
+      "asset": "9fb7858be170dd4bb15bf57effbb491d0fc43745e5bf175c1aca838e5bfb4ff4"
+     }
+    },
+    {
+     "key": "q3_hen",
+     "label": {
+      "en": "hen",
+      "vi": "con gà mái",
+      "audio": {
+       "en": "2086cb66589ada5546335434dcc5167a4181d30b64846ca844600f4bcf2d5b42",
+       "vi": "fd32ca3bbe6e17224d3201d1b6d34476044d3ef79a6c3bc45344a7803341caaa"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A hen in a yard",
+       "vi": "Con gà mái trong sân"
+      },
+      "asset": "d334ce72fd2c4aabee07b15d8143fbccdaee6bce9c5a0604f4cf10de13e0008c"
+     },
+     "feedback": {
+      "en": "A hen has feathers, not scales.",
+      "vi": "Gà mái có lông vũ, không có vảy.",
+      "audio": {
+       "en": "2d3a4d8b6f98adfc553148b7cedf9b56cddcdac0a709e59a75fa6815c05d71c6",
+       "vi": "f631b1bd6600ba0bbb1866c27fcf9815a9f61dab94ce5bf07be5ac1d836fb0b3"
+      }
+     }
+    },
+    {
+     "key": "q3_rabbit",
+     "label": {
+      "en": "rabbit",
+      "vi": "con thỏ",
+      "audio": {
+       "en": "b0bbae7df8c8fac2abb8a233e286a4fbe882711d68732c4a95cf84eb04eba230",
+       "vi": "5f04cff0756af2b4806740cb5fa0a11d1000904779e45015e290efed47b2bfbe"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A white rabbit on the grass",
+       "vi": "Con thỏ trắng trên cỏ"
+      },
+      "asset": "f6430b0d673d1a0db94f09dfcd3755bd0d4dc613ba15a5db43ed8c9320ad04d2"
+     },
+     "feedback": {
+      "en": "A rabbit has soft fur, not scales.",
+      "vi": "Thỏ có lông mềm, không có vảy.",
+      "audio": {
+       "en": "618c9bf6a5c8faf0308231e0e2e1a6aa1deb3e62e06ed5534c04ef38a765d7dd",
+       "vi": "3dddb072ecea57d885bfae422bb10f371d9e0aef91faad8e3694c0cd1a30dcd0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "44956783-8c7b-4dff-a0f2-904fce348388",
+   "key": "q4",
+   "format": "order_sequence",
+   "version": 1,
+   "dok": 2,
+   "prompt": {
+    "en": "How does a hen grow? Tap in order.",
+    "vi": "Con gà lớn lên thế nào? Em chạm theo thứ tự nhé.",
+    "audio": {
+     "en": "4728d5f3fdd830ae2814bee9e74f4e9d523126fd7d74c870538e334ee0f48930",
+     "vi": "0a6626cf7f8b5600ccea8f3e887c8bcaafb339453fc526af70d5a0f2e79176eb"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A yard in a village",
+     "vi": "Sân nhà ở làng quê"
+    },
+    "asset": "177570e55f27153b0db66f9e16c6e479c8dab9256ba346f65549c3e9ef4e73bb"
+   },
+   "hint": {
+    "en": "Remember the nest with eggs.",
+    "vi": "Em nhớ lại ổ trứng ở phần Học nhé.",
+    "audio": {
+     "en": "aacbb54ff0ebbdd4aa7b98389fd97d690f2f8e79f61578dc825359017d834c9d",
+     "vi": "6824a1f95651f4f54c54d47c520c8940d2545fd497945b085b90a1fb44b18ec9"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes! Egg, then chick, then hen.",
+    "vi": "Đúng rồi! Quả trứng, rồi gà con, rồi gà mái.",
+    "audio": {
+     "en": "98dd4194a29a05ee25d30329a8fc0e6e1bd26c6dda048e8333d6c7dfa9c38456",
+     "vi": "deaf20053ce9ea38e31da057dc97fe56aa7b0db2b4610fc329026f418339e888"
+    }
+   },
+   "explanation_wrong": {
+    "en": "The order is egg, chick, hen. A chick comes out of an egg.",
+    "vi": "Thứ tự là quả trứng, gà con, gà mái. Gà con chui ra từ quả trứng.",
+    "audio": {
+     "en": "ee55637f383d57f16168bc3a68419145f1cd7a9a7a4853e2063578c0a3032978",
+     "vi": "4a8d302dc609a5e61aea6c5e09112b984a51e2d6ac980d17ace3fa31d0496fd1"
+    }
+   },
+   "items": [
+    {
+     "key": "q4_chick",
+     "label": {
+      "en": "chick",
+      "vi": "gà con",
+      "audio": {
+       "en": "9c6595ad5b676fbbffa6330a2875fb6d041d0cadd11a0db7d711f29aececa95a",
+       "vi": "8175c5b14998aa9181ec08792817e09e1b43c814d89fdeec38ded323475b7535"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A yellow chick",
+       "vi": "Gà con lông vàng"
+      },
+      "asset": "ec7fb5b08e5d59306d74a7924ee41fa28404638a1add3e67f00e8f50949566e3"
+     }
+    },
+    {
+     "key": "q4_hen",
+     "label": {
+      "en": "hen",
+      "vi": "gà mái",
+      "audio": {
+       "en": "2086cb66589ada5546335434dcc5167a4181d30b64846ca844600f4bcf2d5b42",
+       "vi": "7d7a750b659b728623277d4c7df8dac132bbb28e80035cd32eed5bc03e406339"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A hen in a yard",
+       "vi": "Con gà mái trong sân"
+      },
+      "asset": "81927ab6863e03aac449cc69c3058967a682e0eb6250e934926af83a9f77ff71"
+     }
+    },
+    {
+     "key": "q4_egg",
+     "label": {
+      "en": "egg",
+      "vi": "quả trứng",
+      "audio": {
+       "en": "03c437cd257fb662f341f16cb41c27f7ba70498ecdad682fca3a881fb4391a44",
+       "vi": "d1fecaf5a4a39e83073ec06227fadf2e84469eee1de21ff50893e2893fe091eb"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "Eggs in a nest of straw",
+       "vi": "Trứng trong ổ rơm"
+      },
+      "asset": "d284b6dcefbbb087bd9faab3675802ddbee57beaa3d52a4c77938bcb4d14f4da"
+     }
+    }
+   ],
+   "answer": [
+    "q4_egg",
+    "q4_chick",
+    "q4_hen"
+   ]
+  },
+  {
+   "id": "ec68c223-7825-4cd3-8ec0-1168a6f439b3",
+   "key": "q5",
+   "format": "single_choice",
+   "version": 1,
+   "dok": 2,
+   "prompt": {
+    "en": "Which one is a reptile, like a snake?",
+    "vi": "Con nào là bò sát, giống con rắn?",
+    "audio": {
+     "en": "e2fe44e1db92026ab03a05260f0b67c0d656614c1064316e1e5f6b5361144423",
+     "vi": "5e99815e20c2bb503366ecd096a4c0fa27aa95150b5b8a0a550883ff1e5b1cc7"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A snake on the leaves",
+     "vi": "Con rắn nằm trên lá"
+    },
+    "asset": "5d1d167048aca6a149dec17ff17d0bc3a12123924822652d06a42ee333e1204a"
+   },
+   "hint": {
+    "en": "Look for scales on the skin.",
+    "vi": "Em tìm con có vảy trên da nhé.",
+    "audio": {
+     "en": "fac42396f898f4dbb0987f70f81c13465371fe07f6a3086cf773d708c9da3258",
+     "vi": "157e227680aa7c5a7c33fd54a6f54ddf492d20bce01cf2b33a25afc3ba801182"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes! A turtle has scales on its legs.",
+    "vi": "Đúng rồi! Rùa có vảy trên chân.",
+    "audio": {
+     "en": "fe28200d9c4c8b4f3b2795f9a9d378f65e0150995777a6a0fa244606c0d3b57b",
+     "vi": "f5de8ed9e65875f68a26db7f92c8c873fefc0f1bb7f81495d7acdb3c6331dd4a"
+    }
+   },
+   "explanation_wrong": {
+    "en": "The answer is the turtle. It has scales on its legs.",
+    "vi": "Đáp án là con rùa. Rùa có vảy trên chân.",
+    "audio": {
+     "en": "ad79246fb285ffae984d70907935c28e66f7af1f3e7bb05a42861b2e48a9dc57",
+     "vi": "b4ad4e7e9865d8f8f9d26d873342acfd171817a88a9e199d1dca3adeb40e8657"
+    }
+   },
+   "options": [
+    {
+     "key": "q5_frog",
+     "label": {
+      "en": "frog",
+      "vi": "con ếch",
+      "audio": {
+       "en": "ca123fc706bf9dfcf2ca104ee75fb8ceb7d48fd52911b6e54ce49f0f852b3dfe",
+       "vi": "c378bd35aa7cf44efc84869c29b61820daae9f2fd2ffaa968d9358f984d7a640"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A frog seen from the front",
+       "vi": "Con ếch nhìn từ phía trước"
+      },
+      "asset": "5a7b9976c7cf3353a3aba7ad4b9e895d37644bf0d7e97943da2f7ccc161b93e8"
+     },
+     "feedback": {
+      "en": "A frog has smooth, wet skin.",
+      "vi": "Ếch có da trơn và ẩm.",
+      "audio": {
+       "en": "9a60237f86df13b5fc0777b6cc2eb55ba51167d6bd09ec6e5ea126d9a6ebcff3",
+       "vi": "bab85dafd1c6edec831b4e48547aaba05a3600ee3411066dfecc4ae3445b169f"
+      }
+     }
+    },
+    {
+     "key": "q5_turtle",
+     "label": {
+      "en": "turtle",
+      "vi": "con rùa",
+      "audio": {
+       "en": "d9732a1136c57eebe446a5b5ca9322e0d6f7682ee217b9011e87bcf1fefa8d58",
+       "vi": "3b2dfcf6ae2567a9400c888ad0b46f94ca949c962cae68a5b4100c7413316816"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A turtle walking",
+       "vi": "Con rùa đang đi"
+      },
+      "asset": "db830f68e75295e5f218ab6c14ccc4dc7b88194db60b7e5ed6098fd9f9298eeb"
+     }
+    },
+    {
+     "key": "q5_cat",
+     "label": {
+      "en": "cat",
+      "vi": "con mèo",
+      "audio": {
+       "en": "780783afb586def0676cd5b816014ba456f9f0cd9f4694488047797d293da537",
+       "vi": "86d502510f1668b50df1390c70ac8f7609f9264526a1381e3e876c13549d7252"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A cat on a step",
+       "vi": "Con mèo trên bậc thềm"
+      },
+      "asset": "989cbf133daa0d8eb2178f595058b2bf875678249a14da8be7f26036cd6ed58a"
+     },
+     "feedback": {
+      "en": "A cat has fur, not scales.",
+      "vi": "Mèo có lông, không có vảy.",
+      "audio": {
+       "en": "f1ab0edcb1864052d00914c5820f6fe3f0f9061327dd1f652f2d45e06072493d",
+       "vi": "ea53d31bc9d093494c7df34e1a3b48f07ebd8ab504f7f8c08cc1ce15e5e82acb"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "32d02749-d8ce-42e0-9be4-071ae298cf7e",
+   "key": "q6",
+   "format": "single_choice",
+   "version": 1,
+   "dok": 2,
+   "prompt": {
+    "en": "Which one is a bird?",
+    "vi": "Con nào là chim?",
+    "audio": {
+     "en": "2df625238432a3a39ae87ee99e56c15ef987ab68398610ca5e0bbee49dadcc19",
+     "vi": "53c92ad7313011c5e631f6a5fe5868b81ad5222a37a46cc901670eec766aa8bc"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "An empty branch under the sky",
+     "vi": "Cành cây trống dưới bầu trời"
+    },
+    "asset": "bc3c0b2a4290660178ca6ebf2293766dbd9602f9bfa5ec1e47bc6d3d4239bb18"
+   },
+   "hint": {
+    "en": "Look for feathers and a beak.",
+    "vi": "Em tìm con có lông vũ và có mỏ nhé.",
+    "audio": {
+     "en": "b77c681dbab958f2d1ef079f58029be1d518e3790c6e22b0e0884f3ebab0bcdd",
+     "vi": "0ad95f7d22a0b967409d4073e093bde25decddb3b7f36440eb38edd4f9429e62"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes! A penguin has feathers and a beak.",
+    "vi": "Đúng rồi! Chim cánh cụt có lông vũ và có mỏ.",
+    "audio": {
+     "en": "de5a234540ade113d789adfb2286fe86b6c11f2774cc63ddb5e8655dba7e0670",
+     "vi": "36593c26abddb3d087159389f37ccc971b09be3d9ef7edcc42b6b892d3a8fd68"
+    }
+   },
+   "explanation_wrong": {
+    "en": "The answer is the penguin. It has feathers.",
+    "vi": "Đáp án là chim cánh cụt. Chim cánh cụt có lông vũ.",
+    "audio": {
+     "en": "03b09a8048aba01c3f81c22a3ad6f1bafd69509259fb2a99f930978d17542d20",
+     "vi": "12c253a234f4c55ecd3a3290bac37ec8536e409eb673de22ec4c8b099b03865a"
+    }
+   },
+   "misconception_id": "6fd01886-ec07-45b4-9391-2447cf98a5df",
+   "options": [
+    {
+     "key": "q6_bat",
+     "label": {
+      "en": "bat",
+      "vi": "con dơi",
+      "audio": {
+       "en": "1da70d940bc56e20dc9ce751c335fc43bc58e3581ff9a0318c232003bfe3d6f6",
+       "vi": "c9070c210f6095a30b6cf9f5cc52942a2c820303a34404f833d1d8a06f5d29f7"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A bat flying with open wings",
+       "vi": "Con dơi đang bay, dang rộng cánh"
+      },
+      "asset": "1eea2e6a6c982d5fd32dda8703aab80c63c3e9b2cfa325c98e0666c93a816fbe"
+     },
+     "feedback": {
+      "en": "A bat has fur, not feathers.",
+      "vi": "Con dơi có lông, không có lông vũ.",
+      "audio": {
+       "en": "8ca77ca18b031475e38dcedf8df1b1df67ffbfb266e608806fd235216a65d46c",
+       "vi": "c29bb1e15ad6273606b99110a98949df5ce0dc3c6bb124f4ba5e74ef55ecae89"
+      }
+     }
+    },
+    {
+     "key": "q6_dragonfly",
+     "label": {
+      "en": "dragonfly",
+      "vi": "chuồn chuồn",
+      "audio": {
+       "en": "98b985b7fea0990c60fe1d8cfab9e88f94f33178b3bb4524175f9a73b0127403",
+       "vi": "a8ee2193292de3147ae40f0cd8fe424b794dd91408fd40b1b044f14b8034d035"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A dragonfly on a grass stem",
+       "vi": "Con chuồn chuồn đậu trên ngọn cỏ"
+      },
+      "asset": "c530d264925bbf2ca5dec88d7e7dbfd3f27b120bd3a1b759da0bc0521ed432e8"
+     },
+     "feedback": {
+      "en": "A dragonfly has thin wings, no feathers.",
+      "vi": "Chuồn chuồn có cánh mỏng, không có lông vũ.",
+      "audio": {
+       "en": "ca4711e17e452a3c7d7730e68fc3552b6c8d37746690f7e2e55dadee27d0688e",
+       "vi": "27ae2296d482938a77de146575f8fd5db7afd44e7ba96fa6da59490ae04744b5"
+      }
+     }
+    },
+    {
+     "key": "q6_penguin",
+     "label": {
+      "en": "penguin",
+      "vi": "chim cánh cụt",
+      "audio": {
+       "en": "a03d8b96ffdb27aa780d73ad42dfebcb59e7ed23078ef350f4a47a5db2ebf611",
+       "vi": "2680fcfe3753cb798594d65f18174a133d259671bbd9633d7b9f0a48c1d14674"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A penguin on a rock",
+       "vi": "Con vật đen trắng đứng trên tảng đá"
+      },
+      "asset": "1eb0aed708536d8b1c4339006b6c485d2c3e93f6298d60aba3193f305af3813a"
+     }
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "id": "029b1dc1-9aec-4912-af8e-0b1d40c89b0e",
+   "key": "bird",
+   "term": {
+    "en": "bird",
+    "vi": "chim",
+    "audio": {
+     "en": "dea450060aea033af033d645108e909fe67ce65cf89c37cbf26e40cacf507c80",
+     "vi": "3bacf0952363c7b496ce1586fc5a8e82bb2ec9f588bbe3538b026e3f418a5f6a"
+    }
+   },
+   "example": {
+    "en": "A duck is a bird.",
+    "vi": "Con vịt là một loài chim.",
+    "audio": {
+     "en": "14a0a89a04d331ed48c734ba140b22a6ab47e15066c45cc3ba4c920003d6ccca",
+     "vi": "8a79217665adbddcc6d82a69a486344cd57714f95cedbfaea6c2ac041d3c86b2"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A duck standing on the grass",
+     "vi": "Con vịt đứng trên bãi cỏ"
+    },
+    "asset": "e47c5d09dd15ec5bfeed2b28691714f1c899715525c7447a2c61a7371f6638e3"
+   },
+   "tier": "core"
+  },
+  {
+   "id": "5dc11786-8a54-4cc1-8880-3661eca72e23",
+   "key": "reptile",
+   "term": {
+    "en": "reptile",
+    "vi": "bò sát",
+    "audio": {
+     "en": "c35e21e831b162287d9a6d44b53d1bb4e98772394f36cd79c7d9404e43368008",
+     "vi": "0ca75308bb6c5ae06aaf990320700523bbe61fe6fea39a2f0e43b5e6494ca562"
+    }
+   },
+   "example": {
+    "en": "A lizard is a reptile.",
+    "vi": "Thằn lằn là bò sát.",
+    "audio": {
+     "en": "037dcb316cde9f703d29ad4cd58a30a6f77b1d6213b690ae2fc516c1bd5d10cd",
+     "vi": "fcc6e8447fd67f88b73c8c2b8e8df684a9de19c43720cd5da4e4fbef79b27d7e"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A lizard on a rock",
+     "vi": "Con thằn lằn trên hòn đá"
+    },
+    "asset": "9be7c302d2a9a69a5d6ccbd5e69f0488abc5128c7d36f179659b692fce73b696"
+   },
+   "tier": "core"
+  },
+  {
+   "id": "ccbb9f36-b271-4f70-a3db-4ffa7bdaf219",
+   "key": "feathers",
+   "term": {
+    "en": "feathers",
+    "vi": "lông vũ",
+    "audio": {
+     "en": "68d945236aebf524d2a9841caef17f564d8e649bce6d279ef95baae749954d76",
+     "vi": "b32f85fd4f731eed2209540efc5a370ed01723e8a742abc7bb9ec4df818a1983"
+    }
+   },
+   "example": {
+    "en": "Birds have feathers.",
+    "vi": "Chim có lông vũ.",
+    "audio": {
+     "en": "b97e09db3c42f5320094da4d9ca950b9ffaf25eb13767f7d288e249a329f63b5",
+     "vi": "1e86c5777cc36fa237e373a1ed684f493fdfa66778889897ff29e09b961d0406"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A sparrow on a branch",
+     "vi": "Chim sẻ đậu trên cành"
+    },
+    "asset": "213095abf2218ee9a6c9d80446bbe6013649555c9d86cd133331a84f4f5c0c00"
+   },
+   "tier": "core"
+  },
+  {
+   "id": "1deb6049-1d12-44f3-adea-dd7391663dc2",
+   "key": "scales",
+   "term": {
+    "en": "scales",
+    "vi": "vảy",
+    "audio": {
+     "en": "6abd1ba441af07c06b804b9991c3e09df43b351849721cbf7f3ceee84406f513",
+     "vi": "6f42c96f930b2e5227f8815a3d0ec03577af2673fa2108fa92455718ea370545"
+    }
+   },
+   "example": {
+    "en": "A snake has dry scales.",
+    "vi": "Rắn có lớp vảy khô.",
+    "audio": {
+     "en": "e869ceb541fd305c2b048ee90b837d66bc4e1655adcc9a92be10420635dcca7a",
+     "vi": "f7b74a7a3d9825c37e20321cfa7ac76832420417aaf2337e4657da0b01c772aa"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A snake on the leaves",
+     "vi": "Con rắn nằm trên lá"
+    },
+    "asset": "1ed09f11837bcaf327df4924c812d1146ef6ed2ff056e21d4b16ba3389dc8722"
+   },
+   "tier": "extra"
+  },
+  {
+   "id": "fc70607f-93b3-4b2d-962e-84e66c026c6c",
+   "key": "egg",
+   "term": {
+    "en": "egg",
+    "vi": "quả trứng",
+    "audio": {
+     "en": "03c437cd257fb662f341f16cb41c27f7ba70498ecdad682fca3a881fb4391a44",
+     "vi": "d1fecaf5a4a39e83073ec06227fadf2e84469eee1de21ff50893e2893fe091eb"
+    }
+   },
+   "example": {
+    "en": "A hen lays an egg.",
+    "vi": "Gà mái đẻ một quả trứng.",
+    "audio": {
+     "en": "dee7bf357a31210473620b07fead6342aaa136b3f2c55f2995cbae27d05b286a",
+     "vi": "533ad67d4c6bcbdcdd8fa7b1417e29929b8a82e7876e4fedf0ecfd4511d42720"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "Eggs in a nest of straw",
+     "vi": "Trứng trong ổ rơm"
+    },
+    "asset": "a2ec37ac084a8b04eb115e4ee1e2e98b91e286b262ef371f16763405c3fd7ac5"
+   },
+   "tier": "extra"
+  }
+ ],
+ "reward": {
+  "collectible": {
+   "id": "5f64c30d-5962-4315-8be8-e11ba394cfa0",
+   "key": "gecko_card",
+   "set": "animals",
+   "name": {
+    "en": "Gecko",
+    "vi": "Thạch sùng",
+    "audio": {
+     "en": "b631b83b2715cea527c3d3cd9cbcf7518d962bbedc9533193402b661bc376369",
+     "vi": "d5cbd5f8823184aa3b1dee8e7339e752c687a7564e0db460f50dbca1cb75a651"
+    }
+   },
+   "tag": {
+    "en": "Lives in our homes",
+    "vi": "Sống trong nhà mình",
+    "audio": {
+     "en": "5a66defc709e3849868b4198070c2e073bc88a5ac8d88cc0f2ff9e8bc0f1926e",
+     "vi": "da5fb66284031db377868ebb249f8007c01eba1be5d84d2076d095b7dfe06f78"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A gecko on a wall",
+     "vi": "Con thạch sùng trên tường"
+    },
+    "asset": "bf9b860b1a684bc54dac374d9971083a4018f2e1f3db11b82486003de6e2f9e0"
+   },
+   "fact": {
+    "en": "A gecko can walk on walls and ceilings.",
+    "vi": "Thạch sùng bò được lên tường, cả trên trần nhà.",
+    "audio": {
+     "en": "a16f8b2fbfd350e53391895709b7da16f3e51673bb36cd3ce768687538832f2f",
+     "vi": "47653863ccd86957bfc6aa84438c075ba27c7e989718e0debac0b93d10d10e31"
+    }
+   },
+   "rarity": "common"
+  }
+ }
+}

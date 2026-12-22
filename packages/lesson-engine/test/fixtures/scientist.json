@@ -1,0 +1,1900 @@
+{
+ "kind": "lesson",
+ "schema_version": 1,
+ "id": "fdf2deba-29d8-4334-a6ff-7a701b42ad6b",
+ "topic_id": "fb0b4266-26c8-4c24-83ac-f59013a5c953",
+ "slug": "trong-luc-giu-ta-tren-mat-dat",
+ "order": 2,
+ "stage": "core",
+ "title": {
+  "en": "Gravity keeps us on the ground",
+  "vi": "Trọng lực giữ ta trên mặt đất",
+  "audio": {
+   "en": "fa56d86493ec9e8ad686fb011ac0e3a57bee4ae2d101fd9f05ae2e1647304d32",
+   "vi": "02230dc3a854b3e0a5a6704d44c6809789deb71a29e467daa5f189e08e04a3bc"
+  }
+ },
+ "objective": {
+  "en": "I can explain how gravity pulls on objects.",
+  "vi": "Em giải thích được trọng lực kéo các vật thế nào.",
+  "audio": {
+   "en": "6744cb8e31503e07142e05c3ff687d8970c2d0217c5c6bfaebdea132f68dfbd3",
+   "vi": "c925be523e59838890941a3bb7f9aaaf03a788473f2d3a435977cf04bad51ac2"
+  }
+ },
+ "key_points": [
+  {
+   "en": "Everything falls towards the centre of Earth, pulled by gravity.",
+   "vi": "Mọi vật rơi về phía tâm Trái Đất, do trọng lực kéo.",
+   "audio": {
+    "en": "e5abd959fde7009af9c5fc708e7c0310d3718d2936b4d01ab782f3f8de4838f4",
+    "vi": "70dd441c3d037c953ebdde5d0513469d96812e06be652c729871e069a809f7a5"
+   }
+  },
+  {
+   "en": "More stuff means more pull, so Earth pulls harder than the Moon.",
+   "vi": "Càng nhiều chất thì càng kéo mạnh, nên Trái Đất kéo mạnh hơn Mặt Trăng.",
+   "audio": {
+    "en": "2e02ffcdc7d3e0b1c39c938670bef8a1637d563a7bb9decc04ad3c07be7abf29",
+    "vi": "3cb9475ef0be765d149263fd9013509847e4f0d814c40b6f62d2005c86c12459"
+   }
+  },
+  {
+   "en": "Without air, heavy and light things fall at the same speed.",
+   "vi": "Khi không có không khí, vật nặng và vật nhẹ rơi nhanh như nhau.",
+   "audio": {
+    "en": "608fe4b9472b9bb711cffdd3d34d5c6cb52cc21e6b92e31eae8795567de2b865",
+    "vi": "ca4a53f5ae88a21d6c41d21d9d10b7189dd6fd5d32ac72b383086d885e508a09"
+   }
+  }
+ ],
+ "est_minutes": 12,
+ "sensitive": false,
+ "archived": false,
+ "ai_draft": true,
+ "thinking_tool": "spectrum",
+ "warmup": [
+  {
+   "id": "20717f9d-0424-4ab3-96dc-9b8c1a366619",
+   "key": "w1",
+   "format": "true_false",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "A ship sailing far away disappears from the bottom up.",
+    "vi": "Con tàu chạy thật xa khuất dần từ dưới lên.",
+    "audio": {
+     "en": "fe4e248aa3764941b1b24c0d681b3b7de1db7f801fbcc0ad61602451fe491350",
+     "vi": "0a9b0431ab49277ee73f1ee9fad38743e23bf14c4e20e50d6524dd37132db4ba"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A ship with its bottom hidden behind the sea line",
+     "vi": "Con tàu đã khuất phần dưới sau đường biển"
+    },
+    "asset": "d74e3072a4446447f703f4a71821e6016303177d8da58ac5356422d15531aad1"
+   },
+   "hint": {
+    "en": "Picture a friend walking over a round hill.",
+    "vi": "Em hình dung một bạn đang đi qua ngọn đồi tròn.",
+    "audio": {
+     "en": "9a631c2723937c95e15e89e52f0acf41953cc184bc3e56e1f17fd3a945d5bfc3",
+     "vi": "093331d325b4ae0751411ef4c91ae9c7c37aae7b49f61f29d09c361518a6b4ec"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes. The sea curves like a hill, so the bottom of the ship hides first.",
+    "vi": "Đúng rồi. Mặt biển cong như ngọn đồi, nên phần dưới con tàu khuất trước.",
+    "audio": {
+     "en": "3a51536ec9d345be9855a2c1223c1233a5eafd0aeb4ba3efd98d3eb2682a5e7c",
+     "vi": "147ab9fbd94c98b8a6643f78c6424c8779567060e9886f6b290e9cae717b5964"
+    }
+   },
+   "explanation_wrong": {
+    "en": "It is true. The sea curves, so a far ship's bottom goes out of sight first.",
+    "vi": "Câu này đúng. Mặt biển cong, nên phần dưới con tàu ở xa khuất trước.",
+    "audio": {
+     "en": "1c3b159fcdbdc85bc979e0446b01aabaeeef8648845669732773691be1137fcf",
+     "vi": "be625d0eb9006379838cd8babce5211ff8860018490b50583dbd34530d8f71dc"
+    }
+   },
+   "recall_from": {
+    "kind": "lesson",
+    "lesson_id": "0827b01c-8098-4134-9758-9e37b84f7fa2"
+   },
+   "answer": true,
+   "feedback_false": {
+    "en": "A far ship does not just shrink. The curved sea hides its bottom first.",
+    "vi": "Tàu ở xa không chỉ nhỏ đi. Mặt biển cong che phần dưới của nó trước.",
+    "audio": {
+     "en": "609234bdadf364be37b7e08b9e792ceb78e115743e634298d065926b671f3dfc",
+     "vi": "0ed865d5c33fb48dec2c2b14dd0be003f39f84899644d7073eaaaa0a97a2b1db"
+    }
+   }
+  },
+  {
+   "id": "3a856e53-6345-4755-a474-7b885d8d4582",
+   "key": "w2",
+   "format": "true_false",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "In a lunar eclipse, Earth's shadow on the Moon has a straight edge.",
+    "vi": "Khi nguyệt thực, bóng Trái Đất trên Mặt Trăng có mép thẳng.",
+    "audio": {
+     "en": "57fa18c6d4301f490f03cf879038e37fad3572057d26926e0509c3d2e0baec49",
+     "vi": "cc4afd457ae7f8399172a4f7406e45cbffff8e03bd884d325b999ff22c6cdac4"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A full Moon in a dark sky",
+     "vi": "Trăng tròn trên bầu trời tối"
+    },
+    "asset": "cc16fc4aad4d5e28927ca2494a0363e388b1a4b9eb15b8a31787bd9614d32570"
+   },
+   "hint": {
+    "en": "Think about the shape of the thing that makes the shadow.",
+    "vi": "Em nghĩ xem vật tạo ra cái bóng có hình gì.",
+    "audio": {
+     "en": "647769b82131e11c08fe9e04670961ba1822d645f22eefe59eb630b156396432",
+     "vi": "b8261f8a1cb1aa5bbd4dd5bda256a0410ab7be86e983efc962c8828dec5b7a1a"
+    }
+   },
+   "explanation_correct": {
+    "en": "Earth is round, so its shadow on the Moon always has a curved edge.",
+    "vi": "Trái Đất tròn, nên bóng của nó trên Mặt Trăng luôn có mép cong.",
+    "audio": {
+     "en": "d8350d811797e33073ee3a19e310eb2a372fd386a86148461cf28275c343710d",
+     "vi": "16ba1963cdd162056d8be49bbd824163f595421f3d2295be874f35ef4d84ccc5"
+    }
+   },
+   "explanation_wrong": {
+    "en": "It is false. The edge is always curved, because Earth is round.",
+    "vi": "Câu này sai. Mép bóng luôn cong, vì Trái Đất tròn.",
+    "audio": {
+     "en": "db7b85c2eee523ebe180f7f9190bb949dca2126ab7643b53f82562843a618e81",
+     "vi": "5fd47d564be4fe5d84817b2b8afd880ea39e81dbe625e63a23b07dee706b5906"
+    }
+   },
+   "recall_from": {
+    "kind": "lesson",
+    "lesson_id": "0827b01c-8098-4134-9758-9e37b84f7fa2"
+   },
+   "answer": false,
+   "feedback_true": {
+    "en": "A straight edge would mean a flat Earth. The edge is always curved.",
+    "vi": "Mép thẳng thì Trái Đất phải dẹt. Mép bóng luôn cong.",
+    "audio": {
+     "en": "8c93e2dcf85792e78db61ecea248a32dff16c994596401175014b61fbdca5772",
+     "vi": "1f9802cd295f0d463a501473d341420d719d7a2a26d83ab008f03533474bd745"
+    }
+   }
+  }
+ ],
+ "learn": [
+  {
+   "id": "842ea7ad-b85e-4b9e-b6a8-e83be54f1583",
+   "key": "read",
+   "type": "read_passage",
+   "version": 1,
+   "paragraphs": [
+    {
+     "key": "read_p1",
+     "text": {
+      "en": "Let go of a ball, and it falls to Earth's centre. In Canada, Vietnam and Australia, down always means that way. A pull called gravity does this. Any push or pull is a force, so gravity is a force.",
+      "vi": "Thả tay ra, quả bóng rơi về tâm Trái Đất. Ở Ca-na-đa, Việt Nam hay nước Úc, hướng xuống cũng luôn là hướng ấy. Một lực kéo gọi là trọng lực làm điều này. Mỗi cái đẩy hay cái kéo là một lực, nên trọng lực là một lực.",
+      "audio": {
+       "en": "a46496f7fca819f6b503e1381038dd397c6820f8634be3ac821a121b5116961e",
+       "vi": "d51b68cd525929823b3cb9c971881cc421759c11d0d2a1539ec0df302264bbf1"
+      }
+     },
+     "terms": [
+      {
+       "term_key": "gravity",
+       "start": 126,
+       "length": 7
+      },
+      {
+       "term_key": "force",
+       "start": 167,
+       "length": 5
+      }
+     ],
+     "image": {
+      "alt": {
+       "en": "Balls falling towards Earth from four sides",
+       "vi": "Những quả bóng rơi về phía Trái Đất từ bốn phía"
+      },
+      "asset": "c857b53dc1b94eab80eb747f61e064f6bb30a7b4e68def86cb7cd218954ab72b"
+     }
+    },
+    {
+     "key": "read_p2",
+     "text": {
+      "en": "A big tug-of-war team pulls harder than a small one. Everything pulls on everything else, and more stuff pulls harder. The amount of stuff in an object is its mass. Earth has more mass than the Moon, so it pulls harder.",
+      "vi": "Một đội kéo co đông người kéo mạnh hơn một đội ít người. Mọi vật đều kéo mọi vật khác, và càng nhiều chất thì kéo càng mạnh. Lượng chất trong một vật là khối lượng của nó. Trái Đất có khối lượng lớn hơn Mặt Trăng, nên kéo mạnh hơn.",
+      "audio": {
+       "en": "6790a7cf5c7988d5f8c9ec992e715a844f139279916731e77cd88e34a20a197e",
+       "vi": "a649396424a6833ff94248718e00de373498166acae921d7ea5ef8757e97bef6"
+      }
+     },
+     "terms": [
+      {
+       "term_key": "mass",
+       "start": 159,
+       "length": 4
+      }
+     ],
+     "image": {
+      "alt": {
+       "en": "A big Earth next to a much smaller Moon",
+       "vi": "Trái Đất to bên cạnh Mặt Trăng nhỏ hơn nhiều"
+      },
+      "asset": "8a22dcae281c3c6db43904050fcc31cdf992d91854b7931e979a104f5b6af56c"
+     }
+    },
+    {
+     "key": "read_p3",
+     "text": {
+      "en": "A full school bag feels heavier than an empty one. Its weight is how hard gravity pulls it down. The Moon pulls about one sixth as hard as Earth. So on the Moon, you weigh less, and a jump goes higher.",
+      "vi": "Cặp sách đầy thì nặng tay hơn cặp sách rỗng. Trọng lượng của nó cho biết trọng lực kéo nó xuống mạnh cỡ nào. Mặt Trăng kéo chỉ bằng khoảng một phần sáu Trái Đất. Vì vậy trên Mặt Trăng, em nhẹ hơn và nhảy cao hơn.",
+      "audio": {
+       "en": "b3edd266a3cc71ffbb5acd4d3a7cc04c72c1c2c4919e2c3e9cb08ff2c3dd5ffc",
+       "vi": "c45926cd6993c7445451bf2833558790dcfa473724da139bc78cb5714679c06d"
+      }
+     },
+     "terms": [
+      {
+       "term_key": "weight",
+       "start": 55,
+       "length": 6
+      }
+     ],
+     "image": {
+      "alt": {
+       "en": "A boot print in grey Moon dust",
+       "vi": "Vết giày in trên lớp bụi xám của Mặt Trăng"
+      },
+      "asset": "acbe51e1427ef31326e02cdcd10a8cae92f8e7b6980a3bbc49e4303aca53fcce"
+     }
+    },
+    {
+     "key": "read_p4",
+     "text": {
+      "en": "Do heavy things fall faster? Many people think so. Drop a heavy ball and a light ball together. They land at almost the same time! Air slows flat things like paper or a feather. With no air, all things fall at the same speed.",
+      "vi": "Vật nặng có rơi nhanh hơn không? Nhiều người nghĩ vậy. Em thả cùng lúc một bóng nặng và một bóng nhẹ. Hai quả chạm đất gần như cùng lúc! Không khí cản những vật dẹt, như tờ giấy hay lông chim. Khi không có không khí, mọi vật rơi nhanh như nhau.",
+      "audio": {
+       "en": "b5ae5f0879adccd4b740a29076f1d32f048ca46d6183e99471d7cd62fba394ba",
+       "vi": "fb0e47c9ce6d700689f9fbce09267eb6d1b5a06ce3e9ffc7ae03e3295f3c10ed"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "Two balls falling side by side, a feather drifting slowly",
+       "vi": "Hai quả bóng rơi song song, chiếc lông chim lượn chậm"
+      },
+      "asset": "d32ebd67a79c22640d39f33e8938c8e8b97641833218d5fafa39bb1332664d16"
+     }
+    },
+    {
+     "key": "read_p5",
+     "text": {
+      "en": "Gravity does not stop where the sky ends. It holds the Moon near Earth. Astronauts float because they fall around Earth with their station. Like a ball thrown very fast, the station keeps missing the ground. So gravity is why everything falls, near or far.",
+      "vi": "Trọng lực không dừng lại ở nơi bầu trời kết thúc. Nó giữ Mặt Trăng ở gần Trái Đất. Phi hành gia lơ lửng vì họ cùng trạm rơi vòng quanh Trái Đất. Như quả bóng ném thật nhanh, trạm cứ rơi hụt mặt đất. Vì vậy trọng lực là lý do mọi vật rơi, dù gần hay xa.",
+      "audio": {
+       "en": "72d4f8f8e012e980863739598865475eee49a800474a92dac4b0786eaf5088bd",
+       "vi": "e328539ebded177393745c9169538f9acf769bedb9694f25731f4f7a25309a6d"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A space station high above Earth's clouds",
+       "vi": "Trạm vũ trụ bay cao trên mây của Trái Đất"
+      },
+      "asset": "29af6f7a6b04dd6b2ce2e034bd28e5846c07890448f4f83c029aba483f9d75f5"
+     },
+     "fact": {
+      "en": "The space station falls all the way around Earth in about ninety minutes!",
+      "vi": "Trạm vũ trụ rơi vòng quanh hết Trái Đất trong khoảng chín mươi phút!",
+      "audio": {
+       "en": "601a30c5bb7d1be7024d4640d7900426a035eaaab00e6bb3071e3e9b1a70a8e6",
+       "vi": "305a9aec75c33ee59272339537b964b72c90fe1eccc5d93930a5aa8e1cdae344"
+      }
+     }
+    }
+   ],
+   "stop_and_think": {
+    "after_paragraph": 3,
+    "question": {
+     "en": "A heavy ball and a light ball drop together. Which lands first?",
+     "vi": "Một quả bóng nặng và một quả bóng nhẹ cùng rơi. Quả nào chạm đất trước?",
+     "audio": {
+      "en": "54454ea86db883d9134121f0254715fb7959d3434e19aa63ec0896b8370445d9",
+      "vi": "d1465d8b97e00121556c40d536254022b9f1be15241d2215598c8b50ffde0220"
+     }
+    },
+    "options": [
+     {
+      "key": "read_think_heavy",
+      "label": {
+       "en": "The heavy ball",
+       "vi": "Quả bóng nặng",
+       "audio": {
+        "en": "3059ffea768ef7ae5b9f60de72baa414d6e88d0b68b313b1927c477da833bcb2",
+        "vi": "d6130ad1baeed6514bc946449964eb22d71f1708e4e6be039c2d581c28ae1a1a"
+       }
+      },
+      "image": {
+       "alt": {
+        "en": "Heavy ball landed, light ball still falling",
+        "vi": "Bóng nặng đã chạm sàn, bóng nhẹ còn đang rơi"
+       },
+       "asset": "02ed0a9deac49e0358132a7fc351fbb7fa2cb4fc4eb103c476c38859c525c870"
+      }
+     },
+     {
+      "key": "read_think_same",
+      "label": {
+       "en": "Both together",
+       "vi": "Cả hai cùng lúc",
+       "audio": {
+        "en": "bd1fab0cbe21088c87415cf65232e52572057a3a3d0d0c2a06eef2be9d51baea",
+        "vi": "994f23358c23c05518da05744f9918780694bb07592fab37201edce2d19e9b21"
+       }
+      },
+      "image": {
+       "alt": {
+        "en": "Heavy and light balls landing side by side",
+        "vi": "Bóng nặng và bóng nhẹ chạm sàn cạnh nhau"
+       },
+       "asset": "36365f58361f5cfe689f3f2f8dd9cd601c39f45bbc920982647f1bafaf94d3e1"
+      }
+     },
+     {
+      "key": "read_think_light",
+      "label": {
+       "en": "The light ball",
+       "vi": "Quả bóng nhẹ",
+       "audio": {
+        "en": "19e9ed663b71dd7bb39d4ad9975870bff5fa0b1fc54c8fdc270d582af4ebcaa5",
+        "vi": "486616d028cbc18ed67d98b6817f4d290de026ee54881e72fd90dc7d714a0635"
+       }
+      },
+      "image": {
+       "alt": {
+        "en": "Light ball landed, heavy ball still falling",
+        "vi": "Bóng nhẹ đã chạm sàn, bóng nặng còn đang rơi"
+       },
+       "asset": "ba7f6861a77a3179b7fdc426b68a8f9e6f6407a2165e3716b29dfa80facafebf"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "4380c7cd-5aa5-495a-9548-03193224f397",
+   "key": "new_words",
+   "type": "word_list",
+   "version": 1,
+   "title": {
+    "en": "New words",
+    "vi": "Từ vựng",
+    "audio": {
+     "en": "84a3c7e506ae5d3bffe2ff40bf802a627e1a3ab32fd203b5019f48938c6f50a2",
+     "vi": "78c1082c7364eaa9e26da0b8ec09e72589b9af384fab06cf94c1dcfc116a29d9"
+    }
+   },
+   "term_keys": [
+    "gravity",
+    "force",
+    "mass",
+    "weight"
+   ]
+  }
+ ],
+ "play": {
+  "id": "2216f912-383d-4f56-94d0-035220a7f5ce",
+  "key": "arrange",
+  "type": "arrange_board",
+  "version": 2,
+  "prompt": {
+   "en": "Which pulls harder? Order them from weakest to strongest pull.",
+   "vi": "Vật nào kéo mạnh hơn? Em xếp từ lực kéo yếu nhất tới mạnh nhất nhé.",
+   "audio": {
+    "en": "e88e7a15ee67420ee7a84550f819652e68a4aa96075a74012b4f82a126090042",
+    "vi": "68a0531bcb1759013ddc265e023190b3eb0d2e84a5f818de4742721d4c466614"
+   }
+  },
+  "layout": "axis",
+  "slots": [
+   {
+    "key": "arrange_s1",
+    "answer": "arrange_apple"
+   },
+   {
+    "key": "arrange_s2",
+    "answer": "arrange_elephant"
+   },
+   {
+    "key": "arrange_s3",
+    "answer": "arrange_mountain"
+   },
+   {
+    "key": "arrange_s4",
+    "answer": "arrange_moon"
+   },
+   {
+    "key": "arrange_s5",
+    "answer": "arrange_earth"
+   },
+   {
+    "key": "arrange_s6",
+    "answer": "arrange_sun"
+   }
+  ],
+  "cards": [
+   {
+    "key": "arrange_apple",
+    "label": {
+     "en": "Apple",
+     "vi": "Quả táo",
+     "audio": {
+      "en": "9a32670aed265e418b37cd88eba696286e87fd03323e297e2f61f98970d5ed99",
+      "vi": "26ff0073f4076fda1782ca3cc27ac5caee988f4d97c52798dc89b8d502f21b21"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "A single red apple",
+      "vi": "Một quả táo đỏ nguyên quả"
+     },
+     "asset": "1183a0a34a76976101c7560899027f4f9e5426cf391324a09c4338af48c598cf"
+    }
+   },
+   {
+    "key": "arrange_elephant",
+    "label": {
+     "en": "Elephant",
+     "vi": "Con voi",
+     "audio": {
+      "en": "fe34629dae4a5525643382f4355d2cedae37ba7c5c14d0b8052cde6887b56897",
+      "vi": "07a02695423a51152899228cf210be86ac98f3d14fc26fa9fb8f9eb7e06d0bba"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "An elephant standing on dry grass",
+      "vi": "Con voi đứng trên đồng cỏ khô"
+     },
+     "asset": "3318b695e05c2fc6473b93e2908b567f8867259470e0b78102b657f85de244d5"
+    },
+    "feedback": {
+     "en": "An elephant has more mass than an apple, but far less than a mountain.",
+     "vi": "Con voi có khối lượng lớn hơn quả táo, nhưng nhỏ hơn rất nhiều so với ngọn núi.",
+     "audio": {
+      "en": "550b79a9acb809b0e851fee149d1d9d5858612460d82f1756b3031764f61a748",
+      "vi": "6f19ab1d74ffc8713bf7a0fb8fbb208016915f9b59cffce46839bcd710ca3858"
+     }
+    }
+   },
+   {
+    "key": "arrange_mountain",
+    "label": {
+     "en": "Mountain",
+     "vi": "Ngọn núi",
+     "audio": {
+      "en": "673a188876fd5081ffc2dccd820971de5cb118f5b2df8cea049b4d9c6f7c7c05",
+      "vi": "ca97f32dcec9183565d131d3f1bbb4c65e44abe1862fe4847d7c0392106dc834"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "A big rocky mountain under a blue sky",
+      "vi": "Ngọn núi đá lớn dưới trời xanh"
+     },
+     "asset": "05773fa81d26ffbc9541bd455da5275edc81b1327afd513bd3e62d1ed9d50217"
+    },
+    "feedback": {
+     "en": "A mountain is huge, but it is tiny next to a whole moon.",
+     "vi": "Ngọn núi rất to, nhưng rất nhỏ so với cả một mặt trăng.",
+     "audio": {
+      "en": "bc6664277dfbbea84e0509897403db5249b033bd8c05133b34ad9c06f6ae4648",
+      "vi": "bf580590bd3c398b9873b4ac097a6eec19544e7baa9889574d70b8bc0d287006"
+     }
+    }
+   },
+   {
+    "key": "arrange_moon",
+    "label": {
+     "en": "The Moon",
+     "vi": "Mặt Trăng",
+     "audio": {
+      "en": "ce129a6207fc90cc3e0e736007428e9cbcafe5f991d954828f3581f3ac6777fe",
+      "vi": "83294c509df89893dccb704f73eb806871765d1f9985bb66962c7b89b1c6f996"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "The full Moon against a black sky",
+      "vi": "Trăng tròn trên nền trời đen"
+     },
+     "asset": "197466f67bda8bd149e3e26bc5133f74ab8c8bd805eb574af736febe76e7f097"
+    },
+    "feedback": {
+     "en": "The Moon is a whole world, but it has less mass than Earth.",
+     "vi": "Mặt Trăng là cả một thế giới, nhưng có khối lượng nhỏ hơn Trái Đất.",
+     "audio": {
+      "en": "7c0b8d55ddcb2ec767c26fba1ed8186d3487f183c06aadba4d4b2f37e47bbdb3",
+      "vi": "dc721b6310a36202981ad054c3556c181104fd4804dc8562b150c629526d7360"
+     }
+    }
+   },
+   {
+    "key": "arrange_earth",
+    "label": {
+     "en": "Earth",
+     "vi": "Trái Đất",
+     "audio": {
+      "en": "22a1e9e49681dd7e116c73fd96a0a8c118fd2da9b7bbc31a825ab7e13c9d6de5",
+      "vi": "23ea116a147143212d2300d2810f29faebe2ad2acb78c5f16b26a3a9c0586081"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "The whole round Earth seen from space",
+      "vi": "Cả quả Trái Đất tròn nhìn từ vũ trụ"
+     },
+     "asset": "0de9f1c19253d2fac9bc8f3c94ddb328ec964eb3d333290ce51f036ae00b7da3"
+    },
+    "feedback": {
+     "en": "Earth has more mass than the Moon. Is anything here bigger still?",
+     "vi": "Trái Đất có khối lượng lớn hơn Mặt Trăng. Ở đây còn vật nào lớn hơn nữa không?",
+     "audio": {
+      "en": "ec20259ccebba8ed2155058abaedf54c4c2d965421f0c1609cb14dce2b4fa2bf",
+      "vi": "f5c77832ba84528aa94fe5c642858acd726a5149faca6caa29dcd7fa7a0f672a"
+     }
+    }
+   },
+   {
+    "key": "arrange_sun",
+    "label": {
+     "en": "The Sun",
+     "vi": "Mặt Trời",
+     "audio": {
+      "en": "8dbe90d000dbb8166e5a80c5ce9c29158fd25367aa872f28e79f7f18d6d674af",
+      "vi": "c80e8f982861b1ab652ffc3ef28f055d531f57447834cd2e08b76160735108f9"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "The glowing Sun against a black sky",
+      "vi": "Mặt Trời rực sáng trên nền trời đen"
+     },
+     "asset": "7ab1b667839cbbdfd4dabe045c6861385f53e74c8145cd6e6562285a5ff3e27a"
+    },
+    "feedback": {
+     "en": "The Sun has far more mass than Earth. Where does it belong?",
+     "vi": "Mặt Trời có khối lượng lớn hơn Trái Đất rất nhiều. Nó nằm ở đâu?",
+     "audio": {
+      "en": "50580df14cad72850b116c80895eb2e9f7dec47b54a15caa378f4279f59ffed6",
+      "vi": "4ae27f0a5434ffdf8835bed4e474455c23b2ee6bfa6357e0f3f1751a314833a4"
+     }
+    }
+   }
+  ],
+  "fixed": [
+   "arrange_s1"
+  ],
+  "axis": {
+   "ends": {
+    "low": {
+     "en": "Weaker pull",
+     "vi": "Kéo yếu hơn",
+     "audio": {
+      "en": "224a244f366e7c0c632338e1ef9d65afc9e52340eb1831c3fe92c4adbce6633c",
+      "vi": "c6c5e17ca1affe52b99b9b867b07cf10895f895307d2790c0486e3ab01337f6d"
+     }
+    },
+    "high": {
+     "en": "Stronger pull",
+     "vi": "Kéo mạnh hơn",
+     "audio": {
+      "en": "e7659402fb8c1e1d3a1d656420e33acaa1c90e0effe4ea0c41827b55e8bda331",
+      "vi": "dc582a7f4d8c77b379744948c67884b7b6682a7992df011b128a72e3518241d0"
+     }
+    }
+   }
+  },
+  "messages": {
+   "start": {
+    "en": "The apple has the least mass. What comes next?",
+    "vi": "Quả táo có ít khối lượng nhất. Tiếp theo là gì?",
+    "audio": {
+     "en": "7a51c26e66b62108a59d494217833a9e3d453aec70d30889ddd27833ee5896e8",
+     "vi": "b7f946d8e97a27f647758c5178bd0ea65b66a0b0581a7ca37dbffd6939e1a85d"
+    }
+   },
+   "done": {
+    "en": "Yes! More mass means a stronger pull of gravity.",
+    "vi": "Đúng rồi! Khối lượng càng lớn, lực hút càng mạnh.",
+    "audio": {
+     "en": "41067b448a778ec21f828466c5793db48cb3efb2a049f7ee4c7a407f40c9e577",
+     "vi": "cdfdd78d505de698784070ae63f54f60befdfd6073ad3bb8f94a49c5a7db13ae"
+    }
+   }
+  }
+ },
+ "experiment": {
+  "id": "d990a961-d0bd-441c-85f4-787cce65dc4d",
+  "key": "exp",
+  "type": "home_experiment",
+  "version": 1,
+  "minutes": 10,
+  "title": {
+   "en": "The falling race",
+   "vi": "Cuộc đua rơi",
+   "audio": {
+    "en": "6c816fb45af86a2ccdf07d97a2880ef4bba2002fb643d3d27542798c13b3e3e6",
+    "vi": "774448359f51aaaa85f8b2f85dbc3d913fc1e719ff8ab23136bc2e24f5ef2e2b"
+   }
+  },
+  "goal": {
+   "en": "Find out why some things fall slowly.",
+   "vi": "Tìm hiểu vì sao có vật rơi chậm.",
+   "audio": {
+    "en": "5453c6d70eb79139fa50a1772f9cdd1d2f24157c50a66b0887489382481601d5",
+    "vi": "f4cbd03695cf96a1fa0343a42a868dd344879fc5d8064d0f1725311f29f216bf"
+   }
+  },
+  "safety": {
+   "en": "Stand on the floor to drop things, and keep your toes clear of the book.",
+   "vi": "Đứng trên sàn nhà khi thả đồ, và để chân tránh xa chỗ quyển sách rơi.",
+   "audio": {
+    "en": "86e655a575b9657e18a9ecba2d0ecb5a857bd172b5a79ebd48b704498abee673",
+    "vi": "0404835aeb2b399986b68b3905bd5b1b919f0b5163484406c8c1f8561a99b6e0"
+   }
+  },
+  "materials": [
+   {
+    "key": "exp_book",
+    "material_id": "book",
+    "label": {
+     "en": "book (hardback)",
+     "vi": "quyển sách (bìa cứng)",
+     "audio": {
+      "en": "d383c9a8c69bebeff8769e87dbc98b18517c20a20db76c0f32c4196221c8ec41",
+      "vi": "6d3365e6162fe1bc50da21322e655bbeb0981a8246218f76b99b91ea555aaf14"
+     }
+    }
+   },
+   {
+    "key": "exp_paper",
+    "material_id": "paper",
+    "label": {
+     "en": "sheet of paper, smaller than the book",
+     "vi": "tờ giấy nhỏ hơn bìa sách",
+     "audio": {
+      "en": "6c70801e035136836821d5ec22f186278a8f943889b9d438abf872c27397c0f6",
+      "vi": "657784998bffc97ce1ac2e4e60b5b4812e49892164604688b13a7c81ee0b9839"
+     }
+    }
+   }
+  ],
+  "predict": {
+   "question": {
+    "en": "The paper lies flat on top of the book. What will it do when you drop the book?",
+    "vi": "Tờ giấy nằm phẳng trên quyển sách. Khi em thả quyển sách, tờ giấy sẽ thế nào?",
+    "audio": {
+     "en": "2f0ea78745dbf9e107cfe2829c38a9e97ff691fe1e1728043338e7fe6a2766f1",
+     "vi": "4a57c626cd5f13a25e85264281de9041cf62c48b992b3ec1f2958edce95333ee"
+    }
+   },
+   "options": [
+    {
+     "key": "exp_pred_together",
+     "label": {
+      "en": "It falls with the book",
+      "vi": "Rơi cùng quyển sách",
+      "audio": {
+       "en": "658f956da4314f614af9de68924e8cec43e9669987dfe2d12b6e71b44e078f21",
+       "vi": "bf66119d1b5fc59fe6add4b20b36fb71f385a62bbbda9bc635aba91bb923f3a3"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A falling book with the paper still on top",
+       "vi": "Quyển sách đang rơi, tờ giấy vẫn nằm trên"
+      },
+      "asset": "1ddd48902254bc6fa9a076d39a9b78f6aa5f71d0109250bc28da2623ab30c351"
+     }
+    },
+    {
+     "key": "exp_pred_behind",
+     "label": {
+      "en": "It drifts down later",
+      "vi": "Lượn xuống sau",
+      "audio": {
+       "en": "c2ae8f241beca52c441960131d1652fb98d6e02e842257b2cbf274b29aa9ae61",
+       "vi": "ed7550b2d8159497e9b5113031ecfafa8bddb1c436d19c732da740918f298a14"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A falling book, the paper drifting high above it",
+       "vi": "Quyển sách đang rơi, tờ giấy lượn cao phía trên"
+      },
+      "asset": "ffdce82d67352ca39f0cc5bb63f5ac34dd9118a88c06f6dbdab80f54a4db0ab3"
+     }
+    },
+    {
+     "key": "exp_pred_off",
+     "label": {
+      "en": "It slides off sideways",
+      "vi": "Trượt ra một bên",
+      "audio": {
+       "en": "2f595af658a2f1a34dfb84bb1394f56c068f590cad7ae6596919122ff532de5e",
+       "vi": "4f3870e0ddcc3fc204cdc4d6ca74c1697c27315fec96d09ae9bac691ad077972"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A falling book, the paper sliding off one side",
+       "vi": "Quyển sách đang rơi, tờ giấy trượt ra một bên"
+      },
+      "asset": "7e38233ba161d290c1b8548dfaa38c757301afa1f9cf67f0c214cada4d2bdc28"
+     }
+    }
+   ]
+  },
+  "steps": [
+   {
+    "key": "exp_s1",
+    "text": {
+     "en": "Hold the book and the flat paper level, at the same height. Drop them together.",
+     "vi": "Cầm quyển sách và tờ giấy phẳng nằm ngang, ở cùng độ cao. Thả cả hai cùng lúc.",
+     "audio": {
+      "en": "3748c95bfdb26582649e38dd50f7d3e2a60bb585138b455efbbdd8b386ea9ef6",
+      "vi": "5e737fb88682bee72356862bc29f1eb09996b0695a2a1272414f7ca954025c67"
+     }
+    },
+    "adult": {
+     "en": "A grown-up watches which lands first.",
+     "vi": "Người lớn xem vật nào chạm sàn trước.",
+     "audio": {
+      "en": "616ac21177df0ff4079c101ab40c089da62b805d3fc5ce6d680c4782e1b0c457",
+      "vi": "a1a1ec588e4e5b2790f6e204cffc0fa4b8c832f8d70a8460d56339d2acbd855e"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "A book and a sheet of paper side by side",
+      "vi": "Quyển sách và tờ giấy phẳng ở cạnh nhau"
+     },
+     "asset": "944c727044959cd46c0108da6ce55bd0cd20f6edf2ddd7d8212029d2e3ec617b"
+    }
+   },
+   {
+    "key": "exp_s2",
+    "text": {
+     "en": "Scrunch the paper into a tight ball. Drop it and the book together again.",
+     "vi": "Vo tờ giấy thành một cục tròn chặt. Lại thả cục giấy và quyển sách cùng lúc.",
+     "audio": {
+      "en": "d57afb1a621fea19c01b3fc6591771eee72258d58846c4720890e46308420f4f",
+      "vi": "11a78f8aae356961dda91db3156449637c6f256e4ecf85712a6514273c9a3347"
+     }
+    },
+    "adult": {
+     "en": "The grown-up watches the floor again.",
+     "vi": "Người lớn lại xem chỗ chạm sàn.",
+     "audio": {
+      "en": "cff306268f5a7b8de32c9d929c07cab92947d6affde59a319722ad79556c52d7",
+      "vi": "6828885730f471ce91402d01fd218cabd7828f7e08625c62510624ee14bb8ae0"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "A book and a scrunched paper ball side by side",
+      "vi": "Quyển sách và cục giấy vo tròn ở cạnh nhau"
+     },
+     "asset": "c3de041982f140b3139d64306defdc529a41d03eeddce64ab45deef94eade33d"
+    }
+   },
+   {
+    "key": "exp_s3",
+    "text": {
+     "en": "Flatten the paper and lay it on top of the book. Drop the book.",
+     "vi": "Vuốt phẳng tờ giấy rồi đặt lên trên quyển sách. Thả quyển sách.",
+     "audio": {
+      "en": "dfc59cadeaf92d616ed4c7ff6518530c2963983db1495e3af9c1a942008952c9",
+      "vi": "621906619286bed17b59cab9971fa81e2fe292a38c19e2e9a3e24e2ba38d2436"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "A flat sheet of paper on top of a book",
+      "vi": "Tờ giấy phẳng nằm trên quyển sách"
+     },
+     "asset": "f63bc8ac64860699cc645ae30bc7c4bc95e1d9cb986fcada42f21d7602e15020"
+    }
+   },
+   {
+    "key": "exp_s4",
+    "text": {
+     "en": "Compare your three drops. When did the paper keep up with the book?",
+     "vi": "So sánh ba lần thả. Lần nào tờ giấy rơi kịp quyển sách?",
+     "audio": {
+      "en": "6baf01778325a4e1d7a48913252365cc2ef52a194fa638081b6e8b9a21d8b0e0",
+      "vi": "ab728779d586602163a656a721db91ea096046d5551baeb98dae072d3c936409"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "Three drops of a book and paper, side by side",
+      "vi": "Ba lần thả sách và giấy, đặt cạnh nhau"
+     },
+     "asset": "fa1174ef26d43ed7cd281a327c7d8eb0858abf67eb7597ed5a37d1693a42c32a"
+    }
+   }
+  ],
+  "observe": {
+   "question": {
+    "en": "What did the paper on top of the book do?",
+    "vi": "Tờ giấy nằm trên quyển sách đã thế nào?",
+    "audio": {
+     "en": "889237cb105713a7ec9d39810d642c3e9bbc32ffd16e13487bd2f8c91761a0b6",
+     "vi": "6a09baa0b3f97349f6b83d0e9a6d70f5895a78e374198a2a907f4dfdee134c6c"
+    }
+   },
+   "options": [
+    {
+     "key": "exp_obs_together",
+     "label": {
+      "en": "It fell with the book",
+      "vi": "Rơi cùng quyển sách",
+      "audio": {
+       "en": "e5ea86f68af2bbafa4c9a3eef003fcb4fe9dd400faae9df79ea6a81813f80663",
+       "vi": "bf66119d1b5fc59fe6add4b20b36fb71f385a62bbbda9bc635aba91bb923f3a3"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A falling book with the paper still on top",
+       "vi": "Quyển sách đang rơi, tờ giấy vẫn nằm trên"
+      },
+      "asset": "1ddd48902254bc6fa9a076d39a9b78f6aa5f71d0109250bc28da2623ab30c351"
+     }
+    },
+    {
+     "key": "exp_obs_behind",
+     "label": {
+      "en": "It drifted down later",
+      "vi": "Lượn xuống sau",
+      "audio": {
+       "en": "81fa484d311a31318ab4dd8061c4ec4d62abcd3d70bf67dc6ec0d71b727a81e0",
+       "vi": "ed7550b2d8159497e9b5113031ecfafa8bddb1c436d19c732da740918f298a14"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A falling book, the paper drifting high above it",
+       "vi": "Quyển sách đang rơi, tờ giấy lượn cao phía trên"
+      },
+      "asset": "ffdce82d67352ca39f0cc5bb63f5ac34dd9118a88c06f6dbdab80f54a4db0ab3"
+     }
+    },
+    {
+     "key": "exp_obs_off",
+     "label": {
+      "en": "It slid off sideways",
+      "vi": "Trượt ra một bên",
+      "audio": {
+       "en": "f14d49a0442f9714b823d4a2d049d9a792a1293ddb158ec9accc602fbe0c1a84",
+       "vi": "4f3870e0ddcc3fc204cdc4d6ca74c1697c27315fec96d09ae9bac691ad077972"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A falling book, the paper sliding off one side",
+       "vi": "Quyển sách đang rơi, tờ giấy trượt ra một bên"
+      },
+      "asset": "7e38233ba161d290c1b8548dfaa38c757301afa1f9cf67f0c214cada4d2bdc28"
+     }
+    }
+   ]
+  },
+  "explanation": {
+   "en": "Gravity speeds up the book and the paper equally. Air pushes up on the flat paper, so on its own it falls slowly. Scrunched up or riding on the book, it meets little air. So it keeps up with the book.",
+   "vi": "Trọng lực làm quyển sách và tờ giấy rơi nhanh dần như nhau. Không khí đẩy ngược lên tờ giấy phẳng, nên khi rơi một mình nó rơi chậm. Khi vo tròn hay nằm trên sách, nó gặp rất ít không khí. Vì vậy nó rơi kịp quyển sách.",
+   "audio": {
+    "en": "c5ea3324d03cf149e81733117ff98206f879ac573afa1f2aa12f397489cb0edf",
+    "vi": "4aa02e054d82e6f8f2a14bb1cf3cd67eff8e093de3e01772cc85e6c4bca44807"
+   }
+  }
+ },
+ "quiz": [
+  {
+   "id": "ab154b68-fc8c-4584-8692-b4392270c13d",
+   "key": "q1",
+   "format": "fill_blank_bank",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "Pick the missing word",
+    "vi": "Chọn từ còn thiếu",
+    "audio": {
+     "en": "9375f12b6408671695e5d2336b7d9026dee6e34471cb31cc0bd8ef6e24db5778",
+     "vi": "7ca19099cde1c2b4eafb478056d901e695cc89c1e5eebe44ec50ada2144255a1"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "Balls falling towards Earth from four sides",
+     "vi": "Những quả bóng rơi về phía Trái Đất từ bốn phía"
+    },
+    "asset": "c857b53dc1b94eab80eb747f61e064f6bb30a7b4e68def86cb7cd218954ab72b"
+   },
+   "hint": {
+    "en": "Think of a kite pulling on its string.",
+    "vi": "Em nghĩ tới con diều đang kéo sợi dây.",
+    "audio": {
+     "en": "e96f350ccebba7627c02d9a4949e6d082cf86acc1c2c49b229e66c3c412d95ef",
+     "vi": "d236e6acee1c39668c5b5c1eb00ed8351a3c3573d84c31e005811274ddfa4db5"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes. Gravity pulls things down, so gravity is a force.",
+    "vi": "Đúng rồi. Trọng lực kéo mọi vật xuống, nên trọng lực là một lực.",
+    "audio": {
+     "en": "469a83094f8c859eb8eed583203ef34d81591fd8c996014ff2f94d8b7730afc3",
+     "vi": "9d282944555d140d2e0c8d6ab5ba7232b29d2f3522c945e9bf93e5f3bb6f76ed"
+    }
+   },
+   "explanation_wrong": {
+    "en": "The word is force. A kite pulls its string, and any pull is a force.",
+    "vi": "Từ cần điền là lực. Con diều kéo dây, và mọi cái kéo đều là lực.",
+    "audio": {
+     "en": "f45025ce8e60795e81cdd2c71f2c305fe4ca5785dc87faa3737074a2a023349f",
+     "vi": "b4ebae68f67d46d1f2d93f85ed027f05c6a4bea18bf5f91d219f1d7fde4ddf94"
+    }
+   },
+   "sentence": {
+    "en": "Any push or any pull is called a {1}.",
+    "vi": "Mỗi cái đẩy hay cái kéo được gọi là một {1}.",
+    "audio": {
+     "en": "ebd3ccf05d22e22cd44b1aa00a561a42351cb2d79d0826352a735844f8362d57",
+     "vi": "260a81ebdca7ffb17f6162c571205d72560c638d14965fd6ee7b1167bd1548ef"
+    }
+   },
+   "bank": [
+    {
+     "key": "q1_force",
+     "label": {
+      "en": "force",
+      "vi": "lực",
+      "audio": {
+       "en": "8513b6fe979db1c7998804a6651d9358273ee35ddbf8970170a365a8aef2a0fe",
+       "vi": "a0ea7f626d1e95fee5d87fceed5822f0f17c147227835a5fc51b4bd3d5522bb2"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A line of kites pulling hard on a string",
+       "vi": "Chuỗi diều kéo căng sợi dây"
+      },
+      "asset": "cdb3846fb519c00e61a27dcf360c73ce7da9489f1335832e6b2143676a4c1991"
+     }
+    },
+    {
+     "key": "q1_mass",
+     "label": {
+      "en": "mass",
+      "vi": "khối lượng",
+      "audio": {
+       "en": "e43ce6abbb641f7ff8291ed17b98669a9f0407918f48cdb5871995aedb23ea80",
+       "vi": "83264bd73aef8407c1c90713a66dd8d0afd1e3b8dad12f0ad1c9b708c43501c5"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A huge boulder sitting in a meadow",
+       "vi": "Tảng đá khổng lồ nằm giữa đồng cỏ"
+      },
+      "asset": "f0e6c3379e466f08748920acdd7cab50376a08d50fb4aeef4947f5edebef42b4"
+     },
+     "feedback": {
+      "en": "Mass is the amount of stuff, so it is not a push or pull.",
+      "vi": "Khối lượng là một vật có nhiều hay ít chất, nên nó không phải cái đẩy hay cái kéo.",
+      "audio": {
+       "en": "eb0d57cb2431e3d568e65a7fd1e9429ee87848a116254032d46103439c806cd1",
+       "vi": "dfa6a2d48550f3d26fbc468d3d36dfa1a68ea3fde35d33bd7031aa0a720273cc"
+      }
+     }
+    },
+    {
+     "key": "q1_horizon",
+     "label": {
+      "en": "horizon",
+      "vi": "đường chân trời",
+      "audio": {
+       "en": "6d1eb46f9e26916af258867ed5f9d3721164e5ed89ab2a4cabde13612ef60b4f",
+       "vi": "7bac26ec3bd7dd77ae0bd55fd3fa5bbca88f88750cc846eac64d367242dd110b"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A calm sea meeting the sky",
+       "vi": "Biển lặng giao với bầu trời"
+      },
+      "asset": "d6fc60e53afe9c3208551ca2e35dfc4837cce3203ec547db74cf691962fc61c5"
+     },
+     "feedback": {
+      "en": "The horizon is where sea and sky seem to meet. It is not a pull.",
+      "vi": "Đường chân trời là nơi trời và biển như chạm nhau, nên nó không phải cái kéo.",
+      "audio": {
+       "en": "cc5b6e00ea8e9ad1a33ad66f449023558f3989c35c4320ce1532a36028c961ea",
+       "vi": "372ad8d9d898534094610a5359ef1f5d2d2cd7e0aa3d4db9f005d1c50787dce8"
+      }
+     }
+    },
+    {
+     "key": "q1_shadow",
+     "label": {
+      "en": "shadow",
+      "vi": "cái bóng",
+      "audio": {
+       "en": "e8fcf7d15923c5c7d5fe468d0ec69c7b6845ed4f4feb45de2e52bbb396867a08",
+       "vi": "f374487b66d56747bf8387fafdb07861b4098d5c565da504fb6b370bb81eac66"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A tree's long shadow on the grass",
+       "vi": "Bóng cây đổ dài trên bãi cỏ"
+      },
+      "asset": "faf1e3711fcff9e919bc6373efe282099b62695c811648ea9d2bc60b99d559c9"
+     },
+     "feedback": {
+      "en": "A shadow is dark where light is blocked, so it does not push or pull.",
+      "vi": "Cái bóng tối ở chỗ ánh sáng bị chắn, nên nó không đẩy hay kéo.",
+      "audio": {
+       "en": "59ce5a9505cb6c39c7842fc2c1fc15b6dcb336da67ff4d8bd41befdbfdffb5d7",
+       "vi": "c941775bdcb2618da500077e882ccdf56af6f6cd137a24a3c08699dafac5b927"
+      }
+     }
+    }
+   ],
+   "answers": [
+    "q1_force"
+   ]
+  },
+  {
+   "id": "26ec124f-2b58-4235-b0a5-be97fd4c60e5",
+   "key": "q2",
+   "format": "true_false",
+   "version": 1,
+   "dok": 2,
+   "prompt": {
+    "en": "You would weigh less on the Moon than on Earth.",
+    "vi": "Trên Mặt Trăng, em sẽ có trọng lượng nhỏ hơn trên Trái Đất.",
+    "audio": {
+     "en": "ddb95f6b49f811665995871af6135889f3f7492e18448dbe2c1efc6ce19303a5",
+     "vi": "cea91ae59076683e6ff80f407df216be257bc26d565a541d29063097a4e96f74"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A boot print in grey Moon dust",
+     "vi": "Vết giày in trên lớp bụi xám của Mặt Trăng"
+    },
+    "asset": "acbe51e1427ef31326e02cdcd10a8cae92f8e7b6980a3bbc49e4303aca53fcce"
+   },
+   "hint": {
+    "en": "Which has more stuff in it, Earth or the Moon?",
+    "vi": "Em nghĩ xem Trái Đất hay Mặt Trăng có nhiều chất hơn.",
+    "audio": {
+     "en": "9d5bde03603e372f298edc3a7bad4a084946cfbfa5855eb0fc186c8815cc495e",
+     "vi": "6e008b3ce6ccd957655983e801312dd4c118403f9f4c82076d813a17ea307a45"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes. The Moon has less mass, so it pulls less and you weigh less.",
+    "vi": "Đúng rồi. Mặt Trăng có ít khối lượng hơn Trái Đất, nên kéo em yếu hơn và em nhẹ hơn.",
+    "audio": {
+     "en": "233753aa57b4cccb71d8096ad3aa5df0bccae715c92e74cbe99296dacdbb24ac",
+     "vi": "8dd1efbb757c8538f0747da535ba96d273b8fa41fc72bd475c533c5124fcfa20"
+    }
+   },
+   "explanation_wrong": {
+    "en": "It is true. The Moon pulls you less than Earth does, so your weight is smaller.",
+    "vi": "Câu này đúng. Mặt Trăng kéo em yếu hơn Trái Đất, nên ở đó trọng lượng của em nhỏ hơn.",
+    "audio": {
+     "en": "9992b09697c7d9d815c0731b211fa75a7e3eafc3f98754dc05d557e411bfa6d1",
+     "vi": "546e6b2b86134a93dbdaf37f024176c8d98179d848f8a27bc1f15e2f27c66a13"
+    }
+   },
+   "answer": true,
+   "feedback_false": {
+    "en": "The Moon has less mass, so it pulls on you more weakly.",
+    "vi": "Mặt Trăng có khối lượng nhỏ hơn, nên kéo em yếu hơn.",
+    "audio": {
+     "en": "d8fb1b77d84616a4435a8d4e979d47400149bea7ffe4ce1bfc577853861a069d",
+     "vi": "57719b93423e1e24bf2e7e1dac86beb5c5113a6258f7db008acab972a5c18b5c"
+    }
+   }
+  },
+  {
+   "id": "c4ea3672-51aa-4f8f-acb8-d94d960a1683",
+   "key": "q3",
+   "format": "single_choice",
+   "version": 1,
+   "dok": 2,
+   "prompt": {
+    "en": "A girl in Australia drops her ball. Which way does it fall?",
+    "vi": "Một bạn gái ở nước Úc làm rơi quả bóng. Quả bóng rơi về hướng nào?",
+    "audio": {
+     "en": "d25f85ea7dcf27663ceb9184446721391e019b79f9d529de28741e3c6097628c",
+     "vi": "18900478e0db05853c2aed58fb218852b6f831343dbc62b33e58dfee0656f3e9"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "Earth with a red dot on its lower side",
+     "vi": "Trái Đất có một chấm đỏ ở phía dưới"
+    },
+    "asset": "dd6062c45868fd9004006c9c1914deb97c6b91e67fb956cf563c1d11c3c5d5fb"
+   },
+   "hint": {
+    "en": "Think about why people in Australia do not fall off Earth.",
+    "vi": "Em nghĩ xem vì sao người ở nước Úc không rơi khỏi Trái Đất.",
+    "audio": {
+     "en": "e890068973f26555ec861b1f5200ba29dbfa1627d7def83462138abc6db8ef3c",
+     "vi": "cb8e0b34170573194db0b117b6f8542bfcaf3daa4da610d34975c434bb735a7b"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes. Gravity pulls towards Earth's centre in every country, so down is the same everywhere.",
+    "vi": "Đúng rồi. Ở nước nào trọng lực cũng kéo về tâm Trái Đất, nên phía dưới đâu cũng giống nhau.",
+    "audio": {
+     "en": "79d000e3b6593c431cd4cd6c13d0354871cc597a8709e22e33ad3269f89d9608",
+     "vi": "b8ddd8cff8f5ec668e2b5a7e43c2fd73bbfba3bba1f817ca3d16e086f59aa9b7"
+    }
+   },
+   "explanation_wrong": {
+    "en": "The ball falls to Earth's centre, because down means that way everywhere.",
+    "vi": "Quả bóng rơi về phía tâm Trái Đất, vì ở nước nào phía dưới cũng là hướng ấy.",
+    "audio": {
+     "en": "e9fcac3e89f8ccb7e0bde5f2ce5ccaf9cf5d5526b26f5d85ba63daa2970136ff",
+     "vi": "92174458371ae418efa88064f6befe9aee30baa18574fe7a853e13ffdb6ec905"
+    }
+   },
+   "options": [
+    {
+     "key": "q3_centre",
+     "label": {
+      "en": "Towards the centre of Earth",
+      "vi": "Về phía tâm Trái Đất",
+      "audio": {
+       "en": "86dd0a9b5db75d6c5a6d8781fa0c17e16176a7334abb6f2a3e474481a3bbeb65",
+       "vi": "f99129ff85fa99d92493340a454f9cf88793d61d593308c4fc5c758674c2286a"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A ball falling up the page onto Earth's lower side",
+       "vi": "Quả bóng rơi ngược lên trang, về mặt dưới Trái Đất"
+      },
+      "asset": "33f0f68c2a458757623c6fc3f15031853bfcfd38bc33062613e7672d57938559"
+     }
+    },
+    {
+     "key": "q3_space",
+     "label": {
+      "en": "Away into space",
+      "vi": "Bay ra ngoài vũ trụ",
+      "audio": {
+       "en": "39ab4de3e9bec8a86dd2541ae37a32c715025b2a91cfe1a12cf2a1335090eb63",
+       "vi": "12a67ed273ed5d51c6c9b34ae23c22d2bcdfc24982fd34ad92bebfb126ad9ebf"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A ball moving down the page, away from Earth",
+       "vi": "Quả bóng đi xuống trang, rời xa Trái Đất"
+      },
+      "asset": "43a575da66b95134352a4c7191d10dd5ae9093816265e05584011e34464eef33"
+     },
+     "feedback": {
+      "en": "Gravity pulls things towards Earth, on every side of it.",
+      "vi": "Trọng lực kéo mọi vật về phía Trái Đất, ở mọi phía của nó.",
+      "audio": {
+       "en": "2ac8917171a9d14c65db84090568c48534024f9b989560653ac6300a3676d438",
+       "vi": "6a2852d0f0a4882a33c096a3e3f889401fd2cb9d16c48c9238300a1b44547857"
+      }
+     }
+    },
+    {
+     "key": "q3_north",
+     "label": {
+      "en": "Towards the North Pole",
+      "vi": "Về phía cực Bắc",
+      "audio": {
+       "en": "f534ab52e90df54e5fa5a62dcda9b716ffd1a4a6933c18230d1212b785177edb",
+       "vi": "8381aec00d53d3e65e01574c9f5c3cf24b262354c94113cdc68847ee5a71f9de"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A ball sliding around Earth towards the top",
+       "vi": "Quả bóng trượt vòng quanh Trái Đất lên phía trên"
+      },
+      "asset": "05bd1b569094eb74bf3ff2e222d7d43f0f4f73da9e6cd4f38b998662d7914cf2"
+     },
+     "feedback": {
+      "en": "Gravity does not pull things north. It pulls towards Earth's centre.",
+      "vi": "Trọng lực không kéo về phía bắc. Nó kéo về tâm Trái Đất.",
+      "audio": {
+       "en": "b27e9ac67aecfa9189edac0b248eb35bebefcb6e1ab011ff754aefc13c545cb6",
+       "vi": "f62fe2e61e54702aa6980f1a68070cc6d17786a5de27eb84786f85db791736cf"
+      }
+     }
+    },
+    {
+     "key": "q3_still",
+     "label": {
+      "en": "It stays floating",
+      "vi": "Lơ lửng tại chỗ",
+      "audio": {
+       "en": "9de9f88cf6590ef51a1a23ad033b6fc3eed0d450a4aa03099d864b11426c3eac",
+       "vi": "8adb7d251df27dbcd7b30e36a08f06ff65463bc708beaa952f0f22611bb94bda"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A ball hanging still near Earth",
+       "vi": "Quả bóng đứng yên gần Trái Đất"
+      },
+      "asset": "ae112ad64cb6969761ef13be137528af3888701541f0d0ae8f2d107930ac6a2d"
+     },
+     "feedback": {
+      "en": "Earth's gravity pulls the ball, so it cannot hang still in the air.",
+      "vi": "Trọng lực Trái Đất kéo quả bóng, nên nó không đứng yên giữa không trung được.",
+      "audio": {
+       "en": "c8a5e5aa45e17db083f868f685db74bee12313ff249a2ab33693517ab40b9fe4",
+       "vi": "872dfc4e956a7745a063144c7853f4a72e986897f34cff87b013f9eeedb75e27"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "9448f7a2-5d7b-4895-9a8f-492d20e85497",
+   "key": "q4",
+   "format": "single_choice",
+   "version": 1,
+   "dok": 2,
+   "prompt": {
+    "en": "You drop each of these from the same height. Which lands last?",
+    "vi": "Em thả từng vật này từ cùng một độ cao. Vật nào chạm sàn sau cùng?",
+    "audio": {
+     "en": "a5ab46722f50f70861c0d1400dcc4b90313fe0602b4f104f41acd74782e45730",
+     "vi": "1b8b90ac017f514a35f7e04e94f4575fefbd39ad7281c9f849b35f5e93ea75d8"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A book and a sheet of paper side by side",
+     "vi": "Quyển sách và tờ giấy phẳng ở cạnh nhau"
+    },
+    "asset": "944c727044959cd46c0108da6ce55bd0cd20f6edf2ddd7d8212029d2e3ec617b"
+   },
+   "hint": {
+    "en": "Which one has the most flat surface for the air to push on?",
+    "vi": "Vật nào có mặt phẳng rộng nhất để không khí đẩy vào?",
+    "audio": {
+     "en": "f9072568ce6f08c5d73127f61912baf4aef31d97ffba6aaf3f8d640c2a7f4e29",
+     "vi": "be0fe17cb4ce28836d6095401412a352427789c09daa2025419db9bcfbbf9a87"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes. A wide, flat sheet catches more air than a ball, so it falls slowest.",
+    "vi": "Đúng rồi. Tờ giấy rộng và phẳng hứng nhiều không khí hơn quả bóng, nên rơi chậm nhất.",
+    "audio": {
+     "en": "b8c8d7527606f9170de7d4eb5fae1955776e548dd58a99dfc2e2a4aca6f997fa",
+     "vi": "9b3a19742e568e423093818b1495835ccc4c51b1e821376cae959531b30512e5"
+    }
+   },
+   "explanation_wrong": {
+    "en": "The answer is the flat sheet. Its wide shape catches more air, so air slows it most.",
+    "vi": "Đáp án là tờ giấy phẳng. Hình rộng của nó hứng nhiều không khí, nên không khí cản nó nhiều nhất.",
+    "audio": {
+     "en": "0333940599da20c68c1ed1415a21ad0efab18beb802526abcf7dc8c4045ae31d",
+     "vi": "1d40aaaa599626ffc3de85eaca4dce94e7594350c0ce75c783410947d41c0f06"
+    }
+   },
+   "options": [
+    {
+     "key": "q4_sheet",
+     "label": {
+      "en": "A flat sheet of paper",
+      "vi": "Tờ giấy phẳng",
+      "audio": {
+       "en": "25753414bf9a997e5bf0eed5d949d6a4a6caf8767ea414687460b34d86b9fe69",
+       "vi": "b93b572d56285f54f8b5cc9796ef6d687dbfc05a4d668a99bd6578c41736408b"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A blank sheet of white paper",
+       "vi": "Một tờ giấy trắng phẳng"
+      },
+      "asset": "b974894ea50f8ec97662222cf0d3eb99714aed52b28d6b6f44138f16e62cedc4"
+     }
+    },
+    {
+     "key": "q4_crumpled",
+     "label": {
+      "en": "A scrunched-up paper ball",
+      "vi": "Cục giấy vo tròn",
+      "audio": {
+       "en": "f7442b81092ddaeda6c12736e77deb3d95ac3c7cb7f27d2b351d8b19d8eaefde",
+       "vi": "9f5741ca3b6e5200b9bdbeaacec904cb987517e6be56c5bdac486664f68ce04d"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A crumpled ball of white paper",
+       "vi": "Một cục giấy trắng vo tròn"
+      },
+      "asset": "f4d9a4671e3e0ea3cf1e94c39e7bc2e2a9cf65d1cd8bd8d1a845ad3f40285475"
+     },
+     "feedback": {
+      "en": "Scrunched up, the paper meets little air, so it falls fast.",
+      "vi": "Khi vo tròn, tờ giấy gặp ít không khí, nên rơi nhanh.",
+      "audio": {
+       "en": "12fc9d757116feecb4cc13fff8fc8fa8a3b85165faea3fbb79861e9e2a80e487",
+       "vi": "1a6fb5027e8642044c9726d9a0f37c0569771f7018496fc2882fe781e52e502a"
+      }
+     }
+    },
+    {
+     "key": "q4_pebble",
+     "label": {
+      "en": "A pebble",
+      "vi": "Hòn sỏi",
+      "audio": {
+       "en": "1d0fc7e455707f3ae18c92957dd4ab69182bf6b1bd8767786acf51ae5be238b6",
+       "vi": "4643e398a6735adf59b2bbaba5224766748f565a5e1a6ef767147f70d61532ea"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A small smooth stone",
+       "vi": "Một viên đá nhỏ nhẵn"
+      },
+      "asset": "fc14c19a46067496b27f10c6b6eb5c3fd766d31234eec322f330b6d30ff73529"
+     },
+     "feedback": {
+      "en": "A small, heavy pebble pushes through the air easily.",
+      "vi": "Hòn sỏi nhỏ mà nặng xuyên qua không khí dễ dàng.",
+      "audio": {
+       "en": "cc613e34b179407a92f1c138b33e3eafba7fbd3b59d0a2116eb9e3c026d10191",
+       "vi": "a5bcf281a025822ef002e2737b0782fcbeffd53ea706c2fc5fd72a8e9d8169a2"
+      }
+     }
+    },
+    {
+     "key": "q4_apple",
+     "label": {
+      "en": "An apple",
+      "vi": "Quả táo",
+      "audio": {
+       "en": "e6e1ac09047110711ab1483ee553d6bcb80f20a14390daa2c04a3001b2a95354",
+       "vi": "26ff0073f4076fda1782ca3cc27ac5caee988f4d97c52798dc89b8d502f21b21"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A red apple",
+       "vi": "Một quả táo đỏ"
+      },
+      "asset": "c82d13fd50b36cde820e8271c84154e45c0ec93d91870efcbea15f86fea73959"
+     },
+     "feedback": {
+      "en": "An apple is round and solid, so air hardly slows it.",
+      "vi": "Quả táo tròn và đặc, nên không khí gần như không cản được.",
+      "audio": {
+       "en": "53364a11d1eb151f3419fa2c3508bd1d37922b0f6269871247943abd73adea6e",
+       "vi": "4410f136c0b37694a5a77c231b27c79b9aeb8b1110df8afc23fcb18db416cf3a"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "684a2b82-14df-480c-a1e7-3c2507c9f96d",
+   "key": "q5",
+   "format": "single_choice",
+   "version": 1,
+   "dok": 3,
+   "prompt": {
+    "en": "There is no air on the Moon. A hammer and a feather are dropped together. What happens?",
+    "vi": "Trên Mặt Trăng không có không khí. Thả cùng lúc một cái búa và một chiếc lông chim. Điều gì xảy ra?",
+    "audio": {
+     "en": "f810bec5b13d3ed32ee2f5392e3464c3e168dd11114e401c8de13208aaed0b50",
+     "vi": "0b2f2ea4a19d90d6549e8b1e5e63451c30bf9a28e489dab8596d0d2277a6ded7"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "Two balls falling side by side, a feather drifting slowly",
+     "vi": "Hai quả bóng rơi song song, chiếc lông chim lượn chậm"
+    },
+    "asset": "d32ebd67a79c22640d39f33e8938c8e8b97641833218d5fafa39bb1332664d16"
+   },
+   "hint": {
+    "en": "What slows a feather on Earth? Is it there on the Moon?",
+    "vi": "Trên Trái Đất, điều gì làm lông chim rơi chậm? Trên Mặt Trăng có điều đó không?",
+    "audio": {
+     "en": "9fcc8286858ce7321b5e7fd003edd767c1909c71e5c3d8766bc5658fc8bee775",
+     "vi": "1e1a69d8d8051414a22b5af6b1cd7198c7be8fc66b6e6627d1df0275f69be948"
+    }
+   },
+   "explanation_correct": {
+    "en": "Yes. Nothing slows the feather on the Moon, so both fall at the same speed.",
+    "vi": "Đúng rồi. Trên Mặt Trăng không gì cản lông chim, nên cả hai rơi nhanh như nhau.",
+    "audio": {
+     "en": "f058c30b28eb4644812f44ebcd0c2dbf075f8ce4209f1cd5653c134b8b7e3a0d",
+     "vi": "40bc8d314ec481ac8e243c1b32538bcbc70ab98e2af58028fa14823430d79e38"
+    }
+   },
+   "explanation_wrong": {
+    "en": "They land together, because the Moon has no air to slow the feather.",
+    "vi": "Hai vật chạm đất cùng lúc, vì trên Mặt Trăng không có không khí giữ lông chim lại.",
+    "audio": {
+     "en": "4292d2cc1729ea7167e915acb3156116c1fed69f41db813c02f3d9af30670e26",
+     "vi": "89bbe4ea49edf5f90dcf53c2c36ad443334c32f776460e732b2c0946348a766a"
+    }
+   },
+   "misconception_id": "b7fd9e44-32e0-4281-bbb9-ec3d2bd4645c",
+   "options": [
+    {
+     "key": "q5_together",
+     "label": {
+      "en": "They land at the same time",
+      "vi": "Chạm đất cùng lúc",
+      "audio": {
+       "en": "71c1f17b9b36dce7e10327638f8c687b10f460034650c28ee6954da3df1c8de8",
+       "vi": "850ff07f4d8611ff98a61e47781e9dfaa2abaf6e7d3bfede4c0547d0b6056d01"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A hammer and a feather lying side by side",
+       "vi": "Cái búa và chiếc lông chim nằm cạnh nhau"
+      },
+      "asset": "131087538bdf73c9f707bb9870e4822a4461be00adf42732b6b4a205c982bcdd"
+     }
+    },
+    {
+     "key": "q5_hammer",
+     "label": {
+      "en": "The hammer lands first",
+      "vi": "Búa chạm đất trước",
+      "audio": {
+       "en": "77d688761af61e0d8880660bacb50dc3fd093129e700b335e36d246e065d934e",
+       "vi": "b5da28b0f252ff36673bf1046a403fd5a71d669b930f2dfb5d8a0e0fc67f6ae7"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "Hammer on the ground, feather still in the air",
+       "vi": "Búa đã chạm đất, lông chim còn trên cao"
+      },
+      "asset": "553720b6dea6726253dcd2e3e835e6bbe8ba1b3f9bac6747dd577c483f2a6366"
+     },
+     "feedback": {
+      "en": "Gravity speeds up heavy and light things equally. Only air holds a feather back.",
+      "vi": "Trọng lực làm vật nặng và vật nhẹ rơi như nhau. Chỉ không khí mới giữ lông chim lại.",
+      "audio": {
+       "en": "87f8801e7fbcbb87b254f62c107320ef46a7ba2a07b34537706f2d9907ceba5c",
+       "vi": "46a89d0fb3d773229f311764b3f6d1c784d126cd24b583b98b61907fb7d8288c"
+      }
+     }
+    },
+    {
+     "key": "q5_floats",
+     "label": {
+      "en": "The feather floats away",
+      "vi": "Lông chim bay lơ lửng đi mất",
+      "audio": {
+       "en": "34bd6a93f5487393361e0b468818a23534254d915f305716f30f50e89045895d",
+       "vi": "8568e89674160414272455efb268f79448db2f4e263cef7e7a30924540087fb9"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A feather floating high above the ground",
+       "vi": "Lông chim bay lơ lửng trên cao"
+      },
+      "asset": "d911fdfe495c6c4976ad1ecffe252c27fa8c13b31be5bff5e3031851236431c0"
+     },
+     "feedback": {
+      "en": "The Moon has gravity too. It pulls the feather down.",
+      "vi": "Mặt Trăng cũng có trọng lực. Nó kéo lông chim xuống.",
+      "audio": {
+       "en": "c5e7e302f93a390524f96e67aaf57f7b5d3e3537ec287451a41b4955c727b2f0",
+       "vi": "2c3517612f9bf9c4b9d967d91ffc087599d643ae1dd6ba25c1c5006027252337"
+      }
+     }
+    },
+    {
+     "key": "q5_neither",
+     "label": {
+      "en": "Neither one falls",
+      "vi": "Không vật nào rơi",
+      "audio": {
+       "en": "69f0fecfe55324641e896793d0073ee4b1e2467a7b816848a862a231048785f2",
+       "vi": "1fced6d4a7639c7cfbefc82f3f697692d5897998a86c5516748349178556e312"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A hammer and a feather both hanging in the air",
+       "vi": "Búa và lông chim cùng treo lơ lửng"
+      },
+      "asset": "f8c545b5f5f6d3656af58e1754ee0900d202e25fa875860991efe244f40ef8e5"
+     },
+     "feedback": {
+      "en": "The Moon's pull is weaker than Earth's, but it still pulls things down.",
+      "vi": "Lực kéo của Mặt Trăng yếu hơn Trái Đất, nhưng vẫn kéo mọi vật xuống.",
+      "audio": {
+       "en": "df7fb8a447794cc6d9195ce51ca585e17ee6e96af445739eef7e2d89b21c6c87",
+       "vi": "16ec2f04f94f1d650eb7af839d45930a944e02804ae9a4d81180dabfa03d067a"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "d62a2022-d89e-4b53-b5e5-8dc859a6cd2d",
+   "key": "q6",
+   "format": "true_false",
+   "version": 1,
+   "dok": 3,
+   "prompt": {
+    "en": "Is Na right?",
+    "vi": "Na nói đúng không?",
+    "audio": {
+     "en": "8f78355474ce83f17c654894090969144ff144e28a126765221ef2148920c22e",
+     "vi": "69067876fb88c661b463475b5c476303756824b893a061b327b75cbff02bdcf8"
+    }
+   },
+   "instruction": {
+    "en": "Challenge: check Na's idea",
+    "vi": "Thử thách: kiểm tra ý của Na",
+    "audio": {
+     "en": "fc07b7b7d152f6bffc28764f34ffeb67bb60e727e5077ad83d52d8dd80311497",
+     "vi": "0c2f7192501869da514aa6636eb65aa116d7879460b745201024d4d28245e089"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A space station high above Earth's clouds",
+     "vi": "Trạm vũ trụ bay cao trên mây của Trái Đất"
+    },
+    "asset": "29af6f7a6b04dd6b2ce2e034bd28e5846c07890448f4f83c029aba483f9d75f5"
+   },
+   "hint": {
+    "en": "Think about what keeps the Moon near Earth.",
+    "vi": "Em nghĩ xem điều gì giữ Mặt Trăng ở gần Trái Đất.",
+    "audio": {
+     "en": "fab5dcaacc3a06f3480a98933a563a916dabf245b778ff1aaacbf190793609f4",
+     "vi": "87165f6f56444313e73181e59c4c1927775839b43d3993ba61278c0aa7317618"
+    }
+   },
+   "explanation_correct": {
+    "en": "Gravity still pulls the astronauts. They and the station keep falling, so they float.",
+    "vi": "Trọng lực vẫn kéo phi hành gia. Họ và trạm cứ rơi mãi, nên họ lơ lửng.",
+    "audio": {
+     "en": "29f00c3c747ef9b9c37c49e2ff5a7b75c34f0bf9ce7c1bcd71b620ef976d388d",
+     "vi": "a17243d05366b6024395e9e7f341f943176d182dc64c2132760a6cfa2c75b2f3"
+    }
+   },
+   "explanation_wrong": {
+    "en": "Gravity still holds the Moon near Earth, so it pulls the astronauts too.",
+    "vi": "Trọng lực vẫn giữ Mặt Trăng ở gần Trái Đất, nên nó cũng kéo phi hành gia.",
+    "audio": {
+     "en": "c972b52b2f7beb6eeee7335cec95bfcc43a8df57f2ca3768301dc1c490f83209",
+     "vi": "5e459c4c1620164e85b3f70c0fb9c8a77e95bde547748a4988cc1a5a7959f0ef"
+    }
+   },
+   "misconception_id": "e650789f-789a-478c-803b-494a1c8b945e",
+   "answer": false,
+   "statement": {
+    "en": "Astronauts float in the space station because there is no gravity in space.",
+    "vi": "Phi hành gia lơ lửng trong trạm vũ trụ vì ngoài vũ trụ không có trọng lực.",
+    "audio": {
+     "en": "8daace190a437486f7cb1fc6c8725fdc887d8b4baff4fdadf63a657316134064",
+     "vi": "4493f274928f85014c8bfd6123db14a11939141428944a8b7894b5c985b55ef8"
+    }
+   },
+   "speaker": "na",
+   "labels": {
+    "true": {
+     "en": "Yes",
+     "vi": "Na đúng",
+     "audio": {
+      "en": "73a5e54aec649cafb1ac6fcb83c77b2688230e8f2afc5845eae4b4aef77b5212",
+      "vi": "a9464a5f274643a749e91137ac15cf5ba3d4061af56d2dd897f7458e91b9bddc"
+     }
+    },
+    "false": {
+     "en": "No",
+     "vi": "Na chưa đúng",
+     "audio": {
+      "en": "2b492b4e36b8543e36b341c750480061f63b1e25e80980efe8ea6dda883ad9e3",
+      "vi": "772a240b943484fd731484d1bba53b2b6f6745251cac3542dc0995cbd06fdd6a"
+     }
+    }
+   },
+   "feedback_true": {
+    "en": "If space had no gravity, the Moon would drift away from Earth.",
+    "vi": "Nếu vũ trụ không có trọng lực, Mặt Trăng đã trôi xa khỏi Trái Đất.",
+    "audio": {
+     "en": "7bd7dbfd4a6785a18299ff29d4096aff48ae54c54b6f82bb73f75be40253dc52",
+     "vi": "e70ac40ba99c0f645cc57b8222d46e9c5e3dac08c5d56daeb6c95a5722952cfd"
+    }
+   }
+  }
+ ],
+ "open_response": {
+  "id": "e3fbbd83-b9c2-4e25-8cbb-a3efd4f62bc9",
+  "key": "open",
+  "type": "open_response",
+  "version": 1,
+  "dok": 3,
+  "prompt": {
+   "en": "Why can you jump much higher on the Moon than on Earth?",
+   "vi": "Vì sao trên Mặt Trăng em nhảy cao hơn trên Trái Đất nhiều?",
+   "audio": {
+    "en": "ec9857d911694d81ba08b76794c89fb174760606bd25522d08ffe9d166469dfd",
+    "vi": "22c87b372bf2d77af633ce1959df48aa7424887d3272f9f1dce0974d477f33c8"
+   }
+  },
+  "image": {
+   "alt": {
+    "en": "A ball bouncing low on Earth, high on the Moon",
+    "vi": "Quả bóng nảy thấp trên Trái Đất, nảy cao trên Mặt Trăng"
+   },
+   "asset": "e28dce9e96b809ab5aac828320858b8c06831b52a5ed5bb0c4a0ddcf90b4feaf"
+  },
+  "hints": [
+   {
+    "en": "Think about how big the Moon is next to Earth.",
+    "vi": "Em nghĩ xem Mặt Trăng to cỡ nào so với Trái Đất.",
+    "audio": {
+     "en": "2ac4fef6d462b0d4529cd8228eca7f30f9dc5ef3ac5eb4f64ea15b3d07c0d307",
+     "vi": "5cb98426c510eb34d2fcae889c38c7567a8e8801686bd9c35a6f7359abed2777"
+    }
+   },
+   {
+    "en": "Think about how hard each world pulls you down.",
+    "vi": "Em nghĩ xem mỗi nơi kéo em xuống mạnh cỡ nào.",
+    "audio": {
+     "en": "b68bb9b51df374a81a9acd1abe1cf82f291ba566957a44cdbd2e6fb483990508",
+     "vi": "20499f1870621c639de64faf644938a1b854dda66a4badf9320b46eb54973fc6"
+    }
+   }
+  ],
+  "sample_answer": {
+   "en": "The Moon has much less mass than Earth, so its pull is weaker. You weigh less there. The same jump carries you much higher.",
+   "vi": "Mặt Trăng có khối lượng nhỏ hơn Trái Đất nhiều, nên lực kéo yếu hơn. Ở đó em nhẹ hơn. Cùng một cú nhảy đưa em lên cao hơn nhiều.",
+   "audio": {
+    "en": "b09a11338ee05581c922a5fe00d53ff0ae0f4095dec699772640a9761f1a217f",
+    "vi": "5d78074702611da986bf0cd72f5dbca254d47e48d2abd35b7a0be3f49f9b5f15"
+   }
+  },
+  "points": [
+   {
+    "key": "open_less_mass",
+    "text": {
+     "en": "The Moon has less mass",
+     "vi": "Mặt Trăng ít khối lượng hơn",
+     "audio": {
+      "en": "58098fd4800962ee469888f3792fdf798215c8a274b347ae8d37beacfd49a3da",
+      "vi": "ce44417672a455b7c4c8e4f407042204548c36753ba877c4a1b1954d6426d048"
+     }
+    }
+   },
+   {
+    "key": "open_weaker_pull",
+    "text": {
+     "en": "Weaker pull, smaller weight",
+     "vi": "Kéo yếu hơn, nhẹ hơn",
+     "audio": {
+      "en": "b6e88256f31678a370e02cf184e85ce8b7b4bbdc8b2c03ecb127eddd4d920a46",
+      "vi": "31d62d20554c89413af589382c2d2855fdafa53f13ee9b7b93adb083d9b814d4"
+     }
+    }
+   },
+   {
+    "key": "open_same_jump",
+    "text": {
+     "en": "Same jump goes higher",
+     "vi": "Cùng cú nhảy, lên cao hơn",
+     "audio": {
+      "en": "e1415129ff0dab46fd9b4305737ea5dbb5e1d68fbe3fe626ea54489977734b30",
+      "vi": "1301002e9e354a07a3aaf1749bda04ef4d2c0d487a976152dba485b165828dd1"
+     }
+    }
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "id": "7d964fde-1144-4f23-8ab2-b6c792a741a8",
+   "key": "gravity",
+   "term": {
+    "en": "gravity",
+    "vi": "trọng lực",
+    "audio": {
+     "en": "80036687748310137d18bbdd46670325a9c49b70192b9785b96d863d17a114b3",
+     "vi": "85db460c336f4fbb9444d20dbc3ba965fa391e265e4f28e93424c238719c91ae"
+    }
+   },
+   "example": {
+    "en": "Gravity pulls a falling apple to the ground.",
+    "vi": "Trọng lực kéo quả táo rơi xuống đất.",
+    "audio": {
+     "en": "fc0461a9cbef99cb904de477bbc4078f4a0ee2d725910b10360b806052a19ae2",
+     "vi": "2d145ef631e5be53a87b0e901fba7f902b8bf08c0c639ad6d7a47fa67d8fc4b0"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "Balls falling towards Earth from four sides",
+     "vi": "Những quả bóng rơi về phía Trái Đất từ bốn phía"
+    },
+    "asset": "c857b53dc1b94eab80eb747f61e064f6bb30a7b4e68def86cb7cd218954ab72b"
+   },
+   "tier": "core"
+  },
+  {
+   "id": "d469d9e9-84f4-422b-970b-39b15ed62aa4",
+   "key": "force",
+   "term": {
+    "en": "force",
+    "vi": "lực",
+    "audio": {
+     "en": "8513b6fe979db1c7998804a6651d9358273ee35ddbf8970170a365a8aef2a0fe",
+     "vi": "a0ea7f626d1e95fee5d87fceed5822f0f17c147227835a5fc51b4bd3d5522bb2"
+    }
+   },
+   "example": {
+    "en": "The wind puts a strong force on the kite.",
+    "vi": "Gió tác dụng một lực mạnh lên con diều.",
+    "audio": {
+     "en": "a463ad34f75697f5ab6746bd6ece74dece1389956665af6508e217b7c7017e38",
+     "vi": "915b8d1f2d80d6e91d5c229173c40d130cc1398174b7d78e5a10e4b6ed99f93c"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A line of kites pulling hard on a string",
+     "vi": "Chuỗi diều kéo căng sợi dây"
+    },
+    "asset": "cdb3846fb519c00e61a27dcf360c73ce7da9489f1335832e6b2143676a4c1991"
+   },
+   "tier": "core"
+  },
+  {
+   "id": "136d3497-5156-4623-952a-7387ca9daa1a",
+   "key": "mass",
+   "term": {
+    "en": "mass",
+    "vi": "khối lượng",
+    "audio": {
+     "en": "e43ce6abbb641f7ff8291ed17b98669a9f0407918f48cdb5871995aedb23ea80",
+     "vi": "83264bd73aef8407c1c90713a66dd8d0afd1e3b8dad12f0ad1c9b708c43501c5"
+    }
+   },
+   "example": {
+    "en": "A big rock has a lot of mass.",
+    "vi": "Một tảng đá lớn có khối lượng lớn.",
+    "audio": {
+     "en": "b60a73ba374b002837d0abf946a02c475825b66f2276185266ddcfe4c9ae8aa0",
+     "vi": "3dbcf502f4fde2a2120de8204e48a20c5a5cbbc9d8ac5b5c294323561836ca06"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A huge boulder sitting in a meadow",
+     "vi": "Tảng đá khổng lồ nằm giữa đồng cỏ"
+    },
+    "asset": "f0e6c3379e466f08748920acdd7cab50376a08d50fb4aeef4947f5edebef42b4"
+   },
+   "tier": "core"
+  },
+  {
+   "id": "c768c7ad-e7c7-418b-a86a-9e8e4b4ef3f0",
+   "key": "weight",
+   "term": {
+    "en": "weight",
+    "vi": "trọng lượng",
+    "audio": {
+     "en": "93bf06e159117be233d6b1adb5b48870273fb789b77ac95ed423f175aabf0994",
+     "vi": "43f82eff1dc52ee09ed546861e018109746b204501bbda9f448212e0dfc55111"
+    }
+   },
+   "example": {
+    "en": "Your weight is smaller on the Moon.",
+    "vi": "Trên Mặt Trăng, trọng lượng của em nhỏ hơn.",
+    "audio": {
+     "en": "3b0da66bc868f864223a17554053def8c68d3f56be894f641aee2bba02563826",
+     "vi": "1cc9789d13fe7be5bce922d0862ac07ce140a8ab273a2d14548a0e346823c5cd"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A boot print in grey Moon dust",
+     "vi": "Vết giày in trên lớp bụi xám của Mặt Trăng"
+    },
+    "asset": "acbe51e1427ef31326e02cdcd10a8cae92f8e7b6980a3bbc49e4303aca53fcce"
+   },
+   "tier": "core"
+  }
+ ],
+ "reward": {
+  "collectible": {
+   "id": "7ff5a365-c7bc-4e2a-ac48-810883185039",
+   "key": "hammer_feather",
+   "set": "solar_system",
+   "name": {
+    "en": "Hammer and feather",
+    "vi": "Cái búa và chiếc lông chim",
+    "audio": {
+     "en": "b77516b58b4c6c16a1d3240aabc01c7086c5f53b00bb2091705eb35764233a4f",
+     "vi": "31a8b08f36c5364ce08652e8c597fd9166555046fd1e87f68d4f21019748cb6d"
+    }
+   },
+   "tag": {
+    "en": "A famous drop on the Moon",
+    "vi": "Lần thả đồ nổi tiếng trên Mặt Trăng",
+    "audio": {
+     "en": "fb4a8ce7f34fa5c08721e3d539858930e3bf7eb5eb7995163c7d57a56b4d7c47",
+     "vi": "1fe03e3ee885c7023f34ef57fc9696a2f5a195c5f5e83f8f9805fbc4759aaafd"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A hammer and feather falling side by side",
+     "vi": "Cái búa và lông chim rơi song song trên Mặt Trăng"
+    },
+    "asset": "0d29a4b9b7a7b06658c6fe9e74a1bfa746a4be3ae34344003eb915b5b5fb2210"
+   },
+   "fact": {
+    "en": "In 1971, an astronaut dropped a hammer and a feather on the Moon. They landed together!",
+    "vi": "Năm một nghìn chín trăm bảy mươi mốt, một phi hành gia thả cái búa và chiếc lông chim trên Mặt Trăng. Chúng chạm đất cùng lúc!",
+    "audio": {
+     "en": "3cb8f69b7ffc7d60ed4d659ac5c68363782a823ed095dd5ab0a5841e2c1a71df",
+     "vi": "cd58d269cb96e804e445de9eb292aab44e594b6cfb3ed1ef93f563f5d809eb0a"
+    }
+   },
+   "rarity": "rare"
+  }
+ }
+}

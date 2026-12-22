@@ -1,0 +1,2182 @@
+{
+ "kind": "lesson",
+ "schema_version": 1,
+ "id": "ab69269f-aa85-42b7-bf83-b8768f408e7f",
+ "topic_id": "05ef3db3-3ff7-4637-9c4c-3a5f0331cb33",
+ "slug": "giong-sam-va-set",
+ "order": 2,
+ "stage": "core",
+ "title": {
+  "en": "Thunderstorms and lightning",
+  "vi": "Giông, sấm và sét",
+  "audio": {
+   "en": "a62bc7997b4a0ff5750419d0c730fbc6a026bfaad8afd00b94ac9b7dbd288f88",
+   "vi": "ca6ca0f50763ac222df9773100c82ff7ba2dcc46be527dc494202f07700ecd57"
+  }
+ },
+ "objective": {
+  "en": "I can explain lightning and where it strikes.",
+  "vi": "Em giải thích được sét là gì và sét hay đánh vào đâu.",
+  "audio": {
+   "en": "f409fb9d23dee55a9a42d93c0707c0e3e7b728338b285fa02a9ad116256e9f8a",
+   "vi": "cbf6628e4401faf9325bacbfd583b83b9fa3ae33d4cbfca4425cd6a3a745134e"
+  }
+ },
+ "key_points": [
+  {
+   "en": "Thunderstorm clouds are very tall and dark.",
+   "vi": "Mây giông cao vút và tối sẫm.",
+   "audio": {
+    "en": "3a2e37adf34d3082e18809952fad358cf8ac2a17c33498a4f75c2a65823283e9",
+    "vi": "49acdff5e2d49536c908dfc8bb46f8f577b07efb8feaa2e08d3607f66146d263"
+   }
+  },
+  {
+   "en": "A giant spark of electricity flashes in the sky. We call it lightning.",
+   "vi": "Một tia lửa điện khổng lồ loé lên trên trời. Ta gọi đó là sét.",
+   "audio": {
+    "en": "c886d4bebcf194b59f04944717312d2336bc03017d765a840fecece9b89808ee",
+    "vi": "4ad02e55781ec1d696a3b56ffb88e08f5aa3a411a8a154166df36663ab59c2b3"
+   }
+  },
+  {
+   "en": "Lightning often strikes the tallest thing around.",
+   "vi": "Sét hay đánh vào vật cao nhất ở xung quanh.",
+   "audio": {
+    "en": "35c34897fee9942b22db261351e1427426ba7588767a2e2168f70570b488763f",
+    "vi": "32119a3f7e067efcf0cbeadc527e77ae093e0721e3f334e9d26d541ed5f636cb"
+   }
+  }
+ ],
+ "est_minutes": 8,
+ "sensitive": false,
+ "archived": false,
+ "ai_draft": true,
+ "warmup": [
+  {
+   "id": "d3346025-3241-4ec0-ad7d-b54dabf3ea99",
+   "key": "w1",
+   "format": "true_false",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "Clouds are made of smoke.",
+    "vi": "Mây được làm từ khói.",
+    "audio": {
+     "en": "ed72e12defd3b7f00096b50060c289132615555799927df297bd5824c354e364",
+     "vi": "533af0d4e3102bdfc35a619395480667a45188134c6f91f6567a2d03f77bac3a"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "White and grey clouds over the fields",
+     "vi": "Mây trắng và mây xám trên cánh đồng"
+    },
+    "asset": "52d9eb33f7d9b42c737ce00ec10d3f0f6a945382a12bbb9b3d164614f0742c02"
+   },
+   "hint": {
+    "en": "Think of the fog on cold glass.",
+    "vi": "Em nghĩ tới lớp mờ trên mặt kính lạnh nhé.",
+    "audio": {
+     "en": "a0cbc819cf31e7fb24be52e2d569d484d6dc3931f0131747c79fe6c93d4dc744",
+     "vi": "4ca28d03cecc423a95a7804040281657468636630f797e3e57959ecc41b0c541"
+    }
+   },
+   "explanation_correct": {
+    "en": "Clouds are tiny water drops, like fog on glass.",
+    "vi": "Mây là giọt nước li ti, giống lớp mờ trên mặt kính.",
+    "audio": {
+     "en": "0884103d8834e83a54fdcd6f6dc932ef8726a9536c81d03db858362c4a515657",
+     "vi": "5fafb35db2ecf44787a4a2947492fa8d8a3470c0f8c72b7c2ccd47dd526f960a"
+    }
+   },
+   "explanation_wrong": {
+    "en": "Clouds are tiny water drops that can fall as rain.",
+    "vi": "Mây là những giọt nước li ti, có thể rơi thành mưa.",
+    "audio": {
+     "en": "90704f6ee70ac2f7ecc53d27ab86fac533a8ce74bbc7d1917a6224b0a509ad62",
+     "vi": "bc1371d19507b919a0296d93bf4fd728545297f0512a4d0b3b9a724a05e4beb7"
+    }
+   },
+   "recall_from": {
+    "kind": "lesson",
+    "lesson_id": "3d33c7af-b287-4dea-8174-3a0f8e2bf879"
+   },
+   "answer": false,
+   "feedback_true": {
+    "en": "Smoke comes from fires, and it brings no rain.",
+    "vi": "Khói bay lên từ lửa, khói không mang mưa tới.",
+    "audio": {
+     "en": "d9fe38a41ef39dd1da72b716dda51a61227b61a646dfbc4fb3ccf94fb7e4414e",
+     "vi": "be4a5df418b5b0699255fb611316470177b5b97e27df7003c58e4c5111cf3fcf"
+    }
+   }
+  },
+  {
+   "id": "19490c41-34d4-4c15-b34d-045280047254",
+   "key": "w2",
+   "format": "true_false",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "Nerves carry a message from your skin to your brain.",
+    "vi": "Dây thần kinh mang tin từ da em về não.",
+    "audio": {
+     "en": "cc4c27c85cfdbf42fe18ec63cfa5b0a77fe5b8eff438b5a86b2eda9d9781e884",
+     "vi": "8a799879b5369945f8fe691236a8af5086d85fd256e4fe550c61b87a62c7def6"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "Raindrops on an arm",
+     "vi": "Giọt mưa trên cánh tay"
+    },
+    "asset": "d127d5771392c00a1681282cf59049b5b89f394d22f42ff9ef69d696206c1680"
+   },
+   "hint": {
+    "en": "Remember the mosquito on your arm.",
+    "vi": "Em nhớ lại con muỗi đậu trên tay nhé.",
+    "audio": {
+     "en": "4c3b8c613cce26f9bf8a71d45e4b15474082730e11bd000e3a0bf0f4625ea6e4",
+     "vi": "ae4ada30c53ae66bfb4b2cebf42d56029adb64061f6f4496c5ffa42cf2b48659"
+    }
+   },
+   "explanation_correct": {
+    "en": "Nerves tell your brain about the cool wind before rain.",
+    "vi": "Dây thần kinh báo cho não biết về làn gió mát trước cơn mưa.",
+    "audio": {
+     "en": "aa118c638372a307382bb9b35e769cc091169fb7c2d9139e01dc741840272564",
+     "vi": "c2f6dedada0aa5c9e88ff35f2001a429ea04fbacfa524b7ba35f4031c58bebf1"
+    }
+   },
+   "explanation_wrong": {
+    "en": "Skin sends messages to your brain along nerves.",
+    "vi": "Da gửi tin về não theo dây thần kinh.",
+    "audio": {
+     "en": "b4f9cbd6391ce7420234c6cd6291e0f42e2553cd0e30eaf9b20ab2f6a59afdf9",
+     "vi": "9664b0cb91a517494baf003fc87914c3676b66ac03206569375ed57961317e57"
+    }
+   },
+   "recall_from": {
+    "kind": "lesson",
+    "lesson_id": "b0670c67-af33-41f5-a065-50acb79f9add"
+   },
+   "answer": true,
+   "feedback_false": {
+    "en": "That is how you feel a mosquito land.",
+    "vi": "Nhờ vậy em thấy ngay khi muỗi đậu.",
+    "audio": {
+     "en": "47b5413df2f76afb259be75712228c6d212f13fc82a9cc22d0d4d30638d07a7a",
+     "vi": "cdf1f781985481a2c0610480a9bc4e9b0ab0bd99899f839653c228f413c6fe81"
+    }
+   }
+  },
+  {
+   "id": "f9d6e560-5eb2-4bf6-a213-fa4e44a3d358",
+   "key": "w3",
+   "format": "single_choice",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "What comes out when a volcano erupts?",
+    "vi": "Núi lửa phun trào thì thứ gì trào ra?",
+    "audio": {
+     "en": "107221a87120df2b33e3c53bdd20919588a4234799b6183d4a810fb9799fad85",
+     "vi": "08997effe2443efdad24e11ce8f57261fbadf4d60f60d07bdf8adbd843819dcd"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A quiet volcano",
+     "vi": "Núi lửa đang yên lặng"
+    },
+    "asset": "a3d613e6aef03e7e1391598fb96c8f0ba1dd18c92ab46a4e4fd521dd1c8ecefd"
+   },
+   "hint": {
+    "en": "Remember what flows down the side of a volcano.",
+    "vi": "Em nhớ lại thứ chảy xuống sườn núi lửa nhé.",
+    "audio": {
+     "en": "43fc575dddfb7ef5e7e8da6c6c90200b108f0d0370a9ac9e76384d3957a5db0b",
+     "vi": "eaf4a9f831219ecd4ad47414163e8846133a39ec777292d3e59efeac2b18af38"
+    }
+   },
+   "explanation_correct": {
+    "en": "Underground heat melts rock, so it pours out.",
+    "vi": "Sức nóng dưới lòng đất làm đá chảy, nên đá trào ra.",
+    "audio": {
+     "en": "c7311299c5bc164be7f282c0a0ab2935a648fd196174f673417feab532da2f95",
+     "vi": "5b5543314159b23878af0a5a48fb9b9585ebc85d85e2217ba65fd42f07d8abf9"
+    }
+   },
+   "explanation_wrong": {
+    "en": "A volcano pours out hot melted rock called lava.",
+    "vi": "Núi lửa trào ra đá nóng chảy, gọi là dung nham.",
+    "audio": {
+     "en": "8f39e52e31befc33000c1397840c20f1a8d851d7174e0291bef1c7ef47c7a627",
+     "vi": "56a04aa784ccc3ad863d6952c16ff7d90a2f201bfc1147f622cc284e80a574ce"
+    }
+   },
+   "recall_from": {
+    "kind": "lesson",
+    "lesson_id": "6f34422b-c0fb-4ce7-8a6e-7114ac0d3cf3"
+   },
+   "options": [
+    {
+     "key": "w3_rock",
+     "label": {
+      "en": "hot melted rock",
+      "vi": "đá nóng chảy",
+      "audio": {
+       "en": "ac7132c2b474a193bed717b4d0ca1347767d9969de6630d2cc0b3342c8cc25f8",
+       "vi": "7f6fa8d6cc49f80b84b83c241df62d713482833b2e3badf366593392235cef38"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "Red-hot lava on a volcano",
+       "vi": "Dung nham đỏ rực trên sườn núi lửa"
+      },
+      "asset": "c8fbf806ca81b53ff7cc8ef829b0dd0f59a699db61e07daf398df300610bb99f"
+     }
+    },
+    {
+     "key": "w3_ice",
+     "label": {
+      "en": "ice",
+      "vi": "nước đá",
+      "audio": {
+       "en": "492b61a2b04efaeba38b1ef6ade093e4d2536d1dd82ae53848fad6905aed9f40",
+       "vi": "1f8d713d5a2d4a03b8726823dd6420506e3ce65c43a43117417fa935117bfea7"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "Ice in a glass",
+       "vi": "Nước đá trong cốc"
+      },
+      "asset": "ba2c1128175761bc11bba99f3c3d16c2b9deb51b47c4350fd705fcc9aae0f369"
+     },
+     "feedback": {
+      "en": "Ice is frozen water, but a volcano is very hot.",
+      "vi": "Nước đá thì lạnh, còn núi lửa rất nóng.",
+      "audio": {
+       "en": "edd4a86d8daaa92fae9cfbe7fb55371e4dfd1f846eaa4ae0dc84156bb0995684",
+       "vi": "490add81330830cada150380263300314730cb28f678da39ae43407b241a8156"
+      }
+     }
+    },
+    {
+     "key": "w3_fire",
+     "label": {
+      "en": "burning wood",
+      "vi": "củi đang cháy",
+      "audio": {
+       "en": "05b28d627041776141a56714d7d7cff390c704623936fcd6d8baa7ca1fdfffec",
+       "vi": "b1882477823d9d396449466e815bfd0e00ad3d38e480c31a73d108c4d8b811ac"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A wood fire burning",
+       "vi": "Đống lửa củi đang cháy"
+      },
+      "asset": "6181972689b917a40f2d25119eacf8d57cbaeb91cb8645e1acb28a1332adfd42"
+     },
+     "feedback": {
+      "en": "A volcano has melted rock, not burning wood.",
+      "vi": "Núi lửa có đá nóng chảy, không có củi cháy.",
+      "audio": {
+       "en": "3dcc9e5ab907bdf7a8a94ea2923d81837137bb3f019a3482d189f993903ccb34",
+       "vi": "66bbc9e80a23ad4499a065ede0b9c34b84198215a60076b5193b5024d5d17e5d"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "learn": [
+  {
+   "id": "0904121c-d55c-4d66-9ac8-466f3ff5b06c",
+   "key": "explore",
+   "type": "explore_groups",
+   "version": 1,
+   "prompt": {
+    "en": "Tap each picture",
+    "vi": "Chạm từng hình",
+    "audio": {
+     "en": "3e9e93b9cac332fc416eb74fb6b7844c0e2f3265295e40c6b95b81db934f37d7",
+     "vi": "e91ce747a4591c323cf54c2f4b36fad1778533ee1cde97f36cd0d491de5223e0"
+    }
+   },
+   "groups": [
+    {
+     "key": "explore_cloud",
+     "label": {
+      "en": "Storm clouds",
+      "vi": "Mây giông",
+      "audio": {
+       "en": "86854876f48f5a2e6950974956581f0da87ac87b6b7901014e7e5ace42028d3d",
+       "vi": "5ceacd4c5b1bfb972b9d8042373d950ae8f9e9259774090b43be3ba481c13807"
+      }
+     },
+     "color": "nau_dat",
+     "sentence": {
+      "en": "Thunderstorm clouds are very tall and dark.",
+      "vi": "Mây giông cao vút và tối sẫm.",
+      "audio": {
+       "en": "3a2e37adf34d3082e18809952fad358cf8ac2a17c33498a4f75c2a65823283e9",
+       "vi": "49acdff5e2d49536c908dfc8bb46f8f577b07efb8feaa2e08d3607f66146d263"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A very tall storm cloud",
+       "vi": "Đám mây giông cao vút"
+      },
+      "asset": "c80a67fffc5881459ce9fd547720bce7784d9b0431164b9eb8b7d12eddeddbb0"
+     },
+     "examples": [
+      {
+       "en": "rainy seasons often bring afternoon storms",
+       "vi": "mùa mưa hay có mưa giông buổi chiều",
+       "audio": {
+        "en": "accf50cc199016c5a52bdd77a929fb53d5f33d3333483b315524aceff710504a",
+        "vi": "0ab516c6ea7b170e0e76649024ec965ff8f409f777cddf3eb8e7e095097fdf1b"
+       }
+      },
+      {
+       "en": "they grow on hot, wet days",
+       "vi": "mây giông lớn lên vào những ngày nóng ẩm",
+       "audio": {
+        "en": "d8eca9fe0e733de82c41e73b43b60e964bfe8b3665c41fb363e7ee7382ebde07",
+        "vi": "e1aa7bb44d4e1e4d5943093a3714fb012c154dc04add26fc20cc0de55f8dbcde"
+       }
+      },
+      {
+       "en": "some grow taller than the highest mountain",
+       "vi": "có đám cao hơn cả ngọn núi cao nhất",
+       "audio": {
+        "en": "cb59ea21151dba49f83731e8f7ab67448622246fa330f4b08fece08f19d69031",
+        "vi": "d4c01d27a5dc5578c14440af05e674f9ef44030442e05b27c61bbb6ae3a26e3d"
+       }
+      }
+     ]
+    },
+    {
+     "key": "explore_ice",
+     "label": {
+      "en": "Ice inside",
+      "vi": "Băng trong mây",
+      "audio": {
+       "en": "3e429e2855dbd050fe869524350d677776cb6dc69c975e6f2799a7ff54882df8",
+       "vi": "735a1a96d0e7802bce37bf514b550f2b87f208cc3458cb6192ad3f25712a465b"
+      }
+     },
+     "color": "cham",
+     "sentence": {
+      "en": "Bits of ice in the cloud bump and make electricity.",
+      "vi": "Hạt băng trong mây va vào nhau, tạo ra điện.",
+      "audio": {
+       "en": "68296e90d291f0034a80172591b762c8dc67a25d7adae9f67980ebca53846425",
+       "vi": "ae67b1ae62012878648443d44a061a505b62576f6f737fd4088e273d729038af"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "Hailstones on the grass",
+       "vi": "Hạt mưa đá trên bãi cỏ"
+      },
+      "asset": "d448ea9a2c7971bd6990bd727ac32a636bb76a0070ef8aeed9e6028d84adaae1"
+     },
+     "examples": [
+      {
+       "en": "wind tosses the ice up and down",
+       "vi": "gió trong mây tung hạt băng lên xuống",
+       "audio": {
+        "en": "682794e8fbe51fec70a21d43cb34a4e53056da982148ab4b8dae3f6420ca347c",
+        "vi": "05afbc9cb90acf864bf9c236e4d9f5239adcd2cd8ef9c5b326f2aa9e91e1d188"
+       }
+      },
+      {
+       "en": "like rubbing a balloon on your hair",
+       "vi": "như khi em cọ quả bóng bay lên tóc",
+       "audio": {
+        "en": "3d8d1b15c6a7b58de26f5818625802c07fee80fb8ad7e3c8dad6ec74750f2183",
+        "vi": "cb4480cca34b163775899c2ea8a112d1b827b54b477243b509097b4106a3f26a"
+       }
+      },
+      {
+       "en": "some ice falls as hail",
+       "vi": "có khi băng rơi xuống thành mưa đá",
+       "audio": {
+        "en": "8d39308889159110d98f1fca139e08c2f67c550a56c124570bf3d4ae99a5b854",
+        "vi": "7f3a6980a556ca62b5ae67458a8d449b19c0bd2c771f441ef55fa0816b19c80f"
+       }
+      }
+     ]
+    },
+    {
+     "key": "explore_lightning",
+     "label": {
+      "en": "Lightning",
+      "vi": "Tia sét",
+      "audio": {
+       "en": "73c31bb1f944f0b66487ea15f9f9d00302390970e5698647eb177053144fd2ab",
+       "vi": "ce8810e77ea184716bb80929cbe2844c7d6a58cb6d19b6e72db0322c71d967d5"
+      }
+     },
+     "color": "vang_hoe",
+     "sentence": {
+      "en": "Lightning is a giant spark of electricity.",
+      "vi": "Sét là một tia lửa điện khổng lồ.",
+      "audio": {
+       "en": "9f83dff4b97a9293f6713274414223372c52d9e461e407eb2fd3818990dcd2da",
+       "vi": "eeb5ece45feb3ac39ad39055210d66640f59f4e96aabfafd4b47b8dd9c97b6c8"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A lightning bolt in the night sky",
+       "vi": "Tia sét trên bầu trời đêm"
+      },
+      "asset": "5fdf622b23bbeeec87e45d125da53b572cb7642f6ce64877076b209e790ad94d"
+     },
+     "examples": [
+      {
+       "en": "like a sweater's tiny crackle, but huge",
+       "vi": "như tia lửa lách tách ở áo len, nhưng khổng lồ",
+       "audio": {
+        "en": "3f8cb08d38c4cbb20ad1ff408562c95ea2de6112114c4b3393c446d2a634ea68",
+        "vi": "686980df84032cbf7136cb4bedb4038b0cc2fac650e04f5ee4a6630b9dc7eab8"
+       }
+      },
+      {
+       "en": "thunder is the sound lightning makes",
+       "vi": "tiếng sấm là tiếng nổ do tia sét tạo ra",
+       "audio": {
+        "en": "7977740fa7a120ba2fdd908d2e38a6fd85890437df35fe123a76c4723dc6d4ad",
+        "vi": "9f091b3432bdef67c6ae6753e3e24d000df957c2e059a6ed366faf448cdd29ab"
+       }
+      },
+      {
+       "en": "most lightning stays inside the clouds",
+       "vi": "phần lớn tia sét chỉ loé trong mây",
+       "audio": {
+        "en": "cbb1b791945c743efb8ccd675a0bb44bac3a32da31d2bd2eaeac20ee3ed10ba1",
+        "vi": "9a9aece02510ff13902f4606116636e7692d80727c79d3e508674d99bfca6b02"
+       }
+      }
+     ]
+    },
+    {
+     "key": "explore_tall",
+     "label": {
+      "en": "Tall things",
+      "vi": "Vật cao",
+      "audio": {
+       "en": "99eb8ce3a670df841e7fd7d215517b0a500df08b0782a5644bb3ec33c6f12ff5",
+       "vi": "6dba231779583b4b1899025ba93924f0fbff88563dcff7eed8a3b0eab4cdfac4"
+      }
+     },
+     "color": "gi_dong",
+     "sentence": {
+      "en": "Lightning often strikes the tallest thing around.",
+      "vi": "Sét hay đánh vào vật cao nhất ở xung quanh.",
+      "audio": {
+       "en": "35c34897fee9942b22db261351e1427426ba7588767a2e2168f70570b488763f",
+       "vi": "32119a3f7e067efcf0cbeadc527e77ae093e0721e3f334e9d26d541ed5f636cb"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "Lightning hitting the top of a tall tower",
+       "vi": "Tia sét đánh vào đỉnh một ngọn tháp cao"
+      },
+      "asset": "c916274980f426df06d49136fb62fd0d23a7d7af3740887663e7f340ca54c16c"
+     },
+     "examples": [
+      {
+       "en": "so where does the spark go?",
+       "vi": "vậy tia lửa ấy sẽ đi tới đâu?",
+       "audio": {
+        "en": "4e46aed1c87ff49151b8538045da6f6dab2ca5fd962c30cb1677c20caaf74f98",
+        "vi": "e175ef7e1c86d6fdb29ae2ecb0fd7aa651f7e463181ab7433a7c613bf33dd6ef"
+       }
+      },
+      {
+       "en": "a tall pole in an open field",
+       "vi": "cây cột cao giữa bãi đất trống",
+       "audio": {
+        "en": "78f6adae5b1f95350924170eef54dca9bb43c48546368620d6ad05445c552b2b",
+        "vi": "82a429d6813e446e92b3df45601b99aabae0d1cb20a7795bbdac04cb36f424db"
+       }
+      },
+      {
+       "en": "tall things are closer to the cloud",
+       "vi": "vật cao ở gần đám mây hơn",
+       "audio": {
+        "en": "78f9039e99a774d852c777ffad5c360bf2d4ff7136aa8545c8efec9adf3cb304",
+        "vi": "754d649d6a27601d4eae6b447e78768a43fac77646846144735660be29cc38fa"
+       }
+      }
+     ]
+    },
+    {
+     "key": "explore_grown_up",
+     "label": {
+      "en": "With grown-ups",
+      "vi": "Cùng người lớn",
+      "audio": {
+       "en": "5150541a3e25986feb05e616bdb9d31abf1b189a0f7eef171e9579d156507111",
+       "vi": "d5a5446cabd16360af1391af8355a10c52159c33e6dfe9693356ba6a1358b3b6"
+      }
+     },
+     "color": "do_son",
+     "sentence": {
+      "en": "When a thunderstorm comes, go inside with a grown-up.",
+      "vi": "Khi có giông, em cùng người lớn vào trong nhà.",
+      "audio": {
+       "en": "0e43c457c66825e879abc84e6c5ecb093b3ae8b0dc69e9515a2c26fc41048b5e",
+       "vi": "125dce6e329af2cbfaef70b56e35dc3b98998586a6da874ac893aac5c614939b"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A child and a grown-up going inside",
+       "vi": "Bạn nhỏ cùng người lớn vào nhà"
+      },
+      "asset": "ef4e3ebdd3d0bb5a974edd4ce51038ba9b583374d989308036de5ce2d2cc2031"
+     },
+     "examples": [
+      {
+       "en": "keep away from trees, even a row of them",
+       "vi": "tránh xa cây cao, kể cả một hàng cây",
+       "audio": {
+        "en": "3dda8d5eb77760c3dae06939ffca1827597107856a481b1f1a56854b979578b1",
+        "vi": "0422530c3c7c95679a2b08168444cf5ccdd98dbc08f0d6ed12eb8a60f0a82b55"
+       }
+      },
+      {
+       "en": "get out of pools, lakes and the sea",
+       "vi": "đang tắm ao, hồ, biển thì lên bờ",
+       "audio": {
+        "en": "6a0d575b1b66b944f6ada54009ea56701bb2bd954e8e9179543c476ece1b9d9e",
+        "vi": "c163647854171de00c4f86c43cccd6c35d09a4e62b002501a2d772cb02f8bdf1"
+       }
+      },
+      {
+       "en": "stay inside until the storm has passed",
+       "vi": "ở trong nhà tới khi cơn giông qua hẳn",
+       "audio": {
+        "en": "8d9d387a0b9c20563b0425f6ff26832be957f82bd7376cdee3e98a31be19e0fb",
+        "vi": "d9cd913b09c54ac34c88f3764d1875a3d97b6975c9fe548accb3336ba963c1fd"
+       }
+      }
+     ]
+    }
+   ],
+   "complete_when": "all_seen"
+  },
+  {
+   "id": "e2fa2cfb-f9d3-4171-993f-92c2a6cf5582",
+   "key": "scene",
+   "type": "motion_scene",
+   "version": 1,
+   "min_app_version": "0.5.0",
+   "after_group": "explore_tall",
+   "title": {
+    "en": "Inside a storm cloud",
+    "vi": "Bên trong đám mây giông"
+   },
+   "frame": {
+    "width": 360,
+    "height": 300
+   },
+   "axis": {
+    "unit": "stage",
+    "min": 0,
+    "max": 11,
+    "label": {
+     "en": "Inside the storm cloud",
+     "vi": "Trong đám mây giông"
+    }
+   },
+   "layers": [
+    {
+     "key": "bg_storm",
+     "kind": "image",
+     "image": {
+      "alt": {
+       "en": "A grey-blue stormy sky",
+       "vi": "Bầu trời giông xám chàm"
+      },
+      "asset": "5a0d1cde71f290f607b3bc87f49abc3f7d4ba1739d94eb6398adc01d3afb8c11"
+     },
+     "x": 180,
+     "y": 150,
+     "w": 360,
+     "h": 300
+    },
+    {
+     "key": "cloud",
+     "kind": "image",
+     "image": {
+      "alt": {
+       "en": "A tall, dark storm cloud",
+       "vi": "Đám mây giông cao và tối"
+      },
+      "asset": "a3c881d6a53530f6396028acba64cb49f7bd73fc70b2c8aae6b5d45cb51194c3"
+     },
+     "x": 180,
+     "y": 150,
+     "w": 360,
+     "h": 300
+    },
+    {
+     "key": "ice_a",
+     "kind": "image",
+     "image": {
+      "alt": {
+       "en": "A group of bits of ice",
+       "vi": "Một nhóm hạt băng"
+      },
+      "asset": "2e16aa435836ae42f43dacda0ffbb29c8550de673a370034dcefa3e10d8e4328"
+     },
+     "x": 150,
+     "y": 88,
+     "w": 72,
+     "h": 56,
+     "opacity": 0
+    },
+    {
+     "key": "ice_b",
+     "kind": "image",
+     "image": {
+      "alt": {
+       "en": "A second group of bits of ice",
+       "vi": "Nhóm hạt băng thứ hai"
+      },
+      "asset": "57ab163c6aea1460ad8ca0f66105a531c6239662f8a880007b45c825fcbbe65e"
+     },
+     "x": 210,
+     "y": 82,
+     "w": 72,
+     "h": 56,
+     "opacity": 0
+    },
+    {
+     "key": "charge",
+     "kind": "primitive",
+     "shape": "glow_dots",
+     "color": "vang_hoe",
+     "x": 190,
+     "y": 102,
+     "w": 180,
+     "h": 44,
+     "fill": 0,
+     "dots": 18,
+     "dot_size": 6
+    },
+    {
+     "key": "ground_field",
+     "kind": "image",
+     "image": {
+      "alt": {
+       "en": "An open field",
+       "vi": "Một bãi đất trống"
+      },
+      "asset": "035cfd03e5a4a1246c1340f06540fe2b8733d8e070ccbae32b4e9646f4237356"
+     },
+     "x": 180,
+     "y": 150,
+     "w": 360,
+     "h": 300
+    },
+    {
+     "key": "hut_low",
+     "kind": "image",
+     "image": {
+      "alt": {
+       "en": "A low house",
+       "vi": "Một ngôi nhà thấp"
+      },
+      "asset": "04c3111c308824bc0e69ee9919af0b7dbcf75f41232979054c66265043ef17c8"
+     },
+     "x": 96,
+     "y": 238,
+     "w": 44,
+     "h": 48
+    },
+    {
+     "key": "bush_low",
+     "kind": "image",
+     "image": {
+      "alt": {
+       "en": "A low bush",
+       "vi": "Một bụi cây thấp"
+      },
+      "asset": "bfbfd5d8235d4162365323fd6fe8197236d5cbb53d03f7e20d80e09def5aadb4"
+     },
+     "x": 170,
+     "y": 246,
+     "w": 40,
+     "h": 28
+    },
+    {
+     "key": "pole_tall",
+     "kind": "image",
+     "image": {
+      "alt": {
+       "en": "A tall pole",
+       "vi": "Một cột cao"
+      },
+      "asset": "b21eca64631bb438f7a27574235a64437e9477c3fca81f222271a00619057a34"
+     },
+     "x": 252,
+     "y": 211,
+     "w": 36,
+     "h": 100
+    },
+    {
+     "key": "bolt_halo",
+     "kind": "image",
+     "image": {
+      "alt": {
+       "en": "A pale yellow glow around the bolt",
+       "vi": "Quầng vàng nhạt quanh tia sét"
+      },
+      "asset": "2d8c719c0973ced22b9085cec34d576f3792f26476c313992f5bfa1f396a899c"
+     },
+     "x": 180,
+     "y": 150,
+     "w": 360,
+     "h": 300,
+     "opacity": 0
+    },
+    {
+     "key": "bolt",
+     "kind": "image",
+     "image": {
+      "alt": {
+       "en": "A zigzag bolt hits the top of the pole",
+       "vi": "Tia sét ngoằn ngoèo đánh vào đỉnh cột"
+      },
+      "asset": "f55408b28eba42fde503b60da4c5aff56337f365bb8c8ff9e70f2a5062900e2e"
+     },
+     "x": 180,
+     "y": 150,
+     "w": 360,
+     "h": 300,
+     "opacity": 0
+    }
+   ],
+   "tracks": [
+    {
+     "key": "ice_a_opacity",
+     "layer": "ice_a",
+     "prop": "opacity",
+     "frames": [
+      {
+       "t": 0,
+       "v": 0
+      },
+      {
+       "t": 1,
+       "v": 1
+      },
+      {
+       "t": 11,
+       "v": 1
+      }
+     ]
+    },
+    {
+     "key": "ice_b_opacity",
+     "layer": "ice_b",
+     "prop": "opacity",
+     "frames": [
+      {
+       "t": 0,
+       "v": 0
+      },
+      {
+       "t": 1,
+       "v": 1
+      },
+      {
+       "t": 11,
+       "v": 1
+      }
+     ]
+    },
+    {
+     "key": "ice_a_y",
+     "layer": "ice_a",
+     "prop": "y",
+     "frames": [
+      {
+       "t": 0,
+       "v": 88,
+       "ease": "ease_in_out"
+      },
+      {
+       "t": 1.5,
+       "v": 70,
+       "ease": "ease_in_out"
+      },
+      {
+       "t": 3,
+       "v": 100,
+       "ease": "ease_in_out"
+      },
+      {
+       "t": 4.5,
+       "v": 72,
+       "ease": "ease_in_out"
+      },
+      {
+       "t": 6,
+       "v": 86
+      },
+      {
+       "t": 11,
+       "v": 86
+      }
+     ]
+    },
+    {
+     "key": "ice_b_y",
+     "layer": "ice_b",
+     "prop": "y",
+     "frames": [
+      {
+       "t": 0,
+       "v": 82,
+       "ease": "ease_in_out"
+      },
+      {
+       "t": 1.5,
+       "v": 100,
+       "ease": "ease_in_out"
+      },
+      {
+       "t": 3,
+       "v": 70,
+       "ease": "ease_in_out"
+      },
+      {
+       "t": 4.5,
+       "v": 98,
+       "ease": "ease_in_out"
+      },
+      {
+       "t": 6,
+       "v": 86
+      },
+      {
+       "t": 11,
+       "v": 86
+      }
+     ]
+    },
+    {
+     "key": "ice_a_x",
+     "layer": "ice_a",
+     "prop": "x",
+     "frames": [
+      {
+       "t": 0,
+       "v": 150,
+       "ease": "ease_in_out"
+      },
+      {
+       "t": 6,
+       "v": 176
+      },
+      {
+       "t": 11,
+       "v": 176
+      }
+     ]
+    },
+    {
+     "key": "ice_b_x",
+     "layer": "ice_b",
+     "prop": "x",
+     "frames": [
+      {
+       "t": 0,
+       "v": 210,
+       "ease": "ease_in_out"
+      },
+      {
+       "t": 6,
+       "v": 184
+      },
+      {
+       "t": 11,
+       "v": 184
+      }
+     ]
+    },
+    {
+     "key": "charge_fill",
+     "layer": "charge",
+     "prop": "fill",
+     "frames": [
+      {
+       "t": 0,
+       "v": 0
+      },
+      {
+       "t": 4.5,
+       "v": 0
+      },
+      {
+       "t": 6,
+       "v": 0.22
+      },
+      {
+       "t": 9,
+       "v": 1
+      },
+      {
+       "t": 11,
+       "v": 0.33
+      }
+     ]
+    },
+    {
+     "key": "bolt_halo_opacity",
+     "layer": "bolt_halo",
+     "prop": "opacity",
+     "frames": [
+      {
+       "t": 0,
+       "v": 0
+      },
+      {
+       "t": 10.6,
+       "v": 0
+      },
+      {
+       "t": 10.8,
+       "v": 1
+      },
+      {
+       "t": 11,
+       "v": 1
+      }
+     ]
+    },
+    {
+     "key": "bolt_opacity",
+     "layer": "bolt",
+     "prop": "opacity",
+     "frames": [
+      {
+       "t": 0,
+       "v": 0
+      },
+      {
+       "t": 10.6,
+       "v": 0
+      },
+      {
+       "t": 10.8,
+       "v": 1
+      },
+      {
+       "t": 11,
+       "v": 1
+      }
+     ]
+    }
+   ],
+   "cues": [
+    {
+     "key": "c_cloud",
+     "t": 0,
+     "say": {
+      "en": "Look inside a tall, dark storm cloud.",
+      "vi": "Em nhìn vào bên trong đám mây giông cao và tối.",
+      "audio": {
+       "en": "60871f5d93609eda1e27cf2c8a1bfae24b10e546060038661f91b02fd4b88c92",
+       "vi": "a658a5c50b8fb1373b7ff430b136dfacf5ecbe548a1d37bf44e390c1767477ab"
+      }
+     },
+     "alt": {
+      "en": "A tall, dark storm cloud over an open field. A low house, a low bush and a tall pole stand below it.",
+      "vi": "Một đám mây giông cao và tối trên bãi đất trống. Bên dưới có ngôi nhà thấp, bụi cây thấp và một cột cao."
+     }
+    },
+    {
+     "key": "c_ice_toss",
+     "t": 3,
+     "run_seconds": 3,
+     "say": {
+      "en": "Wind tosses bits of ice up and down.",
+      "vi": "Gió tung những hạt băng lên xuống.",
+      "audio": {
+       "en": "3e0644d0e74c32a1d7ccb6377673e06ceea811c4e2c1277ce172fffe4158c10a",
+       "vi": "b2952597b93ea8ba163fc027de05495baf441a631b21293c95e6babd63d89cb0"
+      }
+     },
+     "alt": {
+      "en": "Inside the cloud, bits of ice move up and down. The left group is low and the right group is high.",
+      "vi": "Trong mây, các hạt băng chuyển động lên xuống. Nhóm bên trái ở thấp, nhóm bên phải ở cao."
+     }
+    },
+    {
+     "key": "c_bump",
+     "t": 6,
+     "run_seconds": 3,
+     "say": {
+      "en": "The ice bumps together and makes electricity.",
+      "vi": "Hạt băng va vào nhau và tạo ra điện.",
+      "audio": {
+       "en": "684d536599a1027fcf4fd90a22f4523da9dec2c18286efa9dda348dfc9884893",
+       "vi": "83ed1bf114eb5d70f5c316ed44c4539d26963ba13c3d48c3fea129effe3bcd53"
+      }
+     },
+     "alt": {
+      "en": "The two groups of ice meet and bump in the middle of the cloud. A few glowing dots appear.",
+      "vi": "Hai nhóm hạt băng gặp nhau và va vào nhau giữa đám mây. Vài chấm sáng đầu tiên hiện ra."
+     }
+    },
+    {
+     "key": "c_charged",
+     "t": 9,
+     "run_seconds": 3,
+     "say": {
+      "en": "More and more electricity builds up in the cloud.",
+      "vi": "Điện dồn lại trong mây ngày càng nhiều.",
+      "audio": {
+       "en": "22f144cc37cace085bbb4b47f8966b81297c841426ce1355775ad2c6824c2534",
+       "vi": "121bf8134e068a02d59fb75c016b49f32afa2b1218885a6d3e14374e82ecdf9d"
+      }
+     },
+     "alt": {
+      "en": "The cloud is full of glowing dots. The bits of ice stay still.",
+      "vi": "Đám mây đầy chấm sáng. Các hạt băng đứng yên."
+     }
+    },
+    {
+     "key": "c_strike",
+     "t": 11,
+     "run_seconds": 2,
+     "say": {
+      "en": "Lightning hits the tall pole, closest to the cloud.",
+      "vi": "Sét đánh vào cột cao, nơi gần đám mây nhất.",
+      "audio": {
+       "en": "77e68de424ca7090282b26371e1d6f7a0e560da16915a07c7cc26ba48395db4e",
+       "vi": "14a2e65ed44c5e138b3301930f695280ebffb13a88d0c9ce93ac9d18f3fc7222"
+      }
+     },
+     "alt": {
+      "en": "A bright zigzag bolt goes from the cloud down to the top of the tall pole. The low house and the low bush are not hit. Only a few dots still glow.",
+      "vi": "Một tia sét ngoằn ngoèo sáng loé từ đám mây xuống đỉnh cột cao. Nhà thấp và bụi cây thấp không bị đánh. Chỉ còn vài chấm sáng trong mây."
+     }
+    }
+   ],
+   "predict": {
+    "question": {
+     "en": "What makes lightning in a storm cloud?",
+     "vi": "Cái gì tạo ra sét trong đám mây giông?",
+     "audio": {
+      "en": "3d0b58e8c27bbc50dc2928349f6bfbf2935b7acbcd93483b03ab256493f1d661",
+      "vi": "cf207d7bbceed15fd80b8b45550bedbb0b7014f73d687fda2d3868af286ddb7c"
+     }
+    },
+    "options": [
+     {
+      "key": "guess_fire",
+      "label": {
+       "en": "Fire in the cloud",
+       "vi": "Lửa trong đám mây",
+       "audio": {
+        "en": "d5ac036a3fe676614c8d093ed3055f87447ed6ce00d1afdb79db2eeed0d01ac3",
+        "vi": "1c92dc35726b61c59168d09fb30538c29b0b719317df5502df62e4a3273abacb"
+       }
+      },
+      "image": {
+       "alt": {
+        "en": "A storm cloud with a flame inside",
+        "vi": "Đám mây giông có một ngọn lửa bên trong"
+       },
+       "asset": "a7455700b8519cc303b3e3adc239d9e46653d9ad995748bde71d7bd7511164fa"
+      }
+     },
+     {
+      "key": "guess_ice",
+      "label": {
+       "en": "Bits of ice bumping",
+       "vi": "Hạt băng va vào nhau",
+       "audio": {
+        "en": "39d8ae260acdd1c72207372afb385a845b7ebebc6ecbe6bc1bc7bddb8b1de684",
+        "vi": "bd40f4f87476776214c6a59ea8d29a0860ada2d2c877ea427980a8d73f3c360f"
+       }
+      },
+      "image": {
+       "alt": {
+        "en": "Bits of ice bumping together inside a cloud",
+        "vi": "Các hạt băng va vào nhau trong đám mây"
+       },
+       "asset": "4f38d966e72277b99e088837743a9119ea9896165200ff06e6c0643d6b436189"
+      },
+      "correct": true
+     },
+     {
+      "key": "guess_rain",
+      "label": {
+       "en": "Heavy rain falling",
+       "vi": "Mưa to rơi xuống",
+       "audio": {
+        "en": "3a25acd62f23562c27ffcaa5c1ddf9d3d1014cbdc17402e078ab02e436410803",
+        "vi": "7d4c421734432e1bacc9455cd26708c9df799ae5842ae983a9425bdae3684ab8"
+       }
+      },
+      "image": {
+       "alt": {
+        "en": "A storm cloud with heavy rain falling",
+        "vi": "Đám mây giông với mưa to đang rơi"
+       },
+       "asset": "6829e06ba29c3a31ffa73a16e67c27f6df8f67b9c5835c2ae4d123c2ebd86ed7"
+      }
+     }
+    ],
+    "explanation_correct": {
+     "en": "Yes! Bits of ice bump and make electricity. Then a giant spark hits the tall pole.",
+     "vi": "Đúng rồi! Hạt băng va vào nhau và tạo ra điện. Rồi một tia lửa điện khổng lồ đánh vào cột cao.",
+     "audio": {
+      "en": "3a7d41e7a0fcac80129cec11f5f8e697aaeb2d9e2b14518a81f5c9dac7b5464f",
+      "vi": "5d476bc6ab6f96f99596e72df862a1aa153140937b6f6ee3b1cac97597daa408"
+     }
+    },
+    "explanation_wrong": {
+     "en": "Not quite, and that is fine. Watch it again. Bits of ice bump and make electricity, not fire.",
+     "vi": "Chưa đúng, không sao. Mình xem lại nhé. Hạt băng va vào nhau tạo ra điện, không phải lửa.",
+     "audio": {
+      "en": "391ebb4d5d828b3b323cbed833c174c5c54bfc4b34dc4690132d9eb579979f74",
+      "vi": "93eae50b96592cac36fda49b1928be65bc65116656225e63910ff08bb548ca08"
+     }
+    }
+   }
+  },
+  {
+   "id": "7206476c-59f5-4fd0-a864-52a096879e8a",
+   "key": "new_words",
+   "type": "word_list",
+   "version": 1,
+   "title": {
+    "en": "New words",
+    "vi": "Từ mới",
+    "audio": {
+     "en": "84a3c7e506ae5d3bffe2ff40bf802a627e1a3ab32fd203b5019f48938c6f50a2",
+     "vi": "3d2478738fac781957787497206c8337bc263a70ac2f407e7a60b79ea2cbfaa4"
+    }
+   },
+   "term_keys": [
+    "thunderstorm",
+    "lightning",
+    "spark"
+   ]
+  }
+ ],
+ "play": {
+  "id": "c9ce5e4a-7ce3-4661-85fc-47b3e20a8027",
+  "key": "arrange",
+  "type": "arrange_board",
+  "version": 2,
+  "prompt": {
+   "en": "Order the pictures from the hot day to the flash.",
+   "vi": "Em xếp các hình từ ngày nóng tới tia sét.",
+   "audio": {
+    "en": "6aae50dd296acde72816131cb2bc82a9fd78eba20687b766dc664df70d5ca8ba",
+    "vi": "0b67877035c823a448c7d59cd1d6b168b9aec5c5c298b37ce7a35d057ee7a19d"
+   }
+  },
+  "layout": "row",
+  "slots": [
+   {
+    "key": "arrange_s1",
+    "answer": "arrange_hot"
+   },
+   {
+    "key": "arrange_s2",
+    "answer": "arrange_tall"
+   },
+   {
+    "key": "arrange_s3",
+    "answer": "arrange_spark"
+   }
+  ],
+  "cards": [
+   {
+    "key": "arrange_hot",
+    "label": {
+     "en": "A hot, wet day",
+     "vi": "Ngày nóng ẩm",
+     "audio": {
+      "en": "28598d05c543452663711f99ccaed934e79d4217d45539ca7a95786f0bce4601",
+      "vi": "80f06567d01a05efb83e25f40cb5ddad6e48ead911a2e4fc38bf96789ac44dff"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "A hot sun over a wet green field",
+      "vi": "Nắng gắt trên cánh đồng xanh còn ẩm nước"
+     },
+     "asset": "900f67b9ad2027cfdbb21e16ea99aa5742903bc3b7f5a94e8630aeace78d3978"
+    },
+    "feedback": {
+     "en": "The sun warms wet ground. What grows next?",
+     "vi": "Nắng sưởi ấm mặt đất ẩm. Rồi điều gì lớn lên?",
+     "audio": {
+      "en": "b9034e2493a1bfd44ed0d0d8910d542a94bc2ac706e892eb3e98fb4398b62a50",
+      "vi": "7e2b797908c9c7bbb71bb298a3a58001a49f7adf532f781459e10ec20a94eddd"
+     }
+    }
+   },
+   {
+    "key": "arrange_tall",
+    "label": {
+     "en": "A dark cloud tower",
+     "vi": "Tháp mây xám cao",
+     "audio": {
+      "en": "75db87a347f807a0ff9d5979f8f91a6d699ccbc660e6dd39f69921b0a5bd0428",
+      "vi": "b7863bfc2376137dab9ccb9177bd6c6b0bed85f111bcf7cecce21e8527b0c834"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "A very tall storm cloud",
+      "vi": "Đám mây giông cao vút"
+     },
+     "asset": "c80a67fffc5881459ce9fd547720bce7784d9b0431164b9eb8b7d12eddeddbb0"
+    },
+    "feedback": {
+     "en": "Tall and dark like a tower. What can it bring?",
+     "vi": "Cao và tối như cái tháp. Đám mây này mang tới điều gì?",
+     "audio": {
+      "en": "3dc58f524ff89b302da689da29f3bd26959387c27069f1782a20035cbe686455",
+      "vi": "65b5c030b04400fe76d91c2b5830e9e14890351e0db6eca78b2cfc515dc313ef"
+     }
+    }
+   },
+   {
+    "key": "arrange_spark",
+    "label": {
+     "en": "A bright zigzag",
+     "vi": "Vệt sáng ngoằn ngoèo",
+     "audio": {
+      "en": "176e6639d1205e743b558c2b8aa4f0a11f3cdd7bee912d6aec83477604a82a5e",
+      "vi": "ca484b27c2758b59a0968726f9e178b3989b6a225b8904019d6aa3095f2e9c7b"
+     }
+    },
+    "image": {
+     "alt": {
+      "en": "A lightning bolt in the night sky",
+      "vi": "Tia sét trên bầu trời đêm"
+     },
+     "asset": "5fdf622b23bbeeec87e45d125da53b572cb7642f6ce64877076b209e790ad94d"
+    },
+    "feedback": {
+     "en": "A giant spark lights the sky. What makes it?",
+     "vi": "Một tia lửa điện khổng lồ làm sáng trời. Điều gì tạo ra nó?",
+     "audio": {
+      "en": "75c464f6a751765c4d73ac5d7fcf36fba607045c805cf43c276e97dfe0ad3c50",
+      "vi": "eacae26767465e5990078afc44cce1e5da3b4a5e6002957ae9de35cf5333cbec"
+     }
+    }
+   }
+  ],
+  "messages": {
+   "start": {
+    "en": "Think about how a storm grows. What comes first?",
+    "vi": "Em nghĩ xem cơn giông lớn lên thế nào. Hình nào có trước?",
+    "audio": {
+     "en": "36ed589e0e8e1289458f8389d64df284ebffb1719d3b0682ce65455000f04816",
+     "vi": "42d8c41cdbc8ca4c4afca16e27289971d917e5adee1fff1443918eae095c82c0"
+    }
+   },
+   "done": {
+    "en": "Great! Hot, wet days grow tall clouds. Then lightning flashes.",
+    "vi": "Tuyệt! Ngày nóng ẩm dựng nên mây cao. Rồi sét loé lên.",
+    "audio": {
+     "en": "7183af8355742e97028b24edbdc9a63d24ae2d17390667049a9daf04bb682af3",
+     "vi": "c310dd4ad4ccd7ac8561681aedeb01bdc91813578c826e34de59d83f38d4680d"
+    }
+   }
+  }
+ },
+ "quiz": [
+  {
+   "id": "35153339-fa7d-4417-ace1-558505beef3e",
+   "key": "q1",
+   "format": "single_choice",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "Which cloud can bring a thunderstorm?",
+    "vi": "Đám mây nào có thể mang giông tới?",
+    "audio": {
+     "en": "9dbb032aeaf6f488fba7b4d4430fe2a8d2e7f1603c353eca15d8f3fc2106bc62",
+     "vi": "d75d08ee52d91cc4ef85e8eec79eaea3d6076a94b77f62046972d3daae9ef9ad"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A blue sky",
+     "vi": "Bầu trời xanh"
+    },
+    "asset": "6b1d47285f303bf34dc362e1a38e0dfb7a6eee4f0985a9922c3905dd60303fca"
+   },
+   "hint": {
+    "en": "Think of the clouds on hot, wet afternoons.",
+    "vi": "Em nghĩ tới những đám mây chiều nóng ẩm nhé.",
+    "audio": {
+     "en": "46cab29dde60df933e25b18fee37213a88da50feb472b04910399ae030c8ac12",
+     "vi": "32d94116842a7342a3e9f0d1cdebe5f7d1eed9dec6a71cfd1afc48d537c0b99a"
+    }
+   },
+   "explanation_correct": {
+    "en": "Tall clouds have much water and ice, so storms form.",
+    "vi": "Mây cao có nhiều nước và băng, nên giông hình thành.",
+    "audio": {
+     "en": "28db7e277d204e3ccb47c4fb25a56a439979ed8330acca116c11deb8011a70f5",
+     "vi": "0a317939f984742ce6172929cd76684d64868654a9da4724056ba7912c4911e2"
+    }
+   },
+   "explanation_wrong": {
+    "en": "A tall, dark cloud holds the water and ice.",
+    "vi": "Đám mây cao, tối sẫm chứa nhiều nước và băng.",
+    "audio": {
+     "en": "e73cb405a329d68ac21627647829fa466b41f1f908549af8dd9415901d30b622",
+     "vi": "ff7a816c0ceef60286ea7f61056c778477b3d0ba1c00c00f8a2d2db7ea92a925"
+    }
+   },
+   "options": [
+    {
+     "key": "q1_tall",
+     "label": {
+      "en": "a tall, dark cloud",
+      "vi": "đám mây cao, tối sẫm",
+      "audio": {
+       "en": "0226a465cb05a90b0322618c3e9001e2789333efa454bb564bedca4d2d08c706",
+       "vi": "dd5fb50d7686b8be38c1145324ca6721ac37b94525139aa9c07bbbce9d0b6fd0"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A dark storm cloud pouring rain",
+       "vi": "Đám mây giông tối sẫm đang trút mưa"
+      },
+      "asset": "bd9543b82997396c0c3d0a158b2e0dd16be229faa464f92b219d518b7d2de80c"
+     }
+    },
+    {
+     "key": "q1_white",
+     "label": {
+      "en": "a small white cloud",
+      "vi": "đám mây trắng nhỏ",
+      "audio": {
+       "en": "a393c94f456f5c7f9d7db8d526c0f277696828739f85a24839ce0d2a731837ea",
+       "vi": "14d5c6efd0a84f03cbaf96d4f56737ecec8c1bcea7644b8a73455102d4d6a1d8"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "Small white clouds in a blue sky",
+       "vi": "Mấy đám mây trắng nhỏ trên trời xanh"
+      },
+      "asset": "742bb8829888d28d4c13eced3a8eecf14d0ab702879e11e4060a9e35fff9961d"
+     },
+     "feedback": {
+      "en": "A small white cloud is too small for a storm.",
+      "vi": "Đám mây trắng nhỏ quá bé, chưa thành giông.",
+      "audio": {
+       "en": "b878639435561f26fbcc956ee07c24f8ec077c576743a426d73c6fdb0f0e9eb8",
+       "vi": "a9929419ca1e2cc1c27cf0ce2a67015bc720d6f0e8528e2c472cb8afa0c8e84d"
+      }
+     }
+    },
+    {
+     "key": "q1_thin",
+     "label": {
+      "en": "a thin, high cloud",
+      "vi": "đám mây mỏng trên cao",
+      "audio": {
+       "en": "4321af1678d936dc37b268c133842f09c078747d5db5f804246b0f8f3f35280f",
+       "vi": "c63a21c40d834a3a56d0b03bdcd8e5eb3606c579460132af53006bfa26b31388"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "Thin, wispy clouds high in the sky",
+       "vi": "Mây mỏng như sợi tơ trên cao"
+      },
+      "asset": "63436e17abd571788997f5b2f21b627614c4bde2f809bd38d6b7498fd44e1fb4"
+     },
+     "feedback": {
+      "en": "A thin, high cloud is too thin for a storm.",
+      "vi": "Mây mỏng trên cao quá mỏng, không thành giông.",
+      "audio": {
+       "en": "bf8969aac084d08f2b4f8647264f41a4fb28fcd6b68ae7b5fb5537d1629bd1e7",
+       "vi": "30469792e766bfae117f332a3fd5538747b513ac928313bc6f2bc206d8e132d5"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "23261cb3-7956-444f-832b-aa34171b19d2",
+   "key": "q2",
+   "format": "fill_blank_bank",
+   "version": 1,
+   "dok": 1,
+   "prompt": {
+    "en": "Pick the missing word",
+    "vi": "Chọn từ còn thiếu",
+    "audio": {
+     "en": "9375f12b6408671695e5d2336b7d9026dee6e34471cb31cc0bd8ef6e24db5778",
+     "vi": "7ca19099cde1c2b4eafb478056d901e695cc89c1e5eebe44ec50ada2144255a1"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A very tall storm cloud",
+     "vi": "Đám mây giông cao vút"
+    },
+    "asset": "c80a67fffc5881459ce9fd547720bce7784d9b0431164b9eb8b7d12eddeddbb0"
+   },
+   "hint": {
+    "en": "Think of the bright flash in a storm.",
+    "vi": "Em nghĩ tới vệt sáng chói trong cơn giông nhé.",
+    "audio": {
+     "en": "7df0999015ce92655995b2a940c08fe336b50dc2c24a5f54e8269e8ab417047e",
+     "vi": "27c9398b432ea3d34e99009f5c525afd02ded7967f9facca0bb7754f76d17e9c"
+    }
+   },
+   "explanation_correct": {
+    "en": "Like a sweater's crackle, but huge, it lights the sky.",
+    "vi": "Giống tiếng lách tách của áo len, nhưng khổng lồ, nó làm sáng cả bầu trời.",
+    "audio": {
+     "en": "6c1ade1e26c64a6abcc7afec085c4abb80fb1f6786b4930f2788be51990526e4",
+     "vi": "73d6caa475b240210a4bb484c7cc57139aa31116dac6e9519f141348858e6eb4"
+    }
+   },
+   "explanation_wrong": {
+    "en": "Lightning is the spark, while hail and rain fall.",
+    "vi": "Sét là tia lửa điện, còn mưa đá và mưa thì rơi xuống.",
+    "audio": {
+     "en": "3bf30d098f66884b7684b03928d1dcab3bd3fe2979a53d370ff61ec01e86c9fb",
+     "vi": "5a63023c0805b52a62bfe54c57ae083eb226954c055c79a598f25868b137adb6"
+    }
+   },
+   "sentence": {
+    "en": "In a storm, {1} is a giant spark of electricity.",
+    "vi": "Trong cơn giông, {1} là tia lửa điện khổng lồ.",
+    "audio": {
+     "en": "31efdd0304117a52fe6eeca18cbf423d3545e36bde87a4bc02ee3fb69d406774",
+     "vi": "1bcda4f8a86ce5b149b7529845d0a930664cea809e5463f12965c080723accc1"
+    }
+   },
+   "bank": [
+    {
+     "key": "q2_lightning",
+     "label": {
+      "en": "lightning",
+      "vi": "tia sét",
+      "audio": {
+       "en": "73c31bb1f944f0b66487ea15f9f9d00302390970e5698647eb177053144fd2ab",
+       "vi": "8b068bcb4010f98c1fe6fbd1cfae22fba6976b17e50bf45f534a0d49cb78d499"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "A lightning bolt in the night sky",
+       "vi": "Tia sét trên bầu trời đêm"
+      },
+      "asset": "5fdf622b23bbeeec87e45d125da53b572cb7642f6ce64877076b209e790ad94d"
+     }
+    },
+    {
+     "key": "q2_hail",
+     "label": {
+      "en": "hail",
+      "vi": "mưa đá",
+      "audio": {
+       "en": "71a87b18cc645308018a01fc20746a2d291edf211b9d4da065eaddfd044a712e",
+       "vi": "6de98761bd0f878ef9d4119e48c137f9f4dd3a59718e70d9a19763ed7b6e337b"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "Hailstones on the grass",
+       "vi": "Hạt mưa đá trên bãi cỏ"
+      },
+      "asset": "d448ea9a2c7971bd6990bd727ac32a636bb76a0070ef8aeed9e6028d84adaae1"
+     },
+     "feedback": {
+      "en": "Hail is balls of ice falling from the cloud.",
+      "vi": "Mưa đá là những viên băng rơi từ mây xuống.",
+      "audio": {
+       "en": "395fe63408effcb297f764ef7f6e48ecb49ec3cedbe35b5c0deb3fccdcd0414c",
+       "vi": "146128ca9ed7f1f2f0eafbb7e3c42c07bd8a8f9fe35b621ecb0fdb82669639b2"
+      }
+     }
+    },
+    {
+     "key": "q2_rain",
+     "label": {
+      "en": "rain",
+      "vi": "mưa",
+      "audio": {
+       "en": "6bf2e7e3943a79c47dfed23ae2cdd2ada00bca87d7c7a45b8f6fa35d853827f1",
+       "vi": "acf91741d896f01953301b1f3d9d143c12bd99f265ec90c35150f930851e9661"
+      }
+     },
+     "image": {
+      "alt": {
+       "en": "Heavy rain falling",
+       "vi": "Mưa to đang rơi"
+      },
+      "asset": "6f43fa694440454034e5b32a55838fc40f8fe8aaa24ae68b950835ab89de9375"
+     },
+     "feedback": {
+      "en": "Rain is drops of water, not a spark.",
+      "vi": "Mưa là giọt nước, không phải tia lửa điện.",
+      "audio": {
+       "en": "d909865e0f874b2e2c3231f8c30d958749e623d6c5ce121e87da1fe73924b9f2",
+       "vi": "a68a8aa0da625220f749142d84b916069c4ea68f0172bdf60c04d3ee306712b2"
+      }
+     }
+    }
+   ],
+   "answers": [
+    "q2_lightning"
+   ]
+  },
+  {
+   "id": "02cd7a1a-491f-48a1-bc2f-6d5c13fcf322",
+   "key": "q3",
+   "format": "multi_choice",
+   "version": 1,
+   "dok": 2,
+   "prompt": {
+    "en": "Where does lightning often strike?",
+    "vi": "Sét hay đánh vào những chỗ nào?",
+    "audio": {
+     "en": "0492085bca4c46f6390c3096dc513059acd6cf06453fd0df01de8da784997abe",
+     "vi": "152d71a81030e36476e8ede67061d0b2a50b2120f44fc4b6173e5a1baed3dfd6"
+    }
+   },
+   "instruction": {
+    "en": "Pick all the right answers.",
+    "vi": "Chọn tất cả đáp án đúng",
+    "audio": {
+     "en": "45d6f7fd153264d56a050de2c26c5164ba028e1100d26831c1897981747d3e91",
+     "vi": "e784762fc375419b97b084f7bee86dad607049354960f5abe3e898a5486aa076"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "Dark clouds rolling in",
+     "vi": "Mây đen ùn ùn kéo tới"
+    },
+    "asset": "3c56a2e235507b9e78ccdf9e20242e68f7e3e2fa7c976428316996fd008ba856"
+   },
+   "hint": {
+    "en": "Think of what stands closest to the cloud.",
+    "vi": "Em nghĩ xem thứ gì đứng gần đám mây nhất nhé.",
+    "audio": {
+     "en": "24a51b667edf7807b01eeaed339abf384559554e8f29983092f51592e989ed47",
+     "vi": "c8cb57f328dac25bbe3c7dccaffffbb682d309836a896b6012aea8f4a307305b"
+    }
+   },
+   "explanation_correct": {
+    "en": "Each stands tallest, so it is closest to the cloud.",
+    "vi": "Mỗi thứ đứng cao nhất, nên gần đám mây nhất.",
+    "audio": {
+     "en": "6478434622ef9d94905e92693e93778067cceda8ffc418efa35cc7f188ff470d",
+     "vi": "2bcbf7a350514e97dcada0ea7ea788f1fd3d181dd79c32e2d021aa0961b41d10"
+    }
+   },
+   "explanation_wrong": {
+    "en": "The lone tree, tower and peak stand tallest.",
+    "vi": "Cây đứng một mình, ngọn tháp và đỉnh núi cao nhất.",
+    "audio": {
+     "en": "1d8ff3663953d0b9cda2ea1374402a7b7f1351b1d563a8099064772df66ad3a5",
+     "vi": "4dcd16fa300b7590279e97c1edfe88408c891949c695a5a993e5d4ea9fafea41"
+    }
+   },
+   "options": [
+    {
+     "key": "q3_tree",
+     "label": {
+      "en": "a lone tree in a field",
+      "vi": "cây đứng một mình giữa đồng",
+      "audio": {
+       "en": "c03bcf0945add45297039b38feed4688fe745ec11702b3ec92d9638f72e66582",
+       "vi": "39ddf11962444de01837f129dd96c4b4ed590b5255182cefc0bd19ae0e5c596a"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A lone tree in a field",
+       "vi": "Cây đứng một mình giữa đồng"
+      },
+      "asset": "bffb7d25e0e58339a45eeab7edbb73221fd949aa81617efcf007f7a0f9c9a011"
+     }
+    },
+    {
+     "key": "q3_tower",
+     "label": {
+      "en": "a tall tower on a hill",
+      "vi": "tháp cao trên đồi",
+      "audio": {
+       "en": "09d2b361bc712d69902fe38e7d100ac5351850acda89c317f37b6c45ac70185d",
+       "vi": "dd77b65fd7a80eb8e2f42e170457da02625938bf761a976f35633fd77c7171e5"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A tall tower on a hill",
+       "vi": "Ngọn tháp cao trên đồi"
+      },
+      "asset": "00518484eed8ab3f2dc424d75c81d6d76385baa91fad2c643465c8c4830acaae"
+     }
+    },
+    {
+     "key": "q3_peak",
+     "label": {
+      "en": "a mountain top",
+      "vi": "đỉnh núi",
+      "audio": {
+       "en": "329cfca09fe091a8d2df6ce4e8964730b86f8e7016c01f36bc68e444ca1f7bd5",
+       "vi": "9d11a04bce878ac8ab9b328c986ecb06f296a0a43410753f30839b8d53f32aac"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "A green mountain",
+       "vi": "Ngọn núi xanh"
+      },
+      "asset": "49a70eabeb8a01d5e451634f589858f103a492c3c4c8e4950829d401f720953c"
+     }
+    },
+    {
+     "key": "q3_bush",
+     "label": {
+      "en": "a bush under tall trees",
+      "vi": "bụi cây dưới hàng cây cao",
+      "audio": {
+       "en": "26d96bd62fa280c16b691e9626abe77fa8fb8295758d5dbf2b0c6e7c87518f4f",
+       "vi": "f541d737a33c149db215765113e2895887a6f89a06d24c7b7d03e229ef76cf33"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A small bush under tall trees",
+       "vi": "Bụi cây nhỏ dưới hàng cây cao"
+      },
+      "asset": "5f7aca23085f17208eb9ee8699d902b6e5804eff3afd4cd7f42b1f84b941d182"
+     },
+     "feedback": {
+      "en": "The tall trees beside it are closer to the cloud.",
+      "vi": "Hàng cây cao bên cạnh gần đám mây hơn.",
+      "audio": {
+       "en": "9e574f49206536832780c19ee650e5b15d5b0708cb69a61a23eb3b411ecc5e01",
+       "vi": "f26615518469574e1b9753265dce1e8982ca2f17e1b629cb855aa415c065c15a"
+      }
+     }
+    },
+    {
+     "key": "q3_flowers",
+     "label": {
+      "en": "a garden between tall houses",
+      "vi": "vườn nhỏ giữa những nhà cao",
+      "audio": {
+       "en": "7ed7336620817152c2233c5171efd3948a05020cc52494eaf8d4d45a9d4c3679",
+       "vi": "5ff586f40879efc2a3ca1ff2054a98f50a0abb415bc5b442cd8f3dbcf9014007"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A small garden between tall houses",
+       "vi": "Khu vườn nhỏ giữa những nhà cao"
+      },
+      "asset": "ae46a98ae2e87182bea8fba593b68cf93e51d18c3b2a9dce4f76ed1156f079db"
+     },
+     "feedback": {
+      "en": "The tall houses around are closer to the cloud.",
+      "vi": "Những ngôi nhà cao xung quanh gần đám mây hơn.",
+      "audio": {
+       "en": "eee4fa39de88ac6e05513197c1ae4206d6b272e6aeef4dfcd8e17d8f499ddbaf",
+       "vi": "26b205cf293d92b502d197930bb5677b3a039a51649c8e8c4ce13fca3b692139"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "828bc504-d0b6-4122-be19-26ead1c7ca40",
+   "key": "q4",
+   "format": "multi_choice",
+   "version": 2,
+   "dok": 2,
+   "prompt": {
+    "en": "What can a thunderstorm bring?",
+    "vi": "Cơn giông có thể mang tới những gì?",
+    "audio": {
+     "en": "e5fc9c303eea9347ebcec9007033e6b62c1c09945cea3127cfa1fe9f7f0f560d",
+     "vi": "2381499bcf580702d9cc202a5d8302f4f426e8793ad69cbceea14929fc526119"
+    }
+   },
+   "instruction": {
+    "en": "Pick all the right answers.",
+    "vi": "Chọn tất cả đáp án đúng",
+    "audio": {
+     "en": "45d6f7fd153264d56a050de2c26c5164ba028e1100d26831c1897981747d3e91",
+     "vi": "e784762fc375419b97b084f7bee86dad607049354960f5abe3e898a5486aa076"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A storm cloud over an open field",
+     "vi": "Đám mây giông trên cánh đồng"
+    },
+    "asset": "a0498ea7a3782a2a96a6a42fe37229995b1c6d421de45b1264260c60dbd14b55"
+   },
+   "hint": {
+    "en": "Think of what falls from a tall, dark cloud.",
+    "vi": "Em nghĩ xem từ đám mây cao, tối sẫm rơi xuống những gì nhé.",
+    "audio": {
+     "en": "b074bf598b03de3d10af1f75eb2743cb5047f5ba4f3237f5ddf6630fc4b25767",
+     "vi": "f1166232fee04f6ac7e363ac6d6f0f70e4d5a96ce6a3b296fa566e615b5bcfd2"
+    }
+   },
+   "explanation_correct": {
+    "en": "The cloud holds water and ice, so both can fall.",
+    "vi": "Mây giông chứa nước và băng, nên cả hai có thể rơi xuống.",
+    "audio": {
+     "en": "2ea2c0ba07c52cf23812e4d630c4e910586390f5f92cfe8e00462fc1df3238ae",
+     "vi": "fc7e3972a61c7ef43da4e51558cdfca2b44c0db64ae5a1637c70cbfc7a181367"
+    }
+   },
+   "explanation_wrong": {
+    "en": "A thunderstorm drops rain and hail.",
+    "vi": "Cơn giông làm rơi mưa và mưa đá.",
+    "audio": {
+     "en": "adda350ad5db42e30e91bc777e511215380f4793e7238b4da51c8e241dc91599",
+     "vi": "13ff04cd465782710e73329f235d1ac836a92119c48f035f81e2148134087b24"
+    }
+   },
+   "options": [
+    {
+     "key": "q4_rain",
+     "label": {
+      "en": "heavy rain",
+      "vi": "mưa to",
+      "audio": {
+       "en": "c0661b9cf2f14f90240397f5bdce721f7cc0ea2fae534b8f1321dd7a0917c8fb",
+       "vi": "8138a3d1acbf3f763249c531e2b127f6d8af7278c0666020bbb6917aace9633c"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "Rain on a roof",
+       "vi": "Mưa rơi trên mái nhà"
+      },
+      "asset": "e2248e2bcad43de5330c31475cab83a56cf372954cc7adcd0f91af07b0ec01a3"
+     }
+    },
+    {
+     "key": "q4_hail",
+     "label": {
+      "en": "balls of ice",
+      "vi": "những viên băng",
+      "audio": {
+       "en": "838da6d70aabfaddd61a0684c67b02f7e23f81f9767394aa0046f369bac6160c",
+       "vi": "792a2902452490a9306d063c58d295693e38a3d6c080e4cdf22523f70fd210ae"
+      }
+     },
+     "correct": true,
+     "image": {
+      "alt": {
+       "en": "Hailstones on green leaves",
+       "vi": "Hạt mưa đá trên mấy chiếc lá xanh"
+      },
+      "asset": "3f23c6ea3f3a91a159ce650f121ec69a1d24afae460ae9e95f844609c120e3ed"
+     }
+    },
+    {
+     "key": "q4_dry",
+     "label": {
+      "en": "a dry, cracked field",
+      "vi": "ruộng khô nứt nẻ",
+      "audio": {
+       "en": "11d66d5353aa646f79356cf0ff9a9913cf5154ae7a67156952de5b22e89e2328",
+       "vi": "dbd68f82af54b717c3e2e22f32929a81dbd3129105484125df2022cc35f3b67f"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "Dry, cracked ground",
+       "vi": "Mặt đất khô nứt nẻ"
+      },
+      "asset": "f68af8eee3a45eb79594f98cafe4252025a10c25d60058e0f40b9db3903e2234"
+     },
+     "feedback": {
+      "en": "A cracked field has had no rain for long.",
+      "vi": "Ruộng nứt nẻ là ruộng đã lâu không có mưa.",
+      "audio": {
+       "en": "b7ad9a52b9a3864f92394e9e36e45fb9a60335d52335bee0da2469dd718ce873",
+       "vi": "f94b5d98070d390c4a7d5f5de912a9d560a3963e595a1b0ae82a40678a994945"
+      }
+     }
+    },
+    {
+     "key": "q4_snow",
+     "label": {
+      "en": "snow on the ground",
+      "vi": "tuyết phủ trên mặt đất",
+      "audio": {
+       "en": "cb49eeacb0b40500ea0f5a7d1ee1f024b66983b61daed3aa8aaa11fddb36b649",
+       "vi": "d8959918724fe97af3d66db96b9957e0846e061240db98eec6702b87714e973c"
+      }
+     },
+     "correct": false,
+     "image": {
+      "alt": {
+       "en": "A field covered in snow",
+       "vi": "Cánh đồng phủ tuyết trắng"
+      },
+      "asset": "fd74b4e596277c5adaf2b03122199b13ba3c7d399f8c47cf05a4b56340381d0a"
+     },
+     "feedback": {
+      "en": "Snow falls in freezing air. Storms grow in warm, wet air. They drop rain or hail.",
+      "vi": "Tuyết rơi khi không khí lạnh buốt. Giông hình thành trong không khí ấm và ẩm. Giông rơi mưa hoặc mưa đá.",
+      "audio": {
+       "en": "fb15fc1dd7d2702a289f01bf2135e70a58c31558d33e65298db773f24be039d1",
+       "vi": "fd54e8fcb62b56f50080cdfda3f32a88727a55fe5438812e27f7dad2317813f9"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "f3271b98-0ae3-4fb6-988f-6bbf60fb2cdd",
+   "key": "q5",
+   "format": "true_false",
+   "version": 1,
+   "dok": 2,
+   "prompt": {
+    "en": "Lightning is fire falling from the sky.",
+    "vi": "Sét là lửa từ trên trời rơi xuống.",
+    "audio": {
+     "en": "327136cd883bb97fd7297ebcfba98fa99c130a749f4a6505b99567d7484789ef",
+     "vi": "0a70d6cd5a20d48f29c9a2ca6f175fd314574ea9f592a437f4cd5ff2c5ca1787"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A cloud lit up by lightning",
+     "vi": "Đám mây sáng rực vì sét"
+    },
+    "asset": "e6b13fc9690c371adebc33014b255d03565c556e6693eca0d0c2d6a9461b04db"
+   },
+   "hint": {
+    "en": "Think of the tiny crackle of a wool sweater.",
+    "vi": "Em nghĩ tới tiếng lách tách của áo len nhé.",
+    "audio": {
+     "en": "5bfafa8c543b6b6315c6cb1a63b7b22906dc2ccb6a272a704332b96605919549",
+     "vi": "c326474c319b87a7149f20b055acbdbc62e188fbe9eff6e52639c6b8aa52af37"
+    }
+   },
+   "explanation_correct": {
+    "en": "It is a spark like the sweater's crackle, not fire.",
+    "vi": "Sét là tia lửa như tiếng lách tách ở áo len, không phải lửa.",
+    "audio": {
+     "en": "518cd7e19339ae2136a26128dede4cb94be45fa53e362595cdf309ed17c90e74",
+     "vi": "001f99bb7ba9171ed66f41a7491442b34d668bbff8e4f291deeadb5f48339352"
+    }
+   },
+   "explanation_wrong": {
+    "en": "Lightning is a giant spark, not burning fire.",
+    "vi": "Sét là tia lửa khổng lồ, không phải lửa đang cháy.",
+    "audio": {
+     "en": "eaba967e4c214ee8521a1c2418e6b159dd0cef0e4b162014de16065d39c66515",
+     "vi": "1b4aee6b982e50ea7d287c1e91bc5f2a43c45ccf407110d7246c8aa218ab29b8"
+    }
+   },
+   "answer": false,
+   "feedback_true": {
+    "en": "Lightning glows like fire, but it is electricity.",
+    "vi": "Sét sáng như lửa, nhưng sét là điện.",
+    "audio": {
+     "en": "0385aa208b35db553ebf577fc19800f0bdd4d991b6199449fb25e7bb79b5d60e",
+     "vi": "64e2df5207d24de8a04c2239f19e625b69282580917f0b38e12d0a5a4d600dbe"
+    }
+   }
+  },
+  {
+   "id": "bbee32e9-ea8e-4842-8da7-402b920fb440",
+   "key": "q6",
+   "format": "true_false",
+   "version": 1,
+   "dok": 3,
+   "prompt": {
+    "en": "Is Na right?",
+    "vi": "Na nói đúng không?",
+    "audio": {
+     "en": "8f78355474ce83f17c654894090969144ff144e28a126765221ef2148920c22e",
+     "vi": "69067876fb88c661b463475b5c476303756824b893a061b327b75cbff02bdcf8"
+    }
+   },
+   "instruction": {
+    "en": "Challenge: check Na's idea",
+    "vi": "Thử thách: kiểm tra ý của Na",
+    "audio": {
+     "en": "fc07b7b7d152f6bffc28764f34ffeb67bb60e727e5077ad83d52d8dd80311497",
+     "vi": "0c2f7192501869da514aa6636eb65aa116d7879460b745201024d4d28245e089"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A big tree with a dark scar on its trunk",
+     "vi": "Cây to có vết sẹo sẫm trên thân"
+    },
+    "asset": "b0ff8d8254e82289794adb0a11311081ae1019985bb1c4cba2c5a538bd0c3502"
+   },
+   "hint": {
+    "en": "Look at how tall the tree is in the field.",
+    "vi": "Em nhìn xem cây này cao thế nào giữa cánh đồng nhé.",
+    "audio": {
+     "en": "e66ad3ec8f067a08255fe13a54633f4ed9bc9a8f5854466972bcdf0736c15de3",
+     "vi": "a0c81f147384fd287956a17adb4ccca1d8463d1aa27de72efba03f7708d4dc01"
+    }
+   },
+   "explanation_correct": {
+    "en": "This tree is still tall, so lightning can return.",
+    "vi": "Cây này vẫn còn cao, nên sét có thể đánh lại.",
+    "audio": {
+     "en": "82dbb4e2b06cee12d40c8697d3fb72bb219e5c410df8e305c9f194f92dc63a91",
+     "vi": "68a8869a09cb9d8a70b4284633fa015286bd032c9e8d25ebe7a13acd9232e758"
+    }
+   },
+   "explanation_wrong": {
+    "en": "It was hit once, but it is still the tallest.",
+    "vi": "Cây từng bị đánh một lần, nhưng vẫn là cây cao nhất.",
+    "audio": {
+     "en": "48ffb2d47aa180c814103a3550f270012acce1ab984d7d9e2cc621d91787746d",
+     "vi": "12c2541b56f1b9eb525bc19852e084b568dc056dd54bdbb4557ef057cbd6ed6f"
+    }
+   },
+   "misconception_id": "0ac1646a-94d6-40ae-b216-e55f7e6eee20",
+   "answer": true,
+   "statement": {
+    "en": "Lightning can hit this tall tree again, like before.",
+    "vi": "Sét có thể đánh lại cây cao này, như lần trước.",
+    "audio": {
+     "en": "e22b61bec2092b634c3f624981de22d506ea9a8b2ffdc4fff9dffadc0d3df391",
+     "vi": "ed379deefa65120a3192f03b68996eb6c12020610ff137f62e3ff89b7e6ca18b"
+    }
+   },
+   "speaker": "na",
+   "labels": {
+    "true": {
+     "en": "Yes",
+     "vi": "Na đúng",
+     "audio": {
+      "en": "73a5e54aec649cafb1ac6fcb83c77b2688230e8f2afc5845eae4b4aef77b5212",
+      "vi": "a9464a5f274643a749e91137ac15cf5ba3d4061af56d2dd897f7458e91b9bddc"
+     }
+    },
+    "false": {
+     "en": "No",
+     "vi": "Na chưa đúng",
+     "audio": {
+      "en": "2b492b4e36b8543e36b341c750480061f63b1e25e80980efe8ea6dda883ad9e3",
+      "vi": "772a240b943484fd731484d1bba53b2b6f6745251cac3542dc0995cbd06fdd6a"
+     }
+    }
+   },
+   "feedback_false": {
+    "en": "A tall tree stays tall after lightning hits it.",
+    "vi": "Bị sét đánh xong, cây vẫn cao như cũ.",
+    "audio": {
+     "en": "aaf46643405643216c13988701b693a2680ed81399e6acb8d37212bde603239e",
+     "vi": "190755c45ab12456a367309878f1eacefcf116256040f5572df3b22eb6d41944"
+    }
+   }
+  }
+ ],
+ "vocab": [
+  {
+   "id": "2529b97f-0b44-4aff-a420-e1e2c412047e",
+   "key": "thunderstorm",
+   "term": {
+    "en": "thunderstorm",
+    "vi": "cơn giông",
+    "audio": {
+     "en": "cb50c15587ed0dda896be302dec5d5679ed4b8bcb307d718496c22616ef94443",
+     "vi": "d6d6141e142a36097bb7d008ba6e842896798c7c535ea76aecd11eb107014351"
+    }
+   },
+   "example": {
+    "en": "A thunderstorm brings rain, wind and lightning.",
+    "vi": "Cơn giông mang mưa, gió và sét tới.",
+    "audio": {
+     "en": "432e39eff2427da07aff8b4f773ad439f222a8f762e9af0c72937f35f1cb3a18",
+     "vi": "8fbd7de670d7db0d930ad8674d90fa0d3f4811f6d30cbf0ff4c8161fdeda4f2f"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A very tall storm cloud",
+     "vi": "Đám mây giông cao vút"
+    },
+    "asset": "c80a67fffc5881459ce9fd547720bce7784d9b0431164b9eb8b7d12eddeddbb0"
+   },
+   "tier": "core"
+  },
+  {
+   "id": "819f4fe9-76ac-4e80-bf62-fa8ac0a56a3f",
+   "key": "lightning",
+   "term": {
+    "en": "lightning",
+    "vi": "tia sét",
+    "audio": {
+     "en": "73c31bb1f944f0b66487ea15f9f9d00302390970e5698647eb177053144fd2ab",
+     "vi": "8b068bcb4010f98c1fe6fbd1cfae22fba6976b17e50bf45f534a0d49cb78d499"
+    }
+   },
+   "example": {
+    "en": "Lightning lights up the dark sky.",
+    "vi": "Tia sét làm sáng rực bầu trời tối.",
+    "audio": {
+     "en": "9766192d56ac5ed24b72d3f92da2d09235256f763e63c0babf2714d33432e21c",
+     "vi": "015530e4d172738083f53fdcba76ae3bea54ed4648cbc704867f97d8fda7aa1b"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "A lightning bolt in the night sky",
+     "vi": "Tia sét trên bầu trời đêm"
+    },
+    "asset": "5fdf622b23bbeeec87e45d125da53b572cb7642f6ce64877076b209e790ad94d"
+   },
+   "tier": "core"
+  },
+  {
+   "id": "d3764d99-0548-4d4b-a7dc-283fd7582282",
+   "key": "spark",
+   "term": {
+    "en": "spark",
+    "vi": "tia lửa điện",
+    "audio": {
+     "en": "3ba3c1566922277992d54ec94d6ff8b27c65a8f516118c12b0f515496cd91bec",
+     "vi": "f62c1e221131d0ccc181f63380b5d05c894731b4ae35fe5186430c1502e093f5"
+    }
+   },
+   "example": {
+    "en": "A wool sweater can make a tiny spark.",
+    "vi": "Áo len có thể tạo ra một tia lửa điện nhỏ xíu.",
+    "audio": {
+     "en": "fe13199ea045dbb5cf9585793c7cf783d9fc9ef7ef7abab648df4ff3ea582e2a",
+     "vi": "df39f5120ecd29131355884482487295fa5b2afd29ec87b3f409affbabe814d1"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "Tiny sparks from a wool sweater",
+     "vi": "Tia lửa nhỏ xíu từ áo len"
+    },
+    "asset": "ad1380c2b31a6599ad4f87535749ebf989fe91d9dfa7ac6b8af0b5a97ed75c90"
+   },
+   "tier": "core"
+  },
+  {
+   "id": "9bab0fd8-d11a-4ef7-9963-de9a1b74e402",
+   "key": "hail",
+   "term": {
+    "en": "hail",
+    "vi": "mưa đá",
+    "audio": {
+     "en": "71a87b18cc645308018a01fc20746a2d291edf211b9d4da065eaddfd044a712e",
+     "vi": "6de98761bd0f878ef9d4119e48c137f9f4dd3a59718e70d9a19763ed7b6e337b"
+    }
+   },
+   "example": {
+    "en": "Hail is ice that falls from storm clouds.",
+    "vi": "Mưa đá là băng rơi xuống từ mây giông.",
+    "audio": {
+     "en": "44ba00d8ba523962e135dfd96d4d863f99c124732eb12126ccdcfbf8592c8be4",
+     "vi": "e738b5b5b56427a35215d8fe0c98f1b8baf5aa5fb55c3e8cb9be08262acf3b06"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "Hailstones on the grass",
+     "vi": "Hạt mưa đá trên bãi cỏ"
+    },
+    "asset": "d448ea9a2c7971bd6990bd727ac32a636bb76a0070ef8aeed9e6028d84adaae1"
+   },
+   "tier": "extra"
+  }
+ ],
+ "reward": {
+  "collectible": {
+   "id": "5e362abe-06c9-4048-8338-e2abe1bb65f1",
+   "key": "lightning_lake",
+   "set": "weather",
+   "name": {
+    "en": "Lightning lake",
+    "vi": "Hồ sét",
+    "audio": {
+     "en": "746032cb9384c65780c3d60b4f732e80fbef46bcc04b9e591fdb2792c92e88de",
+     "vi": "a6a68e8e38488e191d7c778f88afe270b9738cfc2cf03f231fbc9491c593b531"
+    }
+   },
+   "tag": {
+    "en": "Lightning",
+    "vi": "Tia sét",
+    "audio": {
+     "en": "73c31bb1f944f0b66487ea15f9f9d00302390970e5698647eb177053144fd2ab",
+     "vi": "ce8810e77ea184716bb80929cbe2844c7d6a58cb6d19b6e72db0322c71d967d5"
+    }
+   },
+   "image": {
+    "alt": {
+     "en": "Lightning over a lake at night",
+     "vi": "Sét loé trên hồ nước ban đêm"
+    },
+    "asset": "88cd0dc636f80be4ca2465685cd89a0fe96fe9f44b2e72953e3bea033f9b137b"
+   },
+   "fact": {
+    "en": "A lake in Venezuela gets more lightning than anywhere else. Storms flash there on many nights.",
+    "vi": "Một hồ nước ở Vê-nê-xu-ê-la có nhiều sét nhất thế giới. Ở đó, nhiều đêm trời loé sét liên hồi.",
+    "audio": {
+     "en": "b0d8b0390d5a7c95d0a79a09e63ac416d04a9e2f9204e9df8db1847ae20e4c9d",
+     "vi": "6cc8129e41ede1043e7b10de7c0474fef59c86a58bc72da82e2ea27bf5404362"
+    }
+   },
+   "rarity": "common"
+  }
+ }
+}

@@ -1,0 +1,787 @@
+{
+ "explorer": {
+  "max_tries": 2,
+  "max_tries_by_format": {
+   "true_false": 1
+  },
+  "partial_order_min": null,
+  "pass_threshold": {
+   "num": 5,
+   "den": 6
+  },
+  "mastery_gap_days": 1,
+  "rest_days_per_week": 1,
+  "warmup": {
+   "min": 2,
+   "max": 3,
+   "week": {
+    "target": 7,
+    "min": 5,
+    "max": 10
+   },
+   "month": {
+    "target": 30,
+    "min": 21,
+    "max": 45
+   },
+   "exclude_dok": [
+    3
+   ]
+  },
+  "xp_per_correct": 10,
+  "xp_lesson_complete": 20,
+  "xp_game_complete": 10,
+  "xp_mastery_review": 20,
+  "play_mode": "one_group_at_a_time",
+  "arrange_mode": "one_slot_at_a_time",
+  "default_voice_mode": {
+   "bilingual": "both",
+   "en_first": "both",
+   "vi_first": "both"
+  },
+  "authoring": {
+   "quiz_formats": [
+    "single_choice",
+    "true_false",
+    "order_sequence"
+   ],
+   "play_types": [
+    "sort_into_groups",
+    "arrange_board"
+   ],
+   "arrange_layouts": [
+    "row",
+    "cycle",
+    "axis",
+    "stack"
+   ],
+   "arrange_card_count": [
+    3,
+    5
+   ],
+   "sort_group_count": [
+    2,
+    3
+   ],
+   "sort_item_count": [
+    4,
+    6
+   ],
+   "warmup_formats": [
+    "single_choice",
+    "true_false"
+   ],
+   "option_count": {
+    "single_choice": [
+     2,
+     3
+    ],
+    "order_sequence": [
+     3,
+     3
+    ]
+   },
+   "image_required": [
+    "choice_option",
+    "sequence_item",
+    "true_false",
+    "arrange_card"
+   ],
+   "image_expected": [
+    "question",
+    "choice_option",
+    "sequence_item",
+    "bank_word"
+   ],
+   "image_search_keywords": true,
+   "dok_mix": [
+    3,
+    3,
+    0
+   ],
+   "first_item_dok": 1,
+   "misconception_items": [
+    1,
+    1
+   ],
+   "min_formats": 2,
+   "max_words_en": 8,
+   "choice_alt_function_words": {
+    "en": [
+     "a",
+     "an",
+     "the",
+     "this",
+     "that",
+     "these",
+     "those",
+     "is",
+     "are",
+     "was",
+     "were",
+     "be",
+     "been",
+     "being",
+     "am",
+     "of",
+     "in",
+     "on",
+     "at",
+     "to",
+     "for",
+     "from",
+     "with",
+     "without",
+     "by",
+     "as",
+     "and",
+     "or",
+     "but",
+     "if",
+     "then",
+     "than",
+     "so",
+     "too",
+     "also",
+     "one",
+     "two",
+     "three",
+     "four",
+     "five",
+     "six",
+     "seven",
+     "eight",
+     "nine",
+     "ten",
+     "it",
+     "its",
+     "they",
+     "them",
+     "their",
+     "he",
+     "she",
+     "his",
+     "her",
+     "you",
+     "your",
+     "we",
+     "our",
+     "i",
+     "my",
+     "there",
+     "here",
+     "what",
+     "which",
+     "who",
+     "whom",
+     "whose",
+     "when",
+     "where",
+     "why",
+     "how",
+     "can",
+     "could",
+     "will",
+     "would",
+     "shall",
+     "should",
+     "may",
+     "might",
+     "must",
+     "do",
+     "does",
+     "did",
+     "done",
+     "have",
+     "has",
+     "had",
+     "not",
+     "no",
+     "yes",
+     "some",
+     "any",
+     "all",
+     "each",
+     "every",
+     "other",
+     "another",
+     "up",
+     "down",
+     "out",
+     "over",
+     "under",
+     "into",
+     "onto",
+     "off",
+     "about",
+     "around",
+     "near",
+     "next",
+     "picture",
+     "photo",
+     "image",
+     "view",
+     "close",
+     "closeup",
+     "side",
+     "top",
+     "bottom",
+     "left",
+     "right",
+     "front",
+     "back",
+     "look",
+     "looks",
+     "looking"
+    ],
+    "vi": [
+     "là",
+     "của",
+     "và",
+     "với",
+     "không",
+     "có",
+     "một",
+     "hai",
+     "ba",
+     "bốn",
+     "năm",
+     "sáu",
+     "bảy",
+     "tám",
+     "chín",
+     "mười",
+     "này",
+     "kia",
+     "đó",
+     "nào",
+     "ở",
+     "trên",
+     "dưới",
+     "trong",
+     "ngoài",
+     "cho",
+     "từ",
+     "đến",
+     "tới",
+     "ra",
+     "vào",
+     "bên",
+     "cạnh",
+     "em",
+     "bé",
+     "mình",
+     "thì",
+     "mà",
+     "nhưng",
+     "hay",
+     "hoặc",
+     "khi",
+     "nếu",
+     "rồi",
+     "đang",
+     "được",
+     "bị",
+     "cái",
+     "chiếc",
+     "những",
+     "các",
+     "ảnh",
+     "hình",
+     "chụp",
+     "nhìn",
+     "thấy",
+     "phía",
+     "góc",
+     "nền",
+     "trước",
+     "sau",
+     "giữa",
+     "con",
+     "gì",
+     "thế",
+     "nhé",
+     "theo",
+     "thứ",
+     "tự",
+     "chạm",
+     "chọn",
+     "đâu",
+     "ai",
+     "cùng",
+     "sao",
+     "vậy",
+     "bộ",
+     "rất",
+     "lớn"
+    ]
+   },
+   "play_message_max_chars": {
+    "en": 66,
+    "vi": 80
+   }
+  },
+  "topic": {
+   "min_play_types": 3,
+   "curve": "rising",
+   "required_formats": [
+    "single_choice",
+    "true_false"
+   ]
+  }
+ },
+ "discoverer": {
+  "max_tries": 2,
+  "max_tries_by_format": {
+   "true_false": 1
+  },
+  "partial_order_min": null,
+  "pass_threshold": {
+   "num": 5,
+   "den": 6
+  },
+  "mastery_gap_days": 1,
+  "rest_days_per_week": 1,
+  "warmup": {
+   "min": 2,
+   "max": 3,
+   "week": {
+    "target": 7,
+    "min": 5,
+    "max": 10
+   },
+   "month": {
+    "target": 30,
+    "min": 21,
+    "max": 45
+   },
+   "exclude_dok": [
+    3
+   ]
+  },
+  "xp_per_correct": 10,
+  "xp_lesson_complete": 20,
+  "xp_game_complete": 10,
+  "xp_mastery_review": 20,
+  "arrange_mode": "check_all",
+  "default_voice_mode": {
+   "bilingual": "both",
+   "en_first": "en",
+   "vi_first": "both"
+  },
+  "authoring": {
+   "quiz_formats": [
+    "single_choice",
+    "multi_choice",
+    "true_false",
+    "fill_blank_bank",
+    "order_sequence",
+    "picture_bar_chart",
+    "arrange_board"
+   ],
+   "play_types": [
+    "sort_into_groups",
+    "arrange_board"
+   ],
+   "arrange_layouts": [
+    "row",
+    "cycle",
+    "axis",
+    "stack"
+   ],
+   "arrange_card_count": [
+    3,
+    6
+   ],
+   "sort_group_count": [
+    2,
+    3
+   ],
+   "sort_item_count": [
+    4,
+    8
+   ],
+   "warmup_formats": [
+    "single_choice",
+    "multi_choice",
+    "true_false",
+    "fill_blank_bank"
+   ],
+   "option_count": {
+    "single_choice": [
+     3,
+     4
+    ],
+    "multi_choice": [
+     2,
+     6
+    ],
+    "order_sequence": [
+     3,
+     5
+    ],
+    "picture_bar_chart": [
+     3,
+     4
+    ]
+   },
+   "image_required": [
+    "arrange_card"
+   ],
+   "image_expected": [
+    "question",
+    "choice_option",
+    "sequence_item",
+    "bank_word"
+   ],
+   "image_search_keywords": true,
+   "dok_mix": [
+    2,
+    3,
+    1
+   ],
+   "first_item_dok": 1,
+   "misconception_items": [
+    1,
+    1
+   ],
+   "min_formats": 3,
+   "max_words_en": 10,
+   "arrange_label_max_chars": {
+    "en": 22,
+    "vi": 21
+   },
+   "arrange_label_max_word_chars_en": 10,
+   "play_message_max_chars": {
+    "en": 78,
+    "vi": 100
+   },
+   "multi_choice_correct_spread": 0.5,
+   "vocab_item_uses_lesson_word": true,
+   "scene": {
+    "cue_count": [
+     3,
+     6
+    ],
+    "say_max_chars": {
+     "en": 60,
+     "vi": 70
+    },
+    "say_max_words_en": 10
+   }
+  },
+  "topic": {
+   "min_play_types": 3,
+   "curve": "rising",
+   "required_formats": [
+    "single_choice",
+    "true_false",
+    "fill_blank_bank",
+    "order_sequence"
+   ]
+  }
+ },
+ "scientist": {
+  "max_tries": 2,
+  "max_tries_by_format": {
+   "true_false": 1
+  },
+  "partial_order_min": null,
+  "pass_threshold": {
+   "num": 5,
+   "den": 6
+  },
+  "mastery_gap_days": 1,
+  "rest_days_per_week": 1,
+  "warmup": {
+   "min": 2,
+   "max": 3,
+   "week": {
+    "target": 7,
+    "min": 5,
+    "max": 10
+   },
+   "month": {
+    "target": 30,
+    "min": 21,
+    "max": 45
+   },
+   "exclude_dok": [
+    3
+   ]
+  },
+  "xp_per_correct": 10,
+  "xp_lesson_complete": 20,
+  "xp_game_complete": 10,
+  "xp_mastery_review": 20,
+  "xp_open_response": 10,
+  "xp_experiment": 10,
+  "arrange_mode": "check_all",
+  "default_voice_mode": {
+   "bilingual": "both",
+   "en_first": "en",
+   "vi_first": "both"
+  },
+  "authoring": {
+   "quiz_formats": [
+    "single_choice",
+    "multi_choice",
+    "true_false",
+    "fill_blank_bank",
+    "order_sequence",
+    "picture_bar_chart",
+    "arrange_board"
+   ],
+   "play_types": [
+    "arrange_board"
+   ],
+   "arrange_layouts": [
+    "row",
+    "cycle",
+    "axis",
+    "stack"
+   ],
+   "arrange_card_count": [
+    4,
+    6
+   ],
+   "warmup_formats": [
+    "single_choice",
+    "multi_choice",
+    "true_false",
+    "fill_blank_bank"
+   ],
+   "option_count": {
+    "single_choice": [
+     4,
+     4
+    ],
+    "multi_choice": [
+     2,
+     6
+    ],
+    "order_sequence": [
+     3,
+     6
+    ],
+    "picture_bar_chart": [
+     4,
+     4
+    ]
+   },
+   "image_required": [],
+   "image_expected": [
+    "question",
+    "choice_option",
+    "sequence_item",
+    "bank_word",
+    "read_paragraph",
+    "read_choice",
+    "experiment_choice",
+    "experiment_step",
+    "open_question"
+   ],
+   "image_search_keywords": true,
+   "dok_mix": [
+    1,
+    3,
+    2
+   ],
+   "first_item_dok": 1,
+   "misconception_items": [
+    1,
+    2
+   ],
+   "min_formats": 3,
+   "max_words_en": 15,
+   "arrange_label_max_chars": {
+    "en": 44,
+    "vi": 48
+   },
+   "arrange_label_max_word_chars_en": 10,
+   "play_message_max_chars": {
+    "en": 78,
+    "vi": 100
+   },
+   "multi_choice_correct_spread": 0.5,
+   "vocab_item_uses_lesson_word": true,
+   "read_passage": {
+    "paragraph_count": [
+     3,
+     5
+    ],
+    "words_total": [
+     150,
+     250
+    ],
+    "paragraph_max_words": 55,
+    "stop_question_max_words": 15,
+    "stop_option_max_words": 6,
+    "max_facts": 1,
+    "paragraph_max_chars": {
+     "en": 270,
+     "vi": 265
+    }
+   },
+   "home_experiment": {
+    "goal_max_words": 12,
+    "step_max_words": 22,
+    "explanation_max_words": 45,
+    "material_count_ok": 4,
+    "per_topic_min": 1,
+    "per_topic_max_share": 0.5,
+    "material_ids": [
+     "apple",
+     "ball",
+     "balloon",
+     "bowl",
+     "book",
+     "bottle",
+     "coin",
+     "cotton_wool",
+     "crayons",
+     "cup",
+     "flour",
+     "food_colouring",
+     "glass_jar",
+     "ice",
+     "leaf",
+     "lemon",
+     "magnet",
+     "marble",
+     "mirror",
+     "oil",
+     "paper",
+     "paper_towel",
+     "pencil",
+     "plate",
+     "rice",
+     "rubber_band",
+     "ruler",
+     "salt",
+     "seeds",
+     "soil",
+     "sponge",
+     "spoon",
+     "squared_paper",
+     "sticky_tape",
+     "straw",
+     "string",
+     "sugar",
+     "timer",
+     "torch",
+     "toy_car",
+     "tray",
+     "vinegar",
+     "baking_soda",
+     "water",
+     "scissors"
+    ],
+    "material_label_requires": {
+     "glass_jar": {
+      "en": [
+       "plastic"
+      ],
+      "vi": [
+       "nhựa"
+      ]
+     }
+    },
+    "banned": {
+     "en": [
+      "fire",
+      "flame",
+      "flames",
+      "candle",
+      "candles",
+      "matches",
+      "matchstick",
+      "cigarette lighter",
+      "knife",
+      "knives",
+      "blade",
+      "razor",
+      "scalpel",
+      "plug",
+      "plug in",
+      "socket",
+      "mains",
+      "power outlet",
+      "wall socket",
+      "bleach",
+      "acid",
+      "ammonia",
+      "chemical",
+      "chemicals",
+      "alcohol",
+      "petrol",
+      "gasoline",
+      "kerosene",
+      "boiling",
+      "boiling water",
+      "stove",
+      "oven",
+      "hob",
+      "microwave",
+      "lighter fluid"
+     ],
+     "vi": [
+      "lửa",
+      "nến",
+      "diêm",
+      "bật lửa",
+      "dao",
+      "lưỡi dao",
+      "dao cạo",
+      "lưỡi lam",
+      "ổ điện",
+      "ổ cắm",
+      "phích cắm",
+      "cắm điện",
+      "điện lưới",
+      "thuốc tẩy",
+      "nước tẩy",
+      "axit",
+      "a-xít",
+      "hoá chất",
+      "hóa chất",
+      "cồn",
+      "xăng",
+      "dầu hoả",
+      "dầu hỏa",
+      "nước sôi",
+      "đun sôi",
+      "bếp ga",
+      "bếp điện",
+      "bật bếp",
+      "lò nướng",
+      "lò vi sóng"
+     ]
+    },
+    "banned_exceptions": {
+     "en": [],
+     "vi": [
+      "núi lửa",
+      "cồn cát",
+      "dao động"
+     ]
+    }
+   },
+   "open_response": {
+    "prompt_max_words": 15,
+    "sample_max_words": 40,
+    "point_max_words": 6
+   }
+  },
+  "topic": {
+   "min_play_types": 3,
+   "curve": "rising",
+   "required_formats": [
+    "single_choice",
+    "true_false",
+    "fill_blank_bank",
+    "order_sequence"
+   ]
+  }
+ }
+}
