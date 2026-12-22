@@ -1,0 +1,104 @@
+/* Tổng kết. Narrow: one page at a time. From 1024: two sheets open as a book; a sheet longer
+   than the other scrolls inside, the arrow stays under them. */
+.recap { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: var(--sk-space-s12); }
+.single { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; display: flex; flex-direction: column; gap: var(--sk-layout-section-gap); padding: 10px; margin: -10px; }
+.single > *, .sheet > * { flex-shrink: 0; }
+.book { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sk-layout-ipad-recap-sheet-gap); }
+.sheet {
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sk-space-s14);
+  padding: var(--sk-space-s20);
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+}
+.sheet .point, .sheet .picture, .sheet .myth, .sheet .mythExplorer, .sheet .word, .sheet .goal { background: var(--sk-color-role-bg-screen); }
+.foot { flex-shrink: 0; display: flex; align-items: center; gap: var(--sk-space-s16); }
+.way { margin-left: auto; flex: 1; display: flex; }
+.pages { display: flex; gap: var(--sk-space-s6); }
+.pages > span { width: 10px; height: 10px; border-radius: var(--sk-radius-bar); background: var(--sk-color-role-surface-inactive); box-shadow: var(--sk-shadow-sunken-s); }
+.pages > span[data-current] { width: 22px; background: var(--sk-color-role-action-primary); box-shadow: var(--sk-shadow-paper-1); }
+.fill { position: absolute; inset: 0; width: 100% !important; height: 100% !important; box-shadow: none !important; }
+
+.points { display: flex; flex-direction: column; gap: var(--sk-space-s14); }
+.point, .picture, .myth, .mythExplorer, .word, .goal {
+  border-radius: var(--sk-age-radius);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+}
+.point { display: flex; align-items: center; gap: var(--sk-space-s10); padding: var(--sk-space-s8); }
+.point p { flex: 1; min-width: 0; overflow-wrap: break-word; }
+.pointPicture { width: 96px !important; }
+.lifted.lifted { box-shadow: var(--sk-shadow-offset-accent); translate: 0 -4px; }
+.pictures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sk-space-s14); }
+.pictures > li:nth-child(3) { grid-column: 1 / -1; width: calc(50% - var(--sk-space-s14) / 2); justify-self: center; }
+.picture { display: block; width: 100%; aspect-ratio: 1; padding: var(--sk-space-s6); cursor: pointer; }
+.picture > span { position: relative; width: 100%; height: 100% !important; box-shadow: none !important; }
+.picture img { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.myth { display: flex; flex-direction: column; overflow: hidden; }
+.claim, .truth { display: flex; align-items: center; gap: var(--sk-space-s10); padding: var(--sk-space-s10) var(--sk-space-s12); }
+.claim > div, .truth > div { flex: 1; min-width: 0; }
+.wrongClaim { background: var(--sk-color-role-surface-sunken); }
+.struck { text-decoration: line-through; color: var(--sk-color-role-text-secondary); }
+.second { color: var(--sk-color-role-text-secondary); }
+.mythExplorer { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sk-space-s10); padding: var(--sk-space-s10); }
+.mythPhoto { position: relative; width: 140px; height: 110px; flex-shrink: 0; }
+.mythPhoto > span { border-radius: var(--sk-age-radius); }
+.thumbDown { position: absolute; left: 6px; bottom: 6px; }
+.mythLines { flex: 1 1 140px; min-width: 0; display: flex; flex-direction: column; gap: var(--sk-space-s4); }
+.claimText { color: var(--sk-color-role-text-secondary); }
+
+.wordsBlock { display: flex; flex-direction: column; gap: var(--sk-space-s10); }
+.wordsTag { font-size: inherit; }
+.words { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: var(--sk-space-s10); }
+.words > li { display: flex; }
+.word { width: 100%; min-width: 0; min-height: var(--sk-age-touch-target); display: flex; flex-direction: column; gap: var(--sk-space-s2); padding: var(--sk-space-s6); text-align: left; cursor: pointer; }
+.wordPicture { align-self: stretch; width: 100% !important; height: 72px !important; box-shadow: none !important; }
+.wordText { display: flex; flex-direction: column; gap: var(--sk-space-s2); min-width: 0; }
+/* Explorer without the wrong idea: picture (140 x 92), word, speaker. */
+.wordRows { display: flex; flex-direction: column; gap: var(--sk-space-s12); }
+.wordRows > li { display: flex; }
+.wordRow.wordRow { flex-direction: row; align-items: center; gap: var(--sk-space-s14); padding: var(--sk-space-s6) var(--sk-space-s14) var(--sk-space-s6) var(--sk-space-s6); }
+.wordRow .wordPicture { flex-shrink: 0; width: 140px !important; height: 92px !important; }
+.wordRow .wordText { flex: 1; }
+.term { text-transform: uppercase; overflow-wrap: break-word; max-width: 100%; }
+.goal { display: flex; align-items: center; gap: var(--sk-space-s12); padding: var(--sk-space-s10) var(--sk-space-s10) var(--sk-space-s10) var(--sk-space-s14); }
+.goalText { flex: 1; min-width: 0; }
+
+@media (min-width: 744px) {
+  .way { flex: 0 0 var(--sk-layout-ipad-primary-button-width); }
+  .foot { justify-content: space-between; }
+  .pictures { grid-template-columns: repeat(3, minmax(0, 236px)); justify-content: center; }
+  .pictures > li:nth-child(3) { grid-column: auto; width: auto; justify-self: stretch; }
+  .pointPicture { width: 120px !important; }
+}
+@media (min-width: 1024px) {
+  .pictures { grid-template-columns: repeat(3, minmax(0, 160px)); }
+  /* On an open sheet the pictures of the words are as high as the room left on it. */
+  .sheet > .wordsBlock { flex: 1 0 auto; }
+  .wordsBlock > .words { flex: 1; grid-auto-rows: 1fr; }
+  .words .wordPicture { flex: 1 1 72px; height: auto !important; min-height: 72px; max-height: 200px; position: relative; }
+  .words .wordPicture img { position: absolute; inset: 0; width: 100%; height: 100%; }
+}
+@media (min-width: 1024px) and (max-height: 759px) {
+  .sheet { padding: var(--sk-space-s14); gap: var(--sk-space-s12); }
+  .pointPicture { width: 96px !important; }
+}
+/* The open sheet of a short window: smaller rows, so that "I can…" stays in sight. */
+@media (min-width: 1024px) and (max-height: 759px) {
+  .wordRows { gap: var(--sk-space-s8); }
+  .wordRow .wordPicture { width: 112px !important; height: 64px !important; }
+}
+@media (min-width: 744px) and (max-height: 639px) {
+  .single, .sheet { overflow: visible; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lifted.lifted { transition: translate 220ms ease, box-shadow 220ms ease; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lifted.lifted { translate: none; }
+}

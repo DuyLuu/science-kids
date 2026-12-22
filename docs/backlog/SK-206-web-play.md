@@ -50,3 +50,6 @@ SK-200 (đủ C), SK-201, SK-202 mục 1–2 và artboard Chơi. Song song SK-20
 Bảng 8 ô ở 1280 × 640 có thể không vừa với cỡ thẻ của iPad: → designer chốt cỡ thu nhỏ trong SK-202.
 
 ## Thảo luận
+
+- (22/12, phiên chính, từ SK-205) Ở 1280 × 640, nút Kiểm tra của câu `arrange_board` trong Quiz (bài `987bdfd1…`, quiz câu 5) gần như nằm dưới mép màn: bảng và khay phải vừa để nút luôn thấy. Trên điện thoại, `quiz.module.css` (`.checkBar`) cho nút của bảng dính đáy bằng cách chọn theo DOM của `features/play` (`data-testid="arrange"`): đổi cấu trúc DOM thì báo lại để sửa bên quiz. Khung câu hỏi chặn chạm trong 400 ms đầu sau khi bấm đi tiếp.
+- (22/12, phiên chính, từ SK-205) Trong bước Chơi cũng phải chống bấm đúp: hai lần bấm sát nhau vào Kiểm tra hoặc nút đi tiếp không được mất lượt hay nhảy qua một màn.

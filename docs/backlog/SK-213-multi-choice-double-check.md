@@ -12,7 +12,7 @@ Câu `multi_choice` có 2 lượt. Sau lượt sai, `answer(_:pick:name:)` giữ
 Mới xác nhận bằng cách đọc mã, chưa tái hiện trên simulator. Bản web có cùng lỗi và đã đo được (bài `abdeac8f`, quiz câu 3): hai lần bấm cách 120 ms là mất hai lượt.
 
 ## Phạm vi
-- Sau lượt sai của `multi_choice`, nút Kiểm tra khoá tới khi bé đổi lựa chọn (thêm hoặc bỏ một ô). Cùng luật với bản web (SK-205).
+- Sau lượt sai của `multi_choice`: các ô còn chọn giống hệt lượt vừa nộp thì nút Kiểm tra khoá tới khi bé đổi lựa chọn; đã khác (ô sai vừa bị gỡ) thì khoá 800 ms rồi mở. Cùng luật với bản web (Quyết định của SK-205).
 - Xem cùng đường với bảng `arrange_board` (nút Kiểm tra của bảng) và `fill_blank_bank`: có mất lượt khi bấm đúp không.
 
 ## Ngoài phạm vi
@@ -20,7 +20,7 @@ Mới xác nhận bằng cách đọc mã, chưa tái hiện trên simulator. B�
 
 ## Tiêu chí nghiệm thu
 - [ ] Chọn một ô đúng và một ô sai, bấm Kiểm tra hai lần liên tiếp: chỉ ghi một lượt, gợi ý hiện, còn một lượt.
-- [ ] Đổi lựa chọn thì nút mở lại; nộp lượt hai chấm như cũ.
+- [ ] Bé chọn thiếu ô: nút mở lại khi đổi lựa chọn. Bé chọn đủ và thừa một ô sai: sau 800 ms nộp lại được ngay. Lượt hai chấm như cũ.
 - [ ] VoiceOver đọc được vì sao nút đang khoá.
 - [ ] Test UI hoặc unit cho ca bấm đúp; test cũ của quiz xanh.
 

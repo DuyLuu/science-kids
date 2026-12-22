@@ -314,9 +314,9 @@ Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web
 | 0 | [SK-200](backlog/SK-200-web-foundation.md) | Khung `apps/web`, tokens CSS, font, chữ, script nội dung, server local (A, B); hợp đồng và trang bài tối thiểu (C, sau SK-201) | dev → tester | **done** (22/12, tester PASS có điều kiện, 10 mục đã sửa; 33 chủ đề / 228 bài, unit 17/17, e2e 34/34) |
 | 0 | [SK-201](backlog/SK-201-lesson-engine-ts.md) | `packages/lesson-engine`: chấm điểm, phiên học, lời đọc; 236 ca vector | dev → tester | **done** (22/12, tester PASS 2 vòng; 298 test, 236/236 ca vector, đi hết 228 bài) |
 | 0 | [SK-202](backlog/SK-202-web-layout-spec.md) | Layout ba cỡ màn, trạng thái chuột/bàn phím, chữ riêng của web | designer, content-editor → tester | **done** (22/12, tester PASS có điều kiện, 3 lỗi đã sửa; 21 board, 45 câu chữ, 31 token mới; 10 câu chờ Duy duyệt pháp lý) |
-| 1 | [SK-203](backlog/SK-203-web-home-topic-progress.md) | Hồ sơ, hành trình, chủ đề, lưu tiến độ, Cài đặt, Nguồn hình | dev → tester | tester PASS có điều kiện (22/12), chờ lượt sửa bốn việc nhỏ |
+| 1 | [SK-203](backlog/SK-203-web-home-topic-progress.md) | Hồ sơ, hành trình, chủ đề, lưu tiến độ, Cài đặt, Nguồn hình | dev → tester | tester PASS có điều kiện (22/12), dev đang sửa bốn việc nhỏ |
 | 1 | [SK-204](backlog/SK-204-web-lesson-shell-audio-learn.md) | Khung bài, âm thanh, Học | dev → tester | **done** (22/12, tester PASS 2 vòng; 161 bài, 839 trang Học không lỗi; còn chờ Duy mở thử một bài trên Safari) |
-| 1 | [SK-205](backlog/SK-205-web-questions-recap.md) | Khởi động, Quiz, gợi ý, Tổng kết | dev → tester | tester PASS có điều kiện (22/12), dev đang sửa 6 lỗi (1 lỗi chặn) |
+| 1 | [SK-205](backlog/SK-205-web-questions-recap.md) | Khởi động, Quiz, gợi ý, Tổng kết | dev → tester | **done** (22/12, tester PASS có điều kiện, 6 lỗi đã sửa qua 3 vòng; 1.916 câu của 228 bài vẽ được, e2e/205 106 đạt) |
 | 1 | [SK-206](backlog/SK-206-web-play.md) | Chơi: xếp giỏ, bảng sắp xếp | dev → tester | tạm dừng, chạy sau SK-203 (22/12) |
 | 2 | [SK-207](backlog/SK-207-web-reward-collection.md) | Thưởng, Thẻ, Huy hiệu, Từ vựng | dev → tester | todo |
 | 2 | [SK-210](backlog/SK-210-web-scientist-steps.md) | Đọc, Thí nghiệm, Câu hỏi mở (Scientist) | dev → tester | todo |

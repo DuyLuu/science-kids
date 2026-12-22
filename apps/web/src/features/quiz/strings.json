@@ -1,1 +1,8 @@
-{}
+{
+  "web.quiz.answers": {"en": "Answers", "vi": "Các câu trả lời"},
+  "web.quiz.question": {"en": "Question", "vi": "Câu hỏi"},
+  "web.quiz.chart_table": {"en": "The numbers in the chart", "vi": "Số liệu của biểu đồ"},
+  "web.quiz.chart_name": {"en": "Name", "vi": "Tên"},
+  "web.quiz.chart_value": {"en": "Amount", "vi": "Số lượng"},
+  "web.quiz.unsupported": {"en": "This question cannot be shown yet.", "vi": "Câu này chưa hiển thị được."}
+}
