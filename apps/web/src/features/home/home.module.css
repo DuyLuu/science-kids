@@ -1,0 +1,201 @@
+/* HomeScreen.swift, JourneyMap.swift, journey-roadmap-spec.md; web-layout-spec 1.2 (Trang chủ). */
+.soft { color: var(--sk-color-role-text-secondary); }
+.accent { color: var(--sk-color-role-text-accent); }
+.notice { flex-shrink: 0; }
+
+/* ---- "Học tiếp" ---- */
+.continue {
+  position: relative;
+  flex-shrink: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: 'words play';
+  align-items: end;
+  gap: var(--sk-space-s12);
+  padding: var(--sk-space-s16);
+  border-radius: var(--sk-age-radius);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-3);
+}
+.words { grid-area: words; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--sk-space-s6); }
+.words h2 { padding-right: 72px; overflow-wrap: anywhere; }
+.plate {
+  position: absolute;
+  top: var(--sk-space-s10);
+  right: var(--sk-space-s10);
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+}
+.cover { display: none; }
+.squares { max-width: 100%; }
+.squares > div { flex-wrap: wrap; }
+.play {
+  grid-area: play;
+  width: max(64px, var(--sk-age-touch-target));
+  height: max(64px, var(--sk-age-touch-target));
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  cursor: pointer;
+  background: var(--sk-color-role-action-primary);
+  color: var(--sk-color-role-text-on-accent);
+  box-shadow: var(--sk-shadow-button-under);
+}
+.go { display: none; }
+@media (min-width: 744px) {
+  .continue {
+    grid-template-columns: 195px minmax(0, 1fr) 220px;
+    grid-template-areas: 'cover words go';
+    align-items: center;
+    gap: var(--sk-space-s20);
+    box-shadow: var(--sk-shadow-offset-accent);
+    /* The offset paper needs its room. */
+    margin: 0 6px 6px 0;
+  }
+  .words h2 { padding-right: 0; }
+  .cover {
+    grid-area: cover;
+    height: 150px;
+    display: grid;
+    place-items: center;
+  }
+  .plate,
+  .play { display: none; }
+  .go { grid-area: go; display: block; }
+}
+@media (min-width: 1024px) and (max-width: 1179px) {
+  .continue { grid-template-columns: 150px minmax(0, 1fr) 176px; }
+}
+
+.allDone { flex-shrink: 0; display: flex; align-items: flex-start; gap: var(--sk-space-s12); }
+.allDone > div { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: var(--sk-space-s10); }
+
+/* ---- Title and age groups ---- */
+.heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sk-space-s8) var(--sk-space-s16); }
+.heading p { flex: 1; }
+.groups { display: flex; gap: var(--sk-space-s8); width: 100%; }
+.group {
+  flex: 1;
+  min-width: 0;
+  min-height: var(--sk-age-touch-target);
+  padding: 0 var(--sk-space-s8);
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+  cursor: pointer;
+}
+.group[aria-checked='true'] { background: var(--sk-color-role-state-current); }
+@media (min-width: 744px) {
+  .groups { width: auto; }
+  .group { flex: none; min-width: 120px; }
+}
+
+/* ---- Map ---- */
+.maps { display: flex; gap: var(--sk-space-s24); align-items: flex-start; margin: 0 calc(-1 * var(--sk-layout-screen-padding-x)); position: relative; z-index: 1; }
+@media (min-width: 744px) { .maps { margin: 0; } }
+.mapBox { flex: 1; min-width: 0; }
+.map { position: relative; margin: 0 auto; }
+.road { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+.band {
+  fill: none;
+  stroke: var(--sk-color-role-surface-paper);
+  stroke-width: 24;
+  stroke-linecap: round;
+  filter: var(--sk-shadow-paper-2-drop);
+}
+.scenery { filter: var(--sk-shadow-paper-1-drop); }
+.pond { fill: color-mix(in srgb, var(--sk-color-palette-giay) 80%, var(--sk-color-palette-gi-dong)); }
+
+.mark { position: absolute; display: flex; align-items: flex-start; gap: 10px; }
+.flagRow { gap: 11px; }
+.markArt { flex-shrink: 0; overflow: visible; filter: var(--sk-shadow-paper-2-drop); }
+.postNumber {
+  font-family: var(--sk-font-family-display);
+  font-size: 17px;
+  font-weight: var(--sk-font-weight-display-black);
+  fill: var(--sk-color-role-text-primary);
+}
+.markText { display: flex; flex-direction: column; padding-top: 6px; min-width: 0; font-weight: inherit; font-size: inherit; }
+
+.stop {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 64px;
+  border-radius: var(--sk-age-radius);
+  color: var(--sk-color-role-text-primary);
+  text-decoration: none;
+}
+.stopRight { flex-direction: row-reverse; text-align: right; }
+.stopText { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--sk-space-s2); overflow-wrap: anywhere; }
+.disc {
+  position: relative;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-3);
+}
+.discCurrent { box-shadow: var(--sk-shadow-offset-accent); }
+.discDone { box-shadow: var(--sk-shadow-offset-correct); }
+.ring { position: absolute; inset: 0; filter: var(--sk-shadow-paper-1-drop); }
+.ring-done { fill: var(--sk-color-role-feedback-correct); }
+.ring-current { fill: var(--sk-color-role-state-current); }
+.ring-upcoming { fill: var(--sk-color-role-surface-inactive); }
+.seal { position: absolute; right: -9px; bottom: -8px; }
+.here {
+  position: absolute;
+  left: -14px;
+  top: -30px;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+}
+.hereRight { left: auto; right: -14px; }
+.stopDone { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sk-space-s6); }
+.stopRight .stopDone { justify-content: flex-end; }
+.stars { display: inline-flex; gap: var(--sk-space-s2); }
+
+.credits {
+  align-self: flex-start;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sk-space-s6);
+  min-height: var(--sk-age-touch-target);
+  color: var(--sk-color-role-text-secondary);
+  position: relative;
+  z-index: 1;
+}
+
+/* ---- Paper hills at the foot of the wide map ---- */
+.hills { display: none; }
+@media (min-width: 1024px) {
+  .hills {
+    display: block;
+    flex-shrink: 0;
+    height: 120px;
+    margin: -72px calc(-1 * var(--sk-layout-ipad-margin-x)) calc(-1 * var(--sk-layout-ipad-margin-bottom));
+    pointer-events: none;
+  }
+  .hills svg { width: 100%; height: 100%; display: block; }
+}
+.hillFar { fill: color-mix(in srgb, var(--sk-color-palette-la-tre) 25%, var(--sk-color-palette-giay)); }
+.hillNear { fill: color-mix(in srgb, var(--sk-color-palette-la-tre) 42%, var(--sk-color-palette-giay)); }
+
+@media (hover: hover) and (pointer: fine) {
+  .stop:hover .disc { translate: var(--sk-motion-preset-hover-to-translate); }
+  .group:hover,
+  .play:hover { box-shadow: var(--sk-shadow-hover-lift); }
+}

@@ -27,7 +27,27 @@ export function createMemoryStore(): ProgressStore {
   return {
     persistent: false,
     profile: async () => structuredClone(profile),
-    saveProfile: async (next) => { profile = structuredClone(next); changed(); },
+    saveProfile: async (next) => {
+      const first = profile === null;
+      profile = structuredClone(next);
+      // The first profile takes what was saved before it (idb.ts does the same).
+      if (first) {
+        for (const r of records.values()) if (r.child_id === 'guest') r.child_id = next.id;
+        for (const [key, p] of open) {
+          if (p.child_id !== 'guest') continue;
+          open.delete(key);
+          open.set(at(next.id, p.lesson_id), { ...p, child_id: next.id });
+        }
+        for (const set of [words, hints, experiments]) {
+          for (const key of [...set]) {
+            if (!key.startsWith('guest/')) continue;
+            set.delete(key);
+            set.add(at(next.id, key.slice('guest/'.length)));
+          }
+        }
+      }
+      changed();
+    },
     inProgress: async (childId, lessonId) => structuredClone(open.get(at(childId, lessonId)) ?? null),
     allInProgress: async (childId) => structuredClone([...open.values()].filter((p) => p.child_id === childId)),
     saveInProgress: async (p) => { open.set(at(p.child_id, p.lesson_id), structuredClone(p)); changed(); },

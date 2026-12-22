@@ -1,0 +1,114 @@
+/* SettingsScreen.swift, ParentGateScreen.swift; boards Web-Settings, Web-Gate, Web-Delete-Step1. */
+.soft { color: var(--sk-color-role-text-secondary); }
+.accent { color: var(--sk-color-role-text-accent); }
+.header { display: flex; align-items: center; gap: var(--sk-space-s12); flex-shrink: 0; }
+.header > div { min-width: 0; }
+
+.sheets { display: flex; flex-direction: column; gap: var(--sk-space-s16); }
+.sheet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sk-space-s20);
+  min-width: 0;
+}
+/* A shade darker than the cards on it, so they stand out (two classes: over PaperCard's own). */
+.sheet.sheet { background: color-mix(in srgb, var(--sk-color-role-surface-paper) 60%, var(--sk-color-role-bg-screen)); }
+.group { display: flex; flex-direction: column; align-items: stretch; gap: var(--sk-space-s8); }
+.radios { display: flex; flex-direction: column; gap: var(--sk-space-s8); }
+.radio,
+.switchRow {
+  display: flex;
+  align-items: center;
+  gap: var(--sk-space-s12);
+  width: 100%;
+  min-height: 56px;
+  padding: var(--sk-space-s8) var(--sk-space-s12);
+  border-radius: var(--sk-age-radius);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+  text-align: left;
+  cursor: pointer;
+}
+.radio > span:last-child,
+.switchRow > span:first-child { display: flex; flex-direction: column; min-width: 0; }
+.switchRow > span:first-child { flex: 1; }
+.radio[aria-checked='true'] { box-shadow: var(--sk-shadow-offset-accent); margin-bottom: var(--sk-space-s4); }
+.dot {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--sk-color-role-surface-inactive);
+  box-shadow: var(--sk-shadow-sunken);
+}
+.radio[aria-checked='true'] .dot { background: radial-gradient(circle, var(--sk-color-role-action-primary) 0 45%, var(--sk-color-role-state-current) 50%); box-shadow: none; }
+.switchSide { display: flex; flex-direction: column; align-items: center; gap: var(--sk-space-s2); flex-shrink: 0; }
+.track {
+  width: 56px;
+  height: 32px;
+  padding: 4px;
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-surface-inactive);
+  box-shadow: var(--sk-shadow-sunken);
+}
+.knob { display: block; width: 24px; height: 24px; border-radius: var(--sk-radius-tag); background: var(--sk-color-role-surface-paper); box-shadow: var(--sk-shadow-paper-2); }
+[aria-checked='true'] .track { background: var(--sk-color-role-feedback-correct); }
+[aria-checked='true'] .knob { translate: 24px 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .knob { transition: translate 160ms ease-out; }
+}
+.creditsRow {
+  display: flex;
+  align-items: center;
+  gap: var(--sk-space-s10);
+  min-height: 48px;
+  padding: 0 var(--sk-space-s12);
+  border-radius: var(--sk-age-radius);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+  color: var(--sk-color-role-text-primary);
+  text-decoration: none;
+}
+.creditsRow span { flex: 1; }
+.danger { color: var(--sk-color-role-text-accent); width: 100%; }
+
+.gate { display: flex; flex-direction: column; gap: var(--sk-space-s14); width: 100%; }
+.childHint { display: flex; align-items: center; gap: var(--sk-space-s12); }
+.gateForm { display: flex; flex-direction: column; align-items: stretch; gap: var(--sk-space-s10); text-align: center; }
+.answer {
+  width: 100%;
+  min-height: 64px;
+  border: 0;
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-surface-sunken);
+  box-shadow: var(--sk-shadow-sunken);
+  color: var(--sk-color-role-text-primary);
+  text-align: center;
+}
+
+.dialog {
+  margin: auto;
+  width: min(520px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: var(--sk-space-s24);
+  border: 0;
+  border-radius: var(--sk-radius-discoverer);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-3);
+  color: var(--sk-color-role-text-primary);
+}
+.dialog[open] { display: flex; flex-direction: column; gap: var(--sk-space-s14); }
+.dialog::backdrop { background: color-mix(in srgb, var(--sk-color-role-text-primary) 45%, transparent); }
+
+@media (min-width: 1024px) {
+  .sheets { display: grid; grid-template-columns: repeat(2, minmax(0, 596px)); justify-content: center; align-items: start; }
+}
+@media (min-width: 744px) and (max-width: 1023px) {
+  .sheets { max-width: 640px; width: 100%; margin: 0 auto; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .radio:hover,
+  .switchRow:hover,
+  .creditsRow:hover { box-shadow: var(--sk-shadow-hover-lift); }
+  .radio[aria-checked='true']:hover { box-shadow: var(--sk-shadow-offset-accent); }
+}

@@ -1,22 +1,22 @@
 'use client';
 
-// `/`, placeholder. SK-203: go to /home when there is a profile, else /welcome.
-import Link from 'next/link';
-import { PaperCard, PaperFrame } from '../../ui/index.ts';
+// `/`: to the journey when this browser has a profile, else to Welcome.
+import { useRouter } from 'next/navigation';
+import { useEffect } from 'react';
+import { Loading } from '../../content/gate.tsx';
+import { PaperFrame } from '../../ui/index.ts';
+import { useBrowserData } from './use-browser.ts';
 
 export function Start() {
+  const data = useBrowserData();
+  const router = useRouter();
+  const to = data && (data.profile ? '/home/' : '/welcome/');
+  useEffect(() => {
+    if (to) router.replace(to);
+  }, [to, router]);
   return (
     <PaperFrame>
-      <h1 className="sk-type-title-l">Science Kids</h1>
-      <PaperCard>
-        <ul>
-          {['welcome', 'home', 'cards', 'badges', 'words', 'settings', 'credits'].map((route) => (
-            <li key={route}>
-              <Link href={`/${route}/`}>/{route}</Link>
-            </li>
-          ))}
-        </ul>
-      </PaperCard>
+      <Loading />
     </PaperFrame>
   );
 }

@@ -1,1 +1,19 @@
-{}
+{
+  "web.settings.autoread.title": {"en": "Read aloud by itself", "vi": "Tự đọc"},
+  "web.settings.switch.on": {"en": "On", "vi": "Bật"},
+  "web.settings.switch.off": {"en": "Off", "vi": "Tắt"},
+  "web.settings.autoread.on": {"en": "The app reads each new page aloud.", "vi": "Sang trang mới là app tự đọc."},
+  "web.settings.autoread.off": {"en": "It reads only when your child taps the speaker.", "vi": "App chỉ đọc khi bé bấm hình loa."},
+  "web.settings.autoread.reader": {"en": "Using a screen reader? Turn this off so two voices do not overlap.", "vi": "Bố mẹ đang dùng trình đọc màn hình cho bé? Hãy tắt mục này để hai giọng không chồng lên nhau."},
+  "web.storage.title": {"en": "Progress is saved in this browser", "vi": "Tiến độ lưu trên trình duyệt này"},
+  "web.storage.where": {"en": "Your child's name, stars and lessons stay in this browser. They are not sent to us.", "vi": "Tên, sao và bài đã học của bé chỉ nằm trên trình duyệt này. Chúng tôi không nhận các dữ liệu đó."},
+  "web.storage.lost": {"en": "If you clear the browser data, all progress is lost. It cannot be brought back.", "vi": "Nếu bố mẹ xoá dữ liệu trình duyệt, mọi tiến độ sẽ mất. Không lấy lại được."},
+  "web.storage.other": {"en": "Another browser or device will not have this progress. A private window does not keep it.", "vi": "Trình duyệt khác hay máy khác sẽ không có tiến độ này. Cửa sổ ẩn danh không giữ lại được."},
+  "web.storage.expire": {"en": "Some browsers, such as Safari, may delete it if you do not open this page for a while.", "vi": "Một số trình duyệt, như Safari, có thể tự xoá nếu lâu bố mẹ không mở lại trang này."},
+  "web.storage.return": {"en": "Next time, open this page in the same browser.", "vi": "Lần sau bố mẹ mở trang bằng đúng trình duyệt này nhé."},
+  "web.storage.blocked": {"en": "This browser cannot save progress. When you close this page, stars and lessons will be lost.", "vi": "Trình duyệt này không lưu được tiến độ. Đóng trang là sao và bài đã học sẽ mất."},
+  "web.settings.content_version": {"en": "Lesson version: {0}", "vi": "Phiên bản bài học: {0}"},
+  "web.delete.button": {"en": "Delete my child's data from this browser", "vi": "Xoá dữ liệu của bé trên trình duyệt này"},
+  "web.delete.step1.body": {"en": "This deletes the name, lessons, stars, points and streak days of {0}. Cards, badges, saved words, settings and any unfinished lesson go too. There is no other copy. This cannot be undone.", "vi": "Việc này xoá tên, bài đã học, sao, điểm và chuỗi ngày của {0}. Thẻ, huy hiệu, từ đã nhớ, cài đặt và bài đang học dở cũng mất. Không có bản sao nào khác. Không lấy lại được."},
+  "web.delete.failed": {"en": "Nothing was deleted. Close other Science Kids tabs and try again.", "vi": "Chưa có gì bị xoá. Bố mẹ đóng các tab Science Kids khác rồi thử lại nhé."}
+}

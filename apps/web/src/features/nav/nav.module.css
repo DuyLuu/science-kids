@@ -1,0 +1,188 @@
+/* The tab frame: HomeScreen.swift (phone, IPadHome) and web-layout-spec 1. */
+.wrap { min-height: 100dvh; overflow-x: clip; }
+.shell { max-width: var(--sk-layout-web-content-max-width); margin: 0 auto; }
+
+.sidebar { display: none; }
+.column {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sk-space-s14);
+  padding: calc(var(--sk-space-s16) + env(safe-area-inset-top)) var(--sk-layout-screen-padding-x)
+    calc(96px + env(safe-area-inset-bottom));
+}
+@media (max-width: 374px) {
+  .column { padding-left: var(--sk-layout-web-margin-x-narrow); padding-right: var(--sk-layout-web-margin-x-narrow); }
+}
+
+.top { display: flex; align-items: center; gap: var(--sk-space-s8); }
+.top .greeting { flex: 1; }
+.top .chips { gap: var(--sk-space-s6); }
+.top .chip { min-width: 48px; padding: 0 var(--sk-space-s6); }
+.top .settingsDisc { width: 48px; height: 48px; }
+@media (max-width: 429px) {
+  .top .greeting { gap: var(--sk-space-s8); }
+  .top .avatar { width: 44px; height: 44px; }
+  .top .hello > :first-child { font-size: 1.0625rem; }
+}
+@media (max-width: 374px) {
+  .top { flex-wrap: wrap; }
+  .top .greeting { flex: 1 1 100%; }
+}
+.greeting { display: flex; align-items: center; gap: var(--sk-space-s10); min-width: 0; }
+.avatar {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+}
+.hello { min-width: 0; overflow-wrap: anywhere; }
+.soft { color: var(--sk-color-role-text-secondary); }
+.chips { display: flex; flex-shrink: 0; gap: var(--sk-space-s10); }
+.chip {
+  min-width: var(--sk-age-touch-target);
+  min-height: var(--sk-age-touch-target);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sk-space-s6);
+  padding: 0 var(--sk-space-s12);
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+  color: var(--sk-color-role-text-primary);
+  text-decoration: none;
+}
+.flame { display: grid; }
+.flame > * { grid-area: 1 / 1; }
+.settingsDisc,
+.settingsRow {
+  display: inline-flex;
+  align-items: center;
+  color: var(--sk-color-role-text-secondary);
+  text-decoration: none;
+}
+.settingsDisc {
+  flex-shrink: 0;
+  width: var(--sk-age-touch-target);
+  height: var(--sk-age-touch-target);
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+  color: var(--sk-color-role-text-primary);
+}
+.settingsRow {
+  margin-top: auto;
+  flex-shrink: 0;
+  gap: var(--sk-space-s10);
+  min-height: var(--sk-age-touch-target);
+  padding: 0 var(--sk-space-s12);
+  border-radius: var(--sk-radius-tag);
+}
+
+/* ---- Bottom strip (phone, portrait tablet) ---- */
+.strip {
+  position: fixed;
+  z-index: 3;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  gap: var(--sk-space-s4);
+  padding: var(--sk-space-s6) var(--sk-space-s8) calc(var(--sk-space-s6) + env(safe-area-inset-bottom));
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-3);
+}
+.tab {
+  display: flex;
+  align-items: center;
+  border-radius: var(--sk-radius-tag);
+  color: var(--sk-color-role-text-secondary);
+  text-decoration: none;
+}
+.tab[aria-current='page'] { color: var(--sk-color-role-text-primary); }
+.strip .tab {
+  flex: 1;
+  min-width: 0;
+  min-height: 56px;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--sk-space-s2);
+}
+.tabIcon { display: grid; place-items: center; width: 44px; height: 28px; border-radius: var(--sk-radius-tag); }
+.strip .tab[aria-current='page'] .tabIcon,
+.rows .tab[aria-current='page'] .tabIcon {
+  background: var(--sk-color-role-state-current);
+  box-shadow: var(--sk-shadow-paper-2);
+}
+.tabName { font-size: 0.8125rem; font-weight: var(--sk-font-weight-text-bold); line-height: 1.25; }
+
+@media (min-width: 744px) {
+  .column {
+    padding: var(--sk-layout-ipad-margin-top) var(--sk-layout-ipad-margin-x) 120px;
+    gap: var(--sk-space-s20);
+  }
+  .strip {
+    left: 50%;
+    right: auto;
+    translate: -50% 0;
+    bottom: var(--sk-space-s16);
+    width: var(--sk-layout-ipad-tab-strip-width);
+    border-radius: var(--sk-age-radius);
+  }
+}
+
+/* ---- Landscape: the paper sidebar, only the content column scrolls ---- */
+@media (min-width: 1024px) {
+  .shell {
+    display: grid;
+    grid-template-columns: var(--sk-layout-ipad-sidebar-width) minmax(0, 1fr);
+    min-height: 100dvh;
+  }
+  .strip,
+  .top { display: none; }
+  .sidebar {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--sk-space-s20);
+    padding: var(--sk-layout-ipad-margin-top) var(--sk-space-s24) var(--sk-layout-ipad-margin-bottom);
+    background: var(--sk-color-role-surface-paper);
+    box-shadow: var(--sk-shadow-sidebar);
+  }
+  /* The sidebar's paper runs to the left edge of a wider window. */
+  .sidebar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 100%;
+    width: 50vw;
+    background: inherit;
+  }
+  .rows { display: flex; flex-direction: column; gap: var(--sk-space-s8); }
+  .rows .tab { min-height: max(56px, var(--sk-age-touch-target)); gap: var(--sk-space-s12); padding: 0 var(--sk-space-s8); }
+  .rows .tabName { font-size: 1rem; }
+  .column { position: relative; padding-bottom: var(--sk-layout-ipad-margin-bottom); }
+}
+@media (min-width: 1024px) and (min-height: 640px) {
+  .shell { height: 100dvh; }
+  .sidebar,
+  .column { min-height: 0; overflow-y: auto; }
+  .column { overflow-x: hidden; }
+  /* The sidebar's left paper must not be clipped by its own scrolling. */
+  .sidebar { overflow: visible; }
+}
+@media (min-width: 1024px) and (max-height: 759px) {
+  .sidebar { padding-top: var(--sk-layout-web-margin-top-short); padding-bottom: var(--sk-layout-web-margin-bottom-short); gap: var(--sk-space-s14); }
+  .column { padding-top: var(--sk-layout-web-margin-top-short); gap: var(--sk-layout-web-header-gap-short); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .chip:hover,
+  .settingsDisc:hover { box-shadow: var(--sk-shadow-hover-lift); }
+}

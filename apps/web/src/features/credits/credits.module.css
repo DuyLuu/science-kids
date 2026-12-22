@@ -1,0 +1,7 @@
+/* ImageCreditsScreen.swift: paper cards in one column. About 4,600 of them: only those on screen are laid out. */
+.soft { color: var(--sk-color-role-text-secondary); }
+.header { display: flex; align-items: center; gap: var(--sk-space-s12); }
+.list { display: flex; flex-direction: column; gap: var(--sk-space-s10); }
+.item { content-visibility: auto; contain-intrinsic-size: auto 180px; padding: 2px 4px 4px 2px; }
+.card { display: flex; flex-direction: column; gap: var(--sk-space-s10); }
+.fields { display: flex; flex-direction: column; gap: var(--sk-space-s4); min-width: 0; overflow-wrap: anywhere; }

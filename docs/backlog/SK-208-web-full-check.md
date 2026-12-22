@@ -43,3 +43,4 @@ SK-203, 204, 205, 206, 207, 210, 211.
 Không.
 
 ## Thảo luận
+- (22/12, phiên chính, từ SK-203) `/credits` từng không hiện dòng nào trong 30 giây ở hai lượt test lúc máy đầy swap, sau đó 9/9 và 25/25 không lặp lại. Nếu gặp lại, xem `error-context.md` là đang tải, báo lỗi mạng hay trang trắng.
