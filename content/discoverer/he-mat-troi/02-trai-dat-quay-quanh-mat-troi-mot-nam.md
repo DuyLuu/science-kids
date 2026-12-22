@@ -371,18 +371,18 @@ image.alt.vi: Trăng tròn sáng trên nền trời đen
 ### q2
 id: 47a74862-92fe-4ca5-98ab-71b6feec526f
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa
 image.alt.en: Earth seen from space
 image.alt.vi: Trái Đất nhìn từ vũ trụ
-sentence.en: One trip around the Sun takes one {1}.
-sentence.vi: Đi một vòng quanh Mặt Trời mất một {1}.
+sentence.en: From one birthday to the next, Earth goes round once. That takes one {1}.
+sentence.vi: Từ sinh nhật này tới sinh nhật sau, Trái Đất đi đúng một vòng. Vòng đó mất một {1}.
 answers: q2_year
-hint.en: Think how often your birthday comes.
-hint.vi: Em nghĩ xem bao lâu thì tới sinh nhật em nhé.
+hint.en: How long do you wait for your next birthday?
+hint.vi: Em phải đợi bao lâu mới tới sinh nhật sau?
 explanation_correct.en: Each birthday comes after one trip around the Sun.
 explanation_correct.vi: Mỗi lần sinh nhật là một vòng Trái Đất đi quanh Mặt Trời.
 explanation_wrong.en: One trip around the Sun takes a year.
@@ -422,7 +422,7 @@ dok: 2
 prompt.en: Which ones come back only once a year?
 prompt.vi: Những điều nào mỗi năm chỉ trở lại một lần?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `explore_year`. Từ khoá tìm ảnh (EN): tree rings stump cross section
 image.alt.en: Rings inside a cut tree trunk

@@ -352,10 +352,10 @@ image.alt.vi: Thác nước đổ xuống vách đá
 ### q1
 id: ef5e83c1-0b03-42d7-a81c-1450e19ffcd5
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which one is a waterfall?
-prompt.vi: Hình nào là thác nước?
+prompt.en: Where does the water drop over a cliff?
+prompt.vi: Ở đâu nước đổ xuống qua vách đá?
 image.brief: Dùng lại hình `cliff`. Từ khoá tìm ảnh (EN): tall steep rock cliff river
 image.alt.en: A tall rock cliff above a river and gravel bank
 image.alt.vi: Vách đá cao bên sông có bãi sỏi
@@ -363,8 +363,8 @@ hint.en: Look at how the water moves in each picture.
 hint.vi: Em nhìn xem nước trong mỗi hình chuyển động thế nào nhé.
 explanation_correct.en: Yes! Water drops over cliffs, so it is a waterfall.
 explanation_correct.vi: Đúng rồi! Nước đổ xuống từ vách đá, nên đây là thác nước.
-explanation_wrong.en: The answer is the falls, because water drops over cliffs.
-explanation_wrong.vi: Đáp án là những dòng thác, vì nước đổ xuống từ vách đá.
+explanation_wrong.en: The answer is the forest river. It drops down a cliff.
+explanation_wrong.vi: Đáp án là dòng sông giữa rừng. Nước ở đó đổ xuống vách đá.
 > dựa trên ô Waterfalls (câu chính: dòng sông đổ xuống từ vách đá).
 > DOK 1: nhận ra thác theo ý chính một. Bẫy: suối chảy xiết (nước chảy mạnh nhưng không đổ từ vách), hồ phẳng lặng. Ba ảnh chụp.
 
@@ -390,8 +390,8 @@ image.alt.vi: Mặt hồ phẳng lặng như gương
 
 #### option q1_falls
 correct: true
-label.en: falls in a forest
-label.vi: những dòng thác giữa rừng
+label.en: a river in the forest
+label.vi: dòng sông giữa rừng
 image.brief: Dùng lại hình `explore_waterfall` (cùng ảnh I-goa-xu, mục riêng cắt 5:2). Từ khoá tìm ảnh (EN): Iguazu Falls waterfalls forest cliffs
 image.alt.en: Many waterfalls pouring over cliffs in a forest
 image.alt.vi: Nhiều dòng thác đổ qua vách đá giữa rừng

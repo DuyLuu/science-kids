@@ -388,23 +388,23 @@ image.alt.vi: Bông hoa đỏ trên cây xanh
 ### q2
 id: 3b1ef549-45c5-4917-837a-ee05b95a4fc4
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: Water travels up a plant's stem.
-prompt.vi: Nước đi lên trong thân cây.
-image.brief: Dùng lại hình `explore_recall`. Từ khoá tìm ảnh (EN): young corn seedling straw mulch soil
-image.alt.en: A young corn plant growing among straw
-image.alt.vi: Cây ngô non mọc giữa rơm rạ
+prompt.en: Cut flowers have no roots. Their stems still take up water.
+prompt.vi: Hoa cắt cành không còn rễ. Thân hoa vẫn hút được nước.
+image.brief: Dùng lại hình `explore_colour`. Từ khoá tìm ảnh (EN): white carnations blue water
+image.alt.en: White flowers in a glass of blue water
+image.alt.vi: Mấy bông hoa trắng cắm trong cốc nước xanh
 answer: true
 hint.en: Remember the white flower in blue water.
-hint.vi: Em nhớ lại bông hoa trắng cắm trong nước xanh nhé.
-explanation_correct.en: Yes! Water goes up, from the roots to the leaves.
-explanation_correct.vi: Đúng rồi! Nước đi lên, từ rễ tới lá.
-explanation_wrong.en: Water does travel up the stem, to every leaf.
-explanation_wrong.vi: Nước có đi lên trong thân, tới từng chiếc lá.
-feedback_false.en: The blue petals show water went up.
-feedback_false.vi: Cánh hoa ngả xanh cho thấy nước đã đi lên.
-> DOK 1: nhớ lại ý chính một. `hint` trỏ bằng chứng (ô Nước pha màu), không trỏ ô có tên là phán quyết. Hình là cây non trên đất (tình huống), không thấy nước đi.
+hint.vi: Em nhớ bông hoa trắng cắm trong nước xanh nhé.
+explanation_correct.en: Yes! The stem has tubes, so water still goes up.
+explanation_correct.vi: Đúng rồi! Thân có những ống nhỏ, nên nước vẫn đi lên.
+explanation_wrong.en: It is true. The tubes in the stem still carry water.
+explanation_wrong.vi: Câu này đúng. Ống nhỏ trong thân vẫn dẫn nước đi lên.
+feedback_false.en: A flower in a vase stays fresh for days.
+feedback_false.vi: Hoa cắm trong lọ có nước tươi được mấy ngày.
+> SK-194 (22/12): thay câu chép lời Học. Bé hay nghĩ không có rễ thì không hút nước; ô `explore_colour` là bằng chứng.
 
 ### q3
 id: 36e6cddc-34f0-4f49-b671-2c746e66568d
@@ -413,8 +413,8 @@ version: 2
 dok: 2
 prompt.en: Which parts get water from the stem?
 prompt.vi: Những phần nào nhận nước từ thân cây?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `arrange_stem`. Từ khoá tìm ảnh (EN): green bamboo stem close up
 image.alt.en: A straight green bamboo stem
 image.alt.vi: Thân tre xanh thẳng
@@ -560,35 +560,33 @@ image.alt.vi: Lát cần tây đỏ đều khắp
 ### q6
 id: a0bb0bc6-4ca7-45a1-9d1d-97b230cc520a
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: stem_only_holds_up
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: This celery turned red. So water went up its stem.
-statement.vi: Cọng cần tây này ngả đỏ. Vậy nước đã đi lên trong thân nó.
+statement.en: A tree trunk carries water, just like a flower stem.
+statement.vi: Thân cây gỗ to cũng đưa nước đi, y như thân bông hoa.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: true
-image.brief: [hình vẽ] Giấy cắt style E (SK-095): mấy cọng cần tây còn lá đứng trong cốc nước đỏ trơn, lá ngả đỏ; không tay, không dao, không chữ. (Designer 02/12: không có ảnh hợp giấy phép, dùng phương án giấy cắt.) Từ `celery` dùng lại.
-image.alt.en: Celery with red leaves in red water
-image.alt.vi: Cần tây có lá ngả đỏ, đứng trong cốc nước đỏ
-hint.en: Think how the red reached the leaves.
-hint.vi: Em nghĩ xem màu đỏ lên tới tận lá bằng cách nào nhé.
+image.brief: Dùng lại hình `oxygen` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): redwood tree from below
+image.alt.en: A very tall tree seen from below
+image.alt.vi: Cây rất cao nhìn từ dưới lên
+hint.en: How do the top leaves of a tall tree drink?
+hint.vi: Lá trên ngọn cây cao lấy nước bằng cách nào nhỉ?
 explanation_correct.en: A stem also carries water up to the leaves.
 explanation_correct.vi: Thân cây còn đưa nước lên tới lá.
-explanation_wrong.en: Na is right. Red water travelled up the stem's tubes.
-explanation_wrong.vi: Na nói đúng. Nước đỏ đã đi lên theo ống nhỏ trong thân.
-feedback_false.en: The red is up in the leaves. Only the stem joins them.
-feedback_false.vi: Màu đỏ đã lên tới lá. Chỉ có thân nối tới lá.
-> DOK 3: dùng bằng chứng (lá ngả đỏ) để kiểm một kết luận. **Na nói đúng** (đáp án Đúng): bé còn giữ ý "thân chỉ để giữ cây đứng" sẽ chọn "Na chưa đúng". Lời Na hai câu, năm và sáu từ.
-> `explanation_correct` đúng chữ `correction` của `stem_only_holds_up`, đứng một mình được (thẻ "Ý sai → Ý đúng" hiện khi bé chọn sai).
-> `hint` trỏ bằng chứng (màu đã lên tới lá), không hỏi có/không. `feedback_false` câu hai sáu từ.
+explanation_wrong.en: Na is right. A trunk is a big, woody stem.
+explanation_wrong.vi: Na nói đúng. Thân cây gỗ cũng là thân, chỉ to và cứng hơn.
+feedback_false.en: Leaves at the top need water. The trunk brings it.
+feedback_false.vi: Lá trên ngọn cần nước. Thân cây đưa nước lên đó.
+> SK-194 (22/12): DOK 3, Na nói đúng. Bé nghĩ thân gỗ chỉ để đứng vững sẽ cãi; phải nối cần tây và hoa với cây gỗ. `explanation_correct` đúng chữ `correction`.
 
 ## Từ vựng
 

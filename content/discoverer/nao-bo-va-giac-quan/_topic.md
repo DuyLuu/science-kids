@@ -91,7 +91,7 @@ statement.vi: Con vật cảm nhận mọi thứ y như mình.
 correction.en: Many animals smell, see or hear far better than us. Some feel warmth we cannot feel.
 correction.vi: Nhiều con vật ngửi, nhìn hay nghe giỏi hơn mình rất nhiều. Có con còn cảm nhận được hơi ấm mà mình không cảm thấy.
 > [CẦN KIỂM] Chó ngửi nhạy hơn người rất nhiều; cú nhìn rõ khi rất ít ánh sáng và nghe được tiếng rất nhỏ; rắn lục, trăn có hố cảm nhiệt (biên tập nhớ).
-note: Trẻ lấy cơ thể mình làm chuẩn: mình không ngửi thấy thì con chó cũng không, trời tối mình không thấy thì con vật nào cũng không. Sửa ở bài bốn mới `giac-quan-cua-con-vat` (SK-063): ô Học "Like you" (ví dụ "but some senses are much sharper"), "Strong noses", "Night eyes", "Special senses", phần Chơi (ba giỏ Ngửi, Trong bóng tối, Hơi ấm; SK-079), câu q5 (con nào cảm nhận được hơi ấm của chuột trong hang tối) và câu q6 gắn key này (Na nói đúng: "My dog can smell things that I cannot smell." · "Chó nhà mình ngửi được những mùi mình không ngửi thấy."). Bé còn tin "con vật cảm nhận y như mình" sẽ chọn "Na chưa đúng". Khác `senses_know_alone` (giác quan tự biết, không cần não) và `taste_only_tongue` (bộ phận nếm). Không trùng key Discoverer nào (kể cả bài lưu kho). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 22/11/2026 (SK-063), nháp AI.
+note: Trẻ lấy cơ thể mình làm chuẩn: mình không ngửi thấy thì con chó cũng không, trời tối mình không thấy thì con vật nào cũng không. Sửa ở bài bốn mới `giac-quan-cua-con-vat` (SK-063): ô Học "Like you" (ví dụ "but some senses are much sharper"), "Strong noses", "Night eyes", "Special senses", phần Chơi (ba giỏ Ngửi, Trong bóng tối, Hơi ấm; SK-079), câu q5 (con nào cảm nhận được hơi ấm của chuột trong hang tối) và câu q6 gắn key này (Na nói đúng: "Dogs smell things that our noses miss." · "Chó ngửi ra những mùi mà mũi mình bỏ sót."). Bé còn tin "con vật cảm nhận y như mình" sẽ chọn "Na chưa đúng". Khác `senses_know_alone` (giác quan tự biết, không cần não) và `taste_only_tongue` (bộ phận nếm). Không trùng key Discoverer nào (kể cả bài lưu kho). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 22/11/2026 (SK-063), nháp AI.
 
 ## Lộ trình
 
@@ -285,16 +285,18 @@ capstone: true
 
 **Đáp án Đúng/Sai** (rút kinh nghiệm SK-031 N1: không theo một kiểu)
 
-| Bài | Câu `true_false` | Đáp án |
+| Bài | Câu | Đáp án |
 | --- | --- | --- |
-| 1 | w2 "We have five senses." | Đúng |
-| 1 | q6 `brain_stops_when_resting` (Na nằm võng: "My brain is not working.") | Sai |
-| 2 | q6 `nerve_messages_slow` (Na: "My toe is far away, but I feel it fast.") | Đúng |
-| 3 | w2 "Nerve messages are slower than a blink." (SK-137, ôn bài hai; trước "The blue lines on your wrist are nerves.", `veins_are_nerves`, không gắn key) | Sai |
-| 3 | q6 `taste_only_tongue` (Na: "My nose is blocked, but my pho tastes the same.") | Sai |
-| 4 (mới, SK-063) | w2 "Insects breathe through tiny holes along their body." (ôn *Hô hấp* bài bốn mới) | Đúng |
-| 4 (mới, SK-063) | w3 "When you sleep, your brain switches off." (câu "Em nghĩ sao?" của bài một) | Sai |
-| 4 (mới, SK-063) | q6 `animals_sense_like_us` (Na: "My dog can smell things that I cannot smell.") | Đúng |
+| 01 | w2 "We have five senses." | Đúng |
+| 01 | q6 `brain_stops_when_resting` "I am resting, so my brain is not working." | Sai |
+| 02 | q6 `nerve_messages_slow` "My toe is far away, but I feel it fast." | Đúng |
+| 03 | w2 "Nerve messages are slower than a blink." | Sai |
+| 03 | q6 `taste_only_tongue` "My nose is blocked, but my pho tastes the same." | Sai |
+| 04 | w2 "Insects breathe through tiny holes along their body." | Đúng |
+| 04 | w3 "When you sleep, your brain switches off." | Sai |
+| 04 | q6 `animals_sense_like_us` "Dogs smell things that our noses miss." | Đúng |
+
+- SK-194 (22/12): bảng sinh lại từ file bài, 8 câu, 4 Đúng, 4 Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 (Bài bốn cũ, lưu kho: w2 "In an earthquake, cover your head with your arm." Đúng, w3 như trên, q6 `helmet_only_long_rides` Đúng; bài mới giữ đúng số câu Đúng, Sai.) Bốn câu Đúng, bốn câu Sai. Câu sáu là Sai, Đúng, Sai, Đúng. Không bài nào có câu Đúng/Sai ở q1 tới q5. Rà chữ 10/11 thêm hai câu Khởi động ôn *Hô hấp* (bài một w3, bài hai w2), cả hai `single_choice`, nên bảng không đổi. Câu Đúng/Sai thêm sau này thì giữ cân bằng này. Giải thích khi đúng của câu đáp án Sai không mở đầu bằng "Yes!" · "Đúng rồi!"; giải thích khi sai nói "This is false" · "Câu này sai", "This is true" · "Câu này đúng", "Na is right" · "Na nói đúng" hoặc "Na is not right" · "Na chưa đúng". **Hết hiệu lực 14/11** (SK-044, ngân sách A2): màn đã chỉ đáp án, nên hai lời giải thích bỏ "Yes!", "This is …", "Na is …", "The answer is …", mỗi lời còn một câu nêu lý do; phía bé chọn nhầm có `feedback_true` hoặc `feedback_false`.
 
@@ -340,8 +342,8 @@ capstone: true
 - 14/11 (ngân sách A2): lời Na một câu, tối đa mười từ EN và mười hai chữ VI; bốn lời dưới đây đã rút, giữ ý và đáp án.
 - Bài một: "I am resting, so my brain is not working." · "Mình đang nằm nghỉ, nên não mình không làm việc." Na chưa đúng. Hình: võng trống mắc giữa hai thân cây.
 - Bài hai: "My toe is far away, but I feel it fast." · "Ngón chân ở xa não, nhưng mình vẫn thấy ngay." Na nói đúng. Hình: đôi bàn chân trần trên lối sỏi.
-- Bài ba: "My nose is blocked, but my pho tastes the same." · "Mũi mình bị nghẹt, nhưng phở vẫn ngon như mọi khi." Na chưa đúng. Hình: bát phở bốc khói.
-- Bài bốn mới (SK-063): "My dog can smell things that I cannot smell." · "Chó nhà mình ngửi được những mùi mình không ngửi thấy." Na nói đúng. Hình: chú chó nằm trên sàn nhà (Explorer `con-vat-nuoi-trong-nha/explore_pets`). Bài bốn cũ (lưu kho): "School is very close, but I still wear my helmet." (Na nói đúng).
+- Bài ba: "My nose is blocked, but my pho tastes the same." · "Mũi mình bị nghẹt, nhưng phở vẫn ngon như hôm qua." Na chưa đúng. Hình: bát phở bốc khói.
+- Bài bốn mới (SK-063): "Dogs smell things that our noses miss." · "Chó ngửi ra những mùi mà mũi mình bỏ sót." Na nói đúng. Hình: chú chó nằm trên sàn nhà (Explorer `con-vat-nuoi-trong-nha/explore_pets`). Bài bốn cũ (lưu kho): "School is very close, but I still wear my helmet." (Na nói đúng).
 
 **Thẻ thưởng:** bộ thẻ mới `set: body`, riêng của chủ đề này (*Hô hấp* dùng `set: breathing`, tester 10/11 kiểm). Đề xuất ios-dev thêm khoá `collectible.set.body` "Body cards" · "Thẻ cơ thể" (mục Đề xuất). Mỗi bài một thẻ, mọi số liệu cần kiểm:
 - bài một: "Brain" · "Bộ não", "A grown-up's brain weighs about as much as a pineapple." · "Bộ não của người lớn nặng cỡ một quả dứa." [CẦN KIỂM];

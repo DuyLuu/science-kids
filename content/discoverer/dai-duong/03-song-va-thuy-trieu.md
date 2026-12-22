@@ -391,8 +391,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_moving`. Từ khoá tìm ảnh (EN): waves rolling onto beach aerial
 image.alt.en: Rows of waves rolling onto a beach
 image.alt.vi: Những hàng sóng xô vào bãi cát
-sentence.en: The sea rising and falling each day is the {1}.
-sentence.vi: Nước biển dâng lên rồi rút xuống mỗi ngày gọi là {1}.
+sentence.en: The beach was wide this morning. Now the {1} covers it.
+sentence.vi: Sáng nay bãi cát rộng lắm. Giờ {1} đã phủ kín.
 answers: q2_tide
 hint.en: Think of sand that is covered, then uncovered.
 hint.vi: Em nghĩ tới bãi cát lúc bị nước phủ, lúc lộ ra nhé.
@@ -435,7 +435,7 @@ dok: 2
 prompt.en: Which ones happen because the Moon pulls on the sea?
 prompt.vi: Những cảnh nào có là nhờ Mặt Trăng kéo nước biển?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: Dùng lại hình `tray_full_sea` ở bài `he-mat-troi/mat-trang-trang-tron-trang-khuyet`. Từ khoá tìm ảnh (EN): full moon over sea night
 image.alt.en: A full Moon above the night sea

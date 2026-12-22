@@ -451,7 +451,7 @@ dok: 2
 prompt.en: Which ones help scientists learn about the core?
 prompt.vi: Những thứ nào giúp nhà khoa học tìm hiểu về nhân?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: Dùng lại hình `q2` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth cut open to show its layers
@@ -542,23 +542,24 @@ image.alt.vi: Quả cầu toàn đá
 ### q5
 id: e435e27b-1b23-4067-a280-eaedb80acc82
 format: fill_blank_bank
-version: 4
+version: 5
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `q4` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): hand dug well unlined soil wall
 image.alt.en: Looking down into a deep, round dug hole
 image.alt.vi: Nhìn xuống một hố đào tròn, sâu
-sentence.en: The core layer of liquid metal is the {1}.
-sentence.vi: Phần nhân làm bằng kim loại lỏng là {1}.
+sentence.en: Go down past the mantle. First you reach the {1}.
+sentence.vi: Đi sâu qua lớp manti. Em gặp {1} trước tiên.
 answers: q5_outer
-hint.en: Think of metal that can flow.
-hint.vi: Em nghĩ tới kim loại có thể chảy nhé.
-explanation_correct.en: It is liquid, so it flows slowly.
-explanation_correct.vi: Nó là chất lỏng, nên chảy rất chậm.
-explanation_wrong.en: The inner core is solid. The mantle is rock.
-explanation_wrong.vi: Nhân trong là kim loại rắn. Lớp manti là đá.
+hint.en: One part wraps around the other. Which one?
+hint.vi: Có một phần bọc quanh phần kia. Phần nào nhỉ?
+explanation_correct.en: The outer core wraps around the inner core.
+explanation_correct.vi: Nhân ngoài bọc quanh nhân trong.
+explanation_wrong.en: The outer core comes first. The inner core is deeper.
+explanation_wrong.vi: Gặp nhân ngoài trước. Nhân trong còn sâu hơn.
 > Đổi 06/12 (SK-117 lô 5, content-editor, nháp AI, chờ pm duyệt): q5 cũ là `order_sequence` xếp bốn lớp cùng thứ tự, cùng ảnh với Chơi; nay là `fill_blank_bank`, DOK 2 giữ nguyên, `id:` giữ. Câu hỏi về **vật liệu** của lớp: bé phải nhớ manti là đá nóng, còn hai phần nhân là kim loại (lỏng, rắn). Không còn thứ tự năm tầng, nên Chơi không bị lặp. Ba thẻ là ba ảnh vật liệu có sẵn (mẫu đá manti, sắt nóng chảy, quả cầu sắt), cùng là ảnh chụp, đã dùng ở Chơi và q2. Thẻ `q5_crust` bỏ (ảnh `q1_bedrock` vẫn là thẻ Chơi), vì câu đã nói "dưới vỏ Trái Đất". Câu EN chín từ kể cả ô trống; câu VI đọc xuôi với nhãn "lớp manti", "nhân ngoài", "nhân trong". Ba thẻ khác nhau rõ: một đá, hai kim loại.
+> SK-194 (22/12): câu cũ hỏi lại đúng điều câu q1 đã hỏi (phần lỏng).
 
 #### bank q5_outer
 label.en: outer core
@@ -570,8 +571,8 @@ image.alt.vi: Sắt nóng chảy rực sáng đang rót
 #### bank q5_inner
 label.en: inner core
 label.vi: nhân trong
-feedback.en: The inner core is solid, so it cannot flow.
-feedback.vi: Nhân trong là kim loại rắn, nên không chảy được.
+feedback.en: The inner core is at the very centre. You reach it last.
+feedback.vi: Nhân trong ở chính giữa. Em gặp nó sau cùng.
 image.brief: Dùng lại hình `tray_iron_ball`. Từ khoá tìm ảnh (EN): solid iron ball plain background
 image.alt.en: A heavy, solid iron ball
 image.alt.vi: Quả cầu sắt đặc, nặng
@@ -579,8 +580,8 @@ image.alt.vi: Quả cầu sắt đặc, nặng
 #### bank q5_mantle
 label.en: mantle
 label.vi: lớp manti
-feedback.en: The mantle is hot rock, not liquid metal.
-feedback.vi: Lớp manti là đá nóng, không phải kim loại lỏng.
+feedback.en: You have just passed the mantle.
+feedback.vi: Em vừa đi qua lớp manti rồi.
 image.brief: [ảnh] Mẫu đá xanh lục lấm tấm (đá từ lớp manti được núi lửa đưa lên, nằm trong đá dung nham đen), chụp gần trên nền trơn; ưu tiên ảnh USGS hay Smithsonian (phạm vi công cộng, CC0); không có nhãn mẫu vật, thước, chữ. Từ khoá tìm ảnh (EN): peridotite mantle xenolith basalt
 image.alt.en: A green rock from deep down
 image.alt.vi: Hòn đá xanh lục từ rất sâu
@@ -596,8 +597,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Nobody has visited the core, so we know nothing.
-statement.vi: Chưa ai xuống tới nhân, nên mình chẳng biết gì về nó.
+statement.en: Nobody has been to the core. So we are guessing.
+statement.vi: Chưa ai xuống tới nhân. Vậy là mình đang đoán mò.
 > Sửa 22/11 (cảnh báo `age_words_en`): bỏ "about it", câu EN còn chín từ; câu VI giữ. Chạy lại `tts` cho chuỗi EN.
 speaker: na
 labels.true.en: Yes

@@ -462,8 +462,8 @@ version: 1
 dok: 2
 prompt.en: Which ones have solid ground?
 prompt.vi: Nơi nào có mặt đất rắn?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_land` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): hills tea plantation Vietnam village
 image.alt.en: Hills, mountains and a village
 image.alt.vi: Đồi, núi và làng quê
@@ -644,7 +644,7 @@ label.vi: Sao Hải Vương
 ### q6
 id: e2260279-0a95-4dfe-abe5-9608e34fdd8a
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: pluto_is_a_planet
 prompt.en: Is Na right?
@@ -664,8 +664,8 @@ image.alt.en: A pale, icy world with a heart shape
 image.alt.vi: Một thế giới băng giá có vùng hình trái tim
 hint.en: Think what else travels along Pluto's path.
 hint.vi: Em nghĩ xem còn những gì đi chung đường với Diêm Vương nhé.
-explanation_correct.en: Rocks share its path, so it is a dwarf planet.
-explanation_correct.vi: Nhiều khối đá chung đường với nó, nên nó là hành tinh lùn.
+explanation_correct.en: There are eight planets. Pluto is a dwarf planet.
+explanation_correct.vi: Có tám hành tinh. Diêm Vương là một hành tinh lùn.
 explanation_wrong.en: Pluto shares its path with many icy rocks.
 explanation_wrong.vi: Diêm Vương đi chung đường với rất nhiều khối đá băng khác.
 feedback_true.en: Many icy rocks travel along with Pluto.

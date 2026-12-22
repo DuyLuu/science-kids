@@ -447,8 +447,8 @@ version: 2
 dok: 2
 prompt.en: Which ones show water evaporating?
 prompt.vi: Những hình nào cho thấy nước đang bay hơi?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
 image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
@@ -550,7 +550,7 @@ image.alt.vi: Hồ nhỏ lại, viền trắng quanh mép
 ### q5
 id: 401a3a63-9351-41c1-adae-e1b4b59903cd
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Mai tests sun and shade. Which pair is fair?
 prompt.vi: Mai thử để nước ở chỗ nắng và chỗ râm. Cặp đĩa nào công bằng?
@@ -578,8 +578,8 @@ image.alt.vi: Một đĩa rộng cạnh một cốc sâu
 
 #### option q5_same
 correct: true
-label.en: two same dishes, same water
-label.vi: hai đĩa giống nhau, nước bằng nhau
+label.en: same dishes, same water
+label.vi: đĩa giống nhau, nước bằng nhau
 image.brief: [hình vẽ] Giấy cắt style E (SK-067), thẻ 5:2: hai đĩa nông giống hệt nhau, mực nước bằng nhau, đặt cạnh nhau, nhìn chéo từ trên xuống; nền kem trơn. Không mũi tên, không chữ, không số, không vạch đo, không nét viền.
 image.alt.en: Two matching dishes of water
 image.alt.vi: Hai đĩa nước giống nhau
@@ -604,8 +604,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: I cannot see the water. So it is gone forever.
-statement.vi: Không thấy nước đâu nữa. Vậy là nước mất hẳn rồi.
+statement.en: The puddle is dry. So its water has disappeared.
+statement.vi: Vũng nước khô rồi. Vậy nước trong vũng đã biến mất.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

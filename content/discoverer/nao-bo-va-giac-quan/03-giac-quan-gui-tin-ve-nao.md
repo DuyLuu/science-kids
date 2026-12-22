@@ -376,8 +376,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `giac-quan-gui-tin-ve-nao/explore_send`
 image.alt.en: A school drum
 image.alt.vi: Chiếc trống trường
-sentence.en: Seeing and hearing are two of your {1}.
-sentence.vi: Nhìn và nghe là hai trong các {1} của em.
+sentence.en: Eyes closed, you still have four {1} to use.
+sentence.vi: Nhắm mắt lại, em vẫn còn bốn {1} để dùng.
 answers: q2_senses
 hint.en: Think of your eyes, ears, nose, tongue and skin.
 hint.vi: Em nghĩ tới mắt, tai, mũi, lưỡi và da nhé.
@@ -420,8 +420,8 @@ version: 1
 dok: 2
 prompt.en: What helps Mai's red-light message reach her brain?
 prompt.vi: Bộ phận nào giúp tin đèn đỏ về tới não?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [ảnh] Một cột đèn giao thông đang sáng đèn đỏ, chụp gần, nền trời; không có số đếm ngược, không có biển chữ, không có người, không thấy biển số xe. Từ khoá tìm ảnh (EN): traffic light red close up sky
 image.alt.en: A red traffic light
 image.alt.vi: Đèn giao thông màu đỏ
@@ -580,7 +580,7 @@ prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
 statement.en: My nose is blocked, but my pho tastes the same.
-statement.vi: Mũi mình bị nghẹt, nhưng phở vẫn ngon như mọi khi.
+statement.vi: Mũi mình bị nghẹt, nhưng phở vẫn ngon như hôm qua.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

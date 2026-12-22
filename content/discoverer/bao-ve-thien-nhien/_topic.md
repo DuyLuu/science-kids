@@ -39,7 +39,7 @@ statement.vi: Mỗi con vật chỉ ăn một loại thức ăn.
 correction.en: Most animals eat many kinds of food.
 correction.vi: Phần lớn con vật ăn nhiều loại thức ăn.
 > [CẦN KIỂM] Trẻ học chuỗi thức ăn đơn ("cáo ăn thỏ") hay nghĩ mỗi con chỉ ăn một món, nên khó thấy lưới (Gallegos, Jerezano và Flores 1994; Allen 2010, *Misconceptions in primary science*; chưa tra lại). Nguồn khoa học: National Geographic Education, "Food web"; BBC Bitesize KS2 "Food chains and food webs".
-note: Bài một (*Lưới thức ăn*): ý chính ba; câu q6 gắn key (Na chưa đúng: "Foxes eat rabbits. So foxes eat nothing else."), `explanation_correct` đúng chữ `correction`. Câu q5 dựng bằng chứng (thỏ ở nhiều chuỗi). Nháp AI 03/12/2026.
+note: Bài một (*Lưới thức ăn*): ý chính ba; câu q6 gắn key (Na chưa đúng: "There are no rabbits today. So this fox stays hungry."), `explanation_correct` đúng chữ `correction`. Câu q5 dựng bằng chứng (thỏ ở nhiều chuỗi). Nháp AI 03/12/2026.
 
 ### predators_are_bad
 id: 048cf7d6-8de5-466a-b1f7-f8f16c38b56c
@@ -48,7 +48,7 @@ statement.vi: Con săn mồi có hại cho thiên nhiên.
 correction.en: Predators eat some prey, so nature stays in balance.
 correction.vi: Con săn mồi ăn bớt con mồi, nên thiên nhiên giữ được cân bằng.
 > [CẦN KIỂM] Trẻ xem con săn mồi là "kẻ xấu", muốn bỏ chúng để cứu con mồi (Allen 2010; chưa tra lại). Nguồn khoa học: U.S. National Park Service, "Wolf reintroduction changes ecosystem in Yellowstone"; Encyclopaedia Britannica, "Predation".
-note: Bài hai (*Săn mồi và cân bằng tự nhiên*): ý chính ba; câu q6 gắn key, **Na nói đúng** ("Without lynx, hares could eat too much grass.", đáp án Đúng; SK-160 đổi từ cáo và thỏ sang linh miêu và thỏ rừng cho khớp ô Học): bé còn giữ ý sai sẽ chọn "Na chưa đúng". Nháp AI 03/12/2026.
+note: Bài hai (*Săn mồi và cân bằng tự nhiên*): ý chính ba; câu q6 gắn key, **Na nói đúng** ("Lynx hunt hares, and that helps the grass.", đáp án Đúng; SK-160 đổi từ cáo và thỏ sang linh miêu và thỏ rừng cho khớp ô Học): bé còn giữ ý sai sẽ chọn "Na chưa đúng". Nháp AI 03/12/2026.
 
 ### one_loss_changes_nothing
 id: 5924270c-ca0d-4c13-8052-6dec5312768a
@@ -57,7 +57,7 @@ statement.vi: Một loài biến mất thì không có gì khác thay đổi.
 correction.en: When one species disappears, others in the web change too.
 correction.vi: Khi một loài biến mất, các loài khác trong lưới cũng thay đổi.
 > [CẦN KIỂM] Trẻ chỉ nghĩ tới con vật ăn trực tiếp loài bị mất, không nghĩ tới tác động lan qua lưới (Griffiths và Grant 1985, "High school students' understanding of food webs"; chưa tra lại). Nguồn khoa học: U.S. Geological Survey, "Sea otters and kelp forests"; Monterey Bay Aquarium, "Sea otters".
-note: Bài ba (*Khi một loài biến mất*): ý chính hai; câu q6 gắn key (Na chưa đúng: "Sea otters are small. So losing them changes nothing."). Bài bốn câu w1 ôn lại chuỗi rái cá, nhím biển, tảo bẹ (Sai, không gắn key). Nháp AI 03/12/2026.
+note: Bài ba (*Khi một loài biến mất*): ý chính hai; câu q6 gắn key (Na chưa đúng: "Sea otters are small. The sea is fine without them."). Bài bốn câu w1 ôn lại chuỗi rái cá, nhím biển, tảo bẹ (Sai, không gắn key). Nháp AI 03/12/2026.
 
 ### litter_disappears
 id: 5e88e374-6d60-4f1e-aa1b-2f2f3e1872af
@@ -84,7 +84,7 @@ statement.vi: Rừng đã mất thì không bao giờ mọc lại.
 correction.en: With care and time, a forest can grow back.
 correction.vi: Được chăm sóc và có thời gian, rừng có thể mọc lại.
 > [CẦN KIỂM] Trẻ nghe tin phá rừng hay nghĩ mất là mất hẳn, không biết rừng phục hồi được (biên tập nhớ, chưa tra nghiên cứu cụ thể). Nguồn khoa học: Encyclopaedia Britannica, "Ecological succession"; UNESCO, "Can Gio Mangrove Biosphere Reserve".
-note: Bài sáu (*Giữ thiên nhiên*): Chơi dựng bằng chứng (đồi trọc thành rừng); câu q6 gắn key (Na chưa đúng: "This hill is bare now. So a forest can never grow here."), hình câu là thẻ `arrange_hill`. Nháp AI 03/12/2026.
+note: Bài sáu (*Giữ thiên nhiên*): Chơi dựng bằng chứng (đồi trọc thành rừng); câu q6 gắn key (Na chưa đúng: "This hill is bare now. So the forest is gone for good."), hình câu là thẻ `arrange_hill`. Nháp AI 03/12/2026.
 
 ## Lộ trình
 
@@ -197,7 +197,7 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | 5 · `05-loai-dang-gap-nguy-hiem.md` | Living things in danger · Loài đang gặp nguy hiểm | Còn rất ít là gặp nguy hiểm · mất nơi sống hay bị bắt, hái quá nhiều · được giúp thì quay về | `only_animals_endangered` · **đúng** | endangered, rare, wild · orchid | `pangolin_card` |
 | 6 · `06-giu-thien-nhien.md` | Protecting nature · Giữ thiên nhiên: khu bảo tồn và trồng rừng | Nơi hoang dã được giữ an toàn trong khu bảo tồn · trồng cây bản địa giúp rừng mọc lại · nơi sống quay về thì cả lưới quay về | `lost_forest_forever` · chưa đúng | nature_reserve, replant, native · mangrove | `cassowary_card` (**`rare`**) |
 
-- **Na nói đúng:** bài 2 và bài 5 (hai bài, không liền nhau, như #11, #12, #13).
+- **Na nói đúng:** bài 2, 5 (SK-194: 2 trên 6 bài).
 - Thẻ `rare`: chỉ bài 6 (capstone).
 - Từ trùng key ở nhóm khác: `habitat`, `mangrove` đã là từ ở Explorer (*Nơi sống của con vật*, *Mỗi con vật một nơi sống*); Discoverer vẫn để vì là tên ý chính, dev xem key từ vựng có cần đổi (Thảo luận SK-098). "extinct" (`core` *Núi lửa*, *Vì sao khủng long biến mất?*) không dạy lại; bài 3, 5 dùng "disappear", "endangered".
 
@@ -304,30 +304,30 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 ### Đáp án Đúng/Sai
 
-| Bài | Câu `true_false` | Đáp án |
+| Bài | Câu | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "Soft snow soaks up sound." | Đúng |
-| 1 | w3 "Many sea animals eat plankton, even the biggest whale." | Đúng |
-| 1 | q5 "A rabbit can be part of many food chains." | Đúng |
-| 1 | q6 `one_food_only` "Foxes eat rabbits. So foxes eat nothing else." | Sai |
-| 2 | w2 "Humpback whales swim to warm seas to have babies." | Đúng |
-| 2 | q5 "Without wolves, elk can eat too many young trees." | Đúng |
-| 2 | q6 `predators_are_bad` "Without lynx, hares could eat too much grass." | **Đúng** |
-| 3 | w2 "Bees carry pollen from flower to flower." | Đúng |
-| 3 | q5 "If kelp disappears, fish lose a place to hide." | Đúng |
-| 3 | q6 `one_loss_changes_nothing` "Sea otters are small. So losing them changes nothing." | Sai |
-| 4 | w1 "Sea otters eat kelp." | Sai |
-| 4 | q5 "Planting trees along a river helps fish and birds." | Đúng |
-| 4 | q6 `litter_disappears` "The bottle floated away down the river. So it is gone." | Sai |
-| 5 | w2 "Mother sea turtles come to the beach to lay eggs." | Đúng |
-| 5 | q5 "Protecting whales helped many whales come back." | Đúng |
-| 5 | q6 `only_animals_endangered` "Some orchids are in danger. People picked too many." | **Đúng** |
-| 6 | w2 "Hooked seeds float away on the wind." | Sai |
-| 6 | q1 "People cut down the forest in a nature reserve." (SK-160, trước là câu Đúng chép ô đầu) | **Sai** |
-| 6 | q5 "Fish numbers can grow inside a sea reserve." | Đúng |
-| 6 | q6 `lost_forest_forever` "This hill is bare now. So a forest can never grow here." | Sai |
+| 01 | w1 "Soft snow soaks up sound." | Đúng |
+| 01 | w3 "Many sea animals eat plankton, even the biggest whale." | Đúng |
+| 01 | q5 "A rabbit can be part of many food chains." | Đúng |
+| 01 | q6 `one_food_only` "There are no rabbits today. So this fox stays hungry." | Sai |
+| 02 | w2 "Humpback whales swim to warm seas to have babies." | Đúng |
+| 02 | q5 "When elk grow few, there will be more wolves." | Sai |
+| 02 | q6 `predators_are_bad` "Lynx hunt hares, and that helps the grass." | Đúng |
+| 03 | w2 "Bees carry pollen from flower to flower." | Đúng |
+| 03 | q5 "If kelp disappears, fish lose a place to hide." | Đúng |
+| 03 | q6 `one_loss_changes_nothing` "Sea otters are small. The sea is fine without them." | Sai |
+| 04 | w1 "Sea otters eat kelp." | Sai |
+| 04 | q5 "Planting trees along a river helps fish and birds." | Đúng |
+| 04 | q6 `litter_disappears` "The bottle floated away down the river. So it is gone." | Sai |
+| 05 | w2 "Mother sea turtles come to the beach to lay eggs." | Đúng |
+| 05 | q5 "Protecting humpback whales helped them come back." | Đúng |
+| 05 | q6 `only_animals_endangered` "Some orchids are in danger. People picked too many." | Đúng |
+| 06 | w2 "Hooked seeds float away on the wind." | Sai |
+| 06 | q5 "Fish numbers can grow inside a sea reserve." | Đúng |
+| 06 | q6 `lost_forest_forever` "This hill is bare now. So the forest is gone for good." | Sai |
 
-- Cả chủ đề: hai mươi câu, mười ba Đúng, bảy Sai. Bản đầu nghiêng mười sáu và bốn vì giọng hy vọng làm nhiều câu khẳng định; đã đổi bài 4 w1, bài 6 w2 thành câu Sai (ôn lại ý cũ, không thêm ý mới) và bài 6 q1 thành câu Sai (SK-160, tránh chép câu chính ô đầu).
+- SK-194 (22/12): bảng sinh lại từ file bài, 19 câu, 12 Đúng, 7 Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
+
 - Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047)

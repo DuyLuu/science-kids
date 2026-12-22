@@ -417,8 +417,8 @@ version: 1
 dok: 2
 prompt.en: Which surfaces could show your face clearly?
 prompt.vi: Bề mặt nào có thể cho thấy rõ khuôn mặt em?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_mirror`. Từ khoá tìm ảnh (EN): kitten looking at reflection in mirror
 image.alt.en: A kitten looking at itself in a mirror
 image.alt.vi: Mèo con nhìn chính mình trong gương
@@ -547,8 +547,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Bark is rough, not shiny. So it reflects no light.
-statement.vi: Vỏ cây sần sùi, không bóng. Vậy nó không hắt lại chút ánh sáng nào.
+statement.en: Bark is rough, not shiny. So light does not bounce off.
+statement.vi: Vỏ cây sần sùi, không bóng. Vậy ánh sáng không hắt lại từ nó.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

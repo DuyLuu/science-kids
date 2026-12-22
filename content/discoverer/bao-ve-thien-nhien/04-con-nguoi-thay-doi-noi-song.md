@@ -342,10 +342,10 @@ image.alt.vi: Con linh miêu bước trên tuyết, bàn chân to nhiều lông
 ### q2
 id: c0635273-fac1-4c56-9b7e-9cb11a77ade8
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: When a forest is cut down, what happens to animals?
-prompt.vi: Khi rừng bị chặt, con vật sẽ ra sao?
+prompt.en: This forest became a farm. What about its orangutans?
+prompt.vi: Khu rừng này thành nông trại. Đười ươi trong rừng thì sao?
 image.brief: Dùng lại hình `arrange_wild`. Từ khoá tìm ảnh (EN): tropical rainforest layers interior
 image.alt.en: A thick, wild rainforest with many layers
 image.alt.vi: Rừng mưa hoang dã rậm rạp, nhiều tầng cây
@@ -393,8 +393,8 @@ version: 1
 dok: 2
 prompt.en: Which of these can harm a river?
 prompt.vi: Những điều nào có thể làm hại dòng sông?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_better`. Từ khoá tìm ảnh (EN): kingfisher perched clear river bank
 image.alt.en: A kingfisher sitting beside a clear river
 image.alt.vi: Chim bói cá đậu bên dòng sông trong

@@ -192,10 +192,6 @@
     "q2.q2_echo": {
       "same_as": "learn.explore.explore_bat"
     },
-    "q2.q2_colour": {
-      "same_as": "explore_reef",
-      "lesson": "am-thanh-quanh-ta/am-thanh-duoi-nuoc"
-    },
     "q2.q2_flash": {
       "same_as": "learn.explore.explore_lightning",
       "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
@@ -318,6 +314,10 @@
         "height": 1
       },
       "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; đúng loài chim dầu (Steatornis caripensis) đậu trên gờ đá. Nguồn 2048x1281."
+    },
+    "q2.q2_buzz": {
+      "same_as": "tray.tray_fly",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
     }
   }
 }

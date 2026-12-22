@@ -423,6 +423,18 @@
         "height": 0.75
       },
       "note": "SK-169 (designer 12/12): nước rót từ vòi vào cốc thuỷ tinh (EPA)."
+    },
+    "q4.q4_pebbles": {
+      "same_as": "q4.q4_pebble",
+      "lesson": "da-va-dat/lam-quen-voi-da"
+    },
+    "q4.q4_air": {
+      "same_as": "q1.q1_bubbles",
+      "lesson": "dai-duong/sinh-vat-phu-du"
+    },
+    "q4.q4_water": {
+      "same_as": "w1.w1_water",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
     }
   }
 }

@@ -389,7 +389,7 @@ image.alt.vi: Cú lợn bay thấp trên bụi cây
 ### q2
 id: 0d830a56-1009-4ba1-be14-70fc6ea2244b
 format: fill_blank_bank
-version: 2
+version: 3
 > `version` 1 → 2 (SK-160 vòng 1): thẻ sai `q2_predator` (con săn mồi, từ của bài 2, K10 và K14) thay bằng `q2_chain` (chuỗi thức ăn, ô Who eats what).
 dok: 1
 prompt.en: Pick the missing word
@@ -397,13 +397,13 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `tray_grass`. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
 image.alt.en: Thick green grass in the sun
 image.alt.vi: Cỏ xanh mọc dày dưới nắng
-sentence.en: Grass makes its own food, so it is a {1}.
-sentence.vi: Cỏ tự làm ra thức ăn, nên cỏ là một {1}.
+sentence.en: Seaweed uses sunlight to make food. It is a {1}.
+sentence.vi: Rong biển dùng ánh nắng làm ra thức ăn. Nó là một {1}.
 answers: q2_producer
-hint.en: Look again at what grass does with sunlight.
-hint.vi: Em nghĩ lại xem cỏ làm gì với ánh nắng.
-explanation_correct.en: Yes! Grass is a producer. It starts many food chains.
-explanation_correct.vi: Đúng rồi! Cỏ là sinh vật sản xuất. Cỏ mở đầu nhiều chuỗi thức ăn.
+hint.en: Does it eat others, or make its own food?
+hint.vi: Nó đi ăn hay tự làm ra thức ăn?
+explanation_correct.en: Yes! Producers like seaweed start many food chains.
+explanation_correct.vi: Đúng rồi! Sinh vật sản xuất như rong biển mở đầu nhiều chuỗi thức ăn.
 explanation_wrong.en: The answer is producer. Producers make their own food.
 explanation_wrong.vi: Đáp án là sinh vật sản xuất. Sinh vật sản xuất tự làm ra thức ăn.
 > Câu Từ mới (SK-047): ô trống là từ core `producer`. Câu không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ số ít. Hình câu hỏi app ẩn.
@@ -428,8 +428,8 @@ image.alt.vi: Hươu cao cổ ăn lá trên cây cao
 #### bank q2_chain
 label.en: food chain
 label.vi: chuỗi thức ăn
-feedback.en: Grass is one part of a food chain.
-feedback.vi: Cỏ chỉ là một phần của chuỗi thức ăn.
+feedback.en: A food chain has many living things, not one.
+feedback.vi: Chuỗi thức ăn có nhiều sinh vật, không phải một.
 image.brief: Dùng lại hình `explore_web` (giấy cắt dải nối cây và thú). Thay hình sói `tray_wolf` mượn của #13/1; SK-160 A3: trước trỏ `explore_recall`, đổi vì `explore_recall` đã là hình câu q5 trong cùng lượt Quiz (luật 11).
 image.alt.en: Plants and animals joined by many thin paper strips
 image.alt.vi: Cây và con vật nối với nhau bằng nhiều dải giấy mảnh
@@ -441,8 +441,8 @@ version: 1
 dok: 2
 prompt.en: Which of these are consumers?
 prompt.vi: Những sinh vật nào là sinh vật tiêu thụ?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_heron`. Từ khoá tìm ảnh (EN): grey heron standing shallow water
 image.alt.en: A grey heron standing in shallow water
 image.alt.vi: Con diệc xám đứng trong nước nông
@@ -565,8 +565,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Foxes eat rabbits. So foxes eat nothing else.
-statement.vi: Cáo ăn thỏ. Vậy cáo không ăn gì khác.
+statement.en: There are no rabbits today. So this fox stays hungry.
+statement.vi: Hôm nay không có thỏ. Vậy con cáo này nhịn đói rồi.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

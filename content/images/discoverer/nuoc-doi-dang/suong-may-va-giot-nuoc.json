@@ -149,22 +149,6 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "note": "Chép mục bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan learn.explore.explore_sunrise (explorer), chép nguyên (bài gốc thuộc nhóm Explorer, same_as không sang nhóm khác được)."
     },
-    "q1.q1_sand": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_close_up_-_Flickr_-_S._Rae.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sand_close_up_-_Flickr_-_S._Rae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sand close up - Flickr - S. Rae",
-      "author": "S. Rae from Scotland, UK",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0,
-        "top": 0.2645,
-        "width": 1,
-        "height": 0.471
-      },
-      "note": "Chép mục dai-duong/ca-voi-va-rua-bien-di-xa w1.w1_sand (discoverer), cắt riêng cho lựa chọn 5:2."
-    },
     "q1.q1_dew": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:SpiderWebWithDew.jpg",
@@ -423,6 +407,10 @@
     "w2.tray_stream": {
       "same_as": "tray_stream",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q1.q1_rain": {
+      "same_as": "w2.w2_rain",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
     }
   }
 }

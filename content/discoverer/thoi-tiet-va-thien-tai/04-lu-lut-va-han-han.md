@@ -370,7 +370,7 @@ image.alt.vi: Dòng sông nước nâu tràn qua bờ
 ### q1
 id: 64f39b3b-22b2-4214-9c49-9f198275e837
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: Which picture shows a flood?
 prompt.vi: Hình nào cho thấy có lũ lụt?
@@ -398,7 +398,7 @@ image.alt.vi: Thửa ruộng khô nứt nẻ
 
 #### option q1_flooded
 correct: true
-label.en: a flooded field
+label.en: a field under water
 label.vi: ruộng ngập nước
 image.brief: Dùng lại hình `explore_flood`. Từ khoá tìm ảnh (EN): flooded field road village brown water
 image.alt.en: A field and a road under brown water
@@ -425,8 +425,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden
 image.alt.en: Heavy rain falling
 image.alt.vi: Mưa to đang rơi
-sentence.en: A long time with too little rain is a {1}.
-sentence.vi: Mưa quá ít trong thời gian dài gọi là {1}.
+sentence.en: It has hardly rained since spring. This is a {1}.
+sentence.vi: Từ mùa xuân tới giờ hầu như không mưa. Đây là một đợt {1}.
 answers: q2_drought
 hint.en: Think of ponds and fields after many dry weeks.
 hint.vi: Em nghĩ tới ao, ruộng sau nhiều tuần không mưa nhé.
@@ -469,8 +469,8 @@ version: 1
 dok: 2
 prompt.en: What can happen in a drought?
 prompt.vi: Khi hạn hán, điều gì có thể xảy ra?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời

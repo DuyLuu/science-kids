@@ -387,8 +387,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_star`. Từ khoá tìm ảnh (EN): Sun SDO full disk NASA
 image.alt.en: The Sun, photographed from space
 image.alt.vi: Mặt Trời chụp từ vũ trụ
-sentence.en: The Sun is a huge ball of hot {1}.
-sentence.vi: Mặt Trời là một quả cầu {1} rất nóng, khổng lồ.
+sentence.en: You could not stand on the Sun. It is all hot {1}.
+sentence.vi: Em không thể đứng trên Mặt Trời. Nó toàn là {1} rất nóng.
 answers: q2_gas
 hint.en: Think of the special photo of the Sun.
 hint.vi: Em nghĩ tới ảnh Mặt Trời chụp bằng máy đặc biệt nhé.
@@ -427,12 +427,12 @@ image.alt.vi: Một vòng khí sáng rực trên Mặt Trời
 ### q3
 id: 098d6582-17ef-4149-bd1b-a42b6b164e44
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which ones are stars?
 prompt.vi: Những thứ nào là ngôi sao?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `q3_night` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): night falls hills first stars dusk
 image.alt.en: Hills under a dark blue sky
 image.alt.vi: Đồi dưới bầu trời xanh thẫm
@@ -482,8 +482,8 @@ image.alt.vi: Hàng đèn đường sáng ban đêm
 
 #### option q3_desert
 correct: true
-label.en: stars over the desert
-label.vi: sao trên sa mạc
+label.en: dots over the desert
+label.vi: chấm sáng trên sa mạc
 image.brief: [ảnh] Trời đêm đầy sao trên sa mạc, đồi cát tối ở phía dưới; không thấy dải Ngân Hà rõ nét, không có Mặt Trăng, người, xe, lều, chữ. Khác cảnh `explore_far_suns` (đồi cây). (SK-117 lô 3: ảnh gốc chuyển từ món khay cũ `tray_stars_desert` sang lựa chọn này, cùng ảnh, cùng bản cắt.) Từ khoá tìm ảnh (EN): stars over desert night
 image.alt.en: Stars above dark sand dunes
 image.alt.vi: Sao trên những đồi cát tối
@@ -592,8 +592,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Stars are tiny dots. The Sun is too big to be one.
-statement.vi: Sao chỉ là những chấm nhỏ xíu. Mặt Trời to thế, không thể là sao được.
+statement.en: Stars look tiny. The Sun looks big. So it is no star.
+statement.vi: Sao trông nhỏ xíu. Mặt Trời trông to. Vậy Mặt Trời không phải là sao.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

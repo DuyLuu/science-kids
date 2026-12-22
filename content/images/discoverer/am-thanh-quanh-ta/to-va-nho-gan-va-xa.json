@@ -115,10 +115,6 @@
       "same_as": "learn.explore.explore_sun",
       "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
     },
-    "q2.q2_sticky": {
-      "same_as": "tray.tray_honey",
-      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
-    },
     "q3": {
       "same_as": "learn.explore.explore_recall",
       "lesson": "cay-song-the-nao/cay-thich-nghi-voi-noi-kho"
@@ -204,6 +200,10 @@
       "author": "Paula Romano",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "q2.q2_louder": {
+      "same_as": "tray.tray_lion",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
     }
   }
 }

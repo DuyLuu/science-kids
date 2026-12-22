@@ -342,15 +342,15 @@ image.alt.vi: Mưa to đang rơi
 ### q2
 id: 60488acd-b43d-4042-a930-2c3a46487b5e
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `tray_wolf` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): grey wolf howling side view
 image.alt.en: A grey wolf howling with its head up
 image.alt.vi: Con sói xám ngửa cổ tru
-sentence.en: Far away, a wolf's howl sounds {1}.
-sentence.vi: Ở thật xa, tiếng sói tru nghe {1}.
+sentence.en: The wolf walks far away. Its howl now sounds {1}.
+sentence.vi: Con sói đi ra thật xa. Giờ tiếng tru của nó nghe {1}.
 answers: q2_quiet
 hint.en: Sounds get weaker as they travel. Which word?
 hint.vi: Âm thanh yếu dần khi đi xa. Từ nào?
@@ -377,31 +377,31 @@ image.brief: Dùng lại hình `explore_sun` ở bài `anh-sang-bong-va-cau-vong
 image.alt.en: The orange Sun setting over the sea
 image.alt.vi: Mặt Trời màu cam lặn trên biển
 
-#### bank q2_sticky
-label.en: sticky
-label.vi: dính
-feedback.en: Sticky is about touch, like honey.
-feedback.vi: Dính là cảm giác khi chạm, như mật ong.
-image.brief: Dùng lại hình `tray_honey` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): honey dripper jar close up
-image.alt.en: Golden honey dripping into a jar
-image.alt.vi: Mật ong vàng óng chảy xuống lọ
+#### bank q2_louder
+feedback.en: It was loud up close. Now it has far to travel.
+feedback.vi: Ở gần thì nghe to. Giờ tiếng tru phải đi một quãng xa.
+label.en: louder
+label.vi: to hơn
+image.brief: Dùng lại hình `tray_lion` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): male lion roaring savanna
+image.alt.en: A lion roaring on dry grass
+image.alt.vi: Sư tử gầm trên đồng cỏ khô
 
 ### q3
 id: d5d8e715-7432-4778-95cb-022e941cea92
 format: multi_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Which of these make loud sounds?
-prompt.vi: Những thứ nào tạo ra tiếng to?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+prompt.en: Which of these shake the air hard?
+prompt.vi: Những thứ nào làm không khí rung thật mạnh?
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_recall` ở bài `cay-song-the-nao/cay-thich-nghi-voi-noi-kho`. Từ khoá tìm ảnh (EN): dry desert few yellow flowers
 image.alt.en: A dry desert with a few yellow flowers
 image.alt.vi: Sa mạc khô có vài khóm hoa vàng
-hint.en: Which ones shake a lot of air?
-hint.vi: Thứ nào làm thật nhiều không khí rung?
-explanation_correct.en: Yes! The waterfall and the crashing waves shake hard.
-explanation_correct.vi: Đúng rồi! Thác nước và sóng đập rung rất mạnh.
+hint.en: Which ones would you hear from far away?
+hint.vi: Những thứ nào ở xa em vẫn nghe thấy?
+explanation_correct.en: Yes! Both shake the air hard, so both are loud.
+explanation_correct.vi: Đúng rồi! Cả hai làm không khí rung mạnh nên tiếng rất to.
 explanation_wrong.en: The waterfall and the waves. Big shakes are loud.
 explanation_wrong.vi: Đáp án là thác nước và sóng. Rung mạnh thì tiếng to.
 > Dựa trên ô Loud and soft ("a huge waterfall shakes the air hard", "a light drizzle patters softly"); sóng đập vào đá từ bài 1 ô Nature's sounds.

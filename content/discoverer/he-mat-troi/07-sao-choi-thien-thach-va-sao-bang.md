@@ -369,10 +369,10 @@ image.alt.vi: Lớp không khí mỏng màu xanh bao quanh Trái Đất
 ### q1
 id: e0e49e46-6175-412c-a4c6-7c87721717ed
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which one is a comet?
-prompt.vi: Đâu là sao chổi?
+prompt.en: Which one is made of ice and dust?
+prompt.vi: Thứ nào làm từ băng và bụi?
 image.brief: Dùng lại hình `explore_far_suns` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): starry night sky hills
 image.alt.en: Countless stars above dark hills
 image.alt.vi: Vô số ngôi sao trên dãy đồi tối
@@ -380,14 +380,14 @@ hint.en: Remember what happens to ice near the Sun.
 hint.vi: Em nhớ lại băng ra sao khi tới gần Mặt Trời nhé.
 explanation_correct.en: Its ice warms, so a comet grows a long tail.
 explanation_correct.vi: Băng của nó ấm lên, nên sao chổi mọc ra cái đuôi dài.
-explanation_wrong.en: A comet has a fuzzy head and a long tail.
-explanation_wrong.vi: Sao chổi có phần đầu mờ và một cái đuôi dài.
-> DOK 1: nhận ra sao chổi bằng hình. Hai lựa chọn sai cũng là vật sáng trên trời: sao băng (vệt sáng, dễ lẫn vì có "đuôi"), trăng lưỡi liềm (bài 4).
+explanation_wrong.en: The answer is the comet. Its ice makes the long tail.
+explanation_wrong.vi: Đáp án là sao chổi. Băng của nó tạo ra cái đuôi dài.
+> SK-194 (22/12): câu cũ hỏi tên đã in sẵn ở nhãn ("comet"). Nay hỏi sao chổi làm từ gì.
 
 #### option q1_meteor
 correct: false
-feedback.en: This tiny rock glows for only a second.
-feedback.vi: Đây là hòn đá nhỏ, chỉ sáng trong một giây.
+feedback.en: This is a tiny rock. It glows for only a second.
+feedback.vi: Đây là hòn đá nhỏ. Nó chỉ sáng trong một giây.
 label.en: shooting star
 label.vi: sao băng
 image.brief: Dùng lại hình `explore_shooting_star`. Từ khoá tìm ảnh (EN): meteor streak night sky Perseid
@@ -404,8 +404,8 @@ image.alt.vi: Đốm sáng mờ có cái đuôi dài phát sáng
 
 #### option q1_crescent
 correct: false
-feedback.en: This is the Moon, lit by sunlight.
-feedback.vi: Đây là Mặt Trăng, sáng nhờ ánh Mặt Trời.
+feedback.en: The Moon is a ball of rock, lit by sunlight.
+feedback.vi: Mặt Trăng là quả cầu đá, sáng nhờ ánh Mặt Trời.
 label.en: thin crescent Moon
 label.vi: trăng lưỡi liềm
 image.brief: Dùng lại hình `explore_shapes` ở bài `he-mat-troi/mat-trang-trang-tron-trang-khuyet`. Từ khoá tìm ảnh (EN): crescent moon dusk evening sky
@@ -466,7 +466,7 @@ dok: 2
 prompt.en: Which one could you hold in your hand?
 prompt.vi: Thứ nào em có thể cầm trên tay?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `soil` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): hand holding garden soil
 image.alt.en: Garden soil in a hand
@@ -609,7 +609,7 @@ image.alt.vi: Vệt sáng rực vụt qua trên dãy núi
 ### q6
 id: f9b47fba-5b23-4aa5-aae5-e3c67141f146
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: shooting_star_is_a_star
 prompt.en: Is Na right?
@@ -629,8 +629,8 @@ image.alt.en: A bright streak across the night sky
 image.alt.vi: Vệt sáng vụt qua bầu trời đêm
 hint.en: Remember how big and far a real star is.
 hint.vi: Em nhớ lại một ngôi sao thật to và xa thế nào nhé.
-explanation_correct.en: A tiny rock glows in air. Real stars are huge.
-explanation_correct.vi: Hòn đá nhỏ nóng sáng trong không khí. Sao thật thì khổng lồ.
+explanation_correct.en: A shooting star is a tiny rock glowing hot.
+explanation_correct.vi: Sao băng là một hòn đá nhỏ từ vũ trụ, nóng sáng trong không khí.
 explanation_wrong.en: Shooting stars are tiny space rocks. Real stars are huge.
 explanation_wrong.vi: Sao băng là những hòn đá nhỏ từ vũ trụ. Sao thật thì khổng lồ.
 feedback_false.en: A real star is a huge sun, far, far away.

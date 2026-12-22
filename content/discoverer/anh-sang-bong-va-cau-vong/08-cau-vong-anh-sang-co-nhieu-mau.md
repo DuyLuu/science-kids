@@ -321,58 +321,35 @@ image.alt.vi: Tia sáng trắng đi vào một giọt mưa
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Bốn format: `true_false` (q1 Đúng, q5 Sai, q6 Sai lời Na), `fill_blank_bank` (q2), `multi_choice` (q3, **một** đáp án đúng), `order_sequence` (q4). Toàn ảnh chụp.
 
 ### q1
-id: 8b539e71-ff4b-492a-abfd-e63fbbd24364
-format: true_false
-version: 1
-dok: 1
-prompt.en: To see a rainbow, we need sunshine and rain.
-prompt.vi: Muốn thấy cầu vồng, ta cần có nắng và mưa.
-image.brief: Dùng lại hình `explore_drops`. Từ khoá tìm ảnh (EN): bright rainbow over field dark rain shower sunlight
-image.alt.en: A rainbow over a wet marsh
-image.alt.vi: Cầu vồng trên đầm lầy
-answer: true
-hint.en: Think of light and water together.
-hint.vi: Em nghĩ tới ánh sáng và nước cùng lúc.
-explanation_correct.en: Yes! Sunshine and raindrops make a rainbow.
-explanation_correct.vi: Đúng rồi! Nắng và giọt mưa tạo ra cầu vồng.
-explanation_wrong.en: It is true. We need sunshine and rain together.
-explanation_wrong.vi: Câu này đúng. Ta cần có nắng và mưa cùng một lúc.
-feedback_false.en: Think of a rainbow after a sunny shower.
-feedback_false.vi: Em nhớ cầu vồng sau cơn mưa có nắng.
-> DOK 1: nhớ lại ý chính hai. Đáp án Đúng (q5, q6 đều Sai, nên câu này cân lại).
-> dựa trên ô Raindrops (câu chính: giọt mưa tách ánh nắng thành màu, ta thấy cầu vồng) và ô More rainbows (ánh nắng và giọt nước).
-> SK-096 (03/12, sau validate): đổi từ `single_choice` sang `true_false` để dãy format bài 8 khác bài 7 (`topic_quiz_same_sequence`). Giữ `id`. Bỏ ba lựa chọn cũ (`q1_rain_sun`, `q1_sand`, `q1_clouds`); hình câu hỏi đổi sang `explore_drops` (ảnh của lựa chọn đúng cũ), dev bỏ ba mục lựa chọn trong file ảnh.
-
-### q2
 id: 58188b06-2e19-4cc0-b942-412c80d276de
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_sun` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien`. Từ khoá tìm ảnh (EN): sunset over the sea orange sky
 image.alt.en: The orange Sun setting over the sea
 image.alt.vi: Mặt Trời màu cam lặn trên biển
-sentence.en: Sunlight is a {1} of many colours.
-sentence.vi: Ánh nắng là một {1} của nhiều màu.
-answers: q2_mix
+sentence.en: The prism added no paint. Light was already a {1}.
+sentence.vi: Lăng kính không tô thêm màu. Ánh sáng vốn đã là một {1}.
+answers: q1_mix
 hint.en: Many colours put together. Which word?
-hint.vi: Nhiều màu gộp lại với nhau. Từ nào?
-explanation_correct.en: Yes! Sunlight is a mix of colours.
-explanation_correct.vi: Đúng rồi! Ánh nắng là hỗn hợp nhiều màu.
-explanation_wrong.en: The answer is mix. Many colours are mixed in sunlight.
-explanation_wrong.vi: Đáp án là hỗn hợp. Nhiều màu trộn trong ánh nắng.
+hint.vi: Nhiều màu gộp lại với nhau. Đó là từ nào?
+explanation_correct.en: Yes! The colours were hiding in the light.
+explanation_correct.vi: Đúng rồi! Các màu vốn giấu sẵn trong ánh sáng.
+explanation_wrong.en: The answer is mix. The prism only split it.
+explanation_wrong.vi: Đáp án là hỗn hợp. Lăng kính chỉ tách nó ra thôi.
 > Câu Từ mới (SK-047): ô trống là từ core `mix`. Ba thẻ cùng là danh từ. Hình câu hỏi app ẩn.
 > dựa trên ô Hidden colours (câu chính: "it hides a mix of colours"; ví dụ ba: các màu vốn ẩn trong ánh sáng). Từ `mix` giữ nguyên chữ nên `version` giữ 1.
 
-#### bank q2_mix
+#### bank q1_mix
 label.en: mix
 label.vi: hỗn hợp
 image.brief: Dùng lại hình `explore_white`. Từ khoá tìm ảnh (EN): glass prism white light dispersion rainbow dark background
 image.alt.en: White light going into a prism, colours coming out
 image.alt.vi: Ánh sáng trắng vào lăng kính, nhiều màu đi ra
 
-#### bank q2_shadow
+#### bank q1_shadow
 label.en: shadow
 label.vi: cái bóng
 feedback.en: A shadow is where light is blocked.
@@ -381,7 +358,7 @@ image.brief: Dùng lại hình `explore_block` ở bài `anh-sang-bong-va-cau-vo
 image.alt.en: A lone acacia tree and its shadow on dry land
 image.alt.vi: Cây keo đứng một mình và bóng của nó trên đồng khô
 
-#### bank q2_cloud
+#### bank q1_cloud
 label.en: cloud
 label.vi: đám mây
 feedback.en: Clouds are water drops in the sky.
@@ -389,6 +366,53 @@ feedback.vi: Mây là những giọt nước trên trời.
 image.brief: Mục riêng `q2_cloud`, cùng nguồn CC0 với `w3_cloud` ở bài `cay-song-the-nao/re-hut-nuoc` (đám mây trắng trên trời xanh; crop vuông 1:1 cho thẻ từ; SK-158). Từ khoá tìm ảnh (EN): white cloud blue sky
 image.alt.en: A white cloud in the sky
 image.alt.vi: Đám mây trắng trên trời
+
+### q2
+id: 8b539e71-ff4b-492a-abfd-e63fbbd24364
+format: single_choice
+version: 2
+dok: 1
+prompt.en: What splits sunlight into rainbow colours?
+prompt.vi: Cái gì tách ánh nắng thành các màu cầu vồng?
+image.brief: Dùng lại hình `explore_drops`. Từ khoá tìm ảnh (EN): bright rainbow over field dark rain shower sunlight
+image.alt.en: A rainbow over a wet marsh
+image.alt.vi: Cầu vồng trên đầm lầy
+hint.en: What works like a tiny prism?
+hint.vi: Cái gì giống một lăng kính tí hon?
+explanation_correct.en: Yes! Each drop works like a tiny prism.
+explanation_correct.vi: Đúng rồi! Mỗi giọt nước như một lăng kính tí hon.
+explanation_wrong.en: The answer is raindrops. Each one splits the light.
+explanation_wrong.vi: Đáp án là giọt mưa. Mỗi giọt đều tách ánh sáng ra.
+> dựa trên ô Raindrops (câu chính: giọt mưa tách ánh nắng thành màu, ta thấy cầu vồng) và ô More rainbows (ánh nắng và giọt nước).
+> SK-194 (22/12): trước là câu Đúng/Sai chép ô Học, và bài có ba câu Đúng/Sai.
+
+#### option q2_cloud
+correct: false
+feedback.en: Clouds often hide the Sun. Then no rainbow can form.
+feedback.vi: Mây hay che mất Mặt Trời. Khi đó không có cầu vồng.
+label.en: white clouds
+label.vi: mây trắng
+image.brief: Dùng lại hình `w3_clouds` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`. Từ khoá tìm ảnh (EN): white grey clouds over fields
+image.alt.en: White and grey clouds over the fields
+image.alt.vi: Mây trắng và mây xám trên cánh đồng
+
+#### option q2_drops
+correct: true
+label.en: raindrops
+label.vi: giọt mưa
+image.brief: Dùng lại hình `q6` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): raindrops on green leaves after rain
+image.alt.en: Raindrops sitting on big green leaves
+image.alt.vi: Giọt mưa đọng trên những chiếc lá xanh to
+
+#### option q2_wind
+correct: false
+feedback.en: Wind can push rain along. It cannot split light.
+feedback.vi: Gió đẩy mưa đi được. Gió không tách được ánh sáng.
+label.en: the wind
+label.vi: gió
+image.brief: Dùng lại hình `tray_air` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): tall grass blowing in wind hillside
+image.alt.en: Tall grass bending in the wind
+image.alt.vi: Cỏ cao ngả rạp theo gió
 
 ### q3
 id: 12492854-be82-43c5-8584-91f8d3de28c6
@@ -398,7 +422,7 @@ dok: 2
 prompt.en: Where could you see a rainbow?
 prompt.vi: Ở đâu em có thể thấy cầu vồng?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction (SK-166 `multi_choice_single_correct`).
 image.brief: Dùng lại hình `explore_far_below` ở bài `dai-duong/bien-sau-toi-tam`. Từ khoá tìm ảnh (EN): sunlight fading deep blue ocean water
 image.alt.en: Sunlight fading into deep blue water
@@ -530,34 +554,34 @@ feedback_true.vi: Các màu dội ngược ra. Chúng đi về phía nào?
 ### q6
 id: 59600808-b42c-4d3c-b12b-a07985a76236
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: sunlight_is_one_colour
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Sunlight looks white. So it has just one colour.
-statement.vi: Ánh nắng trông màu trắng. Vậy nó chỉ có một màu.
+statement.en: There is no rainbow today. Sunlight still has red in it.
+statement.vi: Hôm nay không có cầu vồng. Trong ánh nắng vẫn có màu đỏ.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh, đã chọn 03/12] Ngọn cây phủ tuyết trong màn sương nắng trắng sáng, cả cảnh trắng sáng, Mặt Trời không có trong khung; không người, không chữ. Từ khoá tìm ảnh (EN): snowy treetops bright white sunny mist
 image.alt.en: Snowy treetops in bright white sunny mist
 image.alt.vi: Ngọn cây phủ tuyết trong sương nắng trắng sáng
-hint.en: What came out of the prism?
-hint.vi: Cái gì đã toả ra từ lăng kính?
+hint.en: Where were the colours before the prism?
+hint.vi: Trước khi gặp lăng kính, các màu ở đâu nhỉ?
 explanation_correct.en: Sunlight is a mix of many colours.
 explanation_correct.vi: Ánh nắng là hỗn hợp của nhiều màu.
-explanation_wrong.en: Na mixed it up. Raindrops show the colours hiding inside.
-explanation_wrong.vi: Na nhầm rồi. Giọt mưa cho thấy các màu ẩn bên trong.
-feedback_true.en: If sunlight had one colour, could rainbows have many?
-feedback_true.vi: Nếu ánh nắng chỉ có một màu, cầu vồng có nhiều màu được không?
+explanation_wrong.en: Na is right. The colours hide inside, even with no rain.
+explanation_wrong.vi: Na nói đúng. Các màu vẫn ẩn bên trong, dù không có mưa.
+feedback_false.en: A prism adds no colour. So where does red come from?
+feedback_false.vi: Lăng kính không thêm màu nào. Vậy màu đỏ từ đâu ra?
 > dựa trên ô Hidden colours (câu chính: ánh nắng trông trắng nhưng ẩn nhiều màu; ví dụ hai, ba: lăng kính toả dải màu, màu vốn ẩn trong ánh sáng) và ô Raindrops (giọt mưa tách màu).
-> DOK 3: bắt lỗi "trông thế nào thì là thế ấy" bằng bằng chứng (lăng kính, cầu vồng). Lời Na hai câu, bốn và năm từ. `explanation_correct` đúng chữ `correction` của `sunlight_is_one_colour`.
+> SK-194 (22/12): DOK 3, đổi thành Na nói đúng: bé nghĩ nắng chỉ có một màu sẽ cãi. Câu cũ có chữ tuyệt đối và q2 trả lời sẵn.
 
 ## Từ vựng
 

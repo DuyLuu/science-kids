@@ -470,8 +470,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `q1_storm` ở bài `khung-long/vi-sao-khung-long-bien-mat`. Từ khoá tìm ảnh (EN): cyclone eye from space ocean
 image.alt.en: A big storm seen from space
 image.alt.vi: Cơn bão lớn nhìn từ vũ trụ
-sentence.en: Rain water rushes down very fast. We call it a {1}.
-sentence.vi: Nước mưa đổ xuống rất nhanh, rất mạnh. Ta gọi đó là {1}.
+sentence.en: In minutes, this small stream became a roaring torrent. It is a {1}.
+sentence.vi: Chỉ vài phút, con suối nhỏ đã thành dòng nước ầm ầm. Đó là {1}.
 answers: q2_flash_flood
 hint.en: Think of a mountain stream after a huge storm.
 hint.vi: Em nghĩ tới dòng suối trên núi sau cơn giông lớn nhé.
@@ -517,7 +517,7 @@ dok: 2
 prompt.en: Where do landslides happen most often?
 prompt.vi: Sạt lở đất hay xảy ra ở đâu?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `q3` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): shelf cloud storm approaching field
 image.alt.en: Dark clouds rolling in
@@ -572,7 +572,7 @@ image.alt.vi: Bãi cát trên một hòn đảo nhỏ
 ### q4
 id: 3d7dd465-d384-4ce6-87f8-fa65312f4d9b
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: After heavy mountain rain, which floods fastest?
 prompt.vi: Mưa to trên núi, chỗ nào dâng nước nhanh nhất?
@@ -600,8 +600,8 @@ image.alt.vi: Dòng sông có con đò nhỏ
 
 #### option q4_stream
 correct: true
-label.en: a small mountain stream
-label.vi: suối nhỏ trên núi
+label.en: a small, steep stream
+label.vi: suối nhỏ và dốc
 image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
 image.alt.en: A small stream over rocks
 image.alt.vi: Con suối nhỏ chảy qua đá

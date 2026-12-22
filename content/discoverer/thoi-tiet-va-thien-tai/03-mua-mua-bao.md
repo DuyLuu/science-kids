@@ -459,8 +459,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `tray_cloud_tower`. Từ khoá tìm ảnh (EN): towering cumulus clouds over tropical ocean
 image.alt.en: Tall clouds piling up over the sea
 image.alt.vi: Mây chồng chất trên mặt biển
-sentence.en: A {1} is a giant spinning storm.
-sentence.vi: Cơn gió xoáy khổng lồ gọi là {1}.
+sentence.en: This storm spins over the warm sea for days. It is a {1}.
+sentence.vi: Cơn gió xoáy này quay trên biển ấm suốt mấy ngày. Đó là {1}.
 answers: q2_typhoon
 hint.en: Think of the spinning clouds in the space photo.
 hint.vi: Em nghĩ tới những đám mây xoáy trong tấm ảnh chụp từ vũ trụ nhé.
@@ -505,8 +505,8 @@ version: 3
 dok: 2
 prompt.en: What can a typhoon bring?
 prompt.vi: Bão có thể mang tới những gì?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_eye`.
 image.alt.en: A storm from above, calm in the middle
 image.alt.vi: Cơn bão nhìn từ trên cao, ở giữa trời quang

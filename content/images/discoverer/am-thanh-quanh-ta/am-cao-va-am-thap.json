@@ -187,7 +187,8 @@
       "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
     },
     "q1": {
-      "same_as": "learn.explore.explore_size"
+      "same_as": "tray.tray_lion",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
     },
     "q1.q1_low": {
       "same_as": "tray.tray_bullfrog"

@@ -266,12 +266,7 @@
       "same_as": "learn.explore.explore_thermometer"
     },
     "q4.q4_sunny": {
-      "own": {
-        "file": "content/images/own/nuoc-doi-dang/nong-len-lanh-di.q4.q4_sunny.jpg",
-        "method": "drawn"
-      },
-      "title": "A green field under the sun",
-      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+      "same_as": "learn.explore.explore_boil"
     },
     "q4.q4_lava": {
       "own": {

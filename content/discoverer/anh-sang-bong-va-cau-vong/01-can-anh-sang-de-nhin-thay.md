@@ -326,48 +326,48 @@ feedback.vi: Trăng cho một chút ánh sáng. Có nhiều không?
 ### q1
 id: ec960312-3d66-4a23-b6be-ce325da177be
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: What do we need to see things?
-prompt.vi: Ta cần gì để nhìn thấy mọi vật?
+prompt.en: In total darkness, what would help you see?
+prompt.vi: Trong bóng tối hoàn toàn, cái gì giúp em nhìn thấy?
 image.brief: Dùng lại hình `explore_rise` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): sunrise over horizon
 image.alt.en: The Sun coming up over the horizon
 image.alt.vi: Mặt Trời nhô lên ở chân trời
-hint.en: Think why a dark night hides the fields.
-hint.vi: Em nghĩ xem vì sao đêm tối làm cánh đồng biến mất.
-explanation_correct.en: Yes! With light, our eyes can see.
-explanation_correct.vi: Đúng rồi! Có ánh sáng thì mắt mới nhìn thấy.
-explanation_wrong.en: The answer is light. No light, no seeing.
-explanation_wrong.vi: Đáp án là ánh sáng. Không có ánh sáng thì không nhìn thấy.
-> DOK 1: nhớ lại ý chính một. Ba ảnh chụp. Hình câu hỏi app ẩn.
+hint.en: What must go into your eyes before you see?
+hint.vi: Cái gì phải đi vào mắt thì em mới nhìn thấy?
+explanation_correct.en: Yes! Light bounces off things and into your eyes.
+explanation_correct.vi: Đúng rồi! Ánh sáng hắt lại từ mọi vật rồi vào mắt em.
+explanation_wrong.en: The answer is a light. No light, no seeing.
+explanation_wrong.vi: Đáp án là một chiếc đèn. Không có ánh sáng thì không nhìn thấy.
+> SK-194 (22/12): hai lựa chọn cũ (gió, đất) không ai chọn. Nay là hai ý sai thật: mở to mắt, đợi cho quen.
 
 #### option q1_light
 correct: true
-label.en: light
-label.vi: ánh sáng
-image.brief: Dùng lại hình `explore_light`. Từ khoá tìm ảnh (EN): sunny wildflower meadow butterfly
-image.alt.en: A sunny meadow full of colourful flowers
-image.alt.vi: Đồng cỏ đầy hoa nhiều màu dưới nắng
+label.en: a light
+label.vi: một chiếc đèn
+image.brief: Dùng lại hình `q1_torch` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): flashlight torch plain background
+image.alt.en: A torch
+image.alt.vi: Chiếc đèn pin
 
-#### option q1_wind
+#### option q1_wide
 correct: false
-feedback.en: Wind moves leaves. It does not help us see.
-feedback.vi: Gió làm lá lay động. Gió không giúp ta nhìn thấy.
-label.en: wind
-label.vi: gió
-image.brief: Dùng lại hình `tray_air` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): tall grass blowing in wind hillside
-image.alt.en: Tall grass bending in the wind
-image.alt.vi: Cỏ cao ngả rạp theo gió
+feedback.en: Big eyes catch more light. Here there is none.
+feedback.vi: Mắt to đón được nhiều ánh sáng hơn. Ở đây không có chút nào.
+label.en: big bat eyes
+label.vi: mắt to như mắt dơi
+image.brief: Dùng lại hình `q6` ở bài `am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh`. Từ khoá tìm ảnh (EN): fruit bat big eyes hanging branch close up
+image.alt.en: A fruit bat with big eyes hanging from a branch
+image.alt.vi: Dơi ăn quả mắt to treo trên cành
 
-#### option q1_soil
+#### option q1_lens
 correct: false
-feedback.en: Soil feeds plants. It cannot help our eyes.
-feedback.vi: Đất nuôi cây. Đất không giúp được mắt ta.
-label.en: soil
-label.vi: đất
-image.brief: [ảnh, đã chọn 03/12] Một vạt đất đỏ nâu có một mầm cây nhỏ, chụp gần; không tay, không xẻng, không chữ. Khác ảnh `explore_nutrients` của w2 (luật ảnh 11). Từ khoá tìm ảnh (EN): red brown soil close up small sprout
-image.alt.en: Red-brown soil with one tiny sprout
-image.alt.vi: Đất đỏ nâu có một mầm cây nhỏ
+feedback.en: It makes things look bigger. It still needs light.
+feedback.vi: Kính lúp làm mọi vật trông to hơn. Nó vẫn cần có ánh sáng.
+label.en: a magnifying glass
+label.vi: kính lúp
+image.brief: Dùng lại hình `magnifying_glass` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): magnifying glass plain background
+image.alt.en: A magnifying glass
+image.alt.vi: Chiếc kính lúp
 
 ### q2
 id: ebf5622b-711c-41f2-bdf5-d6257d31c7a9
@@ -424,7 +424,7 @@ dok: 2
 prompt.en: Where could you see nothing at all?
 prompt.vi: Ở đâu em sẽ không nhìn thấy gì cả?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction (SK-166 `multi_choice_single_correct`).
 image.brief: Dùng lại hình `arrange_starry`. Từ khoá tìm ảnh (EN): starry night sky dark trees silhouette no moon
 image.alt.en: Stars above dark trees on a moonless night
@@ -553,8 +553,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Owls hunt at night. So owls see in total darkness.
-statement.vi: Cú đi săn ban đêm. Vậy cú nhìn được trong bóng tối hoàn toàn.
+statement.en: Owls hunt at night. So owls do not need light.
+statement.vi: Cú đi săn ban đêm. Vậy cú không cần ánh sáng.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

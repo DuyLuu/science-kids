@@ -39,7 +39,7 @@ statement.vi: Có những âm thanh sinh ra mà không có gì rung cả.
 correction.en: Every sound comes from something vibrating.
 correction.vi: Mọi âm thanh đều sinh ra từ một vật đang rung.
 > [CẦN KIỂM] Trẻ nghĩ âm thanh là "thứ phát ra" từ con vật, đồ vật, không nối với rung động, nhất là khi không thấy vật rung (nghiên cứu hiểu biết của trẻ về âm thanh, ví dụ dự án SPACE, Watt và Russell 1990; biên tập nhớ, chưa tra lại). Nguồn khoa học: BBC Bitesize KS2 "How is sound made?"; Institute of Physics, "Sound and vibration".
-note: Bài một (*Âm thanh sinh ra từ rung động*): ý chính hai; câu q6 gắn key (Na chưa đúng: "This cricket sits still. So nothing shakes when it chirps."), `explanation_correct` đúng chữ `correction`. Bài hai câu w1 hỏi lại (Đúng, không gắn key). Nháp AI 03/12/2026.
+note: Bài một (*Âm thanh sinh ra từ rung động*): ý chính hai; câu q6 gắn key (Na chưa đúng: "This cricket chirps while it sits still. So it chirps without shaking."), `explanation_correct` đúng chữ `correction`. Bài hai câu w1 hỏi lại (Đúng, không gắn key). Nháp AI 03/12/2026.
 
 ### sound_only_in_air
 id: 8a3082cf-04cd-4955-b45d-0d381f259169
@@ -94,7 +94,7 @@ statement.vi: Tiếng vọng là tiếng mới do vách đá tạo ra.
 correction.en: An echo is your own sound bouncing back.
 correction.vi: Tiếng vọng là âm thanh của chính em dội ngược lại.
 > [CẦN KIỂM] Trẻ nghĩ hang, núi "trả lời" hay "nhại lại" (biên tập nhớ, chưa tra nghiên cứu cụ thể; truyện cổ có nàng Echo nhại tiếng). Nguồn khoa học: Encyclopaedia Britannica, "Echo"; BBC Bitesize KS3 "Reflection of sound".
-note: Bài bảy (*Tiếng vọng trong hang và trong núi*): ô `explore_own` (câu ô là đúng chữ `correction`); câu q6 gắn key (Na chưa đúng: "The cliff sent back a howl. So cliffs make sounds."). Nháp AI 03/12/2026.
+note: Bài bảy (*Tiếng vọng trong hang và trong núi*): ô `explore_own` (câu ô là đúng chữ `correction`); câu q6 gắn key (**Na nói đúng**: "A second howl comes from the cliff. It is the wolf's own voice."). Nháp AI 03/12/2026.
 
 ## Lộ trình
 
@@ -219,9 +219,9 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | 4 · `04-to-va-nho-gan-va-xa.md` | Loud and quiet, near and far · To và nhỏ, gần và xa: tiếng sấm | Rung mạnh thì to · đi xa thì nhỏ dần · thấy chớp trước, nghe sấm sau | `thunder_comes_later` · chưa đúng | loud, quiet, thunder · distance | `howler_monkey_card` |
 | 5 · `05-am-cao-va-am-thap.md` | High and low sounds · Âm cao và âm thấp: tiếng chim, tiếng ếch | Chim hót cao, ễnh ương kêu trầm · rung nhanh thì cao, rung chậm thì thấp · con nhỏ thường kêu cao | `high_means_loud` · **đúng** | high, low, pitch · peep | `coqui_card` |
 | 6 · `06-doi-va-ca-heo-nhin-bang-am-thanh.md` | Bats and dolphins use echoes · Dơi và cá heo "nhìn" bằng âm thanh | Dơi phát tiếng, nghe tiếng vọng tìm mồi · cá heo tìm cá trong nước đục · vọng nhanh là gần, vọng chậm là xa | `bats_are_blind` · chưa đúng | echo, click, murky · moth | `oilbird_card` |
-| 7 · `07-tieng-vong-trong-hang-va-trong-nui.md` | Echoes in caves and mountains · Tiếng vọng trong hang và trong núi | Vách cứng, phẳng hắt tiếng thành tiếng vọng · vách xa thì vọng về muộn · tuyết, lá mềm hút tiếng | `echo_is_new_sound` · chưa đúng | wall, soak up, fade · howl | `singing_dunes_card` (**`rare`**) |
+| 7 · `07-tieng-vong-trong-hang-va-trong-nui.md` | Echoes in caves and mountains · Tiếng vọng trong hang và trong núi | Vách cứng, phẳng hắt tiếng thành tiếng vọng · vách xa thì vọng về muộn · tuyết, lá mềm hút tiếng | `echo_is_new_sound` · **đúng** | wall, soak up, fade · howl | `singing_dunes_card` (**`rare`**) |
 
-- **Na nói đúng:** bài 2 và bài 5 (hai bài, không liền nhau, như #11, #12).
+- **Na nói đúng:** bài 2, 5, 7 (SK-194: 3 trên 7 bài).
 - Thẻ `rare`: chỉ bài 7 (capstone).
 - Từ không làm từ mới lần hai: "bounce" (`core` #12 bài 1), "cliff", "canyon" (*Thác nước và hẻm núi*), "cave" (*Đá bị bào mòn theo thời gian*) chỉ dùng trong câu. "travel", "solid" đã là từ ở *Nước đi trong thân cây*, *Thể rắn, lỏng và khí*; bài 2 vẫn để `core` vì là tên ý chính (nghĩa "âm thanh đi", "vật rắn truyền âm"), dev xem key từ vựng có cần đổi (Thảo luận SK-097).
 
@@ -338,33 +338,32 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 ### Đáp án Đúng/Sai
 
-| Bài | Câu `true_false` | Đáp án |
+| Bài | Câu | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "Sunlight hides a mix of colours." (SK-159: trước "…is a mix of many colours.") | Đúng |
-| 1 | w3 "Air is all around us, but we cannot see it." | Đúng |
-| 1 | q5 "Crashing waves make the air vibrate." | Đúng |
-| 1 | q6 `sound_without_vibration` "This cricket sits still. So nothing shakes when it chirps." | Sai |
-| 2 | w1 "Every sound starts with something shaking." | Đúng |
-| 2 | q5 "Space is silent because there is no air." | Đúng |
-| 2 | q6 `sound_only_in_air` "A woodpecker drums on wood. The tree carries the sound." | **Đúng** |
-| 3 | w1 "Sound can travel through the ground." | Đúng |
-| 3 | q5 "Under the ice, seals can still hear each other call." | Đúng |
-| 3 | q6 `sea_is_silent` "Whales live deep in the sea. So they live in silence." | Sai |
-| 4 | w1 "Sound travels well in water." | Đúng |
-| 4 | q5 "A quick boom after the flash means a far storm." | Sai |
-| 4 | q6 `thunder_comes_later` "We hear thunder after the flash. So thunder starts later." | Sai |
-| 5 | w1 "Sounds get louder as they travel farther away." | Sai |
-| 5 | q5 "An elephant calf's call is higher than its mother's." | Đúng |
-| 5 | q6 `high_means_loud` "That bird is far away. Its song is high but quiet." | **Đúng** |
-| 6 | w1 "Slow vibrations make high sounds." | Sai |
-| 6 | q5 "In muddy river water, this dolphin can still find fish." | Đúng |
-| 6 | q6 `bats_are_blind` "Bats hunt with sound. So bats must be blind." | Sai |
-| 7 | w1 "Dolphins use echoes to find fish." | Đúng |
-| 7 | q1 "An echo is a sound that bounces back." | Đúng |
-| 7 | q5 "Fresh snow makes echoes stronger." | Sai |
-| 7 | q6 `echo_is_new_sound` "The cliff sent back a howl. So cliffs make sounds." | Sai |
+| 01 | w1 "Sunlight hides a mix of colours." | Đúng |
+| 01 | w3 "Air is all around us, but we cannot see it." | Đúng |
+| 01 | q5 "The wind stops. These leaves will keep on rustling." | Sai |
+| 01 | q6 `sound_without_vibration` "This cricket chirps while it sits still. So it chirps without shaking." | Sai |
+| 02 | w1 "Every sound starts with something shaking." | Đúng |
+| 02 | q5 "An astronaut claps in space. Her friend can hear it." | Sai |
+| 02 | q6 `sound_only_in_air` "A woodpecker drums on wood. The tree carries the sound." | Đúng |
+| 03 | w1 "Sound can travel through the ground." | Đúng |
+| 03 | q5 "Under the ice, seals can still hear each other call." | Đúng |
+| 03 | q6 `sea_is_silent` "Whales live deep in the sea. So they live in silence." | Sai |
+| 04 | w1 "Sound travels well in water." | Đúng |
+| 04 | q5 "A quick boom after the flash means a far storm." | Sai |
+| 04 | q6 `thunder_comes_later` "We hear thunder after the flash. So thunder starts later." | Sai |
+| 05 | w1 "Sounds get louder as they travel farther away." | Sai |
+| 05 | q5 "An elephant calf's call is higher than its mother's." | Đúng |
+| 05 | q6 `high_means_loud` "That bird is far away. Its song is high but quiet." | Đúng |
+| 06 | w1 "Slow vibrations make high sounds." | Sai |
+| 06 | q5 "This river is muddy. The dolphin must wait for clear water." | Sai |
+| 06 | q6 `bats_are_blind` "Bats hunt with sound. So bats must be blind." | Sai |
+| 07 | w1 "Dolphins use echoes to find fish." | Đúng |
+| 07 | q5 "The wolf walks closer to the cliff. Its echo comes sooner." | Đúng |
+| 07 | q6 `echo_is_new_sound` "A second howl comes from the cliff. It is the wolf's own voice." | Đúng |
 
-- Cả chủ đề: hai mươi ba câu, mười bốn Đúng, chín Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
+- SK-194 (22/12): bảng sinh lại từ file bài, 22 câu, 12 Đúng, 10 Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047)
 
@@ -373,7 +372,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 1 | q3 "Whose wings make a buzz we can hear?" (ong nghệ; sai: bướm, cú lợn, đại bàng) | một |
 | 2 | q3 "Which animals can feel sounds through the ground?" (voi, rắn; sai: đại bàng, cá heo) | hai |
 | 3 | q3 "Which of these make sounds under water?" (cá voi trắng, cá mú, cá rạn san hô; sai: sao biển) | ba |
-| 4 | q3 "Which of these make loud sounds?" (thác nước khổng lồ, sóng đập vào đá; sai: bướm, tuyết rơi) | hai |
+| 4 | q3 "Which of these shake the air hard?" (thác nước khổng lồ, sóng đập vào đá; sai: bướm, tuyết rơi) | hai |
 | 5 | q3 "Which wings beat fast enough to whine high?" (muỗi; sai: bướm, cú, đại bàng) | một |
 | 6 | q3 "Which animals click to find their way?" (cá heo, cá voi trắng, chim yến hang; sai: cú) | ba |
 | 7 | q3 "Where would a wolf's howl make a strong echo?" (hẻm núi sâu, hang lớn; sai: cánh đồng phẳng, sa mạc trống) | hai |

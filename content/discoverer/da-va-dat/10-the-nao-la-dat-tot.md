@@ -391,10 +391,10 @@ feedback.vi: Những sợi trắng mảnh ở phía dưới là gì?
 ### q1
 id: a14b1215-fac2-47a1-b7ba-b1d776471829
 format: single_choice
-version: 3
+version: 4
 dok: 1
-prompt.en: What do dead leaves slowly rot into?
-prompt.vi: Lá rụng mục dần thành gì?
+prompt.en: Leaves fell here three years ago. What are they now?
+prompt.vi: Lá rụng ở đây từ ba năm trước. Giờ chúng thành gì?
 image.brief: Dùng lại hình `q1_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
 image.alt.en: A pile of rotting leaves
 image.alt.vi: Một nắm lá mục
@@ -444,8 +444,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_organic` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): topsoil roots organic matter soil profile
 image.alt.en: Dark topsoil with roots and bits of leaf
 image.alt.vi: Lớp đất mặt sẫm màu có rễ cây và vụn lá
-sentence.en: Earthworms dig {1} that let air into the soil.
-sentence.vi: Giun đất đào những {1} cho không khí vào đất.
+sentence.en: Rain runs down the {1} that worms dug.
+sentence.vi: Nước mưa chảy xuống theo những {1} giun đã đào.
 answers: q2_tunnels
 hint.en: Think how a worm moves under the ground.
 hint.vi: Em nghĩ xem giun di chuyển dưới đất thế nào nhé.
@@ -488,8 +488,8 @@ version: 2
 dok: 2
 prompt.en: Which animals dig tunnels in soil?
 prompt.vi: Những con vật nào đào đường hầm trong đất?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_humus`. Từ khoá tìm ảnh (EN): leaf litter humus forest floor close up
 image.alt.en: Dark, rotting leaves on the forest floor
 image.alt.vi: Lá mục sẫm màu trên mặt đất rừng

@@ -313,31 +313,55 @@ image.alt.vi: Bướm, ong và chim nhỏ giữa những tán cây
 
 ### q1
 id: 33312c38-dcae-40b0-a0e4-842ace4dd9f6
-format: true_false
-version: 2
-> `version` 1 → 2 (SK-160): câu q1 trước chép câu chính ô đầu (K12, đáp án Đúng); nay hỏi điều khác (trong khu bảo tồn có ai chặt rừng không), đáp án Sai.
+format: single_choice
+version: 3
 dok: 1
-prompt.en: People cut down the forest in a nature reserve.
-prompt.vi: Trong khu bảo tồn thiên nhiên, người ta chặt rừng.
+prompt.en: What happens to old trees in a nature reserve?
+prompt.vi: Cây già trong khu bảo tồn thiên nhiên sẽ thế nào?
 image.brief: Dùng lại hình `explore_reserve`. Từ khoá tìm ảnh (EN): national park wilderness valley forest river
 image.alt.en: A wide wild valley with forest and a river
 image.alt.vi: Thung lũng hoang dã rộng có rừng và dòng sông
-answer: false
-hint.en: Think about the wide, wild valley.
-hint.vi: Em nghĩ tới thung lũng hoang dã rộng lớn.
-explanation_correct.en: A reserve keeps trees safe, so no one cuts them.
-explanation_correct.vi: Khu bảo tồn giữ cây an toàn, nên không ai chặt chúng.
+hint.en: Who else needs those trees?
+hint.vi: Còn ai cần những cái cây đó nữa?
+explanation_correct.en: A reserve keeps trees safe, so animals keep their homes.
+explanation_correct.vi: Khu bảo tồn giữ cây an toàn, nên con vật còn nhà.
 > version giữ (SK-168): chỉ đổi lời giải thích, thêm "so" (D6).
-explanation_wrong.en: A reserve keeps its trees and animals safe.
-explanation_wrong.vi: Khu bảo tồn giữ an toàn cho cây và con vật.
-feedback_true.en: What does a reserve do for trees and animals?
-feedback_true.vi: Khu bảo tồn làm gì cho cây và con vật?
-> DOK 1: nhớ ý chính một, nay bằng câu Sai (đọc "khu bảo tồn" đúng nghĩa, không đọc thuộc câu). Dựa trên ô Safe places. Ghi → ios-dev: q1 đổi Đúng thành Sai; dãy Đúng/Sai q1 Sai, q5 Đúng, q6 Sai.
+explanation_wrong.en: They stay and grow. A reserve keeps them safe.
+explanation_wrong.vi: Cây được để yên cho lớn. Khu bảo tồn giữ chúng an toàn.
+> SK-194 (22/12): quiz có ba câu đúng/sai; đổi một câu để bé phải nghĩ khu bảo tồn làm gì.
+
+#### option q1_cut
+correct: false
+feedback.en: Cutting them would take away animal homes.
+feedback.vi: Chặt cây thì con vật mất nhà.
+label.en: cut for wood
+label.vi: bị chặt lấy gỗ
+image.brief: Dùng lại hình `q5_cut` ở bài `da-va-dat/da-bi-bao-mon-theo-thoi-gian`.
+image.alt.en: Tree stumps on a bare bank
+image.alt.vi: Gốc cây bị chặt trên bờ đất trống
+
+#### option q1_grow
+correct: true
+label.en: left to grow
+label.vi: cứ thế lớn lên
+image.brief: Dùng lại hình `arrange_wild` ở bài `bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song`. Từ khoá tìm ảnh (EN): tropical rainforest layers interior
+image.alt.en: A thick, wild rainforest with many layers
+image.alt.vi: Rừng mưa hoang dã rậm rạp, nhiều tầng cây
+
+#### option q1_rice
+correct: false
+feedback.en: Then forest animals would have nowhere to live.
+feedback.vi: Vậy thì con vật trong rừng không còn chỗ ở.
+label.en: turned into rice fields
+label.vi: biến thành ruộng lúa
+image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.alt.en: A green rice field
+image.alt.vi: Ruộng lúa xanh
 
 ### q2
 id: 2962dae8-a2ff-4790-8dd3-b74d82db5005
 format: fill_blank_bank
-version: 2
+version: 3
 > `version` 1 → 2 (SK-168 D5, K11): thẻ sai `q2_melt` "melt" và `q2_bounce` "bounce" (lấp chỗ, vô lý) đổi thành `q2_cut` (bài 4) và `q2_pick` (bài 5). Câu đổi từ "…where an old forest was cut" sang "…so the forest can grow back", vì "People cut trees where an old forest was cut" nghe vẫn có nghĩa và có thể bị coi là đáp án đúng. Thẻ đúng `q2_replant` giữ.
 dok: 1
 prompt.en: Pick the missing word
@@ -373,14 +397,14 @@ image.brief: Dùng lại hình `explore_forest` ở bài `bao-ve-thien-nhien/con
 image.alt.en: Thick forest next to fields where forest once grew
 image.alt.vi: Rừng rậm nằm sát những cánh đồng từng là rừng
 
-#### bank q2_pick
-label.en: pick
-label.vi: hái
-feedback.en: People pick flowers or fruit. That does not grow a forest.
-feedback.vi: Người ta hái hoa hay quả. Việc đó không làm rừng lớn lên.
-image.brief: Dùng lại hình `q4_picked` ở bài `bao-ve-thien-nhien/loai-dang-gap-nguy-hiem` (hoa dại trên bãi cỏ; ảnh mới của phiên D, designer chốt). Từ khoá tìm ảnh (EN): wild flowers meadow close up
-image.alt.en: Wild flowers growing in a meadow
-image.alt.vi: Hoa dại mọc trên bãi cỏ
+#### bank q2_climb
+feedback.en: Climbing is fun, but it adds no new trees.
+feedback.vi: Leo trèo thì vui, nhưng không thêm cây mới nào.
+label.en: climb
+label.vi: leo
+image.brief: Dùng lại hình `explore_air` ở bài `am-thanh-quanh-ta/am-thanh-di-toi-tai`. Từ khoá tìm ảnh (EN): gibbon swinging in rainforest canopy
+image.alt.en: A gibbon swinging high in the rainforest
+image.alt.vi: Con vượn đu cành trên cao giữa rừng mưa
 
 ### q3
 id: 73c3e539-ab1f-43a6-b059-ddb940683cbf
@@ -390,7 +414,7 @@ dok: 2
 prompt.en: A rainforest was cut. Which trees help it grow back best?
 prompt.vi: Một khu rừng mưa bị chặt. Cây nào giúp rừng mọc lại tốt nhất?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction (D11).
 image.brief: Dùng lại hình `explore_seeds`. Từ khoá tìm ảnh (EN): flying fox holding fruit tree
 image.alt.en: A fruit bat holding a fruit in a tree
@@ -516,8 +540,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: This hill is bare now. So a forest can never grow here.
-statement.vi: Ngọn đồi này giờ trơ trụi. Vậy rừng không bao giờ mọc ở đây được nữa.
+statement.en: This hill is bare now. So the forest is gone for good.
+statement.vi: Ngọn đồi này trơ trụi rồi. Thế là mất hẳn rừng rồi.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

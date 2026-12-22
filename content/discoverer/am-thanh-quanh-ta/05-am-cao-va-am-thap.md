@@ -322,26 +322,25 @@ image.alt.vi: Sư tử gầm trên đồng cỏ khô
 ### q1
 id: 504dcb29-177d-4ba1-8727-bae16940dc54
 format: fill_blank_bank
-version: 3
+version: 4
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `explore_size`. Từ khoá tìm ảnh (EN): spring peeper calling vocal sac
-image.alt.en: A tiny frog calling with a puffed-up throat
-image.alt.vi: Chú ếch tí hon đang kêu, cổ phồng to
-sentence.en: A bullfrog's croak is very {1}.
-sentence.vi: Tiếng kêu của ễnh ương rất {1}.
+image.brief: Dùng lại hình `tray_lion` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): male lion roaring savanna
+image.alt.en: A lion roaring on dry grass
+image.alt.vi: Sư tử gầm trên đồng cỏ khô
+sentence.en: This lion's throat shakes slowly. Its roar sounds {1}.
+sentence.vi: Cổ họng con sư tử này rung chậm. Tiếng gầm của nó nghe {1}.
 answers: q1_low
-hint.en: Compare a bullfrog with a songbird.
-hint.vi: Em so ễnh ương với chim hót.
-explanation_correct.en: Yes! Its big throat shakes slowly, so it sounds low.
-explanation_correct.vi: Đúng rồi! Cổ họng to rung chậm nên tiếng trầm.
-explanation_wrong.en: Low. A bullfrog shakes slowly, so its voice is low.
-explanation_wrong.vi: Đáp án là thấp. Ễnh ương rung chậm nên giọng trầm.
+hint.en: Do slow shakes sound like a mouse or a bullfrog?
+hint.vi: Rung chậm thì nghe giống chuột hay giống ễnh ương?
+explanation_correct.en: Yes! Slow shakes make a low sound.
+explanation_correct.vi: Đúng rồi! Rung chậm thì tiếng nghe trầm, thấp.
+explanation_wrong.en: The answer is low. Slow shakes make a low sound.
+explanation_wrong.vi: Đáp án là thấp. Rung chậm thì tiếng nghe thấp.
 > dựa trên ô High and low (ễnh ương kêu trầm). Câu Từ mới (SK-047): ô trống là từ core `low`. Thẻ `high` là đối nghĩa (bé vừa học cả hai); thẻ thứ ba khác loại. Hình câu hỏi app ẩn. K12: gợi ý bảo so hai con vật, không chép câu chính. K13: có "so".
-> SK-168 (C3, K11) `version` 2 → 3: thẻ sai "shiny" (nói về ánh sáng, loại bằng mẹo) thay bằng "quiet" (từ đã học ở bài 4, cùng loại tính từ về âm thanh; ô High is not loud dạy to/nhỏ khác cao/thấp). Đáp án `q1_low` không đổi. Câu trống không đổi.
 > [CẦN KIỂM] Ễnh ương kêu rất to (tiếng kêu nghe được xa hàng trăm mét); chỉ dùng trong `feedback`, không ở ô Học. Nguồn (chưa mở): Encyclopaedia Britannica, "Bullfrog"; Smithsonian's National Zoo, "American bullfrog".
-> `version` 1 → 2: hỏi điều khác (trước: "An elephant's rumble is very {1}", voi không còn trong ô Học). Đáp án vẫn `q1_low`; `id` các thẻ giữ.
+> SK-194 (22/12): trước là câu chép ô Học ("A bullfrog croaks low"). Nay bé đi từ "rung chậm" tới "thấp".
 
 #### bank q1_low
 label.en: low
@@ -362,8 +361,8 @@ image.alt.vi: Hai chú chim non nằm trong tổ
 #### bank q1_quiet
 label.en: quiet
 label.vi: nhỏ
-feedback.en: A bullfrog croaks loudly. Quiet is not low.
-feedback.vi: Ễnh ương kêu rất to. Tiếng nhỏ không phải tiếng trầm.
+feedback.en: A lion shakes the air hard. Its roar is loud.
+feedback.vi: Sư tử làm không khí rung mạnh, nên tiếng gầm rất to.
 image.brief: [ảnh] Một chú mèo tam thể ngủ trên chiếc ghế, nằm duỗi, yên tĩnh, chụp gần ngang tầm; không người, không chữ. Từ khoá tìm ảnh (EN): cat sleeping on chair quiet
 image.alt.en: A cat asleep on a chair
 image.alt.vi: Chú mèo ngủ trên chiếc ghế
@@ -422,7 +421,7 @@ dok: 2
 prompt.en: Which wings beat fast enough to whine high?
 prompt.vi: Đôi cánh nào đập đủ nhanh để kêu vo ve cao?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `tray_hummingbird` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): hummingbird hovering flower blurred wings
 image.alt.en: A hummingbird hovering by a flower

@@ -343,7 +343,7 @@ image.alt.vi: Sư tử biển đang sủa trên mỏm đá
 ### q1
 id: e220078b-cbbf-4cb5-8bc3-aecfa5a14587
 format: single_choice
-version: 2
+version: 3
 dok: 1
 prompt.en: What starts every sound?
 prompt.vi: Mọi âm thanh bắt đầu từ đâu?
@@ -369,45 +369,45 @@ image.alt.vi: Con ếch đang kêu, túi kêu phồng to
 
 #### option q1_boulder
 correct: false
-feedback.en: A big rock sits still. Size does not make sound.
-feedback.vi: Tảng đá lớn nằm yên. Vật to không tự phát ra tiếng.
+feedback.en: A big rock sits there, and we hear nothing.
+feedback.vi: Tảng đá to nằm đó mà ta chẳng nghe thấy gì.
 label.en: something very big
 label.vi: một vật rất to
 image.brief: [ảnh] Một tảng đá góc cạnh rất lớn nằm yên trên bãi cỏ, thấy rõ là to (cỏ quanh chân tảng nhỏ hơn nhiều); không người, không chữ. Từ khoá tìm ảnh (EN): large boulder resting in meadow
 image.alt.en: A huge rock resting in the grass
 image.alt.vi: Tảng đá khổng lồ nằm yên trên bãi cỏ
 
-#### option q1_lake
+#### option q1_wind
 correct: false
-feedback.en: A still lake is silent. Nothing in it shakes.
-feedback.vi: Mặt hồ lặng thì im ắng. Không có gì rung cả.
-label.en: something keeping still
-label.vi: một vật đứng yên
-image.brief: Dùng lại hình `q1_water` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (trước SK-117 khoá `tray_still_lake`). Từ khoá tìm ảnh (EN): still lake reflection mirror calm
-image.alt.en: A still lake like a mirror
-image.alt.vi: Mặt hồ phẳng lặng như gương
+feedback.en: Crickets and frogs call on calm nights, too.
+feedback.vi: Dế và ếch vẫn kêu vào những đêm lặng gió.
+label.en: a strong wind
+label.vi: gió mạnh
+image.brief: Dùng lại hình `tray_air` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): tall grass blowing in wind hillside
+image.alt.en: Tall grass bending in the wind
+image.alt.vi: Cỏ cao ngả rạp theo gió
 
 ### q2
 id: 97b24c68-c1cd-468d-82ef-8b29ba155d2f
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `tray_mosquito`. Từ khoá tìm ảnh (EN): mosquito resting on leaf macro wings
-image.alt.en: A mosquito resting on a smooth green surface
-image.alt.vi: Con muỗi đậu trên một mặt phẳng màu xanh
-sentence.en: The fast shaking of a bee's wings is a {1}.
-sentence.vi: Cánh ong đập thật nhanh, đó là một {1}.
+image.brief: Dùng lại hình `tray_lion`. Từ khoá tìm ảnh (EN): male lion roaring savanna
+image.alt.en: A lion roaring on dry grass
+image.alt.vi: Sư tử gầm trên đồng cỏ khô
+sentence.en: A lion roars. Its call starts with a {1} in its throat.
+sentence.vi: Sư tử gầm. Tiếng gầm bắt đầu từ một {1} trong cổ họng.
 answers: q2_vibration
 hint.en: What do we call a fast shake that makes sound?
 hint.vi: Một cái rung nhanh tạo ra âm thanh thì gọi là gì?
-explanation_correct.en: Yes! A fast wobble, like jelly, is a vibration.
-explanation_correct.vi: Đúng rồi! Cái lắc nhanh, như khối thạch, là một rung động.
+explanation_correct.en: Yes! The throat shakes very fast. That is a vibration.
+explanation_correct.vi: Đúng rồi! Cổ họng rung rất nhanh. Đó là một rung động.
 explanation_wrong.en: The answer is vibration. It is a fast shake.
 explanation_wrong.vi: Đáp án là rung động. Đó là cái rung thật nhanh.
 > Dựa trên ô Vibration (ví dụ "a vibration is a fast wobble, like jelly").
-> Câu Từ mới (SK-047): ô trống là từ core `vibration`. Câu không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ số ít, cùng ảnh chụp. Hình câu hỏi app ẩn.
+> SK-194 (22/12): thay câu định nghĩa bằng con vật khác ở phần Chơi; "buzz" là từ mới của bài nên là lựa chọn sai gần đúng.
 
 #### bank q2_vibration
 label.en: vibration
@@ -425,14 +425,14 @@ image.brief: Dùng lại hình `explore_block` ở bài `anh-sang-bong-va-cau-vo
 image.alt.en: A lone acacia tree and its shadow on dry land
 image.alt.vi: Cây keo đứng một mình và bóng của nó trên đồng khô
 
-#### bank q2_rainbow
-label.en: rainbow
-label.vi: cầu vồng
-feedback.en: A rainbow is made of light, not shaking.
-feedback.vi: Cầu vồng tạo nên từ ánh sáng, không phải từ cái rung.
-image.brief: Dùng lại hình `q4_rainbow` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien`. Từ khoá tìm ảnh (EN): rainbow over dry hills grey sky
-image.alt.en: A rainbow over dry hills under a grey sky
-image.alt.vi: Cầu vồng trên đồi khô dưới trời xám
+#### bank q2_buzz
+feedback.en: A buzz is a sound. It comes from an insect's wings.
+feedback.vi: Vo ve là tên một tiếng kêu. Nó từ cánh côn trùng mà ra.
+label.en: buzz
+label.vi: tiếng vo ve
+image.brief: Dùng lại hình `tray_fly`. Từ khoá tìm ảnh (EN): fly on the leaf macro
+image.alt.en: A fly on a green leaf
+image.alt.vi: Con ruồi đậu trên lá xanh
 
 ### q3
 id: ce425c03-fb93-4ccf-9eef-e86ebb774632
@@ -442,7 +442,7 @@ dok: 2
 prompt.en: Whose wings make a buzz we can hear?
 prompt.vi: Cánh của con nào tạo ra tiếng vo ve mà ta nghe được?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `tray_hummingbird`. Từ khoá tìm ảnh (EN): hummingbird hovering flower blurred wings
 image.alt.en: A hummingbird hovering by a flower
@@ -546,24 +546,24 @@ image.alt.vi: Con ong vo ve bay đứng ngay trên bông hoa
 ### q5
 id: b648eb94-ce70-4729-930f-93f9427fc973
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Crashing waves make the air vibrate.
-prompt.vi: Sóng đập vào đá làm không khí rung lên.
-image.brief: Dùng lại hình `explore_nature`. Từ khoá tìm ảnh (EN): big waves crashing on rocks white spray
-image.alt.en: Big waves crashing on dark rocks
-image.alt.vi: Sóng lớn đập vào ghềnh đá sẫm màu
-answer: true
-hint.en: Think of the waves hitting the rocks. What moves?
-hint.vi: Em nghĩ tới sóng đập vào đá. Cái gì chuyển động?
-explanation_correct.en: Yes! Every crash shakes the air, so we hear it.
-explanation_correct.vi: Đúng rồi! Mỗi lần sóng đập làm không khí rung, nên ta nghe thấy.
-explanation_wrong.en: It is true. We hear waves because the air shakes.
-explanation_wrong.vi: Câu này đúng. Ta nghe tiếng sóng vì không khí rung.
-feedback_false.en: Waves are loud. Where does a loud sound start?
-feedback_false.vi: Tiếng sóng rất to. Tiếng to ấy bắt đầu từ đâu?
+prompt.en: The wind stops. These leaves will keep on rustling.
+prompt.vi: Gió ngừng thổi. Những chiếc lá này vẫn kêu xào xạc.
+image.brief: Dùng lại hình `q1_leaves` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): green leaves on branch close up
+image.alt.en: Fresh green leaves on a branch
+image.alt.vi: Cành lá xanh tươi
+answer: false
+hint.en: What makes a leaf rustle?
+hint.vi: Cái gì làm lá kêu xào xạc?
+explanation_correct.en: When the leaves stop shaking, the rustling stops too.
+explanation_correct.vi: Khi lá thôi rung, tiếng xào xạc cũng tắt.
+explanation_wrong.en: It is false. No wind, no shaking, no sound.
+explanation_wrong.vi: Câu này sai. Không gió, lá không rung, không có tiếng.
+feedback_true.en: Wind shakes the leaves. What happens without it?
+feedback_true.vi: Gió làm lá rung. Không có gió thì sao?
 > Dựa trên ô Nature's sounds ("waves crash and the air shakes").
-> DOK 2: áp ý chính hai vào âm thanh không phải của con vật.
+> SK-194 (22/12): thay câu chép lời Học. Bé áp ý chính ba (hết rung thì hết tiếng) vào lá cây.
 
 ### q6
 id: 1fb3c679-66c7-4374-ad57-e0561abdfad4
@@ -575,8 +575,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: This cricket sits still. So nothing shakes when it chirps.
-statement.vi: Con dế này ngồi yên. Vậy khi nó kêu, không có gì rung cả.
+statement.en: This cricket chirps while it sits still. So it chirps without shaking.
+statement.vi: Con dế này ngồi yên mà vẫn kêu. Vậy nó kêu mà không cần rung.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

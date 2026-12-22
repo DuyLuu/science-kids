@@ -430,8 +430,8 @@ image.brief: [hình vẽ] Hộp sọ người vẽ nhìn nghiêng, kiểu tranh 
 image.alt.en: A skull
 image.alt.vi: Hộp sọ
 > Rà chữ tester 10/11 (N7): đổi ảnh mô hình hộp sọ nhựa sang hình vẽ, cho khớp Quy ước hình của chủ đề (bộ phận cơ thể là hình vẽ) và để cả màn q2 cùng một kiểu hình. Bỏ dòng `[CẦN KIỂM]` cũ về ảnh đáng sợ.
-sentence.en: Your skull keeps your {1} safe.
-sentence.vi: Hộp sọ che chở cho {1} của em.
+sentence.en: Your {1} is soft, so a hard skull covers it.
+sentence.vi: {1} rất mềm, nên có hộp sọ cứng che bên ngoài.
 answers: q2_brain
 hint.en: Remember where your skull is.
 hint.vi: Em nhớ lại hộp sọ nằm ở đâu nhé.
@@ -473,7 +473,7 @@ dok: 2
 prompt.en: What does Mai's brain still do while she sleeps?
 prompt.vi: Khi Mai ngủ, bộ não vẫn làm gì?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction.
 image.brief: Dùng lại hình `q1` ở bài `ho-hap/vi-sao-ta-phai-tho`
 image.alt.en: A child asleep under a mosquito net

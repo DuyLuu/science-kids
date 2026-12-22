@@ -324,7 +324,7 @@ image.alt.vi: Thân cây cổ thụ to trong rừng
 ### q1
 id: 93427d51-49ce-4d74-8e51-d580a8a75a6b
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: Which one is transparent?
 prompt.vi: Vật nào trong suốt?
@@ -341,21 +341,21 @@ explanation_wrong.vi: Đáp án là nước trong. Ánh sáng đi qua hết.
 
 #### option q1_clear
 correct: true
-label.en: clear stream water
-label.vi: nước suối trong
+label.en: stream water
+label.vi: nước suối
 image.brief: Dùng lại hình `explore_clear`. Từ khoá tìm ảnh (EN): crystal clear stream water pebbles bottom
 image.alt.en: Clear stream water with pebbles on the bottom
 image.alt.vi: Nước suối trong vắt, thấy sỏi dưới đáy
 
-#### option q1_stone
+#### option q1_leaf
 correct: false
-feedback.en: A stone blocks all light. It is opaque.
-feedback.vi: Hòn đá chặn hết ánh sáng. Đá là vật chắn sáng.
-label.en: a stone
-label.vi: hòn đá
-image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth stone pebble
-image.alt.en: A smooth stone
-image.alt.vi: Hòn đá cuội
+feedback.en: Light glows through a leaf. But shapes look blurry.
+feedback.vi: Ánh sáng xuyên qua lá. Nhưng nhìn qua thì hình bị nhoè.
+label.en: a leaf in the sun
+label.vi: chiếc lá trong nắng
+image.brief: Dùng lại hình `explore_recall` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): backlit green leaf veins close up
+image.alt.en: A green leaf with its veins lit by the sun
+image.alt.vi: Chiếc lá xanh có gân lá sáng lên dưới nắng
 
 #### option q1_trunk
 correct: false
@@ -370,23 +370,23 @@ image.alt.vi: Thân cây cổ thụ to trong rừng
 ### q2
 id: 6448629a-2f66-4463-ae12-311cbc0a8946
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `explore_jelly`. Từ khoá tìm ảnh (EN): transparent jellyfish blue water moon jelly
-image.alt.en: A see-through jellyfish in blue water
-image.alt.vi: Con sứa trong suốt trong làn nước xanh
-sentence.en: A rock is {1}. No light gets through it.
-sentence.vi: Hòn đá là vật {1}. Không chút ánh sáng nào qua được.
+image.brief: Dùng lại hình `tray_trunk`. Từ khoá tìm ảnh (EN): thick old tree trunk bark forest
+image.alt.en: A thick old tree trunk in a forest
+image.alt.vi: Thân cây cổ thụ to trong rừng
+sentence.en: This tree trunk stops all the light. It is {1}.
+sentence.vi: Thân cây này chặn hết ánh sáng. Nó là vật {1}.
 answers: q2_opaque
 hint.en: It blocks all the light. Which word means that?
 hint.vi: Nó chặn hết ánh sáng. Từ nào có nghĩa đó?
-explanation_correct.en: Yes! No light passes a rock, so it is opaque.
-explanation_correct.vi: Đúng rồi! Không chút ánh sáng nào qua được hòn đá, nên đá là vật chắn sáng.
-explanation_wrong.en: The answer is opaque. It blocks all light.
-explanation_wrong.vi: Đáp án là chắn sáng. Đá chặn hết ánh sáng.
-> Câu Từ mới (SK-047): ô trống là từ core `opaque`. Ba thẻ cùng là tính từ. Câu VI có chữ "vật" đứng trước ô trống cho xuôi. Hình câu hỏi app ẩn.
+explanation_correct.en: Yes! No light passes a trunk, so it is opaque.
+explanation_correct.vi: Đúng rồi! Không chút ánh sáng nào qua thân cây, nên nó chắn sáng.
+explanation_wrong.en: The answer is opaque. The trunk blocks all light.
+explanation_wrong.vi: Đáp án là chắn sáng. Thân cây chặn hết ánh sáng.
+> SK-194 (22/12): hai thẻ sai cũ (ướt, mềm) không nói về ánh sáng. Nay ba thẻ là ba từ mới của bài.
 
 #### bank q2_opaque
 label.en: opaque
@@ -395,33 +395,33 @@ image.brief: Dùng lại hình `explore_opaque`. Từ khoá tìm ảnh (EN): rou
 image.alt.en: A round rock with yellow lichen in dry grass
 image.alt.vi: Tảng đá tròn phủ địa y vàng giữa cỏ khô
 
-#### bank q2_wet
-label.en: wet
-label.vi: ướt
-feedback.en: Wet means covered in water. That is not about light.
-feedback.vi: Ướt là dính nước. Từ này không nói về ánh sáng.
-image.brief: Dùng lại hình `arrange_soil` ở bài `cay-song-the-nao/nuoc-di-trong-than-cay`. Từ khoá tìm ảnh (EN): dark wet soil after rain
-image.alt.en: Dark, wet soil after rain
-image.alt.vi: Đất sẫm màu, ẩm ướt sau mưa
+#### bank q2_transparent
+feedback.en: We see clearly through transparent things, like this jellyfish.
+feedback.vi: Vật trong suốt thì nhìn xuyên qua được, như con sứa này.
+label.en: transparent
+label.vi: trong suốt
+image.brief: Dùng lại hình `explore_jelly`. Từ khoá tìm ảnh (EN): transparent jellyfish blue water moon jelly
+image.alt.en: A see-through jellyfish in blue water
+image.alt.vi: Con sứa trong suốt trong làn nước xanh
 
-#### bank q2_soft
-label.en: soft
-label.vi: mềm
-feedback.en: Soft is how moss feels. Rocks are hard.
-feedback.vi: Mềm là cảm giác khi chạm rêu. Đá thì cứng.
-image.brief: Dùng lại hình `explore_moss` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): moss cushion on rock
-image.alt.en: A soft green cushion of moss on a rock
-image.alt.vi: Đệm rêu xanh mềm trên hòn đá
+#### bank q2_translucent
+feedback.en: Some light glows through translucent things. Here, none does.
+feedback.vi: Vật trong mờ cho một phần ánh sáng qua. Ở đây thì không.
+label.en: translucent
+label.vi: trong mờ
+image.brief: Dùng lại hình `explore_sun` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): sunlight through green leaves canopy
+image.alt.en: Green leaves glowing in bright sunlight
+image.alt.vi: Lá xanh sáng lên dưới nắng
 
 ### q3
 id: 9b9c4fd9-f8ed-4dd1-bd61-e1402b94b641
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which let some light through, but look blurry?
 prompt.vi: Thứ nào cho một phần ánh sáng qua, nhưng trông nhoè?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_wing`. Từ khoá tìm ảnh (EN): dragonfly clear wings close up leaf behind
 image.alt.en: A dragonfly with clear wings on a twig
 image.alt.vi: Con chuồn chuồn cánh trong suốt đậu trên cành
@@ -429,8 +429,8 @@ hint.en: Think of a leaf held up to the sun.
 hint.vi: Em nghĩ tới chiếc lá giơ lên trước mặt trời.
 explanation_correct.en: Yes! Petals and fog pass some light but blur shapes.
 explanation_correct.vi: Đúng rồi! Cánh hoa và sương mù cho một phần ánh sáng qua nhưng làm hình nhoè.
-explanation_wrong.en: Petals and fog are translucent. Ice is clear. Shells block light.
-explanation_wrong.vi: Cánh hoa và sương mù trong mờ. Băng thì trong. Mai rùa chặn ánh sáng.
+explanation_wrong.en: Petals and fog are translucent. Clear ice is transparent.
+explanation_wrong.vi: Cánh hoa và sương mù trong mờ. Băng trong thì trong suốt.
 > DOK 2: áp ý chính hai, phân biệt với hai nhóm kia. **Hai đáp án đúng.** Hình câu hỏi app ẩn.
 
 #### option q3_petal

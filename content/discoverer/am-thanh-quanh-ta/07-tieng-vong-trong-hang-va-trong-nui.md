@@ -634,30 +634,9 @@ image.alt.vi: Vòng tiếng vọng bắt đầu dội ra từ vách núi
 > Ảnh hiện trong lượt không lặp: w1 `explore_dolphin` (bài 6); w2 bốn ảnh *Thác nước và hẻm núi*; q1 `explore_cliffs`; q2 `explore_bat` (bài 6) và ba thẻ; q3 `explore_far` (bài 4) và bốn ảnh; q4 `explore_wood` (bài 2) và ba ảnh; q5 `tray_snow`; q6 `tray_wolf` (bài 1).
 
 ### q1
-id: 471a6594-b40e-480f-9174-1ba928b9fdeb
-format: true_false
-version: 1
-dok: 1
-prompt.en: An echo is a sound that bounces back.
-prompt.vi: Tiếng vọng là âm thanh dội ngược lại.
-image.brief: Dùng lại hình `explore_cliffs`. Từ khoá tìm ảnh (EN): tall granite cliffs valley no people
-image.alt.en: Tall rock cliffs on both sides of a valley
-image.alt.vi: Vách đá cao dựng đứng hai bên thung lũng
-answer: true
-hint.en: Remember the wolf and the cliff.
-hint.vi: Em nhớ con sói và vách núi.
-explanation_correct.en: Yes! Hard walls bounce sound, so we hear it again.
-explanation_correct.vi: Đúng rồi! Vách cứng hắt âm thanh lại, nên ta nghe thấy lần nữa.
-explanation_wrong.en: True. A hard wall bounces sound, so it comes back.
-explanation_wrong.vi: Câu này đúng. Vách cứng hắt âm thanh lại nên âm thanh quay về.
-feedback_false.en: Think of the bat's clicks. What came back?
-feedback_false.vi: Em nghĩ tới tiếng lách cách của dơi. Cái gì quay về?
-> dựa trên ô Your own sound ("An echo is your own sound bouncing back.") và ô Cliffs; nhắc bài 6. DOK 1: nhớ ô Học bài 6 và bài này. Tám từ EN. K13: giải thích có "so" (cũ chép câu hỏi). `version` giữ 1.
-
-### q2
 id: 1e5b9c17-6ccd-445e-bb7b-68fbcd0144a7
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -666,7 +645,7 @@ image.alt.en: A bat flying at night with its mouth open
 image.alt.vi: Con dơi bay trong đêm, miệng hé mở
 sentence.en: In a snowy forest, echoes quickly {1}.
 sentence.vi: Trong rừng tuyết, tiếng vọng nhanh chóng {1}.
-answers: q2_fade
+answers: q1_fade
 hint.en: Think of a sponge soaking up water.
 hint.vi: Em nghĩ tới miếng bọt biển thấm nước.
 explanation_correct.en: Yes! Soft snow soaks up sound, so echoes fade.
@@ -675,14 +654,14 @@ explanation_wrong.en: Fade. Snow soaks up sound, so the echo gets weak.
 explanation_wrong.vi: Đáp án là mất dần. Tuyết hút bớt âm thanh nên tiếng vọng yếu đi.
 > dựa trên ô Soft places (câu chính; ví dụ hai: như bọt biển). Câu Từ mới (SK-047): ô trống là từ core `fade`. Ba thẻ cùng là động từ. Hình câu hỏi app ẩn. K12: gợi ý cũ chép câu chính ô; nay nhắc so sánh bọt biển. K11 (SK-159): thẻ `freeze` ("Water can freeze. Sounds cannot.") là lựa chọn lấp chỗ, đổi thành `grow` (bé có thể nghĩ "tuyết làm tiếng vọng lớn lên"). **`version` 1 → 2**: đổi lựa chọn (không còn `q2_freeze`; thêm `q2_grow`, `id:` trống); đáp án vẫn `q2_fade`.
 
-#### bank q2_fade
+#### bank q1_fade
 label.en: fade
 label.vi: mất dần
 image.brief: Dùng lại hình `explore_soft`. Từ khoá tìm ảnh (EN): Denali first snow spruce forest
 image.alt.en: Spruce trees covered in fresh snow
 image.alt.vi: Rừng vân sam phủ tuyết mới
 
-#### bank q2_bounce
+#### bank q1_bounce
 label.en: bounce
 label.vi: dội lại
 feedback.en: Snow is soft. Hard rock bounces sound best.
@@ -691,7 +670,7 @@ image.brief: Dùng lại hình `explore_everything` ở bài `anh-sang-bong-va-c
 image.alt.en: A rough, layered sandstone cliff by the sea
 image.alt.vi: Vách đá cát nhiều lớp sần sùi bên bờ biển
 
-#### bank q2_grow
+#### bank q1_grow
 label.en: grow
 label.vi: lớn lên
 feedback.en: Snow soaks up sound, so echoes do not grow.
@@ -700,6 +679,53 @@ image.brief: Dùng lại hình `tray_sunflower` ở bài `cay-song-the-nao/re-hu
 image.alt.en: Sunflowers growing tall in a field
 image.alt.vi: Hướng dương cao mọc trên ruộng
 
+### q2
+id: 471a6594-b40e-480f-9174-1ba928b9fdeb
+format: single_choice
+version: 2
+dok: 1
+prompt.en: What does a place need to make an echo?
+prompt.vi: Một nơi cần có gì thì mới có tiếng vọng?
+image.brief: Dùng lại hình `tray_wolf` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): grey wolf howling side view
+image.alt.en: A grey wolf calling with its head up
+image.alt.vi: Con sói xám ngửa cổ tru
+hint.en: Where does a ball bounce back to you?
+hint.vi: Ném bóng vào đâu thì bóng nảy lại chỗ em?
+explanation_correct.en: Yes! Sound bounces off a hard, flat wall.
+explanation_correct.vi: Đúng rồi! Âm thanh dội lại từ vách cứng và phẳng.
+explanation_wrong.en: The answer is hard, flat walls. Sound bounces off them.
+explanation_wrong.vi: Đáp án là vách cứng và phẳng. Âm thanh dội lại từ đó.
+> dựa trên ô Your own sound ("An echo is your own sound bouncing back.") và ô Cliffs; nhắc bài 6. DOK 1: nhớ ô Học bài 6 và bài này. Tám từ EN. K13: giải thích có "so" (cũ chép câu hỏi). `version` giữ 1.
+> SK-194 (22/12): trước là câu Đúng/Sai nêu định nghĩa tiếng vọng (hé sẵn câu q6, và bài có ba câu Đúng/Sai).
+
+#### option q2_wall
+correct: true
+label.en: hard, flat walls
+label.vi: vách cứng và phẳng
+image.brief: Dùng lại hình `q5_mountain` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): granite mountain bare rock face
+image.alt.en: A big grey mountain of rock
+image.alt.vi: Ngọn núi đá xám lớn
+
+#### option q2_wind
+correct: false
+feedback.en: Wind moves the air. It does not send your call back.
+feedback.vi: Gió làm không khí chuyển động. Gió không gửi tiếng gọi về.
+label.en: a strong wind
+label.vi: gió mạnh
+image.brief: Dùng lại hình `tray_air` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): tall grass blowing in wind hillside
+image.alt.en: Tall grass bending in the wind
+image.alt.vi: Cỏ cao ngả rạp theo gió
+
+#### option q2_night
+correct: false
+feedback.en: Bats use echoes at night. But echoes work by day, too.
+feedback.vi: Dơi dùng tiếng vọng ban đêm. Nhưng ban ngày vẫn có tiếng vọng.
+label.en: a dark night
+label.vi: đêm tối
+image.brief: Dùng lại hình `q3` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien`. Từ khoá tìm ảnh (EN): dark rainforest floor night
+image.alt.en: A dark, damp forest floor at night
+image.alt.vi: Nền rừng ẩm và tối lúc đêm
+
 ### q3
 id: 417fbfc4-6bc6-4cd6-8a3d-692080477245
 format: multi_choice
@@ -707,8 +733,8 @@ version: 1
 dok: 2
 prompt.en: Where would a wolf's howl make a strong echo?
 prompt.vi: Ở đâu tiếng tru của sói sẽ vọng lại rõ?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_far` ở bài `am-thanh-quanh-ta/to-va-nho-gan-va-xa`. Từ khoá tìm ảnh (EN): howling wolf Blacktail Deer Plateau
 image.alt.en: A tiny wolf howling in a wide, snowy valley
 image.alt.vi: Con sói nhỏ xíu tru giữa thung lũng tuyết rộng
@@ -803,42 +829,43 @@ image.alt.vi: Cây cao và ánh sáng lờ mờ trong rừng mưa
 ### q5
 id: 1bdae233-4776-42d2-a8b2-51338af94196
 format: true_false
-version: 2
+version: 3
 dok: 2
-prompt.en: A far wall sends the echo back quickly.
-prompt.vi: Vách ở xa gửi tiếng vọng về rất nhanh.
-image.brief: Dùng lại hình `explore_cave` (hang lớn có cột nắng; ô Học, lựa chọn q3_cave, hình câu này: ba chỗ). SK-190: thay hình đỉnh núi tuyết `tray_snow`. Từ khoá tìm ảnh (EN): Sentinel Cave sun beam lava tube
-image.alt.en: A big rock cave with a beam of sunlight
-image.alt.vi: Hang đá lớn có một cột nắng rọi vào
-answer: false
-hint.en: Think about how far the sound must travel.
-hint.vi: Em nghĩ xem âm thanh phải đi xa bao nhiêu.
-explanation_correct.en: A far wall is far away. The echo takes longer.
-explanation_correct.vi: Vách xa ở rất xa. Tiếng vọng mất nhiều thời gian hơn.
-explanation_wrong.en: This is false. Sound travels farther. The echo comes later.
-explanation_wrong.vi: Câu này sai. Âm thanh đi xa hơn. Tiếng vọng về muộn hơn.
-feedback_true.en: The sound must go there and come back. A far wall is a long trip.
-feedback_true.vi: Âm thanh phải đi tới đó rồi quay về. Vách xa là một chặng đường dài.
+prompt.en: The wolf walks closer to the cliff. Its echo comes sooner.
+prompt.vi: Sói đi lại gần vách núi. Tiếng vọng về sớm hơn.
+image.brief: Dùng lại hình `explore_own`.
+image.alt.en: A wolf's howl bouncing back from a cliff
+image.alt.vi: Tiếng tru của sói dội lại từ vách núi
+answer: true
+hint.en: Now how long is the trip there and back?
+hint.vi: Giờ quãng đường đi rồi về dài hay ngắn?
+explanation_correct.en: Yes! The sound has a shorter trip now.
+explanation_correct.vi: Đúng rồi! Giờ âm thanh đi một quãng ngắn hơn.
+explanation_wrong.en: It is true. A near wall means a short trip.
+explanation_wrong.vi: Câu này đúng. Vách ở gần thì đường đi ngắn.
+feedback_false.en: Think of a ball bounced off a near wall.
+feedback_false.vi: Em nghĩ tới quả bóng nảy lại từ bức tường gần.
 > dựa trên ô Big caves (câu chính "A far wall makes the echo come back later."; ý chính 2). SK-190 mục 9: ý chính 2 chưa có câu quiz nào, trong khi ý tuyết bị hỏi ba lần (q2, q4, q5); thay câu tuyết q5 bằng câu hỏi ý vách xa. `fact` ô này không dính câu hỏi (app đọc câu chính). Đáp án Sai, đổi lại chiều "later" thành "quickly" để bé phải nghĩ về quãng đường, không chỉ khớp chữ. DOK 2: áp ý vào tình huống. `version` 2 (đổi điều hỏi).
+> SK-194 (22/12): bé suy ý chính hai theo chiều ngược lại (gần thì sớm) thay vì đảo câu Học.
 
 ### q6
 id: 1e3c7461-9fa8-4ece-84dd-4af2ab1a91ef
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: echo_is_new_sound
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The cliff sent back a howl. So cliffs make sounds.
-statement.vi: Vách núi gửi lại một tiếng tru. Vậy vách núi tự tạo ra âm thanh.
+statement.en: A second howl comes from the cliff. It is the wolf's own voice.
+statement.vi: Có tiếng tru thứ hai từ vách núi. Đó là giọng của chính con sói.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `tray_wolf` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): grey wolf howling side view
 image.alt.en: A grey wolf howling with its head up
 image.alt.vi: Con sói xám ngửa cổ tru
@@ -846,12 +873,12 @@ hint.en: Whose howl was it in the first place?
 hint.vi: Lúc đầu, tiếng tru ấy là của ai?
 explanation_correct.en: An echo is your own sound bouncing back.
 explanation_correct.vi: Tiếng vọng là âm thanh của chính em dội ngược lại.
-explanation_wrong.en: The wolf howled, so the cliff only bounced it back.
-explanation_wrong.vi: Sói đã tru, nên vách núi chỉ hắt tiếng tru lại.
-feedback_true.en: A cliff cannot shake alone, so it makes no sound.
-feedback_true.vi: Vách núi không tự rung được nên không tự phát ra tiếng.
+explanation_wrong.en: Na is right. The wolf howled, and the cliff bounced it back.
+explanation_wrong.vi: Na nói đúng. Sói tru, còn vách núi dội tiếng ấy về.
+feedback_false.en: Is there another wolf in the cliff? Whose howl was first?
+feedback_false.vi: Trong vách núi có con sói khác không? Ai tru trước nhỉ?
 > dựa trên ô Your own sound (câu chính: tiếng vọng là âm thanh của chính em dội lại; ví dụ một: vách núi không tự phát ra tiếng; ví dụ hai: nó chỉ gửi trả lại tiếng của em). K13: `explanation_wrong`, `feedback_true` có "so" (nối bài 1: âm thanh bắt đầu từ vật rung). K12: gợi ý "Whose howl was it in the first place?" là một bước suy luận, giữ. `version` giữ 1.
-> DOK 3: bắt lỗi "tiếng vọng là tiếng mới của vách"; `feedback_true` nối bài 1 (mọi âm thanh bắt đầu từ vật rung). Lời Na hai câu, bảy và bốn từ. `explanation_correct` đúng chữ `correction` của `echo_is_new_sound` (cũng là câu ô Học Your own sound).
+> SK-194 (22/12): DOK 3, đổi thành Na nói đúng: bé nghĩ vách núi tự kêu sẽ cãi. `explanation_correct` đúng chữ `correction`.
 
 ## Từ vựng
 

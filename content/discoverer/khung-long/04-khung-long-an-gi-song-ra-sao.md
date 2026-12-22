@@ -582,8 +582,8 @@ version: 1
 dok: 2
 prompt.en: Which dinosaurs ate plants?
 prompt.vi: Những loài khủng long nào ăn thực vật?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/fern` (ô explore_plants chỉ có ảnh hộp sọ, không có nửa dương xỉ và vạn tuế để cắt như brief đầu)
 image.alt.en: Green ferns
 image.alt.vi: Những bụi dương xỉ xanh
@@ -644,8 +644,8 @@ instruction.vi: Thử thách: kiểm tra ý của Na
 image.brief: Dùng lại hình `khung-long-an-gi-song-ra-sao/explore_meat`
 image.alt.en: A T. rex skull in a museum
 image.alt.vi: Hộp sọ khủng long bạo chúa trong bảo tàng
-statement.en: T. rex ate meat, so all dinosaurs ate meat.
-statement.vi: Khủng long bạo chúa ăn thịt, vậy loài nào cũng thế.
+statement.en: Dinosaurs were like T. rex. They hunted and ate meat.
+statement.vi: Khủng long giống khủng long bạo chúa. Chúng đi săn và ăn thịt.
 > SK-044 (14/11, A2): lời Na gộp thành một câu (chín từ, mười một tiếng).
 speaker: na
 labels.true.en: Yes

@@ -303,20 +303,20 @@ image.alt.vi: Bàn tay đang gãi cánh tay
 ### q1
 id: 63c36f7b-8e76-4e3f-8d15-c05fab8b2aa0
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `day-than-kinh-truyen-tin/explore_nerves`
 image.alt.en: A child with nerves drawn all over the body
 image.alt.vi: Bạn nhỏ có dây thần kinh vẽ khắp cơ thể
-sentence.en: Nerves carry {1} between your brain and your body.
-sentence.vi: Dây thần kinh mang {1} giữa não và cơ thể.
+sentence.en: A mosquito lands. Your skin sends a {1} to your brain.
+sentence.vi: Con muỗi đậu xuống. Da em gửi {1} về não.
 answers: q1_messages
 hint.en: Remember the mosquito on your arm.
 hint.vi: Em nhớ lại con muỗi đậu trên tay nhé.
-explanation_correct.en: These messages tell your brain what your body feels.
-explanation_correct.vi: Tin báo cho não biết cơ thể đang cảm thấy gì.
+explanation_correct.en: The message tells your brain what your skin feels.
+explanation_correct.vi: Tin này báo cho não biết da em vừa thấy gì.
 explanation_wrong.en: Food and water go to your stomach, not along nerves.
 explanation_wrong.vi: Thức ăn và nước đi xuống dạ dày, không đi theo dây thần kinh.
 > Hình câu hỏi là dây thần kinh (chủ ngữ của câu), không phải tin (đáp án). Ba thẻ từ là ảnh chụp cùng kiểu: một vật trên nền trơn. "Tin" là một ý; hình là lá thư trong phong bì, vật quen gắn với "gửi tin".
@@ -342,7 +342,7 @@ image.alt.en: A glass of water
 image.alt.vi: Một cốc nước
 
 #### bank q1_messages
-label.en: messages
+label.en: message
 label.vi: tin
 image.brief: [ảnh] Một lá thư gấp thò ra khỏi phong bì giấy trắng, đặt trên nền trơn, chụp chéo; không có tem, không có chữ viết đọc được, không có địa chỉ. Từ `message` dùng lại ảnh này. Từ khoá tìm ảnh (EN): paper letter envelope plain background
 image.alt.en: A letter in an envelope
@@ -402,8 +402,8 @@ version: 1
 dok: 2
 prompt.en: Which messages go to your brain?
 prompt.vi: Những tin nào đi về não?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `day-than-kinh-truyen-tin/explore_nerves`
 image.alt.en: A child with nerves drawn all over the body
 image.alt.vi: Bạn nhỏ có dây thần kinh vẽ khắp cơ thể

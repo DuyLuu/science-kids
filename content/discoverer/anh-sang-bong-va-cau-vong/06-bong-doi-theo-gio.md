@@ -405,8 +405,8 @@ version: 1
 dok: 2
 prompt.en: Which show the Sun is low in the sky?
 prompt.vi: Hình nào cho thấy Mặt Trời đang ở thấp?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_cloud` ở bài `anh-sang-bong-va-cau-vong/bong-tu-dau-ra`. Từ khoá tìm ảnh (EN): cloud shadows on dry brown hills
 image.alt.en: Dark cloud shadows on dry brown hills
 image.alt.vi: Bóng mây tối trên đồi nâu khô
@@ -526,34 +526,34 @@ feedback_true.vi: Cái cây chắn ánh sáng. Chỗ tối rơi về phía nào?
 ### q6
 id: 40b2285f-95c0-4701-8c27-be44bff1adba
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: shadow_longest_at_noon
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: At noon the Sun is high. So my shadow is short.
-statement.vi: Giữa trưa Mặt Trời ở cao. Vậy bóng của Na ngắn.
+statement.en: The Sun is going down. My shadow is getting longer.
+statement.vi: Mặt Trời đang xuống thấp. Bóng của Na đang dài ra.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: true
-image.brief: [ảnh, đã chọn 03/12] Một con ngựa vằn trong vườn thú lúc nắng cao, bóng thu thành vệt ngắn dưới bụng, chụp ngang tầm; không người, không chữ. Từ khoá tìm ảnh (EN): zebra zoo short shadow under body
-image.alt.en: A zebra at a zoo with a short shadow
-image.alt.vi: Con ngựa vằn trong vườn thú, bóng ngắn dưới bụng
-hint.en: Is the Sun high or low at noon?
-hint.vi: Giữa trưa Mặt Trời ở cao hay thấp?
+image.brief: Dùng lại hình `arrange_evening`.
+image.alt.en: A tree with a long shadow pointing left
+image.alt.vi: Cái cây có bóng dài ngả sang trái
+hint.en: After noon, does the Sun climb or drop?
+hint.vi: Sau giữa trưa, Mặt Trời lên cao hay xuống thấp?
 explanation_correct.en: At noon the Sun is high, so shadows are shortest.
 explanation_correct.vi: Giữa trưa Mặt Trời ở cao, nên bóng ngắn nhất.
-explanation_wrong.en: Na is right. A high Sun makes short shadows.
-explanation_wrong.vi: Na nói đúng. Mặt Trời cao thì bóng ngắn.
-feedback_false.en: Look at the zebra. Is its noon shadow long?
-feedback_false.vi: Em nhìn con ngựa vằn. Bóng giữa trưa có dài không?
+explanation_wrong.en: Na is right. A low Sun makes long shadows.
+explanation_wrong.vi: Na nói đúng. Mặt Trời ở thấp thì bóng dài.
+feedback_false.en: At noon the shadow was short. What happens after that?
+feedback_false.vi: Giữa trưa bóng ngắn. Sau đó thì sao nhỉ?
 > dựa trên ô High Sun (câu chính: Mặt Trời cao thì bóng ngắn; ví dụ hai: bóng co lại, nằm sát chân vật).
-> DOK 3: Na nói **đúng** (bài thứ hai Na đúng, cùng bài 3). Bé phải kiểm lý lẽ "cao thì ngắn" chứ không theo cảm giác "trưa nắng to thì bóng to". `explanation_correct` đúng chữ `correction` của `shadow_longest_at_noon`. VI dùng "bóng của Na" để rõ ai nói.
+> SK-194 (22/12): câu cũ chỉ nói lại ô Học. Nay bé phải nghĩ tiếp sau giữa trưa; bé nghĩ bóng dài nhất lúc trưa sẽ cãi. Na vẫn nói đúng.
 
 ## Từ vựng
 

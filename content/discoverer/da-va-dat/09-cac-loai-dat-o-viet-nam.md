@@ -391,50 +391,48 @@ feedback.vi: Hạt đất ở đây to hay rất nhỏ?
 ### q1
 id: 28dc2391-1210-4b13-a5bd-02376035d331
 format: single_choice
-version: 2
+version: 3
 dok: 1
-prompt.en: Where do you often find dark soil?
-prompt.vi: Em thường gặp đất sẫm màu ở đâu?
+prompt.en: The same rain falls on all three. Which drains fastest?
+prompt.vi: Ba nơi mưa như nhau. Nơi nào nước rút nhanh nhất?
 image.brief: [hình vẽ] Bàn tay đeo găng làm vườn xoa một nhúm đất giữa ngón cái và ngón trỏ, vài hạt đất rơi xuống, vẽ gần; nền kem trơn; không thấy mặt, không có chữ. SK-140: hình gốc chuyển từ khối từ vựng `texture` (bỏ khỏi bài, K14) xuống đây. Designer chuyển mục chọn ảnh `texture` sang `q1`.
 image.alt.en: Gloved fingers rubbing a pinch of soil
 image.alt.vi: Ngón tay đeo găng xoa một nhúm đất
-hint.en: Think where lots of roots rot, year after year.
-hint.vi: Em nghĩ xem ở đâu có nhiều rễ cây mục đi, năm này qua năm khác nhé.
-explanation_correct.en: Grass roots rot, so grassland soil turns dark.
-explanation_correct.vi: Rễ cỏ mục đi, nên đất đồng cỏ sẫm màu.
-explanation_wrong.en: Grass roots rot there, so the soil is dark.
-explanation_wrong.vi: Ở đó rễ cỏ mục đi, nên đất sẫm màu.
-> DOK 1: nhớ lại ô Đất sẫm màu (ví dụ một, ba: "grassland soil is dark and crumbly", "wide grasslands in America and Asia"; ví dụ ba ô Cát và sét: đất cát ở sa mạc, ven biển). Hình câu hỏi là ngón tay xoa đất (hình vẽ gốc, trước là của từ `texture`), không cho thấy nơi nào. SK-140: gợi ý nay hỏi "nhiều rễ mục ở đâu" (trước nói "cỏ mọc dày", gần như gọi tên đáp án "đồng cỏ"); đếm từ EN: hint 9, correct 8, wrong 9. Lựa chọn đúng là ảnh đồng cỏ của câu q4 (thấy cỏ, không thấy đất); hai lựa chọn sai là hai món kệ Chơi nhóm đất cát. Ba ảnh cùng là ảnh cảnh chụp rộng. Gợi ý không gọi tên ô "Dark soil" (tên ô trùng chữ của câu hỏi).
-> SK-063 (22/11, sau ảnh thật của designer): `q1_grassland` thôi dùng lại ảnh `explore_black`, vì ảnh thật là cánh đồng đất đen vừa cày: không khớp nhãn "a wide grassland", lại cho thấy sẵn đất đen (lộ đáp án). Nay dùng lại ảnh đồng cỏ không thấy đất của câu q4 (cùng một nơi thì một ảnh). Hai vai không trái nhau: đáp án ở q1, hình câu hỏi ở q4. Chữ bé nghe không đổi.
-
-#### option q1_desert
-correct: false
-feedback.en: Desert soil is sandy, not dark.
-feedback.vi: Đất sa mạc là đất cát, không sẫm màu.
-label.en: a dry desert
-label.vi: sa mạc khô
-image.brief: Dùng lại hình `tray_desert`. Từ khoá tìm ảnh (EN): desert sand dunes sparse shrubs
-image.alt.en: Sand dunes in a dry desert
-image.alt.vi: Đồi cát giữa sa mạc khô
+hint.en: Which grains leave the widest gaps?
+hint.vi: Loại hạt nào để lại khe hở rộng nhất?
+explanation_correct.en: Sand has big grains, so water runs through wide gaps.
+explanation_correct.vi: Hạt cát to, nên nước chảy nhanh qua khe hở rộng.
+explanation_wrong.en: It is the sandy forest. Big grains leave wide gaps.
+explanation_wrong.vi: Đó là rừng ven biển cát. Hạt to để lại khe hở rộng.
+> SK-194 (22/12): câu cũ (đất sẫm ở đồng cỏ) lộ đáp án câu q4. Nay hỏi vì sao đất cát mau khô.
 
 #### option q1_grassland
-correct: true
-label.en: a wide grassland
-label.vi: đồng cỏ rộng
+correct: false
+feedback.en: Dark, crumbly soil holds water like a sponge.
+feedback.vi: Đất sẫm, tơi xốp giữ nước như miếng bọt biển.
+label.en: a dark grassland
+label.vi: đồng cỏ đất sẫm
 image.brief: Dùng lại hình `q4`. Từ khoá tìm ảnh (EN): tall grass prairie wide
 image.alt.en: A wide, grassy plain
 image.alt.vi: Đồng cỏ rộng
-> 22/11: đổi từ ảnh `explore_black` sang ảnh câu q4 (lý do ở dòng `>` của câu q1). Designer đổi `same_as` của mục này trong `content/images/discoverer/da-va-dat/cac-loai-dat-o-viet-nam.json` sang mục ảnh câu q4. `alt` chép của gốc.
 
 #### option q1_casuarina
-correct: false
-feedback.en: Coast soil is sandy, not dark.
-feedback.vi: Đất ven biển cát là đất cát, không sẫm màu.
+correct: true
 label.en: a sandy coast forest
 label.vi: rừng ven biển cát
 image.brief: Dùng lại hình `tray_casuarina`. Từ khoá tìm ảnh (EN): casuarina trees sand coast Vietnam
 image.alt.en: Casuarina trees growing on sand
 image.alt.vi: Rừng phi lao mọc trên cát
+
+#### option q1_river
+correct: false
+feedback.en: Silt grains are fine, so the gaps are small.
+feedback.vi: Hạt bùn mịn rất nhỏ, nên khe hở cũng nhỏ.
+label.en: a silty river bank
+label.vi: bờ sông phù sa
+image.brief: Dùng lại hình `explore_high_water` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat`. Từ khoá tìm ảnh (EN): river high water floodplain natural forest
+image.alt.en: Muddy water spreading into a green forest
+image.alt.vi: Nước bùn nâu tràn vào rừng xanh
 
 ### q2
 id: 41549f7d-16e1-4956-acc9-8f692859ff15
@@ -446,8 +444,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `alluvial_soil`. Từ khoá tìm ảnh (EN): alluvial soil field close up Mekong Delta
 image.alt.en: Soft grey-brown soil in a field
 image.alt.vi: Đất nâu xám mềm trên ruộng
-sentence.en: Rivers bring silt that makes {1}.
-sentence.vi: Sông mang bùn mịn về, bồi thành {1}.
+sentence.en: After a flood, soft silt covers the field. It becomes {1}.
+sentence.vi: Sau mùa lũ, bùn mịn phủ khắp ruộng. Lâu dần thành {1}.
 answers: q2_alluvial
 hint.en: Think of mud left after a flood.
 hint.vi: Em nghĩ tới lớp bùn còn lại sau một trận lũ nhé.
@@ -490,8 +488,8 @@ version: 2
 dok: 2
 prompt.en: Where would you find alluvial soil?
 prompt.vi: Em sẽ tìm thấy đất phù sa ở những nơi nào?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_erosion` ở bài `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Từ khoá tìm ảnh (EN): muddy river eroded riverbank
 image.alt.en: A river with a worn bank
 image.alt.vi: Dòng sông có bờ bị lở
@@ -618,33 +616,33 @@ feedback_false.vi: Nhìn kỹ, đất cát khác hẳn đất đỏ.
 ### q6
 id: cf954b05-91f8-45cd-947b-31029f43c41c
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: all_soil_is_same
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Rough soil that dries fast must be sandy soil.
-statement.vi: Đất sờ ráp, mau khô, vậy đó là đất cát.
+statement.en: This garden soil feels just like soil on the beach.
+statement.vi: Đất vườn này sờ cũng y như đất ngoài bãi biển.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: true
+answer: false
 image.brief: [ảnh] Một nắm đất màu nâu nhạt trong lòng bàn tay, chụp gần; chỉ thấy bàn tay, không thấy mặt; không có chữ; không lấy ảnh bãi cát hay cát biển. Từ khoá tìm ảnh (EN): gloved hand holding light brown soil
 image.alt.en: A handful of soil in a hand
 image.alt.vi: Nắm đất trong lòng bàn tay
 hint.en: Imagine rubbing each soil between your fingers.
 hint.vi: Em tưởng tượng xoa từng loại đất giữa các ngón tay nhé.
-explanation_correct.en: Wide gaps let water drain, so sand dries fast.
-explanation_correct.vi: Khe hở rộng cho nước thoát, nên đất cát mau khô.
-explanation_wrong.en: Rough sand has wide gaps, so it dries fast.
-explanation_wrong.vi: Cát sờ ráp có khe hở rộng, nên mau khô.
-feedback_false.en: Sand has wide gaps, so water drains fast.
-feedback_false.vi: Cát có khe hở rộng, nên nước thoát nhanh.
-> DOK 3: bé dùng hai bằng chứng (sờ ráp, mau khô) để nhận ra một loại đất. "Sờ ráp" và "wide gaps" có ở ô Cát và sét (ví dụ hai); "mau khô" không có ở ô nào, bé phải suy ra từ "khe hở rộng" và bài tám (nước đi vào khe hở). SK-140: giải thích, `feedback_false` có "so" (K13); gợi ý giữ. Đếm từ EN: correct 9, wrong 8, feedback_false 8. Bé còn nghĩ đất nào cũng như nhau sẽ chọn "Na chưa đúng". Ảnh nắm đất (USDA NRCS, phạm vi công cộng; tay không đeo găng).
+explanation_correct.en: Beach soil is rough with big sand grains. Garden soil is finer.
+explanation_correct.vi: Đất bãi biển ráp vì hạt cát to. Đất vườn mịn hơn.
+explanation_wrong.en: Na is not right. Beach sand feels rougher.
+explanation_wrong.vi: Na chưa đúng. Cát bãi biển sờ ráp hơn.
+feedback_true.en: Rub some sand, then some garden soil. Same or different?
+feedback_true.vi: Em thử vê cát, rồi vê đất vườn. Giống hay khác nhau?
+> SK-194 (22/12): DOK 3, đổi thành Na chưa đúng: bài chín và bài mười liền nhau không cùng đáp án.
 
 ## Từ vựng
 

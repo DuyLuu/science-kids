@@ -351,8 +351,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `arrange_starry` ở bài `anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay`. Từ khoá tìm ảnh (EN): starry night sky dark trees silhouette no moon
 image.alt.en: Stars above dark trees on a moonless night
 image.alt.vi: Sao trên hàng cây tối trong đêm không trăng
-sentence.en: The edge of a shadow is its {1}.
-sentence.vi: Mép của cái bóng là {1} của nó.
+sentence.en: You draw along the edge of a shadow. That is its {1}.
+sentence.vi: Em vẽ men theo mép của cái bóng. Đó là {1} của nó.
 answers: q2_outline
 hint.en: Think of the camels' long necks on the sand.
 hint.vi: Em nghĩ tới những cái cổ dài của lạc đà trên cát.
@@ -392,12 +392,12 @@ image.alt.vi: Bướm đêm gần đèn pin, rồi gần vách hang
 ### q3
 id: 9540b3f0-b8c8-4649-9746-ce781d2b053d
 format: multi_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Opaque things block light. Which makes the darkest shadow?
-prompt.vi: Vật chắn sáng chặn ánh sáng. Thứ nào tạo ra bóng tối nhất?
+prompt.en: In the sun, which one makes the darkest shadow?
+prompt.vi: Ngoài nắng, thứ nào tạo ra bóng tối nhất?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction (SK-166 `multi_choice_single_correct`).
 image.brief: Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cloud shadows on dry brown hills
 image.alt.en: Dark cloud shadows on dry brown hills

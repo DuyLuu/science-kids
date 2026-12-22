@@ -172,10 +172,6 @@
       "same_as": "q1_moon",
       "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
     },
-    "q2.q2_cloud": {
-      "same_as": "q1_white",
-      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
-    },
     "q2.q2_phase": {
       "same_as": "learn.explore.explore_phases"
     },
@@ -262,7 +258,7 @@
       "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
     },
     "q6": {
-      "same_as": "learn.explore.explore_moon_orbit"
+      "same_as": "arrange.tray_crescent_dawn"
     },
     "vocab.new_moon": {
       "own": {
@@ -293,64 +289,103 @@
       "note": "SK-065 (designer 23/11): trăng tròn vừa mọc, hồng cam, sát dải đồi phủ tuyết lúc chạng vạng, trời hồng; không người, không nhà."
     },
     "learn.scene.bg_panels": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.bg_panels.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.bg_panels.svg",
+        "method": "drawn"
+      },
       "title": "Two panels: a view from above and the night sky",
       "note": "SK-188 (content-editor đăng ký 20/12, nguồn SVG: design/illustrations/motion-scene/moon/svg/bg_panels.svg, script scenes.mjs). Lớp cảnh động có alpha (WebP @2x, 720 × 600 px), khung logic 360 × 300 u; designer xuất file, dev mở nhánh own cho định dạng có alpha."
     },
     "learn.scene.sun_arc": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.sun_arc.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.sun_arc.svg",
+        "method": "drawn"
+      },
       "title": "Sunlight coming from the left",
       "note": "SK-188. Lớp có alpha, nguồn design/illustrations/motion-scene/moon/svg/sun_arc.svg."
     },
     "learn.scene.orbit_band": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.orbit_band.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.orbit_band.svg",
+        "method": "drawn"
+      },
       "title": "The path of the Moon around Earth",
       "note": "SK-188. Lớp có alpha, nguồn design/illustrations/motion-scene/moon/svg/orbit_band.svg."
     },
     "learn.scene.earth_top": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.earth_top.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.earth_top.svg",
+        "method": "drawn"
+      },
       "title": "Earth seen from above",
       "note": "SK-188. Lớp có alpha, nguồn design/illustrations/motion-scene/moon/svg/earth_top.svg."
     },
     "learn.scene.marker_dot": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.marker_dot.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.marker_dot.svg",
+        "method": "drawn"
+      },
       "title": "A small yellow dot facing the Moon",
       "note": "SK-188. Sprite 12 × 12 u có alpha, nguồn design/illustrations/motion-scene/moon/svg/marker_dot.svg."
     },
     "learn.scene.moon_top": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.moon_top.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.moon_top.svg",
+        "method": "drawn"
+      },
       "title": "The Moon seen from above",
       "note": "SK-188. Sprite 28 × 28 u có alpha, nguồn design/illustrations/motion-scene/moon/svg/moon_top.svg."
     },
     "learn.scene.hills_sky": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.hills_sky.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.hills_sky.svg",
+        "method": "drawn"
+      },
       "title": "Dark hills under the night sky",
       "note": "SK-188. Lớp có alpha, nguồn design/illustrations/motion-scene/moon/svg/hills_sky.svg."
     },
     "learn.scene.kid_back": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.kid_back.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.kid_back.svg",
+        "method": "drawn"
+      },
       "title": "A child looking up at the sky",
       "note": "SK-188. Sprite 36 × 52 u có alpha, nguồn design/illustrations/motion-scene/moon/svg/kid_back.svg."
     },
     "learn.scene.moon_sky_marks": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.moon_sky_marks.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.moon_sky_marks.svg",
+        "method": "drawn"
+      },
       "title": "Faint dark patches on the Moon",
       "note": "SK-188. Sprite 108 × 108 u có alpha, nguồn design/illustrations/motion-scene/moon/svg/moon_sky_marks.svg."
     },
     "learn.scene.guess_shadow": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.guess_shadow.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.guess_shadow.svg",
+        "method": "drawn"
+      },
       "title": "Earth's dark shadow falling on the Moon",
       "note": "SK-188 (content-editor 20/12). Hình lựa chọn câu đoán, thẻ vuông 1:1, SVG giấy cắt (designer đã dựng, 20/12); designer đã dựng bản thử trong artboard Discoverer-Scene, cần xuất file."
     },
     "learn.scene.guess_lit": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.guess_lit.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.guess_lit.svg",
+        "method": "drawn"
+      },
       "title": "A Moon with a bright half and a dark half",
       "note": "SK-188 (content-editor 20/12). Hình lựa chọn câu đoán (đáp án đúng), thẻ vuông 1:1, SVG giấy cắt (designer đã dựng, 20/12)."
     },
     "learn.scene.guess_cloud": {
-      "own": { "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.guess_cloud.svg", "method": "drawn" },
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-trang-trang-tron-trang-khuyet.learn.scene.guess_cloud.svg",
+        "method": "drawn"
+      },
       "title": "A cloud hiding part of the Moon",
       "note": "SK-188 (content-editor 20/12). Hình lựa chọn câu đoán, thẻ vuông 1:1, SVG giấy cắt (designer đã dựng, 20/12)."
+    },
+    "q2.q2_orbit": {
+      "same_as": "learn.explore.explore_moon_orbit"
     }
   }
 }

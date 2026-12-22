@@ -296,22 +296,22 @@ image.alt.vi: Con khỉ mũ trên cành, nắng rơi lốm đốm
 ### q1
 id: f73a5171-f940-491c-b7c3-fdfabcff3b43
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_rise` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): sunrise over horizon
 image.alt.en: The Sun coming up over the horizon
 image.alt.vi: Mặt Trời nhô lên ở chân trời
-sentence.en: Light travels in {1} lines, like sunbeams.
-sentence.vi: Ánh sáng đi theo đường {1}, như tia nắng.
+sentence.en: Mist shows us each sunbeam. Every beam is {1}.
+sentence.vi: Sương cho ta thấy từng tia nắng. Tia nào cũng {1}.
 answers: q1_straight
 hint.en: Think of the beams in the misty forest.
 hint.vi: Em nghĩ tới những tia nắng trong rừng có sương.
 explanation_correct.en: Yes! Like a pulled string, light goes straight.
 explanation_correct.vi: Đúng rồi! Như sợi dây kéo căng, ánh sáng đi thẳng.
-explanation_wrong.en: The answer is straight, like sunbeams.
-explanation_wrong.vi: Đáp án là thẳng, như tia nắng.
+explanation_wrong.en: The answer is straight. Look at the edge of a beam.
+explanation_wrong.vi: Đáp án là thẳng. Em nhìn mép của tia nắng nhé.
 > DOK 1: nhớ lại ý chính một. Ô trống là từ core `straight`. Ba thẻ cùng là tính từ chỉ hình dạng đường. Hình câu hỏi app ẩn.
 > SK-096 (03/12, sau validate): đổi từ `single_choice` sang `fill_blank_bank` để dãy format bài 3 khác bài 2 và bài 4 (`topic_quiz_same_sequence`). Giữ `id`, giữ khoá và hình của ba thẻ.
 
@@ -343,18 +343,18 @@ image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
 ### q2
 id: aadb5c82-d46f-48b9-8816-1035e53ecfc8
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `arrange_shade`. Từ khoá tìm ảnh (EN): ferns in shade forest understory
 image.alt.en: Green ferns growing in the forest shade
 image.alt.vi: Dương xỉ xanh mọc trong bóng râm của rừng
-sentence.en: Leaves {1} the sunlight, so the forest floor is dim.
-sentence.vi: Lá {1} ánh nắng, nên nền rừng tối mờ.
+sentence.en: Many leaves overlap here. They {1} the sunlight.
+sentence.vi: Nhiều lớp lá chồng lên nhau ở đây. Chúng {1} ánh nắng.
 answers: q2_block
-hint.en: Leaves stop light from getting through. Which word?
-hint.vi: Lá không cho ánh sáng lọt qua. Từ nào?
+hint.en: Is it bright or dim under all these leaves?
+hint.vi: Dưới từng ấy lớp lá thì sáng hay tối mờ?
 explanation_correct.en: Yes! Leaves block the light, so it is dim below.
 explanation_correct.vi: Đúng rồi! Lá chắn ánh sáng, nên ở bên dưới tối mờ.
 explanation_wrong.en: The answer is block. Leaves stop the light.
@@ -397,8 +397,8 @@ version: 2
 dok: 2
 prompt.en: Which pictures show light going in straight lines?
 prompt.vi: Hình nào cho thấy ánh sáng đi theo đường thẳng?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `arrange_top`. Từ khoá tìm ảnh (EN): rainforest canopy from above bright sunlight
 image.alt.en: Sunny rainforest treetops seen from above
 image.alt.vi: Ngọn cây rừng mưa đầy nắng nhìn từ trên cao

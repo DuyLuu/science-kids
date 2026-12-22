@@ -452,8 +452,8 @@ version: 1
 dok: 2
 prompt.en: Which ones are water as solid ice?
 prompt.vi: Những hình nào là nước ở thể rắn, là băng?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_peak_cloud` ở bài `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`. Từ khoá tìm ảnh (EN): clouds wrapping rocky mountain peak
 image.alt.en: White clouds wrapping a rocky mountain top
 image.alt.vi: Mây trắng quấn quanh đỉnh núi đá
@@ -636,8 +636,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: This rain is new water. The clouds made it from nothing.
-statement.vi: Mưa này là nước mới. Mây tự làm ra nước từ chỗ không có gì.
+statement.en: This rain is new water. The clouds just made it.
+statement.vi: Mưa này là nước mới. Mây vừa mới làm ra nó.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

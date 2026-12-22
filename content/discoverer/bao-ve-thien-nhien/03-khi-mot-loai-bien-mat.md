@@ -399,8 +399,8 @@ version: 2
 dok: 2
 prompt.en: Bees disappear from a meadow. What could change?
 prompt.vi: Ong biến mất khỏi một đồng hoa. Điều gì có thể thay đổi?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_nectar` ở bài `cay-song-the-nao/ong-buom-giup-hoa`. Từ khoá tìm ảnh (EN): butterfly proboscis drinking nectar flower
 image.alt.en: A butterfly sipping nectar from a flower
 image.alt.vi: Con bướm đang hút mật hoa
@@ -529,8 +529,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Sea otters are small. So losing them changes nothing.
-statement.vi: Rái cá biển nhỏ bé. Vậy mất chúng cũng không sao.
+statement.en: Sea otters are small. The sea is fine without them.
+statement.vi: Rái cá biển nhỏ bé. Không có chúng, biển vẫn ổn.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

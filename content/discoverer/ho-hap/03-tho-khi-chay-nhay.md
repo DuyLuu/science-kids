@@ -305,22 +305,25 @@ image.alt.vi: Đường chạy vắng
 ### q1
 id: a48efa61-7ba2-49ef-b917-56f9a1dbe058
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: When do you breathe fastest?
-prompt.vi: Lúc nào em thở nhanh nhất?
+prompt.en: When do you breathe slowest?
+prompt.vi: Lúc nào em thở chậm nhất?
 image.brief: [hình vẽ] Một sân trường tiểu học vắng buổi sáng, sân xi măng rộng, hàng cây phượng hoặc bàng ở bên; không có học sinh, không có người, không có cờ, khẩu hiệu hay chữ. Câu q3 và câu w1 bài bốn dùng lại ảnh này. Từ khoá tìm ảnh (EN): empty schoolyard Vietnam trees
 image.alt.en: An empty schoolyard
 image.alt.vi: Sân trường vắng
-hint.en: Remember the Faster card.
-hint.vi: Em nhớ lại ô Nhanh hơn nhé.
-explanation_correct.en: Skipping works your legs hard, so they need more oxygen.
-explanation_correct.vi: Nhảy dây làm chân vận động mạnh, cần thêm ô-xi.
-explanation_wrong.en: You move most when you skip, so you breathe fastest.
-explanation_wrong.vi: Lúc nhảy dây em vận động nhiều nhất, nên thở nhanh nhất.
-> Câu nhớ lại ý chính một. Ba lựa chọn là ba ảnh đồ vật (dây nhảy, gối chăn, quyển truyện), cùng kiểu với kệ Chơi.
+hint.en: When does your body work least?
+hint.vi: Lúc nào cơ thể em ít làm việc nhất?
+explanation_correct.en: Your muscles rest all night, so they need less oxygen.
+explanation_correct.vi: Cơ bắp nghỉ cả đêm, nên cần ít ô-xi hơn.
+explanation_wrong.en: It is sleeping. Resting muscles need less oxygen.
+explanation_wrong.vi: Đó là lúc ngủ. Cơ bắp nghỉ thì cần ít ô-xi hơn.
+> SK-194 (22/12): câu cũ cùng ý với câu q3 (việc nào làm thở nhanh). Nay hỏi chiều ngược lại, ý chính hai.
+
 #### option q1_skipping
-correct: true
+correct: false
+feedback.en: Skipping works your legs hard, so you breathe fast.
+feedback.vi: Nhảy dây làm chân vận động nhiều, nên em thở nhanh.
 label.en: skipping
 label.vi: lúc nhảy dây
 image.brief: Dùng lại hình `tray_rope`. Từ khoá tìm ảnh (EN): skipping rope wooden handles ground
@@ -328,9 +331,7 @@ image.alt.en: A skipping rope
 image.alt.vi: Sợi dây nhảy
 
 #### option q1_sleeping
-correct: false
-feedback.en: When you sleep, your body is calm and slow.
-feedback.vi: Khi ngủ, cơ thể em nghỉ ngơi, thở chậm.
+correct: true
 label.en: sleeping
 label.vi: lúc ngủ
 image.brief: [hình vẽ] Một chiếc gối và chiếc chăn mỏng gấp gọn trên chiếu, vẽ từ trên xuống; không có người, không có chữ, không có hình in trên gối. Từ khoá tìm ảnh (EN): pillow blanket sleeping mat top view
@@ -339,8 +340,8 @@ image.alt.vi: Chiếc gối và chiếc chăn
 
 #### option q1_reading
 correct: false
-feedback.en: Reading keeps you still, so your muscles rest.
-feedback.vi: Đọc truyện em ngồi yên, cơ bắp được nghỉ.
+feedback.en: Close! But you still sit up and turn pages.
+feedback.vi: Gần đúng! Nhưng em vẫn ngồi và lật từng trang.
 label.en: reading
 label.vi: lúc đọc truyện
 image.brief: Dùng lại hình `tray_book`. Từ khoá tìm ảnh (EN): open book face down wooden table
@@ -405,7 +406,7 @@ dok: 2
 prompt.en: Which ones make you breathe faster?
 prompt.vi: Những việc nào làm em thở nhanh hơn?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction
 image.brief: Dùng lại hình `q1`. Từ khoá tìm ảnh (EN): empty schoolyard Vietnam trees
 image.alt.en: An empty schoolyard
@@ -537,38 +538,36 @@ feedback_true.vi: Thôi chạy, chân em cần ít ô-xi hơn.
 ### q6
 id: b70d5ccd-7bf4-45d4-8cd1-27cb3072a581
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: only_lungs_need_oxygen
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Running legs need more oxygen, so I breathe faster.
-statement.vi: Khi chạy, chân cần thêm ô-xi, nên mình thở nhanh hơn.
+statement.en: Oxygen stays in my lungs. My legs just do the running.
+statement.vi: Ô-xi ở lại trong phổi. Chân thì lo chạy thôi.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: true
+answer: false
 image.brief: Dùng lại hình `explore_faster`. Từ khoá tìm ảnh (EN): children silhouettes playing sunset
 image.alt.en: Children playing at sunset
 image.alt.vi: Các bạn nhỏ chơi đùa lúc hoàng hôn
 hint.en: Where does the oxygen for your legs come from?
 hint.vi: Ô-xi cho đôi chân lấy từ đâu ra?
-> SK-047 (15/11, nháp AI): gợi ý cũ trỏ ô Cơ bắp, câu của ô là vế một của Na. Gợi ý mới hỏi một mắt xích (ô-xi vào qua phổi), bé còn phải tự nối tới "thở nhanh hơn".
 explanation_correct.en: Blood, like a truck, takes oxygen to busy legs.
 explanation_correct.vi: Máu như chiếc xe chở ô-xi tới đôi chân đang chạy.
-explanation_wrong.en: Your lungs take in oxygen for your muscles.
-explanation_wrong.vi: Phổi lấy ô-xi vào cho cơ bắp dùng.
-feedback_false.en: Oxygen goes from your lungs to your legs.
-feedback_false.vi: Ô-xi đi từ phổi tới tận đôi chân.
+explanation_wrong.en: Na is not right. Blood carries oxygen to the legs.
+explanation_wrong.vi: Na chưa đúng. Máu mang ô-xi tới tận chân.
+feedback_true.en: Then why do you breathe faster when you run?
+feedback_true.vi: Vậy sao khi chạy mình lại thở nhanh hơn?
 > 14/11 (ngân sách A2): lời Na cũ hai câu, mười hai từ EN, mười sáu chữ VI; nay một câu chín từ EN, mười hai chữ VI, giữ hai vế nhân quả.
-> Lời Na, hình và đáp án Đúng đúng như `_topic.md` (mục "Câu sáu, lời Na" và bảng Đáp án Đúng/Sai).
-> DOK 3: bé đánh giá một lời giải thích nhân quả (chân cần ô-xi, nên thở nhanh). Bé nghĩ ô-xi chỉ dùng ở phổi (`only_lungs_need_oxygen`), hoặc nghĩ thở nhanh "vì mệt" hay "vì nóng", sẽ chọn "Na chưa đúng". Bé phải nối ý chính ba với ô Cơ bắp.
 > Rà chữ tester 10/11 (N2, phương án A): ô Cơ bắp không còn ví dụ "so you breathe faster" · "nên em thở nhanh hơn". Ô chỉ dạy hai vế riêng (cơ bắp cần thêm ô-xi, máu mang ô-xi tới chân, phổi lấy ô-xi vào); bé phải tự nối: chân cần thêm ô-xi, ô-xi vào qua phổi, nên phải thở nhanh hơn. Lời Na, đáp án Đúng và bảng Đúng/Sai giữ nguyên. Không đổi sang lời Na "thở nhanh vì nóng" (tester: nóng cũng làm thở nhanh hơn một chút, đáp án không sạch).
 > Gợi ý chỉ chỗ cần nhớ, không nói Na đúng hay sai. Hình là cảnh chạy nhảy chung, không cho thấy máu hay ô-xi.
+> SK-194 (22/12): DOK 3, đổi thành Na chưa đúng, đúng chỗ bé hay nghĩ sai (khí dừng ở phổi).
 
 ## Từ vựng
 

@@ -383,15 +383,15 @@ image.alt.vi: Hồ nước có hàng cây
 ### q2
 id: b242ae67-8b74-4aa0-8fe7-f8ad840ad46f
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: [hình vẽ] Giấy cắt style E (SK-066), cùng bộ mảnh và nền với ba thẻ của câu này: một cốc thuỷ tinh đầy nước trong, nhìn ngang, nền trơn; trong cốc và quanh cốc không có muối, thìa, đá, lửa. Khung 4:3. Không mũi tên, không chữ, không số, không nét viền.
 image.alt.en: A glass of clear water
 image.alt.vi: Cốc nước trong
-sentence.en: Salt can {1} in water, so you cannot see it.
-sentence.vi: Muối có thể {1} trong nước, nên em không nhìn thấy muối nữa.
+sentence.en: Stir the salt and watch it {1}.
+sentence.vi: Em khuấy đều và nhìn muối {1} dần.
 answers: q2_dissolve
 hint.en: Think of stirring salt into a glass of water.
 hint.vi: Em nghĩ tới lúc khuấy muối vào cốc nước nhé.
@@ -419,24 +419,24 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-066), cùng bộ mảnh với
 image.alt.en: Salt going into a glass of water
 image.alt.vi: Muối đang được cho vào cốc nước
 
-#### bank q2_burn
-label.en: burn
-label.vi: cháy
-feedback.en: Salt does not burn, and water puts out fire.
-feedback.vi: Muối không cháy, mà nước còn dập tắt lửa.
-image.brief: [hình vẽ] Giấy cắt style E (SK-066), cùng bộ mảnh với `q2_freeze`, `q2_dissolve`: một cây nến đang cháy, nhìn ngang, nền trơn; không tay người. Khung vuông 1:1, cây nến nằm giữa khung. Không mũi tên, không chữ, không số, không nét viền.
-image.alt.en: A candle flame burning
-image.alt.vi: Ngọn nến đang cháy
+#### bank q2_float
+feedback.en: Ice floats on top. Salt mixes into the water.
+feedback.vi: Nước đá thì nổi bên trên. Muối thì hoà vào nước.
+label.en: float
+label.vi: nổi
+image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): ice floes river spring thaw
+image.alt.en: Ice floating on a cold river
+image.alt.vi: Băng nổi trên mặt sông lạnh
 
 ### q3
 id: 57660b47-0086-4d28-9069-e0fa5331df0a
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which ones bring salt to the sea?
 prompt.vi: Những thứ nào mang muối ra biển?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
 image.alt.en: Deep blue ocean with no land
 image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
@@ -458,8 +458,8 @@ image.alt.vi: Con suối nhỏ nước trong
 
 #### option q3_whale
 correct: false
-feedback.en: A whale lives in the sea but makes no salt.
-feedback.vi: Cá voi sống ở biển nhưng không làm ra muối.
+feedback.en: A whale brings nothing from the land.
+feedback.vi: Cá voi không mang gì từ đất liền ra.
 label.en: whale
 label.vi: cá voi
 image.brief: Dùng lại hình `tray_pacific` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): humpback whale breaching ocean
@@ -486,8 +486,8 @@ image.alt.vi: Mặt Trời chói sáng trên trời
 
 #### option q3_fish
 correct: false
-feedback.en: Fish swim in salty water, but make no salt.
-feedback.vi: Cá bơi trong nước mặn, nhưng không làm ra muối.
+feedback.en: Fish never visit the rocks on land.
+feedback.vi: Cá đâu có lên chỗ đất đá trên cạn.
 label.en: fish
 label.vi: đàn cá
 image.brief: [ảnh] Một đàn cá biển nhỏ bơi dày đặc thành khối giữa làn nước xanh, chụp dưới nước; ưu tiên NOAA (phạm vi công cộng); không người, không lưới, không thuyền, không chữ; không cá trong bể nuôi. Hình câu q6, giỏ "Fish" ở Chơi bài 4 dùng lại. Từ khoá tìm ảnh (EN): school of fish blue ocean underwater NOAA
@@ -547,26 +547,26 @@ image.alt.vi: Muối trắng đọng thành khối bên một vùng biển rất
 ### q5
 id: 0efc9c97-f2b5-42cf-a9bb-78f07fb83dcd
 format: true_false
-version: 2
+version: 3
 dok: 2
-prompt.en: A river flows into the sea. The salt it carries stays there.
-prompt.vi: Một con sông chảy ra biển. Muối sông mang theo ở lại trong biển.
+prompt.en: If every river stopped, the sea would still be salty.
+prompt.vi: Nếu mọi con sông ngừng chảy, biển vẫn mặn.
 image.brief: Dùng lại hình `tray_river` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): river boat countryside Vietnam
 image.alt.en: A river with a small boat
 image.alt.vi: Dòng sông có con đò nhỏ
 answer: true
-hint.en: Think about where the river's salt ends up.
-hint.vi: Em nghĩ xem muối của sông đi về đâu nhé.
-explanation_correct.en: The salt stays, so the sea became salty.
-explanation_correct.vi: Muối ở lại trong biển, nên biển mặn dần.
-explanation_wrong.en: Rivers carry salt to the sea. It stays there.
-explanation_wrong.vi: Sông mang muối ra biển. Muối ở lại đó.
-feedback_false.en: The salt does not leave. It stays in the sea.
-feedback_false.vi: Muối không đi đâu cả. Muối ở lại trong biển.
-> DOK 2: áp ý chính hai và ba vào một tình huống (sông đổ ra biển; muối đi đâu). Câu Đúng, để các câu Đúng/Sai của chủ đề không toàn Sai. Bé chỉ nhớ "nước sông ngọt, ít muối" có thể chọn Sai.
+hint.en: Water dries up. What happens to its salt?
+hint.vi: Nước khô đi. Muối trong nước thì sao?
+explanation_correct.en: The salt already there stays, so the sea stays salty.
+explanation_correct.vi: Muối có sẵn vẫn ở lại, nên biển vẫn mặn.
+explanation_wrong.en: It is true. The salt already in the sea stays.
+explanation_wrong.vi: Câu này đúng. Muối có sẵn trong biển vẫn ở lại.
+feedback_false.en: Where would the old salt go?
+feedback_false.vi: Vậy muối có sẵn sẽ đi đâu?
 > version 1 thành 2 (SK-170): đổi điều được hỏi. Trước là "Let river water dry up. A tiny bit of salt stays." (Đúng), cùng ý q4 (nước sông khô còn rất ít muối); nay hỏi ý chính ba (muối ở lại trong biển, ô Muối ở lại ví dụ một), còn q4 hỏi lượng muối khi nước khô. Đáp án giữ Đúng; format `true_false` giữ (R3, `topic_quiz_same_sequence`). Hình `tray_river` giữ (sông đổ ra biển, bé thấy được), không ảnh mới. Hai câu EN sáu và bảy từ. K10: ô Muối ở lại (ví dụ một, hai) và ô Từ đất đá; K13: `explanation_correct` có "so".
 > Bảng Đáp án Đúng/Sai ở `_topic.md`: dòng q5 bài 2 đổi chữ câu.
 > [CẦN KIỂM] Muối sông mang ra không bị nước biển "mang đi" đâu khác: một phần lắng xuống đáy biển, một phần nằm trong nước (độ mặn nay gần như không đổi, ghi ở ý chính ba). Chữ cho trẻ chỉ nói "ở lại trong biển".
+> SK-194 (22/12): câu cũ chép ô Học (muối ở lại trong biển). Nay bé phải suy ra.
 
 ### q6
 id: 13269da9-0e51-4cf5-bdf1-1b5080a149fd

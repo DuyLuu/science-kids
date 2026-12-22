@@ -433,29 +433,29 @@ image.alt.vi: Mảng rong biển nổi trên mặt nước
 ### q2
 id: c77b1ef4-34d1-4045-b13a-8d184b756f77
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `q2_tide` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): Hopewell Rocks low tide flowerpot
 image.alt.en: Wet sea floor around tall rocks at low tide
 image.alt.vi: Đáy biển ướt lộ ra quanh các cột đá lúc triều xuống
-sentence.en: At low tide, a snail hides inside its {1}.
-sentence.vi: Lúc triều xuống, con ốc trốn vào trong {1} của nó.
+sentence.en: A hermit crab grew too big for its {1}.
+sentence.vi: Con ốc mượn hồn lớn quá, {1} cũ chật mất rồi.
 answers: q2_shell
-hint.en: Remember how a snail keeps water in.
-hint.vi: Em nhớ lại con ốc giữ nước bên trong bằng cách nào nhé.
-explanation_correct.en: It shuts the door of its shell to stay wet.
-explanation_correct.vi: Ốc đóng nắp vỏ lại để giữ ẩm.
-explanation_wrong.en: The answer is shell. A snail hides inside it.
-explanation_wrong.vi: Đáp án là vỏ. Ốc trốn vào trong vỏ.
-> Câu Từ mới: ô trống là từ core `shell`; câu không có chữ "shell". Ba thẻ là danh từ số ít, cùng là ảnh chụp. Thẻ "nest" ôn từ core bài 6. Hình câu hỏi là bãi triều xuống (bài 3), không thấy con ốc.
+hint.en: What does it carry on its back?
+hint.vi: Nó mang gì trên lưng?
+explanation_correct.en: It moves into a bigger empty shell.
+explanation_correct.vi: Nó dọn sang một cái vỏ rỗng to hơn.
+explanation_wrong.en: The answer is shell. It looks for a bigger one.
+explanation_wrong.vi: Đáp án là vỏ. Nó đi tìm một cái to hơn.
+> SK-194 (22/12): câu cũ lộ đáp án câu q5 (ốc đóng kín trong vỏ).
 
 #### bank q2_nest
 label.en: nest
 label.vi: tổ
-feedback.en: A nest holds eggs. A snail carries its home.
-feedback.vi: Tổ là nơi chứa trứng. Ốc mang nhà theo mình.
+feedback.en: A nest holds eggs. This animal carries its home.
+feedback.vi: Tổ để giữ trứng. Con vật này mang nhà theo mình.
 image.brief: Dùng lại hình `q2_nest` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa` (bản cắt vuông của ảnh tổ trứng rùa; cùng ảnh `q1_eggs` bài đó, khác bản cắt). Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
 image.alt.en: Round white eggs in a hole in the sand
 image.alt.vi: Những quả trứng tròn trắng trong hố cát
@@ -470,8 +470,8 @@ image.alt.vi: Con ốc biển nhìn từ dưới lên, thấy nắp vỏ
 #### bank q2_fin
 label.en: fin
 label.vi: vây
-feedback.en: A fin helps a fish swim. Snails have none.
-feedback.vi: Vây giúp cá bơi. Ốc không có vây.
+feedback.en: Fins help fish swim. This crab walks.
+feedback.vi: Vây giúp cá bơi. Con này thì bò.
 image.brief: [ảnh] Cận cảnh vây lưng xoè của một con cá dưới nước, thấy rõ các tia vây; không tay người, không cá trên thớt, không chữ. Từ khoá tìm ảnh (EN): fish dorsal fin close up underwater
 image.alt.en: A fish's fin spread open
 image.alt.vi: Vây cá xoè rộng
@@ -483,8 +483,8 @@ version: 1
 dok: 2
 prompt.en: Which ones could you find in a tide pool?
 prompt.vi: Em có thể gặp con nào trong vũng triều?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_mussels`. Từ khoá tìm ảnh (EN): mussels closed rocks low tide
 image.alt.en: Black mussels shut tight on a rock
 image.alt.vi: Cụm vẹm đen khép chặt vỏ trên đá

@@ -374,8 +374,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `q3_waterfall` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): waterfall forest cliff
 image.alt.en: A waterfall pouring over a cliff
 image.alt.vi: Thác nước đổ xuống vách đá
-sentence.en: The place where a river begins is its {1}.
-sentence.vi: Nơi một dòng sông bắt đầu gọi là {1} của sông.
+sentence.en: This creek starts in snowy peaks. The peaks are its {1}.
+sentence.vi: Con suối này bắt đầu từ đỉnh núi tuyết. Đó là {1} của nó.
 answers: q2_source
 hint.en: Think of the very first part of a river.
 hint.vi: Em nghĩ tới chỗ đầu tiên của dòng sông nhé.
@@ -419,8 +419,8 @@ version: 1
 dok: 2
 prompt.en: Which ones send water into rivers?
 prompt.vi: Những gì đưa nước vào sông?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
 image.alt.en: A small stream over rocks
 image.alt.vi: Con suối nhỏ chảy qua đá
@@ -528,24 +528,24 @@ image.alt.vi: Hai dòng suối trong rừng nhập làm một
 ### q5
 id: fcbb59b4-d8c2-4338-adae-9eff2055bcd1
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Two streams meet. Now the river has more water.
-prompt.vi: Hai dòng suối gặp nhau. Lúc này dòng sông có nhiều nước hơn.
+prompt.en: Near the sea, a river gets smaller and smaller.
+prompt.vi: Càng ra gần biển, dòng sông càng nhỏ lại.
 image.brief: Dùng lại hình `explore_join`. Từ khoá tìm ảnh (EN): confluence two streams forest from above
 image.alt.en: Two rivers meeting and winding across a green valley
 image.alt.vi: Hai con sông gặp nhau, uốn khúc qua thung lũng xanh
-answer: true
-hint.en: Think what happens when you add water to water.
-hint.vi: Em nghĩ xem đổ thêm nước vào nước thì thế nào nhé.
-explanation_correct.en: Yes! Both streams pour in, so the river grows.
-explanation_correct.vi: Đúng rồi! Cả hai dòng suối cùng đổ vào, nên sông lớn lên.
-explanation_wrong.en: Two streams carry more water than one. So the river grows.
-explanation_wrong.vi: Hai dòng suối mang nhiều nước hơn một dòng. Nên sông lớn lên.
-feedback_false.en: Both streams pour in, so the water adds up.
-feedback_false.vi: Cả hai dòng suối cùng đổ vào, nên nước nhiều thêm.
+answer: false
+hint.en: What do small streams do along the way?
+hint.vi: Dọc đường, các con suối nhỏ làm gì?
+explanation_correct.en: Streams keep joining, so the river grows on its way.
+explanation_correct.vi: Suối cứ đổ thêm vào, nên sông lớn dần trên đường đi.
+explanation_wrong.en: It is false. Each stream adds more water.
+explanation_wrong.vi: Câu này sai. Mỗi con suối lại góp thêm nước.
+feedback_true.en: Many streams pour in. More water or less?
+feedback_true.vi: Nhiều suối đổ vào sông. Nước nhiều lên hay ít đi?
 > dựa trên ô Streams join (ví dụ hai: suối gặp nhau, dòng sông lớn dần).
-> DOK 2: áp ý chính hai vào một chỗ hợp lưu cụ thể (ảnh). Câu khẳng định, đáp án Đúng.
+> SK-194 (22/12): câu cũ tự trả lời (thêm nước thì nhiều nước hơn).
 
 ### q6
 id: af6d6071-b116-40d5-ac42-4aa1f480290f

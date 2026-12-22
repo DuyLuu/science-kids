@@ -512,8 +512,8 @@ version: 1
 dok: 2
 prompt.en: Which ones were dinosaurs?
 prompt.vi: Những con nào là khủng long?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/q5`
 image.alt.en: A museum hall with animals from long ago
 image.alt.vi: Sảnh bảo tàng trưng bày con vật thời xa xưa
@@ -614,7 +614,7 @@ image.alt.vi: Con ếch nhìn từ phía trước
 ### q5
 id: 6366d896-a10e-41f1-845c-569a3c97c00c
 format: single_choice
-version: 2
+version: 3
 dok: 2
 prompt.en: Which one was a dinosaur?
 prompt.vi: Con nào là khủng long?
@@ -623,8 +623,8 @@ image.alt.en: A scientist digging for fossils
 image.alt.vi: Nhà khoa học đang đào tìm hoá thạch
 hint.en: Think of the sea reptile and the mammoth.
 hint.vi: Em nghĩ tới bò sát biển và voi ma mút ở phần Học nhé.
-explanation_correct.en: Its legs stood under its body, like a dinosaur's.
-explanation_correct.vi: Chân nó thẳng dưới thân, giống chân khủng long.
+explanation_correct.en: It had scales. Its legs stood straight under its body.
+explanation_correct.vi: Nó có vảy. Chân nó đứng thẳng dưới thân.
 explanation_wrong.en: One swam in the sea. One had fur, no scales.
 explanation_wrong.vi: Một con bơi dưới biển. Một con có lông, không có vảy.
 > SK-134 (08/12, K10, K12, K13, version 2): lựa chọn đúng cũ "a long crest on its head" · "có mào dài trên đầu" bỏ, vì chữ "mào" chưa ô Học nào dạy (đáp án đúng phải dựa vào điều đã học, K10). Nhãn mới "walked on land, legs under its body" lấy đúng ô Trên cạn. Hai lựa chọn sai giữ: bò sát biển (ô Không phải khủng long, ví dụ một) và con có lông dày (ví dụ hai, voi ma mút có lông, không có vảy). Gợi ý trỏ hai ví dụ của bài, không gọi tên đáp án; giải thích nói vì sao (chân dưới thân, so với chân khủng long).
@@ -645,8 +645,8 @@ image.alt.vi: Tranh vẽ một con vật giống cá heo
 
 #### option q5_crested
 correct: true
-label.en: walked on land, legs under its body
-label.vi: đi trên cạn, chân thẳng dưới thân
+label.en: scales, straight legs
+label.vi: có vảy, chân thẳng
 image.brief: [tranh phục dựng] Một con khủng long có mào dài cong ra sau đầu (Parasaurolophus), đứng toàn thân trên hai chân, nhìn ngang; nền trắng trơn như các hình ở kệ Chơi; chỉ một con vật, không có chữ. Từ khoá tìm ảnh (EN): Parasaurolophus life restoration painting side view
 image.alt.en: A painting of an animal walking on land
 image.alt.vi: Tranh vẽ một con vật đi trên cạn

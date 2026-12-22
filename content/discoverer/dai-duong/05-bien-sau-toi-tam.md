@@ -371,23 +371,23 @@ image.alt.vi: Rong biển cao đung đưa trong nước
 ### q2
 id: 00d5a1c7-e9ea-43ea-b1c5-ad598d90e39f
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `ocean` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Atlantic Ocean waves
 image.alt.en: Big waves on a wide ocean
 image.alt.vi: Sóng lớn giữa đại dương rộng
-sentence.en: The {1} is cold, dark and far below the waves.
-sentence.vi: {1} lạnh, tối và nằm tít bên dưới những con sóng.
+sentence.en: Down in the {1}, the water squeezes you hard.
+sentence.vi: Xuống tới {1}, nước ép người em rất mạnh.
 answers: q2_deep_sea
-hint.en: Think where sunlight never reaches.
-hint.vi: Em nghĩ xem nơi nào ánh nắng không bao giờ chiếu tới nhé.
-explanation_correct.en: Little sunlight comes down, so it is cold and dark.
-explanation_correct.vi: Ánh nắng xuống tới đó rất ít, nên biển sâu lạnh và tối.
-explanation_wrong.en: The deep sea is cold, dark and far below.
-explanation_wrong.vi: Biển sâu lạnh, tối và nằm tít dưới sâu.
-> Câu Từ mới: ô trống là từ core `deep_sea`; câu không có chữ "deep", "sea". Ba thẻ là danh từ chỉ nơi ở biển, số ít, cùng là ảnh chụp. Hình câu hỏi là mặt đại dương có sóng, không phải thẻ nào.
+hint.en: Where is the most water above you?
+hint.vi: Ở đâu có nhiều nước đè lên em nhất?
+explanation_correct.en: All the water above presses down on you.
+explanation_correct.vi: Toàn bộ nước phía trên đè xuống em.
+explanation_wrong.en: More water above means a harder squeeze.
+explanation_wrong.vi: Nước phía trên càng nhiều thì ép càng mạnh.
+> SK-194 (22/12): câu cũ hỏi lại đúng điều câu q1 đã hỏi (lạnh, tối). Nay hỏi sức ép của nước.
 
 #### bank q2_reef
 label.en: coral reef
@@ -421,8 +421,8 @@ version: 1
 dok: 2
 prompt.en: Which ones make their own light?
 prompt.vi: Thứ nào tự phát ra ánh sáng?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_far_below`. Từ khoá tìm ảnh (EN): open ocean underwater looking down deep blue
 image.alt.en: Sunlight fading into deep blue water
 image.alt.vi: Nắng nhạt dần trong làn nước xanh thẳm

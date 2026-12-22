@@ -39,7 +39,7 @@ statement.vi: Cú nhìn thấy được trong bóng tối hoàn toàn.
 correction.en: Eyes need some light. Owls see well in dim light.
 correction.vi: Mắt cần có chút ánh sáng. Cú nhìn rõ khi trời tối mờ.
 > [CẦN KIỂM] Trẻ hay nghĩ con vật đêm (cú, mèo) "nhìn trong bóng tối", và nghĩ mắt quen dần thì thấy được trong tối đen (nghiên cứu về hiểu biết của trẻ về ánh sáng và sự nhìn, ví dụ Osborne và cộng sự 1990, dự án SPACE; biên tập nhớ, chưa tra lại). Nguồn khoa học: Encyclopaedia Britannica, "Owl: vision"; Cornell Lab of Ornithology, "How owls see at night".
-note: Bài một (*Cần ánh sáng để nhìn thấy*): ý chính hai; ô `explore_dim`, `explore_dark`; câu q6 gắn key (Na chưa đúng: "Owls hunt at night. So owls see in total darkness."), `explanation_correct` đúng chữ `correction`. Bài hai câu w1 hỏi lại (đáp án Đúng, không gắn key). Nháp AI 03/12/2026.
+note: Bài một (*Cần ánh sáng để nhìn thấy*): ý chính hai; ô `explore_dim`, `explore_dark`; câu q6 gắn key (Na chưa đúng: "Owls hunt at night. So owls do not need light."), `explanation_correct` đúng chữ `correction`. Bài hai câu w1 hỏi lại (đáp án Đúng, không gắn key). Nháp AI 03/12/2026.
 
 ### shiny_means_light_source
 id: dcaa5dfa-dfe3-49f5-880d-2b2f40efd6f6
@@ -86,7 +86,7 @@ statement.vi: Buổi trưa nắng gắt nhất nên bóng dài nhất.
 correction.en: At noon the Sun is high, so shadows are shortest.
 correction.vi: Buổi trưa Mặt Trời lên cao nên bóng ngắn nhất.
 > [CẦN KIỂM] Trẻ nối "nắng mạnh" với "bóng to" (nghiên cứu về bóng và vị trí Mặt Trời ở tiểu học; chưa tra lại). Nguồn khoa học: Royal Museums Greenwich, "Shadows and the Sun"; NASA Space Place, "Make a sundial".
-note: Bài sáu (*Bóng đổi theo giờ*): ý chính ba; câu q6 gắn key, **Na nói đúng** ("At noon the Sun is high. So my shadow is short.", đáp án Đúng). Bài bảy câu w1 hỏi lại. Nháp AI 03/12/2026.
+note: Bài sáu (*Bóng đổi theo giờ*): ý chính ba; câu q6 gắn key, **Na nói đúng** ("The Sun is going down. My shadow is getting longer.", đáp án Đúng). Bài bảy câu w1 hỏi lại. Nháp AI 03/12/2026.
 
 ### only_shiny_things_reflect
 id: 80093c39-543e-4d97-97fa-0e636f9a9948
@@ -95,7 +95,7 @@ statement.vi: Chỉ vật bóng loáng mới phản chiếu ánh sáng.
 correction.en: Most things we see reflect light. Smooth things show clear pictures.
 correction.vi: Hầu hết vật ta nhìn thấy hắt lại ánh sáng. Vật nhẵn cho hình rõ.
 > Nối bài một ý chính ba (ánh sáng hắt lại từ hầu hết vật vào mắt). [CẦN KIỂM] Quan niệm "chỉ gương, nước mới phản chiếu" (dự án SPACE; chưa tra lại). Nguồn khoa học: Institute of Physics, "Reflection"; Science Learning Hub, "Reflection of light".
-note: Bài bảy (*Mặt hồ, gương và ánh sáng phản chiếu*): ý chính một; câu q6 gắn key (Na chưa đúng: "Bark is rough, not shiny. So it reflects no light."). Nháp AI 03/12/2026.
+note: Bài bảy (*Mặt hồ, gương và ánh sáng phản chiếu*): ý chính một; câu q6 gắn key (Na chưa đúng: "Bark is rough, not shiny. So light does not bounce off."). Nháp AI 03/12/2026.
 
 ### sunlight_is_one_colour
 id: 24d52890-89e3-4e59-a99c-d71e1386f4a9
@@ -104,7 +104,7 @@ statement.vi: Ánh nắng chỉ có một màu trắng.
 correction.en: Sunlight is a mix of many colours.
 correction.vi: Ánh nắng là hỗn hợp của nhiều màu.
 > [CẦN KIỂM] Trẻ nghĩ màu cầu vồng "có sẵn trong giọt mưa" hay "do mây sơn lên" (biên tập nhớ, chưa tra nghiên cứu cụ thể). Nguồn khoa học: NASA Space Place, "What causes a rainbow?"; UK Met Office, "How are rainbows formed?".
-note: Bài tám (*Cầu vồng: ánh sáng có nhiều màu*): ý chính một; câu q6 gắn key (Na chưa đúng: "Sunlight looks white. So it has just one colour."). Nháp AI 03/12/2026.
+note: Bài tám (*Cầu vồng: ánh sáng có nhiều màu*): ý chính một; câu q6 gắn key (**Na nói đúng**: "There is no rainbow today. Sunlight still has red in it."). Nháp AI 03/12/2026.
 
 ## Lộ trình
 
@@ -231,9 +231,9 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | 5 · `05-bong-tu-dau-ra.md` | Where do shadows come from? · Bóng từ đâu ra? | Bóng hình thành khi vật chắn ánh sáng · bóng có đường viền của vật · gần nguồn sáng thì bóng to | `shadow_without_light` · chưa đúng | shadow, outline, cast · shade | `black_heron_card` |
 | 6 · `06-bong-doi-theo-gio.md` | Shadows change during the day · Bóng đổi theo giờ | Mặt Trời như đi ngang trời · Mặt Trời thấp thì bóng dài · Mặt Trời cao thì bóng ngắn | `shadow_longest_at_noon` · **đúng** | noon, length, opposite · sundial | `zero_shadow_day_card` |
 | 7 · `07-mat-ho-guong-va-anh-sang-phan-chieu.md` | Reflections in water and mirrors · Mặt hồ, gương và ánh sáng phản chiếu | Hầu hết vật hắt lại ánh sáng · nước lặng cho hình rõ như gương · sóng gợn, mặt sần làm hình vỡ | `only_shiny_things_reflect` · chưa đúng | reflect, mirror, smooth · ripple | `salt_flat_mirror_card` |
-| 8 · `08-cau-vong-anh-sang-co-nhieu-mau.md` | Rainbows: light has many colours · Cầu vồng: ánh sáng có nhiều màu | Ánh nắng là hỗn hợp nhiều màu · giọt mưa tách màu, ta thấy cầu vồng · màu cầu vồng luôn cùng thứ tự | `sunlight_is_one_colour` · chưa đúng | rainbow, mix, split · prism | `moonbow_card` (**`rare`**) |
+| 8 · `08-cau-vong-anh-sang-co-nhieu-mau.md` | Rainbows: light has many colours · Cầu vồng: ánh sáng có nhiều màu | Ánh nắng là hỗn hợp nhiều màu · giọt mưa tách màu, ta thấy cầu vồng · màu cầu vồng luôn cùng thứ tự | `sunlight_is_one_colour` · **đúng** | rainbow, mix, split · prism | `moonbow_card` (**`rare`**) |
 
-- **Na nói đúng:** bài 3 và bài 6 (hai bài, không liền nhau, như #11).
+- **Na nói đúng:** bài 3, 6, 8 (SK-194: 3 trên 8 bài).
 - Thẻ `rare`: chỉ bài 8 (capstone).
 - Từ `core` "bounce" (bài 1) dùng lại trong chữ bài 2, 7, 8, không làm từ mới lần hai. "rainbow" là từ đời thường ở Explorer (thẻ `rainbow_card` *Thời tiết và các mùa*), bài 8 lấy làm từ `core` vì là tên ý chính.
 
@@ -357,37 +357,36 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 ### Đáp án Đúng/Sai
 
-| Bài | Câu `true_false` | Đáp án |
+| Bài | Câu | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "Water lilies have floating leaves that catch sunlight." | Đúng |
-| 1 | w3 "Deep down in the sea, it is very dark." | Đúng |
-| 1 | q5 "We see the Moon because sunlight bounces off it." | Đúng |
-| 1 | q6 `see_in_total_dark` "Owls hunt at night. So owls see in total darkness." | Sai |
-| 2 | w1 "In total darkness, no eyes can see." | Đúng |
-| 2 | w3 "The Moon makes its own light." | Sai |
-| 2 | q5 "Deep sea animals can glow where sunlight never reaches." | Đúng |
-| 2 | q6 `shiny_means_light_source` "Snow sparkles brightly in the sun. So snow makes light." | Sai |
-| 3 | w1 "A firefly makes its own light." | Đúng |
-| 3 | q5 "A cave turns a corner. A sunbeam curves round the bend." | Sai |
-| 3 | q6 `light_goes_round_corners` "Light goes straight. So the tree hides the owl." | **Đúng** |
-| 4 | w1 "Light travels in straight lines." | Đúng |
-| 4 | q5 "Muddy water blocks more light than clear water." | Đúng |
-| 4 | q6 `opaque_means_dark` "Chalk cliffs are white. So light passes right through them." | Sai |
-| 5 | w2 "A fair test changes only one thing." | Đúng |
-| 5 | q5 "A frog sits right by a torch. Its shadow is small." | Sai |
-| 5 | q6 `shadow_without_light` "Bats live in dark caves. They have shadows there, too." | Sai |
-| 6 | w2 "Earth spins, so the Sun seems to cross the sky." | Đúng |
-| 6 | q5 "In the morning, a shadow points toward the Sun." | Sai |
-| 6 | q6 `shadow_longest_at_noon` "At noon the Sun is high. So my shadow is short." | **Đúng** |
-| 7 | w1 "At noon, shadows are shortest." | Đúng |
-| 7 | q5 "A heron's reflection comes from light bouncing off water." | Đúng |
-| 7 | q6 `only_shiny_things_reflect` "Bark is rough, not shiny. So it reflects no light." | Sai |
-| 8 | w1 "A calm lake can show a clear reflection." | Đúng |
-| 8 | q1 "To see a rainbow, we need sunshine and rain." | Đúng |
-| 8 | q5 "To see a rainbow, you face the Sun." | Sai |
-| 8 | q6 `sunlight_is_one_colour` "Sunlight looks white. So it has just one colour." | Sai |
+| 01 | w1 "Water lilies have floating leaves that catch sunlight." | Đúng |
+| 01 | w3 "Deep down in the sea, it is very dark." | Đúng |
+| 01 | q5 "We see the Moon because sunlight bounces off it." | Đúng |
+| 01 | q6 `see_in_total_dark` "Owls hunt at night. So owls do not need light." | Sai |
+| 02 | w1 "In total darkness, no eyes can see." | Đúng |
+| 02 | w3 "The Moon makes its own light." | Sai |
+| 02 | q5 "Deep sea animals can glow where sunlight never reaches." | Đúng |
+| 02 | q6 `shiny_means_light_source` "Snow sparkles brightly in the sun. So snow makes light." | Sai |
+| 03 | w1 "A firefly makes its own light." | Đúng |
+| 03 | q5 "A cave turns a corner. A sunbeam curves round the bend." | Sai |
+| 03 | q6 `light_goes_round_corners` "Light goes straight. So the tree hides the owl." | Đúng |
+| 04 | w1 "Light travels in straight lines." | Đúng |
+| 04 | q5 "Muddy water blocks more light than clear water." | Đúng |
+| 04 | q6 `opaque_means_dark` "Chalk cliffs are white. So light passes right through them." | Sai |
+| 05 | w2 "A fair test changes only one thing." | Đúng |
+| 05 | q5 "A frog sits right by a torch. Its shadow is small." | Sai |
+| 05 | q6 `shadow_without_light` "Bats live in dark caves. They have shadows there, too." | Sai |
+| 06 | w2 "Earth spins, so the Sun seems to cross the sky." | Đúng |
+| 06 | q5 "In the morning, a shadow points toward the Sun." | Sai |
+| 06 | q6 `shadow_longest_at_noon` "The Sun is going down. My shadow is getting longer." | Đúng |
+| 07 | w1 "At noon, shadows are shortest." | Đúng |
+| 07 | q5 "A heron's reflection comes from light bouncing off water." | Đúng |
+| 07 | q6 `only_shiny_things_reflect` "Bark is rough, not shiny. So light does not bounce off." | Sai |
+| 08 | w1 "A calm lake can show a clear reflection." | Đúng |
+| 08 | q5 "To see a rainbow, you face the Sun." | Sai |
+| 08 | q6 `sunlight_is_one_colour` "There is no rainbow today. Sunlight still has red in it." | Đúng |
 
-- Cả chủ đề: hai mươi bảy câu, mười sáu Đúng, mười một Sai (đếm lại 10/12, SK-158, khi thêm 08 q1). Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
+- SK-194 (22/12): bảng sinh lại từ file bài, 26 câu, 16 Đúng, 10 Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047)
 
@@ -397,7 +396,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 2 | q3 "Which of these make their own light?" (nấm phát sáng, sóng biển phát sáng; sai: bọ cánh cứng óng ánh, núi tuyết; SK-168 B3 thay vỏ ốc, cột băng) | hai |
 | 3 | q3 "Which pictures show light going in straight lines?" (tia nắng qua mây, tia nắng dưới nước, tia nắng vào hang; sai: nền rừng tối mờ, SK-168 B5 thay vỏ ốc xoắn) | ba |
 | 4 | q3 "Which let some light through, but look blurry?" (cánh hoa ngược nắng, sương mù; sai: băng trong, mai rùa) | hai |
-| 5 | q3 "Which one makes the darkest shadow?" (mai rùa; sai: cột băng, lá mỏng, sương mù) | một |
+| 5 | q3 "In the sun, which one makes the darkest shadow?" (mai rùa; sai: cột băng, lá mỏng, sương mù) | một |
 | 6 | q3 "Which show the Sun is low in the sky?" (bò bóng dài, cây bóng dài trên tuyết, trời hoàng hôn; sai: tảng đá bóng ngắn) | ba |
 | 7 | q3 "Which surfaces could show your face clearly?" (vũng nước lặng, mặt băng nhẵn; sai: hồ có gió, đồi cát) | hai |
 | 8 | q3 "Where could you see a rainbow?" (bụi nước thác có nắng; sai: hang tối, sa mạc khô, đêm không trăng) | một |

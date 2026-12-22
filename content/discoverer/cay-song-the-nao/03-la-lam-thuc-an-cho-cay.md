@@ -388,33 +388,33 @@ image.alt.vi: Bông hoa trắng to đang nở
 ### q2
 id: cb8429d1-b622-4dab-8dc0-1cd86e10f5af
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: Plants make their own food.
-prompt.vi: Cây tự làm ra thức ăn cho mình.
+prompt.en: On a sunny day, these leaves are making sugar.
+prompt.vi: Ngày nắng, những chiếc lá này đang làm ra đường.
 image.brief: Dùng lại hình `explore_recall`. Từ khoá tìm ảnh (EN): backlit green leaf veins close up
 image.alt.en: A green leaf with its veins lit by the sun
 image.alt.vi: Chiếc lá xanh có gân lá sáng lên dưới nắng
 answer: true
-hint.en: Think about what leaves do in the sunshine.
-hint.vi: Em nghĩ xem lá làm gì dưới nắng nhé.
-explanation_correct.en: Yes! Animals must find food. Plants make theirs.
-explanation_correct.vi: Đúng rồi! Con vật phải đi tìm thức ăn. Cây tự làm ra.
-explanation_wrong.en: Plants make their own food in their leaves.
-explanation_wrong.vi: Cây tự làm thức ăn trong lá.
-feedback_false.en: Leaves make sugar from sunlight, water and air.
-feedback_false.vi: Lá làm ra đường từ ánh nắng, nước và không khí.
-> DOK 1: nhớ lại ý chính hai. `explanation_correct` thêm một ý so với con vật (nối Explorer *Chuỗi thức ăn* ở mức một câu).
+hint.en: What kind of food do leaves make?
+hint.vi: Lá làm ra thức ăn gì nhỉ?
+explanation_correct.en: Yes! Sugar is the food that leaves make.
+explanation_correct.vi: Đúng rồi! Đường là thức ăn do lá làm ra.
+explanation_wrong.en: It is true. Sugar is the plant's own food.
+explanation_wrong.vi: Câu này đúng. Đường là thức ăn của chính cây.
+feedback_false.en: Sugar is not just in sweets. Leaves make it, too.
+feedback_false.vi: Không chỉ kẹo mới có đường. Lá cây cũng làm ra đường.
+> SK-194 (22/12): thay câu chép lời Học. Bé hay nghĩ đường chỉ có trong kẹo; ô `explore_food` nói thức ăn của cây là đường.
 
 ### q3
 id: 83bcc260-0634-40ad-8aab-b674e5d9cc4c
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: What does a leaf use to make food?
 prompt.vi: Lá dùng những gì để làm thức ăn?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_food`.
 image.alt.en: A leaf in the sun
 image.alt.vi: Chiếc lá dưới nắng
@@ -422,8 +422,8 @@ hint.en: Think of a small kitchen. What does it need?
 hint.vi: Em nghĩ tới một gian bếp nhỏ. Bếp cần những gì?
 explanation_correct.en: Yes! Like a kitchen, a leaf takes in all three.
 explanation_correct.vi: Đúng rồi! Như gian bếp, lá nhận cả ba thứ ấy.
-explanation_wrong.en: Leaves use sunlight, water and air. Soil is not food.
-explanation_wrong.vi: Lá dùng ánh nắng, nước và không khí. Đất không phải thức ăn.
+explanation_wrong.en: A leaf uses sunlight, water and air. Moonlight is too dim.
+explanation_wrong.vi: Lá dùng ánh nắng, nước và không khí. Ánh trăng yếu quá.
 > DOK 2: phân loại theo ý chính hai. **Ba đáp án đúng** (ánh nắng, nước, không khí; lượt 6 thêm "không khí" để hết lỗi `multi_choice_correct_spread`: cả chủ đề ba câu một đáp án, ba câu hai đáp án, ba câu ba đáp án, bảng `multi_choice` ở `_topic.md`). Ba đáp án đúng trông khác hẳn nhau (trời có tia nắng; mặt nước có giọt mưa; đồi cỏ rạp theo gió). Bẫy đất (quan niệm q6), ánh trăng (ánh sáng quá yếu).
 > Ảnh `tray_air` nay ba chỗ: thẻ Chơi, hình câu q1 (app ẩn), lựa chọn `q3_air`; trong lượt chỉ hiện một lần (hình câu q1 bị ẩn).
 > Hình câu hỏi app ẩn: giấy cắt `explore_food`, `alt` viết lại ngắn không kể ba thứ đi vào (không lộ đáp án). Câu có hình câu giấy cắt và lựa chọn ảnh chụp: hình câu bị ẩn trên màn nên không trộn trên màn; nếu tester thấy cần, đổi hình câu sang `explore_sun` (đã ba chỗ) thì chọn ảnh khác.
@@ -455,8 +455,8 @@ image.alt.vi: Cỏ cao ngả rạp theo gió
 
 #### option q3_soil
 correct: false
-feedback.en: Soil gives water to roots, but it is not food.
-feedback.vi: Đất cho rễ nước, nhưng đất không phải thức ăn.
+feedback.en: Soil holds the roots. Look for what reaches the leaf.
+feedback.vi: Đất giữ rễ cây. Em tìm thứ tới được chiếc lá nhé.
 label.en: soil
 label.vi: đất
 image.brief: Dùng lại hình `arrange_soil` ở bài `cay-song-the-nao/nuoc-di-trong-than-cay`. Từ khoá tìm ảnh (EN): moist dark garden soil close up after rain
@@ -476,7 +476,7 @@ image.alt.vi: Trăng tròn trên những tán cây tối lúc đêm
 ### q4
 id: e5d9ae3e-d968-4b8f-aa00-b465138605d8
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Why are most leaves wide and flat?
 prompt.vi: Vì sao phần lớn lá cây rộng và dẹt?
@@ -493,8 +493,8 @@ explanation_wrong.vi: Đáp án là để hứng nắng. Ánh nắng giúp lá l
 
 #### option q4_sunlight
 correct: true
-label.en: to catch lots of sunlight
-label.vi: để hứng thật nhiều nắng
+label.en: to catch sunlight
+label.vi: để hứng nắng
 image.brief: [ảnh] Lá sen tròn to xoè phẳng trên mặt ao dưới nắng, chụp từ trên cao xiên xuống; không hoa sen nổi bật, không người, không thuyền, không chữ. Khác ảnh lá súng nia của thẻ thưởng. Từ khoá tìm ảnh (EN): lotus leaves flat on pond sunshine
 image.alt.en: Big round lotus leaves spread flat in the sun
 image.alt.vi: Lá sen to, tròn xoè phẳng dưới nắng

@@ -216,22 +216,9 @@
       "same_as": "tray_dark_rock",
       "lesson": "be-mat-trai-dat/nui-lua"
     },
-    "q3.q3_sandstone": {
-      "same_as": "tray.tray_sandstone"
-    },
     "q4": {
       "same_as": "quarry",
       "lesson": "da-va-dat/lam-quen-voi-da"
-    },
-    "q4.q4_slate": {
-      "same_as": "tray.tray_slate"
-    },
-    "q4.q4_pink_granite": {
-      "same_as": "tray.tray_pink_granite"
-    },
-    "q4.q4_chalk": {
-      "same_as": "chalk",
-      "lesson": "da-va-dat/da-nao-cung-hon"
     },
     "q5": {
       "same_as": "rock",
@@ -355,6 +342,22 @@
     "q5.q5_limestone": {
       "same_as": "q3_limestone",
       "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "q3.q3_chalk": {
+      "same_as": "vocab.chalk",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "q4.q4_rain": {
+      "same_as": "q1.q1_rain",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q4.q4_bubbles": {
+      "same_as": "q4.q4_slope",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q4.q4_worm": {
+      "same_as": "vocab.earthworm",
+      "lesson": "da-va-dat/the-nao-la-dat-tot"
     }
   }
 }

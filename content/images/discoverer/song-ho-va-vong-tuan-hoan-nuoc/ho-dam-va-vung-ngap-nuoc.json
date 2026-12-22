@@ -213,10 +213,6 @@
     "q2.q2_wetland": {
       "same_as": "learn.explore.explore_sponge"
     },
-    "q2.q2_volcano": {
-      "same_as": "explore_erupt",
-      "lesson": "be-mat-trai-dat/nui-lua"
-    },
     "q3": {
       "same_as": "vocab.marsh"
     },
@@ -353,6 +349,10 @@
       },
       "title": "Dry cracked mud and yellow reeds",
       "note": "SK-169 vòng 2 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, 5:2, vẽ bằng design/illustrations/sk169/sk169-r2-land.mjs: cùng cảnh, cùng trời, cùng mặt trời với q4_pools và q4_full; bùn khô nứt nẻ, lau sậy khô vàng úa, không nước, không suối. Thay q4_lower (nước rút dần, cũng hợp lý)."
+    },
+    "q2.q2_canyon": {
+      "same_as": "learn.explore.explore_canyon",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui"
     }
   }
 }

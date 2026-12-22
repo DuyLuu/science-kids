@@ -343,15 +343,15 @@ feedback.vi: Những tảng đá lớn này từ đâu mà có?
 ### q1
 id: 43e528cd-ba13-4828-ab5c-2cf3e08756a2
 format: single_choice
-version: 2
+version: 3
 dok: 1
-prompt.en: What are mountains made of?
-prompt.vi: Núi được tạo nên từ gì?
+prompt.en: Under the trees on a mountain, what is there most?
+prompt.vi: Dưới lớp cây trên núi, thứ gì có nhiều nhất?
 image.brief: Dùng lại hình `q1_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
 image.alt.en: A green mountain
 image.alt.vi: Ngọn núi xanh
-hint.en: Think what is under the trees and soil.
-hint.vi: Em nghĩ xem dưới cây cối và đất là gì nhé.
+hint.en: Think of a cliff with no trees on it.
+hint.vi: Nghĩ tới một vách núi không có cây nào.
 explanation_correct.en: Rock lies under the trees, so mountains are rock.
 explanation_correct.vi: Đá nằm dưới cây cối, nên núi là đá.
 explanation_wrong.en: Soil is a thin cover, so mountains are rock.
@@ -440,8 +440,8 @@ version: 2
 dok: 2
 prompt.en: Which ones are made of rock?
 prompt.vi: Những thứ nào làm bằng đá?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_slow`. Từ khoá tìm ảnh (EN): layered rock canyon wall
 image.alt.en: A cliff with many layers of rock
 image.alt.vi: Vách đá có nhiều lớp

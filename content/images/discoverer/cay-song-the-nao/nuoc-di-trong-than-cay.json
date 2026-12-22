@@ -168,7 +168,7 @@
       "lesson": "cay-song-the-nao/re-hut-nuoc"
     },
     "q2": {
-      "same_as": "learn.explore.explore_recall"
+      "same_as": "learn.explore.explore_colour"
     },
     "q3": {
       "same_as": "arrange.arrange_stem"
@@ -267,12 +267,8 @@
       "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs"
     },
     "q6": {
-      "own": {
-        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q6.jpg",
-        "method": "drawn"
-      },
-      "title": "Celery with red leaves in red water",
-      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs; phương án thay của brief: không có ảnh cần tây ngả đỏ hợp giấy phép"
+      "same_as": "vocab.oxygen",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
     },
     "vocab.stem": {
       "same_as": "learn.explore.explore_up"
@@ -284,7 +280,12 @@
       "same_as": "learn.explore.explore_colour"
     },
     "vocab.celery": {
-      "same_as": "q6"
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q6.jpg",
+        "method": "drawn"
+      },
+      "title": "Celery with red leaves in red water",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs; phương án thay của brief: không có ảnh cần tây ngả đỏ hợp giấy phép"
     },
     "reward.redwood_card": {
       "source": "Wikimedia Commons",

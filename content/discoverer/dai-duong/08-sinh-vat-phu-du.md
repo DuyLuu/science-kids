@@ -414,8 +414,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `q4_plankton`. Từ khoá tìm ảnh (EN): diatoms microscope glass shapes
 image.alt.en: Tiny glassy shapes, made many times bigger
 image.alt.vi: Những hình thù tí hon như thuỷ tinh, phóng to rất nhiều lần
-sentence.en: Plankton cannot swim far. They {1} with the water.
-sentence.vi: Phù du không bơi xa được. Chúng {1} theo dòng nước.
+sentence.en: Wherever the water goes, plankton go. They {1}.
+sentence.vi: Nước đi tới đâu, phù du theo tới đó. Chúng {1}.
 answers: q2_drift
 hint.en: Think of a leaf on a moving stream.
 hint.vi: Em nghĩ tới chiếc lá nằm trên dòng suối đang chảy nhé.
@@ -457,8 +457,8 @@ version: 1
 dok: 2
 prompt.en: Which ones eat plankton?
 prompt.vi: Con nào ăn sinh vật phù du?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_drift`. Từ khoá tìm ảnh (EN): plankton microscope NOAA diatoms copepod
 image.alt.en: Tiny sea life, made many times bigger
 image.alt.vi: Sinh vật biển tí hon, phóng to rất nhiều lần

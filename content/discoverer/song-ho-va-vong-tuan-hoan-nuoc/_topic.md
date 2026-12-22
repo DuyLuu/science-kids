@@ -87,7 +87,7 @@ correction.en: Rain is old water that evaporated and came back down.
 correction.vi: Nước mưa là nước cũ, đã bay hơi rồi rơi trở lại.
 > Key và ý theo SK-068 mục B bài 6. Không trùng `evaporated_water_is_gone` (*Nước bay hơi*). `correction` lấy đúng chữ `explanation_correct` câu q6 bài 6 (biên tập viên bài 5–7 đã soạn, 24/11).
 > [CẦN KIỂM] Nguồn quan niệm: biên tập bài 5–7 nhớ nghiên cứu Bar (1989, "Children's views about the water cycle") ghi trẻ nhỏ nghĩ mây "làm ra" nước; chưa tra lại. Khác `evaporated_water_is_gone` (#9 bài 5): đây là chiều ngược lại. Lượng nước trên Trái Đất gần như không thêm, không bớt qua rất lâu (USGS Water Science School, "The Water Cycle"; NASA).
-note: Bài sáu (*Vòng tuần hoàn của nước*, Oak lesson 14): ý chính ba, ô `explore_cycle` ví dụ hai (ô cuối; ví dụ ba "như chạy vòng quanh sân"); câu q6 gắn key (Na chưa đúng: "This rain is new water. The clouds made it from nothing."). `explanation_correct` đúng chữ `correction`. Nháp AI 24/11/2026. SK-155 (09/12): quan niệm Oak "vòng chỉ chạy khi trời nóng" (ý sáu, tiêu chí cứng) trở lại ở vòng 2 (09/12): ô Bay hơi ví dụ một, bài 7 câu w1 hỏi lại.
+note: Bài sáu (*Vòng tuần hoàn của nước*, Oak lesson 14): ý chính ba, ô `explore_cycle` ví dụ hai (ô cuối; ví dụ ba "như chạy vòng quanh sân"); câu q6 gắn key (Na chưa đúng: "This rain is new water. The clouds just made it."). `explanation_correct` đúng chữ `correction`. Nháp AI 24/11/2026. SK-155 (09/12): quan niệm Oak "vòng chỉ chạy khi trời nóng" (ý sáu, tiêu chí cứng) trở lại ở vòng 2 (09/12): ô Bay hơi ví dụ một, bài 7 câu w1 hỏi lại.
 
 ### dragonflies_start_in_air
 id: 7285558b-4476-464c-a79a-f01f11110c1c
@@ -97,7 +97,7 @@ correction.en: Young dragonflies live underwater before they can fly.
 correction.vi: Chuồn chuồn lúc nhỏ sống dưới nước, rồi mới bay được.
 > Key và ý theo SK-068 mục B bài 7. Tránh gần `water_animals_are_fish`, `animals_live_anywhere`, `young_look_like_parents` (Explorer): key này nói nơi sống của con non. `correction` đúng chữ `explanation_correct` câu q6 bài 7.
 > [CẦN KIỂM] Chưa có nguồn nghiên cứu ghi đích danh quan niệm. Nguồn khoa học: British Dragonfly Society, Smithsonian (ấu trùng chuồn chuồn sống dưới nước nhiều tháng tới vài năm tuỳ loài).
-note: Bài bảy (*Sinh vật ở sông và hồ*): ý chính hai, ô `explore_young` (ảnh chuồn chuồn mới lột xác cạnh vỏ ấu trùng); câu q6 gắn key (Na chưa đúng: "Dragonflies fly in the sky. So they do not live in water."; vòng 2 bỏ "only ever", "never"). `explanation_correct` đúng chữ `correction`. Nháp AI 24/11/2026. SK-155 (09/12): ô `explore_young` đứng thứ ba; ý chính hai: "Later, they leave the water."; ví dụ hai "young dragonflies live in streams or ponds" (bỏ "săn mồi").
+note: Bài bảy (*Sinh vật ở sông và hồ*): ý chính hai, ô `explore_young` (ảnh chuồn chuồn mới lột xác cạnh vỏ ấu trùng); câu q6 gắn key (**Na nói đúng**: "This dragonfly did not always fly. It once lived underwater."; vòng 2 bỏ "only ever", "never"). `explanation_correct` đúng chữ `correction`. Nháp AI 24/11/2026. SK-155 (09/12): ô `explore_young` đứng thứ ba; ý chính hai: "Later, they leave the water."; ví dụ hai "young dragonflies live in streams or ponds" (bỏ "săn mồi").
 
 ## Lộ trình
 
@@ -186,7 +186,7 @@ Năm thứ dưới đây đã chốt; đổi thì báo phiên chính trước, v
 - Slug đúng SK-068 mục A; bài 3, 5, 7 rút gọn. Không đổi slug nào.
 - Bảy key misconception không trùng key Discoverer, Explorer đã có, kể cả bài lưu kho (grep `^misconception:` trong `content/*/*/*.md`, 24/11). Gần nghĩa nhất: `river_water_still` (Explorer, sông chảy hay đứng yên), `weathering_is_erosion` (*Đá và đất*), `evaporated_water_is_gone` (#9): khác ý.
 - Bảy key thẻ không trùng (grep `^### \w+_card$` trong `content/`, 24/11; đã có `frog_card`, `kingfisher_card`, `mekong_delta_card`, `lotus_card`, `ba_be_card`, `sarus_crane_card`, `frozen_waterfall_card`, `groundwater_card`, `phong_nha_card`: không dùng lại). Bộ mới `set: rivers_lakes` "River and lake cards" · "Thẻ sông và hồ" (Quyết định 12). Thẻ bài 1–6 `common`, thẻ bài 7 `rare`.
-- **Na nói đúng:** bài 2 và bài 5 (hai câu q6), như #9; bé không đoán được "Na luôn sai" hay "Na đúng một lần rồi thôi".
+- **Na nói đúng:** bài 2, 5, 7 (SK-194: 3 trên 7 bài).
 - `multi_choice`: bài 1 ba đáp án đúng, bài 2 không có, bài 3 hai, bài 4 hai, bài 5 hai, bài 6 ba, bài 7 một (bảng bên dưới).
 - Tên gọi: bảng "Tên gọi thống nhất" bên dưới; bài 5–7 dùng đúng bảng này. Chữ cấm: mục "Chữ cấm" bên dưới (đặc biệt: "water cycle", "vòng tuần hoàn" cấm ở bài 1–5, chỉ từ bài 6).
 
@@ -248,7 +248,7 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-068 mụ
 | 4 · `04-ho-dam-va-vung-ngap-nuoc.md` | Lakes, ponds and wetlands · Hồ, đầm và vùng ngập nước | `core` | Hồ là chỗ trũng đầy nước; sông băng, núi lửa, sông tạo chỗ trũng · đất có nước nông giữ nước mưa như bọt biển, ta gọi là vùng ngập nước · chim di cư dừng chân ở vùng ngập nước | `all_lakes_dug_by_people` · chưa đúng | wetland, pond, migrate · marsh | `wetland_birds_card` |
 | 5 · `05-nuoc-ngam.md` | Water under the ground · Nước ngầm: nước chảy dưới lòng đất | `core` | Nước mưa thấm vào đất, len xuống qua khe rất nhỏ · dưới sâu, nước lấp đầy khe trong cát và đá, ta gọi là nước ngầm · nước từ dưới sâu chảy ra khỏi mặt đất, ta gọi chỗ ấy là mạch nước (ốc đảo là ô riêng) | `groundwater_is_underground_lake` · **đúng** | groundwater, soak, spring · oasis, well | `oasis_card` |
 | 6 · `06-vong-tuan-hoan-cua-nuoc.md` | The water cycle · Vòng tuần hoàn của nước | `core` | Nắng làm nước ở biển, sông, hồ, mặt đất bay hơi · trên cao hơi nước lạnh đi, ngưng tụ thành mây; mưa, tuyết rơi xuống từ mây · nước chảy về biển rồi lại bay hơi, ta gọi là vòng tuần hoàn của nước | `rain_is_new_water` · chưa đúng | water cycle, evaporate, condense · hail, snow | `rain_over_sea_card` |
-| 7 · `07-sinh-vat-o-song-va-ho.md` | Life in rivers and lakes · Sinh vật ở sông và hồ: cá, ếch, chuồn chuồn | `review` | Nước sông, hồ, ao không mặn, ta gọi là nước ngọt (cá, tôm, ốc, cây cỏ sống ở đó: ví dụ một ô) · ếch, chuồn chuồn lúc nhỏ sống dưới nước, lớn lên rời nước · suối chảy xiết và ao nước lặng có sinh vật khác nhau | `dragonflies_start_in_air` · chưa đúng | freshwater, dragonfly, current · tadpole, otter | `platypus_card` (`rare`) |
+| 7 · `07-sinh-vat-o-song-va-ho.md` | Life in rivers and lakes · Sinh vật ở sông và hồ: cá, ếch, chuồn chuồn | `review` | Nước sông, hồ, ao không mặn, ta gọi là nước ngọt (cá, tôm, ốc, cây cỏ sống ở đó: ví dụ một ô) · ếch, chuồn chuồn lúc nhỏ sống dưới nước, lớn lên rời nước · suối chảy xiết và ao nước lặng có sinh vật khác nhau | `dragonflies_start_in_air` · **đúng** | freshwater, dragonfly, current · tadpole, otter | `platypus_card` (`rare`) |
 
 - Bài 1 có đề xuất câu "Em nghĩ sao?" (`think_first`, chưa có trong schema; ghi ở Ghi chú cho dev của bài 1): "Where does a river's water come from?" · "Nước sông từ đâu mà có?". **Bài 7 hỏi lại câu này ở Khởi động** (SK-068 mục B bài 7).
 - Lệch gợi ý ticket ở từ vựng: bài 2 bỏ `gorge` (gần nghĩa `canyon`); bài 3 bỏ `branch` (từ core Explorer nghĩa cành cây; hết ảnh riêng); bài 4 bỏ `crater` (từ core *Mặt Trăng tròn, trăng khuyết*), thay bằng `marsh`. Mỗi bài bốn tới năm từ, đủ luật bốn tới tám.
@@ -509,45 +509,37 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 ### Đáp án Đúng/Sai
 
-| Bài | Câu `true_false` | Đáp án |
+| Bài | Câu | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "Melting glacier ice can run into streams." | Đúng |
-| 1 | w2 "Ice stays hard, even when it gets warm." | Sai |
-| 1 | w3 "Rain is water that falls from clouds." | Đúng |
-| 1 | q5 "Two streams meet. Now the river has more water." | Đúng |
-| 1 | q6 `rivers_come_from_sea` "Rivers flow into the sea. So river water comes from the sea." | Sai |
-| 2 | w1 "Many small streams join to make a big river." | Đúng |
-| 2 | w2 "Rocks stay exactly the same forever." | Sai |
-| 2 | w3 "Chalk is a soft rock." | Đúng |
-| 2 | q5 "A river can cut a deep canyon in one year." | Sai |
-| 2 | q6 `water_too_soft_to_cut_rock` "Water looks soft. But over a long time, it cuts rock." | **Đúng** |
-| 3 | w1 "Water wears away soft rock faster than hard rock." | Đúng |
-| 3 | w2 "Red soil is made by rivers." | Sai |
-| 3 | w3 "River water always flows downhill." | Đúng |
-| 3 | q5 "Fast mountain streams drop most of their mud." | Sai |
-| 3 | q6 `rivers_only_take_land` "Rivers wash land away. So they do not build new land." | Sai |
-| 4 | w1 "When a river slows, its sand and mud settle." | Đúng |
-| 4 | w2 "Sea turtles spend their whole lives on the beach." | Sai |
-| 4 | w3 "A glacier is thick ice that slides slowly downhill." | Đúng |
-| 4 | q5 "Ice dug the hollow for this lake." | Đúng |
-| 4 | q6 `all_lakes_dug_by_people` "Lakes are big holes full of water. So people dug this lake." | Sai |
-| 5 | w1 "After rain, a wetland lets all its water rush away." | Sai |
-| 5 | w2 "Dry soil has tiny gaps full of air." | Đúng |
-| 5 | w3 "Water can never soak into any kind of rock." | Sai |
-| 5 | q5 "After weeks without rain, a spring can still flow." | Đúng |
-| 5 | q6 `groundwater_is_underground_lake` "This water comes from wet sand, not a hidden lake." | **Đúng** |
-| 6 | w1 (chọn một) "Rain soaks into the ground. What does it become?" | Đáp án: groundwater (nước ngầm) |
-| 6 | w2 "Clouds are tiny drops made from invisible water vapour." | Đúng |
-| 6 | w3 "Rain in the mountains runs down rivers to other places." | Đúng |
-| 6 | q5 (xếp thứ tự) "Order these from less water to more water." | Đáp án: giọt nước, vũng, ao, hồ (ít tới nhiều) |
-| 6 | q6 `rain_is_new_water` "This rain is new water. The clouds made it from nothing." | Sai |
-| 7 | w1 "On a cold day, the water cycle stops." (SK-155 vòng 2) | Sai |
-| 7 | w2 "River water comes from rain, melting snow and springs." | Đúng |
-| 7 | w3 "Most groundwater is a big lake under the ground." | Sai |
-| 7 | q5 "Fish that cling to rocks often live in fast streams." | Đúng |
-| 7 | q6 `dragonflies_start_in_air` "Dragonflies fly in the sky. So they do not live in water." | Sai |
+| 01 | w1 "Melting glacier ice can run into streams." | Đúng |
+| 01 | w2 "Ice stays hard, even when it gets warm." | Sai |
+| 01 | q5 "Near the sea, a river gets smaller and smaller." | Sai |
+| 01 | q6 `rivers_come_from_sea` "Rivers flow into the sea. So river water comes from the sea." | Sai |
+| 02 | w2 "Rocks stay exactly the same forever." | Sai |
+| 02 | w3 "Chalk is a soft rock." | Đúng |
+| 02 | q5 "A river can cut a deep canyon in one year." | Sai |
+| 02 | q6 `water_too_soft_to_cut_rock` "Water looks soft. But over a long time, it cuts rock." | Đúng |
+| 03 | w2 "Red soil is made by rivers." | Sai |
+| 03 | w3 "River water always flows downhill." | Đúng |
+| 03 | q5 "Fast mountain streams drop most of their mud." | Sai |
+| 03 | q6 `rivers_only_take_land` "Rivers wash land away. So they do not build new land." | Sai |
+| 04 | w2 "Sea turtles spend their whole lives on the beach." | Sai |
+| 04 | w3 "A glacier is thick ice that slides slowly downhill." | Đúng |
+| 04 | q5 "Ice dug the hollow for this lake." | Đúng |
+| 04 | q6 `all_lakes_dug_by_people` "Lakes are big holes full of water. So people dug this lake." | Sai |
+| 05 | w1 "After rain, a wetland lets all its water rush away." | Sai |
+| 05 | w2 "Dry soil has tiny gaps full of air." | Đúng |
+| 05 | q5 "After weeks without rain, a spring can still flow." | Đúng |
+| 05 | q6 `groundwater_is_underground_lake` "This water comes from wet sand, not a hidden lake." | Đúng |
+| 06 | w2 "Clouds are tiny drops made from invisible water vapour." | Đúng |
+| 06 | w3 "Rain in the mountains runs down rivers to other places." | Đúng |
+| 06 | q6 `rain_is_new_water` "This rain is new water. The clouds just made it." | Sai |
+| 07 | w1 "On a cold day, the water cycle stops." | Sai |
+| 07 | w3 "Most groundwater is a big lake under the ground." | Sai |
+| 07 | q5 "A fish that clings to rocks needs a still pond." | Sai |
+| 07 | q6 `dragonflies_start_in_air` "This dragonfly did not always fly. It once lived underwater." | Đúng |
 
-- Bài 1 tới 4: hai mươi câu, mười một Đúng, chín Sai. Bài 5 tới 7: mười lăm câu, bảy Đúng, tám Sai. Cả chủ đề: ba mươi lăm câu, mười tám Đúng, mười bảy Sai (đếm `answer:` trong file bài, 24/11). Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
+- SK-194 (22/12): bảng sinh lại từ file bài, 27 câu, 12 Đúng, 15 Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047, `multi_choice_correct_spread`)
 

@@ -402,18 +402,18 @@ image.alt.vi: Vũng nước trên đường đất phẳng
 ### q2
 id: af39be6c-34ee-4c89-bc4a-dc49598727e5
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `tray_rain` ở bài `nuoc-doi-dang/nuoc-bay-hoi`. Từ khoá tìm ảnh (EN): raindrops puddle rings
 image.alt.en: Raindrops falling into a puddle, making rings
 image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
-sentence.en: Water held deep in sand and rock is {1}.
-sentence.vi: Nước nằm sâu trong cát và đá là {1}.
+sentence.en: People dig a well. The water that fills it is {1}.
+sentence.vi: Người ta đào một cái giếng. Nước dâng lên trong giếng là {1}.
 answers: q2_groundwater
-hint.en: Think of water hidden below our feet.
-hint.vi: Em nghĩ tới nước nằm dưới chân mình nhé.
+hint.en: Where was this water before they dug?
+hint.vi: Trước khi đào giếng, nước này ở đâu?
 explanation_correct.en: It fills gaps deep down, so it is groundwater.
 explanation_correct.vi: Nước lấp đầy các khe sâu dưới đất, nên đó là nước ngầm.
 explanation_wrong.en: It sits deep in gaps, so it is groundwater.
@@ -454,8 +454,8 @@ version: 1
 dok: 2
 prompt.en: Which ones let rain soak in quickly?
 prompt.vi: Những nơi nào cho nước mưa thấm xuống nhanh?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_sponge` ở bài `song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc`. Từ khoá tìm ảnh (EN): wetland marsh shallow water grass Everglades NPS
 image.alt.en: Tall grass in shallow water with a thin channel
 image.alt.vi: Cỏ cao mọc trong nước nông, có lạch nước nhỏ

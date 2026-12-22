@@ -348,15 +348,15 @@ image.alt.vi: Thân mía cao mọc trên ruộng
 ### q2
 id: 1a2c90a6-8dd0-4682-a330-06d40ccd8db2
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_needs`. Từ khoá tìm ảnh (EN): healthy bean plants garden sunshine soil
 image.alt.en: Healthy bean plants in sunny, damp soil
 image.alt.vi: Luống đậu xanh tốt trên đất ẩm, dưới nắng
-sentence.en: A {1} changes only one thing at a time.
-sentence.vi: Một {1} mỗi lần chỉ đổi một thứ.
+sentence.en: Same seeds, same pots, one change. That is a {1}.
+sentence.vi: Cùng hạt, cùng chậu, chỉ đổi một thứ. Đó là {1}.
 answers: q2_fair_test
 hint.en: Remember the two matching bean pots.
 hint.vi: Em nhớ lại hai chậu đậu giống hệt nhau nhé.
@@ -385,8 +385,8 @@ image.alt.vi: Hai cây đậu giống nhau, một cây trong hộp tối
 #### bank q2_seedling
 label.en: seedling
 label.vi: cây con
-feedback.en: A young plant is not a word that fits here.
-feedback.vi: Từ này không hợp với chỗ trống trong câu.
+feedback.en: A seedling is a young plant, not a test.
+feedback.vi: Cây con là cây mới mọc, không phải cách để thử.
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), thẻ 4:3: một cây đậu con hai lá mầm xanh nhú khỏi mặt đất nâu, nền kem trơn, không chậu. Không mũi tên, không chữ, không số, không tay.
 image.alt.en: A small bean seedling with two first leaves
 image.alt.vi: Cây đậu con có hai lá mầm
@@ -399,7 +399,7 @@ dok: 2
 prompt.en: You want to test light. What do you change?
 prompt.vi: Em muốn thử xem ánh sáng có quan trọng không. Em đổi thứ gì?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: Dùng lại hình `arrange_sun`.
 image.alt.en: A bushy, dark green bean plant
@@ -501,10 +501,10 @@ image.alt.vi: Một chậu đậu ngoài nắng, một chậu trong hộp tối
 ### q5
 id: aa977287-9642-4ef4-89ac-8cc74120e514
 format: picture_bar_chart
-version: 1
+version: 2
 dok: 2
-prompt.en: Which plant had everything it needed?
-prompt.vi: Cây nào có đủ mọi thứ nó cần?
+prompt.en: Which plant did worst in this test?
+prompt.vi: Trong thử nghiệm này, cây nào yếu nhất?
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), dải ngang khoảng 2,9:1 (bản dải của câu biểu đồ; designer 02/12 xuất 1024×352): ba chậu cây đậu con giống hệt nhau xếp hàng trên bàn gỗ, lúc mới bắt đầu, chưa thấy khác nhau. Không mũi tên, không chữ, không số, không tay, chậu không nhãn. Hình câu q4 dùng lại (cắt riêng bản 4:3).
 image.alt.en: Three matching bean plants in pots
 image.alt.vi: Ba chậu cây đậu giống hệt nhau
@@ -512,13 +512,12 @@ chart.unit.en: green leaves after two weeks
 chart.unit.vi: số lá xanh sau hai tuần
 hint.en: Healthy plants keep lots of green leaves.
 hint.vi: Cây khoẻ giữ được nhiều lá xanh.
-explanation_correct.en: Yes! With light and water, it grew the most leaves.
-explanation_correct.vi: Đúng rồi! Có đủ ánh sáng và nước, cây mọc nhiều lá nhất.
-explanation_wrong.en: The answer is light and water. That bar is tallest.
-explanation_wrong.vi: Đáp án là cây có ánh sáng và nước. Cột ấy cao nhất.
-> DOK 2: đọc biểu đồ và nối với ý chính một (cây đủ thứ cần thì khoẻ nhất). Ba cột cùng một màu; câu hỏi không kể tên ba cây theo thứ tự. Hình câu không cho thấy kết quả (không lộ đáp án).
+explanation_correct.en: Yes! With no water, it kept just one green leaf.
+explanation_correct.vi: Đúng rồi! Không có nước, cây chỉ còn một lá xanh.
+explanation_wrong.en: The answer is no water. That bar is the shortest.
+explanation_wrong.vi: Đáp án là không tưới nước. Cột đó thấp nhất.
 > [CẦN KIỂM] `value` ba, một, tám là số minh hoạ (cây trong tối rụng bớt lá, cây không nước héo rụng lá), chưa lấy từ thí nghiệm thật. Mỗi cột chỉ khác cột "light and water" một thứ (thiếu sáng, hay thiếu nước), đúng tinh thần thử nghiệm công bằng.
-> SK-169 (12/12, pm nhận `arrange_layout_mismatch`; `version` giữ): bài có `thinking_tool: spectrum` khớp Chơi `axis` (thang ít → nhiều sáng); câu 5 là biểu đồ cột (`picture_bar_chart`), kỹ năng đọc số liệu từ một thử nghiệm, khác Chơi và không trùng chuỗi nào của Chơi hay câu khác (K10), nên không lệch ý dù validate báo hình `comparison` khác `spectrum`.
+> SK-194 (22/12): câu cũ hỏi "cây nào đủ mọi thứ", nhãn "ánh sáng và nước" tự trả lời. Câu mới buộc bé đọc biểu đồ.
 
 #### bar q5_bar_dark
 label.en: in the dark
@@ -537,20 +536,20 @@ value: 8
 
 #### option q5_dark
 correct: false
-feedback.en: In the dark, it kept only a few leaves.
-feedback.vi: Trong tối, cây chỉ còn vài chiếc lá.
+feedback.en: It kept three leaves. One plant kept even fewer.
+feedback.vi: Cây này còn ba lá. Có cây còn ít hơn nữa.
 label.en: in the dark
 label.vi: để trong tối
 
 #### option q5_dry
-correct: false
-feedback.en: With no water, it has the fewest leaves.
-feedback.vi: Không có nước, cây còn ít lá nhất.
+correct: true
 label.en: no water
 label.vi: không tưới nước
 
 #### option q5_both
-correct: true
+correct: false
+feedback.en: This bar is the tallest, so this plant did best.
+feedback.vi: Cột này cao nhất, nên cây này khoẻ nhất.
 label.en: light and water
 label.vi: có ánh sáng và nước
 

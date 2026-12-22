@@ -419,58 +419,50 @@ image.alt.vi: Đồi cát giữa sa mạc khô
 ### q3
 id: 9c333010-acfb-4b42-abbf-c25dfc378426
 format: multi_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Where is the crust thick?
-prompt.vi: Vỏ Trái Đất dày ở những nơi nào?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+prompt.en: Where does the deepest hole people drilled end?
+prompt.vi: Hố khoan sâu nhất của con người dừng ở đâu?
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_under_feet`.
 image.alt.en: A slice of ground, mostly rock under a thin soil
 image.alt.vi: Mặt cắt đất, dưới lớp đất mỏng là đá dày
-hint.en: Think where there is land under your feet.
-hint.vi: Em nghĩ xem nơi nào dưới chân là đất liền nhé.
-explanation_correct.en: Crust is thicker under land, and thickest under mountains.
-explanation_correct.vi: Vỏ dưới đất liền dày hơn, và dày nhất dưới núi lớn.
-explanation_wrong.en: Crust is thick under mountains and wide flat land.
-explanation_wrong.vi: Vỏ dày ở dưới núi và dưới đất liền rộng.
-> DOK 2: xếp bốn nơi mới vào hai kiểu vỏ. Hai đáp án đúng. Bốn ảnh là bốn món kệ Chơi (bé vừa xếp), cùng là ảnh cảnh chụp xa; bé phải gộp nhóm "dày nhất" và "dày" thành "dày".
+hint.en: Did the drill get through the shell?
+hint.vi: Mũi khoan đã xuyên qua lớp vỏ chưa?
+explanation_correct.en: The hole is very deep, yet the crust goes deeper.
+explanation_correct.vi: Hố rất sâu, vậy mà vỏ Trái Đất còn dày hơn.
+explanation_wrong.en: It never got through the crust. The mantle is deeper.
+explanation_wrong.vi: Hố chưa xuyên qua được vỏ. Lớp manti còn ở sâu hơn.
+> SK-194 (22/12): câu cũ cùng ý với câu q2, q4 và q6. Nay hỏi ý chính ba (hố khoan sâu nhất).
 
-#### option q3_mountains
-correct: true
-label.en: high snowy mountains
-label.vi: dãy núi cao phủ tuyết
-image.brief: Dùng lại hình `tray_himalaya`. Từ khoá tìm ảnh (EN): Himalaya snowy mountain range
-image.alt.en: A range of high, snowy mountains
-image.alt.vi: Dãy núi cao phủ tuyết
-
-#### option q3_ocean
+#### option q3_mantle
 correct: false
-feedback.en: Ocean crust is the thinner kind.
-feedback.vi: Vỏ dưới đại dương là loại mỏng hơn.
-label.en: deep open ocean
-label.vi: đại dương sâu, xa bờ
-image.brief: Dùng lại hình `tray_deep_ocean`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
-image.alt.en: Deep blue ocean with no land
-image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
+feedback.en: Nobody has drilled that far. It is still below.
+feedback.vi: Chưa ai khoan tới đó. Lớp này còn ở sâu hơn.
+label.en: down in the mantle
+label.vi: trong lớp manti
+image.brief: Dùng lại hình `q1_mantle` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
+image.alt.en: Earth cut open, the mantle shown
+image.alt.vi: Mặt cắt Trái Đất, tô rõ lớp manti
 
-#### option q3_plain
+#### option q3_crust
 correct: true
-label.en: wide flat grassland
-label.vi: đồng cỏ phẳng rộng
-image.brief: Dùng lại hình `tray_plain`. Từ khoá tìm ảnh (EN): flat grassland prairie horizon
-image.alt.en: Flat grassland that goes on and on
-image.alt.vi: Đồng cỏ phẳng trải dài
+label.en: still in the crust
+label.vi: vẫn trong vỏ Trái Đất
+image.brief: Dùng lại hình `q1_crust` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
+image.alt.en: Earth cut open, the crust shown
+image.alt.vi: Mặt cắt Trái Đất, tô rõ lớp vỏ
 
-#### option q3_whale
+#### option q3_core
 correct: false
-feedback.en: Far out at sea, the crust is thin.
-feedback.vi: Ở giữa biển khơi, lớp vỏ mỏng.
-label.en: whale in the open ocean
-label.vi: cá voi giữa đại dương
-image.brief: [ảnh] Đuôi một con cá voi nhô lên giữa đại dương xanh, không thấy đất liền, chụp xa; ưu tiên ảnh NOAA (phạm vi công cộng), không logo; không có thuyền, không có người, không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_whale_ocean` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn. Từ khoá tìm ảnh (EN): whale tail open ocean NOAA
-image.alt.en: A whale's tail in the open ocean
-image.alt.vi: Đuôi cá voi giữa đại dương
+feedback.en: The core is in the middle, far, far deeper.
+feedback.vi: Nhân nằm ở chính giữa, còn sâu hơn rất nhiều.
+label.en: right in the core
+label.vi: ngay trong nhân
+image.brief: Dùng lại hình `q1_core` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
+image.alt.en: Earth cut open, the core shown
+image.alt.vi: Mặt cắt Trái Đất, tô rõ nhân
 
 ### q4
 id: 052b3fde-2c0c-4017-8cc4-60897407f944

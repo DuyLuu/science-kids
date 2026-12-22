@@ -129,22 +129,6 @@
       "same_as": "learn.explore.explore_forest",
       "lesson": "bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song"
     },
-    "q2.q2_pick": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cornflowers_In_The_Morning_(261643105).jpeg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Cornflowers_In_The_Morning_%28261643105%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cornflowers In The Morning",
-      "author": "Terry Lucas",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.1,
-        "top": 0,
-        "width": 0.732,
-        "height": 1
-      },
-      "note": "SK-168 (designer 12/12): mục riêng cho khoá q2_pick, chép ảnh q4_picked của bài loai-dang-gap-nguy-hiem (hoa dại xanh), cắt vuông 1055 px cho thẻ từ 1:1."
-    },
     "q3": {
       "same_as": "learn.explore.explore_seeds"
     },
@@ -251,6 +235,22 @@
         "height": 1
       },
       "note": "SK-098 designer 2 (04/12 lượt 7). Đà điểu đầu mào phương nam trong rừng mưa, thấy rõ mào, cổ xanh, yếm đỏ. Cắt vuông lệch phải giữ đầu và thân. Nguồn 2048x1365."
+    },
+    "q2.q2_climb": {
+      "same_as": "learn.explore.explore_air",
+      "lesson": "am-thanh-quanh-ta/am-thanh-di-toi-tai"
+    },
+    "q1.q1_cut": {
+      "same_as": "q5.q5_cut",
+      "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian"
+    },
+    "q1.q1_grow": {
+      "same_as": "arrange.arrange_wild",
+      "lesson": "bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song"
+    },
+    "q1.q1_rice": {
+      "same_as": "q2.q2_rice",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     }
   }
 }

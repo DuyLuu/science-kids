@@ -139,7 +139,7 @@
       "title": "A beam of white light entering a raindrop",
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai8.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
     },
-    "q1": {
+    "q2": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_camp_(8684623796).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Rainbow_over_camp_%288684623796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -149,18 +149,18 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_camp_(8684623796).jpg",
       "note": "SK-096 designer 03/12 (q1 đổi sang true_false): cùng ảnh, cùng credit với learn.explore.explore_drops; khung câu hỏi 4:3 = nguyên ảnh 2592x1944, không cắt."
     },
-    "q2": {
+    "q1": {
       "same_as": "explore_sun",
       "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
     },
-    "q2.q2_mix": {
+    "q1.q1_mix": {
       "same_as": "learn.explore.explore_white"
     },
-    "q2.q2_shadow": {
+    "q1.q1_shadow": {
       "same_as": "explore_block",
       "lesson": "anh-sang-bong-va-cau-vong/bong-tu-dau-ra"
     },
-    "q2.q2_cloud": {
+    "q1.q1_cloud": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_congestus_clouds_(27075262952).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cumulus_congestus_clouds_%2827075262952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -327,6 +327,18 @@
         "height": 1.0
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 1920x1232."
+    },
+    "q2.q2_cloud": {
+      "same_as": "w3.w3_clouds",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau"
+    },
+    "q2.q2_drops": {
+      "same_as": "q6",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q2.q2_wind": {
+      "same_as": "tray.tray_air",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
     }
   }
 }

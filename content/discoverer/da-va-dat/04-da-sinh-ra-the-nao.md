@@ -371,18 +371,18 @@ image.alt.vi: Hòn đá màu xám xanh
 ### q2
 id: 2a53546c-2f1f-43e4-834c-77d59e19d242
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_clues`.
 image.alt.en: Three different rocks in a row
 image.alt.vi: Ba hòn đá khác nhau xếp thành hàng
-sentence.en: Heat and {1} can change one rock into another.
-sentence.vi: Sức nóng và {1} có thể biến loại đá này thành loại đá khác.
+sentence.en: Deep down, the rock on top pushes hard. This is {1}.
+sentence.vi: Dưới sâu, lớp đá bên trên đè rất mạnh. Đó là {1}.
 answers: q2_pressure
-hint.en: Think of the heavy rock lying on top.
-hint.vi: Em nghĩ tới cả khối đá nặng đè lên trên nhé.
+hint.en: Think of two hands squeezing dough.
+hint.vi: Nghĩ tới hai bàn tay ép cục bột.
 explanation_correct.en: Rock above presses down hard, so deep rock changes.
 explanation_correct.vi: Đá bên trên ép xuống rất mạnh, nên đá ở sâu đổi khác.
 explanation_wrong.en: Pressure is a hard squeeze, like hands on dough.
@@ -422,8 +422,8 @@ version: 1
 dok: 2
 prompt.en: Which rocks formed from melted rock?
 prompt.vi: Những loại đá nào hình thành từ đá nóng chảy?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_magma` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano cross section magma chamber
 image.alt.en: Magma under a volcano and lava outside
 image.alt.vi: Mác-ma dưới núi lửa và dung nham bên ngoài

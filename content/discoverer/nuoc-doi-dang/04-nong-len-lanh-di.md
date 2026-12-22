@@ -464,7 +464,7 @@ dok: 2
 prompt.en: Which ones need huge heat to melt?
 prompt.vi: Những thứ nào phải rất rất nóng mới tan chảy?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_melt` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): snowmelt stream spring mountain
 image.alt.en: Melting snow running into a stream
 image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
@@ -518,7 +518,7 @@ image.alt.vi: Tuyết phủ trên cành thông xanh
 ### q4
 id: 58bb5e22-6b4d-4df1-9925-64c1e3428526
 format: order_sequence
-version: 1
+version: 2
 dok: 2
 prompt.en: Put them in order, from coldest to hottest.
 prompt.vi: Xếp theo thứ tự, từ lạnh nhất tới nóng nhất.
@@ -526,21 +526,21 @@ image.brief: Dùng lại hình `explore_thermometer`.
 image.alt.en: A thermometer in winter and in summer
 image.alt.vi: Nhiệt kế mùa đông và mùa hè
 answer: q4_icy, q4_sunny, q4_lava
-hint.en: Think how warm each place would feel.
-hint.vi: Em nghĩ xem mỗi nơi ấm hay lạnh thế nào nhé.
-explanation_correct.en: Yes! Lava is far hotter than any sunny day.
-explanation_correct.vi: Đúng rồi! Dung nham nóng hơn mọi ngày nắng rất nhiều.
-explanation_wrong.en: Ice is cold, a field is warm, lava is hottest.
-explanation_wrong.vi: Băng thì lạnh, cánh đồng thì ấm, dung nham nóng nhất.
+hint.en: One is at zero. One is at a hundred.
+hint.vi: Có thứ ở không độ. Có thứ ở một trăm độ.
+explanation_correct.en: Yes! Even boiling water is far cooler than lava.
+explanation_correct.vi: Đúng rồi! Nước sôi vẫn mát hơn dung nham rất nhiều.
+explanation_wrong.en: Ice is at zero, boiling water at a hundred. Lava is hotter.
+explanation_wrong.vi: Băng ở không độ, nước sôi ở một trăm. Dung nham còn nóng hơn.
 > dựa trên ô Thermometer (ví dụ hai "the red line goes up when hot, down when cold") và ô Not all the same (ví dụ hai, ba "rock must be red-hot", "melted rock is lava").
-> SK-152: `explanation_wrong` nói vì sao (K13). DOK 2: so sánh, xếp ba nơi theo nhiệt độ (ô Nhiệt kế, ý chính ba). Ba thẻ giấy cắt cắt riêng (thẻ dọc khoảng 0,72:1, không `same_as` tới `explore_thermometer`), cùng bộ mảnh, cùng cỡ khung; **không có nhiệt kế trên thẻ** (bé phải tự so, không đọc từ cột đỏ). Hình câu hỏi là sơ đồ nhiệt kế (cùng kiểu giấy cắt), không phải thẻ nào. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+> SK-194 (22/12): đổi "cánh đồng nắng" thành "nước đang sôi": ý chính hai trước đây không câu nào hỏi.
 
 #### item q4_sunny
-label.en: sunny field
-label.vi: cánh đồng nắng
-image.brief: [hình vẽ] Giấy cắt style E (SK-067), thẻ dọc khoảng 0,72:1, cùng bộ mảnh với `explore_thermometer`: cánh đồng cỏ xanh dưới Mặt Trời giấy vàng hoe, trời xanh nhạt; không người, không nhiệt kế. Không mũi tên, không chữ, không số.
-image.alt.en: A green field under the sun
-image.alt.vi: Cánh đồng xanh dưới nắng
+label.en: boiling water
+label.vi: nước đang sôi
+image.brief: Dùng lại hình `explore_boil`.
+image.alt.en: Water boiling hard with big bubbles
+image.alt.vi: Nước sôi sùng sục, bọt to
 
 #### item q4_lava
 label.en: red-hot lava
@@ -581,35 +581,34 @@ feedback_false.vi: Băng khác cỡ là đổi hai thứ cùng lúc.
 ### q6
 id: a72c19cc-5cd9-45d7-a553-ae31285a4de9
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: big_ice_melts_hotter
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The small ice in the sun melted first. So big ice needs a hotter place to melt.
-statement.vi: Viên băng nhỏ ngoài nắng tan trước. Vậy băng to cần chỗ nóng hơn mới tan.
+statement.en: Big ice melts at zero degrees, just like small ice.
+statement.vi: Băng to cũng tan ở không độ C, y như viên băng nhỏ.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [hình vẽ] Giấy cắt style E (SK-067), cùng bộ mảnh với `explore_thermometer`, khung 4:3 chia đôi trái phải: bên trái, một viên băng nhỏ trên tảng đá dưới Mặt Trời giấy vàng hoe; bên phải, một khối băng to trên tảng đá trong bóng râm của một cái cây. Mọi chủ thể trong vùng an toàn giữa khung. Không mũi tên, không chữ, không số, không người, không nhiệt kế.
 image.alt.en: Small ice in the sun, big ice in the shade
 image.alt.vi: Băng nhỏ ngoài nắng, băng to trong bóng râm
-hint.en: Count how many things Na changed.
-hint.vi: Em đếm xem Na đã đổi mấy thứ nhé.
+hint.en: Does its size change what ice is made of?
+hint.vi: To hay nhỏ có làm băng thành chất khác không?
 explanation_correct.en: Big or small, ice melts at zero. Big ice just takes longer.
 explanation_correct.vi: Băng to hay nhỏ đều tan ở không độ C. Băng to chỉ tan lâu hơn.
-explanation_wrong.en: Na changed size and place, so the test was unfair.
-explanation_wrong.vi: Na đổi cả cỡ băng lẫn chỗ đặt, nên thí nghiệm không công bằng.
-feedback_true.en: Na changed two things. Big ice simply melts slower.
-feedback_true.vi: Na đã đổi hai thứ. Băng to chỉ tan chậm hơn thôi.
+explanation_wrong.en: Na is right. The big one only needs more time.
+explanation_wrong.vi: Na nói đúng. Băng to chỉ cần nhiều thời gian hơn.
+feedback_false.en: The small one melted first. Was it warmer, or just quicker?
+feedback_false.vi: Viên nhỏ tan trước. Nó cần nóng hơn, hay chỉ nhanh hơn?
 > dựa trên ô Zero degrees (ví dụ hai "big or small, ice melts at zero; big takes longer"; ví dụ ba "ice cubes the same size make a fair test").
-> DOK 3: bắt lỗi một lập luận từ một thí nghiệm không công bằng (đổi cả cỡ băng lẫn chỗ đặt) dẫn tới quan niệm sai `big_ice_melts_hotter`. Bé dùng câu q5 (chỉ đổi một thứ) và ví dụ ba, bốn ô Không độ C. Gợi ý trỏ cách nghĩ (đếm thứ bị đổi), không trỏ tên ô. Lời Na hai câu, tám và chín từ EN. Cả màn khoảng hai mươi lăm từ EN.
-> `explanation_correct` đúng chữ `correction` của `big_ice_melts_hotter`, đứng một mình được. Hình là tình huống Na kể, không phải bằng chứng.
+> SK-194 (22/12): DOK 3, đổi thành Na nói đúng: bé nghĩ băng to cần nóng hơn sẽ cãi. `explanation_correct` đúng chữ `correction`.
 
 ## Từ vựng
 

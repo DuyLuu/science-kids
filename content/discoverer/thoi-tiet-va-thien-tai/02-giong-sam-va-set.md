@@ -657,8 +657,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower
 image.alt.en: A very tall storm cloud
 image.alt.vi: Đám mây giông cao vút
-sentence.en: In a storm, {1} is a giant spark of electricity.
-sentence.vi: Trong cơn giông, {1} là tia lửa điện khổng lồ.
+sentence.en: You see {1} first. The thunder comes after.
+sentence.vi: Em thấy {1} trước, rồi mới nghe tiếng sấm.
 answers: q2_lightning
 hint.en: Think of the bright flash in a storm.
 hint.vi: Em nghĩ tới vệt sáng chói trong cơn giông nhé.
@@ -701,8 +701,8 @@ version: 1
 dok: 2
 prompt.en: Where does lightning often strike?
 prompt.vi: Sét hay đánh vào những chỗ nào?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [ảnh] Một dải mây đen dày, dài, sà thấp (mây thềm trước cơn giông) đang kéo tới trên một cánh đồng trống hoặc mặt biển, phía trước còn trời sáng; chưa thấy tia sét; không có người, xe, nhà gần, không có chữ. SK-169: brief gốc chuyển từ thẻ Chơi cũ `tray_dark_base` xuống đây (ảnh, `alt` không đổi); designer chuyển mục chọn ảnh `tray.tray_dark_base` sang `q3` của bài này (SK-169 đồng bộ 11/12); câu q3 bài 05 dùng lại hình `q3` này. Từ khoá tìm ảnh (EN): shelf cloud storm approaching field
 image.alt.en: Dark clouds rolling in
 image.alt.vi: Mây đen ùn ùn kéo tới
@@ -768,8 +768,8 @@ version: 2
 dok: 2
 prompt.en: What can a thunderstorm bring?
 prompt.vi: Cơn giông có thể mang tới những gì?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [ảnh] Một đám mây giông lớn ở phía xa trên một cánh đồng trống vào buổi chiều; thân mây cao, chân mây xám tối, chưa có mưa, chưa có sét; mặt đất chỉ là dải mỏng ở mép dưới; không có người, nhà gần, chữ. Khác `explore_cloud` (không có đỉnh hình đe), khác `q3`. Từ khoá tìm ảnh (EN): thunderstorm cloud building over open field afternoon
 image.alt.en: A storm cloud over an open field
 image.alt.vi: Đám mây giông trên cánh đồng

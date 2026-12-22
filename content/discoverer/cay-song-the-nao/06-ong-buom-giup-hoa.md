@@ -312,7 +312,7 @@ feedback.vi: Ong và bướm lấy thức ăn từ hoa. Thứ gì bị thiếu?
 ### q1
 id: 33665844-0029-4c1a-b4de-13e29b412330
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: Why do bees and butterflies visit flowers?
 prompt.vi: Vì sao ong và bướm tới thăm hoa?
@@ -345,15 +345,15 @@ image.brief: [ảnh] Những cánh hoa đồng tiền hồng đỏ đã bứt r�
 image.alt.en: Loose pink and red petals
 image.alt.vi: Những cánh hoa hồng đỏ rời
 
-#### option q1_rain
+#### option q1_help
 correct: false
-feedback.en: They visit flowers on sunny days, too.
-feedback.vi: Ngày nắng chúng vẫn tới thăm hoa.
-label.en: to hide from rain
-label.vi: để trú mưa
-image.brief: Dùng lại hình `q6` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): raindrops on green leaves after rain
-image.alt.en: Raindrops sitting on big green leaves
-image.alt.vi: Giọt mưa đọng trên những chiếc lá xanh to
+feedback.en: They do help, but by accident. They come to eat.
+feedback.vi: Chúng có giúp hoa, nhưng là vô tình. Chúng tới để ăn.
+label.en: to help the flower
+label.vi: để giúp bông hoa
+image.brief: Dùng lại hình `q4_bee` ở bài `cay-song-the-nao/cay-moi-tu-canh-tu-cu`. Từ khoá tìm ảnh (EN): bumblebee covered in pollen
+image.alt.en: A fuzzy bee covered in yellow dust
+image.alt.vi: Con ong đầy bụi vàng trên mình
 
 ### q2
 id: bdbeb3ff-5707-494e-9d89-abe3cf40f9ab
@@ -384,7 +384,7 @@ dok: 2
 prompt.en: Which of these grew thanks to animal pollinators?
 prompt.vi: Thứ nào lớn lên được là nhờ con vật thụ phấn?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: Dùng lại hình `explore_fruit`. Từ khoá tìm ảnh (EN): young squash fruit behind flower
 image.alt.en: A young green squash growing behind its flower
@@ -430,24 +430,23 @@ image.alt.vi: Bông lúa trổ hoa, có túi phấn trắng nhỏ
 ### q4
 id: b9ea4969-b101-4546-a043-c8f6fee68041
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `arrange_bees`.
-image.alt.en: An empty sky with only one small bee
-image.alt.vi: Bầu trời trống, chỉ có một con ong nhỏ
-sentence.en: Bees and butterflies that help flowers are {1}.
-sentence.vi: Ong và bướm giúp hoa đều là {1}.
+image.brief: Dùng lại hình `explore_seeds` ở bài `bao-ve-thien-nhien/giu-thien-nhien`. Từ khoá tìm ảnh (EN): fruit bat hanging in tree
+image.alt.en: A fruit bat hanging in a tree
+image.alt.vi: Con dơi quả treo mình trên cây
+sentence.en: Some bats carry pollen. They are {1}, too.
+sentence.vi: Có loài dơi mang phấn hoa. Chúng cũng là {1}.
 answers: q4_pollinators
-hint.en: Think of the new word for flower helpers.
-hint.vi: Em nghĩ tới từ mới chỉ những con vật giúp hoa nhé.
-explanation_correct.en: Yes! Pollinators carry pollen between flowers.
-explanation_correct.vi: Đúng rồi! Con vật thụ phấn mang phấn đi giữa các bông hoa.
+hint.en: What do we call animals that help flowers?
+hint.vi: Ta gọi những con vật giúp hoa là gì nhỉ?
+explanation_correct.en: Yes! Any animal that carries pollen is a pollinator.
+explanation_correct.vi: Đúng rồi! Con vật nào mang phấn hoa cũng là con vật thụ phấn.
 explanation_wrong.en: The answer is pollinators. They carry pollen for flowers.
 explanation_wrong.vi: Đáp án là con vật thụ phấn. Chúng mang phấn cho hoa.
-> DOK 2: câu Từ mới (SK-047), ô trống là từ core `pollinator` (số nhiều); bé phải gom ba con vật khác nhau vào một nhóm theo việc làm. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ số nhiều, cùng ảnh chụp. Hình câu hỏi (thẻ Chơi giấy cắt) app ẩn.
-> SK-168 A6 (K10): câu đổi từ "Ong, chim và dơi" sang "Ong và bướm" (ô `explore_nectar` có bướm; ảnh `q4_pollinators` là ong và bướm; dơi chưa dạy ở đâu trong bài, chim ruồi chỉ có ở thẻ thưởng). Bỏ dòng [CẦN KIỂM] dơi vì chữ dơi không còn trong bài. `version` 1 → 2. Không cần ảnh mới.
+> SK-194 (22/12): áp từ mới vào con vật chưa gặp trong bài. [CẦN KIỂM] Một số loài dơi thụ phấn cho hoa.
 
 #### bank q4_hives
 label.en: nests

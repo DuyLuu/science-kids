@@ -83,7 +83,7 @@ statement.vi: Rùa biển sống trên bãi biển.
 correction.en: Sea turtles live at sea. So mothers come ashore only to lay eggs.
 correction.vi: Rùa biển sống ngoài biển. Nên chỉ rùa mẹ lên bờ để đẻ trứng.
 > [CẦN KIỂM] Rùa biển đực gần như không bao giờ lên bờ sau khi nở; rùa cái lên bờ để đẻ trứng.
-note: Bài sáu (*Cá voi và rùa biển đi xa*): ý chính ba; ô `explore_turtle`; câu q3 (con nào chỉ lên bãi để đẻ trứng); câu q6 gắn key (SK-170: Na nói đúng, "I saw a sea turtle on the beach. Mothers come ashore to lay eggs."; trước là Na chưa đúng "… They must live there."). Bài bảy w1 ôn lại. Không trùng key Explorer (Explorer có thẻ `sea_turtle_card`, không có key này). Nháp AI 23/11/2026.
+note: Bài sáu (*Cá voi và rùa biển đi xa*): ý chính ba; ô `explore_turtle`; câu q3 (con nào phải rời nước mới sinh con); câu q6 gắn key (SK-194: Na chưa đúng, "I saw a sea turtle on the sand. That must be its home."). Bài bảy w1 ôn lại. Không trùng key Explorer (Explorer có thẻ `sea_turtle_card`, không có key này). Nháp AI 23/11/2026.
 
 ### tide_pool_animals_are_stuck
 id: 19ba8f5a-fcfb-4597-9181-d990cfddb0dc
@@ -223,10 +223,10 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-066 mụ
 
 | Bài · file | Tên EN · VI | `stage` | Ý chính (rút gọn) | Key câu q6 · Na | Từ `core` · `extra` | Thẻ thưởng |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 · `01-day-bien-co-gi.md` | The ocean floor · Đáy biển có gì: thềm, vực sâu, núi ngầm | `opener` | Gần đất liền đáy biển nông, đó là thềm lục địa · xa bờ có vực rất sâu, vực sâu nhất chứa trọn được núi cao nhất · đáy biển có núi ngầm, có ngọn nhô lên thành đảo | `ocean_floor_is_flat` · chưa đúng | shelf, trench, seamount · ocean floor | `seamount_card` |
+| 1 · `01-day-bien-co-gi.md` | The ocean floor · Đáy biển có gì: thềm, vực sâu, núi ngầm | `opener` | Gần đất liền đáy biển nông, đó là thềm lục địa · xa bờ có vực rất sâu, vực sâu nhất chứa trọn được núi cao nhất · đáy biển có núi ngầm, có ngọn nhô lên thành đảo | `ocean_floor_is_flat` · **đúng** | shelf, trench, seamount · ocean floor | `seamount_card` |
 | 2 · `02-vi-sao-nuoc-bien-man.md` | Why is the sea salty? · Vì sao nước biển mặn? | `core` | Nước biển có muối trộn trong đó nên mặn · mưa và sông chảy qua đất đá, mang một chút muối ra biển · muối ở lại, qua rất lâu biển mặn dần | `sea_animals_make_salt` · chưa đúng | salt, salty, dissolve · fresh water | `sea_salt_card` |
 | 3 · `03-song-va-thuy-trieu.md` | Waves and tides · Sóng và thuỷ triều | `core` | Gió thổi trên mặt biển tạo ra sóng, gió càng mạnh sóng càng to · mỗi ngày nước biển dâng lên rồi rút xuống, ta gọi là thuỷ triều · Mặt Trăng kéo nước biển nên có thuỷ triều | `tide_made_by_wind` · chưa đúng | tide, high tide, low tide · wave, wind | `big_wave_card` |
-| 4 · `04-ran-san-ho.md` | Coral reefs · Rạn san hô | `core` | Mỗi khối san hô gồm rất nhiều con vật tí hon, gọi là pô-líp · mỗi con vật tí hon xây bộ khung cứng như đá, khung chồng lên thành rạn · nhiều con vật biển làm nhà trong rạn: cá, rùa, tôm, ốc | `coral_is_a_plant` · chưa đúng | coral, reef, polyp · skeleton | `brain_coral_card` |
+| 4 · `04-ran-san-ho.md` | Coral reefs · Rạn san hô | `core` | Mỗi khối san hô gồm rất nhiều con vật tí hon, gọi là pô-líp · mỗi con vật tí hon xây bộ khung cứng như đá, khung chồng lên thành rạn · nhiều con vật biển làm nhà trong rạn: cá, rùa, tôm, ốc | `coral_is_a_plant` · **đúng** | coral, reef, polyp · skeleton | `brain_coral_card` |
 | (SK-148, 09/12) | Bài 1 bỏ từ `plain`; bài 2 bỏ `crystal`; bài 3 hạ `wave` xuống `extra` (đã học); bài 4 bỏ `algae`: giảm K14. Bài 2 đổi thứ tự ô Học (Khô đi lên trước Từ đất đá). Bài 1 ý hai, ba tả bằng lời thường (thung lũng, núi dưới biển), không còn "trenches", "seamounts" ở ý chính. | | | | | |
 | 5 · `05-bien-sau-toi-tam.md` | The dark deep sea · Biển sâu tối tăm và những con vật lạ | `core` | Ánh nắng chỉ xuống lớp nước gần mặt, nước càng sâu càng tối · dưới sâu rất lạnh, nước đè rất nặng · nhiều con vật biển sâu tự phát sáng để tìm mồi | `plants_grow_in_deep_sea` · chưa đúng | deep sea, sunlight, glow · hatchetfish, seaweed | `dumbo_octopus_card` |
 | 6 · `06-ca-voi-va-rua-bien-di-xa.md` | Whales and turtles travel far · Cá voi và rùa biển đi xa | `core` | Có con vật mỗi năm đi rất xa rồi quay lại, đó là di cư · cá voi lưng gù đi từ biển lạnh tới biển ấm để sinh con · rùa sống ngoài biển, rùa mẹ về bãi để đẻ trứng | `sea_turtles_live_on_beach` · chưa đúng | migrate, journey, nest · humpback whale, hatch | `humpback_whale_card` |
@@ -457,38 +457,39 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 ### Đáp án Đúng/Sai
 
-| Bài | Câu `true_false` | Đáp án |
+| Bài | Câu | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "The crust under the ocean is thinner than under land." | Đúng |
-| 1 | w3 "An island floats on the sea, like a boat." | Sai |
-| 1 | q5 "Put the tallest mountain in the deepest trench. Its top would stick out." | Sai |
-| 1 | q6 `ocean_floor_is_flat` "Near the beach, the floor is flat sand. Far out, it has mountains." (SK-170, Na nói đúng) | **Đúng** |
-| 2 | w2 "Oceans are huge areas of salty water." | Đúng |
-| 2 | w3 "River water is as salty as sea water." | Sai |
-| 2 | q5 "A river flows into the sea. The salt it carries stays there." (SK-170, đổi ý khỏi q4) | Đúng |
-| 2 | q6 `sea_animals_make_salt` "Sea animals live in salty water. They must make the salt." | Sai |
-| 3 | w2 "The Moon goes around Earth." | Đúng |
-| 3 | w3 "A typhoon brings calm, flat seas." | Sai |
-| 3 | q6 `tide_made_by_wind` "The wind pushes the sea up the beach. That makes high tide." | Sai |
-| 4 | w2 "The Sun gives us light and warmth." | Đúng |
-| 4 | w3 "Coral reefs are cold and have few fish." | Sai |
-| 4 | q5 "Reefs near the shore grow best in cold, dark water." (SK-169 vòng 2) | Sai |
-| 4 | q6 `coral_is_a_plant` "Coral stays in one place and has branches. But it is made of tiny animals." (SK-170, Na nói đúng) | **Đúng** |
-| 5 | w2 "The Moon makes its own light." | Sai |
-| 5 | w3 "Owls see well when there is very little light." | Đúng |
-| 5 | q6 `plants_grow_in_deep_sea` "Plants love water. So the deep sea must be full of plants." | Sai |
-| 6 | w2 "A whale comes up to breathe air." | Đúng |
-| 6 | w3 "The deepest sea is deeper than the tallest mountain." | Đúng |
-| 6 | q6 `sea_turtles_live_on_beach` "I saw a sea turtle on the beach. Mothers come ashore to lay eggs." (SK-170, Na nói đúng) | **Đúng** |
-| 7 | w2 "When sea water dries on a rock, salt is left." | Đúng |
-| 7 | w3 "Wind blowing over the sea makes waves." (SK-148 vòng 3) | Đúng |
-| 7 | q6 `tide_pool_animals_are_stuck` "These animals are not lost. The pool is their home." | **Đúng** |
-| 8 | w2 "The ocean floor has deep trenches and tall mountains." | Đúng |
-| 8 | w3 "Coral is a plant that grows on rocks." | Sai |
-| 8 | q6 `big_animals_eat_big_food` "The blue whale is the biggest animal. It must eat big fish." | Sai |
+| 01 | w1 "The crust under the ocean is thinner than under land." | Đúng |
+| 01 | w3 "An island floats on the sea, like a boat." | Sai |
+| 01 | q5 "Put the tallest mountain in the deepest trench. Its top would stick out." | Sai |
+| 01 | q6 `ocean_floor_is_flat` "Near the beach, the floor is flat sand. Far out, it has mountains." | Đúng |
+| 02 | w2 "Oceans are huge areas of salty water." | Đúng |
+| 02 | w3 "River water is as salty as sea water." | Sai |
+| 02 | q5 "If every river stopped, the sea would still be salty." | Đúng |
+| 02 | q6 `sea_animals_make_salt` "Sea animals live in salty water. They must make the salt." | Sai |
+| 03 | w2 "The Moon goes around Earth." | Đúng |
+| 03 | w3 "A typhoon brings calm, flat seas." | Sai |
+| 03 | q6 `tide_made_by_wind` "The wind pushes the sea up the beach. That makes high tide." | Sai |
+| 04 | w2 "The Sun gives us light and warmth." | Đúng |
+| 04 | w3 "Coral reefs are cold and have few fish." | Sai |
+| 04 | q5 "Reefs near the shore grow best in cold, dark water." | Sai |
+| 04 | q6 `coral_is_a_plant` "Coral stays in one place and has branches. It is made of tiny animals." | Đúng |
+| 05 | w2 "The Moon makes its own light." | Sai |
+| 05 | w3 "Owls see well when there is very little light." | Đúng |
+| 05 | q6 `plants_grow_in_deep_sea` "Plants love water. So the deep sea must be full of plants." | Sai |
+| 06 | w2 "A whale comes up to breathe air." | Đúng |
+| 06 | w3 "The deepest sea is deeper than the tallest mountain." | Đúng |
+| 06 | q6 `sea_turtles_live_on_beach` "I saw a sea turtle on the sand. That must be its home." | Sai |
+| 07 | w2 "When sea water dries on a rock, salt is left." | Đúng |
+| 07 | w3 "Wind blowing over the sea makes waves." | Đúng |
+| 07 | q6 `tide_pool_animals_are_stuck` "These animals are not lost. The pool is their home." | Đúng |
+| 08 | w2 "The ocean floor has deep trenches and tall mountains." | Đúng |
+| 08 | w3 "Coral is a plant that grows on rocks." | Sai |
+| 08 | q6 `big_animals_eat_big_food` "The blue whale is the biggest animal. It must eat big fish." | Sai |
+
+- SK-194 (22/12): bảng sinh lại từ file bài, 27 câu, 14 Đúng, 13 Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 - **SK-170 (13/12), chỉ Quiz** (không Khởi động; bảng trên còn thiếu q ở vài bài, đếm theo file): trước Đúng 2 · Sai 9 (Đúng: 02 q5, 07 q6); sau Đúng 5 · Sai 6 (thêm 01 q6, 04 q6, 06 q6 Na nói đúng). Mô tả dưới đây là số cũ của cả Khởi động và Quiz.
-- Bài 1 tới 4: mười lăm câu, sáu Đúng, chín Sai (SK-169: bài 2 w1, bài 3 w1 đổi `single_choice`, bài 4 thêm q5 Đúng). Bài 5 tới 8: mười hai câu, bảy Đúng, năm Sai; câu q6 bài 7 Na nói đúng (như #7 bài 7). Cả chủ đề: hai mươi bảy câu, mười ba Đúng, mười bốn Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047, `multi_choice_correct_spread`)
 
@@ -499,7 +500,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 3 | q3 "Which ones happen because the Moon pulls on the sea?" | một |
 | 4 | q3 "Which ones build the reef?" | hai |
 | 5 | q3 "Which ones make their own light?" | hai |
-| 6 | (SK-169: q3 "Which one comes onto the beach only to lay eggs?" đổi `single_choice`, không còn là `multi_choice`) | — |
+| 6 | (SK-169: q3 "Which one must leave the water to have babies?" đổi `single_choice`, không còn là `multi_choice`) | — |
 | 7 | q3 "Which ones could you find in a tide pool?" | ba |
 | 8 | q3 "Which ones eat plankton?" | ba |
 

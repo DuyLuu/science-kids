@@ -329,15 +329,15 @@ image.alt.vi: Mặt cắt Trái Đất, tô rõ lớp manti
 ### q2
 id: 3a7fd133-5365-4fe9-9c9e-d1b60a5999e7
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: [sơ đồ ghép ảnh] Cùng sơ đồ gốc như ô explore_crust, bản không làm nổi lớp nào: mặt cắt Trái Đất đủ ba lớp, đã xoá nhãn, không có quả trứng, không có chữ. Ảnh cho thấy chỗ chính giữa nhưng không gọi tên, để không lộ đáp án. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth cut open to show its layers
 image.alt.vi: Mặt cắt Trái Đất thấy các lớp bên trong
-sentence.en: The {1} is in the middle of Earth.
-sentence.vi: Ở chính giữa Trái Đất là {1}.
+sentence.en: You dig past the mantle. Next you reach the {1}.
+sentence.vi: Em đào qua hết lớp manti. Tiếp theo em gặp {1}.
 answers: q2_core
 hint.en: Think of an egg. What is in its middle?
 hint.vi: Em nghĩ tới quả trứng. Ở giữa quả trứng là gì?
@@ -350,8 +350,8 @@ explanation_wrong.vi: Chính giữa quả trứng là lòng đỏ. Chính giữa
 #### bank q2_crust
 label.en: crust
 label.vi: vỏ Trái Đất
-feedback.en: The crust is outside, like a shell.
-feedback.vi: Vỏ Trái Đất ở ngoài cùng, như vỏ trứng.
+feedback.en: You dug through the crust first. It is outside.
+feedback.vi: Em đã đào qua lớp vỏ từ đầu rồi. Vỏ ở ngoài cùng.
 image.brief: Dùng lại hình `q1_crust`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth cut open, the crust shown
 image.alt.vi: Mặt cắt Trái Đất, tô rõ lớp vỏ
@@ -366,8 +366,8 @@ image.alt.vi: Mặt cắt Trái Đất, tô rõ nhân
 #### bank q2_mantle
 label.en: mantle
 label.vi: lớp manti
-feedback.en: The mantle wraps the middle, like an egg white.
-feedback.vi: Lớp manti bọc quanh chính giữa, như lòng trắng trứng.
+feedback.en: You are past the mantle now. What is deeper?
+feedback.vi: Em qua lớp manti rồi. Sâu hơn nữa là gì?
 image.brief: Dùng lại hình `q1_mantle`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth cut open, the mantle shown
 image.alt.vi: Mặt cắt Trái Đất, tô rõ lớp manti
@@ -382,8 +382,8 @@ prompt.vi: Những gì nằm dưới vỏ Trái Đất?
 image.brief: Dùng lại hình `q1_crust`. Sơ đồ chỉ làm nổi lớp vỏ, không có núi hay biển trên mặt ngoài, để không lộ đáp án. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth cut open, the crust shown
 image.alt.vi: Mặt cắt Trái Đất, tô rõ lớp vỏ
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 hint.en: Think of an egg. What is under the shell?
 hint.vi: Em nghĩ tới quả trứng. Dưới lớp vỏ trứng có gì?
 explanation_correct.en: Under an eggshell are the white and the yolk. Under the crust are the mantle and the core.

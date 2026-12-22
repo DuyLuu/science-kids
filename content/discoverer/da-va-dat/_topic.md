@@ -210,7 +210,7 @@ statement.en: Dig down, and you will find only soil.
 statement.vi: Đào xuống bao sâu cũng chỉ gặp đất.
 correction.en: Soil is a thin layer. Below it are broken rock and then bedrock.
 correction.vi: Đất chỉ là một lớp mỏng. Bên dưới là đá vụn, rồi tới đá gốc.
-note: SK-063 (22/11), mới, bài mười hai *Dưới lớp đất là gì?* (bài `extension`). Dạy ở bài mười hai (SK-140, 08/12): ô Đá gốc (câu chính "khối đá rắn dưới tất cả", ví dụ hai "đất mỏng như lớp kem trên bánh"), ý chính ba, Chơi `stack` (bốn tầng, đá gốc dưới cùng); câu q6 gắn key (Na chưa đúng: "Under our garden, there is soil all the way down."). Không trùng `inside_is_lava` (*Bên trong Trái Đất*: dưới đất là biển dung nham). Kinh nghiệm phổ thông. Nháp AI 22/11/2026.
+note: SK-063 (22/11), mới, bài mười hai *Dưới lớp đất là gì?* (bài `extension`). Dạy ở bài mười hai (SK-140, 08/12): ô Đá gốc (câu chính "khối đá rắn dưới tất cả", ví dụ hai "đất mỏng như lớp kem trên bánh"), ý chính ba, Chơi `stack` (bốn tầng, đá gốc dưới cùng); câu q6 gắn key (Na chưa đúng: "If I keep digging here, I will keep finding soil."). Không trùng `inside_is_lava` (*Bên trong Trái Đất*: dưới đất là biển dung nham). Kinh nghiệm phổ thông. Nháp AI 22/11/2026.
 
 ### crust_same_thickness
 id: 35bc4e18-c3ca-42f6-b76b-f6e4001b4e8e
@@ -380,18 +380,18 @@ capstone: true
 | Bài · file | Tên EN · VI | Oak · `extension` | SK-063 | `stage` | Key câu q6 · Na | Thẻ thưởng |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 · `01-lam-quen-voi-da.md` | Introduction to rocks · Làm quen với đá | Oak 1 (bắt buộc) | sửa (bảng B) | `opener` | `neat_rocks_made_by_people` · chưa đúng | `pebble_card` |
-| 2 · `02-nhin-ky-cac-loai-da.md` | The appearance of rocks · Nhìn kỹ các loại đá | Oak 2 (bắt buộc) | giữ; đổi hình câu w1 | `core` | `rocks_all_look_same` · đúng | `pumice_card` |
+| 2 · `02-nhin-ky-cac-loai-da.md` | The appearance of rocks · Nhìn kỹ các loại đá | Oak 2 (bắt buộc) | giữ; đổi hình câu w1 | `core` | `rocks_all_look_same` · **đúng** | `pumice_card` |
 | 3 · `03-da-nao-cung-hon.md` | Physical properties of rocks: hardness · Đá nào cứng hơn? | Oak 3 (bắt buộc) | sửa (một câu kim cương) | `core` | `all_rocks_are_hard` · chưa đúng | `chalk_card` |
-| 4 · `04-da-sinh-ra-the-nao.md` | How rocks are formed · Đá sinh ra thế nào? | `extension` | **mới** | `core` | `all_rocks_from_lava` · đúng | `marble_card` |
+| 4 · `04-da-sinh-ra-the-nao.md` | How rocks are formed · Đá sinh ra thế nào? | `extension` | **mới** | `core` | `all_rocks_from_lava` · **đúng** | `marble_card` |
 | 5 · `05-da-nao-tham-nuoc.md` | Physical properties of rocks: permeability · Đá nào thấm nước? | Oak 5 (bắt buộc) | Khởi động: trỏ lại w1, thêm w3 | `core` | `rocks_never_soak_water` · chưa đúng | `groundwater_card` |
-| 6 · `06-da-bi-bao-mon-theo-thoi-gian.md` | Weathering and erosion of rocks · Đá bị bào mòn theo thời gian | Oak 7 (bắt buộc) | Khởi động: trỏ lại w1, thêm w3; ví dụ bốn ô Slowing it down | `core` | `weathering_is_erosion` · đúng | `phong_nha_card` |
+| 6 · `06-da-bi-bao-mon-theo-thoi-gian.md` | Weathering and erosion of rocks · Đá bị bào mòn theo thời gian | Oak 7 (bắt buộc) | Khởi động: trỏ lại w1, thêm w3; ví dụ bốn ô Slowing it down | `core` | `weathering_is_erosion` · **đúng** | `phong_nha_card` |
 | 7 · `07-hoa-thach-hinh-thanh-the-nao.md` | How fossils are formed · Hoá thạch hình thành thế nào? | Oak 8 + 9 (bắt buộc) | gộp (bài 8 + 9 cũ) | `core` | `only_dinosaurs_fossils` · chưa đúng | `ammonite_card` |
 | 8 · `08-dat-gom-nhung-gi.md` | What soils are made from · Đất gồm những gì? | Oak 11 (bắt buộc) | Khởi động: trỏ lại w1 | `core` | `soil_was_always_there` · chưa đúng | `spoon_soil_card` |
-| 9 · `09-cac-loai-dat-o-viet-nam.md` | Different types of soils · Các loại đất: cát, sét, phù sa, đất đỏ | Oak 12 | sửa (bảng B, G5) | `core` | `all_soil_is_same` · đúng | `red_soil_card` (mới, thay `coffee_card`) |
-| 10 · `10-the-nao-la-dat-tot.md` | Life in the soil · Sự sống trong đất | Oak 13 | sửa (đổi góc) | `core` | `dead_leaves_rot_alone` · đúng | `earthworm_card` |
+| 9 · `09-cac-loai-dat-o-viet-nam.md` | Different types of soils · Các loại đất: cát, sét, phù sa, đất đỏ | Oak 12 | sửa (bảng B, G5) | `core` | `all_soil_is_same` · chưa đúng | `red_soil_card` (mới, thay `coffee_card`) |
+| 10 · `10-the-nao-la-dat-tot.md` | Life in the soil · Sự sống trong đất | Oak 13 | sửa (đổi góc) | `core` | `dead_leaves_rot_alone` · **đúng** | `earthworm_card` |
 | 11 · `11-nuoc-tham-qua-dat-nao-nhanh-hon.md` | Soil permeability · Nước thấm qua đất nào nhanh hơn? | Oak 14 + 15 | Khởi động: sửa chữ w1 | `apply` | `all_soil_drains_same` · chưa đúng | `paddy_card` |
 | 12 · `12-duoi-lop-dat-la-gi.md` | What lies under the soil? · Dưới lớp đất là gì? | `extension` | **mới** | `core` | `soil_goes_down_forever` · chưa đúng | `topsoil_card` |
-| 13 · `13-vo-trai-dat.md` | Earth's crust · Vỏ Trái Đất: lớp đá dưới chân em | `extension` | **mới** | `core` | `crust_same_thickness` · đúng | `mountain_roots_card` |
+| 13 · `13-vo-trai-dat.md` | Earth's crust · Vỏ Trái Đất: lớp đá dưới chân em | `extension` | **mới** | `core` | `crust_same_thickness` · **đúng** | `mountain_roots_card` |
 | 14 · `14-xuong-toi-loi-trai-dat.md` | Down to Earth's core · Xuống tới lõi Trái Đất | `extension` | **mới** | `review` | `cannot_know_core` · chưa đúng | `inner_core_card` |
 
 - Slug của bốn bài mới: `da-sinh-ra-the-nao`, `duoi-lop-dat-la-gi`, `vo-trai-dat`, `xuong-toi-loi-trai-dat`. Mọi dòng `id:` của bốn bài trống, `archived: false`, `ai_draft: true`.
@@ -634,19 +634,19 @@ Tên bài, slug và thứ tự theo `content/syllabus.json`; không đổi. Ngư
 | Bài · file | Lesson Oak (bắt buộc) | `stage` | Key câu q6 · Na | Thẻ thưởng |
 | --- | --- | --- | --- | --- |
 | 1 · `01-lam-quen-voi-da.md` | 1 `introduction-to-rocks` (có) | `opener` | `bricks_are_rocks` · Na chưa đúng | `pebble_card` |
-| 2 · `02-nhin-ky-cac-loai-da.md` | 2 `the-appearance-of-rocks` (có) | `core` | `rocks_all_look_same` · Na nói đúng | `pumice_card` |
-| 3 · `03-da-nao-cung-hon.md` | 3 `physical-properties-of-rocks-hardness` (có) | `core` | `all_rocks_are_hard` · Na chưa đúng | `chalk_card` |
+| 2 · `02-nhin-ky-cac-loai-da.md` | 2 `the-appearance-of-rocks` (có) | `core` | `rocks_all_look_same` · **đúng** | `pumice_card` |
+| 3 · `03-da-nao-cung-hon.md` | 3 `physical-properties-of-rocks-hardness` (có) | `core` | `all_rocks_are_hard` · chưa đúng | `chalk_card` |
 | 4 · `04-thang-do-cung-mohs.md` | 4 `mohs-scale-of-hardness-non-statutory` (không) | `core` | `heavy_means_hard` · Na nói đúng | `ruby_card` |
-| 5 · `05-da-nao-tham-nuoc.md` | 5 `physical-properties-of-rocks-permeability` (có) | `core` | `rocks_never_soak_water` · Na chưa đúng | `groundwater_card` |
+| 5 · `05-da-nao-tham-nuoc.md` | 5 `physical-properties-of-rocks-permeability` (có) | `core` | `rocks_never_soak_water` · chưa đúng | `groundwater_card` |
 | 6 · `06-da-dung-lam-gi.md` | 6 `everyday-uses-of-rocks` (có) | `apply` | `any_rock_for_any_job` · Na chưa đúng | `duong_lam_card` |
-| 7 · `07-da-bi-bao-mon-theo-thoi-gian.md` | 7 `weathering-and-erosion-of-rocks` (có) | `core` | `weathering_is_erosion` · Na nói đúng | `phong_nha_card` |
-| 8 · `08-hoa-thach-hinh-thanh-the-nao.md` | 8 `how-fossils-are-formed` (có) | `core` | `only_dinosaurs_fossils` · Na chưa đúng | `ammonite_card` |
+| 7 · `07-da-bi-bao-mon-theo-thoi-gian.md` | 7 `weathering-and-erosion-of-rocks` (có) | `core` | `weathering_is_erosion` · **đúng** | `phong_nha_card` |
+| 8 · `08-hoa-thach-hinh-thanh-the-nao.md` | 8 `how-fossils-are-formed` (có) | `core` | `only_dinosaurs_fossils` · chưa đúng | `ammonite_card` |
 | 9 · `09-nhieu-cach-tao-thanh-hoa-thach.md` | 9 `more-about-fossil-formation` (có) | `core` | `old_things_are_fossils` · Na chưa đúng | `amber_insect_card` |
 | 10 · `10-mary-anning-nguoi-san-hoa-thach.md` | 10 `mary-anning-non-statutory` (không) | `core` | `women_did_no_science` · Na nói đúng | `mary_find_card` |
-| 11 · `11-dat-gom-nhung-gi.md` | 11 `what-soils-are-made-from` (có) | `core` | `soil_was_always_there` · Na chưa đúng | `spoon_soil_card` |
-| 12 · `12-cac-loai-dat-o-viet-nam.md` | 12 `different-types-of-soils-non-statutory` (không) | `core` | `all_soil_is_same` · Na nói đúng | `coffee_card` |
+| 11 · `11-dat-gom-nhung-gi.md` | 11 `what-soils-are-made-from` (có) | `core` | `soil_was_always_there` · chưa đúng | `spoon_soil_card` |
+| 12 · `12-cac-loai-dat-o-viet-nam.md` | 12 `different-types-of-soils-non-statutory` (không) | `core` | `all_soil_is_same` · chưa đúng | `coffee_card` |
 | 13 · `13-the-nao-la-dat-tot.md` | 13 `healthy-soil-non-statutory-climate-change-and-sustainability` (không) | `core` | `weather_is_climate` · Na nói đúng | `earthworm_card` |
-| 14 · `14-nuoc-tham-qua-dat-nao-nhanh-hon.md` | 14 `soil-permeability-plan-non-statutory` + 15 `soil-permeability-do-and-review-non-statutory` (không) | `apply` | `all_soil_drains_same` · Na chưa đúng | `paddy_card` |
+| 14 · `14-nuoc-tham-qua-dat-nao-nhanh-hon.md` | 14 `soil-permeability-plan-non-statutory` + 15 `soil-permeability-do-and-review-non-statutory` (không) | `apply` | `all_soil_drains_same` · chưa đúng | `paddy_card` |
 | 15 · `15-nha-dia-chat-lam-gi.md` | 16 `how-geologists-work` (có) | `review` | `geologists_only_earth` · Na nói đúng | `moon_rock_card` |
 
 - **Bốn mạch nhỏ trong chủ đề:** đá (bài 1 đến 7), hoá thạch (8 đến 10), đất (11 đến 14), nhà địa chất (15). Mỗi mạch đi từ thấy được tới ẩn: vẻ ngoài, tính chất, công dụng, rồi thay đổi theo thời gian.
@@ -849,7 +849,7 @@ Mỗi bài theo đúng khung dưới đây: Khởi động hai tới ba câu; H�
   3. "Red soil from old volcano rock is good for coffee." · "Đất đỏ ba-dan từ đá núi lửa xưa hợp để trồng cà phê."
 - Học: "Alluvial soil" · "Đất phù sa" (đồng bằng sông Hồng, đồng bằng sông Cửu Long; lúa, cây ăn trái); "Red soil" · "Đất đỏ ba-dan" (Tây Nguyên; cà phê, hồ tiêu, cao su); "Sandy soil" · "Đất cát" (ven biển miền Trung; hạt to, mau khô; phi lao giữ cát); "Feel and look" · "Sờ và nhìn" (đất cát sờ ráp; đất sét dính tay, giữ nước lâu; soi kính lúp).
 - Từ vựng: core `alluvial soil`, `red soil`, `sandy soil` (key `alluvial_soil`, `red_soil`, `sandy_soil`); extra `texture`, `loam`.
-- q6: `all_soil_is_same`, Na nói đúng.
+- q6: `all_soil_is_same`, Na chưa đúng (SK-194).
 - Chơi: "Find a place for each soil" · "Tìm nơi có từng loại đất". Bắt buộc: "Alluvial soil" · "Đất phù sa" (ruộng lúa đồng bằng, dùng lại `q2_rice` của *Khủng long* bài 1; vườn cây ăn trái ven sông), "Red soil" · "Đất đỏ ba-dan" (đồi cà phê `tray_coffee`; ruộng đất đỏ, dùng lại `tray_red_soil` của *Núi lửa*), "Sandy soil" · "Đất cát" (rừng phi lao trên cát `tray_casuarina`, ruộng dưa hấu trên cát). `limit` "Not soil" · "Không phải đất": sân xi măng, mặt đường nhựa (dùng lại `tray_road` bài 1), nền gạch. Kệ ảnh chụp.
 - Thẻ: `coffee_card` "Coffee on red soil" · "Cà phê trên đất đỏ".
 - Quiz gợi ý: q3 những cây hợp đất phù sa; q4 (bốn lựa chọn) đất ở Tây Nguyên trông thế nào; q5 loại đất nào mau khô nhất sau mưa.
@@ -1003,38 +1003,39 @@ Mười lăm bài viết đúng bảng này. Đổi một tên thì topic editor
 
 Mười lăm câu Đúng, mười lăm câu Sai. Mỗi bài đúng một câu Đúng và một câu Sai. Câu sáu theo thứ tự bài: Sai, Đúng, Sai, Đúng, Sai, Sai, Đúng, Sai, Sai, Đúng, Sai, Đúng, Đúng, Sai, Đúng (không theo chu kỳ).
 
-| Bài | Câu `true_false` | Đáp án |
+| Bài | Câu | Đáp án |
 | --- | --- | --- |
-| 1 | w2 "Lava cools into new rock." (ôn *Núi lửa*) | Đúng |
-| 1 | q6 `bricks_are_rocks` | Sai |
-| 2 | w2 "Concrete is a natural rock." | Sai |
-| 2 | q6 `rocks_all_look_same` | Đúng |
-| 3 | w2 "Rock is a natural material." | Đúng |
-| 3 | q6 `all_rocks_are_hard` | Sai |
-| 4 | w2 "All rocks are very hard." | Sai |
-| 4 | q6 `heavy_means_hard` | Đúng |
-| 5 | w2 "Some rocks have grains you can see." | Đúng |
-| 5 | q6 `rocks_never_soak_water` | Sai |
-| 6 | w2 "Chalk is a soft rock." | Đúng |
-| 6 | q6 `any_rock_for_any_job` | Sai |
-| 7 | w2 "A fingernail can scratch every rock." | Sai |
-| 7 | q6 `weathering_is_erosion` | Đúng |
-| 8 | w2 "Buried bones can slowly turn to rock." (ôn *Khủng long* bài 3) | Đúng |
-| 8 | q6 `only_dinosaurs_fossils` | Sai |
-| 9 | w2 "Rocks are made of minerals." | Đúng |
-| 9 | q6 `old_things_are_fossils` | Sai |
-| 10 | w2 "An old clay pot is a fossil." | Sai |
-| 10 | q6 `women_did_no_science` | Đúng |
-| 11 | w2 "Weathering breaks rock into small pieces." | Đúng |
-| 11 | q6 `soil_was_always_there` | Sai |
-| 12 | w2 "Soil is made only of tiny bits of rock." | Sai |
-| 12 | q6 `all_soil_is_same` | Đúng |
-| 13 | w2 "All soils are the same." | Sai |
-| 13 | q6 `weather_is_climate` | Đúng |
-| 14 | w2 "Some rocks let water soak in." | Đúng |
-| 14 | q6 `all_soil_drains_same` | Sai |
-| 15 | w3 "Rocks stay the same forever." (câu "Em nghĩ sao?" bài 1) | Sai |
-| 15 | q6 `geologists_only_earth` | Đúng |
+| 01 | w2 "Lava cools into new rock." | Đúng |
+| 01 | q6 `neat_rocks_made_by_people` "Such neat rock columns must be made by people." | Sai |
+| 02 | w2 "Concrete is a natural rock." | Sai |
+| 02 | q6 `rocks_all_look_same` "Both are grey, but they are different kinds of rock." | Đúng |
+| 03 | w2 "Rock is a natural material." | Đúng |
+| 03 | q6 `all_rocks_are_hard` "Chalk is a rock, so it must be very hard." | Sai |
+| 04 | w1 "All rocks are very hard." | Sai |
+| 04 | q6 `all_rocks_from_lava` "This rock with shells formed in layers, not from lava." | Đúng |
+| 05 | w2 "Some rocks have grains you can see." | Đúng |
+| 05 | q6 `rocks_never_soak_water` "Rocks are solid, so water stays on top." | Sai |
+| 06 | w2 "A fingernail can scratch every rock." | Sai |
+| 06 | q6 `weathering_is_erosion` "Rock cracked by roots is weathering." | Đúng |
+| 07 | w2 "Buried bones can slowly turn to rock." | Đúng |
+| 07 | q6 `only_dinosaurs_fossils` "Snails are not dinosaurs, so they cannot become fossils." | Sai |
+| 08 | w2 "Rain and roots can break rock into small bits." | Đúng |
+| 08 | q6 `soil_was_always_there` "The soil in Grandma's garden is as old as Earth." | Sai |
+| 09 | w2 "Soil is made only of tiny bits of rock." | Sai |
+| 09 | q5 "Sand grains are bigger than red soil grains." | Đúng |
+| 09 | q6 `all_soil_is_same` "This garden soil feels just like soil on the beach." | Sai |
+| 10 | w2 "All soils are the same." | Sai |
+| 10 | q6 `dead_leaves_rot_alone` "Without soil life, dead leaves would just pile up." | Đúng |
+| 11 | w2 "Some rocks let water soak in." | Đúng |
+| 11 | q6 `all_soil_drains_same` "Water goes through garden soil as fast as sand." | Sai |
+| 12 | w2 "Plant roots can crack rock." | Đúng |
+| 12 | q6 `soil_goes_down_forever` "If I keep digging here, I will keep finding soil." | Sai |
+| 13 | w2 "The mantle is Earth's outside layer." | Sai |
+| 13 | q6 `crust_same_thickness` "From a ship at sea, the mantle is closer." | Đúng |
+| 14 | w1 "The mantle is very hot rock, mostly solid." | Đúng |
+| 14 | q6 `cannot_know_core` "Nobody has been to the core. So we are guessing." | Sai |
+
+- SK-194 (22/12): bảng sinh lại từ file bài, 29 câu, 14 Đúng, 15 Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 - Không bài nào có câu `true_false` ở q1 tới q5. Thêm câu Đúng/Sai nào thì báo topic editor để giữ cân bằng.
 - Câu đáp án Sai: `explanation_correct` không mở đầu bằng "Yes!" · "Đúng rồi!"; `explanation_wrong` nói "This is false." · "Câu này sai." hoặc "Na is not right." · "Na chưa đúng." Câu đáp án Đúng: `explanation_wrong` nói "This is true." · "Câu này đúng." hoặc "Na is right." · "Na nói đúng."
@@ -1104,7 +1105,7 @@ Giãn cách theo syllabus-progression mục 7. Quy ước đếm: mỗi bài là
 | 15 | "This rock fell from space. A geologist can study it." · "Hòn đá này rơi từ vũ trụ xuống. Nhà địa chất nghiên cứu được nó." | Đúng | Ảnh hòn đá rơi từ vũ trụ trong bảo tàng (NASA hoặc Smithsonian, không chữ) |
 
 - **14/11 (SK-044, A2): lời Na rút còn một câu** (tối đa mười từ EN, mười hai tiếng VI), giữ hai vế và đáp án; bảng trên là bản cũ, bản dùng trong bài:
-  1 "Bricks are as hard as rock, so they are rock." · "Gạch cứng như đá, vậy gạch là một loại đá." · 2 "Both are grey, but they are different kinds of rock." · "Cùng màu xám, nhưng đây là hai loại đá khác nhau." (bé tự thấy "một hòn có lỗ" trong hình) · 3 "Chalk is a rock, so it must be very hard." · "Đá phấn là đá, vậy chắc chắn nó rất cứng." · 4 "My nail scratches this heavy rock, so it is soft." · "Móng tay cào xước hòn đá nặng này, nên nó mềm." · 5 "Rocks are solid, so water can never get in." · "Đá rắn chắc, nên nước không bao giờ vào được." · 6 "Chalk is a rock, so it makes a good roof." · "Đá phấn là đá, nên dùng lợp mái rất hợp." · 7 "Rock cracked by roots is weathering, not erosion." · "Đá nứt vì rễ cây là phong hoá, không phải xói mòn." · 8 "Snails are not dinosaurs, so they cannot become fossils." · "Ốc không phải khủng long, nên không thể thành hoá thạch." · 9 "This old bronze drum must be a fossil." · "Trống đồng này rất cổ, vậy nó là hoá thạch." · 10 "Mary, a woman long ago, did great science." · "Mary là phụ nữ thời xưa, bà làm khoa học rất giỏi." · 11 không đổi · 12 "Rough soil that dries fast must be sandy soil." · "Đất sờ ráp, mau khô, vậy đó là đất cát." · 13 "Da Lat is hot today, but its climate stays cool." · "Hôm nay Đà Lạt nóng, nhưng khí hậu vẫn mát mẻ." · 14 không đổi (lời trong bài là "Water goes through garden soil as fast as sand.") · 15 "A geologist can study this rock from space." · "Nhà địa chất nghiên cứu được hòn đá rơi từ vũ trụ."
+  1 "Bricks are as hard as rock, so they are rock." · "Gạch cứng như đá, vậy gạch là một loại đá." · 2 "Both are grey, but they are different kinds of rock." · "Cùng màu xám, nhưng đây là hai loại đá khác nhau." (bé tự thấy "một hòn có lỗ" trong hình) · 3 "Chalk is a rock, so it must be very hard." · "Đá phấn là đá, vậy chắc chắn nó rất cứng." · 4 "My nail scratches this heavy rock, so it is soft." · "Móng tay cào xước hòn đá nặng này, nên nó mềm." · 5 "Rocks are solid, so water stays on top." · "Đá rắn chắc, nên nước đọng ở bên trên." · 6 "Chalk is a rock, so it makes a good roof." · "Đá phấn là đá, nên dùng lợp mái rất hợp." · 7 "Rock cracked by roots is weathering, not erosion." · "Đá nứt vì rễ cây là phong hoá, không phải xói mòn." · 8 "Snails are not dinosaurs, so they cannot become fossils." · "Ốc không phải khủng long, nên không thể thành hoá thạch." · 9 "This old bronze drum must be a fossil." · "Trống đồng này rất cổ, vậy nó là hoá thạch." · 10 "Mary, a woman long ago, did great science." · "Mary là phụ nữ thời xưa, bà làm khoa học rất giỏi." · 11 không đổi · 12 "This garden soil feels just like soil on the beach." · "Đất vườn này sờ cũng y như đất ngoài bãi biển." · 13 "Da Lat is hot today, but its climate stays cool." · "Hôm nay Đà Lạt nóng, nhưng khí hậu vẫn mát mẻ." · 14 không đổi (lời trong bài là "Water goes through garden soil as fast as sand.") · 15 "A geologist can study this rock from space." · "Nhà địa chất nghiên cứu được hòn đá rơi từ vũ trụ."
 - Lời Na không chỉ là một câu của ô Học ghép lại (rút kinh nghiệm *Hô hấp*, tester N2): bé phải áp ý đã học vào vật hay cảnh mới (gạch, tảng đá nặng, trống đồng, đất vườn nhà bà, hòn đá từ vũ trụ).
 - [CẦN KIỂM] Bài 10: lời Na nói "làm khoa học rất giỏi" theo ý Oak (bà là người mở đường). Bài 13: Đà Lạt mát gần như quanh năm. Bài 15: không dùng chữ "thiên thạch" trong chữ cho trẻ (bảng Tên gọi *Khủng long*).
 

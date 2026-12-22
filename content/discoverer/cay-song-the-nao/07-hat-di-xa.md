@@ -333,10 +333,10 @@ image.alt.vi: Vài hạt sồi nằm trên lá khô
 ### q1
 id: efcc1a33-3177-46d2-9d86-4d85009d5330
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which seed rides the wind?
-prompt.vi: Hạt nào bay theo gió?
+prompt.en: Which one needs a windy day to travel far?
+prompt.vi: Thứ nào cần ngày có gió để đi xa?
 image.brief: Dùng lại hình `explore_space`. Từ khoá tìm ảnh (EN): tree seedling forest gap sunlight
 image.alt.en: A young tree growing in a sunny forest gap
 image.alt.vi: Cây non mọc ở khoảng trống có nắng trong rừng
@@ -386,8 +386,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `tray_acorn`. Từ khoá tìm ảnh (EN): acorns on fallen leaves ground
 image.alt.en: A few acorns lying on dry leaves
 image.alt.vi: Vài hạt sồi nằm trên lá khô
-sentence.en: Burrs have tiny {1} that catch on fur.
-sentence.vi: Quả ké có những {1} nhỏ xíu vướng vào lông thú.
+sentence.en: A burr held on to my sock with tiny {1}.
+sentence.vi: Quả ké bám vào tất của tớ nhờ những {1} nhỏ xíu.
 answers: q2_hooks
 hint.en: Look closely at the burr's prickly tips.
 hint.vi: Em nhìn kỹ những đầu gai của quả ké nhé.
@@ -429,8 +429,8 @@ version: 1
 dok: 2
 prompt.en: Which seeds do animals help to travel?
 prompt.vi: Những hạt nào đi xa nhờ con vật?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_kapok`. Từ khoá tìm ảnh (EN): kapok pod open white fluff seeds branch
 image.alt.en: An open pod full of white, fluffy seeds
 image.alt.vi: Quả nứt vỏ đầy bông trắng xốp
@@ -526,24 +526,49 @@ image.alt.vi: Quả dừa nhấp nhô giữa biển khơi
 
 ### q5
 id: 3becd248-3907-4309-81d7-2a3551c9ff1f
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
-prompt.en: A big, heavy nut can blow far in the wind.
-prompt.vi: Một hạt to, nặng có thể bị gió thổi bay xa.
-image.brief: [ảnh] Mấy hạt dẻ (chestnut) nâu bóng to nằm trên nền lá khô, có vỏ gai nứt bên cạnh, chụp cận; không tay, không chữ. Khác ảnh hạt sồi `tray_acorn`. Từ khoá tìm ảnh (EN): sweet chestnuts on fallen leaves
-image.alt.en: Big, shiny brown nuts on dry leaves
-image.alt.vi: Những hạt to nâu bóng nằm trên lá khô
-answer: false
-hint.en: Think what makes a seed light enough to fly.
-hint.vi: Em nghĩ xem điều gì làm hạt đủ nhẹ để bay nhé.
-explanation_correct.en: Heavy nuts drop nearby. Animals carry them farther.
-explanation_correct.vi: Hạt nặng rơi gần gốc. Con vật mang chúng đi xa hơn.
-explanation_wrong.en: Heavy nuts are too heavy for wind. Animals move them.
-explanation_wrong.vi: Hạt nặng quá, gió không mang đi được. Con vật mang chúng đi.
-feedback_true.en: Only light seeds, with wings or fluff, ride the wind.
-feedback_true.vi: Chỉ hạt nhẹ, có cánh hay có lông, mới bay theo gió.
-> DOK 2: áp ý chính hai vào một hạt mới. Đáp án Sai; `explanation_correct` đứng một mình được.
+prompt.en: Many seedlings sprout under one big tree. What do they lack?
+prompt.vi: Nhiều cây con mọc ngay dưới một cây to. Chúng thiếu gì?
+image.brief: Dùng lại hình `q2_seedling` ở bài `cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao`.
+image.alt.en: A small bean seedling with two first leaves
+image.alt.vi: Cây đậu con có hai lá mầm
+hint.en: What do the big tree's leaves block?
+hint.vi: Tán lá cây to che mất thứ gì nhỉ?
+explanation_correct.en: Yes! The big tree takes most of the light and room.
+explanation_correct.vi: Đúng rồi! Cây to chiếm gần hết ánh sáng và chỗ.
+explanation_wrong.en: They lack light and room. The big tree takes most.
+explanation_wrong.vi: Chúng thiếu ánh sáng và chỗ. Cây to chiếm gần hết rồi.
+> SK-194 (22/12): ý chính một ("hạt đi xa để có chỗ mọc") trước đây không câu nào hỏi. Thay câu Đúng/Sai về hạt nặng (đoán được).
+
+#### option q5_wind
+correct: false
+feedback.en: Wind moves light seeds. Seedlings do not need it to grow.
+feedback.vi: Gió mang hạt nhẹ đi. Cây con không cần gió mạnh để lớn.
+label.en: a strong wind
+label.vi: gió mạnh
+image.brief: Dùng lại hình `tray_air` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): palm trees in wind
+image.alt.en: Palm trees bending in the wind
+image.alt.vi: Hàng dừa nghiêng trong gió
+
+#### option q5_room
+correct: true
+label.en: light and room
+label.vi: ánh sáng và chỗ
+image.brief: Dùng lại hình `q6` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): open sunny meadow
+image.alt.en: An open green field in the sun
+image.alt.vi: Đồng cỏ rộng đầy nắng
+
+#### option q5_animals
+correct: false
+feedback.en: Animals can carry seeds. These seeds have already sprouted.
+feedback.vi: Con vật mang hạt đi được. Nhưng hạt ở đây đã nảy mầm rồi.
+label.en: animal visitors
+label.vi: con vật ghé thăm
+image.brief: Dùng lại hình `q3_butterfly` ở bài `cay-song-the-nao/hoa-va-su-thu-phan`. Từ khoá tìm ảnh (EN): butterfly on flower
+image.alt.en: A yellow butterfly on a pink flower
+image.alt.vi: Con bướm vàng trên bông hoa hồng
 
 ### q6
 id: 5a7c0a8c-8546-4615-a137-5eba4eda98a3
@@ -555,8 +580,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Apples fall right under the tree. So seeds never travel.
-statement.vi: Táo rụng ngay dưới gốc cây. Vậy hạt không bao giờ đi xa.
+statement.en: Apples fall under the tree. So the seeds can't get away.
+statement.vi: Táo rụng ngay dưới gốc cây. Vậy hạt chẳng đi đâu được.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

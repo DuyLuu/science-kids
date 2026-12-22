@@ -280,20 +280,8 @@
       "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs"
     },
     "q5": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Mediterranean_grass_(b7fb9af5-7ae4-4512-84c6-2105c7dd22f0).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mediterranean_grass_%28b7fb9af5-7ae4-4512-84c6-2105c7dd22f0%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A clump of grass growing in dry cracked soil",
-      "author": "Andrew Cattoir (Lake Mead National Recreation Area)",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Mediterranean_grass_(b7fb9af5-7ae4-4512-84c6-2105c7dd22f0).jpg",
-      "crop": {
-        "left": 0,
-        "top": 0.33,
-        "width": 1,
-        "height": 0.5625
-      },
-      "note": "SK-095 designer 02/12 (lượt 6): bụi cỏ mọc giữa đất khô nứt nẻ, chụp sát mặt đất; cắt 4:3."
+      "same_as": "q2.q2_seedling",
+      "lesson": "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao"
     },
     "q6": {
       "source": "Wikimedia Commons",
@@ -366,6 +354,18 @@
     },
     "vocab.float": {
       "same_as": "tray.tray_hyacinth"
+    },
+    "q5.q5_droop": {
+      "same_as": "q6",
+      "lesson": "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao"
+    },
+    "q5.q5_bloom": {
+      "same_as": "q6",
+      "lesson": "cay-song-the-nao/hoa-va-su-thu-phan"
+    },
+    "q5.q5_faster": {
+      "same_as": "learn.explore.explore_up",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
     }
   }
 }

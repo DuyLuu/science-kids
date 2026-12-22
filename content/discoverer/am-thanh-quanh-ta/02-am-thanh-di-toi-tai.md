@@ -289,7 +289,7 @@ image.alt.vi: Những vòng không khí rung sát bên con ếch
 ### q1
 id: c6c4bc78-00ad-4706-9bf6-9c65c2f04c07
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: What carries the gibbon's song to your ears?
 prompt.vi: Cái gì mang tiếng hót của vượn tới tai em?
@@ -323,77 +323,77 @@ image.brief: Dùng lại hình `tray_sunlight` ở bài `cay-song-the-nao/la-lam
 image.alt.en: Sunbeams shining down through the clouds
 image.alt.vi: Tia nắng chiếu xuống qua những đám mây
 
-#### option q1_cloud
+#### option q1_wind
 correct: false
-feedback.en: Clouds are high up. The song goes through the air near us.
-feedback.vi: Mây ở trên cao. Tiếng hót đi qua không khí ngay gần ta.
-label.en: the clouds
-label.vi: những đám mây
-image.brief: Dùng lại hình `w3_cloud` ở bài `cay-song-the-nao/re-hut-nuoc` (SK-159: khoá cũ `q2_cloud` của `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` không còn). Từ khoá tìm ảnh (EN): white cloud blue sky
-image.alt.en: A white cloud in the sky
-image.alt.vi: Đám mây trắng trên trời
+feedback.en: Even on a still day, the song reaches you.
+feedback.vi: Ngày lặng gió, tiếng hót vẫn tới tai em.
+label.en: the wind
+label.vi: gió
+image.brief: Dùng lại hình `tray_air` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): tall grass blowing in wind hillside
+image.alt.en: Tall grass bending in the wind
+image.alt.vi: Cỏ cao ngả rạp theo gió
 
 ### q2
 id: 7cd4582f-87cd-49e3-b9c9-bb952c443dee
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_around` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): mountain stream boulders blue sky
 image.alt.en: Big rocks by a mountain stream
 image.alt.vi: Những tảng đá lớn bên dòng suối trên núi
-sentence.en: Sound can {1} through the ground.
-sentence.vi: Âm thanh có thể {1} qua mặt đất.
-answers: q2_travel
-hint.en: Sound moves from one place to another. Which word?
-hint.vi: Âm thanh chuyển từ chỗ này sang chỗ khác. Từ nào?
-explanation_correct.en: Yes! Ground is a solid, and solids carry sound.
-explanation_correct.vi: Đúng rồi! Mặt đất là vật rắn, mà vật rắn mang được âm thanh.
-explanation_wrong.en: The answer is travel. Sound moves through the ground.
-explanation_wrong.vi: Đáp án là đi. Âm thanh đi qua được mặt đất.
+sentence.en: An elephant's rumble shakes the ground. The ground is a {1}.
+sentence.vi: Tiếng voi rền làm rung mặt đất. Mặt đất là một {1}.
+answers: q2_solid
+hint.en: Does the ground flow, float or keep its shape?
+hint.vi: Mặt đất chảy, bay hay giữ nguyên hình dạng?
+explanation_correct.en: Yes! The ground is a solid, and sound travels through it.
+explanation_correct.vi: Đúng rồi! Mặt đất là vật rắn, và âm thanh đi qua được.
+explanation_wrong.en: The answer is solid. Sound travels through solids, too.
+explanation_wrong.vi: Đáp án là vật rắn. Âm thanh cũng đi qua được vật rắn.
 > Dựa trên ô Through the ground ("Sound also travels through solids, like ground and wood.").
-> Câu Từ mới (SK-047): ô trống là từ core `travel`. Ba thẻ cùng là động từ. Hình câu hỏi app ẩn (cùng ảnh với hình câu w2, cũng ẩn).
+> SK-194 (22/12): câu cũ có hai lựa chọn vô lý (mọc, lấp lánh). Nay ô trống là từ core `solid`; lỏng và khí là ý bé đã học ở *Nước đổi dạng*.
 
-#### bank q2_travel
-label.en: travel
-label.vi: đi
-image.brief: Dùng lại hình `explore_migrate` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): humpback whales migrating ocean
-image.alt.en: Whales swimming from a cold sea to a warm sea
-image.alt.vi: Cá voi bơi từ biển lạnh tới biển ấm
+#### bank q2_solid
+label.en: solid
+label.vi: vật rắn
+image.brief: Dùng lại hình `q4_pebble` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): grey pebble plain background
+image.alt.en: A grey pebble
+image.alt.vi: Hòn cuội xám
 
-#### bank q2_grow
-label.en: grow
-label.vi: mọc
-feedback.en: Plants grow. Sound does not grow from soil.
-feedback.vi: Cây thì mọc. Âm thanh không mọc lên từ đất.
-image.brief: Dùng lại hình `tray_sunflower` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): tall sunflower field
-image.alt.en: Sunflowers growing tall in a field
-image.alt.vi: Hướng dương cao mọc trên ruộng
+#### bank q2_liquid
+feedback.en: A liquid flows, like water. The ground does not flow.
+feedback.vi: Chất lỏng thì chảy, như nước. Mặt đất không chảy.
+label.en: liquid
+label.vi: chất lỏng
+image.brief: Dùng lại hình `q4` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): glass of water
+image.alt.en: A glass full of water
+image.alt.vi: Cốc đầy nước
 
-#### bank q2_sparkle
-label.en: sparkle
-label.vi: lấp lánh
-feedback.en: Sparkling is about light, not sound.
-feedback.vi: Lấp lánh là chuyện của ánh sáng, không phải âm thanh.
-image.brief: Dùng lại hình `explore_bounced` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien`. Từ khoá tìm ảnh (EN): sunlight sparkling on sea water glitter
-image.alt.en: Sunlight sparkling on the sea by rocky cliffs
-image.alt.vi: Ánh nắng lấp lánh trên mặt biển cạnh bờ đá
+#### bank q2_gas
+feedback.en: A gas has no shape, like air. The ground feels hard.
+feedback.vi: Chất khí không có hình dạng, như không khí. Mặt đất thì cứng.
+label.en: gas
+label.vi: chất khí
+image.brief: Dùng lại hình `q5_air` ở bài `da-va-dat/dat-gom-nhung-gi`.
+image.alt.en: A red balloon
+image.alt.vi: Quả bóng bay màu đỏ
 
 ### q3
 id: 24b67871-e6cb-41c7-bdf5-969e8e41ca3f
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which animals can feel sounds through the ground?
 prompt.vi: Những con vật nào cảm nhận được âm thanh qua mặt đất?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): clear stream smooth round stones
 image.alt.en: Clear water flowing over smooth, round stones
 image.alt.vi: Nước trong chảy qua những hòn đá tròn nhẵn
-hint.en: Which ones rest their body or feet on the ground?
-hint.vi: Con nào đặt thân hay chân trên mặt đất?
+hint.en: The rumble is in the ground. Who can feel it?
+hint.vi: Tiếng rền ở trong lòng đất. Con nào cảm nhận được?
 explanation_correct.en: Yes! They touch the ground, so they feel it shake.
 explanation_correct.vi: Đúng rồi! Chúng chạm mặt đất, nên cảm nhận được nó rung.
 explanation_wrong.en: The elephant and the snake. They touch the ground.
@@ -489,23 +489,24 @@ image.alt.vi: Đầu con rùa cạn nhìn từ bên cạnh
 ### q5
 id: 3335a1c4-9414-4b48-b598-03fc860f1e85
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Space is silent because there is no air.
-prompt.vi: Ngoài vũ trụ im lặng vì không có không khí.
+prompt.en: An astronaut claps in space. Her friend can hear it.
+prompt.vi: Một phi hành gia vỗ tay ngoài vũ trụ. Bạn của cô nghe được.
 image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space blue marble
 image.alt.en: Earth seen from space
 image.alt.vi: Trái Đất nhìn từ vũ trụ
-answer: true
+answer: false
 hint.en: Remember the frog game. What carried the shaking?
-hint.vi: Em nhớ trò con ếch. Cái gì mang rung động đi?
-explanation_correct.en: Yes! With no air, vibrations cannot travel.
-explanation_correct.vi: Đúng rồi! Không có không khí, rung động không đi được.
-explanation_wrong.en: It is true. Sound needs something to travel through.
-explanation_wrong.vi: Câu này đúng. Âm thanh cần một thứ để đi qua.
-feedback_false.en: Sound needs something to travel through. What is in space?
-feedback_false.vi: Âm thanh cần có thứ để đi qua. Vũ trụ có gì?
+hint.vi: Em nhớ trò con ếch nhé. Cái gì mang rung động đi?
+explanation_correct.en: Space has no air to carry the clap.
+explanation_correct.vi: Ngoài vũ trụ không có không khí để mang tiếng vỗ tay đi.
+explanation_wrong.en: It is false. With no air, the clap cannot travel.
+explanation_wrong.vi: Câu này sai. Không có không khí, tiếng vỗ tay không đi được.
+feedback_true.en: Sound needs something to travel through. What is in space?
+feedback_true.vi: Âm thanh cần thứ gì đó để đi qua. Ngoài vũ trụ có gì?
 > Dựa trên ô Through the air (`fact`: "Space has no air, so space is silent."). DOK 2: áp ý chính một vào nơi không có không khí. Nối *Hệ Mặt Trời*.
+> SK-194 (22/12): câu cũ chép ô Học ("Space has no air, so space is silent"). Nay bé tự áp vào một cảnh.
 
 ### q6
 id: 5acb45c9-c2a7-43c7-b080-a71a1d49eb9f

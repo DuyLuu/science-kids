@@ -410,8 +410,8 @@ version: 1
 dok: 2
 prompt.en: Which help a plant live in a dry place?
 prompt.vi: Những đặc điểm nào giúp cây sống ở nơi rất khô?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `q3_rice` ở bài `cay-song-the-nao/re-hut-nuoc` (thẻ Chơi `arrange_rice`). Từ khoá tìm ảnh (EN): rice paddy flooded green plants
 image.alt.en: Green rice plants standing in a flooded field
 image.alt.vi: Khóm lúa xanh đứng trong ruộng nước

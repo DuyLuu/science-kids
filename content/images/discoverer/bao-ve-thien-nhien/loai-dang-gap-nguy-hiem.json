@@ -157,22 +157,6 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-098 designer 2 (04/12 lượt 7). Đàn sáo đá rất lớn uốn lượn trên trời chiều; không người, không nhà. Nguồn 4001x2667."
     },
-    "q1.q1_fly": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Aquila_chrysaetos_USFWS.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Aquila_chrysaetos_USFWS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Aquila chrysaetos USFWS",
-      "author": "Dewhurst, Donna",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Aquila_chrysaetos_USFWS.jpg",
-      "crop": {
-        "left": 0,
-        "top": 0.18,
-        "width": 1,
-        "height": 0.63
-      },
-      "note": "SK-098 designer 2 (04/12 lượt 7). Ảnh mượn, cắt riêng cho thẻ lựa chọn 5:2 (cùng nguồn, cùng title với chỗ gốc am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong q3.q3_eagle). Ảnh gốc dọc 764x1050; cắt ngang 1,15:1 giữ thân và gần hết hai cánh, lệch ×2,17."
-    },
     "q2": {
       "same_as": "tray_oak",
       "lesson": "bao-ve-thien-nhien/luoi-thuc-an"
@@ -225,22 +209,6 @@
     "q4.q4_caught": {
       "same_as": "learn.explore.explore_taken"
     },
-    "q4.q4_picked": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cornflowers_In_The_Morning_(261643105).jpeg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Cornflowers_In_The_Morning_%28261643105%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cornflowers In The Morning",
-      "author": "Terry Lucas",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0,
-        "top": 0.25,
-        "width": 1,
-        "height": 0.546
-      },
-      "note": "SK-168 (designer 12/12): khoá mới q4_picked: hoa dại xanh (ngô đồng) mọc giữa cỏ, cắt 5:2 (1441×576). Chụp cận, nhiều thân, không tay, không bó. Alt đề xuất: EN «Wild flowers growing in a meadow» · VI «Hoa dại mọc trên bãi cỏ»."
-    },
     "q5": {
       "same_as": "explore_humpback",
       "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
@@ -275,6 +243,14 @@
         "height": 1
       },
       "note": "SK-098 designer 2 (04/12 lượt 7). Tê tê Trung Hoa cuộn tròn trên lá rừng ngoài tự nhiên; không tay người. Cắt vuông. Khác ảnh explore_taken. Nguồn 2048x1536."
+    },
+    "q1.q1_small": {
+      "same_as": "tray.tray_ants",
+      "lesson": "da-va-dat/the-nao-la-dat-tot"
+    },
+    "q4.q4_eagle": {
+      "same_as": "q2.q2_eagle",
+      "lesson": "bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien"
     }
   }
 }

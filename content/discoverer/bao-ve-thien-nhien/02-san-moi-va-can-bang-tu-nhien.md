@@ -396,7 +396,7 @@ dok: 2
 prompt.en: Too many hares and no lynx. What could happen?
 prompt.vi: Quá nhiều thỏ mà không có linh miêu. Chuyện gì có thể xảy ra?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction (D11).
 image.brief: Dùng lại hình `arrange_many_hares` (thẻ Chơi, giấy cắt; hình câu hỏi app ẩn; trước là `explore_recall`). Từ khoá tìm ảnh (EN): [hình vẽ] many white hares in a snowy pine forest
 image.alt.en: Many white hares and one lynx far away
@@ -484,39 +484,38 @@ image.alt.vi: Hai con bọ rùa đậu xuống cành còn nhiều rệp
 ### q5
 id: 32c31d9c-5e45-438c-a761-6c1a43254f6c
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Without wolves, elk can eat too many young trees.
-prompt.vi: Không có sói, nai sừng tấm có thể ăn quá nhiều cây non.
+prompt.en: When elk grow few, there will be more wolves.
+prompt.vi: Khi nai sừng tấm ít đi, sói sẽ nhiều lên.
 image.brief: Dùng lại hình `explore_balance`. Từ khoá tìm ảnh (EN): grey wolf walking snow Yellowstone NPS
 image.alt.en: A grey wolf walking through the snow
 image.alt.vi: Con sói xám đi trên tuyết
-answer: true
-hint.en: Remember the wolves and the willow trees.
-hint.vi: Em nhớ chuyện sói và những cây liễu.
-explanation_correct.en: Yes! Wolves hunt elk, so elk may eat fewer young trees.
-explanation_correct.vi: Đúng rồi! Sói săn nai sừng tấm, nên nai có thể ăn ít cây non hơn.
+answer: false
+hint.en: What do wolves eat?
+hint.vi: Sói ăn gì?
+explanation_correct.en: Fewer elk mean less food, so wolves go down too.
+explanation_correct.vi: Nai ít thì thiếu thức ăn, nên sói cũng ít đi.
 > version giữ (SK-168): chỉ đổi lời giải thích, thêm "so" (D6).
-explanation_wrong.en: It is true. Wolves may help young trees grow.
-explanation_wrong.vi: Câu này đúng. Sói có thể giúp cây non lớn lên.
-feedback_false.en: With no wolves near, what eats the young trees?
-feedback_false.vi: Không có sói ở gần, con gì ăn cây non?
-> DOK 2: áp ý chính ba vào một nơi thật. "Elk" là từ mới, có trong ví dụ ô Balance; bé nghe "nai sừng tấm" ở VI.
+explanation_wrong.en: It is false. Wolves need elk to eat.
+explanation_wrong.vi: Câu này sai. Sói cần nai để ăn.
+feedback_true.en: With so few elk, what would wolves eat?
+feedback_true.vi: Nai còn ít thì sói ăn gì?
 > dựa trên ô Balance (sói về Yellowstone, nai thôi ăn quá nhiều cây non).
+> SK-194 (22/12): câu cũ cùng một ý với câu q3 và q6. Nay hỏi ý chính hai (số con mồi và số con săn mồi) ở cặp sói và nai, để bé áp điều vừa học về linh miêu và thỏ.
 
 ### q6
 id: 8b0abb65-878c-44e1-bcd5-a957e2eee942
 format: true_false
 version: 2
-> `version` 1 → 2 (SK-160 vòng 1): lời Na đổi từ cáo và thỏ sang linh miêu và thỏ rừng (con vật của ô Học bài này); đáp án vẫn Đúng.
 dok: 3
 misconception: predators_are_bad
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Without lynx, hares could eat too much grass.
-statement.vi: Không có linh miêu, thỏ có thể ăn quá nhiều cỏ.
+statement.en: Lynx hunt hares, and that helps the grass.
+statement.vi: Linh miêu săn thỏ, vậy mà lại có lợi cho cỏ.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -535,8 +534,8 @@ explanation_wrong.en: Na is right. Lynx keep hares from eating too much.
 explanation_wrong.vi: Na nói đúng. Linh miêu giữ cho thỏ không ăn quá nhiều.
 feedback_false.en: With no lynx, what stops hares eating the grass?
 feedback_false.vi: Không có linh miêu, cái gì ngăn thỏ ăn hết cỏ?
-> DOK 3: **Na nói đúng** (như bài 2 của #13). Bé còn giữ ý "con săn mồi có hại" sẽ chọn "Na chưa đúng". `explanation_correct` đúng chữ `correction` của `predators_are_bad`. Lời Na tám từ.
 > dựa trên ô Balance (con săn mồi giữ cho con mồi không ăn quá nhiều cây) và ô Up and down (thỏ và linh miêu lên xuống theo nhau).
+> SK-194 (22/12): lời Na cũ có "could" và trùng câu q3. Nay bé nghĩ con săn mồi là xấu sẽ cãi.
 
 ## Từ vựng
 

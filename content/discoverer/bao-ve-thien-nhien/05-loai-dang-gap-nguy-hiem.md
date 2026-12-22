@@ -319,10 +319,10 @@ image.alt.vi: Bông lan hài trong rừng
 ### q1
 id: b24e8ef8-afa0-4fd8-9493-61c038836e01
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: When is a species in danger?
-prompt.vi: Khi nào một loài gặp nguy hiểm?
+prompt.en: Which one is in danger?
+prompt.vi: Loài nào đang gặp nguy hiểm?
 image.brief: Dùng lại hình `explore_help`. Từ khoá tìm ảnh (EN): giant panda eating bamboo forest
 image.alt.en: A giant panda eating bamboo in a forest
 image.alt.vi: Gấu trúc lớn ăn tre trong rừng
@@ -330,38 +330,38 @@ hint.en: Think about how many are left.
 hint.vi: Em nghĩ xem còn lại bao nhiêu.
 explanation_correct.en: Yes! When very few are left, a species is in danger.
 explanation_correct.vi: Đúng rồi! Khi chỉ còn rất ít, loài đó gặp nguy hiểm.
-explanation_wrong.en: The answer is when very few are left.
-explanation_wrong.vi: Đáp án là khi chỉ còn rất ít.
+explanation_wrong.en: Look for the one with very few left.
+explanation_wrong.vi: Em tìm loài còn lại rất ít.
 > dựa trên ô Very few left (gặp nguy hiểm khi chỉ còn rất ít).
-> DOK 1: nhớ ý chính một. Hình câu hỏi app ẩn.
+> SK-194 (22/12): lựa chọn cũ "khi nó biết bay" không ai chọn. Nay bé so ba loài: ít, nhiều, nhỏ mà nhiều.
 
 #### option q1_few
 correct: true
-label.en: When very few are left
-label.vi: Khi chỉ còn rất ít
+label.en: only a few are left
+label.vi: chỉ còn vài con
 image.brief: Dùng lại hình `explore_few`. Từ khoá tìm ảnh (EN): orangutan mother baby wild tree
 image.alt.en: A mother orangutan holding her baby in a tree
 image.alt.vi: Đười ươi mẹ ôm con trên cây
 
 #### option q1_many
 correct: false
-feedback.en: Lots of them means the species is doing well.
-feedback.vi: Có rất nhiều nghĩa là loài đó đang sống tốt.
-label.en: When there are lots of them
-label.vi: Khi có rất nhiều
+feedback.en: A big flock each year means they are doing well.
+feedback.vi: Năm nào cũng về cả đàn là chúng đang sống tốt.
+label.en: a big flock flies back each year
+label.vi: năm nào cũng bay về cả đàn
 image.brief: [ảnh] Một đàn chim sáo đá rất lớn bay thành đám mây đen uốn lượn trên bầu trời chiều (murmuration), chụp từ xa; không người, không nhà, không chữ. Từ khoá tìm ảnh (EN): starling murmuration sky
 image.alt.en: A huge flock of starlings swirling in the sky
 image.alt.vi: Đàn chim sáo đá khổng lồ lượn trên bầu trời
 
-#### option q1_fly
+#### option q1_small
 correct: false
-feedback.en: Flying does not put a bird in danger.
-feedback.vi: Biết bay không làm con chim gặp nguy hiểm.
-label.en: When it can fly
-label.vi: Khi nó biết bay
-image.brief: Dùng lại hình `q3_eagle` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): eagle soaring wings spread blue sky
-image.alt.en: An eagle soaring with its wings held out
-image.alt.vi: Đại bàng lượn trên trời, cánh dang thẳng
+feedback.en: Small does not mean few. Think of an ant nest.
+feedback.vi: Nhỏ không có nghĩa là ít. Em nghĩ tới một tổ kiến xem.
+label.en: tiny, with many nests all around
+label.vi: bé xíu, tổ ở khắp nơi
+image.brief: Dùng lại hình `tray_ants` ở bài `da-va-dat/the-nao-la-dat-tot`. Từ khoá tìm ảnh (EN): ants nest entrance soil close up
+image.alt.en: Ants by their nest in the soil
+image.alt.vi: Đàn kiến bên tổ trong đất
 
 ### q2
 id: 3f023c27-9af8-44f6-aaf9-d8bd3e583faa
@@ -419,8 +419,8 @@ version: 1
 dok: 2
 prompt.en: Which of these can help species in danger?
 prompt.vi: Những việc nào giúp được các loài đang gặp nguy hiểm?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_koala`. Từ khoá tìm ảnh (EN): wild koala in eucalyptus tree
 image.alt.en: A koala sitting in a gum tree
 image.alt.vi: Con gấu túi ngồi trên cây bạch đàn
@@ -470,7 +470,7 @@ image.alt.vi: Một dải hoa dại bên cánh đồng
 ### q4
 id: 19fc44af-ac6e-4b04-9e0e-ddc825e729c5
 format: single_choice
-version: 2
+version: 3
 > `version` 1 → 2 (SK-168 D4, O20): đề cũ "Few gibbons are left where forests were cut. Why?" lộ sẵn nguyên nhân (rừng bị chặt); đề mới chỉ tả cảnh (vượn sống trên cây cao, đất giờ là ruộng) để bé tự suy ra "mất nhà". Lựa chọn sai `q4_salt` "The sea got too salty" (vô lý, K11) đổi thành `q4_picked` "Too many wild flowers were picked" (ví dụ 3 ô Caught or picked, sai có lý vì vượn không phải cây); `feedback` `q4_caught` và `explanation` theo đề mới.
 dok: 2
 prompt.en: Gibbons swing in tall trees. Now this land is fields. Why are few left?
@@ -505,15 +505,15 @@ image.brief: Dùng lại hình `explore_taken`. Từ khoá tìm ảnh (EN): Chin
 image.alt.en: A pangolin covered in scales walking on leaves
 image.alt.vi: Con tê tê phủ vảy bò trên lớp lá
 
-#### option q4_picked
+#### option q4_eagle
 correct: false
-feedback.en: Gibbons are animals, not flowers.
-feedback.vi: Vượn là con vật, không phải hoa.
-label.en: Too many wild flowers were picked
-label.vi: Quá nhiều hoa dại bị hái
-image.brief: [ảnh] Hoa dại nở trên bãi cỏ, chụp cận, hoa nguyên cây mọc tự nhiên, không bó hoa, không tay, không người, không chữ; khác `explore_fewer` (dải hoa dại bên cánh đồng, đã dùng ở `q3_flowers` cùng bài). Ưu tiên designer mượn một ảnh hoa dại sẵn có ở bài khác nếu không trùng lượt, không trùng `q6`/thẻ Chơi. Từ khoá tìm ảnh (EN): wild flowers meadow close up
-image.alt.en: Wild flowers growing in a meadow
-image.alt.vi: Hoa dại mọc trên bãi cỏ
+feedback.en: Eagles were always there. What changed here?
+feedback.vi: Đại bàng vẫn luôn ở đó. Ở đây có gì đã thay đổi?
+label.en: Eagles took them
+label.vi: Đại bàng bắt mất
+image.brief: Dùng lại hình `q2_eagle` ở bài `bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien`. Từ khoá tìm ảnh (EN): golden eagle soaring wings spread blue sky
+image.alt.en: An eagle soaring with its wings held out
+image.alt.vi: Đại bàng lượn trên trời, cánh dang thẳng
 
 ### q5
 id: 0d7df323-daf3-4cf0-aee3-0dbe3787efa6

@@ -151,14 +151,6 @@
       "same_as": "q1_water",
       "lesson": "da-va-dat/da-nao-cung-hon"
     },
-    "q1.q1_magnifier": {
-      "same_as": "q1_magnifier",
-      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
-    },
-    "q1.q1_torch": {
-      "same_as": "q1_torch",
-      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
-    },
     "q1.q1_dropper": {
       "own": {
         "file": "content/images/own/da-va-dat/b05-q1.q1_dropper.jpg",
@@ -306,6 +298,14 @@
     "w3.w3_wind": {
       "same_as": "q2.q2_wind",
       "lesson": "da-va-dat/da-sinh-ra-the-nao"
+    },
+    "q1.q1_cup": {
+      "same_as": "q1.q1_water",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "q1.q1_spoon": {
+      "same_as": "q1.q1_spoon",
+      "lesson": "da-va-dat/da-nao-cung-hon"
     }
   }
 }

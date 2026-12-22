@@ -124,14 +124,6 @@
     "q1.q1_songs": {
       "same_as": "learn.explore.explore_whale"
     },
-    "q1.q1_stones": {
-      "same_as": "w1.w1_stone",
-      "lesson": "ho-hap/vi-sao-ta-phai-tho"
-    },
-    "q1.q1_shadows": {
-      "same_as": "learn.explore.explore_block",
-      "lesson": "anh-sang-bong-va-cau-vong/bong-tu-dau-ra"
-    },
     "q2": {
       "same_as": "learn.explore.explore_reef"
     },
@@ -232,6 +224,14 @@
         "width": 0.8,
         "height": 1.0
       }
+    },
+    "q1.q1_splash": {
+      "same_as": "q4.q4_duck",
+      "lesson": "anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu"
+    },
+    "q1.q1_bubbles": {
+      "same_as": "q5.q5_oxygen",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
     }
   }
 }

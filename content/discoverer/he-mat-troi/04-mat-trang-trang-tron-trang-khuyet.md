@@ -700,15 +700,15 @@ image.alt.vi: Vô số ngôi sao trên dãy đồi tối
 ### q2
 id: b2ad29c0-88b1-4b4f-a2a8-52979c21b01b
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA
 image.alt.en: A bright full Moon in a black sky
 image.alt.vi: Trăng tròn sáng trên nền trời đen
-sentence.en: Each shape of the Moon is a {1}.
-sentence.vi: Mỗi hình dạng của trăng là một {1}.
+sentence.en: Tonight we see half a Moon. That is one {1} of the Moon.
+sentence.vi: Tối nay ta thấy nửa vầng trăng. Đó là một {1} của trăng.
 answers: q2_phase
 hint.en: Look at the thin, half and round Moons.
 hint.vi: Em nhìn lại trăng mảnh, trăng nửa vầng và trăng tròn nhé.
@@ -728,14 +728,14 @@ image.brief: Dùng lại hình `arrange_far_stars` ở bài `he-mat-troi/mat-tro
 image.alt.en: Stars over a dark mountain and lake
 image.alt.vi: Sao trên ngọn núi tối và mặt hồ
 
-#### bank q2_cloud
-label.en: cloud
-label.vi: đám mây
-feedback.en: A cloud can hide the Moon. It is not a shape.
-feedback.vi: Mây có thể che trăng. Mây không phải hình dạng của trăng.
-image.brief: Dùng lại hình `q1_white` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): fair weather cumulus clouds
-image.alt.en: Small white clouds in a blue sky
-image.alt.vi: Mấy đám mây trắng nhỏ trên trời xanh
+#### bank q2_orbit
+feedback.en: An orbit is a path. This is about the Moon's shape.
+feedback.vi: Quỹ đạo là đường đi. Câu này nói về hình dạng của trăng.
+label.en: orbit
+label.vi: quỹ đạo
+image.brief: Dùng lại hình `explore_moon_orbit`.
+image.alt.en: The Moon at eight places around Earth
+image.alt.vi: Mặt Trăng ở tám chỗ quanh Trái Đất
 
 #### bank q2_phase
 label.en: phase
@@ -751,8 +751,8 @@ version: 1
 dok: 2
 prompt.en: Which ones are bright because sunlight falls on them?
 prompt.vi: Những thứ nào sáng vì ánh Mặt Trời chiếu vào?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `q3_night` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): night falls hills first stars dusk
 image.alt.en: Hills under a dark blue sky
 image.alt.vi: Đồi dưới bầu trời xanh thẫm
@@ -892,35 +892,34 @@ image.alt.vi: Mặt Trăng ở phía dưới Trái Đất trên đường đi
 ### q6
 id: f9d1305b-67e3-40a7-9e9d-177d3fe847bb
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: moon_phases_earth_shadow
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The Moon looks thin because Earth's shadow covers it.
-statement.vi: Trăng trông mảnh vì bóng Trái Đất che mất.
+statement.en: The Moon is thin today. The Sun still lights half of it.
+statement.vi: Hôm nay trăng mảnh. Mặt Trời vẫn chiếu sáng một nửa Mặt Trăng.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
-image.brief: Dùng lại hình `explore_moon_orbit` của bài này (sơ đồ giấy cắt Mặt Trăng quanh Trái Đất).
-image.alt.en: The Moon at eight places around Earth
-image.alt.vi: Mặt Trăng ở tám chỗ quanh Trái Đất
+answer: true
+image.brief: Dùng lại hình `tray_crescent_dawn`. Từ khoá tìm ảnh (EN): waning crescent moon dawn
+image.alt.en: A thin Moon in the pink dawn sky
+image.alt.vi: Trăng mảnh trên trời rạng sáng hồng
 hint.en: Think of a lamp lighting a ball from the side.
 hint.vi: Em nghĩ tới ngọn đèn chiếu vào quả bóng từ một bên nhé.
 explanation_correct.en: A thin Moon is still half lit. We see only a small part of it.
 explanation_correct.vi: Trăng mảnh vẫn được chiếu sáng một nửa. Ta chỉ thấy một phần nhỏ của nửa đó.
-explanation_wrong.en: We see only part of the lit half. That is why it looks thin.
-explanation_wrong.vi: Ta chỉ thấy một phần của nửa sáng. Vì vậy trăng trông mảnh.
-feedback_true.en: The dark part is just the side without sunlight.
-feedback_true.vi: Phần tối chỉ là phía không có ánh Mặt Trời.
-> DOK 3: bắt lỗi một lời giải thích bằng mô hình (ý chính ba, ô Quanh Trái Đất và ô Phần sáng ta thấy). Gợi ý trỏ mô hình quả bóng và ngọn đèn chiếu từ một bên (bằng chứng: không cần bóng nào vẫn thấy hình lưỡi liềm), không trỏ câu chính của ô. Lời Na chín từ EN; cả màn khoảng hai mươi mốt từ. SK-144 (bản mẫu 2.4): `explanation_correct`, `explanation_wrong`, `feedback_true` viết lại nói vì sao (K13); `explanation_correct` đúng chữ `correction` mới của `moon_phases_earth_shadow` (hai câu, sáu và bảy từ); hint giữ. `version` giữ 1.
+explanation_wrong.en: Na is right. The rest of the lit half faces away.
+explanation_wrong.vi: Na nói đúng. Phần sáng còn lại quay đi hướng khác.
+feedback_false.en: Light always falls on one side. Do we see all of it?
+feedback_false.vi: Luôn có một phía được chiếu sáng. Ta có thấy hết phía đó không?
 > "Bóng" là từ đời thường (SK-065 luật chung bốn); câu không dạy bóng hình thành thế nào. Bài tám nối lại: khi bóng Trái Đất thật sự phủ lên trăng thì đó là nguyệt thực, và hiếm.
-> `explanation_correct` đúng chữ `correction` của `moon_phases_earth_shadow`, đứng một mình được. Hình là tình huống (trăng mảnh), không phải bằng chứng.
+> SK-194 (22/12): DOK 3, đổi thành Na nói đúng: bé nghĩ bóng Trái Đất che trăng sẽ cãi. `explanation_correct` đúng chữ `correction`.
 
 ## Từ vựng
 

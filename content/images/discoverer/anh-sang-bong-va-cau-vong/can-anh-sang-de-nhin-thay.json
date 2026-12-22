@@ -113,32 +113,8 @@
       "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
     },
     "q1.q1_light": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Painted_lady_butterfly_on_purple_coneflower,_Cathleen_Kuehl_Memorial_Wildflower_Meadow_2026-08-01.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Painted_lady_butterfly_on_purple_coneflower%2C_Cathleen_Kuehl_Memorial_Wildflower_Meadow_2026-08-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Painted lady butterfly on purple coneflower, Cathleen Kuehl Memorial Wildflower Meadow 2026-08-01",
-      "author": "Peter Cooper Jr.",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0.12,
-        "width": 1,
-        "height": 0.32
-      }
-    },
-    "q1.q1_wind": {
-      "same_as": "tray_air",
-      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
-    },
-    "q1.q1_soil": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Young_seedling_of_tomato_emerging_from_soil_-_India.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Young_seedling_of_tomato_emerging_from_soil_-_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Young seedling of tomato emerging from soil - India",
-      "author": "Ksheera Piraati",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0"
+      "same_as": "q1.q1_torch",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
     },
     "q2": {
       "same_as": "explore_sunlit",
@@ -268,6 +244,14 @@
         "width": 1,
         "height": 0.75
       }
+    },
+    "q1.q1_wide": {
+      "same_as": "q6",
+      "lesson": "am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh"
+    },
+    "q1.q1_lens": {
+      "same_as": "vocab.magnifying_glass",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
     }
   }
 }

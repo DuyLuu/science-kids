@@ -385,28 +385,28 @@ feedback.vi: Châu chấu là côn trùng. Côn trùng thở thế nào?
 ### q1
 id: 9680e366-1fd2-41da-9bd5-e9dbd1767c61
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: Frogs can breathe through their skin.
-prompt.vi: Ếch có thể thở qua da.
+prompt.en: A frog under water still takes in oxygen.
+prompt.vi: Ếch ở dưới nước vẫn lấy được ô-xi.
 image.brief: Dùng lại hình `q3_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
 image.alt.en: A frog on a lotus leaf
 image.alt.vi: Con ếch trên lá sen
 answer: true
-hint.en: Think about why frogs stay near water.
-hint.vi: Em nghĩ xem vì sao ếch hay ở gần nước nhé.
-explanation_correct.en: A frog's wet skin lets oxygen pass into its body.
-explanation_correct.vi: Da ếch ẩm cho khí ô-xi đi qua, vào trong cơ thể.
-explanation_wrong.en: Frogs breathe through wet skin, so they stay near water.
-explanation_wrong.vi: Ếch thở qua da ẩm, nên ếch hay ở gần nước.
-feedback_false.en: A frog's skin must stay wet so it can breathe.
-feedback_false.vi: Da ếch phải luôn ẩm để ếch thở được.
-> Câu nhớ lại ý chính hai. Câu khẳng định, đáp án Đúng (bảng Đáp án Đúng/Sai ở `_topic.md`). Gợi ý chỉ tới một điều bé thấy (ếch hay ở gần nước), không trỏ ô Học có câu phán quyết.
+hint.en: Think about a frog's wet skin.
+hint.vi: Em nghĩ tới làn da ẩm của ếch.
+explanation_correct.en: Its wet skin takes in oxygen from the water.
+explanation_correct.vi: Da ẩm của ếch lấy được ô-xi có trong nước.
+explanation_wrong.en: It is true. Oxygen passes in through its wet skin.
+explanation_wrong.vi: Câu này đúng. Ô-xi đi vào qua làn da ẩm của ếch.
+feedback_false.en: Which part of a frog touches water all over?
+feedback_false.vi: Phần nào của ếch chạm nước khắp mình?
+> SK-194 (22/12): câu cũ chép ô Học (ếch thở qua da). Nay bé phải suy ra.
 
 ### q2
 id: 1e41b8e6-0685-458c-a6f2-46c65ca3aff1
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -416,12 +416,12 @@ image.alt.vi: Con châu chấu trên lá
 sentence.en: Insects take in air through tiny {1}.
 sentence.vi: Côn trùng lấy không khí qua những {1} rất nhỏ.
 answers: q2_holes
-hint.en: Insects have no nose and no lungs.
-hint.vi: Côn trùng không có mũi, cũng không có phổi.
+hint.en: Look along a caterpillar's side.
+hint.vi: Em nhìn dọc thân con sâu bướm.
 explanation_correct.en: Tubes like straws carry the air all through its body.
 explanation_correct.vi: Những ống như ống hút đưa không khí đi khắp thân.
-explanation_wrong.en: Insects have no lungs. Air goes in through breathing holes.
-explanation_wrong.vi: Côn trùng không có phổi. Không khí vào qua lỗ thở.
+explanation_wrong.en: Air goes in through rows of tiny holes.
+explanation_wrong.vi: Không khí đi vào qua những lỗ nhỏ xếp dọc thân.
 > Câu Từ mới (SK-047): ô trống là từ `core` `breathing_holes` của bài. Câu không chứa gốc từ của đáp án ("breathe", "hole" không có trong câu EN; "thở", "lỗ" không có trong câu VI). Ô trống ở cùng chỗ trong câu EN và câu VI.
 > Ba thẻ cùng số nhiều, cùng là bộ phận của con vật, cùng ảnh chụp. Mang hấp dẫn vì bé vừa học mang lấy ô-xi; cánh hấp dẫn vì côn trùng hay có cánh. Gợi ý nêu một bằng chứng của ô Lỗ thở nhỏ (ví dụ một: không mũi, không phổi), không gọi tên thẻ đúng, không trỏ hình sâu bướm của thẻ đúng (SK-047).
 
@@ -458,8 +458,8 @@ version: 1
 dok: 2
 prompt.en: Which animals breathe with gills?
 prompt.vi: Những con nào thở bằng mang?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
 image.alt.en: A coral reef under the sea
 image.alt.vi: Rạn san hô dưới biển
@@ -606,21 +606,21 @@ image.alt.vi: Đầu cá mập thấy các khe mang
 ### q6
 id: d917043b-51ca-40e7-b7ec-6d48a8291bf4
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: all_animals_have_lungs
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: An ant breathes with tiny lungs, just like me.
-statement.vi: Con kiến thở bằng phổi tí hon, giống như mình.
+statement.en: An ant has no lungs, but it still breathes.
+statement.vi: Con kiến không có phổi mà vẫn thở đấy.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `tray_ant` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): weaver ant on leaf close up
 image.alt.en: An ant on a leaf
 image.alt.vi: Con kiến trên lá
@@ -628,14 +628,12 @@ hint.en: Think about which group an ant belongs to.
 hint.vi: Em nghĩ xem con kiến thuộc nhóm con vật nào nhé.
 explanation_correct.en: An ant has no lungs, so air uses tiny holes.
 explanation_correct.vi: Kiến không có phổi, nên không khí đi qua những lỗ nhỏ.
-explanation_wrong.en: An ant is an insect, so it uses breathing holes.
-explanation_wrong.vi: Kiến là côn trùng, nên kiến thở qua lỗ thở.
-feedback_true.en: Insects like ants have no lungs at all.
-feedback_true.vi: Côn trùng như kiến không hề có phổi.
-> Lời Na chín từ EN, mười chữ VI. Na chưa đúng (bảng Đáp án Đúng/Sai ở `_topic.md`: câu sáu bốn bài là Sai, Đúng, Đúng, Sai).
-> DOK 3: bé đánh giá một lời nói bằng hai bước suy luận: kiến là côn trùng (ví dụ ô Lỗ thở nhỏ, kệ Chơi), côn trùng thở qua lỗ thở, không có phổi. Lời Na "giống như mình" là chỗ của misconception: bé nghĩ con nào cũng thở như người. Gợi ý chỉ cách nghĩ (con kiến thuộc nhóm nào), không trỏ ô có câu phán quyết.
+explanation_wrong.en: Na is right. Ants use rows of tiny holes.
+explanation_wrong.vi: Na nói đúng. Kiến dùng những lỗ thở li ti.
+feedback_false.en: A fish has no lungs. Does it breathe?
+feedback_false.vi: Cá không có phổi. Cá có thở không?
 > Giải thích khi đúng đứng một mình được (thẻ ôn "Ý sai → Ý đúng", SK-047), không mở đầu bằng "Yes!".
-> Hình con kiến là vật Na nói tới; ảnh không cho thấy lỗ thở, nên không đưa sẵn bằng chứng.
+> SK-194 (22/12): DOK 3, đổi thành Na nói đúng: bé nghĩ con nào cũng có phổi sẽ cãi.
 
 ## Từ vựng
 

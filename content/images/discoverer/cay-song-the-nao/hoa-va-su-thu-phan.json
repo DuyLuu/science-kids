@@ -241,10 +241,6 @@
       "same_as": "earthworm",
       "lesson": "da-va-dat/the-nao-la-dat-tot"
     },
-    "q3.q3_fish": {
-      "same_as": "explore_fresh",
-      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho"
-    },
     "q4": {
       "same_as": "tray_corn"
     },
@@ -331,6 +327,10 @@
         "height": 0.667
       },
       "note": "SK-095 designer 02/12 (lượt 6): hoa titan arum nở trong nhà kính, mo đỏ tía, trụ vàng; cắt vuông bỏ biển tên ở dưới."
+    },
+    "q3.q3_sunlight": {
+      "same_as": "tray_sunlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
     }
   }
 }

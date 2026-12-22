@@ -496,8 +496,8 @@ version: 1
 dok: 2
 prompt.en: Which ones are dinosaur fossils?
 prompt.vi: Những thứ nào là hoá thạch khủng long?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [ảnh] Bộ dụng cụ của nhà cổ sinh vật học bày trên nền trắng: búa địa chất, cái đục, que nạy, chổi nhỏ; không có vách đá bãi đào như brief đầu (không có ảnh bãi đào không người hợp giấy phép); không có hoá thạch, không có người; đã cắt bỏ nửa dưới có cuộn thước in chữ. Từ khoá tìm ảnh (EN): paleontology tools hammer chisel brush
 image.alt.en: Tools for finding fossils
 image.alt.vi: Dụng cụ tìm hoá thạch
@@ -609,8 +609,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: A fossil bone is just an old bone, not rock.
-statement.vi: Xương hoá thạch chỉ là xương cũ, không phải đá.
+statement.en: This fossil is an old bone. It is not a rock.
+statement.vi: Hoá thạch này là khúc xương cũ thôi, đâu phải đá.
 > SK-044 (14/11, A2): lời Na gộp thành một câu (mười từ, mười một tiếng).
 speaker: na
 labels.true.en: Yes

@@ -105,25 +105,9 @@
       "same_as": "tray.tray_sunlight",
       "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
     },
-    "q1.q1_cloud": {
-      "same_as": "w3.w3_cloud",
-      "lesson": "cay-song-the-nao/re-hut-nuoc"
-    },
     "q2": {
       "same_as": "learn.explore.explore_around",
       "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
-    },
-    "q2.q2_travel": {
-      "same_as": "learn.explore.explore_migrate",
-      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
-    },
-    "q2.q2_grow": {
-      "same_as": "tray.tray_sunflower",
-      "lesson": "cay-song-the-nao/re-hut-nuoc"
-    },
-    "q2.q2_sparkle": {
-      "same_as": "learn.explore.explore_bounced",
-      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
     },
     "q3": {
       "same_as": "learn.explore.explore_recall",
@@ -214,6 +198,22 @@
       "author": "no rights reserved",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "q1.q1_wind": {
+      "same_as": "tray.tray_air",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q2.q2_solid": {
+      "same_as": "q4.q4_pebble",
+      "lesson": "da-va-dat/lam-quen-voi-da"
+    },
+    "q2.q2_liquid": {
+      "same_as": "q4",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q2.q2_gas": {
+      "same_as": "q5.q5_air",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
     }
   }
 }

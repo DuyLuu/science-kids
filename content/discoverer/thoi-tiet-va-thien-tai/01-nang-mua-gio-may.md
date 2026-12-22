@@ -415,8 +415,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `tray_puddle`. Từ khoá tìm ảnh (EN): rain puddle reflection ground
 image.alt.en: A puddle after rain
 image.alt.vi: Vũng nước sau mưa
-sentence.en: Dark {1} can bring rain.
-sentence.vi: Những đám {1} đen có thể mang mưa tới.
+sentence.en: Fog on glass and {1} are both tiny water drops.
+sentence.vi: Sương mờ trên kính lạnh và {1} đều là những giọt nước li ti.
 answers: q2_clouds
 hint.en: Look up at the sky before a storm.
 hint.vi: Em nhìn lên trời lúc sắp có mưa giông nhé.
@@ -461,8 +461,8 @@ version: 1
 dok: 2
 prompt.en: What should Mai bring in before the rain?
 prompt.vi: Mai nên mang gì vào nhà trước cơn mưa?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `q2_clouds`.
 image.alt.en: Dark clouds over the rice fields
 image.alt.vi: Mây đen kéo tới trên cánh đồng lúa

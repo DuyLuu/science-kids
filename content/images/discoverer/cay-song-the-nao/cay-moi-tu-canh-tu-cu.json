@@ -185,16 +185,12 @@
       },
       "note": "Cùng ảnh với explore_eyes, crop riêng 5:2 cho thẻ lựa chọn. Openverse/Flickr (jesse?): đã mở trang gốc 02/12, Flickr ghi license CC BY 2.0. Củ khoai tây mọc nhiều mầm ngắn xanh tím từ các mắt, đặt trên mặt đất đỏ. Nguồn 1024x683."
     },
-    "q1.q1_petals": {
-      "same_as": "q1_petals",
-      "lesson": "cay-song-the-nao/ong-buom-giup-hoa"
-    },
     "q1.q1_leaves": {
       "same_as": "q1_leaves",
       "lesson": "cay-song-the-nao/re-hut-nuoc"
     },
     "q2": {
-      "same_as": "arrange.arrange_plant"
+      "same_as": "q5"
     },
     "q2.q2_seed": {
       "same_as": "learn.explore.explore_seed"
@@ -223,7 +219,7 @@
       "note": "Khóm hồng đỏ thẫm ngoài vườn; cắt 4:3. Nguồn 1200x1600."
     },
     "q4": {
-      "same_as": "learn.explore.explore_copy"
+      "same_as": "q3"
     },
     "q4.q4_spider": {
       "source": "Wikimedia Commons",
@@ -302,7 +298,7 @@
       "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai8.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
     },
     "q6": {
-      "same_as": "arrange.arrange_new"
+      "same_as": "learn.explore.explore_copy"
     },
     "vocab.cutting": {
       "same_as": "learn.explore.explore_cutting"
@@ -345,6 +341,10 @@
         "height": 1
       },
       "note": "Lá cây mẹ ngàn con, mép lá đầy cây con; nền tường trơn. Cắt vuông. Nguồn 2359x1960."
+    },
+    "q1.q1_roots": {
+      "same_as": "explore_anchor",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
     }
   }
 }

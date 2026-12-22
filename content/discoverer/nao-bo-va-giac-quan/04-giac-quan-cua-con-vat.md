@@ -431,8 +431,8 @@ version: 1
 dok: 2
 prompt.en: Which animals find food mostly by smell?
 prompt.vi: Những con nào tìm thức ăn chủ yếu nhờ mùi?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `giac-quan-gui-tin-ve-nao/tray_corn`
 image.alt.en: Corn grilling on charcoal
 image.alt.vi: Ngô đang nướng trên bếp than
@@ -586,8 +586,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: My dog can smell things that I cannot smell.
-statement.vi: Chó nhà mình ngửi được những mùi mình không ngửi thấy.
+statement.en: Dogs smell things that our noses miss.
+statement.vi: Chó ngửi ra những mùi mà mũi mình bỏ sót.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

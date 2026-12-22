@@ -283,9 +283,6 @@
       },
       "note": "SK-063 (designer 22/11): đồi cát thấp màu vàng xám nhạt, lác đác bụi cây thấp (Thung lũng Chết, Mỹ), chụp ngang tầm mắt; không người, không xe, không chữ. Cắt bớt bầu trời trống phía trên."
     },
-    "q1.q1_desert": {
-      "same_as": "tray.tray_desert"
-    },
     "q1.q1_grassland": {
       "same_as": "q4"
     },
@@ -301,6 +298,10 @@
     },
     "tray.tray_sandy_group": {
       "same_as": "vocab.sandy_soil"
+    },
+    "q1.q1_river": {
+      "same_as": "learn.explore.explore_high_water",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat"
     }
   }
 }

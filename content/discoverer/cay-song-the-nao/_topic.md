@@ -48,7 +48,7 @@ statement.vi: Thân cây chỉ để giữ cho cây đứng.
 correction.en: A stem also carries water up to the leaves.
 correction.vi: Thân cây còn đưa nước lên tới lá.
 > [CẦN KIỂM] Trẻ thấy thân như cái cột, khó tin có nước đi bên trong vì không nhìn thấy (biên tập suy từ ý "vô hình" của bài; chưa tra nghiên cứu cụ thể). Bằng chứng mức biết: cần tây, hoa trắng cắm vào nước màu đổi màu. Nguồn khoa học: Science Learning Hub (University of Waikato), "Plant transport"; Royal Society of Biology, thí nghiệm cần tây.
-note: Bài hai (*Nước đi trong thân cây*): ý chính một, hai; ô `explore_tubes`; câu q6 gắn key, **Na nói đúng** ("This celery turned red. So water went up its stem.", đáp án Đúng): bé còn giữ ý sai sẽ chọn "Na chưa đúng". `explanation_correct` đúng chữ `correction`. Nháp AI 02/12/2026.
+note: Bài hai (*Nước đi trong thân cây*): ý chính một, hai; ô `explore_tubes`; câu q6 gắn key, **Na nói đúng** ("A tree trunk carries water, just like a flower stem.", đáp án Đúng): bé còn giữ ý sai sẽ chọn "Na chưa đúng". `explanation_correct` đúng chữ `correction`. Nháp AI 02/12/2026.
 
 ### plants_eat_soil
 id: 7d68c4a0-4a8c-4240-a579-027918280772
@@ -77,7 +77,7 @@ statement.vi: Hoa chỉ để làm đẹp.
 correction.en: Flowers help a plant make seeds.
 correction.vi: Hoa giúp cây tạo ra hạt.
 > [CẦN KIỂM] Trẻ gặp hoa chủ yếu trong lọ, vườn, nên nghĩ hoa để ngắm (biên tập nhớ, chưa tra nghiên cứu cụ thể). Nguồn khoa học: Royal Botanic Gardens Kew, "Pollination"; U.S. Forest Service, "What is pollination?".
-note: Bài năm (*Hoa và sự thụ phấn*): ý chính một; câu q6 gắn key (Na chưa đúng: "Flowers smell nice and look pretty. That is all they do."), `explanation_correct` đúng chữ `correction`. Nháp AI 02/12/2026.
+note: Bài năm (*Hoa và sự thụ phấn*): ý chính một; câu q6 gắn key (Na chưa đúng: "Flowers have bright petals so people will enjoy them."), `explanation_correct` đúng chữ `correction`. Nháp AI 02/12/2026.
 
 ### bees_only_make_honey
 id: ca9adb13-fec3-47fe-8f96-dc2aa4e23cbb
@@ -95,7 +95,7 @@ statement.vi: Hạt chỉ rơi ngay dưới gốc cây mẹ.
 correction.en: Many seeds travel far, by wind, water or animals.
 correction.vi: Nhiều hạt đi rất xa, nhờ gió, nước hay con vật.
 > [CẦN KIỂM] Nguồn khoa học: Royal Botanic Gardens Kew, "Seed dispersal"; Smithsonian Gardens. Không phủ nhận có hạt rơi gần (đậu nổ vỏ): chữ "many".
-note: Bài bảy (*Hạt đi xa*): câu q6 gắn key (Na chưa đúng: "Apples fall right under the tree. So seeds never travel."), `explanation_correct` đúng chữ `correction`. Nháp AI 02/12/2026.
+note: Bài bảy (*Hạt đi xa*): câu q6 gắn key (Na chưa đúng: "Apples fall under the tree. So the seeds can't get away."), `explanation_correct` đúng chữ `correction`. Nháp AI 02/12/2026.
 
 ### plants_only_from_seeds
 id: 55b86926-3eee-431a-8bd3-d59a0cf52441
@@ -105,7 +105,7 @@ correction.en: Some plants grow from a stem piece or a tuber.
 correction.vi: Có cây mọc lên từ một đoạn thân hay một củ.
 > Khác `trees_not_from_seeds` (Explorer *Cây quanh em*: cây to cũng mọc từ hạt): key này là chiều ngược lại, cây mới không chỉ từ hạt.
 > [CẦN KIỂM] Nguồn khoa học: Royal Horticultural Society, "Propagation: cuttings"; University of Minnesota Extension, "Potatoes".
-note: Bài tám (*Cây mới từ cành, từ củ*): câu q6 gắn key (Na chưa đúng: "Every plant starts as a seed. There is no other way."), `explanation_correct` đúng chữ `correction` (lượt 6 rút `correction` xuống mười từ, bỏ "root"). Nháp AI 02/12/2026.
+note: Bài tám (*Cây mới từ cành, từ củ*): câu q6 gắn key (**Na nói đúng**: "This baby strawberry grew from its parent's long stem."), `explanation_correct` đúng chữ `correction` (lượt 6 rút `correction` xuống mười từ, bỏ "root"). Nháp AI 02/12/2026.
 
 ### desert_plants_need_no_water
 id: 3443abe1-7f76-4098-9151-5e0d841a30ec
@@ -124,7 +124,7 @@ note: Bài chín (*Cây thích nghi với nơi khó*): câu q6 gắn key (Na ch�
 ### 01-re-hut-nuoc
 thinking_tool: cluster
 play: sort_into_groups
-q5: true_false
+q5: single_choice
 q6: true_false
 tier: 1
 > Chơi: hai giỏ cùng lúc theo rễ ở đâu: Rễ trong đất · Rễ trong nước; bốn thẻ, hai mỗi giỏ. Bỏ giỏ "Không có rễ": ảnh giỏ sẽ giống thẻ rêu (luật ảnh giỏ); ý rêu để câu q3. Bậc 1: nhìn ảnh và nhớ ô Học là xếp được.
@@ -151,7 +151,7 @@ play: arrange_board/axis
 q5: picture_bar_chart
 q6: true_false
 tier: 2
-> Chơi: trục "Ít ánh sáng → Nhiều ánh sáng", bốn chậu đậu cùng tuổi, chỉ khác ánh sáng (giấy cắt cùng cảnh), không ô mốc, không số đo. Câu 5 đọc biểu đồ cột ba cây (thiếu sáng, thiếu nước, đủ cả) để chọn cây đủ mọi thứ.
+> Chơi: trục "Ít ánh sáng → Nhiều ánh sáng", bốn chậu đậu cùng tuổi, chỉ khác ánh sáng (giấy cắt cùng cảnh), không ô mốc, không số đo. Câu 5 đọc biểu đồ cột ba cây (thiếu sáng, thiếu nước, đủ cả) để tìm cây yếu nhất.
 
 ### 05-hoa-va-su-thu-phan
 thinking_tool: cluster
@@ -172,10 +172,10 @@ tier: 3
 ### 07-hat-di-xa
 thinking_tool: cluster
 play: sort_into_groups
-q5: true_false
+q5: single_choice
 q6: true_false
 tier: 3
-> Chơi: ba giỏ Gió · Nước · Con vật; sáu thẻ, hai mỗi giỏ (bồ công anh, bông gạo · trụ mầm đước, gương sen · quả mọng đỏ, hạt sồi). Ảnh thẻ không có con vật, không có nước: bậc 3, bé nhìn hình dạng hạt, quả để đoán cách đi; thẻ gần ranh giới là trụ mầm đước, gương sen. Câu 5 `true_false` (hạt dẻ to, nặng không bay theo gió).
+> Chơi: ba giỏ Gió · Nước · Con vật; sáu thẻ, hai mỗi giỏ (bồ công anh, bông gạo · trụ mầm đước, gương sen · quả mọng đỏ, hạt sồi). Ảnh thẻ không có con vật, không có nước: bậc 3, bé nhìn hình dạng hạt, quả để đoán cách đi; thẻ gần ranh giới là trụ mầm đước, gương sen. Câu 5 `single_choice` (nhiều cây con mọc dưới một cây to thì thiếu chỗ và nắng).
 
 ### 08-cay-moi-tu-canh-tu-cu
 thinking_tool: feedback_loop
@@ -275,10 +275,10 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | 5 · `05-hoa-va-su-thu-phan.md` | Flowers and pollination · Hoa và sự thụ phấn | Hoa giúp cây tạo ra hạt · phấn hoa phải tới phần giữa của một hoa khác · gió hay con vật mang phấn đi | `flowers_only_pretty` · chưa đúng | pollen, petal (dùng lại), pollination · nectar | `corpse_flower_card` (Titan arum · hoa xác thối, mùi để gọi ruồi) |
 | 6 · `06-ong-buom-giup-hoa.md` | Bees and butterflies help flowers · Ong, bướm giúp hoa; vì sao chúng ít dần? | Ong, bướm tới hoa uống mật, phấn dính vào mình · nhờ chúng, nhiều cây ra quả và hạt · ít hoa dại, ít chỗ làm tổ thì ong, bướm ít dần | `bees_only_make_honey` · **đúng** | nectar, pollinator, hive · wildflower | `hummingbird_card` (chim ruồi cũng thụ phấn) |
 | 7 · `07-hat-di-xa.md` | How seeds travel · Hạt đi xa: nhờ gió, nước và con vật | Hạt đi xa để có chỗ mọc · gió mang hạt nhẹ có cánh, có lông · nước mang hạt nổi; con vật mang hạt có móc, hạt trong quả | `seeds_fall_under_parent` · chưa đúng | spread, hook, float · parachute | `squirting_cucumber_card` (lượt 6 đổi từ `coconut_card`: dừa đã là ô Học) |
-| 8 · `08-cay-moi-tu-canh-tu-cu.md` | New plants from cuttings · Cây mới từ cành, từ củ | Có cây mọc lại từ một đoạn cành · củ (khoai tây, khoai lang) có mắt mọc thành cây mới · cây mới giống hệt cây mẹ | `plants_only_from_seeds` · chưa đúng | cutting, tuber, eye (mắt củ) · runner | `mother_of_thousands_card` (lượt 6 đổi từ `strawberry_card`: dâu tây đã là ô Học) |
+| 8 · `08-cay-moi-tu-canh-tu-cu.md` | New plants from cuttings · Cây mới từ cành, từ củ | Có cây mọc lại từ một đoạn cành · củ (khoai tây, khoai lang) có mắt mọc thành cây mới · cây mới giống hệt cây mẹ | `plants_only_from_seeds` · **đúng** | cutting, tuber, eye (mắt củ) · runner | `mother_of_thousands_card` (lượt 6 đổi từ `strawberry_card`: dâu tây đã là ô Học) |
 | 9 · `09-cay-thich-nghi-voi-noi-kho.md` | Plants adapted to hard places · Cây thích nghi với nơi khó | Xương rồng trữ nước trong thân, lá thành gai · cây rừng ngập mặn (mắm, bần) có rễ thở nhô lên khỏi bùn mặn · súng có lá nổi đón nắng (sen ở ví dụ) | `desert_plants_need_no_water` · chưa đúng | adapt, spine, store · breathing root | `welwitschia_card` (**`rare`**) |
 
-- **Na nói đúng:** bài 2 và bài 6 (như #9, #10: hai bài, không liền nhau).
+- **Na nói đúng:** bài 2, 6 và 8 (SK-194: ba trên chín bài, không liền nhau).
 - Thẻ `rare`: chỉ bài 9 (capstone), như #10. Bài 6 `common`.
 - Bài 4–9 soạn lượt 6 (02/12); đổi so với kế hoạch đã ghi lý do ở từng bài (thẻ bài 7, 8; dạng Chơi bài 8, 9). Không đổi key misconception, slug, thứ tự.
 - Từ `core` dùng lại (luật Discoverer cho phép, ghi lý do ở bài): `stem`, `petal` (Explorer core), `oxygen` (*Hô hấp* bài 1).
@@ -433,36 +433,32 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | --- | --- | --- |
 | 1 | w1 "River, lake and pond water is not salty." | Đúng |
 | 1 | w2 "Rain stays on top of the ground. It does not soak in." | Sai |
-| 1 | q5 "This plant grows in dry, cracked soil. Its roots find lots of water." | Sai |
 | 1 | q6 `plants_drink_through_leaves` "Rain falls on the leaves. So plants drink through their leaves." | Sai |
 | 2 | w1 "Leaves take up water from the soil." | Sai |
 | 2 | w2 "River water always flows downhill." | Đúng |
-| 2 | w3 "Soil has tiny bits of rock, air and water." | Đúng |
-| 2 | q2 "Water travels up a plant's stem." | Đúng |
-| 2 | q6 `stem_only_holds_up` "This celery turned red. So water went up its stem." | **Đúng** |
+| 2 | q2 "Cut flowers have no roots. Their stems still take up water." | Đúng |
+| 2 | q6 `stem_only_holds_up` "A tree trunk carries water, just like a flower stem." | Đúng |
 | 3 | w1 "Tiny tubes in the stem carry water up." | Đúng |
 | 3 | w2 "Some plankton use sunlight to make food, like plants." | Đúng |
-| 3 | w3 "Air is invisible, so it is not really there." | Sai |
-| 3 | q2 "Plants make their own food." | Đúng |
+| 3 | q2 "On a sunny day, these leaves are making sugar." | Đúng |
 | 3 | q6 `plants_eat_soil` "Plants grow in soil. So soil is their food." | Sai |
 | 4 | w1 "Leaves need light to make food." | Đúng |
 | 4 | q6 `test_two_changes` "My plant got less light and less water. It drooped. So light did it." | Sai |
 | 5 | w1 "Nutrients from the soil are a plant's food." | Sai |
-| 5 | q4 "Corn has big, bright flowers to call in bees." | Sai |
-| 5 | q6 `flowers_only_pretty` "Flowers smell nice and look pretty. That is all they do." | Sai |
+| 5 | q4 "Corn needs bees to carry its pollen." | Sai |
+| 5 | q6 `flowers_only_pretty` "Flowers have bright petals so people will enjoy them." | Sai |
 | 6 | w1 "The wind carries pollen for some plants." | Đúng |
 | 6 | q2 "Pollen sticks to a bee's hairy body." | Đúng |
-| 6 | q6 `bees_only_make_honey` "Without bees, some fruit trees make much less fruit." | **Đúng** |
+| 6 | q6 `bees_only_make_honey` "Without bees, some fruit trees make much less fruit." | Đúng |
 | 7 | w1 "Bees are only useful because they make honey." | Sai |
-| 7 | q5 "A big, heavy nut can blow far in the wind." | Sai |
-| 7 | q6 `seeds_fall_under_parent` "Apples fall right under the tree. So seeds never travel." | Sai |
+| 7 | q6 `seeds_fall_under_parent` "Apples fall under the tree. So the seeds can't get away." | Sai |
 | 8 | w1 "Burrs travel by hooking onto animal fur." | Đúng |
 | 8 | q3 "A cutting from a red rose will grow yellow roses." | Sai |
-| 8 | q6 `plants_only_from_seeds` "Every plant starts as a seed. There is no other way." | Sai |
+| 8 | q6 `plants_only_from_seeds` "This baby strawberry grew from its parent's long stem." | Đúng |
 | 9 | w1 "A strawberry runner can grow a new baby plant." | Đúng |
 | 9 | q6 `desert_plants_need_no_water` "Cactuses live where it hardly rains. So they need no water." | Sai |
 
-- Cả chủ đề: ba mươi câu, mười bốn Đúng, mười sáu Sai (bài 1–3 tám Đúng, sáu Sai; bài 4–9 sáu Đúng, mười Sai). Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
+- SK-194 (22/12): bảng sinh lại từ file bài, 26 câu, 14 Đúng, 12 Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047)
 
@@ -472,11 +468,11 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 2 | q3 "Which parts get water from the stem?" (lá, hoa; sai: rễ, lông hút; SK-168 A3 `version` 2, đổi "đất" thành `q3_hairs`) | hai |
 | 3 | q3 "What does a leaf use to make food?" (ánh nắng, nước, không khí; sai: đất, ánh trăng) | ba |
 | 4 | q3 "You want to test light. What do you change?" | một |
-| 5 | q3 "Which of these carry pollen between flowers?" (bướm, gió; sai: giun, cá) | hai |
+| 5 | q3 "Which of these carry pollen between flowers?" (bướm, gió; sai: giun, ánh nắng) | hai |
 | 6 | q3 "Which of these grew thanks to animal pollinators?" | một |
 | 7 | q3 "Which seeds do animals help to travel?" (quả mọng, hạt sồi, cỏ may; sai: bồ công anh) | ba |
 | 8 | q4 "Which one shows a new plant growing without seeds?" (lan chi; sai: ong, lá mục) | một |
-| 9 | q3 "Which ones help a plant live in a very dry place?" (lá mọng, rễ nông toả rộng; sai: rễ thở, lá nổi) | hai |
+| 9 | q3 "Which help a plant live in a dry place?" (lá mọng, rễ nông toả rộng; sai: rễ thở, lá nổi) | hai |
 
 - Phân bổ: một đáp án ba câu, hai đáp án ba câu, ba đáp án ba câu; không số nào quá một nửa (`multi_choice_correct_spread`). Lượt 6 đổi bài 3 từ hai lên ba đáp án (lỗi spread của dev).
 

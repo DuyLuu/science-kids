@@ -332,17 +332,17 @@ feedback.vi: Giờ các mảnh đá vụn đang đi đâu?
 ### q1
 id: c6fdce29-2be8-4617-b1b0-0eea1eb785c4
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which one is a natural force?
-prompt.vi: Thứ nào là một lực tự nhiên?
+prompt.en: Over thousands of years, this rock wore down. What did it?
+prompt.vi: Qua hàng nghìn năm, hòn đá này mòn dần. Thứ gì làm nó mòn?
 image.brief: [ảnh] Một đống đá vụn sắc cạnh nằm dưới chân một vách đá, chụp gần vừa; không có người, không có máy móc, không có chữ. Từ khoá tìm ảnh (EN): rock fragments scree base of cliff
 image.alt.en: Broken rocks below a cliff
 image.alt.vi: Đá vụn dưới chân vách đá
 hint.en: Remember the Natural forces picture in the lesson.
 hint.vi: Em nhớ lại ô Lực tự nhiên trong bài học nhé.
-explanation_correct.en: Rain needs no people, but a digger does.
-explanation_correct.vi: Mưa không cần con người, còn máy xúc thì cần.
+explanation_correct.en: Rain falls year after year and wears rock away.
+explanation_correct.vi: Mưa rơi năm này qua năm khác, làm đá mòn dần.
 explanation_wrong.en: Rain is a natural force that changes rocks.
 explanation_wrong.vi: Mưa là lực tự nhiên làm đá thay đổi.
 > DOK 1: nhớ lại ô một. Hai lựa chọn sai là hai món bẫy của kệ Chơi, cũng làm đá thay đổi nhưng do con người. Ba hình đều là hình vẽ bé đã gặp hôm nay (ô Học và kệ Chơi). Gợi ý gọi tên ô "Natural forces", trùng chữ câu hỏi, không trùng chữ nhãn đáp án.
@@ -430,8 +430,8 @@ version: 2
 dok: 2
 prompt.en: Which ones are weathering?
 prompt.vi: Những cảnh nào là phong hoá?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [ảnh] Một tảng đá lớn nằm trơ trọi trên sườn đồi cỏ, chụp ngang; không có vết nứt rõ, không có cây mọc trên đá, không có người, không có chữ. Từ khoá tìm ảnh (EN): large boulder on grassy hillside
 image.alt.en: A big rock on a hill
 image.alt.vi: Tảng đá lớn trên sườn đồi
@@ -539,8 +539,8 @@ version: 2
 dok: 2
 prompt.en: What helps when a riverbank keeps falling in?
 prompt.vi: Bờ sông bị lở, những việc nào giúp ích?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [ảnh] Bờ sông bằng đất bị lở thành vách thấp, rễ cây nhỏ lộ ra, có tuyết phủ (ảnh designer chọn 11/11), chụp gần vừa từ dưới mép nước; không có nhà, không có người, không có chữ. Khác ảnh `explore_erosion` (ảnh đó chụp xa cả khúc sông). Từ khoá tìm ảnh (EN): eroded riverbank exposed roots close
 image.alt.en: A riverbank falling in
 image.alt.vi: Bờ sông đang bị lở

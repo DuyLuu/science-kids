@@ -378,10 +378,10 @@ image.alt.vi: Hồ nước đục nhỏ trong một lòng chảo đất đá tr�
 ### q1
 id: ccc5f2da-e762-42c7-a675-9dc999d0aaa2
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Where do migrating birds stop to rest and feed?
-prompt.vi: Chim di cư dừng chân ở đâu để nghỉ và kiếm ăn?
+prompt.en: A tired crane flies by. Where will it stop to eat?
+prompt.vi: Một con sếu mỏi cánh bay qua. Nó sẽ dừng ở đâu để kiếm ăn?
 image.brief: Dùng lại hình `explore_recall`. Từ khoá tìm ảnh (EN): long lake valley mountains Alaska
 image.alt.en: A long lake in a valley between mountains
 image.alt.vi: Hồ dài nằm trong thung lũng giữa núi
@@ -425,15 +425,15 @@ image.alt.vi: Cát khô chảy xuống sườn đồi cát
 ### q2
 id: 90ea89f9-2fd0-4eb7-adac-cbd6a8e587c8
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: [ảnh] Một cái ao lặng phủ đầy lá súng, lau sậy quanh bờ (designer sửa theo tester vòng 2, 25/11, đã chọn ao Crosagny, Pháp: `Nénuphars & roseaux @ Étang de Crosagny @ Albens (50866215626).jpg`, CC BY 2.0, Guilhem Vellut, nguồn 4864 điểm ảnh; thay `Water lily pads ponds.jpg` vì nguồn chỉ một nghìn điểm ảnh mà vào cả ô Học bài 7 qua hình ghép); không người, cầu, nhà, chữ. Từ `pond` dùng lại; bài 7 `q3_pond` và nửa dưới hình ghép `explore_fast_still` cùng ảnh. Từ khoá tìm ảnh (EN): water lily pads still pond reeds
 image.alt.en: A pond covered in water lily leaves, with reeds
 image.alt.vi: Ao phủ đầy lá súng, có lau sậy quanh bờ
-sentence.en: A {1} soaks up rain like a sponge.
-sentence.vi: Như miếng bọt biển, {1} giữ lấy nước mưa.
+sentence.en: Rain fell for weeks with no flood. This {1} held it.
+sentence.vi: Mưa mấy tuần liền mà không lụt. Nước mưa đã được {1} giữ lại.
 answers: q2_wetland
 hint.en: Think what fills up in the rainy season.
 hint.vi: Em nghĩ xem nơi nào đầy nước vào mùa mưa nhé.
@@ -460,14 +460,14 @@ image.brief: Dùng lại hình `explore_sponge`. Từ khoá tìm ảnh (EN): wet
 image.alt.en: Tall grass in shallow water with a thin channel
 image.alt.vi: Cỏ cao mọc trong nước nông, có lạch nước nhỏ
 
-#### bank q2_volcano
-label.en: volcano
-label.vi: núi lửa
-feedback.en: A volcano stands high, so it soaks up no rain.
-feedback.vi: Núi lửa nhô cao, nên không giữ nước mưa lại.
-image.brief: Dùng lại hình `explore_erupt` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano erupting lava night distant
-image.alt.en: A volcano with red lava
-image.alt.vi: Núi lửa có dung nham đỏ
+#### bank q2_canyon
+feedback.en: Rain runs down bare rock walls. Rock is no sponge.
+feedback.vi: Mưa chảy tuột theo vách đá trơ. Đá không giữ nước như bọt biển.
+label.en: canyon
+label.vi: hẻm núi
+image.brief: Dùng lại hình `explore_canyon` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): Grand Canyon Colorado River from rim NPS
+image.alt.en: A deep canyon with a green river far below
+image.alt.vi: Hẻm núi sâu, dòng sông xanh tít dưới đáy
 
 ### q3
 id: e7572a95-0121-4f1b-b814-5edd30360de8
@@ -476,8 +476,8 @@ version: 1
 dok: 2
 prompt.en: Which lakes fill a hollow made by a volcano?
 prompt.vi: Những hồ nào nằm trong chỗ trũng do núi lửa tạo ra?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `marsh`. Từ khoá tìm ảnh (EN): reed marsh shallow water
 image.alt.en: Brown reeds and cattails in a marsh, seen between trees
 image.alt.vi: Đầm lau sậy, cỏ nến màu nâu nhìn qua hàng cây

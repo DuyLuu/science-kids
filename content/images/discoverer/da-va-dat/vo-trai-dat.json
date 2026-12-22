@@ -187,31 +187,6 @@
     "q3": {
       "same_as": "learn.explore.explore_under_feet"
     },
-    "q3.q3_mountains": {
-      "same_as": "arrange.tray_himalaya"
-    },
-    "q3.q3_ocean": {
-      "same_as": "arrange.tray_deep_ocean"
-    },
-    "q3.q3_plain": {
-      "same_as": "arrange.tray_plain"
-    },
-    "q3.q3_whale": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sperm_whale_starting_to_dive_(1).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sperm_whale_starting_to_dive_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sperm whale starting to dive (1)",
-      "author": "David Csepp, NOAA/NMFS/AKFSC/ABL",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Sperm_whale_starting_to_dive_(1).jpg",
-      "crop": {
-        "left": 0.124,
-        "top": 0.0,
-        "width": 0.592,
-        "height": 1.0
-      },
-      "note": "Designer (agent) 22/11: đuôi cá nhà táng nhô lên giữa đại dương trước khi lặn (ảnh NOAA, phạm vi công cộng); không đất liền, thuyền, người. Cắt vuông quanh đuôi. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_whale_ocean` chuyển về lựa chọn `q3_whale`."
-    },
     "q4": {
       "same_as": "learn.explore.explore_thick_thin"
     },
@@ -316,6 +291,18 @@
       },
       "title": "A mountain with deep roots of crust below",
       "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.reward.mountain_roots_card.svg. Mặt cắt dãy núi nhìn thẳng: núi và đồng hai bên là một mảng vỏ nâu #6F4C2C liền, dưới chân núi vỏ lồi sâu xuống như rễ, hai bên mỏng dần; dưới cùng manti đỏ son (không chảy, không sủi bọt); cỏ xanh trên đồng, tuyết trên đỉnh. 1024×1024."
+    },
+    "q3.q3_mantle": {
+      "same_as": "q1.q1_mantle",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "q3.q3_crust": {
+      "same_as": "q1.q1_crust",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "q3.q3_core": {
+      "same_as": "q1.q1_core",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
     }
   }
 }

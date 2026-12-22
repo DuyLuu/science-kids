@@ -304,27 +304,29 @@ capstone: true
 
 **Đáp án Đúng/Sai** (đã đối chiếu `answer` của năm bài sau SK-063)
 
-| Bài | Câu `true_false` | Đáp án |
+| Bài | Câu | Đáp án |
 | --- | --- | --- |
-| 1 | q5 "A fan blowing in the house is weather." (29/11 chiều, thay "A kite needs wind to fly high." Đúng) | Sai |
-| 1 | q6 `trees_make_wind` | Sai |
-| 2 | w1 "Clouds are made of smoke." (ôn bài một) | Sai |
-| 2 | w2 "Nerves carry a message from your skin to your brain." (ôn *Não bộ*) | Đúng |
-| 2 | q5 "Lightning is fire falling from the sky." | Sai |
-| 2 | q6 `lightning_never_strikes_twice` | Đúng |
-| 3 | w2 "An earthquake under the sea can make a tsunami." (ôn *Động đất và sóng thần*) | Đúng |
-| 3 | w3 "Trees make the wind by waving their branches." (ôn bài một) | Sai |
-| 3 | q5 "Hurricanes and typhoons are the same kind of storm." | Đúng |
-| 3 | q6 `calm_means_storm_over` | Sai |
-| 4 | w3 "Rain is water that falls from clouds." (ôn bài một) | Đúng |
-| 4 | q5 "A lake full of water is a flood." | Sai |
-| 4 | q6 `flood_only_where_it_rains` | Đúng |
-| 5 | w1 "A river can only flood when it rains right here." (ôn bài bốn) | Sai |
-| 5 | w2 "Over land, a typhoon slowly gets weaker." (ôn bài ba) | Đúng |
-| 5 | q5 "A flash flood can rush down on a sunny day." | Đúng |
-| 5 | q6 `trees_make_hills_slide` | Sai |
+| 01 | q5 "A fan blowing in the house is weather." | Sai |
+| 01 | q6 `trees_make_wind` "The trees are waving, so they make the wind." | Sai |
+| 02 | w1 "Clouds are made of smoke." | Sai |
+| 02 | w2 "Nerves carry a message from your skin to your brain." | Đúng |
+| 02 | q5 "Lightning is fire falling from the sky." | Sai |
+| 02 | q6 `lightning_never_strikes_twice` "Lightning can hit this tall tree again, like before." | Đúng |
+| 03 | w2 "An earthquake under the sea can make a tsunami." | Đúng |
+| 03 | w3 "Trees make the wind by waving their branches." | Sai |
+| 03 | q5 "Hurricanes and typhoons are the same kind of storm." | Đúng |
+| 03 | q6 `calm_means_storm_over` "The wind has stopped, so the typhoon is over." | Sai |
+| 04 | w3 "Rain is water that falls from clouds." | Đúng |
+| 04 | q5 "A lake full of water is a flood." | Sai |
+| 04 | q6 `flood_only_where_it_rains` "It is sunny here, but the river can still flood." | Đúng |
+| 05 | w1 "A river can only flood when it rains right here." | Sai |
+| 05 | w2 "Over land, a typhoon slowly gets weaker." | Đúng |
+| 05 | q5 "A flash flood can rush down on a sunny day." | Đúng |
+| 05 | q6 `trees_make_hills_slide` "Without heavy trees, this hill will slide less." | Sai |
 
-Chín câu Đúng, tám câu Sai. Câu sáu là Sai, Đúng, Sai, Đúng, Sai. Mỗi bài có cả Đúng lẫn Sai. Hai câu sáu Na nói đúng có hai kiểu khác nhau (bài hai: Na lập luận từ quy luật; bài bốn: Na lập luận từ dấu hiệu); ba câu Na chưa đúng cũng ba kiểu (đảo nhân quả, kết luận vội từ điều thấy trước mắt, lập luận theo sức nặng). Câu `true_false` thêm sau này thì giữ cân bằng này.
+- SK-194 (22/12): bảng sinh lại từ file bài, 17 câu, 8 Đúng, 9 Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
+
+Tám câu Đúng, chín câu Sai. Câu sáu là Sai, Đúng, Sai, Đúng, Sai. Mỗi bài có cả Đúng lẫn Sai. Hai câu sáu Na nói đúng có hai kiểu khác nhau (bài hai: Na lập luận từ quy luật; bài bốn: Na lập luận từ dấu hiệu); ba câu Na chưa đúng cũng ba kiểu (đảo nhân quả, kết luận vội từ điều thấy trước mắt, lập luận theo sức nặng). Câu `true_false` thêm sau này thì giữ cân bằng này.
 
 **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
 

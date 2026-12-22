@@ -385,18 +385,18 @@ feedback.vi: Gấu đứng trên băng. Dưới lớp băng là gì?
 ### q1
 id: 9ede6140-e425-4c0d-a407-9cc789d9eec2
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_continents`. Từ khoá tìm ảnh (EN): Earth from space Africa Europe
 image.alt.en: Land and sea on Earth
 image.alt.vi: Đất và biển trên Trái Đất
-sentence.en: Very big areas of salty water are called {1}.
-sentence.vi: Những vùng nước mặn rất rộng lớn gọi là {1}.
+sentence.en: The Pacific and the Atlantic are both {1}.
+sentence.vi: Thái Bình Dương và Đại Tây Dương đều là {1}.
 answers: q1_oceans
-hint.en: Think of the blue parts on a globe.
-hint.vi: Em nghĩ tới những phần màu xanh dương trên quả địa cầu nhé.
+hint.en: Are they made of land or salty water?
+hint.vi: Đó là vùng đất hay vùng nước mặn?
 > SK-047 (15/11, nháp AI): gợi ý cũ loại thẳng thẻ châu lục rồi hỏi "vùng nước gọi là gì", gần như nói đáp án; nút gợi ý nay mở được trước khi trả lời. Gợi ý mới trỏ bằng chứng bé đã thấy (quả địa cầu, bài một).
 explanation_correct.en: Oceans are salty water, so whales can swim in them.
 explanation_correct.vi: Đại dương là nước mặn, nên cá voi bơi được trong đó.
@@ -490,8 +490,8 @@ image.brief: Dùng lại hình `tray_sea` ở bài `be-mat-trai-dat/dat-va-nuoc-
 image.alt.en: A huge blue ocean
 image.alt.vi: Đại dương xanh mênh mông
 > SK-033 (Duy duyệt ảnh 10/11): ô `explore_oceans` nay dùng lại ảnh biển khơi của bài một, nên brief trỏ thẳng tới ảnh gốc ở bài một (file chọn ảnh không cho dùng lại nối hai bước); alt đổi theo ô đó.
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 hint.en: Look at what each animal stands on or swims in.
 hint.vi: Em nhìn xem mỗi con vật đứng trên gì hoặc bơi trong gì nhé.
 > SK-131 (07/12): dựa trên ô Oceans và ô More oceans (Arctic Ocean, Southern Ocean) và ô More continents (Antarctica). Gợi ý cũ nhắc lại hai định nghĩa và gần nói đáp án (K12); mới trỏ ba hình động vật (cá voi, gấu trắng, chim cánh cụt).

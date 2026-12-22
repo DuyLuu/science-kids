@@ -424,26 +424,26 @@ image.alt.vi: Cửa tối trong vách núi đá
 ### q3
 id: 3393ac55-c0a5-490c-ba2c-4294af873381
 format: single_choice
-version: 2
+version: 3
 dok: 2
-prompt.en: Which one comes onto the beach only to lay eggs?
-prompt.vi: Con nào chỉ lên bãi biển để đẻ trứng?
+prompt.en: Which one must leave the water to have babies?
+prompt.vi: Con nào phải rời khỏi nước mới sinh con được?
 > version 1 thành 2 (SK-169): `multi_choice` (một đáp án đúng, có instruction "Pick the right answer or answers" ở SK-168) đổi `single_choice`, để bài 6 không cùng dãy format với bài 5 (R3, `topic_quiz_same_sequence`) và để câu "Which one" một đáp án đúng đúng dạng. Bỏ `instruction`. Đáp án, ba lựa chọn, ảnh, lời giải thích giữ nguyên.
 image.brief: Dùng lại hình `explore_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
 image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 hint.en: Think where each animal spends most of its days.
 hint.vi: Em nghĩ xem mỗi con vật sống phần lớn thời gian ở đâu nhé.
-explanation_correct.en: Mother turtles live at sea. So they come ashore only to nest.
-explanation_correct.vi: Rùa mẹ sống ngoài biển. Nên chúng chỉ lên bờ để làm tổ.
-explanation_wrong.en: The answer is the sea turtle. Mothers nest on beaches.
-explanation_wrong.vi: Đáp án là rùa biển. Rùa mẹ lên bãi biển làm tổ.
+explanation_correct.en: Yes! Turtle eggs must be laid on dry land.
+explanation_correct.vi: Đúng rồi! Trứng rùa phải đẻ trên cạn.
+explanation_wrong.en: The answer is the sea turtle. Its eggs need sand.
+explanation_wrong.vi: Đáp án là rùa biển. Trứng của nó cần cát.
 > DOK 2: so ba con vật biển theo nơi sống. **Một** đáp án đúng (SK-169: nay là `single_choice`). Bẫy: cá heo (sống cả đời dưới nước), cua cát (ở bãi cát hằng ngày). Cả ba ảnh chụp; ảnh rùa là rùa đang bơi, không phải rùa trên cát (để không lộ đáp án bằng hình).
 
 #### option q3_crab
 correct: false
-feedback.en: This crab runs on the beach every day.
-feedback.vi: Con cua này chạy trên bãi cát hằng ngày.
+feedback.en: This crab lives on the beach already.
+feedback.vi: Con cua này vốn đã sống trên bãi cát.
 label.en: beach crab
 label.vi: cua cát
 image.brief: [ảnh] Một con cua cát (cua ma, Ocypode) đứng trên bãi cát khô, chụp ngang tầm thấp, thấy rõ đôi mắt dựng; không người, không tay, không chữ. Từ khoá tìm ảnh (EN): ghost crab Ocypode beach sand
@@ -520,7 +520,7 @@ image.alt.vi: Những quả trứng tròn trắng trong hố cát
 ### q5
 id: 3bcf43f1-782b-4aa5-9cce-02639af5a627
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: A turtle hatched on this beach. Years later, where will she nest?
 prompt.vi: Một con rùa nở ra trên bãi biển này. Nhiều năm sau, nó sẽ làm tổ ở đâu?
@@ -548,8 +548,8 @@ image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
 
 #### option q5_here
 correct: true
-label.en: a beach near here
-label.vi: bãi biển gần nơi này
+label.en: somewhere near here
+label.vi: ở gần nơi này
 image.brief: Dùng lại hình `explore_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
 image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
@@ -567,34 +567,34 @@ image.alt.vi: Dòng sông rộng gợn sóng
 ### q6
 id: 203a49f5-15f9-4f0e-bed6-971dabf39c0e
 format: true_false
-version: 2
+version: 3
 dok: 3
 misconception: sea_turtles_live_on_beach
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: I saw a sea turtle on the beach. Mothers come ashore to lay eggs.
-statement.vi: Mình thấy một con rùa biển trên bãi cát. Rùa mẹ lên bờ để đẻ trứng.
+statement.en: I saw a sea turtle on the sand. That must be its home.
+statement.vi: Mình thấy một con rùa biển trên cát. Chắc nhà nó ở đó.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: true
+answer: false
 image.brief: Dùng lại hình `q4_mother`. Từ khoá tìm ảnh (EN): green sea turtle nesting crawling beach
 image.alt.en: A big turtle crawling up the sand
 image.alt.vi: Con rùa lớn bò lên bãi cát
 hint.en: Think why a turtle would come onto the sand.
 hint.vi: Em nghĩ xem vì sao một con rùa lại lên bãi cát nhé.
-explanation_correct.en: Na is right. Sea turtles live at sea. So mothers come ashore only to lay eggs.
-explanation_correct.vi: Na nói đúng. Rùa biển sống ngoài biển. Nên chỉ rùa mẹ lên bờ để đẻ trứng.
-explanation_wrong.en: Na is right. Mothers come ashore to lay eggs.
-explanation_wrong.vi: Na nói đúng. Rùa mẹ lên bờ để đẻ trứng.
-feedback_false.en: Those turtles were mothers nesting, or new babies.
-feedback_false.vi: Những con rùa đó là rùa mẹ lên đẻ trứng, hoặc rùa con mới nở.
-> DOK 3: Na nói điều đúng mà bé hay nghĩ sai (SK-170, 13/12): Na thấy rùa trên bãi cát và nói đúng lý do rùa lên bờ (rùa mẹ đẻ trứng). Bé còn giữ ý "rùa thấy trên bãi thì sống ở bãi" sẽ nghĩ Na nói sai và chọn "Na chưa đúng". Hình câu hỏi là điều Na thấy (rùa mẹ bò lên bãi cát), không phải bằng chứng.
+explanation_correct.en: Sea turtles live at sea. So mothers come ashore only to lay eggs.
+explanation_correct.vi: Rùa biển sống ngoài biển. Nên chỉ rùa mẹ lên bờ để đẻ trứng.
+explanation_wrong.en: Na is not right. This mother will go back to sea.
+explanation_wrong.vi: Na chưa đúng. Rùa mẹ này rồi sẽ về lại biển.
+feedback_true.en: She buries her eggs, then leaves. Where does she go?
+feedback_true.vi: Rùa mẹ lấp trứng xong rồi rời đi. Nó đi đâu nhỉ?
 > version 1 thành 2 (SK-170): đổi `answer` false → true; lời Na trước là "I saw sea turtles on the beach. They must live there." (Sai), để Quiz `dai-duong` bớt lệch về Sai. Lời Na hai câu, tám và sáu từ EN. `feedback_true` đổi thành `feedback_false` (cùng chữ, nay hiện khi bé chọn "Na chưa đúng"). `explanation_correct` thêm "Na is right." (K13 giữ: "So" giữ lý do; mỗi câu ≤ 10 từ EN). K11: bỏ "must". Ý đã dạy ở ý chính ba và ô `explore_turtle`; không sự kiện mới.
+> SK-194 (22/12): DOK 3, đổi thành Na chưa đúng: bài sáu và bài bảy liền nhau không cùng đáp án.
 
 ## Từ vựng
 

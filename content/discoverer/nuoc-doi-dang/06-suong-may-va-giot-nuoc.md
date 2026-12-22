@@ -320,7 +320,7 @@ image.alt.vi: Sương mù trắng phủ kín thung lũng dưới chân đồi
 ### q1
 id: e064da4c-9a56-4de5-8ee5-d3dda8f9a5ad
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: What forms on cool leaves early in the morning?
 prompt.vi: Sáng sớm, thứ gì đọng trên lá cây mát lạnh?
@@ -336,15 +336,15 @@ explanation_wrong.vi: Đáp án là sương, sinh ra từ hơi nước.
 > dựa trên ô Sương (câu chính "drops form on leaves and webs. We call them dew", ví dụ một "leaves and grass get cool") và ô Ngưng tụ (câu chính "meets something cold"). Chữ không đổi, `version` giữ.
 > DOK 1: nhớ lại ý chính một (sương). Ba ảnh chụp, đều đã gặp (sương trên mạng nhện ở ô Học bài này; cát ở *Đại dương* bài 6; tinh thể muối ở *Đại dương* bài 2). Hình câu hỏi là bình minh trên đồng (tình huống "sáng sớm"), không phải lựa chọn nào, không thấy giọt sương.
 
-#### option q1_sand
+#### option q1_rain
 correct: false
-feedback.en: Sand blows in dry places. It is not water.
-feedback.vi: Cát bay ở nơi khô. Cát không phải nước.
-label.en: sand
-label.vi: cát
-image.brief: Dùng lại hình `w1_sand` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): sand grains close up macro
-image.alt.en: Grains of sand up close
-image.alt.vi: Những hạt cát chụp gần
+feedback.en: Rain falls from clouds. These drops formed on the leaf.
+feedback.vi: Mưa rơi từ mây. Còn giọt nước này đọng ngay trên lá.
+label.en: rain
+label.vi: nước mưa
+image.brief: Dùng lại hình `w2_rain` ở bài `anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay`. Từ khoá tìm ảnh (EN): raindrops puddle rings
+image.alt.en: Raindrops falling into a puddle, making rings
+image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
 
 #### option q1_dew
 correct: true
@@ -418,8 +418,8 @@ version: 2
 dok: 2
 prompt.en: Which ones are tiny water drops floating in air?
 prompt.vi: Những thứ nào là giọt nước nhỏ lơ lửng trong không khí?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_lake` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): lake calm trees shore
 image.alt.en: A calm lake with trees
 image.alt.vi: Hồ nước có hàng cây

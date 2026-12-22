@@ -307,7 +307,7 @@ feedback.vi: Thứ gì nhú ra từ mắt trước tiên?
 ### q1
 id: 24279590-afa2-40d2-ad63-e686bdd26dd0
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: Which part of a potato grows a new plant?
 prompt.vi: Phần nào của củ khoai tây mọc thành cây mới?
@@ -330,21 +330,21 @@ image.brief: Dùng lại hình `explore_eyes`. Từ khoá tìm ảnh (EN): sprou
 image.alt.en: A potato with short shoots growing from its eyes
 image.alt.vi: Củ khoai tây có mầm ngắn mọc ra từ mắt
 
-#### option q1_petals
+#### option q1_roots
 correct: false
-feedback.en: Petals are on flowers, not on a potato.
-feedback.vi: Cánh hoa ở trên hoa, không ở trên củ khoai tây.
-label.en: petals
-label.vi: cánh hoa
-image.brief: Dùng lại ảnh `q1_petals` ở bài `cay-song-the-nao/ong-buom-giup-hoa` (cánh hoa đồng tiền rời).
-image.alt.en: Loose pink and red petals
-image.alt.vi: Những cánh hoa hồng đỏ rời
+feedback.en: Roots take up water. The shoot starts somewhere else.
+feedback.vi: Rễ hút nước. Chồi non mọc ra từ chỗ khác.
+label.en: its roots
+label.vi: rễ
+image.brief: Dùng lại hình `explore_anchor` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): roots spreading over ground
+image.alt.en: Long, thin roots on the ground
+image.alt.vi: Những chiếc rễ dài, mảnh trên mặt đất
 
 #### option q1_leaves
 correct: false
-feedback.en: A potato has no leaves. Look at its skin.
-feedback.vi: Củ khoai tây không có lá. Em nhìn vỏ củ nhé.
-label.en: leaves
+feedback.en: This potato has no leaves. Look at its skin.
+feedback.vi: Củ khoai này không có lá. Em nhìn vỏ của nó nhé.
+label.en: its leaves
 label.vi: lá
 image.brief: Dùng lại hình `q1_leaves` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): fresh green leaves on a branch
 image.alt.en: Fresh green leaves on a branch
@@ -357,11 +357,11 @@ version: 1
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `arrange_plant`. Từ khoá tìm ảnh (EN): potato plants growing field rows green leaves
-image.alt.en: Leafy green potato plants growing in rows
-image.alt.vi: Những cây khoai tây lá xanh mọc thành hàng
-sentence.en: A piece of stem that grows roots is a {1}.
-sentence.vi: Một đoạn thân mọc ra rễ gọi là {1}.
+image.brief: Dùng lại hình `q5`.
+image.alt.en: A glass of water and a pot on a sill
+image.alt.vi: Cốc nước và chậu đất trên bậu cửa có nắng
+sentence.en: This basil stem grew roots in water. It is a {1}.
+sentence.vi: Đoạn thân húng quế này mọc rễ trong nước. Đó là {1}.
 answers: q2_cutting
 hint.en: Think of basil stems in a glass of water.
 hint.vi: Em nghĩ tới mấy cành húng quế trong cốc nước nhé.
@@ -426,11 +426,11 @@ dok: 2
 prompt.en: Which one shows a new plant growing without seeds?
 prompt.vi: Hình nào cho thấy cây mới mọc lên mà không cần hạt?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction (A8).
-image.brief: Dùng lại hình `explore_copy`. Từ khoá tìm ảnh (EN): strawberry runner baby plant rooting soil
-image.alt.en: A baby strawberry plant on a long runner
-image.alt.vi: Cây dâu tây con ở đầu một ngó dài
+image.brief: Dùng lại hình `q3`. Từ khoá tìm ảnh (EN): red rose bush blooming garden
+image.alt.en: A rose bush with bright red flowers
+image.alt.vi: Khóm hoa hồng nở hoa đỏ tươi
 hint.en: Look for tiny new plants hanging from the parent.
 hint.vi: Em tìm những cây con tí hon treo trên cây mẹ nhé.
 explanation_correct.en: Yes! The spider plant grows babies on its stems.
@@ -518,33 +518,33 @@ image.alt.vi: Rễ trắng mọc ra từ đoạn thân trong nước
 ### q6
 id: 41e8ff14-1a94-4d7b-bc67-ae18a26b3b3e
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: plants_only_from_seeds
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Every plant starts as a seed. There is no other way.
-statement.vi: Cây nào cũng bắt đầu từ hạt. Không có cách nào khác.
+statement.en: This baby strawberry grew from its parent's long stem.
+statement.vi: Cây dâu tây con này mọc ra từ thân dài của cây mẹ.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
-image.brief: Dùng lại hình `arrange_new`. Từ khoá tìm ảnh (EN): potato plant dug up new tubers soil
-image.alt.en: A dug-up potato plant with many new potatoes
-image.alt.vi: Khóm khoai tây đào lên, có nhiều củ mới
-hint.en: Think about a potato with eyes.
-hint.vi: Em nghĩ tới củ khoai tây có mắt nhé.
+answer: true
+image.brief: Dùng lại hình `explore_copy`. Từ khoá tìm ảnh (EN): strawberry runner baby plant
+image.alt.en: A baby strawberry plant on a long runner
+image.alt.vi: Cây dâu tây con ở đầu một ngó dài
+hint.en: How is the baby joined to its parent?
+hint.vi: Cây con nối với cây mẹ bằng gì nhỉ?
 explanation_correct.en: Some plants grow from a stem piece or a tuber.
 explanation_correct.vi: Có cây mọc lên từ một đoạn thân hay một củ.
-explanation_wrong.en: Na mixed it up. A potato eye can grow a plant.
-explanation_wrong.vi: Na nhầm rồi. Mắt khoai tây cũng mọc thành cây được.
-feedback_true.en: Remember the basil in water. It had no seed.
-feedback_true.vi: Em nhớ cành húng quế trong cốc nước. Nó không có hạt.
-> DOK 3: kiểm một khẳng định chung bằng hai bằng chứng của Chơi và Học (củ, cành giâm). Lời Na hai câu, sáu và năm từ. `explanation_correct` đúng chữ `correction` của `plants_only_from_seeds` (mười từ; lượt 6 rút từ mười một từ, sửa cả `_topic.md`), đứng một mình được.
+explanation_wrong.en: Na is right. A long strawberry stem can grow new plants.
+explanation_wrong.vi: Na nói đúng. Thân dài của cây dâu mọc ra được cây mới.
+feedback_false.en: No seed was planted here. Look for the long stem.
+feedback_false.vi: Ở đây không ai gieo hạt. Em tìm đoạn thân dài nhé.
+> SK-194 (22/12): DOK 3, đổi thành Na nói đúng. Bé nghĩ cây nào cũng từ hạt sẽ cãi. `explanation_correct` đúng chữ `correction`.
 
 ## Từ vựng
 

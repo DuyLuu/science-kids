@@ -360,16 +360,16 @@ image.alt.vi: Con cò bay trên bãi cỏ
 ### q1
 id: 998e34f7-a385-4083-ae1a-2cb38afd6408
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: We breathe even when we are asleep.
-prompt.vi: Mình vẫn thở cả khi đang ngủ.
+prompt.en: Mai is fast asleep. Her chest still goes up and down.
+prompt.vi: Mai đang ngủ say. Ngực Mai vẫn phập phồng.
 image.brief: [hình vẽ] Một bạn nhỏ nằm ngủ nghiêng trên chiếu trong chiếc màn tuyn, chăn mỏng đắp ngang bụng, vẽ từ phía sau lưng nên chỉ thấy tóc và vai; căn phòng tối nhẹ, ánh trăng qua cửa sổ; không vẽ nét mặt, không có chữ. Ảnh chụp trẻ đang ngủ dễ lộ mặt, nên vẽ.
 image.alt.en: A child asleep under a mosquito net
 image.alt.vi: Bạn nhỏ ngủ trong màn
 answer: true
-hint.en: Remember the In and out card.
-hint.vi: Em nhớ lại ô Hít vào và thở ra nhé.
+hint.en: Does Mai need air at night?
+hint.vi: Ban đêm Mai có cần không khí không?
 explanation_correct.en: Your body needs air all night, so it keeps breathing.
 explanation_correct.vi: Cả đêm cơ thể em cần không khí, nên vẫn thở.
 explanation_wrong.en: A sleeping person's chest still goes up and down.
@@ -435,8 +435,8 @@ version: 1
 dok: 2
 prompt.en: Which ones need to breathe to live?
 prompt.vi: Những thứ nào cần thở để sống?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [hình vẽ] Một góc sân nhà ở làng quê Việt Nam buổi sáng: sân gạch, chum nước, cây cau hoặc cây chuối phía sau; không có con vật, không có đồ vật nào trong bốn lựa chọn; không có người, không có chữ. Từ khoá tìm ảnh (EN): village house yard Vietnam morning
 image.alt.en: A yard in a village
 image.alt.vi: Sân nhà ở làng quê

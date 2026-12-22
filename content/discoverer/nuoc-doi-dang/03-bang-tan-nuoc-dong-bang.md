@@ -384,10 +384,10 @@ image.alt.vi: Lớp băng mỏng ở mép nước lạnh
 ### q1
 id: 99027e27-3132-478c-9984-81010186fe1f
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which one shows melting?
-prompt.vi: Cảnh nào cho thấy băng đang tan?
+prompt.en: Which one is turning into water?
+prompt.vi: Thứ nào đang biến thành nước?
 image.brief: Dùng lại hình `explore_poles`. Từ khoá tìm ảnh (EN): Adelie penguins sea ice snow
 image.alt.en: Three penguins standing on snowy sea ice
 image.alt.vi: Ba chú chim cánh cụt đứng trên băng biển phủ tuyết
@@ -412,8 +412,8 @@ image.alt.vi: Mặt hồ đóng băng giữa mùa đông
 
 #### option q1_melt
 correct: true
-label.en: melting snow
-label.vi: tuyết đang tan
+label.en: snow in spring sun
+label.vi: tuyết dưới nắng xuân
 image.brief: Dùng lại hình `explore_melt`. Từ khoá tìm ảnh (EN): snowmelt stream spring mountain
 image.alt.en: Melting snow running into a stream
 image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
@@ -482,8 +482,8 @@ version: 2
 dok: 2
 prompt.en: Which ones are frozen water?
 prompt.vi: Những thứ nào là nước đã đóng băng?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
 image.alt.en: Dry sand trickling down a dune
 image.alt.vi: Cát khô chảy xuống sườn đồi cát

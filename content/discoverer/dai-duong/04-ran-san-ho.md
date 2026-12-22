@@ -407,8 +407,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_warm`. Từ khoá tìm ảnh (EN): shallow coral reef sunlight clear water
 image.alt.en: A sunny reef in clear, shallow water
 image.alt.vi: Rạn san hô trong làn nước nông, trong, đầy nắng
-sentence.en: One tiny coral animal is called a {1}.
-sentence.vi: Mỗi con vật tí hon của san hô gọi là một {1}.
+sentence.en: At night, each {1} holds out tiny arms to eat.
+sentence.vi: Ban đêm, mỗi {1} chìa những cánh tay tí hon ra bắt mồi.
 answers: q2_polyp
 hint.en: Think of the close-up photo of coral.
 hint.vi: Em nghĩ tới ảnh chụp cận cảnh san hô nhé.
@@ -450,8 +450,8 @@ version: 1
 dok: 2
 prompt.en: Which ones build the reef?
 prompt.vi: Những con nào xây nên rạn san hô?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_reef_home`. Từ khoá tìm ảnh (EN): coral reef fish sea turtle NOAA
 image.alt.en: A busy reef with fish and a turtle
 image.alt.vi: Rạn san hô đông vui với cá và rùa

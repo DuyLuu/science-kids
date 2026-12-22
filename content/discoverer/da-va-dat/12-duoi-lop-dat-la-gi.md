@@ -331,15 +331,15 @@ image.alt.vi: Một khối đá rắn liền
 ### q1
 id: 3098b65d-6a09-4aae-9c5c-0186b000b630
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which one is topsoil?
-prompt.vi: Đâu là đất mặt?
+prompt.en: You plant a bean seed. Which layer do you use?
+prompt.vi: Em gieo một hạt đậu. Em gieo vào lớp nào?
 image.brief: [ảnh] Một bãi cỏ xanh phẳng, chụp chéo gần mặt đất, không thấy đất bên dưới; không có người, không có đồ vật, không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_lawn` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn. Từ khoá tìm ảnh (EN): flat green grass lawn
 image.alt.en: A flat green lawn
 image.alt.vi: Bãi cỏ xanh phẳng
-hint.en: Think of the soil you plant seeds in.
-hint.vi: Em nghĩ tới lớp đất mình gieo hạt vào nhé.
+hint.en: Which layer is soft enough for tiny roots?
+hint.vi: Lớp nào đủ mềm cho rễ non?
 explanation_correct.en: Old leaves rot into humus, so it is dark.
 explanation_correct.vi: Lá cũ mục thành mùn, nên lớp đất này sẫm màu.
 explanation_wrong.en: Topsoil is dark, and it sits on top like icing.
@@ -428,8 +428,8 @@ version: 1
 dok: 2
 prompt.en: What would you find in the topsoil?
 prompt.vi: Trong lớp đất mặt, em sẽ thấy những gì?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: [ảnh] Một quả đồi bị xẻ ngang để làm đường, vách xẻ cao thấy rõ lớp đất trên cùng và nhiều lớp đá bên dưới, chụp từ bên kia đường; ưu tiên ảnh USGS (phạm vi công cộng); không có xe, không có người, không có biển báo có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_road_cut` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn; từ `layer` và bài 13 dùng lại hình này. Từ khoá tìm ảnh (EN): road cut rock layers hillside
 image.alt.en: A hill cut open beside a road
 image.alt.vi: Quả đồi bị xẻ bên đường
@@ -572,8 +572,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Under our garden, there is soil all the way down.
-statement.vi: Dưới vườn nhà mình, xuống sâu mãi vẫn toàn là đất.
+statement.en: If I keep digging here, I will keep finding soil.
+statement.vi: Cứ đào mãi ở đây thì vẫn gặp đất thôi.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

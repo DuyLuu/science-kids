@@ -167,10 +167,6 @@
     "q1.q1_clear": {
       "same_as": "learn.explore.explore_clear"
     },
-    "q1.q1_stone": {
-      "same_as": "w1_stone",
-      "lesson": "ho-hap/vi-sao-ta-phai-tho"
-    },
     "q1.q1_trunk": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:ANF_Old-Growth_Forest_(1).jpg",
@@ -187,18 +183,10 @@
       }
     },
     "q2": {
-      "same_as": "learn.explore.explore_jelly"
+      "same_as": "tray.tray_trunk"
     },
     "q2.q2_opaque": {
       "same_as": "learn.explore.explore_opaque"
-    },
-    "q2.q2_wet": {
-      "same_as": "arrange_soil",
-      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
-    },
-    "q2.q2_soft": {
-      "same_as": "explore_moss",
-      "lesson": "cay-song-the-nao/re-hut-nuoc"
     },
     "q3": {
       "same_as": "tray.tray_wing"
@@ -298,6 +286,17 @@
       "author": "Geoff Gallice from Gainesville, FL, USA",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "q1.q1_leaf": {
+      "same_as": "learn.explore.explore_recall",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q2.q2_transparent": {
+      "same_as": "learn.explore.explore_jelly"
+    },
+    "q2.q2_translucent": {
+      "same_as": "learn.explore.explore_sun",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
     }
   }
 }

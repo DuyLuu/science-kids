@@ -355,15 +355,15 @@ image.alt.vi: Đại bàng lượn trên trời, cánh dang thẳng
 ### q2
 id: b6e5c1a9-9c08-4727-b1e4-d4b610d0e26d
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_ears` ở bài `am-thanh-quanh-ta/am-thanh-di-toi-tai`. Từ khoá tìm ảnh (EN): fennec fox big ears sand
 image.alt.en: A desert fox with very big ears
 image.alt.vi: Con cáo sa mạc có đôi tai rất to
-sentence.en: Bats listen for the {1} of their clicks.
-sentence.vi: Dơi lắng nghe {1} của tiếng lách cách mình phát ra.
+sentence.en: The click hits a moth. Then the bat hears the {1}.
+sentence.vi: Tiếng lách cách chạm con bướm đêm. Rồi dơi nghe thấy {1}.
 answers: q2_echo
 hint.en: What does the bat hear coming back?
 hint.vi: Dơi nghe thấy gì quay về?
@@ -381,14 +381,14 @@ image.brief: Dùng lại hình `explore_bat`. Từ khoá tìm ảnh (EN): bat fl
 image.alt.en: A bat flying at night with its mouth open
 image.alt.vi: Con dơi bay trong đêm, miệng hé mở
 
-#### bank q2_colour
-label.en: colour
-label.vi: màu sắc
-feedback.en: Colour is something we see, not hear.
-feedback.vi: Màu sắc là thứ ta nhìn, không phải thứ ta nghe.
-image.brief: Dùng lại hình `explore_reef` ở bài `am-thanh-quanh-ta/am-thanh-duoi-nuoc`. Từ khoá tìm ảnh (EN): colourful reef fish coral
-image.alt.en: Many colourful fish around a coral reef
-image.alt.vi: Rất nhiều cá nhiều màu quanh rạn san hô
+#### bank q2_buzz
+feedback.en: The moth stays quiet. The bat's own click comes back.
+feedback.vi: Bướm đêm không kêu. Chính tiếng của dơi dội về.
+label.en: buzz
+label.vi: tiếng vo ve
+image.brief: Dùng lại hình `tray_fly` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): fly on the leaf macro
+image.alt.en: A fly on a green leaf
+image.alt.vi: Con ruồi đậu trên lá xanh
 
 #### bank q2_flash
 label.en: flash
@@ -406,8 +406,8 @@ version: 1
 dok: 2
 prompt.en: Which animals click to find their way?
 prompt.vi: Những con vật nào phát tiếng lách cách để tìm đường?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_whale` ở bài `am-thanh-quanh-ta/am-thanh-duoi-nuoc`. Từ khoá tìm ảnh (EN): humpback whales swimming underwater
 image.alt.en: Two humpback whales swimming in blue water
 image.alt.vi: Hai con cá voi lưng gù bơi trong nước xanh
@@ -498,24 +498,25 @@ image.alt.vi: Con dơi, con bướm đêm ở khoảng giữa
 ### q5
 id: 422aa721-9deb-4c29-b4cc-928f1d36af76
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: In muddy river water, this dolphin can still find fish.
-prompt.vi: Trong nước sông đục ngầu, con cá heo này vẫn tìm được cá.
+prompt.en: This river is muddy. The dolphin must wait for clear water.
+prompt.vi: Sông này đục ngầu. Cá heo phải đợi nước trong mới săn được.
 image.brief: [ảnh] Một con cá heo sông Amazon (cá heo hồng) nhô đầu lên khỏi mặt nước sông nâu đục, chụp ngang; không người, không thuyền, không tay cho ăn, không chữ. Từ `murky` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): Amazon river dolphin boto muddy water
 image.alt.en: A pink river dolphin in muddy brown water
 image.alt.vi: Cá heo hồng trong làn nước sông nâu đục
-answer: true
+answer: false
 hint.en: Remember what dolphins listen for.
 hint.vi: Em nhớ cá heo lắng nghe điều gì.
-explanation_correct.en: Yes! Echoes find fish, so muddy water is fine.
-explanation_correct.vi: Đúng rồi! Tiếng vọng giúp tìm cá, nên nước đục cũng không sao.
-explanation_wrong.en: True. Echoes find fish, so muddy water is fine.
-explanation_wrong.vi: Câu này đúng. Tiếng vọng giúp tìm cá, nên nước đục cũng không sao.
-feedback_false.en: Eyes see little in mud, but echoes still work.
-feedback_false.vi: Trong nước đục mắt thấy rất ít, nhưng tiếng vọng vẫn dùng được.
+explanation_correct.en: Echoes show the dolphin where fish are, even in mud.
+explanation_correct.vi: Tiếng vọng cho cá heo biết cá ở đâu, dù nước đục.
+explanation_wrong.en: It is false. Echoes work in muddy water, too.
+explanation_wrong.vi: Câu này sai. Trong nước đục, tiếng vọng vẫn dùng được.
+feedback_true.en: Eyes see little here. What else can a dolphin use?
+feedback_true.vi: Ở đây mắt nhìn được ít. Cá heo còn dùng được gì nữa?
 > dựa trên ô Dolphins (câu chính "muddy water"; ví dụ một: nước đục, mắt thấy rất ít; ví dụ ba: tiếng vọng từ con cá). DOK 2: áp ý hai cho loài cá heo mới (cá heo sông). Mười từ EN. Câu hỏi `fact` khác ô Dolphins (cá heo biển, cát). K12 (B6 cùng loại): gợi ý cũ "Does it need clear water...?" là câu có/không quyết định đáp án (trái SK-047); nay nhắc điều cá heo lắng nghe. K13: có "so", "but". `version` giữ 1.
 > [CẦN KIỂM] Cá heo sông Amazon (*Inia geoffrensis*) sống trong nước đục, dùng tiếng vọng để tìm cá. Nguồn (chưa mở): WWF, "Amazon river dolphin"; NOAA Fisheries, "Amazon river dolphin".
+> SK-194 (22/12): câu cũ gần như chép ô Học. Nay là ý sai thật: nước đục thì không săn được.
 
 ### q6
 id: 771acd1f-31df-4260-afe8-ff9161b73e0a

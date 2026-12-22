@@ -436,8 +436,8 @@ version: 1
 dok: 2
 prompt.en: Which ones are pushed by moving air?
 prompt.vi: Những thứ nào được không khí chuyển động đẩy đi?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_breathe`. Từ khoá tìm ảnh (EN): wild dolphin surfacing breathing blowhole
 image.alt.en: A dolphin coming up for air
 image.alt.vi: Cá heo ngoi lên mặt nước để thở
@@ -530,38 +530,38 @@ image.alt.vi: Vỏ ốc rỗng trên cát khô
 ### q5
 id: f443273b-9b7f-48c8-9a02-068976999400
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Pour water on dry soil. Bubbles come up from it.
-prompt.vi: Tưới nước lên đất khô. Bọt khí sủi lên từ đất.
+prompt.en: You water this dry soil. The air stays down in the gaps.
+prompt.vi: Em tưới nước lên đất khô này. Không khí vẫn nằm trong các khe.
 image.brief: [ảnh] Đất khô nứt nẻ nhìn gần, không người, không tay (designer chọn `Dry Cracked Mud (4957b8b2-f52c-43b0-acc2-ead42cf6f03b).jpg`, PD, NPS; phiên chính 24/11 bỏ ảnh bàn tay cầm đất). Từ khoá tìm ảnh (EN): dry cracked soil close up
 image.alt.en: Dry, cracked soil seen up close
 image.alt.vi: Đất khô nứt nẻ nhìn gần
-answer: true
-hint.en: Think what fills the tiny gaps in dry soil.
-hint.vi: Em nghĩ xem thứ gì nằm trong những khe nhỏ của đất khô nhé.
-explanation_correct.en: Yes! Air fills the gaps, so water pushes it out.
-explanation_correct.vi: Đúng rồi! Không khí đầy trong khe đất, nên nước đẩy nó ra.
-explanation_wrong.en: Dry soil holds air. Water pushes it out as bubbles.
-explanation_wrong.vi: Đất khô chứa không khí. Nước đẩy không khí ra thành bọt.
-feedback_false.en: The gaps in dry soil are full of air.
-feedback_false.vi: Những khe nhỏ trong đất khô đầy không khí.
+answer: false
+hint.en: Two things cannot fill the same gap.
+hint.vi: Hai thứ không thể cùng lấp một khe.
+explanation_correct.en: Water takes the gaps, so the air bubbles out.
+explanation_correct.vi: Nước lấp các khe, nên không khí sủi bọt thoát ra.
+explanation_wrong.en: It is false. Water pushes the air out as bubbles.
+explanation_wrong.vi: Câu này sai. Nước đẩy không khí ra thành bọt khí.
+feedback_true.en: Think of the shell under water. Where did its air go?
+feedback_true.vi: Em nhớ vỏ ốc dưới nước nhé. Không khí của nó đi đâu?
 > dựa trên ô Air in soil (ví dụ hai "pour water on dry soil, and bubbles come up"; ví dụ ba "the water pushes the air out").
-> DOK 2: dự đoán điều xảy ra từ ý chính ba và ô Không khí trong đất. Hình là đất (tình huống), không thấy bọt khí.
 > [CẦN KIỂM] Như ô Không khí trong đất.
+> SK-194 (22/12): câu cũ chép ví dụ ở ô Học.
 
 ### q6
 id: 7ccb972b-04ce-4066-a80d-e85f215b2709
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: empty_bottle_has_nothing
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The bottle looks empty. But it is full of air.
-statement.vi: Cái chai trông như rỗng. Nhưng bên trong đầy không khí.
+statement.en: Pour water into this bottle. Some air must come out.
+statement.vi: Rót nước vào chai này đi. Không khí sẽ phải đi ra.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -571,17 +571,16 @@ answer: true
 image.brief: [hình vẽ] Giấy cắt: chiếc chai thuỷ tinh trong, rỗng, không nắp, không nhãn, đứng trên phiến đá ngoài trời, sau là cỏ và đồi; không chữ, logo, người (phiên chính 24/11: ảnh chai cũ còn nhãn có chữ). Bài 3 (hình câu w1) dùng lại hình này.
 image.alt.en: An empty, clear glass bottle on a rock outdoors
 image.alt.vi: Chiếc chai thuỷ tinh trong, rỗng, đứng trên tảng đá ngoài trời
-hint.en: Think of the shell that went under water.
-hint.vi: Em nghĩ tới vỏ ốc bị nước phủ lên nhé.
+hint.en: Is anything in the bottle now?
+hint.vi: Bây giờ trong chai có gì không?
 explanation_correct.en: A bottle that looks empty is full of air.
 explanation_correct.vi: Cái chai trông như rỗng thật ra đầy không khí.
-explanation_wrong.en: Na is right. Under water, air would bubble out of it.
-explanation_wrong.vi: Na nói đúng. Dưới nước, không khí trong chai sẽ sủi bọt thoát ra.
-feedback_false.en: Air is invisible, but it fills the bottle.
-feedback_false.vi: Ta không nhìn thấy không khí, nhưng nó đầy trong chai.
+explanation_wrong.en: Na is right. Air fills it now, and water needs room.
+explanation_wrong.vi: Na nói đúng. Trong chai đang đầy không khí, mà nước thì cần chỗ.
+feedback_false.en: Air is invisible, but it fills the bottle now.
+feedback_false.vi: Không khí không nhìn thấy được, nhưng đang đầy trong chai.
 > dựa trên ô Takes up space (ví dụ một "a bottle that looks empty is full of air"; ví dụ hai, vỏ ốc là bằng chứng).
-> DOK 3: **Na nói đúng** (như *Đại dương* bài 7): bé còn giữ ý sai "chai rỗng không có gì" sẽ chọn "Na chưa đúng". Bé phải dùng bằng chứng vỏ ốc (ô Chiếm chỗ, câu q4) cho một vật mới (cái chai). Gợi ý trỏ bằng chứng, không trỏ tên ô. Lời Na hai câu, bốn và sáu từ EN.
-> `explanation_correct` đúng chữ `correction` của `empty_bottle_has_nothing`, đứng một mình được. Hình là cái chai (tình huống, đồ vật chỉ ở câu này; luật chung 3).
+> SK-194 (22/12): câu cũ chép nguyên câu Học. Bé nghĩ chai rỗng không có gì sẽ cãi. `explanation_correct` đúng chữ `correction`.
 
 ## Từ vựng
 

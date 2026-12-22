@@ -394,10 +394,10 @@ image.alt.vi: Vết ướt trên hòn đá nâu
 ### q1
 id: b190d26b-69fc-4af3-b715-1788fc4a0157
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: What do you use to drop water on a rock?
-prompt.vi: Em dùng gì để nhỏ nước lên hòn đá?
+prompt.en: You need just a tiny bit of water. What works best?
+prompt.vi: Em chỉ cần một chút xíu nước. Dùng gì hợp nhất?
 image.brief: Dùng lại hình `q1_water` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): clear plastic cup of water plain background
 image.alt.en: A plastic cup of water
 image.alt.vi: Cốc nhựa đựng nước
@@ -409,26 +409,27 @@ explanation_wrong.en: A dropper lets out one small drop at a time.
 explanation_wrong.vi: Ống nhỏ giọt cho nước ra từng giọt nhỏ.
 > Kính lúp và đèn pin là dụng cụ "nhìn kỹ" của bài hai; bé dễ nhầm vì ý chính một nói "watch closely". Ba ảnh cùng một dụng cụ trên nền trơn. Ảnh ống nhỏ giọt là ảnh chụp mới (ô Học chỉ có ống nhỏ giọt trong hình vẽ), nên đáp án không phải ảnh bé vừa thấy.
 > Rà chữ tester 11/11 (n7): hình câu hỏi đổi từ cốc thuỷ tinh của *Hô hấp* sang cốc nhựa trong đựng nước (ảnh mới của bài ba, `q1_water`), cho khớp mục An toàn (thử nước bằng cốc nhựa).
+> SK-194 (22/12): tên dụng cụ cũ lặp chữ trong câu hỏi (drop → dropper), hai lựa chọn sai (đèn pin, kính lúp) không ai chọn.
 
-#### option q1_magnifier
+#### option q1_cup
 correct: false
-feedback.en: A magnifying glass helps you look, not drop water.
-feedback.vi: Kính lúp để nhìn, không nhỏ được nước.
-label.en: magnifying glass
-label.vi: kính lúp
-image.brief: Dùng lại hình `q1_magnifier` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): magnifying glass black handle plain background
-image.alt.en: A magnifying glass
-image.alt.vi: Chiếc kính lúp
+feedback.en: A cup floods the rock, so you see nothing.
+feedback.vi: Đổ cả cốc thì nước tràn khắp đá, chẳng thấy được gì.
+label.en: a cup of water
+label.vi: cốc nước
+image.brief: Dùng lại hình `q1_water` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): clear plastic cup of water plain background
+image.alt.en: A plastic cup of water
+image.alt.vi: Cốc nhựa đựng nước
 
-#### option q1_torch
+#### option q1_spoon
 correct: false
-feedback.en: A torch gives light but cannot hold water.
-feedback.vi: Đèn pin chiếu sáng, không đựng được nước.
-label.en: torch
-label.vi: đèn pin
-image.brief: Dùng lại hình `q1_torch` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): flashlight torch plain background
-image.alt.en: A torch
-image.alt.vi: Chiếc đèn pin
+feedback.en: A spoon pours a lot at once, not one drop.
+feedback.vi: Thìa đổ ra nhiều nước cùng lúc, không ra từng giọt.
+label.en: a metal spoon
+label.vi: thìa inox
+image.brief: Dùng lại hình `q1_spoon` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): stainless steel spoon plain background
+image.alt.en: A metal spoon
+image.alt.vi: Chiếc thìa inox
 
 #### option q1_dropper
 correct: true
@@ -491,8 +492,8 @@ version: 1
 dok: 2
 prompt.en: Which rocks keep water out?
 prompt.vi: Những hòn đá nào không cho nước vào?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `q1` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): rock collection table top view
 image.alt.en: Many different rocks on a table
 image.alt.vi: Nhiều hòn đá khác nhau trên bàn
@@ -648,8 +649,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Rocks are solid, so water can never get in.
-statement.vi: Đá rắn chắc, nên nước không bao giờ vào được.
+statement.en: Rocks are solid, so water stays on top.
+statement.vi: Đá rắn chắc, nên nước đọng ở bên trên.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng

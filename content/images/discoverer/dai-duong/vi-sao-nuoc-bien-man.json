@@ -148,14 +148,6 @@
       "title": "Salt going into a glass of water",
       "note": "SK-066 (designer 23/11): giấy cắt style E: thìa nghiêng đổ muối vào cốc nước, hạt muối chìm xuống nhỏ dần, mờ dần (giấy trong mờ xếp bậc); không tay người, không chữ. Không có ảnh chụp hợp lệ (đã tìm 'salt dissolving water', 'salt in water', 'spoon of salt', 'stirring glass of water spoon', Commons category)."
     },
-    "q2.q2_burn": {
-      "own": {
-        "file": "content/images/own/dai-duong/vi-sao-nuoc-bien-man.q2.q2_burn.jpg",
-        "method": "drawn"
-      },
-      "title": "A candle flame burning",
-      "note": "SK-066 (designer 23/11): giấy cắt style E: một cây nến đang cháy, ngọn lửa ba lớp vàng hoè; cùng kiểu hình với hai thẻ kia của câu q2."
-    },
     "q3": {
       "same_as": "tray_deep_ocean",
       "lesson": "da-va-dat/vo-trai-dat"
@@ -268,6 +260,10 @@
     },
     "q4.q4_salty": {
       "same_as": "learn.explore.explore_salt_stays"
+    },
+    "q2.q2_float": {
+      "same_as": "learn.explore.explore_three",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
     }
   }
 }

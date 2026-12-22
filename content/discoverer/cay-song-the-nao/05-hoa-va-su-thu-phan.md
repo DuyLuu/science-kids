@@ -325,19 +325,19 @@ image.alt.vi: Những chùm hoa dài thõng từ cành cây trơ lá
 ### q1
 id: b0f97592-9a3f-4cbc-b3ef-6d74ac1d8edb
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which part of a plant makes seeds?
-prompt.vi: Bộ phận nào của cây làm ra hạt?
+prompt.en: An apple has seeds inside. Which part did it grow from?
+prompt.vi: Trong quả táo có hạt. Quả táo lớn lên từ bộ phận nào?
 image.brief: Dùng lại hình `explore_seeds`. Từ khoá tìm ảnh (EN): apple blossom petals falling tiny fruit
 image.alt.en: A branch in spring, close up
 image.alt.vi: Một cành cây mùa xuân, chụp gần
-hint.en: Think where new fruit first appears on a tree.
-hint.vi: Em nghĩ xem quả non nhú ra ở chỗ nào trên cây nhé.
-explanation_correct.en: Yes! Seeds grow inside the flower's middle.
-explanation_correct.vi: Đúng rồi! Hạt lớn lên ở phần giữa của hoa.
-explanation_wrong.en: The answer is the flower. Its middle grows into seeds.
-explanation_wrong.vi: Đáp án là hoa. Phần giữa của hoa lớn lên thành hạt.
+hint.en: What does an apple tree have before its fruit?
+hint.vi: Trước khi có quả, cây táo có gì nhỉ?
+explanation_correct.en: Yes! The middle of a flower grew into the apple.
+explanation_correct.vi: Đúng rồi! Phần giữa bông hoa lớn thành quả táo.
+explanation_wrong.en: The answer is the flower. Its middle grew into the apple.
+explanation_wrong.vi: Đáp án là hoa. Phần giữa bông hoa lớn thành quả táo.
 > DOK 1: nhớ lại ý chính một. Hình câu hỏi app ẩn; `alt` viết lại không nói "hoa", "quả" (không lộ đáp án). Ba ảnh chụp mượn.
 
 #### option q1_flower
@@ -350,8 +350,8 @@ image.alt.vi: Bông hoa trắng to đang nở
 
 #### option q1_roots
 correct: false
-feedback.en: Roots take up water. They do not make seeds.
-feedback.vi: Rễ hút nước. Rễ không làm ra hạt.
+feedback.en: Roots take up water. Apples do not grow from them.
+feedback.vi: Rễ hút nước. Quả táo không mọc ra từ rễ.
 label.en: the roots
 label.vi: rễ
 image.brief: Dùng lại hình `explore_roots` ở bài `da-va-dat/the-nao-la-dat-tot`. Từ khoá tìm ảnh (EN): plant roots in soil close up
@@ -360,8 +360,8 @@ image.alt.vi: Rễ cây len trong đất
 
 #### option q1_leaves
 correct: false
-feedback.en: Leaves make food. Seeds come from another part.
-feedback.vi: Lá làm ra thức ăn. Hạt đến từ bộ phận khác.
+feedback.en: Leaves make food. Fruit grows from another part.
+feedback.vi: Lá làm thức ăn. Quả lớn lên từ bộ phận khác.
 label.en: the leaves
 label.vi: lá
 image.brief: Dùng lại hình `q1_leaves` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): green leaves on branch close up
@@ -371,22 +371,22 @@ image.alt.vi: Cành lá xanh tươi
 ### q2
 id: 43007072-c637-4a4f-b51a-0f141755cd29
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_animals`. Từ khoá tìm ảnh (EN): bumblebee covered pollen purple flower
 image.alt.en: A bee on a purple flower
 image.alt.vi: Con ong đậu trên bông hoa tím
-sentence.en: The wind and bees carry {1} between flowers.
-sentence.vi: Gió và ong mang {1} đi giữa các bông hoa.
+sentence.en: The yellow dust on this bee is {1}.
+sentence.vi: Lớp bụi vàng trên mình con ong là {1}.
 answers: q2_pollen
-hint.en: Think of the yellow dust on a bee.
-hint.vi: Em nghĩ tới lớp bụi vàng trên mình con ong nhé.
-explanation_correct.en: Yes! Pollen rides on bees and on the wind.
-explanation_correct.vi: Đúng rồi! Phấn hoa theo con ong và theo gió đi xa.
-explanation_wrong.en: The answer is pollen. Bees and wind carry it.
-explanation_wrong.vi: Đáp án là phấn hoa. Ong và gió mang phấn đi.
+hint.en: It is tiny, and flowers make it.
+hint.vi: Nó bé li ti và do hoa làm ra.
+explanation_correct.en: Yes! Flowers make this yellow dust.
+explanation_correct.vi: Đúng rồi! Hoa làm ra lớp bụi vàng này.
+explanation_wrong.en: The answer is pollen. Flowers make this dust.
+explanation_wrong.vi: Đáp án là phấn hoa. Hoa làm ra lớp bụi này.
 > Câu Từ mới (SK-047): ô trống là từ core `pollen`. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ (pollen không đếm được; seeds, petals số nhiều: SK-047 cho "cùng loại từ chỉ vật"), cùng ảnh chụp cận. Hình câu hỏi app ẩn, `alt` viết lại bỏ chữ "pollen".
 
 #### bank q2_seeds
@@ -417,12 +417,12 @@ image.alt.vi: Bông hoa hồng to có cánh rộng
 ### q3
 id: 5ecf6077-4d3f-4938-9f63-59ad52df30f7
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which of these carry pollen between flowers?
 prompt.vi: Những gì mang phấn đi giữa các bông hoa?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_lotus`. Từ khoá tìm ảnh (EN): pink lotus flower pond bloom
 image.alt.en: A pink lotus flower open above a pond
 image.alt.vi: Bông sen hồng nở trên mặt ao
@@ -430,8 +430,8 @@ hint.en: Think what moves from flower to flower.
 hint.vi: Em nghĩ xem thứ gì đi từ hoa này sang hoa khác nhé.
 explanation_correct.en: Yes! Butterflies and wind both move pollen around.
 explanation_correct.vi: Đúng rồi! Bướm và gió đều đưa phấn hoa đi.
-explanation_wrong.en: Butterflies and wind carry pollen. Worms and fish cannot.
-explanation_wrong.vi: Bướm và gió mang phấn hoa. Giun và cá thì không.
+explanation_wrong.en: Butterflies and wind carry pollen. Worms stay in the soil.
+explanation_wrong.vi: Bướm và gió mang phấn đi. Giun ở trong đất.
 > DOK 2: phân loại theo ý chính ba (con vật bay tới hoa, gió). **Hai đáp án đúng**, trông khác hẳn nhau (bướm cận cảnh; đồi cỏ rạp gió). Bẫy giun (sống trong đất), cá (sống dưới nước). Bốn ảnh chụp. Hình câu hỏi app ẩn.
 
 #### option q3_butterfly
@@ -460,23 +460,23 @@ image.brief: Dùng lại hình `earthworm` ở bài `da-va-dat/the-nao-la-dat-to
 image.alt.en: An earthworm on damp soil
 image.alt.vi: Con giun đất trên đất ẩm
 
-#### option q3_fish
+#### option q3_sunlight
 correct: false
-feedback.en: Fish swim in rivers. They never visit flowers.
-feedback.vi: Cá bơi dưới sông. Cá không bao giờ tới thăm hoa.
-label.en: fish
-label.vi: cá
-image.brief: Dùng lại hình `explore_fresh` ở bài `song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho`. Từ khoá tìm ảnh (EN): freshwater fish underwater river plants pebbles
-image.alt.en: Many salmon swimming over pebbles in a clear river
-image.alt.vi: Đàn cá hồi bơi trên nền sỏi trong dòng sông trong
+feedback.en: Sunlight helps leaves make food. It carries no pollen.
+feedback.vi: Ánh nắng giúp lá làm thức ăn. Nắng không mang phấn đi.
+label.en: sunlight
+label.vi: ánh nắng
+image.brief: Dùng lại hình `tray_sunlight` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): sunbeams through clouds
+image.alt.en: Sunbeams coming through dark clouds
+image.alt.vi: Tia nắng xuyên qua đám mây tối
 
 ### q4
 id: cb4877e9-e717-43c7-9812-6a3d3722c043
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Corn has big, bright flowers to call in bees.
-prompt.vi: Cây ngô có hoa to, rực rỡ để gọi ong tới.
+prompt.en: Corn needs bees to carry its pollen.
+prompt.vi: Cây ngô cần ong mang phấn đi.
 image.brief: Dùng lại hình `tray_corn`. Từ khoá tìm ảnh (EN): corn tassels top of plants sky
 image.alt.en: Pale corn tassels at the top of tall plants
 image.alt.vi: Cờ ngô vàng nhạt trên ngọn cây ngô cao
@@ -487,8 +487,8 @@ explanation_correct.en: Corn flowers are plain. The wind carries their pollen.
 explanation_correct.vi: Hoa ngô giản dị. Gió mang phấn của hoa ngô đi.
 explanation_wrong.en: Corn tassels are plain. Wind shakes their pollen loose.
 explanation_wrong.vi: Cờ ngô giản dị. Gió lay cho phấn rơi ra.
-feedback_true.en: Look again: no bright petals, just dangling tassels.
-feedback_true.vi: Em nhìn lại nhé: không có cánh rực rỡ, chỉ có cờ ngô thõng xuống.
+feedback_true.en: Look again: loose, dangling tassels shake in the wind.
+feedback_true.vi: Em nhìn lại nhé: cờ ngô buông lỏng, đung đưa trong gió.
 > DOK 2: áp ô Gió vào một cây quen (bé nhìn hình để kiểm lời khẳng định). Đáp án Sai; `explanation_correct` đứng một mình được. Ảnh là thẻ Chơi (không thuộc lượt), hiện một lần trong lượt.
 
 ### q5
@@ -542,15 +542,15 @@ image.alt.vi: Con ong dính phấn đậu ở bông hoa thứ hai
 ### q6
 id: 9dc78313-f898-41a1-87bc-ef90baa879cc
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: flowers_only_pretty
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Flowers smell nice and look pretty. That is all they do.
-statement.vi: Hoa thơm và đẹp. Hoa chỉ làm có vậy thôi.
+statement.en: Flowers have bright petals so people will enjoy them.
+statement.vi: Hoa có cánh rực rỡ là để cho người ta ngắm.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -560,16 +560,15 @@ answer: false
 image.brief: [ảnh] Một luống hoa cúc vạn thọ cam vàng nở rộ ngoài vườn, chụp ngang tầm; không người, không lọ, không biển, không chữ. (Designer 02/12: phía sau luống có hàng cọc tre; chấp nhận, alt không cần nhắc.) Từ khoá tìm ảnh (EN): marigold flowers garden bloom
 image.alt.en: A bed of bright orange marigold flowers
 image.alt.vi: Luống hoa cúc vạn thọ màu cam rực rỡ
-hint.en: Think where an apple's seeds first came from.
-hint.vi: Em nghĩ xem hạt táo lúc đầu đến từ đâu nhé.
+hint.en: What are bright colours telling a bee?
+hint.vi: Màu rực rỡ nói gì với con ong nhỉ?
 explanation_correct.en: Flowers help a plant make seeds.
 explanation_correct.vi: Hoa giúp cây tạo ra hạt.
-explanation_wrong.en: Na mixed it up. Without flowers, there would be no seeds.
-explanation_wrong.vi: Na nhầm rồi. Không có hoa thì không có hạt.
-feedback_true.en: Bright petals call bees, so pollen can travel.
-feedback_true.vi: Cánh hoa rực rỡ gọi ong tới, nhờ đó phấn hoa đi được.
-> DOK 3: bắt lỗi lời Na bằng ý chính một, hai và câu q5. Lời Na hai câu, sáu và năm từ. `explanation_correct` đúng chữ `correction` của `flowers_only_pretty`, đứng một mình được. `feedback_true` cho bé thấy chính vẻ đẹp cũng có việc (gọi con vật).
-> Hình là tình huống (luống hoa đẹp), không phải bằng chứng.
+explanation_wrong.en: Na mixed it up. Bright petals call animals that carry pollen.
+explanation_wrong.vi: Na nhầm rồi. Cánh hoa rực rỡ gọi con vật tới mang phấn.
+feedback_true.en: Wild flowers are bright where no people go, too.
+feedback_true.vi: Hoa dại ở nơi không có người vẫn rực rỡ.
+> SK-194 (22/12): DOK 3, Na chưa đúng, lời Na bỏ chữ tuyệt đối. `explanation_correct` đúng chữ `correction`. Câu q4 bỏ ý "hoa rực rỡ gọi ong" để không hé câu này.
 
 ## Từ vựng
 

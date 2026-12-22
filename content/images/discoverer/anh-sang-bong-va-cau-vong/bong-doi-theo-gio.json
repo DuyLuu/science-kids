@@ -290,14 +290,7 @@
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:3. Nguồn 6000x4000."
     },
     "q6": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Equus_quagga_granti_-_Opole1.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Equus_quagga_granti_-_Opole1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Equus quagga granti - Opole1",
-      "author": "Pudelek (Marcin Szala)",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:3. Nguồn 2192x1644."
+      "same_as": "arrange.arrange_evening"
     },
     "vocab.noon": {
       "same_as": "learn.explore.explore_short"

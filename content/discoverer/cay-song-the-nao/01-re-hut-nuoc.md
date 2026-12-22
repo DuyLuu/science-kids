@@ -399,15 +399,15 @@ image.alt.vi: Bông hoa đỏ trên cây xanh
 ### q2
 id: 28448638-bbe0-4efd-8ee8-9f1e51b6a9c1
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `tray_sunflower`. Từ khoá tìm ảnh (EN): single sunflower plant growing field soil
 image.alt.en: A tall sunflower growing in a field
 image.alt.vi: Cây hướng dương cao mọc trên ruộng
-sentence.en: Tiny {1} soak up water from the soil.
-sentence.vi: Những {1} nhỏ li ti hút nước từ đất.
+sentence.en: Underground, fuzzy {1} touch lots of wet soil.
+sentence.vi: Dưới lòng đất, những {1} mảnh như tơ chạm vào rất nhiều đất ẩm.
 answers: q2_hairs
 hint.en: Think of the fuzzy parts near a root tip.
 hint.vi: Em nghĩ tới phần lông tơ gần đầu rễ nhé.
@@ -437,8 +437,8 @@ image.alt.vi: Rễ cây con phủ lớp lông trắng mịn
 #### bank q2_seeds
 label.en: seeds
 label.vi: hạt
-feedback.en: A seed holds a baby plant. Tiny root hairs soak up water from the soil.
-feedback.vi: Hạt chứa một cây con. Lông hút nhỏ li ti mới hút nước từ đất.
+feedback.en: Seeds grow into new plants. They do not help roots.
+feedback.vi: Hạt mọc thành cây mới. Hạt không giúp rễ hút nước.
 image.brief: [hình vẽ] Giấy cắt style E (SK-095), cùng bộ với `q2_hairs`, `q2_leaves`: một nhúm hạt khô trên nền trơn; không tay, không bao bì, không chữ. (Bài 4 `q3_seeds` và bài 5 `q2_seeds` không dùng lại hình này nữa, dùng ảnh hạt đậu xanh.)
 image.alt.en: A small pile of dry seeds
 image.alt.vi: Một nhúm hạt khô
@@ -450,8 +450,8 @@ version: 1
 dok: 2
 prompt.en: Which of these plants have roots?
 prompt.vi: Những cây nào có rễ?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `tray_dandelion`. Từ khoá tìm ảnh (EN): dandelion plant yellow flower lawn ground level
 image.alt.en: A yellow dandelion growing in short grass
 image.alt.vi: Cây bồ công anh hoa vàng mọc giữa cỏ
@@ -549,25 +549,49 @@ image.alt.vi: Giọt nước nằm giữa các hạt đất, phía trên rễ
 
 ### q5
 id: cbb30ae7-f68c-4117-922b-200b832f7536
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
-prompt.en: This plant grows in dry, cracked soil. Its roots find lots of water.
-prompt.vi: Cây này mọc trên đất khô nứt nẻ. Rễ của nó tìm được rất nhiều nước.
-image.brief: [ảnh] Một cây nhỏ (cỏ dại hay cây con) mọc giữa mặt đất khô nứt nẻ thành từng mảng, chụp gần ngang mặt đất; lá còn xanh hay hơi héo đều được; không người, không chữ. Từ khoá tìm ảnh (EN): small plant growing cracked dry soil drought
-image.alt.en: A small plant in dry, cracked ground
-image.alt.vi: Cây nhỏ mọc giữa đất khô nứt nẻ
-answer: false
-hint.en: Roots take up water that is in the soil.
-hint.vi: Rễ chỉ hút được nước có sẵn trong đất.
-explanation_correct.en: Dry soil holds little water, so roots get very little.
-explanation_correct.vi: Đất khô chứa rất ít nước, nên rễ hút được rất ít.
-explanation_wrong.en: Cracked soil is dry. There is little water for roots.
-explanation_wrong.vi: Đất nứt nẻ là đất khô. Có rất ít nước cho rễ.
-feedback_true.en: Cracks mean the soil has dried out.
-feedback_true.vi: Đất nứt là dấu hiệu đất đã khô cạn.
-> DOK 2: áp ý chính hai vào tình huống mới (rễ chỉ hút được nước có trong đất). Đáp án Sai; `explanation_correct` đứng một mình được. Không bàn hạn hán (nhắc *Lũ lụt và hạn hán* chỉ ở mức hình).
-> `prompt` hai câu, bảy và sáu từ.
+prompt.en: You move a seedling. Its root hairs break off. What happens?
+prompt.vi: Em bứng một cây con đi trồng. Lông hút bị đứt. Chuyện gì xảy ra?
+image.brief: Dùng lại hình `q2_seedling` ở bài `cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao`. Từ khoá tìm ảnh (EN): seedling in soil
+image.alt.en: A seedling growing in soil
+image.alt.vi: Một cây con mọc trên đất
+hint.en: What job do root hairs do?
+hint.vi: Lông hút làm việc gì nhỉ?
+explanation_correct.en: Yes! With fewer root hairs, less water gets in.
+explanation_correct.vi: Đúng rồi! Ít lông hút thì ít nước vào được cây.
+explanation_wrong.en: The answer is: it droops. Little water gets in now.
+explanation_wrong.vi: Đáp án là cây rũ xuống. Lúc này ít nước vào được cây.
+> SK-194 (22/12): DOK 2, câu "chuyện gì xảy ra": bé dùng việc của lông hút để đoán. Thay câu Đúng/Sai về đất nứt (nhìn ảnh là biết). [CẦN KIỂM] Cây bứng đi trồng hay héo vì đứt lông hút.
+
+#### option q5_droop
+correct: true
+label.en: it droops
+label.vi: cây rũ xuống
+image.brief: Dùng lại hình `q6` ở bài `cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao`. Từ khoá tìm ảnh (EN): drooping wilted plants field
+image.alt.en: Plants with drooping leaves in a dry field
+image.alt.vi: Những cây rũ lá ngoài đồng khô
+
+#### option q5_bloom
+correct: false
+feedback.en: A plant needs plenty of water to flower.
+feedback.vi: Cây cần nhiều nước mới nở hoa được.
+label.en: it flowers
+label.vi: cây nở hoa
+image.brief: Dùng lại hình `q6` ở bài `cay-song-the-nao/hoa-va-su-thu-phan`. Từ khoá tìm ảnh (EN): orange marigold flowers
+image.alt.en: A bed of bright orange flowers
+image.alt.vi: Luống hoa màu cam rực rỡ
+
+#### option q5_faster
+correct: false
+feedback.en: Growing takes water. This plant just lost its best helpers.
+feedback.vi: Muốn lớn thì cần nước. Cây vừa mất phần hút nước giỏi nhất.
+label.en: it grows faster
+label.vi: cây lớn nhanh hơn
+image.brief: Dùng lại hình `explore_up` ở bài `cay-song-the-nao/nuoc-di-trong-than-cay`. Từ khoá tìm ảnh (EN): tall corn plants
+image.alt.en: Tall green corn plants under a blue sky
+image.alt.vi: Những cây ngô xanh cao dưới trời xanh
 
 ### q6
 id: 01821538-be46-437d-8174-531e689c2a1e

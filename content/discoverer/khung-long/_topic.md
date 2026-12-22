@@ -362,20 +362,22 @@ capstone: true
 
 **Đáp án Đúng/Sai** (rút kinh nghiệm SK-031, tester N1: không theo một kiểu; rà chéo 9/11 đã đối chiếu `answer` của năm bài)
 
-| Bài | Câu `true_false` | Đáp án |
+| Bài | Câu | Đáp án |
 | --- | --- | --- |
-| 1 | w2 "Earth's crust is broken into giant pieces called plates." (ôn mảng, chủ đề một) | Đúng |
-| 1 | q6 `people_with_dinosaurs` | Sai |
-| 2 | w2 "In dinosaur times, Earth looked just like today." | Sai |
-| 2 | q6 `big_old_animal_is_dinosaur` | Đúng |
-| 3 | w2 "Some dinosaurs were as small as a chicken." | Đúng |
-| 3 | q6 `fossil_is_old_bone` | Sai |
-| 4 | w2 "Only bones can become fossils." | Sai |
-| 4 | w3 "Flying reptiles lived at the same time as dinosaurs." | Đúng |
-| 4 | q6 `all_dinosaurs_ate_meat` | Sai |
-| 5 | w2 "People and dinosaurs lived at the same time." | Sai |
-| 5 | w3 "A footprint can become a fossil." | Đúng |
-| 5 | q6 `space_rock_hit_every_dinosaur` | Đúng |
+| 01 | w2 "Earth's crust is broken into giant pieces called plates." | Đúng |
+| 01 | q6 `people_with_dinosaurs` "In cartoons people ride dinosaurs, so they lived together." | Sai |
+| 02 | w2 "In dinosaur times, Earth looked just like today." | Sai |
+| 02 | q6 `big_old_animal_is_dinosaur` "This flying reptile lived with dinosaurs but was not one." | Đúng |
+| 03 | w2 "Some dinosaurs were as small as a chicken." | Đúng |
+| 03 | q6 `fossil_is_old_bone` "This fossil is an old bone. It is not a rock." | Sai |
+| 04 | w2 "Only bones can become fossils." | Sai |
+| 04 | w3 "Flying reptiles lived at the same time as dinosaurs." | Đúng |
+| 04 | q6 `all_dinosaurs_ate_meat` "Dinosaurs were like T. rex. They hunted and ate meat." | Sai |
+| 05 | w2 "People and dinosaurs lived at the same time." | Sai |
+| 05 | w3 "A footprint can become a fossil." | Đúng |
+| 05 | q6 `space_rock_hit_every_dinosaur` "The rock hit one place, but the whole Earth changed." | Đúng |
+
+- SK-194 (22/12): bảng sinh lại từ file bài, 12 câu, 6 Đúng, 6 Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 Sáu câu Đúng, sáu câu Sai; câu sáu là Sai, Đúng, Sai, Sai, Đúng. Không bài nào có câu Đúng/Sai ở q1 tới q5 (bài năm cũng không: q1 tới q5 là `single_choice` và `multi_choice`). Câu `true_false` thêm sau này thì giữ cân bằng này.
 
@@ -411,7 +413,7 @@ Sáu câu Đúng, sáu câu Sai; câu sáu là Sai, Đúng, Sai, Sai, Đúng. Kh
   | 4 | `khung-long/hoa-thach-ke-chuyen-khung-long`, `single_choice`: cái nào là hoá thạch (khủng long đồ chơi, dấu chân trên cát ướt, dấu chân in trên đá; ba hình ôn ý "hoá thạch đã hoá thành đá", không còn là ba món của phần Chơi bài ba từ SK-169) | `khung-long/hoa-thach-ke-chuyen-khung-long`, `true_false`: "Only bones can become fossils." (Sai) | `khung-long/khung-long-la-gi`, `true_false`: "Flying reptiles lived at the same time as dinosaurs." (Đúng) |
   | 5 | `khung-long/khung-long-an-gi-song-ra-sao`, `single_choice`: khủng long cổ dài ăn gì (con cá, dương xỉ, con thằn lằn nhỏ; ba hình của câu q3 bài bốn) | `khung-long/trai-dat-rat-lau-ve-truoc`, câu "Em nghĩ sao?" ở dạng `true_false` (Sai), không gắn key | `khung-long/hoa-thach-ke-chuyen-khung-long`, `true_false`: "A footprint can become a fossil." (Đúng) |
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, như hai chủ đề trước): bài một hỏi "People and dinosaurs lived at the same time. What do you think?" · "Con người và khủng long từng sống cùng một thời. Em nghĩ sao?". Bài năm hỏi lại đúng câu này ở w2, để bé tự so.
-- **Câu sáu, lời Na** (mỗi câu EN tối đa mười từ). SK-044 (14/11, A2): trong năm bài, lời Na đã gộp thành một câu, tối đa mười từ EN và mười hai tiếng VI (bài một "In cartoons people ride dinosaurs, so they lived together."; bài hai "This flying reptile lived with dinosaurs but was not one."; bài ba "A fossil bone is just an old bone, not rock."; bài bốn "T. rex ate meat, so all dinosaurs ate meat."; bài năm "The rock hit one place, but the whole Earth changed."). Bản trong file bài là bản dùng; danh sách dưới là kế hoạch gốc.
+- **Câu sáu, lời Na** (mỗi câu EN tối đa mười từ). SK-044 (14/11, A2): trong năm bài, lời Na đã gộp thành một câu, tối đa mười từ EN và mười hai tiếng VI (bài một "In cartoons people ride dinosaurs, so they lived together."; bài hai "This flying reptile lived with dinosaurs but was not one."; bài ba "This fossil is an old bone. It is not a rock."; bài bốn "Dinosaurs were like T. rex. They hunted and ate meat."; bài năm "The rock hit one place, but the whole Earth changed."). Bản trong file bài là bản dùng; danh sách dưới là kế hoạch gốc.
   - Bài một: "In cartoons, people ride dinosaurs. So they lived together." · "Trong phim hoạt hình, người cưỡi khủng long. Vậy người và khủng long từng sống cùng nhau." Hình câu hỏi: mấy con khủng long đồ chơi bằng nhựa trên bàn học, không có hình người.
   - Bài hai: "This flying reptile lived with dinosaurs. But it was not a dinosaur." · "Con thằn lằn bay này sống cùng thời khủng long. Nhưng nó không phải khủng long." Hình: tranh phục dựng thằn lằn bay lượn trên biển, không có khủng long trong cảnh.
   - Bài ba: "A fossil bone is just an old bone. It is not rock." · "Xương hoá thạch chỉ là xương cũ thôi. Nó không phải là đá." Hình: ảnh khúc xương hoá thạch nằm trong lớp đá ở bãi đào.

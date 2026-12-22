@@ -123,10 +123,6 @@
       },
       "note": "SK-095 designer 02/12 (lượt 6, sửa luật một câu một kiểu hình): thay q2_petals bài 1 (nay là hình vẽ) bằng ảnh chụp, vì các lựa chọn còn lại của câu đều là ảnh chụp. Ảnh gốc: một bông đồng tiền đã bứt cánh nằm trên nền trắng, cánh hồng đỏ rời rải quanh (Commons, FlickreviewR đã duyệt CC BY 2.0; nguồn 2848x4272). Crop 5:2 phần dưới: chỉ thấy cánh hoa rời, mép trên còn chút đế hoa. Bài 8 q1_petals trỏ tới đây; bài 7 q2_petals là crop 1:1 riêng của cùng ảnh."
     },
-    "q1.q1_rain": {
-      "same_as": "q6",
-      "lesson": "cay-song-the-nao/re-hut-nuoc"
-    },
     "q2": {
       "same_as": "learn.explore.explore_recall"
     },
@@ -182,7 +178,8 @@
       "note": "SK-157 vòng 2 (designer 10/12): mục riêng thay same_as tray_rice (ảnh vuông lệch khung 5:2 của thẻ lựa chọn); cùng ảnh bông lúa trổ hoa của hoa-va-su-thu-phan tray.tray_rice, chép nguyên credit, crop 5:2 ngang."
     },
     "q4": {
-      "same_as": "arrange.arrange_bees"
+      "same_as": "learn.explore.explore_seeds",
+      "lesson": "bao-ve-thien-nhien/giu-thien-nhien"
     },
     "q4.q4_hives": {
       "source": "Wikimedia Commons",
@@ -271,6 +268,10 @@
     },
     "vocab.fruit": {
       "same_as": "learn.explore.explore_fruit"
+    },
+    "q1.q1_help": {
+      "same_as": "q4.q4_bee",
+      "lesson": "cay-song-the-nao/cay-moi-tu-canh-tu-cu"
     }
   }
 }

@@ -502,8 +502,8 @@ prompt.vi: Hình nào có dung nham?
 image.brief: Dùng lại hình `q1`. Ảnh câu hỏi không có dung nham, để không lộ đáp án. Từ khoá tìm ảnh (EN): volcano cone quiet landscape
 image.alt.en: A quiet volcano
 image.alt.vi: Núi lửa đang yên lặng
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 hint.en: Is the melted rock outside or under the ground?
 hint.vi: Đá nóng chảy ở bên ngoài hay ở dưới lòng đất?
 explanation_correct.en: Lava can flow down a volcano or into the sea.
@@ -610,8 +610,8 @@ image.alt.vi: Núi lửa đang phun trào
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
 > Rà chữ 9/11 (tester N1): nhãn trung tính chung cho cả năm câu sáu, xem ghi chú ở câu q6 bài một.
-statement.en: I only see volcanoes on TV, so Vietnam has none.
-statement.vi: Chỉ thấy núi lửa trên ti vi, nên Việt Nam không có.
+statement.en: Our hills are quiet and green. So Vietnam has no volcanoes.
+statement.vi: Đồi núi nước mình yên tĩnh, xanh mát. Vậy Việt Nam không có núi lửa.
 > SK-044 (14/11, A2): lời Na gộp thành một câu (mười từ, mười hai tiếng).
 speaker: na
 labels.true.en: Yes

@@ -439,8 +439,8 @@ version: 1
 dok: 2
 prompt.en: Which ones happen because Earth spins?
 prompt.vi: Những điều nào xảy ra vì Trái Đất tự quay?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa
 image.alt.en: Earth seen from space
 image.alt.vi: Trái Đất nhìn từ vũ trụ
@@ -561,21 +561,21 @@ feedback_true.vi: Nửa quay lưng với Mặt Trời đang là ban đêm.
 ### q6
 id: 931f28c8-8102-48e8-8323-4b6d40ba45d7
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: sun_moves_around_earth
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: The Sun crosses our sky, so it goes around Earth.
-statement.vi: Mặt Trời đi ngang bầu trời, vậy là Mặt Trời đi quanh Trái Đất.
+statement.en: At sunset, the Sun is not dropping. We are turning away.
+statement.vi: Lúc hoàng hôn, Mặt Trời không đi xuống. Chính ta đang quay đi.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: [ảnh] Mặt Trời lặn sát chân trời, thấy rõ đĩa Mặt Trời màu cam, trời cam đỏ, trên biển hoặc đồng bằng; không có người, thuyền gần, chữ; khác cảnh của `explore_rise` (một ảnh biển thì ảnh kia là đồng bằng). Từ `west` dùng lại; bài ba dùng lại (lựa chọn `q3_sunset`). Từ khoá tìm ảnh (EN): sunset sun disc horizon orange
 image.alt.en: The Sun going down, orange and low
 image.alt.vi: Mặt Trời lặn, đỏ cam, sát chân trời
@@ -583,12 +583,11 @@ hint.en: Think of trees seen from a moving train.
 hint.vi: Em nghĩ tới hàng cây nhìn từ con tàu đang chạy nhé.
 explanation_correct.en: Earth spins, so the Sun only seems to move.
 explanation_correct.vi: Trái Đất tự quay nên Mặt Trời chỉ như đang di chuyển.
-explanation_wrong.en: Earth is spinning. The Sun only seems to move.
-explanation_wrong.vi: Trái Đất đang quay. Mặt Trời chỉ như đang di chuyển.
-feedback_true.en: From a moving train, still trees seem to move.
-feedback_true.vi: Ngồi trên tàu đang chạy, hàng cây đứng yên mà như đang chạy.
-> DOK 3: bắt lỗi một lập luận (vế đầu đúng: mình thấy Mặt Trời đi ngang bầu trời; kết luận sai: vậy Mặt Trời đi quanh Trái Đất). Bé phải dùng ô Như đang đi và cách so sánh với con tàu. Lời Na mười từ EN; cả màn khoảng hai mươi hai từ EN (câu hỏi bốn, hướng dẫn năm, lời Na mười, hai nhãn hai, cộng một).
-> `explanation_correct` đúng chữ `correction` của `sun_moves_around_earth`, đứng một mình được (thẻ "Ý sai → Ý đúng"). Hình là tình huống (Mặt Trời thấp trên trời), không phải bằng chứng.
+explanation_wrong.en: Na is right. Earth is spinning, and we spin with it.
+explanation_wrong.vi: Na nói đúng. Trái Đất đang quay, và ta quay theo.
+feedback_false.en: From a moving train, still trees seem to move.
+feedback_false.vi: Ngồi trên tàu đang chạy, cây đứng yên trông như đang chạy.
+> SK-194 (22/12): DOK 3, đổi thành Na nói đúng: bé nghĩ Mặt Trời đi quanh Trái Đất sẽ cãi. `explanation_correct` đúng chữ `correction`.
 
 ## Từ vựng
 

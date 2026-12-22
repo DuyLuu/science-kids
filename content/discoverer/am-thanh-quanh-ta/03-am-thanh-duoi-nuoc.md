@@ -314,49 +314,49 @@ image.alt.vi: Hải âu đậu trên khúc gỗ giữa mặt nước
 ### q1
 id: 040b86cb-0ed0-4376-846f-2af07761ce87
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_turtle` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): Chelonia mydas; green sea turtle swimming
 image.alt.en: A sea turtle swimming
 image.alt.vi: Rùa biển đang bơi
-sentence.en: Humpback whales make long {1} under the sea.
-sentence.vi: Cá voi lưng gù tạo ra những {1} dài dưới biển.
+sentence.en: A humpback calls for ten minutes. That is its {1}.
+sentence.vi: Cá voi lưng gù kêu suốt mười phút. Đó là {1} của nó.
 answers: q1_songs
 hint.en: Humpbacks make long, changing sounds. What are they?
 hint.vi: Cá voi lưng gù tạo ra những tiếng dài, đổi dần. Đó là gì?
 explanation_correct.en: Yes! Humpbacks sing long songs under the sea.
 explanation_correct.vi: Đúng rồi! Cá voi lưng gù hát những bài hát dài dưới biển.
-explanation_wrong.en: The answer is songs. Humpbacks sing under water.
-explanation_wrong.vi: Đáp án là bài hát. Cá voi lưng gù hát dưới nước.
+explanation_wrong.en: The answer is song. Humpbacks sing long songs under water.
+explanation_wrong.vi: Đáp án là bài hát. Cá voi lưng gù hát những bài dài dưới nước.
 > Dựa trên ô Whale songs ("humpback whales sing long, changing songs").
 > Câu Từ mới (SK-047): ô trống là từ core `song` (số nhiều thêm -s). Ba thẻ cùng là danh từ số nhiều, cùng ảnh chụp. Câu không có "sing". Hình câu hỏi app ẩn.
 
 #### bank q1_songs
-label.en: songs
+label.en: song
 label.vi: bài hát
 image.brief: Dùng lại hình `explore_whale`. Từ khoá tìm ảnh (EN): humpback whales swimming underwater
 image.alt.en: Two humpback whales swimming in blue water
 image.alt.vi: Hai con cá voi lưng gù bơi trong nước xanh
 
-#### bank q1_stones
-label.en: stones
-label.vi: hòn đá
-feedback.en: Whales do not make stones.
-feedback.vi: Cá voi không tạo ra đá.
-image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth stone pebble
-image.alt.en: A smooth stone
-image.alt.vi: Hòn đá cuội
+#### bank q1_splash
+feedback.en: A splash is over in a moment. This goes on and on.
+feedback.vi: Cú quẫy nước xong ngay. Tiếng này thì kéo dài mãi.
+label.en: splash
+label.vi: cú quẫy nước
+image.brief: Dùng lại hình `q4_duck` ở bài `anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu`.
+image.alt.en: The duck splashing down onto the lake
+image.alt.vi: Con vịt đáp xuống mặt hồ, té nước
 
-#### bank q1_shadows
-label.en: shadows
-label.vi: cái bóng
-feedback.en: Shadows are made by light, not by voices.
-feedback.vi: Bóng do ánh sáng tạo ra, không do giọng kêu.
-image.brief: Dùng lại hình `explore_block` ở bài `anh-sang-bong-va-cau-vong/bong-tu-dau-ra`. Từ khoá tìm ảnh (EN): lone acacia tree savanna shadow sunny
-image.alt.en: A lone acacia tree and its shadow on dry land
-image.alt.vi: Cây keo đứng một mình và bóng của nó trên đồng khô
+#### bank q1_bubbles
+feedback.en: Bubbles float up and pop. A call needs a voice.
+feedback.vi: Bong bóng nổi lên rồi vỡ. Tiếng gọi thì cần giọng.
+label.en: bubbles
+label.vi: bong bóng nước
+image.brief: Dùng lại hình `q5_oxygen` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): photosynthesis oxygen bubbles water plant underwater
+image.alt.en: Water plant with tiny bubbles under water
+image.alt.vi: Rong dưới nước có những bọt khí nhỏ
 
 ### q2
 id: 48ed9604-ed71-41a8-88bd-7905e9a872cf
@@ -412,8 +412,8 @@ version: 1
 dok: 2
 prompt.en: Which of these make sounds under water?
 prompt.vi: Những con nào tạo ra âm thanh dưới nước?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_migrate` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): humpback whales migrating ocean
 image.alt.en: Whales swimming from a cold sea to a warm sea
 image.alt.vi: Cá voi bơi từ biển lạnh tới biển ấm

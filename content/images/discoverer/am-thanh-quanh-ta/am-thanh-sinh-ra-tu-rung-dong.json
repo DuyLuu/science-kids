@@ -166,12 +166,8 @@
       },
       "note": "SK-168 (designer 12/12): khoá mới q1_boulder: tảng đá tròn rất lớn nằm yên trên bãi cỏ (đá tảng băng hà, 4032×3024). Cắt 5:2 giữa tảng đá. Nền có vài cây trụi lá, không người. Alt đề xuất: EN «A huge rock resting in the grass» · VI «Tảng đá khổng lồ nằm yên trên bãi cỏ» (ảnh không phải đá tròn; đá tảng góc cạnh)."
     },
-    "q1.q1_lake": {
-      "same_as": "q1.q1_lake",
-      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
-    },
     "q2": {
-      "same_as": "tray.tray_mosquito"
+      "same_as": "tray.tray_lion"
     },
     "q2.q2_vibration": {
       "same_as": "learn.explore.explore_vibration"
@@ -179,10 +175,6 @@
     "q2.q2_shadow": {
       "same_as": "learn.explore.explore_block",
       "lesson": "anh-sang-bong-va-cau-vong/bong-tu-dau-ra"
-    },
-    "q2.q2_rainbow": {
-      "same_as": "vocab.mix",
-      "lesson": "anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau"
     },
     "q3": {
       "same_as": "tray.tray_hummingbird"
@@ -259,7 +251,8 @@
       "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai1.mjs"
     },
     "q5": {
-      "same_as": "learn.explore.explore_nature"
+      "same_as": "q1.q1_leaves",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
     },
     "q6": {
       "same_as": "learn.explore.explore_stop"
@@ -284,6 +277,13 @@
       "author": "Nicolas Eynaud",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "q1.q1_wind": {
+      "same_as": "tray.tray_air",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q2.q2_buzz": {
+      "same_as": "tray.tray_fly"
     }
   }
 }

@@ -287,10 +287,10 @@ feedback.vi: Đây là lần đầu hay là lần sau?
 ### q1
 id: e3311bd3-7051-4e06-937a-dc4f56f84729
 format: single_choice
-version: 2
+version: 3
 dok: 1
-prompt.en: Which tool do you use to time the water?
-prompt.vi: Dụng cụ nào đo thời gian nước chảy?
+prompt.en: How long did the water take? What tells you?
+prompt.vi: Nước chảy hết bao lâu? Thứ gì cho em biết?
 image.brief: Dùng lại hình `explore_setup`.
 image.alt.en: Two test bottles of soil and a jug of water
 image.alt.vi: Hai chai thí nghiệm đựng đất và một ca nước
@@ -334,22 +334,22 @@ image.alt.vi: Chiếc đồng hồ bấm giờ không có số
 ### q2
 id: ced310ac-a095-488d-8ab3-050b63fed413
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_better`.
 image.alt.en: Gloved hands pouring water into a test bottle
 image.alt.vi: Bàn tay đeo găng rót nước vào chai thí nghiệm
-sentence.en: In a {1}, you change only one thing.
-sentence.vi: Trong {1}, em chỉ thay đổi một thứ.
+sentence.en: You changed the soil and the water. It is not a {1}.
+sentence.vi: Em đổi cả đất lẫn lượng nước. Vậy chưa phải là {1}.
 answers: q2_fair_test
 hint.en: Think of the test with two bottles of soil.
 hint.vi: Em nghĩ tới thí nghiệm hai chai đất nhé.
-explanation_correct.en: Only one thing changes, so you know what caused it.
-explanation_correct.vi: Chỉ một thứ thay đổi, nên em biết nguyên nhân là gì.
-explanation_wrong.en: In a fair test, only one thing is different.
-explanation_wrong.vi: Trong thí nghiệm công bằng, chỉ một thứ khác nhau.
+explanation_correct.en: Change one thing only. Then you know what caused it.
+explanation_correct.vi: Chỉ đổi một thứ thôi thì mới biết nguyên nhân là gì.
+explanation_wrong.en: Two things changed at once, so it is not fair.
+explanation_wrong.vi: Hai thứ đổi cùng lúc, nên thí nghiệm chưa công bằng.
 > SK-047 (15/11, nháp AI): câu Từ mới phải điền một từ core của bài (fair test, measure, result); câu cũ điền "one thing". Câu mới là ý chính hai, chỗ trống là từ `fair_test`. Ba thẻ là ba danh từ của bài thí nghiệm: thí nghiệm công bằng, kết quả (từ `result`), biểu đồ cột (hình của từ `data`); đều là hình vẽ dùng lại, không cần hình mới. `version` 2; ba thẻ khối gỗ bỏ (ba hình đó không còn dùng). Gợi ý cũ trỏ ô "Keep it fair", tên ô gần như là đáp án.
 > (Bản trước 15/11: "A fair test changes {1}." với ba thẻ một thứ, hai thứ, mọi thứ; câu đó hỏi đúng nghĩa của luật, câu mới hỏi tên của luật.)
 
@@ -386,8 +386,8 @@ dok: 2
 prompt.en: Testing how fast water goes through, what stays the same?
 prompt.vi: Thử xem nước thấm qua đất nhanh thế nào, thứ gì giữ nguyên?
 > SK-140 vòng 3 (08/12, tester K11): câu cũ "which soil holds water" lệch với bài (đất nào cho nước qua nhanh nhất); đổi cho khớp; lựa chọn giữ; `version` 3 (đếm tay 10 từ EN).
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_setup`.
 image.alt.en: Two test bottles of soil and a jug of water
 image.alt.vi: Hai chai thí nghiệm đựng đất và một ca nước

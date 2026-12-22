@@ -478,7 +478,7 @@ prompt.en: Which reptiles still live today?
 prompt.vi: Những con bò sát nào ngày nay vẫn còn?
 > SK-044 (14/11, A2): câu cũ hai câu, mười lăm tiếng; bỏ câu "Khủng long là bò sát" (ảnh da vảy của mô hình khủng long gợi ý này; `feedback` của lựa chọn khủng long ba sừng nhắc lại). Nay năm từ, chín tiếng.
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction (A8).
 image.brief: [ảnh mô hình] Nhìn gần mô hình khủng long ba sừng cỡ thật ở công viên (Anava, Israel, cùng công viên với `tray_longneck` bài một), cắt vuông quanh diềm cổ, mắt, vai và lưng, thấy rõ da có vảy; mép dưới thấy vài gai diềm của một mô hình con nhỏ; không thấy chân; không có người, không có chữ, không có biển tên. Từ khoá tìm ảnh (EN): Triceratops model scaly skin close up
 image.alt.en: A close look at a dinosaur model's scaly skin
@@ -583,7 +583,7 @@ image.alt.vi: Cây đậu nở đầy hoa
 ### q5
 id: da960e6a-28c3-4d06-9b5c-f28e039123bf
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: How do scientists know the space rock hit?
 prompt.vi: Sao nhà khoa học biết khối đá đã đâm xuống?
@@ -623,8 +623,8 @@ image.alt.vi: Một chồng sách cổ
 
 #### option q5_rocks
 correct: true
-label.en: clues in rocks
-label.vi: manh mối trong đá
+label.en: old dust in the ground
+label.vi: lớp bụi cổ dưới đất
 image.brief: [ảnh] Vách đá có nhiều lớp đá màu khác nhau xếp chồng, ở giữa có một lớp tối khác hẳn (lớp ranh giới cuối thời khủng long ở Colorado, Mỹ); không có búa để so kích thước như brief đầu; không có người, không có chữ hay biển báo. Từ khoá tìm ảnh (EN): K-Pg boundary layer outcrop
 image.alt.en: Layers of rock with a thin band
 image.alt.vi: Các lớp đá có một lớp mỏng ở giữa

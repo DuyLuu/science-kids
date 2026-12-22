@@ -385,8 +385,8 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `magnifying_glass`. Từ khoá tìm ảnh (EN): magnifying glass plain background
 image.alt.en: A magnifying glass
 image.alt.vi: Chiếc kính lúp
-sentence.en: Granite has lots of shiny {1}.
-sentence.vi: Đá hoa cương có nhiều {1} lấp lánh.
+sentence.en: The shiny dots in granite are its {1}.
+sentence.vi: Những chấm lấp lánh trong đá hoa cương là các {1} của nó.
 answers: q2_grains
 hint.en: Think of granite under a magnifying glass.
 hint.vi: Em nhớ lại đá hoa cương khi soi kính lúp nhé.
@@ -426,19 +426,19 @@ image.alt.vi: Những hạt gạo
 ### q3
 id: a83a8c83-c5fb-4294-a5ae-477a4fbf93b8
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which rocks have tiny holes?
 prompt.vi: Những hòn đá nào có lỗ nhỏ li ti?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_look`. Từ khoá tìm ảnh (EN): magnifying glass on rock
 image.alt.en: A magnifying glass on a rock
 image.alt.vi: Kính lúp đặt trên hòn đá
 hint.en: Look closely at the surface of each rock.
 hint.vi: Em nhìn thật kỹ mặt từng hòn đá nhé.
-explanation_correct.en: Bubbles in cooling lava left holes in pumice and basalt.
-explanation_correct.vi: Bọt khí trong dung nham đang nguội để lại lỗ trong đá bọt và đá ba-dan.
+explanation_correct.en: Look closely at both. Tiny holes dot them all over.
+explanation_correct.vi: Nhìn kỹ cả hai mà xem. Lỗ nhỏ li ti có ở khắp hòn đá.
 explanation_wrong.en: Pumice and basalt both have tiny holes.
 explanation_wrong.vi: Đá bọt và đá ba-dan đều có lỗ nhỏ li ti.
 > DOK 2: quan sát và phân loại bốn mẫu đá theo một đặc điểm nhìn được. Đá hoa cương (lốm đốm) và sa thạch (sần hạt cát) dễ bị nhìn nhầm là có lỗ. Bốn ảnh đều là mẫu đá bé đã gặp ở phần Học hoặc phần Chơi, cùng nền kem. `alt` chỉ tả màu.
@@ -471,64 +471,64 @@ image.alt.en: A dark rock
 image.alt.vi: Hòn đá sẫm màu
 > `alt` đổi so với chỗ gốc để không nói "có lỗ".
 
-#### option q3_sandstone
+#### option q3_chalk
 correct: false
-feedback.en: Sandstone shows sand grains and layers.
-feedback.vi: Sa thạch có hạt cát và vân lớp.
-label.en: sandstone
-label.vi: sa thạch
-image.brief: Dùng lại hình `tray_sandstone`. Từ khoá tìm ảnh (EN): sandstone rock sample layers
-image.alt.en: A yellow-brown rock
-image.alt.vi: Hòn đá màu vàng nâu
-
-### q4
-id: e1173ae0-20a6-4daf-b027-bbf24bb4aaac
-format: single_choice
-version: 1
-dok: 2
-prompt.en: Which rock is made of thin, flat sheets?
-prompt.vi: Hòn đá nào gồm nhiều tấm mỏng xếp chồng?
-image.brief: Dùng lại hình `quarry` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): open pit stone quarry terraces
-image.alt.en: An open quarry
-image.alt.vi: Mỏ đá lộ thiên
-hint.en: Look closely at the edge of each rock.
-hint.vi: Em nhìn kỹ mép của từng hòn đá nhé.
-explanation_correct.en: Slate has thin layers, so it splits into flat sheets.
-explanation_correct.vi: Đá phiến có các lớp mỏng, nên nó tách thành từng tấm phẳng.
-explanation_wrong.en: The edge of slate shows many thin sheets.
-explanation_wrong.vi: Mép đá phiến có nhiều tấm mỏng xếp chồng.
-> A2 (SK-043, 14/11): câu hỏi cũ mười chín chữ ("Hòn đá của Nam…"), bỏ nhân vật Nam, còn chín chữ.
-> DOK 2: so một mô tả với vẻ ngoài của ba mẫu đá. Câu hỏi không nói màu, để bé không chọn theo màu. Đá hoa cương hồng (lốm đốm) và đá phấn (trắng, chưa học ở bài này) là hai mẫu không có lớp. Ảnh hình câu hỏi là mỏ đá, không cho thấy hòn đá của Nam.
-> [CẦN KIỂM] Đá phiến tách được thành tấm mỏng (ghi chú ô `explore_layers`).
-> Rà chữ tester 11/11 (n2): câu hỏi tả điều nhìn thấy ("made of thin, flat sheets") thay vì nhắc ví dụ ô Học; gợi ý đổi từ tên ô "Layers" sang cách nhìn (mép đá). Ảnh `tray_slate` phải thấy rõ mép tách lớp (brief gốc đã dặn).
-
-#### option q4_slate
-correct: true
-label.en: slate
-label.vi: đá phiến
-image.brief: Dùng lại hình `tray_slate`. Từ khoá tìm ảnh (EN): slate rock sample
-image.alt.en: A dark grey rock
-image.alt.vi: Hòn đá màu xám sẫm
-
-#### option q4_pink_granite
-correct: false
-feedback.en: Pink granite has grains, but no thin sheets.
-feedback.vi: Đá hoa cương hồng có hạt, không tách thành tấm.
-label.en: pink granite
-label.vi: đá hoa cương hồng
-image.brief: Dùng lại hình `tray_pink_granite`. Từ khoá tìm ảnh (EN): pink granite rock sample
-image.alt.en: A pink rock
-image.alt.vi: Hòn đá màu hồng
-
-#### option q4_chalk
-correct: false
-feedback.en: This chalk is soft and does not split into sheets.
-feedback.vi: Đá phấn mềm, không tách thành tấm mỏng.
+feedback.en: This rock is smooth. You can see no holes.
+feedback.vi: Hòn đá này mịn. Em không thấy lỗ nào.
 label.en: chalk
 label.vi: đá phấn
 image.brief: Dùng lại hình `chalk` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): chalk rock sample
 image.alt.en: A white rock
 image.alt.vi: Hòn đá màu trắng
+
+### q4
+id: e1173ae0-20a6-4daf-b027-bbf24bb4aaac
+format: single_choice
+version: 2
+dok: 2
+prompt.en: What made the tiny holes in pumice?
+prompt.vi: Điều gì tạo ra những lỗ nhỏ trong đá bọt?
+image.brief: Dùng lại hình `quarry` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): open pit stone quarry terraces
+image.alt.en: An open quarry
+image.alt.vi: Mỏ đá lộ thiên
+hint.en: Pumice was once hot and runny.
+hint.vi: Đá bọt từng là thứ nóng chảy, sền sệt.
+explanation_correct.en: Lava cooled around the bubbles, so holes stayed behind.
+explanation_correct.vi: Dung nham nguội quanh bọt khí, nên để lại lỗ.
+explanation_wrong.en: It was bubbles. The lava went hard around them.
+explanation_wrong.vi: Đó là bọt khí. Dung nham cứng lại quanh chúng.
+> A2 (SK-043, 14/11): câu hỏi cũ mười chín chữ ("Hòn đá của Nam…"), bỏ nhân vật Nam, còn chín chữ.
+> [CẦN KIỂM] Đá phiến tách được thành tấm mỏng (ghi chú ô `explore_layers`).
+> Rà chữ tester 11/11 (n2): câu hỏi tả điều nhìn thấy ("made of thin, flat sheets") thay vì nhắc ví dụ ô Học; gợi ý đổi từ tên ô "Layers" sang cách nhìn (mép đá). Ảnh `tray_slate` phải thấy rõ mép tách lớp (brief gốc đã dặn).
+> SK-194 (22/12): câu cũ chỉ hỏi nhìn hình (tấm mỏng), trò chơi đã có. Nay hỏi vì sao đá có lỗ.
+
+#### option q4_rain
+correct: false
+feedback.en: Rain wears rock down slowly. It makes no round bubbles.
+feedback.vi: Mưa bào mòn đá rất chậm. Mưa không tạo ra bọt tròn.
+label.en: drops of rain
+label.vi: giọt mưa rơi xuống
+image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden
+image.alt.en: Heavy rain falling
+image.alt.vi: Mưa to đang rơi
+
+#### option q4_bubbles
+correct: true
+label.en: bubbles in hot lava
+label.vi: bọt khí trong dung nham
+image.brief: Dùng lại hình `q4_slope` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava flow volcano slope
+image.alt.en: Red-hot lava on a volcano
+image.alt.vi: Dung nham đỏ rực trên sườn núi lửa
+
+#### option q4_worm
+correct: false
+feedback.en: Worms dig in soft soil. Rock is far too hard.
+feedback.vi: Giun đào trong đất mềm. Đá thì cứng quá.
+label.en: worms digging
+label.vi: giun đào
+image.brief: Dùng lại hình `earthworm` ở bài `da-va-dat/the-nao-la-dat-tot`. Từ khoá tìm ảnh (EN): earthworm on moist soil close up
+image.alt.en: An earthworm on damp soil
+image.alt.vi: Con giun đất trên đất ẩm
 
 ### q5
 id: 89a1dab5-e215-4fa7-8ecc-f8f6b593e8d3
@@ -537,8 +537,8 @@ version: 2
 dok: 2
 prompt.en: Which ones are real rocks?
 prompt.vi: Những thứ nào là đá thật?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `rock` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): limestone karst Ninh Binh river
 image.alt.en: A grey rocky mountain
 image.alt.vi: Núi đá vôi màu xám

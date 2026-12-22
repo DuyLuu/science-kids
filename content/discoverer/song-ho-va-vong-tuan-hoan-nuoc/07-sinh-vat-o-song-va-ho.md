@@ -477,7 +477,7 @@ dok: 2
 prompt.en: Which places have fresh water?
 prompt.vi: Những nơi nào có nước ngọt?
 instruction.en: Pick the right answer or answers.
-instruction.vi: Em chọn đáp án đúng (có thể nhiều hơn một).
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 > version giữ (SK-168): chỉ đổi instruction
 image.brief: Dùng lại hình `tray_nymph`. Từ khoá tìm ảnh (EN): dragonfly nymph underwater pond
 image.alt.en: A young dragonfly underwater on a muddy stone
@@ -589,44 +589,44 @@ label.vi: ao nước lặng
 ### q5
 id: 32318e7d-7e2d-4b83-9a71-f0bbc51c7b28
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Fish that cling to rocks often live in fast streams.
-prompt.vi: Cá biết bám chặt vào đá thường sống ở suối xiết.
+prompt.en: A fish that clings to rocks needs a still pond.
+prompt.vi: Loài cá biết bám vào đá thì cần ao nước lặng.
 image.brief: [ảnh] Một con suối chảy xiết sủi bọt trắng qua đá giữa rừng, chụp gần vừa (designer đã chọn `Cascade creek teton 20100822 122124 1.jpg`, CC BY 3.0, G. Edward Johnson); khác `explore_around` (ảnh đó nước êm hơn, nhiều tảng đá lớn) và khác `explore_signs`; không người, thuyền, áo phao, cầu, chữ. Ô `explore_fast_still` (phần trên) dùng lại. Từ khoá tìm ảnh (EN): fast mountain stream rapids rocks
 image.alt.en: A fast stream foaming over rocks in a forest
 image.alt.vi: Suối chảy xiết sủi bọt qua đá giữa rừng
-answer: true
+answer: false
 hint.en: Think what strong currents do to things that let go.
 hint.vi: Em nghĩ xem dòng nước mạnh làm gì với thứ không bám chặt nhé.
-explanation_correct.en: They cling, so the current cannot wash them away.
-explanation_correct.vi: Chúng bám chặt, nên dòng nước không cuốn trôi được.
-explanation_wrong.en: Clinging fish hold on, so they live in fast streams.
-explanation_wrong.vi: Cá bám đá bám chặt, nên sống được ở suối xiết.
-feedback_false.en: Still ponds have no current, so fish need not cling.
-feedback_false.vi: Ao lặng không có dòng nước xiết, nên cá không cần bám.
+explanation_correct.en: Clinging helps a fish hold on in a fast stream.
+explanation_correct.vi: Bám vào đá giúp cá trụ lại trong suối chảy xiết.
+explanation_wrong.en: It is false. A still pond has no current to fight.
+explanation_wrong.vi: Câu này sai. Ao lặng không có dòng nước xiết để phải bám.
+feedback_true.en: Which one could push a fish away: pond or stream?
+feedback_true.vi: Nơi nào dễ cuốn cá đi, ao lặng hay suối xiết?
 > dựa trên ô Xiết hay lặng (ví dụ một "in a fast current, some fish cling to rocks"). K13 (SK-155): giải thích và feedback có "so".
-> DOK 2: suy ra nơi sống từ một đặc điểm (ý chính ba, ví dụ một ô Xiết hay lặng). Câu Đúng. Hình là tình huống (suối xiết), không có con cá nào (không lộ đáp án). Gợi ý trỏ cách nghĩ, không nói phán quyết.
 > [CẦN KIỂM] Như ô `explore_fast_still`: cá bám đá có miệng, vây bám để không bị nước xiết cuốn.
+> SK-194 (22/12): câu cũ chép ô Học; nay bé phải nghĩ bám để làm gì.
 
 ### q6
 id: 12b51061-37f7-4597-b290-f068d0fd7c82
 format: true_false
-version: 1
+version: 2
 dok: 3
 misconception: dragonflies_start_in_air
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Dragonflies fly in the sky. So they do not live in water.
-statement.vi: Chuồn chuồn bay trên trời. Vậy chuồn chuồn không sống dưới nước.
+statement.en: This dragonfly did not always fly. It once lived underwater.
+statement.vi: Con chuồn chuồn này đâu phải lúc nào cũng bay. Hồi nhỏ nó sống dưới nước.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
-answer: false
+answer: true
 image.brief: Dùng lại hình `q3_dragonfly` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
 image.alt.en: A dragonfly
 image.alt.vi: Con chuồn chuồn
@@ -634,13 +634,12 @@ hint.en: Think where a frog lives before it has legs.
 hint.vi: Em nghĩ xem ếch sống ở đâu khi chưa có chân nhé.
 explanation_correct.en: Young dragonflies live underwater before they can fly.
 explanation_correct.vi: Chuồn chuồn lúc nhỏ sống dưới nước, rồi mới bay được.
-explanation_wrong.en: Young dragonflies live underwater, so we rarely see them.
-explanation_wrong.vi: Chuồn chuồn non sống dưới nước, nên ta ít khi thấy.
-feedback_true.en: They live underwater, so we rarely see young ones.
-feedback_true.vi: Chuồn chuồn non sống dưới nước, nên ta ít khi thấy.
+explanation_wrong.en: Na is right. Remember the old skin by the pond.
+explanation_wrong.vi: Na nói đúng. Em nhớ lớp vỏ cũ bên bờ ao nhé.
+feedback_false.en: A frog starts as a tadpole. What about a dragonfly?
+feedback_false.vi: Ếch bắt đầu từ nòng nọc. Còn chuồn chuồn thì sao?
 > dựa trên ô Lúc nhỏ dưới nước (câu chính; ví dụ một "a tadpole grows legs, then hops onto land" cho gợi ý; ví dụ hai, ba). K13 (SK-155): `explanation_wrong`, `feedback_true` có "so"; `explanation_correct` giữ chữ `correction` (miễn K13).
-> DOK 3: bắt lỗi một lập luận "chỉ thấy bay, vậy không bao giờ ở dưới nước" (vế đầu đúng: ta hay thấy chuồn chuồn bay; kết luận sai: chuồn chuồn non sống dưới nước mà ta không thấy). Bé dùng ý chính hai và bằng chứng ở ô Lúc nhỏ dưới nước (vỏ lột). Gợi ý đưa một trường hợp giống (nòng nọc), không trỏ tên ô, không nói phán quyết. Lời Na hai câu, sáu và sáu từ EN. Cả màn khoảng hai mươi hai từ EN.
-> `explanation_correct` đúng chữ `correction` đề xuất cho `_topic.md`, đứng một mình được (SK-047). Hình là chuồn chuồn trưởng thành đậu trên cành (tình huống), không phải ảnh vỏ lột (bằng chứng).
+> SK-194 (22/12): DOK 3, đổi thành Na nói đúng: bé nghĩ chuồn chuồn sinh ra trên trời sẽ cãi. `explanation_correct` đúng chữ `correction`.
 
 ## Từ vựng
 

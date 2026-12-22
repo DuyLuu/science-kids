@@ -37,7 +37,7 @@ statement.vi: Mỗi ngày, Mặt Trời đi một vòng quanh Trái Đất.
 correction.en: Earth spins, so the Sun only seems to move.
 correction.vi: Trái Đất tự quay nên Mặt Trời chỉ như đang di chuyển.
 > [CẦN KIỂM] Quan niệm "Mặt Trời đi quanh Trái Đất làm ra ngày và đêm" có trong các nghiên cứu về mô hình Trái Đất của trẻ tiểu học (biên tập nhớ Vosniadou và Brewer, năm một nghìn chín trăm chín mươi tư; chưa tra lại). Một vòng tự quay tính theo Mặt Trời khoảng hai mươi bốn giờ; chữ cho trẻ chỉ nói "một ngày và một đêm".
-note: Bài một (*Trái Đất tự quay: ngày và đêm*): ý chính hai, ba; ô Học `explore_seems` (ngồi tàu thấy hàng cây như chạy); câu q6 gắn key (Na chưa đúng: "The Sun crosses our sky, so it goes around Earth."). `explanation_correct` câu q6 đúng chữ `correction`. Bài tám hỏi lại câu "Em nghĩ sao?" của bài một ở Khởi động. Khác key Explorer `sun_stays_still` (mức thấy: Mặt Trời mọc, lên cao, lặn). Nháp AI 23/11/2026.
+note: Bài một (*Trái Đất tự quay: ngày và đêm*): ý chính hai, ba; ô Học `explore_seems` (ngồi tàu thấy hàng cây như chạy); câu q6 gắn key (**Na nói đúng**: "At sunset, the Sun is not dropping. We are turning away."). `explanation_correct` câu q6 đúng chữ `correction`. Bài tám hỏi lại câu "Em nghĩ sao?" của bài một ở Khởi động. Khác key Explorer `sun_stays_still` (mức thấy: Mặt Trời mọc, lên cao, lặn). Nháp AI 23/11/2026.
 
 ### seasons_from_distance
 id: d39c37f7-18b3-4d76-9755-5f972f34ce72
@@ -55,12 +55,12 @@ statement.vi: Mặt Trời không phải là ngôi sao. Sao thì bé tí.
 correction.en: The Sun is a star. Other stars only look tiny from far away.
 correction.vi: Mặt Trời là một ngôi sao. Các sao khác chỉ trông nhỏ vì ở rất xa.
 > [CẦN KIỂM] Mặt Trời là một ngôi sao cỡ trung bình; nhiều ngôi sao to hơn Mặt Trời rất nhiều. Quan niệm "Mặt Trời không phải sao" có trong danh sách quan niệm sai về thiên văn của trẻ (biên tập nhớ, chưa tra nguồn cụ thể).
-note: Bài ba (*Mặt Trời là ngôi sao gần ta nhất*): ý chính một, ba (SK-144 đổi thứ tự ý chính 2, 3); ô `explore_star`, `explore_far_suns`; kệ Chơi (ngôi sao của ta, các ngôi sao ở xa); câu q1, q3; câu q6 gắn key (Na chưa đúng: "Stars are tiny dots. The Sun is too big to be one."). Explorer #10 có key `stars_are_tiny` (mức thấy: sao to nhưng ở xa); bài này đi tiếp: các ngôi sao là những mặt trời ở xa. Nháp AI 23/11/2026.
+note: Bài ba (*Mặt Trời là ngôi sao gần ta nhất*): ý chính một, ba (SK-144 đổi thứ tự ý chính 2, 3); ô `explore_star`, `explore_far_suns`; kệ Chơi (ngôi sao của ta, các ngôi sao ở xa); câu q1, q3; câu q6 gắn key (Na chưa đúng: "Stars look tiny. The Sun looks big. So it is no star."). Explorer #10 có key `stars_are_tiny` (mức thấy: sao to nhưng ở xa); bài này đi tiếp: các ngôi sao là những mặt trời ở xa. Nháp AI 23/11/2026.
 
 ### moon_phases_earth_shadow
 id: 9018defe-757c-49d1-b98f-d80799187d0f
-statement.en: The Moon looks thin because Earth's shadow covers it.
-statement.vi: Trăng trông mảnh vì bóng Trái Đất che mất.
+statement.en: The Moon is thin today. The Sun still lights half of it.
+statement.vi: Hôm nay trăng mảnh. Mặt Trời vẫn chiếu sáng một nửa Mặt Trăng.
 correction.en: A thin Moon is still half lit. We see only a small part of it.
 correction.vi: Trăng mảnh vẫn được chiếu sáng một nửa. Ta chỉ thấy một phần nhỏ của nửa đó.
 > SK-144 (content-editor G, 08/12): `correction` đổi theo bản mẫu 2.8 (bản cũ trùng chữ `explanation_correct` q6 và không có lý do, K13); hai câu, bảy và tám từ; q6 bài 04 `explanation_correct` đúng chữ này.
@@ -220,10 +220,10 @@ Tên EN · VI khớp từng chữ danh mục (bài 7 theo tên EN mới, SK-065 
 
 | Bài · file | Tên EN · VI | `stage` | Ý chính (rút gọn) | Key câu q6 · Na | Từ `core` · `extra` | Thẻ thưởng |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 · `01-trai-dat-tu-quay-ngay-va-dem.md` | Earth spins: day and night · Trái Đất tự quay: ngày và đêm | `opener` | Quả cầu khổng lồ trong vũ trụ, to tới mức mặt đất trông phẳng · luôn tự quay, mỗi vòng một ngày một đêm · nửa quay về Mặt Trời là ngày, nửa kia là đêm | `sun_moves_around_earth` · chưa đúng | sphere, space, spin · east, west | `earth_from_space_card` |
+| 1 · `01-trai-dat-tu-quay-ngay-va-dem.md` | Earth spins: day and night · Trái Đất tự quay: ngày và đêm | `opener` | Quả cầu khổng lồ trong vũ trụ, to tới mức mặt đất trông phẳng · luôn tự quay, mỗi vòng một ngày một đêm · nửa quay về Mặt Trời là ngày, nửa kia là đêm | `sun_moves_around_earth` · **đúng** | sphere, space, spin · east, west | `earth_from_space_card` |
 | 2 · `02-trai-dat-quay-quanh-mat-troi-mot-nam.md` | Earth orbits the Sun: a year · Trái Đất quay quanh Mặt Trời: một năm | `core` | Đường đi quanh Mặt Trời là quỹ đạo · một vòng là một năm, khoảng ba trăm sáu mươi lăm ngày · Trái Đất và các hành tinh khác đi quanh Mặt Trời, cùng Mặt Trời tạo thành hệ Mặt Trời | `seasons_from_distance` · chưa đúng | orbit, year, Solar System · season | `earth_and_moon_card` |
 | 3 · `03-mat-troi-la-ngoi-sao-gan-ta-nhat.md` | The Sun is our nearest star · Mặt Trời là ngôi sao gần ta nhất | `core` | Mặt Trời là quả cầu khí rất nóng tự phát sáng, một ngôi sao · khoảng một trăm Trái Đất xếp hàng mới bằng bề ngang Mặt Trời · các sao khác cũng là mặt trời, ở xa hơn rất nhiều nên trông nhỏ (SK-144 đổi thứ tự ý 2, 3) | `sun_not_a_star` · chưa đúng | star, gas, huge · glow | `our_star_card` |
-| 4 · `04-mat-trang-trang-tron-trang-khuyet.md` | The Moon: full and crescent · Mặt Trăng: trăng tròn, trăng khuyết | `core` | Trăng không tự phát sáng, sáng nhờ Mặt Trời · đi một vòng quanh Trái Đất khoảng một tháng · luôn có một nửa được chiếu sáng, ta thấy phần đó lúc nhiều lúc ít | `moon_phases_earth_shadow` · chưa đúng | new Moon, phase · half Moon, crescent (SK-144: `crater`, `Moon rock` bỏ) | `full_moon_card` |
+| 4 · `04-mat-trang-trang-tron-trang-khuyet.md` | The Moon: full and crescent · Mặt Trăng: trăng tròn, trăng khuyết | `core` | Trăng không tự phát sáng, sáng nhờ Mặt Trời · đi một vòng quanh Trái Đất khoảng một tháng · luôn có một nửa được chiếu sáng, ta thấy phần đó lúc nhiều lúc ít | `moon_phases_earth_shadow` · **đúng** | new Moon, phase · half Moon, crescent (SK-144: `crater`, `Moon rock` bỏ) | `full_moon_card` |
 | 5 · `05-cac-hanh-tinh-da.md` | The rocky planets · Các hành tinh đá | `core` | Tám hành tinh, hành tinh không tự phát sáng · bốn hành tinh gần Mặt Trời có mặt đất cứng, giống Trái Đất (tên "hành tinh đá" đến ở ô Học, SK-144) · chỉ Trái Đất có nước lỏng trên mặt và sự sống ta biết | `venus_is_a_star` · chưa đúng | planet, rocky, rust · Mercury, Venus, Mars | `mars_card` |
 | 6 · `06-cac-hanh-tinh-khong-lo.md` | The giant planets · Các hành tinh khổng lồ | `core` | Xa hơn Sao Hoả có bốn hành tinh to hơn Trái Đất rất nhiều (tên "khổng lồ" ở ô Học) · chủ yếu là khí và chất lỏng, không có mặt đất · Sao Mộc to nhất, có cơn bão to hơn Trái Đất; Sao Thổ có vành đai băng và đá | `pluto_is_a_planet` · chưa đúng | giant, ring, dwarf planet · Jupiter, Saturn, Uranus, Neptune | `saturn_card` |
 | 7 · `07-sao-choi-thien-thach-va-sao-bang.md` | Comets, meteorites and shooting stars · Sao chổi, thiên thạch và sao băng | `core` | Khối băng và bụi mọc đuôi sáng (sao chổi) · hòn đá nhỏ nóng sáng khi lao qua không khí (sao băng) · có hòn đá rơi tới mặt đất (thiên thạch), hòn lớn tạo hố va chạm | `shooting_star_is_a_star` · **đúng** | comet, meteorite, crater (SK-144: `crater` dạy ở bài này; `shooting star` là tên đời thường, không khối từ vựng; bỏ `meteor shower`) · tail | `comet_card` |
@@ -417,35 +417,33 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 ### Đáp án Đúng/Sai
 
-| Bài | Câu `true_false` | Đáp án |
+| Bài | Câu | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "The inner core is at the very centre of Earth." | Đúng |
-| 1 | w3 "The Sun sets in the morning." | Sai |
-| 1 | q5 "When it is day in Vietnam, it is day everywhere." | Sai |
-| 1 | q6 `sun_moves_around_earth` "The Sun crosses our sky, so it goes around Earth." | Sai |
-| 2 | w1 "One spin of Earth takes a whole year." | Sai |
-| 2 | w2 "Each year, the same seasons come back." | Đúng |
-| 2 | q5 "Earth spins about three hundred and sixty-five times a year." | Đúng |
-| 2 | q6 `seasons_from_distance` "Summer is hot because Earth is closer to the Sun." | Sai |
-| 3 | w1 "Earth goes around the Sun once a day." | Sai |
-| 3 | w2 "Sunshine warms the ground and the air." | Đúng |
-| 3 | w3 "Stars look tiny because they are very small." | Sai |
-| 3 | q6 `sun_not_a_star` "Stars are tiny dots. The Sun is too big to be one." | Sai |
-| 4 | w2 "One trip around the Sun takes Earth a whole year." | Đúng |
-| 4 | w3 "Some nights the Moon looks round, some nights thin." | Đúng |
-| 4 | q6 `moon_phases_earth_shadow` "The Moon looks thin because Earth's shadow covers it." | Sai |
-| 5 | w1 "The Moon shines by light from the Sun." | Đúng |
-| 5 | w3 "Land covers most of Earth's surface." | Sai |
-| 5 | q6 `venus_is_a_star` "That bright light at dawn must be a star." | Sai |
-| 6 | w1 "Venus is the hottest planet." | Đúng |
-| 6 | q6 `pluto_is_a_planet` "Pluto circles the Sun, so it is a planet." | Sai |
-| 7 | w3 "Long ago, a giant rock from space hit Earth." | Đúng |
-| 7 | q6 `shooting_star_is_a_star` "Shooting stars cannot be stars. Real stars are huge suns." | Đúng |
-| 8 | w2 "When it is day here, it is night somewhere else." | Đúng |
-| 8 | q6 `moon_too_small_to_block_sun` "The small Moon cannot cover the huge Sun." | Sai |
+| 01 | w1 "The inner core is at the very centre of Earth." | Đúng |
+| 01 | w3 "The Sun sets in the morning." | Sai |
+| 01 | q5 "When it is day in Vietnam, it is day everywhere." | Sai |
+| 01 | q6 `sun_moves_around_earth` "At sunset, the Sun is not dropping. We are turning away." | Đúng |
+| 02 | w1 "One spin of Earth takes a whole year." | Sai |
+| 02 | w2 "Each year, the same seasons come back." | Đúng |
+| 02 | q5 "Earth spins about three hundred and sixty-five times a year." | Đúng |
+| 02 | q6 `seasons_from_distance` "Summer is hot because Earth is closer to the Sun." | Sai |
+| 03 | w1 "Earth goes around the Sun once a day." | Sai |
+| 03 | w3 "Stars look tiny because they are very small." | Sai |
+| 03 | q6 `sun_not_a_star` "Stars look tiny. The Sun looks big. So it is no star." | Sai |
+| 04 | w2 "One trip around the Sun takes Earth a whole year." | Đúng |
+| 04 | w3 "Some nights the Moon looks round, some nights thin." | Đúng |
+| 04 | q6 `moon_phases_earth_shadow` "The Moon is thin today. The Sun still lights half of it." | Đúng |
+| 05 | w1 "The Moon shines by light from the Sun." | Đúng |
+| 05 | w3 "Land covers most of Earth's surface." | Sai |
+| 05 | q6 `venus_is_a_star` "That bright light at dawn must be a star." | Sai |
+| 06 | w1 "Venus is the hottest planet." | Đúng |
+| 06 | q6 `pluto_is_a_planet` "Pluto circles the Sun, so it is a planet." | Sai |
+| 07 | w3 "Long ago, a giant rock from space hit Earth." | Đúng |
+| 07 | q6 `shooting_star_is_a_star` "Shooting stars cannot be stars. Real stars are huge suns." | Đúng |
+| 08 | w2 "When it is day here, it is night somewhere else." | Đúng |
+| 08 | q6 `moon_too_small_to_block_sun` "The small Moon cannot cover the huge Sun." | Sai |
 
-- Bài 5 tới 8: chín câu, năm Đúng, bốn Sai. Cả chủ đề: hai mươi tư câu, mười một Đúng, mười ba Sai.
-- Bài 1 tới 4: mười lăm câu, sáu Đúng, chín Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047). Bài 5 tới 8 nên có thêm vài câu Đúng.
+- SK-194 (22/12): bảng sinh lại từ file bài, 23 câu, 12 Đúng, 11 Sai. Mọi câu đáp án Sai có `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047).
 
 ### `multi_choice`: số đáp án đúng (SK-047, `multi_choice_correct_spread`)
 
@@ -454,7 +452,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 1 | q3 "Which ones happen because Earth spins?" | hai |
 | 2 | q3 "Which ones come back only once a year?" | một |
 | 3 | q3 "Which ones are stars?" | ba |
-| 4 | q3 "Which ones are lit by the Sun, not by themselves?" | hai |
+| 4 | q3 "Which ones are bright because sunlight falls on them?" | hai |
 | 5 | q3 "Which ones are rocky planets?" | ba |
 | 6 | q3 "Which ones have solid ground?" | hai |
 | 7 | q3 "Which one could you hold in your hand?" | một |

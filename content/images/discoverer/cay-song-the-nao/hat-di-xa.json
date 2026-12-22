@@ -313,14 +313,8 @@
       "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai7.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
     },
     "q5": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chestnuts_and_dry_leaves_as_a_symbol_of_autumn_(54018338650).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Chestnuts_and_dry_leaves_as_a_symbol_of_autumn_%2854018338650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chestnuts and dry leaves as a symbol of autumn (54018338650)",
-      "author": "AS Photography from Poland",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Hạt dẻ ngựa trong vỏ gai nằm trên lá khô. Nguồn 5326x3551."
+      "same_as": "q2.q2_seedling",
+      "lesson": "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao"
     },
     "q6": {
       "source": "Wikimedia Commons",
@@ -379,6 +373,18 @@
         "height": 1
       },
       "note": "Cây dưa phun bò trên đá, có quả nhỏ xanh phủ lông. Cắt vuông. Nguồn 3646x2141."
+    },
+    "q5.q5_wind": {
+      "same_as": "tray.tray_air",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q5.q5_room": {
+      "same_as": "q6",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q5.q5_animals": {
+      "same_as": "q3.q3_butterfly",
+      "lesson": "cay-song-the-nao/hoa-va-su-thu-phan"
     }
   }
 }

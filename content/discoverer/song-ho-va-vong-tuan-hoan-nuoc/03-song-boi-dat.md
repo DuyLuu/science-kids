@@ -375,15 +375,15 @@ image.alt.vi: Cát khô chảy xuống sườn đồi cát
 ### q2
 id: 015c1c94-5a05-4373-a54e-f97ebcb9639c
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `explore_recall`. Từ khoá tìm ảnh (EN): muddy brown river green hills
 image.alt.en: A wide, muddy brown river between green forests
 image.alt.vi: Dòng sông rộng nước nâu đục giữa rừng xanh
-sentence.en: In slow water, sand and mud {1} to the bottom.
-sentence.vi: Ở chỗ nước chảy chậm, cát và bùn {1} xuống đáy.
+sentence.en: The river slows at this bend. Its mud will {1}.
+sentence.vi: Tới khúc quanh này, sông chảy chậm lại. Bùn sẽ {1}.
 answers: q2_settle
 hint.en: Think of a still jar of muddy water.
 hint.vi: Em nghĩ tới lọ nước bùn để yên nhé.
@@ -396,7 +396,7 @@ explanation_wrong.vi: Đáp án là lắng, vì nước chảy chậm thả bùn
 
 #### bank q2_float
 label.en: float
-label.vi: nổi
+label.vi: nổi lên
 feedback.en: Mud sinks in still water, so it does not float.
 feedback.vi: Bùn chìm trong nước để yên, nên không nổi lên.
 image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): ice floes river spring thaw
@@ -414,7 +414,7 @@ image.alt.vi: Mặt hồ đóng băng giữa mùa đông
 
 #### bank q2_settle
 label.en: settle
-label.vi: lắng
+label.vi: lắng xuống
 image.brief: Dùng lại hình `explore_settle`. Từ khoá tìm ảnh (EN): river bend sandbar point bar aerial
 image.alt.en: A river bend with a pale sandbank on the inside
 image.alt.vi: Khúc sông cong có bãi cát bồi nhạt màu ở bờ trong
@@ -426,8 +426,8 @@ version: 1
 dok: 2
 prompt.en: Which ones did a river build?
 prompt.vi: Những nơi nào do dòng sông bồi nên?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, có thể hơn một.
 image.brief: Dùng lại hình `explore_downhill` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`. Từ khoá tìm ảnh (EN): river mouth meets sea aerial sediment plume
 image.alt.en: A wide, braided river spreading into the blue sea
 image.alt.vi: Dòng sông rộng nhiều nhánh loang ra biển xanh
