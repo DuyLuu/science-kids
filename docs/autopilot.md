@@ -307,21 +307,23 @@ Cây làm việc sạch (`git status` 0 dòng); mọi việc tới `0696bc3` đ�
 
 ## Hàng đợi web (Duy giao 22/12/2026)
 
-Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web-plan.md](web-plan.md) mục 8, 9. Hàng đợi này độc lập với hàng đợi iOS và nội dung ở trên; không dùng simulator. Ticket cùng đợt chạy song song; tester kiểm một lượt mỗi đợt, commit riêng từng ticket.
+Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web-plan.md](web-plan.md) mục 8, 9. Hàng đợi này độc lập với hàng đợi iOS và nội dung ở trên; không dùng simulator. **Chạy tuần tự (Duy 22/12: "máy đang lag quá… giảm số task đồng thời xuống, thực hiện tuần tự"):** mỗi lúc chỉ một agent làm, xong ticket (dev, tester, commit) mới mở ticket kế; mỗi lúc một server Next và một Chrome test, xong thì tắt. Test quét nhiều bài phải mở lại trình duyệt sau mỗi khoảng 50 trang để không phình bộ nhớ.
 
 | Đợt | Ticket | Việc | Agent | Trạng thái |
 | --- | --- | --- | --- | --- |
 | 0 | [SK-200](backlog/SK-200-web-foundation.md) | Khung `apps/web`, tokens CSS, font, chữ, script nội dung, server local (A, B); hợp đồng và trang bài tối thiểu (C, sau SK-201) | dev → tester | **done** (22/12, tester PASS có điều kiện, 10 mục đã sửa; 33 chủ đề / 228 bài, unit 17/17, e2e 34/34) |
 | 0 | [SK-201](backlog/SK-201-lesson-engine-ts.md) | `packages/lesson-engine`: chấm điểm, phiên học, lời đọc; 236 ca vector | dev → tester | **done** (22/12, tester PASS 2 vòng; 298 test, 236/236 ca vector, đi hết 228 bài) |
 | 0 | [SK-202](backlog/SK-202-web-layout-spec.md) | Layout ba cỡ màn, trạng thái chuột/bàn phím, chữ riêng của web | designer, content-editor → tester | **done** (22/12, tester PASS có điều kiện, 3 lỗi đã sửa; 21 board, 45 câu chữ, 31 token mới; 10 câu chờ Duy duyệt pháp lý) |
-| 1 | [SK-203](backlog/SK-203-web-home-topic-progress.md) | Hồ sơ, hành trình, chủ đề, lưu tiến độ, Cài đặt, Nguồn hình | dev → tester | đang làm (22/12) |
-| 1 | [SK-204](backlog/SK-204-web-lesson-shell-audio-learn.md) | Khung bài, âm thanh, Học | dev → tester | đang làm (22/12) |
-| 1 | [SK-205](backlog/SK-205-web-questions-recap.md) | Khởi động, Quiz, gợi ý, Tổng kết | dev → tester | đang làm (22/12) |
-| 1 | [SK-206](backlog/SK-206-web-play.md) | Chơi: xếp giỏ, bảng sắp xếp | dev → tester | đang làm (22/12) |
+| 1 | [SK-203](backlog/SK-203-web-home-topic-progress.md) | Hồ sơ, hành trình, chủ đề, lưu tiến độ, Cài đặt, Nguồn hình | dev → tester | tester PASS có điều kiện (22/12), chờ lượt sửa bốn việc nhỏ |
+| 1 | [SK-204](backlog/SK-204-web-lesson-shell-audio-learn.md) | Khung bài, âm thanh, Học | dev → tester | **done** (22/12, tester PASS 2 vòng; 161 bài, 839 trang Học không lỗi; còn chờ Duy mở thử một bài trên Safari) |
+| 1 | [SK-205](backlog/SK-205-web-questions-recap.md) | Khởi động, Quiz, gợi ý, Tổng kết | dev → tester | tester PASS có điều kiện (22/12), dev đang sửa 6 lỗi (1 lỗi chặn) |
+| 1 | [SK-206](backlog/SK-206-web-play.md) | Chơi: xếp giỏ, bảng sắp xếp | dev → tester | tạm dừng, chạy sau SK-203 (22/12) |
 | 2 | [SK-207](backlog/SK-207-web-reward-collection.md) | Thưởng, Thẻ, Huy hiệu, Từ vựng | dev → tester | todo |
 | 2 | [SK-210](backlog/SK-210-web-scientist-steps.md) | Đọc, Thí nghiệm, Câu hỏi mở (Scientist) | dev → tester | todo |
 | 2 | [SK-211](backlog/SK-211-web-motion-scene.md) | Cảnh động (3 bài) | dev → tester | todo |
 | 3 | [SK-208](backlog/SK-208-web-full-check.md) | Kiểm 228 bài, ba cỡ màn, bàn phím, trợ năng, riêng tư | tester → dev | todo |
+| 3 | [SK-212](backlog/SK-212-voice-both-wording.md) | Sửa câu giải thích giọng đọc "Cả hai" (iOS và web cùng sai) | content-editor → ios-dev → dev | todo |
+| 3 | [SK-213](backlog/SK-213-multi-choice-double-check.md) | iOS: bấm đúp Kiểm tra ở câu chọn nhiều mất cả hai lượt | ios-dev → tester | todo |
 | 4 | [SK-209](backlog/SK-209-web-release-prep.md) | Chuẩn bị đưa lên mạng; đưa lên thật thì chờ `cho-duy.md` 23 | dev → Duy | todo |
 
 SK-192 → SK-199 để trống cho việc sau SK-191.

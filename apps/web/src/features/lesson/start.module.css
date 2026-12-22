@@ -1,0 +1,159 @@
+/* `Web-Start-*`: sizes without a token are the board's. */
+.start { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; gap: var(--sk-space-s12); }
+.header, .book { position: relative; z-index: 1; }
+
+/* The table: a strip of sunken paper with a torn edge, across the whole window. */
+.desk {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 150px;
+  background: var(--sk-color-role-surface-sunken);
+  clip-path: var(--sk-shape-torn-edge-top);
+}
+.leaves { display: none; }
+.leaves svg { position: fixed; overflow: visible; }
+.vein { fill: var(--sk-color-palette-giay); opacity: 0.5; }
+.a { top: 40px; right: 24px; width: 66px; height: 66px; rotate: 18deg; fill: var(--sk-color-palette-gi-dong); }
+.b { top: 24px; right: 100px; width: 40px; height: 40px; rotate: -40deg; fill: var(--sk-color-palette-vang-hoe); }
+.c { bottom: 24px; left: 26px; width: 56px; height: 56px; rotate: -12deg; fill: var(--sk-color-palette-la-tre); }
+
+/* ---- Narrow: a column, the picture gives way first ---- */
+.book {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: var(--sk-layout-web-start-column-width);
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sk-space-s12);
+  overflow-y: auto;
+}
+.cover {
+  position: relative;
+  flex: 1 0 160px;
+  margin: var(--sk-space-s4) var(--sk-space-s4) 0;
+  padding: var(--sk-space-s12);
+  border-radius: 12px;
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+}
+.cover::before, .cover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 12px;
+  box-shadow: var(--sk-shadow-paper-2);
+}
+.cover::before { background: var(--sk-color-palette-vang-hoe); rotate: -1.6deg; }
+.cover::after { background: var(--sk-age-color); rotate: 1.1deg; }
+.cover .picture { position: absolute; inset: var(--sk-space-s12); width: auto !important; height: auto !important; border-radius: 6px !important; }
+.page { display: flex; flex-direction: column; align-items: center; gap: var(--sk-space-s10); text-align: center; }
+.page > .mascot { flex-shrink: 0; width: 96px; height: 96px; }
+.titles { display: flex; flex-direction: column; gap: var(--sk-space-s6); }
+.eyebrow { color: var(--sk-age-color); font-weight: var(--sk-font-weight-text-bold); }
+.title { text-wrap: balance; }
+.subtitle { color: var(--sk-color-role-text-secondary); }
+.action {
+  position: sticky;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sk-space-s8);
+  margin-top: auto;
+}
+.button {
+  width: 100%;
+  min-height: max(58px, var(--sk-age-touch-target));
+  margin-bottom: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sk-space-s14);
+  border-radius: var(--sk-age-radius);
+  background: var(--sk-color-role-action-primary);
+  color: var(--sk-color-role-text-on-accent);
+  box-shadow: var(--sk-shadow-button-under);
+  cursor: pointer;
+  font-family: var(--sk-font-family-display);
+  font-weight: var(--sk-font-weight-display-black);
+  font-size: 1.75rem;
+  text-transform: uppercase;
+}
+.button svg { width: 28px; height: 28px; flex-shrink: 0; }
+.label { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.05; }
+.labelSecond { font-family: var(--sk-font-family-text); font-size: 0.875rem; font-weight: var(--sk-font-weight-text-bold); text-transform: none; }
+.sound { display: flex; align-items: center; gap: var(--sk-space-s8); color: var(--sk-color-role-text-secondary); }
+:global([data-age='explorer']) .button { min-height: 112px; font-size: 2.125rem; }
+:global([data-age='explorer']) .button svg { width: 34px; height: 34px; }
+:global([data-age='discoverer']) .button { min-height: 84px; }
+:global([data-age='scientist']) .button { min-height: 66px; }
+
+/* ---- Scientist: the case folder ---- */
+.folder { gap: 0; }
+.tab {
+  align-self: flex-start;
+  flex-shrink: 0;
+  max-width: 100%;
+  white-space: nowrap;
+  min-height: 30px;
+  display: flex;
+  align-items: center;
+  padding: 0 calc(var(--sk-shape-folder-tab-slant) * 2) 0 var(--sk-space-s14);
+  background: var(--sk-color-palette-cham);
+  color: var(--sk-color-role-text-on-accent);
+  clip-path: polygon(var(--sk-shape-folder-corner) 0, calc(100% - var(--sk-shape-folder-tab-slant)) 0, 100% 100%, 0 100%, 0 var(--sk-shape-folder-corner));
+  text-transform: uppercase;
+}
+.folder .cover { margin: 0; border-radius: 0; padding: var(--sk-space-s16) var(--sk-space-s16) 0; box-shadow: none; }
+.folder .cover::before, .folder .cover::after { display: none; }
+.folder .picture { inset: var(--sk-space-s16) var(--sk-space-s16) 0; border-radius: var(--sk-radius-scientist) !important; }
+.folder .page { flex: 0 0 auto; align-items: stretch; text-align: left; gap: 0; }
+.folder .titles { padding: var(--sk-space-s12) var(--sk-space-s16) var(--sk-space-s20); background: var(--sk-color-role-surface-paper); box-shadow: var(--sk-shadow-paper-2); }
+.folder .action { padding-top: var(--sk-space-s32); }
+
+/* ---- From 1024: an open book ---- */
+@media (min-width: 1024px) {
+  .leaves { display: block; }
+  .header { min-height: 72px; }
+  .book {
+    flex-direction: row;
+    max-width: none;
+    gap: var(--sk-space-s14);
+    overflow: visible;
+    padding: var(--sk-space-s4) var(--sk-space-s32) var(--sk-space-s16);
+  }
+  .cover { flex: 1 1 0; min-width: 0; margin: 0; }
+  .page {
+    flex: 0 0 clamp(420px, 37%, 470px);
+    min-height: 0;
+    justify-content: space-between;
+    gap: var(--sk-space-s12);
+    padding: var(--sk-space-s24) var(--sk-space-s32);
+    border-radius: 12px;
+    background: var(--sk-color-role-surface-paper);
+    box-shadow: var(--sk-shadow-paper-2);
+  }
+  .action { position: static; margin-top: 0; }
+  .button { width: min(100%, 360px); }
+  .title { font-size: 2.5rem; }
+
+  .folder {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(420px, 37%, 470px);
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 0;
+  }
+  .folder .tab { grid-column: 1 / -1; justify-self: start; }
+  .folder .cover { grid-column: 1; grid-row: 2; padding: var(--sk-space-s24); }
+  .folder .picture { inset: var(--sk-space-s24); }
+  .folder .page { grid-column: 2; grid-row: 2; justify-content: center; border-radius: 0; box-shadow: var(--sk-shadow-paper-2); padding: var(--sk-space-s24) var(--sk-space-s24) var(--sk-space-s24) var(--sk-space-s12); }
+  .folder .titles { padding: 0; box-shadow: none; }
+  .folder .action { padding-top: var(--sk-space-s28); }
+  .folder .button { width: 100%; }
+}

@@ -1,1 +1,7 @@
-{}
+{
+  "web.start.button": {"en": "Start", "vi": "Bắt đầu"},
+  "web.start.resume": {"en": "Keep going", "vi": "Học tiếp"},
+  "web.start.sound": {"en": "Turn your sound on.", "vi": "Em bật tiếng lên nhé."},
+  "web.start.a11y {0}": {"en": "Start the lesson: {0}", "vi": "Bắt đầu bài: {0}"},
+  "web.start.dossier {0}": {"en": "Case file · Lesson {0}", "vi": "Hồ sơ khám phá · Bài {0}"}
+}

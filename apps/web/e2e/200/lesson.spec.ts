@@ -1,3 +1,4 @@
+import { createSession } from '@science-kids/lesson-engine';
 import { expect, test, type Page } from '@playwright/test';
 import { readFileSync, readdirSync } from 'node:fs';
 
@@ -32,33 +33,31 @@ test.use({ locale: 'vi-VN' });
 const step = (page: Page) => page.getByTestId('lesson-step');
 
 for (const sample of samples()) {
-  test(`/lesson ${sample.age}: đi Sau tới Thưởng, Trước, và &step=`, async ({ page }) => {
+  test(`/lesson ${sample.age}: màn bắt đầu rồi vào bước đầu; &step= mở từng bước`, async ({ page }) => {
     const problems = watch(page);
     await page.goto(`/lesson/?id=${sample.id}`);
+    // SK-204: a page opened without a gesture asks for one tap first.
+    await page.getByTestId('lesson-start').getByRole('button', { name: /Bắt đầu bài|Start the lesson/ }).click();
     await expect(step(page)).toHaveAttribute('data-step', 'warmup:0');
     // Nothing sticks out at the narrowest size.
     await page.setViewportSize({ width: 390, height: 844 });
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
-    const next390 = await page.getByRole('button', { name: 'Sau', exact: true }).boundingBox();
-    expect(next390!.x + next390!.width).toBeLessThanOrEqual(390);
-    const seen = ['warmup:0'];
-    const next = page.getByRole('button', { name: 'Sau', exact: true });
-    while (await next.isEnabled()) {
-      const before = seen.at(-1)!;
-      await next.click();
-      await expect(step(page)).not.toHaveAttribute('data-step', before);
-      seen.push((await step(page).getAttribute('data-step'))!);
-    }
-    expect(seen.at(-1)).toBe('reward');
-    for (const name of ['learn', 'quiz:0', 'quiz:5', 'recap']) expect(seen).toContain(name);
-    console.log(`${sample.age} ${sample.id}: ${seen.join(' ')}`);
-    await page.getByRole('button', { name: 'Trước' }).click();
-    await expect(step(page)).toHaveAttribute('data-step', seen.at(-2)!);
 
-    for (const name of seen) {
+    // The placeholder's Sau/Trước buttons are gone as the renderers arrive (SK-204, SK-205):
+    // every step of the lesson is opened by its address instead.
+    const file = JSON.parse(readFileSync(`.content/v1/lessons/${sample.id}.json`, 'utf8'));
+    const rules = JSON.parse(readFileSync('.content/v1/index.json', 'utf8')).rules[sample.age];
+    const session = createSession(file.lesson, rules, {
+      attemptId: '00000000-0000-4000-8000-000000000000', childId: 'guest', ageGroup: sample.age as never, timeZone: 'UTC', now: 1_000,
+    });
+    const names = session.content.steps.map((x) => ('index' in x ? `${x.name}:${x.index}` : x.name));
+    for (const name of ['learn', 'quiz:0', 'quiz:5', 'recap', 'reward']) expect(names).toContain(name);
+    for (const name of names) {
       await page.goto(`/lesson/?id=${sample.id}&step=${name}`);
       await expect(step(page)).toHaveAttribute('data-step', name);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), name).toBeLessThanOrEqual(0);
     }
+    console.log(`${sample.age} ${sample.id}: ${names.join(' ')}`);
     expect(problems).toEqual([]);
   });
 }
@@ -73,5 +72,5 @@ test('bài không có: trạng thái không tìm thấy; mất mạng: nút Th�
   await expect(page.getByRole('button', { name: 'Thử lại' })).toBeVisible();
   await page.unroute('**/v1/lessons/**');
   await page.getByRole('button', { name: 'Thử lại' }).click();
-  await expect(step(page)).toBeVisible();
+  await expect(page.getByTestId('lesson-start')).toBeVisible();
 });

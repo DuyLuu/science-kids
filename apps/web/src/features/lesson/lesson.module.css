@@ -1,0 +1,58 @@
+/* The shell's frame (web-layout-spec 1). A step whose root has `data-fill="screen"` gets a page
+   exactly as tall as the window: it scrolls inside, so its way on stays in sight. */
+.screen > main { gap: var(--sk-space-s10); }
+.screen > main:has([data-fill='screen']) { height: 100dvh; overflow: hidden; }
+.step { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+
+.header { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sk-space-s8) var(--sk-space-s12); flex-shrink: 0; }
+.titles { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--sk-space-s2); }
+.titles p { color: var(--sk-color-role-text-secondary); }
+/* Phone: the named squares on their own row. */
+.steps { width: 100%; }
+.explorer .steps { width: auto; flex: 1; display: flex; flex-direction: column; align-items: center; gap: var(--sk-space-s4); }
+.explorer::after { content: ''; width: var(--sk-age-touch-target); }
+
+.notice {
+  align-self: center;
+  flex-shrink: 0;
+  padding: var(--sk-space-s6) var(--sk-space-s14);
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+}
+
+/* Học on a phone, as the app: back and the squares, no words (`ExplorerStepHeader`). The title is
+   still there for a screen reader. */
+@media (max-width: 743px) {
+  .screen > main:has([data-page]) .header { flex-wrap: nowrap; }
+  .screen > main:has([data-page]) .header::after { content: ''; flex-shrink: 0; width: var(--sk-age-touch-target); }
+  .screen > main:has([data-page]) .titles { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .screen > main:has([data-page]) .steps { width: auto; flex: 1; display: flex; flex-direction: column; align-items: center; }
+  .screen > main:has([data-page]) .steps > span,
+  .screen > main:has([data-page]) .steps [role='img'] > span > span:nth-child(2) { display: none; }
+  .screen > main:has([data-page]) .steps [role='img'] { gap: var(--sk-space-s6); }
+  .screen > main:has([data-page]) .steps [role='img'] > span { flex: none; }
+}
+
+@media (min-width: 744px) {
+  .screen > main { padding: var(--sk-layout-ipad-margin-top) var(--sk-layout-ipad-margin-x) var(--sk-layout-ipad-margin-bottom); gap: var(--sk-layout-ipad-header-gap); }
+  .header { flex-wrap: nowrap; min-height: 64px; gap: var(--sk-space-s16); }
+  .steps { width: min(336px, 45%); margin-left: auto; }
+  .explorer { min-height: 72px; }
+  .explorer .steps { flex: 0 0 auto; width: auto; margin-left: auto; align-items: flex-end; }
+  .explorer::after { display: none; }
+}
+@media (min-width: 1024px) and (max-height: 759px) {
+  .screen > main {
+    padding-top: var(--sk-layout-web-margin-top-short);
+    padding-bottom: var(--sk-layout-web-margin-bottom-short);
+    gap: var(--sk-layout-web-header-gap-short);
+  }
+}
+/* Too low even for that: the page scrolls, nothing is cut. */
+@media (min-width: 744px) and (max-height: 639px) {
+  .screen > main:has([data-fill='screen']) { height: auto; min-height: var(--sk-layout-web-min-height); overflow: visible; }
+}
+@media (max-height: 479px) {
+  .screen > main:has([data-fill='screen']) { height: auto; min-height: 480px; overflow: visible; }
+}
