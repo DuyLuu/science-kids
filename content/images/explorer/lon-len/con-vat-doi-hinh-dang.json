@@ -197,23 +197,11 @@
       "same_as": "learn.explore.explore_tadpoles",
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
-    "q2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpoles_in_Viksjoen_Ale_municipality_Vastergotland_Sweden_on_May_16_2024.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tadpoles_in_Viksjoen_Ale_municipality_Vastergotland_Sweden_on_May_16_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tadpoles in Viksjoen Ale municipality Vastergotland Sweden on May 16 2024",
-      "author": "R. Henrik Nilsson",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Designer 11/12, SK-163 vòng 2: nòng nọc dưới nước (CC BY 4.0) thay explore_tadpoles ở câu q2 để không trùng w2/q1 (twice_in_run).",
-      "crop": {
-        "left": 0.001,
-        "top": 0.0,
-        "width": 0.998,
-        "height": 1.0
-      }
-    },
     "q3": {
+      "same_as": "w3",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "q2": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
       "note": "designer 29/11 đêm (SK-082 E2b): theo brief `w1` (goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha)"
@@ -311,16 +299,16 @@
     "reward.butterfly_card": {
       "same_as": "q4.q4_butterfly"
     },
-    "q3.q3_pond": {
+    "q2.q2_pond": {
       "same_as": "q1",
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
-    "q3.q3_cabbage": {
+    "q2.q2_cabbage": {
       "same_as": "q1.q1_cabbage",
       "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi",
       "note": "designer 29/11 tối: bản crop 5:2 (khung 3 lựa chọn) của cùng ảnh tray_cabbage"
     },
-    "q3.q3_nest": {
+    "q2.q2_nest": {
       "same_as": "q4.q4_hen_eggs",
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
       "note": "designer 29/11 tối: bản crop 5:2 của ảnh explore_eggs (khung 3 lựa chọn)"

@@ -291,7 +291,7 @@ feedback.vi: Hình của nó có giống nụ cười không?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q6 Sai), `order_sequence` (q4).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Sai, q6 Đúng), `order_sequence` (q4). SK-193 (22/12); các dòng mô tả hình phía dưới có chỗ là lịch sử.
 > Loại hình: ảnh chụp, trừ câu q3 (một hình vẽ `explore_mid_autumn`, không trộn) và câu q4 (ba hình vẽ mới, lượt 4). q1, q5 ba ảnh đã gặp.
 
 ### q1
@@ -346,47 +346,71 @@ image.alt.vi: Đĩa trắng sáng trên trời tối
 ### q2
 id: 1da4db16-3725-4eb2-ab74-c34a892a4438
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Thin Moon ("A thin Moon looks curved, like a smile."; hình lưỡi liềm; quả chuối quen ngoài đời)
-prompt.en: A thin Moon looks curved, like a banana.
-prompt.vi: Trăng lưỡi liềm cong cong như quả chuối.
-image.brief: Dùng lại hình `explore_crescent`. Từ khoá tìm ảnh (EN): crescent moon twilight
-image.alt.en: A bright curve of light
-image.alt.vi: Vệt sáng cong cong trên trời
-answer: true
-hint.en: Look at the shape of this Moon.
-hint.vi: Em nhìn hình dạng vầng trăng này nhé.
-explanation_correct.en: Yes! It curves, like a banana.
-explanation_correct.vi: Đúng rồi! Trăng cong, như quả chuối.
-> version giữ 1 (SK-163): chỉ đổi lời giải thích (lý do thấy được, K13); `crescent` vẫn dạy ở Từ vựng.
-explanation_wrong.en: This is true. This Moon is thin and curved.
-explanation_wrong.vi: Câu này đúng. Vầng trăng này mảnh và cong.
-feedback_false.en: This Moon curves, like a banana.
-feedback_false.vi: Vầng trăng này cong như quả chuối.
-> DOK 1: nhớ lại ô Thin Moon (ví dụ một). Lời khen đưa từ `extra` "crescent".
+> dựa trên ô Mid-Autumn ("At Mid-Autumn, we watch the round Moon.")
+> SK-193 (22/12): đổi từ câu chép câu Học sang câu Sai về hình trăng Trung thu.
+prompt.en: At Mid-Autumn, the Moon looks thin.
+prompt.vi: Đêm Trung thu, trăng mảnh như lưỡi liềm.
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+answer: false
+hint.en: Think of carrying lanterns at Mid-Autumn.
+hint.vi: Em nhớ lại đêm rước đèn Trung thu nhé.
+explanation_correct.en: The Mid-Autumn Moon is round.
+explanation_correct.vi: Trăng Trung thu tròn vành vạnh.
+explanation_wrong.en: This is false. That Moon is round.
+explanation_wrong.vi: Câu này sai. Trăng đêm ấy tròn.
+feedback_true.en: The Mid-Autumn Moon is big and round.
+feedback_true.vi: Trăng Trung thu to và tròn lắm.
 
 ### q3
 id: e83254af-1e8e-4cd0-ad17-63f25a0e151d
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Mid-Autumn ("At Mid-Autumn, we watch the round Moon.")
-prompt.en: At Mid-Autumn, the Moon looks round.
-prompt.vi: Đêm Trung thu, trăng tròn.
-image.brief: Dùng lại hình `explore_mid_autumn`. Từ khoá tìm ảnh (EN): lanterns full moon night
-image.alt.en: Paper lanterns and a glowing night
-image.alt.vi: Đèn lồng giấy trong đêm sáng
-answer: true
-hint.en: Think of carrying lanterns at Mid-Autumn.
-hint.vi: Em nhớ lại đêm rước đèn Trung thu nhé.
-explanation_correct.en: Yes! Families watch the bright Moon together.
-explanation_correct.vi: Đúng rồi! Cả nhà cùng ngắm trăng sáng.
-explanation_wrong.en: This is true. The Mid-Autumn Moon is round.
-explanation_wrong.vi: Câu này đúng. Trăng Trung thu tròn.
-feedback_false.en: This Moon is round and bright.
-feedback_false.vi: Vầng trăng này tròn và sáng.
-> DOK 1: nhớ lại ô Mid-Autumn. Hình là đúng cảnh được nói tới.
+> dựa trên ô Thin Moon (`fact` "We often see thin Moons near sunset.")
+> SK-193 (22/12): đổi điều được hỏi (câu cũ chép câu Học).
+prompt.en: When do we often see thin Moons?
+prompt.vi: Mình hay thấy trăng lưỡi liềm lúc nào?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think about the end of the day.
+hint.vi: Em nghĩ tới lúc sắp hết ngày nhé.
+explanation_correct.en: Yes! Look up as the sky darkens.
+explanation_correct.vi: Đúng rồi! Chiều tối, em nhìn lên trời nhé.
+explanation_wrong.en: The answer is near sunset. The sky glows orange.
+explanation_wrong.vi: Đáp án là lúc Mặt Trời sắp lặn. Trời ửng màu cam.
+
+#### option q3_noon
+correct: false
+feedback.en: The noon sky is very bright.
+feedback.vi: Trời buổi trưa sáng chói.
+label.en: at noon
+label.vi: buổi trưa
+image.brief: Dùng lại hình `q4_noon` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): noon sky village
+image.alt.en: A blue sky over a house
+image.alt.vi: Trời xanh trên mái nhà
+
+#### option q3_sunset
+correct: true
+label.en: near sunset
+label.vi: lúc Mặt Trời lặn
+image.brief: Dùng lại hình `explore_sunset` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): orange sunset river
+image.alt.en: An orange evening sky over water
+image.alt.vi: Trời chiều màu cam trên sông
+
+#### option q3_rain
+correct: false
+feedback.en: Rain clouds hide the whole sky.
+feedback.vi: Mây mưa che kín bầu trời.
+label.en: in heavy rain
+label.vi: lúc mưa to
+image.brief: Dùng lại hình `q4_rain` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): heavy rain street
+image.alt.en: Water pouring onto a street
+image.alt.vi: Nước mưa trút xuống đường
 
 ### q4
 id: 15afbf13-5d8d-4493-b277-b1465c8fb8f5
@@ -434,22 +458,23 @@ image.alt.vi: Nửa đĩa giấy trên nền xanh than
 ### q5
 id: 7907e948-f673-4fa0-8149-be8904d9a08e
 format: single_choice
-version: 3
+version: 4
 dok: 2
-> dựa trên ô Full Moon ("A full Moon is big and round."; hình trăng tròn trên trời đêm); quả cam trên cây giữa lá xanh ban ngày, quả chuối cong
+> dựa trên ô Thin Moon ("A thin Moon looks curved, like a smile.")
+> SK-193 (22/12): đổi từ "round, night sky" (lựa chọn vô lý) sang so hình cong. Đáp án là quả chuối. Các dòng `>` cũ là lịch sử.
 > version 3 (SK-164, R vòng 1): lựa chọn sai `q5_ball` (quả bóng) đổi thành quả cam trên cỏ (ảnh bóng có hình in nhỏ trên thân, lỗi K3 nhẹ); đổi lựa chọn nên bump 2 thành 3 (HEAD sau SK-163 là 2). Giữ `id`, đáp án, điều được hỏi.
 > Lịch sử, version 2 (SK-163): prompt bỏ "far up high" (xa dạy ở bài 5, 6), nay "in the night sky"; đáp án giữ. Vòng 2 (Z2): lựa chọn sai đèn lồng đổi thành quả bóng.
-prompt.en: It is round and in the night sky. Which one?
-prompt.vi: Nó tròn và ở trên trời đêm. Đó là gì?
+prompt.en: Which one curves like a thin Moon?
+prompt.vi: Cái nào cong như trăng lưỡi liềm?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of what shines in the dark sky.
-hint.vi: Em nghĩ tới thứ sáng trên bầu trời tối nhé.
-explanation_correct.en: Yes! Some nights, the Moon is round.
-explanation_correct.vi: Đúng rồi! Có đêm, trăng tròn vành vạnh.
-explanation_wrong.en: The answer is the full Moon.
-explanation_wrong.vi: Đáp án là trăng tròn.
+hint.en: Draw a smile in the air.
+hint.vi: Em thử vẽ một nụ cười trong không khí nhé.
+explanation_correct.en: Yes! It bends just like that Moon.
+explanation_correct.vi: Đúng rồi! Nó cong giống vầng trăng ấy.
+explanation_wrong.en: The answer is the banana. It curves.
+explanation_wrong.vi: Đáp án là quả chuối. Chuối cong cong.
 > version giữ 1 (SK-163 vòng 3): bỏ "far away" (chữ dạy ở bài 5, 6); cần clip.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #10 4·q5):** câu cũ "Which one is up in the night sky?" (đáp án trăng lưỡi liềm, ý 4.2, đã hỏi bốn lần) thay bằng câu hỏi ý chính một (4.1 trăng tròn, trước chỉ có câu DOK 1). `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, không đổi khoá format; không chuyển sang q4 (`order_sequence` cũ xếp độ mảnh, ý 4.1 và 4.2). Đáp án đổi sang trăng trên mái nhà (`q5_full`, ảnh thẻ Chơi `tray_moon_roofs`); đèn lồng, quả chuối giữ (quả chuối là hình gốc `q5_banana`). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, giải thích, nhãn `q5_full`, `feedback` quả chuối; `hint`, `feedback` đèn lồng giữ chữ. Đáp án đúng vẫn ở chỗ hai trong file.
 > DOK 2: bé phải ghép hai dấu hiệu: tròn (loại quả chuối cong) và ở rất xa (loại đèn lồng tròn treo gần). Ảnh đáp án là trăng tròn nhô trên mái nhà, thấy rõ trăng ở cao hơn mái nhà.
@@ -458,8 +483,8 @@ explanation_wrong.vi: Đáp án là trăng tròn.
 
 #### option q5_ball
 correct: false
-feedback.en: An orange grows on a tree.
-feedback.vi: Quả cam mọc trên cây.
+feedback.en: An orange is round, like a ball.
+feedback.vi: Quả cam tròn như quả bóng.
 label.en: round orange
 label.vi: quả cam tròn
 image.brief: [ảnh] **Ảnh mới (SK-164):** một quả cam tròn nguyên quả trên cây giữa lá xanh, nắng ban ngày (ảnh designer chốt `Orange_on_the_tree`, PD), một quả, không bổ, không bóc; không người, không tem, không chữ, không bao bì, không hình in. Khung 5:2. Khác hẳn `q5_full` (trăng vàng giữa trời tối): nền lá xanh, ban ngày, trên cây. Từ khoá tìm ảnh (EN): single orange fruit on grass daytime; whole orange on wooden table
@@ -469,47 +494,48 @@ image.alt.vi: Quả cam giữa những lá xanh
 > SK-164 (R vòng 1, 11/12): khoá `q5_ball` giữ để khỏi đổi id khối nếu designer đặt `q5.q5_ball` mới; nếu đổi khoá thành `q5.q5_orange` thì editor đổi tên khối theo. **Việc designer:** ảnh quả cam CC0/PD/CC BY thay ảnh bóng đỏ ở `q5.q5_ball` trong `mat-trang-doi-hinh.json` (nguồn cũ "A cherry utility ball in a field" có hình in trên thân; bỏ). Bảng: khoá `q5.q5_ball` · quả cam · `alt` "An orange fruit on the grass" · "Quả cam trên bãi cỏ" · chữ bé nghe tả ảnh cũ: `feedback` "A ball rolls on the ground." / "Quả bóng lăn trên mặt đất.", nhãn "round ball" / "quả bóng tròn" (đã đổi). `alt` không có chữ "round", "night", "sky". Ghi chú K11: cam cũng tròn, nhưng nằm dưới đất, ban ngày; không "tối".
 > Lịch sử, vòng 2 Z2 (SK-163, 11/12): thay lựa chọn sai `q5_lantern` (đèn lồng giấy vàng, nền đen, cùng "tròn, vàng, tối" với trăng, tester K11) bằng quả bóng trên cỏ ban ngày (khác hẳn bằng mắt: sáng, xanh, dưới đất). **Việc designer:** tìm ảnh CC0/PD/CC BY, khoá mới `q5.q5_ball` thay `q5.q5_lantern` trong `mat-trang-doi-hinh.json` (khung 5:2); bỏ ảnh đèn lồng khỏi q5 (ảnh `q1_lantern` giữ ở q1, giảm một chỗ dùng ảnh đèn lồng trong bài). Bỏ khoá `q5.q5_lantern` sau khi có khoá mới.
 
-#### option q5_full
-correct: true
-label.en: full Moon
-label.vi: trăng tròn
-image.brief: Dùng lại hình `tray_moon_roofs`. Từ khoá tìm ảnh (EN): full moon rising over rooftops
-image.alt.en: A golden disc rising over rooftops
-image.alt.vi: Đĩa vàng nhô lên trên mái nhà
+#### option q5_lantern
+correct: false
+feedback.en: This lantern is round all over.
+feedback.vi: Chiếc đèn lồng này tròn đều.
+label.en: round lantern
+label.vi: đèn lồng tròn
+image.brief: Dùng lại hình `q1_lantern`. Từ khoá tìm ảnh (EN): round paper lantern
+image.alt.en: A round paper lantern
+image.alt.vi: Chiếc đèn lồng giấy tròn
 
 #### option q5_banana
-correct: false
-feedback.en: A banana is curved, not round.
-feedback.vi: Quả chuối cong, không tròn.
+correct: true
 label.en: banana
 label.vi: quả chuối
 image.brief: [ảnh] Một quả chuối chín vàng nằm cong trên nền tối hay mặt bàn gỗ sẫm, chụp từ trên xuống, thấy rõ hình cong; không nhãn dán, không chữ, không tay. Ảnh vuông hoặc ngang (thẻ ba lựa chọn 5:2 câu q5). Từ khoá tìm ảnh (EN): single banana dark background; one ripe banana dark table
 image.alt.en: A curved yellow fruit
-image.alt.vi: Quả màu vàng cong cong
+image.alt.vi: Quả chuối vàng
 > Hình gốc của bài từ SK-071 (29/11; trước là món kệ `tray_banana`). Cùng ảnh, cùng crop.
 
 ### q6
 id: fcf6ddc5-42ee-4138-93a1-2efac1506c8a
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: moon_only_at_night
+> SK-193 (22/12): đổi "only at night" (chữ lộ) sang câu Đúng. Các dòng `>` cũ là lịch sử.
 > dựa trên ô Moon by day ("Sometimes we see half a Moon by day."; ảnh trăng trên trời xanh)
 > K13 miễn (SK-163): `explanation_correct` đúng câu `correction` ở `_topic.md` để thẻ Tổng kết dùng (pm chốt 11/12).
-prompt.en: We can only see the Moon at night.
-prompt.vi: Chỉ ban đêm mới thấy được trăng.
-image.brief: Dùng lại hình `explore_light` ở bài `bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am` (cảnh ban ngày, không có trăng; SK-190: ảnh cũ là trăng trên trời xanh, tự nó đã trả lời câu hỏi).
-image.alt.en: Bright rays through green leaves
-image.alt.vi: Tia sáng xuyên qua tán lá xanh
-answer: false
+prompt.en: The Moon can show up by day.
+prompt.vi: Ban ngày cũng có lúc thấy trăng.
+image.brief: Dùng lại hình `explore_day_moon`. Từ khoá tìm ảnh (EN): half moon daytime blue sky
+image.alt.en: A pale half shape in a blue sky
+image.alt.vi: Nửa vầng sáng nhạt trên trời xanh
+answer: true
 hint.en: Look up on a sunny morning.
 hint.vi: Em nhìn lên trời vào một buổi sáng nắng nhé.
-explanation_correct.en: Sometimes we see the Moon by day, too.
-explanation_correct.vi: Có hôm, ban ngày mình cũng thấy trăng.
-explanation_wrong.en: This is false. The Moon can show in the day sky.
-explanation_wrong.vi: Câu này sai. Trăng có thể hiện ra trên trời ban ngày.
-feedback_true.en: The Moon can be in the day sky.
-feedback_true.vi: Trăng cũng có thể ở trên trời ban ngày.
+explanation_correct.en: Yes! It can look pale up there.
+explanation_correct.vi: Đúng rồi! Trăng ban ngày trông nhạt màu.
+explanation_wrong.en: This is true. Look for a pale Moon.
+explanation_wrong.vi: Câu này đúng. Em thử tìm vầng trăng nhạt nhé.
+feedback_false.en: Some mornings, the Moon is still there.
+feedback_false.vi: Có buổi sáng, trăng vẫn còn trên trời.
 > Câu misconception (`moon_only_at_night`), bằng hình, DOK 2: bé chỉ quen thấy trăng ban đêm sẽ chạm ngón cái lên. Câu chỉ kiểm một việc. SK-190: hình là cảnh nắng ban ngày, không có trăng, để hình không tự trả lời; tạm trùng hình w2, chờ ảnh trời xanh (ticket SK-190, Thảo luận → designer). "only" là câu khẳng định (không chữ phủ định). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > [CẦN KIỂM] Quan niệm `moon_only_at_night` (mục Misconceptions ở `_topic.md`).
 
@@ -582,6 +608,7 @@ image.alt.vi: Vầng trăng vàng lớn sau những chiếc đèn lồng
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, q5, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** ảnh chụp trăng thật trên nền trời (SK-061 khuyến nghị designer 4), trừ năm hình vẽ giấy cắt designer vẽ 20/11 vì không có ảnh hợp lệ: `explore_mid_autumn` (ô Học, câu q3 một hình), thẻ `mid_autumn_moon_card`, ba thẻ câu q4 `q4_thin`, `q4_half`, `q4_full` (lượt 4).
 - **Không dùng:** nguyệt thực, trăng đỏ máu, ảnh trăng chụp qua kính thiên văn cận cảnh (thấy rõ miệng hố, không còn trời), cờ, người trên trăng, ảnh trăng có mặt người hay chú Cuội vẽ thêm, chữ trên đèn lồng.
 - **Một câu, một kệ, một loại hình:** kệ sáu ảnh; mọi câu là ảnh chụp.

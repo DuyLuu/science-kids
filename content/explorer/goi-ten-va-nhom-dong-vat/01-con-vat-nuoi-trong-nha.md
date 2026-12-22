@@ -337,24 +337,24 @@ feedback.vi: Em nhìn vây và đuôi của nó nhé.
 ### q1
 id: 93491cc2-b68b-4bbd-a7f9-2d2626eb0a68
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: A cat can be a pet.
-prompt.vi: Con mèo có thể là thú cưng.
-image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
-image.alt.en: A cat on a step
-image.alt.vi: Con mèo trên bậc thềm
+> dựa trên ô Animals in the yard (`fact` "Buffaloes love to cool off in mud.")
+> SK-193 (22/12): câu cũ ("A cat can be a pet.") quá hiển nhiên.
+prompt.en: Buffaloes love to lie in mud.
+prompt.vi: Trâu thích đầm mình trong bùn.
+image.brief: Dùng lại hình `q1_buffalo` ở bài `chuoi-thuc-an/moi-loai-mot-vai`. Từ khoá tìm ảnh (EN): water buffalo
+image.alt.en: A buffalo drinking at the muddy edge
+image.alt.vi: Con trâu uống nước bên bờ bùn
 answer: true
-hint.en: Look where this cat is resting.
-hint.vi: Em nhìn xem con mèo đang nằm ở đâu nhé.
-explanation_correct.en: Yes! People feed and care for pet cats.
-explanation_correct.vi: Đúng rồi! Người cho mèo ăn và chăm sóc mèo.
-explanation_wrong.en: This is true. People feed and care for cats.
-explanation_wrong.vi: Câu này đúng. Người cho mèo ăn và chăm sóc mèo.
-feedback_false.en: Many cats live in homes with people.
-feedback_false.vi: Nhiều chú mèo sống trong nhà cùng người.
-> dựa trên ô Pets (thú cưng sống cùng nhà với mình; chó và cá cảnh).
-> Câu nhớ lại ý chính một. Gợi ý chỉ vào điều thấy trong hình (bậc thềm nhà).
+hint.en: Think of a very hot day.
+hint.vi: Em nghĩ tới một ngày thật nóng nhé.
+explanation_correct.en: Yes! Wet mud keeps a buffalo cool.
+explanation_correct.vi: Đúng rồi! Bùn ướt giúp trâu mát người.
+explanation_wrong.en: This is true. Mud keeps a buffalo cool.
+explanation_wrong.vi: Câu này đúng. Bùn giúp trâu mát người.
+feedback_false.en: Buffaloes get hot. Mud feels cool.
+feedback_false.vi: Trâu dễ bị nóng. Bùn thì mát.
 
 ### q2
 id: 60c4ef15-56a4-46a1-b5f7-4ba96eea643c
@@ -650,6 +650,7 @@ image.alt.vi: Con voọc có đôi chân nâu đỏ
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật, trừ hình câu q5 dùng lại hình vẽ sân nhà của *Hô hấp*. Không có hình tự vẽ mới. Mỗi hình một con vật hoặc một vật, thấy cả con, nền đơn giản, không chữ (Quy ước hình ở `_topic.md`).
 - **Ảnh cần tìm (mười lăm):**
   - Khởi động (bốn): góc vườn có hàng rào tre (câu w1); bông sen hồng; vịt cỏ trên bờ ao; nón lá (ảnh thật: nhiều chiếc nón treo thành hàng, SK-114 vòng 3).

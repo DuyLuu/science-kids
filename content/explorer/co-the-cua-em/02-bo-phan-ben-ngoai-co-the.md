@@ -66,7 +66,7 @@ feedback.en: A stool has legs but cannot eat.
 feedback.vi: Ghế đẩu có chân nhưng không ăn được.
 label.en: stool
 label.vi: ghế đẩu
-image.brief: Dùng lại hình `q1_stool` ở bài `co-the-cua-em/con-nguoi-cung-la-dong-vat`. Từ khoá tìm ảnh (EN): wooden stool four legs floor
+image.brief: [ảnh] Một chiếc ghế đẩu gỗ trên nền trơn, chụp chéo thấy rõ chân ghế; không người, không chữ. Từ khoá tìm ảnh (EN): wooden stool four legs floor
 image.alt.en: A wooden stool
 image.alt.vi: Chiếc ghế đẩu gỗ
 
@@ -312,7 +312,7 @@ feedback.vi: Em ngồi xuống. Chân em gập ở chỗ nào?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Đúng; SK-193), `order_sequence` (q4, ba thẻ).
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Mọi lựa chọn và thẻ là hình vẽ bộ phận cùng nét (một câu, một loại hình). Thứ tự `#### option` theo bảng Vị trí đáp án ở `_topic.md`.
 
 ### q1
@@ -528,26 +528,27 @@ image.alt.vi: Một con mắt
 ### q6
 id: d1f796ea-8cd6-4273-93a6-72b880cacabe
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: body_is_one_part
 > dựa trên ô Working together (câu chính "Many parts work together to ride a bike.")
-prompt.en: Your whole body is just one part.
-prompt.vi: Cả cơ thể em chỉ là một bộ phận.
-image.brief: Dùng lại hình `explore_faster` ở bài `ho-hap/tho-khi-chay-nhay`. Từ khoá tìm ảnh (EN): children silhouettes playing sunset
-image.alt.en: Children playing at sunset
-image.alt.vi: Các bạn nhỏ chơi đùa lúc hoàng hôn
-answer: false
-hint.en: Think about running to catch a ball.
-hint.vi: Em nghĩ tới lúc chạy theo bắt quả bóng nhé.
-explanation_correct.en: Your body has many parts working together.
-explanation_correct.vi: Cơ thể em có rất nhiều bộ phận cùng làm việc.
-explanation_wrong.en: This is false. Your body has many parts.
-explanation_wrong.vi: Câu này sai. Cơ thể em có rất nhiều bộ phận.
-feedback_true.en: Each part does its own job.
-feedback_true.vi: Mỗi bộ phận làm một việc riêng.
-> Câu misconception (`body_is_one_part`), bằng hình, DOK 2: bé áp ý "nhiều bộ phận cùng làm việc" vào một cảnh mới (chạy bắt bóng, không phải đạp xe của ô Học). Câu chỉ kiểm một việc: cơ thể là một khối hay nhiều bộ phận.
-> Hình là bóng các bạn nhỏ chơi đùa ở xa (thấy cả người đang cử động), không đẩy bé về phía nào. `explanation_correct` đứng một mình được: "Your whole body is just one part." → "Your body has many parts working together.".
+prompt.en: Kicking a ball uses many body parts.
+prompt.vi: Đá bóng cần nhiều bộ phận cùng làm.
+image.brief: Dùng lại hình `explore_legs`. Từ khoá tìm ảnh (EN): boy playing football
+image.alt.en: A foot kicking a ball
+image.alt.vi: Bàn chân đang đá quả bóng
+answer: true
+hint.en: Think of what finds the ball first.
+hint.vi: Em nghĩ xem cái gì nhìn thấy bóng trước nhé.
+explanation_correct.en: Yes! Eyes look, legs run, a foot kicks.
+explanation_correct.vi: Đúng rồi! Mắt nhìn, chân chạy, bàn chân đá.
+explanation_wrong.en: This is true. Eyes, legs and feet all help.
+explanation_wrong.vi: Câu này đúng. Mắt, chân, bàn chân cùng giúp.
+feedback_false.en: Your eyes watch the ball, too.
+feedback_false.vi: Mắt em cũng nhìn theo quả bóng.
+> Câu misconception (`body_is_one_part`), bằng hình, DOK 2: bé áp ý "nhiều bộ phận cùng làm việc" vào một cảnh mới (bắt bóng, không phải đạp xe của ô Học). Bé nghĩ cơ thể là một khối (hay chỉ tay bắt bóng) sẽ chạm Sai.
+> SK-193: đổi sang câu Đúng (câu cũ "Your whole body is just one part." có chữ "just").
+> Hình là bóng các bạn nhỏ chơi đùa ở xa (thấy cả người đang cử động).
 
 ## Từ vựng
 
@@ -615,6 +616,7 @@ image.alt.vi: Ngón tay chạm mặt bàn
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q6, w1, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** bộ phận cơ thể là hình vẽ gần thực tế, cùng nét, nền kem trơn với bộ giác quan và bộ khuôn người của *Não bộ và giác quan* (`w1_eye`, `w1_ear`, `q5_hand`, `q5_toe`, `tray_finger`, `q1`). Cả kệ Chơi là hình vẽ; mọi lựa chọn và thẻ quiz là hình vẽ. Ô Học được khác loại (ô Legs and feet là ảnh). Không vết xước, không băng, không vẽ nét mặt, không chữ, không mũi tên.
 - **Hình vẽ mới (năm):** `tray_elbow` (cánh tay co ở khuỷu; món Chơi, q5, từ `elbow`, bài 5 w2), `tray_knee` (chân co ở đầu gối; món Chơi, q4, q5, từ `knee`, bài 3 w1), `explore_bend` (khuôn người nhìn nghiêng của `q1`, tư thế bước lên bậc, tô vàng nghệ khuỷu tay và đầu gối), `tray_glove` (găng tay len), `tray_sandals` (đôi dép quai hậu). Phiên chính chốt 17/11: designer vẽ găng tay và đôi dép (phương án thay ghi dưới hai món).
 - **Hình dùng lại:** *Não bộ và giác quan* bài một: `explore_think` (ô Hands), `explore_move` (ô Legs and feet, ảnh), `tray_bike` (ô Working together), `q1_head` (q2), `w1_ear` (q1, q4), `w1_eye` (q3); bài hai: `q5_hand` (món Chơi, q1), `q5_toe` (món Chơi, q1, q3, q4, q5, từ `toe`), `tray_finger` (món Chơi, từ `finger`, thẻ thưởng), `q3_run` (món Chơi). *Hô hấp*: `tray_mouth` (q3), `explore_faster` (q6, ảnh). *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3, q4, q5), ghế đẩu (w1; gốc cũ `tray_stool` của bài năm đã bỏ, nay trỏ `q1_stool` của bài một chủ đề này, 29/11). *Khủng long*: `w3_cat` (w1), `w3_hen` (w2).

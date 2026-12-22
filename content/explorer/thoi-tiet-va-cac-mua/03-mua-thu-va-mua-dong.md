@@ -292,78 +292,103 @@ feedback.vi: Sương giá trắng phủ cỏ.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4, ba thẻ). Đúng khung Quiz bài 3 ở `_topic.md`.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q2, q5; ba lựa chọn), `true_false` (q3 Sai, q6 Đúng), `order_sequence` (q4, ba thẻ).
+> SK-193 (content-editor, nháp AI): q1 đổi sang khăn quàng (hết trùng ý với q5); q2 đổi sang chọn hình bầu trời mùa thu (hết trùng câu q3 bài 6); q6 bỏ chữ "always", đổi sang câu Đúng.
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính (app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình). Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 
 ### q1
 id: f38b1cf8-0f22-4e47-90bd-db5e1e0846ac
 format: single_choice
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Winter
-prompt.en: Which one is a sign of winter?
-prompt.vi: Cái nào là dấu hiệu của mùa đông?
+> dựa trên ô Winter (`fact`: gió mùa đông lạnh) và từ `scarf`
+prompt.en: A cold wind blows. What warms your neck?
+prompt.vi: Gió lạnh thổi. Cái gì giữ ấm cổ em?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of trees on cold, grey days.
-hint.vi: Em nghĩ xem cây cối trông thế nào vào những ngày lạnh, trời xám nhé.
-explanation_correct.en: Yes! Then the red leaves fall.
-explanation_correct.vi: Đúng rồi! Rồi lá bàng đỏ sẽ rụng xuống.
-explanation_wrong.en: The answer is the red leaves. They come in winter.
-explanation_wrong.vi: Đáp án là lá bàng đỏ. Lá bàng chuyển đỏ vào mùa đông.
-> Không dùng hoa đào làm lựa chọn sai (hoa đào nở cuối đông, đầu xuân, nước đôi; `_topic.md` mục Lệch). Hai lựa chọn sai là dấu hiệu mùa hè bé vừa học ở bài 2. Ba ảnh khác nhau rõ: lá to màu đỏ chụp gần, cây hoa đỏ có tán, con côn trùng trên thân cây.
-> Gợi ý không trỏ tới ô "Red leaves" (câu chính ô là phán quyết); nhắc cảnh ngày lạnh, mà hoa phượng cũng là cây, nên không lộ đáp án.
+hint.en: Think of something long and soft.
+hint.vi: Em nghĩ tới một thứ dài và mềm nhé.
+explanation_correct.en: Yes! You wrap a scarf around it.
+explanation_correct.vi: Đúng rồi! Em quàng khăn quanh cổ.
+explanation_wrong.en: The answer is the scarf. It wraps your neck.
+explanation_wrong.vi: Đáp án là khăn quàng. Khăn quấn quanh cổ em.
+> DOK 1. Ba món khác hẳn nhau bằng mắt: khăn len, áo cộc tay, nón lá.
 
-#### option q1_flame
-correct: false
-feedback.en: Flame trees bloom red in summer.
-feedback.vi: Hoa phượng nở đỏ vào mùa hè.
-label.en: flame tree
-label.vi: hoa phượng
-image.brief: Dùng lại hình `explore_summer` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Delonix regia
-image.alt.en: Red flowers on a big tree
-image.alt.vi: Hoa đỏ trên cây to
-
-#### option q1_red
+#### option q1_scarf
 correct: true
-label.en: red leaves
-label.vi: lá bàng đỏ
-image.brief: Dùng lại hình `almond_card` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa red leaves
-image.alt.en: Red leaves on an Indian almond tree
-image.alt.vi: Lá bàng chuyển màu đỏ
+label.en: scarf
+label.vi: khăn quàng
+image.brief: Dùng lại hình `tray_scarf` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): knitted wool scarf
+image.alt.en: A knitted scarf
+image.alt.vi: Chiếc khăn len
 
-#### option q1_cicada
+#### option q1_tshirt
 correct: false
-feedback.en: Cicadas sing loudly on hot summer days.
-feedback.vi: Ve kêu râm ran vào những ngày hè nóng.
-label.en: cicada
-label.vi: con ve
-image.brief: Dùng lại hình `cicada` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (khoá `vocab.cicada`, trước là `tray_cicada`). Từ khoá tìm ảnh (EN): cicada tree bark
-image.alt.en: A cicada on tree bark
-image.alt.vi: Con ve trên thân cây
+feedback.en: This shirt leaves your neck bare.
+feedback.vi: Áo này để hở cổ em.
+label.en: T-shirt
+label.vi: áo cộc tay
+image.brief: Dùng lại hình `tray_tshirt` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): plain t-shirt
+image.alt.en: A short-sleeved T-shirt
+image.alt.vi: Chiếc áo cộc tay
+
+#### option q1_hat
+correct: false
+feedback.en: A hat sits on your head.
+feedback.vi: Nón thì đội ở trên đầu.
+label.en: conical hats
+label.vi: nón lá
+image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
+image.alt.en: Conical hats hanging in rows
+image.alt.vi: Những chiếc nón lá treo thành hàng
 
 ### q2
 id: cf5a87e3-fcb8-45ff-bd5a-8b7c8cb85e81
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
 > dựa trên ô Autumn
-prompt.en: Some leaves turn yellow in autumn.
-prompt.vi: Mùa thu, có cây lá chuyển vàng.
-image.brief: Dùng lại hình `q4_yellow`. Từ khoá tìm ảnh (EN): autumn leaf on branch
-image.alt.en: A yellow leaf on a branch
-image.alt.vi: Chiếc lá vàng trên cành
-answer: true
-hint.en: Think of the trees on cool autumn days.
-hint.vi: Em nghĩ tới hàng cây vào những ngày thu mát nhé.
-explanation_correct.en: Yes! Autumn skies are clear and blue, too.
-explanation_correct.vi: Đúng rồi! Bầu trời mùa thu còn trong và xanh nữa.
-explanation_wrong.en: This is true. Some autumn leaves turn yellow.
-explanation_wrong.vi: Câu này đúng. Mùa thu, có cây lá chuyển vàng.
-feedback_false.en: This leaf has turned from green to yellow.
-feedback_false.vi: Chiếc lá này đã chuyển từ xanh sang vàng.
-> DOK 1: nhớ lại ví dụ một ô "Autumn" (từ SK-070 lô 2 là `fact` ô đó "Some leaves turn yellow when their green fades.") và ý chính một, kèm quan sát ảnh lá vàng. Câu nói "some", không "all" (cây thường xanh để dành *Cây quanh em*).
+prompt.en: What sky do autumn days often have?
+prompt.vi: Ngày thu thường có bầu trời nào?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of cool, clear autumn days.
+hint.vi: Em nghĩ tới những ngày thu mát và trong nhé.
+explanation_correct.en: Yes! Autumn skies are often clear and blue.
+explanation_correct.vi: Đúng rồi! Trời thu thường trong và xanh.
+explanation_wrong.en: The answer is the blue sky. Autumn has it.
+explanation_wrong.vi: Đáp án là trời xanh. Mùa thu thường thế.
+> DOK 1: nhớ lại câu chính ô "Autumn". Ba ảnh trời khác nhau rõ.
+
+#### option q2_blue
+correct: true
+label.en: blue sky
+label.vi: trời xanh
+image.brief: Dùng lại hình `explore_autumn`. Từ khoá tìm ảnh (EN): blue sky trees
+image.alt.en: Branches against a clear background
+image.alt.vi: Cành cây trên nền trong vắt
+
+#### option q2_grey
+correct: false
+feedback.en: These are thick grey and white clouds.
+feedback.vi: Đây là mây xám và trắng dày đặc.
+label.en: cloudy sky
+label.vi: trời nhiều mây
+image.brief: Dùng lại hình `q3_cloudy` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside
+image.alt.en: White and grey clouds over the fields
+image.alt.vi: Mây trắng và mây xám trên cánh đồng
+
+#### option q2_rain
+correct: false
+feedback.en: Heavy rain is falling in this one.
+feedback.vi: Hình này đang mưa rất to.
+label.en: heavy rain
+label.vi: mưa to
+image.brief: Dùng lại hình `q4_rain` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): heavy rain street
+image.alt.en: Water pouring down on a street
+image.alt.vi: Nước trút xuống đường phố
 
 ### q3
 id: a31176da-9b25-49c7-84db-9722ee081de2
@@ -486,25 +511,25 @@ image.alt.vi: Chiếc áo khoác ấm trên móc
 ### q6
 id: 32a8251c-e4d5-475e-af73-b57d8e4f6ffb
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: winter_means_snow
 > dựa trên ô Winter (ảnh phố mùa đông không tuyết)
-prompt.en: Winter always brings snow.
-prompt.vi: Mùa đông lúc nào cũng có tuyết.
+prompt.en: Some winters are cold but have no snow.
+prompt.vi: Có nơi mùa đông lạnh mà không có tuyết.
 image.brief: Dùng lại hình `explore_winter`. Từ khoá tìm ảnh (EN): fog in Hanoi
 image.alt.en: A foggy winter street
 image.alt.vi: Phố mùa đông trong sương mù
-answer: false
+answer: true
 hint.en: Look at the ground on this winter street.
 hint.vi: Em nhìn mặt đường trên phố mùa đông này nhé.
-explanation_correct.en: Many places have cold winters with no snow.
-explanation_correct.vi: Nhiều nơi mùa đông lạnh mà không có tuyết.
-explanation_wrong.en: This is false. This winter street has no snow.
-explanation_wrong.vi: Câu này sai. Phố mùa đông này không có tuyết.
-feedback_true.en: Snow falls in far, very cold places.
-feedback_true.vi: Tuyết rơi ở những nơi rất lạnh và rất xa.
-> Câu misconception (`winter_means_snow`), bằng hình, DOK 2: bé còn nghĩ "mùa đông là có tuyết" (tranh, phim, thiệp) sẽ chạm Đúng. Bé áp điều đã học và nhìn ảnh phố mùa đông không tuyết. Từ SK-070 lô 2 ví dụ một ô "Winter" ("Hanoi is cold, but has no snow") không còn được đọc và cố ý không đưa vào `fact`: ở Học bé nghe mùa đông lạnh, có sương mù (không nói tuyết) và thấy phố không tuyết; câu này là suy luận từ ảnh, gợi ý trỏ mặt đường, giải thích dạy lại. Câu chỉ kiểm một việc: mùa đông có nhất thiết có tuyết không.
+explanation_correct.en: Yes! Many places get no snow.
+explanation_correct.vi: Đúng rồi! Nhiều nơi không hề có tuyết.
+explanation_wrong.en: This is true. This street has no snow.
+explanation_wrong.vi: Câu này đúng. Phố này không có tuyết.
+feedback_false.en: Snow falls in far, very cold places.
+feedback_false.vi: Tuyết rơi ở những nơi rất lạnh và rất xa.
+> Câu misconception (`winter_means_snow`), DOK 2: bé còn nghĩ "mùa đông là có tuyết" sẽ chạm ngón cái xuống. Bé áp điều đã học và nhìn ảnh phố mùa đông không tuyết. Từ SK-070 lô 2 ví dụ một ô "Winter" ("Hanoi is cold, but has no snow") không còn được đọc và cố ý không đưa vào `fact`: ở Học bé nghe mùa đông lạnh, có sương mù (không nói tuyết) và thấy phố không tuyết; câu này là suy luận từ ảnh, gợi ý trỏ mặt đường, giải thích dạy lại. Câu chỉ kiểm một việc: mùa đông có nhất thiết có tuyết không.
 > Hình là phố Hà Nội một sáng mùa đông trong sương mù, mặt đường ướt, không tuyết (ảnh đổi 18/11, không còn người): là bằng chứng nhìn thấy, không đẩy bé về phía misconception. Gợi ý trỏ tới mặt đường trong ảnh.
 > `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình được: "Winter always brings snow." → "Many places have cold winters with no snow.".
 > SK-075 (27/11, G5): `explanation_correct` cũ "Hanoi winters are cold, without snow." · "Mùa đông Hà Nội lạnh nhưng không có tuyết."; `explanation_wrong` cũ "This is false. Hanoi is cold, but has no snow." · "Câu này sai. Hà Nội lạnh nhưng không có tuyết." Hà Nội là ví dụ duy nhất của ý sửa; nay ý sửa nói chung, `explanation_wrong` trỏ ảnh (bằng chứng bé đang nhìn). Tám từ EN mỗi câu.
@@ -590,6 +615,7 @@ image.alt.vi: Những chùm hoa nhỏ màu trắng
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, q2, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không tuyết, không băng trong bất kỳ ảnh nào của bài (bài sửa `winter_means_snow`). Không lá đỏ rực kiểu ôn đới cho mùa thu. Không thiên tai. Người trong cảnh ở xa, không nhận ra mặt; không biển hiệu, biển số, đồng hồ hay chữ.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** tán cây dưới trời xanh trong, nhìn từ dưới lên (`explore_autumn`); phố Hà Nội mùa đông trong sương mù dày, mặt đường ướt, không người, không tuyết (`explore_winter`, cũng là hình câu q6 và từ `winter`; ảnh đổi 18/11); dãy phố ven kênh lên đèn lúc chiều tối (`explore_short_days`); chăn bông trắng trải phẳng trên giường (`tray_quilt`, bài 4 dùng lại); lá vàng trên cành, nền trời xanh (`q4_yellow`, ảnh mới không tuyết; w2, q2 bài này, bài 2, 6 dùng lại).
 - **Ảnh mới chỉ dùng ở bài này:** chùm hoa sữa (`blackboard_tree_card`). (Mũ len `tray_wool_hat`, chồng quạt nan `tray_fan` hết chỗ dùng từ SK-165, xem Chơi.)
@@ -608,11 +634,11 @@ image.alt.vi: Những chùm hoa nhỏ màu trắng
   | `explore_winter` phố sương mù | ô Học, q6, từ `winter`, thẻ `arrange_winter` | 4 (thêm một chỗ ở SK-165; như trên) |
   | `thoi-tiet-hom-nay/explore_sunny` Mặt Trời | thẻ `arrange_sunny` | 1 |
   | `thoi-tiet-hom-nay/explore_cold` áo phao | q5_winter, từ `coat` | 2 (hết ảnh giỏ) |
-  | `mua-xuan-va-mua-he/explore_summer` cây phượng | w1_flame, q1_flame, q4_flame, q5_summer | 4 (không dùng ở Chơi; quá từ trước, SK-077) |
+  | `mua-xuan-va-mua-he/explore_summer` cây phượng | w1_flame, q4_flame | 2 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (autumn, winter). Chơi `arrange_board` `axis` (SK-165, 11/12): ba ô (không ô mốc), ba thẻ bé đặt, `axis.low` "Cold" · `axis.high` "Hot" (lật 11/12), `thinking_tool: spectrum`, `version` 2 (đổi dạng khối). Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`winter_means_snow`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (autumn, winter). Chơi `arrange_board` `axis` (SK-165, 11/12): ba ô (không ô mốc), ba thẻ bé đặt, `axis.low` "Cold" · `axis.high` "Hot" (lật 11/12), `thinking_tool: spectrum`, `version` 2 (đổi dạng khối). Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q2, q5; ba lựa chọn), `true_false` (q3 Sai, q6 Đúng), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`winter_means_snow`). Không có `labels` ở câu `true_false`.
 - **`order_sequence`:** Explorer `order_sequence` có renderer từ app 0.1.0 (SK-040); `build` không báo `format_not_rendered`. Chủ đề dùng ở q4 bài 3, 5, 6 (bài 4 q4 đổi sang `single_choice` 18/11).
 - **Màn Chơi, ví dụ để kiểm (`axis`, từng ô một):** mở màn → `start` ("Sort these days from cold to hot."), hai đầu trục "Cold" · "Lạnh" (trái) và "Hot" · "Nóng" (phải), ô thứ nhất sáng; chạm Ngày nắng → thẻ nảy về kệ, đọc `feedback` ("The Sun shines bright."); chạm Ngày đông → vào ô một; kế tiếp Ngày thu, Ngày nắng → `done` và mũi tên sang Quiz.
 - **Cần dev chạy bằng máy (người soạn không chạy được lệnh):** `content-cli validate` Explorer (nhìn `arrange_layout_mismatch`, `arrange_feedback_required`, `arrange_label_long`, `age_words_en`, `play_message_long`, `topic_play_*`, `image_reuse_target_missing`); `measure-explorer` (`start`, `done`); kiểm app có vẽ chữ hai đầu `axis.low`/`axis.high` ở Explorer không (TEMPLATE: "Explorer thường không cần"; nếu app bỏ chữ thì cái nêm giấy đổi chiều có làm bé hiểu sai "nhỏ tới to" không, báo ios-dev).

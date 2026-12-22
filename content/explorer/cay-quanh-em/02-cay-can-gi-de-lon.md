@@ -68,7 +68,7 @@ feedback_false.vi: Không có nước, cây sẽ khô héo.
 ### w2
 id: 14d0c275-a5f0-41ca-80a0-80ea4b072192
 format: single_choice
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-quanh-em/cay-moc-len-tu-hat
@@ -85,15 +85,16 @@ explanation_correct.vi: Đúng rồi! Hạt đậu nảy mầm, rồi lớn lên
 explanation_wrong.en: The answer is the beans. They are seeds.
 explanation_wrong.vi: Đáp án là đậu xanh. Đó là hạt.
 
-#### option w2_marble
+#### option w2_stone
 correct: false
-feedback.en: Glass marbles are not alive.
-feedback.vi: Bi thuỷ tinh không phải vật sống.
-label.en: glass marbles
-label.vi: bi thuỷ tinh
-image.brief: Dùng lại hình `tray_marble` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): glass marbles close up
-image.alt.en: Glass marbles
-image.alt.vi: Những viên bi thuỷ tinh
+feedback.en: A pebble cannot grow into a plant.
+feedback.vi: Viên sỏi không mọc thành cây được.
+label.en: pebble
+label.vi: viên sỏi
+image.brief: Dùng lại hình `explore_never` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): pebble on sand
+image.alt.en: A pebble on the sand
+image.alt.vi: Viên sỏi trên cát
+> SK-193: viên bi thuỷ tinh (vô lý) đổi thành viên sỏi, nhỏ và cứng như hạt.
 
 #### option w2_beans
 correct: true
@@ -316,79 +317,77 @@ feedback.vi: Em nhìn màu của mầm. Mầm đã mọc ở chỗ nào?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Sai, q6 Sai), `order_sequence` (q4, ba thẻ).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ).
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 
 ### q1
 id: 343a30c4-9ac8-408d-8412-bc1401409d70
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô What plants need (câu chính "Plants need water, light and warmth.")
-prompt.en: Which one do plants need to grow?
-prompt.vi: Cây cần thứ nào để lớn?
+prompt.en: Where will a bean plant grow best?
+prompt.vi: Trồng cây đậu ở đâu thì cây lớn tốt nhất?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of a plant at a window.
-hint.vi: Em nghĩ tới chậu cây đặt bên cửa sổ nhé.
-explanation_correct.en: Yes! Plants need light, water and warmth.
-explanation_correct.vi: Đúng rồi! Cây cần ánh sáng, nước và hơi ấm.
-explanation_wrong.en: The answer is light. Plants need light to grow.
-explanation_wrong.vi: Đáp án là ánh sáng. Cây cần ánh sáng để lớn.
-> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 2·q1):** câu cũ "Which one helps a dry plant?" (đáp án bình tưới, từ "water" đã kiểm ở q3, q6) thay bằng câu cùng ý 2.1, đáp án "light" (từ `core` chưa kiểm). Cùng ô, SC, DOK 1. Bỏ lựa chọn bình tưới (nước cũng là thứ cây cần: hai đáp án đúng) và khăn len (cây cần hơi ấm, khăn len dễ làm bé nghĩ "giữ ấm"); thêm ô tô đồ chơi. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` lựa chọn mới (`q1_light`, `q1_car`); `q1_ball` giữ chữ.
-> DOK 1: nhớ lại câu chính ô What plants need ("Plants need water, light and warmth."). Ảnh "light" là tia nắng xuyên mây (ảnh có sẵn, không có cây, để không thành chạm lại ảnh chậu cây). Hai lựa chọn sai là đồ chơi, không phải thứ cây cần. Đáp án đúng vẫn ở chỗ hai trong file.
+hint.en: Think what a bean plant needs.
+hint.vi: Em nghĩ xem cây đậu cần gì nhé.
+explanation_correct.en: Yes! Fields have water, sunlight and warmth.
+explanation_correct.vi: Đúng rồi! Ở đồng có đủ nước, sáng, ấm.
+explanation_wrong.en: The answer is the field. It is warm, wet and sunny.
+explanation_wrong.vi: Đáp án là cánh đồng. Ở đó ấm, có nước và có nắng.
+> DOK 1: nhớ lại câu chính ô What plants need, áp vào chỗ trồng cây. SK-193: bỏ câu cũ vì băng cũng là nước nên cãi được.
 
-#### option q1_car
+#### option q1_ice
 correct: false
-feedback.en: A toy car is for playing.
-feedback.vi: Ô tô đồ chơi để em chơi.
-label.en: toy car
-label.vi: ô tô đồ chơi
-image.brief: Dùng lại hình `tray_car` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): red plastic toy car side view
-image.alt.en: A red toy car
-image.alt.vi: Chiếc ô tô đồ chơi màu đỏ
+feedback.en: Ice is too cold for beans.
+feedback.vi: Băng lạnh quá, đậu không chịu được.
+label.en: ice
+label.vi: băng
+image.brief: Dùng lại hình `q2_ice` ở bài `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay`.
+image.alt.en: Ice on the sea
+image.alt.vi: Băng trên biển
 
-#### option q1_light
+#### option q1_field
 correct: true
-label.en: light
-label.vi: ánh sáng
-image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): sun behind clouds
-image.alt.en: Sunbeams through the clouds
-image.alt.vi: Tia nắng xuyên qua mây
+label.en: field
+label.vi: cánh đồng
+image.brief: Dùng lại hình `q1_fields` ở bài `nui-song-va-bien/dat-lien-va-bien`.
+image.alt.en: Green fields
+image.alt.vi: Đồng ruộng xanh
 
-#### option q1_ball
+#### option q1_desert
 correct: false
-feedback.en: Balls are for playing games.
-feedback.vi: Quả bóng để chơi đùa.
-label.en: rubber balls
-label.vi: bóng cao su
-image.brief: [ảnh] Những quả bóng nảy cao su nhiều màu chụp gần, nền sáng; không người, không nhãn hiệu, không chữ. Hình gốc từ 29/11: món `tray_ball` của *Thời tiết và các mùa* bài một đã bỏ, brief gốc chuyển về đây. Từ khoá tìm ảnh (EN): colourful rubber bouncy balls; rubber balls close up
-image.alt.en: Colourful rubber balls
-image.alt.vi: Những quả bóng cao su nhiều màu
+feedback.en: A desert has very little water.
+feedback.vi: Sa mạc có rất ít nước.
+label.en: desert
+label.vi: sa mạc
+image.brief: Dùng lại hình `q2_desert` ở bài `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay`.
+image.alt.en: A sandy desert
+image.alt.vi: Sa mạc đầy cát
 
 ### q2
 id: bc49254f-8137-4a2e-8aeb-69d2f432176d
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô No light (câu chính "With no light, leaves turn pale.", `fact` giá đỗ chuyển xanh ngoài nắng, hình giá đỗ trắng)
-prompt.en: Plants grow best in the dark.
-prompt.vi: Cây lớn tốt nhất ở chỗ tối.
+> dựa trên ô What plants need (câu chính "Plants need water, light and warmth.") và ô No water
+prompt.en: A plant with light still needs water.
+prompt.vi: Cây có nắng rồi vẫn cần nước.
 image.brief: Dùng lại hình `explore_needs`. Từ khoá tìm ảnh (EN): healthy potted plant sunlight
 image.alt.en: A green plant by a sunny window
 image.alt.vi: Chậu cây xanh bên cửa sổ có nắng
-answer: false
-hint.en: Look where this green plant grows.
-hint.vi: Em nhìn xem chậu cây xanh này đặt ở đâu nhé.
-explanation_correct.en: Plants need light to grow strong.
-explanation_correct.vi: Cây cần ánh sáng để lớn khoẻ.
-explanation_wrong.en: This is false. Plants need light.
-explanation_wrong.vi: Câu này sai. Cây cần ánh sáng.
-feedback_true.en: In the dark, leaves turn pale and weak.
-feedback_true.vi: Ở chỗ tối, lá vàng nhợt và yếu.
-> DOK 1: nhớ lại ý chính một, ba. Hình là chậu cây xanh bên cửa sổ có nắng (`explore_needs`, vật được nói tới: cây), là bằng chứng cho phía đúng (cây xanh tốt ở chỗ sáng). `explanation_correct` đứng một mình được.
-> Sửa 18/11 (tester B1, phương án a): hình đổi từ giá đỗ `explore_dark` sang `explore_needs`, `hint` đổi theo hình. Nội dung câu không cần hình giá đỗ: câu nói về chỗ tối, ảnh cây xanh dưới nắng cho thấy điều ngược lại. Nhờ vậy trước câu q5, giá đỗ chỉ còn ở ô Học và kệ Chơi. Mục chọn ảnh `q2` cần đổi sang `same_as explore_needs` (designer).
+answer: true
+hint.en: Think of a plant in dry soil.
+hint.vi: Em nghĩ tới chậu cây đất khô nhé.
+explanation_correct.en: Yes! A plant needs light and water.
+explanation_correct.vi: Đúng rồi! Cây cần cả ánh sáng và nước.
+explanation_wrong.en: This is true. Plants need water, too.
+explanation_wrong.vi: Câu này đúng. Cây cũng cần nước.
+feedback_false.en: With no water, a sunny plant wilts.
+feedback_false.vi: Thiếu nước, cây ngoài nắng vẫn héo.
+> DOK 1: nhớ lại ý chính một, hai. Bé nghĩ "có nắng là đủ" sẽ chạm Sai. SK-193: câu cũ "Plants grow best in the dark." (Sai) có chữ "best" và quá dễ đoán.
 
 ### q3
 id: 62ce596c-9ac7-42d1-8f98-609d83e3620e
@@ -612,12 +611,14 @@ image.alt.vi: Giá đỗ trắng
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, w2, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** ảnh chụp thật, trừ bộ ba chậu cây vẽ (SK-051 quyết định 10, 12). Không người nhìn rõ mặt; chậu cây không chữ, không nhãn; giá đỗ không bao bì, không tem giá.
 - **Hình vẽ (đã vẽ, mục `own`, `changes: ["drawn"]`, credit "Science Kids"):** cùng chậu đất nung, cùng mặt tủ trước cửa sổ có nắng, gần thực tế, không chữ: chậu cây rũ lá (`explore_wilt`, hình gốc cả chủ đề: ô Học, q3, q4, từ `wilt`), chậu cây tươi (`q4_fresh`: q4, q3), chậu cây khô nâu (`q4_dry`: q4). Kệ Chơi không có hình vẽ nào.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** chậu cây xanh bên cửa sổ có nắng (`explore_needs`: ô Học, kệ Chơi, q2, từ `light`), giá đỗ (`explore_dark`: ô Học, kệ Chơi, q5, thẻ). Sửa 18/11 lượt 2: hình câu q2 đổi từ `explore_dark` sang `explore_needs` (tester B1); mục chọn ảnh `q2` đổi `same_as` theo.
 - **Ảnh mới chỉ dùng ở bài này:** cây non dưới mái nilon nhà kính (`explore_warm`, từ `warm`).
 - **Hình gốc chuyển về bài này (29/11, sửa `image_reuse_target_missing`):** những quả bóng cao su (`q1_ball`). Món `tray_ball` của *Thời tiết và các mùa* bài một đã bỏ khi đổi khay sang giỏ, nên brief đầy đủ nằm ở `q1_ball`; designer chuyển mục chọn ảnh `tray.tray_ball` của `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` sang `q1.q1_ball` của bài này (hoặc giữ cả hai, cùng nguồn). Bài một chủ đề này, *Thời tiết và các mùa* bài sáu, *Lớn lên* bài sáu còn trỏ `tray_ball` cũ trong khay chưa đổi; khi đổi khay sang giỏ thì trỏ về `cay-quanh-em/cay-can-gi-de-lon` `q1_ball`. *(29/11, SK-071 bước 2: bài một chủ đề này đã trỏ `q1_ball` (khay để nguyên, chờ SK-080); *Lớn lên* bài sáu đã bỏ bóng; còn *Thời tiết và các mùa* bài sáu.)*
 - **Ảnh dùng lại:** bài 1 `explore_seeds` (w2); *Sinh vật sống ở đâu?* bài 1 `explore_plants`, `tray_car`, bài 3 `tray_marble`, `tray_stick`, bài 5 `tray_rice`; *Thời tiết và các mùa* bài 1 `tray_scarf`, bài 4 `tray_watering_can`; *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre); *Nơi sống trên Trái Đất* bài 6 `explore_dry` (cỏ vàng mùa khô, món `tray_dry_grass`, trỏ thẳng mục gốc ở `noi-song-tren-trai-dat/dong-co-xavan`).
+- **Ảnh q1 (SK-193):** dùng lại đồng ruộng `q1_fields` (*Núi, sông và biển*), sa mạc `q2_desert`, băng `q2_ice` (*Rừng ngập mặn và đầm lầy*). Ảnh tia nắng và viên sỏi không còn ở q1.
 - **Không trộn kiểu hình trong một câu, một kệ:** câu q3 hai thẻ vẽ, câu q4 ba thẻ vẽ; câu q5 ba ảnh chụp; kệ Chơi sáu ảnh chụp.
 - **Màu:** Học: cây cần gì `gi_dong`, thiếu nước `cham`, thiếu ánh sáng `vang_hoe`, hơi ấm `nau_dat`. Giỏ: khoẻ mạnh `gi_dong`, thiếu nước `cham`, thiếu ánh sáng `vang_hoe` (nhóm `limit` `do_son` cũ đã bỏ).
 - **Màn giỏ (SK-071 bước 2, 29/11; E2 29/11 tối đổi giỏ "No water" sang ảnh chụp mặt đất nứt nẻ và thẻ `tray_pale` sang mầm khoai tây, xem dòng `>` ở hai chỗ đó; phần dưới là trước E2):** giỏ "Healthy" là cây xoài to `cay-quanh-em/cay-moc-len-tu-hat` `explore_big_tree` (thẻ: chậu cây xanh, hàng rau non); giỏ "No water" là chậu cây khô nâu `q4_dry` (hình vẽ; cắt khung vuông từ thẻ q4; thẻ: cỏ mùa khô); giỏ "No light" là giá đỗ `explore_dark` (thẻ cũ thành ảnh giỏ, cùng ảnh, cùng crop; thẻ: cây non vàng nhợt). Kệ thẻ bốn ảnh chụp; ảnh giỏ "No water" là hình vẽ duy nhất trong ba giỏ: designer xem ba giỏ cạnh nhau, nếu lệch quá thì báo content-editor (phương án: ảnh chụp chậu cây khô héo, ảnh mới). Bỏ thẻ cành khô (`tray_stick`, còn ở *Sinh vật sống ở đâu?*), ô tô đồ chơi (`tray_car`, còn ở *Sinh vật sống ở đâu?*). Dòng "Ảnh dùng lại" và "Không trộn kiểu hình … kệ Chơi sáu ảnh chụp" ở trên là trước SK-071.
@@ -637,7 +638,7 @@ image.alt.vi: Giá đỗ trắng
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (water, light). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_healthy`, `tray_no_water`, `tray_no_light`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q5 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`more_water_is_better`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (water, light). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_healthy`, `tray_no_water`, `tray_no_light`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz (SK-193) `single_choice` (q1, q3, q5), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`more_water_is_better`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_fresh`, `q4_drooping`, `q4_dry`.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Healthy" mở; chạm Mầm khoai tây → thẻ về kệ, đọc `feedback` ("Look at their colour. Where did they grow?"); chạm Chậu cây xanh, Hàng rau non → giỏ đóng, giỏ "No water" mở; chạm Mầm khoai tây lần nữa → về kệ, đọc `feedback` (lần sai đầu của giỏ này: đếm sai về 0 khi mở giỏ mới; sai lần hai trong cùng giỏ thì thẻ Cỏ mùa khô sáng); chạm Cỏ mùa khô → giỏ đóng, giỏ "No light" mở; chạm Mầm khoai tây → `done` và mũi tên sang Quiz.
 - **Khay cũ (lịch sử, `fill_no_limit`, SK-072):** ba nhóm `required`, nhóm `limit` Not alive, sáu món; ví dụ kiểm cũ không còn dùng.

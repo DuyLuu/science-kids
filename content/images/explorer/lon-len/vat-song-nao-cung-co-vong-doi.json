@@ -143,10 +143,15 @@
       },
       "note": "Designer (agent) 19/11, SK-053: bản cắt khung choice_3 của learn.explore.explore_old."
     },
-    "q2": {
-      "same_as": "learn.explore.explore_grow"
-    },
     "q3": {
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_kitten": {
+      "same_as": "q3.q3_kitten",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "q2": {
       "same_as": "learn.explore.explore_born"
     },
     "q4": {
@@ -320,6 +325,13 @@
         "height": 0.76
       },
       "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (chó mẹ đủ đầu và đàn con) từ ảnh của lon-len/vat-song-nao-cung-co-vong-doi learn.explore.explore_young; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q3.q3_tree": {
+      "same_as": "q5.q5_mango"
+    },
+    "q3.q3_stone": {
+      "same_as": "q5.q5_stone",
+      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     }
   }
 }

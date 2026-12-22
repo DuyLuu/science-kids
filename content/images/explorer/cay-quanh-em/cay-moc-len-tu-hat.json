@@ -119,28 +119,53 @@
         "height": 0.4
       }
     },
-    "q1.q1_lotus": {
-      "same_as": "w1.w1_lotus",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    "q1.q1_stone": {
+      "same_as": "learn.explore.explore_never",
+      "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
     },
     "q2": {
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_light": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Jackfrukt_(Artocarpus_Heterophyllus)_-_2022.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Jackfrukt_%28Artocarpus_Heterophyllus%29_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Jackfrukt (Artocarpus Heterophyllus) - 2022",
-      "author": "Foto: Jonn Leffmann",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung question của learn.explore.explore_jackfruit_seeds.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunbeams_(2349813260).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Sunbeams_%282349813260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunbeams (2349813260)",
+      "author": "Chris Eason from London",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.131,
-        "top": 0.125,
-        "width": 0.738,
-        "height": 0.75
-      }
+        "left": 0.0,
+        "top": 0.1988,
+        "width": 1.0,
+        "height": 0.6024
+      },
+      "note": "SK-193: chuyển từ cay-can-gi-de-lon q1.q1_light (câu đó bỏ lựa chọn này)."
+    },
+    "q2.q2_water": {
+      "same_as": "q1.q1_water",
+      "lesson": "co-the-cua-em/con-nguoi-cung-la-dong-vat"
+    },
+    "q2.q2_sand": {
+      "same_as": "q4.q4_dunes",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat"
     },
     "q3": {
-      "same_as": "learn.explore.explore_sprout"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_trunk": {
+      "same_as": "q1.q1_trunk",
+      "lesson": "cay-quanh-em/cay-to-re-than-canh-la"
+    },
+    "q3.q3_roots": {
+      "same_as": "q1.q1_roots",
+      "lesson": "cay-quanh-em/cay-to-re-than-canh-la"
+    },
+    "q3.q3_flower": {
+      "same_as": "q1.q1_flower",
+      "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
     },
     "q4": {
       "own": {
@@ -154,29 +179,17 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q5.q5_rice": {
-      "same_as": "q5.q5_rice",
-      "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay"
+    "q5.q5_bud": {
+      "same_as": "q3.q3_bud",
+      "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
+    },
+    "q5.q5_sprout": {
+      "same_as": "q5.q5_seedlings",
+      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     },
     "q5.q5_tree": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Mango_tree_(Mangifera_indica).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Mango_tree_%28Mangifera_indica%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Mango tree (Mangifera indica)",
-      "author": "Philipola",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_3 của learn.explore.explore_big_tree. Dời lên để thấy ngọn cây.",
-      "crop": {
-        "left": 0,
-        "top": 0.12,
-        "width": 1,
-        "height": 0.459
-      }
-    },
-    "q5.q5_lotus": {
-      "same_as": "w1.w1_lotus",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+      "same_as": "q6",
+      "lesson": "cay-quanh-em/cay-to-re-than-canh-la"
     },
     "q6": {
       "same_as": "learn.explore.explore_big_tree"

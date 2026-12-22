@@ -122,8 +122,8 @@
       "note": "Chép mục gốc `q3` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác)."
     },
     "q1.q1_buffalo": {
-      "same_as": "q3.q3_buffalo",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
+      "same_as": "q5.q5_buffalo",
+      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
     },
     "q1.q1_owl": {
       "source": "Wikimedia Commons",
@@ -142,9 +142,8 @@
       "note": "SK-045 (designer 14/11): Cú vọ mặt trắng (Asian barred owlet, Glaucidium cuculoides), loài cú nhỏ phổ biến ở Việt Nam, ăn côn trùng lớn và chuột; đậu cành ngang, nhìn thẳng, ban ngày. Không có ảnh hợp lệ cú mèo dáng ngang đủ rõ. Crop cho khung c3."
     },
     "q2": {
-      "same_as": "learn.explore.explore_animals",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_animals` (goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) → ảnh gốc goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha learn.explore.explore_animals"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q3": {
       "source": "Wikimedia Commons",
@@ -177,8 +176,8 @@
       "note": "SK-045 (designer 14/11): Cú vọ mặt trắng (Asian barred owlet, Glaucidium cuculoides), loài cú nhỏ phổ biến ở Việt Nam, ăn côn trùng lớn và chuột; đậu cành ngang, nhìn thẳng, ban ngày. Không có ảnh hợp lệ cú mèo dáng ngang đủ rõ. Crop cho khung q. · designer 29/11 đêm (SK-082 E2b): mục ảnh chuyển từ khoá q2 (khoá đó nay trỏ hình khác theo brief E2) sang q4; ảnh không đổi."
     },
     "q4.q4_rabbit": {
-      "same_as": "q3.q3_rabbit",
-      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+      "same_as": "q5.q5_rabbit",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     },
     "q4.q4_egret": {
       "same_as": "q5.q5_egret",
@@ -286,6 +285,18 @@
     "q3.q3_hen": {
       "same_as": "q1.q1_hen",
       "lesson": "chuoi-thuc-an/moi-loai-mot-vai"
+    },
+    "q2.q2_grass": {
+      "same_as": "q4.q4_grass",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_grasshopper": {
+      "same_as": "vocab.insect",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
+    },
+    "q2.q2_fish": {
+      "same_as": "q4.q4_fish",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     }
   }
 }

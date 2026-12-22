@@ -318,25 +318,26 @@ Chỉ liệt kê hình dùng từ hai chỗ trở lên trong chủ đề này (c
 | 1 | w2 "Wild animals find their own food." | Đúng |
 | 1 | q2 "A ball needs food and water." | Sai |
 | 2 | q2 "A sensitive plant folds up when touched." | Đúng |
-| 2 | q5 "A plant moves faster than a snail." | Sai |
+| 2 | q5 "A vine moves faster than a snail." | Sai |
 | 3 | w2 "Living things need water." | Đúng |
 | 3 | q2 "A dry leaf was once alive." | Đúng |
 | 3 | q6 `non_living_means_dead` "A stone is dead." | Sai |
 | 4 | w2 "A balloon floats up, so it is alive." | Sai |
-| 4 | q2 "A douc lives in the forest." | Đúng |
 | 4 | q5 "A dolphin can live in a pond." | Sai |
 | 4 | q6 `habitat_is_a_home` "A frog finds food in its pond." | Đúng |
 | 5 | w2 "A dry stick was once alive." | Đúng |
-| 5 | q2 "A cactus needs lots of water." | Sai |
+| 5 | q2 "A cactus keeps water inside its stem." | Đúng |
 | 5 | q6 `plants_grow_anywhere` "A lotus can grow in dry sand." | Sai |
 | 6 | w2 "A starfish lives in a pond." | Sai |
 | 6 | w3 "An ant has six legs." | Đúng |
 | 6 | q2 "A spider can live on an old wall." | Đúng |
-| 6 | q6 `small_animals_are_insects` "An earthworm is an insect." | Sai |
+| 6 | q6 `small_animals_are_insects` "The earthworm under the stone is an insect." | Sai |
 | 7 | w2 "A plastic bottle was made in a factory." | Đúng |
 | 7 | w3 "A spider is an insect." | Sai |
 | 7 | q2 "We put the stone back after looking." | Đúng |
 | 7 | q4 "Burning dry leaves helps tiny animals." | Sai |
+
+- SK-193 (22/12): bảng trên sinh lại từ file bài, kể cả Khởi động: 21 câu, 11 Đúng, 10 Sai. Dòng đếm và ghi chú bên dưới có từ trước SK-193.
 
 Hai mươi hai câu: mười một Đúng, mười một Sai; bài nào cũng có cả hai. Không câu nào phủ định, không câu nào có "never" trong câu hỏi, không câu nào có `labels`. Câu đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!" · "Đúng rồi!", giải thích khi sai mở đầu "This is false." · "Câu này sai."; câu đáp án Đúng: giải thích khi sai mở đầu "This is true." · "Câu này đúng.".
 

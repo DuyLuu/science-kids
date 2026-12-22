@@ -128,14 +128,19 @@
       }
     },
     "q6": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:India_-_Koyambedu_Market_-_Carrots_03_(3986950000).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/India_-_Koyambedu_Market_-_Carrots_03_%283986950000%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "India - Koyambedu Market - Carrots 03 (3986950000)",
-      "author": "McKay Savage from London, UK",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Designer (agent) 18/11, SK-051: rổ cà rốt đã cắt lá."
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q6.q6_eggs": {
+      "same_as": "q4.q4_hen_eggs",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "q6.q6_cauliflower": {
+      "same_as": "q4.q4_cauliflower"
+    },
+    "q6.q6_fish": {
+      "same_as": "q4.q4_carp",
+      "lesson": "co-the-cua-em/con-nguoi-cung-la-dong-vat"
     },
     "w1": {
       "same_as": "w1",
@@ -210,9 +215,8 @@
       "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
     },
     "q1": {
-      "same_as": "learn.explore.explore_eggs",
-      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
-      "note": "SK-071 (content-editor 29/11 chiều): câu q1 mới true_false \"Eggs come from plants.\" (Sai), thay câu chọn rễ. Ba mục q1.q1_cauliflower, q1.q1_carrot, q1.q1_tomato không còn chỗ trỏ trong .md; giữ vì có thể mục khác same_as tới (designer dọn). Designer xem khung 4:3."
+      "same_as": "learn.explore.explore_eat_fruits",
+      "note": "SK-193: câu q1 hỏi cà chua (từ SK-190), mục này còn trỏ ổ trứng của câu cũ; sửa theo brief. Ba mục q1.q1_cauliflower, q1.q1_carrot, q1.q1_tomato không còn chỗ trỏ trong .md (designer dọn). Xem khung 4:3."
     },
     "q3": {
       "same_as": "w1",

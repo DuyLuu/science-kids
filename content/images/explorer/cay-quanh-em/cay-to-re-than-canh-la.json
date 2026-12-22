@@ -168,20 +168,8 @@
       }
     },
     "q2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tree_bark_brown.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Tree_bark_brown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Rough tree bark",
-      "author": "Cs268",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung question của tray.tray_bark.",
-      "crop": {
-        "left": 0.125,
-        "top": 0.125,
-        "width": 0.75,
-        "height": 0.75
-      }
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q3": {
       "source": "Openverse/Flickr",
@@ -199,6 +187,17 @@
         "height": 0.562
       },
       "note": "Designer (agent) 18/11, SK-051: bản cắt khung question của thoi-tiet-va-cac-mua/mua-mua-va-mua-kho reward.mango_card."
+    },
+    "q2.q2_rice": {
+      "same_as": "q5.q5_rice",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay"
+    },
+    "q2.q2_tree": {
+      "same_as": "q6"
+    },
+    "q2.q2_lotus": {
+      "same_as": "w1.w1_lotus",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4": {
       "same_as": "w1",

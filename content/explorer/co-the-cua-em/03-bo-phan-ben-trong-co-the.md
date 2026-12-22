@@ -342,27 +342,28 @@ feedback.vi: Em nhìn xuống. Em thấy nó ngay chứ?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4, ba thẻ). *(q3 đổi SC → TF 29/11 tối, SK-081.)*
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q2, q5; ba lựa chọn), `true_false` (q3 Sai, q6 Đúng), `order_sequence` (q4, ba thẻ).
+> SK-193 (content-editor, nháp AI): q1 thôi chép câu ô Brain; q2 đổi sang chọn hình (câu cũ hỏi chỗ, trùng ý q5); q6 đổi sang câu Đúng (câu cũ có chữ "All").
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Mọi lựa chọn và thẻ của một câu là hình vẽ cùng nét. Thứ tự `#### option` theo bảng Vị trí đáp án ở `_topic.md`.
 
 ### q1
 id: aec8f3c2-5dc1-45f7-b4a8-b1bd10c1ed69
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Brain
-prompt.en: Which part helps you think?
-prompt.vi: Bộ phận nào giúp em suy nghĩ?
+prompt.en: You remember a song. Which part helps?
+prompt.vi: Em nhớ một bài hát. Bộ phận nào giúp?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think about doing a jigsaw puzzle.
-hint.vi: Em nghĩ tới lúc em ghép tranh nhé.
-explanation_correct.en: Yes! Your brain helps you remember, too.
-explanation_correct.vi: Đúng rồi! Bộ não còn giúp em ghi nhớ.
-explanation_wrong.en: The answer is the brain. Your brain helps you think.
-explanation_wrong.vi: Đáp án là bộ não. Bộ não giúp em suy nghĩ.
-> DOK 1: nhớ lại câu chính ô Brain.
+hint.en: Think where your ideas happen.
+hint.vi: Em nghĩ xem em suy nghĩ bằng gì nhé.
+explanation_correct.en: Yes! Your brain thinks and remembers.
+explanation_correct.vi: Đúng rồi! Bộ não suy nghĩ và ghi nhớ.
+explanation_wrong.en: The answer is the brain. It remembers things.
+explanation_wrong.vi: Đáp án là bộ não. Bộ não giúp ghi nhớ.
+> DOK 1: áp câu chính ô Brain vào việc nhớ bài hát.
 
 #### option q1_brain
 correct: true
@@ -372,15 +373,15 @@ image.brief: Dùng lại hình `q2_brain` ở bài `nao-bo-va-giac-quan/nao-dieu
 image.alt.en: A brain
 image.alt.vi: Bộ não
 
-#### option q1_stomach
+#### option q1_hand
 correct: false
-feedback.en: Your stomach holds the food you eat.
-feedback.vi: Dạ dày chứa thức ăn em ăn vào.
-label.en: stomach
-label.vi: dạ dày
-image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
-image.alt.en: A stomach
-image.alt.vi: Dạ dày
+feedback.en: Your hand holds and touches things.
+feedback.vi: Bàn tay cầm và sờ đồ vật.
+label.en: hand
+label.vi: bàn tay
+image.brief: Dùng lại hình `q1_hand` ở bài `co-the-cua-em/bo-phan-ben-ngoai-co-the`. Từ khoá tìm ảnh (EN): hand drawing
+image.alt.en: A hand
+image.alt.vi: Một bàn tay
 
 #### option q1_lungs
 correct: false
@@ -394,25 +395,50 @@ image.alt.vi: Hai lá phổi
 
 ### q2
 id: 1095d644-5ff9-4fbe-ab07-fa0e751d028c
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Inside you (hình dạ dày ở bụng, `fact` bụng sôi), ô Stomach
-prompt.en: Your stomach is inside your tummy.
-prompt.vi: Dạ dày nằm bên trong bụng em.
-image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
-image.alt.en: A stomach
-image.alt.vi: Dạ dày
-answer: true
-hint.en: Think where food goes when you swallow.
-hint.vi: Em nghĩ xem nuốt xong, thức ăn đi đâu nhé.
-explanation_correct.en: Yes! Food goes down into your stomach.
-explanation_correct.vi: Đúng rồi! Thức ăn đi xuống dạ dày em.
-explanation_wrong.en: This is true. Your stomach is in your tummy.
-explanation_wrong.vi: Câu này đúng. Dạ dày nằm trong bụng em.
-feedback_false.en: Your tummy feels full after a big meal.
-feedback_false.vi: Ăn no xong, em thấy bụng căng tròn.
-> DOK 1: nhớ lại ví dụ ô Stomach ("it is inside your tummy"; từ SK-070 lô 2 là `fact` ô đó "It stretches in your tummy as you eat."). Hình là dạ dày vẽ riêng, không thấy chỗ trên cơ thể, nên không làm bằng chứng. "Bụng" là phía ngoài, "dạ dày" là bộ phận bên trong.
+> dựa trên ô Lungs (`fact` "Your lungs are spongy, like a kitchen sponge.")
+prompt.en: Which part is spongy, like a sponge?
+prompt.vi: Bộ phận nào xốp như miếng mút?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: It sits inside your chest.
+hint.vi: Bộ phận này nằm trong lồng ngực.
+explanation_correct.en: Yes! Your lungs are soft sponges inside.
+explanation_correct.vi: Đúng rồi! Phổi xốp như miếng mút.
+explanation_wrong.en: The answer is the lungs. They are spongy.
+explanation_wrong.vi: Đáp án là phổi. Phổi xốp.
+> DOK 1: nhớ lại `fact` ô Lungs.
+
+#### option q2_brain
+correct: false
+feedback.en: Your brain helps you think.
+feedback.vi: Bộ não giúp em suy nghĩ.
+label.en: brain
+label.vi: bộ não
+image.brief: Dùng lại hình `q1_brain` (cùng bài). Từ khoá tìm ảnh (EN): brain drawing
+image.alt.en: A brain
+image.alt.vi: Bộ não
+
+#### option q2_lungs
+correct: true
+label.en: lungs
+label.vi: phổi
+image.brief: Dùng lại hình `q1_lungs` (cùng bài). Từ khoá tìm ảnh (EN): lungs drawing
+image.alt.en: Two lungs
+image.alt.vi: Hai lá phổi
+
+#### option q2_nose
+correct: false
+feedback.en: Your nose helps you smell things.
+feedback.vi: Mũi giúp em ngửi mùi.
+label.en: nose
+label.vi: mũi
+image.brief: Dùng lại hình `q1_nose` ở bài `co-the-cua-em/nam-giac-quan-cua-em`. Từ khoá tìm ảnh (EN): nose side view drawing
+image.alt.en: A nose
+image.alt.vi: Cái mũi
 
 ### q3
 id: 3d5548e2-2e9a-4b3e-9eb7-4beced466806
@@ -530,26 +556,26 @@ image.alt.vi: Bạn nhỏ, phần ngực tô màu vàng
 ### q6
 id: 3aded637-59da-402f-9490-8d56987a35eb
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: body_parts_only_outside
 > dựa trên ô Inside you
-prompt.en: All your body parts are on the outside.
-prompt.vi: Mọi bộ phận cơ thể em đều ở bên ngoài.
+prompt.en: Some parts of you hide under skin.
+prompt.vi: Có bộ phận của em nằm khuất dưới da.
 image.brief: Dùng lại hình `q1` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
 image.alt.en: A child seen from the side
 image.alt.vi: Một bạn nhỏ nhìn nghiêng
-answer: false
+answer: true
 hint.en: Think about your tummy when you are hungry.
 hint.vi: Em nghĩ tới cái bụng lúc em đói nhé.
-explanation_correct.en: Your heart and lungs are inside your body.
-explanation_correct.vi: Tim và phổi nằm bên trong cơ thể em.
-explanation_wrong.en: This is false. Some parts are inside you.
-explanation_wrong.vi: Câu này sai. Có những bộ phận nằm bên trong em.
-feedback_true.en: Your brain is hidden inside your head.
-feedback_true.vi: Bộ não nằm khuất bên trong đầu em.
-> Câu misconception (`body_parts_only_outside`), bằng hình, DOK 2: bé còn nghĩ "bộ phận nào cũng nhìn thấy được" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: có bộ phận nằm bên trong không. Gợi ý trỏ tới bằng chứng cảm nhận được (bụng sôi khi đói), không trỏ tới ô Inside you.
-> Hình là khuôn người nhìn nghiêng không tô, không thấy bộ phận bên trong: không đẩy bé về phía nào. `explanation_correct` đứng một mình được: "All your body parts are on the outside." → "Your heart and lungs are inside your body.".
+explanation_correct.en: Yes! Your heart and lungs are hidden.
+explanation_correct.vi: Đúng rồi! Tim và phổi nằm khuất bên trong.
+explanation_wrong.en: This is true. You cannot see them.
+explanation_wrong.vi: Câu này đúng. Em không nhìn thấy chúng.
+feedback_false.en: Your brain is hidden inside your head.
+feedback_false.vi: Bộ não nằm khuất bên trong đầu em.
+> Câu misconception (`body_parts_only_outside`), bằng hình, DOK 2: bé còn nghĩ "bộ phận nào cũng nhìn thấy được" sẽ chạm ngón cái xuống. Câu chỉ kiểm một việc: có bộ phận nằm bên trong không. Gợi ý trỏ tới bằng chứng cảm nhận được (bụng sôi khi đói), không trỏ tới ô Inside you.
+> Hình là khuôn người nhìn nghiêng không tô, không thấy bộ phận bên trong: không đẩy bé về phía nào.
 
 ## Từ vựng
 
@@ -628,6 +654,7 @@ image.alt.vi: Trái tim
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, q2, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn hình vẽ gần thực tế, kiểu sách thiếu nhi, màu dịu, cùng nét, nền kem với bộ cơ quan của *Hô hấp* (`tray_heart`, `tray_lungs`, `tray_stomach`, sơ đồ thân trên `explore_lungs`, sơ đồ máu `blood`) và bộ khuôn người, bộ giác quan của *Não bộ và giác quan*. Riêng ảnh câu w2 (bàn tay em bé) và hàng rào tre là ảnh chụp. Không ảnh nội tạng thật, không ảnh mổ, không X-quang, không máu chảy, không nhãn số, không chữ, không mũi tên (SK-049 quyết định 5). Tim là hình tim thật, không phải biểu tượng trái tim.
 - **Hình vẽ mới (hai):** `explore_inside` (bạn nhỏ nhìn thẳng, cơ thể như trong suốt, thấy bộ não, hai lá phổi, trái tim, dạ dày đúng chỗ; khuôn trơn như mặc áo và quần soóc nhạt; dùng ở ô Học và thẻ từ 2:1), `explore_food` (bản tô dạ dày của sơ đồ thân trên gốc `explore_lungs` ở *Hô hấp*; dùng ở ô Học và thẻ từ 2:1). Cả hai là hình gốc của chủ đề.
 - **Hình dùng lại:** *Hô hấp*: (SK-162: ô Heart nay dùng hình mới `explore_heart`, không còn `blood`), `explore_lungs` (ô Lungs, từ `lungs`), `tray_heart` (món Chơi, q3, từ `heart`, thẻ thưởng), `tray_lungs` (món Chơi, q1, q3), `tray_stomach` (món Chơi, q1, q2, q4), `tray_nose` (món Chơi), `tray_mouth` (q4). *Não bộ và giác quan*: `explore_head` (ô Brain), `q2_brain` (món Chơi, q1, q3, từ `brain`), `w1_ear` (món Chơi), `q5_hand` (món Chơi, w1), `q1_head`, `q1_tummy`, `q1_chest` (q5), `q1` (q6), `q5_banana` (q4). Bài 2 chủ đề này: `tray_knee` (w1). *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3, q4, q5), `explore_people` (w2).

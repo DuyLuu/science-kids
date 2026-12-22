@@ -104,11 +104,19 @@
       "same_as": "learn.explore.explore_night"
     },
     "q2": {
-      "same_as": "learn.explore.explore_day"
+      "same_as": "learn.explore.explore_starry",
+      "lesson": "bau-troi-ngay-va-dem/cac-vi-sao"
     },
     "q3": {
-      "same_as": "learn.explore.explore_owl",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_owl`"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_hen": {
+      "same_as": "q4.q4_hen",
+      "lesson": "co-the-cua-em/con-nguoi-cung-la-dong-vat"
+    },
+    "q3.q3_owl": {
+      "same_as": "learn.explore.explore_owl"
     },
     "q4": {
       "same_as": "w1",
@@ -134,7 +142,8 @@
       "same_as": "learn.explore.explore_sleep"
     },
     "q5": {
-      "same_as": "learn.explore.explore_night"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q6": {
       "source": "Wikimedia Commons",
@@ -227,6 +236,34 @@
     "q4.q4_fireflies": {
       "same_as": "tray.tray_firefly_item",
       "note": "designer 29/11 đêm (SK-082 E2b): theo brief `tray.tray_firefly_item`"
+    },
+    "q5.q5_coat": {
+      "same_as": "q1.q1_raincoat",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    },
+    "q5.q5_hats": {
+      "same_as": "w1.w1_hat",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q5.q5_lamp": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Retro_desk_lamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Retro desk lamp",
+      "author": "WANGYIFAN2024",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.4,
+        "top": 0.22,
+        "width": 0.6,
+        "height": 0.78
+      },
+      "note": "SK-061 (designer 19/11): mục cắt riêng khung ngang cho thẻ lựa chọn (cùng ảnh tray_lamp): hai đèn bàn chao vàng đang bật trên bàn, phòng tối; cắt bỏ khung ảnh treo tường bên trái."
+    },
+    "q3.q3_sparrow": {
+      "same_as": "q6.q6_sparrow",
+      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
     }
   }
 }

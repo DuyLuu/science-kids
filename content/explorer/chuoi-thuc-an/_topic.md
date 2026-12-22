@@ -263,20 +263,21 @@ Hình gốc ở chủ đề khác (đã có ảnh) ghi "Dùng lại hình `key` 
 | --- | --- | --- |
 | 1 | w2 "People feed a pet goldfish." | Đúng |
 | 1 | w3 "A grasshopper has eight legs." | Sai |
-| 1 | q2 "An owl hunts for its food." | Đúng |
 | 1 | q5 "A hen finds worms. We give it rice, too." | Đúng |
 | 1 | q6 `people_feed_all_animals` "People feed the douc in the forest." | Sai |
-| 2 | w2 "A mouse has fur." (SK-161, 10/12; trước "A mouse is a mammal.") | Đúng |
+| 2 | w2 "A mouse has fur." | Đúng |
 | 2 | q2 "A food chain starts with a plant." | Đúng |
-| 2 | q6 `arrow_means_eats` "This arrow starts at the food." (hình đặt ngược; E2 29/11 tối thêm "This") | Sai |
+| 2 | q6 `arrow_means_eats` "This arrow starts at the food." | Sai |
 | 3 | w2 "A buffalo grazes on grass." | Đúng |
 | 3 | w3 "An owl has fur, like a cat." | Sai |
 | 3 | q2 "The owl is food for the mouse." | Sai |
 | 3 | q6 `end_animal_matters_most` "The frog needs the grass, too." | Đúng |
 | 4 | w2 "Grass is food for a grasshopper." | Đúng |
 | 4 | w3 "An owl eats grass." | Sai |
-| 4 | ~~q2 "A frog is food for an egret."~~ (E2 29/11 tối: q2 đổi sang `single_choice`; q3 "A sparrow eats rice, like a mouse." Đúng từ SK-081) | Đúng |
+| 4 | q3 "A bird eats rice, like a mouse." | Đúng |
 | 4 | q6 `chain_shows_all_food` "A frog eats only grasshoppers." | Sai |
+
+- SK-193 (22/12): bảng trên sinh lại từ file bài, kể cả Khởi động: 15 câu, 8 Đúng, 7 Sai. Dòng đếm và ghi chú bên dưới có từ trước SK-193.
 
 Chín câu Đúng, bảy câu Sai; bài nào cũng có cả hai. Không câu nào phủ định ("only" là câu khẳng định). Câu đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!"; giải thích khi sai mở đầu "This is false." · "Câu này sai.". Câu đáp án Đúng: giải thích khi sai mở đầu "This is true." · "Câu này đúng.".
 

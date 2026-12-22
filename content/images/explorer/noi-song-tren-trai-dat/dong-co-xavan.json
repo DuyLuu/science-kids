@@ -181,24 +181,20 @@
       "lesson": "noi-song-tren-trai-dat/rung-mua-nhiet-doi"
     },
     "q2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Savanna_Grasslands_(199168845).jpeg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Savanna_Grasslands_%28199168845%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Savanna Grasslands",
-      "author": "Javier Puig Ochoa",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.4,
-        "top": 0.25,
-        "width": 0.5625,
-        "height": 0.75
-      },
-      "note": "SK-048 (designer 16/11): đồng cỏ xavan khô vàng lúc bình minh, một cây ở xa (vườn quốc gia Kruger, Nam Phi, mùa đông khô); không con vật, không khói, lửa. Hình gốc của chủ đề. Crop 4:3 cho hình câu đúng/sai q2."
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q3": {
-      "same_as": "learn.explore.explore_herd",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_herd`"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_herd": {
+      "same_as": "w1.w1_herd",
+      "lesson": "noi-song-tren-trai-dat/sa-mac"
+    },
+    "q3.q3_sloth": {
+      "same_as": "q4.q4_sloth",
+      "lesson": "noi-song-tren-trai-dat/rung-mua-nhiet-doi"
     },
     "q4": {
       "same_as": "tray.tray_zebra",
@@ -233,20 +229,7 @@
       "lesson": "noi-song-tren-trai-dat/bac-cuc"
     },
     "q6": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lion_Resting_in_Ngorongoro_Crater_(48532350976).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Lion_Resting_in_Ngorongoro_Crater_%2848532350976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Lion Resting in Ngorongoro Crater (48532350976)",
-      "author": "Jay Galvin from Pleasanton, CA, USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.45,
-        "top": 0.18,
-        "width": 0.5,
-        "height": 0.5
-      },
-      "note": "SK-048 (designer 16/11): sư tử đực hoang dã nằm nghỉ, miệng khép, mắt lim dim (miệng núi lửa Ngorongoro, Tanzania); nền đất trống, không con mồi, không xe. Hình gốc của chủ đề. Crop 4:3 sát đầu và bờm cho câu q6, nền đất, không thấy cỏ hay cây."
+      "same_as": "learn.explore.explore_savanna"
     },
     "vocab.savanna": {
       "source": "Wikimedia Commons",
@@ -342,6 +325,34 @@
     "tray.tray_meat": {
       "same_as": "tray.tray_croc",
       "lesson": "noi-song-tren-trai-dat/bac-cuc"
+    },
+    "q2.q2_giraffe": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giraffe_at_her_breakfast_table_(52773174951).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Giraffe_at_her_breakfast_table_%2852773174951%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Giraffe at her breakfast table (52773174951)",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.518
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh explore_consumers của bao-ve-thien-nhien/luoi-thuc-an, crop riêng 5:2 cho thẻ lựa chọn ba ô (same_as lệch quá ngưỡng): đầu hươu cao cổ ăn lá ngọn cây keo; giữ nguyên credit."
+    },
+    "q2.q2_buffalo": {
+      "same_as": "q1.q1_buffalo",
+      "lesson": "chuoi-thuc-an/moi-loai-mot-vai"
+    },
+    "q3.q3_lizard": {
+      "same_as": "q1.q1_lizard",
+      "lesson": "noi-song-tren-trai-dat/sa-mac"
+    },
+    "q2.q2_rabbit": {
+      "same_as": "q5.q5_rabbit",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     }
   }
 }

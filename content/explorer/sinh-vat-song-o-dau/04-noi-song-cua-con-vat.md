@@ -399,25 +399,50 @@ image.alt.vi: Con ếch nhìn từ phía trước
 
 ### q2
 id: a8998fdd-d81f-4cfc-8019-29709d5715d1
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-prompt.en: A douc lives in the forest.
-prompt.vi: Con voọc sống trong rừng.
-image.brief: Dùng lại hình `explore_wild` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): red-shanked douc langur tree
-image.alt.en: A douc in a tree
-image.alt.vi: Con voọc trên cây
-answer: true
-hint.en: Look at where the douc sits.
-hint.vi: Em nhìn chỗ con voọc đang ngồi nhé.
-explanation_correct.en: Yes! Tall forest trees keep a douc safe.
-explanation_correct.vi: Đúng rồi! Cây rừng cao giữ cho voọc an toàn.
-explanation_wrong.en: This is true. A douc climbs tall trees.
-explanation_wrong.vi: Câu này đúng. Voọc leo lên những cây cao.
-feedback_false.en: A douc climbs and eats in forest trees.
-feedback_false.vi: Voọc leo trèo và kiếm ăn trên cây rừng.
-> dựa trên ô Forest
-> Ảnh voọc ngồi trên một cành cây, cắt sát con vật; không thấy cả khu rừng.
+> dựa trên ô Mangrove (câu chính "Small fish hop on the mangrove mud.")
+> SK-193 (22/12): câu đúng/sai thứ ba, đổi sang chọn hình.
+prompt.en: Which fish can hop on mud?
+prompt.vi: Con cá nào nhảy được trên bùn?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of a fish with strong front fins.
+hint.vi: Em nghĩ tới con cá có vây trước khoẻ nhé.
+explanation_correct.en: Yes! A mudskipper hops with its fins.
+explanation_correct.vi: Đúng rồi! Cá thòi lòi nhảy bằng vây.
+explanation_wrong.en: The answer is the mudskipper. It hops with its fins.
+explanation_wrong.vi: Đáp án là cá thòi lòi. Nó nhảy bằng vây.
+
+#### option q2_goldfish
+correct: false
+feedback.en: A goldfish must stay in water.
+feedback.vi: Cá vàng phải ở dưới nước.
+label.en: goldfish
+label.vi: cá vàng
+image.brief: Dùng lại hình `q5_goldfish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): goldfish tank
+image.alt.en: An orange swimmer in a tank
+image.alt.vi: Con màu cam bơi trong bể
+
+#### option q2_mudskipper
+correct: true
+label.en: mudskipper
+label.vi: cá thòi lòi
+image.brief: Dùng lại hình `q1_mudskipper` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): mudskipper
+image.alt.en: A small brown animal on a rock
+image.alt.vi: Con vật nhỏ màu nâu trên đá
+
+#### option q2_carp
+correct: false
+feedback.en: A carp swims in the pond all day.
+feedback.vi: Cá chép bơi dưới ao cả ngày.
+label.en: carp
+label.vi: cá chép
+image.brief: Dùng lại hình `q5_carp` ở bài `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat`. Từ khoá tìm ảnh (EN): common carp
+image.alt.en: A big swimmer in dark water
+image.alt.vi: Con vật to bơi dưới nước
 
 ### q3
 id: 6f1f3c8b-edc3-4eff-b9e2-7c88d3d96055
@@ -470,50 +495,49 @@ image.alt.vi: Khu rừng xanh
 ### q4
 id: 61ece489-9b82-44cb-b60b-75b17751f8ec
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: A fish needs water. Where can it live?
-prompt.vi: Cá cần nước. Cá sống được ở đâu?
-image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
-image.alt.en: A carp swimming
-image.alt.vi: Con cá chép đang bơi
-hint.en: Look for a place full of water.
-hint.vi: Em tìm nơi đầy nước nhé.
-explanation_correct.en: Yes! A pond has water for fish.
-explanation_correct.vi: Đúng rồi! Ao có nước cho cá bơi.
-explanation_wrong.en: The answer is the pond. It has water.
-explanation_wrong.vi: Đáp án là cái ao. Ao có nước.
-> dựa trên ô Pond (cá sống ở ao); rừng và đồi cát là hai ảnh nơi khô, thấy rõ trong hình
-> DOK 2: từ một nhu cầu (nước) suy ra nơi sống hợp. Đồi cát là ảnh mới nhưng là lựa chọn sai; ao và rừng bé vừa xem ở Học.
+> dựa trên ô Forest (câu chính "Monkeys and birds live in the forest.", `fact` về khỉ leo cây cao)
+> SK-193 (22/12): câu cũ là lần thứ ba đáp án là ao.
+prompt.en: A monkey climbs and eats leaves. Where does it live?
+prompt.vi: Khỉ leo trèo và ăn lá. Khỉ sống ở đâu?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Look for a place with tall trees.
+hint.vi: Em tìm nơi có cây cao nhé.
+explanation_correct.en: Yes! The forest has trees and leaves.
+explanation_correct.vi: Đúng rồi! Rừng có cây và có lá.
+explanation_wrong.en: The answer is the forest. It has tall trees.
+explanation_wrong.vi: Đáp án là khu rừng. Rừng có cây cao.
 
 #### option q4_pond
-correct: true
+correct: false
+feedback.en: Frogs and fish live in the pond.
+feedback.vi: Ếch và cá mới sống ở ao.
 label.en: pond
 label.vi: cái ao
-image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
-image.alt.en: A pond in a village
-image.alt.vi: Cái ao ở làng quê
+image.brief: Dùng lại hình `q4_pond` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`. Từ khoá tìm ảnh (EN): pond
+image.alt.en: Still water with green on top
+image.alt.vi: Mặt nước lặng phủ màu xanh
 
 #### option q4_forest
-correct: false
-feedback.en: Fish cannot swim between the trees.
-feedback.vi: Cá không bơi được giữa những thân cây.
+correct: true
 label.en: forest
 label.vi: khu rừng
-image.brief: Dùng lại hình `w1_forest` ở bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han`. Từ khoá tìm ảnh (EN): forest green canopy aerial
-image.alt.en: A green forest
-image.alt.vi: Khu rừng xanh
+image.brief: Dùng lại hình `q3_forest`. Từ khoá tìm ảnh (EN): green forest
+image.alt.en: Many green and pink treetops
+image.alt.vi: Màu xanh dày đặc nhìn từ trên cao
 
 #### option q4_dunes
 correct: false
-feedback.en: Sand hills are dry, with no water.
-feedback.vi: Đồi cát khô, không có nước.
+feedback.en: Sand hills have no leaves to eat.
+feedback.vi: Đồi cát không có lá để ăn.
 label.en: sand hills
 label.vi: đồi cát
-image.brief: [ảnh] Đồi cát vàng trải dài dưới nắng, ảnh ngang chụp rộng, thấy gợn sóng cát và trời xanh; ưu tiên đồi cát Mũi Né hoặc Ninh Thuận; không có người, không có xe, không có cây xương rồng, không có chữ. Từ khoá tìm ảnh (EN): sand dunes Mui Ne Vietnam
-image.alt.en: Sand hills on a sunny day
-image.alt.vi: Đồi cát dưới nắng
-> Gọi "đồi cát", không gọi "sa mạc" (đồi cát Việt Nam không phải sa mạc thật). Hình gốc, bài năm dùng lại.
+image.brief: [ảnh] Đồi cát (ảnh đã có của câu này). Từ khoá tìm ảnh (EN): sand hills sunny
+image.alt.en: Yellow hills under a blue sky
+image.alt.vi: Những đồi vàng dưới trời nắng
 
 ### q5
 id: 2bfaaf62-7067-4ccf-8bf5-1c1313c04b35
@@ -639,6 +663,7 @@ image.alt.vi: Con cá thòi lòi trên bùn
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q4, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Cảnh nơi sống là ảnh ngang rộng, hợp thẻ ba lựa chọn 5:2.
 - **Ảnh cần tìm (bốn):** rừng đước lúc nước ròng (Học); đồi cát (q4); ếch ngồi trên lá súng giữa ao (q6, từ `pond`); cá thòi lòi trên bùn (từ, thẻ).
 - **Ảnh khó:** ảnh rừng ngập mặn Việt Nam có giấy phép, không có thuyền du lịch, biển chữ; cá thòi lòi thấy rõ cả con.

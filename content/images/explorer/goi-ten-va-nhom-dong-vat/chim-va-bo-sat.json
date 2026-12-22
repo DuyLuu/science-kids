@@ -307,22 +307,6 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung. Đổi ảnh: ảnh cũ sai hướng với khung."
     },
-    "q3.q3_rabbit": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:White_rabbit_on_grass_(Unsplash).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/White_rabbit_on_grass_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "White rabbit on grass (Unsplash)",
-      "author": "Andy Brunner andy_brunner",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.1841,
-        "top": 0.2651,
-        "width": 0.8159,
-        "height": 0.4897
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung. Tách khỏi same_as explore_fur (bài goi-ten-va-nhom-dong-vat/dong-vat-co-vu) vì khung khác tỉ lệ."
-    },
     "q4": {
       "own": {
         "file": "content/images/own/ho-hap/village-yard.jpg",
@@ -595,6 +579,10 @@
     },
     "tray.tray_reptile": {
       "same_as": "q2"
+    },
+    "q3.q3_duck": {
+      "same_as": "w1.w1_duck",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     }
   }
 }

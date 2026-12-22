@@ -128,12 +128,40 @@
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
     "q2": {
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_lake": {
+      "same_as": "learn.explore.explore_lake",
+      "lesson": "nui-song-va-bien/song-va-ho"
+    },
+    "q2.q2_river": {
       "same_as": "learn.explore.explore_water",
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
+    "q2.q2_rocks": {
+      "same_as": "q1.q1_rocky",
+      "lesson": "nui-song-va-bien/bai-bien-dao-va-vinh"
+    },
     "q3": {
-      "same_as": "learn.explore.explore_flat",
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_cactus": {
+      "same_as": "q1.q1_cactus",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay"
+    },
+    "q3.q3_rice": {
+      "same_as": "q1.q1_fields",
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
+    },
+    "q3.q3_ferns": {
+      "same_as": "q4.q4_ferns",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay"
+    },
+    "q4.q4_dunes": {
+      "same_as": "q4.q4_dunes",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat"
     },
     "q4": {
       "same_as": "w1",
@@ -176,20 +204,7 @@
       "same_as": "learn.explore.explore_plain"
     },
     "q6": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ruts_and_swales_with_curved_prairie_horizon_on_private_land_near_the_Cimarron_National_Grassland_(f640b4aeb8354a1a9561ce0e74d4d4a8).JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ruts_and_swales_with_curved_prairie_horizon_on_private_land_near_the_Cimarron_National_Grassland_%28f640b4aeb8354a1a9561ce0e74d4d4a8%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Ruts and swales with curved prairie horizon on private land near the Cimarron National Grassland",
-      "author": "National Trails Office ( US National Park Service )",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Ruts_and_swales_with_curved_prairie_horizon_on_private_land_near_the_Cimarron_National_Grassland_(f640b4aeb8354a1a9561ce0e74d4d4a8).JPG",
-      "note": "Designer 11/12, SK-163 vòng 2: đồng cỏ phẳng (PD) thay explore_plain ở câu q6 (twice_in_run).",
-      "crop": {
-        "left": 0.0,
-        "top": 0.124,
-        "width": 1.0,
-        "height": 0.752
-      }
+      "same_as": "learn.explore.explore_village"
     },
     "vocab.plain": {
       "source": "Wikimedia Commons",

@@ -409,50 +409,49 @@ feedback_true.vi: Thỏ gặm lá rau và củ cà rốt.
 ### q3
 id: 5c372132-265e-4694-af00-46442479157e
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which one eats meat?
-prompt.vi: Con nào ăn thịt?
+> dựa trên ô Plant-eaters (`fact`: thỏ và voi ăn thực vật)
+> SK-193 (22/12): câu cũ (cá sấu ăn thịt) trùng ý câu q6.
+prompt.en: Which big animal eats only plants?
+prompt.vi: Con vật to nào chỉ ăn thực vật?
 image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
 image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
-hint.en: Look for big, sharp teeth.
-hint.vi: Em tìm con có hàm răng to, sắc nhé.
-explanation_correct.en: Yes! A crocodile eats fish and other animals.
-explanation_correct.vi: Đúng rồi! Cá sấu ăn cá và những con vật khác.
-explanation_wrong.en: The answer is the crocodile. It has big, sharp teeth.
-explanation_wrong.vi: Đáp án là cá sấu. Cá sấu có hàm răng to và sắc.
-> dựa trên ô Meat-eaters (`fact`: cá sấu và cò thích ăn cá). Dấu hiệu thấy được: răng cá sấu trong ảnh (thẻ Chơi cá sấu cũng chỉ vào răng).
-> Ba con to: trâu, voi, cá sấu. Hai lựa chọn sai là động vật ăn thực vật to lớn, để bé không nghĩ "con to là ăn thịt". Gợi ý chỉ vào điều thấy được (răng cá sấu lộ ra cả khi miệng khép); người chọn ảnh kiểm thấy răng.
-
-#### option q3_buffalo
-correct: false
-feedback.en: A buffalo eats grass.
-feedback.vi: Trâu ăn cỏ.
-label.en: buffalo
-label.vi: con trâu
-image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A buffalo drinking at a stream
-image.alt.vi: Con trâu uống nước bên suối
-> SK-054 (đợt 4): `alt.vi` cũ "Con trâu" trùng nhãn lựa chọn. `alt` mới tả hình, như mọi chỗ dùng ảnh này trong chủ đề.
-
-#### option q3_elephant
-correct: false
-feedback.en: An elephant eats leaves and sugar cane.
-feedback.vi: Voi ăn lá cây và mía.
-label.en: elephant
-label.vi: con voi
-image.brief: Dùng lại hình `explore_big_small` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): Asian elephant standing in water
-image.alt.en: An elephant in the water
-image.alt.vi: Con voi dưới nước
+hint.en: Look for wide ears.
+hint.vi: Em tìm con có đôi tai to nhé.
+explanation_correct.en: Yes! An elephant eats leaves and grass.
+explanation_correct.vi: Đúng rồi! Voi ăn lá và cỏ.
+explanation_wrong.en: The answer is the elephant. It eats leaves.
+explanation_wrong.vi: Đáp án là con voi. Voi ăn lá cây.
 
 #### option q3_croc
-correct: true
+correct: false
+feedback.en: A crocodile has sharp teeth for meat.
+feedback.vi: Cá sấu có răng sắc để ăn thịt.
 label.en: crocodile
 label.vi: cá sấu
-image.brief: Dùng lại hình `q1_reptiles` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): Siamese crocodile basking riverbank side view
+image.brief: [ảnh] Ảnh đã có của câu này, giữ nguyên. Từ khoá tìm ảnh (EN): crocodile riverbank
 image.alt.en: A crocodile on a riverbank
 image.alt.vi: Con cá sấu trên bờ sông
+
+#### option q3_elephant
+correct: true
+label.en: elephant
+label.vi: con voi
+image.brief: [ảnh] Ảnh đã có của câu này, giữ nguyên. Từ khoá tìm ảnh (EN): Asian elephants standing in water
+image.alt.en: Two grey giants in the water
+image.alt.vi: Hai con da xám đứng dưới nước
+
+#### option q3_dolphin
+correct: false
+feedback.en: A dolphin catches fish to eat.
+feedback.vi: Cá heo bắt cá để ăn.
+label.en: dolphin
+label.vi: cá heo
+image.brief: Dùng lại hình `q4_dolphin` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): dolphin jumping
+image.alt.en: A grey animal jumping from the waves
+image.alt.vi: Con vật xám nhảy khỏi mặt sóng
 
 ### q4
 id: 2ae718a5-7dd3-4a39-a35c-6d09b59d0583
@@ -651,6 +650,7 @@ image.alt.vi: Con trâu uống nước bên suối
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật.
 - **Ảnh cần tìm (năm):**
   - Học (ba): trâu gặm cỏ; cò ngậm cá nhỏ dưới ruộng; mâm cơm gia đình.

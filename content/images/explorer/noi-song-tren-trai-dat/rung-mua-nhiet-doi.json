@@ -224,20 +224,15 @@
       "note": "SK-048 (designer 16/11): rừng A-ma-dôn nhìn từ trên cao, sông Rio Negro gần Manaus (Brazil, trang gốc ghi APA Margem Esquerda do Rio Negro); không đường, nhà, khói. Hình gốc của chủ đề. Crop 4:3 cho hình câu đúng/sai q2."
     },
     "q3": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cat_Tien_Park,_Vietnam,_tropical_forest,_roots.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Cat_Tien_Park%2C_Vietnam%2C_tropical_forest%2C_roots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cat Tien Park, Vietnam, tropical forest, roots",
-      "author": "Vyacheslav Argenberg",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.06,
-        "top": 0,
-        "width": 0.8889,
-        "height": 1
-      },
-      "note": "SK-048 (designer 16/11): bên trong rừng mưa nhiệt đới ở vườn quốc gia Cát Tiên (trang gốc ghi đúng nơi): cây cổ thụ có rễ bạnh, dây leo, cây bụi, nhiều tầng lá; không con vật, không người, không đường mòn. Hình gốc của chủ đề. Crop 4:3 cho hình câu đúng/sai."
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_sloth": {
+      "same_as": "q4.q4_sloth"
+    },
+    "q3.q3_frog": {
+      "same_as": "w1.w1_dart_frog",
+      "lesson": "noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay"
     },
     "q4": {
       "same_as": "w1",
@@ -415,6 +410,10 @@
       "same_as": "learn.explore.explore_millipedes",
       "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
       "note": "SK-071 (content-editor 29/11 chiều): thẻ thứ hai của giỏ \"On the ground\" (trước chỉ một thẻ). Designer xem crop vuông."
+    },
+    "q3.q3_gecko": {
+      "same_as": "q3.q3_gecko",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
     }
   }
 }

@@ -36,7 +36,7 @@ statement.en: On cloudy days, the Sun goes away.
 statement.vi: Trời nhiều mây là Mặt Trời đi mất.
 correction.en: The Sun is still there, behind the clouds.
 correction.vi: Mặt Trời vẫn ở đó, sau những đám mây.
-note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 1: ô Học Cloudy (câu chính "Clouds can hide the Sun for a while.", ví dụ "the Sun is still there"; từ SK-070 lô 2 ví dụ không còn được đọc, câu chính "che một lúc" và ảnh tia nắng sau mây mang ý sửa), câu q6 gắn key (Sai, hình nắng hắt sau mây `explore_cloudy`). Bài 2 w1 ôn lại ("Clouds can hide the Sun."). Không dạy vì sao có ngày, đêm (chủ đề bầu trời của câu D3, chưa chốt). Nháp AI 17/11/2026.
+note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 1: ô Học Cloudy (câu chính "Clouds can hide the Sun for a while.", ví dụ "the Sun is still there"; từ SK-070 lô 2 ví dụ không còn được đọc, câu chính "che một lúc" và ảnh tia nắng sau mây mang ý sửa), câu q6 gắn key (SK-193: đáp án Đúng, "Behind grey clouds, the Sun keeps shining.", hình `explore_cloudy`). Bài 2 w1 ôn lại ("Clouds can hide the Sun."). Không dạy vì sao có ngày, đêm (chủ đề bầu trời của câu D3, chưa chốt). Nháp AI 17/11/2026.
 > [CẦN KIỂM] Nguồn: gần ý Vosniadou và Brewer (1994), trẻ nhỏ giải thích đêm bằng "mây che Mặt Trời", "Mặt Trời đi chỗ khác"; phần còn lại là kinh nghiệm phổ thông. Người chuyên môn xác nhận đây là quan niệm có thật ở trẻ năm tới bảy tuổi. SK-111 giữ cờ: dòng quan niệm, nguồn chỉ là tên công trình, không câu trích; cần người chuyên môn.
 
 ### flowers_only_in_spring
@@ -45,7 +45,7 @@ statement.en: Flowers bloom only in spring.
 statement.vi: Hoa chỉ nở vào mùa xuân.
 correction.en: Flame tree flowers bloom in summer.
 correction.vi: Hoa phượng nở vào mùa hè.
-note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 2: ô Học Summer (câu chính "Flame trees bloom red in summer."), Chơi (SK-071, 29/11: giỏ "Spring" và "Summer"; hoa phượng, hoa sen phải vào giỏ hè, `done` nói "Both spring and summer have flowers."; trước là nhóm Hoa có cả hoa đào, hoa phượng, hoa sen ở kệ), câu q6 gắn key (Sai, hình hoa phượng `explore_summer`). Không dùng phương án `summer_always_sunny`: bài 1 đã có câu nắng, mưa; câu hoa gắn với dấu hiệu Việt Nam rõ hơn. Nháp AI 17/11/2026.
+note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 2: ô Học Summer (câu chính "Flame trees bloom red in summer."), Chơi (SK-071, 29/11: giỏ "Spring" và "Summer"; hoa phượng, hoa sen phải vào giỏ hè, `done` nói "Both spring and summer have flowers."; trước là nhóm Hoa có cả hoa đào, hoa phượng, hoa sen ở kệ), câu q6 gắn key (SK-193: đáp án Đúng, "Some flowers open on hot summer days.", hình `explore_summer`). Không dùng phương án `summer_always_sunny`: bài 1 đã có câu nắng, mưa; câu hoa gắn với dấu hiệu Việt Nam rõ hơn. Nháp AI 17/11/2026.
 > [CẦN KIỂM] Nguồn: PM 17/11; tranh, bài hát thiếu nhi gắn hoa với mùa xuân ("mùa xuân, trăm hoa đua nở"). Hoa phượng nở vào mùa hè ở cả hai miền. SK-111 giữ cờ: dòng quan niệm, nguồn là PM và kinh nghiệm, không có trang dẫn.
 
 ### winter_means_snow
@@ -54,7 +54,7 @@ statement.en: Winter always brings snow.
 statement.vi: Mùa đông lúc nào cũng có tuyết.
 correction.en: Many places have cold winters with no snow.
 correction.vi: Nhiều nơi mùa đông lạnh mà không có tuyết.
-note: SK-075 (27/11, G5): correction cũ "Hanoi winters are cold, without snow." · "Mùa đông Hà Nội lạnh nhưng không có tuyết." (Hà Nội là ví dụ duy nhất của ý sửa); nay nói chung, bài 3 q6 `explanation_correct` đổi theo. Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 3: ô Học Winter (ví dụ "Hanoi is cold, but has no snow"; từ SK-070 lô 2 ví dụ không còn được đọc: câu chính tả mùa đông lạnh, có sương mù, ảnh phố không tuyết là bằng chứng, câu q6 thành suy luận từ ảnh như ý đồ gốc; xem bảng hệ quả SK-070 lô 2), câu q6 gắn key (Sai, hình phố mùa đông không tuyết `explore_winter`). Không dùng `all_trees_lose_leaves` (thuộc *Cây quanh em* bài 4). Nháp AI 17/11/2026.
+note: SK-075 (27/11, G5): correction cũ "Hanoi winters are cold, without snow." · "Mùa đông Hà Nội lạnh nhưng không có tuyết." (Hà Nội là ví dụ duy nhất của ý sửa); nay nói chung, bài 3 q6 `explanation_correct` đổi theo. Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 3: ô Học Winter (ví dụ "Hanoi is cold, but has no snow"; từ SK-070 lô 2 ví dụ không còn được đọc: câu chính tả mùa đông lạnh, có sương mù, ảnh phố không tuyết là bằng chứng, câu q6 thành suy luận từ ảnh như ý đồ gốc; xem bảng hệ quả SK-070 lô 2), câu q6 gắn key (SK-193: đáp án Đúng, hình phố mùa đông không tuyết `explore_winter`). Không dùng `all_trees_lose_leaves` (thuộc *Cây quanh em* bài 4). Nháp AI 17/11/2026.
 > [CẦN KIỂM] Nhiều nơi có mùa đông lạnh mà không có tuyết (ví dụ Hà Nội, Hồng Kông, vùng ven biển ôn hoà); ở Hà Nội tuyết, băng giá chỉ thỉnh thoảng có ở núi cao phía Bắc (Sa Pa, Mẫu Sơn). Nguồn quan niệm: tranh, phim, thiệp mùa đông có tuyết. SK-111 giữ cờ: dòng quan niệm, không có trang dẫn cho phần khí hậu.
 
 ### four_seasons_everywhere
@@ -63,7 +63,7 @@ statement.en: Every place has four seasons.
 statement.vi: Nơi nào cũng có bốn mùa.
 correction.en: Some places have rainy and dry seasons.
 correction.vi: Có nơi có mùa mưa và mùa khô.
-note: SK-075 (27/11, G5): correction cũ "The south has rainy and dry seasons." · "Miền Nam có mùa mưa và mùa khô."; ý chính một bài 4 nay "Some warm places have rainy and dry seasons.", câu chính ô Rainy season "In warm places, heavy rain falls, then stops.", bài 6 ô "Four seasons", "Rainy and dry" (key `explore_north`, `explore_south` giữ). Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 4: ý chính một, ô Học Rainy season (từ SK-070 lô 2 câu chính có "In the south"; `fact` không nói "two seasons" để câu q6 giữ DOK 2, tester lô 2 Nên sửa 6) và Dry season, câu q6 gắn key (Sai, hình ghép bốn mùa `explore_seasons` của bài 2). Bài 6 ô North, ô South đặt hai cách chia cạnh nhau. Không dùng phương án `rains_all_day` (một chi tiết của mùa mưa, nhẹ hơn ý chính của bài). Nháp AI 17/11/2026.
+note: SK-075 (27/11, G5): correction cũ "The south has rainy and dry seasons." · "Miền Nam có mùa mưa và mùa khô."; ý chính một bài 4 nay "Some warm places have rainy and dry seasons.", câu chính ô Rainy season "In warm places, heavy rain falls, then stops.", bài 6 ô "Four seasons", "Rainy and dry" (key `explore_north`, `explore_south` giữ). Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 4: ý chính một, ô Học Rainy season (từ SK-070 lô 2 câu chính có "In the south"; `fact` không nói "two seasons" để câu q6 giữ DOK 2, tester lô 2 Nên sửa 6) và Dry season, câu q6 gắn key (SK-193: đáp án Đúng, "In some places, a year has two seasons.", hình `explore_rainy_season`). Bài 6 ô North, ô South đặt hai cách chia cạnh nhau. Không dùng phương án `rains_all_day` (một chi tiết của mùa mưa, nhẹ hơn ý chính của bài). Nháp AI 17/11/2026.
 > [CẦN KIỂM] Nhiều nơi nhiệt đới có mùa mưa và mùa khô (miền Nam Việt Nam: mùa mưa khoảng tháng Năm tới tháng Mười Một; miền bắc nước Úc: khoảng tháng Mười Một tới tháng Tư); nguồn quan niệm: bài hát, sách tranh "bốn mùa"; sách giáo khoa Tự nhiên và Xã hội dạy cả hai cách chia.
 
 ### months_stop_after_december
@@ -95,10 +95,10 @@ note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 6: ý chính một
 ### 01-thoi-tiet-hom-nay
 thinking_tool: cluster
 play: sort_into_groups/one_group
-q5: true_false
+q5: single_choice
 q6: true_false
 tier: 1
-> 3 giỏ Nắng · Mưa · Lạnh, 5 thẻ (nón lá, áo cộc tay; áo mưa, ủng; khăn len); câu 5 TF. Theo bảng là bậc 3; ghi 1 vì bài mở đầu, đồ dùng quen theo thời tiết (ngoại lệ như Explorer #1 bài 1).
+> 3 giỏ Nắng · Mưa · Lạnh, 5 thẻ (nón lá, áo cộc tay; áo mưa, ủng; khăn len); câu 5 SC (SK-193). Theo bảng là bậc 3; ghi 1 vì bài mở đầu, đồ dùng quen theo thời tiết (ngoại lệ như Explorer #1 bài 1).
 
 ### 02-mua-xuan-va-mua-he
 thinking_tool: cluster
@@ -119,10 +119,10 @@ tier: 2
 ### 04-mua-mua-va-mua-kho
 thinking_tool: cluster
 play: sort_into_groups/one_group
-q5: true_false
+q5: single_choice
 q6: true_false
 tier: 2
-> 2 giỏ Mùa khô · Mùa mưa, 4 thẻ gần nhau hơn (nón lá, bình tưới cây; áo mưa, ủng); câu 5 TF.
+> 2 giỏ Mùa khô · Mùa mưa, 4 thẻ gần nhau hơn (nón lá, bình tưới cây; áo mưa, ủng); câu 5 SC (SK-193).
 
 ### 05-muoi-hai-thang
 thinking_tool: feedback_loop
@@ -471,78 +471,89 @@ Hình của chủ đề khác (đã mở file chọn ảnh và file bài nguồn
 
 ### Khung Quiz sáu bài
 
-Chữ câu hỏi là bản chốt (đã đếm từ); đáp án, dạng câu, DOK, lựa chọn không đổi. ✓ là đáp án đúng; thứ tự lựa chọn trong bảng không phải thứ tự trên màn (app xáo, SK-047). Hình câu `single_choice` và `order_sequence` là hàng rào tre (không ghi lại).
+Bảng cập nhật theo SK-193 (nháp AI, chờ duyệt). ✓ là đáp án đúng; thứ tự lựa chọn trong bảng không phải thứ tự trên màn (app xáo, SK-047). Hình câu `single_choice` và `order_sequence` là hàng rào tre (không ghi lại).
 
 **Bài 1**
 
 | Câu | Dạng · DOK | Câu hỏi EN · VI | Lựa chọn hoặc đáp án · hình |
 | --- | --- | --- | --- |
-| q1 | SC · 1 | What do we wear on rainy days? · Trời mưa, mình mặc gì? | áo mưa ✓; áo khoác; áo cộc tay |
-| q2 | TF · 1 | Sunny days are often hot. · Ngày nắng thường nóng. | Đúng · `explore_sunny` |
-| q3 | SC · 1 | Which picture shows a rainy day? · Hình nào là trời mưa? | mưa to ✓ (`explore_rainy`); trời nắng (`explore_sunny`); trời nhiều mây (`q3_cloudy`) |
-| q4 | SC · 2 | Which day is best for drying clothes? · Ngày nào phơi quần áo mau khô nhất? | trời nắng ✓; trời mưa (hai lựa chọn) |
-| q5 | TF · 2 | A scarf is good for a hot day. · Khăn len hợp với ngày nắng nóng. | Sai · `tray_scarf` |
-| q6 | TF · 2 · `sun_gone_when_cloudy` | On cloudy days, the Sun goes away. · Trời nhiều mây là Mặt Trời đi mất. | Sai · `explore_cloudy` |
+| w1 | SC · 1 | Which place is very cold? · Nơi nào rất lạnh? | băng trên biển ✓; Xa-ha-ra |
+| w2 | TF · 1 | A penguin flies high in the sky. · Chim cánh cụt bay cao trên trời. | Sai · Chim cánh cụt đứng trên tảng đá |
+| q1 | SC · 1 | What do we wear on rainy days? · Trời mưa, mình mặc gì? | áo khoác ấm; áo mưa ✓; áo cộc tay |
+| q2 | TF · 1 | A coat makes its own warmth. · Áo khoác tự làm ra hơi ấm. | Sai · `explore_cold` |
+| q3 | SC · 1 | What is made of tiny water drops? · Cái gì làm từ những giọt nước li ti? | Mặt Trời; mây ✓; cát |
+| q4 | SC · 2 | Which day is best for drying clothes? · Ngày nào phơi quần áo mau khô nhất? | ngày nắng ✓; ngày mưa; ngày nhiều mây |
+| q5 | SC · 2 | Where did rain just fall? · Chỗ nào trời vừa mưa? | vũng nước ✓; cát khô; đá trơ trụi |
+| q6 | TF · 2 · `sun_gone_when_cloudy` | Behind grey clouds, the Sun keeps shining. · Sau đám mây xám, Mặt Trời vẫn chiếu sáng. | Đúng · `explore_cloudy` |
 
 **Bài 2**
 
 | Câu | Dạng · DOK | Câu hỏi EN · VI | Lựa chọn hoặc đáp án · hình |
 | --- | --- | --- | --- |
-| q1 | SC · 1 | Which flower blooms at Tet? · Hoa nào nở dịp Tết? | hoa đào ✓; hoa phượng; hoa sen |
-| q2 | TF · 1 | In summer, lotus flowers open in ponds. · Mùa hè, hoa sen nở trong ao. *(đổi 26/11, SK-070 lô 2 LC1; cũ "Cicadas sing loudly in summer." · `tray_cicada`)* | Đúng · ao làng `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` `q1` |
-| q3 | SC · 1 | Which picture shows new leaves? · Hình nào là lộc non? | lộc non ✓; lá vàng (`q4_yellow`); lá khô (`q4_dry`) |
-| q4 | SC · 2 | What do you need on summer days? · Ngày hè, em cần gì? | nón lá ✓; khăn len; áo khoác |
-| q5 | SC · 2 | It is Tet. Which season is it? · Đang Tết. Là mùa nào? | mùa xuân ✓ (ảnh `explore_buds`); mùa hè (ảnh `explore_summer`); mùa đông (ảnh `explore_cold`) |
-| q6 | TF · 2 · `flowers_only_in_spring` | Flowers bloom only in spring. · Hoa chỉ nở vào mùa xuân. | Sai · `explore_summer` |
+| w1 | TF · 1 | Clouds can hide the Sun. · Mây có thể che Mặt Trời. | Đúng · Mây trắng và mây xám trên cánh đồng |
+| w2 | SC · 1 | Where does a lotus grow? · Hoa sen mọc ở đâu? | đồi cát; cái ao ✓ |
+| q1 | TF · 1 | Summer days are long. · Ngày mùa hè dài. | Đúng · Bãi biển vắng |
+| q2 | SC · 1 | What keeps baby leaves safe and warm? · Cái gì ủ ấm cho lá non? | chồi lá ✓; lá vàng; hoa sen |
+| q3 | SC · 1 | Where do bees go to find food? · Ong bay tới đâu để tìm thức ăn? | lá xanh; hoa đào ✓; lá vàng |
+| q4 | SC · 2 | What do you need on summer days? · Ngày hè, em cần gì? | khăn len; áo khoác ấm; nón lá ✓ |
+| q5 | SC · 2 | Peach trees have flowers. Which season is it? · Cây đào đang có hoa. Là mùa nào? | mùa xuân ✓; mùa hè; mùa lạnh |
+| q6 | TF · 2 · `flowers_only_in_spring` | Some flowers open on hot summer days. · Có loài hoa nở giữa mùa hè nóng. | Đúng · `explore_summer` |
 
 **Bài 3**
 
 | Câu | Dạng · DOK | Câu hỏi EN · VI | Lựa chọn hoặc đáp án · hình |
 | --- | --- | --- | --- |
-| q1 | SC · 1 | Which one is a sign of winter? · Cái nào là dấu hiệu của mùa đông? | lá bàng đỏ ✓ (`almond_card`); hoa phượng; con ve |
-| q2 | TF · 1 | Some leaves turn yellow in autumn. · Mùa thu, có cây lá chuyển vàng. | Đúng · `q4_yellow` |
+| w1 | SC · 1 | Which flower blooms in summer? · Hoa nào nở vào mùa hè? | hoa phượng ✓; hoa đào |
+| w2 | TF · 1 | A yellow leaf was once green. · Chiếc lá vàng từng là lá xanh. | Đúng · Cành lá vàng |
+| q1 | SC · 1 | A cold wind blows. What warms your neck? · Gió lạnh thổi. Cái gì giữ ấm cổ em? | khăn quàng ✓; áo cộc tay; nón lá |
+| q2 | SC · 1 | What sky do autumn days often have? · Ngày thu thường có bầu trời nào? | trời xanh ✓; trời nhiều mây; mưa to |
 | q3 | TF · 1 | Winter days are long. · Ngày mùa đông dài. | Sai · `explore_short_days` |
 | q4 | OS · 2 | Spring comes first. Put them in order. · Mùa xuân đến trước. Em xếp theo thứ tự nhé. | hoa đào → hoa phượng → lá vàng |
-| q5 | SC · 2 | Red leaves, foggy mornings. Which season is it? · Lá bàng đỏ, sáng sớm có sương mù. Đang là mùa nào? | mùa đông ✓ (ảnh `explore_cold` bài 1, đổi 18/11); mùa hè (ảnh `explore_summer`); mùa xuân (ảnh `explore_buds`) |
-| q6 | TF · 2 · `winter_means_snow` | Winter always brings snow. · Mùa đông lúc nào cũng có tuyết. | Sai · `explore_winter` |
+| q5 | SC · 2 | Red leaves, grey mornings. Which season is it? · Lá bàng đỏ, sáng sớm trời xám. Đang là mùa nào? | mùa đông ✓; mùa hè; mùa xuân |
+| q6 | TF · 2 · `winter_means_snow` | Some winters are cold but have no snow. · Có nơi mùa đông lạnh mà không có tuyết. | Đúng · `explore_winter` |
 
 **Bài 4**
 
 | Câu | Dạng · DOK | Câu hỏi EN · VI | Lựa chọn hoặc đáp án · hình |
 | --- | --- | --- | --- |
-| q1 | SC · 1 | What do you bring in the rainy season? · Mùa mưa, em mang theo gì? | áo mưa ✓; khăn len; bình tưới cây |
+| w1 | SC · 1 | Which one keeps you warm in winter? · Mùa đông, cái gì giữ ấm cho em? | nón lá; khăn len ✓ |
+| w2 | TF · 1 | Savanna grass turns yellow in the dry season. · Mùa khô, cỏ ở đồng cỏ xavan chuyển vàng. | Đúng · Cỏ ở đồng cỏ xavan |
+| q1 | SC · 1 | Which plant grows well in water? · Cây nào mọc tốt dưới nước? | cây phượng; cây lúa ✓; cây đào |
 | q2 | TF · 1 | The dry season has lots of rain. · Mùa khô có rất nhiều mưa. | Sai · `explore_dry_season` |
-| q3 | SC · 1 | Which picture shows the dry season? · Hình nào là mùa khô? | đường nắng khô ✓; mưa to trên phố (hai lựa chọn) |
-| q4 | SC · 2 | What comes after heavy rain? · Mưa to xong thì có gì? | vũng nước ✓ (`q4_puddle`); mây đen (`q4_clouds`, hình `explore_dark_clouds`) (hai lựa chọn; đổi từ OS 18/11) |
-| q5 | TF · 2 | Plants need watering in the dry season. · Mùa khô, cây cần được tưới nước. | Đúng · `tray_watering_can` |
-| q6 | TF · 2 · `four_seasons_everywhere` | Every place has four seasons. · Nơi nào cũng có bốn mùa. | Sai · `explore_seasons` (bài 2) |
+| q3 | SC · 1 | Which picture shows the dry season? · Hình nào là mùa khô? | mưa to; vũng nước; con đường nắng ✓ |
+| q4 | SC · 2 | Dark clouds fill the sky. What comes next? · Mây đen kéo kín trời. Sắp có gì? | mưa to ✓; trời nắng; cầu vồng |
+| q5 | SC · 2 | The garden is very dry. What helps? · Vườn khô lắm. Cái gì giúp được? | bình tưới cây ✓; áo mưa; khăn len |
+| q6 | TF · 2 · `four_seasons_everywhere` | In some places, a year has two seasons. · Có nơi một năm có hai mùa. | Đúng · `explore_rainy_season` |
 
 **Bài 5**
 
 | Câu | Dạng · DOK | Câu hỏi EN · VI | Lựa chọn hoặc đáp án · hình |
 | --- | --- | --- | --- |
-| q1 | SC · 1 | Which one is for the summer holiday? · Cái nào dành cho kỳ nghỉ hè? | xô và xẻng xúc cát ✓; bánh chưng; áo khoác |
-| q2 | TF · 1 | A year has twelve months. · Một năm có mười hai tháng. | Đúng · `explore_months` |
-| q3 | SC · 1 | Which flower do we see at Tet? · Dịp Tết, mình thấy hoa nào? | hoa mai ✓; hoa sen; hoa phượng |
-| q4 | OS · 2 | Start at Tet. Put them in order. · Bắt đầu từ Tết. Em xếp theo thứ tự nhé. | Tết (bánh chưng) → nghỉ hè (bãi biển) → khai giảng (cặp sách) |
-| q5 | SC · 2 | Flame trees bloom. What time of year? · Hoa phượng nở. Đó là dịp nào trong năm? | nghỉ hè ✓ (bãi biển); Tết (bánh chưng); khai giảng (cặp sách) |
+| w1 | SC · 1 | What helps plants in the dry season? · Mùa khô, cái gì giúp cây? | bình tưới cây ✓; áo mưa |
+| w2 | TF · 1 | Many trees grow new leaves in spring. · Nhiều cây ra lộc non vào mùa xuân. | Đúng · Những chiếc lá nhỏ màu xanh nhạt trên cành |
+| q1 | TF · 1 | Some months are shorter than others. · Có tháng ngắn hơn những tháng khác. | Đúng · Mười hai hạt tròn xếp thành vòng |
+| q2 | SC · 1 | Summer ends. Which one may fly far away? · Hết hè, con nào có thể bay đi thật xa? | con gà mái; con cò ✓; con thỏ |
+| q3 | SC · 1 | Which one is a new year festival? · Dịp nào là lễ đón năm mới? | nghỉ hè; Tết ✓; mùa mưa |
+| q4 | SC · 2 | School starts again. What came just before? · Năm học mới bắt đầu. Ngay trước đó là dịp gì? | nghỉ hè ✓; Tết; mùa xuân |
+| q5 | SC · 2 | Flame trees have red flowers. What time of year? · Cây phượng có hoa đỏ. Đó là dịp nào trong năm? | nghỉ hè ✓; ngày lạnh; khai giảng |
 | q6 | TF · 2 · `months_stop_after_december` | After December, the months stop. · Hết tháng Mười Hai là hết tháng. | Sai · `explore_months` |
-
-> Bài 5 q3: hoa sen và hoa phượng là hai lựa chọn sai, không có hoa đào (hoa đào cũng đúng dịp Tết, và luật không đặt hoa đào cạnh hoa mai). Hoa sen dùng `w1_lotus`.
 
 **Bài 6**
 
 | Câu | Dạng · DOK | Câu hỏi EN · VI | Lựa chọn hoặc đáp án · hình |
 | --- | --- | --- | --- |
-| q1 | SC · 1 | Which one do you wear on hot days? · Ngày nóng, em mặc gì? | áo cộc tay ✓; áo khoác; khăn len |
+| w1 | SC · 1 | Which one is a new year festival? · Dịp nào là lễ đón năm mới? | Tết ✓; nghỉ hè |
+| w2 | TF · 1 | Summer days are short. · Ngày mùa hè ngắn. | Sai · Hoa đỏ trên cây to |
+| w3 | TF · 1 | A buffalo eats small fish. · Con trâu ăn cá nhỏ. | Sai · Con trâu |
+| q1 | SC · 1 | Which one likes damp, rainy days? · Con nào thích những ngày mưa ẩm? | ốc sên ✓; con mèo; con gà mái |
 | q2 | TF · 1 | The seasons come back every year. · Năm nào các mùa cũng quay lại. | Đúng · `explore_spring` (bài 2) |
-| q3 | SC · 1 | Which picture shows autumn? · Hình nào là mùa thu? | lá vàng ✓ (`q4_yellow`); hoa đào; hoa phượng |
+| q3 | SC · 1 | Which one is a sign of winter? · Cái nào là dấu hiệu mùa đông? | lá bàng đỏ ✓; con ve; hoa sen |
 | q4 | OS · 2 | Order from cold days to hot days. · Em xếp từ ngày lạnh tới ngày nóng nhé. | áo khoác → áo tay dài → áo cộc tay |
-| q5 | SC · 2 | Peach trees bloom again. Which season is back? · Hoa đào lại nở. Mùa nào đã trở lại? | mùa xuân ✓ (ảnh `explore_buds`); mùa thu (ảnh `explore_autumn`); mùa đông (ảnh `explore_winter`) |
-| q6 | TF · 2 · `same_weather_all_year` | The weather is the same all year. · Cả năm thời tiết đều như nhau. | Sai · `explore_seasons` (bài 2) |
+| q5 | SC · 2 | Cold winter ends. Which season comes back? · Mùa đông lạnh đã hết. Mùa nào quay lại? | mùa xuân ✓; mùa thu; mùa hè |
+| q6 | TF · 2 · `same_weather_all_year` | Summer and winter have the same weather. · Mùa hè và mùa đông thời tiết giống nhau. | Sai · `explore_seasons` (bài 2) |
 
 - SC = `single_choice`, TF = `true_false`, OS = `order_sequence` (ba thẻ).
-- Mỗi bài: DOK 1·1·1·2·2·2; câu 1 DOK 1; đúng một câu misconception ở q6; bài 1, 2, 4 hai format, bài 3, 5, 6 ba format (mọi bài ít nhất hai dạng).
+- Mỗi bài: DOK 1·1·1·2·2·2; câu 1 DOK 1; đúng một câu misconception ở q6; tối đa hai câu `true_false` mỗi bài; bài 1, 2, 4, 5 hai format, bài 3, 6 ba format.
 - **Chữ cần dạy trước khi hỏi** (luật "câu hỏi chỉ dùng chữ đã dạy"): bài 1 q4 cần ý phơi đồ hay "nắng làm khô" (ví dụ ô Sunny có thể thêm "clothes dry fast" · "quần áo mau khô" thay "drink lots of water"; người viết bài 1 chọn); bài 1 q6 cần "the Sun is still there" (ví dụ bắt buộc ô Cloudy); bài 2 q2 cần "cicadas sing loudly" (ví dụ ô Summer; **SK-070 lô 2, 26/11: q2 đổi thành "In summer, lotus flowers open in ponds.", cần ý hoa sen nở mùa hè ở `fact` ô Summer**); bài 2 q4 cần "hat" (ví dụ ô Sunny bài 1); bài 2 q5 cần Tết gắn mùa xuân (câu chính ô Spring); bài 3 q3 cần "short days" (ô Short days); bài 3 q5 cần lá bàng đỏ mùa đông (ô Red leaves) và sương mù mùa đông (ví dụ ô Winter); bài 4 q4 cần mây đen đến trước mưa, vũng nước sau mưa (ô Dark clouds, ví dụ ô Rainy season); bài 4 q5 cần "we water the plants" (ví dụ ô Dry season); bài 5 q1 cần biển nghỉ hè (ví dụ ô Summer holiday, ảnh xô xẻng ở kệ Chơi); bài 5 q3 cần hoa mai (ví dụ bắt buộc ô Tet); bài 5 q5 cần "flame trees are red" (ví dụ ô Summer holiday); bài 6 q4 cần "thin clothes for hot days" (câu chính ô Clothes).
 
 ### Đáp án Đúng/Sai
@@ -550,30 +561,29 @@ Chữ câu hỏi là bản chốt (đã đếm từ); đáp án, dạng câu, DO
 | Bài | Câu `true_false` | Đáp án |
 | --- | --- | --- |
 | 1 | w2 "A penguin flies high in the sky." | Sai |
-| 1 | q2 "Sunny days are often hot." | Đúng |
-| 1 | q5 "A scarf is good for a hot day." | Sai |
-| 1 | q6 `sun_gone_when_cloudy` "On cloudy days, the Sun goes away." | Sai |
+| 1 | q2 "A coat makes its own warmth." | Sai |
+| 1 | q6 `sun_gone_when_cloudy` "Behind grey clouds, the Sun keeps shining." | Đúng |
 | 2 | w1 "Clouds can hide the Sun." | Đúng |
-| 2 | q2 "In summer, lotus flowers open in ponds." (đổi 26/11; cũ "Cicadas sing loudly in summer.") | Đúng |
-| 2 | q6 `flowers_only_in_spring` "Flowers bloom only in spring." | Sai |
+| 2 | q1 "Summer days are long." | Đúng |
+| 2 | q6 `flowers_only_in_spring` "Some flowers open on hot summer days." | Đúng |
 | 3 | w2 "A yellow leaf was once green." | Đúng |
-| 3 | q2 "Some leaves turn yellow in autumn." | Đúng |
 | 3 | q3 "Winter days are long." | Sai |
-| 3 | q6 `winter_means_snow` "Winter always brings snow." | Sai |
+| 3 | q6 `winter_means_snow` "Some winters are cold but have no snow." | Đúng |
 | 4 | w2 "Savanna grass turns yellow in the dry season." | Đúng |
 | 4 | q2 "The dry season has lots of rain." | Sai |
-| 4 | q5 "Plants need watering in the dry season." | Đúng |
-| 4 | q6 `four_seasons_everywhere` "Every place has four seasons." | Sai |
-| 5 | w2 "Peach trees bloom in summer." | Sai |
-| 5 | q2 "A year has twelve months." | Đúng |
+| 4 | q6 `four_seasons_everywhere` "In some places, a year has two seasons." | Đúng |
+| 5 | w2 "Many trees grow new leaves in spring." | Đúng |
+| 5 | q1 "Some months are shorter than others." | Đúng |
 | 5 | q6 `months_stop_after_december` "After December, the months stop." | Sai |
 | 6 | w2 "Summer days are short." | Sai |
 | 6 | w3 "A buffalo eats small fish." | Sai |
 | 6 | q2 "The seasons come back every year." | Đúng |
-| 6 | q6 `same_weather_all_year` "The weather is the same all year." | Sai |
+| 6 | q6 `same_weather_all_year` "Summer and winter have the same weather." | Sai |
 
-- Hai mươi hai câu: chín Đúng, mười ba Sai. Không tính sáu câu q6: chín Đúng, bảy Sai. Bài nào cũng có cả hai.
-- Không câu nào có chữ phủ định ("not", "no", "never", "không", "chẳng"); "only", "always", "every", "lots of" là câu khẳng định. Không câu nào có `labels`.
+- SK-193 (22/12): bảng trên sinh lại từ file bài, kể cả Khởi động: 19 câu, 11 Đúng, 8 Sai. Dòng đếm và ghi chú bên dưới có từ trước SK-193.
+
+- SK-193: Quiz có mười hai câu Đúng/Sai, bảy Đúng, năm Sai (không tính Khởi động).
+- Câu đáp án Sai không chứa "only", "every", "always", "never", "all" và chữ tương đương tiếng Việt. Không câu nào có `labels`.
 - Câu đáp án Sai: `explanation_correct` không mở đầu "Yes!" · "Đúng rồi!", đứng một mình được; `explanation_wrong` mở đầu "This is false." · "Câu này sai."; phản hồi viết ở `feedback_true`. Câu đáp án Đúng: `explanation_wrong` mở đầu "This is true." · "Câu này đúng."; phản hồi ở `feedback_false`.
 - Bản VI câu "every …" dịch "mọi … đều" hoặc "nơi nào cũng", để không nghe thành câu hỏi "nơi nào".
 

@@ -61,15 +61,23 @@
       },
       "note": "SK-050 (designer 17/11): chiếc cặp sách đeo lưng (randoseru) màu đen treo trên bàn học trong lớp, cạnh một chiếc đỏ; trơn màu, không người, không chữ, không hình in. Crop bỏ đồng hồ và bảng chữ ở mép trái. Không tìm được ảnh ba lô học sinh đứng một mình trên nền trơn hợp lệ (ảnh hợp lệ đều có người, trẻ em hoặc nhãn hiệu)."
     },
-    "q1": {
+    "q2": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q1.q1_coat": {
-      "same_as": "q1.q1_coat",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    "q1": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-cac-mua/muoi-hai-thang.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "Twelve beads in a ring",
+      "note": "Designer (agent) 17/11 vẽ bằng SVG theo style E giấy cắt (PM đồng ý 17/11, SK-050): mười hai hạt gỗ tròn cùng cỡ, cùng màu, xâu trên một sợi dây thành vòng khép kín, đặt trên một mảnh giấy điệp; không chữ, không chữ số, không mũi tên, không hạt nào khác màu hay to hơn, không nét viền; bóng giấy (filter paperE) nướng sẵn; nền giấy sáng #FBF6EA. Bản 1024×768 cho hình câu hỏi (khung 4:3), cùng bản vẽ với learn.explore.explore_months."
     },
-    "q1.q1_bucket": {
+    "q3": {
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_holiday": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Sand_bucket.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Sand_bucket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -84,37 +92,6 @@
         "height": 0.56
       },
       "note": "SK-050 (designer 17/11): cùng ảnh tray.tray_bucket, crop 5:2 cho thẻ ba lựa chọn."
-    },
-    "q1.q1_banh_chung": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Banh_chung_vuong_2.JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Banh_chung_vuong_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Banh chung vuong 2",
-      "author": "Viethavvh at vi.wikipedia",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Banh_chung_vuong_2.JPG",
-      "crop": {
-        "left": 0.1,
-        "top": 0.1,
-        "width": 0.9,
-        "height": 0.48
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh tray.tray_banh_chung của mua-xuan-va-mua-he (bánh chưng vuông gói lá dong, Public domain), chép mục để có crop 5:2 cho thẻ ba lựa chọn (bài 2 chưa có bản 5:2)."
-    },
-    "q2": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-cac-mua/muoi-hai-thang.q2.jpg",
-        "method": "drawn"
-      },
-      "title": "Twelve beads in a ring",
-      "note": "Designer (agent) 17/11 vẽ bằng SVG theo style E giấy cắt (PM đồng ý 17/11, SK-050): mười hai hạt gỗ tròn cùng cỡ, cùng màu, xâu trên một sợi dây thành vòng khép kín, đặt trên một mảnh giấy điệp; không chữ, không chữ số, không mũi tên, không hạt nào khác màu hay to hơn, không nét viền; bóng giấy (filter paperE) nướng sẵn; nền giấy sáng #FBF6EA. Bản 1024×768 cho hình câu hỏi (khung 4:3), cùng bản vẽ với learn.explore.explore_months."
-    },
-    "q3": {
-      "same_as": "w1",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q3.q3_holiday": {
-      "same_as": "q1.q1_bucket"
     },
     "q3.q3_tet": {
       "source": "Wikimedia Commons",
@@ -137,8 +114,28 @@
       "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_school`"
     },
     "q4.q4_tet": {
-      "same_as": "q1.q1_banh_chung",
-      "note": "designer 29/11 đêm (SK-082 E2b): q4 nay là single_choice hai lựa chọn (khung lựa chọn ngang thay thẻ vuông); trỏ bản cắt 5:2 của bánh chưng (q1_banh_chung) thay bản vuông tray_banh_chung."
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Banh_chung_vuong_2.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Banh_chung_vuong_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Banh chung vuong 2",
+      "author": "Viethavvh at vi.wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Banh_chung_vuong_2.JPG",
+      "crop": {
+        "left": 0.1,
+        "top": 0.1,
+        "width": 0.9,
+        "height": 0.48
+      },
+      "note": "SK-050 (designer 17/11): cùng ảnh tray.tray_banh_chung của mua-xuan-va-mua-he (bánh chưng vuông gói lá dong, Public domain), chép mục để có crop 5:2 cho thẻ ba lựa chọn (bài 2 chưa có bản 5:2)."
+    },
+    "q3.q3_rain": {
+      "same_as": "q4.q4_rain",
+      "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
+    },
+    "q4.q4_spring": {
+      "same_as": "q1.q1_peach",
+      "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
     },
     "q4.q4_holiday": {
       "same_as": "q3",
@@ -170,7 +167,7 @@
       "note": "SK-050 (designer 17/11): cùng ảnh learn.explore.explore_school, crop 5:2 cho thẻ ba lựa chọn: phần trên của hai chiếc cặp đỏ và đen, bỏ đồng hồ và bảng chữ."
     },
     "q6": {
-      "same_as": "q2"
+      "same_as": "q1"
     },
     "vocab.month": {
       "own": {
@@ -241,6 +238,18 @@
         "height": 0.6736
       },
       "note": "SK-162 (designer 11/12): bản 2:1 của explore_cold (áo khoác đỏ trên móc, bài 1), cùng ảnh với vocab.coat của bài 3."
+    },
+    "q2.q2_hen": {
+      "same_as": "q3.q3_hen",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+    },
+    "q2.q2_egret": {
+      "same_as": "q5.q5_egret",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+    },
+    "q2.q2_rabbit": {
+      "same_as": "q5.q5_rabbit",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     }
   }
 }

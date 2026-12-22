@@ -330,7 +330,7 @@ feedback.vi: Những thứ này có thể mọc thành gì?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q3, q4, q5; ba lựa chọn), `true_false` (q1 Sai, câu mới 29/11 chiều; q2 Đúng; q6 Sai).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q3, q4, q5, q6; ba lựa chọn), `true_false` (q1 Sai, q2 Đúng).
 > Hình câu `single_choice` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Không dùng `order_sequence`: bộ phận ta ăn không có thứ tự tự nhiên (như *Gọi tên và nhóm động vật* bài 6).
 
@@ -477,23 +477,24 @@ image.alt.vi: Cây súp lơ trắng
 ### q5
 id: 9456d14e-84c2-4ab9-ab00-dee7d3fbd748
 format: single_choice
-version: 1
+version: 2
 dok: 2
 > dựa trên ô Fruits and seeds (câu chính "A tomato is a fruit with seeds inside."; hình cà chua) và bài cay-quanh-em/cay-co-hoa-re-than-la-hoa, ô Bud, flower, fruit (hoa thành quả)
-prompt.en: Which one is a fruit from a flower?
-prompt.vi: Món nào là quả, mọc ra từ hoa?
+prompt.en: Which food was a flower first?
+prompt.vi: Món nào lúc đầu là một bông hoa?
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 5·q5):** giữ ý 5.3, SC, DOK 2, ba lựa chọn và đáp án; `prompt` thêm từ `core` "fruit" (trước "Which one grew from a flower?"). Câu 5 vẫn SC như `## Lộ trình`. Bé vẫn phải xếp ba món theo bộ phận cây (rễ, lá, quả). Cần `tts` lại `prompt.en`, `prompt.vi` (id giữ). Bài 4 câu q5 (xoài mọc từ hoa) đã đổi ở E2; ý "hoa thành quả" bé học ở bài 4 qua ô "Bud, flower, fruit", câu q4 (nụ → hoa → quả bí) và Chơi.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of the pumpkin vine.
 hint.vi: Em nghĩ tới dây bí nhé.
-explanation_correct.en: Yes! Every fruit grows from a flower.
-explanation_correct.vi: Đúng rồi! Quả nào cũng mọc ra từ hoa.
-explanation_wrong.en: The answer is the mango. It is a fruit.
-explanation_wrong.vi: Đáp án là quả xoài. Xoài là quả.
+explanation_correct.en: Yes! A flower turns into a fruit.
+explanation_correct.vi: Đúng rồi! Hoa lớn lên thành quả.
+explanation_wrong.en: The answer is the mango. Flowers become fruit.
+explanation_wrong.vi: Đáp án là quả xoài. Hoa thành quả.
+> SK-193: câu cũ "Which one is a fruit from a flower?" lộ vì chỉ xoài là quả.
 > DOK 2: nối hai bài: "hoa thành quả" (bài 4) và "xoài là quả" (ví dụ ô Fruits and seeds; từ SK-070 lô 3 không còn được đọc: bé dựa vào câu q5 bài 4 "A mango grows from which part?", tên VI "quả xoài" và nhóm Quả ở kệ Chơi bài 4), áp vào một quả cụ thể. Không có súp lơ trong câu (súp lơ là hoa, sẽ nước đôi với "mọc ra từ hoa").
-> [CẦN KIỂM] Mọi quả đều phát triển từ hoa (câu `explanation_correct`).
+> [CẦN KIỂM] Quả phát triển từ hoa (câu `explanation_correct`).
 
 #### option q5_carrot
 correct: false
@@ -525,27 +526,51 @@ image.alt.vi: Bó rau cải xanh
 
 ### q6
 id: 0123dcdd-3920-4f35-a448-8051c73269f9
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
 misconception: food_not_from_plants
-> dựa trên ô Roots (câu chính "A carrot is the root of a plant."; hình cà rốt còn lá xanh)
-prompt.en: Carrots are made in a factory.
-prompt.vi: Cà rốt được làm ra trong nhà máy.
-image.brief: [ảnh] Một rổ cà rốt đã cắt lá, xếp trong rổ tre hay trên mẹt ở chợ, chụp gần; không tem giá, không biển, không túi có chữ, không người nhìn rõ mặt. Ảnh ngang (khung 4:3). Từ khoá tìm ảnh (EN): carrots in basket; carrots market basket
-image.alt.en: Carrots in a basket
-image.alt.vi: Rổ cà rốt
-answer: false
-hint.en: Think of the green leaves on top.
-hint.vi: Em nghĩ tới chùm lá xanh trên đầu cà rốt nhé.
-explanation_correct.en: A carrot is the root of a plant.
-explanation_correct.vi: Cà rốt là rễ của cây.
-explanation_wrong.en: This is false. Carrots grow in the soil.
-explanation_wrong.vi: Câu này sai. Cà rốt lớn lên trong đất.
-feedback_true.en: Carrots grow in fields, under the soil.
-feedback_true.vi: Cà rốt lớn lên ngoài ruộng, dưới đất.
-> Câu misconception (`food_not_from_plants`), DOK 2: bé chỉ thấy cà rốt ở chợ, đã cắt lá, dễ nghĩ cà rốt "làm ra" như đồ ở cửa hàng và chạm Đúng. Bé áp ô Roots để bác câu nói. Câu chỉ kiểm một việc: cà rốt có từ cây không. Câu khẳng định (luật Explorer số năm), nên nói "nhà máy" thay cho "không phải từ cây".
-> Hình là cà rốt đã cắt lá, như bé thấy ở chợ (vật được nói tới); không có lá, nên không tự làm bằng chứng. Gợi ý trỏ tới chùm lá bé đã thấy ở ô Roots, không nói "rễ". `explanation_correct` là đúng câu `correction` ở `_topic.md`.
+> dựa trên ô Flowers (câu chính "Cauliflower is a bunch of flower buds.")
+prompt.en: Which food comes from a plant?
+prompt.vi: Món ăn nào có từ cây?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of food that grows.
+hint.vi: Em nghĩ xem món nào mọc lên nhé.
+explanation_correct.en: Yes! Cauliflower is a bunch of flower buds.
+explanation_correct.vi: Đúng rồi! Súp lơ là một chùm nụ hoa.
+explanation_wrong.en: The answer is cauliflower. It is flower buds.
+explanation_wrong.vi: Đáp án là súp lơ. Súp lơ là nụ hoa.
+> Câu misconception (`food_not_from_plants`), DOK 2: bé thấy súp lơ trắng, không lá, dễ nghĩ nó không liên quan tới cây. Hai lựa chọn sai là món ăn từ con vật. SK-193: câu cũ "Carrots are made in a factory." (Sai) vô lý, đoán được.
+
+#### option q6_eggs
+correct: false
+feedback.en: Eggs come from birds, like hens.
+feedback.vi: Trứng là của chim, như gà mái.
+label.en: eggs
+label.vi: trứng
+image.brief: Dùng lại hình `q4_hen_eggs` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`.
+image.alt.en: Eggs
+image.alt.vi: Trứng
+
+#### option q6_cauliflower
+correct: true
+label.en: cauliflower
+label.vi: súp lơ
+image.brief: Dùng lại hình `q4_cauliflower`.
+image.alt.en: A white cauliflower
+image.alt.vi: Súp lơ trắng
+
+#### option q6_fish
+correct: false
+feedback.en: A fish is an animal.
+feedback.vi: Con cá là con vật.
+label.en: fish
+label.vi: con cá
+image.brief: Dùng lại hình `q4_carp` ở bài `co-the-cua-em/con-nguoi-cung-la-dong-vat`.
+image.alt.en: A swimming fish
+image.alt.vi: Con cá đang bơi
 
 ## Từ vựng
 
@@ -614,9 +639,10 @@ image.alt.vi: Những cây mía tím
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Rau quả không tem giá, không túi ni lông có chữ, không bao bì, không biển chợ; người ở chợ (nếu có) ở xa, không nhận ra mặt.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** cà rốt còn lá (`explore_eat_roots`), rau cải (`q3_mustard`).
-- **Ảnh mới chỉ dùng ở bài này:** bó rau muống (`explore_eat_leaves`), súp lơ trắng (`explore_eat_flowers`), cây cà chua có quả (`explore_eat_fruits`), lạc còn vỏ (`tray_peanuts`), hạt sen (`tray_lotus_seeds`), củ cải trắng (`tray_radish`), bó mía tím (hình câu `q2`, thẻ thưởng dùng lại), rổ cà rốt đã cắt lá (hình câu `q6`).
+- **Ảnh mới chỉ dùng ở bài này:** bó rau muống (`explore_eat_leaves`), súp lơ trắng (`explore_eat_flowers`), cây cà chua có quả (`explore_eat_fruits`), lạc còn vỏ (`tray_peanuts`), hạt sen (`tray_lotus_seeds`), củ cải trắng (`tray_radish`), bó mía tím (hình câu `q2`, thẻ thưởng dùng lại). (SK-193: rổ cà rốt đã cắt lá không còn dùng; q6 dùng lại súp lơ `q4_cauliflower`, quả trứng `chim-va-bo-sat/q4_egg`, con cá.)
 - **Ảnh dùng lại:** bài 4 `tray_bud`, `q4_pumpkin` (w1), `tray_pumpkin_flower` (món Chơi); *Cơ thể của em* bài 4 `tray_lime` (w2; trỏ thẳng về ảnh gốc ở bài 4, không qua bài 6, sửa 18/11 theo rà chữ tester C1), bài 6 `tray_green_mango` (q5); *Gọi tên và nhóm động vật* bài 1 `q4_banana` (q4), `q4_fish` (món Chơi), `w1` (hàng rào tre), bài 3 `explore_eggs` (món Chơi).
 - **Ảnh khó:** rau quả ở chợ hay có tem giá, túi có chữ: chọn ảnh rau trên nền trơn, nền tre; củ cải trắng khác rõ cà rốt; lạc có vài quả bóc thấy hạt.
 - **Mâm cơm:** "Bảng soạn" gợi ý ảnh `Vietnamese family meal`; bài không dùng (ô Học dùng ảnh từng món để bé nhìn rõ bộ phận). Designer có thể dùng ảnh mâm cơm không người cho nền màn Chơi nếu canvas có chỗ; không bắt buộc.
@@ -639,7 +665,7 @@ image.alt.vi: Những cây mía tím
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (vegetable, fruit). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_roots`, `tray_flowers`, `tray_seeds`, theo thứ tự mở), sáu thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q3, q4, q5; ba lựa chọn), `true_false` (q1 Sai, câu mới 29/11 chiều, `id` trống chờ `ids`; q2 Đúng; q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`food_not_from_plants`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (vegetable, fruit). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_roots`, `tray_flowers`, `tray_seeds`, theo thứ tự mở), sáu thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz (SK-193) `single_choice` (q3, q4, q5, q6; ba lựa chọn), `true_false` (q1 Sai, q2 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`food_not_from_plants`). Không có `labels` ở câu `true_false`.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Root" mở; chạm Hạt lạc → thẻ về kệ, đọc `feedback` ("Look inside the shell. What is there?"); chạm Cà rốt, Củ cải trắng → giỏ đóng, giỏ "Flower" mở; chạm Hạt sen → về kệ, đọc `feedback`; chạm Súp lơ, Hoa bí → giỏ đóng, giỏ "Seed" mở; chạm Hạt lạc, Hạt sen → `done` và mũi tên sang Quiz.
 - **Khay cũ (lịch sử, `fill_no_limit`, SK-072):** ba nhóm `required`, nhóm `limit` From animals, tám món; ví dụ kiểm cũ không còn dùng.
 - **Khoá Chơi đổi 29/11 (SK-071 bước 2):** bỏ `tray_eggs`, `tray_fish`; khoá giỏ `tray_roots`, `tray_flowers`, `tray_seeds` là khoá nhóm cũ.

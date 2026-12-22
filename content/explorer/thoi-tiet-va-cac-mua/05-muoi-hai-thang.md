@@ -277,7 +277,7 @@ image.alt.vi: Hai chiếc bánh vuông gói lá
 #### card arrange_holiday
 label.en: Summer holiday
 label.vi: Nghỉ hè
-image.brief: Dùng lại hình `q1_bucket`. Từ khoá tìm ảnh (EN): sand bucket spade
+image.brief: Dùng lại hình `q3_holiday`. Từ khoá tìm ảnh (EN): sand bucket spade
 image.alt.en: A bucket and spade
 image.alt.vi: Xô và xẻng xúc cát
 feedback.en: Think: when does school stop?
@@ -305,89 +305,89 @@ feedback.vi: Khi nào mình cần áo khoác ấm nhỉ?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format (từ E2 29/11 tối): `single_choice` (q1, q3, q5 ba lựa chọn; q4 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai). Câu q4 trước là `order_sequence` (Tết, nghỉ hè, khai giảng), đổi vì trùng bảng ráp. Chữ câu hỏi, đáp án, lựa chọn chốt ở `_topic.md` mục Khung Quiz.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format (từ E2 29/11 tối): `single_choice` (q1, q3, q4, q5 ba lựa chọn), `true_false` (q2 Đúng, q6 Sai).
+> SK-193 (content-editor, nháp AI): q2 đổi câu (câu cũ chép nguyên câu Học); q3, q4 thêm lựa chọn thứ ba. Câu q4 trước là `order_sequence` (Tết, nghỉ hè, khai giảng), đổi vì trùng bảng ráp. Chữ câu hỏi, đáp án, lựa chọn chốt ở `_topic.md` mục Khung Quiz.
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Không câu nào hỏi tên tháng hay tháng thứ mấy. `hint`, `feedback`, giải thích không có tên tháng; chỉ câu q6 (câu nói) và giải thích khi đúng của nó (câu `correction` chốt) có tên tháng.
 
 ### q1
-id: 67b1d6bc-1fdc-4c9e-94c9-0394662f8a76
-format: single_choice
-version: 1
-dok: 1
-> dựa trên ô Summer holiday
-prompt.en: Which one is for the summer holiday?
-prompt.vi: Cái nào dành cho kỳ nghỉ hè?
-image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
-image.alt.en: A bamboo fence in a garden
-image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of trips to the beach.
-hint.vi: Em nghĩ tới những chuyến đi chơi biển nhé.
-explanation_correct.en: Yes! We dig in the sand at the beach.
-explanation_correct.vi: Đúng rồi! Ra biển, mình xúc cát chơi.
-explanation_wrong.en: The answer is the bucket and spade. They are for the beach.
-explanation_wrong.vi: Đáp án là xô và xẻng. Xô và xẻng để chơi cát ở biển.
-> DOK 1: nhớ lại ô Summer holiday (ảnh bãi biển; ví dụ một không còn được đọc từ SK-070 lô 2). Ba vật của ba dịp khác nhau, khác hẳn bằng mắt; cả ba bé đã gặp (bánh chưng bài 2, áo khoác bài 1; từ 29/11 cả ba là thẻ của bảng Chơi `arrange_board` hôm nay: xô xẻng ở ô Nghỉ hè, bánh chưng ở ô mốc Tết, áo khoác ở ô Mùa đông lạnh), nên đáp án không là ảnh lạ duy nhất.
-> Gợi ý trỏ tới một cảnh quen (ví dụ ô Học), không gọi tên đồ vật.
-
-#### option q1_coat
-correct: false
-feedback.en: A warm coat is for cold days.
-feedback.vi: Áo khoác ấm dùng cho ngày lạnh.
-label.en: coat
-label.vi: áo khoác
-image.brief: Dùng lại hình `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): winter coat hanger
-image.alt.en: A warm coat on a hanger
-image.alt.vi: Chiếc áo khoác ấm trên móc
-
-#### option q1_bucket
-correct: true
-label.en: bucket and spade
-label.vi: xô và xẻng
-image.brief: [ảnh] Một chiếc xô nhựa và một chiếc xẻng nhựa xúc cát đặt trên bãi cát, chụp gần, màu tươi; không người, không nhãn hiệu, không chữ. Ảnh gốc ở lựa chọn này từ 29/11 (trước là món kệ `tray_bucket`, khay bỏ ở SK-080). Từ khoá tìm ảnh (EN): sand bucket spade
-image.alt.en: A bucket and spade
-image.alt.vi: Xô và xẻng xúc cát
-
-#### option q1_banh_chung
-correct: false
-feedback.en: Banh chung is made for Tet.
-feedback.vi: Bánh chưng được gói dịp Tết.
-label.en: banh chung
-label.vi: bánh chưng
-image.brief: Dùng lại hình `tray_banh_chung` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): banh chung
-image.alt.en: Two square cakes wrapped in leaves
-image.alt.vi: Hai chiếc bánh vuông gói lá
-
-### q2
 id: 6449d2ba-a1e6-4c37-a7e6-9b0c29e89140
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Twelve months
-prompt.en: A year has twelve months.
-prompt.vi: Một năm có mười hai tháng.
+> dựa trên ô Twelve months (`fact`: tháng Hai là tháng ngắn nhất)
+prompt.en: Some months are shorter than others.
+prompt.vi: Có tháng ngắn hơn những tháng khác.
 image.brief: Dùng lại hình `explore_months`. Từ khoá tìm ảnh (EN): wooden beads circle
 image.alt.en: Twelve beads in a ring
 image.alt.vi: Mười hai hạt tròn xếp thành vòng
 answer: true
-hint.en: Look at the beads in the ring.
-hint.vi: Em nhìn các hạt trong vòng tròn nhé.
-explanation_correct.en: Yes! Each bead in the ring is a month.
-explanation_correct.vi: Đúng rồi! Mỗi hạt trong vòng là một tháng.
-explanation_wrong.en: This is true. A year has twelve months.
-explanation_wrong.vi: Câu này đúng. Một năm có mười hai tháng.
-feedback_false.en: The ring shows every month of the year.
-feedback_false.vi: Vòng tròn có đủ các tháng trong năm.
-> DOK 1: nhớ lại câu chính ô Twelve months. Hình là vòng mười hai hạt (đúng vật được nói tới). Gợi ý trỏ tới bằng chứng nhìn thấy, không bảo bé đếm (không dạy Toán).
+hint.en: Think about the days in each month.
+hint.vi: Em nghĩ về số ngày trong mỗi tháng nhé.
+explanation_correct.en: Yes! February has the fewest days.
+explanation_correct.vi: Đúng rồi! Tháng Hai có ít ngày nhất.
+explanation_wrong.en: This is true. February is the shortest month.
+explanation_wrong.vi: Câu này đúng. Tháng Hai là tháng ngắn nhất.
+feedback_false.en: February has fewer days than March.
+feedback_false.vi: Tháng Hai ít ngày hơn tháng Ba.
+> DOK 1: nhớ lại `fact` ô Twelve months bằng lời khác.
+
+### q2
+id: 67b1d6bc-1fdc-4c9e-94c9-0394662f8a76
+format: single_choice
+version: 2
+dok: 1
+> dựa trên ô Back to school (`fact` "Many birds fly somewhere warm after summer.")
+> SK-193 (22/12): câu cũ là câu nhận đồ vật và là câu thứ ba về nghỉ hè.
+prompt.en: Summer ends. Which one may fly far away?
+prompt.vi: Hết hè, con nào có thể bay đi thật xa?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of who looks for a warm place.
+hint.vi: Em nghĩ xem con nào đi tìm nơi ấm nhé.
+explanation_correct.en: Yes! Many birds fly to warm places.
+explanation_correct.vi: Đúng rồi! Nhiều loài chim bay tới nơi ấm.
+explanation_wrong.en: The answer is the egret. It can fly far.
+explanation_wrong.vi: Đáp án là con cò. Cò bay được rất xa.
+
+#### option q2_hen
+correct: false
+feedback.en: A hen stays near its home all year.
+feedback.vi: Gà mái ở gần nhà quanh năm.
+label.en: hen
+label.vi: con gà mái
+image.brief: Dùng lại hình `q3_hen` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen yard
+image.alt.en: A brown bird in the grass
+image.alt.vi: Con chim nâu trên cỏ
+
+#### option q2_egret
+correct: true
+label.en: egret
+label.vi: con cò
+image.brief: Dùng lại hình `q5_egret` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): egret flying
+image.alt.en: A white bird over the grass
+image.alt.vi: Con chim trắng trên bãi cỏ
+
+#### option q2_rabbit
+correct: false
+feedback.en: A rabbit has no wings.
+feedback.vi: Con thỏ không có cánh.
+label.en: rabbit
+label.vi: con thỏ
+image.brief: Dùng lại hình `q5_rabbit` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): white rabbit
+image.alt.en: White fur and long ears
+image.alt.vi: Lông trắng và đôi tai dài
 
 ### q3
 id: 701d9e65-8218-407e-a031-650f168c085d
 format: single_choice
-version: 2
+version: 3
 > `version` 1 → 2 (SK-162, 10/12, G5): đổi điều được hỏi, từ "dịp Tết mình thấy hoa nào" (hoa mai, chỉ Việt Nam) sang "dịp nào đón năm mới" (điều chung, đáp án vẫn Tết); lựa chọn đổi từ ba hoa sang ba dịp.
 dok: 1
 > dựa trên ô Tet
-prompt.en: Which one celebrates a new year?
-prompt.vi: Dịp nào cùng đón năm mới?
+prompt.en: Which one is a new year festival?
+prompt.vi: Dịp nào là lễ đón năm mới?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -407,7 +407,7 @@ feedback.en: School stops for the summer holiday.
 feedback.vi: Nghỉ hè là lúc em được nghỉ học.
 label.en: summer holiday
 label.vi: nghỉ hè
-image.brief: Dùng lại hình `q1_bucket` (xô và xẻng xúc cát, bài này). Từ khoá tìm ảnh (EN): sand bucket spade
+image.brief: [ảnh] Xô nhựa và xẻng xúc cát trên bãi biển. Từ khoá tìm ảnh (EN): sand bucket spade
 image.alt.en: A bucket and spade
 image.alt.vi: Xô và xẻng xúc cát
 
@@ -419,12 +419,20 @@ image.brief: Dùng lại hình `explore_tet`. Từ khoá tìm ảnh (EN): Ochna 
 image.alt.en: Yellow blossoms on a branch
 image.alt.vi: Cành hoa vàng
 
-> SK-162 (11/12): bỏ lựa chọn `q3_school` (ảnh `explore_school` đã năm chỗ, trần ba); q3 còn hai lựa chọn (Tết, nghỉ hè) như w1 và q4.
+#### option q3_rain
+correct: false
+feedback.en: Rain falls in the rainy season.
+feedback.vi: Mưa rơi là mùa mưa.
+label.en: rainy season
+label.vi: mùa mưa
+image.brief: Dùng lại hình `q4_rain` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): heavy rain street
+image.alt.en: Water pouring down on a street
+image.alt.vi: Nước trút xuống đường phố
 
 ### q4
 id: 0b038a28-3f83-4bbf-b72d-625b6e7fb2f9
 format: single_choice
-version: 1
+version: 2
 dok: 2
 > dựa trên ô Back to school (câu chính "when summer ends") và ô Summer holiday
 prompt.en: School starts again. What came just before?
@@ -458,6 +466,16 @@ label.vi: Tết
 image.brief: Dùng lại hình `tray_banh_chung` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): banh chung
 image.alt.en: Two square cakes wrapped in leaves
 image.alt.vi: Hai chiếc bánh vuông gói lá
+
+#### option q4_spring
+correct: false
+feedback.en: Peach flowers open long before that.
+feedback.vi: Hoa đào nở trước đó khá lâu.
+label.en: spring
+label.vi: mùa xuân
+image.brief: Dùng lại hình `q1_peach` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): peach blossom
+image.alt.en: Pink blossoms on a branch
+image.alt.vi: Cành hoa màu hồng
 
 ### q5
 id: da5a3170-7742-4467-836b-a92b09f5353a
@@ -606,6 +624,7 @@ image.alt.vi: Hai chiếc bánh vuông gói lá
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, q2, q3, q4, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Hình tự vẽ (một, PM đã duyệt 17/11):** `explore_months`, mười hai hạt tròn cùng cỡ, cùng màu xâu thành vòng khép kín, nhìn từ trên xuống, nền trơn, vẽ gần thực tế như chuỗi hạt gỗ. Không chữ số, không chữ, không mũi tên, không hạt nào nổi bật (không có hạt "đầu"), không nét viền. Dùng ở ô Twelve months, q2, q6, từ `month`. Hình nằm cạnh các ảnh chụp chỉ ở ô Học (một ô trong bốn) và không bao giờ là một lựa chọn trong cùng câu với ảnh chụp (q2, q6 là câu Đúng/Sai).
 - **Ảnh mới (sáu):**
   - `explore_tet`: cành hoa mai vàng *Ochna integerrima*, chụp gần; không lẫn hoa đào, mai chiếu thuỷ; không câu đối, bao lì xì, chữ. Ảnh khó: kiểm loài ở trang gốc.
@@ -621,7 +640,7 @@ image.alt.vi: Hai chiếc bánh vuông gói lá
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (month, year). Chơi (SK-080, 29/11) `arrange_board` (`arrange`), `layout: cycle`, bốn ô, `fixed: arrange_s1` (Tết), ba thẻ bé đặt, không nhãn mũi tên; Explorer `one_slot_at_a_time`; `thinking_tool: feedback_loop` ở frontmatter. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`months_stop_after_december`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (month, year). Chơi (SK-080, 29/11) `arrange_board` (`arrange`), `layout: cycle`, bốn ô, `fixed: arrange_s1` (Tết), ba thẻ bé đặt, không nhãn mũi tên; Explorer `one_slot_at_a_time`; `thinking_tool: feedback_loop` ở frontmatter. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`months_stop_after_december`). Không có `labels` ở câu `true_false`.
 - **Câu q4 (từ E2 29/11 tối):** `single_choice`, đáp án `q4_holiday`; hình câu hỏi `explore_school`. Thẻ `q4_school` bỏ.
 - **Màn Chơi, ví dụ để kiểm (SK-080, từng ô một):** ô Tết hiện sẵn có ghim; ô Nghỉ hè sáng (ngay sau ô mốc theo chiều mũi tên); chạm Áo khoác → nảy về, đọc "When do we need a warm coat?"; chạm Xô và xẻng → vào ô, ô Khai giảng sáng; chạm Cặp sách → vào ô; chạm Áo khoác → vào ô cuối → đọc `done`, mũi tên sang Quiz.
 - **Khởi động trỏ bài khác:** w1 → `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`, w2 → `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (hai bài này phải có id trước khi chạy `ids` bài 5).

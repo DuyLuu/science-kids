@@ -358,20 +358,20 @@ image.alt.vi: Con cá voi lớn
 ### q2
 id: 7d31f4f8-4094-4eb2-8a9f-9a38484f74b7
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: The deep sea is dark and cold.
-prompt.vi: Biển sâu tối và lạnh.
-image.brief: Dùng lại hình `tray_atlantic` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): Atlantic Ocean waves
-image.alt.en: Big waves on a wide ocean
-image.alt.vi: Sóng lớn giữa đại dương rộng
+prompt.en: A diver needs a lamp down deep.
+prompt.vi: Thợ lặn xuống sâu cần đèn soi.
+image.brief: [ảnh] Nhìn từ dưới biển lên: chỉ còn chút nắng, xung quanh tối. Từ khoá tìm ảnh (EN): underwater looking up dark sea
+image.alt.en: Dark water with a little light above
+image.alt.vi: Dưới nước tối, chỉ có chút sáng ở trên
 answer: true
 hint.en: Think how far down sunlight can go.
 hint.vi: Em nghĩ xem ánh nắng xuống sâu được bao xa nhé.
 explanation_correct.en: Yes! Sunlight cannot reach that far down.
 explanation_correct.vi: Đúng rồi! Ánh nắng không xuống được sâu tới vậy.
-explanation_wrong.en: This is true. Deep water is very cold.
-explanation_wrong.vi: Câu này đúng. Nước biển sâu rất lạnh.
+explanation_wrong.en: This is true. It is dark there.
+explanation_wrong.vi: Câu này đúng. Dưới đó tối om.
 feedback_false.en: Far below the waves, the water is dark.
 feedback_false.vi: Tít dưới những con sóng, nước biển tối om.
 > dựa trên ô Deep sea (câu chính "The deep sea is dark and cold.").
@@ -521,21 +521,21 @@ image.alt.vi: Rùa biển đang bơi
 ### q6
 id: 7b2a32fc-8f05-4f83-93bf-18d7e8ee780e
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: sea_same_everywhere
-prompt.en: The sea is the same everywhere.
-prompt.vi: Biển chỗ nào cũng giống nhau.
-image.brief: Dùng lại hình `tray_atlantic` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): Atlantic Ocean waves
-image.alt.en: Big waves on a wide ocean
-image.alt.vi: Sóng lớn giữa đại dương rộng
+prompt.en: Reefs are dark, like the deep sea.
+prompt.vi: Rạn san hô cũng tối om như biển sâu.
+image.brief: Dùng lại hình `explore_reef`. Từ khoá tìm ảnh (EN): coral reef sea fans
+image.alt.en: Yellow corals and small fish
+image.alt.vi: San hô vàng và đàn cá nhỏ
 answer: false
-hint.en: Think about the four sea pictures today.
-hint.vi: Em nghĩ tới bốn hình biển em vừa xem hôm nay nhé.
+hint.en: Look at the colours in this picture.
+hint.vi: Em nhìn màu sắc trong hình này nhé.
 explanation_correct.en: Reefs are bright. The deep sea is dark.
 explanation_correct.vi: Rạn san hô sáng sủa. Biển sâu thì tối om.
-explanation_wrong.en: This is false. Each part of the sea is different.
-explanation_wrong.vi: Câu này sai. Mỗi vùng biển một khác.
+explanation_wrong.en: This is false. Sunlight reaches a reef.
+explanation_wrong.vi: Câu này sai. Nắng chiếu tới rạn san hô.
 feedback_true.en: The deep sea is darker than a reef.
 feedback_true.vi: Biển sâu tối hơn rạn san hô.
 > Câu misconception (`sea_same_everywhere`), bằng hình, DOK 2: bé chỉ thấy mặt biển xanh ngoài bãi tắm sẽ nghĩ biển chỗ nào cũng thế và chạm ngón cái lên. Bé áp điều đã học (bốn ô Học, ba giỏ vùng biển ở Chơi, câu q4) để bác câu nói. Câu khẳng định, không chữ phủ định; chỉ kiểm một việc.
@@ -623,6 +623,7 @@ image.alt.vi: Rùa biển đang bơi
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không bản đồ, không quả địa cầu, không ảnh Trái Đất từ vũ trụ. Ảnh dưới nước: không thợ lặn, người, thuyền, rác, lưới, chữ, logo; con vật hoang dã, không bể kính.
 - **Ảnh mới (ba):** sứa biển sâu trong nước tối, ảnh NOAA (`explore_deep`); rùa biển xanh đang bơi (`tray_sea_turtle`); cá hề trong hải quỳ (`tray_clownfish`). Cả ba là hình gốc của chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key, `alt` và truy vấn đầu.
 - **Ảnh dùng lại:**

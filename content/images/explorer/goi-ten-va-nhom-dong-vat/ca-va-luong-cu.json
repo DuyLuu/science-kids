@@ -54,8 +54,20 @@
       }
     },
     "w3": {
-      "same_as": "q3",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2011_Feb,_Puerto_Princesa_to_Nasiduan,_10.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/2011_Feb%2C_Puerto_Princesa_to_Nasiduan%2C_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A baby buffalo in a field",
+      "author": "Alex S. Pronove (myself)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0,
+        "width": 1.0,
+        "height": 0.7008
+      },
+      "note": "Cắt bỏ đầu trâu mẹ; phía sau còn thấy chân, bụng trâu mẹ và một sợi dây thép rào bãi cỏ. · SK-043 (designer 13/11): crop cho khung ảnh câu Đúng/Sai 4:3, con vật nằm trọn trong khung."
     },
     "learn.explore.explore_fish": {
       "source": "Wikimedia Commons",
@@ -520,9 +532,6 @@
       },
       "note": "designer 29/11 tối: cùng ảnh explore_eggs bài chim-va-bo-sat, crop 5:2 cho lựa chọn q4"
     },
-    "q4.q4_carp": {
-      "same_as": "learn.explore.explore_fish"
-    },
     "arrange.arrange_legs": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tadpole_-_Flickr_-_GregTheBusker.jpg",
@@ -554,6 +563,10 @@
         "height": 1.0
       },
       "note": "designer 29/11 tối (SK-081 cycle vòng đời ếch, khung arrange_card 1:1): chuyển từ q4.q4_frog (cùng ảnh, crop vuông có sẵn)"
+    },
+    "q4.q4_duck_eggs": {
+      "same_as": "q4.q4_egg",
+      "lesson": "lon-len/con-vat-de-trung"
     }
   }
 }

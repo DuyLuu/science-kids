@@ -378,33 +378,33 @@ image.alt.vi: Lá xanh trên cành cây
 ### q2
 id: 3f113bdc-ca94-446c-bff8-c57052dcae81
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Stem (câu chính "A stem holds up leaves and flowers.", hình thân mang hoa)
-prompt.en: A stem holds up the flowers.
-prompt.vi: Thân cây đỡ những bông hoa.
+> dựa trên ô Four parts (cây có hoa gồm rễ, thân, lá, hoa). SK-193: câu cũ "A stem holds up the flowers." làm sẵn đáp án câu q5.
+prompt.en: A flowering plant also has roots.
+prompt.vi: Cây có hoa thì cũng có rễ.
 image.brief: Dùng lại hình `explore_stem`. Từ khoá tìm ảnh (EN): zinnia plant stem
 image.alt.en: A green stem with a flower
 image.alt.vi: Thân xanh mang bông hoa
 answer: true
-hint.en: Look under the flower.
-hint.vi: Em nhìn phía dưới bông hoa nhé.
-explanation_correct.en: Yes! It holds up the leaves, too.
-explanation_correct.vi: Đúng rồi! Thân đỡ cả lá nữa.
-explanation_wrong.en: This is true. The stem holds the flower up.
-explanation_wrong.vi: Câu này đúng. Thân đỡ bông hoa.
-feedback_false.en: This green stem holds the flower high.
-feedback_false.vi: Thân xanh này đỡ bông hoa lên cao.
-> DOK 1: nhớ lại câu chính ô Stem, nhìn ảnh. Hình là thân mang hoa (vật được nói tới).
+hint.en: Think of what hides in soil.
+hint.vi: Em nghĩ xem dưới đất có gì nhé.
+explanation_correct.en: Yes! Its roots grow under the ground.
+explanation_correct.vi: Đúng rồi! Rễ của cây mọc dưới đất.
+explanation_wrong.en: This is true. It has roots, too.
+explanation_wrong.vi: Câu này đúng. Cây cũng có rễ.
+feedback_false.en: Its roots hide down in the soil.
+feedback_false.vi: Rễ của cây nằm khuất dưới đất.
+> DOK 1: bé nghĩ "cây hoa chỉ có hoa và lá" sẽ chạm Sai. Hình là thân mang hoa, không thấy rễ.
 
 ### q3
 id: f117d247-0565-4474-ac92-c15d60d868d2
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Bud, flower, fruit (câu chính "bud, flower, then fruit"; hình cây ớt có nụ, hoa, quả)
-prompt.en: Which one is a bud?
-prompt.vi: Cái nào là nụ hoa?
+prompt.en: Which one will open into a flower?
+prompt.vi: Cái nào sẽ nở thành bông hoa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -539,12 +539,12 @@ image.alt.vi: Rễ to ở gốc cây
 ### q6
 id: 315bb483-22ac-4b19-a326-47dfaa200c69
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: plant_same_all_year
 > dựa trên ô Bud, flower, fruit (câu chính "A plant changes: bud, flower, then fruit.")
-prompt.en: A plant looks the same all year.
-prompt.vi: Cây lúc nào trông cũng như nhau.
+prompt.en: A flowering plant looks the same next month.
+prompt.vi: Tháng sau, cây hoa trông vẫn y như cũ.
 image.brief: Dùng lại hình `explore_parts`.
 image.alt.en: A flowering plant with its roots
 image.alt.vi: Cây có hoa còn nguyên rễ

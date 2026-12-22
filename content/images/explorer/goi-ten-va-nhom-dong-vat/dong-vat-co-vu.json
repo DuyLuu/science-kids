@@ -243,20 +243,8 @@
       "note": "SK-043 (designer 13/11): crop cho khung ảnh câu Đúng/Sai 4:3, con vật nằm trọn trong khung. Tách khỏi same_as q4 (bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) vì khung khác tỉ lệ."
     },
     "q3": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2011_Feb,_Puerto_Princesa_to_Nasiduan,_10.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/2011_Feb%2C_Puerto_Princesa_to_Nasiduan%2C_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A baby buffalo in a field",
-      "author": "Alex S. Pronove (myself)",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0.0,
-        "width": 1.0,
-        "height": 0.7008
-      },
-      "note": "Cắt bỏ đầu trâu mẹ; phía sau còn thấy chân, bụng trâu mẹ và một sợi dây thép rào bãi cỏ. · SK-043 (designer 13/11): crop cho khung ảnh câu Đúng/Sai 4:3, con vật nằm trọn trong khung."
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4": {
       "source": "Wikimedia Commons",
@@ -428,8 +416,36 @@
       "note": "SK-114 vòng 2 (designer 01/12): cá vàng (cùng ảnh tray_goldfish), crop 5:2 có sẵn."
     },
     "q5.q5_rabbit": {
-      "same_as": "q3.q3_rabbit",
-      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:White_rabbit_on_grass_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/White_rabbit_on_grass_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "White rabbit on grass (Unsplash)",
+      "author": "Andy Brunner andy_brunner",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1841,
+        "top": 0.2651,
+        "width": 0.8159,
+        "height": 0.4897
+      },
+      "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung. Tách khỏi same_as explore_fur (bài goi-ten-va-nhom-dong-vat/dong-vat-co-vu) vì khung khác tỉ lệ."
+    },
+    "q3.q3_octopus": {
+      "same_as": "q1.q1_octopus",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
+    },
+    "q3.q3_dolphin": {
+      "same_as": "q4.q4_dolphin",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
+    },
+    "q3.q3_turtle": {
+      "same_as": "q5.q5_turtle",
+      "lesson": "noi-song-tren-trai-dat/bien-va-dai-duong"
+    },
+    "q5.q5_lizard": {
+      "same_as": "q5.q5_lizard",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     }
   }
 }

@@ -326,7 +326,8 @@ feedback.vi: Em xem len dày này. Nó giữ ấm cho em.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1 ba lựa chọn, q3 ba lựa chọn, q4 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). Không `order_sequence` (bài 1, 2 theo Khung chung).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4, q5, đều ba lựa chọn), `true_false` (q2 Sai, q6 Đúng). Không `order_sequence` (bài 1, 2 theo Khung chung).
+> SK-193 (content-editor, nháp AI): bớt Đúng/Sai còn hai; q2 đổi câu, q3 hỏi trời nhiều mây, q4 thêm lựa chọn, q5 đổi sang chọn hình (vũng nước), q6 đổi sang câu Đúng.
 > Hình câu `single_choice` là hàng rào tre trung tính (app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình). Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Không câu nào, kể cả gợi ý, bảo bé nhìn Mặt Trời hay nhìn lên trời (Lỗi hay gặp số mười lăm).
 
@@ -382,78 +383,76 @@ image.alt.vi: Chiếc áo cộc tay
 ### q2
 id: 77ec7d77-0ad3-4ab7-b59e-1e8d4039791d
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Sunny
-prompt.en: Sunny days are often hot.
-prompt.vi: Ngày nắng thường nóng.
-image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
-image.alt.en: The bright sun in the sky
-image.alt.vi: Mặt Trời chói sáng trên trời
-answer: true
-hint.en: Think how sunshine feels on your skin.
-hint.vi: Em nghĩ xem nắng chiếu lên da thấy thế nào nhé.
-explanation_correct.en: Yes! So we wear a hat outside.
-explanation_correct.vi: Đúng rồi! Vì thế ra nắng mình đội nón.
-explanation_wrong.en: This is true. Sunny days are often hot.
-explanation_wrong.vi: Câu này đúng. Ngày nắng thường nóng.
-feedback_false.en: Sunshine warms the road and the yard.
-feedback_false.vi: Nắng làm đường và sân nóng lên.
-> DOK 1: nhớ lại câu chính ô "Sunny". Gợi ý trỏ tới cảm giác quen, không bảo bé nhìn lên trời.
+> dựa trên ô Cold (`fact`: áo khoác giữ hơi ấm của chính em)
+prompt.en: A coat makes its own warmth.
+prompt.vi: Áo khoác tự làm ra hơi ấm.
+image.brief: Dùng lại hình `explore_cold`. Từ khoá tìm ảnh (EN): winter coat hanger
+image.alt.en: A warm coat on a hanger
+image.alt.vi: Chiếc áo khoác ấm trên móc
+answer: false
+hint.en: Think where your warmth comes from.
+hint.vi: Em nghĩ xem hơi ấm của em từ đâu ra nhé.
+explanation_correct.en: A coat keeps your own warmth inside.
+explanation_correct.vi: Áo khoác giữ hơi ấm của chính em ở bên trong.
+explanation_wrong.en: This is false. The warmth comes from you.
+explanation_wrong.vi: Câu này sai. Hơi ấm là từ người em.
+feedback_true.en: A coat on a hanger does not heat.
+feedback_true.vi: Áo khoác treo trên móc đâu có nóng lên.
+> DOK 1: nhớ lại `fact` ô "Cold". Bé còn nghĩ "áo làm mình nóng" sẽ chạm ngón cái lên.
 
 ### q3
 id: fb4f0d94-44c9-449b-ad57-fe743a3ac7e9
 format: single_choice
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Rainy
-prompt.en: Which picture shows rainy weather?
-prompt.vi: Hình nào là thời tiết mưa?
+> dựa trên ô Cloudy (`fact` "Clouds are made of tiny water drops.")
+> SK-193 (22/12): câu cũ ("Which picture shows a cloudy day?") chỉ cần khớp chữ.
+prompt.en: What is made of tiny water drops?
+prompt.vi: Cái gì làm từ những giọt nước li ti?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for water falling from the sky.
-hint.vi: Em tìm hình có nước đang rơi xuống nhé.
-> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #5 bài 1 · q3): "a rainy day" → "rainy weather" để từ core `weather` có trong Quiz bài giới thiệu. Giữ ý một, ô q3, `single_choice`, DOK 1, lựa chọn, đáp án. Câu EN năm từ. Đổi chữ: `prompt`.
-explanation_correct.en: Yes! Heavy rain is falling there.
-explanation_correct.vi: Đúng rồi! Ở đó mưa đang rơi rất to.
-explanation_wrong.en: The answer is the heavy rain. Water is falling.
-explanation_wrong.vi: Đáp án là hình mưa to. Nước mưa đang rơi.
-> Ba ảnh trời khác nhau rõ bằng mắt: mưa trắng xoá, trời xanh có Mặt Trời, mây trắng xen mây xám chưa mưa. Đáp án là ảnh bé vừa xem ở Học; ảnh mây (`q3_cloudy`) là ảnh mới của bài, nhưng là lựa chọn sai, nên đáp án không phải ảnh mới duy nhất.
+hint.en: Think of what can hide the Sun.
+hint.vi: Em nghĩ xem cái gì che được Mặt Trời nhé.
+explanation_correct.en: Yes! Water drops float together as clouds.
+explanation_correct.vi: Đúng rồi! Các giọt nước tụ lại thành mây.
+explanation_wrong.en: The answer is clouds. They hold tiny drops.
+explanation_wrong.vi: Đáp án là mây. Mây có những giọt nước nhỏ.
 
 #### option q3_sunny
 correct: false
-feedback.en: This sky is blue and bright.
-feedback.vi: Bầu trời này xanh và sáng.
-label.en: sunny sky
-label.vi: trời nắng
-image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sun bright blue sky
-image.alt.en: The bright sun in the sky
-image.alt.vi: Mặt Trời chói sáng trên trời
+feedback.en: The Sun is made of very hot gas.
+feedback.vi: Mặt Trời làm từ khí rất nóng.
+label.en: the Sun
+label.vi: Mặt Trời
+image.brief: [ảnh] Mặt Trời sáng chói trên nền trời. Từ khoá tìm ảnh (EN): sun bright sky
+image.alt.en: A bright glow above the branches
+image.alt.vi: Quầng sáng chói trên cành cây
 
 #### option q3_cloudy
-correct: false
-feedback.en: Grey clouds, but no raindrops yet.
-feedback.vi: Có mây xám, nhưng chưa có giọt mưa nào.
-label.en: cloudy sky
-label.vi: trời nhiều mây
-image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside
-image.alt.en: White and grey clouds over the fields
-image.alt.vi: Mây trắng và mây xám trên cánh đồng
-> Hình của nhóm Discoverer (CC BY 2.0): **chép mục** sang chủ đề này, đặt tên `q3_cloudy` (không trùng `explore_cloudy` của bài này). Hình của từ `cloudy`; bài 2 w1 dùng lại.
-
-#### option q3_rainy
 correct: true
-label.en: heavy rain
-label.vi: mưa to
-image.brief: Dùng lại hình `explore_rainy`. Từ khoá tìm ảnh (EN): heavy rain house garden
-image.alt.en: Many drops of water falling hard
-image.alt.vi: Nhiều hạt nước rơi dày từ trên cao
+label.en: clouds
+label.vi: mây
+image.brief: [ảnh] Mây trắng và mây xám trên cánh đồng. Từ khoá tìm ảnh (EN): cloudy sky fields
+image.alt.en: White and grey shapes over the fields
+image.alt.vi: Những mảng trắng và xám trên cánh đồng
+
+#### option q3_sand
+correct: false
+feedback.en: Sand is made of tiny bits of rock.
+feedback.vi: Cát làm từ những mẩu đá li ti.
+label.en: sand
+label.vi: cát
+image.brief: Dùng lại hình `q4_dunes` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`. Từ khoá tìm ảnh (EN): sand dunes
+image.alt.en: Yellow hills under a blue sky
+image.alt.vi: Những đồi vàng dưới trời xanh
 
 ### q4
 id: 18617641-84c3-42b1-8d77-2ac19786000f
 format: single_choice
-version: 1
+version: 2
 dok: 2
 > dựa trên ô Sunny (`fact`: quần áo ướt phơi nắng khô nhanh) và ô Rainy (câu chính "everything gets wet")
 prompt.en: Which day is best for drying clothes?
@@ -467,7 +466,7 @@ explanation_correct.en: Yes! Warm sunshine dries clothes fast.
 explanation_correct.vi: Đúng rồi! Nắng ấm làm quần áo mau khô.
 explanation_wrong.en: The answer is the sunny day. Sunshine dries clothes.
 explanation_wrong.vi: Đáp án là ngày nắng. Nắng làm quần áo mau khô.
-> DOK 2: áp điều đã học vào việc nhà quen thuộc. Từ SK-070 lô 2 ví dụ ba ô "Sunny" ("wet clothes dry fast") không còn được đọc: bé suy từ câu chính ô "Sunny" (nắng, nóng) và ô "Rainy" (mưa làm mọi thứ ướt); gợi ý và giải thích dạy lại. Hai lựa chọn, hai ảnh trời khác hẳn nhau.
+> DOK 2: áp điều đã học vào việc nhà quen thuộc (câu chính ô "Sunny", `fact` ô "Sunny", ô "Rainy"). Ba lựa chọn, ba ảnh trời của câu q3.
 
 #### option q4_rainy
 correct: false
@@ -475,65 +474,97 @@ feedback.en: Rain makes the clothes wet again.
 feedback.vi: Mưa làm quần áo ướt thêm.
 label.en: rainy day
 label.vi: ngày mưa
-image.brief: Dùng lại hình `explore_rainy`. Từ khoá tìm ảnh (EN): heavy rain house garden
-image.alt.en: Heavy rain falling
-image.alt.vi: Mưa to đang rơi
+image.brief: Dùng lại hình `q4_rain` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): heavy rain street
+image.alt.en: Water pouring down on a street
+image.alt.vi: Nước trút xuống đường phố
 
 #### option q4_sunny
 correct: true
 label.en: sunny day
 label.vi: ngày nắng
-image.brief: Dùng lại hình `tray_sunny` (ảnh giỏ "Sunny": con đường khô dưới nắng, gốc `explore_dry_season` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`). Từ khoá tìm ảnh (EN): sunny dry road
-image.alt.en: A reddish dirt road between green trees
-image.alt.vi: Con đường đất đỏ giữa hàng cây xanh
-> SK-162 (11/12): đổi ảnh khỏi `explore_sunny` (ba lần trong lượt Quiz), theo designer vòng 1.
+image.brief: Dùng lại hình `q3_sunny`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.alt.en: The bright sun in the sky
+image.alt.vi: Mặt Trời chói sáng trên trời
+
+#### option q4_cloudy
+correct: false
+feedback.en: Clouds hide the warm sunshine.
+feedback.vi: Mây che mất nắng ấm rồi.
+label.en: cloudy day
+label.vi: ngày nhiều mây
+image.brief: Dùng lại hình `q3_cloudy`. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside
+image.alt.en: White and grey clouds over the fields
+image.alt.vi: Mây trắng và mây xám trên cánh đồng
 
 ### q5
 id: 01dc9a0a-833f-4742-8949-954eda06bf38
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
-> dựa trên ô Cold
-prompt.en: A scarf is good for a hot day.
-prompt.vi: Khăn len hợp với ngày nắng nóng.
-image.brief: Dùng lại hình `tray_scarf`. Từ khoá tìm ảnh (EN): knitted wool scarf
-image.alt.en: A knitted scarf
-image.alt.vi: Chiếc khăn len
-answer: false
-hint.en: Think how a scarf feels on your neck.
-hint.vi: Em nghĩ xem quàng khăn len thì cổ thấy thế nào nhé.
-explanation_correct.en: A scarf keeps us warm on cold days.
-explanation_correct.vi: Khăn len giữ ấm cho mình vào ngày lạnh.
-explanation_wrong.en: This is false. A scarf is for cold days.
-explanation_wrong.vi: Câu này sai. Khăn len dùng cho ngày lạnh.
-feedback_true.en: A wool scarf is thick and warm.
-feedback_true.vi: Khăn len dày và ấm.
-> DOK 2: áp ý "mặc theo thời tiết" (ý chính ba) vào một món đồ, ngược với kiểu thời tiết. Câu khẳng định, không chữ phủ định. `explanation_correct` đứng một mình được.
+> dựa trên ô Rainy (mưa rơi xuống, mọi thứ đều ướt)
+prompt.en: Where did rain just fall?
+prompt.vi: Chỗ nào trời vừa mưa?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think what rain leaves on the ground.
+hint.vi: Em nghĩ xem mưa để lại gì trên mặt đất nhé.
+explanation_correct.en: Yes! Rain left a puddle there.
+explanation_correct.vi: Đúng rồi! Mưa để lại một vũng nước ở đó.
+explanation_wrong.en: The answer is the puddle. Rain leaves water.
+explanation_wrong.vi: Đáp án là vũng nước. Mưa để lại nước trên đất.
+> DOK 2: suy ngược từ dấu vết còn lại ra cơn mưa. Ba mặt đất khác nhau rõ bằng mắt: đường có vũng nước, cát khô, mặt đá khô dưới nắng.
+
+#### option q5_puddle
+correct: true
+label.en: puddle
+label.vi: vũng nước
+image.brief: Dùng lại hình `q1_puddle` ở bài `song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam` (chép mục). Từ khoá tìm ảnh (EN): puddle on dirt road after rain
+image.alt.en: A puddle on a flat dirt path
+image.alt.vi: Vũng nước trên con đường đất phẳng
+
+#### option q5_sand
+correct: false
+feedback.en: This sand is loose and dry.
+feedback.vi: Cát này rời và khô.
+label.en: dry sand
+label.vi: cát khô
+image.brief: Dùng lại hình `q1_sand` ở bài `cay-song-the-nao/cay-thich-nghi-voi-noi-kho` (chép mục). Từ khoá tìm ảnh (EN): dry sand dune
+image.alt.en: Dry sand trickling down a dune
+image.alt.vi: Cát khô trôi xuống sườn đồi cát
+
+#### option q5_rock
+correct: false
+feedback.en: This rock looks dry in the sun.
+feedback.vi: Tảng đá này khô ráo dưới nắng.
+label.en: bare rock
+label.vi: đá trơ trụi
+image.brief: Dùng lại hình `q4_top` ở bài `dai-duong/bo-bien-va-vung-trieu` (chép mục). Từ khoá tìm ảnh (EN): bare dry rock in sunshine
+image.alt.en: The bare, sunny top of a rock
+image.alt.vi: Mặt đá trơ trụi dưới nắng
 
 ### q6
 id: 623f9fc2-6964-46bc-9958-698f63190ddd
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: sun_gone_when_cloudy
 > dựa trên ô Cloudy
-prompt.en: On cloudy days, the Sun goes away.
-prompt.vi: Trời nhiều mây là Mặt Trời đi mất.
+prompt.en: Behind grey clouds, the Sun keeps shining.
+prompt.vi: Sau đám mây xám, Mặt Trời vẫn chiếu sáng.
 image.brief: Dùng lại hình `explore_cloudy`. Từ khoá tìm ảnh (EN): sun behind clouds
 image.alt.en: Sunbeams through the clouds
 image.alt.vi: Tia nắng xuyên qua mây
-answer: false
+answer: true
 hint.en: Think of daylight on a cloudy day.
 hint.vi: Em nghĩ tới ánh sáng ban ngày khi trời nhiều mây nhé.
-explanation_correct.en: The Sun is still there, behind the clouds.
-explanation_correct.vi: Mặt Trời vẫn ở đó, sau những đám mây.
-explanation_wrong.en: This is false. The Sun is behind the clouds.
-explanation_wrong.vi: Câu này sai. Mặt Trời ở sau những đám mây.
-feedback_true.en: Sunbeams still shine through the clouds.
-feedback_true.vi: Tia nắng vẫn lọt qua những đám mây.
-> Câu misconception (`sun_gone_when_cloudy`), bằng hình, DOK 2: bé còn nghĩ "mây che là Mặt Trời đi mất" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: Mặt Trời còn ở đó không khi trời nhiều mây. Không nói ngày, đêm.
-> Hình là nắng hắt sau mây (đúng vật được nói tới); `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình cho thẻ "Ý sai → Ý đúng".
-> Gợi ý trỏ tới ánh sáng ban ngày (trời vẫn sáng dù nhiều mây), không bảo bé nhìn lên trời; `feedback_true` nói tia nắng trong hình, không lặp ý gợi ý.
+explanation_correct.en: Yes! The Sun is still there.
+explanation_correct.vi: Đúng rồi! Mặt Trời vẫn ở đó.
+explanation_wrong.en: This is true. Clouds just cover the Sun.
+explanation_wrong.vi: Câu này đúng. Mây chỉ che Mặt Trời thôi.
+feedback_false.en: Sunbeams still shine through the clouds.
+feedback_false.vi: Tia nắng vẫn lọt qua những đám mây.
+> Câu misconception (`sun_gone_when_cloudy`), DOK 2: bé còn nghĩ "mây che là Mặt Trời tắt" sẽ chạm ngón cái xuống. Không nói ngày, đêm, không bảo bé nhìn lên trời.
 
 ## Từ vựng
 
@@ -612,6 +643,7 @@ image.alt.vi: Cầu vồng trên cánh đồng
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, q4, q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật (CC0, PD, PDM, CC BY có ghi công). Không hình tự vẽ trong bài này; **không dùng hình tự vẽ** của *Thời tiết và thiên tai* hay *Hô hấp* (áo mưa, khăn len, nón…): một hình vẽ giữa các ảnh sẽ lộ đáp án.
 - **Ảnh mới (chín):** `explore_cloudy` (nắng hắt sau mây, không chói), `explore_cold` (áo phao trên móc, nền tối), `tray_scarf` (khăn len), `tray_raincoat` (áo mưa vàng có mũ, hai tay áo, trải trên cỏ; đổi 18/11), `tray_tshirt` (áo cộc tay trơn), `tray_boots` (đôi ủng cao su), `tray_pillow` (gối trơn), `tray_ball` (những quả bóng cao su nhiều màu; đổi 18/11), `rainbow_card` (cầu vồng trên ruộng khoai nước). Tám ảnh đầu là **hình gốc của cả chủ đề** (bảng Hình dùng chung ở `_topic.md`): giữ đúng key và `alt`; `alt` của `tray_pillow` do bài này đặt ("A soft pillow" · "Chiếc gối mềm"), bài 6 chép theo.
 - **Đồ vật không có người mặc** (Quy ước hình số hai): áo, khăn, nón, ủng treo trên móc, đặt trên bàn hay nền trơn; không nhãn hiệu, không chữ in, không bao bì. Bốn món áo quần trên kệ nên cùng kiểu chụp (nền trơn sáng), để không món nào nổi bật.
@@ -628,18 +660,18 @@ image.alt.vi: Cầu vồng trên cánh đồng
   | --- | --- | --- |
   | `mua-mua-va-mua-kho/explore_dry_season` con đường nắng | giỏ "Sunny" | 1 |
   | `mua-mua-va-mua-kho/explore_rainy_season` phố mưa | giỏ "Rainy" | 1 |
-  | `explore_cold` áo phao | ô Học "Cold", giỏ "Cold", q1_coat | 3 (thẻ áo khoác bỏ) |
+  | `explore_cold` áo phao | ô Học "Cold", giỏ "Cold", q1_coat, q2 (SK-193) | 4 |
   | `w1_hat` nón lá | thẻ | 1 |
   | `tray_tshirt` | thẻ, q1_tshirt | 2 |
   | `tray_raincoat` | thẻ, q1_raincoat, từ `raincoat` | 3 |
   | `tray_boots` | thẻ | 1 |
-  | `tray_scarf` | thẻ, q5 | 2 |
-  | `explore_sunny` Mặt Trời | ô Học, q2, q3_sunny, q4_sunny, từ `sunny` | 5 (quá luật 7 từ trước, không do giỏ; SK-077) |
+  | `tray_scarf` | thẻ | 1 |
+  | `explore_sunny` Mặt Trời | ô Học, q3_sunny, q4_sunny, từ `sunny` | 4 (quá luật 7 từ trước; SK-077) |
   | `explore_rainy` mưa trên nhà gỗ | ô Học, q3_rainy, q4_rainy, từ `rainy` | 4 (quá từ trước; SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (weather, sunny, rainy). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_sunny`, `tray_rainy`, `tray_cold`, theo thứ tự mở), năm thẻ (hai, hai, một), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3 ba lựa chọn; q4 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`sun_gone_when_cloudy`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (weather, sunny, rainy). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_sunny`, `tray_rainy`, `tray_cold`, theo thứ tự mở), năm thẻ (hai, hai, một), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q4, q5, đều ba lựa chọn), `true_false` (q2 Sai, q6 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`sun_gone_when_cloudy`). Không có `labels` ở câu `true_false`.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Sunny" mở; chạm Ủng cao su → thẻ về kệ, đọc `feedback` ("Boots for splashing in big puddles."); chạm Nón lá, Áo cộc tay → giỏ đóng, giỏ "Rainy" mở; chạm Khăn len → thẻ về kệ, đọc `feedback` ("Feel the thick wool. It keeps you warm."); chạm Áo mưa, Ủng cao su → giỏ đóng, giỏ "Cold" mở; chạm Khăn len → `done` và mũi tên sang Quiz.
 - **Khởi động trỏ sang chủ đề khác:** w1 → `noi-song-tren-trai-dat/bac-cuc`, w2 → `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` (hai bài đã có id).
 - **Thẻ thưởng:** `rainbow_card`, bộ `weather` (đã có khoá giao diện; không thêm khoá).

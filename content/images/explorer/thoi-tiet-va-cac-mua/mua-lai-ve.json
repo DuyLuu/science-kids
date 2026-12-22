@@ -70,22 +70,49 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q1.q1_coat": {
-      "same_as": "q1.q1_coat",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
-    },
-    "q1.q1_tshirt": {
-      "same_as": "q1.q1_tshirt",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
-    },
     "q2": {
       "same_as": "learn.explore.explore_spring",
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     },
     "q3": {
-      "same_as": "q4.q4_yellow",
-      "lesson": "thoi-tiet-va-cac-mua/mua-thu-va-mua-dong",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q4_yellow` (thoi-tiet-va-cac-mua/mua-thu-va-mua-dong) → ảnh gốc thoi-tiet-va-cac-mua/mua-thu-va-mua-dong q4.q4_yellow"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_red": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Terminalia_catappa_near_Pointe_d%27Antigue_(3).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Terminalia_catappa_near_Pointe_d%27Antigue_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Terminalia catappa near Pointe d'Antigue (3)",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.6222
+      },
+      "note": "SK-193: chuyển từ mua-thu-va-mua-dong q1.q1_red (cùng ảnh almond_card, crop 5:2)."
+    },
+    "q3.q3_cicada": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cicada._Cicadidae_-_Flickr_-_gailhampshire.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Cicada._Cicadidae_-_Flickr_-_gailhampshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cicada. Cicadidae - Flickr - gailhampshire",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.3038
+      },
+      "note": "SK-193: chuyển từ mua-thu-va-mua-dong q1.q1_cicada, crop 5:2."
+    },
+    "q3.q3_lotus": {
+      "same_as": "w1.w1_lotus",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4": {
       "same_as": "w1",
@@ -120,15 +147,11 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q5.q5_spring": {
-      "same_as": "q3.q3_buds",
+      "same_as": "q2.q2_bud",
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     },
     "q5.q5_autumn": {
       "same_as": "vocab.autumn",
-      "lesson": "thoi-tiet-va-cac-mua/mua-thu-va-mua-dong"
-    },
-    "q5.q5_winter": {
-      "same_as": "vocab.winter",
       "lesson": "thoi-tiet-va-cac-mua/mua-thu-va-mua-dong"
     },
     "q6": {
@@ -208,10 +231,21 @@
       "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
       "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
     },
-    "q1.q1_hat": {
-      "same_as": "w1.w1_hat",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `w1_hat` (goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) → ảnh gốc goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha w1.w1_hat"
+    "q1.q1_snail": {
+      "same_as": "vocab.mollusc",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
+    },
+    "q1.q1_cat": {
+      "same_as": "q2.q2_cat",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q1.q1_hen": {
+      "same_as": "q3.q3_hen",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+    },
+    "q5.q5_summer": {
+      "same_as": "q5.q5_summer",
+      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     }
   }
 }

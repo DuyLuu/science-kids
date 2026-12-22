@@ -353,7 +353,7 @@ feedback.vi: Em nhìn màu xanh phía sau nó nhé.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q6 Sai), `order_sequence` (q4).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q2, q5; ba lựa chọn), `true_false` (q3 Đúng, q6 Sai), `order_sequence` (q4). SK-193 (22/12).
 > Loại hình: toàn ảnh chụp (từ E2 29/11 tối kệ Chơi cũng toàn ảnh chụp). q1 có ảnh của bài 4 và *Cơ thể của em* (mới với bài này) cạnh ảnh đã gặp; đáp án không là ảnh mới duy nhất.
 
 ### q1
@@ -405,25 +405,50 @@ image.alt.vi: Đĩa trắng sáng trên nền tối
 
 ### q2
 id: f6c00fc8-d660-4d83-8223-ed6a026992d7
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
 > dựa trên ô Near us ("Birds and kites fly near us."; hình diều có dây)
-prompt.en: A kite flies near us.
-prompt.vi: Con diều bay gần mình.
-image.brief: Dùng lại hình `explore_near`. Từ khoá tìm ảnh (EN): kite flying field sky
-image.alt.en: A paper kite in a blue sky
-image.alt.vi: Con diều giấy trên trời xanh
-answer: true
-hint.en: Think of holding a kite string.
-hint.vi: Em nghĩ tới lúc cầm dây diều nhé.
-explanation_correct.en: Yes! We can pull a kite down.
-explanation_correct.vi: Đúng rồi! Mình kéo được diều xuống.
-explanation_wrong.en: This is true. Kites fly near us.
-explanation_wrong.vi: Câu này đúng. Diều bay gần mình.
-feedback_false.en: This kite flies on a string, near us.
-feedback_false.vi: Con diều này bay gần mình, có dây giữ.
-> DOK 1: nhớ lại ô Near us. Hình là đúng vật được nói tới.
+> SK-193 (22/12): đổi từ câu chép câu Học sang ba hình.
+prompt.en: Which one is near us?
+prompt.vi: Cái nào ở gần mình?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Which one could land in a garden?
+hint.vi: Cái nào đậu xuống vườn được nhỉ?
+explanation_correct.en: Yes! Birds fly near us.
+explanation_correct.vi: Đúng rồi! Chim bay gần mình.
+explanation_wrong.en: The answer is the sparrow. Birds fly near us.
+explanation_wrong.vi: Đáp án là chim sẻ. Chim bay gần mình.
+
+#### option q2_sun
+correct: false
+feedback.en: The Sun is very far away.
+feedback.vi: Mặt Trời ở rất xa.
+label.en: the Sun
+label.vi: Mặt Trời
+image.brief: Dùng lại hình `q3_sunny` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`.
+image.alt.en: A bright glow in the sky
+image.alt.vi: Quầng sáng chói trên trời
+
+#### option q2_sparrow
+correct: true
+label.en: sparrow
+label.vi: chim sẻ
+image.brief: Dùng lại hình `q6_sparrow` ở bài `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat`.
+image.alt.en: A brown bird
+image.alt.vi: Con chim lông nâu
+
+#### option q2_stars
+correct: false
+feedback.en: Stars are very far away.
+feedback.vi: Các vì sao ở rất xa.
+label.en: stars
+label.vi: các vì sao
+image.brief: Dùng lại hình `explore_twinkle` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`. Từ khoá tìm ảnh (EN): bright stars night sky
+image.alt.en: Bright dots on dark purple
+image.alt.vi: Chấm sáng trên nền tím thẫm
 
 ### q3
 id: c3a72b06-7e73-4171-808d-4d47615b8bea
@@ -634,6 +659,7 @@ image.alt.vi: Nửa vầng trăng mờ trên trời xanh
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **E2 29/11 tối:** cả bài nay **toàn ảnh chụp**. Chơi ba giỏ, sáu thẻ, mọi ảnh "Dùng lại hình" của bài 1 tới 5 (danh sách và mục chọn ảnh ở hai dòng `>` cuối khối `### tray`); không ảnh mới, không hình vẽ mới. Bốn hình vẽ kệ cũ bỏ. Câu q5 dùng thêm `explore_sunrise` khung 5:2.
 - **Loại hình (trước E2):** kệ Chơi là **sáu hình vẽ giấy cắt** (mục `own`, `method: "drawn"`, credit "Science Kids"): năm hình mới `tray_sun`, `tray_rainbow`, `tray_moon`, `tray_stars`, `tray_round_lantern`, cộng `tray_star_lantern` dùng lại `star_lantern_card` của *Thời tiết và các mùa* bài 6. Cùng nét, cùng cỡ, nền trơn (ngày xanh nhạt, đêm xanh than). Mọi chỗ khác là ảnh chụp.
 - **Không dùng:** quả địa cầu, bản đồ, ảnh Trái Đất từ vũ trụ, máy bay có logo hay chữ, diều có chữ, Mặt Trời có mặt người, trăng có chú Cuội.

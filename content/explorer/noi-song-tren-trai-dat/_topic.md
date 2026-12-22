@@ -109,7 +109,7 @@ note: Key ở bảng SK-048, cặp đôi với plants_grow_anywhere của chủ 
 ### 01-bac-cuc
 thinking_tool: cluster
 play: sort_into_groups/one_group
-q5: true_false
+q5: single_choice
 q6: true_false
 tier: 1
 > 2 giỏ Sống ở Bắc Cực · Không sống ở Bắc Cực, 6 thẻ (gấu trắng, cú tuyết, tuần lộc; chim cánh cụt, voọc, cá sấu); câu 5 TF. Theo bảng bậc, 6 thẻ vượt "4 thẻ" của bậc 1; ghi 1 vì bài mở đầu, giỏ có/không.
@@ -172,6 +172,8 @@ capstone: true
 > Ráp hình lớn (có sẵn từ SK-071 bước 2, 29/11): 3 giỏ Nơi lạnh · Nóng và khô · Nóng và ướt, 6 thẻ lấy từ bài 1, 2, 3, 7 (gấu trắng, chim cánh cụt hoàng đế; cáo fennec, thằn lằn; con lười, chim hồng hoàng). Câu q3 đổi SC → TF 29/11 tối.
 
 ## Ghi chú
+
+> SK-193 (22/12/2026, nháp AI): một số câu Quiz đã đổi dạng và đổi chữ. Các dòng `>` cũ trong file bài và trong mục Lộ trình ("câu 5 TF", "Câu q3 đổi SC → TF") còn tả câu cũ; bảng trước/sau đúng nằm ở `docs/backlog/SK-193-truoc-sau/noi-song-tren-trai-dat.md`.
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Lượt này có `_topic.md` và bài 1 (`01-bac-cuc.md`); bài 2 đến 8 do ba biên tập viên khác viết song song theo file này và lấy bài 1 làm khuôn.
 > Mọi dòng `id:` để trống. Thứ tự chạy `ids`: file này trước, rồi bài 1 tới bài 8 đúng thứ tự (Khởi động bài sau trỏ bài trước của chủ đề này; mọi bài còn trỏ sang *Gọi tên và nhóm động vật* hoặc *Sinh vật sống ở đâu?*, hai chủ đề đã có id).
@@ -544,33 +546,33 @@ Hình của chủ đề khác (đã có ảnh; khoá đã mở file kiểm 16/11
 
 ### Khung Quiz tám bài
 
-Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa chọn không đổi. Thứ tự lựa chọn trong bảng là thứ tự viết trong file (mục "Vị trí đáp án đúng"); ✓ là đáp án đúng. "#1", "#2" là hai chủ đề Explorer trước. Hình câu `single_choice` và hình câu `order_sequence` (q4 bài 5 đến 8) là hàng rào tre `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (không ghi lại trong bảng); ảnh ở cột cuối của dòng `order_sequence` là ba thẻ.
+Bảng sinh lại từ file bài ở SK-193 (22/12), dòng nào khác bản cũ thì thay; ghi chú dưới mỗi bảng có từ trước. Thứ tự lựa chọn trong bảng là thứ tự viết trong file (mục "Vị trí đáp án đúng"); ✓ là đáp án đúng. "#1", "#2" là hai chủ đề Explorer trước. Hình câu `single_choice` và hình câu `order_sequence` (q4 bài 5 đến 8) là hàng rào tre `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (không ghi lại trong bảng); ảnh ở cột cuối của dòng `order_sequence` là ba thẻ.
 
 **Bài 1** (đã viết, để tra)
 
 | Câu | Dạng · DOK | Câu hỏi EN · VI | Lựa chọn hoặc đáp án · hình |
 | --- | --- | --- | --- |
 | w1 | TF · 1 · ôn #2 bài 4 | A habitat gives food, water and hiding places. · Nơi sống cho con vật thức ăn, nước và chỗ trú ẩn. | Đúng · ao làng (hình từ `habitat` của #2) |
-| w2 | SC · 1 · ôn #1 bài 1 | Which one is a wild animal? · Con nào là động vật hoang dã? | mèo; voọc ✓ |
-| q1 | SC · 1 | Which animal lives in the Arctic? · Con nào sống ở Bắc Cực? | voọc; cá thòi lòi; hải mã ✓ |
-| q2 | TF · 1 | Thick fur keeps an Arctic fox warm. · Bộ lông dày giữ ấm cho cáo Bắc Cực. | Đúng · `explore_fox` |
+| w2 | SC · 1 · ôn #1 bài 1 | Which one is a wild animal? · Con nào là động vật hoang dã? | con mèo; con voọc ✓ |
+| q1 | SC · 1 | Which animal lives in the Arctic? · Con nào sống ở Bắc Cực? | con voọc; cá thòi lòi; hải mã ✓ |
+| q2 | TF · 1 | An Arctic fox has fur under its feet. · Dưới bàn chân cáo Bắc Cực có lông. | Đúng · Cáo Bắc Cực trên tuyết |
 | q3 | SC · 1 | Which picture shows the Arctic? · Hình nào là Bắc Cực? | băng biển ✓; khu rừng; cái ao |
 | q4 | SC · 2 | Which animal stays warm in the snow? · Con nào giữ được ấm giữa trời tuyết? | cá sấu; tuần lộc ✓ (ảnh riêng `q4_reindeer`, không tuyết); con trâu |
-| q5 | TF · 2 | White fur helps polar bears hide on ice. · Bộ lông trắng giúp gấu trắng ẩn mình trên băng. | Đúng · `explore_bear` |
+| q5 | SC · 2 | What keeps you warm in the Arctic? · Ở Bắc Cực, cái gì giữ ấm cho em? | áo thun; áo phao dày ✓; áo mưa |
 | q6 | TF · 2 · `polar_bears_eat_penguins` | Polar bears eat penguins. · Gấu trắng ăn chim cánh cụt. | Sai · `explore_bear` |
 
 **Bài 2**
 
 | Câu | Dạng · DOK | Câu hỏi EN · VI | Lựa chọn hoặc đáp án · hình |
 | --- | --- | --- | --- |
-| w1 | SC · 1 · ôn bài 1 | Which one keeps warm with thick fat? · Con nào giữ ấm nhờ lớp mỡ dày? | hải mã ✓; voọc |
+| w1 | SC · 1 · ôn bài 1 | Which one keeps warm with thick fat? · Con nào giữ ấm nhờ lớp mỡ dày? | hải mã ✓; con voọc |
 | w2 | TF · 1 · ôn #1 bài 3 | A penguin uses its wings to swim. · Chim cánh cụt dùng cánh để bơi. | Đúng · `chim-va-bo-sat` `tray_penguin` |
-| q1 | SC · 1 | Which animal lives in the Antarctic? · Con nào sống ở Nam Cực? | voọc; chim cánh cụt hoàng đế ✓; con trâu |
-| q2 | TF · 1 | Emperor penguins huddle to keep warm. · Chim cánh cụt hoàng đế đứng sát nhau cho ấm. | Đúng · `tray_emperor` (một con, không phải ảnh đàn) |
-| q3 | SC · 1 | Where do Antarctic animals find food? · Con vật ở Nam Cực tìm thức ăn ở đâu? | khu rừng; cái ao; biển ✓ (`tray_atlantic`) |
+| q1 | SC · 1 | Which animal lives in the Antarctic? · Con nào sống ở Nam Cực? | con voọc; chim cánh cụt hoàng đế ✓; con trâu |
+| q2 | SC · 1 | Which ones stand close to stay warm? · Con nào đứng sát nhau cho ấm? | hải cẩu; chim cánh cụt hoàng đế ✓; cú tuyết |
+| q3 | SC · 1 | Where do penguins find their food? · Chim cánh cụt tìm thức ăn ở đâu? | ngọn núi; biển ✓; khu rừng |
 | q4 | SC · 2 | Which body is best for swimming? · Con nào có thân hình hợp nhất để bơi? *(đổi 25/11, SK-070 lô 1; bản cũ "Which one swims under the ice to eat?" thành nhớ lại `fact` ô Seal)* | hải cẩu ✓; tuần lộc; cú tuyết |
-| q5 | TF · 2 | Thick feathers keep a penguin warm. · Lông vũ dày giữ ấm cho chim cánh cụt. | Đúng · `explore_sea_food` |
-| q6 | TF · 2 · `polar_bears_in_antarctic` | Polar bears live in the Antarctic. · Gấu trắng sống ở Nam Cực. | Sai · `explore_bear` (bài 1) |
+| q5 | TF · 2 | Penguins and seals keep warm the same way. · Chim cánh cụt và hải cẩu giữ ấm theo cùng một cách. | Sai · Chim cánh cụt bên mép biển |
+| q6 | TF · 2 · `polar_bears_in_antarctic` | Polar bears live far from penguins. · Gấu trắng sống rất xa chim cánh cụt. | Đúng · Gấu trắng trên tảng băng trôi |
 
 **Bài 3**
 
@@ -578,12 +580,12 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | --- | --- | --- | --- |
 | w1 | SC · 1 · ôn bài 2 | Which ones huddle to keep warm? · Con nào đứng sát nhau cho ấm? | hải cẩu; đàn chim cánh cụt hoàng đế ✓ |
 | w2 | TF · 1 · ôn #2 bài 4 | Forests have tall trees to climb. · Rừng có cây cao để leo trèo. | Đúng · `tray_forest` |
-| q1 | SC · 1 | Which animal lives in the rainforest? · Con nào sống ở rừng mưa nhiệt đới? | hải mã; chim cánh cụt hoàng đế; chim hồng hoàng ✓ |
+| q1 | SC · 1 | Which animal lives high in the trees? · Con nào sống trên cây cao? | hải mã; chim cánh cụt hoàng đế; chim hồng hoàng ✓ |
 | q2 | TF · 1 | A rainforest is very dry. · Rừng mưa nhiệt đới rất khô. | Sai · `explore_amazon` |
-| q3 | TF · 1 | Vietnam has rainforests, too. · Việt Nam cũng có rừng mưa nhiệt đới. | Đúng · `explore_vietnam` |
-| q4 | SC · 2 | Which animal needs tall trees to live? · Con nào cần cây cao để sống? | con vượn ✓; cáo Bắc Cực; hải cẩu |
-| q5 | SC · 2 | Which place is hot and rainy? · Nơi nào nóng và mưa nhiều? | băng biển; rừng mưa ✓ (`explore_vietnam`); đất phủ băng (`tray_antarctica`) |
-| q6 | TF · 2 · `forest_animals_on_ground` | Every rainforest animal lives on the ground. · Mọi con vật ở rừng mưa nhiệt đới đều sống trên mặt đất. | Sai · `explore_vietnam` |
+| q3 | SC · 1 | Whose bright skin says: do not touch? · Con nào có da sặc sỡ để báo: đừng chạm? | con lười; ếch phi tiêu độc ✓; con thạch sùng |
+| q4 | SC · 2 | Which animal needs tall trees to live? · Con nào cần cây cao để sống? | con lười ✓; cáo Bắc Cực; hải cẩu |
+| q5 | SC · 2 | Which place is hot and rainy? · Nơi nào nóng và mưa nhiều? | băng biển; rừng mưa nhiệt đới ✓; đất phủ băng |
+| q6 | TF · 2 · `forest_animals_on_ground` | Rainforest treetops are empty and quiet. · Ngọn cây rừng mưa vắng tanh và yên ắng. | Sai · Khu rừng rộng lớn có dòng sông |
 
 **Bài 4**
 
@@ -593,10 +595,10 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w2 | TF · 1 · ôn #2 bài 5 | The sea comes into the mangrove forest. · Nước biển tràn vào rừng ngập mặn. | Đúng · `explore_mangrove` |
 | q1 | SC · 1 | Which bird finds food in the swamp? · Con chim nào kiếm ăn ở đầm lầy? | chim cánh cụt hoàng đế; con sếu ✓; cú tuyết |
 | q2 | SC · 1 | Which place is wet and muddy? · Nơi nào ướt và đầy bùn? | rừng ngập mặn ✓; sa mạc; băng Bắc Cực |
-| q3 | TF · 1 | Swamp water is fresh, like a pond. · Nước đầm lầy là nước ngọt, giống nước ao. | Đúng · ảnh cận cảnh lá sen (khoá `q3`) |
+| q3 | SC · 1 | Which one digs a hole in mud? · Con nào đào hang trong bùn? | con sếu; con còng ✓; con vịt |
 | q4 | SC · 2 | Which place has salty water? · Nơi nào có nước mặn? | rừng ngập mặn ✓; đầm lầy (`explore_swamp`); cái ao |
 | q5 | TF · 2 | Mangrove water and swamp water are both salty. · Nước rừng ngập mặn và nước đầm lầy đều mặn. | Sai · `mudskipper` |
-| q6 | TF · 2 · `swamps_have_no_life` | Animals stay away from muddy swamps. · Con vật tránh xa những đầm lầy đầy bùn. | Sai · ảnh cận cảnh lá sen (như q3; SK-179) |
+| q6 | TF · 2 · `swamps_have_no_life` | Many animals live in muddy swamps. · Nhiều con vật sống ở đầm lầy đầy bùn. | Đúng · Lá sen xanh nổi trên mặt nước phẳng lặng |
 
 **Bài 5**
 
@@ -604,12 +606,12 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | --- | --- | --- | --- |
 | w1 | TF · 1 · ôn bài 4 | Swamp water is salty, like the sea. · Nước đầm lầy mặn như nước biển. | Sai · `explore_swamp` (manifest `same_as` bài 4; SK-179) |
 | w2 | TF · 1 · ôn #1 bài 2 | A baby dolphin drinks milk from its mum. · Cá heo con bú sữa mẹ. | Đúng · `tray_dolphin` |
-| q1 | SC · 1 | Which one swims in the wide open sea? · Con nào bơi ngoài biển khơi rộng lớn? | cá chép; cá thòi lòi; cá voi ✓ |
-| q2 | TF · 1 | The deep sea is dark and cold. · Biển sâu tối và lạnh. | Đúng · `tray_atlantic` (mặt biển, không phải ảnh biển sâu) |
+| q1 | SC · 1 | Which animal lives in the open sea? · Con nào sống ở biển khơi? | cá chép; cá thòi lòi; cá voi ✓ |
+| q2 | TF · 1 | A diver needs a lamp down deep. · Thợ lặn xuống sâu cần đèn soi. | Đúng · Dưới nước tối, chỉ có chút sáng ở trên |
 | q3 | SC · 1 | Which place is warm and full of fish? · Nơi nào ấm và có rất nhiều cá? | biển sâu; rạn san hô ✓; băng biển |
-| q4 | OS · 2 | Order from shallow to deep. · Xếp từ nông tới sâu. | biển nông → rạn san hô → biển sâu |
+| q4 | OS · 2 | Order from shallow to deep. · Xếp từ nông tới sâu. | biển khơi; biển sâu; biển nông |
 | q5 | SC · 2 | Which animal lives in the dark deep sea? · Con nào sống ở biển sâu tối om? | con sứa ✓; cá hề; rùa biển |
-| q6 | TF · 2 · `sea_same_everywhere` | The sea is the same everywhere. · Biển chỗ nào cũng giống nhau. | Sai · `tray_atlantic` |
+| q6 | TF · 2 · `sea_same_everywhere` | Reefs are dark, like the deep sea. · Rạn san hô cũng tối om như biển sâu. | Sai · San hô vàng và đàn cá nhỏ |
 
 **Bài 6**
 
@@ -618,11 +620,11 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w1 | TF · 1 · ôn bài 5 | Coral reefs are cold and dark. · Rạn san hô lạnh và tối. | Sai · `ho-hap` `q4` |
 | w2 | TF · 1 · ôn #1 bài 6 | A crocodile eats grass and leaves. · Cá sấu ăn cỏ và lá cây. | Sai · `tray_croc` (bài 1) |
 | q1 | SC · 1 | Which animal lives on the savanna? · Con nào sống ở đồng cỏ xavan? | chim cánh cụt hoàng đế; ngựa vằn ✓; con lười |
-| q2 | TF · 1 | A savanna has tall grass and few trees. · Đồng cỏ xavan có cỏ cao và ít cây. | Đúng · `explore_dry` |
-| q3 | TF · 1 | Wildebeest walk far in big groups. · Linh dương đầu bò đi rất xa thành đàn lớn. | Đúng · `explore_herd` (SK-162 vòng 2: trước dạng Chọn "big herds"; SK-164 P đồng bộ) |
-| q4 | OS · 2 | Order from shortest to tallest. · Xếp từ thấp nhất tới cao nhất. | ngựa vằn → voi → hươu cao cổ |
-| q5 | SC · 2 | Which place is hot, with tall grass? · Nơi nào nóng và có cỏ cao? | đồng cỏ xavan ✓; rừng mưa; băng biển |
-| q6 | TF · 2 · `lions_live_in_jungle` | Lions live in the thick rainforest. · Sư tử sống trong rừng mưa nhiệt đới rậm rạp. | Sai · `tray_lion` (cắt sát, nền mờ) |
+| q2 | SC · 1 | Which one eats from the tallest trees? · Con nào ăn được lá trên cây cao nhất? | con thỏ; hươu cao cổ ✓; con trâu |
+| q3 | SC · 1 | Which one walks far to find water? · Con nào đi rất xa để tìm nước? | con lười; linh dương đầu bò ✓; thằn lằn |
+| q4 | TF · 2 | The dry season has lots of water. · Mùa khô có thật nhiều nước. | Sai · Ngựa vằn trên đồng rộng |
+| q5 | SC · 2 | Which place is hot, with tall grass? · Nơi nào nóng và có cỏ cao? | đồng cỏ xavan ✓; rừng mưa nhiệt đới; băng biển |
+| q6 | TF · 2 · `lions_live_in_jungle` | Lions live on wide, grassy land. · Sư tử sống ở vùng đất rộng đầy cỏ. | Đúng · Cỏ vàng mênh mông và vài cái cây |
 
 **Bài 7**
 
@@ -632,22 +634,22 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w2 | TF · 1 · ôn #1 bài 3 | A lizard has dry skin with scales. · Thằn lằn có da khô phủ vảy. | Đúng · `w3_lizard` |
 | w3 | TF · 1 · ôn bài 1 | An Arctic fox has small ears. · Cáo Bắc Cực có đôi tai nhỏ. | Đúng · `explore_fox` |
 | q1 | SC · 1 | Which animal lives in the desert? · Con nào sống ở sa mạc? | hải mã; rùa biển; thằn lằn ✓ |
-| q2 | TF · 1 | Deserts get lots of rain. · Sa mạc có rất nhiều mưa. | Sai · `explore_sahara` |
-| q3 | SC · 1 | Where can desert animals find water? · Con vật sa mạc tìm nước ở đâu? | ốc đảo ✓; đồi cát Xa-ha-ra (hai lựa chọn) |
-| q4 | OS · 2 | Order from driest to wettest. · Xếp từ khô nhất tới ướt nhất. | sa mạc → đồng cỏ xavan → rừng mưa |
-| q5 | SC · 2 | Which fox lives in the hot desert? · Con cáo nào sống ở sa mạc nóng? | cáo Bắc Cực; cáo fennec ✓ (hai lựa chọn) |
-| q6 | TF · 2 · `camel_hump_water` | A camel keeps water in its hump. · Lạc đà chứa nước trong cái bướu. | Sai · `explore_camel` |
+| q2 | TF · 1 | At night, desert sand can get cold. · Ban đêm, cát sa mạc có thể lạnh. | Đúng · Những đồi cát lớn ở Xa-ha-ra |
+| q3 | SC · 1 | Which one can carry you across a desert? · Con nào chở em qua sa mạc được? | con voi; lạc đà ✓; con trâu |
+| q4 | OS · 2 | Order from driest to wettest. · Xếp từ khô nhất tới ướt nhất. | rừng mưa nhiệt đới; sa mạc; đồng cỏ xavan |
+| q5 | SC · 2 | Which animal can live in the hot desert? · Con nào sống được ở sa mạc nóng? | cáo Bắc Cực; cáo fennec ✓; tuần lộc |
+| q6 | TF · 2 · `camel_hump_water` | A camel's hump has fat inside. · Trong bướu lạc đà có mỡ. | Đúng · Lạc đà trên cát |
 
 **Bài 8**
 
 | Câu | Dạng · DOK | Câu hỏi EN · VI | Lựa chọn hoặc đáp án · hình |
 | --- | --- | --- | --- |
-| w1 | SC · 1 · ôn bài 7 | Which one can walk far on hot sand? · Con nào đi được rất xa trên cát nóng? | lạc đà ✓; hải mã |
+| w1 | SC · 1 · ôn bài 7 | Which one can walk far on hot sand? · Con nào đi được rất xa trên cát nóng? | con lạc đà ✓; hải mã |
 | w2 | TF · 1 · ôn bài 2 | Penguins find their food in the sea. · Chim cánh cụt tìm thức ăn dưới biển. | Đúng · `explore_sea_food` |
 | w3 | TF · 1 · ôn #2 bài 5 | A lotus needs water to grow. · Cây sen cần nước để lớn. | Đúng · `w1_lotus` |
-| q1 | SC · 1 | Which animal lives in a cold place? · Con nào sống ở nơi lạnh? | lạc đà; con lười; hải mã ✓ |
-| q2 | TF · 1 | A buffalo is a wild animal. · Con trâu là động vật hoang dã. (29/11 chiều, thay câu con lười; ý chính ba) | Sai · `khung-long/w1_buffalo` |
-| q3 | SC · 1 | Where does a sea turtle live? · Rùa biển sống ở đâu? | sa mạc; rạn san hô ✓; băng biển |
+| q1 | SC · 1 | Which animal lives in a cold place? · Con nào sống ở nơi lạnh? | con lạc đà; con lười; hải mã ✓ |
+| q2 | SC · 1 | Which one wears a thick winter coat? · Con nào như mặc áo ấm dày? | rùa biển; cáo Bắc Cực ✓; thằn lằn |
+| q3 | TF · 1 | This place on Earth is hot and dry. · Nơi này trên Trái Đất nóng và khô. | Sai · Núi tuyết trên vùng đất phủ băng |
 | q4 | OS · 2 | Order from least water to most water. · Xếp từ nơi ít nước tới nơi nhiều nước. | sa mạc → đầm lầy → đại dương (`tray_atlantic`) |
 | q5 | SC · 2 | Which one has ears that keep it cool? · Con nào có đôi tai giúp nó mát? | cáo fennec ✓; cáo Bắc Cực; hải cẩu |
 | q6 | TF · 2 · `animals_live_anywhere` | A polar bear could live in a desert. · Gấu trắng sống được ở sa mạc. | Sai · `explore_bear` (bài 1) |
@@ -662,37 +664,35 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | Bài | Câu `true_false` | Đáp án |
 | --- | --- | --- |
 | 1 | w1 "A habitat gives food, water and hiding places." | Đúng |
-| 1 | q2 "Thick fur keeps an Arctic fox warm." | Đúng |
-| 1 | q5 "White fur helps polar bears hide on ice." | Đúng |
+| 1 | q2 "An Arctic fox has fur under its feet." | Đúng |
 | 1 | q6 `polar_bears_eat_penguins` "Polar bears eat penguins." | Sai |
 | 2 | w2 "A penguin uses its wings to swim." | Đúng |
-| 2 | q2 "Emperor penguins huddle to keep warm." | Đúng |
-| 2 | q5 "Thick feathers keep a penguin warm." | Đúng |
-| 2 | q6 `polar_bears_in_antarctic` "Polar bears live in the Antarctic." | Sai |
+| 2 | q5 "Penguins and seals keep warm the same way." | Sai |
+| 2 | q6 `polar_bears_in_antarctic` "Polar bears live far from penguins." | Đúng |
 | 3 | w2 "Forests have tall trees to climb." | Đúng |
 | 3 | q2 "A rainforest is very dry." | Sai |
-| 3 | q3 "Vietnam has rainforests, too." | Đúng |
-| 3 | q6 `forest_animals_on_ground` "Every rainforest animal lives on the ground." | Sai |
+| 3 | q6 `forest_animals_on_ground` "Rainforest treetops are empty and quiet." | Sai |
 | 4 | w2 "The sea comes into the mangrove forest." | Đúng |
-| 4 | q2 "Swamp water is fresh, like a pond." | Đúng |
-| 4 | q5 "A crocodile can live in a swamp." | Đúng |
-| 4 | q6 `swamps_have_no_life` "Animals stay away from muddy swamps." | Sai |
+| 4 | q5 "Mangrove water and swamp water are both salty." | Sai |
+| 4 | q6 `swamps_have_no_life` "Many animals live in muddy swamps." | Đúng |
 | 5 | w1 "Swamp water is salty, like the sea." | Sai |
 | 5 | w2 "A baby dolphin drinks milk from its mum." | Đúng |
-| 5 | q2 "The deep sea is dark and cold." | Đúng |
-| 5 | q6 `sea_same_everywhere` "The sea is the same everywhere." | Sai |
+| 5 | q2 "A diver needs a lamp down deep." | Đúng |
+| 5 | q6 `sea_same_everywhere` "Reefs are dark, like the deep sea." | Sai |
 | 6 | w1 "Coral reefs are cold and dark." | Sai |
 | 6 | w2 "A crocodile eats grass and leaves." | Sai |
-| 6 | q2 "A savanna has tall grass and few trees." | Đúng |
-| 6 | q6 `lions_live_in_jungle` "Lions live in the thick rainforest." | Sai |
+| 6 | q4 "The dry season has lots of water." | Sai |
+| 6 | q6 `lions_live_in_jungle` "Lions live on wide, grassy land." | Đúng |
 | 7 | w2 "A lizard has dry skin with scales." | Đúng |
 | 7 | w3 "An Arctic fox has small ears." | Đúng |
-| 7 | q2 "Deserts get lots of rain." | Sai |
-| 7 | q6 `camel_hump_water` "A camel keeps water in its hump." | Sai |
+| 7 | q2 "At night, desert sand can get cold." | Đúng |
+| 7 | q6 `camel_hump_water` "A camel's hump has fat inside." | Đúng |
 | 8 | w2 "Penguins find their food in the sea." | Đúng |
 | 8 | w3 "A lotus needs water to grow." | Đúng |
-| 8 | q2 "A buffalo is a wild animal." (29/11 chiều, thay "A sloth lives high in rainforest trees." Đúng) | Sai |
+| 8 | q3 "This place on Earth is hot and dry." | Sai |
 | 8 | q6 `animals_live_anywhere` "A polar bear could live in a desert." | Sai |
+
+- SK-193 (22/12): bảng trên sinh lại từ file bài, kể cả Khởi động: 28 câu, 16 Đúng, 12 Sai. Dòng đếm và ghi chú bên dưới có từ trước SK-193.
 
 - Ba mươi hai câu: mười chín Đúng, mười ba Sai; bài nào cũng có cả hai. Không câu nào có chữ phủ định ("not", "no", "never", "không", "chẳng"); "every", "lots of", "few" là câu khẳng định. Không câu nào có `labels`.
 - Câu đáp án Sai: `explanation_correct` không mở đầu bằng "Yes!" · "Đúng rồi!" và đứng một mình được; `explanation_wrong` mở đầu "This is false." · "Câu này sai."; phản hồi viết ở `feedback_true`. Câu đáp án Đúng: `explanation_wrong` mở đầu "This is true." · "Câu này đúng."; phản hồi viết ở `feedback_false`.

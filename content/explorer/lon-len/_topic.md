@@ -141,6 +141,9 @@ capstone: true
 
 ## Ghi chú
 
+> **SK-193 (22/12, nháp AI):** Quiz đã sửa; các bảng đáp án, câu misconception và số Đúng/Sai ở trên theo bản cũ. Bản hiện hành: `docs/backlog/SK-193-truoc-sau/lon-len.md`. Câu 6 bài 2, 3, 4 nay đáp án Đúng; mỗi bài hai câu Đúng/Sai; format câu 5, câu 6 ở Lộ trình không đổi.
+
+
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 18/11/2026. Ticket SK-053. Lượt này viết `_topic.md` và sáu bài, sửa tám ghi chú cũ còn trỏ tới *Sự sống mới* (mục Đề xuất cho người khác, cuối file).
 > Mọi dòng `id:` để trống. Thứ tự chạy `ids`: file này trước, rồi bài 1 tới bài 6 đúng thứ tự (Khởi động bài sau trỏ bài trước của chủ đề này; nhiều hình dùng lại của bài trước). Các câu ôn chủ đề khác trỏ sang *Gọi tên và nhóm động vật*, *Sinh vật sống ở đâu?*, *Cây quanh em*, *Cơ thể của em*, đều đã có id.
 > Trong mục Ghi chú, số bài viết bằng chữ số cho dễ tra (máy không đọc mục này). Mọi chữ trẻ đọc hay nghe vẫn viết số bằng chữ.
@@ -354,32 +357,25 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | --- | --- | --- |
 | 1 | w1 "A toy car grows bigger and bigger." | Sai |
 | 1 | w2 "A big mango tree grew from a seed." | Đúng |
-| 1 | q2 "A puppy grows into a big dog." | Đúng |
-| 1 | q3 "Newborn puppies start a new life cycle." (E2 29/11 tối; trước "Puppies are born with their eyes open.", Sai) | Đúng |
-| 1 | q6 `life_cycle_two_stages` "Animals are only babies or grown-ups." | Sai |
-| 2 | q2 "A calf grows into a buffalo." | Đúng |
+| 1 | q2 "Newborn puppies start a new life cycle." | Đúng |
+| 1 | q6 `life_cycle_two_stages` "A grown-up dog stops changing." | Sai |
 | 2 | q3 "A piglet hatches from an egg." | Sai |
-| 2 | q6 `grown_ups_never_babies` "Grown-ups were born big, like now." | Sai |
+| 2 | q6 `grown_ups_never_babies` "This grown-up was a baby once." | Đúng |
 | 3 | w1 "A sparrow lays eggs." | Đúng |
-| 3 | q2 "A chick pecks out of its egg." | Đúng |
-| 3 | q3 "Ducklings drink milk from their mum." | Sai |
-| 3 | q6 `egg_hatches_adult` "A big hen hatches out of an egg." | Sai |
+| 3 | q2 "A mother hen breaks the egg open." | Sai |
+| 3 | q6 `egg_hatches_adult` "This big hen was once a chick." | Đúng |
 | 4 | w1 "Frogs lay their eggs in water." | Đúng |
-| 4 | q2 "A tadpole grows into a fish." | Sai |
-| 4 | q3 "This butterfly lays eggs on cabbage." | Đúng |
-| 4 | q6 `young_look_like_parents` "A baby animal always looks like its parents." | Sai |
+| 4 | q3 "A young buffalo looks like its mum." | Đúng |
+| 4 | q6 `young_look_like_parents` "A tadpole looks very different from its mum." | Đúng |
 | 5 | w1 "A bud opens into a flower." | Đúng |
-| 5 | q2 "Bean flowers turn into pods." | Đúng |
-| 5 | q3 "Old bean plants stay green forever." | Sai |
-| 5 | q4 "A bean plant grows big before it flowers." (E2 29/11 tối; thay `order_sequence`) | Đúng |
-| 5 | q6 `seeds_not_from_plants` "Seeds just come from the soil." | Sai |
+| 5 | q4 "A bean plant grows big before it flowers." | Đúng |
+| 5 | q6 `seeds_not_from_plants` "The soil makes bean seeds." | Sai |
 | 6 | w1 "Old bean plants dry and turn brown." | Đúng |
 | 6 | w2 "An old dog was born old." | Sai |
-| 6 | w3 "Your stomach helps you breathe." | Sai |
-| 6 | q2 "Animals need air to breathe." | Đúng |
-| 6 | q3 "A dog only needs food to live." | Sai |
-| 6 | q5 "People need food, water and air, like animals." | Đúng |
-| 6 | q6 `animals_need_different_things` "Each animal needs different things to live." | Sai |
+| 6 | q5 "There is air inside soap bubbles." | Đúng |
+| 6 | q6 `animals_need_different_things` "An ant and a cat need different things." | Sai |
+
+- SK-193 (22/12): bảng trên sinh lại từ file bài, kể cả Khởi động: 19 câu, 12 Đúng, 7 Sai. Dòng đếm và ghi chú bên dưới có từ trước SK-193.
 
 - Hai mươi bảy câu: mười hai Đúng, mười lăm Sai. Không tính sáu câu q6: mười hai Đúng, chín Sai. Bài nào cũng có cả hai.
 - Không câu nào có "not", "no", "never", "không", "chưa"; "only", "always", "forever", "just" là câu khẳng định. Không câu nào có `labels`.

@@ -157,20 +157,15 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q3": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera_leaves_in_Lotus_Pond_(Shinobazu_Pond)_01.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Nelumbo_nucifera_leaves_in_Lotus_Pond_%28Shinobazu_Pond%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Nelumbo nucifera leaves in Lotus Pond (Shinobazu Pond) 01",
-      "author": "ノボホショコロトソ",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "crop": {
-        "left": 0.2,
-        "top": 0.4,
-        "width": 0.6,
-        "height": 0.6
-      },
-      "note": "SK-162 (designer 11/12): cận cảnh lá sen xanh trên mặt ao (Shinobazu, Nhật, CC BY 4.0), crop 4:3 bỏ nhà và trời."
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_crane": {
+      "same_as": "q1.q1_crane"
+    },
+    "q3.q3_crab": {
+      "same_as": "q5.q5_crab",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
     },
     "q4": {
       "same_as": "w1",
@@ -230,7 +225,20 @@
       "note": "SK-048 (designer 16/11): cá sấu Xiêm non hoang dã nằm trên bờ sông bùn, miệng khép (Nakhon Sawan, Thái Lan; iNaturalist 254420162, quan sát hoang dã, CC0, đã đối chiếu ở iNaturalist). Thay ảnh q1_reptiles của Khủng long (miệng há, thấy răng; trái Quy ước hình số 4). Mục gốc ở bac-cuc.json. Crop 4:3 cho hình câu đúng/sai."
     },
     "q6": {
-      "same_as": "q3"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera_leaves_in_Lotus_Pond_(Shinobazu_Pond)_01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Nelumbo_nucifera_leaves_in_Lotus_Pond_%28Shinobazu_Pond%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nelumbo nucifera leaves in Lotus Pond (Shinobazu Pond) 01",
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0.4,
+        "width": 0.6,
+        "height": 0.6
+      },
+      "note": "SK-162 (designer 11/12): cận cảnh lá sen xanh trên mặt ao (Shinobazu, Nhật, CC BY 4.0), crop 4:3 bỏ nhà và trời."
     },
     "vocab.swamp": {
       "source": "Wikimedia Commons",
@@ -366,6 +374,10 @@
         "height": 0.6024
       },
       "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh noi-song-tren-trai-dat/bac-cuc learn.explore.explore_ice; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q3.q3_duck": {
+      "same_as": "w1.w1_duck",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     }
   }
 }

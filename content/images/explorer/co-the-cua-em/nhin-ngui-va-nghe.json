@@ -207,6 +207,10 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
+    "q3.q3_banana": {
+      "same_as": "q4.q4_banana",
+      "lesson": "co-the-cua-em/nem-va-so"
+    },
     "q3.q3_green": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:An_Unripe_Mango_Of_Ratnagiri_(India).JPG",

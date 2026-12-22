@@ -312,7 +312,7 @@ feedback.vi: Em đếm những phần nhỏ xíu. Có nhiều không?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q4 Sai, q6 Sai).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q2, q3, q5; ba lựa chọn), `true_false` (q4 Sai, q6 Đúng).
 > Hình câu `single_choice` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Không dùng `order_sequence`: so cỡ lá bằng ảnh không chắc (ảnh chụp gần không cho thấy cỡ thật; lá phượng cả cành có thể dài hơn lá bàng).
 
@@ -366,52 +366,102 @@ image.alt.vi: Chiếc lá gồm nhiều lá li ti
 
 ### q2
 id: e570fb0e-c11e-40d8-a3b6-23e422c24272
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Tiny leaves (câu chính "Flame tree leaves are made of tiny leaves."; hình lá phượng)
-prompt.en: Flame tree leaves are made of tiny leaves.
-prompt.vi: Lá phượng gồm rất nhiều lá nhỏ li ti.
-image.brief: Dùng lại hình `explore_flame_leaf`. Từ khoá tìm ảnh (EN): Delonix regia leaves
-image.alt.en: A leaf made of tiny leaves
-image.alt.vi: Chiếc lá gồm nhiều lá li ti
-answer: true
-hint.en: Look closely at one leaf.
-hint.vi: Em nhìn kỹ một chiếc lá nhé.
-explanation_correct.en: Yes! It looks like a green feather.
-explanation_correct.vi: Đúng rồi! Lá phượng trông như chiếc lông chim.
-explanation_wrong.en: This is true. Many tiny leaves make one leaf.
-explanation_wrong.vi: Câu này đúng. Nhiều lá li ti làm thành một lá phượng.
-feedback_false.en: These tiny leaves grow in two rows.
-feedback_false.vi: Những lá li ti này mọc thành hai hàng.
-> DOK 1: nhớ lại câu chính ô Tiny leaves, nhìn ảnh (ý chính hai: nhìn kỹ). Câu dùng đúng chữ câu chính ô (bé vừa nghe), tám từ.
+> dựa trên ô Long leaves (ý lá dài), áp sang cây chưa có trong bài (lúa)
+prompt.en: Which plant has long, thin leaves?
+prompt.vi: Cây nào có lá dài và hẹp?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Look for thin leaves like strings.
+hint.vi: Em tìm lá dài, mảnh nhé.
+explanation_correct.en: Yes! Rice leaves are long and thin.
+explanation_correct.vi: Đúng rồi! Lá lúa dài và hẹp.
+explanation_wrong.en: The answer is the rice. Its leaves are thin.
+explanation_wrong.vi: Đáp án là cây lúa. Lá lúa dài và hẹp.
+> DOK 1: nhận ra hình lá ở cây chưa có trong bài.
+
+#### option q2_mustard
+correct: false
+feedback.en: These leaves are wide, not thin.
+feedback.vi: Những lá này rộng, không hẹp.
+label.en: mustard greens
+label.vi: cải bẹ
+image.brief: Dùng lại hình `w1_mustard`.
+image.alt.en: Fresh mustard greens
+image.alt.vi: Bó cải xanh tươi
+
+#### option q2_rice
+correct: true
+label.en: rice
+label.vi: cây lúa
+image.brief: Dùng lại hình `tray_rice` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`.
+image.alt.en: Young rice in a wet field
+image.alt.vi: Lúa non trên ruộng nước
+
+#### option q2_seedling
+correct: false
+feedback.en: Seedling leaves are very short.
+feedback.vi: Lá cây mầm rất ngắn.
+label.en: seedling
+label.vi: cây mầm
+image.brief: Dùng lại hình `q5_seedlings` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`.
+image.alt.en: Tiny first leaves in the soil
+image.alt.vi: Lá non bé xíu trên đất
 
 ### q3
 id: ceb08dc7-94b8-4af8-b22d-10dc55c5510e
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
 > dựa trên ô Long leaves (câu chính "A banana leaf has a long, wide shape."; hình tàu lá chuối)
-prompt.en: A banana leaf is small and round.
-prompt.vi: Lá chuối nhỏ và tròn.
-image.brief: Dùng lại hình `explore_banana_leaf`. Từ khoá tìm ảnh (EN): banana leaf
-image.alt.en: A big, long banana leaf
-image.alt.vi: Tàu lá chuối to và dài
-answer: false
-hint.en: Look at how long it is.
-hint.vi: Em nhìn xem chiếc lá dài thế nào nhé.
-explanation_correct.en: It stretches long and wide.
-explanation_correct.vi: Lá chuối dài và rộng ra.
-explanation_wrong.en: This is false. It is long and big.
-explanation_wrong.vi: Câu này sai. Lá chuối dài và to.
-feedback_true.en: A banana leaf can cover you in rain.
-feedback_true.vi: Lá chuối che mưa được cho em.
-> DOK 1: nhớ lại ô Long leaves, nhìn ảnh. Câu khẳng định, đáp án Sai.
+prompt.en: Which leaf is the longest?
+prompt.vi: Chiếc lá nào dài nhất?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Look for one very big leaf.
+hint.vi: Em tìm một chiếc lá thật to nhé.
+explanation_correct.en: Yes! A banana leaf is long and wide.
+explanation_correct.vi: Đúng rồi! Lá chuối dài và rộng.
+explanation_wrong.en: The answer is the banana leaf. It is huge.
+explanation_wrong.vi: Đáp án là lá chuối. Lá chuối rất to.
+> DOK 1: nhớ lại ô Long leaves, so ba hình lá.
+
+#### option q3_almond
+correct: false
+feedback.en: These leaves are round, not long.
+feedback.vi: Những lá này tròn, không dài.
+label.en: Indian almond leaves
+label.vi: lá bàng
+image.brief: Dùng lại hình `q1_almond`.
+image.alt.en: Green leaves on a branch
+image.alt.vi: Lá xanh trên cành cây
+
+#### option q3_banana
+correct: true
+label.en: banana leaf
+label.vi: lá chuối
+image.brief: Dùng lại hình `explore_banana_leaf`.
+image.alt.en: A banana leaf
+image.alt.vi: Tàu lá chuối
+
+#### option q3_flame
+correct: false
+feedback.en: Its little leaves are tiny.
+feedback.vi: Lá nhỏ của nó bé li ti.
+label.en: flame tree leaf
+label.vi: lá phượng
+image.brief: Dùng lại hình `q1_flame`.
+image.alt.en: A leaf made of tiny leaves
+image.alt.vi: Chiếc lá gồm nhiều lá li ti
 
 ### q4
 id: a85b0b44-be57-402a-86b7-788389560a94
 format: true_false
-version: 1
+version: 2
 dok: 2
 > dựa trên ô Round leaves (câu chính lá bàng to, tròn; thẻ giỏ Round, Many strips) và ô Many strips (lá dừa xẻ nhiều dải)
 prompt.en: This leaf is from a coconut palm.
@@ -426,8 +476,8 @@ explanation_correct.en: This leaf is wide and round.
 explanation_correct.vi: Chiếc lá này to và tròn bầu.
 explanation_wrong.en: This is false. It is an Indian almond leaf.
 explanation_wrong.vi: Câu này sai. Đây là lá bàng.
-feedback_true.en: A coconut leaf splits into long strips.
-feedback_true.vi: Lá dừa xẻ thành nhiều lá nhỏ, dài.
+feedback_true.en: This leaf is one wide, round piece.
+feedback_true.vi: Chiếc lá này là một mảnh to, tròn bầu.
 > DOK 2: nhìn hình lá để biết tên cây (ý chính ba), với một ảnh lá khác màu ô Học (lá bàng đỏ, không phải lá bàng xanh): bé phải dựa vào hình dáng, không dựa vào màu. Câu "This leaf" dựa vào hình câu `true_false` (luôn hiện ở Explorer).
 > `alt` riêng ở chỗ này (`alt` gốc "Red leaves on an Indian almond tree" nói sẵn đáp án). Ảnh, key, `brief` giữ như hình gốc.
 
@@ -485,26 +535,25 @@ image.alt.vi: Lá xanh trên cành cây
 ### q6
 id: 4cadca00-6705-4efd-89a7-4dcdc79c8853
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: all_leaves_look_same
 > dựa trên ô Long leaves, Round leaves, Many strips, Tiny leaves (lá chuối dài, lá bàng tròn, lá dừa xẻ dải, lá phượng li ti; thấy ở bốn hình)
-prompt.en: Every leaf has the same shape.
-prompt.vi: Mọi chiếc lá đều có cùng một hình.
-image.brief: Dùng lại hình `explore_alive` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
-image.alt.en: Green leaves on a branch
-image.alt.vi: Lá xanh trên cành cây
-answer: false
-hint.en: Think of banana leaves, then flame leaves.
-hint.vi: Em nghĩ tới lá chuối và lá phượng nhé.
-explanation_correct.en: Leaves have many shapes and sizes.
-explanation_correct.vi: Lá cây có nhiều hình, nhiều cỡ.
-explanation_wrong.en: This is false. Leaves have many shapes.
-explanation_wrong.vi: Câu này sai. Lá có nhiều hình.
-feedback_true.en: Coconut and almond leaves look very different.
-feedback_true.vi: Lá dừa và lá bàng trông khác hẳn nhau.
-> Câu misconception (`all_leaves_look_same`), DOK 2: bé quen gọi chung "lá xanh" dễ nghĩ lá nào cũng như nhau và chạm Đúng. Bé áp bốn ô Học để bác câu nói. Câu chỉ kiểm một việc: các lá có cùng hình không.
-> Hình là một cành lá bàng (một loại lá, vật được nói tới), không phải ảnh nhiều loại lá cạnh nhau. Bản VI "Mọi chiếc lá đều…" để không nghe thành câu hỏi. `explanation_correct` là đúng câu `correction` ở `_topic.md`. `hint` và `feedback_true` nêu hai cặp lá khác nhau, không lặp ý.
+prompt.en: These long strips are part of a leaf.
+prompt.vi: Những dải dài này là một phần của chiếc lá.
+image.brief: Dùng lại hình `explore_coconut_leaf`.
+image.alt.en: A coconut leaf with many strips
+image.alt.vi: Tàu lá dừa xẻ nhiều lá nhỏ
+answer: true
+hint.en: Look where the strips join together.
+hint.vi: Em nhìn chỗ các dải nối vào nhau nhé.
+explanation_correct.en: Yes! One coconut leaf splits into strips.
+explanation_correct.vi: Đúng rồi! Một tàu lá dừa xẻ nhiều dải.
+explanation_wrong.en: This is true. Coconut leaves have strips.
+explanation_wrong.vi: Câu này đúng. Lá dừa xẻ thành nhiều dải.
+feedback_false.en: All these strips make one big leaf.
+feedback_false.vi: Các dải này hợp thành một tàu lá to.
+> Câu misconception (`all_leaves_look_same`), DOK 2: bé quen nghĩ chiếc lá nào cũng là một phiến xanh liền, dễ cho các dải dài không phải là lá và chạm Sai. Câu chỉ kiểm một việc: lá dừa có hình khác hẳn vẫn là lá. Hình là tàu lá dừa (ô Many strips).
 
 ## Từ vựng
 
@@ -573,10 +622,12 @@ image.alt.vi: Tàu lá dừa xẻ nhiều lá nhỏ
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Lá chụp gần, rõ hình; không người, không chữ.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** tàu lá chuối (`explore_banana_leaf`), tàu lá dừa (`explore_coconut_leaf`), lá phượng chụp gần (`explore_flame_leaf`).
 - **Ảnh mới chỉ dùng ở bài này:** lá trinh nữ chụp gần (`q5_mimosa`; ứng viên "Mimosa pudica leaves close up", NonNerd, CC0; kiểm CC0 và loài ở trang gốc, không hoa nổi bật, cắt 5:2 cho q5, vuông cho món Chơi `tray_mimosa`). Từ 18/11 không cắt từ `explore_sensitive` nữa (SK-051 quyết định 16). Lượt 2: thêm mục chọn ảnh `tray_mimosa` `same_as q5_mimosa` (designer).
 - **Ảnh dùng lại:** bài 3 `explore_tree` (w2); bài 5 `explore_eat_roots`, `q3_mustard` (w1); *Sinh vật sống ở đâu?* bài 3 `explore_alive` (ô Round leaves, món Chơi, q1, q5, q6, từ `leaf`, `round`), `almond_card` (món Chơi, q4); *Cơ thể của em* bài 6 `tray_green_mango` (món Chơi); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre), `w1_lotus` (món Chơi).
+- **Ảnh q2, q3 (SK-193):** q2 dùng lại cải bẹ `w1_mustard`, cây mầm `q5_seedlings` (*Sinh vật sống ở đâu?* bài một), lúa; q3 dùng lại lá bàng, lá chuối, lá phượng `q1_flame`. Hoa sen, hoa bí, rêu không còn trong Quiz.
 - **`alt` riêng:** q4 dùng `almond_card` với `alt` "Red leaves on a branch" · "Lá đỏ trên cành".
 - **Ảnh khó:** lá phượng đúng loài *Delonix regia*, thấy rõ lá li ti, không bị hoa đỏ che; tàu lá dừa thấy rõ các dải lá trên nền trời; lá chuối thấy gần hết chiếc lá. Ba ảnh lá mới nên cùng kiểu chụp gần để so hình.
 - **Màu:** Học: lá dài `cham`, lá tròn `vang_hoe`, lá xẻ nhỏ `nau_dat`, lá li ti `gi_dong`. Giỏ: lá dài `cham`, lá tròn `vang_hoe`, lá li ti `gi_dong` (nhóm `limit` `do_son` cũ đã bỏ).
@@ -596,7 +647,7 @@ image.alt.vi: Tàu lá dừa xẻ nhiều lá nhỏ
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (leaf, shape). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_long`, `tray_round`, `tray_tiny`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q4 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_leaves_look_same`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (leaf, shape). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_long`, `tray_round`, `tray_tiny`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz (SK-193) `single_choice` (q1, q2, q3, q5; ba lựa chọn), `true_false` (q4 Sai, q6 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_leaves_look_same`). Không có `labels` ở câu `true_false`.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Long leaves" mở; chạm Lá bàng → thẻ về kệ, đọc `feedback` ("Is it wide, like a hand fan?"); chạm Lá ngô → giỏ đóng, giỏ "Round leaves" mở; chạm Lá trinh nữ → về kệ, đọc `feedback` ("Count the little parts. Are there many?"); chạm Lá bàng, Lá bàng đỏ → giỏ đóng, giỏ "Tiny leaves" mở; chạm Lá trinh nữ → `done` và mũi tên sang Quiz.
 - **Khay cũ (lịch sử, `fill_no_limit`, SK-072):** ba nhóm `required`, nhóm `limit` Not a leaf, bảy món; ví dụ kiểm cũ không còn dùng.
 - **Khoá Chơi đổi 29/11 (SK-071 bước 2):** thẻ `tray_banana_leaf` thành ảnh giỏ `tray_long`, thẻ `tray_flame` thành ảnh giỏ `tray_tiny` (cùng ảnh); bỏ `tray_lotus`, `tray_mango`; thêm thẻ `tray_corn` (ảnh mới); `tray_round` có ảnh mới (lá sen).

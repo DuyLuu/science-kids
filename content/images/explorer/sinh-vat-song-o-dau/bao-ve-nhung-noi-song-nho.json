@@ -42,8 +42,20 @@
       "note": "Chép mục gốc `q4.q4_bottle` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
     },
     "w3": {
-      "same_as": "q3",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_orb_weaver_-_late_summer_in_Georgia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Red_orb_weaver_-_late_summer_in_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Red orb weaver - late summer in Georgia",
+      "author": "Mayaluk",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.1584,
+        "top": 0.2184,
+        "width": 0.7031,
+        "height": 0.7031
+      },
+      "note": "SK-043 (designer 13/11): crop cho khung ảnh câu Đúng/Sai 4:3, con vật nằm trọn trong khung."
     },
     "learn.explore.explore_rubbish": {
       "source": "Wikimedia Commons",
@@ -462,6 +474,10 @@
     "q6.q6_butterfly": {
       "same_as": "q4.q4_butterfly",
       "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
+    },
+    "q5.q5_bottle": {
+      "same_as": "q5.q5_bottle",
+      "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
     }
   }
 }

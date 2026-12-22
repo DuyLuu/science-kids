@@ -202,9 +202,6 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q3.q3_sandals": {
-      "same_as": "q1.q1_sandals"
-    },
     "q3.q3_water": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Glass_of_Water_(50838445027).jpg",
@@ -391,7 +388,7 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "SK-071/SK-079 (designer 29/11): chép mục `w1.w1_stone` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
     },
-    "q3.q3_stone": {
+    "q5.q5_stone": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Beach_pebble.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beach_pebble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -401,8 +398,13 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "Chép mục gốc `w1.w1_stone` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · designer 10/12, SK-161: thay lựa chọn quả bóng bằng hòn đá (T, q3 và q5 lên version 2)."
     },
-    "q5.q5_stone": {
-      "same_as": "q3.q3_stone"
+    "q3.q3_fish": {
+      "same_as": "q4.q4_fish",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_sand": {
+      "same_as": "q4.q4_dunes",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat"
     }
   }
 }

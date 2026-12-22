@@ -293,16 +293,17 @@ feedback.vi: Mèo nằm ở đó thấy thế nào nhỉ?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1 hai lựa chọn, q3, q4 ba lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1 tới q4, ba lựa chọn), `true_false` (q5 Sai, q6 Đúng). SK-193 (22/12); các dòng mô tả hình phía dưới có chỗ là lịch sử.
 > Hình câu `single_choice` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Loại hình: q1, q2, q3, q6 ảnh chụp (q1, q3 lựa chọn đều đã gặp ở Học hay kệ Chơi); q4 ba **hình vẽ** giấy cắt mới, q5 dùng lại một hình vẽ của q4 (designer vẽ 20/11 vì không có ảnh hợp lệ). Câu q4 không có ảnh chụp nào.
 
 ### q1
 id: 09c7bae9-1ccf-4b2c-b23c-ce4be8e1a0d8
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Light ("The Sun lights up the day.")
+> SK-193 (22/12): bỏ đèn bàn (lộ); ba lựa chọn đều là thứ phát sáng. Các dòng `>` cũ là lịch sử.
 prompt.en: What lights up the sky by day?
 prompt.vi: Ban ngày, cái gì làm bầu trời sáng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -324,48 +325,82 @@ label.en: the Sun
 label.vi: Mặt Trời
 image.brief: Dùng lại hình `explore_light`. Từ khoá tìm ảnh (EN): sunlight through trees morning
 image.alt.en: Bright rays through green leaves
-image.alt.vi: Tia sáng xuyên qua tán lá xanh
+image.alt.vi: Những tia vàng xuyên qua tán lá
 
-#### option q1_lamp
+#### option q1_stars
 correct: false
-feedback.en: A desk lamp lights up a small corner.
-feedback.vi: Đèn bàn chỉ soi sáng một góc nhỏ.
-label.en: desk lamp
-label.vi: đèn bàn
-image.brief: [ảnh] Một chiếc đèn bàn học đang bật, ánh vàng chiếu xuống mặt bàn gỗ, phòng hơi tối; không nhãn hiệu, không chữ, không người. Ảnh ngang có khoảng trống (thẻ hai lựa chọn 17:10 câu q1, thẻ ba lựa chọn 5:2 câu q3). Từ khoá tìm ảnh (EN): desk lamp on table; desk lamp glowing dark room
-image.alt.en: A lamp glowing on a desk
-image.alt.vi: Chiếc đèn sáng trên bàn học
-> Hình gốc của bài từ SK-071 (29/11; trước là món kệ `tray_lamp`), câu q3 dùng lại. Cùng ảnh, cùng crop.
+feedback.en: We see these twinkle at night.
+feedback.vi: Mình thấy sao lấp lánh vào ban đêm.
+label.en: the stars
+label.vi: các vì sao
+image.brief: Dùng lại hình `explore_twinkle` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`. Từ khoá tìm ảnh (EN): bright stars night sky
+image.alt.en: Many tiny dots in darkness
+image.alt.vi: Nhiều chấm nhỏ trong đêm tối
+
+#### option q1_lamps
+correct: false
+feedback.en: Street lamps only light up a road.
+feedback.vi: Đèn đường chỉ soi sáng con đường.
+label.en: street lamps
+label.vi: đèn đường
+image.brief: Dùng lại hình `explore_lights` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): village street lamps dusk
+image.alt.en: Lamps along a village road
+image.alt.vi: Hàng đèn dọc đường làng
 
 ### q2
 id: f7128ccf-d7d2-4a75-a7cf-42b9bc06daec
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Warm sunshine (câu chính "dries clothes"; `fact` quần áo ướt mau khô)
-prompt.en: Sunshine dries wet clothes.
-prompt.vi: Nắng làm khô quần áo ướt.
-image.brief: Dùng lại hình `explore_warm`. Từ khoá tìm ảnh (EN): clothes drying line sunny yard
-image.alt.en: Clothes hanging on a line
-image.alt.vi: Quần áo phơi trên dây
-answer: true
+> dựa trên ô Warm sunshine (câu chính "Sunshine warms us and dries clothes.")
+> SK-193 (22/12): đổi từ `true_false` chép câu Học sang ba hình.
+prompt.en: What dries our wet clothes?
+prompt.vi: Cái gì làm quần áo ướt khô đi?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of washing hung out to dry.
 hint.vi: Em nghĩ tới quần áo giặt xong đem phơi nhé.
-explanation_correct.en: Yes! Warm sun dries wet clothes.
-explanation_correct.vi: Đúng rồi! Nắng ấm làm khô quần áo ướt.
-> version giữ 1 (SK-164): K13, giải thích cũ nói việc khác ("keeps us warm"); nay nói đúng việc được hỏi (nắng ấm làm khô).
-explanation_wrong.en: This is true. Clothes dry in the sun.
-explanation_wrong.vi: Câu này đúng. Quần áo phơi nắng sẽ khô.
-feedback_false.en: These clothes hang out in bright sunshine.
-feedback_false.vi: Quần áo này đang phơi giữa nắng.
-> DOK 1: nhớ lại câu chính ô Warm sunshine. Hình là đúng vật được nói tới.
+explanation_correct.en: Yes! Warm sunshine takes the water away.
+explanation_correct.vi: Đúng rồi! Nắng ấm làm nước bay đi.
+explanation_wrong.en: The answer is sunshine. It is warm.
+explanation_wrong.vi: Đáp án là nắng. Nắng thì ấm.
+
+#### option q2_rain
+correct: false
+feedback.en: Rain makes our clothes even wetter.
+feedback.vi: Mưa làm quần áo ướt thêm.
+label.en: heavy rain
+label.vi: mưa to
+image.brief: Dùng lại hình `q4_rain` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): heavy rain street
+image.alt.en: Water pouring onto a street
+image.alt.vi: Nước mưa trút xuống đường
+
+#### option q2_sunshine
+correct: true
+label.en: sunshine
+label.vi: nắng
+image.brief: Dùng lại hình `q3_sunny` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`.
+image.alt.en: A bright glow in the sky
+image.alt.vi: Quầng sáng chói trên trời
+
+#### option q2_night
+correct: false
+feedback.en: The night air is cool and dim.
+feedback.vi: Ban đêm trời mát và tối.
+label.en: the night
+label.vi: ban đêm
+image.brief: Dùng lại hình `explore_starry` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`. Từ khoá tìm ảnh (EN): starry night meadow
+image.alt.en: A dark sky over trees
+image.alt.vi: Trời tối trên rặng cây
 
 ### q3
 id: 20b9e0f1-7539-43e3-a680-a7d0b1a0d743
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Plants need sun ("Plants grow well in the sunshine."; hình luống rau)
+> SK-193 (22/12): bỏ đèn bàn, máy sấy tóc; thay đống đá, đôi dép. Các dòng `>` cũ là lịch sử.
 prompt.en: Which one needs sunshine to grow?
 prompt.vi: Cái nào cần nắng để lớn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -380,15 +415,15 @@ explanation_wrong.vi: Đáp án là vườn rau. Cây cần nắng.
 > DOK 1: nhớ lại ô Plants need sun. Hai lựa chọn sai là hai món bẫy của kệ Chơi (đồ vật, không lớn lên).
 > SK-071 (29/11): hai món bẫy không còn ở Chơi. Đáp án (vườn rau, ảnh ô Học và ảnh giỏ "Helps plants grow") là ảnh quen duy nhất giữa hai ảnh mới; câu cũng dễ hơn một chút vì bé vừa thấy ảnh này trên giỏ cây. PM chọn như câu q1; content-editor nghiêng về chấp nhận (vẫn DOK 1). Brief gốc ảnh máy sấy tóc chuyển về `q3_dryer`.
 
-#### option q3_lamp
+#### option q3_rocks
 correct: false
-feedback.en: A lamp is a thing, not a plant.
-feedback.vi: Đèn bàn là đồ vật, không phải cây.
-label.en: desk lamp
-label.vi: đèn bàn
-image.brief: Dùng lại hình `q1_lamp`. Từ khoá tìm ảnh (EN): desk lamp on table
-image.alt.en: A lamp glowing on a desk
-image.alt.vi: Chiếc đèn sáng trên bàn học
+feedback.en: Rocks stay the same size in sunshine.
+feedback.vi: Đá phơi nắng vẫn to như cũ.
+label.en: rocks
+label.vi: đá
+image.brief: Dùng lại hình `q1_rocky` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): rocky beach
+image.alt.en: Grey stones by the sea
+image.alt.vi: Những tảng đá xám bên biển
 
 #### option q3_veg
 correct: true
@@ -398,16 +433,15 @@ image.brief: Dùng lại hình `explore_plants`. Từ khoá tìm ảnh (EN): veg
 image.alt.en: Rows of green vegetables
 image.alt.vi: Luống rau xanh mướt
 
-#### option q3_dryer
+#### option q3_sandals
 correct: false
-feedback.en: A hair dryer blows warm air.
-feedback.vi: Máy sấy tóc thổi ra gió ấm.
-label.en: hair dryer
-label.vi: máy sấy tóc
-image.brief: [ảnh] Một chiếc máy sấy tóc đặt trên mặt bàn trơn hay treo trên móc, thấy cả dây điện; không nhãn hiệu, không chữ, không người. Ảnh ngang có khoảng trống (thẻ ba lựa chọn 5:2 câu q3). Từ khoá tìm ảnh (EN): hair dryer on table; hairdryer white background
-image.alt.en: A hair dryer with its cord
-image.alt.vi: Máy sấy tóc có dây điện
-> Hình gốc của bài từ SK-071 (29/11; trước là món kệ `tray_dryer`). Cùng ảnh, cùng crop.
+feedback.en: Sandals are things. They stay small.
+feedback.vi: Dép là đồ vật, dép không lớn lên.
+label.en: sandals
+label.vi: đôi dép
+image.brief: Dùng lại hình `q1_sandals` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): plastic sandals
+image.alt.en: A pair of plastic sandals
+image.alt.vi: Một đôi dép nhựa
 
 ### q4
 id: b4a5609a-c298-4aba-be9b-60b025a4bd05
@@ -489,25 +523,25 @@ feedback_true.vi: Em nhìn kìa! Những cây này đứng giữa nắng sáng.
 ### q6
 id: ec31dc41-42cc-41c5-91db-cc934107f186
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: safe_to_look_at_sun
 > dựa trên ô Keep eyes safe ("Never look right at the Sun.")
-> K13 miễn (SK-163): `explanation_correct` đúng câu `correction` ở `_topic.md` để thẻ Tổng kết "Ý sai → Ý đúng" dùng (pm chốt 11/12).
-prompt.en: It is safe to look at the Sun.
-prompt.vi: Nhìn thẳng vào Mặt Trời là an toàn.
-image.brief: Dùng lại hình `explore_light`. Từ khoá tìm ảnh (EN): sunlight through trees morning
-image.alt.en: Bright rays through green leaves
-image.alt.vi: Tia sáng xuyên qua tán lá xanh
-answer: false
-hint.en: Think of how bright sunshine feels.
-hint.vi: Em nhớ cảm giác khi nắng chói vào mắt nhé.
-explanation_correct.en: Never look right at the Sun. It hurts your eyes.
-explanation_correct.vi: Không bao giờ nhìn thẳng vào Mặt Trời, mắt sẽ bị đau.
-explanation_wrong.en: This is false. Bright sunlight hurts your eyes.
-explanation_wrong.vi: Câu này sai. Nắng chói làm đau mắt em.
-feedback_true.en: Sunlight is too strong for our eyes.
-feedback_true.vi: Ánh nắng quá mạnh với mắt mình.
+> SK-193 (22/12): đổi sang câu Đúng, giữ nguyên ý an toàn; hình là bạn nhỏ đội nón, không nhìn lên trời. Các dòng `>` cũ là lịch sử.
+prompt.en: Looking at the Sun can hurt eyes.
+prompt.vi: Nhìn thẳng vào Mặt Trời có thể đau mắt.
+image.brief: Dùng lại hình `explore_safe`. Từ khoá tìm ảnh (EN): child in sun hat from behind
+image.alt.en: A child in a sun hat
+image.alt.vi: Bạn nhỏ đội nón đi dưới nắng
+answer: true
+hint.en: Think how bright the Sun is.
+hint.vi: Em nhớ xem Mặt Trời chói thế nào nhé.
+explanation_correct.en: Yes! Never look right at the Sun.
+explanation_correct.vi: Đúng rồi! Không bao giờ nhìn thẳng vào Mặt Trời.
+explanation_wrong.en: This is true. Bright sunlight hurts your eyes.
+explanation_wrong.vi: Câu này đúng. Nắng chói làm đau mắt em.
+feedback_false.en: Sunlight is too strong for our eyes.
+feedback_false.vi: Ánh nắng quá mạnh với mắt mình.
 > Câu misconception (`safe_to_look_at_sun`), bằng hình, DOK 2: bé còn nghĩ "nhìn một chút cũng được" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc. Hình là nắng xuyên tán lá, không có người nhìn lên trời (SK-061 quyết định 8: câu Đúng/Sai này không cần ảnh cảnh nguy hiểm).
 > Câu gợi ý của ticket "It is OK to look at the Sun." đổi "OK" thành "safe" (không chữ viết tắt). Câu VI tránh "cũng không sao" (có chữ "không", luật Explorer số năm).
 > `explanation_correct` là đúng câu `correction` ở `_topic.md` (hai câu ngắn, mỗi câu tối đa tám từ EN), đứng một mình cho thẻ "Ý sai → Ý đúng".
@@ -580,6 +614,7 @@ image.alt.vi: Vầng tròn dịu trên bầu trời mờ sương
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, q2, q3, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** ảnh chụp (CC0, PD, PDM, CC BY có ghi công), trừ bốn hình vẽ giấy cắt designer vẽ 20/11 (`explore_safe`, `q4_cupboard`, `q4_step`, `q4_bathroom`; mục `own`).
 - **Mặt Trời:** chỉ qua tán cây (`explore_light`), qua sương mây mỏng (`sun_card`). Không ảnh chói cả khung, không ảnh qua kính lọc, không người nhìn lên trời (SK-061 khuyến nghị designer 3).
 - **Một câu, một kệ, một loại hình:** kệ Chơi sáu ảnh; câu q1, q3 ảnh đã gặp; câu q4 ba hình vẽ mới cùng kiểu (một chỗ trống trong nhà, không có dép).

@@ -106,11 +106,28 @@
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
     "q2": {
-      "same_as": "tray.tray_hill",
-      "lesson": "nui-song-va-bien/dat-lien-va-bien"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_leaf": {
+      "same_as": "q5.q5_leaf",
+      "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
+    },
+    "q2.q2_roots": {
+      "same_as": "q4.q4_roots",
+      "lesson": "cay-quanh-em/cay-to-re-than-canh-la"
+    },
+    "q2.q2_flower": {
+      "same_as": "q4.q4_hibiscus",
+      "lesson": "cay-quanh-em/hoa-nhieu-mau-nhieu-hinh"
+    },
+    "q5.q5_beach": {
+      "same_as": "q4.q4_sandy",
+      "lesson": "nui-song-va-bien/bai-bien-dao-va-vinh"
     },
     "q3": {
-      "same_as": "learn.explore.explore_fansipan"
+      "same_as": "learn.explore.explore_cool",
+      "lesson": "nui-song-va-bien/nui-va-doi"
     },
     "q4": {
       "same_as": "w1",
@@ -169,15 +186,15 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q5.q5_cool": {
-      "same_as": "learn.explore.explore_cool"
+      "same_as": "tray.tray_mountain",
+      "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
     "q5.q5_fields": {
       "same_as": "q1.q1_fields",
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
     "q6": {
-      "same_as": "tray.tray_mountain",
-      "lesson": "nui-song-va-bien/dat-lien-va-bien"
+      "same_as": "learn.explore.explore_fansipan"
     },
     "vocab.mountain": {
       "same_as": "tray.tray_mountain",

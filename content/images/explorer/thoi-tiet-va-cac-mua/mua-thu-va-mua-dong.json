@@ -173,57 +173,32 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q1.q1_flame": {
-      "same_as": "q1.q1_flame",
+    "q1.q1_scarf": {
+      "same_as": "q4.q4_scarf",
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     },
-    "q1.q1_red": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Terminalia_catappa_near_Pointe_d%27Antigue_(3).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Terminalia_catappa_near_Pointe_d%27Antigue_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Terminalia catappa near Pointe d'Antigue (3)",
-      "author": "Tournasol7",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0,
-        "top": 0.05,
-        "width": 1,
-        "height": 0.6222
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `almond_card` ở sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song (lá bàng đỏ), crop 5:2 riêng."
+    "q1.q1_tshirt": {
+      "same_as": "q1.q1_tshirt",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
     },
-    "q1.q1_cicada": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cicada._Cicadidae_-_Flickr_-_gailhampshire.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Cicada._Cicadidae_-_Flickr_-_gailhampshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cicada. Cicadidae - Flickr - gailhampshire",
-      "author": "gailhampshire from Cradley, Malvern, U.K",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0,
-        "top": 0.15,
-        "width": 1,
-        "height": 0.3038
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `tray_cicada` ở bài 2, crop 5:2."
+    "q1.q1_hat": {
+      "same_as": "w1.w1_hat",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2024-10-24_-_vivid_yellow_ginkgo_leaf_on_distant_twig_against_a_blue_sky_-_DSM4694.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/2024-10-24_-_vivid_yellow_ginkgo_leaf_on_distant_twig_against_a_blue_sky_-_DSM4694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "2024-10-24 - vivid yellow ginkgo leaf on distant twig against a blue sky - DSM4694",
-      "author": "Franz van Duns",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0,
-        "top": 0.29,
-        "width": 1,
-        "height": 0.5
-      },
-      "note": "SK-050 (designer 18/11): cùng ảnh `q4_yellow`, crop 4:3. SK-162: trước là w2; nay là hình q2 (khoá q2 giữ ảnh lá bạch quả)."
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_blue": {
+      "same_as": "vocab.autumn"
+    },
+    "q2.q2_grey": {
+      "same_as": "q3.q3_cloudy",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    },
+    "q2.q2_rain": {
+      "same_as": "q4.q4_rain",
+      "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
     },
     "q3": {
       "source": "Wikimedia Commons",
@@ -302,7 +277,7 @@
       "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
     },
     "q5.q5_spring": {
-      "same_as": "q3.q3_buds",
+      "same_as": "q2.q2_bud",
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     },
     "q5.q5_winter": {

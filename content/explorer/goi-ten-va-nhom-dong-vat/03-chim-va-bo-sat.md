@@ -387,50 +387,49 @@ feedback_false.vi: Cá sấu mẹ đẻ trứng trên bờ.
 ### q3
 id: d31a4264-47e4-4a4d-8c44-8ec983ba61bc
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which one is a reptile?
-prompt.vi: Con nào là bò sát?
+> dựa trên ô Birds (`fact` "Ducks spread oil on feathers to stay dry.")
+> SK-193 (22/12): câu cũ ("Which one is a reptile?") trùng câu q5.
+prompt.en: Which one swims but keeps its feathers dry?
+prompt.vi: Con nào bơi mà lông vẫn khô?
 image.brief: Dùng lại hình `w2` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dusk sky bamboo silhouette
 image.alt.en: The evening sky over the trees
 image.alt.vi: Trời chiều trên rặng cây
-hint.en: Look for scales on the skin.
-hint.vi: Em tìm con có vảy trên da nhé.
-explanation_correct.en: Yes! A gecko has dry, scaly skin.
-explanation_correct.vi: Đúng rồi! Thạch sùng có da khô phủ vảy nhỏ.
-explanation_wrong.en: The answer is the gecko. It has scales.
-explanation_wrong.vi: Đáp án là thạch sùng. Thạch sùng có vảy.
-> dựa trên ô Reptiles (bò sát có da khô phủ vảy; ảnh thằn lằn). Tên "thạch sùng" bé đã gặp ở thẻ Chơi bài này. SK-161 (S): hint đổi để không chép nguyên câu chính (K12).
-> Rà chữ tester 12/11 (N4): đáp án đổi từ con rắn (ảnh mới duy nhất của câu, hút mắt) sang thạch sùng, món Chơi bé vừa chạm. Cả ba ảnh bé đã gặp: thạch sùng (phần Chơi), gà mái (bài một), thỏ (bài hai). Ba con khác hẳn nhau bằng mắt. Ảnh rắn chuyển sang làm hình gốc ở câu q5.
-> [CẦN KIỂM] Da thạch sùng phủ vảy rất nhỏ, nhìn gần mới thấy; người chọn ảnh chọn ảnh đủ nét để thấy da sần.
-
-#### option q3_gecko
-correct: true
-label.en: gecko
-label.vi: thạch sùng
-image.brief: Dùng lại hình `tray_gecko`. Từ khoá tìm ảnh (EN): house gecko on wall Hemidactylus
-image.alt.en: A gecko on a wall
-image.alt.vi: Con thạch sùng trên tường
+hint.en: Think of a bird with wide feet.
+hint.vi: Em nghĩ tới con chim có bàn chân rộng nhé.
+explanation_correct.en: Yes! A duck spreads oil on its feathers.
+explanation_correct.vi: Đúng rồi! Vịt rỉa dầu lên lông.
+explanation_wrong.en: The answer is the duck. Oil keeps water off.
+explanation_wrong.vi: Đáp án là con vịt. Lớp dầu giữ lông khỏi ướt.
 
 #### option q3_hen
 correct: false
-feedback.en: A hen has feathers, not scales.
-feedback.vi: Gà mái có lông vũ, không có vảy.
+feedback.en: A hen's feathers get wet in the rain.
+feedback.vi: Trời mưa là lông gà ướt.
 label.en: hen
 label.vi: con gà mái
-image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
-image.alt.en: A hen in a yard
-image.alt.vi: Con gà mái trong sân
+image.brief: [ảnh] Ảnh đã có của câu này, giữ nguyên. Từ khoá tìm ảnh (EN): hen
+image.alt.en: A bird with a red comb
+image.alt.vi: Con chim có mào đỏ
 
-#### option q3_rabbit
+#### option q3_duck
+correct: true
+label.en: duck
+label.vi: con vịt
+image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing grass
+image.alt.en: A brown bird on the grass
+image.alt.vi: Con chim nâu trên cỏ
+
+#### option q3_gecko
 correct: false
-feedback.en: A rabbit has soft fur, not scales.
-feedback.vi: Thỏ có lông mềm, không có vảy.
-label.en: rabbit
-label.vi: con thỏ
-image.brief: Dùng lại hình `explore_fur` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): white rabbit sitting grass
-image.alt.en: A white rabbit on the grass
-image.alt.vi: Con thỏ trắng trên cỏ
+feedback.en: A gecko has scales, not feathers.
+feedback.vi: Thạch sùng có vảy, không có lông vũ.
+label.en: gecko
+label.vi: con thạch sùng
+image.brief: [ảnh] Ảnh đã có của câu này, giữ nguyên. Từ khoá tìm ảnh (EN): gecko
+image.alt.en: A small pale lizard on a wall
+image.alt.vi: Con vật nhỏ, nhạt màu trên tường
 
 ### q4
 id: 44956783-8c7b-4dff-a0f2-904fce348388
@@ -655,6 +654,7 @@ image.alt.vi: Con thạch sùng trên tường
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật; hình câu q4 là hình vẽ sân nhà dùng lại của *Hô hấp* (hình câu hỏi, không phải thẻ).
 - **Ảnh cần tìm (tám):**
   - Khởi động (một): gà con lông vàng.

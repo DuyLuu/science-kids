@@ -365,11 +365,11 @@ feedback.vi: Bên trong mỗi quả bong bóng có gì?
 ### q1
 id: 1731c66e-36d3-4722-a6aa-be39ddc5cc33
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Water (câu chính "Animals need water to drink.", hình chó uống nước)
-prompt.en: Which one can animals drink?
-prompt.vi: Con vật uống được thứ nào?
+prompt.en: A dog is thirsty. What does it need?
+prompt.vi: Chó đang khát. Nó cần gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -381,83 +381,132 @@ explanation_wrong.en: The answer is the water. Animals drink it.
 explanation_wrong.vi: Đáp án là cốc nước. Con vật uống nước.
 > DOK 1: nhớ lại ô Water. Ba ảnh bé đã gặp (cốc nước, ô tô ở kệ Chơi; đá cuội ở bài 5). *(SK-071 bước 2, 29/11: cốc nước nay là ảnh giỏ "Water"; ô tô đồ chơi bỏ khỏi Chơi, bé đã gặp ở chủ đề số hai và câu w1 bài 1. Đáp án vẫn là ảnh quen.)*
 
-#### option q1_stone
+#### option q1_cabbage
 correct: false
-feedback.en: A stone is hard and dry.
-feedback.vi: Hòn đá cứng và khô.
-label.en: pebble
-label.vi: hòn đá cuội
-image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
-image.alt.en: A smooth stone
-image.alt.vi: Hòn đá cuội
+feedback.en: That is food. The dog wants a drink.
+feedback.vi: Đó là món ăn. Chó đang muốn uống.
+label.en: cabbage leaf
+label.vi: lá bắp cải
+image.brief: Dùng lại hình `q1_cabbage` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): cabbage leaf
+image.alt.en: A green vegetable leaf
+image.alt.vi: Lá rau xanh
 
 #### option q1_water
 correct: true
 label.en: water
 label.vi: cốc nước
-image.brief: Dùng lại hình `w1_water` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): glass of water wooden table
-image.alt.en: A glass of water
-image.alt.vi: Cốc nước
+image.brief: [ảnh] Cốc nước trên bàn gỗ. Từ khoá tìm ảnh (EN): glass of water wooden table
+image.alt.en: A clear glass on a table
+image.alt.vi: Chiếc cốc trong trên bàn
 
-#### option q1_car
+#### option q1_ball
 correct: false
-feedback.en: A toy car is just for playing.
-feedback.vi: Ô tô đồ chơi chỉ để chơi thôi.
-label.en: toy car
-label.vi: ô tô đồ chơi
-image.brief: Dùng lại hình `tray_car` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): red plastic toy car side view
-image.alt.en: A red toy car
-image.alt.vi: Chiếc ô tô đồ chơi màu đỏ
+feedback.en: A ball is for playing.
+feedback.vi: Quả bóng để chơi thôi.
+label.en: ball
+label.vi: quả bóng
+image.brief: Dùng lại hình `q1_ball` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): red ball
+image.alt.en: A round red thing
+image.alt.vi: Vật tròn màu đỏ
 
 ### q2
 id: 15c5c9ea-768a-4fdd-833b-4463a551e248
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Air (câu chính "Animals breathe air all the time.", hình chó thở hổn hển)
-prompt.en: Animals need air to breathe.
-prompt.vi: Con vật cần không khí để thở.
-image.brief: Dùng lại hình `explore_air`. Từ khoá tìm ảnh (EN): dog panting
-image.alt.en: A dog panting with its tongue out
-image.alt.vi: Chú chó thè lưỡi thở hổn hển
-answer: true
-hint.en: Look at how this dog breathes.
-hint.vi: Em nhìn chú chó này thở nhé.
-explanation_correct.en: Yes! They breathe all day and night.
-explanation_correct.vi: Đúng rồi! Con vật thở cả ngày lẫn đêm.
-explanation_wrong.en: This is true. Animals need air.
-explanation_wrong.vi: Câu này đúng. Con vật cần không khí.
-feedback_false.en: This dog breathes fast after running.
-feedback_false.vi: Chú chó này chạy xong nên thở nhanh.
-> DOK 1: nhớ lại ô Air.
-> Phản hồi chỉ tả việc chó thở nhanh, không nói mục đích: chó thở hổn hển chủ yếu để hạ nhiệt, không phải để lấy thêm không khí (tester N1, 19/11).
+> dựa trên ô Air (câu chính "Animals breathe air all the time.")
+> SK-193 (22/12): tester vòng 1: câu cũ có chữ phủ định.
+prompt.en: Which one is breathing right now?
+prompt.vi: Cái nào đang thở?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of which one is alive.
+hint.vi: Em nghĩ xem cái nào là vật sống nhé.
+explanation_correct.en: Yes! A kitten breathes, even when asleep.
+explanation_correct.vi: Đúng rồi! Mèo con vẫn thở, cả khi ngủ.
+explanation_wrong.en: The answer is the kitten. It is alive.
+explanation_wrong.vi: Đáp án là mèo con. Mèo con là vật sống.
+
+#### option q2_car
+correct: false
+feedback.en: A toy car moves, but is not alive.
+feedback.vi: Ô tô đồ chơi chạy được nhưng không sống.
+label.en: toy car
+label.vi: ô tô đồ chơi
+image.brief: [ảnh] Ô tô đồ chơi. Từ khoá tìm ảnh (EN): toy car
+image.alt.en: A small thing with wheels
+image.alt.vi: Vật nhỏ có bánh xe
+
+#### option q2_kitten
+correct: true
+label.en: kitten
+label.vi: mèo con
+image.brief: [ảnh] Mèo con xám ngước nhìn. Từ khoá tìm ảnh (EN): kitten looking up
+image.alt.en: A small grey shape looking up
+image.alt.vi: Con vật nhỏ màu xám đang ngước nhìn
+
+#### option q2_balloon
+correct: false
+feedback.en: A balloon holds air, but is not alive.
+feedback.vi: Bóng bay chứa không khí nhưng không sống.
+label.en: balloon
+label.vi: quả bóng bay
+image.brief: [ảnh] Quả bóng bay đỏ trên trời xanh. Từ khoá tìm ảnh (EN): red balloon sky
+image.alt.en: A round red shape in the sky
+image.alt.vi: Vật tròn màu đỏ trên trời
 
 ### q3
 id: f1d7340d-c3b9-4634-a045-6f788b971646
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Water (hình chó uống nước) và ô Air (hình chó thở), cộng ô Food
-prompt.en: A dog only needs food to live.
-prompt.vi: Chú chó chỉ cần thức ăn là sống được.
-image.brief: Dùng lại hình `explore_water`. Từ khoá tìm ảnh (EN): dog drinking water
-image.alt.en: A dog drinking water
-image.alt.vi: Chú chó đang uống nước
-answer: false
-hint.en: Look at what this dog is doing.
-hint.vi: Em nhìn xem chú chó đang làm gì nhé.
-explanation_correct.en: A dog needs food, water and air.
-explanation_correct.vi: Chú chó cần thức ăn, nước và không khí.
-explanation_wrong.en: This is false. It needs water, too.
-explanation_wrong.vi: Câu này sai. Chó còn cần nước nữa.
-feedback_true.en: This dog needs water, too.
-feedback_true.vi: Chú chó này cũng cần nước.
-> DOK 1: nhớ lại ý chính một, nhìn ảnh. "Only" giữ câu khẳng định. Câu nói về một con vật (chó), không phải câu so nhiều con vật như câu q6.
+> dựa trên ô Water (`fact` "Dogs curl their tongue back to drink.")
+prompt.en: Which one drinks with its tongue?
+prompt.vi: Con nào uống nước bằng lưỡi?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of the pet lapping water.
+hint.vi: Em nghĩ tới con vật liếm nước để uống nhé.
+explanation_correct.en: Yes! A dog curls its tongue back.
+explanation_correct.vi: Đúng rồi! Chó cuộn lưỡi lại để uống.
+explanation_wrong.en: The answer is the dog. It laps water.
+explanation_wrong.vi: Đáp án là con chó. Chó liếm nước để uống.
+> DOK 1: nhớ lại `fact` ô Water.
+
+#### option q3_hen
+correct: false
+feedback.en: A hen dips its beak in water.
+feedback.vi: Gà nhúng mỏ vào nước để uống.
+label.en: hen
+label.vi: con gà mái
+image.brief: Dùng lại hình `q3.q3_hen` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`.
+image.alt.en: A hen in a yard
+image.alt.vi: Con gà mái trong sân
+
+#### option q3_dog
+correct: true
+label.en: dog
+label.vi: con chó
+image.brief: Dùng lại hình `q1.q1_old_dog` ở bài `lon-len/vat-song-nao-cung-co-vong-doi`.
+image.alt.en: A dog with a grey face
+image.alt.vi: Chú chó có mõm bạc
+
+#### option q3_goldfish
+correct: false
+feedback.en: A goldfish lives inside the water.
+feedback.vi: Cá vàng sống ngay trong nước.
+label.en: goldfish
+label.vi: cá vàng
+image.brief: Dùng lại hình `q5.q5_goldfish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`.
+image.alt.en: A goldfish in a tank
+image.alt.vi: Cá vàng trong bể
 
 ### q4
 id: 4cf862f5-8f7e-4c35-acfd-3e6e70459b19
 format: single_choice
-version: 1
+version: 2
 dok: 2
 > dựa trên ô Food (câu chính "Animals eat different food to grow.", hình trâu gặm cỏ)
 > ôn bài goi-ten-va-nhom-dong-vat/con-vat-an-gi (mèo ăn thịt, cá; hình cá chép đã gặp)
@@ -468,9 +517,9 @@ image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-n
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of what a cat likes to eat.
-hint.vi: Mỗi con vật ăn món khác nhau. Em nghĩ tới con mèo nhé.
-explanation_correct.en: Yes! Different animals eat different food.
-explanation_correct.vi: Đúng rồi! Mỗi con vật ăn một món khác nhau.
+hint.vi: Em nghĩ tới con mèo nhé.
+explanation_correct.en: Yes! Cats love to eat fish.
+explanation_correct.vi: Đúng rồi! Mèo rất thích ăn cá.
 explanation_wrong.en: The answer is the fish. Cats like fish.
 explanation_wrong.vi: Đáp án là con cá. Mèo thích ăn cá.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #8 6·q4):** câu cũ "A buffalo and a cat both need what?" (ý 6.1, đã hỏi năm lần) thay bằng câu hỏi ý chính hai (6.2, chưa hỏi): mỗi con vật ăn món khác nhau. Cùng ô, SC, DOK 2. `## Lộ trình` khoá câu 5 (TF) và câu 6, không khoá ô này. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
@@ -478,13 +527,13 @@ explanation_wrong.vi: Đáp án là con cá. Mèo thích ăn cá.
 
 #### option q4_grass
 correct: false
-feedback.en: Buffaloes munch grass. Cats do not.
-feedback.vi: Trâu nhai cỏ, còn mèo thì không.
+feedback.en: Buffaloes munch grass all day.
+feedback.vi: Trâu nhai cỏ cả ngày.
 label.en: grass
 label.vi: cỏ tươi
 image.brief: Dùng lại hình `q4_grass` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): bundle fresh green grass
-image.alt.en: Fresh green grass
-image.alt.vi: Cỏ tươi
+image.alt.en: Fresh green blades
+image.alt.vi: Những ngọn xanh tươi
 
 #### option q4_fish
 correct: true
@@ -494,64 +543,59 @@ image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat
 image.alt.en: A carp swimming
 image.alt.vi: Con cá chép đang bơi
 
-#### option q4_stone
+#### option q4_cabbage
 correct: false
-feedback.en: A pebble is not food for animals.
-feedback.vi: Hòn đá cuội không phải thức ăn.
-label.en: pebble
-label.vi: hòn đá cuội
-image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
-image.alt.en: A smooth stone
-image.alt.vi: Hòn đá cuội
-> [CẦN KIỂM] Mèo nhà ăn cá (và thịt); trâu ăn cỏ, không ăn cá. Mèo ăn được cá nấu chín; câu không nói cá sống hay chín.
+feedback.en: Caterpillars munch cabbage leaves.
+feedback.vi: Sâu mới thích gặm lá bắp cải.
+label.en: cabbage leaf
+label.vi: lá bắp cải
+image.brief: Dùng lại hình `q1_cabbage` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): cabbage leaf
+image.alt.en: A green vegetable leaf
+image.alt.vi: Lá rau xanh
 
 ### q5
 id: c6f13d56-5001-48c0-828a-5859698eef91
 format: true_false
-version: 1
+version: 2
 dok: 2
-> dựa trên ô People, too (câu chính "People need the same things, too.", hình bé thổi bong bóng); ba ô Food, Water, Air trước đó
-prompt.en: People need food, water and air, like animals.
-prompt.vi: Người cũng cần thức ăn, nước và không khí như con vật.
+> dựa trên ô People, too (`fact` "Bubbles hold the air you blow out."). SK-193: câu cũ (người cũng cần ba thứ) trùng ý câu q6.
+prompt.en: There is air inside soap bubbles.
+prompt.vi: Trong bong bóng xà phòng có không khí.
 image.brief: Dùng lại hình `explore_you`. Từ khoá tìm ảnh (EN): child blowing bubbles from behind
 image.alt.en: Soap bubbles floating in the air
 image.alt.vi: Bong bóng xà phòng bay trong không khí
 answer: true
-hint.en: Think of what you did today.
-hint.vi: Em nghĩ xem hôm nay em đã ăn, uống và thở thế nào nhé.
-explanation_correct.en: Yes! People need them, too.
-explanation_correct.vi: Đúng rồi! Con người cũng cần chúng.
-> version giữ 1 (SK-163 vòng 3): không dạy "người là động vật" ở bài này; cần clip.
-explanation_wrong.en: This is true. You need all three, too.
-explanation_wrong.vi: Câu này đúng. Em cũng cần cả ba thứ.
-feedback_false.en: You eat, drink and breathe every day.
-feedback_false.vi: Ngày nào em cũng ăn, uống và thở.
-> DOK 2: áp ba nhu cầu sang người, nối *Cơ thể của em* bài 1. Câu khẳng định, đáp án Đúng.
+hint.en: Think of what you blow into them.
+hint.vi: Em nghĩ xem mình thổi gì vào đó nhé.
+explanation_correct.en: Yes! You blow your breath in.
+explanation_correct.vi: Đúng rồi! Em thổi hơi của mình vào đó.
+explanation_wrong.en: This is true. Your breath fills them.
+explanation_wrong.vi: Câu này đúng. Hơi thở của em ở trong đó.
+feedback_false.en: Blow gently. Your breath goes inside.
+feedback_false.vi: Em thổi nhẹ xem, hơi đi vào trong đấy.
 
 ### q6
 id: 1acd9ad1-7be8-4575-8973-0c3b29211c12
 format: true_false
-version: 1
+version: 2
 dok: 2
+> dựa trên ô Air (câu chính "Animals breathe air all the time.")
+> SK-193 (22/12): tester vòng 1: câu cũ ("different things") bị câu q4 gợi ý và khó phân định.
 misconception: animals_need_different_things
-> dựa trên ô Food, Water, Air (câu chính ba ô: con vật nào cũng cần thức ăn, nước, không khí; hình mèo là hình đã gặp)
-prompt.en: Each animal needs different things to live.
-prompt.vi: Mỗi con vật cần những thứ khác nhau để sống.
-image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
-image.alt.en: A cat on a step
-image.alt.vi: Con mèo trên bậc thềm
+prompt.en: An ant and a cat need different things.
+prompt.vi: Kiến và mèo cần những thứ khác nhau.
+image.brief: Dùng lại hình `q1_ant` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): ant leaf
+image.alt.en: A tiny ant on a leaf
+image.alt.vi: Con kiến bé xíu trên lá
 answer: false
-hint.en: Think of a cat and a buffalo.
-hint.vi: Em nghĩ về con mèo và con trâu nhé.
-explanation_correct.en: All animals need food, water and air.
-explanation_correct.vi: Con vật nào cũng cần thức ăn, nước và không khí.
-explanation_wrong.en: This is false. Their needs are the same.
-explanation_wrong.vi: Câu này sai. Con vật cần những thứ giống nhau.
-feedback_true.en: A cat and a buffalo both drink water.
-feedback_true.vi: Mèo và trâu đều uống nước.
-> Câu misconception (`animals_need_different_things`), DOK 2: bé thấy mỗi con ăn một món nên nghĩ nhu cầu khác nhau, sẽ chạm Đúng. Bé áp ô Food (món khác nhau) cùng ô Water, Air và câu q4 để bác.
-> Hình là một con mèo đứng yên (vật bé nghĩ tới), không ăn, không uống; không tự làm bằng chứng. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
-> Khác key `all_animals_eat_same` (*Gọi tên và nhóm động vật* bài 6, quan niệm ngược: "con nào cũng ăn giống nhau"). Hai câu cùng dạy "món khác nhau", câu này thêm "nhu cầu giống nhau".
+hint.en: Think of food, water and air.
+hint.vi: Em nghĩ tới thức ăn, nước và không khí nhé.
+explanation_correct.en: Both need food, water and air to live.
+explanation_correct.vi: Cả hai đều cần thức ăn, nước và không khí để sống.
+explanation_wrong.en: This is false. Both need food, water and air.
+explanation_wrong.vi: Câu này sai. Cả hai đều cần thức ăn, nước và không khí.
+feedback_true.en: A tiny ant breathes and drinks, too.
+feedback_true.vi: Con kiến bé xíu cũng thở và uống nước.
 
 ## Từ vựng
 
@@ -621,6 +665,7 @@ image.alt.vi: Con voi dưới nước
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, q2, q3, q4, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật, trừ hình câu w3 (`tray_stomach`, hình của Discoverer *Hô hấp*, câu `true_false` một hình). Không hình tự vẽ mới, không hình ghép.
 - **Ảnh mới chỉ dùng ở bài này:** chó uống nước (`explore_water`), chó thở hổn hển (`explore_air`), bong bóng xà phòng bay (`explore_you`; brief xin bạn nhỏ thổi bong bóng không thấy mặt, ảnh đã chọn 19/11 chỉ có bong bóng trên phố, không có người), khăn vải phơi bay trên dây trong gió (`tray_wind`, từ `air` có mục cắt 2:1 riêng; thêm 19/11, thay hình gió trên cánh đồng lúa của Discoverer *Hô hấp*; không dùng ảnh diều vì diều là đồ chơi, trùng nhóm bẫy).
 - **Ảnh dùng lại:** bài 1 `explore_old` (w2), bài 5 `explore_dry` (w1); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre), `q4_grass` (món Chơi, q4), `q4_banana` (món Chơi), bài 2 `explore_big_small` (thẻ thưởng), bài 6 `explore_plants` (ô Food, từ `need`); *Chuỗi thức ăn* bài 2 `w2` chuột (q4); *Sinh vật sống ở đâu?* bài 1 `tray_car` (món Chơi, q1); *Thời tiết và các mùa* bài 1 `tray_ball` (món Chơi); Discoverer *Hô hấp* `w1_water` (món Chơi, q1, q4), `w1_stone` (q1), `tray_stomach` (w3); Discoverer *Khủng long* `w3_cat` (q6).

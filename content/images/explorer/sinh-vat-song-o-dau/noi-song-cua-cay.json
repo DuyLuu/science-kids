@@ -391,26 +391,16 @@
       },
       "note": "SK-046 (designer 14/11): Giọt nước tròn trên lá sen. Crop cho khung sq."
     },
-    "q3.q3_sun": {
-      "same_as": "learn.explore.explore_sunny",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_sunny` (thoi-tiet-va-cac-mua/thoi-tiet-hom-nay) → ảnh gốc thoi-tiet-va-cac-mua/thoi-tiet-hom-nay learn.explore.explore_sunny"
+    "q3.q3_tree": {
+      "same_as": "q5.q5_mango",
+      "lesson": "lon-len/vat-song-nao-cung-co-vong-doi"
     },
-    "q3.q3_bottle": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bottle_of_Water.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bottle_of_Water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A bottle of water",
-      "author": "Jiafei Slay Queen",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q4.q4_bottle` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không qua nhóm tuổi; brief `q4_bottle`).",
-      "crop": {
-        "left": 0,
-        "top": 0.1,
-        "width": 1.0,
-        "height": 0.3
-      }
+    "q3.q3_mangrove": {
+      "same_as": "q4.q4_mangrove",
+      "lesson": "noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay"
+    },
+    "q3.q3_rice": {
+      "same_as": "q5.q5_rice"
     }
   }
 }

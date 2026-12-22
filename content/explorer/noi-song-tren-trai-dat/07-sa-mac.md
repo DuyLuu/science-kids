@@ -386,63 +386,71 @@ image.alt.vi: Con thằn lằn đuôi gai
 ### q2
 id: e8c8d51a-16b9-4468-becd-498db1244d49
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: Deserts get lots of rain.
-prompt.vi: Sa mạc có rất nhiều mưa.
+> dựa trên ô Sahara (`fact` "At night, the sand can get cold.")
+> SK-193 (22/12): câu cũ ("Deserts get lots of rain.") quá dễ đoán là Sai.
+prompt.en: At night, desert sand can get cold.
+prompt.vi: Ban đêm, cát sa mạc có thể lạnh.
 image.brief: Dùng lại hình `explore_sahara`. Từ khoá tìm ảnh (EN): Sahara dunes
 image.alt.en: Big sand dunes in the Sahara
 image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
-answer: false
-hint.en: Look at the sand and the sky.
-hint.vi: Em nhìn cát và bầu trời trong hình nhé.
-explanation_correct.en: Deserts are very dry, with little rain.
-explanation_correct.vi: Sa mạc rất khô và rất ít mưa.
-explanation_wrong.en: This is false. Rain is rare in deserts.
-explanation_wrong.vi: Câu này sai. Ở sa mạc hiếm khi có mưa.
-feedback_true.en: Desert sand stays dry almost all year.
-feedback_true.vi: Cát sa mạc khô gần như quanh năm.
-> DOK 1: nhớ lại ý chính một. Câu khẳng định, đáp án Sai, không chữ phủ định ("lots of" là khẳng định). Ảnh đồi cát khô, trời quang là bằng chứng cho phía đúng; gợi ý trỏ tới điều nhìn thấy.
-> `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng" ở Tổng kết).
-> [CẦN KIỂM] Ở sa mạc nóng, có nơi nhiều tháng liền không mưa.
-> dựa trên ô Sahara (câu chính "The Sahara is a dry, sandy desert.", hình đồi cát khô).
+answer: true
+hint.en: Think: is the Sun out at night?
+hint.vi: Em nghĩ xem ban đêm có Mặt Trời không nhé.
+explanation_correct.en: Yes! The heat leaves after sunset.
+explanation_correct.vi: Đúng rồi! Mặt Trời lặn, hơi nóng bay đi.
+explanation_wrong.en: This is true. The Sun is gone then.
+explanation_wrong.vi: Câu này đúng. Lúc đó không còn Mặt Trời.
+feedback_false.en: Hot sand cools down after dark.
+feedback_false.vi: Trời tối, cát nóng nguội dần.
 
 ### q3
 id: 96074282-2e73-4aea-8cec-7c12cf34921e
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which desert animal hides from the sun?
-prompt.vi: Con vật sa mạc nào trốn nắng?
+> dựa trên ô Camel (câu chính "A camel can walk far on hot sand.")
+> SK-193 (22/12): câu cũ (cáo fennec trốn nắng) có hai lựa chọn và cùng đáp án với q5.
+prompt.en: Which one can carry you across a desert?
+prompt.vi: Con nào chở em qua sa mạc được?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of who sleeps in a hole.
-hint.vi: Em nghĩ tới con ngủ trong hang nhé.
-explanation_correct.en: Yes! A fennec fox sleeps under the sand.
-explanation_correct.vi: Đúng rồi! Cáo fennec ngủ trong hang dưới cát.
-explanation_wrong.en: The answer is the fennec fox. It hides all day.
-explanation_wrong.vi: Đáp án là cáo fennec. Cáo trốn nắng cả ngày.
-> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 7 · q3): câu cũ "Where can desert animals find water?" (ốc đảo; ý một, đã hỏi bốn lần) đổi sang ý ba (có con vật trốn nắng cả ngày), ý chưa có câu nào hỏi. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại `fact` ô "Fennec fox"), hai lựa chọn, đều là ô Học hôm nay. Lạc đà đi trên cát nóng ban ngày (câu chính ô "Camel"), nên là lựa chọn sai rõ. Câu q6 (bướu lạc đà, misconception chủ đề) giữ. Câu EN bảy từ. Đổi cả câu; khoá mới `q3_fennec`, `q3_camel`; bỏ `q3_oasis`, `q3_dunes` (dùng lại ảnh ô Học, không chỗ nào trỏ khoá của bài này).
-> dựa trên ô Fennec fox (`fact` "It sleeps under the sand all day."). SK-162: hint rút còn bảy từ (`hint_too_long`).
+hint.en: Think of a hump on its back.
+hint.vi: Em nghĩ tới cái bướu trên lưng nhé.
+explanation_correct.en: Yes! A camel can walk far without water.
+explanation_correct.vi: Đúng rồi! Lạc đà đi xa mà chưa cần uống nước.
+explanation_wrong.en: The answer is the camel. It needs little water.
+explanation_wrong.vi: Đáp án là lạc đà. Lạc đà cần ít nước.
 
-#### option q3_fennec
-correct: true
-label.en: fennec fox
-label.vi: cáo fennec
-image.brief: Dùng lại hình `explore_fennec`. Từ khoá tìm ảnh (EN): fennec fox
-image.alt.en: A sandy-coloured fox
-image.alt.vi: Con cáo màu cát
+#### option q3_elephant
+correct: false
+feedback.en: An elephant drinks lots of water each day.
+feedback.vi: Mỗi ngày voi uống rất nhiều nước.
+label.en: elephant
+label.vi: con voi
+image.brief: Dùng lại hình `q3_elephant` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): elephants in water
+image.alt.en: Two big grey animals in water
+image.alt.vi: Hai con vật to màu xám dưới nước
 
 #### option q3_camel
-correct: false
-feedback.en: A camel walks far on the hot sand.
-feedback.vi: Lạc đà đi rất xa trên cát nóng.
+correct: true
 label.en: camel
 label.vi: lạc đà
-image.brief: Dùng lại hình `explore_camel`. Từ khoá tìm ảnh (EN): camel on sand dunes
-image.alt.en: A camel on the sand
-image.alt.vi: Lạc đà trên cát
+image.brief: Dùng lại hình `q1_camel` ở bài `noi-song-tren-trai-dat/moi-con-vat-mot-noi-song`. Từ khoá tìm ảnh (EN): camel on sand
+image.alt.en: A tall animal on the sand
+image.alt.vi: Con vật cao trên cát
+
+#### option q3_buffalo
+correct: false
+feedback.en: A buffalo needs wet mud to stay cool.
+feedback.vi: Trâu cần bùn ướt để mát người.
+label.en: buffalo
+label.vi: con trâu
+image.brief: Dùng lại hình `q1_buffalo` ở bài `chuoi-thuc-an/moi-loai-mot-vai`. Từ khoá tìm ảnh (EN): water buffalo
+image.alt.en: A dark animal with big horns
+image.alt.vi: Con vật sẫm màu, sừng to
 
 ### q4
 id: c1edc6d9-6091-4ab4-9404-53d1fd770788
@@ -493,17 +501,17 @@ image.alt.vi: Đồng bằng rộng có vài cây
 ### q5
 id: a2dc2113-fa18-4552-94d6-15e8d908ca7a
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Which fox lives in the hot desert?
-prompt.vi: Con cáo nào sống ở sa mạc nóng?
+prompt.en: Which animal can live in the hot desert?
+prompt.vi: Con nào sống được ở sa mạc nóng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look at each fox's ears.
-hint.vi: Em nhìn đôi tai của mỗi con cáo nhé.
-explanation_correct.en: Yes! Fennec foxes sleep in cool holes all day.
-explanation_correct.vi: Đúng rồi! Cáo fennec ngủ trong hang mát suốt ban ngày.
+hint.en: Look at each animal's ears.
+hint.vi: Em nhìn đôi tai của mỗi con nhé.
+explanation_correct.en: Yes! Its big ears let heat out.
+explanation_correct.vi: Đúng rồi! Đôi tai to giúp nó toả bớt nóng.
 explanation_wrong.en: The answer is the fennec fox. Big ears keep it cool.
 explanation_wrong.vi: Đáp án là cáo fennec. Đôi tai to giúp cáo mát mẻ.
 > DOK 2, câu `apply`: so hai con cáo (cùng là cáo, khác tai, khác lông) rồi suy ra con nào hợp nơi nóng, dùng câu chính ô "Fennec fox" và câu w3 (cáo Bắc Cực tai nhỏ). Gợi ý trỏ tới bằng chứng nhìn thấy (tai), không nói tai nào hợp nơi nào.
@@ -529,26 +537,36 @@ image.brief: Dùng lại hình `explore_fennec`. Từ khoá tìm ảnh (EN): Vul
 image.alt.en: A sandy-coloured fox
 image.alt.vi: Con vật màu cát, đôi tai to
 
+#### option q5_reindeer
+correct: false
+feedback.en: A reindeer has thick fur for the cold.
+feedback.vi: Tuần lộc có lông dày để chống rét.
+label.en: reindeer
+label.vi: tuần lộc
+image.brief: Dùng lại hình `q4_reindeer` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): reindeer
+image.alt.en: An animal with antlers on cold land
+image.alt.vi: Con vật có gạc trên vùng đất lạnh
+
 ### q6
 id: 75305184-5957-4458-9eca-0966519ad164
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: camel_hump_water
-prompt.en: A camel keeps water in its hump.
-prompt.vi: Lạc đà chứa nước trong cái bướu.
+prompt.en: A camel's hump has fat inside.
+prompt.vi: Trong bướu lạc đà có mỡ.
 image.brief: Dùng lại hình `explore_camel`. Từ khoá tìm ảnh (EN): Camelus dromedarius
 image.alt.en: A camel on the sand
 image.alt.vi: Lạc đà trên cát
-answer: false
+answer: true
 hint.en: Think about food for very long walks.
 hint.vi: Em nghĩ tới thức ăn cho những chuyến đi rất xa nhé.
-explanation_correct.en: A camel's hump is full of fat.
-explanation_correct.vi: Bướu lạc đà chứa đầy mỡ.
-explanation_wrong.en: This is false. The hump stores fat.
-explanation_wrong.vi: Câu này sai. Bướu lạc đà chứa mỡ.
-feedback_true.en: A camel drinks lots of water at once.
-feedback_true.vi: Lạc đà uống rất nhiều nước trong một lần.
+explanation_correct.en: Yes! The fat is food for later.
+explanation_correct.vi: Đúng rồi! Mỡ là thức ăn để dành.
+explanation_wrong.en: This is true. The hump stores fat.
+explanation_wrong.vi: Câu này đúng. Bướu lạc đà chứa mỡ.
+feedback_false.en: Remember the lunchbox a camel carries.
+feedback_false.vi: Em nhớ hộp cơm lạc đà mang theo nhé.
 > Câu misconception (`camel_hump_water`), bằng hình, DOK 2: bé đã nghe "lạc đà trữ nước trong bướu" sẽ chạm ngón cái lên. Bé áp điều đã học (`fact` ô "Camel": "Its hump stores fat, like a lunchbox.", từ SK-070; trước là ví dụ một) để bác câu nói. Câu chỉ kiểm một việc: trong bướu có gì.
 > Hình là lạc đà đứng trên cát, thấy bướu; ảnh không làm bằng chứng cho phía nào. Gợi ý là cách nghĩ (mỡ là thức ăn để dành cho chuyến đi xa), không trỏ tới ô "Camel" (`fact` của ô là phán quyết, từ SK-070; trước là ví dụ một). Phản hồi nói chỗ nước thật sự đi vào (lạc đà uống rất nhiều một lần), không lặp ý gợi ý.
 > `explanation_correct` đứng một mình được, đúng chữ `correction.en` ở `_topic.md`: "A camel keeps water in its hump." → "A camel's hump is full of fat.".
@@ -633,6 +651,7 @@ image.alt.vi: Con cáo màu cát
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không bản đồ, không quả địa cầu. Không người, không người cưỡi lạc đà, không yên cương. Không xương rồng. Không ảnh đồi cát Việt Nam làm sa mạc. Không ảnh sa mạc ban đêm, không chuột nhảy, không bọ cạp, không linh dương Dorcas.
 - **Ảnh mới (năm):** đồi cát Xa-ha-ra (`explore_sahara`); ốc đảo có cây chà là và mặt nước (`explore_oasis`); lạc đà một bướu không yên cương (`explore_camel`); cáo fennec trên cát (`explore_fennec`); thằn lằn đuôi gai (`tray_lizard`). Năm ảnh đều là hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key và `alt`.
 - **Ảnh dùng lại:**

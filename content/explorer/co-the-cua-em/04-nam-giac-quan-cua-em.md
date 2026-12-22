@@ -316,7 +316,7 @@ image.alt.en: A bowl of sugar
 image.alt.vi: Bát đường
 feedback.en: Think of a spoonful. How is it?
 feedback.vi: Em nghĩ tới một thìa đầy. Vị thế nào nhỉ?
-> Hình gốc của cả chủ đề: bài 6 dùng lại ở câu q1 (`q1_sugar`) và q2. Giữ là thẻ, khoá không đổi. Kệ này không có muối (bát đường và bát muối trông giống nhau).
+> Hình gốc của cả chủ đề: bài 6 dùng lại ở câu q2. Giữ là thẻ, khoá không đổi. Kệ này không có muối (bát đường và bát muối trông giống nhau).
 
 #### item tray_rain
 label.en: Rain on the roof
@@ -332,23 +332,24 @@ feedback.vi: Em nhắm mắt lại, lắng tai. Cái gì đang rơi?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q5, ba thẻ).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Sai, q6 Đúng), `order_sequence` (q5, ba thẻ).
+> SK-193 (content-editor, nháp AI): q1, q2 thôi chép câu ô Học; q3 bỏ lựa chọn "suy nghĩ", "co duỗi" (không cùng loại); q6 đổi sang câu Đúng (câu cũ có chữ "Only").
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính (app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình). Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Mọi lựa chọn và thẻ là hình vẽ bộ phận cùng bộ của Discoverer (mắt, tai, mũi, lưỡi, bàn tay): một câu một loại hình.
 
 ### q1
 id: f6781fd0-07b4-4c6a-a7b7-50e8de9c0e54
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô See (câu chính "You see with your eyes.")
-prompt.en: Which part do you see with?
-prompt.vi: Em nhìn bằng bộ phận nào?
+prompt.en: You watch a kite. Which part helps?
+prompt.vi: Em ngắm cánh diều. Bộ phận nào giúp?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Close this part and everything goes dark.
-hint.vi: Em nhắm bộ phận này lại thì mọi thứ tối đen.
+hint.en: Think how you find it up high.
+hint.vi: Em nghĩ xem làm sao tìm được diều nhé.
 explanation_correct.en: Yes! Your eyes see colours and shapes.
 explanation_correct.vi: Đúng rồi! Mắt giúp em thấy màu sắc và hình dạng.
 explanation_wrong.en: The answer is the eye. You see with eyes.
@@ -386,72 +387,71 @@ image.alt.vi: Cái mũi
 ### q2
 id: ca539652-4f12-44de-aff6-8beb88c76416
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Smell (câu chính "You smell with your nose.")
-prompt.en: You smell flowers with your nose.
-prompt.vi: Em ngửi mùi hoa bằng mũi.
-image.brief: Dùng lại hình `w2` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): jasmine flowers white close up
-image.alt.en: White jasmine flowers
-image.alt.vi: Những bông hoa nhài trắng
-answer: true
-hint.en: Think of walking past a jasmine bush.
-hint.vi: Em nghĩ tới lúc đi ngang khóm hoa nhài nhé.
-explanation_correct.en: Yes! Your nose smells lemongrass, too.
-explanation_correct.vi: Đúng rồi! Mũi em cũng ngửi được mùi sả.
-explanation_wrong.en: This is true. Your nose smells flowers.
-explanation_wrong.vi: Câu này đúng. Em ngửi mùi hoa bằng mũi.
-feedback_false.en: Jasmine flowers smell nice to your nose.
-feedback_false.vi: Hoa nhài toả mùi thơm, mũi em ngửi thấy.
-> DOK 1: nhớ lại câu chính và ví dụ "jasmine flowers" của ô "Smell" (từ SK-070 lô 2 ví dụ không còn được đọc; câu chính "You smell with your nose." đủ cho câu này). Hình là đúng vật được nói tới (hoa nhài), không có mũi hay người.
+> dựa trên ô See (`fact` "Your eyes need light to see anything.")
+prompt.en: Your eyes can see in total darkness.
+prompt.vi: Trong bóng tối đen kịt, mắt em vẫn thấy.
+image.brief: [ảnh] Rừng ban đêm, gần như tối đen. Từ khoá tìm ảnh (EN): dark night forest
+image.alt.en: A forest at night, almost black
+image.alt.vi: Khu rừng ban đêm tối đen
+answer: false
+hint.en: Think of a room with no lamp.
+hint.vi: Em nghĩ tới căn phòng tắt hết đèn nhé.
+explanation_correct.en: Your eyes need light to see.
+explanation_correct.vi: Mắt cần có ánh sáng mới nhìn thấy.
+explanation_wrong.en: This is false. Eyes need light.
+explanation_wrong.vi: Câu này sai. Mắt cần ánh sáng.
+feedback_true.en: In the dark, you turn on a lamp.
+feedback_true.vi: Trời tối, em phải bật đèn lên.
+> DOK 1: nhớ lại `fact` ô See.
 
 ### q3
 id: 0233cd62-8f6f-448c-96e3-50ee06f1e25b
 format: single_choice
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Touch (`fact` "Eyes, ears, nose, tongue, skin: five senses."), năm ô Học
-prompt.en: Which one is one of your senses?
-prompt.vi: Đâu là một giác quan của em?
+> dựa trên ô Touch (câu chính "You feel things with your skin.")
+prompt.en: Which one can your hands touch?
+prompt.vi: Tay em sờ được thứ nào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Remember the five pictures you tapped.
-hint.vi: Em nhớ lại năm hình vừa chạm nhé.
-explanation_correct.en: Yes! Hearing is one of five main senses.
-explanation_correct.vi: Đúng rồi! Nghe là một trong năm giác quan chính.
-explanation_wrong.en: The answer is hear. You hear with your ears.
-explanation_wrong.vi: Đáp án là nghe. Em nghe bằng tai.
-> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #6 4·q3):** câu cũ "Which part hears the school drum?" (ý 4.2, đã hỏi năm lần) thay bằng câu hỏi ý chính một (4.1, chưa hỏi), có từ `core` "sense". Cùng ô, cùng SC, cùng DOK 1; `## Lộ trình` chỉ khoá câu 5 (OS) và câu 6. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
-> DOK 1: nhớ lại năm ô Học (mỗi ô một giác quan, tên ô là động từ "See", "Hear"…). Nhãn lựa chọn là việc làm, như tên ô; hình là bộ phận làm việc đó, cùng bộ hình vẽ. Suy nghĩ (bộ não, bài 3) và co duỗi (đầu gối, bài 2) là việc của cơ thể nhưng không phải giác quan. Đáp án đúng vẫn ở chỗ ba trong file.
+hint.en: Think what you can hug at home.
+hint.vi: Em nghĩ xem ở nhà em ôm được gì.
+explanation_correct.en: Yes! Touch is one of your senses.
+explanation_correct.vi: Đúng rồi! Sờ là một giác quan của em.
+explanation_wrong.en: The answer is the pillow. It is near.
+explanation_wrong.vi: Đáp án là cái gối. Gối ở ngay gần em.
+> DOK 1: nhận ra thứ cảm nhận được bằng da. Hai lựa chọn sai chỉ nhìn thấy (cầu vồng, Mặt Trời), không sờ tới được.
 
-#### option q3_think
+#### option q3_rainbow
 correct: false
-feedback.en: Your brain helps you think.
-feedback.vi: Bộ não giúp em suy nghĩ.
-label.en: think
-label.vi: suy nghĩ
-image.brief: Dùng lại hình `q2_brain` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
-image.alt.en: A brain
-image.alt.vi: Bộ não
+feedback.en: A rainbow is far up in the sky.
+feedback.vi: Cầu vồng ở tít trên trời.
+label.en: rainbow
+label.vi: cầu vồng
+image.brief: Dùng lại hình `q1_rainbow` ở bài `co-the-cua-em/nhin-ngui-va-nghe`. Từ khoá tìm ảnh (EN): rainbow over green field
+image.alt.en: A rainbow over green fields
+image.alt.vi: Cầu vồng trên cánh đồng xanh
 
-#### option q3_bend
+#### option q3_sun
 correct: false
-feedback.en: Your knees help you bend your legs.
-feedback.vi: Đầu gối giúp em co chân.
-label.en: bend
-label.vi: co duỗi
-image.brief: Dùng lại hình `tray_knee` ở bài `co-the-cua-em/bo-phan-ben-ngoai-co-the`.
-image.alt.en: A knee
-image.alt.vi: Đầu gối
+feedback.en: The Sun is very far away.
+feedback.vi: Mặt Trời ở rất xa em.
+label.en: the Sun
+label.vi: Mặt Trời
+image.brief: Dùng lại hình `q3_sunny` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): bright sun blue sky
+image.alt.en: The bright sun in the sky
+image.alt.vi: Mặt Trời chói sáng trên trời
 
-#### option q3_hear
+#### option q3_pillow
 correct: true
-label.en: hear
-label.vi: nghe
-image.brief: Dùng lại hình `w1_ear` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
-image.alt.en: An ear
-image.alt.vi: Một cái tai
+label.en: pillow
+label.vi: cái gối
+image.brief: Dùng lại hình `q3_pillow` ở bài `co-the-cua-em/nem-va-so`. Từ khoá tìm ảnh (EN): white pillow plain background
+image.alt.en: A pillow
+image.alt.vi: Cái gối
 
 ### q4
 id: 9cdbc0f0-c9cf-49e2-ab54-6e49107bafde
@@ -546,27 +546,26 @@ image.alt.vi: Cái mũi
 ### q6
 id: b56bdd5a-d565-4e98-b6e7-f7d25a6be47c
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: touch_only_hands
 > dựa trên ô Touch (câu chính "You feel things with your skin.", ảnh bàn chân trần)
-prompt.en: Only the skin on your hands can feel.
-prompt.vi: Chỉ có da ở bàn tay mới cảm nhận được.
-image.brief: Dùng lại hình `q5_hand` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
-image.alt.en: A hand
-image.alt.vi: Một bàn tay
-answer: false
-hint.en: Think about bare feet on the grass.
-hint.vi: Em nghĩ tới đôi bàn chân trần trên bãi cỏ nhé.
-explanation_correct.en: Skin all over your body can feel.
-explanation_correct.vi: Da khắp cơ thể em đều cảm nhận được.
-explanation_wrong.en: This is false. Your feet and face feel, too.
-explanation_wrong.vi: Câu này sai. Bàn chân và mặt em cũng cảm nhận được.
-feedback_true.en: Your face feels the wind, too.
-feedback_true.vi: Mặt em cũng thấy gió thổi.
-> Câu misconception (`touch_only_hands`), bằng hình, DOK 2: bé còn nghĩ "chỉ sờ bằng bàn tay" sẽ chạm Đúng. Bé áp ý chính ba và ô "Touch" (bàn chân, má) để bác câu nói. Từ SK-070 lô 2 ví dụ ô "Touch" không còn được đọc và cố ý không đưa vào `fact` (bài học lô 1 mục 6): bé dựa vào ảnh bàn chân trần và câu chính "with your skin" (app không đọc câu ví dụ từ vựng; tester lô 2 Nên sửa 1). Câu chỉ kiểm một việc: ngoài bàn tay, chỗ khác trên cơ thể có cảm nhận được không.
-> Hình là bàn tay xoè (đúng vật được nói tới), không làm bằng chứng cho phía nào. Gợi ý trỏ tới ảnh ô "Touch" (bằng chứng); phản hồi nói một chỗ khác (má), không lặp ý gợi ý.
-> `explanation_correct` đứng một mình cho thẻ "Ý sai → Ý đúng": "Only the skin on your hands can feel." → "Skin all over your body can feel.".
+prompt.en: Your face can feel the wind.
+prompt.vi: Mặt em cảm nhận được gió thổi.
+image.brief: [ảnh] Bạn nhỏ thả diều trên đồng cỏ lúc trời gió. Từ khoá tìm ảnh (EN): child flying kite windy
+image.alt.en: A child flying a kite on a windy day
+image.alt.vi: Bạn nhỏ thả diều lúc trời gió
+answer: true
+hint.en: Think about standing in front of a fan.
+hint.vi: Em nghĩ tới lúc đứng trước quạt nhé.
+explanation_correct.en: Yes! Skin on your face can feel.
+explanation_correct.vi: Đúng rồi! Da mặt em cũng cảm nhận được.
+explanation_wrong.en: This is true. Your face has skin.
+explanation_wrong.vi: Câu này đúng. Mặt em cũng có da.
+feedback_false.en: A cool breeze touches your cheeks.
+feedback_false.vi: Gió mát chạm vào má em.
+> Câu misconception (`touch_only_hands`), DOK 2: bé còn nghĩ "chỉ sờ bằng bàn tay" sẽ chạm Sai. SK-193: đổi sang câu Đúng (câu cũ có chữ "Only"). Từ SK-070 lô 2 ví dụ ô "Touch" không còn được đọc và cố ý không đưa vào `fact` (bài học lô 1 mục 6): bé dựa vào ảnh bàn chân trần và câu chính "with your skin" (app không đọc câu ví dụ từ vựng; tester lô 2 Nên sửa 1). Câu chỉ kiểm một việc: ngoài bàn tay, chỗ khác trên cơ thể có cảm nhận được không.
+> Hình là bạn nhỏ ngoài trời (SK-193), không làm bằng chứng cho phía nào.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #6 4·q6):** giữ ý 4.3, key `touch_only_hands`, format, DOK và đáp án Sai; `prompt` thêm từ `core` "skin" (trước "Only your hands can feel things.", từ "skin" chưa có trong Quiz). Câu vẫn là câu khẳng định, tám từ EN. Cần `tts` lại `prompt.en`, `prompt.vi` (id giữ: cùng câu, chỉ đổi chữ). Câu q5 `order_sequence` (vị trí mắt, mũi, lưỡi; không gắn ý chính) giữ là OS cũ, ngoại lệ đã ghi ở SK-082.
 
 ## Từ vựng
@@ -636,6 +635,7 @@ image.alt.vi: Một con mắt
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Ảnh mới (ba):** `explore_touch` (đôi bàn chân trần trẻ em trên cỏ, không mặt, không giày dép, không vết thương), `tray_sugar` (bát đường cát trắng có thìa, không bao bì), `tray_lemongrass` (bó sả tươi). `explore_touch` và `tray_sugar` là hình gốc của cả chủ đề (bài 6 dùng lại): giữ đúng key.
 - **Hình vẽ mới:** không có.
 - **Hình dùng lại:**

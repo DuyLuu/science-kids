@@ -321,7 +321,7 @@ feedback.vi: Em nhìn xem, nó nhô lên thành những gò tròn.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1 ba lựa chọn, q4 hai lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q5 Sai, q6 Sai).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1 tới q4; ba lựa chọn), `true_false` (q5 Sai, q6 Đúng). SK-193 (22/12).
 > Hình câu `single_choice` là hàng rào tre trung tính. Mọi lựa chọn là ảnh chụp bé đã gặp (hôm nay hay ở bài 1).
 
 ### q1
@@ -373,55 +373,106 @@ image.alt.vi: Nước xanh mênh mông tới chân trời
 
 ### q2
 id: 1ee407df-ad1e-4a22-be0c-5250a6448438
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Near rivers (câu chính "Plains are often near big rivers.").
-prompt.en: Plains are often near big rivers.
-prompt.vi: Đồng bằng thường ở gần những con sông lớn.
-image.brief: Dùng lại hình `explore_water` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): winding river aerial fields
-image.alt.en: Water winding through rice fields
-image.alt.vi: Dải nước uốn lượn qua ruộng lúa
-answer: true
-hint.en: Look at the land beside the water.
-hint.vi: Em nhìn phần đất hai bên bờ nước nhé.
-explanation_correct.en: Yes! Rivers bring water to the fields.
-explanation_correct.vi: Đúng rồi! Sông đưa nước về ruộng.
-explanation_wrong.en: This is true. Big rivers flow through plains.
-explanation_wrong.vi: Câu này đúng. Sông lớn chảy qua đồng bằng.
-feedback_false.en: Flat rice fields line this river.
-feedback_false.vi: Ruộng lúa phẳng nằm dọc dòng sông này.
-> DOK 1: nhớ lại ý chính hai. Hình là đúng vật được nói tới (sông qua ruộng phẳng).
+> dựa trên ô Near rivers (`fact` "On flat land, rivers bend like a snake.").
+prompt.en: What bends like a snake across the land?
+prompt.vi: Cái gì uốn lượn như con rắn trên mặt đất?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think what is long and winding.
+hint.vi: Em nghĩ xem cái gì dài và ngoằn ngoèo nhé.
+explanation_correct.en: Yes! The river turns left and right.
+explanation_correct.vi: Đúng rồi! Sông lượn qua trái, qua phải.
+explanation_wrong.en: The answer is the river. It winds along.
+explanation_wrong.vi: Đáp án là dòng sông. Sông uốn lượn chảy đi.
+> SK-193: câu Đúng cũ chép ý chính hai (trùng q4).
+
+#### option q2_lake
+correct: false
+feedback.en: A lake sits still, ringed by land.
+feedback.vi: Hồ nằm yên, có đất bao quanh.
+label.en: lake
+label.vi: cái hồ
+image.brief: Dùng lại hình `explore_lake` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): calm lake trees shore
+image.alt.en: Calm water ringed by trees
+image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
+
+#### option q2_river
+correct: true
+label.en: river
+label.vi: dòng sông
+image.brief: Dùng lại hình `explore_water` ở bài `nui-song-va-bien/dat-lien-va-bien`.
+image.alt.en: A wide river with ripples
+image.alt.vi: Dòng sông rộng gợn sóng
+
+#### option q2_rocks
+correct: false
+feedback.en: These are big, round rocks.
+feedback.vi: Đây là những tảng đá tròn to.
+label.en: rocks
+label.vi: tảng đá
+image.brief: Dùng lại hình `q1_rocky` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): rocky beach waves
+image.alt.en: Big round rocks by the sea
+image.alt.vi: Tảng đá tròn lớn bên bờ biển
 
 ### q3
 id: 875627a9-6bdb-469f-adda-613deed3b596
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
 > dựa trên ô Rice fields (câu chính "Many rice fields grow on the plains.").
-prompt.en: Many rice fields grow on the plains.
-prompt.vi: Trên đồng bằng có nhiều ruộng lúa.
-image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+prompt.en: What do people often grow on plains?
+prompt.vi: Trên đồng bằng, người ta hay trồng cây gì?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of food we eat every day.
+hint.vi: Em nghĩ tới món mình ăn hằng ngày nhé.
+explanation_correct.en: Yes! Rice grows well in wet fields.
+explanation_correct.vi: Đúng rồi! Lúa lớn tốt trên ruộng có nước.
+explanation_wrong.en: The answer is rice. Plains grow much rice.
+explanation_wrong.vi: Đáp án là lúa. Đồng bằng trồng nhiều lúa.
+> SK-193: câu Đúng cũ chép nguyên câu ô Rice fields.
+
+#### option q3_cactus
+correct: false
+feedback.en: A cactus grows in dry sand.
+feedback.vi: Xương rồng mọc trên cát khô.
+label.en: cactus
+label.vi: cây xương rồng
+image.brief: Dùng lại hình `q1_cactus` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`. Từ khoá tìm ảnh (EN): cactus desert sand
+image.alt.en: A cactus on the sand
+image.alt.vi: Cây xương rồng trên cát
+
+#### option q3_rice
+correct: true
+label.en: rice
+label.vi: lúa
+image.brief: Dùng lại hình `q1_fields` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
-answer: true
-hint.en: Think of green fields on flat land.
-hint.vi: Em nghĩ tới những thửa ruộng xanh trên đất bằng nhé.
-explanation_correct.en: Yes! Rice grows well in flat, wet fields.
-explanation_correct.vi: Đúng rồi! Lúa lớn tốt trên ruộng phẳng, có nước.
-explanation_wrong.en: This is true. Plains have many rice fields.
-explanation_wrong.vi: Câu này đúng. Đồng bằng có nhiều ruộng lúa.
-feedback_false.en: These green rice fields lie flat and wide.
-feedback_false.vi: Ruộng lúa xanh này phẳng và rộng.
-> DOK 1: nhớ lại câu chính ô Rice fields. Ruộng lúa ở đây là dấu hiệu nhận ra đồng bằng, không dạy trồng lúa.
+
+#### option q3_ferns
+correct: false
+feedback.en: Ferns like a shady, damp forest.
+feedback.vi: Dương xỉ thích rừng râm, ẩm.
+label.en: ferns
+label.vi: cây dương xỉ
+image.brief: Dùng lại hình `q4_ferns` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`. Từ khoá tìm ảnh (EN): fern forest
+image.alt.en: A forest full of ferns
+image.alt.vi: Khu rừng đầy dương xỉ
 > Lượt sửa 19/11 (tester C1): câu cũ "Green rice fields cover the plains." · "Ruộng lúa xanh phủ khắp đồng bằng." đá với câu q6; gợi ý cũ "Think of fields far and wide." cũng gợi ý "phủ kín", đổi theo.
 
 ### q4
 id: a71e544f-d9ec-4c91-80c6-3da14ae657f1
 format: single_choice
-version: 1
+version: 2
 dok: 2
 > dựa trên ô Near rivers (câu chính "Plains are often near big rivers.").
+> SK-193 (22/12): thêm lựa chọn thứ ba (đồi cát).
 prompt.en: Which land is often beside a big river?
 prompt.vi: Cạnh những con sông lớn thường là vùng đất nào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -455,6 +506,16 @@ image.brief: [ảnh] Ảnh thật khác `tray_mountain`: ba đỉnh núi cao ph�
 image.alt.en: A tall, steep mountain
 image.alt.vi: Ngọn núi cao, sườn dốc đứng
 
+#### option q4_dunes
+correct: false
+feedback.en: Sand hills are dry, with slopes.
+feedback.vi: Đồi cát thì khô và có dốc.
+label.en: sand hills
+label.vi: đồi cát
+image.brief: Dùng lại hình `q4_dunes` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`. Từ khoá tìm ảnh (EN): sand dunes
+image.alt.en: Sand hills on a sunny day
+image.alt.vi: Đồi cát ngày nắng
+
 ### q5
 id: b30b7e03-e1ab-4dcf-8cee-08aedeb57237
 format: true_false
@@ -480,24 +541,25 @@ feedback_true.vi: Ruộng đồng ở đây phẳng, không dốc.
 ### q6
 id: e58ac1f9-5b26-4813-ba06-e25386368d67
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: plain_is_one_field
 > dựa trên ô Villages and towns (câu chính "Many villages and towns are on plains.") và ô Rice fields.
-prompt.en: A plain is just one big field.
-prompt.vi: Đồng bằng chỉ là một cánh đồng to.
-image.brief: [ảnh] Ảnh thật khác `explore_plain`: đồng cỏ phẳng rộng tới chân trời, trời xanh, không người, không nhà, không chữ ("Ruts and swales with curved prairie horizon", PD). Từ khoá tìm ảnh (EN): flat grassland plain horizon
-image.alt.en: Flat grassland stretching far away
-image.alt.vi: Đồng cỏ phẳng trải dài tít tắp
-answer: false
-hint.en: Think what else you see on plains.
-hint.vi: Em nghĩ xem trên đồng bằng còn có gì nữa nhé.
-explanation_correct.en: A plain has fields, villages and towns.
-explanation_correct.vi: Đồng bằng có ruộng đồng, có làng, có phố.
-explanation_wrong.en: This is false. Plains have villages and towns, too.
-explanation_wrong.vi: Câu này sai. Đồng bằng còn có làng và phố.
-feedback_true.en: Look, this plain is wide and green.
-feedback_true.vi: Nhìn kìa, đồng bằng này rộng và xanh.
+> SK-193 (22/12): đổi từ câu Sai "A plain is just one big field." (chữ "just" lộ đáp án) sang câu Đúng. Các dòng `>` cũ phía dưới là lịch sử.
+prompt.en: Some plains have many houses.
+prompt.vi: Có đồng bằng có rất nhiều nhà cửa.
+image.brief: Dùng lại hình `explore_village`. Từ khoá tìm ảnh (EN): Vietnamese village rice fields
+image.alt.en: Houses among trees and fields
+image.alt.vi: Nhà cửa giữa cây xanh và ruộng
+answer: true
+hint.en: Think where many people make homes.
+hint.vi: Em nghĩ xem nhiều người hay làm nhà ở đâu nhé.
+explanation_correct.en: Yes! Plains have fields, villages and towns.
+explanation_correct.vi: Đúng rồi! Đồng bằng có ruộng, có làng, có phố.
+explanation_wrong.en: This is true. Villages stand on plains.
+explanation_wrong.vi: Câu này đúng. Trên đồng bằng có làng xóm.
+feedback_false.en: Look, houses stand beside these fields.
+feedback_false.vi: Em xem, nhà cửa đứng bên ruộng kìa.
 > version giữ 1 (SK-163 vòng 3): bỏ phủ định và chữ chưa dạy; cần clip.
 > version giữ 1 (SK-163, đồng bộ ảnh vòng 2 11/12): ảnh q6 đổi sang đồng cỏ phẳng (không còn thấy nhà), nên chỉ đổi lời `feedback_true` cho khớp ảnh (K3); prompt, đáp án, giải thích không đổi. Cần `tts` `feedback_true`.
 > Câu misconception (`plain_is_one_field`), bằng hình, DOK 2: bé hiểu "đồng bằng" là "một cánh đồng" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: đồng bằng rộng, có nhiều thứ, không chỉ một cánh đồng. Hình đồng bằng nhìn từ trên cao (đúng vật được nói tới). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
@@ -573,6 +635,7 @@ image.alt.vi: Chiếc xuồng nhỏ trên kênh rợp dừa nước
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, q4, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật (CC0, PD, PDM, CC BY có ghi công). Không hình vẽ.
 - **Ảnh mới (ba):** `explore_plain` (đồng bằng nhìn từ trên cao, **thấy cụm làng giữa ruộng**, không núi đồi, không ruộng bậc thang, không bờ biển), `explore_village` (làng quê giữa ruộng), `mekong_delta_card` (kênh rạch có xuồng; **cần ảnh đúng nơi**). Thêm từ 01/12 (SK-111 T2): `tray_village` thành ảnh riêng (cụm nhà mái tôn giữa cây bên ruộng lúa phẳng; Ramim Hosain, CC BY 4.0), không dùng lại `explore_village`. `explore_plain` là **hình gốc của cả chủ đề** (bài 4 w1; bài 6 q4, w3): giữ đúng key và `alt`.
 - **Không ruộng bậc thang** ở bất kỳ ảnh nào (SK-058 khuyến nghị 8); ảnh đồi `tray_hill` dùng lại không được trông như ruộng bậc thang (từ SK-111 C, 01/12, là đồi cỏ tròn, không luống chè: đạt).

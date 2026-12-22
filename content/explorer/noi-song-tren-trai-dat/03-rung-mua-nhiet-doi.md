@@ -416,27 +416,50 @@ feedback_true.vi: Một dòng sông lớn chảy qua khu rừng này.
 
 ### q3
 id: f2a510cf-e745-46e2-bc92-ecb3a8938f5b
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-prompt.en: Vietnam has rainforests, too.
-prompt.vi: Việt Nam cũng có rừng mưa nhiệt đới.
-image.brief: Dùng lại hình `explore_vietnam`. Từ khoá tìm ảnh (EN): Cat Tien forest
-image.alt.en: Tall trees in a thick forest
-image.alt.vi: Cây cao trong khu rừng rậm
-answer: true
-hint.en: Look at the tall trees and thick leaves.
-hint.vi: Em nhìn những cây cao và tán lá dày nhé.
-explanation_correct.en: Yes! Vietnam's rainforests are hot and rainy, too.
-explanation_correct.vi: Đúng rồi! Rừng mưa ở Việt Nam cũng nóng và mưa nhiều.
-explanation_wrong.en: This is true. Vietnam has hot, rainy forests.
-explanation_wrong.vi: Câu này đúng. Việt Nam có những khu rừng nóng và mưa nhiều.
-feedback_false.en: Doucs and gibbons live in Vietnam's rainforests.
-feedback_false.vi: Voọc và vượn sống trong rừng mưa ở Việt Nam.
-> dựa trên ô Hot, rainy forest (câu chính "Vietnam has some.").
-> DOK 1: nhớ lại câu chính ô đầu (nhãn cũ "Rainforest in Vietnam"). Hình là chính ảnh ô đó; `alt` không có tên nơi, ảnh không có chữ.
-> Gợi ý trỏ tới điều nhìn thấy trong ảnh (cây cao, lá dày như rừng mưa), không trỏ tới ô Học có câu chính là phán quyết.
-> [CẦN KIỂM] Việt Nam có rừng mưa nhiệt đới (Cúc Phương, Cát Tiên).
+> dựa trên ô On the ground (`fact` "Their bright skin says: look, but never touch.")
+> SK-193 (22/12): câu đúng/sai thứ ba, đổi sang chọn hình.
+prompt.en: Whose bright skin says: do not touch?
+prompt.vi: Con nào có da sặc sỡ để báo: đừng chạm?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of the little animal on leaves.
+hint.vi: Em nghĩ tới con vật nhỏ trên lá nhé.
+explanation_correct.en: Yes! Its skin says, do not touch.
+explanation_correct.vi: Đúng rồi! Da sặc sỡ nhắc ta đừng chạm.
+explanation_wrong.en: The answer is the frog. Its skin has poison.
+explanation_wrong.vi: Đáp án là ếch phi tiêu độc. Da ếch có chất độc.
+
+#### option q3_sloth
+correct: false
+feedback.en: A sloth hides with dull brown fur.
+feedback.vi: Lông con lười nâu xỉn, khó thấy.
+label.en: sloth
+label.vi: con lười
+image.brief: Dùng lại hình `q4_sloth`. Từ khoá tìm ảnh (EN): sloth branch
+image.alt.en: A furry animal on a branch
+image.alt.vi: Con vật lông xù trên cành
+
+#### option q3_frog
+correct: true
+label.en: poison dart frog
+label.vi: ếch phi tiêu độc
+image.brief: Dùng lại hình `w1_dart_frog` ở bài `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay`. Từ khoá tìm ảnh (EN): poison dart frog
+image.alt.en: A tiny orange and black frog
+image.alt.vi: Con ếch nhỏ xíu màu cam đen
+
+#### option q3_gecko
+correct: false
+feedback.en: A gecko is pale and hard to see.
+feedback.vi: Thạch sùng nhạt màu, khó thấy.
+label.en: gecko
+label.vi: con thạch sùng
+image.brief: Dùng lại hình `q3_gecko` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): gecko wall
+image.alt.en: A small pale lizard on a wall
+image.alt.vi: Con vật nhỏ, nhạt màu trên tường
 
 ### q4
 id: add40a96-55e2-40f5-a107-52be121d6db6
@@ -540,11 +563,11 @@ image.alt.vi: Chim cánh cụt trên bãi đá lạnh
 ### q6
 id: 07035dca-ec24-4ce7-8b33-1b481c547a9e
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: forest_animals_on_ground
-prompt.en: Every rainforest animal lives on the ground.
-prompt.vi: Mọi con vật ở rừng mưa nhiệt đới đều sống trên mặt đất.
+prompt.en: Rainforest treetops are empty and quiet.
+prompt.vi: Ngọn cây rừng mưa vắng tanh và yên ắng.
 image.brief: Dùng lại hình `explore_amazon`. Từ khoá tìm ảnh (EN): Amazon rainforest aerial
 image.alt.en: A huge forest with a river
 image.alt.vi: Khu rừng rộng lớn có dòng sông
@@ -647,6 +670,7 @@ image.alt.vi: Chim hồng hoàng đậu trên cành
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không bản đồ, không quả địa cầu, không ảnh Trái Đất từ vũ trụ. Con vật hoang dã: không lồng, lưới, chuồng, bể kính, dây buộc, tay người, sàn gỗ trại cứu hộ, chữ. Không cảnh săn mồi. Ảnh rừng không có khoảng bị chặt, đốt, đường sá, khói (ranh giới với Discoverer #14).
 - **Ảnh mới (bảy):** rừng mưa Việt Nam nhiều tầng cây, chụp từ trong rừng (`explore_vietnam`); rừng A-ma-dôn từ trên cao có sông (`explore_amazon`); con lười treo trên cành (`explore_trees`); ếch phi tiêu độc trên lá rụng (`explore_ground`); vượn đen má vàng thấy rõ đôi tay dài (`tray_gibbon`); chim hồng hoàng đậu trên cành (`tray_hornbill`); vẹt đuôi dài đỏ (`tray_macaw`). Bảy ảnh là hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key.
 - **Ảnh dùng lại:**

@@ -366,49 +366,71 @@ image.alt.vi: Nghé con trên đồng
 ### q2
 id: 66e54ced-f53c-4d6d-a8fc-59680b822aee
 format: true_false
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Hatch (`fact` "Chicks use a tiny beak tooth to hatch.", hình gà con chui khỏi vỏ)
-prompt.en: A chick pecks out of its egg.
-prompt.vi: Gà con tự mổ vỏ để chui ra khỏi trứng.
+prompt.en: A mother hen breaks the egg open.
+prompt.vi: Gà mẹ mổ vỡ trứng cho gà con ra.
 image.brief: Dùng lại hình `explore_hatch`. Từ khoá tìm ảnh (EN): chick hatching from egg
 image.alt.en: A chick coming out of its shell
 image.alt.vi: Gà con đang chui ra khỏi vỏ trứng
-answer: true
+answer: false
 hint.en: Look at the shell and the beak.
 hint.vi: Em nhìn vỏ trứng và cái mỏ nhé.
-explanation_correct.en: Yes! Its tiny beak breaks the shell.
-explanation_correct.vi: Đúng rồi! Cái mỏ nhỏ xíu mổ vỡ vỏ trứng.
-explanation_wrong.en: This is true. The chick breaks the shell.
-explanation_wrong.vi: Câu này đúng. Gà con tự mổ vỡ vỏ.
-feedback_false.en: The chick cracks the shell by itself.
-feedback_false.vi: Gà con tự mổ vỡ vỏ trứng.
+explanation_correct.en: The chick breaks the shell with its beak.
+explanation_correct.vi: Gà con tự mổ vỡ vỏ bằng mỏ.
+explanation_wrong.en: This is false. The chick pecks it open.
+explanation_wrong.vi: Câu này sai. Gà con tự mổ vỏ ra.
+feedback_true.en: See the tiny beak beside the shell.
+feedback_true.vi: Em xem cái mỏ nhỏ cạnh vỏ trứng.
 > DOK 1: nhớ lại `fact` ô Hatch ("Chicks use a tiny beak tooth to hatch."; từ SK-070 lô 3 ví dụ một không còn được đọc) và ảnh gà con chui khỏi vỏ.
 
 ### q3
 id: 62777e02-a57c-479a-8e12-8b337d323b3a
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Ducklings (câu chính, hình đàn vịt con) và bài 2 (con non bú sữa); giỏ "Hatches" hôm nay
-> version giữ 1 (SK-163): chỉ đổi lời hint (dấu hiệu thấy được: mỏ, lông; không nói "nở từ trứng"); prompt, đáp án không đổi.
-prompt.en: Ducklings drink milk from their mum.
-prompt.vi: Vịt con bú sữa vịt mẹ.
-image.brief: Dùng lại hình `explore_ducklings`. Từ khoá tìm ảnh (EN): ducklings
-image.alt.en: A group of fluffy ducklings
-image.alt.vi: Đàn vịt con lông tơ
-answer: false
-hint.en: Think of a duckling's beak and feathers.
-hint.vi: Em nghĩ tới cái mỏ và bộ lông của vịt con nhé.
-explanation_correct.en: Ducklings hatch from eggs, like chicks.
-explanation_correct.vi: Vịt con nở ra từ trứng, như gà con.
-> version giữ 1 (SK-163 vòng 3): bỏ ý mới "peck at food"; cần clip.
-explanation_wrong.en: This is false. Ducklings hatch from eggs.
-explanation_wrong.vi: Câu này sai. Vịt con nở ra từ trứng.
-feedback_true.en: Ducklings hatch from eggs, like chicks.
-feedback_true.vi: Vịt con nở ra từ trứng, như gà con.
-> DOK 1: phân biệt với bài 2 (con non bú sữa). `explanation_correct` đứng một mình được.
-> [CẦN KIỂM] Vịt con mới nở tự mổ thức ăn, không bú; chim không cho con bú sữa (bỏ qua "sữa diều" của chim bồ câu, ngoài phạm vi).
+> dựa trên ô Ducklings and turtles (`fact` "Ducklings have fluffy feathers and flat beaks.")
+prompt.en: Which bird has a flat beak?
+prompt.vi: Con nào có cái mỏ dẹt?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Look closely at each beak.
+hint.vi: Em nhìn kỹ từng cái mỏ nhé.
+explanation_correct.en: Yes! A flat beak scoops up food.
+explanation_correct.vi: Đúng rồi! Mỏ dẹt giúp vịt xúc thức ăn.
+explanation_wrong.en: The answer is the duck. Its beak is flat.
+explanation_wrong.vi: Đáp án là con vịt. Mỏ vịt dẹt.
+> DOK 1: nhìn hình mỏ và nhớ lại ô vịt con. SK-193: thay câu "Hens and ducks lay eggs" (trùng ý câu chính).
+
+#### option q3_chick
+correct: false
+feedback.en: A chick has a small, pointed beak.
+feedback.vi: Gà con có mỏ nhỏ và nhọn.
+label.en: chick
+label.vi: gà con
+image.brief: Dùng lại hình `w1_chick` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): yellow chick
+image.alt.en: Two yellow fluffy birds
+image.alt.vi: Hai con chim lông vàng mịn
+
+#### option q3_duck
+correct: true
+label.en: duck
+label.vi: con vịt
+image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing grass
+image.alt.en: A brown bird on the grass
+image.alt.vi: Con chim nâu trên cỏ
+
+#### option q3_sparrow
+correct: false
+feedback.en: A sparrow has a short, sharp beak.
+feedback.vi: Chim sẻ có mỏ ngắn và nhọn.
+label.en: sparrow
+label.vi: chim sẻ
+image.brief: Dùng lại hình `q6_sparrow` ở bài `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat`. Từ khoá tìm ảnh (EN): sparrow
+image.alt.en: A bird standing on a ledge
+image.alt.vi: Con chim đậu trên bờ tường
 
 ### q4
 id: 5180ac35-4cc4-4697-89dd-e438f9020a9a
@@ -505,26 +527,26 @@ image.alt.vi: Mèo con ngẩng đầu nhìn lên
 ### q6
 id: 17db6d74-5170-47ba-a810-b9f219c25f46
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: egg_hatches_adult
-> dựa trên ô Hatch (câu chính "A chick hatches from an egg.", hình gà con bé xíu chui khỏi vỏ) và ô Grow up
-prompt.en: A big hen hatches out of an egg.
-prompt.vi: Từ quả trứng nở ra ngay con gà mái to.
-image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest
-image.alt.en: Eggs in a nest of straw
-image.alt.vi: Trứng trong ổ rơm
-answer: false
-hint.en: Think of how big an egg is.
-hint.vi: Em nghĩ xem quả trứng to cỡ nào nhé.
-explanation_correct.en: A small chick hatches from an egg.
-explanation_correct.vi: Từ quả trứng nở ra một chú gà con bé xíu.
-explanation_wrong.en: This is false. A tiny chick hatches.
-explanation_wrong.vi: Câu này sai. Trứng nở ra gà con bé xíu.
-feedback_true.en: An egg is too small for a hen.
-feedback_true.vi: Quả trứng nhỏ, không vừa con gà mái.
-> Câu misconception (`egg_hatches_adult`), DOK 2: bé nghĩ "trứng gà nở ra gà" (gà mái) sẽ chạm Đúng. Bé áp ô Hatch và ô Grow up (gà con lớn dần) để bác.
-> Hình là ổ trứng (vật bé phải nghĩ tới), không gà con, không gà mái; không tự làm bằng chứng. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
+> dựa trên ô Hatch (câu chính "A chick hatches from an egg.") và ô Grow up (câu chính "Some chicks grow into hens.")
+prompt.en: This big hen was once a chick.
+prompt.vi: Con gà mái to này từng là gà con.
+image.brief: Dùng lại hình `explore_animals` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): hen with chicks pecking yard
+image.alt.en: A hen and chicks looking for food
+image.alt.vi: Gà mẹ và gà con tìm thức ăn
+answer: true
+hint.en: Think of what hatches from an egg.
+hint.vi: Em nghĩ xem trứng nở ra con gì nhé.
+explanation_correct.en: Yes! A tiny chick hatches, then grows.
+explanation_correct.vi: Đúng rồi! Trứng nở ra gà con, rồi gà lớn dần.
+explanation_wrong.en: This is true. Chicks grow into hens.
+explanation_wrong.vi: Câu này đúng. Gà con lớn lên thành gà mái.
+feedback_false.en: A hen starts small and grows bigger.
+feedback_false.vi: Gà mái lúc đầu bé xíu, rồi lớn dần.
+> Câu misconception (`egg_hatches_adult`), DOK 2: bé nghĩ trứng nở ra ngay gà mái to sẽ chạm Sai. Bé áp ô Hatch và ô Grow up.
+> SK-193: đổi sang đáp án Đúng.
 
 ## Từ vựng
 
@@ -593,6 +615,7 @@ image.alt.vi: Con vịt đứng trên bãi cỏ
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không hình tự vẽ, không hình ghép. Không trứng vỡ có lòng đỏ, không trứng có phôi, không trứng luộc, không trứng lộn, không máy ấp có chữ.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** đàn vịt con (`explore_ducklings`; bài 4 w2 dùng lại).
 - **Ảnh mới chỉ dùng ở bài này:** gà con đang chui ra khỏi trứng (`explore_hatch`; ảnh đã chọn: trong lò ấp), rùa biển con trên cát (`tray_turtles`), cá con (`tray_fry`; ảnh đã chọn: cá hồi vân con, đẻ trứng), trứng vịt (`q4_egg`), vịt mái lông nâu bên bờ ao (`q4_duck`, thêm 19/11 theo tester c3).

@@ -381,26 +381,50 @@ feedback_false.vi: Mèo mẹ cho mèo con bú sữa.
 
 ### q3
 id: c9cad192-6a06-4ba5-9612-28b3953a83eb
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-prompt.en: A baby buffalo comes from an egg.
-prompt.vi: Nghé con nở ra từ quả trứng.
-image.brief: [ảnh] Một con nghé (trâu con) đứng phía trước trên bãi cỏ, nhìn ngang, thấy cả con; phía sau chỉ thấy chân trâu mẹ và một sợi dây thép rào bãi cỏ, đầu trâu mẹ đã cắt khỏi khung; không có người, không có chữ. Từ khoá tìm ảnh (EN): water buffalo calf standing field
-image.alt.en: A baby buffalo in a field
-image.alt.vi: Nghé con trên đồng
-answer: false
-hint.en: Remember the Milk picture.
-hint.vi: Em nhớ hình Sữa nhé.
-explanation_correct.en: A buffalo has a calf, not an egg.
-explanation_correct.vi: Trâu đẻ ra nghé con, không đẻ trứng.
-explanation_wrong.en: This is false. A buffalo has a calf, not an egg.
-explanation_wrong.vi: Câu này sai. Trâu đẻ ra nghé con, không đẻ trứng.
-> dựa trên ô Milk (`fact`: chỉ có rất ít động vật có vú đẻ trứng; con non bú sữa mẹ). SK-161 (S): hint cũ "Remember: a buffalo is a mammal." nhắc đáp án (K12), đổi sang tên ô bé đã nghe.
-feedback_true.en: A mother buffalo has a baby calf.
-feedback_true.vi: Trâu mẹ đẻ ra một chú nghé con.
-> Câu nhớ lại `fact` ô "Milk" (từ SK-070 lô 1; trước là ví dụ ba, nay app không đọc). Đáp án Sai nên giải thích khi đúng không mở đầu bằng "Yes!". Gợi ý cho bé một mắt xích (trâu là động vật có vú), bé phải tự nối với "đẻ con".
-> Hình gốc, dùng lại ở câu w3 bài bốn.
+> dựa trên ô Milk (`fact` "Baby dolphins drink milk under the water.")
+> SK-193 (22/12): câu đúng/sai thứ ba, đổi sang chọn hình.
+prompt.en: Which sea animal feeds its baby milk?
+prompt.vi: Con vật biển nào cho con bú sữa?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of who is a mammal.
+hint.vi: Em nghĩ xem con nào là động vật có vú nhé.
+explanation_correct.en: Yes! A dolphin is a mammal.
+explanation_correct.vi: Đúng rồi! Cá heo là động vật có vú.
+explanation_wrong.en: The answer is the dolphin. It is a mammal.
+explanation_wrong.vi: Đáp án là cá heo. Cá heo là động vật có vú.
+
+#### option q3_octopus
+correct: false
+feedback.en: A baby octopus finds its own food.
+feedback.vi: Bạch tuộc con tự tìm thức ăn.
+label.en: octopus
+label.vi: bạch tuộc
+image.brief: Dùng lại hình `q1_octopus` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): octopus
+image.alt.en: A soft body with long arms
+image.alt.vi: Thân mềm với những cái tay dài
+
+#### option q3_dolphin
+correct: true
+label.en: dolphin
+label.vi: cá heo
+image.brief: Dùng lại hình `q4_dolphin` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): dolphin jumping
+image.alt.en: A grey animal jumping from the waves
+image.alt.vi: Con vật xám nhảy khỏi mặt sóng
+
+#### option q3_turtle
+correct: false
+feedback.en: Baby turtles hatch on the beach, alone.
+feedback.vi: Rùa con nở trên bãi biển, không có mẹ.
+label.en: sea turtle
+label.vi: rùa biển
+image.brief: Dùng lại hình `q5_turtle` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): sea turtle swimming
+image.alt.en: An animal swimming with flippers
+image.alt.vi: Con vật bơi bằng chân chèo
 
 ### q4
 id: 33db1c10-bd6b-4474-893f-03f3cb4dedc0
@@ -458,41 +482,48 @@ image.alt.vi: Cá vàng trong bể
 ### q5
 id: e948aba8-74db-48a3-a0df-0f2d3df72dc0
 format: single_choice
-version: 2
+version: 3
 dok: 2
-prompt.en: Which one do all mammals have?
-prompt.vi: Cái nào động vật có vú nào cũng có?
-> SK-161 vòng 2 (S, 10/12, L9): `version` 1 → 2. Câu cũ "A bat can fly. What makes it a mammal?" hai cách đọc (cánh cũng là điều dơi có; nhưng cánh không làm dơi là động vật có vú). Câu mới hỏi thẳng điều mọi động vật có vú có; đáp án vẫn "fur" (dơi, ảnh `q5_bat`), lựa chọn giữ. Cần clip EN+VI mới cho prompt, hint, giải thích khi sai.
+> dựa trên ô Hair or fur (câu chính "Mammals have hair or fur.")
+> SK-193 (22/12): tester vòng 1: câu "all mammals have fur" cãi được vì cá heo gần như không có lông; đổi sang con dơi.
+prompt.en: A bat is a mammal. What covers it?
+prompt.vi: Dơi là động vật có vú. Trên mình dơi có gì?
 image.brief: Dùng lại hình `q3` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): village house yard Vietnam morning
 image.alt.en: A yard in a village
 image.alt.vi: Sân nhà ở làng quê
 hint.en: Think how a cat feels to touch.
 hint.vi: Em nghĩ xem sờ vào con mèo thấy thế nào nhé.
-explanation_correct.en: Yes! A rabbit has soft fur.
-explanation_correct.vi: Đúng rồi! Con thỏ có bộ lông mềm.
-> dựa trên ô Hair or fur (câu chính "Mammals have hair or fur."; ảnh thỏ thấy bộ lông). Dơi bé đã gặp ở thẻ Chơi. SK-161 (S): hint cũ "Do birds have this, too?" là câu có/không (SK-047, K12); hint vòng 1 "Remember the Hair or fur picture." trùng đáp án (`hint_reveals_answer`), vòng 2 trỏ hình con thỏ.
+explanation_correct.en: Yes! Bats have fur, just like rabbits.
+explanation_correct.vi: Đúng rồi! Dơi có lông mao, giống con thỏ.
 explanation_wrong.en: The answer is fur. Mammals have hair or fur.
-explanation_wrong.vi: Đáp án là bộ lông mềm. Động vật có vú có lông hoặc tóc.
-> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 2 · q5): câu cũ "Which one is a mammal?" (dơi, chim sẻ, cò) đổi thành câu hỏi đặc điểm, để từ core `fur` là nhãn đáp án và `mammal` ở câu hỏi. Giữ ô q5, `single_choice`, DOK 2 (lộ trình từ SK-111 ghi câu 5 `single_choice`, nên khi Chơi đổi sang `axis` ở SK-114 câu này giữ nguyên). DOK 2: dơi có cả lông lẫn cánh; bé phải chọn đặc điểm của nhóm động vật có vú, bỏ qua việc biết bay (cò cũng có cánh). Hai lựa chọn: cả hai ảnh bé đã gặp (dơi ở Chơi, cò ở bài một).
-> Khoá `q5_bat` giữ (từ `bat` và mục chọn ảnh dùng ảnh dơi thứ hai này). Bỏ lựa chọn chim sẻ (`q5_sparrow`, dùng lại ảnh *Hô hấp*, không chỗ nào trỏ khoá này).
-> Rà chữ tester 12/11 (N1): hình câu hỏi đổi từ trời chiều (gợi con dơi bay đêm) sang sân nhà làng quê (hình vẽ của *Hô hấp*, chỉ làm hình câu hỏi).
+explanation_wrong.vi: Đáp án là lông mao. Động vật có vú có lông hoặc tóc.
 
 #### option q5_rabbit
 correct: true
 label.en: fur
-label.vi: bộ lông mềm
+label.vi: lông mao mềm
 image.brief: Dùng lại hình `explore_fur` (thỏ trắng ngồi trên cỏ, thấy rõ bộ lông mềm); crop khung ba lựa chọn 5:2 lấy thân thỏ. Từ khoá tìm ảnh (EN): white rabbit sitting grass
 image.alt.en: A white rabbit on the grass
 image.alt.vi: Con thỏ trắng trên cỏ
 > SK-161 vòng 3 (S, 10/12, M2): lựa chọn "fur" trước là ảnh dơi dang cánh (`q5_bat`), cạnh ảnh cò bay của "wings": bé nhìn hình thấy cả hai đều có cánh nên không phân biệt được. Nay "fur" là ảnh thỏ của ô Hair or fur, "wings" vẫn là cò bay: hai hình khác hẳn nhau. Điều được hỏi, đáp án (nhãn "fur"), nhãn không đổi; q5 đã bump 2 ở vòng 2 nên không bump thêm. → designer: thêm khoá `q5.q5_rabbit` `same_as` `explore_fur` (crop 5:2); KHÔNG xoá `q5.q5_bat` (gốc `same_as` của từ `bat` bài này, `q4_bat` bài năm, `q6_bat` bài ba, w2 bài bảy), chỉ là q5 không còn dùng. Ảnh thỏ nay thêm một chỗ dùng (ô Học, từ `mammal`, bài ba q3, bài sáu, lựa chọn này): designer kiểm trần ba chỗ.
 > (Lịch sử) lựa chọn cũ `q5_bat`: ảnh dơi quả đang bay dang cánh da. SK-114 vòng 3 (content-editor 01/12, nháp AI): brief và `alt` sửa theo ảnh thật. Từ SK-043 (13/11) mục chọn ảnh `q5.q5_bat` là ảnh dơi quả Seychelles đang bay (designer đổi vì ảnh dơi treo sai hướng khung), không còn là ảnh dơi treo `tray_bat`. Đây là hình gốc của ảnh dơi bay: từ `bat` bài này, q4_bat bài năm dùng lại; q6_bat bài ba và w2 bài bảy chép cùng ảnh.
 
+#### option q5_lizard
+correct: false
+feedback.en: Lizards and snakes have scales.
+feedback.vi: Thằn lằn và rắn mới có vảy.
+label.en: scales
+label.vi: vảy
+image.brief: Dùng lại hình `q5_lizard` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): lizard on rock
+image.alt.en: Dry skin with tiny plates
+image.alt.vi: Làn da khô có nhiều mảnh nhỏ
+
 #### option q5_egret
 correct: false
-feedback.en: Birds have wings, too. Look at the body.
-feedback.vi: Chim cũng có cánh. Em nhìn thân con vật nhé.
-label.en: wings
-label.vi: đôi cánh
+feedback.en: Only birds have feathers.
+feedback.vi: Chỉ chim mới có lông vũ.
+label.en: feathers
+label.vi: lông vũ
 image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
 image.alt.en: An egret flying over the grass
 image.alt.vi: Con cò bay trên bãi cỏ
@@ -590,6 +621,7 @@ image.alt.vi: Con dơi treo trên cành
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không có hình tự vẽ mới. Hình câu q5 dùng lại hình vẽ sân nhà của *Hô hấp* (hình câu hỏi).
 - **Ảnh cần tìm (tám):**
   - Khởi động (một): trời chiều trên rặng tre (w2; rà chữ tester 12/11 N1 chuyển từ q5 lên).

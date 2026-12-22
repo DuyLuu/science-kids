@@ -173,47 +173,38 @@
       "same_as": "tray.tray_scarf",
       "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
     },
-    "q1": {
+    "q2": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q1.q1_flame": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Coral_Gables_Royal_Poinciana.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Coral_Gables_Royal_Poinciana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Royal poinciana in bloom",
-      "author": "NancyHeise",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Coral_Gables_Royal_Poinciana.jpg",
-      "crop": {
-        "left": 0,
-        "top": 0.05,
-        "width": 0.95,
-        "height": 0.5721
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `explore_summer`, crop 5:2 cả tán hoa (tránh xe, số nhà)."
-    },
-    "q1.q1_peach": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Peach_Blossom_(102375993).jpeg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Peach_Blossom_%28102375993%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Peach Blossom",
-      "author": "Alto Clef",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.15,
-        "width": 1,
-        "height": 0.6001
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `explore_spring`, crop 5:2."
-    },
-    "q1.q1_lotus": {
+    "q2.q2_lotus": {
       "same_as": "w1.w1_lotus",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q2": {
+    "q2.q2_bud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:New_Spring_Leaf_Bud_(5654352678).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/New_Spring_Leaf_Bud_%285654352678%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "New Spring Leaf Bud (5654352678)",
+      "author": "Pink Sherbet Photography from Utah, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.4,
+        "width": 1,
+        "height": 0.2667
+      },
+      "note": "SK-050 (designer 17/11): cùng ảnh `explore_buds`, crop 5:2."
+    },
+    "q2.q2_yellow": {
+      "same_as": "q3.q3_yellow"
+    },
+    "q3.q3_peach": {
+      "same_as": "q1.q1_peach",
+      "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
+    },
+    "q1": {
       "same_as": "q3",
       "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
     },
@@ -236,22 +227,6 @@
         "height": 0.2667
       },
       "note": "SK-050 (designer 18/11): cùng ảnh `q4_yellow` ở thoi-tiet-va-cac-mua/mua-thu-va-mua-dong (lá bạch quả vàng, trời xanh), crop 5:2 lấy phiến lá trên."
-    },
-    "q3.q3_buds": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:New_Spring_Leaf_Bud_(5654352678).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/New_Spring_Leaf_Bud_%285654352678%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "New Spring Leaf Bud (5654352678)",
-      "author": "Pink Sherbet Photography from Utah, USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.4,
-        "width": 1,
-        "height": 0.2667
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `explore_buds`, crop 5:2."
     },
     "q4": {
       "same_as": "w1",
@@ -302,7 +277,7 @@
       "note": "SK-162 (designer 11/12, vòng 2): Delonix regia ra hoa (Tatters, CC BY 2.0), crop 5:2 cho q5_summer; thay bản Flame tree mali để q4_flame (thẻ) ở bài 3 không cùng ảnh gốc."
     },
     "q5.q5_spring": {
-      "same_as": "q3.q3_buds"
+      "same_as": "q2.q2_bud"
     },
     "q5.q5_winter": {
       "same_as": "q1.q1_coat",
@@ -417,15 +392,6 @@
       "same_as": "q3",
       "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
     },
-    "q3.q3_seasons": {
-      "same_as": "learn.explore.explore_seasons",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_seasons`"
-    },
-    "q3.q3_autumn": {
-      "same_as": "q4.q4_yellow",
-      "lesson": "thoi-tiet-va-cac-mua/mua-thu-va-mua-dong",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q4_yellow` (thoi-tiet-va-cac-mua/mua-thu-va-mua-dong) → ảnh gốc thoi-tiet-va-cac-mua/mua-thu-va-mua-dong q4.q4_yellow"
-    },
     "tray.tray_sun": {
       "same_as": "learn.explore.explore_sunny",
       "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
@@ -465,6 +431,10 @@
         "height": 0.7594
       },
       "note": "SK-050 (designer 17/11): hình gốc của chủ đề. Con ve sầu trưởng thành màu xanh bạc bám trên thân cây, nhìn từ trên xuống, thấy rõ cánh trong; không xác lột, không tay người. Crop vuông. · SK-162 (phiên chính 11/12): khoá khôi phục sau khi md bài này bỏ thẻ; giữ vì cay-quanh-em (E3) trỏ same_as vào đây (như tray_elephant)."
+    },
+    "q3.q3_leaves": {
+      "same_as": "q1.q1_green",
+      "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
     }
   }
 }

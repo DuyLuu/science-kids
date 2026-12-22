@@ -325,59 +325,12 @@ feedback.vi: Em nghĩ tới quần áo cho ngày nóng nhé.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai). Không `order_sequence` (bài 1, 2 theo Khung chung).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Đúng). Không `order_sequence` (bài 1, 2 theo Khung chung).
+> SK-193 (content-editor, nháp AI): q1 đổi sang hỏi chồi lá (tránh trùng ý với q5); q3 thành ba lựa chọn, hỏi "cả một năm"; q6 bỏ chữ "Only", đổi sang câu Đúng.
 > Hình câu `single_choice` là hàng rào tre trung tính (app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình). Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Không hoa đào cạnh hoa mai trong câu nào. Không câu nào hỏi tên tháng.
 
 ### q1
-id: b707a717-dc96-4fa0-b7bf-a670d8231d5e
-format: single_choice
-version: 2
-> `version` 1 → 2 (SK-162, 10/12): đổi điều được hỏi, từ "hoa nào nở dịp Tết" (chỉ Tết, G5) sang "hoa nào bé thấy vào mùa xuân" (điều chung); đáp án vẫn hoa đào.
-dok: 1
-> dựa trên ô Spring
-prompt.en: Which flower do we see in spring?
-prompt.vi: Mùa xuân, mình thấy hoa nào?
-image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
-image.alt.en: A bamboo fence in a garden
-image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Spring is warm, but not hot.
-hint.vi: Mùa xuân ấm, nhưng chưa nóng nhé.
-explanation_correct.en: Yes! Peach trees have flowers in spring.
-explanation_correct.vi: Đúng rồi! Cây đào có hoa vào mùa xuân.
-explanation_wrong.en: The answer is peach blossom. Spring has it.
-explanation_wrong.vi: Đáp án là hoa đào. Mùa xuân có hoa đào.
-> Nhớ lại câu chính ô "Spring". Gợi ý thêm một manh mối ngoài chữ "Tet" của câu hỏi (mùa xuân vừa tới; hai hoa sai đều là hoa mùa hè), không nói "trời ấm" vì Tết ở miền Bắc thường còn rét (sửa 17/11 theo rà chữ g1). Ba loài hoa khác hẳn nhau bằng mắt (cành hoa hồng, cây hoa đỏ, bông sen trên ao); hai lựa chọn sai là hoa mùa hè.
-
-#### option q1_flame
-correct: false
-feedback.en: Flame trees have flowers in hot summer.
-feedback.vi: Hoa phượng nở vào mùa hè nóng nực.
-label.en: flame tree flowers
-label.vi: hoa phượng
-image.brief: Dùng lại hình `explore_summer`. Từ khoá tìm ảnh (EN): Delonix regia
-image.alt.en: Red flowers on a big tree
-image.alt.vi: Hoa đỏ trên cây to
-
-#### option q1_peach
-correct: true
-label.en: peach blossom
-label.vi: hoa đào
-image.brief: Dùng lại hình `explore_spring`. Từ khoá tìm ảnh (EN): Prunus persica blossom
-image.alt.en: Pink blossoms on a branch
-image.alt.vi: Cành hoa màu hồng
-
-#### option q1_lotus
-correct: false
-feedback.en: Lotus flowers open in summer ponds.
-feedback.vi: Hoa sen nở trong ao vào mùa hè.
-label.en: lotus
-label.vi: hoa sen
-image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
-image.alt.en: A lotus flower on a pond
-image.alt.vi: Bông hoa sen trên mặt ao
-
-### q2
 id: c0198258-0f59-4b38-93e4-786779e68d7f
 format: true_false
 version: 2
@@ -403,44 +356,99 @@ feedback_false.vi: Mùa hè, trời tối muộn.
 > Gợi ý trỏ tới bằng chứng quen (bông hoa to màu hồng ngày nóng), không gọi tên hoa sen. Khác câu w1 *Cây quanh em* bài bảy ("Lotus flowers bloom in summer.", gợi ý "Think of hot days by the pond."): chữ khác, cùng ý vì câu đó ôn bài này.
 > [CẦN KIỂM] Hoa sen nở vào mùa hè (nguồn ở dòng `[CẦN KIỂM]` dưới `fact` ô "Summer": NC State Extension, Royal Horticultural Society).
 
-### q3
-id: 89ab1824-a524-408b-bb2b-dddcdf99e739
+### q2
+id: b707a717-dc96-4fa0-b7bf-a670d8231d5e
 format: single_choice
-version: 1
+version: 3
 dok: 1
-> version giữ 1 (SK-162, 11/12): chỉ đổi lời (nhãn `q3_autumn` "autumn leaf" → "yellow leaf", giải thích đúng); cùng điều hỏi, cùng đáp án, cùng ba hình.
-> dựa trên ô Four seasons
-prompt.en: Which picture shows four seasons?
-prompt.vi: Hình nào có đủ bốn mùa?
+> dựa trên ô New leaves (`fact`: chồi giữ lá non an toàn và ấm)
+prompt.en: What keeps baby leaves safe and warm?
+prompt.vi: Cái gì ủ ấm cho lá non?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Count the small pictures inside.
-hint.vi: Em đếm số hình nhỏ bên trong nhé.
-explanation_correct.en: Yes! It shows four seasons in one year.
-explanation_correct.vi: Đúng rồi! Hình này có bốn mùa trong một năm.
-explanation_wrong.en: The answer is the picture with four seasons.
-explanation_wrong.vi: Đáp án là hình có đủ bốn mùa.
-> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #5 bài 2 · q3): câu cũ "Which picture shows new leaves?" (lộc non; ý hai, đã hỏi năm lần) đổi sang ý một (có nơi một năm có bốn mùa), ý trước chỉ được hỏi ở bài 3. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại ô "Four seasons"), hai lựa chọn: hình ghép bốn mùa của ô Học (đáp án) và ảnh một chiếc lá vàng (một mùa). Gợi ý bảo đếm, không nói số. Đổi cả câu; khoá mới `q3_seasons`, `q3_autumn`; bỏ `q3_yellow`, `q3_dry`, `q3_buds` (dùng lại ảnh; `alt` riêng của `q3_buds` ở bảng `alt` riêng của `_topic.md` hết chỗ dùng).
+hint.en: Think of small bumps on a twig.
+hint.vi: Em nghĩ tới những mấu nhỏ trên cành nhé.
+explanation_correct.en: Yes! A bud holds the baby leaves.
+explanation_correct.vi: Đúng rồi! Chồi ôm những chiếc lá non bên trong.
+explanation_wrong.en: The answer is the bud. Leaves start inside.
+explanation_wrong.vi: Đáp án là chồi. Lá non nằm bên trong chồi.
+> Nhớ lại `fact` ô "New leaves". Ba vật khác hẳn nhau bằng mắt: chồi nhỏ trên cành, lá vàng to, bông sen trên ao.
 
-#### option q3_seasons
+#### option q2_bud
 correct: true
-label.en: four seasons
-label.vi: bốn mùa
-image.brief: Dùng lại hình `explore_seasons`. Từ khoá tìm ảnh (EN): four seasons collage
-image.alt.en: Four pictures from one year
-image.alt.vi: Bốn hình trong một năm
+label.en: leaf bud
+label.vi: chồi lá
+image.brief: Dùng lại hình `explore_buds`. Từ khoá tìm ảnh (EN): leaf buds spring
+image.alt.en: Small light-green buds on a twig
+image.alt.vi: Những chồi nhỏ xanh nhạt trên cành
 
-#### option q3_autumn
+#### option q2_yellow
 correct: false
-feedback.en: This picture shows only one leaf.
-feedback.vi: Hình này chỉ có một chiếc lá.
+feedback.en: This leaf is already big.
+feedback.vi: Chiếc lá này đã lớn rồi.
 label.en: yellow leaf
 label.vi: lá vàng
-image.brief: Dùng lại hình `q4_yellow` ở bài `thoi-tiet-va-cac-mua/mua-thu-va-mua-dong`. Từ khoá tìm ảnh (EN): autumn leaf on branch
+image.brief: Dùng lại hình `q3_yellow`. Từ khoá tìm ảnh (EN): ginkgo leaf yellow
 image.alt.en: A yellow leaf on a branch
 image.alt.vi: Chiếc lá vàng trên cành
-> Không dùng ảnh hoa phượng (`explore_summer`): ảnh đó đã bốn chỗ trong bài và hiện ở câu q6. Ảnh lá vàng trước là lựa chọn sai của câu cũ (một chỗ trong bài).
+
+#### option q2_lotus
+correct: false
+feedback.en: This is a flower on a pond.
+feedback.vi: Đây là bông hoa trên mặt ao.
+label.en: lotus
+label.vi: hoa sen
+image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
+image.alt.en: A lotus flower on a pond
+image.alt.vi: Bông hoa sen trên mặt ao
+
+### q3
+id: 89ab1824-a524-408b-bb2b-dddcdf99e739
+format: single_choice
+version: 2
+dok: 1
+> dựa trên ô Spring (`fact` "Bees visit the flowers in spring.")
+> SK-193 (22/12): câu cũ ("Which picture shows a whole year?") chỉ nhận hình; hình bốn mùa vuông không vừa thẻ.
+prompt.en: Where do bees go to find food?
+prompt.vi: Ong bay tới đâu để tìm thức ăn?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of something sweet inside a flower.
+hint.vi: Em nghĩ tới thứ ngọt ngọt trong bông hoa nhé.
+explanation_correct.en: Yes! Bees drink sweet juice from flowers.
+explanation_correct.vi: Đúng rồi! Ong hút mật ngọt trong hoa.
+explanation_wrong.en: The answer is the flowers. They have sweet juice.
+explanation_wrong.vi: Đáp án là hoa. Trong hoa có mật ngọt.
+
+#### option q3_leaves
+correct: false
+feedback.en: Leaves have no sweet juice for bees.
+feedback.vi: Lá không có mật cho ong.
+label.en: green leaves
+label.vi: lá xanh
+image.brief: Dùng lại hình `q1_green` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): green leaves branch
+image.alt.en: Smooth shapes on a branch
+image.alt.vi: Những phiến nhẵn trên cành
+
+#### option q3_peach
+correct: true
+label.en: peach flowers
+label.vi: hoa đào
+image.brief: Dùng lại hình `q1_peach` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): peach blossom
+image.alt.en: Pink petals on a branch
+image.alt.vi: Những cánh hồng trên cành
+
+#### option q3_yellow
+correct: false
+feedback.en: A dry leaf has no sweet juice.
+feedback.vi: Lá khô không có mật.
+label.en: yellow leaf
+label.vi: lá vàng
+image.brief: [ảnh] Lá rẻ quạt vàng trên nền trời xanh. Từ khoá tìm ảnh (EN): ginkgo leaf yellow
+image.alt.en: A fan shape against a blue sky
+image.alt.vi: Hình cái quạt trên nền trời xanh
 
 ### q4
 id: 7f80fc17-7e24-4929-ad51-b294e19f1047
@@ -544,27 +552,25 @@ image.alt.vi: Chiếc áo khoác ấm trên móc
 ### q6
 id: f98ec00a-4338-4268-bf83-51e23972aa58
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: flowers_only_in_spring
-> version giữ 1 (SK-162, 11/12): chỉ đổi lời ("Flowers bloom only in spring." → "Only spring has flowers."); cùng điều hỏi (có hoa nở ngoài mùa xuân không), đáp án Sai, cùng hình.
 > dựa trên ô Summer
-prompt.en: Only spring has flowers.
-prompt.vi: Chỉ mùa xuân mới có hoa.
+prompt.en: Some flowers open on hot summer days.
+prompt.vi: Có loài hoa nở giữa mùa hè nóng.
 image.brief: Dùng lại hình `explore_summer`. Từ khoá tìm ảnh (EN): Delonix regia
 image.alt.en: Red flowers on a big tree
 image.alt.vi: Hoa đỏ trên cây to
-answer: false
-hint.en: Think of flowers on hot days.
-hint.vi: Em nghĩ tới những bông hoa trong ngày nắng nóng nhé.
-explanation_correct.en: Flame trees have flowers in summer.
-explanation_correct.vi: Cây phượng có hoa vào mùa hè.
-explanation_wrong.en: This is false. Summer has flowers, too.
-explanation_wrong.vi: Câu này sai. Mùa hè cũng có hoa nở.
-feedback_true.en: Lotus flowers open on summer ponds.
-feedback_true.vi: Hoa sen nở trên mặt ao mùa hè.
-> Câu misconception (`flowers_only_in_spring`), bằng hình, DOK 2: bé còn nghĩ "hoa chỉ nở mùa xuân" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: có hoa nở ngoài mùa xuân không. "Only" là câu khẳng định, không chữ phủ định.
-> Hình là cây phượng nở hoa (đúng vật được nói tới, phản ví dụ); `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình cho thẻ "Ý sai → Ý đúng". `feedback_true` đưa phản ví dụ thứ hai (hoa sen; từ SK-070 lô 2 ở `fact` ô "Summer", ví dụ ba không còn được đọc), không lặp gợi ý.
+answer: true
+hint.en: Think of trees near your school.
+hint.vi: Em nghĩ tới những cái cây ở sân trường nhé.
+explanation_correct.en: Yes! Flame trees have flowers in summer.
+explanation_correct.vi: Đúng rồi! Cây phượng có hoa vào mùa hè.
+explanation_wrong.en: This is true. Summer has flowers, too.
+explanation_wrong.vi: Câu này đúng. Mùa hè cũng có hoa nở.
+feedback_false.en: Lotus flowers open on summer ponds.
+feedback_false.vi: Hoa sen nở trên mặt ao mùa hè.
+> Câu misconception (`flowers_only_in_spring`), DOK 2: bé còn nghĩ "hoa chỉ nở mùa xuân" sẽ chạm ngón cái xuống. Hình là cây phượng nở hoa.
 
 ## Từ vựng
 
@@ -644,6 +650,7 @@ image.alt.vi: Hoa đỏ trên cây to
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, q2, q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật, cộng một hình ghép `explore_seasons`. Không hình tự vẽ; không dùng hình tự vẽ của *Thời tiết và thiên tai*.
 - **Ảnh mới (năm):** `explore_spring` (cành hoa đào hồng, không cành mai), `explore_buds` (lộc non xanh nhạt, không hoa), `explore_summer` (cây phượng nở đỏ, thấy tán, trời trắng mây), `tray_cicada` (con ve trên thân cây, không phải xác lột), `tray_banh_chung` (hai chiếc bánh chưng gói lá dong chồng nhau, không bao bì). Cả năm ảnh là **hình gốc của cả chủ đề** (bảng Hình dùng chung ở `_topic.md`): giữ đúng key và `alt`.
 - **Hình ghép (một):** `explore_seasons`, lưới hai nhân hai từ `explore_spring`, `explore_summer`, `q4_yellow` (bài 3 `mua-thu-va-mua-dong`), `explore_cold` (bài 1), đọc trái → phải, trên → dưới đúng thứ tự xuân, hè, thu, đông (18/11). Không chữ, không số, không mũi tên; ghi mục `composed` đủ ghi công bốn phần.
@@ -659,11 +666,11 @@ image.alt.vi: Hoa đỏ trên cây to
 
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
   | --- | --- | --- |
-  | `explore_spring` hoa đào | ô Học, thẻ `tray_peach` (29/11 chiều; trước là giỏ), q1_peach, từ `spring` | 4 (không tăng; quá từ trước, SK-077) |
+  | `explore_spring` hoa đào | ô Học, thẻ `tray_peach` (29/11 chiều; trước là giỏ), q3_peach, từ `spring` | 4 (không tăng; quá từ trước, SK-077) |
   | ảnh mới cây ra lộc non (tạm: cây anh đào *Hệ Mặt Trời* bài 2) | giỏ "Spring" | 1 |
   | `oc-bach-tuoc…/q3` bãi biển | giỏ "Summer" | 1 |
   | `tray_banh_chung` | thẻ | 1 |
-  | `explore_summer` cây phượng | ô Học, thẻ, q1_flame, q5_summer, q6, từ `summer`, thẻ thưởng | 7 (quá từ trước, không do giỏ; SK-077) |
+  | `explore_summer` cây phượng | ô Học, thẻ, q5_summer, q6, từ `summer`, thẻ thưởng | 6 (quá từ trước; SK-077) |
   | `w1_lotus` hoa sen | thẻ, q1_lotus, từ `flower` | 3 |
   | `tray_cicada` | thẻ, từ `cicada` | 2 |
   | `explore_cold` áo phao (bài 1) | q4_coat, q5_winter | 2 (thẻ áo khoác bỏ) |
@@ -671,7 +678,7 @@ image.alt.vi: Hoa đỏ trên cây to
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (season, spring, summer). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_spring`, `tray_summer`, theo thứ tự mở), năm thẻ (hai, ba; 29/11 chiều thêm `tray_peach`), không món bẫy. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`flowers_only_in_spring`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (season, spring, summer). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_spring`, `tray_summer`, theo thứ tự mở), năm thẻ (hai, ba; 29/11 chiều thêm `tray_peach`), không món bẫy. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`flowers_only_in_spring`). Không có `labels` ở câu `true_false`.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Spring" mở; chạm Hoa phượng → thẻ về kệ, đọc `feedback` ("These red flowers bloom on hot days."); chạm Hoa sen → thẻ về kệ, đọc `feedback` ("Think of ponds on the hottest days."), lần sai thứ hai trong giỏ nên thẻ bánh chưng sáng lên; chạm Bánh chưng → giỏ đóng, giỏ "Summer" mở; chạm Hoa phượng, Hoa sen, Con ve → `done` và mũi tên sang Quiz.
 - **Khởi động:** w1 → `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` (bài 1 cần có id trước: chạy `ids` bài 1 trước bài này); w2 → `sinh-vat-song-o-dau/noi-song-cua-cay` (đã có id).
 - **Thẻ thưởng:** `flame_tree_card`, bộ `weather` (đã có khoá giao diện; không thêm khoá).

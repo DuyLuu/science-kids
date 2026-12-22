@@ -282,20 +282,7 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:The_sun_shines_back_from_the_blue_skies.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_sun_shines_back_from_the_blue_skies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "The sun shines back from the blue skies",
-      "author": "Philsacor",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0,
-        "width": 1,
-        "height": 0.5625
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `explore_sunny`, crop 4:3."
+      "same_as": "learn.explore.explore_cold"
     },
     "q3.q3_sunny": {
       "source": "Wikimedia Commons",
@@ -330,57 +317,67 @@
       },
       "note": "SK-050 (designer 17/11): chép mục `explore_cloudy` ở discoverer/thoi-tiet-va-thien-tai/nang-mua-gio-may (Flickr, CC BY 2.0, đã kiểm tay 11/11): mây trắng xen mây xám trên đồng. Crop 5:2."
     },
-    "q3.q3_rainy": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Heavy_rain_in_K%C3%B5rvemaa,_Estonia_(Fall_2024).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Heavy_rain_in_K%C3%B5rvemaa%2C_Estonia_%28Fall_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Heavy rain in Kõrvemaa, Estonia (Fall 2024)",
-      "author": "Sillerkiil",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0.1,
-        "width": 1,
-        "height": 0.6624
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `explore_rainy`, crop 5:2."
-    },
     "q4.q4_rainy": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Heavy_rain_in_K%C3%B5rvemaa,_Estonia_(Fall_2024).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Heavy_rain_in_K%C3%B5rvemaa%2C_Estonia_%28Fall_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Heavy rain in Kõrvemaa, Estonia (Fall 2024)",
-      "author": "Sillerkiil",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0,
-        "width": 1,
-        "height": 0.9742
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `explore_rainy`, crop 17:10."
-    },
-    "q4.q4_sunny": {
-      "same_as": "learn.explore.explore_dry_season",
+      "same_as": "q4.q4_rain",
       "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
     },
+    "q4.q4_sunny": {
+      "same_as": "q3.q3_sunny"
+    },
+    "q4.q4_cloudy": {
+      "same_as": "q3.q3_cloudy"
+    },
     "q5": {
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q5.q5_puddle": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2016-366-334_Always_Count_on_Mom%27s_Scarf_(30960879140).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/2016-366-334_Always_Count_on_Mom%27s_Scarf_%2830960879140%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "2016-366-334 Always Count on Mom's Scarf (30960879140)",
-      "author": "cogdogblog",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puddle_on_the_track_...Portugal_(33302067164).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Puddle_on_the_track_...Portugal_%2833302067164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Puddle on the track ...Portugal (33302067164)",
+      "author": "peterichman from York, Yorkshire",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.288,
+        "top": 0.3502,
+        "width": 0.664,
+        "height": 0.3995
+      },
+      "note": "SK-193: chép mục q1.q1_puddle ở discoverer/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam, giữ crop."
+    },
+    "q5.q5_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sand_Avalanche_and_Ripples_%2839428290505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand Avalanche and Ripples (39428290505)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.35,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "SK-193: chép mục q1.q1_sand ở discoverer/cay-song-the-nao/cay-thich-nghi-voi-noi-kho, giữ crop."
+    },
+    "q5.q5_rock": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pink_granite_boulder_shore,_surf_and_open_sea_at_Ringing_Beach,_Black_Brook_Cove,_Cape_Breton_Highlands_National_Park,_Nova_Scotia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pink_granite_boulder_shore%2C_surf_and_open_sea_at_Ringing_Beach%2C_Black_Brook_Cove%2C_Cape_Breton_Highlands_National_Park%2C_Nova_Scotia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The bare, sunny top of a rock",
+      "author": "Z3lvs",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.06,
-        "top": 0.0,
-        "width": 0.8889,
-        "height": 1
+        "left": 0,
+        "top": 0.4567,
+        "width": 1,
+        "height": 0.5433
       },
-      "note": "SK-050 (designer 17/11): cùng ảnh `tray_scarf`, crop 4:3."
+      "note": "SK-193: chép mục q4.q4_top ở discoverer/dai-duong/bo-bien-va-vung-trieu, giữ crop."
     },
     "q6": {
       "source": "Wikimedia Commons",
@@ -502,6 +499,10 @@
     "tray.tray_rainy": {
       "same_as": "learn.explore.explore_rainy_season",
       "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
+    },
+    "q3.q3_sand": {
+      "same_as": "q4.q4_dunes",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat"
     }
   }
 }

@@ -359,49 +359,97 @@ image.alt.vi: Con lười treo trên cành cây
 
 ### q2
 id: 8735a9ba-73f7-4339-a75c-099c28670e8d
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-prompt.en: A savanna has tall grass and few trees.
-prompt.vi: Đồng cỏ xavan có cỏ cao và ít cây.
-image.brief: Dùng lại hình `explore_dry`. Từ khoá tìm ảnh (EN): savanna dry season
-image.alt.en: Yellow grass in the dry season
-image.alt.vi: Cỏ vàng mùa khô
-answer: true
-hint.en: Look at the grass and the trees.
-hint.vi: Em nhìn cỏ và cây trong hình nhé.
-explanation_correct.en: Yes! Zebras and wildebeest eat that grass.
-explanation_correct.vi: Đúng rồi! Ngựa vằn và linh dương đầu bò ăn cỏ ở đó.
-explanation_wrong.en: This is true. A savanna is mostly tall grass.
-explanation_wrong.vi: Câu này đúng. Đồng cỏ xavan phần lớn là cỏ cao.
-feedback_false.en: Tall grass grows almost everywhere there.
-feedback_false.vi: Ở đó, cỏ cao mọc gần như khắp nơi.
-> DOK 1: nhớ lại câu chính ô "Savanna", kèm quan sát ảnh (như câu q2 bài 1). Ảnh mùa khô chỉ làm nền; câu không hỏi về mùa. Gợi ý trỏ tới điều nhìn thấy, không trỏ tới ô Học.
-> dựa trên ô Savanna (câu chính "A savanna has tall grass and few trees.").
+> dựa trên ô Giraffe (`fact` "A giraffe is the tallest animal on land.", câu chính "Giraffes eat leaves from tall trees.")
+> SK-193 (22/12): thay câu "phủ mặt đất ở xavan" vì đáp án (cỏ cao) lộ câu q5.
+prompt.en: Which one eats from the tallest trees?
+prompt.vi: Con nào ăn được lá trên cây cao nhất?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of a very, very long neck.
+hint.vi: Em nghĩ tới cái cổ dài thật dài nhé.
+explanation_correct.en: Yes! A giraffe has a very long neck.
+explanation_correct.vi: Đúng rồi! Hươu cao cổ có cái cổ rất dài.
+explanation_wrong.en: The answer is the giraffe. Its neck is long.
+explanation_wrong.vi: Đáp án là hươu cao cổ. Cổ nó rất dài.
+
+#### option q2_rabbit
+correct: false
+feedback.en: A rabbit nibbles low, green grass.
+feedback.vi: Thỏ gặm cỏ thấp dưới đất.
+label.en: rabbit
+label.vi: con thỏ
+image.brief: Dùng lại hình `q5_rabbit` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): white rabbit grass
+image.alt.en: A small white animal on the grass
+image.alt.vi: Con vật nhỏ lông trắng trên cỏ
+
+#### option q2_giraffe
+correct: true
+label.en: giraffe
+label.vi: hươu cao cổ
+image.brief: [ảnh] Hươu cao cổ ăn lá ngọn cây (chép mục từ Discoverer `bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien` `q2_giraffe`). Từ khoá tìm ảnh (EN): giraffe eating leaves
+image.alt.en: A spotted animal with a long neck
+image.alt.vi: Con vật lông đốm, cổ dài
+
+#### option q2_buffalo
+correct: false
+feedback.en: A buffalo munches grass on the ground.
+feedback.vi: Trâu gặm cỏ dưới đất.
+label.en: buffalo
+label.vi: con trâu
+image.brief: Dùng lại hình `q1_buffalo` ở bài `chuoi-thuc-an/moi-loai-mot-vai`. Từ khoá tìm ảnh (EN): water buffalo
+image.alt.en: A dark animal with big horns
+image.alt.vi: Con vật sẫm màu, sừng to
 
 ### q3
 id: 388b1b3f-04cb-4627-b9c3-e376abadf333
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-prompt.en: Wildebeest walk far in big groups.
-prompt.vi: Linh dương đầu bò đi rất xa thành đàn lớn.
-> version giữ 1 (SK-162, vòng 2): chỉ đổi lời ("herd" thành "big groups"), cùng điều hỏi (đàn đi xa tìm nước), cùng đáp án Đúng.
-image.brief: Dùng lại hình `explore_herd`. Từ khoá tìm ảnh (EN): wildebeest herd
-image.alt.en: Many wildebeest together
-image.alt.vi: Rất nhiều linh dương đầu bò
-answer: true
-hint.en: Think about the dry season on the savanna.
-hint.vi: Em nghĩ tới mùa khô ở đồng cỏ xavan nhé.
-explanation_correct.en: Yes! Wildebeest walk far to find water.
-explanation_correct.vi: Đúng rồi! Linh dương đầu bò đi rất xa để tìm nước.
-explanation_wrong.en: This is true. They walk far to find water.
-explanation_wrong.vi: Câu này đúng. Chúng đi rất xa để tìm nước.
-feedback_false.en: In the dry season, they walk far.
-feedback_false.vi: Vào mùa khô, chúng đi rất xa.
-> SK-081 (29/11 tối, nháp AI): đổi `single_choice` (con lười, con còng, đàn linh dương) → `true_false`, cùng ý, cùng vai (Hiểu, DOK 1), để dãy sáu format khác bài 5 và bài 7 (trước bài 5, 6, 7, 8 cùng dãy SC · TF · SC · OS · SC · TF). Câu khẳng định, đáp án Đúng. Hình là ảnh đàn linh dương của ô Học "Herd" (trước là ảnh đáp án; số chỗ dùng ảnh trong bài không đổi). Ảnh đàn đông không tự nói "đi xa"; gợi ý là cách nghĩ (mùa khô). Bỏ hai lựa chọn con lười, con còng (ảnh "Dùng lại hình", không bài nào trỏ khoá của câu này). Chữ mới **cần clip**: `prompt`, `explanation_wrong`, `feedback_false` (EN, VI).
-> Chữ "walk far" dạy ở câu chính ô "Big group" (SK-162: trước là "Herd"); "big groups" thấy trong hình ô (nhiều con đi cùng nhau).
-> dựa trên ô Big group (câu chính "Wildebeest walk far to find water.", hình đàn đông).
+> dựa trên ô Big group (câu chính "Wildebeest walk far to find water.", `fact` "They follow the rain to find green grass.")
+> SK-193 (22/12): câu đúng/sai thứ ba, đổi sang chọn hình.
+prompt.en: Which one walks far to find water?
+prompt.vi: Con nào đi rất xa để tìm nước?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of a very big herd.
+hint.vi: Em nghĩ tới một đàn thật đông nhé.
+explanation_correct.en: Yes! They follow the rain together.
+explanation_correct.vi: Đúng rồi! Cả đàn đi theo những cơn mưa.
+explanation_wrong.en: The answer is the wildebeest. They follow the rain.
+explanation_wrong.vi: Đáp án là linh dương đầu bò. Chúng đi theo mưa.
+
+#### option q3_sloth
+correct: false
+feedback.en: A sloth moves very, very slowly.
+feedback.vi: Con lười đi rất, rất chậm.
+label.en: sloth
+label.vi: con lười
+image.brief: Dùng lại hình `q4_sloth` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): sloth branch
+image.alt.en: A furry animal on a branch
+image.alt.vi: Con vật lông xù trên cành
+
+#### option q3_herd
+correct: true
+label.en: wildebeest
+label.vi: linh dương đầu bò
+image.brief: Dùng lại hình `w1_herd` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): wildebeest herd
+image.alt.en: A big group with curved horns
+image.alt.vi: Đàn đông có sừng cong
+
+#### option q3_lizard
+correct: false
+feedback.en: A lizard stays near its hole.
+feedback.vi: Thằn lằn ở gần cái hang của nó.
+label.en: lizard
+label.vi: thằn lằn
+image.brief: Dùng lại hình `q1_lizard` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): spiny-tailed lizard
+image.alt.en: A small animal with a spiny tail
+image.alt.vi: Con vật nhỏ, đuôi có gai
 
 ### q4
 id: 85ea40b0-c016-4f7e-87d4-35d4f5e588ca
@@ -428,7 +476,7 @@ feedback_true.vi: Lúc đó linh dương đầu bò phải đi xa để tìm nư
 ### q5
 id: 8031b951-ff01-49b6-b444-b23f2bfc3ab3
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which place is hot, with tall grass?
 prompt.vi: Nơi nào nóng và có cỏ cao?
@@ -437,8 +485,8 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think about where zebras find their food.
 hint.vi: Em nghĩ xem ngựa vằn tìm thức ăn ở đâu nhé.
-explanation_correct.en: Yes! Lions rest in that tall grass.
-explanation_correct.vi: Đúng rồi! Sư tử nằm nghỉ trong đám cỏ cao ấy.
+explanation_correct.en: Yes! Zebras live in that tall grass.
+explanation_correct.vi: Đúng rồi! Ngựa vằn sống giữa đám cỏ cao ấy.
 explanation_wrong.en: The answer is the savanna. Tall grass grows there.
 explanation_wrong.vi: Đáp án là đồng cỏ xavan. Ở đó cỏ mọc cao.
 > DOK 2: áp ý chính một vào ba nơi, xét cùng lúc hai điều (nóng và cỏ cao). Rừng mưa cũng nóng nhưng đầy cây cao; băng biển không nóng, không cỏ. Ba cảnh khác nhau rõ bằng mắt; hai lựa chọn sai là ô Học của bài 1 và bài 3.
@@ -477,23 +525,23 @@ image.alt.vi: Băng nổi trên biển lạnh
 ### q6
 id: f9528334-2590-4ba5-b50f-d4bffdbd908a
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: lions_live_in_jungle
-prompt.en: Lions live in the thick rainforest.
-prompt.vi: Sư tử sống trong rừng mưa nhiệt đới rậm rạp.
-image.brief: Dùng lại hình `tray_lion`. Từ khoá tìm ảnh (EN): lion savanna
-image.alt.en: A lion resting
-image.alt.vi: Sư tử đang nằm nghỉ
-answer: false
-hint.en: Think about where lions lie in the sun.
-hint.vi: Em nghĩ xem sư tử nằm phơi nắng ở đâu nhé.
-explanation_correct.en: Lions live on the grassy savanna.
-explanation_correct.vi: Sư tử sống ở đồng cỏ xavan.
-explanation_wrong.en: This is false. Lions live where grass is tall.
-explanation_wrong.vi: Câu này sai. Sư tử sống ở nơi có cỏ cao.
-feedback_true.en: The rainforest is shady under thick trees.
-feedback_true.vi: Rừng mưa nhiệt đới râm mát dưới tán cây dày.
+prompt.en: Lions live on wide, grassy land.
+prompt.vi: Sư tử sống ở vùng đất rộng đầy cỏ.
+image.brief: Dùng lại hình `explore_savanna`. Từ khoá tìm ảnh (EN): savanna tall grass few trees
+image.alt.en: Yellow grass and a few trees
+image.alt.vi: Cỏ vàng mênh mông và vài cái cây
+answer: true
+hint.en: Think where lions sleep in the day.
+hint.vi: Em nghĩ xem ban ngày sư tử ngủ ở đâu nhé.
+explanation_correct.en: Yes! Lions live on the savanna.
+explanation_correct.vi: Đúng rồi! Sư tử sống ở đồng cỏ xavan.
+explanation_wrong.en: This is true. Lions live on the savanna.
+explanation_wrong.vi: Câu này đúng. Sư tử sống ở đồng cỏ xavan.
+feedback_false.en: Lions hide in tall grass to hunt.
+feedback_false.vi: Sư tử nấp trong cỏ cao để săn mồi.
 > Câu misconception (`lions_live_in_jungle`), bằng hình, DOK 2: bé còn nhớ câu "sư tử là chúa tể rừng xanh" sẽ chạm ngón cái lên. Bé áp điều đã học (`fact` ô "Savanna" từ SK-070, trước là ví dụ ba; sư tử ở giỏ "Eats meat" cạnh ngựa vằn, hươu cao cổ ở Chơi, câu `done` "Lions, zebras and giraffes all live on the savanna."; giải thích câu q5) để bác câu nói. Câu chỉ kiểm một việc: sư tử sống ở rừng mưa rậm hay không.
 > Hình là mục cắt riêng của `tray_lion`: sát con sư tử, nền mờ, không thấy cỏ hay cây (`_topic.md` Quy ước hình số tám), nên ảnh không làm bằng chứng cho phía nào.
 > Gợi ý là cách nghĩ (sư tử nằm phơi nắng), phản hồi nói rừng mưa râm mát dưới tán cây: hai câu không lặp ý, ghép lại thành lý do.
@@ -583,6 +631,7 @@ image.alt.vi: Hươu cao cổ trên đồng cỏ rộng
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không bản đồ, không quả địa cầu. Con vật hoang dã: không chuồng, hàng rào sở thú, vòng cổ, người, xe safari, khinh khí cầu, chữ. Không cảnh săn mồi, con mồi, máu, xác; sư tử nằm nghỉ, miệng khép. Không cảnh cháy cỏ, đất cháy đen.
 - **Ảnh mới (sáu):** đồng cỏ xavan có cây keo, không con vật (`explore_savanna`); xavan mùa khô cỏ vàng (`explore_dry`); đàn linh dương đầu bò (`explore_herd`); ngựa vằn (`tray_zebra`); voi châu Phi (`tray_elephant`, SK-162: không dùng ở bài này nữa, giữ khoá trong JSON cho `dong-vat-co-vu`); sư tử nằm nghỉ (`tray_lion`). Sáu ảnh đều là hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key và `alt`.
 - **Ảnh dùng lại:**

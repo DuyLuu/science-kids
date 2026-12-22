@@ -351,48 +351,97 @@ image.alt.vi: Quả đậu có hạt bên trong
 
 ### q2
 id: c85d088d-3181-454e-88c4-d72f0c150bea
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Flowers (câu chính "The bean plant grows flowers.", `fact` "Bean flowers open from small buds.", hình hoa đậu) và ô Fruit and seeds (câu chính "A bean pod has seeds inside.", hình quả đậu); ý "quả mọc ở chỗ hoa" nằm ở giải thích sau khi chọn
-> version giữ 1 (SK-163): chỉ đổi lời `fact` ô nguồn; prompt, đáp án không đổi.
-prompt.en: Bean flowers turn into pods.
-prompt.vi: Hoa đậu dần thành quả đậu.
-image.brief: Dùng lại hình `explore_flowers`. Từ khoá tìm ảnh (EN): mung bean flowers
-image.alt.en: Small yellow flowers on a bean plant
-image.alt.vi: Hoa vàng nhỏ trên cây đậu
-answer: true
-hint.en: Think of what comes after a flower.
-hint.vi: Em nghĩ xem sau bông hoa là gì nhé.
-explanation_correct.en: Yes! The pods have new seeds inside.
-explanation_correct.vi: Đúng rồi! Trong quả đậu có hạt mới.
-explanation_wrong.en: This is true. Flowers turn into pods.
-explanation_wrong.vi: Câu này đúng. Hoa dần thành quả đậu.
-feedback_false.en: A pod grows where a flower was.
-feedback_false.vi: Quả đậu mọc ra ở chỗ bông hoa.
-> DOK 1: nhớ lại ý chính hai ("Flowers turn into fruit with seeds.") và ô Flowers, ô Fruit and seeds (hoa rồi quả đậu có hạt); ý "quả mọc ở chỗ hoa" ở `feedback_false`.
+> dựa trên ô Flowers (câu chính "The bean plant grows flowers.") và ô Fruit and seeds
+prompt.en: What turns into a bean pod?
+prompt.vi: Cái gì biến thành quả đậu?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of what grows before the pod.
+hint.vi: Em nghĩ xem trước quả đậu là gì nhé.
+explanation_correct.en: Yes! The pod grows where the flower was.
+explanation_correct.vi: Đúng rồi! Quả đậu mọc ở đúng chỗ bông hoa.
+explanation_wrong.en: The answer is the flower. Pods grow there.
+explanation_wrong.vi: Đáp án là bông hoa. Quả đậu mọc ở chỗ hoa.
+> DOK 1: nhớ lại ô Flowers, ô Fruit and seeds.
+
+#### option q2_leaves
+correct: false
+feedback.en: Leaves catch light for the plant.
+feedback.vi: Lá đón ánh sáng cho cây.
+label.en: green leaves
+label.vi: lá xanh
+image.brief: Dùng lại hình `q1_green` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): green leaves branch
+image.alt.en: A leafy branch
+image.alt.vi: Cành cây nhiều lá
+
+#### option q2_flowers
+correct: true
+label.en: flowers
+label.vi: bông hoa
+image.brief: Dùng lại hình `q5_flowers`. Từ khoá tìm ảnh (EN): bean flower
+image.alt.en: Small yellow petals
+image.alt.vi: Những cánh nhỏ màu vàng
+
+#### option q2_stems
+correct: false
+feedback.en: Dry stems have stopped growing.
+feedback.vi: Thân khô thì không lớn nữa.
+label.en: dry stems
+label.vi: thân cây khô
+image.brief: Dùng lại hình `q5_stems`. Từ khoá tìm ảnh (EN): dry bean stems
+image.alt.en: Brown, dry stalks
+image.alt.vi: Những cọng nâu và khô
 
 ### q3
 id: 494c7c2e-3cfb-46be-b17d-57d2d43e29ab
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Grow old (câu chính "Old plants die.", hình cây đậu khô ngả nâu)
-prompt.en: Old bean plants stay green forever.
-prompt.vi: Cây đậu già vẫn xanh tươi mãi mãi.
-image.brief: Dùng lại hình `explore_dry`. Từ khoá tìm ảnh (EN): dry bean plants end of season
-image.alt.en: Dry, brown bean plants
-image.alt.vi: Cây đậu khô, ngả nâu
-answer: false
-hint.en: Look at the stems and the pods.
-hint.vi: Em nhìn thân cây và quả đậu nhé.
-explanation_correct.en: Old bean plants dry and turn brown.
-explanation_correct.vi: Cây đậu già khô lại, ngả nâu.
-explanation_wrong.en: This is false. Old plants dry up.
-explanation_wrong.vi: Câu này sai. Cây già khô dần.
-feedback_true.en: These old plants are dry and brown.
-feedback_true.vi: Mấy cây đậu già này đã khô, ngả nâu.
-> DOK 1: nhớ lại ô Grow old, nhìn ảnh (thân, quả khô ngả nâu; từ SK-070 lô 3 ví dụ một không còn được đọc, ảnh câu này là ảnh ô đó). "Forever" giữ câu khẳng định. `explanation_correct` không có chữ "die", đứng một mình được.
+> dựa trên ô Seedling (câu chính "A seed grows into a young plant.")
+> SK-193 (22/12): tester vòng 1: câu cũ có chữ phủ định.
+prompt.en: Which one was once a seed?
+prompt.vi: Cái nào ngày xưa là một cái hạt?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of what grows in soil.
+hint.vi: Em nghĩ xem cái gì mọc lên từ đất nhé.
+explanation_correct.en: Yes! This tall tree grew from a seed.
+explanation_correct.vi: Đúng rồi! Cây cao này mọc lên từ hạt.
+explanation_wrong.en: The answer is the tree. It grew from a seed.
+explanation_wrong.vi: Đáp án là cái cây. Cây mọc lên từ hạt.
+
+#### option q3_chick
+correct: false
+feedback.en: A chick hatches from an egg.
+feedback.vi: Gà con nở ra từ quả trứng.
+label.en: chick
+label.vi: gà con
+image.brief: [ảnh] Gà con lông vàng. Từ khoá tìm ảnh (EN): yellow chick
+image.alt.en: A small yellow bird
+image.alt.vi: Con chim nhỏ màu vàng
+
+#### option q3_tree
+correct: true
+label.en: big tree
+label.vi: cây to
+image.brief: [ảnh] Cây to giữa đồng cỏ, trời xanh. Từ khoá tìm ảnh (EN): tree field
+image.alt.en: Tall and leafy under a blue sky
+image.alt.vi: Tán lá cao dưới trời xanh
+
+#### option q3_kitten
+correct: false
+feedback.en: A kitten grows inside its mum.
+feedback.vi: Mèo con lớn lên trong bụng mẹ.
+label.en: kitten
+label.vi: mèo con
+image.brief: Dùng lại hình `q2_kitten` ở bài `lon-len/muon-lon-len-con-vat-can-gi`. Từ khoá tìm ảnh (EN): kitten looking up
+image.alt.en: A small grey animal looking up
+image.alt.vi: Con vật nhỏ màu xám đang ngước nhìn
 
 ### q4
 id: b66480ca-5bcb-40a3-b3f9-b3485182a416
@@ -470,21 +519,21 @@ image.alt.vi: Cây đậu khô, ngả nâu
 ### q6
 id: 892fc3b6-5c29-4b1b-a303-6ce24824fc5f
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: seeds_not_from_plants
 > dựa trên ô Fruit and seeds (câu chính "A bean pod has seeds inside.", hình quả đậu tách đôi thấy hạt) và bảng ráp vòng (thẻ Quả đậu)
 > version giữ 1 (SK-163): chỉ đổi lời hint (bỏ "tomato": ảnh ô không có cà chua, cà chua chỉ ở màn Từ vựng sau Quiz).
-prompt.en: Seeds just come from the soil.
-prompt.vi: Hạt tự có sẵn trong đất.
+prompt.en: The soil makes bean seeds.
+prompt.vi: Hạt đậu do đất làm ra.
 image.brief: Dùng lại hình `explore_seeds` ở bài `cay-quanh-em/cay-moc-len-tu-hat`. Từ khoá tìm ảnh (EN): mung bean seeds
 image.alt.en: Small mung beans
 image.alt.vi: Đậu xanh nhỏ
 answer: false
-hint.en: Remember the bean pod picture.
-hint.vi: Em nhớ lại hình quả đậu nhé.
-explanation_correct.en: Seeds grow inside the fruit of a plant.
-explanation_correct.vi: Hạt nằm trong quả của cây.
+hint.en: Think of what is inside a pod.
+hint.vi: Em nghĩ xem trong quả đậu có gì nhé.
+explanation_correct.en: Seeds grow inside the pods of a plant.
+explanation_correct.vi: Hạt lớn lên trong quả đậu của cây.
 explanation_wrong.en: This is false. Seeds come from plants.
 explanation_wrong.vi: Câu này sai. Hạt do cây làm ra.
 feedback_true.en: Bean seeds grow inside a bean pod.
@@ -561,6 +610,7 @@ image.alt.vi: Quả đậu có hạt bên trong
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không hình tự vẽ, không hình ghép.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** quả đậu có hạt (`explore_pods`), cây đậu khô cuối vụ (`explore_dry`; bài 6 w1 dùng lại).
 - **Ảnh mới chỉ dùng ở bài này:** cây đậu ra hoa (`explore_flowers`), quả cà chua bổ đôi (`fruit`; trước 29/11 là `tray_tomato`, designer đổi khoá mục ảnh `tray.tray_tomato` thành `vocab.fruit`).

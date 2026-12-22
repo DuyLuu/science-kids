@@ -105,21 +105,9 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "w2.w2_marble": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Several_marbles.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Several_marbles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Several marbles",
-      "author": "Conrad 7",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0.216,
-        "width": 1,
-        "height": 0.568
-      },
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_2 của sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song tray.tray_marble."
+    "w2.w2_stone": {
+      "same_as": "learn.explore.explore_never",
+      "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
     },
     "w2.w2_beans": {
       "source": "Wikimedia Commons",
@@ -175,22 +163,17 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q1.q1_ball": {
-      "source": "Openverse/Flickr",
-      "source_url": "https://www.flickr.com/photos/23307937@N04/3850507754",
-      "file_url": "https://live.staticflickr.com/2574/3850507754_eff1e02a6b_b.jpg",
-      "title": "rubber ball convention",
-      "author": "frankieleon",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "openverse_id": "fa060af6-494d-4523-b48e-9d20abcfbb8f",
-      "crop": {
-        "left": 0.125,
-        "top": 0.3,
-        "width": 0.75,
-        "height": 0.4
-      },
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_3 của thoi-tiet-va-cac-mua/thoi-tiet-hom-nay tray.tray_ball."
+    "q1.q1_ice": {
+      "same_as": "q2.q2_ice",
+      "lesson": "noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay"
+    },
+    "q1.q1_field": {
+      "same_as": "q1.q1_fields",
+      "lesson": "nui-song-va-bien/dat-lien-va-bien"
+    },
+    "q1.q1_desert": {
+      "same_as": "q2.q2_desert",
+      "lesson": "noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay"
     },
     "q2": {
       "source": "Wikimedia Commons",
@@ -265,7 +248,7 @@
       "note": "Designer (agent) 18/11, SK-051: bản cắt khung question của thoi-tiet-va-cac-mua/mua-mua-va-mua-kho tray.tray_watering_can."
     },
     "vocab.water": {
-      "same_as": "q1.q1_can",
+      "same_as": "q5.q5_can",
       "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
     },
     "vocab.light": {
@@ -317,38 +300,6 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q2` ở discoverer/be-mat-trai-dat/dong-dat-va-song-than (same_as không qua nhóm tuổi; brief `q2`)."
-    },
-    "q1.q1_car": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Toy_car_(AM_1996.165.94).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Toy_car_%28AM_1996.165.94%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "toy car",
-      "author": "Fun Ho! Toy Company",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0,
-        "top": 0.1988,
-        "width": 1.0,
-        "height": 0.6024
-      },
-      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh sinh-vat-song-o-dau/vat-song-hay-khong-song tray.tray_car; ghi đủ nguồn vì same_as không mang crop riêng."
-    },
-    "q1.q1_light": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sunbeams_(2349813260).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Sunbeams_%282349813260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sunbeams (2349813260)",
-      "author": "Chris Eason from London",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.1988,
-        "width": 1.0,
-        "height": 0.6024
-      },
-      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh thoi-tiet-va-cac-mua/thoi-tiet-hom-nay learn.explore.explore_cloudy; ghi đủ nguồn vì same_as không mang crop riêng."
     },
     "tray.tray_pale": {
       "source": "Wikimedia Commons",

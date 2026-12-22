@@ -124,63 +124,44 @@
     "q1.q1_sun": {
       "same_as": "learn.explore.explore_light"
     },
-    "q1.q1_lamp": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Retro_desk_lamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Retro desk lamp",
-      "author": "WANGYIFAN2024",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.4,
-        "top": 0.22,
-        "width": 0.6,
-        "height": 0.78
-      },
-      "note": "SK-061 (designer 19/11): mục cắt riêng khung ngang cho thẻ lựa chọn (cùng ảnh tray_lamp): hai đèn bàn chao vàng đang bật trên bàn, phòng tối; cắt bỏ khung ảnh treo tường bên trái."
+    "q1.q1_stars": {
+      "same_as": "learn.explore.explore_twinkle",
+      "lesson": "bau-troi-ngay-va-dem/cac-vi-sao"
+    },
+    "q1.q1_lamps": {
+      "same_as": "learn.explore.explore_lights",
+      "lesson": "bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan"
     },
     "q2": {
-      "same_as": "learn.explore.explore_warm"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_rain": {
+      "same_as": "q4.q4_rain",
+      "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
+    },
+    "q2.q2_sunshine": {
+      "same_as": "q3.q3_sunny",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    },
+    "q2.q2_night": {
+      "same_as": "learn.explore.explore_starry",
+      "lesson": "bau-troi-ngay-va-dem/cac-vi-sao"
     },
     "q3": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q3.q3_lamp": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Retro_desk_lamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Retro desk lamp",
-      "author": "WANGYIFAN2024",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.4,
-        "top": 0.22,
-        "width": 0.6,
-        "height": 0.78
-      },
-      "note": "SK-061 (designer 19/11): mục cắt riêng khung ngang cho thẻ ba lựa chọn (cùng ảnh tray_lamp): hai đèn bàn chao vàng đang bật trên bàn; cắt bỏ khung ảnh treo tường."
+    "q3.q3_rocks": {
+      "same_as": "q1.q1_rocky",
+      "lesson": "nui-song-va-bien/bai-bien-dao-va-vinh"
     },
     "q3.q3_veg": {
       "same_as": "learn.explore.explore_plants"
     },
-    "q3.q3_dryer": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_hairdryer.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Close-up_of_a_hairdryer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Close-up of a hairdryer",
-      "author": "Shixart1985",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.22,
-        "top": 0.37,
-        "width": 0.72,
-        "height": 0.36
-      },
-      "note": "SK-061 (designer 19/11): mục cắt riêng khung ngang cho thẻ ba lựa chọn (cùng ảnh tray_dryer): máy sấy tóc trong giá, thấy dây điện."
+    "q3.q3_sandals": {
+      "same_as": "q1.q1_sandals",
+      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     },
     "q4": {
       "same_as": "w1",
@@ -227,7 +208,7 @@
       "note": "SK-164 (designer 11/12, vòng 2): ruộng ngô xanh tươi ngoài trời nắng, trời xanh có mây trắng; không người, không chữ, không tên nơi. Ảnh riêng cho q5 (TF Sai 'Plants grow well in a dark cupboard.'), khác explore_plants và q3_veg; crop 4:3. Thay q5 same_as explore_cloudy."
     },
     "q6": {
-      "same_as": "learn.explore.explore_light"
+      "same_as": "learn.explore.explore_safe"
     },
     "vocab.sun": {
       "same_as": "learn.explore.explore_light"

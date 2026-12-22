@@ -387,50 +387,49 @@ feedback_true.vi: Quả bóng không bao giờ ăn, uống.
 ### q3
 id: 04e5adb3-8133-4df9-8b8e-100d8af23956
 format: single_choice
-version: 2
+version: 3
 dok: 1
-prompt.en: What does a living thing need?
-prompt.vi: Vật sống cần gì?
+> dựa trên ô Animals (câu chính "Animals are alive. They eat and drink.") và ô Plants
+> SK-193 (22/12): câu cũ có lựa chọn vô lý (hòn đá, dép).
+prompt.en: What do cats and lotuses both need?
+prompt.vi: Mèo và hoa sen đều cần gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of a thirsty plant.
-hint.vi: Em nghĩ tới cây đang khát nước nhé.
+hint.en: Think of what they both drink.
+hint.vi: Em nghĩ xem cả hai cùng uống gì nhé.
 explanation_correct.en: Yes! Every living thing needs water.
 explanation_correct.vi: Đúng rồi! Mọi vật sống đều cần nước.
-explanation_wrong.en: The answer is water. Plants and animals drink it.
-explanation_wrong.vi: Đáp án là nước. Cây và con vật đều uống nước.
-> dựa trên ô Plants
-> Version 2 (SK-161): đổi lựa chọn `q3_ball` thành `q3_stone` để ảnh quả bóng chỉ hiện hai lần trong lượt (`twice_in_run`: q1, q2).
+explanation_wrong.en: The answer is water. Plants and animals need it.
+explanation_wrong.vi: Đáp án là nước. Cây và con vật đều cần nước.
 
-#### option q3_stone
+#### option q3_fish
 correct: false
-feedback.en: A stone does not eat or drink.
-feedback.vi: Hòn đá không ăn, không uống.
-label.en: stone
-label.vi: hòn đá
-image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho` (hòn cuội vàng nâu trên cát). Từ khoá tìm ảnh (EN): smooth pebble stone sand
-image.alt.en: A pebble on the sand
-image.alt.vi: Hòn cuội trên cát
-
-#### option q3_sandals
-correct: false
-feedback.en: Animals and plants live without sandals.
-feedback.vi: Con vật và cây sống mà không cần dép.
-label.en: sandals
-label.vi: đôi dép
-image.brief: Dùng lại hình `q1_sandals`. Từ khoá tìm ảnh (EN): pair of plastic sandals floor
-image.alt.en: A pair of plastic sandals
-image.alt.vi: Đôi dép nhựa
+feedback.en: A cat eats fish. A lotus does not.
+feedback.vi: Mèo ăn cá, còn sen thì không.
+label.en: small fish
+label.vi: cá nhỏ
+image.brief: Dùng lại hình `q4_fish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): small fish
+image.alt.en: Tiny swimmers over the sand
+image.alt.vi: Đàn con bé xíu bơi trên cát
 
 #### option q3_water
 correct: true
 label.en: glass of water
 label.vi: cốc nước
-image.brief: Dùng lại hình `w1_water` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): glass of water wooden table
-image.alt.en: A glass of water
-image.alt.vi: Cốc nước
-> Lựa chọn khác các thứ sườn nêu (đồ chơi, phòng ngủ); không dùng lại câu của nguồn.
+image.brief: [ảnh] Cốc nước trên bàn (ảnh đã có của câu này). Từ khoá tìm ảnh (EN): glass of water
+image.alt.en: A clear glass on a table
+image.alt.vi: Chiếc cốc trong suốt trên bàn
+
+#### option q3_sand
+correct: false
+feedback.en: A lotus cannot grow in dry sand.
+feedback.vi: Hoa sen không mọc được trên cát khô.
+label.en: dry sand
+label.vi: cát khô
+image.brief: Dùng lại hình `q4_dunes` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`. Từ khoá tìm ảnh (EN): sand dunes
+image.alt.en: Yellow hills under a blue sky
+image.alt.vi: Những đồi vàng dưới trời xanh
 
 ### q4
 id: 91d86575-0da6-4bb5-b4a4-a1dc26cb9166
@@ -523,7 +522,7 @@ feedback.en: A stone stays the same size.
 feedback.vi: Hòn đá lúc nào cũng to như thế.
 label.en: stone
 label.vi: hòn đá
-image.brief: Dùng lại hình `q3_stone` (hòn cuội vàng nâu trên cát). Từ khoá tìm ảnh (EN): smooth pebble stone sand
+image.brief: [ảnh] Hòn đá nhẵn trên cát. Từ khoá tìm ảnh (EN): smooth pebble stone sand
 image.alt.en: A pebble on the sand
 image.alt.vi: Hòn cuội trên cát
 
@@ -642,6 +641,7 @@ image.alt.vi: Bụi tre xanh
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Thẻ ba lựa chọn rất ngang (khung 5:2): ảnh mới chọn ảnh ngang, vật nằm ngang hoặc thấp; tránh ảnh dọc.
 - **Ảnh cần tìm (năm):** hàng cây rau non trên luống (ô Học "Plants"); ô tô đồ chơi đỏ; bình tưới cây nhựa xanh; đôi dép nhựa; bụi tre có măng (thẻ).
 - **Ảnh khó:** đồ chơi, dép, bình tưới thường có logo hay chữ in; chọn ảnh không thấy chữ hoặc cắt bỏ phần đó. Bóng bay (dùng lại của *Hô hấp*) là vật tròn có dây, trong thẻ 5:2 cần đặt vừa khung, không cắt mất bóng.

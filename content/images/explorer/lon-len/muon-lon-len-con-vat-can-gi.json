@@ -119,16 +119,6 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q1.q1_stone": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Beach_pebble.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beach_pebble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A pebble on the sand",
-      "author": "Foncea ( talk )",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Designer (agent) 19/11, SK-053: chép mục gốc discoverer/ho-hap/vi-sao-ta-phai-tho w1.w1_stone (same_as không sang nhóm tuổi khác)."
-    },
     "q1.q1_water": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Glass_of_Water_(50838445027).jpg",
@@ -145,15 +135,33 @@
       },
       "note": "Designer (agent) 19/11, SK-053: chép mục gốc discoverer/ho-hap/vi-sao-ta-phai-tho w1.w1_water (same_as không sang nhóm tuổi khác)."
     },
-    "q1.q1_car": {
+    "q2": {
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_kitten": {
+      "same_as": "q3.q3_kitten",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "q2.q2_car": {
       "same_as": "q5.q5_car",
       "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     },
-    "q2": {
-      "same_as": "learn.explore.explore_air"
-    },
     "q3": {
-      "same_as": "learn.explore.explore_water"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_hen": {
+      "same_as": "q3.q3_hen",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+    },
+    "q3.q3_dog": {
+      "same_as": "q1.q1_old_dog",
+      "lesson": "lon-len/vat-song-nao-cung-co-vong-doi"
+    },
+    "q3.q3_goldfish": {
+      "same_as": "q5.q5_goldfish",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q4": {
       "same_as": "w1",
@@ -167,14 +175,8 @@
       "same_as": "learn.explore.explore_you"
     },
     "q6": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tabby_cat_sitting_at_hallow_block_at_Japan_(edited).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Tabby_cat_sitting_at_hallow_block_at_Japan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tabby cat sitting at hallow block at Japan (edited)",
-      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Designer (agent) 19/11, SK-053: chép mục gốc discoverer/khung-long/khung-long-la-gi w3.w3_cat (same_as không sang nhóm tuổi khác)."
+      "same_as": "q1.q1_ant",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
     },
     "vocab.air": {
       "source": "Openverse/Flickr",
@@ -289,18 +291,35 @@
     },
     "q4.q4_fish": {
       "same_as": "learn.explore.explore_fish",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_fish` (goi-ten-va-nhom-dong-vat/ca-va-luong-cu) → ảnh gốc goi-ten-va-nhom-dong-vat/ca-va-luong-cu learn.explore.explore_fish"
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
-    "q4.q4_stone": {
+    "q1.q1_cabbage": {
+      "same_as": "q1.q1_cabbage",
+      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
+    },
+    "q1.q1_ball": {
+      "same_as": "q1.q1_ball",
+      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
+    },
+    "q4.q4_cabbage": {
+      "same_as": "q1.q1_cabbage",
+      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
+    },
+    "q2.q2_balloon": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Beach_pebble.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beach_pebble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A pebble on the sand",
-      "author": "Foncea ( talk )",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w1.w1_stone` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không qua nhóm tuổi; brief `w1_stone`)."
+      "source_url": "https://commons.wikimedia.org/wiki/File:Loneliness_(16590654240).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Loneliness_%2816590654240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Loneliness (16590654240)",
+      "author": "Jevgenijs Slihto",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.4,
+        "top": 0.24,
+        "width": 0.55,
+        "height": 0.306
+      },
+      "note": "SK-046 (designer 14/11): cùng ảnh của ho-hap/vi-sao-ta-phai-tho `w1_balloon`, crop riêng. Thẻ 5:2, quả bóng nằm trọn giữa trời xanh."
     }
   }
 }

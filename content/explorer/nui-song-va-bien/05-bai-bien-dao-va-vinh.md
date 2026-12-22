@@ -344,7 +344,7 @@ feedback.vi: Em nhìn những khối to, tròn và cứng nhé.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1 ba lựa chọn; q3, q4 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4, q6; ba lựa chọn), `true_false` (q2 Đúng, q5 Sai). SK-193 (22/12).
 > Hình câu `single_choice` là hàng rào tre trung tính. Mọi lựa chọn là ảnh chụp bé đã gặp hôm nay (ô Học, kệ Chơi).
 
 ### q1
@@ -419,18 +419,19 @@ feedback_false.vi: Những tảng đá to nằm dọc bãi biển này.
 ### q3
 id: f1b893c0-ca27-4441-af18-941637880226
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Bay (câu chính "A bay is sea curving into the land.").
-prompt.en: Which one is a bay?
-prompt.vi: Hình nào là vịnh?
+> SK-193 (22/12): bỏ dạng "Which one is a...?" (đã có ở q1), thêm lựa chọn hồ. Các dòng `>` cũ phía dưới là lịch sử.
+prompt.en: Where do hills hug the sea?
+prompt.vi: Ở đâu đồi núi ôm lấy biển?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Look for land that curves around water.
 hint.vi: Em tìm chỗ đất liền cong cong ôm lấy nước nhé.
-explanation_correct.en: Yes! The hills hug the calm water.
-explanation_correct.vi: Đúng rồi! Đồi núi ôm lấy mặt nước lặng.
+explanation_correct.en: Yes! Land curves around the calm water.
+explanation_correct.vi: Đúng rồi! Đất liền lượn quanh mặt nước lặng.
 explanation_wrong.en: The answer is the bay. Land curves around it.
 explanation_wrong.vi: Đáp án là vịnh. Đất liền lượn quanh mặt nước.
 > DOK 1: nhận ra vịnh (ô Bay). Hai ảnh bé đã gặp hôm nay: vịnh (ô Học), đảo (ô Học, kệ). Hai hình dạng ngược nhau (nước giữa đất, đất giữa nước), khác rõ bằng mắt. Gợi ý chỉ điều nhìn thấy (đường bờ cong), không gọi tên đáp án.
@@ -440,35 +441,46 @@ correct: true
 label.en: bay
 label.vi: vịnh
 image.brief: Dùng lại hình `explore_bay`. Từ khoá tìm ảnh (EN): bay aerial curved beach hills
-image.alt.en: Sea held by curving hills
-image.alt.vi: Biển nằm trong vòng đồi
+image.alt.en: Blue water in a curved shore
+image.alt.vi: Làn nước xanh trong bờ cong
 
-#### option q3_island
+#### option q3_sea
 correct: false
-feedback.en: This small land sits in the sea.
-feedback.vi: Khoảnh đất nhỏ này nằm giữa biển.
-label.en: island
-label.vi: hòn đảo
-image.brief: Dùng lại hình `explore_island`. Từ khoá tìm ảnh (EN): small island aerial
-image.alt.en: A small, green land in the sea
-image.alt.vi: Khoảnh đất xanh nhỏ giữa biển
+feedback.en: This is open water, with no hills.
+feedback.vi: Đây là biển khơi, không có đồi.
+label.en: open sea
+label.vi: biển khơi
+image.brief: Dùng lại hình `tray_sea` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): open sea horizon
+image.alt.en: Wide blue water to the sky
+image.alt.vi: Nước xanh mênh mông tới chân trời
+
+#### option q3_lake
+correct: false
+feedback.en: Land goes all around this water.
+feedback.vi: Đất bao kín quanh chỗ nước này.
+label.en: lake
+label.vi: cái hồ
+image.brief: Dùng lại hình `explore_lake` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): calm lake trees shore
+image.alt.en: Calm water ringed by trees
+image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
 
 ### q4
 id: 9a7006ad-bae1-4a2b-a83b-00b6651fc1ae
 format: single_choice
-version: 2
+version: 3
 dok: 2
 > dựa trên ô Sandy beach (câu chính "A sandy beach has soft, fine sand.") và ô Rocky beach (đá cứng).
-prompt.en: Which beach has soft, fine sand?
-prompt.vi: Bãi biển nào có cát mềm, mịn?
+> SK-193 (22/12): câu cũ lặp chữ "sandy", "soft sand". Áp ý cát mềm vào việc quen: vẽ bằng que. Các dòng `>` cũ phía dưới là lịch sử.
+prompt.en: Where can you draw with a stick?
+prompt.vi: Chỗ nào em dùng que vẽ hình được?
 > SK-163 (11/12, K10): câu cũ "Where can you build a sandcastle?" dựa vào ví dụ "build a sandcastle", app không đọc khi ô có `fact`. Đổi sang đúng câu chính ô Sandy beach; điều được hỏi đổi nên `version` 1 → 2.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for pale, soft ground.
-hint.vi: Em tìm chỗ đất mềm, màu nhạt nhé.
-explanation_correct.en: Yes! Soft sand is easy to shape.
-explanation_correct.vi: Đúng rồi! Cát mềm, dễ nặn thành hình.
+hint.en: Think what a stick can scratch.
+hint.vi: Em nghĩ xem que vạch được lên đâu nhé.
+explanation_correct.en: Yes! Soft sand keeps the lines.
+explanation_correct.vi: Đúng rồi! Cát mềm giữ lại được nét vẽ.
 explanation_wrong.en: The answer is the sandy beach. Its sand is soft.
 explanation_wrong.vi: Đáp án là bãi cát. Cát ở đó mềm.
 > DOK 2: áp ý chính một vào trò chơi quen (xây lâu đài cát, ví dụ hai ô Sandy beach). Hai ảnh bé đã gặp hôm nay. `alt` đáp án (riêng: "A quiet shore by calm water" · "Bờ biển vắng bên làn nước lặng") không có chữ của câu hỏi.
@@ -482,6 +494,16 @@ label.vi: bãi đá
 image.brief: [ảnh] Ảnh thật khác `explore_rocky`: những khối đá đen to sát mép nước biển (Gành Đá Đĩa, CC BY 2.0), không người, không chữ. Từ khoá tìm ảnh (EN): rocky beach black rocks sea
 image.alt.en: Dark rocks by the sea
 image.alt.vi: Những khối đá đen bên bờ biển
+
+#### option q4_river
+correct: false
+feedback.en: Moving water washes lines away.
+feedback.vi: Nước chảy thì nét vẽ trôi mất.
+label.en: river
+label.vi: dòng sông
+image.brief: Dùng lại hình `explore_river` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): wide river ripples
+image.alt.en: A wide river with ripples
+image.alt.vi: Dòng sông rộng gợn sóng
 
 #### option q4_sandy
 correct: true
@@ -517,25 +539,51 @@ feedback_true.vi: Ở đây, đồi lượn vòng quanh mặt biển.
 
 ### q6
 id: a2a28e9a-c043-42d4-ae9d-ec12f0a1d58a
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
 misconception: islands_float
-> dựa trên ô Island (`fact` "An island stays in one place." và câu chính "An island has water all around it.").
-prompt.en: An island floats on the sea.
-prompt.vi: Hòn đảo trôi nổi trên mặt biển.
-image.brief: [ảnh] Ảnh thật khác `explore_island`: một hòn đảo nhỏ nhìn từ trên cao, nước biển xung quanh ("Aerial view of Hinitsa islet", CC BY 2.0), không người, không chữ. Từ khoá tìm ảnh (EN): small island aerial
+> dựa trên ô Island (`fact` "An island stays in one place.").
+> SK-193 (22/12): đổi từ câu Đúng/Sai sang ba hình; bé nghĩ đảo nổi sẽ chạm hòn đảo. Các dòng `>` cũ phía dưới là lịch sử.
+prompt.en: Which one floats on the water?
+prompt.vi: Cái nào trôi nổi được trên nước?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think what the wind can push.
+hint.vi: Em nghĩ xem gió đẩy được cái gì nhé.
+explanation_correct.en: Yes! A boat drifts. Islands stay put.
+explanation_correct.vi: Đúng rồi! Thuyền thì trôi, đảo thì đứng yên.
+explanation_wrong.en: The answer is the boat. It floats.
+explanation_wrong.vi: Đáp án là chiếc thuyền. Thuyền nổi trên nước.
+
+#### option q6_island
+correct: false
+feedback.en: An island stays in one place.
+feedback.vi: Hòn đảo ở yên một chỗ.
+label.en: island
+label.vi: hòn đảo
+image.brief: Dùng lại hình `explore_island`. Từ khoá tìm ảnh (EN): small island aerial
 image.alt.en: A small, green land in the sea
 image.alt.vi: Khoảnh đất xanh nhỏ giữa biển
-answer: false
-hint.en: Think of a boat drifting in the wind.
-hint.vi: Em nghĩ tới con thuyền trôi theo gió nhé.
-explanation_correct.en: An island stays in one place.
-explanation_correct.vi: Hòn đảo ở yên một chỗ.
-explanation_wrong.en: This is false. Islands stay in one place.
-explanation_wrong.vi: Câu này sai. Đảo đứng yên một chỗ.
-feedback_true.en: This island stays in the same spot.
-feedback_true.vi: Hòn đảo này luôn ở yên một chỗ.
+
+#### option q6_boat
+correct: true
+label.en: boat
+label.vi: chiếc thuyền
+image.brief: Dùng lại hình `explore_mekong` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): Mekong River boats
+image.alt.en: A small boat on a brown river
+image.alt.vi: Chiếc thuyền nhỏ trên dòng sông nâu
+
+#### option q6_rocks
+correct: false
+feedback.en: Heavy rocks stay where they are.
+feedback.vi: Đá nặng nằm yên tại chỗ.
+label.en: rocks
+label.vi: khối đá
+image.brief: Dùng lại hình `q4_rocky`. Từ khoá tìm ảnh (EN): rocky beach black rocks sea
+image.alt.en: Dark rocks by the sea
+image.alt.vi: Những khối đá đen bên bờ biển
 > Câu misconception (`islands_float`), bằng hình, DOK 2: bé nghĩ đảo nổi như cái bè sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: đảo có trôi nổi không. Hình là hòn đảo (đúng vật được nói tới). VI dùng "trôi nổi" cho rõ nghĩa (khác "nổi lên giữa biển"). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > Gợi ý là cách so (thứ nổi thì trôi theo gió, như con thuyền), không trỏ vào ví dụ "islands stay in one place" của ô Island (câu đó chính là phán quyết; SK-047).
 > SK-070 lô 4 (27/11): ví dụ ba ô Island thôi được đọc. Bằng chứng ở Học nay là `fact` ô Island "Seabirds come back to the same island." (ngoại lệ Quyết định 33, Quyết định 48): bé suy từ đó và gợi ý (thuyền trôi theo gió) rằng đảo ở yên một chỗ; `fact` không nói câu sửa, nên câu vẫn là DOK 2.
@@ -622,6 +670,7 @@ image.alt.vi: Những đảo đá trong vịnh
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, q4, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật (CC0, PD, PDM, CC BY có ghi công). Không hình vẽ.
 - **Ảnh mới (sáu, sau lượt 2):** `explore_sandy` (bãi cát có hàng dừa; SK-111 thay ảnh lượt 2), thẻ từ `wave` (sóng xô vào đá, ảnh riêng), `explore_rocky` (bãi đá tròn, nước lặng), `explore_island` (đảo nhỏ, nước bốn phía), `explore_bay` (vịnh nhỏ hình vòng cung), `tray_rock_islands` (**cần ảnh đúng vịnh Hạ Long**; thẻ `ha_long_bay_card` dùng lại). `explore_rocky`, `explore_island` là **hình gốc của cả chủ đề** (bài 6 dùng lại).
 - **Pháp lý** (khuyến nghị 5): không bản đồ, không ảnh vệ tinh, không hình dạng cả vùng bờ biển; loại ảnh có tên biển, "Hoàng Sa", "Trường Sa", "Paracel", "Spratly" trong tiêu đề, mô tả ở nguồn. Đảo là đảo nhỏ ven bờ.

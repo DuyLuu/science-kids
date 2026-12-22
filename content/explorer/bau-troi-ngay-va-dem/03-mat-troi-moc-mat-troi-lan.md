@@ -288,31 +288,31 @@ feedback.vi: Em nhìn kìa, đèn đã bật. Trời tối chưa?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format (từ E2 29/11 tối): `true_false` (q1 Đúng, q3 Đúng, q6 Sai), `single_choice` (q2, q4, q5; ba lựa chọn). Câu q4 `order_sequence` cũ bỏ vì lặp bảng ráp; q4 dùng lại ba hình vẽ đó ở khung 5:2.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `true_false` (q1 Sai, q6 Đúng), `single_choice` (q2, q3, q4, q5; ba lựa chọn). SK-193 (22/12); các dòng mô tả hình phía dưới có chỗ là lịch sử.
 > Loại hình: q1, q3, q6 một ảnh; q2, q5 ba **hình vẽ** (lượt 4: gà trống, đường làng trưa, đèn đường; cùng nội dung với hình kệ, đều đã gặp); q4 ba **hình vẽ** giấy cắt mới, cùng khung. Không câu nào trộn ảnh với hình vẽ.
 > SK-071 (29/11): tới khi có bảng SK-080, bài không có Chơi, nên hình gà trống gáy (q2, q5) bé gặp lần đầu ở Quiz; đường làng trưa (ô Noon) và đèn đường (ô Lights on, bản ảnh chụp) bé đã gặp ở Học. Đáp án q2 (trưa), q5 (đèn) là hình quen, hình mới duy nhất là lựa chọn sai gà trống: vẫn đúng quy ước "đáp án không là ảnh mới duy nhất". Không đổi Quiz.
 
 ### q1
 id: bec88acb-9187-44c2-8ece-4a7c71edd003
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Sunrise ("In the morning, the Sun rises slowly."; hình bình minh)
-prompt.en: In the morning, the Sun rises.
-prompt.vi: Buổi sáng, Mặt Trời mọc.
+> dựa trên ô Sunrise (`fact` "At sunrise, the grass is often wet.")
+> SK-193 (22/12): đổi từ câu chép câu Học sang câu Sai về cỏ lúc bình minh.
+prompt.en: At sunrise, grass often feels dry.
+prompt.vi: Lúc bình minh, cỏ thường khô ráo.
 image.brief: Dùng lại hình `explore_sunrise`. Từ khoá tìm ảnh (EN): misty sunrise rice field
 image.alt.en: A pink sky over the fields
 image.alt.vi: Trời hồng trên cánh đồng
-answer: true
-hint.en: Think of the sky when you wake up.
-hint.vi: Em nghĩ tới bầu trời lúc em thức dậy nhé.
-explanation_correct.en: Yes! The sky turns pink and gold.
-explanation_correct.vi: Đúng rồi! Bầu trời ửng hồng và vàng.
-explanation_wrong.en: This is true. Mornings start with sunrise.
-explanation_wrong.vi: Câu này đúng. Buổi sáng bắt đầu khi Mặt Trời mọc.
-feedback_false.en: This Sun is just coming up.
-feedback_false.vi: Mặt Trời này vừa mới mọc.
-> DOK 1: nhớ lại ý chính một. Hình là đúng vật được nói tới.
+answer: false
+hint.en: Think of walking on grass early.
+hint.vi: Em nghĩ lúc đi trên cỏ sáng sớm nhé.
+explanation_correct.en: Early grass is often wet.
+explanation_correct.vi: Cỏ sáng sớm thường ướt.
+explanation_wrong.en: This is false. The grass is wet.
+explanation_wrong.vi: Câu này sai. Cỏ thường ướt.
+feedback_true.en: Little drops sit on the grass then.
+feedback_true.vi: Lúc đó trên cỏ có những giọt nước.
 
 ### q2
 id: b450e3e3-3710-428f-afb8-2b8f32150ac7
@@ -364,25 +364,50 @@ image.alt.vi: Đèn vàng dưới trời tím
 
 ### q3
 id: ac7f41af-3f4c-46d5-9f96-6e4349f45c86
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Sunset (câu chính "the Sun sets"; hình hoàng hôn trời cam thấy rõ trong ô)
-prompt.en: The sky can turn orange at sunset.
-prompt.vi: Lúc Mặt Trời lặn, bầu trời có thể ửng cam.
+> dựa trên ô Sunset (câu chính "In the evening, the Sun sets.")
+> SK-193 (22/12): đổi từ `true_false` sang ba hình.
+prompt.en: Which sky shows sunset?
+prompt.vi: Bầu trời nào là lúc hoàng hôn?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of the Sun going down.
+hint.vi: Em nghĩ lúc Mặt Trời xuống thấp nhé.
+explanation_correct.en: Yes! The Sun sets and colours glow.
+explanation_correct.vi: Đúng rồi! Mặt Trời lặn, trời lên màu.
+explanation_wrong.en: The answer is the orange sky.
+explanation_wrong.vi: Đáp án là bầu trời màu cam.
+
+#### option q3_noon
+correct: false
+feedback.en: This blue sky is at noon.
+feedback.vi: Trời xanh này là lúc trưa.
+label.en: blue sky
+label.vi: trời xanh
+image.brief: Dùng lại hình `q4_noon`. Từ khoá tìm ảnh (EN): noon sky village
+image.alt.en: A blue sky over a house
+image.alt.vi: Trời xanh trên mái nhà
+
+#### option q3_sunset
+correct: true
+label.en: orange sky
+label.vi: trời màu cam
 image.brief: Dùng lại hình `explore_sunset`. Từ khoá tìm ảnh (EN): sunset river boat
-image.alt.en: An orange sky over a quiet river
-image.alt.vi: Trời cam trên dòng sông lặng
-answer: true
-hint.en: Look at the colour of this sky.
-hint.vi: Em nhìn màu của bầu trời này nhé.
-explanation_correct.en: Yes! Then the sky slowly gets dark.
-explanation_correct.vi: Đúng rồi! Rồi trời tối dần.
-explanation_wrong.en: This is true. Sunset skies can glow orange.
-explanation_wrong.vi: Câu này đúng. Lúc hoàng hôn, trời có thể ửng cam.
-feedback_false.en: This sky glows orange and red.
-feedback_false.vi: Bầu trời này ửng cam và đỏ.
-> DOK 1: nhớ lại ô Sunset (ví dụ một). Hình là đúng vật được nói tới.
+image.alt.en: A glowing evening over a river
+image.alt.vi: Chiều rực trên dòng sông
+
+#### option q3_night
+correct: false
+feedback.en: This sky is already very dark.
+feedback.vi: Trời này đã tối hẳn rồi.
+label.en: dark sky
+label.vi: trời tối
+image.brief: Dùng lại hình `explore_starry` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`. Từ khoá tìm ảnh (EN): starry night meadow
+image.alt.en: A night full of dots
+image.alt.vi: Đêm đầy những chấm sáng
 
 ### q4
 id: 17e4a3c0-ea25-49e0-87d5-0c58945a5bf0
@@ -483,25 +508,25 @@ image.alt.vi: Đèn vàng dưới trời tím
 ### q6
 id: 4b012468-6b0a-4c80-ad55-8f81404c0904
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: sun_stays_still
 > dựa trên ô Sunrise, Noon, Sunset (ba câu chính: mọc, lên cao, lặn)
-> K13 miễn (SK-163): `explanation_correct` đúng câu `correction` ở `_topic.md` để thẻ Tổng kết dùng (pm chốt 11/12).
-prompt.en: The Sun stays in one place all day.
-prompt.vi: Mặt Trời đứng yên một chỗ suốt cả ngày.
+> SK-193 (22/12): đổi "all day" (chữ lộ) sang câu Đúng, nói điều mình thấy, không nói Mặt Trời tự đi. Các dòng `>` cũ là lịch sử.
+prompt.en: By day, the Sun looks low, then high.
+prompt.vi: Trong ngày, Mặt Trời trông lúc thấp, lúc cao.
 image.brief: Dùng lại hình `explore_sunrise`. Từ khoá tìm ảnh (EN): misty sunrise rice field
 image.alt.en: A pink sky over the fields
 image.alt.vi: Trời hồng trên cánh đồng
-answer: false
+answer: true
 hint.en: Think of the Sun at noon.
 hint.vi: Em nhớ lại Mặt Trời lúc buổi trưa nhé.
-explanation_correct.en: The Sun rises, climbs high, then sets.
-explanation_correct.vi: Mặt Trời mọc, lên cao, rồi lặn.
-explanation_wrong.en: This is false. The Sun sets each evening.
-explanation_wrong.vi: Câu này sai. Chiều nào Mặt Trời cũng lặn.
-feedback_true.en: This Sun is low, close to the fields.
-feedback_true.vi: Mặt Trời này còn thấp, sát cánh đồng.
+explanation_correct.en: Yes! Low, then high, then low again.
+explanation_correct.vi: Đúng rồi! Thấp, rồi cao, rồi lại thấp.
+explanation_wrong.en: This is true. Noon Sun looks high.
+explanation_wrong.vi: Câu này đúng. Trưa đến, Mặt Trời trên cao.
+feedback_false.en: This Sun is low now. Wait until noon.
+feedback_false.vi: Mặt Trời đang thấp. Trưa nó trông cao hơn.
 > Câu misconception (`sun_stays_still`), bằng hình, DOK 2: bé chưa để ý Mặt Trời ở chỗ khác nhau trong ngày sẽ chạm ngón cái lên. Câu chỉ kiểm một việc. Hình bình minh (Mặt Trời thấp) là đúng vật được nói tới; `feedback_true` chỉ vào điều thấy trong hình. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > Lời "rises, climbs high, sets" · "mọc, lên cao, lặn" là cách nói thường ngày (SK-061 khuyến nghị 2), không nói Mặt Trời hay Trái Đất chuyển động.
 > [CẦN KIỂM] Quan niệm `sun_stays_still` (mục Misconceptions ở `_topic.md`).
@@ -572,6 +597,7 @@ image.alt.vi: Bác nông dân ra đồng lúc bình minh
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** ba hình vẽ giấy cắt `q4_morning`, `q4_noon`, `q4_evening` (mục `own`, `method: "drawn"`, credit "Science Kids"), cùng ngôi nhà và cảnh với `explore_day`, `explore_night` bài 2, cùng nét, cùng bảng màu. Từ lượt 4 (designer 20/11) thêm hình vẽ: ô Học `explore_noon`, cả sáu món kệ, ba lựa chọn câu q2 (bản 5:2) và ba lựa chọn câu q5 (cùng hình q2). Thẻ thưởng `sunrise_card` cũng là hình vẽ (20/11). Còn ảnh chụp: `explore_sunrise`, `explore_sunset`, `explore_lights`, thẻ từ `morning`.
 - **Bình minh và hoàng hôn:** hai ảnh `explore_sunrise` (ruộng có sương) và `explore_sunset` (sông có đò) phải có dấu hiệu riêng ngoài màu trời; không bao giờ cùng một câu, một kệ. Kệ Chơi chỉ có bình minh.
 - **Mặt Trời:** không chói giữa khung; ảnh trưa để Mặt Trời ngoài khung. Không bóng đổ dài trong ảnh trưa; không bóng đổ trong hình vẽ.

@@ -37,7 +37,7 @@ statement.en: Big trees do not grow from seeds.
 statement.vi: Cây to không mọc lên từ hạt.
 correction.en: A big mango tree grows from a seed.
 correction.vi: Cây xoài to cũng mọc lên từ một hạt.
-note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception và exit quiz Oak Y2 L1 plants-from-seeds (cây to cũng mọc từ hạt, không phải do người cắm xuống). Dạy ở bài 1: ô Học Big trees, câu q5, câu q6 gắn key ("Only small plants grow from seeds.", Sai, hình cây xoài to). Không dùng phương án plants_pop_out_of_soil (khó vẽ thành hình, dễ lẫn với ý "nhiều cây" chứ không "mọi cây"). Nháp AI 18/11/2026.
+note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception và exit quiz Oak Y2 L1 plants-from-seeds (cây to cũng mọc từ hạt, không phải do người cắm xuống). Dạy ở bài 1: ô Học Big trees, câu q6 gắn key ("This big tree was once a small seed.", Đúng; SK-193). Không dùng phương án plants_pop_out_of_soil (khó vẽ thành hình, dễ lẫn với ý "nhiều cây" chứ không "mọi cây"). Nháp AI 18/11/2026.
 > [CẦN KIỂM] Nguồn quan niệm: trang Oak Y2 L1; người chuyên môn xác nhận đây là quan niệm có ở trẻ năm tới bảy tuổi Việt Nam. SK-111 giữ cờ: dòng quan niệm, cần người chuyên môn; nguồn chỉ là sườn bài, không đỡ ý "có ở trẻ Việt Nam".
 
 ### more_water_is_better
@@ -65,7 +65,7 @@ statement.en: A plant looks the same all year.
 statement.vi: Cây lúc nào trông cũng như nhau.
 correction.en: A plant has buds, then flowers, then fruit.
 correction.vi: Cây có nụ, rồi ra hoa, rồi kết quả.
-note: Key ở bảng "Phạm vi" SK-051. Nguồn: ý chính năm và exit quiz Oak Y1 L5 structure-of-a-flowering-plant (cây lúc không có hoa vì cây đổi theo thời gian). Dạy ở bài 4: ý chính ba, ô Học Bud, flower, fruit, câu q4 (xếp nụ, hoa, quả), câu q6 gắn key ("A plant looks the same all year.", Sai). Nói bằng nụ, hoa, quả, không bằng bốn mùa Anh. Không dùng all_plants_look_same (gần với all_leaves_look_same của bài 6). Nháp AI 18/11/2026.
+note: Key ở bảng "Phạm vi" SK-051. Nguồn: ý chính năm và exit quiz Oak Y1 L5 structure-of-a-flowering-plant (cây lúc không có hoa vì cây đổi theo thời gian). Dạy ở bài 4: ý chính ba, ô Học Bud, flower, fruit, câu q4 (xếp nụ, hoa, quả), câu q6 gắn key ("A flowering plant looks the same next month.", Sai; SK-193). Nói bằng nụ, hoa, quả, không bằng bốn mùa Anh. Không dùng all_plants_look_same (gần với all_leaves_look_same của bài 6). Nháp AI 18/11/2026.
 
 ### food_not_from_plants
 id: 81e879fc-3ae5-4e28-a8ac-fe9d0ba2ecff
@@ -73,7 +73,7 @@ statement.en: Carrots do not come from plants.
 statement.vi: Cà rốt không phải là một phần của cây.
 correction.en: A carrot is the root of a plant.
 correction.vi: Cà rốt là rễ của cây.
-note: Key ở bảng "Phạm vi" SK-051. Nguồn: starter quiz Oak Y2 L1, L3 (mọi rau ta ăn đều từ cây; ăn được một số phần của cây). Dạy ở bài 5: ý chính một, ô Học Roots, câu q1, câu q6 gắn key ("Carrots are made in a factory.", Sai, hình cà rốt đã cắt lá). Câu q6 viết khẳng định (luật Explorer số năm) nên nói "nhà máy" thay cho "không phải từ cây". Không dùng we_only_eat_fruit (ý "ta ăn cả rễ, thân, lá, hoa, hạt" đã là ý chính hai, ba). Nháp AI 18/11/2026.
+note: Key ở bảng "Phạm vi" SK-051. Nguồn: starter quiz Oak Y2 L1, L3 (mọi rau ta ăn đều từ cây; ăn được một số phần của cây). Dạy ở bài 5: ý chính một, ô Học Roots, câu q6 gắn key ("Which food comes from a plant?", đáp án súp lơ, sai là trứng, cá; SK-193). Không dùng we_only_eat_fruit (ý "ta ăn cả rễ, thân, lá, hoa, hạt" đã là ý chính hai, ba). Nháp AI 18/11/2026.
 > [CẦN KIỂM] Nguồn quan niệm: starter quiz Oak; người chuyên môn xác nhận trẻ thành phố hay nghĩ rau củ "từ chợ, từ siêu thị" mà không nối với cây. SK-111 giữ cờ: dòng quan niệm, cần người chuyên môn; nguồn chỉ là sườn bài.
 
 ### all_leaves_look_same
@@ -82,7 +82,7 @@ statement.en: All leaves look the same.
 statement.vi: Lá cây nào cũng giống nhau.
 correction.en: Leaves have many shapes and sizes.
 correction.vi: Lá cây có nhiều hình, nhiều cỡ.
-note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L3 naming-trees. Dạy ở bài 6: ý chính một, bốn ô Học (lá chuối, lá bàng, lá dừa, lá phượng), phần Chơi (xếp lá dài, lá tròn, lá li ti; từ 29/11 là ba giỏ, SK-071 bước 2), câu q6 gắn key ("Every leaf has the same shape.", Sai). Không gắn lại trees_not_plants (mỗi key một lần trong chủ đề); ý đó ôn ở bài 6 w2. Nháp AI 18/11/2026.
+note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L3 naming-trees. Dạy ở bài 6: ý chính một, bốn ô Học (lá chuối, lá bàng, lá dừa, lá phượng), phần Chơi (xếp lá dài, lá tròn, lá li ti; từ 29/11 là ba giỏ, SK-071 bước 2), câu q6 gắn key ("These long strips are part of a leaf.", Đúng; SK-193). Không gắn lại trees_not_plants (mỗi key một lần trong chủ đề); ý đó ôn ở bài 6 w2. Nháp AI 18/11/2026.
 
 ### all_plants_have_flowers
 id: 3a608be4-105a-4d04-960a-6875f98144b3
@@ -90,7 +90,7 @@ statement.en: Every plant has flowers.
 statement.vi: Cây nào cũng có hoa.
 correction.en: Some plants, like ferns, have no flowers.
 correction.vi: Có cây không có hoa, như dương xỉ.
-note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L6 common-flowering-plants (cây nào cũng có hoa quanh năm). Dạy ở bài 7: ý chính một, ô Học No flowers (dương xỉ, rêu), phần Chơi (nhóm limit "No flowers"; từ 29/11, SK-071 bước 2: giỏ "No flowers" mở đầu, thẻ rêu, ảnh giỏ dương xỉ), câu q6 gắn key ("Every plant has flowers.", Sai). Correction đổi từ "A fern has no flowers." của ticket sang câu có "Some plants" để đứng một mình được ở thẻ "Ý sai → Ý đúng". Ví dụ cây không có hoa chỉ là dương xỉ, rêu. Không dùng all_flowers_look_same (ý "hoa nhiều màu, nhiều hình" đã là ý chính hai, câu q1, q4). Nháp AI 18/11/2026.
+note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L6 common-flowering-plants (cây nào cũng có hoa quanh năm). Dạy ở bài 7: ý chính một, ô Học No flowers (dương xỉ, rêu), phần Chơi (nhóm limit "No flowers"; từ 29/11, SK-071 bước 2: giỏ "No flowers" mở đầu, thẻ rêu, ảnh giỏ dương xỉ), câu q6 gắn key ("Which plant makes no flowers?", đáp án dương xỉ; SK-193). Correction đổi từ "A fern has no flowers." của ticket sang câu có "Some plants" để đứng một mình được ở thẻ "Ý sai → Ý đúng". Ví dụ cây không có hoa chỉ là dương xỉ, rêu. Không dùng all_flowers_look_same (ý "hoa nhiều màu, nhiều hình" đã là ý chính hai, câu q1, q4). Nháp AI 18/11/2026.
 > [CẦN KIỂM] Dương xỉ và rêu không có hoa; cỏ, lúa, xoài có hoa (hoa nhỏ, khó thấy) nên không dùng làm ví dụ "không có hoa".
 
 ## Lộ trình
@@ -99,6 +99,7 @@ note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L6 common
 > Cảnh báo còn lại, có lý do: `topic_play_variety` (2 dạng: `row`, giỏ) và `topic_play_repeat` bài 2–3, 3–4, 4–5, 5–6, 6–7 (giỏ liền nhau): nhóm cảnh báo giỏ Duy đã chấp nhận (R2 phương án 1). Dạng đích sau mốc (SK-080 đợt 2): bài 3 có thể là `stack` (lá · thân · rễ, trên xuống dưới), chưa khai báo.
 > **SK-165 (11/12):** bài 7 đổi sang `arrange_board/cycle` (vòng đời xoài). Nay ba dạng (`row`, giỏ, `cycle`): `topic_play_variety` về 0; `topic_play_repeat` còn bài 2–3, 3–4, 4–5, 5–6 (bốn cặp giỏ, nhóm Duy đã chấp nhận; máy báo thật khi dev chạy). Đoạn "Phần Chơi (giỏ, SK-071)" dưới đây là lịch sử cho bài 7.
 > Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc). Không đổi dãy Quiz: bảy bài, không cặp liền nhau nào cùng dãy sáu format.
+> SK-193 (đợt mẫu, nháp AI): dãy sáu format nay là SC·SC·SC·TF·SC·TF · SC·TF·SC·OS·SC·TF · SC·SC·TF·OS·SC·TF · SC·TF·SC·OS·SC·TF · TF·TF·SC·SC·SC·SC · SC·SC·SC·TF·SC·TF · SC·TF·TF·SC·SC·SC; không hai bài liền nhau trùng. Dãy trong dòng dưới là lịch sử.
 > E2 29/11 tối (SK-082 danh sách Quiz Explorer; PM chốt sau E1 mục 4, 8): bài 1 câu q4 `order_sequence` (lặp bảng ráp) → `true_false` ý 1.3 có từ "shoot"; câu q5 bài 1 giữ (khoá SC). Bài 2 q1 (đáp án "light"), bài 3 q5 (ý 3.3, "branches"), bài 4 q5 (ý 4.2), bài 5 q5 (thêm "fruit"), bài 7 q1 (thêm "petals"), q5 (ý 7.3). Mọi câu 5 đổi chữ vẫn giữ đúng format SC của khối dưới. Dãy sau E2: SC·TF·TF·TF·SC·TF · SC·TF·SC·OS·SC·TF · SC·TF·TF·OS·SC·TF · SC·TF·SC·OS·SC·TF · TF·TF·SC·SC·SC·TF · SC·TF·TF·TF·SC·TF · SC·TF·TF·SC·SC·TF; không hai bài liền nhau trùng.
 
 ### 01-cay-moc-len-tu-hat
@@ -137,7 +138,7 @@ tier: 2
 thinking_tool: cluster
 play: sort_into_groups/one_group
 q5: single_choice
-q6: true_false
+q6: single_choice
 tier: 3
 > 3 giỏ Rễ · Hoa · Hạt, 6 thẻ (cà rốt, củ cải; súp lơ, hoa bí; lạc, hạt sen); câu 5 SC. Bé phải nghĩ "mình ăn phần nào", không chỉ nhìn hình (súp lơ là hoa).
 
@@ -153,7 +154,7 @@ tier: 3
 thinking_tool: feedback_loop
 play: arrange_board/cycle
 q5: single_choice
-q6: true_false
+q6: single_choice
 tier: 4
 capstone: true
 > SK-165 (content-editor 11/12, nháp AI; pm chốt bước 0): đổi giỏ Hoa · Quả · Hạt (sáu thẻ) sang `cycle` vòng đời cây xoài, năm ô, ô mốc hạt xoài, bốn thẻ bé đặt (cây xoài con, cây xoài to, hoa xoài, xoài xanh). Khớp bậc 4 (bốn thẻ có mốc). Ý ráp cả chủ đề: hạt mọc thành cây, hoa thành quả, trong quả có hạt. Ba ảnh mới (hạt xoài, cây xoài con, hoa xoài). Lệch với mục tiêu bài ("so hoa theo màu và hình") ghi ở mục Chơi của bài.
@@ -201,19 +202,19 @@ capstone: true
 
 | Bài · file | `stage` | Ý chính (EN · VI) | Key q6 · format · đáp án | Từ `core` · `extra` | Thẻ thưởng |
 | --- | --- | --- | --- | --- | --- |
-| 1 · `01-cay-moc-len-tu-hat.md` | `opener` | Many plants grow from seeds. · Nhiều cây mọc lên từ hạt. / Seeds have many shapes and sizes. · Hạt có nhiều hình, nhiều cỡ. / The root grows down. The shoot grows up. · Rễ mọc xuống, mầm vươn lên. | `trees_not_from_seeds` · TF · Sai | seed, shoot · root, soil | `jackfruit_card` Cây mít |
+| 1 · `01-cay-moc-len-tu-hat.md` | `opener` | Many plants grow from seeds. · Nhiều cây mọc lên từ hạt. / Seeds have many shapes and sizes. · Hạt có nhiều hình, nhiều cỡ. / The root grows down. The shoot grows up. · Rễ mọc xuống, mầm vươn lên. | `trees_not_from_seeds` · TF · Đúng | seed, shoot · root, soil | `jackfruit_card` Cây mít |
 | 2 · `02-cay-can-gi-de-lon.md` | `core` | Plants need water, light and warmth. · Cây cần nước, ánh sáng và hơi ấm. / With no water, a plant wilts. · Thiếu nước, cây héo rũ. / With no light, leaves turn pale. · Thiếu ánh sáng, lá vàng nhợt. | `more_water_is_better` · TF · Sai | water, light · warm, wilt | `bean_sprout_card` Giá đỗ |
 | 3 · `03-cay-to-re-than-canh-la.md` | `core` | A tree is a big plant, too. · Cây to cũng là thực vật. / Roots hide under the ground. · Rễ cây nằm dưới đất. / The trunk holds up the branches and leaves. · Thân cây đỡ cành và lá. | `trees_not_plants` · TF · Sai | tree, trunk (`tree_trunk`), branch · bark | `kapok_card` Cây gạo (rare) |
 | 4 · `04-cay-co-hoa-re-than-la-hoa.md` | `core` | Flowering plants have roots, stems, leaves and flowers. · Cây có hoa có rễ, thân, lá và hoa. / Look closely to see each part. · Nhìn kỹ để thấy từng bộ phận. / A plant changes: bud, flower, then fruit. · Cây đổi dần: nụ, rồi hoa, rồi quả. | `plant_same_all_year` · TF · Sai | stem, flower · bud, flowering plant | `portulaca_card` Hoa mười giờ |
-| 5 · `05-rau-qua-ta-an-la-phan-nao-cua-cay.md` | `apply` | Vegetables and fruit come from plants. · Rau và quả đều từ cây mà ra. / We eat some roots, like carrots. · Ta ăn rễ của một số cây, như cà rốt. / We eat fruit and seeds, too. · Ta còn ăn quả và hạt. (SK-163: mỗi ý một việc; thân, lá, hoa dạy ở ô, giỏ, Quiz) | `food_not_from_plants` · TF · Sai | vegetable, fruit · plant part, carrot | `sugarcane_card` Cây mía |
-| 6 · `06-la-cay-nhieu-hinh-nhieu-co.md` | `core` | Leaves come in many shapes and sizes. · Lá cây có nhiều hình, nhiều cỡ. / Some leaves are very long. Some are round. · Có lá rất dài, có lá tròn. / Some leaves have many tiny leaves. · Có lá gồm nhiều lá nhỏ li ti. (SK-163: mỗi ý ghép một ô; nghĩa "nhìn lá để biết tên cây" giữ ở tên ô, giỏ, q4, q5) | `all_leaves_look_same` · TF · Sai | leaf, shape · long, round | `coconut_card` Cây dừa |
-| 7 · `07-hoa-nhieu-mau-nhieu-hinh.md` | `review` | Some plants have flowers. Some do not. · Có cây có hoa, có cây không có hoa. / Flowers come in many colours and shapes. · Hoa có nhiều màu, nhiều hình. / Petals are big and soft. · Cánh hoa to và mềm. (SK-164, R vòng 2 đổi "bright" thành "big": thay "Look at flowers, but do not pick them.", G1; ghép ô Petals) | `all_plants_have_flowers` · TF · Sai | petal, colour · fern, sunflower (SK-163: bỏ `bloom`) | `fern_card` Dương xỉ (rare) |
+| 5 · `05-rau-qua-ta-an-la-phan-nao-cua-cay.md` | `apply` | Vegetables and fruit come from plants. · Rau và quả đều từ cây mà ra. / We eat some roots, like carrots. · Ta ăn rễ của một số cây, như cà rốt. / We eat fruit and seeds, too. · Ta còn ăn quả và hạt. (SK-163: mỗi ý một việc; thân, lá, hoa dạy ở ô, giỏ, Quiz) | `food_not_from_plants` · SC · súp lơ | vegetable, fruit · plant part, carrot | `sugarcane_card` Cây mía |
+| 6 · `06-la-cay-nhieu-hinh-nhieu-co.md` | `core` | Leaves come in many shapes and sizes. · Lá cây có nhiều hình, nhiều cỡ. / Some leaves are very long. Some are round. · Có lá rất dài, có lá tròn. / Some leaves have many tiny leaves. · Có lá gồm nhiều lá nhỏ li ti. (SK-163: mỗi ý ghép một ô; nghĩa "nhìn lá để biết tên cây" giữ ở tên ô, giỏ, q4, q5) | `all_leaves_look_same` · TF · Đúng | leaf, shape · long, round | `coconut_card` Cây dừa |
+| 7 · `07-hoa-nhieu-mau-nhieu-hinh.md` | `review` | Some plants have flowers. Some do not. · Có cây có hoa, có cây không có hoa. / Flowers come in many colours and shapes. · Hoa có nhiều màu, nhiều hình. / Petals are big and soft. · Cánh hoa to và mềm. (SK-164, R vòng 2 đổi "bright" thành "big": thay "Look at flowers, but do not pick them.", G1; ghép ô Petals) | `all_plants_have_flowers` · SC · dương xỉ | petal, colour · fern, sunflower (SK-163: bỏ `bloom`) | `fern_card` Dương xỉ (rare) |
 
 - **Ghép ý chính với ô Học, bài 7 (máy `validate --key-points`, dev A1 11/12, SK-164):** ô Học = Petals · Shapes · Colours · No flowers; ý 1 → ô 4 No flowers (2 từ chung), ý 2 → ô 3 Colours (3), ý 3 → ô 1 Petals (3 sau R vòng 2: `petal`, `big`, `soft`; trước 2); khớp `KeyPointPicturesTests` `[4, 3, 1]`; `key_point_picture` của bài 0.
 - Tên bài EN · VI khớp `content/syllabus.json` từng chữ (dev đã đổi 18/11): Plants from seeds · Cây mọc lên từ hạt; What plants need to grow · Cây cần gì để lớn?; Parts of a tree · Cây to: rễ, thân, cành, lá; Parts of a flowering plant · Cây có hoa: rễ, thân, lá, hoa; Plant parts we eat · Rau quả ta ăn là phần nào của cây?; Leaves of many shapes · Lá cây nhiều hình, nhiều cỡ; Flowers of many colours · Hoa nhiều màu, nhiều hình.
 - Slug bài do content-editor đặt (danh mục không có slug bài): `cay-moc-len-tu-hat`, `cay-can-gi-de-lon`, `cay-to-re-than-canh-la`, `cay-co-hoa-re-than-la-hoa`, `rau-qua-ta-an-la-phan-nao-cua-cay`, `la-cay-nhieu-hinh-nhieu-co`, `hoa-nhieu-mau-nhieu-hinh`.
 - **Lệch chữ ý chính so với "Bảng soạn":** bài 4 ý một rút từ mười từ ("A flowering plant has roots, a stem, leaves and flowers.") còn tám từ ("Flowering plants have roots, stems, leaves and flowers."); bài 5 ý một "The food we eat comes from plants." sai khoa học (thịt, trứng, cá không từ cây) nên đổi thành "Vegetables and fruit come from plants." · "Rau và quả đều từ cây mà ra."; bài 7 ý ba "We look at flowers, we do not pick them." (chín từ) đổi thành "Look at flowers, but do not pick them." (tám từ); bài 6 ý ba và mục tiêu nói "plant" thay "tree" (lá chuối, lá dừa không phải lá cây to).
-- Bảy câu q6 là `true_false` đáp án Sai, câu khẳng định, để bước Tổng kết (SK-047) có thẻ "Ý sai → Ý đúng". `explanation_correct` của bảy câu này đúng câu `correction` ở mục Misconceptions, đứng một mình được.
+- SK-193: câu q6 là `single_choice` ba hình (bài 5, 7) hoặc `true_false` (bài 2, 3, 4 đáp án Sai; bài 1, 6 đáp án Đúng). `explanation_correct` của bảy câu này vẫn nêu ý đúng (câu `correction` ở mục Misconceptions, câu chọn hình thêm "Yes!"), đứng một mình được.
 - Không có câu lời Na (Explorer). `est_minutes: 6` cả bảy bài.
 
 ### Khuôn chung mỗi bài
@@ -223,7 +224,7 @@ capstone: true
 - **Học:** một `explore_groups` bốn ô (`prompt` "Tap each picture" · "Chạm từng hình", `complete_when: all_seen`), mỗi ô một câu chính và ba ví dụ, mỗi câu EN tối đa tám từ; một `word_list` (`title` "New words" · "Từ mới") gồm đúng các từ `core`. Không `sentence_card`. Câu chính ô Học gọi tên vật, không mở đầu bằng "It".
 - **Chơi (SK-071 bước 2, 29/11, nháp AI):** một `sort_into_groups` chế độ từng giỏ một (`rules.json › explorer.play_mode`), 2–3 giỏ, 4–6 thẻ, không món bẫy; mỗi giỏ có ảnh khác loài với mọi thẻ; mỗi thẻ có `feedback` tối đa tám từ EN, không chứa chữ của tên giỏ đúng (EN và VI). Bài 2 tới 7 đã đổi; bài 1 chờ SK-080 (`arrange_board/row`), không vào gói. Bảng giỏ ở mục "Phần Chơi (giỏ, SK-071)". Khuôn khay cũ dưới đây là lịch sử trước 29/11.
 - **Chơi (lịch sử trước 29/11):** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072: đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; không có `messages.full`, `messages.missing.*`; `has_limited` không mời bỏ ra), ba nhóm `required` (màu trong `vang_hoe`, `gi_dong`, `cham`, `nau_dat`), một nhóm `limit` màu `do_son`, kệ sáu tới tám món, mỗi món một ảnh, cả kệ ảnh chụp. Key món khác key nhóm.
-- **Quiz:** sáu câu, DOK 1·1·1·2·2·2; câu 6 là câu misconception `true_false` Sai. Bài 1, 3, 4 ba format (thêm `order_sequence` ba thẻ ở q4); bài 2 ba format; bài 5, 6, 7 hai format (`single_choice`, `true_false`).
+- **Quiz:** sáu câu, DOK 1·1·1·2·2·2; câu 6 là câu misconception. Mỗi bài tối đa hai câu `true_false` (SK-193). Bài 2, 3, 4 ba format (có `order_sequence` ba thẻ ở q4); bài 1, 5, 6, 7 hai format (`single_choice`, `true_false`).
 - **Hình câu `single_choice` và `order_sequence`:** hàng rào tre trung tính `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` (`alt` "A bamboo fence in a garden" · "Hàng rào tre trước khu vườn"; từ khoá "village garden bamboo fence grass"), vì app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình (SK-043). `prompt` phải tự đủ nghĩa khi chỉ nghe. Vì vậy không có câu "hình cây thiếu rễ, chọn phần thiếu" (mục Lệch).
 - **Từ vựng:** bốn từ mỗi bài, hai hoặc ba `core` (vào `word_list`), còn lại `extra`.
 - **Thưởng:** một thẻ mỗi bài, bộ mới `set: plants` (ios-dev thêm khoá `collectible.set.plants` "Plant cards" · "Thẻ cây"), key có đuôi `_card`.
@@ -378,39 +379,35 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 
 | Bài | Câu `true_false` | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "A young plant stays small forever." | Sai |
+| 1 | w1 "A young plant grows bigger." | Đúng |
 | 1 | w2 "A jackfruit has a smooth skin." | Sai |
-| 1 | q2 "Seeds come in many sizes." | Đúng |
-| 1 | q3 "The shoot grows down into the soil." | Sai |
-| 1 | q6 `trees_not_from_seeds` "Only small plants grow from seeds." | Sai |
+| 1 | q4 "Plant a seed upside down. The shoot still grows up." | Đúng |
+| 1 | q6 `trees_not_from_seeds` "This big tree was once a small seed." | Đúng |
 | 2 | w1 "Plants need water to stay alive." | Đúng |
-| 2 | q2 "Plants grow best in the dark." | Sai |
+| 2 | q2 "A plant with light still needs water." | Đúng |
 | 2 | q6 `more_water_is_better` "The more water, the better for plants." | Sai |
 | 3 | w1 "Bean sprouts grow green in the dark." | Sai |
 | 3 | w2 "Ants can live on a tree trunk." | Đúng |
-| 3 | q2 "Bark covers a tree trunk." | Đúng |
-| 3 | q3 "Branches grow out of the roots." | Sai |
+| 3 | q3 "Branches grow out of the trunk." | Đúng |
 | 3 | q6 `trees_not_plants` "Trees and plants are two different things." | Sai |
 | 4 | w2 "Sensitive plant leaves stay open when touched." | Sai |
-| 4 | q2 "A stem holds up the flowers." | Đúng |
-| 4 | q6 `plant_same_all_year` "A plant looks the same all year." | Sai |
+| 4 | q2 "A flowering plant also has roots." | Đúng |
+| 4 | q6 `plant_same_all_year` "A flowering plant looks the same next month." | Sai |
 | 5 | w2 "A lime tastes sweet." | Sai |
-| 5 | q1 "Eggs come from plants." (29/11 chiều, thay câu chọn rễ `single_choice`) | Sai |
-| 5 | q2 "We eat water spinach stems and leaves." (SK-164; cũ "Sugarcane is a stem.") | Đúng |
-| 5 | q6 `food_not_from_plants` "Carrots are made in a factory." | Sai |
+| 5 | q1 "A tomato is a root." | Sai |
+| 5 | q2 "We eat water spinach stems and leaves." | Đúng |
 | 6 | w2 "An Indian almond tree is a plant." | Đúng |
-| 6 | q2 "Flame tree leaves are made of tiny leaves." | Đúng |
-| 6 | q3 "A banana leaf is small and round." | Sai |
 | 6 | q4 "This leaf is from a coconut palm." | Sai |
-| 6 | q6 `all_leaves_look_same` "Every leaf has the same shape." | Sai |
+| 6 | q6 `all_leaves_look_same` "These long strips are part of a leaf." | Đúng |
 | 7 | w2 "Roots grow at the top of a tree." | Sai |
-| 7 | w3 "Flame trees have red flowers in summer." (SK-163, bump; cũ "Lotus flowers bloom in summer.") | Đúng |
-| 7 | q2 "A sunflower is round, like the Sun." | Đúng |
-| 7 | q3 "These petals are soft and yellow." (SK-170; trước "hard and grey" SK-164, cũ "We pick the flowers we see in parks.") | Sai |
-| 7 | q6 `all_plants_have_flowers` "Every plant has flowers." | Sai |
+| 7 | w3 "Flame trees have red flowers in summer." | Đúng |
+| 7 | q2 "Young sunflowers turn to follow the Sun." | Đúng |
+| 7 | q3 "These petals are soft and yellow." | Sai |
 
-- Hai mươi chín câu: mười Đúng, mười chín Sai. Không tính bảy câu q6: mười Đúng, mười hai Sai. Bài nào cũng có cả hai.
-- Không câu nào có "not", "no", "never", "không", "chưa"; "only", "every", "forever", "the more" là câu khẳng định. Không câu nào có `labels`.
+- SK-193 (22/12): bảng trên sinh lại từ file bài, kể cả Khởi động: 24 câu, 13 Đúng, 11 Sai. Dòng đếm và ghi chú bên dưới có từ trước SK-193.
+
+- Hai mươi bốn câu: mười hai Đúng, mười hai Sai. Riêng Quiz: mười bốn câu, tám Đúng, sáu Sai; mỗi bài hai câu.
+- Không `prompt` nào phủ định; không câu Sai nào dùng "only", "every", "forever". Không câu nào có `labels`.
 - Câu đáp án Sai: `explanation_correct` không mở đầu "Yes!" · "Đúng rồi!", đứng một mình; `explanation_wrong` mở đầu "This is false." · "Câu này sai."; phản hồi ở `feedback_true`. Câu đáp án Đúng: `explanation_wrong` mở đầu "This is true." · "Câu này đúng."; phản hồi ở `feedback_false`.
 
 ### Thứ tự đúng các câu `order_sequence`

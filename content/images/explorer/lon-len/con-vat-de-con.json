@@ -181,8 +181,8 @@
       "note": "SK-071 (content-editor 29/11 chiều): thẻ chó con mới sinh của giỏ \"Drinks milk\", thay tray.tray_piglets (cùng cảnh bú với ảnh giỏ nghé bú). tray.tray_piglets ở trên không còn chỗ trỏ trong bài này."
     },
     "tray.tray_calf_field": {
-      "same_as": "q3",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w3",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q1": {
       "same_as": "w1",

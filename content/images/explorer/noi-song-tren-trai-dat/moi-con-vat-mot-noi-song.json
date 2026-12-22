@@ -124,14 +124,8 @@
       "lesson": "noi-song-tren-trai-dat/bac-cuc"
     },
     "q2": {
-      "same_as": "learn.explore.explore_farm",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
-      "note": "SK-071 (content-editor 29/11 chiều): câu q2 mới (trâu không phải động vật hoang dã), thay câu con lười. Mục cũ là bản crop 4:3 của ảnh con lười (iNaturalist 410795063, CC BY 4.0, cello caruso-turiello); không chỗ nào khác trỏ q2 của bài này. Designer xem khung 4:3 của ảnh trâu; cần thì thêm mục crop riêng."
-    },
-    "q3": {
-      "same_as": "learn.explore.explore_land",
-      "lesson": "noi-song-tren-trai-dat/nam-cuc",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_land` (noi-song-tren-trai-dat/nam-cuc) → ảnh gốc noi-song-tren-trai-dat/nam-cuc learn.explore.explore_land"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4": {
       "same_as": "w1",
@@ -246,6 +240,23 @@
     "tray.tray_hot_wet": {
       "same_as": "learn.explore.explore_vietnam",
       "lesson": "noi-song-tren-trai-dat/rung-mua-nhiet-doi"
+    },
+    "q2.q2_turtle": {
+      "same_as": "q5.q5_turtle",
+      "lesson": "noi-song-tren-trai-dat/bien-va-dai-duong"
+    },
+    "q2.q2_fox": {
+      "same_as": "q4.q4_fox",
+      "lesson": "noi-song-tren-trai-dat/rung-mua-nhiet-doi"
+    },
+    "q2.q2_lizard": {
+      "same_as": "q1.q1_lizard",
+      "lesson": "noi-song-tren-trai-dat/sa-mac"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_land",
+      "lesson": "noi-song-tren-trai-dat/nam-cuc",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_land` (noi-song-tren-trai-dat/nam-cuc) → ảnh gốc noi-song-tren-trai-dat/nam-cuc learn.explore.explore_land"
     }
   }
 }

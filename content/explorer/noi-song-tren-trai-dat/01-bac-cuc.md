@@ -380,22 +380,22 @@ image.alt.vi: Hải mã nằm nghỉ trên băng
 ### q2
 id: 14479b6d-7518-4980-9cc5-ada5ec5cc623
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: Thick fur keeps an Arctic fox warm.
-prompt.vi: Bộ lông dày giữ ấm cho cáo Bắc Cực.
+prompt.en: An Arctic fox has fur under its feet.
+prompt.vi: Dưới bàn chân cáo Bắc Cực có lông.
 image.brief: Dùng lại hình `explore_fox`. Từ khoá tìm ảnh (EN): Vulpes lagopus
 image.alt.en: An Arctic fox in the snow
 image.alt.vi: Cáo Bắc Cực trên tuyết
 answer: true
-hint.en: Look closely at the fox's fur.
-hint.vi: Em nhìn kỹ bộ lông của con cáo nhé.
-explanation_correct.en: Yes! Its furry feet keep it warm, too.
-explanation_correct.vi: Đúng rồi! Bàn chân đầy lông cũng giúp cáo giữ ấm.
-explanation_wrong.en: This is true. Thick fur keeps the fox warm.
-explanation_wrong.vi: Câu này đúng. Bộ lông dày giữ ấm cho cáo.
-feedback_false.en: Its thick fur even covers its feet.
-feedback_false.vi: Lông dày phủ kín cả bàn chân cáo.
+hint.en: Think about walking on cold ice.
+hint.vi: Em nghĩ tới lúc đi trên băng lạnh nhé.
+explanation_correct.en: Yes! Furry feet stay warm on ice.
+explanation_correct.vi: Đúng rồi! Chân có lông thì ấm trên băng.
+explanation_wrong.en: This is true. Fur covers its feet.
+explanation_wrong.vi: Câu này đúng. Lông phủ cả bàn chân cáo.
+feedback_false.en: This fox walks on ice all winter.
+feedback_false.vi: Cáo này đi trên băng suốt mùa đông.
 > dựa trên ô Arctic fox (câu chính "Thick fur keeps the Arctic fox warm.", `fact` "Small ears and furry feet keep it warm."). SK-162: giải thích đúng cũ nói cái đuôi xù, ý chỉ có ở ví dụ ô (không đọc); nay nói bàn chân đầy lông, đúng `fact`. Cùng ý, không bump.
 > DOK 1: nhớ lại câu chính ô "Arctic fox". Ảnh thấy bộ lông dày (nhớ lại kèm quan sát, như câu mở đầu của các chủ đề trước).
 > [CẦN KIỂM] Lông phủ dưới bàn chân cáo Bắc Cực; đuôi xù giúp giữ ấm.
@@ -501,25 +501,49 @@ image.alt.vi: Con trâu
 
 ### q5
 id: 589e5cd8-3472-4040-8db0-65317ac8d67c
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
-prompt.en: A T-shirt keeps you warm in the Arctic.
-prompt.vi: Áo cộc tay giữ ấm cho em ở Bắc Cực.
-image.brief: Dùng lại hình `tray_tshirt` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): plain t-shirt flat lay
-image.alt.en: A short-sleeved T-shirt
-image.alt.vi: Chiếc áo cộc tay
-answer: false
+prompt.en: What keeps you warm in the Arctic?
+prompt.vi: Ở Bắc Cực, cái gì giữ ấm cho em?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think about the ice and snow there.
 hint.vi: Em nghĩ tới băng và tuyết ở đó nhé.
-> dựa trên ô Ice and snow (câu chính "The Arctic is icy and very cold."). SK-162: hint cũ "Is the Arctic hot or cold?" kết thúc "?" (K12); hint mới nói cách nghĩ, không nêu đáp án.
-explanation_correct.en: The Arctic is icy and very cold. Wear a warm coat!
-explanation_correct.vi: Bắc Cực đầy băng và rất lạnh. Em phải mặc áo thật ấm!
-explanation_wrong.en: This is false. The Arctic is very cold.
-explanation_wrong.vi: Câu này sai. Bắc Cực rất lạnh.
-feedback_true.en: Thin sleeves cannot keep you warm on ice.
-feedback_true.vi: Tay áo mỏng không giữ ấm được cho em trên băng.
-> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 1 · q5): câu cũ "White fur helps polar bears hide on ice." (ý hai, đã hỏi sáu lần) đổi sang ý một (Bắc Cực đầy băng, rất lạnh), ý chỉ hỏi ở DOK 1. Giữ ô q5, `true_false` (khớp Lộ trình câu 5), DOK 2: bé áp "rất lạnh" vào một tình huống mới (mặc gì ở đó). Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!". Hình là áo cộc tay (vật được nói tới; ảnh gốc ở *Thời tiết và các mùa* bài một, cùng nhóm tuổi), không phải ảnh băng của ô Học. Đổi cả câu. Cờ cũ ("lông gấu trắng giúp lẫn vào băng") hết chỗ dùng; ý lông và mỡ giữ ấm còn ở ô Học và các câu khác.
+> dựa trên ô Ice and snow (câu chính "The Arctic is icy and very cold.").
+explanation_correct.en: Yes! It is thick, like warm fur.
+explanation_correct.vi: Đúng rồi! Áo dày như bộ lông ấm.
+explanation_wrong.en: The answer is the coat. It is thick.
+explanation_wrong.vi: Đáp án là áo phao. Áo này dày.
+
+#### option q5_tshirt
+correct: false
+feedback.en: A T-shirt is for hot days.
+feedback.vi: Áo thun hợp với ngày nóng.
+label.en: T-shirt
+label.vi: áo thun
+image.brief: Dùng lại hình `q1_tshirt` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): white t-shirt
+image.alt.en: White short sleeves
+image.alt.vi: Tay áo ngắn màu trắng
+
+#### option q5_coat
+correct: true
+label.en: thick coat
+label.vi: áo phao dày
+image.brief: Dùng lại hình `q1_coat` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): puffy winter jacket
+image.alt.en: A puffy red jacket
+image.alt.vi: Chiếc áo đỏ phồng
+
+#### option q5_raincoat
+correct: false
+feedback.en: A raincoat is thin. It stops rain.
+feedback.vi: Áo mưa mỏng, chỉ che mưa thôi.
+label.en: raincoat
+label.vi: áo mưa
+image.brief: Dùng lại hình `q1_raincoat` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): yellow raincoat
+image.alt.en: Yellow coats on the grass
+image.alt.vi: Mấy chiếc áo vàng trên cỏ
 
 ### q6
 id: 1896d28d-75a1-49b6-b823-8fb545536368
@@ -625,6 +649,7 @@ image.alt.vi: Gấu trắng trên tảng băng trôi
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không bản đồ, không quả địa cầu, không ảnh Trái Đất từ vũ trụ. Con vật hoang dã: không chuồng, lưới, vòng cổ, thẻ tai, dây cương, găng tay nuôi chim, người, thuyền, chữ. Không cảnh săn mồi; gấu trắng và chim cánh cụt không chung một ảnh.
 - **Ảnh mới (tám):** băng biển Bắc Cực không con vật (`explore_ice`); cáo Bắc Cực lông trắng trên tuyết (`explore_fox`); hải mã nằm nghỉ trên băng (`explore_walrus`); tuần lộc trên tuyết, không dây cương (`tray_reindeer`); cú tuyết trên tuyết (`tray_owl`). Năm ảnh này là hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key. Thêm 16/11 sau rà chữ: tuần lộc trên vùng đất lạnh **không tuyết** (`q4_reindeer`, chỉ dùng ở câu q4, thẻ 5:2). Thêm 16/11 sau lượt ảnh bài 2 đến 8: gấu trắng đi trên băng biển (`explore_bear`, thay `tray_arctic` của *Bề mặt Trái Đất*) và cá sấu Xiêm miệng khép trên bờ sông bùn (`tray_croc`, thay `q1_reptiles` của *Khủng long*); hai ảnh này cũng là hình gốc của cả chủ đề.
 - **Đổi sau rà chữ 16/11** (bảng "Hình đổi sau rà chữ" ở SK-048): `q4_reindeer` cần ảnh mới; `tray_penguin` giữ ảnh, đổi `alt` theo ảnh thật (bãi sỏi); `tray_reindeer` giữ ảnh, `alt.en` bỏ "A"; `explore_walrus` giữ ảnh, `brief` bỏ "giữa biển"; `q1_mudskipper` giữ ảnh, đổi `alt`.

@@ -310,56 +310,56 @@ feedback.vi: Ủng để lội qua những vũng nước to.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1 ba lựa chọn; q3, q4 hai lựa chọn), `true_false` (q2 Sai, q5 Đúng, q6 Sai). Đúng khung Quiz bài 4 ở `_topic.md` (q4 đổi từ `order_sequence` sang `single_choice` 18/11; vẫn đạt luật mỗi bài ít nhất hai dạng).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q4, q5 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Sai, q6 Đúng).
+> SK-193 (content-editor, nháp AI): q1 đổi sang hỏi cây lúa (hết trùng câu áo mưa bài 1); q4 đổi sang "mây đen kín trời, sắp có gì" (hết trùng câu vũng nước bài 1); q5 đổi sang chọn hình; q6 bỏ chữ "Every", đổi sang câu Đúng.
 > Hình câu `single_choice` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 
 ### q1
 id: b089aa88-2cae-4832-bea0-d808ca2f0627
 format: single_choice
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Rainy season
-> K10: áo mưa (raincoat) là thẻ giỏ "Rainy season" ở phần Chơi bé vừa xếp; ô Học nói mưa to, không nói áo mưa. Miễn, chờ pm nhận (L20).
-prompt.en: What do you bring in the rainy season?
-prompt.vi: Mùa mưa, em mang theo gì?
+> dựa trên ô Rice fields (`fact`: cây lúa mọc tốt trong nước)
+prompt.en: Which plant grows well in water?
+prompt.vi: Cây nào mọc tốt dưới nước?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of heavy rain on the way home.
-hint.vi: Em nghĩ tới cơn mưa to trên đường về nhà nhé.
-explanation_correct.en: Yes! A raincoat keeps you dry.
-explanation_correct.vi: Đúng rồi! Áo mưa giữ cho em khô ráo.
-explanation_wrong.en: The answer is the raincoat. It keeps rain off.
-explanation_wrong.vi: Đáp án là áo mưa. Áo mưa che mưa cho em.
-> DOK 1: nhớ lại ví dụ hai ô "Rainy season" ("bring a raincoat"; từ SK-070 lô 2 không còn được đọc: tên "raincoat" · "áo mưa" có sẵn chữ "mưa", bé đã chọn áo mưa ở bài 1 câu q1). Lựa chọn sai: khăn len (đồ mùa đông, bài 3), bình tưới cây (đồ mùa khô, thẻ giỏ "Dry season" ở Chơi hôm nay, SK-071). Ba vật khác nhau rõ bằng dáng.
+hint.en: Think of the flooded fields you see.
+hint.vi: Em nghĩ tới những thửa ruộng đầy nước nhé.
+explanation_correct.en: Yes! Rice grows well in water.
+explanation_correct.vi: Đúng rồi! Cây lúa mọc tốt trong nước.
+explanation_wrong.en: The answer is rice. Rice fields hold water.
+explanation_wrong.vi: Đáp án là cây lúa. Ruộng lúa luôn giữ nước.
+> DOK 1: nhớ lại `fact` ô "Rice fields". Không dùng hoa sen làm lựa chọn sai (sen cũng mọc dưới nước).
 
-#### option q1_scarf
+#### option q1_flame
 correct: false
-feedback.en: A scarf keeps your neck warm in winter.
-feedback.vi: Khăn len giữ ấm cổ em vào mùa đông.
-label.en: scarf
-label.vi: khăn len
-image.brief: Dùng lại hình `tray_scarf` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): knitted wool scarf
-image.alt.en: A knitted scarf
-image.alt.vi: Chiếc khăn len
+feedback.en: A flame tree likes dry ground.
+feedback.vi: Cây phượng thích đất khô ráo.
+label.en: flame tree
+label.vi: cây phượng
+image.brief: [ảnh] Cây phượng nở đầy hoa đỏ. Từ khoá tìm ảnh (EN): royal poinciana in bloom
+image.alt.en: Red flowers on a big tree
+image.alt.vi: Hoa đỏ trên cây to
 
-#### option q1_raincoat
+#### option q1_rice
 correct: true
-label.en: raincoat
-label.vi: áo mưa
-image.brief: Dùng lại hình `tray_raincoat` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): yellow raincoat with hood
-image.alt.en: A yellow raincoat with a hood
-image.alt.vi: Chiếc áo khoác vàng có mũ
+label.en: rice
+label.vi: cây lúa
+image.brief: Dùng lại hình `q5_rice` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`. Từ khoá tìm ảnh (EN): rice seedlings paddy
+image.alt.en: Long green blades in rows
+image.alt.vi: Những ngọn xanh dài thành hàng
 
-#### option q1_can
+#### option q1_peach
 correct: false
-feedback.en: A watering can gives water to plants.
-feedback.vi: Bình tưới cây dùng để tưới nước cho cây.
-label.en: watering can
-label.vi: bình tưới cây
-image.brief: Dùng lại hình `tray_watering_can`. Từ khoá tìm ảnh (EN): watering can
-image.alt.en: A watering can
-image.alt.vi: Bình tưới cây
+feedback.en: Too much water hurts a peach tree.
+feedback.vi: Nhiều nước quá, cây đào sẽ hỏng rễ.
+label.en: peach tree
+label.vi: cây đào
+image.brief: [ảnh] Cành hoa đào. Từ khoá tìm ảnh (EN): peach blossom
+image.alt.en: Pink flowers on a branch
+image.alt.vi: Hoa hồng nhạt trên cành
 
 ### q2
 id: 6ed8ea6e-a58b-481e-a360-22c3b22dbfb3
@@ -386,7 +386,7 @@ feedback_true.vi: Mùa mưa mới có nhiều mưa.
 ### q3
 id: 60b520cd-2aa0-4e94-bb2f-1ae22e90c81c
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Dry season
 prompt.en: Which picture shows the dry season?
@@ -409,9 +409,19 @@ feedback.en: Heavy rain falls in the rainy season.
 feedback.vi: Mưa to là vào mùa mưa.
 label.en: heavy rain
 label.vi: mưa to
-image.brief: Dùng lại hình `explore_rainy_season`. Từ khoá tìm ảnh (EN): heavy rain street
-image.alt.en: Heavy rain on a street
-image.alt.vi: Mưa to trên phố
+image.brief: Dùng lại hình `q1_rain` ở bài `co-the-cua-em/nhin-ngui-va-nghe`. Từ khoá tìm ảnh (EN): hard rain on a roof
+image.alt.en: Water splashing on a roof
+image.alt.vi: Nước bắn tung trên mái nhà
+
+#### option q3_puddle
+correct: false
+feedback.en: This road is wet. Rain just fell here.
+feedback.vi: Đường này còn ướt. Trời vừa mưa xong.
+label.en: puddle
+label.vi: vũng nước
+image.brief: Dùng lại hình `q5_puddle` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): puddle dirt road
+image.alt.en: Brown water on a dirt track
+image.alt.vi: Nước màu nâu trên lối đi
 
 #### option q3_dry
 correct: true
@@ -425,90 +435,119 @@ image.alt.vi: Con đường nắng có hàng cây
 ### q4
 id: c30e30fa-873b-4560-8f7d-fe081cb7397d
 format: single_choice
-version: 1
+version: 2
 dok: 2
-> dựa trên ô Rainy season (câu chính "heavy rain falls, then stops")
-> K10: vũng nước (puddle) bé thấy ở hình lựa chọn (ảnh vũng nước sau mưa), ô Học chỉ nói "rain stops"; tên thấy được có hình lúc hỏi. Miễn, chờ pm nhận (L20).
-prompt.en: What comes after heavy rain?
-prompt.vi: Mưa to xong thì có gì?
+> dựa trên ô Dark clouds
+prompt.en: Dark clouds fill the sky. What comes next?
+prompt.vi: Mây đen kéo kín trời. Sắp có gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of the road when rain stops.
-hint.vi: Em nghĩ tới mặt đường lúc mưa vừa tạnh nhé.
-explanation_correct.en: Yes! Rainwater stays on the road.
-explanation_correct.vi: Đúng rồi! Nước mưa còn đọng lại trên đường.
-explanation_wrong.en: The answer is the puddle. Rain leaves water behind.
-explanation_wrong.vi: Đáp án là vũng nước. Mưa tạnh, nước còn đọng lại.
-> Đổi 18/11 từ `order_sequence` ("Put the afternoon rain in order.") sang phương án `single_choice` đã ghi ở `_topic.md` (quyết định phiên chính 18/11): không tìm được ba ảnh mây đen, mưa, vũng nước cùng một cảnh hợp luật. Giữ DOK 2, giữ dòng `id:`.
-> DOK 2: bé suy từ hai ô Học (ô "Dark clouds": mây đen đến trước mưa; ô "Rainy season": mưa to rồi tạnh; ví dụ "puddles on the road" không còn được đọc từ SK-070 lô 2; vũng nước sau mưa là cảnh bé quen, gợi ý "the road when rain stops" dẫn bé) ra điều đến sau cơn mưa. Từ SK-070 lô 2 ví dụ "rain is coming soon" ô "Dark clouds" cũng không còn được đọc: câu chính ("mây đen kéo tới buổi chiều") cho bé ý mây đen đến trước mưa. App không đọc câu ví dụ từ vựng (`puddle`, `dark_cloud` không ở `term_keys`). Lựa chọn sai là mây đen: cũng gắn với cơn mưa nhưng đến trước, nên bé phải nghĩ về trước, sau chứ không chỉ nhận mặt ảnh.
-> Hai lựa chọn, khác nhau rõ bằng mắt (trời tối kéo mây trên sông; mặt nước đọng phản chiếu trời xanh). Không dùng ảnh mưa to làm lựa chọn (chính là chữ trong câu hỏi). `alt` của đáp án không có chữ "rain", "after" của câu hỏi.
-> `feedback` nói về lựa chọn mây đen (đến trước mưa), không gọi tên đáp án; `hint` trỏ tới một cảnh quen (mặt đường lúc mưa vừa tạnh), không trỏ tới thẻ hay ô Học, không bảo bé nhìn lên trời (SK-044, SK-047; Lỗi hay gặp số mười lăm).
-> Hai lựa chọn với hai lượt chạm: bé đoán vẫn qua ở lượt hai (như q3). Muốn khó hơn thì thêm lựa chọn thứ ba con đường nắng khô (`explore_dry_season`, cần mục chọn ảnh mới `q4.q4_dry`); chưa thêm để không phát sinh ảnh.
+hint.en: Think of what thick dark clouds hold.
+hint.vi: Em nghĩ xem mây đen dày đang chứa gì nhé.
+explanation_correct.en: Yes! Dark clouds often bring rain.
+explanation_correct.vi: Đúng rồi! Mây đen thường mang mưa tới.
+explanation_wrong.en: The answer is the rain. Clouds bring it.
+explanation_wrong.vi: Đáp án là mưa. Mây đen mang mưa tới.
+> DOK 2: từ dấu hiệu trên trời (ô "Dark clouds") đoán điều sắp đến. Ba ảnh khác nhau rõ: mưa rơi dày, trời xanh có Mặt Trời, cầu vồng.
 
-#### option q4_clouds
-correct: false
-feedback.en: Dark clouds come before the rain.
-feedback.vi: Mây đen kéo tới trước khi mưa.
-label.en: dark clouds
-label.vi: mây đen
-image.brief: Dùng lại hình `explore_dark_clouds`. Từ khoá tìm ảnh (EN): dark rain clouds
-image.alt.en: Dark clouds over the river
-image.alt.vi: Mây đen trên dòng sông
-
-#### option q4_puddle
+#### option q4_rain
 correct: true
-label.en: puddle
-label.vi: vũng nước
-image.brief: [ảnh] Một vũng nước trên lề đường sau cơn mưa, mặt nước phản chiếu trời xanh và dãy nhà, quanh vũng mặt đường còn ướt; nước chỉ đọng thành vũng, không ngập đường, không rác, không người, không xe, không biển số hay chữ. Ảnh vuông hoặc ngang có khoảng trống để làm khung vuông. Từ khoá tìm ảnh (EN): puddle road after rain; puddle street reflection; rain puddle asphalt
-image.alt.en: A puddle on the road
-image.alt.vi: Vũng nước trên đường
-> Ảnh mới, chỉ dùng ở bài này (câu q4, từ `puddle`). Ảnh thật chụp ở nước ngoài; `alt` không nêu tên nơi.
+label.en: heavy rain
+label.vi: mưa to
+image.brief: [ảnh] Mưa to trên phố, có xe ba bánh. Từ khoá tìm ảnh (EN): heavy rain street
+image.alt.en: Water pouring down on a street
+image.alt.vi: Nước trút xuống đường phố
+
+#### option q4_sunny
+correct: false
+feedback.en: This sky is clear and bright.
+feedback.vi: Trời này quang và sáng.
+label.en: sunny sky
+label.vi: trời nắng
+image.brief: Dùng lại hình `q3_sunny` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.alt.en: The bright sun in the sky
+image.alt.vi: Mặt Trời chói sáng trên trời
+
+#### option q4_rainbow
+correct: false
+feedback.en: A rainbow needs sunshine after showers.
+feedback.vi: Cầu vồng cần có nắng sau cơn mưa.
+label.en: rainbow
+label.vi: cầu vồng
+image.brief: Dùng lại hình `q1_rainbow` ở bài `bau-troi-ngay-va-dem/tren-bau-troi-co-gi`. Từ khoá tìm ảnh (EN): rainbow over fields
+image.alt.en: A rainbow in the sky
+image.alt.vi: Cầu vồng trên trời
 
 ### q5
 id: 9dde0c5b-86fc-4358-b88f-94d70d3d35cf
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
 > dựa trên ô Dry season (`fact`: gardens need watering when it is dry)
-prompt.en: Plants need watering in the dry season.
-prompt.vi: Mùa khô, cây cần được tưới nước.
+prompt.en: The garden is very dry. What helps?
+prompt.vi: Vườn khô lắm. Cái gì giúp được?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of how we give plants water.
+hint.vi: Em nghĩ xem mình cho cây uống nước bằng gì nhé.
+explanation_correct.en: Yes! It gives the plants water.
+explanation_correct.vi: Đúng rồi! Bình tưới đưa nước đến cho cây.
+explanation_wrong.en: The answer is the watering can. Plants drink water.
+explanation_wrong.vi: Đáp án là bình tưới cây. Cây cần uống nước.
+> DOK 2: dùng `fact` "vườn cần tưới khi trời khô" để chọn đồ giúp. Hai lựa chọn sai là đồ cho người mặc.
+
+#### option q5_can
+correct: true
+label.en: watering can
+label.vi: bình tưới cây
 image.brief: Dùng lại hình `tray_watering_can`. Từ khoá tìm ảnh (EN): watering can
 image.alt.en: A watering can
 image.alt.vi: Bình tưới cây
-answer: true
-hint.en: Think of the dry roads and little rain.
-hint.vi: Em nghĩ tới con đường khô và trời ít mưa nhé.
-explanation_correct.en: Yes! Water helps plants stay green.
-explanation_correct.vi: Đúng rồi! Có nước, cây mới xanh tốt.
-explanation_wrong.en: This is true. With little rain, plants need water.
-explanation_wrong.vi: Câu này đúng. Trời ít mưa thì cây cần được tưới.
-feedback_false.en: We water the plants in the dry season.
-feedback_false.vi: Mùa khô, mình tưới cây.
-> DOK 2: suy từ "ít mưa" (câu chính ô "Dry season") ra "cây cần tưới" (từ SK-070 lô 2 ví dụ một không còn được đọc, câu là suy luận thật), nối với món bình tưới cây ở kệ Chơi. SK-071 (29/11): thẻ bình tưới cây nay vào giỏ "Dry season" ở Chơi, nên câu này gần nhớ lại hơn trước (khay cũ để bình tưới ở nhóm "Waters plants", không gắn tên mùa); PM xem có giữ DOK 2 không (ghi ở SK-071). Hình là bình tưới cây (`_topic.md`), không có cây khô héo.
+
+#### option q5_raincoat
+correct: false
+feedback.en: A raincoat keeps water off you.
+feedback.vi: Áo mưa chỉ che nước cho người mặc.
+label.en: raincoat
+label.vi: áo mưa
+image.brief: Dùng lại hình `tray_raincoat` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): yellow raincoat with hood
+image.alt.en: A yellow raincoat with a hood
+image.alt.vi: Chiếc áo khoác vàng có mũ
+
+#### option q5_scarf
+correct: false
+feedback.en: A scarf goes around your neck.
+feedback.vi: Khăn thì quàng quanh cổ.
+label.en: scarf
+label.vi: khăn len
+image.brief: Dùng lại hình `tray_scarf` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): knitted wool scarf
+image.alt.en: A knitted scarf
+image.alt.vi: Chiếc khăn len
 
 ### q6
 id: a54ca0e8-74af-4078-a8d9-fe58a36fe728
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: four_seasons_everywhere
 > dựa trên ô Rainy season (câu chính "In warm places…")
-prompt.en: Every place has four seasons.
-prompt.vi: Nơi nào cũng có bốn mùa.
-image.brief: Dùng lại hình `explore_seasons` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Hình ghép, không tìm ảnh.
-image.alt.en: Four pictures from one year
-image.alt.vi: Bốn hình trong một năm
-answer: false
+prompt.en: In some places, a year has two seasons.
+prompt.vi: Có nơi một năm có hai mùa.
+image.brief: Dùng lại hình `explore_rainy_season`. Từ khoá tìm ảnh (EN): heavy rain street
+image.alt.en: Heavy rain on a street
+image.alt.vi: Mưa to trên phố
+answer: true
 hint.en: Think of warm places with heavy rain.
 hint.vi: Em nghĩ tới những nơi ấm áp có mưa to nhé.
-explanation_correct.en: Some places have rainy and dry seasons.
-explanation_correct.vi: Có nơi có mùa mưa và mùa khô.
-explanation_wrong.en: This is false. Some places have two seasons.
-explanation_wrong.vi: Câu này sai. Có nơi chỉ có hai mùa.
-feedback_true.en: Some places are warm all year.
-feedback_true.vi: Có nơi trời ấm quanh năm.
-> Câu misconception (`four_seasons_everywhere`), DOK 2: bé vừa học bốn mùa ở bài 2, 3 dễ nghĩ "nơi nào cũng thế" và chạm Đúng. Bé áp ý chính một hôm nay để bác câu nói. Câu chỉ kiểm một việc: mọi nơi có cùng bốn mùa không.
+explanation_correct.en: Yes! They have rainy and dry seasons.
+explanation_correct.vi: Đúng rồi! Đó là mùa mưa và mùa khô.
+explanation_wrong.en: This is true. Some places have two seasons.
+explanation_wrong.vi: Câu này đúng. Có nơi có hai mùa.
+feedback_false.en: Some places are warm all year.
+feedback_false.vi: Có nơi trời ấm quanh năm.
+> Câu misconception (`four_seasons_everywhere`), DOK 2: bé vừa học bốn mùa ở bài 2, 3 dễ nghĩ "nơi nào cũng thế" và chạm ngón cái xuống. Câu chỉ kiểm một việc: mọi nơi có cùng bốn mùa không.
 > Hình là hình ghép bốn mùa của bài 2 (đúng `_topic.md`): đúng vật được nói tới, không tự làm bằng chứng cho phía nào. Gợi ý trỏ tới nơi bé vừa học, không nói thẳng "hai mùa". Bé gặp hai ô "Rainy season", "Dry season" (cùng lời mời Chơi "Pick three things for the two seasons."), rồi tự bác câu "Every place…". Từ 26/11 (tester lô 2 Nên sửa 6) `fact` ô Rainy season không nói "two seasons", như cách làm ở #5/3, #6/4. Lịch sử gợi ý: SK-070 lô 2 (26/11) đổi "Think of Ho Chi Minh City." thành "Think of the south."; SK-075 (27/11) đổi tiếp, chữ hiện hành và chỗ bé nghe ở dòng `>` SK-075 ngay dưới. (Viết lại 28/11 sau tester đợt 3: bản cũ dòng này nói bé nghe "In the south" ở câu chính, không còn đúng.)
 > `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình được: "Every place has four seasons." → "Some places have rainy and dry seasons.".
 > SK-075 (27/11, G5): bốn câu thôi nói "miền Nam". Cũ: `hint` "Think of the south." · "Em nghĩ tới miền Nam, như Thành phố Hồ Chí Minh nhé."; `explanation_correct` "The south has rainy and dry seasons." · "Miền Nam có mùa mưa và mùa khô."; `explanation_wrong` "This is false. The south has two seasons." · "Câu này sai. Miền Nam có hai mùa."; `feedback_true` "In the south, it is warm all year." · "Ở miền Nam, trời ấm quanh năm.". Gợi ý mới trỏ tới câu chính ô "Rainy season" ("In warm places, heavy rain falls, then stops.") là bằng chứng, không nói "hai mùa". Bé nghe "Some places have spring, summer, autumn and winter." ở bài 2, rồi hôm nay gặp nơi ấm áp với hai ô mùa mưa, mùa khô, nên tự bác "Every place…" (DOK 2 giữ). `feedback_true` dùng ý "ấm quanh năm" của bài 6.
@@ -547,7 +586,7 @@ term.en: puddle
 term.vi: vũng nước
 example.en: I jump over a puddle after rain.
 example.vi: Mưa tạnh, em nhảy qua vũng nước.
-image.brief: Dùng lại hình `q4_puddle`. Từ khoá tìm ảnh (EN): puddle road after rain
+image.brief: [ảnh] Một vũng nước trên lề đường sau cơn mưa, mặt nước phản chiếu trời xanh, quanh vũng mặt đường còn ướt; không ngập đường, không người, không xe, không chữ. Từ khoá tìm ảnh (EN): puddle road after rain; rain puddle asphalt
 image.alt.en: A puddle on the road
 image.alt.vi: Vũng nước trên đường
 
@@ -584,6 +623,7 @@ image.alt.vi: Những quả xoài trên cây
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, q3, q4, q5, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không thiên tai: không tia chớp, không nước ngập đường, không cây đổ, không người gặp nạn. Mùa khô không có ảnh đất nứt nẻ, cây chết; cây ven đường vẫn xanh. Người trong cảnh ở xa, không nhận ra mặt; không biển hiệu, biển số hay chữ.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** mưa to trên phố, không thấy người (`explore_rainy_season`); mây đen kéo tới trên sông, chưa mưa (`explore_dark_clouds`); con đường đất đỏ khô dưới hàng cây, nắng xuyên tán (`explore_dry_season`); bình tưới cây (`tray_watering_can`, bài 5 dùng lại). Bài 6 ghép `explore_rainy_season` với `explore_dry_season` thành `explore_south`: hai ảnh nên cùng tỉ lệ ngang.
 - **Ảnh mới chỉ dùng ở bài này:** vũng nước trên lề đường sau mưa (`q4_puddle`), chùm xoài còn xanh trên cây (`mango_card`).
@@ -599,16 +639,16 @@ image.alt.vi: Những quả xoài trên cây
   | `thoi-tiet-hom-nay/explore_sunny` Mặt Trời | giỏ "Dry season" | 1 |
   | `thoi-tiet-hom-nay/explore_rainy` mưa trên nhà gỗ | giỏ "Rainy season" | 1 |
   | `w1_hat` nón lá | w1_hat, thẻ | 2 |
-  | `tray_watering_can` | thẻ, q1_can, q5 | 3 |
-  | `tray_raincoat` (bài 1) | thẻ, q1_raincoat | 2 |
+  | `tray_watering_can` | thẻ, q5_can | 2 |
+  | `tray_raincoat` (bài 1) | thẻ, q5_raincoat | 2 |
   | `tray_boots` (bài 1) | thẻ | 1 |
-  | `tray_scarf` (bài 1) | w1_scarf, q1_scarf | 2 (thẻ bỏ) |
-  | `explore_rainy_season` phố mưa | ô Học, q3_rain, từ `rainy_season` | 3 (không dùng ở giỏ) |
+  | `tray_scarf` (bài 1) | w1_scarf, q5_scarf | 2 (thẻ bỏ) |
+  | `explore_rainy_season` phố mưa | ô Học, q3_rain, q6, từ `rainy_season` | 4 |
   | `explore_dry_season` đường nắng | ô Học, q2, q3_dry, từ `dry_season` | 4 (không dùng ở giỏ; quá từ trước, SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (rainy_season, dry_season). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_dry`, `tray_rainy`, theo thứ tự mở), bốn thẻ (hai, hai), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1 ba lựa chọn; q3, q4 hai lựa chọn), `true_false` (q2 Sai, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`four_seasons_everywhere`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (rainy_season, dry_season). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_dry`, `tray_rainy`, theo thứ tự mở), bốn thẻ (hai, hai), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q4, q5 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Sai, q6 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`four_seasons_everywhere`). Không có `labels` ở câu `true_false`.
 - **q4 đổi format (18/11):** `order_sequence` → `single_choice`, giữ `id`, `version: 1` (bài chưa publish). Khối `#### item` đổi thành `#### option` có `correct`; bỏ `answer`; bỏ thẻ mưa to. Hai lựa chọn mới không có dòng `id` (lựa chọn không mang id).
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Dry season" mở; chạm Áo mưa → thẻ về kệ, đọc `feedback` ("Think of water pouring from dark clouds."); chạm Ủng cao su → thẻ về kệ, đọc `feedback` ("Boots for splashing in big puddles."), lần sai thứ hai trong giỏ nên thẻ nón lá, bình tưới cây sáng lên; chạm Nón lá, Bình tưới cây → giỏ đóng, giỏ "Rainy season" mở; chạm Áo mưa, Ủng cao su → `done` và mũi tên sang Quiz.
 - **Khởi động trỏ:** w1 → `thoi-tiet-va-cac-mua/mua-thu-va-mua-dong` (bài 3 phải có id trước), w2 → `noi-song-tren-trai-dat/dong-co-xavan` (đã có id).

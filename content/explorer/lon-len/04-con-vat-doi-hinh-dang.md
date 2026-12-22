@@ -365,36 +365,14 @@ image.alt.en: Tadpoles in water
 image.alt.vi: Nòng nọc dưới nước
 
 ### q2
-id: a1059422-0f93-4679-b27d-60ffa742ea1f
-format: true_false
-version: 1
-dok: 1
-> dựa trên ô Tadpole to frog (câu chính "A tadpole grows into a frog.", hình vòng ếch)
-prompt.en: A tadpole grows into a fish.
-prompt.vi: Nòng nọc lớn lên thành con cá.
-image.brief: [ảnh] Ảnh thật khác `explore_tadpoles`: nhiều nòng nọc nhỏ bơi dưới nước, không người, không chữ ("Tadpoles in Viksjoen", CC BY 4.0). Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
-image.alt.en: Tadpoles in water
-image.alt.vi: Nòng nọc dưới nước
-answer: false
-hint.en: Remember the tadpole that grew legs.
-hint.vi: Em nhớ lại chú nòng nọc mọc chân nhé.
-explanation_correct.en: A tadpole grows into a frog.
-explanation_correct.vi: Nòng nọc lớn lên thành con ếch.
-explanation_wrong.en: This is false. Tadpoles grow into frogs.
-explanation_wrong.vi: Câu này sai. Nòng nọc lớn lên thành ếch.
-feedback_true.en: A tadpole grows legs. Fish have fins.
-feedback_true.vi: Nòng nọc mọc chân, còn cá có vây.
-> DOK 1: nhớ lại ý chính hai. Nòng nọc bơi trong nước, có đuôi, dễ bị nghĩ là cá con. `explanation_correct` là ý chính hai, đứng một mình được.
-
-### q3
 id: b18fb193-614f-4603-827a-677bafd23ef2
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Butterfly (`fact` "Cabbage white butterflies lay eggs one by one.", hình vòng bướm có trứng trên lá cải) và ô Caterpillar (câu chính "This caterpillar eats cabbage leaves.", hình sâu trên lá cải)
 > version giữ 1 (SK-163): chỉ đổi lời hint, thêm dấu hiệu "cabbage leaves" vào câu chính ô Caterpillar; prompt, lựa chọn, đáp án không đổi.
-prompt.en: Where do cabbage white butterflies lay eggs?
-prompt.vi: Bướm cải trắng đẻ trứng ở đâu?
+prompt.en: A white butterfly lays eggs. Where?
+prompt.vi: Bướm trắng đẻ trứng. Đẻ ở đâu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -407,7 +385,7 @@ explanation_wrong.vi: Đáp án là lá cải.
 > SK-081 (29/11 tối, nháp AI): câu cũ `true_false` "This butterfly lays eggs on cabbage." (Đúng, hình bướm cải trắng) đổi sang `single_choice`, cùng ý, cùng vai (Hiểu, DOK 1: nhớ lại `fact` ô Butterfly và hình vòng bướm có trứng trên lá cải), vì dãy sáu format của bài 1 tới 5 trước đây giống hệt nhau (SC · TF · TF · OS · SC · TF). Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình, nên câu gọi tên loài ("cabbage white" · "bướm cải trắng"), không nói "con bướm này"; không nói bướm nào cũng đẻ trứng trên lá cải. Hai lựa chọn sai là chỗ đẻ trứng của con vật khác bé đã học: ao (ếch, *Gọi tên và nhóm động vật* bài bốn), ổ rơm (gà, bài ba). Chữ mới **cần clip**: `prompt`, `hint`, `explanation_correct`, `explanation_wrong`, hai `feedback` (EN, VI).
 > [CẦN KIỂM] Bướm cải trắng đẻ trứng trên lá cây họ cải (cải bắp, cải xanh).
 
-#### option q3_pond
+#### option q2_pond
 correct: false
 feedback.en: Frogs lay their eggs in ponds.
 feedback.vi: Ếch đẻ trứng dưới ao.
@@ -417,7 +395,7 @@ image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luo
 image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
 
-#### option q3_cabbage
+#### option q2_cabbage
 correct: true
 label.en: cabbage leaf
 label.vi: lá cải
@@ -425,7 +403,7 @@ image.brief: Dùng lại hình `tray_cabbage` ở bài `chuoi-thuc-an/chuoi-thuc
 image.alt.en: A broad green leaf with pale veins
 image.alt.vi: Một chiếc lá xanh to, có gân nhạt
 
-#### option q3_nest
+#### option q2_nest
 correct: false
 feedback.en: Hens lay their eggs in straw nests.
 feedback.vi: Gà mái đẻ trứng trong ổ rơm.
@@ -435,6 +413,28 @@ image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat
 image.alt.en: Eggs in a nest of straw
 image.alt.vi: Trứng trong ổ rơm
 > `alt` lá cải (đáp án) không có chữ "egg"; `alt` ổ rơm có chữ "Eggs" (`alt` gốc) nhưng là lựa chọn sai, nên chữ "eggs" của câu hỏi không chỉ về đáp án.
+
+### q3
+id: a1059422-0f93-4679-b27d-60ffa742ea1f
+format: true_false
+version: 2
+dok: 1
+> dựa trên ô Like parents (câu chính "Some babies look like their parents.")
+prompt.en: A young buffalo looks like its mum.
+prompt.vi: Con nghé trông giống trâu mẹ.
+image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): water buffalo calf
+image.alt.en: Two buffaloes, one big and one small
+image.alt.vi: Hai con trâu, một to một nhỏ
+answer: true
+hint.en: Look at the body and the legs.
+hint.vi: Em nhìn thân và chân của hai con nhé.
+explanation_correct.en: Yes! It has the same shape.
+explanation_correct.vi: Đúng rồi! Hai con cùng một dáng.
+explanation_wrong.en: This is true. Only the size is different.
+explanation_wrong.vi: Câu này đúng. Hai con chỉ khác nhau to nhỏ.
+feedback_false.en: Look! Both have four legs and hooves.
+feedback_false.vi: Em xem, cả hai đều có bốn chân và móng.
+> DOK 1: nhìn hai con trong hình. SK-193: câu cũ (nòng nọc) trùng ý q5, q6.
 
 ### q4
 id: a1b3e43f-cbbf-410e-915b-2942b9ee50a2
@@ -534,26 +534,26 @@ image.alt.vi: Con thằn lằn trên hòn đá
 ### q6
 id: d5bb6854-6fcb-46b3-945e-d3ac5651f185
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: young_look_like_parents
-> dựa trên ô Tadpole to frog (hình vòng ếch) và ô Butterfly (hình vòng bướm: sâu khác hẳn bướm); ô Like mum là ý đối lập
-prompt.en: A baby animal always looks like its parents.
-prompt.vi: Con non nào cũng giống bố mẹ.
+> dựa trên ô Tadpole to frog (câu chính "A tadpole grows into a frog.") và ô Butterfly; ô Like mum là ý đối lập
+prompt.en: A tadpole looks very different from its mum.
+prompt.vi: Nòng nọc trông khác hẳn ếch mẹ.
 image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
 image.alt.en: A frog seen from the front
 image.alt.vi: Con ếch nhìn từ phía trước
-answer: false
+answer: true
 hint.en: Think of a frog when it was young.
 hint.vi: Em nghĩ xem lúc nhỏ, con ếch trông thế nào nhé.
-explanation_correct.en: A tadpole does not look like a frog.
-explanation_correct.vi: Nòng nọc không giống con ếch.
-explanation_wrong.en: This is false. Some babies look very different.
-explanation_wrong.vi: Câu này sai. Có con non trông khác hẳn bố mẹ.
-feedback_true.en: A caterpillar looks very different from a butterfly.
-feedback_true.vi: Con sâu trông khác hẳn con bướm.
-> Câu misconception (`young_look_like_parents`), DOK 2: bé nghĩ "con non là bản thu nhỏ của bố mẹ" sẽ chạm Đúng. Bé áp ô Tadpole to frog, ô Butterfly để bác.
-> Hình là con ếch (con trưởng thành bé phải nghĩ ngược về lúc nhỏ), không phải nòng nọc; không tự làm bằng chứng. `explanation_correct` là đúng câu `correction` ở `_topic.md`. Chữ "always" giữ câu khẳng định.
+explanation_correct.en: Yes! A tadpole has a tail, no legs.
+explanation_correct.vi: Đúng rồi! Nòng nọc có đuôi mà chưa có chân.
+explanation_wrong.en: This is true. A tadpole has a tail.
+explanation_wrong.vi: Câu này đúng. Nòng nọc có đuôi, khác hẳn ếch mẹ.
+feedback_false.en: Think of its long tail in water.
+feedback_false.vi: Em nhớ cái đuôi dài của nó dưới nước.
+> Câu misconception (`young_look_like_parents`), DOK 2: bé nghĩ "con non là bản thu nhỏ của bố mẹ" sẽ chạm Sai.
+> Hình là con ếch, không phải nòng nọc; không tự làm bằng chứng. SK-193: đổi sang đáp án Đúng, bỏ chữ "always".
 
 ## Từ vựng
 
@@ -624,6 +624,7 @@ image.alt.vi: Con bướm trắng trên bông hoa
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** ảnh chụp thật, cộng hai hình ghép dạng vòng tròn (ô `explore_frog`, ô `explore_butterfly`). Hình tự vẽ chỉ khi không có ảnh hợp lệ (SK-053 quyết định 8): ếch con còn đuôi (`arrange_froglet`), trứng bướm cải trắng (phần của `explore_butterfly`).
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** nhộng bướm cải trắng (`q4_chrysalis`, SK-165: trước là `tray_chrysalis`), bướm cải trắng (`q4_butterfly`; bài 5 w2 dùng lại), nòng nọc mọc chân (`arrange_tadpole_legs`, SK-165: trước là `tray_tadpole_legs`).
 - **Ảnh mới chỉ dùng ở bài này:** ếch con còn đuôi (`arrange_froglet`, trước là `tray_froglet`), trứng bướm cải trắng trên lá cải (chỉ là phần của hình ghép `explore_butterfly`).

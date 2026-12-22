@@ -53,21 +53,9 @@
         "height": 0.589
       }
     },
-    "w1.w1_flame": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Flamboyant_(Delonix_regia)_leaves_2.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Flamboyant_%28Delonix_regia%29_leaves_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Flame tree leaves",
-      "author": "David E Mead",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_2 của cay-quanh-em/la-cay-nhieu-hinh-nhieu-co learn.explore.explore_flame_leaf.",
-      "crop": {
-        "left": 0.125,
-        "top": 0.206,
-        "width": 0.75,
-        "height": 0.588
-      }
+    "w1.w1_mimosa": {
+      "same_as": "q5.q5_mimosa",
+      "lesson": "cay-quanh-em/la-cay-nhieu-hinh-nhieu-co"
     },
     "w2": {
       "source": "Wikimedia Commons",
@@ -219,37 +207,32 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q4.q4_flame": {
-      "same_as": "q1.q1_flame",
-      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
+    "q4.q4_redleaf": {
+      "same_as": "q4",
+      "lesson": "cay-quanh-em/la-cay-nhieu-hinh-nhieu-co"
     },
-    "q4.q4_lotus": {
-      "same_as": "w1.w1_lotus",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q4.q4_sunflower": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Closeup_of_field_sunflower.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Closeup_of_field_sunflower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Closeup of field sunflower",
-      "author": "John Seb Barber",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Designer 11/12, SK-163 vòng 2: ảnh hướng dương thứ hai để q4 không trùng q1/q2 (twice_in_run); đầu hướng dương nở, cánh vàng, nền trời xanh.",
-      "crop": {
-        "left": 0.0,
-        "top": 0.229,
-        "width": 1.0,
-        "height": 0.441
-      }
+    "q4.q4_coconut": {
+      "same_as": "q1.q1_coconut",
+      "lesson": "cay-quanh-em/la-cay-nhieu-hinh-nhieu-co"
     },
     "q5": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q6": {
-      "same_as": "learn.explore.explore_plants",
-      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q6.q6_rice": {
+      "same_as": "q5.q5_rice",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay"
+    },
+    "q6.q6_fern": {
+      "same_as": "learn.explore.explore_no_flowers"
+    },
+    "q6.q6_cauliflower": {
+      "same_as": "q4.q4_cauliflower",
+      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
     },
     "vocab.petal": {
       "same_as": "w1.w1_lotus",
@@ -327,28 +310,18 @@
       "same_as": "tray.tray_pumpkin_flower",
       "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
     },
-    "q5.q5_bed": {
-      "same_as": "q1.q1_flowers",
-      "lesson": "sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho",
-      "note": "SK-164 (designer 11/12): luống hoa Vannes 5:2 (cùng ảnh q3 cũ của bài), đáp án q5."
+    "q5.q5_mango": {
+      "same_as": "q5.q5_mango",
+      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
     },
-    "q5.q5_pumpkin_flower": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cucurbita_maxima_Hokkaido-K%C3%BCrbis_flower.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cucurbita_maxima_Hokkaido-K%C3%BCrbis_flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cucurbita maxima Hokkaido-Kürbis flower",
-      "author": "Maja Dumat from Deutschland (Germany)",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0,
-        "top": 0.2,
-        "width": 1,
-        "height": 0.6287
-      },
-      "note": "SK-164 (designer 11/12): chép mục gốc tray.tray_pumpkin_flower (cay-co-hoa-re-than-la-hoa), crop 5:2 cho lựa chọn q5; hoa bí vàng một màu."
+    "q5.q5_leaf": {
+      "same_as": "w1.w1_banana"
     },
-    "q5.q5_hibiscus": {
+    "q5.q5_roots": {
+      "same_as": "q5.q5_roots",
+      "lesson": "cay-quanh-em/cay-to-re-than-canh-la"
+    },
+    "q4.q4_hibiscus": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Red_Hibiscus_Garden_Flower.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Red_Hibiscus_Garden_Flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",

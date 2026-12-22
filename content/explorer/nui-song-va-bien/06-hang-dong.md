@@ -361,7 +361,7 @@ feedback.vi: Em nhìn xem, thuyền đi ở đây được không?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1 ba lựa chọn; q3, q5 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ôn bài 2, 3, 5).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ôn bài 2, 3, 5). SK-193 (22/12).
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Mọi lựa chọn là ảnh chụp bé đã gặp hôm nay (ô Học, kệ Chơi); thẻ câu q4 là ảnh của bài 1, 3, 5.
 
 ### q1
@@ -414,11 +414,12 @@ image.alt.vi: Dòng sông rộng gợn sóng
 ### q2
 id: 57027b82-5e6d-4e87-9419-b24e3c7c98bb
 format: true_false
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Dark and cool (câu chính "Inside a cave, it is dark and cool.").
-prompt.en: Caves are dark and cool inside.
-prompt.vi: Trong hang tối và mát.
+> SK-193 (22/12): không chép câu Học; hỏi vào ngày nóng để bé phải nghĩ.
+prompt.en: A cave stays cool on hot days.
+prompt.vi: Ngày nóng, trong hang vẫn mát.
 image.brief: Dùng lại hình `explore_dark`. Từ khoá tìm ảnh (EN): inside cave lamp path
 image.alt.en: A dim path between rock walls
 image.alt.vi: Lối đi mờ tối giữa vách đá
@@ -427,8 +428,8 @@ hint.en: Think how far sunlight can reach.
 hint.vi: Em nghĩ xem ánh nắng chiếu vào được tới đâu nhé.
 explanation_correct.en: Yes! Sunlight cannot reach far inside.
 explanation_correct.vi: Đúng rồi! Ánh nắng không chiếu vào sâu được.
-explanation_wrong.en: This is true. Caves are dark and cool.
-explanation_wrong.vi: Câu này đúng. Trong hang tối và mát.
+explanation_wrong.en: This is true. Caves stay cool inside.
+explanation_wrong.vi: Câu này đúng. Trong hang vẫn mát.
 feedback_false.en: Only lamps light this rocky path.
 feedback_false.vi: Chỉ có những ngọn đèn soi lối đi đá này.
 > DOK 1: nhớ lại ý chính hai. Hình là đúng vật được nói tới.
@@ -437,33 +438,43 @@ feedback_false.vi: Chỉ có những ngọn đèn soi lối đi đá này.
 ### q3
 id: d83201b1-fc6f-45ad-a02b-2580cffeb2d8
 format: single_choice
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Stalactites (câu chính "Stalactites hang down from the cave roof."; ảnh `explore_rock_icicles`) và thẻ Chơi Stalactites.
-prompt.en: What hangs from a cave roof?
-prompt.vi: Thứ gì rủ xuống từ trần hang?
+> dựa trên ô Stalactites (`fact` "Stalactites grow much slower than your nails.").
+> SK-193 (22/12): đổi điều được hỏi (q3 và q5 cũ cùng một đáp án, cùng một ý). Các dòng `>` cũ phía dưới là lịch sử.
+prompt.en: What grows much slower than nails?
+prompt.vi: Cái gì dài ra chậm hơn móng tay nhiều?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look up at the roof.
-hint.vi: Em nhìn lên trần hang nhé.
-> version giữ 1 (SK-164, R vòng 2): hint cũ "Look for rocks that point down." gần như chép `prompt` q5 mới ("long rocks pointing down"), lộ q5; đổi thành "Look up at the roof." (trỏ chỗ nhìn, không nói tên đáp án).
-explanation_correct.en: Yes! They point down, like long drips.
-explanation_correct.vi: Đúng rồi! Nhũ đá chĩa xuống như những giọt dài.
-explanation_wrong.en: The answer is the stalactites. They hang down.
-explanation_wrong.vi: Đáp án là nhũ đá. Nhũ đá rủ xuống.
+hint.en: Think of stone growing drip by drip.
+hint.vi: Em nghĩ tới đá lớn dần từng giọt nước nhé.
+explanation_correct.en: Yes! Stone drips grow very, very slowly.
+explanation_correct.vi: Đúng rồi! Những giọt đá dài ra rất chậm.
+explanation_wrong.en: The answer is the stalactites. They grow very slowly.
+explanation_wrong.vi: Đáp án là nhũ đá. Nhũ đá dài ra rất chậm.
 > DOK 1: nhớ lại ô Stalactites. Hai ảnh bé đã gặp hôm nay, cả hai ở **trong hang** (ô Học, kệ Chơi): lối đi dưới nền hang, nhũ đá rủ từ trần. Bé phải nhớ ô Học (cái gì ở trên trần), không loại được chỉ vì "không ở trong hang". Không đặt ảnh dơi (dơi cũng treo mình trên trần hang, nước đôi).
 > Lượt sửa 19/11 (tester n11): lựa chọn sai cũ là đỉnh núi `q3_mountain` (ở ngoài hang, quá dễ loại); thay bằng lối đi trong hang `q3_path` (dùng lại `explore_dark`; brief ảnh đó nay dặn không thấy nhũ đá). Tester C3: nhãn "rock icicles" đổi thành "stalactites".
 
-#### option q3_path
+#### option q3_sprouts
 correct: false
-feedback.en: This path runs along the cave floor.
-feedback.vi: Lối đi này nằm dưới nền hang.
-label.en: cave path
-label.vi: lối đi trong hang
-image.brief: Dùng lại hình `explore_dark`. Từ khoá tìm ảnh (EN): inside cave lamp path
-image.alt.en: A dim path between rock walls
-image.alt.vi: Lối đi mờ tối giữa vách đá
+feedback.en: Bean sprouts grow fast, in days.
+feedback.vi: Giá đỗ mọc nhanh, chỉ vài ngày.
+label.en: bean sprouts
+label.vi: giá đỗ
+image.brief: Dùng lại hình `q5_sprouts` ở bài `cay-quanh-em/cay-can-gi-de-lon`. Từ khoá tìm ảnh (EN): mung bean sprouts
+image.alt.en: White bean sprouts
+image.alt.vi: Những cọng giá trắng
+
+#### option q3_seedlings
+correct: false
+feedback.en: Young plants grow taller every week.
+feedback.vi: Cây non tuần nào cũng cao thêm.
+label.en: young plants
+label.vi: cây non
+image.brief: Dùng lại hình `q5_seedlings` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): seedlings in soil
+image.alt.en: Young plants in the soil
+image.alt.vi: Cây non mọc trên đất
 
 #### option q3_icicles
 correct: true
@@ -471,7 +482,7 @@ label.en: stalactites
 label.vi: nhũ đá
 image.brief: Dùng lại hình `explore_rock_icicles`. Từ khoá tìm ảnh (EN): stalactites cave
 image.alt.en: Long, pointy rocks pointing down
-image.alt.vi: Những khối đá dài, nhọn, treo lơ lửng
+image.alt.vi: Những khối đá nhọn treo lơ lửng
 
 ### q4
 id: 56bc975a-5425-4c43-977c-f214bae7b42c
@@ -518,43 +529,55 @@ image.alt.vi: Ngọn núi cao, sườn dốc đứng
 ### q5
 id: 91014189-11ae-406c-bcd0-70b8902f86da
 format: single_choice
-version: 3
+version: 4
 dok: 2
-> dựa trên ô Stalactites (câu chính "Stalactites hang down from the cave roof."; ảnh nhũ đá rủ xuống)
+> dựa trên ô Dark and cool (`fact` "Some cave fish have no eyes.").
+> SK-193 (22/12): đổi từ câu nhũ đá (trùng q3) sang áp dụng ý cá hang. Các dòng `>` cũ phía dưới là lịch sử.
+> K11: "no eyes" là chữ của `fact` ô Dark and cool.
 > SK-164 (R vòng 1, 11/12, K5): q5 cũ ("Which one has space inside rock?", ô Cave) lặp q1 ("Which one is a cave?", cùng ô Cave, cùng đáp án ảnh hang). Chuyển sang ô Stalactites (không dùng bởi q1, q2; q3 cũng hỏi ô này ở DOK 1 nhận ra nhũ đá giữa ba hình; q5 DOK 2 áp dụng dấu hiệu "chĩa xuống" vào một ảnh nhũ đá thứ hai và một vách đá đứng). Lựa chọn phân biệt bằng hình: một bên đá dài, nhọn chĩa xuống; một bên vách đá đứng thẳng. Điều được hỏi và lựa chọn đổi nên `version` 2 thành 3. Giữ `id`.
-prompt.en: Which picture shows long rocks pointing down?
-prompt.vi: Hình nào có những khối đá dài chĩa xuống?
+prompt.en: Where might fish with no eyes live?
+prompt.vi: Cá không có mắt có thể sống ở đâu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for rocks that hang from above.
-hint.vi: Em tìm những khối đá rủ từ phía trên xuống nhé.
-explanation_correct.en: Yes! Stalactites hang down from the roof.
-explanation_correct.vi: Đúng rồi! Nhũ đá rủ xuống từ trần hang.
-explanation_wrong.en: The answer is the stalactites. They hang from the roof.
-explanation_wrong.vi: Đáp án là nhũ đá. Chúng rủ xuống từ trần hang.
+hint.en: Think where eyes would not help.
+hint.vi: Em nghĩ xem ở đâu mắt chẳng giúp được gì.
+explanation_correct.en: Yes! It is so dark in there.
+explanation_correct.vi: Đúng rồi! Trong đó tối lắm.
+explanation_wrong.en: The answer is the cave. Caves are dark.
+explanation_wrong.vi: Đáp án là hang động. Trong hang tối.
 > SK-164 vòng 1b (11/12): ảnh designer (`Lehman` 531) có cả măng đá dưới đất; lựa chọn là cả ảnh nên được, nhưng giải thích nói rõ nhũ đá rủ từ trần hang để bé không chỉ vào cột đá dưới đất. Chỉ đổi lời, `version` giữ 3.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #9 6·q5):** câu cũ "Which one did people make?" (không gắn ý chính, `—`) thay bằng câu hỏi ý chính một (6.1, trước chỉ có câu DOK 1), có từ `core` "rock". `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, giữ hai lựa chọn (hang, đường hầm), đáp án đổi sang hang. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, giải thích, `feedback` (hang nay đúng, không cần `feedback`; đường hầm cần `feedback` mới). Đáp án đúng nay ở chỗ một trong file.
 > Lịch sử (trước SK-164, q5 ô Cave): DOK 2 bé nhìn vách, nền để chọn cái có khoảng trống trong đá.
 > DOK 2 (SK-164): áp dụng câu chính ô Stalactites vào hai ảnh mới với bé, quyết bằng dấu hiệu thấy được (đá dài chĩa xuống hay vách đá đứng thẳng). K10: điều cần để chọn có ở câu chính ô ("hang down from the cave roof") và ảnh ô. K11: hai hình khác nhau rõ; không phủ định ở `prompt`, nhãn; `feedback` nói dấu hiệu. K12: hint trỏ "rủ từ phía trên", không nói tên đáp án. K13: lý do ≤ 8 từ. Tên "stalactites" đã gặp ở ô Học, kệ Chơi, q3. Đáp án đúng ở chỗ một trong file.
 
-#### option q5_stalactites
-correct: true
-label.en: stalactites
-label.vi: nhũ đá
-image.brief: [ảnh] **Ảnh mới (SK-164):** nhũ đá thứ hai, **khác `explore_rock_icicles`** (để q3 và q5 không dùng một ảnh): nhiều khối nhũ đá dài, nhọn rủ từ trần hang, thấy rõ đầu nhọn chĩa xuống, chụp trong hang; không người, không tay, không chữ; CC0, PD hoặc CC BY, không AI. Thẻ hai lựa chọn 17:10. `alt` không có chữ "long", "rocks", "pointing", "down" · "dài", "chĩa", "xuống". Từ khoá tìm ảnh (EN): stalactites cave ceiling; hanging stalactites close up
-image.alt.en: Thin, sharp shapes high in a dark cave
-image.alt.vi: Những mũi nhọn mảnh trên cao trong hang tối
-
-#### option q5_cliff
+#### option q5_reef
 correct: false
-feedback.en: This rock wall stands straight up.
-feedback.vi: Vách đá này đứng thẳng, không rủ xuống.
-label.en: rock wall
-label.vi: vách đá
-image.brief: [ảnh] **Ảnh mới (designer chọn: CC0, PD, PDM hoặc CC BY có ghi công; không AI).** Một vách đá dựng đứng, đặc, màu xám nâu, có vài vết nứt nhỏ và rêu thưa; **không có miệng hang, hốc tối, đường, cây lớn che vách**; không thác, không người, không chữ; khung rõ là một mảng đá liền, không lối vào. Ảnh ngang có khoảng trống (thẻ hai lựa chọn 17:10). Khác rõ `explore_cave` bằng mắt (cave có miệng tối vào trong). Từ khoá tìm ảnh (EN): rock cliff face wall; solid rock wall limestone cliff
-image.alt.en: A tall wall of grey rock
-image.alt.vi: Vách đá xám dựng đứng
+feedback.en: Bright sunlight fills this warm sea.
+feedback.vi: Vùng biển ấm này đầy ánh nắng.
+label.en: coral reef
+label.vi: rạn san hô
+image.brief: Dùng lại hình `q3_reef` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): coral reef
+image.alt.en: A coral reef under the sea
+image.alt.vi: Rạn san hô dưới biển
+
+#### option q5_cave
+correct: true
+label.en: cave
+label.vi: hang động
+image.brief: Dùng lại hình `q1_cave`. Từ khoá tìm ảnh (EN): cave entrance limestone
+image.alt.en: A dark opening in a rocky hill
+image.alt.vi: Cửa tối trong vách núi đá
+
+#### option q5_pond
+correct: false
+feedback.en: A pond lies open to the sky.
+feedback.vi: Ao nằm ngoài trời, sáng sủa.
+label.en: pond
+label.vi: cái ao
+image.brief: Dùng lại hình `q3_pond` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): village pond
+image.alt.en: A pond in a village
+image.alt.vi: Cái ao ở làng quê
 > SK-163 (11/12, dựng lại): thay `q5_tunnel`. **Designer: grep `same_as` và brief "Dùng lại hình" toàn `content/images/` và `content/` cho khoá `q5_tunnel` (và `tray_tunnel` cũ) trước khi bỏ; mục ảnh `q5.q5_tunnel` thành `q5.q5_cliff` ảnh mới.** `alt` không có chữ "space", "inside", "cave".
 > Hình gốc của bài (SK-071 bước 2, 29/11: brief gốc chép từ thẻ `tray_tunnel` của khay cũ, đã bỏ). `alt` không có chữ "people", "make" · "người", "làm ra" vì câu hỏi là "Which one did people make?". Designer chuyển mục `tray.tray_tunnel` sang `q5.q5_tunnel`, cùng ảnh.
 > SK-071 bước 2: đường hầm không còn ở Chơi, nên đáp án là ảnh mới duy nhất cạnh ảnh hang quen (`_topic.md` Quy ước hình số ba). Không sửa Quiz lượt này; PM chọn ở SK-071 (Lô bước 2, chủ đề `nui-song-va-bien`, mục "Kiểm Quiz"). *(E2 29/11 tối: đáp án nay là hang (ảnh quen), đường hầm là lựa chọn sai, nên hết chỗ "đáp án là ảnh mới duy nhất".)*
@@ -562,12 +585,13 @@ image.alt.vi: Vách đá xám dựng đứng
 ### q6
 id: 11546322-7c20-446b-a7ee-8e9b1fbcba20
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: caves_are_small
 > dựa trên ô Huge caves (câu chính "Some caves are huge, like a big hall.").
-prompt.en: Every cave is small, like a hole.
-prompt.vi: Hang nào cũng nhỏ, như một cái lỗ.
+> SK-193 (22/12): bỏ chữ "Every". Các dòng `>` cũ phía dưới là lịch sử.
+prompt.en: Caves are too small for grown-ups.
+prompt.vi: Hang nhỏ quá so với người lớn.
 image.brief: [ảnh] Ảnh thật khác `explore_cave`: bên trong một hang tối có tia nắng chiếu xuống từ cửa ("Sun beam into the Sentinel Cave", CC BY 2.0), không người, không chữ. Từ khoá tìm ảnh (EN): cave interior sun beam
 image.alt.en: Sunlight shining into a dark cave
 image.alt.vi: Tia nắng chiếu vào hang tối
@@ -656,6 +680,7 @@ image.alt.vi: Khu rừng trong lòng hang khổng lồ
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật (CC0, PD, PDM, CC BY có ghi công). Không hình vẽ.
 - **Ảnh mới (sáu):** `explore_cave` (cửa hang tự nhiên), `explore_dark` (lối đi trong hang có hàng đèn), `explore_rock_icicles` (nhũ đá, ánh sáng tự nhiên), `explore_big_cave` (lòng hang rất rộng, lối đi gỗ, du khách bé xíu; chữ không nêu tên nơi), `tray_tunnel` (cửa đường hầm xuyên núi), cộng `son_doong_card` (**cần ảnh đúng hang Sơn Đoòng**; phần lớn ảnh có bản quyền riêng, có thể phải dùng thẻ dự phòng).
 - **Hang khác đường hầm rõ bằng mắt** (luật Explorer số bảy): hang có vách đá gồ ghề, cây cỏ quanh cửa, không bê tông; đường hầm có vòm bê tông nhẵn, đường nhựa có vạch. Câu q5 đặt hai ảnh cạnh nhau.

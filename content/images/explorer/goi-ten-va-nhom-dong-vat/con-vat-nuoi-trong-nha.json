@@ -243,20 +243,8 @@
       "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
     },
     "q1": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tabby_cat_sitting_at_hallow_block_at_Japan_(edited).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Tabby_cat_sitting_at_hallow_block_at_Japan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tabby cat sitting at hallow block at Japan (edited)",
-      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Chép mục gốc `w3_cat` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ảnh câu Đúng/Sai 4:3, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.0207,
-        "top": 0.0,
-        "width": 0.8885,
-        "height": 1.0
-      }
+      "same_as": "q1.q1_buffalo",
+      "lesson": "chuoi-thuc-an/moi-loai-mot-vai"
     },
     "q2": {
       "source": "Wikimedia Commons",

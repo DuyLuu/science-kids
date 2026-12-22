@@ -140,8 +140,17 @@
     "q3.q3_bay": {
       "same_as": "learn.explore.explore_bay"
     },
-    "q3.q3_island": {
-      "same_as": "learn.explore.explore_island"
+    "q3.q3_sea": {
+      "same_as": "tray.tray_sea",
+      "lesson": "nui-song-va-bien/dat-lien-va-bien"
+    },
+    "q3.q3_lake": {
+      "same_as": "learn.explore.explore_lake",
+      "lesson": "nui-song-va-bien/song-va-ho"
+    },
+    "q4.q4_river": {
+      "same_as": "learn.explore.explore_river",
+      "lesson": "nui-song-va-bien/song-va-ho"
     },
     "q4": {
       "same_as": "w1",
@@ -184,20 +193,18 @@
       "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_bay`"
     },
     "q6": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Hinitsa_islet_in_Greece_(48760168286).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Aerial_view_of_Hinitsa_islet_in_Greece_%2848760168286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Aerial view of Hinitsa islet in Greece (48760168286)",
-      "author": "dronepicr",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Designer 11/12, SK-163 vòng 2: đảo nhìn từ trên cao (CC BY 2.0) thay explore_island ở câu q6 (twice_in_run).",
-      "crop": {
-        "left": 0.057,
-        "top": 0.0,
-        "width": 0.886,
-        "height": 1.0
-      }
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q6.q6_island": {
+      "same_as": "learn.explore.explore_island"
+    },
+    "q6.q6_boat": {
+      "same_as": "learn.explore.explore_mekong",
+      "lesson": "nui-song-va-bien/song-va-ho"
+    },
+    "q6.q6_rocks": {
+      "same_as": "q4.q4_rocky"
     },
     "vocab.beach": {
       "source": "Wikimedia Commons",

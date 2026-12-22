@@ -371,11 +371,10 @@ Sau tester đợt 4 SK-071 (28/11, nháp AI): bài 2 giỏ "On land" hàng rào 
 | Bài | Câu `true_false` | Đáp án |
 | --- | --- | --- |
 | 1 | w2 "A buffalo can fly." | Sai |
-| 1 | q1 "A cat can be a pet." | Đúng |
+| 1 | q1 "Buffaloes love to lie in mud." | Đúng |
 | 1 | q3 "Pets find their own food." | Sai |
 | 2 | w1 "A goldfish can be a pet." | Đúng |
 | 2 | q2 "A kitten drinks milk from its mum." | Đúng |
-| 2 | q3 "A baby buffalo comes from an egg." | Sai |
 | 2 | q6 `people_not_animals` "You have hair, so you are a mammal." | Đúng |
 | 3 | w2 "A douc in the forest is a pet." | Sai |
 | 3 | q2 "A crocodile lays eggs." | Đúng |
@@ -388,16 +387,17 @@ Sau tester đợt 4 SK-071 (28/11, nháp AI): bài 2 giỏ "On land" hàng rào 
 | 6 | w1 "A snake has four legs." | Sai |
 | 6 | w3 "People are animals, too." | Đúng |
 | 6 | q2 "A rabbit eats meat." | Sai |
-| 6 | q5 "An egret eats fish, so it eats meat." | Đúng |
+| 6 | q5 "An egret eats plants and meat." | Sai |
 | 7 | w2 "A bat is a bird." | Sai |
 | 7 | w3 "Frogs lay eggs in water." | Đúng |
-| 7 | q2 "A fish has a backbone." | Đúng |
-| 7 | q3 "A spider has six legs." | Sai |
+| 7 | q3 "A fish has a backbone." | Đúng |
 | 7 | q6 `bugs_not_animals` "An ant is an animal." | Đúng |
 | 8 | w2 "A fish uses legs to swim." | Sai |
-| 8 | w3 "A buffalo eats meat." | Sai |
+| 8 | w3 "A hen eats both seeds and worms." | Đúng |
 | 8 | q2 "A snail has a soft body." | Đúng |
 | 8 | q6 `starfish_is_fish` "A starfish is a fish." | Sai |
+
+- SK-193 (22/12): bảng trên sinh lại từ file bài, kể cả Khởi động: 26 câu, 14 Đúng, 12 Sai. Dòng đếm và ghi chú bên dưới có từ trước SK-193.
 
 Tám bài: mười bốn câu Đúng, mười bốn câu Sai (sáu bài đầu: mười Đúng, chín Sai). Bài 8 w2, w3 đổi sau rà chữ tester 13/11 (n12, n14). Bài nào cũng có cả Đúng lẫn Sai. Câu đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!" · "Đúng rồi!" (bé vừa chạm biểu tượng ngón cái chỉ xuống), giải thích khi sai mở đầu "This is false." · "Câu này sai.". Câu đáp án Đúng: giải thích khi sai mở đầu "This is true." · "Câu này đúng.".
 

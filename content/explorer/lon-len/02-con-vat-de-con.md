@@ -547,26 +547,26 @@ image.alt.vi: Con gà mái trong sân
 ### q6
 id: 91b46523-89be-4265-b385-827e3c2a08bb
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: grown_ups_never_babies
 > dựa trên ô People (câu chính "People grow up, too.", hình vẽ bốn người từ em bé tới người lớn)
-prompt.en: Grown-ups were born big, like now.
-prompt.vi: Người lớn sinh ra đã to như bây giờ.
+prompt.en: This grown-up was a baby once.
+prompt.vi: Người lớn này từng là em bé.
 image.brief: Dùng lại hình `q4_adult`.
 image.alt.en: A grown-up
 image.alt.vi: Một người lớn
-answer: false
+answer: true
 hint.en: Think of how you grow each year.
 hint.vi: Em nghĩ xem em lớn lên thế nào qua từng năm nhé.
-explanation_correct.en: Every grown-up was a baby once.
-explanation_correct.vi: Người lớn nào cũng từng là em bé.
-explanation_wrong.en: This is false. Grown-ups were babies once.
-explanation_wrong.vi: Câu này sai. Người lớn cũng từng là em bé.
-feedback_true.en: Grown-ups grew from babies, just like you.
-feedback_true.vi: Người lớn cũng lớn lên từ em bé, như em.
-> Câu misconception (`grown_ups_never_babies`), DOK 2: bé nghĩ "người lớn lúc nào cũng to" sẽ chạm Đúng. Bé áp ô People và câu q4 để bác.
-> Câu `statement` của key ("Grown-ups were never babies.") có chữ "never"; câu hỏi viết khẳng định (luật Explorer số năm) nên nói "born big, like now". `explanation_correct` là đúng câu `correction` ở `_topic.md`.
+explanation_correct.en: Yes! Babies grow up into grown-ups.
+explanation_correct.vi: Đúng rồi! Em bé lớn dần thành người lớn.
+explanation_wrong.en: This is true. Grown-ups were babies once.
+explanation_wrong.vi: Câu này đúng. Người lớn cũng từng là em bé.
+feedback_false.en: Grown-ups grew from babies, just like you.
+feedback_false.vi: Người lớn cũng lớn lên từ em bé, như em.
+> Câu misconception (`grown_ups_never_babies`), DOK 2: bé nghĩ "người lớn chưa từng bé" sẽ chạm Sai. Bé áp ô People và câu q4.
+> SK-193: đổi sang đáp án Đúng để q6 của chủ đề không toàn "Sai".
 > Hình là một người lớn (vật bé phải nghĩ tới), hình vẽ đứng một mình (câu `true_false` một hình). Gợi ý không giả định bé có ảnh gia đình hay đủ bố mẹ.
 
 ## Từ vựng

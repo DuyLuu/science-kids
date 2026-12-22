@@ -183,27 +183,29 @@
       "note": "SK-048 (designer 16/11): một con chim cánh cụt hoàng đế trưởng thành đứng một mình trên băng, nhìn ngang (iNaturalist, CC0, quan sát hoang dã). Mọi crop bỏ con chim nhỏ màu trắng ở góc dưới trái. Hình gốc của chủ đề. Crop thẻ ba lựa chọn 5:2."
     },
     "q1.q1_buffalo": {
-      "same_as": "q3.q3_buffalo",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
+      "same_as": "q5.q5_buffalo",
+      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
     },
     "q2": {
-      "source": "Openverse/iNaturalist",
-      "openverse_id": "22a34e8c-8372-4883-a0cf-a7490e35b381",
-      "source_url": "https://www.inaturalist.org/photos/353907170",
-      "file_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353907170/original.jpeg",
-      "title": "Emperor penguin on the ice",
-      "author": "steve b",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.42,
-        "top": 0.1,
-        "width": 0.578,
-        "height": 0.65
-      },
-      "note": "SK-048 (designer 16/11): một con chim cánh cụt hoàng đế trưởng thành đứng một mình trên băng, nhìn ngang (iNaturalist, CC0, quan sát hoang dã). Mọi crop bỏ con chim nhỏ màu trắng ở góc dưới trái. Hình gốc của chủ đề. Crop 4:3 cho hình câu đúng/sai q2."
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q3": {
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_seal": {
+      "same_as": "q4.q4_seal"
+    },
+    "q2.q2_huddle": {
+      "same_as": "w1.w1_huddle",
+      "lesson": "noi-song-tren-trai-dat/rung-mua-nhiet-doi"
+    },
+    "q3.q3_forest": {
+      "same_as": "q3.q3_forest",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat"
+    },
+    "q3.q3_sea": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Ocean_Waves_(54369360806).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Atlantic_Ocean_Waves_%2854369360806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -358,6 +360,13 @@
     "tray.tray_in_arctic": {
       "same_as": "learn.explore.explore_fox",
       "lesson": "noi-song-tren-trai-dat/bac-cuc"
+    },
+    "q2.q2_owl": {
+      "same_as": "q4.q4_owl"
+    },
+    "q3.q3_mountain": {
+      "same_as": "q4.q4_mountain",
+      "lesson": "nui-song-va-bien/dong-bang-va-ruong-lua"
     }
   }
 }

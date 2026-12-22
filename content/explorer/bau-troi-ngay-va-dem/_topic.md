@@ -36,7 +36,7 @@ statement.en: It is safe to look at the Sun.
 statement.vi: Nhìn thẳng vào Mặt Trời là an toàn.
 correction.en: Never look right at the Sun. It hurts your eyes.
 correction.vi: Không bao giờ nhìn thẳng vào Mặt Trời, mắt sẽ bị đau.
-note: Dạy ở bài 1: ý chính ba, ô Học Keep eyes safe, câu q6 gắn key ("It is safe to look at the Sun.", Sai, hình nắng xuyên tán lá `explore_light`). Bài 5 w3 ôn lại ("Bright sunshine can hurt our eyes.", Đúng); bài 6 ô Day sky nhắc lại ở ví dụ. Câu gợi ý của ticket "It is OK to look at the Sun." đổi "OK" thành "safe" (luật không chữ viết tắt). Không dùng `sun_gone_when_cloudy` (đã có ở #5 bài 1; chỉ ôn ở Khởi động bài 1). Nháp AI 19/11/2026.
+note: Dạy ở bài 1: ý chính ba, ô Học Keep eyes safe, câu q6 gắn key (SK-193 22/12: "Looking at the Sun can hurt eyes.", Đúng, hình `explore_safe`). Bài 5 w3 ôn lại ("Bright sunshine can hurt our eyes.", Đúng); bài 6 ô Day sky nhắc lại ở ví dụ. Câu gợi ý của ticket "It is OK to look at the Sun." đổi "OK" thành "safe" (luật không chữ viết tắt). Không dùng `sun_gone_when_cloudy` (đã có ở #5 bài 1; chỉ ôn ở Khởi động bài 1). Nháp AI 19/11/2026.
 > [CẦN KIỂM] Nhìn thẳng vào Mặt Trời làm hại mắt (bỏng võng mạc), kể cả khi đeo kính râm thường. Câu "kể cả khi đeo kính râm" chỉ có ở một ví dụ ô Học bài 1; không nói gì về ống nhòm, kính lúp. Quan niệm có ở trẻ: trẻ hay nhìn thử Mặt Trời "một chút" khi chơi ngoài trời.
 
 ### everyone_sleeps_at_night
@@ -45,7 +45,7 @@ statement.en: All animals sleep at night.
 statement.vi: Con vật nào cũng ngủ vào ban đêm.
 correction.en: Some animals sleep by day, wake at night.
 correction.vi: Có con vật ngủ ban ngày, thức ban đêm.
-note: Dạy ở bài 2: ý chính ba, ô Học Night animals, Chơi (giỏ "Awake by day": gà trống, bướm, các bạn nhỏ đi bộ; giỏ "Awake at night": cú, dơi, đom đóm; SK-071, 29/11, trước là kệ có ba món bẫy thức ban ngày), câu q3, câu q6 gắn key ("All animals sleep at night.", Sai, hình con cú `explore_owl`, ảnh mới lượt 4). Bài 6 w2 ôn lại ("Owls sleep all night long.", Sai). Nháp AI 19/11/2026.
+note: Dạy ở bài 2: ý chính ba, ô Học Night animals, Chơi (giỏ "Awake by day": gà trống, bướm, các bạn nhỏ đi bộ; giỏ "Awake at night": cú, dơi, đom đóm; SK-071, 29/11, trước là kệ có ba món bẫy thức ban ngày), câu q3, câu q6 gắn key (SK-193 22/12: "Some animals are awake at night.", Đúng, hình con cú). Bài 6 w2 ôn lại ("Owls sleep all night long.", Sai). Nháp AI 19/11/2026.
 > [CẦN KIỂM] Cú (phần lớn loài), dơi kiếm ăn ban đêm, ban ngày nghỉ; đom đóm phát sáng ban đêm; gà, bướm hoạt động ban ngày. Quan niệm: trẻ lấy giờ ngủ của mình áp cho mọi con vật (suy luận của biên tập, chưa có nghiên cứu dẫn).
 
 ### sun_stays_still
@@ -54,7 +54,7 @@ statement.en: The Sun stays in one place all day.
 statement.vi: Mặt Trời đứng yên một chỗ suốt cả ngày.
 correction.en: The Sun rises, climbs high, then sets.
 correction.vi: Mặt Trời mọc, lên cao, rồi lặn.
-note: Dạy ở bài 3: ý chính một tới ba, ba ô Học Sunrise, Noon, Sunset, câu q4 xếp sáng → trưa → chiều tối, câu q6 gắn key ("The Sun stays in one place all day.", Sai, hình bình minh `explore_sunrise`). Chỉ nói "mọc, lên cao, lặn" như lời thường ngày; không nói Mặt Trời hay Trái Đất chuyển động (Discoverer #7). Nháp AI 19/11/2026.
+note: Dạy ở bài 3: ý chính một tới ba, ba ô Học Sunrise, Noon, Sunset, câu q4 xếp sáng → trưa → chiều tối, câu q6 gắn key (SK-193 22/12: "By day, the Sun looks low, then high.", Đúng, hình bình minh `explore_sunrise`). Chỉ nói "mọc, lên cao, lặn" như lời thường ngày; không nói Mặt Trời hay Trái Đất chuyển động (Discoverer #7). Nháp AI 19/11/2026.
 > [CẦN KIỂM] Quan niệm: trẻ nhỏ ít để ý Mặt Trời ở chỗ khác nhau trong ngày (suy luận của biên tập). Người chuyên môn xem câu `correction` "climbs high" có làm trẻ nghĩ Mặt Trời tự đi lên không; đây là cách nói thường ngày, như "Mặt Trời lên cao".
 
 ### moon_only_at_night
@@ -63,7 +63,7 @@ statement.en: We can only see the Moon at night.
 statement.vi: Chỉ ban đêm mới thấy được trăng.
 correction.en: Sometimes we see the Moon by day, too.
 correction.vi: Có hôm, ban ngày mình cũng thấy trăng.
-note: Dạy ở bài 4: ý chính ba, ô Học Moon by day, câu q6 gắn key ("We can only see the Moon at night.", Sai, hình trăng trên trời xanh `explore_day_moon`). Thẻ thưởng bài 6 `day_moon_card` nhắc lại. Không nói vì sao (Discoverer #7 bài 4). Nháp AI 19/11/2026.
+note: Dạy ở bài 4: ý chính ba, ô Học Moon by day, câu q6 gắn key (SK-193 22/12: "The Moon can show up by day.", Đúng, hình nắng xuyên tán lá `explore_light`). Thẻ thưởng bài 6 `day_moon_card` nhắc lại. Không nói vì sao (Discoverer #7 bài 4). Nháp AI 19/11/2026.
 > [CẦN KIỂM] Có những ngày thấy trăng trên trời xanh (buổi sáng hoặc buổi chiều, nhiều ngày trong tháng). Quan niệm này có trong các danh sách quan niệm sai về Mặt Trăng của trẻ tiểu học.
 
 ### stars_are_tiny
@@ -72,7 +72,7 @@ statement.en: Stars are tiny, like little sparkles.
 statement.vi: Sao bé tí, như những đốm lấp lánh.
 correction.en: Stars are big, but very far away.
 correction.vi: Sao rất to, nhưng ở rất xa.
-note: Dạy ở bài 5: ý chính ba, ô Học Very far, câu q4, câu q6 gắn key ("Stars are tiny, like little sparkles.", Sai, hình trời sao `explore_starry`). Bài 6 ô Far away, câu q5 ôn lại. Chỉ mô tả khoảng cách, không nói sao là "mặt trời ở xa" (Discoverer #7). EN không dùng "because" (chữ cấm); VI không dùng "vì". Nháp AI 19/11/2026.
+note: Dạy ở bài 5: ý chính ba, ô Học Very far, câu q4, câu q6 gắn key (SK-193 22/12: `single_choice` ba hình "Which tiny light is really very big?", đáp án ngôi sao). Bài 6 ô Far away, câu q5 ôn lại. Chỉ mô tả khoảng cách, không nói sao là "mặt trời ở xa" (Discoverer #7). EN không dùng "because" (chữ cấm); VI không dùng "vì". Nháp AI 19/11/2026.
 > [CẦN KIỂM] Sao rất to (nhiều sao to hơn Mặt Trời) nhưng ở rất xa, nên trông như chấm sáng. Quan niệm "sao nhỏ xíu" có trong nghiên cứu quan niệm thiên văn của trẻ (nguồn cụ thể chưa tra).
 
 ### moon_follows_me
@@ -105,7 +105,7 @@ tier: 1
 ### 02-ngay-va-dem
 thinking_tool: cluster
 play: sort_into_groups/one_group
-q5: true_false
+q5: single_choice
 q6: true_false
 tier: 1
 > 2 giỏ Ban ngày · Ban đêm, 6 thẻ (gà trống, bướm, đi bộ ngoài trời; cú, dơi, đom đóm); câu 5 TF. Theo bảng bậc, 6 thẻ vượt "4 thẻ" của bậc 1; ghi 1 vì giỏ ngày, đêm là ý quen. Câu q3 đổi SC → TF 29/11 tối.
@@ -130,7 +130,7 @@ tier: 2
 thinking_tool: cluster
 play: sort_into_groups/one_group
 q5: true_false
-q6: true_false
+q6: single_choice
 tier: 3
 > 2 giỏ Ở rất xa · Ở gần mình, 6 thẻ gần nhau (trời sao, sao sáng, trăng tròn; đom đóm, đèn đường, pháo hoa: đều là đốm sáng ban đêm); câu 5 TF. Theo bảng 2 giỏ là bậc 2; ghi 3 vì 6 thẻ rất giống nhau bằng mắt, bé phải nghĩ "gần hay xa".
 
@@ -408,34 +408,28 @@ Key `sky`, tên "Sky cards" · "Thẻ bầu trời" (SK-061 quyết định 9). 
 | --- | --- | --- |
 | 1 | w1 "The Sun is behind the clouds." | Đúng |
 | 1 | w2 "A plant by a sunny window grows well." | Đúng |
-| 1 | q2 "Sunshine dries wet clothes." | Đúng |
-| 1 | q5 "On a cloudy day, the Sun still gives light." (E2 29/11 tối; trước "Plants grow well in a dark cupboard.", Sai) | Đúng |
-| 1 | q6 `safe_to_look_at_sun` "It is safe to look at the Sun." | Sai |
+| 1 | q5 "Plants grow well in a dark cupboard." | Sai |
+| 1 | q6 `safe_to_look_at_sun` "Looking at the Sun can hurt eyes." | Đúng |
 | 2 | w1 "Cats lie in the sun to keep warm." | Đúng |
-| 2 | q2 "In the day, we see the Sun." | Đúng |
-| 2 | q5 "We can see the Sun at night." | Sai |
-| 2 | q6 `everyone_sleeps_at_night` "All animals sleep at night." | Sai |
-| 3 | q1 "In the morning, the Sun rises." | Đúng |
-| 3 | q3 "The sky can turn orange at sunset." | Đúng |
-| 3 | q6 `sun_stays_still` "The Sun stays in one place all day." | Sai |
+| 2 | q2 "Colours look bright in the dark." | Sai |
+| 2 | q6 `everyone_sleeps_at_night` "Some animals are awake at night." | Đúng |
+| 3 | q1 "At sunrise, grass often feels dry." | Sai |
+| 3 | q6 `sun_stays_still` "By day, the Sun looks low, then high." | Đúng |
 | 4 | w1 "The Sun sets in the evening." | Đúng |
-| 4 | w2 "Our daylight comes from the Moon." (E2 29/11 tối; trước "Plants grow best in the dark.") | Sai |
-| 4 | q2 "A thin Moon looks curved, like a banana." | Đúng |
-| 4 | q3 "At Mid-Autumn, the Moon looks round." | Đúng |
-| 4 | q6 `moon_only_at_night` "We can only see the Moon at night." | Sai |
+| 4 | w2 "Our daylight comes from the Moon." | Sai |
+| 4 | q2 "At Mid-Autumn, the Moon looks thin." | Sai |
+| 4 | q6 `moon_only_at_night` "The Moon can show up by day." | Đúng |
 | 5 | w2 "Streetlights come on at sunrise." | Sai |
 | 5 | w3 "Bright sunshine can hurt our eyes." | Đúng |
-| 5 | q2 "Stars twinkle in the night sky." | Đúng |
-| 5 | q5 "We see stars best on cloudy nights." | Sai |
-| 5 | q6 `stars_are_tiny` "Stars are tiny, like little sparkles." | Sai |
+| 5 | q2 "Stars can have different colours." | Đúng |
+| 5 | q5 "Cloudy nights are good for seeing stars." | Sai |
 | 6 | w1 "City lights hide many stars." | Đúng |
 | 6 | w2 "Owls sleep all night long." | Sai |
-| 6 | q2 "A kite flies near us." | Đúng |
 | 6 | q3 "Clouds can hide the Sun by day." | Đúng |
 | 6 | q6 `moon_follows_me` "The Moon follows me when I walk." | Sai |
 
-- Hai mươi bảy câu: mười lăm Đúng, mười hai Sai. Không tính sáu câu q6: mười lăm Đúng, sáu Sai. Khởi động: chín câu `true_false`, sáu Đúng, ba Sai (bài 4 w2, bài 5 w2 đổi sang Sai ở lượt 2, tester n1; cùng bài 6 w2).
-- Không câu nào có "not", "no", "never", "không", "chưa"; "only", "all", "best" là câu khẳng định. Không câu nào có `labels`.
+- SK-193 (22/12): bảng trên sinh lại từ file bài, kể cả Khởi động: 21 câu, 12 Đúng, 9 Sai. Dòng đếm và ghi chú bên dưới có từ trước SK-193.
+- Không câu nào của Quiz có "not", "no", "never", "không", "chưa". Không câu nào có `labels`.
 - Câu đáp án Sai: `explanation_correct` không mở đầu "Yes!" · "Đúng rồi!", đứng một mình; `explanation_wrong` mở đầu "This is false." · "Câu này sai."; phản hồi ở `feedback_true`. Câu đáp án Đúng: `explanation_wrong` mở đầu "This is true." · "Câu này đúng."; phản hồi ở `feedback_false`.
 
 ### Thứ tự đúng các câu `order_sequence`

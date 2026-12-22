@@ -213,21 +213,13 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q1.q1_duck": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Yellow_rubber_duck.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Yellow_rubber_duck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Yellow rubber duck",
-      "author": "terri_bateman",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.1672,
-        "top": 0.3,
-        "width": 0.7156,
-        "height": 0.4
-      },
-      "note": "Chép mục gốc explorer/goi-ten-va-nhom-dong-vat/co-the-cac-con-vat tray.tray_rubber_duck (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
+    "q1.q1_bread": {
+      "same_as": "q4.q4_bread",
+      "lesson": "co-the-cua-em/nhin-ngui-va-nghe"
+    },
+    "q1.q1_hat": {
+      "same_as": "w1.w1_hat",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q1.q1_water": {
       "source": "Wikimedia Commons",
@@ -245,46 +237,21 @@
       },
       "note": "Chép mục gốc discoverer/ho-hap/vi-sao-ta-phai-tho w1.w1_water (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · A2 14/11 (designer, SK-043): cùng ảnh với be-mat-trai-dat/dat-va-nuoc-tren-trai-dat q4, cắt riêng cho khung 5:2 (trước: same_as q4 (be-mat-trai-dat/dat-va-nuoc-tren-trai-dat))."
     },
-    "q1.q1_stool": {
-      "composed": {
-        "file": "content/images/composed/co-the-cua-em/stool-5x2.jpg",
-        "parts": [
-          {
-            "source": "Openverse/Flickr",
-            "source_url": "https://www.flickr.com/photos/127283891@N07/55457069064",
-            "file_url": "https://live.staticflickr.com/65535/55457069064_2cbcf96d0f_b.jpg",
-            "title": "Untitled",
-            "author": "The Man-Machine",
-            "license": "CC0 1.0",
-            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "openverse_id": "c12d77e7-2161-4e59-907f-1478f392fa18",
-            "crop": {
-              "left": 0.395,
-              "top": 0,
-              "width": 0.56,
-              "height": 0.8395
-            }
-          }
-        ]
-      },
-      "title": "A wooden stool",
-      "note": "Designer (agent) 17/11: hình ghép một phần (đệm khung, không cắt vật chính), như các hình đệm khung A2. Ảnh ghế đẩu (crop vuông của explorer/goi-ten-va-nhom-dong-vat/co-the-cac-con-vat tray.tray_stool) bỏ dải tường trắng bên trái, đặt giữa khung 5:2, hai bên kéo dài nền tối của chính ảnh để thấy trọn ghế."
-    },
     "q2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Boy_exploring_the_wilderness_(Unsplash).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Boy_exploring_the_wilderness_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Boy exploring the wilderness",
-      "author": "Annie Spratt",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0815,
-        "top": 0,
-        "width": 0.889,
-        "height": 1
-      },
-      "note": "Designer (agent) 18/11, SK-049 (Duy duyệt thay ảnh bát mì: trên máy ô tròn khay Chơi và thẻ từ chỉ thấy bát mì): một bạn nhỏ tóc vàng nhạt mặc áo khoác vàng nghệ, nhìn từ phía sau, đứng giữa bãi thạch nam; thấy rõ đầu, tóc, vai, không thấy mặt, không chữ, không logo. Hình gốc của chủ đề. Khung 4:3."
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_turtle": {
+      "same_as": "q5.q5_turtle",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+    },
+    "q2.q2_perch": {
+      "same_as": "q1.q1_perch",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "q2.q2_sparrow": {
+      "same_as": "q1.q1_sparrow",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
     },
     "q3": {
       "same_as": "w1",
@@ -343,20 +310,8 @@
       "note": "Chép mục gốc explorer/goi-ten-va-nhom-dong-vat/ca-va-luong-cu learn.explore.explore_fish (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · SK-043 (designer 13/11): crop cho khung trang Học 4:3, con vật nằm trọn trong khung."
     },
     "q5": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chat_regardant_le_ciel.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Chat_regardant_le_ciel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A kitten looking up",
-      "author": "Susann (susannp4)",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0.0429,
-        "width": 0.7031,
-        "height": 0.8643
-      },
-      "note": "Chép mục gốc explorer/goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha q4 (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · Mèo con ngồi ngẩng nhìn lên (nền cây xanh, không có sàn gạch)."
+      "same_as": "q3.q3_chick",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q6": {
       "source": "Wikimedia Commons",

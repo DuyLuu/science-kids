@@ -324,7 +324,7 @@ feedback.vi: Em nhìn xem, các bạn đội mũ che nắng.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1 hai lựa chọn, q4 ba lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q5 Sai, q6 Sai). *(q3 đổi SC → TF 29/11 tối, SK-081.)*
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1 hai lựa chọn; q3, q4 ba lựa chọn), `true_false` (q2 Sai, q6 Đúng), `order_sequence` (q5). SK-193 (22/12); các dòng mô tả hình phía dưới có chỗ là lịch sử.
 > Loại hình: q1 hai hình vẽ (không ảnh chụp); q3 (ảnh con cú), q4 toàn ảnh chụp; q2, q5 hình vẽ (một hình, không trộn); q6 ảnh.
 
 ### q1
@@ -367,47 +367,71 @@ image.alt.vi: Ngôi nhà ấy dưới trời tối
 ### q2
 id: 304cbfc8-4271-48cf-8040-192785923d9b
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Day (hình ngôi nhà ban ngày có Mặt Trời tròn; "the sky is bright and blue")
-prompt.en: In the day, we see the Sun.
-prompt.vi: Ban ngày, mình thấy Mặt Trời.
-image.brief: Dùng lại hình `explore_day`.
-image.alt.en: A house under a blue, sunny sky
-image.alt.vi: Ngôi nhà dưới trời xanh đầy nắng
-answer: true
-hint.en: Look up at the sky in the picture.
-hint.vi: Em nhìn lên bầu trời trong hình nhé.
-explanation_correct.en: Yes! The Sun is up by day.
-explanation_correct.vi: Đúng rồi! Ban ngày Mặt Trời ở trên trời.
-> version giữ 1 (SK-163 vòng 3): giải thích đúng điều được hỏi; cần clip.
-explanation_wrong.en: This is true. The Sun is up by day.
-explanation_wrong.vi: Câu này đúng. Ban ngày có Mặt Trời trên trời.
-feedback_false.en: The round Sun shines in this sky.
-feedback_false.vi: Mặt Trời tròn đang chiếu sáng trên trời.
-> DOK 1: nhớ lại ô Day (ví dụ một). Hình vẽ ban ngày là đúng vật được nói tới.
+> dựa trên ô Night (`fact` "In the dark, colours look grey to us.")
+> SK-193 (22/12): đổi từ câu chép ô Day sang câu Sai về màu trong đêm.
+prompt.en: Colours look bright in the dark.
+prompt.vi: Trong đêm tối, màu sắc trông rực rỡ.
+image.brief: Dùng lại hình `explore_starry` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`.
+image.alt.en: Trees under a night sky
+image.alt.vi: Hàng cây dưới trời đêm
+answer: false
+hint.en: Think of your room with lights off.
+hint.vi: Em nhớ lúc tắt đèn trong phòng nhé.
+explanation_correct.en: In the dark, colours look grey.
+explanation_correct.vi: Trong đêm tối, màu trông xam xám.
+explanation_wrong.en: This is false. Colours look grey then.
+explanation_wrong.vi: Câu này sai. Lúc đó màu trông xam xám.
+feedback_true.en: Look how the trees turn dark.
+feedback_true.vi: Em xem hàng cây tối sẫm lại kìa.
 
 ### q3
 id: 3c23ba3b-facd-4caa-ac41-4f92d1bde680
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Night animals ("An owl wakes up at night.")
-prompt.en: An owl wakes up at night.
-prompt.vi: Con cú thức dậy vào ban đêm.
+> dựa trên ô Night animals (`fact` "An owl flies with almost no sound.")
+> SK-193 (22/12): đổi từ câu chép ô Night animals sang ba hình. Các dòng `>` cũ phía dưới là lịch sử.
+prompt.en: Which bird flies very, very quietly?
+prompt.vi: Con chim nào bay êm nhất?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of big eyes and soft wings.
+hint.vi: Em nghĩ tới mắt to và đôi cánh êm nhé.
+explanation_correct.en: Yes! An owl makes almost no sound.
+explanation_correct.vi: Đúng rồi! Cú bay gần như không gây tiếng động.
+explanation_wrong.en: The answer is the owl. Its wings are soft.
+explanation_wrong.vi: Đáp án là con cú. Cánh cú rất êm.
+
+#### option q3_hen
+correct: false
+feedback.en: A hen flaps loudly.
+feedback.vi: Gà mái đập cánh phành phạch.
+label.en: hen
+label.vi: con gà mái
+image.brief: Dùng lại hình `q4_hen` ở bài `co-the-cua-em/con-nguoi-cung-la-dong-vat`. Từ khoá tìm ảnh (EN): hen in a yard
+image.alt.en: A hen in a yard
+image.alt.vi: Con gà mái ngoài sân
+
+#### option q3_owl
+correct: true
+label.en: owl
+label.vi: con cú
 image.brief: Dùng lại hình `explore_owl`. Từ khoá tìm ảnh (EN): great horned owl perched
 image.alt.en: An owl on a branch
 image.alt.vi: Con cú đậu trên cành
-answer: true
-hint.en: Think of big eyes in the dark.
-hint.vi: Em nghĩ tới đôi mắt to nhìn được trong đêm nhé.
-explanation_correct.en: Yes! An owl wakes up at night.
-explanation_correct.vi: Đúng rồi! Con cú thức dậy vào ban đêm.
-> version giữ 1 (SK-163 vòng 3): bỏ ý mới "sees well"; cần clip.
-explanation_wrong.en: This is true. An owl hunts at night.
-explanation_wrong.vi: Câu này đúng. Cú đi săn ban đêm.
-feedback_false.en: Owls sleep by day and hunt at night.
-feedback_false.vi: Cú ngủ ban ngày, đi săn ban đêm.
+
+#### option q3_sparrow
+correct: false
+feedback.en: A sparrow chirps and flutters.
+feedback.vi: Chim sẻ ríu rít, vỗ cánh rào rào.
+label.en: sparrow
+label.vi: chim sẻ
+image.brief: Dùng lại hình `q6_sparrow` ở bài `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat`.
+image.alt.en: A brown bird
+image.alt.vi: Con chim lông nâu
 > SK-081 (29/11 tối, nháp AI): đổi `single_choice` (gà trống, cú, bướm) → `true_false`, cùng ý, cùng vai (Hiểu, DOK 1: nhớ lại ô Night animals và kệ Chơi), để dãy sáu format khác bài 1 (trước cả hai bài là SC · TF · SC · SC · TF · TF). Câu khẳng định, đáp án Đúng. Hình con cú đậu trên cành ban ngày không nói giờ (không làm bằng chứng). Bỏ hai lựa chọn gà trống, bướm (ảnh "Dùng lại hình", không bài nào trỏ khoá của câu này). Chữ mới **cần clip**: `prompt`, `explanation_wrong`, `feedback_false` (EN, VI).
 > [CẦN KIỂM] Cú nhìn rõ trong đêm (mắt to, nhạy sáng); phần lớn loài cú săn mồi ban đêm.
 
@@ -461,49 +485,75 @@ image.alt.vi: Các bạn nhỏ đi bộ trên đường làng, nhìn từ phía 
 
 ### q5
 id: 9771d1f4-91d7-41b6-b708-76e2e0ef7a1e
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
-> dựa trên ô Night (câu chính "the sky is dark"; hình đêm có trăng, sao, không Mặt Trời)
-prompt.en: We can see the Sun at night.
-prompt.vi: Ban đêm, mình thấy được Mặt Trời.
-image.brief: Dùng lại hình `explore_night`.
-image.alt.en: The same house under a dark sky
-image.alt.vi: Ngôi nhà ấy dưới trời tối
-answer: false
-hint.en: Look for what shines in this sky.
-hint.vi: Em nhìn xem trên trời này có gì sáng nhé.
-explanation_correct.en: At night, we see the Moon and stars.
-explanation_correct.vi: Ban đêm, mình thấy trăng và sao.
-explanation_wrong.en: This is false. The night sky is dark.
-explanation_wrong.vi: Câu này sai. Bầu trời đêm tối.
-feedback_true.en: This sky has the Moon and stars.
-feedback_true.vi: Bầu trời này có trăng và sao.
-> DOK 2: so hai cảnh ngày và đêm, áp vào một câu mới. Câu khẳng định, đáp án Sai; `explanation_correct` đứng một mình.
+> dựa trên ô Night (câu chính "At night, the sky is dark.")
+> SK-193 (22/12): đổi từ câu "see the Sun at night" (quá dễ) sang chọn thứ giúp em nhìn trong đêm.
+prompt.en: It is dark. What helps you see?
+prompt.vi: Trời tối rồi. Cái gì giúp em nhìn thấy?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of something you turn on.
+hint.vi: Em nghĩ tới thứ bật lên được nhé.
+explanation_correct.en: Yes! A lamp gives light at night.
+explanation_correct.vi: Đúng rồi! Ban đêm, đèn cho ánh sáng.
+explanation_wrong.en: The answer is the lamp. It gives light.
+explanation_wrong.vi: Đáp án là cái đèn. Đèn cho ánh sáng.
+
+#### option q5_coat
+correct: false
+feedback.en: A raincoat keeps you dry.
+feedback.vi: Áo mưa giúp em khỏi ướt.
+label.en: raincoat
+label.vi: áo mưa
+image.brief: Dùng lại hình `q1_raincoat` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`.
+image.alt.en: Yellow coats on the grass
+image.alt.vi: Mấy chiếc áo vàng trên cỏ
+
+#### option q5_lamp
+correct: true
+label.en: desk lamp
+label.vi: đèn bàn
+image.brief: [ảnh] Hai chiếc đèn bàn chao vàng đang bật (ảnh câu q1 cũ của bài `mat-troi-cho-anh-sang-va-hoi-am`). Từ khoá tìm ảnh (EN): retro desk lamp
+image.alt.en: Two yellow lamps on a table
+image.alt.vi: Hai cái đèn vàng trên bàn
+
+#### option q5_hats
+correct: false
+feedback.en: Hats shade you on sunny days.
+feedback.vi: Nón che nắng cho em ban ngày.
+label.en: conical hats
+label.vi: nón lá
+image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`.
+image.alt.en: Pointed hats in rows
+image.alt.vi: Những chiếc nón treo thành hàng
 
 ### q6
 id: ff5efb8d-68ea-4d99-8bfc-f509d4d96d2b
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: everyone_sleeps_at_night
 > dựa trên ô Night animals ("An owl wakes up at night."; ảnh cú mắt mở)
-prompt.en: All animals sleep at night.
-prompt.vi: Con vật nào cũng ngủ vào ban đêm.
+> SK-193 (22/12): đổi "All animals sleep at night" (chữ lộ) sang câu Đúng. Các dòng `>` cũ phía dưới là lịch sử.
+prompt.en: Some animals are awake at night.
+prompt.vi: Có con vật thức vào ban đêm.
 image.brief: [ảnh] Ảnh thật khác `explore_owl`: một con cú tai ngắn đậu trên bụi cây, mở to đôi mắt vàng nhìn thẳng, thấy cả con, không người, không chữ (PD, ảnh có sẵn của Discoverer). Từ khoá tìm ảnh (EN): short-eared owl yellow eyes
 image.alt.en: An owl with big yellow eyes
 image.alt.vi: Con cú mắt vàng to
-answer: false
+answer: true
 hint.en: Look at the owl's wide, open eyes.
 hint.vi: Em nhìn đôi mắt mở to của con cú nhé.
 > version giữ 1 (SK-163): chỉ đổi lời gợi ý (bỏ `dusk` chưa dạy, K12).
 > K13 miễn (SK-163): `explanation_correct` đúng câu `correction` ở `_topic.md` để thẻ Tổng kết dùng (pm chốt 11/12).
-explanation_correct.en: Some animals sleep by day, wake at night.
-explanation_correct.vi: Có con vật ngủ ban ngày, thức ban đêm.
-explanation_wrong.en: This is false. Owls hunt at night.
-explanation_wrong.vi: Câu này sai. Cú đi săn ban đêm.
-feedback_true.en: This owl is awake, ready to hunt.
-feedback_true.vi: Con cú này đang thức, sẵn sàng đi săn.
+explanation_correct.en: Yes! Some sleep by day, wake at night.
+explanation_correct.vi: Đúng rồi! Có con ngủ ngày, thức đêm.
+explanation_wrong.en: This is true. Owls hunt at night.
+explanation_wrong.vi: Câu này đúng. Cú đi săn ban đêm.
+feedback_false.en: This owl is awake, ready to hunt.
+feedback_false.vi: Con cú này đang thức, sẵn sàng đi săn.
 > Câu misconception (`everyone_sleeps_at_night`), bằng hình, DOK 2: bé lấy giờ ngủ của mình áp cho mọi con vật sẽ chạm ngón cái lên. Câu chỉ kiểm một việc. Hình con cú mắt mở (đúng vật được nói tới). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > [CẦN KIỂM] Quan niệm `everyone_sleeps_at_night` (mục Misconceptions ở `_topic.md`).
 
@@ -576,6 +626,7 @@ image.alt.vi: Thị trấn yên tĩnh dưới trăng
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** hai hình vẽ giấy cắt `explore_day`, `explore_night` (mục `own`, `method: "drawn"`, credit "Science Kids"), cùng bố cục, cùng góc nhìn, cùng cỡ, chỉ đổi giờ. Mọi chỗ khác là ảnh chụp.
 - **Một câu, một kệ, một loại hình:** câu q1 hai hình vẽ; câu q2, q5 một hình vẽ; câu w2, q3, q4, q6 và kệ Chơi toàn ảnh chụp.
 - **Hình vẽ ban đêm:** sao là chấm sáng hay sao bốn cánh nhỏ, không sao năm cánh (dễ lẫn đèn ông sao), không nối nét chòm sao. Không bóng đổ dưới vật trong cả hai hình.

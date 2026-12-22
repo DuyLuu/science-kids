@@ -140,19 +140,19 @@
     },
     "q2": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Ocean_Waves_(54369360806).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Atlantic_Ocean_Waves_%2854369360806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Atlantic Ocean Waves (54369360806)",
-      "author": "Michael Gaylard from Horsham, UK",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_(Ifremer_00378-48922_-_912).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_%28Ifremer_00378-48922_-_912%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soleil à travers un paysage sous-marin de Bretagne (Ifremer 00378-48922 - 912)",
+      "author": "Olivier Dugornay",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.12,
+        "left": 0,
         "top": 0,
-        "width": 0.7541,
-        "height": 1
+        "width": 1,
+        "height": 0.7852
       },
-      "note": "SK-048 (designer 16/11): chép mục gốc `tray.tray_atlantic` ở discoverer/be-mat-trai-dat/cac-chau-luc-va-dai-duong (same_as không sang được nhóm tuổi khác); sóng lớn giữa đại dương, không tàu. Crop 4:3 cho hình câu đúng/sai."
+      "note": "SK-193: chép mục `learn.explore.explore_far_below` ở discoverer/dai-duong/bien-sau-toi-tam."
     },
     "q3": {
       "same_as": "w1",
@@ -270,7 +270,7 @@
       "note": "SK-048 (designer 16/11): rùa biển nằm nghỉ trên rạn san hô (đảo Apo, Philippines; brief và alt không ghi tên nơi). Không thợ lặn, không thiết bị. Hình gốc của chủ đề. Crop thẻ ba lựa chọn 5:2."
     },
     "q6": {
-      "same_as": "q2"
+      "same_as": "learn.explore.explore_reef"
     },
     "vocab.ocean": {
       "source": "Wikimedia Commons",

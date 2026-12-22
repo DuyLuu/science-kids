@@ -338,62 +338,71 @@ image.alt.vi: Cây dương xỉ
 ### q2
 id: f94b7d91-e5c2-4a9f-9960-5f98dc60fd1e
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: A cactus needs lots of water.
-prompt.vi: Cây xương rồng cần thật nhiều nước.
+> dựa trên ô On sand hills (`fact`: xương rồng giữ nước trong thân)
+> SK-193 (22/12): câu cũ ("A cactus needs lots of water.") quá dễ đoán là Sai.
+prompt.en: A cactus keeps water inside its stem.
+prompt.vi: Xương rồng trữ nước trong thân.
 image.brief: [ảnh] Cận cảnh một cây xương rồng nhỏ trồng trong chậu đất nung, nền trơn; không có cát, không có bình tưới, không có chữ, không có người. Từ khoá tìm ảnh (EN): small cactus clay pot close up
 image.alt.en: A small cactus in a pot
 image.alt.vi: Cây xương rồng nhỏ trong chậu
-answer: false
-hint.en: Remember the cactus on the sand.
-hint.vi: Em nhớ lại cây xương rồng trên cát nhé.
-explanation_correct.en: A cactus keeps water inside. It needs little.
-explanation_correct.vi: Xương rồng giữ nước trong thân. Xương rồng cần ít nước.
-explanation_wrong.en: This is false. A cactus keeps water inside.
-explanation_wrong.vi: Câu này sai. Xương rồng giữ nước trong thân.
-feedback_true.en: A cactus grows where it rarely rains.
-feedback_true.vi: Xương rồng mọc ở nơi rất ít mưa.
-> dựa trên ô On sand hills
-> Hình câu hỏi là xương rồng trong chậu, không phải ảnh xương rồng trên đồi cát của ô Học (cát khô là bằng chứng của đáp án).
+answer: true
+hint.en: Remember where a cactus grows.
+hint.vi: Em nhớ lại xem xương rồng mọc ở đâu nhé.
+explanation_correct.en: Yes! It drinks that water on dry days.
+explanation_correct.vi: Đúng rồi! Ngày khô hạn, cây dùng nước đó.
+explanation_wrong.en: This is true. The water helps on dry days.
+explanation_wrong.vi: Câu này đúng. Nước đó dành cho ngày khô hạn.
+feedback_false.en: Its thick stem is wet inside.
+feedback_false.vi: Bên trong thân dày có nhiều nước.
 
 ### q3
 id: c2cbc405-a9fb-458f-9a2b-70a71abe271b
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: What does a plant need to grow?
-prompt.vi: Cây cần gì để lớn?
+> dựa trên ô In salty mud (câu chính "Mangrove trees grow in salty mud.")
+> SK-193 (22/12): câu cũ chỉ có hai lựa chọn, một lựa chọn vô lý (chai nhựa).
+prompt.en: Which plant can grow in salty mud?
+prompt.vi: Cây nào mọc được trong bùn mặn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Remember what young plants need.
-hint.vi: Em nhớ lại cây non cần gì nhé.
-explanation_correct.en: Yes! Plants need sunlight to grow.
-explanation_correct.vi: Đúng rồi! Cây cần ánh nắng để lớn.
-explanation_wrong.en: The answer is sunlight. Plants use it to grow.
-explanation_wrong.vi: Đáp án là ánh nắng. Cây dùng ánh sáng để lớn lên.
-> dựa trên ô In a pond (`fact`: hoa sen cần nắng để lớn) và ô On sand hills ("sunny sand"); ý "cây cần nước, ánh sáng, không khí" đã học ở bài vat-song-hay-khong-song, ô Plants
-> Gợi ý đổi (SK-161): bản cũ liệt kê cả ba thứ cây cần, gần như nói đáp án.
-> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 5 · q3): câu cũ "Which plant grows in salty mud?" (cây đước; ý một, đã hỏi năm lần) đổi sang ý hai (cây cần nước, ánh sáng, không khí), ý duy nhất của chủ đề chưa có câu nào hỏi. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại ý chính hai), hai lựa chọn. Gợi ý nhắc ba thứ cây cần, không nói thứ nào trong hình; bé vẫn phải nối "ánh sáng" với ảnh Mặt Trời. Lựa chọn sai là chai nhựa (vật không sống, bé đã gặp ở bài ba). Ý "đước mọc trong bùn mặn" còn ở ô Học "Salty mud" và ở câu q4 *Những nơi sống trên Trái Đất* bài bốn. Đổi cả câu; khoá mới `q3_sun`, `q3_bottle`; bỏ `q3_mangrove`, `q3_bamboo`, `q3_lotus` (dùng lại ảnh, không chỗ nào trỏ khoá của bài này).
+hint.en: Think of roots like long legs.
+hint.vi: Em nghĩ tới bộ rễ như những cái chân dài nhé.
+explanation_correct.en: Yes! Its roots hold on in soft mud.
+explanation_correct.vi: Đúng rồi! Rễ cây bám chắc trong bùn mềm.
+explanation_wrong.en: The answer is the mangrove. It can live with salt.
+explanation_wrong.vi: Đáp án là cây đước. Cây chịu được nước mặn.
 
-#### option q3_sun
-correct: true
-label.en: sunlight
-label.vi: ánh nắng
-image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): bright sun blue sky
-image.alt.en: The bright sun in the sky
-image.alt.vi: Mặt Trời chói sáng trên trời
-
-#### option q3_bottle
+#### option q3_tree
 correct: false
-feedback.en: A bottle is not alive. Plants grow without it.
-feedback.vi: Cái chai không phải vật sống. Cây lớn mà không cần chai.
-label.en: plastic bottle
-label.vi: chai nhựa
-image.brief: Dùng lại hình `q4_bottle` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): plastic water bottle no label
-image.alt.en: A bottle of water
-image.alt.vi: Chai nước
+feedback.en: Salty water would hurt this tree.
+feedback.vi: Nước mặn sẽ làm hại cây này.
+label.en: tree in a field
+label.vi: cây trên đồng cỏ
+image.brief: Dùng lại hình `q3_tree` ở bài `lon-len/vong-doi-cua-cay`. Từ khoá tìm ảnh (EN): tree field
+image.alt.en: A leafy shape under a blue sky
+image.alt.vi: Tán lá dưới trời xanh
+
+#### option q3_mangrove
+correct: true
+label.en: mangrove tree
+label.vi: cây đước
+image.brief: Dùng lại hình `q4_mangrove` ở bài `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay`. Từ khoá tìm ảnh (EN): mangrove roots
+image.alt.en: Many curved roots by the water
+image.alt.vi: Rất nhiều rễ cong bên mặt nước
+
+#### option q3_rice
+correct: false
+feedback.en: Rice likes wet fields, but not salt.
+feedback.vi: Lúa thích ruộng nước, nhưng không chịu mặn.
+label.en: rice plants
+label.vi: cây lúa
+image.brief: Dùng lại hình `q5_rice`. Từ khoá tìm ảnh (EN): rice seedlings paddy
+image.alt.en: Young green rows in water
+image.alt.vi: Những hàng non xanh trong nước
 
 ### q4
 id: 5daadf75-3058-4c09-b186-2fb807af5284
@@ -571,6 +580,7 @@ image.alt.vi: Giọt nước trên lá sen
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Ảnh mới chọn ảnh ngang (thẻ ba lựa chọn 5:2), trừ ảnh câu q2 và thẻ thưởng.
 - **Ảnh cần tìm (năm):** xương rồng trên đồi cát (Học); khóm lúa non trên ruộng ngập; bèo tây có hoa; xương rồng nhỏ trong chậu (q2); lá sen có giọt nước (thẻ).
 - **Ảnh khó:** xương rồng mọc hoang trên đồi cát Việt Nam có giấy phép (nếu không có, ảnh xương rồng trên cát nơi khác, không thấy chữ, biển, người; báo lại để biên tập bỏ chữ "Ninh Thuận" ở ghi chú).

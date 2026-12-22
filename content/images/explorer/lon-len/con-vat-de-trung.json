@@ -72,8 +72,8 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "w2.w2_calf": {
-      "same_as": "q3",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w3",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "w2.w2_piglets": {
       "same_as": "learn.explore.explore_piglets",
@@ -115,8 +115,8 @@
       "same_as": "learn.explore.explore_ducklings"
     },
     "q1.q1_calf": {
-      "same_as": "q3",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "same_as": "w3",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q2": {
       "source": "Wikimedia Commons",
@@ -135,7 +135,8 @@
       "note": "Designer (agent) 19/11 lượt 2, SK-053 (tester B4): bản cắt khung câu 4:3 của learn.explore.explore_hatch, cùng gà con đang chui khỏi vỏ."
     },
     "q3": {
-      "same_as": "learn.explore.explore_ducklings"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4": {
       "same_as": "w1",
@@ -202,8 +203,8 @@
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q6": {
-      "same_as": "learn.explore.explore_eggs",
-      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+      "same_as": "learn.explore.explore_animals",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "vocab.egg": {
       "source": "Wikimedia Commons",
@@ -254,6 +255,18 @@
     "tray.tray_milk": {
       "same_as": "learn.explore.explore_calf",
       "lesson": "lon-len/con-vat-de-con"
+    },
+    "q3.q3_chick": {
+      "same_as": "w1.w1_chick",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+    },
+    "q3.q3_duck": {
+      "same_as": "w1.w1_duck",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_sparrow": {
+      "same_as": "q6.q6_sparrow",
+      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
     }
   }
 }

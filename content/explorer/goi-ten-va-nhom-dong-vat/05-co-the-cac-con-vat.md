@@ -367,52 +367,49 @@ feedback_true.vi: Cá bơi bằng vây, không bằng chân.
 ### q3
 id: cd7d9540-f6b6-4d0b-8d35-71ae6a88facb
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which body part do fish use to swim?
-prompt.vi: Cá dùng bộ phận nào để bơi?
-> SK-161 vòng 2 (S, 10/12, L9): câu cũ "Fish swim fast. What do they use?" hai cách đọc ("they" là cá, hay con vật trong hình lựa chọn: ếch cũng bơi bằng chân, cánh chim cánh cụt giúp bơi). Câu mới nói rõ cá và bộ phận. Đáp án, lựa chọn, điều được hỏi (cá bơi bằng gì) không đổi nên không bump `version`; cần clip EN+VI mới cho prompt.
+> dựa trên ô Legs (câu chính "Legs help animals walk, run and jump.")
+> SK-193 (22/12): câu cũ (cá bơi bằng gì) trùng ý câu q2.
+prompt.en: What helps a frog jump far?
+prompt.vi: Cái gì giúp con ếch nhảy xa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look at the fish's sides and back.
-hint.vi: Em nhìn hai bên và trên lưng con cá nhé.
-explanation_correct.en: Yes! A fish has fins on its sides.
-explanation_correct.vi: Đúng rồi! Con cá có vây ở hai bên thân.
-explanation_wrong.en: The answer is fins. Look at the fish's sides.
-explanation_wrong.vi: Đáp án là vây. Em nhìn hai bên thân con cá.
-> dựa trên ô Fins and tail (vây và đuôi giúp cá bơi; ảnh cá chép). Ếch bơi bằng chân: lựa chọn "legs" đúng với ếch (ô Legs: chân giúp con vật đi, chạy, nhảy), sai với cá.
-> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 5 · q3): câu cũ "Which animal has a hard shell?" (thằn lằn, rùa, gà mái; ý một) đổi sang ý hai (mỗi bộ phận một việc), để từ core `fin` là nhãn đáp án. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại ô "Fins and tail"). Mỗi lựa chọn là ảnh cả con, nhãn là bộ phận con đó dùng để di chuyển. Ếch bơi bằng chân thật, nên lựa chọn "chân" đúng với con ếch mà sai với cá (`feedback` nói rõ). Câu q2 cùng ý ("A fish uses legs to swim.", Sai) hỏi theo chiều ngược, ở dạng Đúng/Sai; câu này bé phải chọn tên bộ phận. Mai rùa chuyển sang lựa chọn sai của câu q1. Bỏ ba lựa chọn cũ (đều dùng lại ảnh, không chỗ nào trỏ khoá `q3_*` của bài này).
+hint.en: Think of what pushes off the ground.
+hint.vi: Em nghĩ xem cái gì đạp xuống đất nhé.
+explanation_correct.en: Yes! Its back legs are long and strong.
+explanation_correct.vi: Đúng rồi! Hai chân sau dài và khoẻ.
+explanation_wrong.en: The answer is legs. They push hard.
+explanation_wrong.vi: Đáp án là chân. Chân đạp thật mạnh.
 
 #### option q3_fins
-correct: true
+correct: false
+feedback.en: Fins push through water, not off the ground.
+feedback.vi: Vây để bơi, không để nhảy.
 label.en: fins
 label.vi: vây
-image.brief: Dùng lại hình `q1_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
-image.alt.en: A climbing perch in water
+image.brief: Dùng lại hình `q1_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch live
+image.alt.en: A fish in water
 image.alt.vi: Con rô đồng dưới nước
-> Ảnh cá rô đồng, không dùng ảnh cá chép: cá chép đã ba chỗ trong bài (ô Học, thẻ Chơi, lựa chọn q5; thẻ Chơi bỏ ở SK-114, nay hai chỗ). Ảnh rô đồng nay một chỗ (thẻ q4 bỏ ở SK-114 vòng 2). Ảnh ếch hai chỗ trong lượt (câu này; lựa chọn q5), hai điều khác nhau.
 
 #### option q3_legs
-correct: false
-feedback.en: A frog swims with its legs. Fish have no legs.
-feedback.vi: Ếch bơi bằng chân. Cá không có chân.
+correct: true
 label.en: legs
 label.vi: chân
-image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
-image.alt.en: A frog seen from the front
-image.alt.vi: Con ếch nhìn từ phía trước
+image.brief: [ảnh] Ếch nhìn từ phía trước, thấy rõ chân. Từ khoá tìm ảnh (EN): rice field frog front view
+image.alt.en: Two bent limbs in the water
+image.alt.vi: Hai chi gập trong nước
 
 #### option q3_wings
 correct: false
-feedback.en: A sparrow uses its wings to fly.
-feedback.vi: Chim sẻ dùng cánh để bay.
+feedback.en: Wings flap in the air.
+feedback.vi: Đôi cánh thì vỗ trong không khí.
 label.en: wings
 label.vi: đôi cánh
-image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
+image.brief: [ảnh] Chim sẻ đậu trên cành. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
 image.alt.en: A sparrow on a branch
 image.alt.vi: Chim sẻ đậu trên cành
-> Ảnh chim sẻ nay hai chỗ trong bài (câu w1, câu này); câu q6 dùng ảnh chim sẻ riêng.
 
 ### q4
 id: 0729c27b-d45b-4417-951a-9c0eb336a819
@@ -472,51 +469,49 @@ image.alt.vi: Chim cánh cụt đứng trên tảng đá
 ### q5
 id: 4d66f8b8-0ab8-4deb-98c5-aeafbdfed74f
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Which one swims with fins?
-prompt.vi: Con nào bơi bằng vây?
+> dựa trên ô Legs và ô Fins and tail (chân giúp con vật đi, chạy, nhảy; vây và đuôi giúp cá bơi)
+> SK-193 (22/12): câu cũ (bơi bằng vây) là lần thứ ba hỏi cá và vây.
+prompt.en: Which one swims with its feet?
+prompt.vi: Con nào bơi bằng chân?
 image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
 image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
-hint.en: Remember the Fins and tail picture.
-hint.vi: Em nhớ hình Vây và đuôi nhé.
-explanation_correct.en: Yes! A carp swims with fins and a tail.
-explanation_correct.vi: Đúng rồi! Cá chép bơi bằng vây và đuôi.
-explanation_wrong.en: The answer is the carp. Ducks and frogs use feet.
-explanation_wrong.vi: Đáp án là cá chép. Vịt và ếch bơi bằng chân.
-> dựa trên ô Fins and tail (vây và đuôi giúp cá bơi; ảnh cá chép) và ô Legs (chân giúp con vật đi, chạy, nhảy); vịt bé đã gặp ở bài một, ếch ở bài bốn.
-> DOK 2: cả ba con đều biết bơi ở ao làng; bé phải so bộ phận dùng để bơi. Ếch và vịt là hai con bé hay nghĩ "bơi như cá".
-
-#### option q5_frog
-correct: false
-feedback.en: A frog swims with its long legs.
-feedback.vi: Ếch bơi bằng đôi chân sau dài.
-label.en: frog
-label.vi: con ếch
-image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
-image.alt.en: A frog seen from the front
-image.alt.vi: Con ếch nhìn từ phía trước
+hint.en: Think of who can also walk.
+hint.vi: Em nghĩ xem con nào còn biết đi nữa nhé.
+explanation_correct.en: Yes! Its wide feet push the water.
+explanation_correct.vi: Đúng rồi! Bàn chân rộng đẩy nước đi.
+explanation_wrong.en: The answer is the duck. Its feet push water.
+explanation_wrong.vi: Đáp án là con vịt. Chân vịt đẩy nước.
 
 #### option q5_duck
-correct: false
-feedback.en: A duck swims with its flat feet.
-feedback.vi: Vịt bơi bằng đôi chân có màng.
+correct: true
 label.en: duck
 label.vi: con vịt
-image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing pond bank
-image.alt.en: A duck standing on the grass
-image.alt.vi: Con vịt đứng trên bãi cỏ
+image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing grass
+image.alt.en: A brown bird on the grass
+image.alt.vi: Con chim nâu trên cỏ
+
+#### option q5_dolphin
+correct: false
+feedback.en: A dolphin swims with its strong tail.
+feedback.vi: Cá heo bơi bằng cái đuôi khoẻ.
+label.en: dolphin
+label.vi: cá heo
+image.brief: Dùng lại hình `q4_dolphin` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): dolphin jumping
+image.alt.en: A grey animal jumping from the waves
+image.alt.vi: Con vật xám nhảy khỏi mặt sóng
 
 #### option q5_carp
-correct: true
+correct: false
+feedback.en: A carp swims with fins and a tail.
+feedback.vi: Cá chép bơi bằng vây và đuôi.
 label.en: carp
 label.vi: cá chép
-image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
-image.alt.en: A carp swimming
+image.brief: [ảnh] Cá chép dưới nước (ảnh đã có của câu này). Từ khoá tìm ảnh (EN): common carp swimming underwater side view
+image.alt.en: A big fish in dark water
 image.alt.vi: Con chép dưới nước
-> SK-054 (đợt 4): `alt.vi` cũ "Con cá chép đang bơi" có chữ "bơi" của câu hỏi ("Con nào bơi bằng vây?") và chữ "cá", chỉ lựa chọn này có. `alt.vi` mới bỏ cả hai. `alt.en` "A carp swimming" có "swimming" nhưng câu hỏi EN là "swims"; máy quét không báo, giữ.
-> Đáp án là ảnh ô Học "Fins and tail" hôm nay; ếch và vịt bé đã gặp nhiều lần, nên không phải "hình duy nhất bé đã thấy". Cá chép là món Chơi tới 01/12 (SK-114 bỏ khỏi Chơi).
 
 ### q6
 id: 779198ec-5a01-45f1-965b-0f5cd5db71fd
@@ -646,6 +641,7 @@ image.alt.vi: Chim bói cá đậu trên cành
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật.
 - **Ảnh cần tìm (bốn):** ghế đẩu gỗ bốn chân; vịt cao su vàng; hai bàn chân trần của bạn nhỏ trên sàn gạch (q6); chim bói cá (thẻ).
 - **Cần kiểm trên ảnh dùng lại:** chim sẻ thấy hai chân (q6); ba thẻ Chơi (dưới đây); dơi thấy cánh da ở khung 5:2 (q4). Chỗ nào không thấy rõ thì đã ghi phương án thay ngay dưới thẻ đó.

@@ -295,19 +295,19 @@ feedback.vi: Bi thuỷ tinh có bao giờ là cây hay con vật không?
 ### q1
 id: 885162f6-90c8-46d1-a14a-1190483e62be
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Which leaf is alive?
-prompt.vi: Chiếc lá nào đang sống?
+prompt.en: Which one is alive now?
+prompt.vi: Cái nào đang sống?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look at the colour of each leaf.
-hint.vi: Em nhìn màu của từng chiếc lá nhé.
-explanation_correct.en: Yes! A green leaf on a tree is alive.
+hint.en: Look for one that still grows.
+hint.vi: Em tìm cái vẫn còn lớn lên nhé.
+explanation_correct.en: Yes! Green leaves on a tree are alive.
 explanation_correct.vi: Đúng rồi! Lá xanh còn trên cây là đang sống.
-explanation_wrong.en: The answer is the green leaf. It still grows.
-explanation_wrong.vi: Đáp án là chiếc lá xanh. Lá vẫn đang lớn.
+explanation_wrong.en: The answer is the green leaves. They still grow.
+explanation_wrong.vi: Đáp án là lá xanh. Lá vẫn đang lớn.
 > dựa trên ô Alive (lá xanh) và ô Dead (lá khô)
 > Hai lá khác nhau rõ bằng mắt (xanh trên cành, nâu khô dưới đất); đó chính là điều bé cần nhìn.
 
@@ -315,19 +315,29 @@ explanation_wrong.vi: Đáp án là chiếc lá xanh. Lá vẫn đang lớn.
 correct: true
 label.en: green leaves
 label.vi: lá xanh
-image.brief: Dùng lại hình `explore_alive`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
-image.alt.en: Green leaves on a branch
-image.alt.vi: Lá xanh trên cành cây
+image.brief: [ảnh] Ảnh đã có của câu này, giữ nguyên. Từ khoá tìm ảnh (EN): green leaves branch
+image.alt.en: Bright shapes on a branch
+image.alt.vi: Những phiến màu tươi trên cành
 
 #### option q1_dry_leaf
 correct: false
-feedback.en: This leaf is dry and brown.
-feedback.vi: Chiếc lá này khô và nâu.
+feedback.en: This leaf was alive once. Now it is dead.
+feedback.vi: Chiếc lá này từng sống. Bây giờ nó đã chết.
 label.en: dry leaf
 label.vi: lá khô
-image.brief: Dùng lại hình `explore_dead`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
-image.alt.en: A dry fallen leaf
-image.alt.vi: Chiếc lá khô vừa rụng
+image.brief: [ảnh] Ảnh đã có của câu này, giữ nguyên. Từ khoá tìm ảnh (EN): dry fallen leaf
+image.alt.en: A pale yellow shape on the ground
+image.alt.vi: Vật màu vàng nhạt nằm trên đất
+
+#### option q1_stone
+correct: false
+feedback.en: A stone was never alive.
+feedback.vi: Hòn đá chưa từng sống.
+label.en: stone
+label.vi: hòn đá
+image.brief: Dùng lại hình `q5_stone` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): smooth stone
+image.alt.en: A smooth yellow lump
+image.alt.vi: Vật màu vàng, nhẵn
 
 ### q2
 id: 5e48c7e1-07d8-44b1-a5fc-139ea0a5049e
@@ -444,19 +454,19 @@ image.alt.vi: Lá xanh tươi trên cành
 ### q5
 id: 7b15d98f-ff0a-476b-853e-0e2b451ea816
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Both come from plants. Which one is alive?
-prompt.vi: Cả hai đều từ cây mà ra. Cái nào đang sống?
+prompt.en: Which one can still grow bigger?
+prompt.vi: Cái nào vẫn còn lớn lên được?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for one that still grows.
-hint.vi: Em tìm cái vẫn còn lớn lên nhé.
-explanation_correct.en: Yes! Young plants grow, so they are alive.
-explanation_correct.vi: Đúng rồi! Cây non còn lớn lên, nên cây đang sống.
-explanation_wrong.en: The answer is the young plants. They still grow.
-explanation_wrong.vi: Đáp án là cây non. Cây non vẫn đang lớn.
+hint.en: Think of which one is alive.
+hint.vi: Em nghĩ xem cái nào đang sống nhé.
+explanation_correct.en: Yes! Young plants are alive, so they grow.
+explanation_correct.vi: Đúng rồi! Cây non đang sống nên còn lớn.
+explanation_wrong.en: The answer is the young plants. They are alive.
+explanation_wrong.vi: Đáp án là cây non. Cây non đang sống.
 > dựa trên ô Alive (lớn lên được) và ô Dead (từng sống, nay không); tên cây non, cành khô đã gặp ở thẻ Chơi của bài
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 3 · q5): câu cũ "Which one is dead now?" (ốc sên, cành khô, viên bi; ý hai, đã hỏi năm lần) đổi sang ý một (vật đang sống), ý chỉ hỏi ở DOK 1. Giữ ô q5, `single_choice`, DOK 2 (khớp Lộ trình câu 5). DOK 2: cả hai đều là phần của cây; bé không chọn được theo "cây hay đồ vật", phải nghĩ cái nào còn lớn lên. Hai lựa chọn (cây non, cành khô) đều là thẻ Chơi bé vừa xếp; không thêm lá khô vì ảnh lá khô đã nhiều chỗ trong bài. Đổi cả câu: `prompt`, `hint`, hai `explanation`; lựa chọn mới `q5_plants`, `q5_stick` thành lựa chọn sai (có `feedback`); bỏ `q5_snail`, `q5_marble` (dùng lại ảnh, không chỗ nào trỏ).
 
@@ -464,19 +474,29 @@ explanation_wrong.vi: Đáp án là cây non. Cây non vẫn đang lớn.
 correct: true
 label.en: young plants
 label.vi: cây non
-image.brief: Dùng lại hình `explore_plants` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): young vegetable seedlings soil row
+image.brief: Dùng lại hình `q5_seedlings` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): young vegetable seedlings
 image.alt.en: Small green sprouts in the soil
 image.alt.vi: Mầm xanh nhỏ mọc trên đất
 
 #### option q5_stick
 correct: false
-feedback.en: This stick was alive once. Now it is dead.
-feedback.vi: Cành này từng sống. Bây giờ cành đã chết.
+feedback.en: This stick is dead. It cannot grow.
+feedback.vi: Cành này đã chết, không lớn được nữa.
 label.en: dry stick
 label.vi: cành khô
-image.brief: Dùng lại hình `tray_stick`. Từ khoá tìm ảnh (EN): dry fallen branch stick ground
-image.alt.en: A dry stick on the ground
-image.alt.vi: Cành cây khô trên mặt đất
+image.brief: [ảnh] Cành khô trên đất (ảnh đã có của câu này). Từ khoá tìm ảnh (EN): dry fallen branch stick ground
+image.alt.en: Brown wood on the ground
+image.alt.vi: Khúc gỗ nâu trên mặt đất
+
+#### option q5_bottle
+correct: false
+feedback.en: A bottle was never alive.
+feedback.vi: Cái chai chưa từng sống.
+label.en: plastic bottle
+label.vi: chai nhựa
+image.brief: [ảnh] Chai nhựa trong có nắp. Từ khoá tìm ảnh (EN): plastic water bottle
+image.alt.en: A clear shape with a dark lid
+image.alt.vi: Vật trong suốt có nắp
 
 ### q6
 id: eb08905a-c82e-4a1b-8ad8-1cbeba508419
@@ -566,6 +586,7 @@ image.alt.vi: Lá bàng chuyển màu đỏ
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Ảnh lựa chọn chọn ảnh ngang (thẻ hai lựa chọn khung 17:10, ba lựa chọn 5:2).
 - **Ảnh cần tìm (năm):** cành bàng lá xanh (ô Học "Alive"); cành khô nằm trên đất; bi thuỷ tinh; một lá vàng còn trên cành (q4); cành bàng lá đỏ (thẻ).
 - **Hình gốc chuyển về bài này (29/11, sửa `image_reuse_target_missing`):** lá khô vừa rụng, nay là `explore_dead` (brief đầy đủ). Món `tray_dry_leaf` của *Đá và đất* bài bảy đã bỏ khi đổi khay sang giỏ (SK-079). Designer chuyển mục chọn ảnh `tray.tray_dry_leaf` của `discoverer/da-va-dat/hoa-thach-hinh-thanh-the-nao` sang `explore.explore_dead` của bài này; năm chỗ khác trong bài trỏ `explore_dead`. *Sinh vật sống ở đâu* bài bốn, *Thời tiết và các mùa* bài hai, *Đá và đất* bài mười trỏ về đây.

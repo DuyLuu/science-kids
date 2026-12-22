@@ -317,7 +317,7 @@ feedback.vi: Em nhìn xem! Nó đẹp hay đáng sợ?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q4, q5 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai). Không `order_sequence`: các ý của bài không có thứ tự tự nhiên.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Đúng; SK-193). Không `order_sequence`: các ý của bài không có thứ tự tự nhiên.
 > Hình câu `single_choice` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe. Mọi lựa chọn là ảnh chụp.
 > q1, q2 nhận ra vật bằng tai, mũi; q3, q4, q5 nhận ra nguy hiểm bằng mắt, mũi, tai; q6 bác misconception.
 
@@ -394,26 +394,24 @@ feedback_false.vi: Bánh mì mới nướng có mùi thơm ngon.
 ### q3
 id: 75032658-1c9f-4ca0-a834-58ad312139c6
 format: single_choice
-version: 2
+version: 3
 dok: 1
-> dựa trên ô See (`fact` "Eyes tell you when a mango is ripe.", ảnh xoài chín vàng)
-prompt.en: Which mango is ripe?
-prompt.vi: Quả xoài nào đã chín?
+> dựa trên ô See (`fact` "Eyes tell you when a mango is ripe.")
+prompt.en: Which fruit needs more time to ripen?
+prompt.vi: Quả nào phải đợi thêm mới chín?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look at the colour of each mango.
-hint.vi: Em nhìn màu của từng quả xoài nhé.
-explanation_correct.en: Yes! Your eyes know a ripe mango.
-explanation_correct.vi: Đúng rồi! Mắt em nhận ra xoài chín.
-explanation_wrong.en: The answer is the yellow mango. It is ripe.
-explanation_wrong.vi: Đáp án là quả xoài vàng. Xoài vàng là xoài chín.
+hint.en: Look at the colour of each fruit.
+hint.vi: Em nhìn màu của từng quả nhé.
+explanation_correct.en: Yes! Its skin is still green.
+explanation_correct.vi: Đúng rồi! Vỏ quả này còn xanh.
+explanation_wrong.en: The answer is the green mango. It is not ripe yet.
+explanation_wrong.vi: Đáp án là xoài xanh. Quả này còn xanh.
 > SK-162 (10/12, bump 1 → 2): câu cũ "Which light means danger, so you stop?" (đèn xanh, đèn đỏ) bỏ vì G1 (không bài an toàn, giao thông). Câu mới hỏi điều ô See dạy (mắt nhận ra màu chín của xoài), DOK 1, SC, hai lựa chọn; đáp án vẫn ở chỗ một trong file. [CẦN KIỂM] Xoài chín thường vàng, xoài xanh chưa chín (một số giống chín vẫn xanh; câu so xoài chín vàng với xoài xanh bé hay gặp). Khoá lựa chọn mới: `q3_ripe` (hình `explore_join` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`; hình này đã ở ô See, giỏ Safe, q1: **designer đổi sang ảnh xoài chín vàng khác**, `twice_in_run`) và `q3_green` (giữ khoá, đổi nội dung: xoài xanh). Ảnh đèn giao thông (`q3` của Discoverer) hết dùng ở bài này.
 
 #### option q3_green
-correct: false
-feedback.en: A green mango is not ripe yet.
-feedback.vi: Xoài xanh thì chưa chín.
+correct: true
 label.en: green mango
 label.vi: xoài xanh
 image.brief: Dùng lại hình `tray_green_mango` ở bài `co-the-cua-em/nem-va-so` (designer: crop 17:10 của ảnh đó, CC BY 3.0, vì khung `tray_*` là thẻ dọc).
@@ -421,12 +419,24 @@ image.alt.en: A green mango
 image.alt.vi: Quả xoài xanh
 
 #### option q3_ripe
-correct: true
+correct: false
+feedback.en: Yellow mangoes are ready to eat.
+feedback.vi: Xoài vàng là đã chín rồi.
 label.en: yellow mango
 label.vi: xoài vàng
 image.brief: [ảnh] Hai quả xoài chín vàng rõ trên nền trắng, chụp gần; không người, không chữ; khác ảnh ô See. Ảnh designer chọn: "Alphonso Ripe Mango from north India" (Wikimedia Commons, umstwit, CC BY 2.0), crop 741×436. Từ khoá tìm ảnh (EN): ripe yellow mangoes white background
 image.alt.en: Two yellow mangoes on a white background
 image.alt.vi: Hai quả xoài màu vàng trên nền trắng
+
+#### option q3_banana
+correct: false
+feedback.en: Yellow bananas are soft and sweet.
+feedback.vi: Chuối vàng thì mềm và ngọt.
+label.en: bananas
+label.vi: nải chuối
+image.brief: Dùng lại hình `q4_banana` ở bài `co-the-cua-em/nem-va-so`. Từ khoá tìm ảnh (EN): bunch ripe bananas
+image.alt.en: A bunch of bananas
+image.alt.vi: Nải chuối chín
 
 ### q4
 id: 0b7117ae-5db8-40e4-9443-befba9540865
@@ -526,27 +536,26 @@ image.alt.vi: Mưa rơi trên mái nhà
 ### q6
 id: 6e6a2340-b921-451f-befa-d2f3b0c3f967
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: senses_not_for_safety
 > dựa trên ô Keep safe (câu chính "Senses warn you about danger."), ô Smell, ô Hear
-prompt.en: Senses are only for nice things.
-prompt.vi: Giác quan chỉ để cảm nhận những điều dễ chịu.
+prompt.en: Your ears can help keep you safe.
+prompt.vi: Đôi tai có thể giúp em an toàn.
 image.brief: Dùng lại hình `explore_five` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`.
 image.alt.en: An eye, ear, nose, tongue and hand
 image.alt.vi: Mắt, tai, mũi, lưỡi và bàn tay
-answer: false
+answer: true
 hint.en: Think about crossing the street with a grown-up.
 hint.vi: Em nghĩ tới lúc cùng người lớn qua đường nhé.
-explanation_correct.en: Senses also warn you about danger.
-explanation_correct.vi: Giác quan còn báo cho em biết có nguy hiểm.
-explanation_wrong.en: This is false. Senses help keep you safe.
-explanation_wrong.vi: Câu này sai. Giác quan giúp em giữ an toàn.
-feedback_true.en: Smoke and a burning smell are not nice.
-feedback_true.vi: Khói và mùi khét chẳng dễ chịu chút nào.
-> Câu misconception (`senses_not_for_safety`), bằng hình, DOK 2: bé còn nghĩ "giác quan chỉ để cảm nhận cho vui" sẽ chạm Đúng. Bé áp ô "Keep safe", kệ Chơi và câu q3 đến q5 để bác câu nói. Câu chỉ kiểm một việc: giác quan có giúp giữ an toàn không.
+explanation_correct.en: Yes! You can hear a car coming.
+explanation_correct.vi: Đúng rồi! Em nghe được tiếng xe đang tới.
+explanation_wrong.en: This is true. Ears hear warning sounds.
+explanation_wrong.vi: Câu này đúng. Tai nghe được tiếng báo hiệu.
+feedback_false.en: A car horn tells you to watch.
+feedback_false.vi: Còi xe nhắc em phải cẩn thận.
+> Câu misconception (`senses_not_for_safety`), DOK 2: bé còn nghĩ "giác quan chỉ để cảm nhận cho vui" sẽ chạm Sai. SK-193: đổi sang câu Đúng (câu cũ có chữ "only"). Bé áp ô "Keep safe", kệ Chơi và câu q3 đến q5 để bác câu nói. Câu chỉ kiểm một việc: giác quan có giúp giữ an toàn không.
 > Hình là năm bộ phận giác quan (đúng vật được nói tới), không cảnh dễ chịu hay nguy hiểm nào, nên không đẩy về phía nào. Gợi ý là cảnh quen (qua đường cùng người lớn); phản hồi nói về khói, mùi khét, không lặp ý gợi ý.
-> `explanation_correct` đứng một mình cho thẻ "Ý sai → Ý đúng": "Senses are only for nice things." → "Senses also warn you about danger.".
 
 ## Từ vựng
 
@@ -615,6 +624,7 @@ image.alt.vi: Cái mũi
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Ảnh mới (bốn):** `explore_bread` (ổ bánh mì Việt Nam nguyên ổ, không túi in chữ, không quầy có biển), `tray_burnt` (lát bánh mì cháy đen trên đĩa, không khói, không lò nướng), `tray_siren` (cận dàn đèn trên nóc xe cứu thương; không chữ, không chữ thập đỏ, không biển số, không người), `q3_green` (đèn giao thông xanh, cùng góc, cùng bộ với đèn đỏ `q3` của *Não bộ và giác quan* bài 3). Ba ảnh đầu là hình gốc của cả chủ đề (bài 6 dùng lại `explore_bread`, `tray_burnt`): giữ đúng key.
 - **Hình vẽ mới:** không có.
 - **Hình dùng lại:**

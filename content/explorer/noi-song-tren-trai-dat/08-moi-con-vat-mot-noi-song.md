@@ -414,31 +414,50 @@ image.alt.vi: Hải mã nằm nghỉ trên băng
 
 ### q2
 id: 0f110fce-97e7-44d4-9db9-93153bbda22d
-format: true_false
-version: 2
+format: single_choice
+version: 3
 dok: 1
-prompt.en: A sloth climbs tall, leafy trees.
-prompt.vi: Con lười leo lên những cây cao, rậm lá.
-image.brief: Dùng lại hình `explore_trees` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): Bradypus sloth
-image.alt.en: A sloth hanging from a branch
-image.alt.vi: Con lười treo trên cành cây
-answer: true
-hint.en: Look at where the sloth hangs.
-hint.vi: Em nhìn xem con lười đang treo mình ở đâu nhé.
-explanation_correct.en: Yes! It hangs from a leafy branch.
-explanation_correct.vi: Đúng rồi! Nó treo mình trên cành nhiều lá.
-explanation_wrong.en: This is true. A sloth hangs in tall trees.
-explanation_wrong.vi: Câu này đúng. Con lười treo mình trên cây cao.
-feedback_false.en: Rainforest animals climb tall, leafy trees.
-feedback_false.vi: Con vật ở rừng mưa nhiệt đới leo lên những cây cao, rậm lá.
-> **SK-162 (10/12): q2 đổi điều được hỏi (bump 1 → 2), thay câu "A buffalo is a wild animal." (Sai) mà Duy duyệt 29/11 chiều.** Lý do (K10, K9): Ý chính ba cũ "Wild animals need their own wild places." không ô Học nào của bài nói, và câu hỏi hoang dã so với vật nuôi chỉ dựa vào bài 1 của chủ đề khác. Ý chính ba nay là "Each animal needs its own kind of place." (đúng chữ `done` Chơi và `correction` của `animals_live_anywhere`). q2 hỏi lại câu chính ô "Hot and wet" bằng con lười trong hình. Đáp án Đúng; ba câu Đúng/Sai còn lại q3, q6 Sai. Ảnh con lười ba chỗ trong bài (thẻ Chơi, `q1_sloth`, q2): designer kiểm `places_in_lesson`; ảnh trâu `w1_buffalo` không còn chỗ dùng ở bài này (khoá của bài khác, giữ). pm báo Duy nếu cần.
-> dựa trên ô Hot and wet (câu chính "Rainforest animals climb tall, leafy trees.", hình con lười trong thẻ Chơi).
-> [CẦN KIỂM] Con lười sống trên cây cao ở rừng mưa nhiệt đới, treo mình trên cành (đã ghi ở bài 3).
-> **Câu mới 29/11 chiều** (Duy 29/11 sáng: theo đề xuất PM; SK-071 Quyết định 37). Ý chính ba "Wild animals need their own wild places." trước chỉ có ở nhóm bẫy "Farm animal" (trâu, gà mái) của khay cũ, mất khi đổi sang giỏ; bảng audit `docs/audit/quiz-noi-song-tren-trai-dat.md` ghi ý 8.3 được hỏi **0** lần. Câu này hỏi lại ý "hoang dã khác vật nuôi".
-> **Câu bị thay:** q2 cũ "A sloth lives high in rainforest trees." (`true_false`, DOK 1, Đúng; id `ef6ccd85-e93d-4413-9ba7-bfe513ab1822`). Lý do chọn: cùng vai (`true_false`, DOK 1, vị trí hai), và là câu yếu nhất: nhắc lại gần đúng chữ câu chính ô "Up in the trees" bài 3 ("A sloth lives high in the trees."), bài 3 đã hỏi ý này (audit: ý 3.3); ảnh con lười đang dùng ba chỗ trong bài (thẻ Chơi, `q1_sloth`, q2). Bỏ q2 thì con lười còn ở thẻ và `q1_sloth`. Khung sáu vai, `dok_mix` 3·3·0 (q1 tới q6: 1, 1, 1, 2, 2, 2), `first_item_dok` giữ; format `true_false` có hình. Câu mới cần `id` mới (chạy `ids`).
-> DOK 1: nhớ lại *Gọi tên và nhóm động vật* bài 1: ô "Farm animals" ("Farm animals live in a shed or yard.", ảnh chính con trâu này) và ô "Wild animals" ("Wild animals live free, far from homes."). Bé nối với ý chính ba hôm nay: con vật hoang dã cần nơi sống hoang dã; trâu là vật nuôi, sống cùng con người. Câu khẳng định, không chữ phủ định; đáp án Sai (q2 Sai, q6 Sai; Khởi động w2, w3 Đúng). `feedback_true` chép đúng câu chính ô "Wild animals" của bài đó (bé đã nghe), không nói đáp án thẳng.
-> Hình là con trâu uống nước bên suối (vật được nói tới): không thấy chuồng, không thấy rừng, không làm bằng chứng cho phía nào. Ảnh này không có chỗ nào khác trong bài, không lặp trong lượt.
-> [CẦN KIỂM] Trâu nước ở Việt Nam là vật nuôi (còn trâu rừng hoang dã là loài khác, bài không nói tới).
+> dựa trên ô Cold (câu chính "Thick fur and fat keep animals warm.", `fact` "Here, thick fur feels like a winter coat.")
+> SK-193 (22/12): câu cũ (con lười leo cây) chép câu Học; đổi dạng để dãy sáu câu khác bài 7.
+prompt.en: Which one wears a thick winter coat?
+prompt.vi: Con nào như mặc áo ấm dày?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of who lives in the snow.
+hint.vi: Em nghĩ xem con nào sống giữa tuyết nhé.
+explanation_correct.en: Yes! Thick fur keeps it warm.
+explanation_correct.vi: Đúng rồi! Bộ lông dày giữ ấm cho nó.
+explanation_wrong.en: The answer is the Arctic fox. Its fur is thick.
+explanation_wrong.vi: Đáp án là cáo Bắc Cực. Lông nó rất dày.
+
+#### option q2_turtle
+correct: false
+feedback.en: A sea turtle has a hard shell.
+feedback.vi: Rùa biển có mai cứng.
+label.en: sea turtle
+label.vi: rùa biển
+image.brief: Dùng lại hình `q5_turtle` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): sea turtle swimming
+image.alt.en: An animal swimming with flippers
+image.alt.vi: Con vật bơi bằng chân chèo
+
+#### option q2_fox
+correct: true
+label.en: Arctic fox
+label.vi: cáo Bắc Cực
+image.brief: Dùng lại hình `q4_fox` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): arctic fox snow
+image.alt.en: A white animal in the snow
+image.alt.vi: Con vật trắng trên tuyết
+
+#### option q2_lizard
+correct: false
+feedback.en: A lizard has scales, not fur.
+feedback.vi: Thằn lằn có vảy, không có lông.
+label.en: lizard
+label.vi: thằn lằn
+image.brief: Dùng lại hình `q1_lizard` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): spiny-tailed lizard
+image.alt.en: A small animal with a spiny tail
+image.alt.vi: Con vật nhỏ, đuôi có gai
 
 ### q3
 id: ff41e47c-cbbb-4be2-9fc8-4f59cce12a78
@@ -658,6 +677,7 @@ image.alt.vi: Con lười treo trên cành cây
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn hình dùng lại, cộng một hình ghép. Không bản đồ, không quả địa cầu, không ảnh Trái Đất từ vũ trụ. Gấu trắng và chim cánh cụt không chung một ảnh (ở bài này hai con chỉ gặp nhau trên kệ Chơi, mỗi con một món).
 - **Ảnh mới:** không có.
 - **Hình ghép (một):** từ `earth`, lưới hai nhân hai từ `explore_ice` (bài 1), `explore_sahara` (bài 7), `explore_vietnam` (bài 3), `ho-hap/vi-sao-ta-phai-tho` `q4`. Bốn ô cùng cỡ, khe hở mỏng màu nền, không viền nét. Màn Nguồn hình ghi công đủ cả bốn ảnh gốc.

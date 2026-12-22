@@ -493,10 +493,10 @@ feedback_true.vi: Cuốn chiếu và ốc sên trốn trong lá khô.
 ### q5
 id: 9af07053-08f8-492f-928c-f0d8d9651000
 format: single_choice
-version: 2
+version: 3
 dok: 2
-prompt.en: Which one is a place to hide?
-prompt.vi: Cái nào là chỗ để con vật nhỏ trốn?
+prompt.en: Which one is a safe place to hide?
+prompt.vi: Chỗ nào để con vật nhỏ trốn an toàn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -518,6 +518,16 @@ label.vi: đống cành khô
 image.brief: Dùng lại hình `explore_wild_corner`. Từ khoá tìm ảnh (EN): log pile wildlife garden corner
 image.alt.en: A pile of sticks in a garden
 image.alt.vi: Đống cành khô trong góc vườn
+
+#### option q5_bottle
+correct: false
+feedback.en: A bottle can trap a tiny animal.
+feedback.vi: Cái chai có thể nhốt con vật nhỏ.
+label.en: plastic bottle
+label.vi: chai nhựa
+image.brief: Dùng lại hình `q5_bottle` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): plastic bottle
+image.alt.en: A clear shape with a dark lid
+image.alt.vi: Vật trong suốt có nắp
 
 #### option q5_water_dish
 correct: false
@@ -645,6 +655,7 @@ image.alt.vi: Con đom đóm trên lá
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Ảnh mới chọn ảnh ngang (thẻ ba lựa chọn 5:2); món Chơi cắt vuông được.
 - **Ảnh cần tìm (tám):** rác nhựa trên cỏ (Học); góc vườn có đống cành khô; đĩa nước có sỏi; đống lá nhỏ đang cháy; luống hoa nhiều màu dưới nắng; bình phun thuốc không nhãn; bó ống tre; đom đóm (thẻ).
 - **Ảnh khó:** rác nhựa không thấy nhãn hiệu (chọn ảnh xa vừa, hoặc làm mờ nhãn); bình phun thuốc không nhãn; bó ống tre cho ong (nhiều ảnh "khách sạn côn trùng" châu Âu có khung gỗ, biển chữ; chọn ảnh chỉ thấy bó ống tre); đom đóm ban ngày nét. Không có ảnh hợp lệ thì designer báo để đổi món, không vẽ lẻ một hình giữa các ảnh.

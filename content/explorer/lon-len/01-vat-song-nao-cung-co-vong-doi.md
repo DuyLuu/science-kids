@@ -351,28 +351,6 @@ image.alt.en: A dog with a grey face
 image.alt.vi: Chú chó có mõm bạc
 
 ### q2
-id: 3c14892f-c40a-4a8b-bb1d-d637e3300992
-format: true_false
-version: 1
-dok: 1
-> dựa trên ô Grow (câu chính "Puppies grow bigger and stronger.", hình chó con chơi trên cỏ)
-prompt.en: A puppy grows into a big dog.
-prompt.vi: Chó con lớn lên thành chó to.
-image.brief: Dùng lại hình `explore_grow`. Từ khoá tìm ảnh (EN): puppy playing grass
-image.alt.en: A puppy playing on the grass
-image.alt.vi: Chú chó con chơi trên bãi cỏ
-answer: true
-hint.en: Think of how puppies change each day.
-hint.vi: Em nghĩ xem chó con thay đổi thế nào mỗi ngày nhé.
-explanation_correct.en: Yes! It eats, plays and grows.
-explanation_correct.vi: Đúng rồi! Chó con ăn, chơi và lớn dần.
-explanation_wrong.en: This is true. Puppies grow into dogs.
-explanation_wrong.vi: Câu này đúng. Chó con lớn lên thành chó.
-feedback_false.en: This puppy gets bigger every day.
-feedback_false.vi: Chú chó con này lớn hơn mỗi ngày.
-> DOK 1: nhớ lại ô Grow.
-
-### q3
 id: 104c686a-11c3-4b3b-abcc-e1184d306077
 format: true_false
 version: 1
@@ -394,6 +372,53 @@ feedback_false.en: The life cycle goes round and starts again.
 feedback_false.vi: Vòng đời quay một vòng rồi lại bắt đầu.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #8 1·q3):** câu cũ "Puppies are born with their eyes open." (ý 1.1, Sai) thay bằng câu hỏi ý chính ba (1.3, chưa hỏi), có từ `core` "life cycle". Danh sách đề xuất đổi sang SC để hết dãy chung bài 1–2; E1a đã đổi bài 2 câu q2 sang SC nên dãy bài 1 (SC·TF·TF·OS·SC·TF) và bài 2 (SC·SC·TF·OS·SC·TF) đã khác; **giữ TF** (cùng ô, DOK 1). Đáp án đổi Sai → Đúng (bài nay q2, q3 Đúng, q6 Sai). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, `feedback_false`.
 > DOK 1: nhớ lại ý chính ba qua bảng ráp ngay trước (ô mốc chó con mới sinh, `done` "The puppies start a new life cycle!") và `fact` ô Have young. Hình là chó con mới sinh (vật được nói tới). Ý 1.1 (chó con mới sinh mắt nhắm) vẫn có ở câu q1 và ô Born.
+
+### q3
+id: 3c14892f-c40a-4a8b-bb1d-d637e3300992
+format: single_choice
+version: 2
+dok: 1
+> dựa trên ô Grow (câu chính "Puppies grow bigger and stronger.")
+prompt.en: Which one stays the same every year?
+prompt.vi: Cái nào năm nào cũng y như cũ?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of which one is not alive.
+hint.vi: Em nghĩ xem cái nào không phải vật sống nhé.
+explanation_correct.en: Yes! A stone is not alive.
+explanation_correct.vi: Đúng rồi! Hòn đá không phải vật sống.
+explanation_wrong.en: The answer is the stone. It is not alive.
+explanation_wrong.vi: Đáp án là hòn đá. Hòn đá không phải vật sống.
+> DOK 1: áp ý "lớn lên" của ô Grow sang con vật khác.
+
+#### option q3_kitten
+correct: false
+feedback.en: A kitten becomes an old cat one day.
+feedback.vi: Một ngày nào đó, mèo con thành mèo già.
+label.en: kitten
+label.vi: mèo con
+image.brief: Dùng lại hình `q3_kitten` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): kitten
+image.alt.en: A kitten looking up
+image.alt.vi: Mèo con đang ngước nhìn
+
+#### option q3_stone
+correct: true
+label.en: stone
+label.vi: hòn đá
+image.brief: Dùng lại hình `q5_stone` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): smooth stone
+image.alt.en: A smooth yellow lump
+image.alt.vi: Vật màu vàng, nhẵn
+
+#### option q3_tree
+correct: false
+feedback.en: Old trees get thick, rough trunks.
+feedback.vi: Cây già có thân to và sần sùi.
+label.en: big tree
+label.vi: cây to
+image.brief: Dùng lại hình `q3_tree` ở bài `lon-len/vong-doi-cua-cay`. Từ khoá tìm ảnh (EN): tree field
+image.alt.en: A tree in a green field
+image.alt.vi: Cái cây giữa đồng xanh
 
 ### q4
 id: b6b90f6e-cfd6-4879-8322-ec40311778d9
@@ -493,12 +518,12 @@ image.alt.vi: Cây thân mảnh
 ### q6
 id: d3b5f36b-e7db-4567-98ff-9d3d379e7573
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: life_cycle_two_stages
 > dựa trên ô Grow old (câu chính "Old dogs move slowly and rest.", `fact` "Old dogs often get grey faces.") và ô Have young
-prompt.en: Animals are only babies or grown-ups.
-prompt.vi: Con vật chỉ có lúc nhỏ và lúc lớn thôi.
+prompt.en: A grown-up dog stops changing.
+prompt.vi: Chó đã lớn thì thôi thay đổi.
 image.brief: Dùng lại hình `explore_young`. Từ khoá tìm ảnh (EN): mother dog with puppies
 image.alt.en: A mother dog with her puppies
 image.alt.vi: Chó mẹ và đàn chó con
@@ -513,7 +538,7 @@ explanation_wrong.vi: Câu này sai. Con vật còn già đi nữa.
 feedback_true.en: Old dogs have grey fur on their face.
 feedback_true.vi: Chó già có lông quanh mõm bạc trắng.
 > Câu misconception (`life_cycle_two_stages`), DOK 2: bé nghĩ "chỉ có con nhỏ và con lớn" sẽ chạm Đúng. Hình là chó mẹ với đàn con, tức đúng hai lúc mà quan niệm sai nhìn thấy; hình không có chó già nên không tự làm bằng chứng. Bé phải nhớ ô Grow old để bác.
-> Chữ "only" giữ câu khẳng định (luật Explorer số năm). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
+> SK-193: bỏ chữ "only" · "chỉ" (chữ lộ đáp án Sai); câu mới "A grown-up dog stops changing." vẫn khẳng định, đáp án Sai.
 > [CẦN KIỂM] Câu `correction` (ticket) "Animals are born, grow, have young, grow old." nói chung cho con vật; có con vật không có con. Bé năm tới bảy tuổi hiểu là "các chặng", không hiểu là "con nào cũng có con"; người chuyên môn xem có cần "can have young".
 
 ## Từ vựng
@@ -585,6 +610,7 @@ image.alt.vi: Chó mẹ và đàn chó con
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật, cộng một hình ghép (thẻ từ `life_cycle`). Không hình tự vẽ. Không cảnh chó đang sinh, không máu, không nhau thai, không chó ốm hay bị thương; chó già trông khoẻ, sạch.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** chó con mới sinh mắt nhắm (`explore_born`), chó già mõm bạc (`explore_old`; bài 2 w2, bài 6 w2 dùng lại).
 - **Ảnh mới chỉ dùng ở bài này:** cây non thân mảnh dưới trời xanh (`q5_mango`, thêm 19/11 theo tester B2; từ 11/12 vòng 2 là cây bạch đàn non, không cọc chống, không còn là cây anh đào hay xoài), chó con chơi trên cỏ (`explore_grow`), chó mẹ với đàn con đã mở mắt (`explore_young`), cây to già thân sần, gốc u mấu, có cành khô (`explore_plants_too`; brief đổi 19/11 theo tester C2, key giữ nguyên; ảnh đã chọn là cây đa to, thân sần nhiều rễ phụ, cành khô không rõ, nên chữ chỉ nói thân to, sần).

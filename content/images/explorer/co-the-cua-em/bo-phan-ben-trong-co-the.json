@@ -124,13 +124,9 @@
       "title": "A brain",
       "note": "Designer (agent) 17/11: bản khung 5:2 của nao-bo-va-giac-quan/nao-dieu-khien-co-the.q2.q2_brain.jpg (cắt bớt nền trống trên dưới, đệm nền kem hai bên, không cắt mất bộ phận); cùng hình, cùng nét."
     },
-    "q1.q1_stomach": {
-      "own": {
-        "file": "content/images/own/co-the-cua-em/stomach.5x2.jpg",
-        "method": "drawn"
-      },
-      "title": "A stomach",
-      "note": "Designer (agent) 17/11: bản khung 5:2 của ho-hap/stomach.jpg (cắt bớt nền trống trên dưới, đệm nền kem hai bên, không cắt mất bộ phận); cùng hình, cùng nét."
+    "q1.q1_hand": {
+      "same_as": "q1.q1_hand",
+      "lesson": "co-the-cua-em/bo-phan-ben-ngoai-co-the"
     },
     "q1.q1_lungs": {
       "own": {
@@ -141,12 +137,18 @@
       "note": "Designer (agent) 17/11: bản khung 5:2 của ho-hap/lungs.jpg (cắt bớt nền trống trên dưới, đệm nền kem hai bên, không cắt mất bộ phận); cùng hình, cùng nét."
     },
     "q2": {
-      "own": {
-        "file": "content/images/own/ho-hap/stomach.jpg",
-        "method": "drawn"
-      },
-      "title": "A stomach",
-      "note": "Chép mục gốc discoverer/ho-hap/duong-di-cua-khong-khi tray.tray_stomach (same_as không trỏ sang nhóm tuổi khác hoặc khung khác)"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_brain": {
+      "same_as": "q1.q1_brain"
+    },
+    "q2.q2_lungs": {
+      "same_as": "q1.q1_lungs"
+    },
+    "q2.q2_nose": {
+      "same_as": "q1.q1_nose",
+      "lesson": "co-the-cua-em/nam-giac-quan-cua-em"
     },
     "q3": {
       "own": {

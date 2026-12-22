@@ -74,10 +74,22 @@
       "same_as": "learn.explore.explore_pods"
     },
     "q2": {
-      "same_as": "learn.explore.explore_flowers"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_flowers": {
+      "same_as": "q5.q5_flowers"
+    },
+    "q2.q2_stems": {
+      "same_as": "q5.q5_stems"
     },
     "q3": {
-      "same_as": "learn.explore.explore_dry"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_tree": {
+      "same_as": "q5.q5_mango",
+      "lesson": "lon-len/vat-song-nao-cung-co-vong-doi"
     },
     "q4": {
       "same_as": "vocab.soil",
@@ -233,6 +245,18 @@
         "height": 0.2667
       },
       "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh lon-len/vong-doi-cua-cay learn.explore.explore_dry; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q3.q3_chick": {
+      "same_as": "w1.w1_chick",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+    },
+    "q2.q2_leaves": {
+      "same_as": "q1.q1_green",
+      "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
+    },
+    "q3.q3_kitten": {
+      "same_as": "q3.q3_kitten",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     }
   }
 }

@@ -315,7 +315,7 @@ feedback.vi: Em nhìn xem, có gợn sóng đang trôi đi không?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q2, q3, q4; ba lựa chọn), `true_false` (q5 Sai, q6 Đúng). SK-193 (22/12).
 > Hình câu `single_choice` là hàng rào tre trung tính (app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình). Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Loại hình: q1, q3 ba ảnh chụp (đều đã gặp ở Học hay kệ Chơi); q4 ba hình vẽ giấy cắt mới (không có ảnh chụp); q2, q5 ảnh; q6 hình vẽ toàn cảnh `explore_above`.
 
@@ -368,25 +368,50 @@ image.alt.vi: Ruộng lúa xanh
 
 ### q2
 id: 5f0456e7-3c88-4c9b-b2e8-685ac311c0ac
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô High land (câu chính "Mountains and hills are high land.").
-prompt.en: Mountains and hills are high land.
-prompt.vi: Núi và đồi là những chỗ đất cao.
-image.brief: Dùng lại hình `explore_land` ở bài `discoverer/be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): hills tea plantation Vietnam village
-image.alt.en: Hills, mountains and a village
-image.alt.vi: Đồi, núi và làng quê
-answer: true
-hint.en: Think of climbing up a hill.
-hint.vi: Em nghĩ tới lúc leo lên đồi nhé.
-explanation_correct.en: Yes! From the top, you see far.
-explanation_correct.vi: Đúng rồi! Đứng trên đỉnh, em nhìn được rất xa.
-explanation_wrong.en: This is true. Mountains and hills are high.
-explanation_wrong.vi: Câu này đúng. Núi và đồi là chỗ đất cao.
-feedback_false.en: You walk uphill to reach the top.
-feedback_false.vi: Muốn lên tới đỉnh, em phải đi lên dốc.
-> DOK 1: nhớ lại câu chính ô High land. Hình là đúng vật được nói tới (ảnh ô High land, chép mục Discoverer).
+> dựa trên ô High land (`fact` "Tea for drinking often grows on hills.").
+prompt.en: Where does tea often grow?
+prompt.vi: Chè thường được trồng ở đâu?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of green slopes you climb.
+hint.vi: Em nghĩ tới sườn dốc xanh phải leo nhé.
+explanation_correct.en: Yes! Tea bushes grow well on slopes.
+explanation_correct.vi: Đúng rồi! Cây chè mọc tốt trên sườn dốc.
+explanation_wrong.en: The answer is the hill. Tea grows there.
+explanation_wrong.vi: Đáp án là quả đồi. Chè được trồng ở đó.
+> SK-193: câu Đúng cũ chép nguyên câu Học; đổi sang ba hình hỏi điều trong `fact`.
+
+#### option q2_fields
+correct: false
+feedback.en: Rice grows here, in flat, wet fields.
+feedback.vi: Chỗ này trồng lúa, trên ruộng phẳng có nước.
+label.en: rice fields
+label.vi: ruộng lúa
+image.brief: Dùng lại hình `q1_fields`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.alt.en: A green rice field
+image.alt.vi: Ruộng lúa xanh
+
+#### option q2_hill
+correct: true
+label.en: hill
+label.vi: quả đồi
+image.brief: Dùng lại hình `tray_hill`. Từ khoá tìm ảnh (EN): round green hill
+image.alt.en: A low, round, green slope
+image.alt.vi: Sườn đất thấp, tròn, xanh mướt
+
+#### option q2_beach
+correct: false
+feedback.en: This is a sandy beach by the sea.
+feedback.vi: Đây là bãi cát bên bờ biển.
+label.en: sandy beach
+label.vi: bãi cát
+image.brief: Dùng lại hình `q4_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): sandy beach palm trees Vietnam
+image.alt.en: A long shore with palm trees
+image.alt.vi: Bờ biển dài có hàng dừa
 
 ### q3
 id: 9d07b2a5-bde0-4a59-976e-66742b0274fa
@@ -512,25 +537,25 @@ feedback_true.vi: Thợ xây toà nhà này lên từng tầng một.
 ### q6
 id: d2176387-8193-4ce2-abba-0624ea07625c
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: land_all_flat
 > dựa trên ô High land và ô Flat land (câu chính "Mountains and hills are high land." / "Plains are wide, flat land."); hình toàn cảnh có cả núi và đồng bằng.
-prompt.en: The land is flat everywhere.
-prompt.vi: Ở đâu đất cũng bằng phẳng.
+> SK-193 (22/12): đổi từ câu Sai "The land is flat everywhere." (chữ "everywhere" lộ đáp án) sang câu Đúng. Các dòng `>` cũ phía dưới về đáp án Sai là lịch sử.
+prompt.en: Some land goes up very high.
+prompt.vi: Có chỗ đất vươn lên rất cao.
 image.brief: [hình vẽ] Cùng bản vẽ giấy cắt toàn cảnh của ô From up high, khung 4:3 (designer 19/11 xuất thành file riêng cho câu này và bài 2 w1): núi nhọn, đồi tròn, ruộng chia ô, sông uốn khúc, hồ có bờ, mái nhà, bãi cát, biển, đảo nhỏ; chân trời thẳng, không chữ, không bản đồ.
 image.alt.en: Land and sea seen from up high
 image.alt.vi: Đất liền và biển nhìn từ trên cao
-answer: false
-hint.en: Look at the picture again.
-hint.vi: Em nhìn lại bức hình nhé.
-> version giữ 1 (SK-163 vòng 3): hint không nói gần đáp án; cần clip.
-explanation_correct.en: Some land is high, some is flat.
-explanation_correct.vi: Có chỗ đất cao, có chỗ đất bằng.
-explanation_wrong.en: This is false. Mountains and hills are high.
-explanation_wrong.vi: Câu này sai. Núi và đồi là chỗ đất cao.
-feedback_true.en: This picture has mountains, too.
-feedback_true.vi: Trong hình này cũng có núi.
+answer: true
+hint.en: Look around the whole picture.
+hint.vi: Em nhìn khắp bức hình nhé.
+explanation_correct.en: Yes! Mountains rise high. Plains stay flat.
+explanation_correct.vi: Đúng rồi! Núi vươn cao. Đồng bằng thì phẳng.
+explanation_wrong.en: This is true. Mountains are high land.
+explanation_wrong.vi: Câu này đúng. Núi là chỗ đất cao.
+feedback_false.en: Look, this picture has tall mountains.
+feedback_false.vi: Em xem, trong hình có núi cao.
 > Câu misconception (`land_all_flat`), bằng hình, DOK 2: bé còn nghĩ "đâu cũng bằng như chỗ em ở" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: đất có chỗ cao, chỗ bằng. Hình toàn cảnh (cả núi, đồi và đồng bằng) là đúng vật được nói tới, như ảnh nắng sau mây ở *Thời tiết và các mùa* bài 1 q6. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > Hình câu q6 là hình vẽ: câu `true_false` chỉ có một hình nên không có chuyện trộn loại hình.
 > [CẦN KIỂM] Quan niệm `land_all_flat` (mục Misconceptions ở `_topic.md`).
@@ -604,6 +629,7 @@ image.alt.vi: Dải đất chìa ra biển
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** bài duy nhất của chủ đề có hình vẽ (Duy chốt 19/11). Bốn hình `[hình vẽ]` giấy cắt style E, mục `own` (`method: "drawn"`), credit "Science Kids": `explore_above` (toàn cảnh, ô Học; bản khung 4:3 `q6` cho câu q6 và bài 2 w1, cùng bản vẽ) và ba lựa chọn câu q4 (`q4_only_land`, `q4_land_sea`, `q4_only_water`), cùng nét, cùng bảng màu, cùng góc nhìn. Mọi chỗ khác là ảnh chụp thật (CC0, PD, PDM, CC BY có ghi công).
 - **Không:** Trái Đất từ vũ trụ, đường chân trời cong, quả địa cầu, bản đồ, la bàn, ảnh vệ tinh, đường bờ biển giống hình một nước, chữ trong hình (SK-058 khuyến nghị 1, 5).
 - **Một câu, một kệ, một loại hình:** kệ Chơi bảy ảnh chụp; câu q1, q3 ba ảnh chụp; câu q4 ba hình vẽ. Hình toàn cảnh `explore_above` không vào câu chọn nào.

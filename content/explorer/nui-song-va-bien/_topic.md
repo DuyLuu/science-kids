@@ -36,7 +36,7 @@ statement.en: The land is flat everywhere.
 statement.vi: Ở đâu đất cũng bằng phẳng.
 correction.en: Some land is high, some is flat.
 correction.vi: Có chỗ đất cao, có chỗ đất bằng.
-note: Dạy ở bài 1: ý chính hai, ô Học High land và Flat land, phần Chơi (giỏ Đất cao, Đất bằng; SK-071 bước 2), câu q6 gắn key ("The land is flat everywhere.", Sai, hình vẽ toàn cảnh `explore_above` có cả núi và đồng bằng). Không dùng phương án earth_mostly_land (key của Discoverer *Bề mặt Trái Đất* bài 1, và chạm ranh giới "Trái Đất" của Discoverer #7 *Hệ Mặt Trời*). Nháp AI 19/11/2026.
+note: Dạy ở bài 1: ý chính hai, ô Học High land và Flat land, phần Chơi (giỏ Đất cao, Đất bằng; SK-071 bước 2), câu q6 gắn key ("The land is flat everywhere.", Sai, hình vẽ toàn cảnh `explore_above` có cả núi và đồng bằng). Không dùng phương án earth_mostly_land (key của Discoverer *Bề mặt Trái Đất* bài 1, và chạm ranh giới "Trái Đất" của Discoverer #7 *Hệ Mặt Trời*). Nháp AI 19/11/2026. SK-193 (22/12): câu q6 nay là câu Đúng "Some land goes up very high.".
 > [CẦN KIỂM] Nguồn quan niệm: kinh nghiệm phổ thông, trẻ sống ở đồng bằng, thành phố (Hà Nội, Thành phố Hồ Chí Minh) ít thấy núi; tranh vẽ của trẻ hay vẽ mặt đất là một đường thẳng. Người chuyên môn xác nhận đây là quan niệm có ở trẻ năm tới bảy tuổi, hoặc đề xuất key khác. SK-111 giữ cờ: dòng quan niệm, "nguồn" là kinh nghiệm, không có trang dẫn; cần người chuyên môn.
 
 ### mountain_top_warmer
@@ -54,7 +54,7 @@ statement.en: A plain is just one big field.
 statement.vi: Đồng bằng chỉ là một cánh đồng to.
 correction.en: A plain has fields, villages and towns.
 correction.vi: Đồng bằng có ruộng đồng, có làng, có phố.
-note: Dạy ở bài 3: ý chính ba, ô Học Rice fields và Villages and towns, phần Chơi (ruộng lúa, làng, sông cùng vào giỏ "On a plain"; SK-071 bước 2), câu q6 gắn key ("A plain is just one big field.", Sai, hình đồng bằng nhìn từ trên cao `explore_plain`, thấy nhiều thửa ruộng và cụm làng). Không dùng phương án flat_land_is_desert (nối với *Sa mạc* của #4 nhưng không có nguồn quan niệm). Nháp AI 19/11/2026.
+note: Dạy ở bài 3: ý chính ba, ô Học Rice fields và Villages and towns, phần Chơi (ruộng lúa, làng, sông cùng vào giỏ "On a plain"; SK-071 bước 2), câu q6 gắn key ("A plain is just one big field.", Sai, hình đồng bằng nhìn từ trên cao `explore_plain`, thấy nhiều thửa ruộng và cụm làng). Không dùng phương án flat_land_is_desert (nối với *Sa mạc* của #4 nhưng không có nguồn quan niệm). Nháp AI 19/11/2026. SK-193 (22/12): câu q6 nay là câu Đúng "Some plains have many houses.", hình `explore_village`.
 > [CẦN KIỂM] Nguồn quan niệm: hai từ "đồng bằng" và "cánh đồng" cùng chữ "đồng", trẻ dễ hiểu đồng bằng là một cánh đồng. Đây là suy luận của biên tập, chưa có nghiên cứu; người chuyên môn xác nhận hoặc đề xuất key khác. SK-111 giữ cờ: dòng quan niệm, không có trang dẫn.
 
 ### river_water_still
@@ -63,7 +63,7 @@ statement.en: River water just stays in one place.
 statement.vi: Nước sông chỉ nằm yên một chỗ.
 correction.en: River water keeps flowing along.
 correction.vi: Nước sông luôn chảy đi.
-note: Dạy ở bài 4: ý chính một, ô Học River (câu chính "A river is long. Its water flows."; SK-163: hint q6 "Look at the ripples on the water."), câu q6 gắn key ("River water just stays in one place.", Sai, hình sông có gợn sóng `explore_river`). Bài 5 w1 ôn lại ("Which one has flowing water?"). Chỉ dạy "nước sông chảy, nước hồ đứng yên" ở mức thấy; nước chảy từ đâu tới đâu để Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* (SK-058 khuyến nghị 2; SK-061 bỏ *Nước quanh em* khỏi Explorer; số #10 theo lộ trình 22/11, SK-063 mục D). Nháp AI 19/11/2026.
+note: Dạy ở bài 4: ý chính một, ô Học River (câu chính "A river is long. Its water flows."; SK-163: hint q6 "Look at the ripples on the water."), câu q6 gắn key ("River water just stays in one place.", Sai, hình sông có gợn sóng `explore_river`). Bài 5 w1 ôn lại ("Which one has flowing water?"). Chỉ dạy "nước sông chảy, nước hồ đứng yên" ở mức thấy; nước chảy từ đâu tới đâu để Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* (SK-058 khuyến nghị 2; SK-061 bỏ *Nước quanh em* khỏi Explorer; số #10 theo lộ trình 22/11, SK-063 mục D). Nháp AI 19/11/2026. SK-193 (22/12): câu q6 nay là câu Đúng "River water travels a long way.".
 > [CẦN KIỂM] Nguồn quan niệm: trẻ nhìn mặt sông rộng, nước chảy chậm, dễ nghĩ sông là "cái hồ dài". Sự thật cần người chuyên môn xem: nước sông chảy về phía hạ lưu; vùng có thuỷ triều (sông Hồng gần biển, sông Mê Kông ở đồng bằng) nước có lúc chảy chậm hay chảy ngược theo con nước; mùa khô có suối cạn. Câu "keeps flowing along" đúng ở mức trẻ năm tới bảy tuổi? SK-111 giữ cờ: dòng quan niệm, không có trang dẫn; cần người chuyên môn.
 
 ### islands_float
@@ -72,7 +72,7 @@ statement.en: An island floats on the sea.
 statement.vi: Hòn đảo trôi nổi trên mặt biển.
 correction.en: An island stays in one place.
 correction.vi: Hòn đảo ở yên một chỗ.
-note: Dạy ở bài 5: ý chính hai, ô Học Island (SK-163: `fact` "An island stays in one place."; trước là ví dụ ba, app không đọc), câu q6 gắn key ("An island floats on the sea.", Sai, hình hòn đảo `explore_island`). Chữ VI dùng "trôi nổi" cho rõ nghĩa trôi, vì "đảo nổi lên giữa biển" là cách nói thường ngày đúng nghĩa (nhô lên). Không dùng phương án sea_has_no_bottom. Nháp AI 19/11/2026.
+note: Dạy ở bài 5: ý chính hai, ô Học Island (SK-163: `fact` "An island stays in one place."; trước là ví dụ ba, app không đọc), câu q6 gắn key ("An island floats on the sea.", Sai, hình hòn đảo `explore_island`). Chữ VI dùng "trôi nổi" cho rõ nghĩa trôi, vì "đảo nổi lên giữa biển" là cách nói thường ngày đúng nghĩa (nhô lên). Không dùng phương án sea_has_no_bottom. Nháp AI 19/11/2026. SK-193 (22/12): câu q6 nay là `single_choice` ba hình "Which one floats on the water?" (thuyền đúng; đảo, khối đá sai).
 > [CẦN KIỂM] Nguồn quan niệm: "đảo nổi trên mặt nước như cái bè" có trong các danh sách quan niệm sai địa lý của trẻ tiểu học (nguồn cụ thể chưa tra). Sự thật: đảo là phần đất nhô lên, chân đảo liền với đáy biển. Đảo nổi thật (đảo cỏ, bè thực vật) có nhưng hiếm, bài không nói. SK-111 giữ cờ: dòng quan niệm, nguồn cụ thể chưa tra.
 
 ### caves_are_small
@@ -81,7 +81,7 @@ statement.en: Every cave is small, like a hole.
 statement.vi: Hang nào cũng nhỏ, như một cái lỗ.
 correction.en: Some caves are huge, like a big hall.
 correction.vi: Có hang rất rộng, như một căn phòng lớn.
-note: Dạy ở bài 6: ý chính ba, ô Học Huge caves (câu chính "Some caves are huge, like a big hall."; SK-163: hint q6 "Think of a big hall inside rock.", không còn dựa vào ví dụ "boats can go into some caves"), câu q6 gắn key ("Every cave is small, like a hole.", Sai, hình cửa hang `explore_cave`). Không dùng phương án caves_are_dug_by_people (dạy được bằng câu q5 đường hầm, nhưng chạm "hang hình thành thế nào", ngoài phạm vi). Nháp AI 19/11/2026.
+note: Dạy ở bài 6: ý chính ba, ô Học Huge caves (câu chính "Some caves are huge, like a big hall."; SK-163: hint q6 "Think of a big hall inside rock.", không còn dựa vào ví dụ "boats can go into some caves"), câu q6 gắn key ("Every cave is small, like a hole.", Sai, hình cửa hang `explore_cave`). Không dùng phương án caves_are_dug_by_people (dạy được bằng câu q5 đường hầm, nhưng chạm "hang hình thành thế nào", ngoài phạm vi). Nháp AI 19/11/2026. SK-193 (22/12): câu q6 nay là "Caves are too small for grown-ups." (Sai).
 > [CẦN KIỂM] Nguồn quan niệm: tranh, phim hoạt hình vẽ hang là lỗ nhỏ trong vách đá, hang thú. Sự thật: Việt Nam có nhiều hang rất rộng (Phong Nha có sông ngầm, thuyền chở khách vào được; Sơn Đoòng có lòng hang rộng hàng trăm mét). SK-111 giữ cờ: dòng quan niệm và số liệu, không có trang dẫn.
 
 ## Lộ trình
@@ -126,7 +126,7 @@ tier: 2
 thinking_tool: cluster
 play: sort_into_groups/one_group
 q5: true_false
-q6: true_false
+q6: single_choice
 tier: 3
 > 3 giỏ Đảo đá · Bãi cát · Bãi đá, 4 thẻ gần nhau (đảo, đảo nhỏ; bãi cát; bãi đá); câu 5 TF. Theo bảng 4 thẻ là bậc 2; ghi 3 vì ba kiểu bờ biển rất gần nhau, bé phải nhìn kỹ cát hay đá.
 
@@ -179,7 +179,7 @@ capstone: true
 
 - Tên bài EN · VI khớp `content/syllabus.json` từng chữ: Land and sea · Đất liền và biển (`dat-lien-va-bien`); Mountains and hills · Núi và đồi (`nui-va-doi`); Plains · Đồng bằng (`dong-bang-va-ruong-lua`; SK-075 27/11 đổi tên từ "Plains and rice fields" · "Đồng bằng và ruộng lúa" theo G2, G5, slug giữ; phiên chính sửa `content/syllabus.json`); Rivers and lakes · Sông và hồ (`song-va-ho`); Beaches, islands and bays · Bãi biển, đảo và vịnh (`bai-bien-dao-va-vinh`); Caves · Hang động (`hang-dong`). Slug bài do content-editor đặt.
 - Mục tiêu "I can…" tối đa tám từ: bài 1 "I can spot land and water from above."; bài 2 "I can tell mountains and hills apart."; bài 3 "I can tell what a plain looks like."; bài 4 "I can tell rivers and lakes apart."; bài 5 "I can name beaches, islands and bays."; bài 6 "I can say what a cave is like."
-- Sáu câu q6 là `true_false` đáp án Sai, câu khẳng định, để bước Tổng kết (SK-047) có thẻ "Ý sai → Ý đúng". `explanation_correct` của sáu câu này đúng câu `correction` ở mục Misconceptions, đứng một mình.
+- SK-193 (22/12): câu q6 không còn cùng một kiểu. Đúng: bài 1, 3, 4. Sai: bài 2, 6. Ba hình: bài 5. Cột "Key q6 · format · đáp án" ở bảng trên và các bảng cũ về đáp án q6 là lịch sử. `explanation_correct` của câu Sai đứng một mình.
 - Không có câu lời Na (Explorer). `est_minutes: 6` cả sáu bài.
 
 ### Ghép ý chính với ô Học (`KeyPointPictures.match`)
@@ -320,36 +320,31 @@ Key `landforms`, tên "Landform cards" · "Thẻ núi sông" (phiên chính ch�
 
 | Bài | Câu `true_false` | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "Sea water tastes salty." | Đúng |
+| 1 | w1 "Near the beach, the sea is shallow." | Đúng |
 | 1 | w2 "The Antarctic is hot, sandy land." | Sai |
-| 1 | q2 "Mountains and hills are high land." | Đúng |
 | 1 | q5 "Tall buildings are high land." | Sai |
-| 1 | q6 `land_all_flat` "The land is flat everywhere." | Sai |
+| 1 | q6 `land_all_flat` "Some land goes up very high." | Đúng |
 | 2 | w1 "From a plane, we see land and sea." | Đúng |
-| 2 | q2 "Hills are taller than mountains." | Sai |
-| 2 | q3 "Fansipan is the tallest mountain in Vietnam." | Đúng |
+| 2 | q3 "Some clouds sit below mountain tops." | Đúng |
 | 2 | q6 `mountain_top_warmer` "It is hotter on top of a mountain." | Sai |
 | 3 | w2 "Rain makes the rice fields dry." | Sai |
-| 3 | q2 "Plains are often near big rivers." | Đúng |
-| 3 | q3 "Many rice fields grow on the plains." | Đúng |
 | 3 | q5 "A plain is steeper than a hill." | Sai |
-| 3 | q6 `plain_is_one_field` "A plain is just one big field." | Sai |
+| 3 | q6 `plain_is_one_field` "Some plains have many houses." | Đúng |
 | 4 | w1 "A plain is wide, flat land." | Đúng |
 | 4 | w2 "Lotus swamps are full of salty water." | Sai |
-| 4 | q2 "A lake has land all around it." | Đúng |
-| 4 | q6 `river_water_still` "River water just stays in one place." | Sai |
+| 4 | q3 "Some river fish are longer than beds." | Đúng |
+| 4 | q6 `river_water_still` "River water travels a long way." | Đúng |
 | 5 | w2 "Baby sea turtles crawl to the sea." | Đúng |
 | 5 | w3 "The beach is where land meets sea." | Đúng |
 | 5 | q2 "Some beaches are covered in rocks." | Đúng |
-| 5 | q5 "A bay is land curving into the sea." (E2 29/11 tối; trước "A lake is land with water all around.") | Sai |
-| 5 | q6 `islands_float` "An island floats on the sea." | Sai |
+| 5 | q5 "A bay is land curving into the sea." | Sai |
 | 6 | w1 "An island has water all around it." | Đúng |
 | 6 | w2 "Mountain tops feel hotter than the plains." | Sai |
-| 6 | q2 "Caves are dark and cool inside." | Đúng |
-| 6 | q6 `caves_are_small` "Every cave is small, like a hole." | Sai |
+| 6 | q2 "A cave stays cool on hot days." | Đúng |
+| 6 | q6 `caves_are_small` "Caves are too small for grown-ups." | Sai |
 
-- Hai mươi bảy câu (từ 19/11, thêm bài 5 w3): mười ba Đúng, mười bốn Sai. Không tính sáu câu q6: mười ba Đúng, tám Sai. Bài nào cũng có cả hai.
-- Không câu nào có "not", "no", "never", "không", "chưa"; "just", "every", "everywhere" là câu khẳng định. Không câu nào có `labels`.
+- SK-193 (22/12): bảng trên sinh lại từ file bài, kể cả Khởi động: 22 câu, 13 Đúng, 9 Sai. Dòng đếm và ghi chú bên dưới có từ trước SK-193.
+- Không câu nào có "not", "no", "never", "không", "chưa". Không câu nào có `labels`.
 - Câu đáp án Sai: `explanation_correct` không mở đầu "Yes!" · "Đúng rồi!", đứng một mình; `explanation_wrong` mở đầu "This is false." · "Câu này sai."; phản hồi ở `feedback_true`. Câu đáp án Đúng: `explanation_wrong` mở đầu "This is true." · "Câu này đúng."; phản hồi ở `feedback_false`.
 
 ### Thứ tự đúng các câu `order_sequence`

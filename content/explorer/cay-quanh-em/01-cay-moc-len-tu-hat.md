@@ -43,26 +43,26 @@ vi: Em biết nhiều cây mọc lên từ hạt.
 ### w1
 id: 22f34bc6-ae06-4a6e-a4c8-e01269a8430c
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: sinh-vat-song-o-dau/vat-song-hay-khong-song
 > ôn bài sinh-vat-song-o-dau/vat-song-hay-khong-song, ô Plants (câu chính "They grow.", hình cây non)
-prompt.en: A young plant stays small forever.
-prompt.vi: Cây non cứ bé mãi, không lớn lên.
+prompt.en: A young plant grows bigger.
+prompt.vi: Cây non sẽ lớn dần lên.
 image.brief: Dùng lại hình `explore_plants` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): young vegetable seedlings soil row
 image.alt.en: Young plants in the soil
 image.alt.vi: Cây non mọc trên đất
-answer: false
+answer: true
 hint.en: Think of rice growing in the field.
 hint.vi: Em nghĩ tới cây lúa ngoài đồng nhé.
-explanation_correct.en: Plants grow, because they are alive.
-explanation_correct.vi: Cây lớn lên, vì cây là vật sống.
-explanation_wrong.en: This is false. Young plants grow bigger.
-explanation_wrong.vi: Câu này sai. Cây non sẽ lớn dần.
-feedback_true.en: A rice plant grows tall, day by day.
-feedback_true.vi: Cây lúa lớn cao lên từng ngày.
-> Câu khẳng định, đáp án Sai ("forever" không phải chữ phủ định). Câu mới, không chép câu q5, q6 hay từ `grow` của bài nguồn. Gợi ý nhắc ví dụ "a rice plant grows tall" của ô Plants bài nguồn (từ SK-070 lô 1, 25/11, app không đọc ví dụ đó; gợi ý vẫn đúng vì cây lúa ngoài đồng là cảnh bé quen, và câu chính ô Plants "They grow." đủ cho câu này).
+explanation_correct.en: Yes! Plants grow, because they are alive.
+explanation_correct.vi: Đúng rồi! Cây lớn lên, vì cây là vật sống.
+explanation_wrong.en: This is true. Young plants grow bigger.
+explanation_wrong.vi: Câu này đúng. Cây non sẽ lớn dần.
+feedback_false.en: A rice plant grows tall, day by day.
+feedback_false.vi: Cây lúa lớn cao lên từng ngày.
+> SK-193: câu cũ "A young plant stays small forever." (Sai) lộ đáp án vì chữ "forever"; đổi thành câu khẳng định, đáp án Đúng. Gợi ý nhắc ví dụ "a rice plant grows tall" của ô Plants bài nguồn (từ SK-070 lô 1, 25/11, app không đọc ví dụ đó; gợi ý vẫn đúng vì cây lúa ngoài đồng là cảnh bé quen, và câu chính ô Plants "They grow." đủ cho câu này).
 
 ### w2
 id: 3167f110-42d1-4617-b912-3f0e61edcb48
@@ -262,13 +262,13 @@ feedback.vi: Em nhìn kìa, cây đã có lá xanh.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format (từ E2 29/11 tối): `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q4 Đúng, q6 Sai). Câu q4 `order_sequence` cũ (hạt → hạt nảy mầm → cây con) bỏ vì lặp đúng bảng ráp.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format (SK-193): `single_choice` (q1, q2, q3, q5; ba lựa chọn), `true_false` (q4 Đúng, q6 Đúng). Câu q4 `order_sequence` cũ (hạt → hạt nảy mầm → cây con) bỏ vì lặp đúng bảng ráp.
 > Hình câu `single_choice` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 
 ### q1
 id: ec99f275-5100-4200-b413-60be84158fbb
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Seeds (câu chính "Many plants grow from seeds.", hình hạt đậu xanh là đáp án)
 prompt.en: Which one is a seed?
@@ -282,7 +282,7 @@ explanation_correct.en: Yes! A bean seed can grow into a plant.
 explanation_correct.vi: Đúng rồi! Hạt đậu có thể mọc thành cây.
 explanation_wrong.en: The answer is the beans. They are seeds.
 explanation_wrong.vi: Đáp án là đậu xanh. Đó là những hạt đậu.
-> DOK 1: nhớ lại ô Seeds. Lựa chọn sai là hai bộ phận khác của cây (lá, hoa), bé đã gặp ở chủ đề trước. Ba ảnh khác nhau rõ bằng dáng và màu.
+> DOK 1: nhớ lại ô Seeds. Lựa chọn sai: chiếc lá (bộ phận khác của cây) và viên sỏi (cũng nhỏ và cứng như hạt, nhưng không mọc thành cây).
 > `explanation_correct` câu đầu "Yes!" một từ, câu sau tám từ.
 
 #### option q1_leaf
@@ -303,59 +303,109 @@ image.brief: Dùng lại hình `explore_seeds`. Từ khoá tìm ảnh (EN): mung
 image.alt.en: Small mung beans
 image.alt.vi: Đậu xanh nhỏ
 
-#### option q1_lotus
+#### option q1_stone
 correct: false
-feedback.en: A lotus flower opens on the pond.
-feedback.vi: Hoa sen nở trên mặt ao.
-label.en: lotus
-label.vi: hoa sen
-image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
-image.alt.en: A lotus flower on a pond
-image.alt.vi: Bông hoa sen trên mặt ao
+feedback.en: A pebble cannot grow into a plant.
+feedback.vi: Viên sỏi không mọc thành cây được.
+label.en: pebble
+label.vi: viên sỏi
+image.brief: Dùng lại hình `explore_never` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): pebble on sand
+image.alt.en: A pebble on the sand
+image.alt.vi: Viên sỏi trên cát
 
 ### q2
 id: 6af57b03-ea82-449d-8e32-bad4f17af466
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Shapes and sizes (câu chính "Seeds have many shapes and sizes.", hình hạt mít to cạnh hạt đậu nhỏ ở ô Seeds)
-prompt.en: Seeds come in many sizes.
-prompt.vi: Hạt có nhiều cỡ khác nhau.
-image.brief: Dùng lại hình `explore_jackfruit_seeds`. Từ khoá tìm ảnh (EN): jackfruit seeds
-image.alt.en: Big jackfruit seeds
-image.alt.vi: Những hạt mít to
-answer: true
-hint.en: Think of beans and jackfruit seeds.
-hint.vi: Em nghĩ tới hạt đậu và hạt mít nhé.
-explanation_correct.en: Yes! Some are tiny, some are big.
-explanation_correct.vi: Đúng rồi! Có hạt bé xíu, có hạt rất to.
-explanation_wrong.en: This is true. Seeds can be tiny or big.
-explanation_wrong.vi: Câu này đúng. Hạt có thể bé xíu hay rất to.
-feedback_false.en: A jackfruit seed is bigger than a bean.
-feedback_false.vi: Hạt mít to hơn hạt đậu.
-> DOK 1: nhớ lại câu chính ô Shapes and sizes (cũng là ý chính hai) và ảnh hai ô đầu (từ SK-070 lô 3 ví dụ ô này không còn được đọc). Hình là hạt mít (vật được nói tới).
+> dựa trên ô Root and shoot (`fact` "Seeds soak up water, then sprout.")
+prompt.en: What does a seed soak up first?
+prompt.vi: Hạt hút gì vào trước rồi mới nảy mầm?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of what rain brings.
+hint.vi: Em nghĩ xem mưa mang gì tới nhé.
+explanation_correct.en: Yes! Seeds soak up water, then sprout.
+explanation_correct.vi: Đúng rồi! Hạt hút nước rồi mới nảy mầm.
+explanation_wrong.en: The answer is water. Seeds drink it in.
+explanation_wrong.vi: Đáp án là nước. Hạt hút nước vào.
+> DOK 1: nhớ lại `fact` ô Root and shoot. SK-193: thay câu đúng/sai về cỡ hạt mít.
+
+#### option q2_light
+correct: false
+feedback.en: Light helps later, when leaves come.
+feedback.vi: Ánh sáng giúp cây khi đã có lá.
+label.en: sunlight
+label.vi: ánh nắng
+image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): sun behind clouds
+image.alt.en: Sunbeams through the clouds
+image.alt.vi: Tia nắng xuyên qua mây
+
+#### option q2_water
+correct: true
+label.en: water
+label.vi: nước
+image.brief: Dùng lại hình `q1_water` ở bài `co-the-cua-em/con-nguoi-cung-la-dong-vat`.
+image.alt.en: A glass of water
+image.alt.vi: Một cốc nước
+
+#### option q2_sand
+correct: false
+feedback.en: A seed cannot soak up sand.
+feedback.vi: Hạt không hút được cát.
+label.en: sand
+label.vi: cát
+image.brief: Dùng lại hình `q4_dunes` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`.
+image.alt.en: A sand hill
+image.alt.vi: Đồi cát
 
 ### q3
 id: 5af6e64c-8576-4361-bd4c-83d4a328569e
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Root and shoot (câu chính "The root grows down. The shoot grows up.", hình `explore_sprout`)
-prompt.en: The shoot grows down into the soil.
-prompt.vi: Mầm đâm xuống đất.
-image.brief: Dùng lại hình `explore_sprout`. Từ khoá tìm ảnh (EN): bean germination root shoot
-image.alt.en: A bean seed with a root and shoot
-image.alt.vi: Hạt đậu có rễ và mầm
-answer: false
-hint.en: Look at the green part.
-hint.vi: Em nhìn phần màu xanh nhé.
-explanation_correct.en: The root grows down. The shoot grows up.
-explanation_correct.vi: Rễ mọc xuống, mầm vươn lên.
-explanation_wrong.en: This is false. The shoot grows up.
-explanation_wrong.vi: Câu này sai. Mầm vươn lên trên.
-feedback_true.en: The white root is the part going down.
-feedback_true.vi: Rễ trắng mới là phần đâm xuống.
-> DOK 1: nhớ lại ý chính ba, nhìn ảnh hạt nảy mầm. `explanation_correct` là ý chính ba, đứng một mình được (thẻ "Ý sai → Ý đúng").
+> dựa trên ô Root and shoot (câu chính "The root grows down. The shoot grows up.")
+prompt.en: Which part grows down into the soil?
+prompt.vi: Phần nào của cây đâm xuống đất?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of what hides under ground.
+hint.vi: Em nghĩ xem phần nào nằm dưới đất nhé.
+explanation_correct.en: Yes! Roots grow down into the soil.
+explanation_correct.vi: Đúng rồi! Rễ mọc đâm xuống đất.
+explanation_wrong.en: The answer is the roots. They grow down.
+explanation_wrong.vi: Đáp án là rễ. Rễ mọc đâm xuống.
+> DOK 1: ý chính ba, gặp ở rễ cây to (vật chưa có trong bài). Câu cũ `true_false` "The shoot grows down into the soil." làm sẵn đáp án câu q4.
+
+#### option q3_trunk
+correct: false
+feedback.en: A tree trunk stands up in the air.
+feedback.vi: Thân cây mọc thẳng lên cao.
+label.en: tree trunk
+label.vi: thân cây
+image.brief: Dùng lại hình `q1_trunk` ở bài `cay-quanh-em/cay-to-re-than-canh-la`.
+image.alt.en: A thick tree trunk
+image.alt.vi: Thân cây to
+
+#### option q3_roots
+correct: true
+label.en: roots
+label.vi: rễ cây
+image.brief: Dùng lại hình `q1_roots` ở bài `cay-quanh-em/cay-to-re-than-canh-la`.
+image.alt.en: Big roots at the foot of a tree
+image.alt.vi: Rễ to ở gốc cây
+
+#### option q3_flower
+correct: false
+feedback.en: A flower opens up in the air.
+feedback.vi: Bông hoa nở ở phía trên cao.
+label.en: flower
+label.vi: bông hoa
+image.brief: Dùng lại hình `q1_flower` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa`.
+image.alt.en: A flower
+image.alt.vi: Một bông hoa
 
 ### q4
 id: fad64be5-98b4-43eb-ab4d-0b45bbcd6735
@@ -384,78 +434,72 @@ feedback_false.vi: Rễ quay xuống dưới, mầm quay lên trên.
 ### q5
 id: cb1f32f4-0e41-4f7e-b8e8-3565f83384cc
 format: single_choice
-version: 1
+version: 2
 dok: 2
-> dựa trên ô Big trees, too (câu chính "A big mango tree grows from a seed.", hình cây xoài to)
-prompt.en: A mango seed grows into what?
-prompt.vi: Hạt xoài lớn lên thành cây gì?
+> dựa trên ô Root and shoot (hình hạt nảy mầm, mầm mọc ra từ hạt)
+prompt.en: Which one just came out of a seed?
+prompt.vi: Hình nào là cây vừa mọc ra từ hạt?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Each seed makes its own kind of plant.
-hint.vi: Hạt của cây nào thì mọc ra cây ấy.
-explanation_correct.en: Yes! Each seed grows its own plant.
-explanation_correct.vi: Đúng rồi! Hạt nào mọc ra cây nấy.
-explanation_wrong.en: The answer is the mango tree. It makes mangoes.
-explanation_wrong.vi: Đáp án là cây xoài. Cây xoài ra quả xoài.
-> DOK 2: áp ý "hạt nào ra cây nấy" vào hạt xoài. Từ SK-070 lô 3 ví dụ "each seed makes its own plant" (ô Seeds) không còn được đọc; bé dựa vào câu chính ô "Big trees, too" ("A big mango tree grows from a seed.") và gợi ý. Hai lựa chọn sai cũng là cây mọc từ hạt (lúa, sen), nên bé phải nghĩ "hạt nào ra cây nấy", không chỉ "cái gì mọc từ hạt". Gợi ý là cách nghĩ, không gọi tên cây xoài.
-> Lựa chọn đúng dùng `alt` riêng (không có chữ "mango" của câu hỏi).
+hint.en: Look for the very first leaves.
+hint.vi: Em tìm cây mới có lá đầu tiên nhé.
+explanation_correct.en: Yes! It just pushed out of the soil.
+explanation_correct.vi: Đúng rồi! Cây vừa nhú lên khỏi đất.
+explanation_wrong.en: The answer is the seedling. It is tiny.
+explanation_wrong.vi: Đáp án là cây mầm. Cây mới có lá đầu tiên.
+> DOK 2: áp dấu hiệu đã học (mầm mọc lên từ hạt) sang đám cây mầm chưa có trong bài.
 
-#### option q5_rice
+#### option q5_bud
 correct: false
-feedback.en: Rice plants grow from rice seeds.
-feedback.vi: Cây lúa mọc lên từ hạt thóc.
-label.en: rice plants
-label.vi: cây lúa
-image.brief: Dùng lại hình `tray_rice` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`. Từ khoá tìm ảnh (EN): young rice plants flooded paddy
-image.alt.en: Young rice in a wet field
-image.alt.vi: Lúa non trên ruộng nước
-> [CẦN KIỂM] Cây lúa mọc từ hạt thóc (gieo mạ từ thóc giống).
+feedback.en: This is a flower bud on a vine.
+feedback.vi: Đây là nụ hoa trên dây.
+label.en: flower bud
+label.vi: nụ hoa
+image.brief: Dùng lại hình `q3_bud` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa`.
+image.alt.en: Closed yellow petals on a vine
+image.alt.vi: Nụ hoa vàng trên dây
+
+#### option q5_sprout
+correct: true
+label.en: seedling
+label.vi: cây mầm
+image.brief: Dùng lại hình `q5_seedlings` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`.
+image.alt.en: Tiny first leaves in the soil
+image.alt.vi: Lá non bé xíu trên đất
 
 #### option q5_tree
-correct: true
-label.en: mango tree
-label.vi: cây xoài
-image.brief: Dùng lại hình `explore_big_tree`. Từ khoá tìm ảnh (EN): mango tree
-image.alt.en: A big round treetop of green leaves
-image.alt.vi: Tán tròn to đầy lá xanh
-> `alt` riêng ở chỗ này; ảnh, key, `brief` giữ như hình gốc.
-
-#### option q5_lotus
 correct: false
-feedback.en: A lotus grows from a lotus seed.
-feedback.vi: Cây sen mọc lên từ hạt sen.
-label.en: lotus
-label.vi: hoa sen
-image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
-image.alt.en: A lotus flower on a pond
-image.alt.vi: Bông hoa sen trên mặt ao
-> [CẦN KIỂM] Sen mọc được từ hạt sen (người trồng cũng trồng bằng ngó sen; câu chỉ nói "mọc lên từ hạt sen").
+feedback.en: This tree grew up long ago.
+feedback.vi: Cây này đã lớn từ lâu rồi.
+label.en: big tree
+label.vi: cây to
+image.brief: Dùng lại hình `q2_tree` ở bài `cay-quanh-em/cay-to-re-than-canh-la`.
+image.alt.en: A big tree
+image.alt.vi: Cây to
 
 ### q6
 id: 5c8868ba-04c5-410a-99ac-ff8c7a4eb2ca
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: trees_not_from_seeds
-> dựa trên ô Big trees, too (câu chính "A big mango tree grows from a seed.", hình cây xoài to)
-prompt.en: Only small plants grow from seeds.
-prompt.vi: Chỉ cây nhỏ mới mọc lên từ hạt.
+> dựa trên ô Big trees, too (câu chính "A big mango tree grows from a seed.")
+prompt.en: This big tree was once a small seed.
+prompt.vi: Cái cây to này ngày xưa là một hạt nhỏ.
 image.brief: Dùng lại hình `explore_big_tree`. Từ khoá tìm ảnh (EN): mango tree
 image.alt.en: A big mango tree
 image.alt.vi: Cây xoài to
-answer: false
-hint.en: Think of how a big tree started.
-hint.vi: Em nghĩ xem lúc đầu cây to là gì nhé.
-explanation_correct.en: A big mango tree grows from a seed.
-explanation_correct.vi: Cây xoài to cũng mọc lên từ một hạt.
-explanation_wrong.en: This is false. Big trees grow from seeds, too.
-explanation_wrong.vi: Câu này sai. Cây to cũng mọc lên từ hạt.
-feedback_true.en: A jackfruit tree grows from a seed, too.
-feedback_true.vi: Cây mít cũng mọc lên từ một hạt.
-> Câu misconception (`trees_not_from_seeds`), DOK 2: bé nghĩ "hạt bé xíu không thể thành cây to" sẽ chạm Đúng. Bé áp ô Big trees và câu q5 để bác câu nói. Câu chỉ kiểm một việc: cây to có mọc từ hạt không.
-> Hình là cây xoài to (vật bé phải nghĩ tới), không phải hạt hay cây non; không tự làm bằng chứng cho phía nào. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
-> Chữ "Only" giữ câu khẳng định (luật Explorer số năm); câu không nói "mọi cây mọc từ hạt".
+answer: true
+hint.en: Think of how trees start.
+hint.vi: Em nghĩ xem cây bắt đầu từ gì nhé.
+explanation_correct.en: Yes! Even tall trees start from seeds.
+explanation_correct.vi: Đúng rồi! Cây cao lớn cũng từ hạt mà ra.
+explanation_wrong.en: This is true. Big trees grow from seeds.
+explanation_wrong.vi: Câu này đúng. Cây to mọc lên từ hạt.
+feedback_false.en: A mango seed can become this tree.
+feedback_false.vi: Hạt xoài có thể lớn thành cây này.
+> Câu misconception (`trees_not_from_seeds`), DOK 2: bé nghĩ cây to không bắt đầu từ hạt nhỏ sẽ chạm Sai. Hình là cây xoài to (vật được nói tới).
 
 ## Từ vựng
 
@@ -526,19 +570,20 @@ image.alt.vi: Quả mít trên thân cây
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, q2, q3, q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** ảnh chụp thật, trừ ba hình vẽ cây đậu (SK-051 quyết định 10, 13). Không người nhìn rõ mặt; không bàn tay trẻ cầm hạt; không bao bì, gói hạt giống có chữ.
 - **Hình vẽ (mục `own`, `changes: ["drawn"]`, credit "Science Kids"; cùng nét, cùng nền với `bean-sprout.jpg`):** hạt đậu nảy mầm thấy rễ và mầm (`explore_sprout`, đã vẽ; hình gốc cả chủ đề: ô Học, q3, q4, từ `shoot`, từ `root`), một nhúm hạt đậu xanh trên đất (`q4_seed`, vẽ mới), cây đậu con trên đất (`q4_seedling`, vẽ mới). Ba thẻ q4 đều là hình vẽ. Kệ Chơi không có hình vẽ nào. *(E2 29/11 tối: ba hình vẽ này nay là ba thẻ bảng ráp; `q4_seed` → `arrange_seeds`, `q4_seedling` → `arrange_seedling` (đổi khoá mục ảnh), thẻ giữa dùng lại `explore_sprout`; câu q4 mới dùng lại `arrange_seeds` khung 4:3. Bảng ráp toàn hình vẽ; ảnh chụp `explore_seeds`, `soil` còn ở ô Học, q1, từ vựng.)*
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** hạt đậu xanh (`explore_seeds`), hạt mít (`explore_jackfruit_seeds`), cây đậu con trên đất (`soil`, từ 29/11; trước là `tray_seedling`, trước 18/11 là `q4_seedling`: thẻ Chơi, từ `soil`; designer đổi khoá mục ảnh `tray.tray_seedling` thành `vocab.soil`), cây xoài to (`explore_big_tree`).
 - *(Trước E2 29/11 tối; nay ba hình vẽ, xem mục trên.)* **Chơi `arrange_board` (SK-080, 29/11):** ba thẻ ảnh chụp crop vuông 1:1 (khung `arrange_card`), chủ thể giữa khung, cùng cỡ: hạt đậu xanh (`explore_seeds`), giá đỗ (`explore_dark` bài 2), cây đậu con (`soil`). Không ảnh mới, không nền. Ảnh `explore_jackfruit_seeds`, `explore_plants`, `tray_marble`, `q1_ball` không còn dùng ở Chơi bài này.
 - **Ảnh mới chỉ dùng ở bài này:** quả mít trên thân cây (`jackfruit_card`).
 - **Ảnh dùng lại:** bài 2 `explore_dark` (giá đỗ, món `tray_sprout`); *Sinh vật sống ở đâu?* bài 1 `explore_plants` (w1, món Chơi), bài 3 `explore_alive` (q1), `tray_marble` (món Chơi), bài 5 `tray_rice` (q5); *Cơ thể của em* bài 6 `explore_feel` (w2); *Thời tiết và các mùa* bài 1 `tray_ball` (món Chơi; từ 29/11 trỏ `q1_ball` ở bài `cay-quanh-em/cay-can-gi-de-lon`, nơi giữ brief gốc, cùng ảnh); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre, hình câu q1, q4, q5), `w1_lotus` (q1, q5).
-- **`alt` riêng:** q5 `q5_tree` dùng `explore_big_tree` với `alt` "A big tree with fruit" · "Cây to có quả".
+- **Ảnh Quiz (SK-193, thay các ảnh q nêu ở dòng trên):** q2 dùng lại tia nắng (mục ảnh chuyển từ bài 2), cốc nước (*Cơ thể của em*, con người cũng là động vật `q1_water`), đồi cát (*Sinh vật sống ở đâu?* `q4_dunes`). q5 dùng lại cây mầm `q5_seedlings` (*Sinh vật sống ở đâu?* bài một), cây bàng `q2_tree` (bài 3), nụ bí `q3_bud` (bài 4). q6 dùng `explore_big_tree`.
 - **Ảnh khó:** cây xoài thấy cả cây, không bị nhà, dây điện che.
 - **Màu:** Học: hạt `nau_dat`, nhiều hình nhiều cỡ `vang_hoe`, rễ và mầm `cham`, cả cây to `gi_dong`. Chơi: bảng `arrange_board` không dùng màu nhóm.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (seed, shoot). Chơi (SK-080, 29/11) `arrange_board` (`arrange`), `layout: row`, ba ô, ba thẻ bé đặt, không `fixed`; Explorer `one_slot_at_a_time`; `thinking_tool: sequence` ở frontmatter. Khởi động `true_false` (w1 Sai, w2 Sai). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q4 Đúng, q6 Sai; q4 từ E2 29/11 tối, trước là `order_sequence`). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`trees_not_from_seeds`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (seed, shoot). Chơi (SK-080, 29/11) `arrange_board` (`arrange`), `layout: row`, ba ô, ba thẻ bé đặt, không `fixed`; Explorer `one_slot_at_a_time`; `thinking_tool: sequence` ở frontmatter. Khởi động `true_false` (w1 Sai, w2 Sai). Quiz (SK-193) `single_choice` (q1, q2, q3, q5; ba lựa chọn), `true_false` (q4 Đúng, q6 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`trees_not_from_seeds`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** *(bỏ E2 29/11 tối; q4 nay `true_false` Đúng "Plant a seed upside down. The shoot still grows up.", giữ `id` cũ. Bảng ráp `row`: `arrange_seeds` → `arrange_sprouts` → `arrange_seedling`, ba hình vẽ.)* Thứ tự cũ `q4_seed`, `q4_sprout`, `q4_seedling`.
 - **Màn Chơi, ví dụ để kiểm (SK-080, từng ô một):** ô một sáng; chạm Hạt đậu nảy mầm → nảy về, đọc "Look! A little root and shoot came out."; chạm Hạt đậu xanh → vào ô một, ô hai sáng; chạm Hạt đậu nảy mầm → vào ô hai; chạm Cây đậu con → vào ô ba → đọc `done`, mũi tên sang Quiz. Không nút Xong.
 - **Hình đổi 18/11:** món `tray_sprout` (key giữ) nay dùng lại `explore_dark` bài 2; `tray_seedling` thành ảnh gốc (thay `q4_seedling`); `q4_seed`, `q4_seedling` là hình vẽ.

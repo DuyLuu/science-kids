@@ -184,36 +184,33 @@
       }
     },
     "q2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Flamboyant_(Delonix_regia)_leaves_2.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Flamboyant_%28Delonix_regia%29_leaves_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Flame tree leaves",
-      "author": "David E Mead",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung question của learn.explore.explore_flame_leaf.",
-      "crop": {
-        "left": 0.125,
-        "top": 0.125,
-        "width": 0.75,
-        "height": 0.75
-      }
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_rice": {
+      "same_as": "q5.q5_rice",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay"
+    },
+    "q2.q2_mustard": {
+      "same_as": "w1.w1_mustard"
+    },
+    "q2.q2_seedling": {
+      "same_as": "q5.q5_seedlings",
+      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     },
     "q3": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Young_banana_plant_7.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Young_banana_plant_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Young banana plant 7",
-      "author": "Denis kasozi",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung question của learn.explore.explore_banana_leaf.",
-      "crop": {
-        "left": 0.167,
-        "top": 0.125,
-        "width": 0.667,
-        "height": 0.75
-      }
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_banana": {
+      "same_as": "q5.q5_banana"
+    },
+    "q3.q3_almond": {
+      "same_as": "vocab.leaf",
+      "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
+    },
+    "q3.q3_flame": {
+      "same_as": "q1.q1_flame"
     },
     "q4": {
       "source": "Wikimedia Commons",
@@ -284,8 +281,7 @@
       }
     },
     "q6": {
-      "same_as": "learn.explore.explore_alive",
-      "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
+      "same_as": "learn.explore.explore_coconut_leaf"
     },
     "vocab.leaf": {
       "same_as": "vocab.leaf",

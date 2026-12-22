@@ -352,50 +352,50 @@ feedback.vi: Có gì đó bị cháy! Em biết nhờ đâu?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Sai, q5 Đúng, q6 Sai). Không `order_sequence`: các ý của bài không có thứ tự tự nhiên.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4, q6; ba lựa chọn), `true_false` (q2 Sai, q5 Đúng; SK-193). Không `order_sequence`: các ý của bài không có thứ tự tự nhiên.
 > Hình câu `single_choice` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe. Mọi lựa chọn là ảnh chụp. Không câu nào rủ bé tự nếm hay sờ.
 
 ### q1
 id: 87f0f3c4-9f4a-4810-8239-17ede5f3afe8
 format: single_choice
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Tastes (câu chính "Lime tastes sour.")
-prompt.en: Which one tastes sour?
-prompt.vi: Thứ nào có vị chua?
+> ôn bài nhin-ngui-va-nghe, ô Smell; dựa trên ô Many senses
+prompt.en: Eyes shut. Which one can you smell?
+prompt.vi: Nhắm mắt, em ngửi ra thứ nào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of a fruit you squeeze into water.
-hint.vi: Em nghĩ tới thứ quả vắt vào cốc nước nhé.
-explanation_correct.en: Yes! Green mangoes taste sour, too.
-explanation_correct.vi: Đúng rồi! Xoài xanh cũng có vị chua.
-explanation_wrong.en: The answer is the lime. Limes taste sour.
-explanation_wrong.vi: Đáp án là quả chanh. Chanh có vị chua.
-> DOK 1: nhớ lại ví dụ "sour lime" của ô "Tastes" (và bài 4; từ SK-070 lô 2 không còn được đọc: ảnh ô "Tastes" là quả chanh cắt đôi, câu chính có "sour", kệ Chơi có quả chanh ở nhóm "Sour", từ SK-071 là ảnh giỏ "Sour"; app không đọc câu ví dụ từ vựng). Đường, bánh mì là hai món bé đã gặp ở bài 4, bài 5. Không có muối trong câu (bát đường và bát muối trông giống nhau).
+hint.en: Think of walking past a bakery.
+hint.vi: Em nghĩ tới lúc đi ngang lò bánh nhé.
+explanation_correct.en: Yes! Your nose knows that yummy smell.
+explanation_correct.vi: Đúng rồi! Mũi em nhận ra mùi thơm đó.
+explanation_wrong.en: The answer is bread. It smells yummy.
+explanation_wrong.vi: Đáp án là bánh mì. Bánh mì thơm.
+> DOK 1: nhớ lại việc mũi nhận ra mùi bánh mì. SK-193: câu cũ hỏi vị chua, trùng ý vị ở q2, q4.
 
-#### option q1_lime
-correct: true
-label.en: lime
-label.vi: quả chanh
-image.brief: Dùng lại hình `q1` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): lime cut in half wooden board
-image.alt.en: A lime cut in half
-image.alt.vi: Quả chanh cắt đôi
-
-#### option q1_sugar
+#### option q1_rainbow
 correct: false
-feedback.en: Sugar tastes sweet on your tongue.
-feedback.vi: Đường có vị ngọt trên lưỡi em.
-label.en: sugar
-label.vi: đường
-image.brief: Dùng lại hình `tray_sugar` ở bài `co-the-cua-em/nam-giac-quan-cua-em`. Từ khoá tìm ảnh (EN): white sugar bowl spoon
-image.alt.en: A bowl of sugar
-image.alt.vi: Bát đường
+feedback.en: A rainbow is something you see.
+feedback.vi: Cầu vồng là thứ em nhìn thấy.
+label.en: rainbow
+label.vi: cầu vồng
+image.brief: Dùng lại hình `q1_rainbow` ở bài `co-the-cua-em/nhin-ngui-va-nghe`. Từ khoá tìm ảnh (EN): rainbow over green field
+image.alt.en: A rainbow over green fields
+image.alt.vi: Cầu vồng trên cánh đồng xanh
+
+#### option q1_ice
+correct: false
+feedback.en: Ice cubes have almost no smell.
+feedback.vi: Đá viên gần như không có mùi.
+label.en: ice cubes
+label.vi: đá viên
+image.brief: Dùng lại hình `q3_ice` (cùng bài). Từ khoá tìm ảnh (EN): ice cubes close up
+image.alt.en: Ice cubes
+image.alt.vi: Đá viên
 
 #### option q1_bread
-correct: false
-feedback.en: Fresh bread is soft and smells yummy.
-feedback.vi: Bánh mì mới nướng mềm và thơm.
+correct: true
 label.en: fresh bread
 label.vi: bánh mì mới nướng
 image.brief: Dùng lại hình `explore_bread` ở bài `co-the-cua-em/nhin-ngui-va-nghe`. Từ khoá tìm ảnh (EN): Vietnamese baguette
@@ -545,30 +545,51 @@ feedback_false.vi: Da ở bàn chân em cũng cảm nhận được.
 
 ### q6
 id: 89913d66-f1fe-46da-a217-13bf0a7562ca
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
 misconception: one_sense_at_a_time
-> dựa trên ô Many senses (câu chính và `fact` "You see, smell, taste and feel it.")
-prompt.en: You use one sense at a time.
-prompt.vi: Mỗi lúc em chỉ dùng được một giác quan.
-image.brief: Dùng lại hình `explore_taste` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): pho bowl steaming Vietnamese noodle soup
-image.alt.en: A bowl of noodle soup
-image.alt.vi: Bát mì nước
-answer: false
-hint.en: Think about lunch with your family.
-hint.vi: Em nghĩ tới bữa cơm cùng cả nhà nhé.
-explanation_correct.en: Eating soup, you see, smell and taste it.
-explanation_correct.vi: Khi ăn bát mì nước, em vừa nhìn, vừa ngửi, vừa nếm.
-explanation_wrong.en: This is false. You use many senses at once.
-explanation_wrong.vi: Câu này sai. Em dùng nhiều giác quan cùng một lúc.
-feedback_true.en: Your nose smells the soup as you eat.
-feedback_true.vi: Mũi em ngửi được mùi của bát mì nước khi em ăn.
-> `alt` riêng của chủ đề (bảng "alt riêng" ở `_topic.md`): bỏ chữ "hot" · "nóng" của `alt` gốc (quy ước không nhấn đồ nóng). Từ khoá chép đúng truy vấn đầu của hình gốc.
-> SK-164 (11/12, version giữ 1; G5): chữ bé nghe đổi từ "phở" sang "súp": hint q1 "Think of a fruit you squeeze on pho." · "…vắt vào bát phở nhé." → "…into water." · "…vắt vào cốc nước nhé."; `explanation_correct` "Eating pho, …" → "Eating soup, …" · "Khi ăn bát súp, …"; `feedback_true` "…the pho…" → "…the soup…" · "…mùi món súp…". Ảnh vẫn là bát phở (một bát súp mì); ô Many senses (xoài) đứng cạnh nên G5 đạt. `alt` q6 đổi "A bowl of pho" · "Bát phở" → "A bowl of noodle soup" · "Bát mì nước" (→ designer: sửa `alt` q6 trong JSON `nem-va-so.json`, giỏ Taste `:284` cùng ảnh sẽ sửa sau khi pm chốt; `alt` chỉ là nhãn VoiceOver). Câu vẫn DOK 2 (áp ô Many senses sang món khác); K10: `> dựa trên ô Many senses`; K12: hint q1 không nói tên đáp án.
-> Câu misconception (`one_sense_at_a_time`), bằng hình, DOK 2: bé còn nghĩ "mỗi lúc một giác quan" sẽ chạm Đúng. Bé áp ô "Many senses" (ăn xoài) vào một món mới (bát mì nước, câu nói "súp"). Câu chỉ kiểm một việc: một lúc có dùng được nhiều giác quan không.
-> Hình là bát mì nước (đúng vật bé ăn), không có người, không đẩy về phía nào. Gợi ý là cảnh quen (bữa cơm cả nhà), không trỏ tới ô Học. Phản hồi nói mũi ngửi thấy mùi khi ăn, không nói mũi giúp nếm.
-> `explanation_correct` đứng một mình cho thẻ "Ý sai → Ý đúng": "You use one sense at a time." → "Eating soup, you see, smell and taste it.".
+> dựa trên ô Many senses (câu chính và `fact`)
+prompt.en: Which one can you see and hear?
+prompt.vi: Thứ nào em vừa thấy, vừa nghe?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Which one makes a loud sound?
+hint.vi: Thứ nào phát ra tiếng thật to?
+explanation_correct.en: Yes! Your eyes and ears work together.
+explanation_correct.vi: Đúng rồi! Mắt và tai cùng làm việc.
+explanation_wrong.en: The answer is the ambulance. It is loud.
+explanation_wrong.vi: Đáp án là xe cứu thương. Xe kêu to.
+> Câu misconception (`one_sense_at_a_time`), DOK 2: bé phải nghĩ về hai giác quan cùng lúc cho một thứ.
+
+#### option q6_rainbow
+correct: false
+feedback.en: A rainbow makes no sound.
+feedback.vi: Cầu vồng không phát ra tiếng.
+label.en: rainbow
+label.vi: cầu vồng
+image.brief: Dùng lại hình `q1_rainbow` ở bài `co-the-cua-em/nhin-ngui-va-nghe`. Từ khoá tìm ảnh (EN): rainbow over green field
+image.alt.en: A rainbow over green fields
+image.alt.vi: Cầu vồng trên cánh đồng xanh
+
+#### option q6_siren
+correct: true
+label.en: ambulance
+label.vi: xe cứu thương
+image.brief: Dùng lại hình `q5_siren` ở bài `co-the-cua-em/nhin-ngui-va-nghe`. Từ khoá tìm ảnh (EN): ambulance light bar
+image.alt.en: The lights on an ambulance
+image.alt.vi: Đèn trên nóc xe cứu thương
+
+#### option q6_sun
+correct: false
+feedback.en: We cannot hear the Sun.
+feedback.vi: Mình không nghe được Mặt Trời.
+label.en: the Sun
+label.vi: Mặt Trời
+image.brief: Dùng lại hình `q3_sunny` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): bright sun blue sky
+image.alt.en: The bright sun in the sky
+image.alt.vi: Mặt Trời chói sáng trên trời
 
 ## Từ vựng
 
@@ -647,6 +668,7 @@ image.alt.vi: Đôi bàn chân trần trên bãi cỏ
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Ảnh mới (sáu):** `explore_feel` (quả mít nguyên quả, rõ gai; không bổ, không dao), `q4_bitter_melon` (mướp đắng nguyên quả, ảnh ngang), `q3_ice` (đá viên trong bát hay trên đĩa), `tray_green_mango` (xoài xanh nguyên quả, khác rõ màu xoài chín), `tray_salt` (bát muối hột trắng), `tray_soap` (bánh xà phòng không chữ khắc, không nhãn hiệu). `explore_feel` và `q4_bitter_melon` là hình gốc của cả chủ đề: giữ đúng key.
 - **Hình vẽ mới:** không có.
 - **Hình dùng lại:**

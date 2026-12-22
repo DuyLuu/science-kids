@@ -437,19 +437,19 @@ image.alt.vi: Nòng nọc dưới nước
 ### q4
 id: 78a4062e-75ae-4e58-876e-fcfb690f3bd5
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Which one will grow into a frog?
-prompt.vi: Cái nào sẽ lớn lên thành con ếch?
+prompt.en: Which eggs are laid in water?
+prompt.vi: Trứng nào được đẻ dưới nước?
 image.brief: Dùng lại hình `q1`. Từ khoá tìm ảnh (EN): village pond duckweed bank
 image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
-hint.en: Remember the Amphibians picture.
-hint.vi: Em nhớ hình Lưỡng cư nhé.
-explanation_correct.en: Yes! Frog eggs turn into tadpoles.
-explanation_correct.vi: Đúng rồi! Trứng ếch biến thành nòng nọc.
-explanation_wrong.en: The answer is the frog eggs. They are soft, in water.
-explanation_wrong.vi: Đáp án là trứng ếch. Trứng ếch mềm, nằm dưới nước.
+hint.en: Think of soft eggs like jelly.
+hint.vi: Em nghĩ tới những quả trứng mềm như thạch nhé.
+explanation_correct.en: Yes! Frogs lay soft eggs in ponds.
+explanation_correct.vi: Đúng rồi! Ếch đẻ trứng mềm dưới ao.
+explanation_wrong.en: The answer is the frog eggs. They are soft.
+explanation_wrong.vi: Đáp án là trứng ếch. Trứng ếch rất mềm.
 > dựa trên ô Amphibians (`fact`: ếch đẻ trứng mềm như thạch dưới nước) và ô Baby frogs (nòng nọc là ếch con); trứng gà bé đã gặp ở ô Eggs bài ba, cá chép ở ô Fish.
 > SK-081 (29/11 tối, nháp AI): câu mới thay câu `order_sequence` cũ (trứng ếch → nòng nọc → ếch), vì bảng Chơi nay là đúng vòng đó. Vai câu q4 (áp dụng) và DOK 2 giữ: bé so hai loại trứng, trứng ếch mềm như thạch, nằm dưới nước (`fact` ô "Amphibians") với trứng gà vỏ cứng trong ổ rơm (bài ba), rồi chọn cái sẽ thành ếch. Ô mốc của bảng Chơi là trứng ếch, nên đáp án không là ảnh mới; lựa chọn sai trứng gà bé đã gặp ở bài ba (ô Học "Eggs"), cá chép ở ô Học "Fish" hôm nay.
 > Khoá `q4_eggs` giữ (hình gốc; *Lớn lên* bài 4 trỏ `q4_eggs` ở bài này).
@@ -473,16 +473,15 @@ image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat
 image.alt.en: Eggs in a nest of straw
 image.alt.vi: Trứng trong ổ rơm
 
-#### option q4_carp
+#### option q4_duck_eggs
 correct: false
-feedback.en: This carp is a grown fish.
-feedback.vi: Con cá chép này là cá đã lớn.
-label.en: carp
-label.vi: cá chép
-image.brief: Dùng lại hình `explore_fish`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
-image.alt.en: A carp swimming
-image.alt.vi: Con cá chép đang bơi
-> `alt` ba lựa chọn tả đồng đều (vật, chỗ), không chữ "frog" ở hai lựa chọn sai. [CẦN KIỂM] Trứng gà có vỏ cứng; trứng ếch không có vỏ cứng, có lớp màng như thạch.
+feedback.en: A duck lays eggs in a nest.
+feedback.vi: Vịt đẻ trứng trong ổ.
+label.en: duck eggs
+label.vi: trứng vịt
+image.brief: Dùng lại hình `q4_egg` ở bài `lon-len/con-vat-de-trung`. Từ khoá tìm ảnh (EN): duck eggs nest
+image.alt.en: Many smooth white shells
+image.alt.vi: Nhiều vỏ trắng nhẵn
 
 ### q5
 id: 0b73d990-95f8-4cc1-be48-b983512275bc
@@ -631,6 +630,7 @@ image.alt.vi: Con ếch kêu trên lá khô
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q4, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật; hình câu q5 là hình vẽ sân nhà dùng lại của *Hô hấp* (hình câu hỏi).
 - **Ảnh cần tìm (sáu):**
   - Học (hai): cá chép bơi trong nước; đàn nòng nọc.

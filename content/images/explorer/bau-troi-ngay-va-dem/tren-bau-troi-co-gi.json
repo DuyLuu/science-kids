@@ -127,7 +127,12 @@
       "lesson": "bau-troi-ngay-va-dem/mat-trang-doi-hinh"
     },
     "q2": {
-      "same_as": "learn.explore.explore_near"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_stars": {
+      "same_as": "learn.explore.explore_twinkle",
+      "lesson": "bau-troi-ngay-va-dem/cac-vi-sao"
     },
     "q3": {
       "same_as": "learn.explore.explore_cloudy",
@@ -285,6 +290,14 @@
       "same_as": "learn.explore.explore_sunrise",
       "lesson": "bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan",
       "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_sunrise` (bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan) → ảnh gốc bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan learn.explore.explore_sunrise"
+    },
+    "q2.q2_sun": {
+      "same_as": "q3.q3_sunny",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    },
+    "q2.q2_sparrow": {
+      "same_as": "q6.q6_sparrow",
+      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
     }
   }
 }

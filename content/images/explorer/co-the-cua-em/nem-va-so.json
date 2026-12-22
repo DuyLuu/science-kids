@@ -178,37 +178,12 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q1.q1_lime": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lime-Whole-Split.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Lime-Whole-Split.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Lime-Whole-Split",
-      "author": "Evan-Amos",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.5,
-        "top": 0.2919,
-        "width": 0.5,
-        "height": 0.4163
-      },
-      "note": "Chép mục gốc discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao q1 (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · Cắt lấy nửa quả chanh cắt đôi (ảnh gốc có cả quả nguyên)."
+    "q1.q1_rainbow": {
+      "same_as": "q1.q1_rainbow",
+      "lesson": "co-the-cua-em/nhin-ngui-va-nghe"
     },
-    "q1.q1_sugar": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:A_Bowl_of_Sugar_2.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/A_Bowl_of_Sugar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A Bowl of Sugar 2",
-      "author": "Sparkveela",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.02,
-        "top": 0.32,
-        "width": 0.82,
-        "height": 0.4373
-      },
-      "note": "Designer (agent) 17/11, SK-049: bát gốm đựng đầy đường cát trắng. Mọi crop bỏ hộp in chữ ở mép phải. Hình gốc của chủ đề."
+    "q1.q1_ice": {
+      "same_as": "q3.q3_ice"
     },
     "q1.q1_bread": {
       "same_as": "q4.q4_bread",
@@ -303,7 +278,20 @@
       "note": "Designer (agent) 17/11, SK-049: hai quả mướp đắng xanh nằm ngang trên nền trắng; crop lấy quả trên, bỏ dấu ngày giờ ở góc dưới. Đầu phải quả hơi bị cắt ở mép ảnh gốc. Hình gốc của chủ đề."
     },
     "q4.q4_lime": {
-      "same_as": "q1.q1_lime"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lime-Whole-Split.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Lime-Whole-Split.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lime-Whole-Split",
+      "author": "Evan-Amos",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.5,
+        "top": 0.2919,
+        "width": 0.5,
+        "height": 0.4163
+      },
+      "note": "SK-193: chuyển từ q1.q1_lime. Chép mục gốc discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao q1 · Cắt lấy nửa quả chanh cắt đôi."
     },
     "q4.q4_banana": {
       "source": "Wikimedia Commons",
@@ -338,20 +326,20 @@
       "note": "Designer (agent) 17/11, SK-049: đôi bàn chân trần (người lớn, gan bàn chân hướng về máy ảnh) trên bãi cỏ xanh, chỉ thấy bàn chân, cẳng chân, gấu quần; không mặt, không giày dép, không vết thương. Không tìm được ảnh hợp lệ bàn chân trẻ em trên cỏ. Hình gốc của chủ đề."
     },
     "q6": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:The_Big_Bowl_-_The_Big_Bowl_2024-12-18.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Big_Bowl_-_The_Big_Bowl_2024-12-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "The Big Bowl - The Big Bowl 2024-12-18",
-      "author": "Andy Li",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.02,
-        "top": 0.2514,
-        "width": 0.66,
-        "height": 0.6573
-      },
-      "note": "Chép mục gốc discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao learn.explore.explore_taste (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · Bát mì nước bò viên và đĩa rau trên bàn gỗ, không người; cắt bỏ giấy gói đũa có chữ ở bên phải."
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q6.q6_rainbow": {
+      "same_as": "q1.q1_rainbow",
+      "lesson": "co-the-cua-em/nhin-ngui-va-nghe"
+    },
+    "q6.q6_siren": {
+      "same_as": "q5.q5_siren",
+      "lesson": "co-the-cua-em/nhin-ngui-va-nghe"
+    },
+    "q6.q6_sun": {
+      "same_as": "q3.q3_sunny",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
     },
     "vocab.taste": {
       "source": "Wikimedia Commons",

@@ -255,20 +255,7 @@
       "same_as": "q3.q3_eye"
     },
     "q6": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:FARM_YOUNGSTERS_PLAYING_AT_SUNSET_NEAR_THEIR_HOME_IN_RIPLEY_-_NARA_-_547738.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/FARM_YOUNGSTERS_PLAYING_AT_SUNSET_NEAR_THEIR_HOME_IN_RIPLEY_-_NARA_-_547738.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Children playing at sunset",
-      "author": "Charles O'Rear",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:FARM_YOUNGSTERS_PLAYING_AT_SUNSET_NEAR_THEIR_HOME_IN_RIPLEY_-_NARA_-_547738.jpg",
-      "crop": {
-        "left": 0.1049,
-        "top": 0.05,
-        "width": 0.7902,
-        "height": 0.88
-      },
-      "note": "Chép mục gốc discoverer/ho-hap/tho-khi-chay-nhay learn.explore.explore_faster (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · NARA Documerica, bóng trẻ chạy nhảy ngược sáng, cắt bỏ viền phim; đề xuất sửa alt (không phải đá bóng)"
+      "same_as": "learn.explore.explore_legs"
     },
     "vocab.elbow": {
       "own": {

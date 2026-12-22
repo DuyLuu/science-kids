@@ -407,6 +407,53 @@ image.alt.en: A sparrow on a branch
 image.alt.vi: Chim sẻ đậu trên cành
 
 ### q2
+id: 4ba46e94-f23d-41ba-ab67-2e8cf9be7f73
+format: single_choice
+version: 2
+dok: 1
+> dựa trên ô Spiders (câu chính "A spider has eight legs.") và ô Lots of legs (câu chính "Millipedes have lots of legs.")
+> SK-193 (22/12): câu đúng/sai thứ ba, đổi sang so số chân.
+prompt.en: Which one has more legs than a spider?
+prompt.vi: Con nào nhiều chân hơn con nhện?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: A spider has eight. Look for lots.
+hint.vi: Nhện có tám chân. Em tìm con nhiều hơn nhé.
+explanation_correct.en: Yes! A millipede has lots of legs.
+explanation_correct.vi: Đúng rồi! Cuốn chiếu có rất nhiều chân.
+explanation_wrong.en: The answer is the millipede. It has lots of legs.
+explanation_wrong.vi: Đáp án là cuốn chiếu. Nó có rất nhiều chân.
+
+#### option q2_butterfly
+correct: false
+feedback.en: A butterfly has six legs.
+feedback.vi: Bướm có sáu chân.
+label.en: butterfly
+label.vi: con bướm
+image.brief: Dùng lại hình `q4_butterfly`. Từ khoá tìm ảnh (EN): butterfly flower
+image.alt.en: Orange wings on a flower
+image.alt.vi: Đôi cánh cam trên bông hoa
+
+#### option q2_millipede
+correct: true
+label.en: millipede
+label.vi: cuốn chiếu
+image.brief: Dùng lại hình `q6_millipede` ở bài `sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho`. Từ khoá tìm ảnh (EN): millipede leaf
+image.alt.en: A long dark body on a leaf
+image.alt.vi: Thân dài, sẫm màu trên lá
+
+#### option q2_lizard
+correct: false
+feedback.en: A lizard has four legs.
+feedback.vi: Thằn lằn có bốn chân.
+label.en: lizard
+label.vi: thằn lằn
+image.brief: Dùng lại hình `q5_lizard` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): lizard rock
+image.alt.en: A scaly animal on a rock
+image.alt.vi: Con vật có vảy trên đá
+
+### q3
 id: d45a8c6f-c68c-48e5-95df-9e17770bce03
 format: true_false
 version: 1
@@ -429,28 +476,6 @@ feedback_false.en: A fish has a backbone inside its body.
 feedback_false.vi: Cá có xương sống bên trong thân.
 > Hình là cá chép đang bơi, không thấy xương; ô Học dùng bộ xương khủng long, nên câu này áp ý vào một con vật khác.
 > Gợi ý đổi 25/11 (SK-070 lô 1): bản trước "Remember the Backbone picture." · "Em nhớ lại ô Xương sống nhé." trỏ vào ví dụ một ô "Backbone" ("fish, birds and mammals"), mà app không đọc `examples` nữa. Gợi ý mới trỏ vào điều bé biết ở mâm cơm (xương cá), không nói Đúng hay Sai. Cần sinh lại hai clip `hint` (EN, VI).
-
-### q3
-id: 4ba46e94-f23d-41ba-ab67-2e8cf9be7f73
-format: true_false
-version: 1
-dok: 1
-prompt.en: A spider has six legs.
-prompt.vi: Con nhện có sáu chân.
-image.brief: Dùng lại hình `explore_spiders`. Từ khoá tìm ảnh (EN): garden orb spider web
-image.alt.en: A spider in its web
-image.alt.vi: Con nhện trên mạng tơ
-answer: false
-hint.en: Count the legs on the spider.
-hint.vi: Em đếm chân con nhện nhé.
-explanation_correct.en: A spider has eight legs, not six.
-explanation_correct.vi: Con nhện có tám chân, không phải sáu chân.
-> dựa trên ô Spiders (con nhện có tám chân; ảnh nhện thấy tám chân) và ô Insects (côn trùng có sáu chân).
-explanation_wrong.en: This is false. A spider has eight legs.
-explanation_wrong.vi: Câu này sai. Con nhện có tám chân.
-feedback_true.en: Count again: a spider has eight legs.
-feedback_true.vi: Em đếm lại nhé: con nhện có tám chân.
-> Câu nhớ lại ô "Spiders". Bé hay gọi nhện là côn trùng (ý này không gắn key). Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!". Gợi ý chỉ vào điều nhìn thấy; đếm tám chân trên ảnh là việc của câu, không lộ đáp án qua chữ.
 
 ### q4
 id: c195016c-e913-4957-b2eb-de78eb52dc2f
@@ -649,6 +674,7 @@ image.alt.vi: Đàn kiến vàng làm tổ bằng lá
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật, ảnh ngang, con vật nằm ngang khung. Một câu, một kệ một loại hình.
 - **Ảnh cần tìm (bảy):** châu chấu trên lá; nhện vườn trên mạng tơ; cua đồng trên bùn; cuốn chiếu trên lá khô; kiến trên lá; bướm trên hoa; đàn kiến vàng làm tổ (thẻ).
 - **Không gây sợ:** nhện nhỏ, chụp vừa, không cận răng nanh, không phải nhện lông to; cuốn chiếu trên lá, không bò trên da người. Không có ảnh rết, bọ cạp (chỉ có trong ví dụ chữ).

@@ -292,7 +292,7 @@ feedback.vi: Em nhìn hình dáng, đừng nhìn màu nhé.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4, ba thẻ).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q2, q5; ba lựa chọn), `true_false` (q3 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ).
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 
 ### q1
@@ -344,48 +344,72 @@ image.alt.vi: Thân cây to
 
 ### q2
 id: 466c2b4a-b5f7-418e-b695-35230288e84f
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Trunk (`fact` "Bark is like a tree's skin.", hình thân cây vỏ sần)
-prompt.en: Bark covers a tree trunk.
-prompt.vi: Vỏ cây bọc quanh thân cây.
-image.brief: Dùng lại hình `tray_bark`. Từ khoá tìm ảnh (EN): tree bark close-up
-image.alt.en: Rough tree bark
-image.alt.vi: Vỏ cây sần sùi
-answer: true
-hint.en: Look at the rough brown outside.
-hint.vi: Em nhìn lớp ngoài sần sùi màu nâu nhé.
-explanation_correct.en: Yes! Bark keeps the trunk safe.
-explanation_correct.vi: Đúng rồi! Vỏ cây bảo vệ thân cây.
-explanation_wrong.en: This is true. Bark is the trunk's outside.
-explanation_wrong.vi: Câu này đúng. Vỏ cây là lớp ngoài của thân.
-feedback_false.en: This rough bark wraps the trunk.
-feedback_false.vi: Lớp vỏ sần sùi này bọc quanh thân cây.
-> DOK 1: nhớ lại `fact` ô Trunk ("Bark is like a tree's skin."; từ SK-070 lô 3 ví dụ một không còn được đọc). Hình là vỏ cây (vật được nói tới).
-> [CẦN KIỂM] Vỏ cây bảo vệ thân cây (từ khoá `trunk` của sườn).
+> dựa trên ô Trunk (câu chính "The trunk holds up the branches and leaves.", hình thân cây to)
+prompt.en: Which one has a thick trunk?
+prompt.vi: Cái nào có thân to và chắc?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Look for one thick, hard part.
+hint.vi: Em tìm phần thân to, cứng nhé.
+explanation_correct.en: Yes! An almond tree has a thick trunk.
+explanation_correct.vi: Đúng rồi! Cây bàng có thân to và chắc.
+explanation_wrong.en: The answer is the almond tree. Its trunk is thick.
+explanation_wrong.vi: Đáp án là cây bàng. Thân cây bàng rất to.
+> DOK 1: nhận ra thân cây ở một cây (cây bàng). Prompt dùng "which one", không dùng chữ "plant" để không lộ câu q6. SK-193: thay câu "Bark covers a tree trunk." (Đúng, khó ai cãi).
+
+#### option q2_rice
+correct: false
+feedback.en: Rice has thin, soft stems.
+feedback.vi: Cây lúa thân nhỏ và mềm.
+label.en: rice
+label.vi: cây lúa
+image.brief: Dùng lại hình `tray_rice` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`.
+image.alt.en: Young rice in a wet field
+image.alt.vi: Lúa non trên ruộng nước
+
+#### option q2_tree
+correct: true
+label.en: Indian almond tree
+label.vi: cây bàng
+image.brief: Dùng lại hình `explore_tree`.
+image.alt.en: An Indian almond tree
+image.alt.vi: Cây bàng
+
+#### option q2_lotus
+correct: false
+feedback.en: A lotus stalk is thin and soft.
+feedback.vi: Cuống sen nhỏ và mềm.
+label.en: lotus
+label.vi: hoa sen
+image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`.
+image.alt.en: A lotus flower on a pond
+image.alt.vi: Bông hoa sen trên mặt ao
 
 ### q3
 id: 6896a830-4bc5-4073-a64c-fa5a397e07bc
 format: true_false
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Trunk (câu chính "The trunk holds up the branches and leaves.", hình cành toả ra từ thân)
-prompt.en: Branches grow out of the roots.
-prompt.vi: Cành cây mọc ra từ rễ.
+prompt.en: Branches grow out of the trunk.
+prompt.vi: Cành cây mọc ra từ thân cây.
 image.brief: Dùng lại hình `mango_card` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): mango tree fruit
 image.alt.en: Mangoes on a tree
 image.alt.vi: Những quả xoài trên cây
-answer: false
+answer: true
 hint.en: Think of the tree, from roots to top.
 hint.vi: Em nghĩ cây từ gốc lên ngọn nhé.
-explanation_correct.en: Branches grow out from the trunk.
-explanation_correct.vi: Cành cây mọc ra từ thân cây.
-explanation_wrong.en: This is false. Branches grow from the trunk.
-explanation_wrong.vi: Câu này sai. Cành mọc ra từ thân.
-feedback_true.en: Roots stay under the ground.
-feedback_true.vi: Rễ nằm dưới mặt đất.
-> DOK 1: nhớ lại câu chính ô Trunk ("The trunk holds up the branches and leaves.") và ảnh ô đó (cành toả ra từ thân); từ SK-070 lô 3 ví dụ ba không còn được đọc. Hình là cành mang quả (vật được nói tới), không thấy gốc nên không tự làm bằng chứng.
+explanation_correct.en: Yes! Branches grow out from the trunk.
+explanation_correct.vi: Đúng rồi! Cành cây mọc ra từ thân.
+explanation_wrong.en: This is true. The trunk holds the branches.
+explanation_wrong.vi: Câu này đúng. Thân cây đỡ các cành.
+feedback_false.en: Roots stay under the ground.
+feedback_false.vi: Rễ nằm dưới mặt đất.
+> DOK 1: nhớ lại câu chính ô Trunk. Bé nghĩ cành mọc từ rễ sẽ chạm Sai. SK-193: câu cũ "Branches grow out of the roots." (Sai) đổi thành câu đúng để cân đúng, sai. Hình là cành mang quả, không thấy gốc.
 
 ### q4
 id: d6e1b9a1-e430-4a6c-b4d4-76231bcc5ae0
@@ -571,10 +595,12 @@ image.alt.vi: Hoa đỏ trên cây trụi lá
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Hình chính không phải cây đa. Không trẻ em nhìn rõ mặt ở sân trường.
 - **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** cây bàng cả cây (`explore_tree`), rễ to ở gốc cây (`explore_roots`), thân cây to nhìn từ gốc lên (`explore_tree_trunk`).
 - **Ảnh mới chỉ dùng ở bài này:** vỏ cây cận cảnh (`tray_bark`), cây gạo nở hoa (`kapok_card`).
 - **Ảnh dùng lại:** bài 2 `explore_dark` (w1, `alt` riêng); *Sinh vật sống ở đâu?* bài 1 `explore_plants` (q5), bài 3 `explore_alive` (món Chơi, q1, q4), `almond_card` (món Chơi), bài 6 `explore_trunk` (w2); *Thời tiết và các mùa* bài 2 `tray_cicada` (món Chơi), bài 4 `mango_card` (ô Branches and leaves, q3, từ `branch`; cả ba chỗ trỏ thẳng về `mango_card`, sửa 18/11 theo rà chữ tester C1); *Gọi tên và nhóm động vật* bài 3 `tray_sparrow` (món Chơi; trỏ thẳng về ảnh gốc, không qua *Chuỗi thức ăn* bài 4, sửa 18/11 C1); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre), `w1_lotus` (q5).
+- **Ảnh q2 (SK-193):** thẻ đáp án là cây bàng, dùng chung ảnh của câu q6 (4:3, thấy rõ thân); ảnh hiện hai lần trong lượt, ở hai câu hỏi hai điều khác nhau.
 - **`alt` riêng:** w1 dùng `explore_dark` với `alt` "A handful of bean sprouts" · "Một nắm giá đỗ".
 - **Ảnh khó:** rễ cây to trồi lên ở gốc mà không phải cây đa hay rễ phụ; ba thẻ q4 (rễ, thân, lá) cắt vuông, mỗi thẻ chỉ một bộ phận; cây gạo đúng loài.
 - **Màu:** Học: cây to là thực vật `gi_dong`, rễ `nau_dat`, thân cây `vang_hoe`, cành và lá `cham`. Giỏ: lá `gi_dong`, rễ `nau_dat`, thân cây `vang_hoe` (nhóm `limit` `do_son` cũ đã bỏ).
@@ -593,7 +619,7 @@ image.alt.vi: Hoa đỏ trên cây trụi lá
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (tree, tree_trunk, branch). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_leaves`, `tray_root`, `tray_trunk`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `true_false` (w1 Sai, w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`trees_not_plants`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (tree, tree_trunk, branch). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_leaves`, `tray_root`, `tray_trunk`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `true_false` (w1 Sai, w2 Đúng). Quiz (SK-193) `single_choice` (q1, q2, q5; ba lựa chọn), `true_false` (q3 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`trees_not_plants`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_roots`, `q4_trunk`, `q4_leaves`.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Leaves" mở; chạm Vỏ cây → thẻ về kệ, đọc `feedback` ("What does this bark wrap around?"); chạm Lá bàng xanh, Lá bàng đỏ → giỏ đóng, giỏ "Roots" mở; chạm Vỏ cây → về kệ, đọc `feedback`; chạm Rễ to ở gốc → giỏ đóng, giỏ "Trunk" mở; chạm Vỏ cây → `done` và mũi tên sang Quiz.
 - **Khay cũ (lịch sử, `fill_no_limit`, SK-072):** ba nhóm `required`, nhóm `limit` Animals on trees, bảy món; ví dụ kiểm cũ không còn dùng.

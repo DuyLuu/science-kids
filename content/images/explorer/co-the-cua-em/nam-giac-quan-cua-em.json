@@ -214,13 +214,13 @@
     },
     "q2": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Jasminum_sambac_ou_jasmin_sambac_01.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Jasminum_sambac_ou_jasmin_sambac_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Jasminum sambac ou jasmin sambac 01",
-      "author": "Azogbonon",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Chép mục gốc discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the w2 (same_as không trỏ sang nhóm tuổi khác hoặc khung khác)"
+      "source_url": "https://commons.wikimedia.org/wiki/File:20190626_Night_forest_07.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/20190626_Night_forest_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "20190626 Night forest 07",
+      "author": "Sergey A.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-193: chép mục `q3` ở discoverer/anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien."
     },
     "q3": {
       "same_as": "w1",
@@ -264,12 +264,8 @@
       "lesson": "co-the-cua-em/bo-phan-ben-trong-co-the"
     },
     "q6": {
-      "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.q5.q5_hand.jpg",
-        "method": "drawn"
-      },
-      "title": "A hand",
-      "note": "Chép mục gốc discoverer/nao-bo-va-giac-quan/day-than-kinh-truyen-tin q5.q5_hand (same_as không trỏ sang nhóm tuổi khác hoặc khung khác)"
+      "same_as": "tray.tray_kite",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
     },
     "vocab.sense": {
       "composed": {
@@ -382,26 +378,17 @@
       },
       "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_taste` ở discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
     },
-    "q3.q3_think": {
-      "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/nao-dieu-khien-co-the.q2.q2_brain.jpg",
-        "method": "drawn"
-      },
-      "title": "A brain",
-      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q2.q2_brain` ở discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the (same_as không qua nhóm tuổi; brief `q2_brain`)."
+    "q3.q3_rainbow": {
+      "same_as": "q1.q1_rainbow",
+      "lesson": "co-the-cua-em/nhin-ngui-va-nghe"
     },
-    "q3.q3_bend": {
-      "same_as": "tray.tray_knee",
-      "lesson": "co-the-cua-em/bo-phan-ben-ngoai-co-the",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `tray_knee` (co-the-cua-em/bo-phan-ben-ngoai-co-the) → ảnh gốc co-the-cua-em/bo-phan-ben-ngoai-co-the tray.tray_knee"
+    "q3.q3_sun": {
+      "same_as": "q3.q3_sunny",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
     },
-    "q3.q3_hear": {
-      "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/nao-dieu-khien-co-the.w1.w1_ear.jpg",
-        "method": "drawn"
-      },
-      "title": "An ear",
-      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w1.w1_ear` ở discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the (same_as không qua nhóm tuổi; brief `w1_ear`)."
+    "q3.q3_pillow": {
+      "same_as": "q3.q3_pillow",
+      "lesson": "co-the-cua-em/nem-va-so"
     }
   }
 }

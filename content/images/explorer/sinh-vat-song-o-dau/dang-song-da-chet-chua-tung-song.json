@@ -366,12 +366,31 @@
       "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     },
     "q5.q5_plants": {
-      "same_as": "learn.explore.explore_plants",
-      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_plants` (sinh-vat-song-o-dau/vat-song-hay-khong-song) → ảnh gốc sinh-vat-song-o-dau/vat-song-hay-khong-song learn.explore.explore_plants"
+      "same_as": "q5.q5_seedlings",
+      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     },
     "q3.q3_stick": {
       "same_as": "q5.q5_stick"
+    },
+    "q1.q1_stone": {
+      "same_as": "q5.q5_stone",
+      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
+    },
+    "q5.q5_bottle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bottle_of_Water.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bottle_of_Water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A bottle of water",
+      "author": "Jiafei Slay Queen",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q4.q4_bottle` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không qua nhóm tuổi; brief `q4_bottle`).",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1.0,
+        "height": 0.3
+      }
     }
   }
 }

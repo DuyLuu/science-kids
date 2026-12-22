@@ -100,7 +100,18 @@
       "note": "Designer (agent) 20/11 vẽ bằng SVG theo style E giấy cắt (Duy cho phép ở SK-058; lượt 3 sửa A3, A4 của tester): lớp giấy phẳng, không nét viền, không gradient, không chữ; bóng giấy nướng sẵn. Kệ Chơi bài 3 và hai câu q2, q5 bài 3 đổi sang toàn hình vẽ (không có ảnh trưa nắng hợp lệ, xem SK-061 Ghi chú designer lượt 3), để mỗi câu, mỗi kệ một kiểu hình. Bản khung 2:1 của tray_streetlights cho thẻ ba lựa chọn. JPEG 1024×512."
     },
     "q3": {
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_noon": {
+      "same_as": "q4.q4_noon"
+    },
+    "q3.q3_sunset": {
       "same_as": "learn.explore.explore_sunset"
+    },
+    "q3.q3_night": {
+      "same_as": "learn.explore.explore_starry",
+      "lesson": "bau-troi-ngay-va-dem/cac-vi-sao"
     },
     "q4": {
       "same_as": "w1",

@@ -303,7 +303,7 @@ feedback.vi: Em nhìn xem, mọi phía đều có bờ không?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1 ba lựa chọn, q3 hai lựa chọn, q5 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q2, q5; ba lựa chọn), `true_false` (q3 Đúng, q6 Đúng), `order_sequence` (q4). SK-193 (22/12).
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Mọi lựa chọn là ảnh chụp bé đã gặp hôm nay (ô Học hay kệ Chơi); câu q4 có ảnh ao của chủ đề #1 (thẻ xếp thứ tự, không có một đáp án riêng).
 
 ### q1
@@ -355,64 +355,73 @@ image.alt.vi: Nước xanh mênh mông tới chân trời
 
 ### q2
 id: 58d1df9c-4684-4762-93c5-a90f763eafd8
-format: true_false
-version: 1
-dok: 1
-> dựa trên ô Lake (câu chính "A lake has land all around it.").
-prompt.en: A lake has land all around it.
-prompt.vi: Hồ có đất bao quanh.
-image.brief: Dùng lại hình `explore_lake`. Từ khoá tìm ảnh (EN): calm lake trees shore
-image.alt.en: Calm water ringed by trees
-image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
-answer: true
-hint.en: Look at the edges of the water.
-hint.vi: Em nhìn mép nước quanh hồ nhé.
-explanation_correct.en: Yes! You can see the far bank.
-explanation_correct.vi: Đúng rồi! Em nhìn thấy cả bờ bên kia.
-explanation_wrong.en: This is true. Land surrounds a lake.
-explanation_wrong.vi: Câu này đúng. Đất bao quanh hồ.
-feedback_false.en: Trees grow on the banks all around.
-feedback_false.vi: Cây mọc trên bờ quanh hồ.
-> DOK 1: nhớ lại câu chính ô Lake. Hình là đúng vật được nói tới.
-
-### q3
-id: 1d1f4799-1ea3-4919-a119-9dda86de8a56
 format: single_choice
-version: 1
+version: 2
 dok: 1
-> dựa trên ô By the river (câu chính "People live, travel and fish by rivers.").
-prompt.en: Where can a boat carry people?
-prompt.vi: Thuyền chở người đi ở đâu?
+> dựa trên ô By the river (`fact` "Many old cities grew up beside big rivers.").
+prompt.en: Where did many old cities grow?
+prompt.vi: Nhiều thành phố xưa mọc lên ở đâu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think how far a boat can travel.
-hint.vi: Em nghĩ xem thuyền đi được bao xa nhé.
-explanation_correct.en: Yes! Boats go up and down rivers.
-explanation_correct.vi: Đúng rồi! Thuyền đi ngược xuôi trên sông.
-explanation_wrong.en: The answer is the river. Boats travel far there.
-explanation_wrong.vi: Đáp án là dòng sông. Thuyền đi được rất xa trên sông.
-> DOK 1: nhớ lại ý chính ba (người đi lại bên sông, ví dụ một ô By the river). Hai ảnh bé đã gặp hôm nay (ô Học, kệ Chơi). `alt` đáp án ("A busy riverbank by a bridge") không có chữ của câu hỏi. *(SK-071 bước 2, 29/11: bể bơi không còn ở Chơi; xem dòng `>` dưới lựa chọn `q3_pool`.)*
+hint.en: Think where people get fresh water.
+hint.vi: Em nghĩ xem người ta lấy nước ngọt ở đâu nhé.
+explanation_correct.en: Yes! People there had water and boats.
+explanation_correct.vi: Đúng rồi! Ở đó người ta có nước và thuyền.
+explanation_wrong.en: The answer is by a big river.
+explanation_wrong.vi: Đáp án là bên sông lớn.
+> SK-193: câu Đúng cũ chép ý chính ô Lake (trùng q1).
 
-#### option q3_river
+#### option q2_river
 correct: true
-label.en: river
-label.vi: dòng sông
+label.en: big river
+label.vi: sông lớn
 image.brief: Dùng lại hình `explore_by_river`. Từ khoá tìm ảnh (EN): river houses boats Vietnam
 image.alt.en: A busy riverbank by a bridge
 image.alt.vi: Bờ sông tấp nập, có cây cầu
 
-#### option q3_pool
+#### option q2_dunes
 correct: false
-feedback.en: A swimming pool is for swimming.
-feedback.vi: Bể bơi là chỗ để bơi.
-label.en: swimming pool
-label.vi: bể bơi
-image.brief: [ảnh] Một bể bơi ngoài trời vắng người, nước xanh trong, thành bể lát gạch, thấy rõ là bể do người xây; không người, không trẻ em, không biển báo, không chữ, không logo khách sạn. Từ khoá tìm ảnh (EN): empty outdoor swimming pool; swimming pool no people
-image.alt.en: An empty swimming pool
-image.alt.vi: Bể bơi vắng người
-> Hình gốc của cả chủ đề (bài này q3; bài 6 trước là kệ Chơi). SK-071 bước 2 (29/11): brief gốc chép nguyên văn từ thẻ `tray_pool` của khay bài 1 (đã bỏ). Ảnh đã chọn: bể bơi chụp từ trên cao, vắng người; khớp. Designer chuyển mục `tray.tray_pool` của `dat-lien-va-bien.json` sang `q3.q3_pool` ở file này, cùng ảnh, cùng crop.
-> SK-071 bước 2: bể bơi không còn ở Chơi, nên ở câu này đáp án (bờ sông, ảnh ô Học) là ảnh quen duy nhất cạnh một ảnh mới (`_topic.md` Quy ước hình số ba). Không sửa Quiz lượt này; PM chọn ở SK-071 (Lô bước 2, chủ đề `nui-song-va-bien`, mục "Kiểm Quiz").
+feedback.en: Dry sand hills hold little water.
+feedback.vi: Đồi cát khô, rất ít nước.
+label.en: sand hills
+label.vi: đồi cát
+image.brief: Dùng lại hình `q4_dunes` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`. Từ khoá tìm ảnh (EN): sand dunes
+image.alt.en: Sand hills on a sunny day
+image.alt.vi: Đồi cát ngày nắng
+
+#### option q2_ice
+correct: false
+feedback.en: This icy sea is very cold.
+feedback.vi: Vùng biển băng này lạnh lắm.
+label.en: sea ice
+label.vi: băng trên biển
+image.brief: Dùng lại hình `q3_ice` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): arctic sea ice
+image.alt.en: Sea ice on a cold sea
+image.alt.vi: Băng trên vùng biển lạnh
+
+### q3
+id: 1d1f4799-1ea3-4919-a119-9dda86de8a56
+format: true_false
+version: 2
+dok: 1
+> dựa trên ô The Mekong (`fact` "Some catfish here grow longer than a bed.").
+prompt.en: Some river fish are longer than beds.
+prompt.vi: Có loài cá sông dài hơn cả chiếc giường.
+image.brief: Dùng lại hình `explore_mekong`. Từ khoá tìm ảnh (EN): Mekong River boats
+image.alt.en: A small boat on a brown river
+image.alt.vi: Chiếc thuyền nhỏ trên dòng sông nước nâu
+answer: true
+hint.en: Think how big the Mekong is.
+hint.vi: Em nghĩ xem sông Mê Kông lớn thế nào nhé.
+explanation_correct.en: Yes! Giant catfish live in the Mekong.
+explanation_correct.vi: Đúng rồi! Sông Mê Kông có cá tra dầu khổng lồ.
+explanation_wrong.en: This is true. Some catfish are huge.
+explanation_wrong.vi: Câu này đúng. Có loài cá tra rất to.
+feedback_false.en: Big rivers can hide very big fish.
+feedback_false.vi: Sông lớn là nhà của những con cá rất to.
+> SK-193: câu thuyền chở người cũ trùng ý q5. Ảnh bể bơi chuyển sang q5.
+> [CẦN KIỂM] Cá tra dầu sông Mê Kông dài tới khoảng ba mét.
 
 ### q4
 id: c2a8310c-3843-40c3-9a9e-05a0d7b332ad
@@ -461,20 +470,21 @@ image.alt.vi: Cái ao nhỏ giữa rừng cây
 ### q5
 id: 7ca5fe2d-dfaf-4be4-88b7-f8305bcfe58a
 format: single_choice
-version: 1
+version: 2
 dok: 2
 > dựa trên ô By the river (câu chính "People live, travel and fish by rivers.") và ô River (nước chảy đi).
-prompt.en: A boat goes to the next town. On which one?
-prompt.vi: Thuyền đi sang thị trấn bên cạnh. Thuyền đi trên đâu?
+> SK-193 (22/12): thêm lựa chọn thứ ba (bể bơi).
+prompt.en: Which one looks long, like a ribbon?
+prompt.vi: Cái nào dài như một dải lụa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for water that winds along.
-hint.vi: Em tìm dòng nước uốn lượn nhé.
-explanation_correct.en: Yes! People travel and fish by rivers.
-explanation_correct.vi: Đúng rồi! Người ta đi lại và đánh cá trên sông.
-explanation_wrong.en: The answer is the river. It flows from place to place.
-explanation_wrong.vi: Đáp án là dòng sông. Sông chảy từ nơi này tới nơi khác.
+hint.en: Look at the shape of the water.
+hint.vi: Em nhìn hình dáng của mặt nước nhé.
+explanation_correct.en: Yes! A river is long and thin.
+explanation_correct.vi: Đúng rồi! Dòng sông dài và hẹp.
+explanation_wrong.en: The answer is the river. It is long and winding.
+explanation_wrong.vi: Đáp án là dòng sông. Sông dài và uốn lượn.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #9 4·q5):** câu cũ "From up high, which one is a river?" (ý 4.1) thay bằng câu hỏi ý chính ba (4.3, trước chỉ có câu DOK 1). `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, không đổi khoá format; không chuyển sang q4 (xem ô q4 bài này). Hai lựa chọn và đáp án giữ (dòng sông nhìn từ trên cao ✓, cái hồ); `feedback` hồ viết lại. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, `feedback`.
 > DOK 2: áp ý "người đi lại trên sông" và ý chính một, hai (sông dài, nước chảy; hồ có đất bao quanh, nước đứng yên) để chọn chỗ đi thuyền từ nơi này tới nơi khác. Hồ cũng có thuyền, nhưng hồ có đất bao quanh, không dẫn tới thị trấn khác: lựa chọn sai gần.
 
@@ -484,7 +494,7 @@ label.en: river
 label.vi: dòng sông
 image.brief: Dùng lại hình `explore_water` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): winding river aerial fields
 image.alt.en: Water winding through rice fields
-image.alt.vi: Dải nước uốn lượn qua ruộng lúa
+image.alt.vi: Dòng nước uốn lượn giữa ruộng lúa
 
 #### option q5_lake
 correct: false
@@ -496,27 +506,38 @@ image.brief: [ảnh] Ảnh thật khác `explore_lake` và `q4_lake`: hồ lặn
 image.alt.en: Calm water ringed by trees
 image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
 
+#### option q5_pool
+correct: false
+feedback.en: A pool has walls on every side.
+feedback.vi: Bể bơi có thành bể vây kín.
+label.en: swimming pool
+label.vi: bể bơi
+image.brief: [ảnh] Một bể bơi ngoài trời vắng người, nước xanh trong, thành bể lát gạch, thấy rõ là bể do người xây; không người, không trẻ em, không biển báo, không chữ, không logo khách sạn. Từ khoá tìm ảnh (EN): empty outdoor swimming pool; swimming pool no people
+image.alt.en: An empty swimming pool
+image.alt.vi: Bể bơi vắng người
+
 ### q6
 id: 8976d200-d41d-47b9-8b51-ff12ecc095a4
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: river_water_still
 > dựa trên ô River (câu chính "A river is long. Its water flows."; ảnh gợn sóng chảy).
-prompt.en: River water just stays in one place.
-prompt.vi: Nước sông chỉ nằm yên một chỗ.
+> SK-193 (22/12): đổi từ câu Sai (chữ "just" lộ đáp án) sang câu Đúng. Các dòng `>` cũ phía dưới là lịch sử.
+prompt.en: River water travels a long way.
+prompt.vi: Nước sông đi được một quãng đường dài.
 image.brief: Dùng lại hình `explore_river`. Từ khoá tìm ảnh (EN): wide river ripples
 image.alt.en: A wide river with ripples
 image.alt.vi: Dòng sông rộng gợn sóng
-answer: false
+answer: true
 hint.en: Look at the ripples on the water.
 hint.vi: Em nhìn những gợn sóng trên mặt nước nhé.
-explanation_correct.en: River water keeps flowing along.
-explanation_correct.vi: Nước sông luôn chảy đi.
-explanation_wrong.en: This is false. River water flows along.
-explanation_wrong.vi: Câu này sai. Nước sông chảy đi.
-feedback_true.en: Ripples show this water is moving.
-feedback_true.vi: Gợn sóng cho thấy nước đang chảy.
+explanation_correct.en: Yes! River water keeps flowing along.
+explanation_correct.vi: Đúng rồi! Nước sông luôn chảy đi.
+explanation_wrong.en: This is true. River water flows along.
+explanation_wrong.vi: Câu này đúng. Nước sông chảy đi.
+feedback_false.en: Ripples show this water is moving.
+feedback_false.vi: Gợn sóng cho thấy nước đang chảy.
 > Câu misconception (`river_water_still`), bằng hình, DOK 2: bé nghĩ sông là "cái hồ dài" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: nước sông có chảy không. Hình là dòng sông có gợn chảy (đúng vật được nói tới). `explanation_correct` là đúng câu `correction` ở `_topic.md`. Gợi ý (chiếc lá trôi) và phản hồi (gợn sóng) không lặp ý.
 > Không nói nước chảy về đâu (Discoverer #10 *Sông, hồ và vòng tuần hoàn nước*).
 
@@ -588,6 +609,7 @@ image.alt.vi: Hồ nước xanh giữa núi rừng
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật (CC0, PD, PDM, CC BY có ghi công). Không hình vẽ.
 - **Ảnh mới (sáu):** `explore_river` (sông rộng có gợn chảy), `explore_lake` (hồ lặng, thấy bờ quanh), `explore_mekong` (**cần ảnh đúng sông Mê Kông**), `explore_by_river` (nhà và thuyền ven sông), `tray_ba_be` (**cần ảnh đúng hồ Ba Bể**; thẻ `ba_be_card` dùng lại), `tray_fishtank` (bể cá). `explore_river`, `explore_lake` là **hình gốc của cả chủ đề** (bài 5, 6 dùng lại): giữ đúng key và `alt`.
 - **Sông khác hồ rõ bằng mắt** (luật Explorer số bảy): sông là dải nước dài, thấy gợn chảy; hồ là mặt nước lặng, thấy bờ bao quanh. Câu q1, q5 đặt hai ảnh này cạnh nhau.

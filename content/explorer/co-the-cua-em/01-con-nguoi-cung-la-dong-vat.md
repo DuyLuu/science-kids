@@ -307,17 +307,18 @@ feedback.vi: Em nhìn kỹ nhé. Em thấy vảy nhỏ chứ?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). Không `order_sequence`: ý của bài không có thứ tự tự nhiên.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q2, q3, q4; ba lựa chọn), `true_false` (q5 Sai, q6 Sai). Không `order_sequence`: ý của bài không có thứ tự tự nhiên.
+> SK-193 (content-editor, nháp AI): q1 đổi hai lựa chọn vô lý (vịt cao su, ghế đẩu); q2 đổi sang chọn hình (bớt Đúng/Sai); q5 đổi mèo con thành gà con, đáp án Sai.
 > Hình câu `single_choice` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe. Thứ tự `#### option` theo bảng Vị trí đáp án ở `_topic.md` (app xáo lựa chọn, SK-047).
 
 ### q1
 id: 299d975c-04dd-4ee9-b8dd-97539e6875bb
 format: single_choice
-version: 1
+version: 2
 dok: 1
 > dựa trên ô Needs
-prompt.en: What do animals need to live?
-prompt.vi: Con vật cần gì để sống?
+prompt.en: A dog runs and gets thirsty. What helps?
+prompt.vi: Chó chạy một hồi rồi khát. Cái gì giúp được?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -327,57 +328,82 @@ explanation_correct.en: Yes! Animals also need food and air.
 explanation_correct.vi: Đúng rồi! Con vật còn cần thức ăn và không khí.
 explanation_wrong.en: The answer is the water. Animals drink it.
 explanation_wrong.vi: Đáp án là cốc nước. Con vật cần uống nước.
-> DOK 1: nhớ lại câu chính ô Needs. Hai lựa chọn sai là đồ vật trông giống con vật hoặc có chân (vịt cao su, ghế đẩu), bé đã gặp ở *Gọi tên và nhóm động vật* bài năm. Ba hình đều là hình dùng lại.
+> DOK 1: áp câu chính ô Needs (con vật cần thức ăn, nước, không khí) vào một cảnh cụ thể. Bánh mì là lựa chọn sai gần (cũng là thứ con vật cần, nhưng không hết khát).
 
-#### option q1_duck
+#### option q1_bread
 correct: false
-feedback.en: A rubber duck is a bath toy.
-feedback.vi: Vịt cao su là đồ chơi lúc em tắm.
-label.en: rubber duck
-label.vi: vịt cao su
-image.brief: [ảnh] Một con vịt cao su màu vàng đặt trên thành chậu nước hoặc nền trơn, nhìn nghiêng; không có nhãn hiệu, không có chữ in trên vịt, không có tay người. Hình gốc từ 29/11: món `tray_rubber_duck` của *Gọi tên và nhóm động vật* bài năm đã bỏ, brief gốc chuyển về đây. Từ khoá tìm ảnh (EN): yellow rubber duck side view
-image.alt.en: A yellow rubber duck
-image.alt.vi: Con vịt cao su màu vàng
+feedback.en: Bread is food. It stops hunger.
+feedback.vi: Bánh mì là thức ăn, giúp đỡ đói.
+label.en: fresh bread
+label.vi: bánh mì
+image.brief: Dùng lại hình `explore_bread` ở bài `co-the-cua-em/nhin-ngui-va-nghe`. Từ khoá tìm ảnh (EN): Vietnamese baguette
+image.alt.en: Fresh bread
+image.alt.vi: Ổ bánh mì mới nướng
 
 #### option q1_water
 correct: true
 label.en: glass of water
 label.vi: cốc nước
 image.brief: Dùng lại hình `w1_water` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): glass of water wooden table
-image.alt.en: A glass of water
-image.alt.vi: Cốc nước
+image.alt.en: A clear glass on a table
+image.alt.vi: Chiếc cốc trong suốt trên bàn
 
-#### option q1_stool
+#### option q1_hat
 correct: false
-feedback.en: A stool is for people to sit on.
-feedback.vi: Ghế đẩu là chỗ để người ngồi.
-label.en: stool
-label.vi: ghế đẩu
-image.brief: [ảnh] Một chiếc ghế đẩu gỗ chân cao trên nền tối, chụp chéo thấy rõ ba chân (chân thứ tư khuất phía sau); không có người, không có nhãn hiệu, không có chữ. Hình gốc từ 29/11: món `tray_stool` của *Gọi tên và nhóm động vật* bài năm đã bỏ, brief gốc chuyển về đây; bài hai dùng lại. Từ khoá tìm ảnh (EN): wooden stool four legs floor
-image.alt.en: A wooden stool
-image.alt.vi: Chiếc ghế đẩu gỗ
+feedback.en: A hat gives shade, not a drink.
+feedback.vi: Nón che nắng, không làm hết khát.
+label.en: hat
+label.vi: cái nón
+image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat
+image.alt.en: Conical hats hanging in rows
+image.alt.vi: Những chiếc nón lá treo thành hàng
 
 ### q2
 id: c8f3daa2-3f9e-4849-89da-c65c0b656e43
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô People (câu chính "We are animals, just like cats."), ô Needs
-prompt.en: People need food, water and air, too.
-prompt.vi: Con người cũng cần thức ăn, nước và không khí.
-image.brief: Dùng lại hình `explore_humans`. Từ khoá tìm ảnh (EN): child seen from behind
-image.alt.en: A child seen from behind
-image.alt.vi: Một bạn nhỏ nhìn từ phía sau
-answer: true
-hint.en: Think about your lunch today.
-hint.vi: Em nghĩ tới bữa trưa hôm nay của em nhé.
-explanation_correct.en: Yes! We need them, just like animals.
-explanation_correct.vi: Đúng rồi! Chúng mình cần những thứ đó, giống con vật.
-explanation_wrong.en: This is true. People need food, water and air.
-explanation_wrong.vi: Câu này đúng. Con người cần thức ăn, nước và không khí.
-feedback_false.en: You breathe air all day long.
-feedback_false.vi: Cả ngày em đều thở không khí.
-> DOK 1: nhớ lại ví dụ ô People ("we eat and drink every day"; từ SK-070 lô 2 không còn được đọc) và câu chính ô Needs, ô People ("We are animals"). Hình là bạn nhỏ bé vừa xem ở ô People.
+> ôn bài ca-va-luong-cu, ô Fish (cá có vây); dựa trên ô Groups
+prompt.en: Which animal has fins to swim?
+prompt.vi: Con nào có vây để bơi?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Look for the one living in water.
+hint.vi: Em tìm con sống dưới nước nhé.
+explanation_correct.en: Yes! Fish use fins to swim.
+explanation_correct.vi: Đúng rồi! Cá dùng vây để bơi.
+explanation_wrong.en: The answer is the fish. It has fins.
+explanation_wrong.vi: Đáp án là con cá. Cá có vây.
+> DOK 1: nhận ra một đặc điểm của một nhóm (ô Groups), trên con cá rô chưa xuất hiện ở bài này.
+
+#### option q2_turtle
+correct: false
+feedback.en: A turtle has a shell and legs.
+feedback.vi: Con rùa có mai và có chân.
+label.en: turtle
+label.vi: con rùa
+image.brief: Dùng lại hình `q5_turtle` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): turtle walking
+image.alt.en: A turtle walking
+image.alt.vi: Con rùa đang bò
+
+#### option q2_perch
+correct: true
+label.en: fish
+label.vi: con cá
+image.brief: Dùng lại hình `q1_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch underwater
+image.alt.en: A climbing perch in water
+image.alt.vi: Con cá rô trong nước
+
+#### option q2_sparrow
+correct: false
+feedback.en: A sparrow has wings and feathers.
+feedback.vi: Chim sẻ có cánh và lông vũ.
+label.en: sparrow
+label.vi: chim sẻ
+image.brief: Dùng lại hình `q1_sparrow` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): sparrow on branch
+image.alt.en: A sparrow on a branch
+image.alt.vi: Chim sẻ đậu trên cành
 
 ### q3
 id: 3997e9f8-2369-476b-a19c-784de1ab8f20
@@ -478,24 +504,24 @@ image.alt.vi: Con cá chép đang bơi
 ### q5
 id: 64990499-8f09-4ae8-a7e4-dfcb84f62bda
 format: true_false
-version: 1
+version: 2
 dok: 2
-> ôn bài dong-vat-co-vu, ô Milk (bú sữa); ô Mammals (ví dụ mèo con, em bé không đọc; câu chính nói con người cạnh mèo)
-prompt.en: Human babies and kittens both drink milk.
-prompt.vi: Em bé và mèo con đều bú sữa mẹ.
-image.brief: Dùng lại hình `q4` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): kitten sitting floor looking up
-image.alt.en: A kitten looking up
-image.alt.vi: Mèo con ngẩng đầu nhìn lên
-answer: true
-hint.en: Think which group both of them are in.
-hint.vi: Em nghĩ xem em bé và mèo con cùng thuộc nhóm nào nhé.
-explanation_correct.en: Yes! Both are baby mammals.
-explanation_correct.vi: Đúng rồi! Cả hai đều là con non của động vật có vú.
-explanation_wrong.en: This is true. Both drink their mother's milk.
-explanation_wrong.vi: Câu này đúng. Cả hai đều bú sữa mẹ.
-feedback_false.en: A kitten drinks milk from its mother.
-feedback_false.vi: Mèo con bú sữa của mèo mẹ.
-> DOK 2: so con người với con vật bằng một đặc điểm. Hình chỉ có mèo con, không có cảnh bú sữa, nên không làm bằng chứng.
+> ôn bài dong-vat-co-vu, ô Milk (bú sữa); ô Mammals
+prompt.en: Human babies and chicks both drink milk.
+prompt.vi: Em bé và gà con đều bú sữa mẹ.
+image.brief: Dùng lại hình `q3_chick` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): yellow chick close up
+image.alt.en: A yellow chick
+image.alt.vi: Chú gà con màu vàng
+answer: false
+hint.en: Think what group a chick is in.
+hint.vi: Em nghĩ xem gà con thuộc nhóm nào nhé.
+explanation_correct.en: Chicks are birds. They drink no milk.
+explanation_correct.vi: Gà con là chim, không bú sữa.
+explanation_wrong.en: This is false. A hen makes no milk.
+explanation_wrong.vi: Câu này sai. Gà mẹ không có sữa.
+feedback_true.en: A chick pecks at seeds to eat.
+feedback_true.vi: Gà con tự mổ hạt để ăn.
+> DOK 2: tách đặc điểm bú sữa của động vật có vú khỏi chim. Bé nghĩ "con non nào cũng bú sữa" sẽ chạm Đúng.
 
 ### q6
 id: fc883501-16bc-4916-aba6-c3318415431b
@@ -589,6 +615,7 @@ image.alt.vi: Mái tóc của bạn nhỏ, nhìn từ phía sau
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q1, q2, q5, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** Học, kệ Chơi, quiz và từ là ảnh chụp thật; riêng từ `hair` và thẻ `hair_card` là hình vẽ (không có ảnh hợp lệ). Cả kệ Chơi là ảnh chụp. Người trong ảnh chỉ thấy bàn tay, cổ tay; không thấy mặt (SK-033).
 - **Ảnh mới (hai):** `explore_humans` (một bạn nhỏ nhìn từ phía sau, không thấy mặt; dùng ở ô Học, món Chơi vuông, hình câu q2 khung 4:3, thẻ từ 2:1), `explore_mammals` (bàn tay vuốt lưng con mèo; ô Học và thẻ từ 2:1). Hai ảnh là hình gốc của chủ đề: giữ đúng key.
 - **Hình vẽ mới (một):** `hair` (đầu và vai bạn nhỏ từ phía sau, mái tóc đen ngắn; cùng nét, nền kem với `w1_eye`, `w1_ear` của *Não bộ và giác quan* bài một). Dùng ở thẻ từ 2:1 và thẻ thưởng vuông.
@@ -609,9 +636,11 @@ image.alt.vi: Mái tóc của bạn nhỏ, nhìn từ phía sau
   | `explore_fish` cá chép | q4_carp | 1 (trước 2) |
   | `explore_humans` bạn nhỏ | ô People, q2, thẻ, từ `human` | 4 (có từ trước, không do giỏ; SK-077) |
 
+- **SK-193 (thay các dòng trên khi mâu thuẫn):** q1 dùng `explore_bread`, `w1_water`, `w1_hat`; q2 dùng `w1_perch`, rùa (`q5_turtle`), chim sẻ (`q1_sparrow`); q5 dùng gà con (`q3_chick`). Vịt cao su, ghế đẩu, mèo con không còn ở Quiz bài này (ghế đẩu còn ở Khởi động bài 2 với mục ảnh riêng). `explore_humans` còn ba chỗ.
+
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (human, feature). Chơi `sort_into_groups` (SK-071 bước 2, từng giỏ một): hai giỏ (`tray_hair`, `tray_no_hair`, theo thứ tự mở), năm thẻ (ba, hai), không món bẫy. Khởi động `true_false` (w1 Sai), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`humans_not_animals`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (human, feature). Chơi `sort_into_groups` (SK-071 bước 2, từng giỏ một): hai giỏ (`tray_hair`, `tray_no_hair`, theo thứ tự mở), năm thẻ (ba, hai), không món bẫy. Khởi động `true_false` (w1 Sai), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q2, q3, q4; ba lựa chọn), `true_false` (q5 Sai, q6 Sai; SK-193). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`humans_not_animals`). Không có `labels` ở câu `true_false`.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w2 chỗ một (trên hai), q1 chỗ hai, q3 chỗ ba, q4 chỗ một.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn đọc `prompt`, `messages.start`; giỏ "Hair or fur" mở trước. Chạm Con ếch → thẻ lắc, về kệ, đọc "Look at its skin. Smooth and wet!". Chạm Con người → vào giỏ. Xếp đủ Con người, Con mèo, Con trâu → giỏ đóng, khen giỏ, giỏ "No hair" mở. Chạm Con ếch, Thằn lằn → vào giỏ (giỏ cuối, không thể sai) → `messages.done` "Great! People have hair. We are mammals, too!", mũi tên sang Quiz.
 - **Khởi động trỏ sang chủ đề khác:** w1 → `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`, w2 → `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat` (hai bài đã có id).

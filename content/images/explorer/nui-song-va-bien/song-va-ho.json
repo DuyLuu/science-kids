@@ -86,7 +86,7 @@
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
     "tray.tray_pool": {
-      "same_as": "q3.q3_pool"
+      "same_as": "q5.q5_pool"
     },
     "tray.tray_fishtank": {
       "source": "Openverse/Flickr",
@@ -114,16 +114,24 @@
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
     "q2": {
-      "same_as": "learn.explore.explore_lake"
-    },
-    "q3": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q3.q3_river": {
+    "q2.q2_river": {
       "same_as": "learn.explore.explore_by_river"
     },
-    "q3.q3_pool": {
+    "q2.q2_dunes": {
+      "same_as": "q4.q4_dunes",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat"
+    },
+    "q2.q2_ice": {
+      "same_as": "q3.q3_ice",
+      "lesson": "noi-song-tren-trai-dat/bac-cuc"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_mekong"
+    },
+    "q5.q5_pool": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Drone_pool_and_deck_chairs_(Unsplash).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Drone_pool_and_deck_chairs_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",

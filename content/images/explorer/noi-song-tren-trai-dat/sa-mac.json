@@ -346,13 +346,21 @@
       "same_as": "learn.explore.explore_walrus",
       "lesson": "noi-song-tren-trai-dat/bac-cuc"
     },
-    "q3.q3_fennec": {
-      "same_as": "learn.explore.explore_fennec",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_fennec`"
-    },
     "q3.q3_camel": {
-      "same_as": "learn.explore.explore_camel",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_camel`"
+      "same_as": "q1.q1_camel",
+      "lesson": "noi-song-tren-trai-dat/moi-con-vat-mot-noi-song"
+    },
+    "q3.q3_elephant": {
+      "same_as": "q3.q3_elephant",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
+    },
+    "q3.q3_buffalo": {
+      "same_as": "q1.q1_buffalo",
+      "lesson": "chuoi-thuc-an/moi-loai-mot-vai"
+    },
+    "q5.q5_reindeer": {
+      "same_as": "q4.q4_reindeer",
+      "lesson": "noi-song-tren-trai-dat/bac-cuc"
     }
   }
 }

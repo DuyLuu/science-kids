@@ -389,25 +389,50 @@ image.alt.vi: Chú chó nằm trên sàn nhà
 
 ### q2
 id: 93b00572-78dc-4e30-8389-2f18e24ff34b
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-prompt.en: Baby animals need food to grow.
-prompt.vi: Con vật non cần thức ăn để lớn lên.
-image.brief: Dùng lại hình `explore_animals` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): hen with chicks pecking yard
-image.alt.en: A hen and chicks looking for food
-image.alt.vi: Gà mẹ và gà con tìm thức ăn
-answer: true
-hint.en: Remember the baby sparrows.
-hint.vi: Em nhớ lại những con chim sẻ non nhé.
-explanation_correct.en: Yes! Chicks peck food every day.
-explanation_correct.vi: Đúng rồi! Gà con mổ thức ăn mỗi ngày.
-explanation_wrong.en: Baby sparrows eat insects to grow.
-explanation_wrong.vi: Chim sẻ non ăn côn trùng để lớn lên.
-> dựa trên ô Need food (`fact`: chim sẻ non ăn côn trùng để lớn lên)
-feedback_false.en: Chicks peck for food every day to grow.
-feedback_false.vi: Gà con mổ thức ăn mỗi ngày để lớn.
-> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #3 bài 1 · q2): câu cũ "An owl hunts for its food." (ý hai, đã hỏi năm lần) đổi sang ý một (con vật cần thức ăn để sống và lớn lên), ý duy nhất của chủ đề chưa có câu nào hỏi. Giữ ô q2, `true_false`, DOK 1, đáp án Đúng (nhớ lại câu chính và `fact` ô "Need food": chim sẻ non ăn côn trùng để lớn). Hình là gà mẹ và gà con tìm ăn (chủ đề *Gọi tên và nhóm động vật*), không phải ảnh chim sẻ mổ thóc của ô Học. Đổi cả câu. Ý "cú săn mồi" còn ở ô Học "Hunt", giỏ "Hunts", câu q4. Cờ cũ của câu ("cú bay êm, quắp mồi bằng chân") hết chỗ dùng.
+> dựa trên ô Need food (`fact` "Baby sparrows eat insects to grow.")
+> SK-193 (22/12): câu đúng/sai thứ ba, đổi sang chọn hình.
+prompt.en: What does a baby sparrow eat to grow?
+prompt.vi: Chim sẻ con ăn gì để lớn?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of a tiny animal that hops.
+hint.vi: Em nghĩ tới con vật bé xíu biết nhảy nhé.
+explanation_correct.en: Yes! Insects help baby sparrows grow fast.
+explanation_correct.vi: Đúng rồi! Côn trùng giúp chim sẻ con mau lớn.
+explanation_wrong.en: Baby sparrows eat insects, like grasshoppers.
+explanation_wrong.vi: Chim sẻ con ăn côn trùng, như châu chấu.
+
+#### option q2_grass
+correct: false
+feedback.en: Buffaloes graze on grass.
+feedback.vi: Trâu mới gặm cỏ.
+label.en: grass
+label.vi: cỏ
+image.brief: Dùng lại hình `q4_grass` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): fresh green grass
+image.alt.en: Fresh green blades
+image.alt.vi: Những ngọn xanh tươi
+
+#### option q2_grasshopper
+correct: true
+label.en: grasshopper
+label.vi: châu chấu
+image.brief: Dùng lại hình `q3_grasshopper` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): grasshopper
+image.alt.en: A green and yellow bug on a leaf
+image.alt.vi: Con vật xanh vàng đậu trên lá
+
+#### option q2_fish
+correct: false
+feedback.en: An egret catches small fish.
+feedback.vi: Cò mới bắt cá nhỏ.
+label.en: small fish
+label.vi: cá nhỏ
+image.brief: Dùng lại hình `q4_fish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): small fish
+image.alt.en: Tiny swimmers over the sand
+image.alt.vi: Đàn con bé xíu bơi trên cát
 
 ### q3
 id: 33f6d9d4-d711-4aea-bdb5-bcd687b7b9f2
@@ -621,6 +646,7 @@ image.alt.vi: Con cú đậu trên cành
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật; hình câu q1 là hình vẽ sân nhà dùng lại của *Hô hấp* (hình câu hỏi, Explorer ẩn ở câu có thẻ).
 - **Ảnh cần tìm (ba):**
   - Học (ba): chim sẻ mổ thóc; con cú đậu trên cành ngang (hình gốc của cả chủ đề); bàn tay rải thóc cho gà.

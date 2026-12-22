@@ -346,7 +346,7 @@ feedback.vi: Người ta bắn pháo hoa lên từ dưới đất.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q4 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q4, q6 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai). SK-193 (22/12).
 > Loại hình: toàn ảnh chụp. q1, q3, q4 lựa chọn đều đã gặp ở Học hay kệ Chơi.
 
 ### q1
@@ -399,25 +399,25 @@ image.alt.vi: Những chùm tia lửa nhiều màu
 ### q2
 id: 58300328-321b-488f-846d-cb0fc401906c
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Twinkle ("Stars twinkle and look very small."; hình chấm sáng trên nền tím)
-prompt.en: Stars twinkle in the night sky.
-prompt.vi: Sao lấp lánh trên bầu trời đêm.
+> dựa trên ô Twinkle (`fact` "Stars can look red or blue.")
+> SK-193 (22/12): đổi từ câu chép câu Học.
+prompt.en: Stars can have different colours.
+prompt.vi: Các ngôi sao có thể khác màu nhau.
 image.brief: Dùng lại hình `explore_twinkle`. Từ khoá tìm ảnh (EN): bright stars night sky
 image.alt.en: Bright dots on dark purple
 image.alt.vi: Chấm sáng trên nền tím thẫm
 answer: true
 hint.en: Think of stars on a clear night.
 hint.vi: Em nhớ lại những ngôi sao đêm trời quang nhé.
-explanation_correct.en: Yes! Stars sparkle in the dark.
-explanation_correct.vi: Đúng rồi! Sao lấp lánh trong đêm tối.
-> version giữ 1 (SK-163): chỉ đổi lời giải thích (bỏ `flicker`, K14).
-explanation_wrong.en: This is true. Stars twinkle at night.
-explanation_wrong.vi: Câu này đúng. Ban đêm sao lấp lánh.
-feedback_false.en: These stars sparkle in the dark sky.
-feedback_false.vi: Những ngôi sao này lấp lánh trên trời tối.
-> DOK 1: nhớ lại ô Twinkle. Hình là đúng vật được nói tới.
+explanation_correct.en: Yes! Some look red, some look blue.
+explanation_correct.vi: Đúng rồi! Có sao đỏ, có sao xanh.
+explanation_wrong.en: This is true. Some stars look red.
+explanation_wrong.vi: Câu này đúng. Có ngôi sao trông đỏ.
+feedback_false.en: Some stars look red or blue.
+feedback_false.vi: Có ngôi sao trông đỏ hoặc xanh.
+> DOK 1: nhớ lại `fact` ô Twinkle.
 
 ### q3
 id: 08ea113c-83ce-4722-96af-a4002e5405f8
@@ -460,67 +460,68 @@ image.alt.vi: Cánh đồng tối dưới những chấm lấp lánh
 ### q4
 id: bffd5b10-4a36-4a00-918a-7842ad3835ad
 format: single_choice
-version: 1
+version: 2
 dok: 2
-> dựa trên ô Twinkle ("Stars twinkle and look very small."); ô City lights (đèn đường), thẻ Chơi pháo hoa cho hai lựa chọn sai
-prompt.en: Which lights twinkle and look very small?
-prompt.vi: Ánh sáng nào lấp lánh và trông bé xíu?
+> dựa trên ô Very far (`fact` "A plane high up looks tiny, too.")
+> SK-193 (22/12): đổi điều được hỏi (nhường ý sao trông bé cho câu q6). Các dòng `>` cũ là lịch sử.
+prompt.en: Which big thing looks tiny up high?
+prompt.vi: Thứ gì to mà lên cao trông bé xíu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of tiny dots on a clear night.
-hint.vi: Em nghĩ tới những chấm nhỏ trong đêm trời quang nhé.
-explanation_correct.en: Yes! Stars twinkle and look very small.
-explanation_correct.vi: Đúng rồi! Sao lấp lánh và trông rất nhỏ.
-explanation_wrong.en: The answer is the stars. They twinkle.
-explanation_wrong.vi: Đáp án là các vì sao. Sao lấp lánh.
+hint.en: Think what carries people through clouds.
+hint.vi: Em nghĩ xem cái gì chở người qua mây nhé.
+explanation_correct.en: Yes! It is big, but far up.
+explanation_correct.vi: Đúng rồi! Nó to mà ở tít trên cao.
+explanation_wrong.en: The answer is the plane. It is far up.
+explanation_wrong.vi: Đáp án là máy bay. Nó ở tít trên cao.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #10 5·q4):** câu cũ "Which light is far up in the sky?" (ý 5.3; ý này còn ở câu q6 và Chơi) thay bằng câu hỏi ý chính hai (5.2, trước chỉ có câu DOK 1 q2). Cùng ô, SC, DOK 2; `## Lộ trình` khoá câu 5 (TF) và câu 6, không khoá ô này. Lựa chọn đom đóm đổi sang pháo hoa (đom đóm cũng là chấm sáng nhỏ: hai đáp án). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` lựa chọn đổi (`q4_fireworks` mới, `q4_streetlights` `feedback` mới).
 > DOK 2: so ba ánh sáng ban đêm bằng hai dấu hiệu cùng lúc (lấp lánh, trông bé xíu): pháo hoa nở thành chùm to, đèn đường to và đứng yên. Câu không nói sao nhỏ thật (câu q6 `stars_are_tiny` bác ý đó); chữ "look" giữ đúng ý chính hai. Ba ảnh đã gặp ở kệ Chơi.
 
-#### option q4_fireworks
+#### option q4_kite
 correct: false
-feedback.en: Fireworks burst into big, bright sparks.
-feedback.vi: Pháo hoa nở thành những chùm sáng to.
-label.en: fireworks
-label.vi: pháo hoa
-image.brief: Dùng lại hình `tray_fireworks`. Từ khoá tìm ảnh (EN): fireworks night sky
-image.alt.en: Bursts of coloured sparks
-image.alt.vi: Những chùm tia lửa nhiều màu
+feedback.en: A kite is small and near.
+feedback.vi: Con diều nhỏ và ở gần.
+label.en: kite
+label.vi: con diều
+image.brief: Dùng lại hình `explore_near` ở bài `bau-troi-ngay-va-dem/tren-bau-troi-co-gi`.
+image.alt.en: A red shape on a string
+image.alt.vi: Hình màu đỏ có dây
 
-#### option q4_streetlights
-correct: false
-feedback.en: Streetlights look big and stay still.
-feedback.vi: Đèn đường trông to và đứng yên.
-label.en: streetlights
-label.vi: đèn đường
-image.brief: Dùng lại hình `explore_lights` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): streetlights dusk street
-image.alt.en: Yellow lamps under a purple sky
-image.alt.vi: Đèn vàng dưới trời tím
-
-#### option q4_stars
+#### option q4_plane
 correct: true
-label.en: stars
-label.vi: các vì sao
-image.brief: Dùng lại hình `explore_twinkle`. Từ khoá tìm ảnh (EN): bright stars night sky
-image.alt.en: Bright dots on dark purple
-image.alt.vi: Những chấm rực rỡ trên nền tím thẫm
+label.en: plane
+label.vi: máy bay
+image.brief: Dùng lại hình `q4_plane` ở bài `bau-troi-ngay-va-dem/tren-bau-troi-co-gi`. Từ khoá tìm ảnh (EN): airplane in the sky
+image.alt.en: White wings in a blue sky
+image.alt.vi: Đôi cánh trắng trên trời xanh
+
+#### option q4_butterfly
+correct: false
+feedback.en: A butterfly really is small.
+feedback.vi: Con bướm vốn đã nhỏ rồi.
+label.en: butterfly
+label.vi: con bướm
+image.brief: Dùng lại hình `q4_butterfly` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`.
+image.alt.en: Orange wings on a flower
+image.alt.vi: Đôi cánh cam trên bông hoa
 
 ### q5
 id: f9697546-e111-45be-8dc9-ff16fc3ff112
 format: true_false
-version: 1
+version: 2
 dok: 2
 > dựa trên ô Starry night ("On clear nights…" và `fact` "Clouds can hide the stars.")
-prompt.en: We see stars best on cloudy nights.
-prompt.vi: Đêm nhiều mây là lúc ngắm sao rõ nhất.
+prompt.en: Cloudy nights are good for seeing stars.
+prompt.vi: Đêm nhiều mây ngắm sao rất rõ.
 image.brief: [ảnh] Bầu trời đêm phủ mây dày xám, không thấy ngôi sao nào, có thể có ánh sáng mờ sau mây; phía dưới là ngọn cây hay mái nhà in đen; không trăng rõ, không người, không chữ. Ảnh ngang (khung 4:3). Từ khoá tìm ảnh (EN): cloudy night sky; overcast night clouds; night clouds no stars
 image.alt.en: Thick clouds across a night sky
 image.alt.vi: Mây dày phủ kín trời đêm
 answer: false
 hint.en: Think of clouds hiding the Sun.
 hint.vi: Em nhớ lại lúc mây che Mặt Trời nhé.
-explanation_correct.en: Clear nights are best for seeing stars.
-explanation_correct.vi: Đêm trời quang là lúc ngắm sao rõ nhất.
+explanation_correct.en: Clear nights are good for seeing stars.
+explanation_correct.vi: Đêm trời quang mới ngắm sao rõ.
 explanation_wrong.en: This is false. Clouds hide the stars.
 explanation_wrong.vi: Câu này sai. Mây che khuất các vì sao.
 feedback_true.en: These thick clouds cover the sky.
@@ -529,26 +530,51 @@ feedback_true.vi: Những đám mây dày này che kín bầu trời.
 
 ### q6
 id: 9b084a1e-05de-451f-b275-cdcfe3a95156
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 2
 misconception: stars_are_tiny
-> dựa trên ô Very far ("Stars are big, but very far away."; `fact` "A plane high up looks tiny, too.")
-> K13 miễn (SK-163): `explanation_correct` đúng câu `correction` ở `_topic.md` để thẻ Tổng kết dùng (pm chốt 11/12).
-prompt.en: Stars are tiny, like little sparkles.
-prompt.vi: Sao bé tí, như những đốm lấp lánh.
-image.brief: Dùng lại hình `explore_starry`. Từ khoá tìm ảnh (EN): starry night sky countryside
-image.alt.en: Countless dots of light above trees
-image.alt.vi: Vô số chấm sáng phía trên rặng cây
-answer: false
+> dựa trên ô Very far ("Stars are big, but very far away.")
+> SK-193 (22/12): đổi sang ba hình. Các dòng `>` cũ phía dưới là lịch sử.
+prompt.en: Which tiny light is really very big?
+prompt.vi: Đốm sáng bé xíu nào thật ra rất to?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of a plane far up high.
 hint.vi: Em nghĩ tới chiếc máy bay tít trên cao nhé.
-explanation_correct.en: Stars are big, but very far away.
-explanation_correct.vi: Sao rất to, nhưng ở rất xa.
-explanation_wrong.en: This is false. Stars only look small.
-explanation_wrong.vi: Câu này sai. Sao chỉ trông nhỏ thôi.
-feedback_true.en: Far away things look small, like these.
-feedback_true.vi: Vật ở rất xa trông nhỏ, như những ngôi sao này.
+explanation_correct.en: Yes! Stars are big, but far away.
+explanation_correct.vi: Đúng rồi! Sao rất to, nhưng ở rất xa.
+explanation_wrong.en: The answer is the star. Stars are big.
+explanation_wrong.vi: Đáp án là ngôi sao. Sao rất to.
+
+#### option q6_fireflies
+correct: false
+feedback.en: A firefly is a tiny insect.
+feedback.vi: Đom đóm là con vật bé tí.
+label.en: fireflies
+label.vi: đom đóm
+image.brief: Dùng lại hình `tray_firefly_item` ở bài `bau-troi-ngay-va-dem/ngay-va-dem`. Từ khoá tìm ảnh (EN): fireflies glowing night grass
+image.alt.en: Tiny glowing lights over the grass
+image.alt.vi: Những đốm sáng nhỏ trên bãi cỏ
+
+#### option q6_star
+correct: true
+label.en: a star
+label.vi: ngôi sao
+image.brief: Dùng lại hình `explore_twinkle`. Từ khoá tìm ảnh (EN): bright stars night sky
+image.alt.en: Bright dots on dark purple
+image.alt.vi: Những chấm rực rỡ trên nền tím thẫm
+
+#### option q6_lamps
+correct: false
+feedback.en: A street lamp is quite small.
+feedback.vi: Đèn đường thật ra khá nhỏ.
+label.en: street lamp
+label.vi: đèn đường
+image.brief: Dùng lại hình `explore_lights` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): streetlights dusk street
+image.alt.en: Yellow lamps under a purple sky
+image.alt.vi: Đèn vàng dưới trời tím
 > Câu misconception (`stars_are_tiny`), bằng hình, DOK 2: bé tin điều mắt thấy (sao là chấm nhỏ) sẽ chạm ngón cái lên. Câu chỉ kiểm một việc. Gợi ý là một cảnh quen (máy bay trên cao trông bé), không nói đáp án. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > [CẦN KIỂM] Quan niệm `stars_are_tiny` (mục Misconceptions ở `_topic.md`).
 
@@ -618,6 +644,7 @@ image.alt.vi: Bầu trời dày đặc những đốm sáng
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q4, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** ảnh chụp, trừ `explore_far` là hình vẽ giấy cắt (designer vẽ 20/11 vì không có ảnh hợp lệ; chỉ ở ô Học và thẻ từ `far`, đứng một mình).
 - **Không dùng:** dải Ngân Hà rõ, chòm sao nối nét, sao băng, vệt sao xoay tròn, kính thiên văn, ống nhòm, ảnh vũ trụ (tinh vân, thiên hà). Ảnh trời sao chỉ là chấm sáng trên nền trời, có cảnh đất ở mép dưới.
 - **Người trong ảnh:** `explore_far` có người lớn đi cùng em nhỏ, chụp từ phía sau. Không trẻ một mình ban đêm.

@@ -388,50 +388,97 @@ image.alt.vi: Con trâu
 
 ### q2
 id: 9696be75-237a-4e26-88f2-70a7e8367382
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-prompt.en: Emperor penguins huddle to keep warm.
-prompt.vi: Chim cánh cụt hoàng đế đứng sát nhau cho ấm.
-image.brief: Dùng lại hình `tray_emperor`. Từ khoá tìm ảnh (EN): Aptenodytes forsteri
-image.alt.en: An emperor penguin on the ice
-image.alt.vi: Chim cánh cụt hoàng đế trên băng
-answer: true
+> dựa trên ô Huddle (câu chính "Emperor penguins huddle to keep warm.")
+> SK-193 (22/12): câu cũ chép câu Học, đổi sang chọn hình.
+prompt.en: Which ones stand close to stay warm?
+prompt.vi: Con nào đứng sát nhau cho ấm?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of hugging someone on a cold day.
-hint.vi: Em nghĩ xem ôm ai đó vào ngày lạnh thì thấy thế nào nhé.
-explanation_correct.en: Yes! The middle of the huddle is warmest.
+hint.vi: Em nghĩ xem ôm ai đó vào ngày lạnh nhé.
+explanation_correct.en: Yes! The middle of them is warmest.
 explanation_correct.vi: Đúng rồi! Chỗ giữa đàn là chỗ ấm nhất.
-explanation_wrong.en: This is true. Huddling keeps the penguins warm.
-explanation_wrong.vi: Câu này đúng. Đứng sát nhau giữ ấm cho chim cánh cụt.
-feedback_false.en: Close together, penguins share their warmth.
-feedback_false.vi: Đứng sát nhau, chim cánh cụt sưởi ấm cho nhau.
-> dựa trên ô Huddle (câu chính "Emperor penguins huddle to keep warm.").
-> DOK 1: nhớ lại câu chính ô "Huddle" (từ `core`). Hình là **một** con chim cánh cụt hoàng đế, không phải ảnh đàn, để ảnh không làm bằng chứng.
-> Gợi ý dùng cảnh quen (ôm nhau cho ấm), không trỏ tới ô Học có câu chính là phán quyết.
-> [CẦN KIỂM] Giữa đàn chim cánh cụt hoàng đế ấm hơn rìa đàn.
+explanation_wrong.en: The answer is the penguins. They huddle.
+explanation_wrong.vi: Đáp án là đàn chim cánh cụt. Chúng đứng sát nhau.
+
+#### option q2_seal
+correct: false
+feedback.en: A seal often lies alone on ice.
+feedback.vi: Hải cẩu hay nằm một mình trên băng.
+label.en: seal
+label.vi: hải cẩu
+image.brief: Dùng lại hình `q4_seal`. Từ khoá tìm ảnh (EN): weddell seal ice
+image.alt.en: A grey animal on the ice
+image.alt.vi: Con vật xám nằm trên băng
+
+#### option q2_huddle
+correct: true
+label.en: emperor penguins
+label.vi: chim cánh cụt hoàng đế
+image.brief: Dùng lại hình `w1_huddle` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): emperor penguins huddle
+image.alt.en: A big black and white crowd
+image.alt.vi: Đám đông đen trắng trên băng
+
+#### option q2_owl
+correct: false
+feedback.en: A snowy owl has thick white feathers.
+feedback.vi: Cú tuyết có bộ lông trắng dày.
+label.en: snowy owl
+label.vi: cú tuyết
+image.brief: Dùng lại hình `q4_owl`. Từ khoá tìm ảnh (EN): snowy owl
+image.alt.en: A white bird on the snow
+image.alt.vi: Con chim trắng trên tuyết
 
 ### q3
 id: 661038c6-b710-46c2-aa27-8ebca7427a85
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-prompt.en: Antarctic animals find their food in the sea.
-prompt.vi: Con vật ở Nam Cực tìm thức ăn ở dưới biển.
-image.brief: Dùng lại hình `tray_atlantic` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): Atlantic Ocean waves
-image.alt.en: Big waves on a wide ocean
-image.alt.vi: Sóng lớn giữa đại dương rộng
-answer: true
+> dựa trên ô Food in the sea (câu chính "Antarctic animals find food in the sea.")
+> SK-193 (22/12): câu cũ chép câu Học, đổi sang chọn hình.
+prompt.en: Where do penguins find their food?
+prompt.vi: Chim cánh cụt tìm thức ăn ở đâu?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think about where penguins swim and dive.
-hint.vi: Em nghĩ xem chim cánh cụt bơi và lặn ở đâu nhé.
-explanation_correct.en: Yes! The icy sea is full of food.
-explanation_correct.vi: Đúng rồi! Biển lạnh giá có rất nhiều thức ăn.
-explanation_wrong.en: This is true. Fish swim in the icy sea.
-explanation_wrong.vi: Câu này đúng. Biển lạnh giá có rất nhiều cá.
-feedback_false.en: Penguins and seals dive for fish.
-feedback_false.vi: Chim cánh cụt và hải cẩu lặn xuống bắt cá.
-> dựa trên ô Food in the sea (câu chính "Antarctic animals find food in the sea."). SK-162: `feedback_false` rút từ chín từ EN xuống sáu (`age_words_en`).
-> SK-081 (29/11 tối, nháp AI): đổi `single_choice` (rừng, ao, biển) → `true_false`, cùng ý, cùng vai (Hiểu, DOK 1), để dãy sáu format khác bài 1 (trước cả hai bài là SC · TF · SC · SC · TF · TF; `topic_quiz_same_sequence`). Câu khẳng định, đáp án Đúng. Hình là ảnh sóng đại dương (trước là lựa chọn đáp án), không có băng, không có chim cánh cụt (ảnh mép băng `explore_sea_food` của ô Học có câu chính là đáp án). Bỏ hai lựa chọn rừng, ao (ảnh "Dùng lại hình", không bài nào trỏ khoá của câu này). Chữ mới **cần clip**: `prompt`, `explanation_wrong`, `feedback_false` (EN, VI).
-> DOK 1: nhớ lại câu chính ô "Food in the sea". [CẦN KIỂM] Biển quanh Nam Cực có rất nhiều thức ăn (nhuyễn thể nhỏ, cá, mực).
+hint.vi: Em nghĩ xem chim cánh cụt bơi và lặn ở đâu.
+explanation_correct.en: Yes! Fish swim in the icy water.
+explanation_correct.vi: Đúng rồi! Cá bơi trong làn nước lạnh.
+explanation_wrong.en: The answer is the sea. Fish swim there.
+explanation_wrong.vi: Đáp án là biển. Cá bơi ở đó.
+
+#### option q3_mountain
+correct: false
+feedback.en: Penguins cannot catch food up there.
+feedback.vi: Trên đó chim cánh cụt không bắt được mồi.
+label.en: mountain
+label.vi: ngọn núi
+image.brief: Dùng lại hình `q4_mountain` ở bài `nui-song-va-bien/dong-bang-va-ruong-lua`. Từ khoá tìm ảnh (EN): steep mountain snow
+image.alt.en: A tall, steep, snowy peak
+image.alt.vi: Đỉnh cao, dốc, có tuyết
+
+#### option q3_sea
+correct: true
+label.en: sea
+label.vi: biển
+image.brief: [ảnh] Sóng biển ngoài khơi. Từ khoá tìm ảnh (EN): ocean waves
+image.alt.en: Dark waves with white tops
+image.alt.vi: Sóng sẫm màu, đầu sóng trắng
+
+#### option q3_forest
+correct: false
+feedback.en: No forest grows where penguins live.
+feedback.vi: Nơi cánh cụt sống không có rừng.
+label.en: forest
+label.vi: khu rừng
+image.brief: Dùng lại hình `q3_forest` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`. Từ khoá tìm ảnh (EN): green forest
+image.alt.en: Many green treetops
+image.alt.vi: Nhiều ngọn cây xanh
 
 ### q4
 id: 728287cf-1415-4732-932f-1db1463b367e
@@ -514,23 +561,23 @@ feedback_true.vi: Em nhìn xem mỗi con giữ ấm bằng cách nào nhé.
 ### q6
 id: d4b99805-a1fe-4a3c-9d83-7c2debe4a972
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: polar_bears_in_antarctic
-prompt.en: Polar bears live in the Antarctic.
-prompt.vi: Gấu trắng sống ở Nam Cực.
+prompt.en: Polar bears live far from penguins.
+prompt.vi: Gấu trắng sống rất xa chim cánh cụt.
 image.brief: Dùng lại hình `explore_bear` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): polar bear sea ice
 image.alt.en: A polar bear on floating ice
 image.alt.vi: Gấu trắng trên tảng băng trôi
-answer: false
+answer: true
 hint.en: Think about the animals you met today.
 hint.vi: Em nghĩ lại những con vật em gặp hôm nay nhé.
-explanation_correct.en: Polar bears live far north, in the Arctic.
-explanation_correct.vi: Gấu trắng sống ở tận phía bắc, tại Bắc Cực.
-explanation_wrong.en: This is false. Polar bears live in the Arctic.
-explanation_wrong.vi: Câu này sai. Gấu trắng sống ở Bắc Cực.
-feedback_true.en: Penguins and seals live on the Antarctic ice.
-feedback_true.vi: Chim cánh cụt và hải cẩu sống trên băng Nam Cực.
+explanation_correct.en: Yes! Polar bears live in the far north.
+explanation_correct.vi: Đúng rồi! Gấu trắng sống ở tận phía bắc.
+explanation_wrong.en: This is true. Penguins live in the south.
+explanation_wrong.vi: Câu này đúng. Chim cánh cụt sống ở phía nam.
+feedback_false.en: One lives north, the other lives south.
+feedback_false.vi: Một loài ở phía bắc, loài kia ở phía nam.
 > dựa trên ô Icy land (`fact` "Penguins live here, but polar bears do not.").
 > Câu misconception (`polar_bears_in_antarctic`, misconception của sườn), bằng hình, DOK 2: bé còn nghĩ "nơi băng giá nào cũng có gấu trắng" sẽ chạm ngón cái lên. Bé áp điều đã học (`fact` ô "Icy land" từ SK-070, trước là ví dụ ba; thẻ gấu trắng bị từ chối ở giỏ "In the Antarctic" phần Chơi, SK-071; `fact` ô "Polar bear" bài 1) để bác câu nói. Câu chỉ kiểm một việc: gấu trắng có sống ở Nam Cực không.
 > Hình là gấu trắng một mình trên băng trôi (Bắc Cực), không có chim cánh cụt, không cảnh săn mồi. Ảnh băng trôi giống băng ở Nam Cực, nên ảnh không làm bằng chứng cho phía nào.
@@ -606,6 +653,7 @@ image.alt.vi: Chim cánh cụt hoàng đế trên băng
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không bản đồ, không quả địa cầu, không ảnh Trái Đất từ vũ trụ. Con vật hoang dã: không thẻ gắn, vết sơn đánh dấu, vòng đeo nghiên cứu, người, tàu, trạm nghiên cứu, chữ. Không cảnh săn mồi (không hải cẩu báo bắt chim cánh cụt); gấu trắng và chim cánh cụt không chung một ảnh. Không trứng, chim non nổi bật (vòng đời để dành cho *Lớn lên*, Explorer số 8 trong danh mục).
 - **Ảnh mới (năm):** vùng đất Nam Cực phủ băng, núi Xuyên Nam Cực, NASA, phạm vi công cộng (`explore_land`: ô "Icy land", từ `antarctic`, hình câu q4 từ 26/11; thêm 16/11 sau kiểm nghiệm thu, crop cắt bỏ cánh máy bay ở mép phải); đàn chim cánh cụt hoàng đế đứng sát nhau (`explore_huddle`); một con chim cánh cụt hoàng đế đứng trên băng (`tray_emperor`); chim cánh cụt Adélie bên mép băng sát mặt biển (`explore_sea_food`); hải cẩu Weddell nằm nghỉ một mình trên băng (`explore_seal`). Bốn ảnh là hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key.
 - **Ảnh dùng lại:**

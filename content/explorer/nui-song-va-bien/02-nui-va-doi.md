@@ -316,7 +316,7 @@ feedback.vi: Em nhìn xem, có con dốc nào phải leo không?
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1 ba lựa chọn, q5 hai lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai), `order_sequence` (q4).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q2, q5; ba lựa chọn), `true_false` (q3 Đúng, q6 Sai), `order_sequence` (q4). SK-193 (22/12).
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Mọi lựa chọn, thẻ là ảnh chụp bé đã gặp ở Học hay kệ Chơi.
 
 ### q1
@@ -368,46 +368,72 @@ image.alt.vi: Ruộng lúa xanh
 
 ### q2
 id: 80df5434-0e4c-4161-a9b8-fb415ca039b1
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-> dựa trên ô Hill (câu chính "Hills are lower and rounder than mountains.").
-prompt.en: Hills are taller than mountains.
-prompt.vi: Đồi cao hơn núi.
-image.brief: Dùng lại hình `tray_hill` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): round green hill
-image.alt.en: A low, round, green slope
-image.alt.vi: Sườn đất thấp, tròn, xanh mướt
-answer: false
-hint.en: Think how long each climb takes.
-hint.vi: Em nghĩ xem leo lên mỗi nơi mất bao lâu nhé.
-explanation_correct.en: A mountain climbs much higher than a hill.
-explanation_correct.vi: Núi vươn lên cao hơn đồi nhiều.
-explanation_wrong.en: This is false. Mountains are taller.
-explanation_wrong.vi: Câu này sai. Núi cao hơn đồi.
-feedback_true.en: These hills have low, round tops.
-feedback_true.vi: Những quả đồi này có đỉnh thấp, tròn.
-> DOK 1: nhớ lại ý chính hai. Câu khẳng định, đáp án Sai; `explanation_correct` là đúng câu ý chính hai, đứng một mình.
+> dựa trên ô Hill (`fact` "Grass roots hold the soil on hills.").
+prompt.en: Which plant part holds soil on hills?
+prompt.vi: Phần nào của cây giữ đất trên đồi?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think what grows down into the ground.
+hint.vi: Em nghĩ xem phần nào đâm xuống đất nhé.
+explanation_correct.en: Yes! They grip the soil like fingers.
+explanation_correct.vi: Đúng rồi! Rễ bám chặt đất như những ngón tay.
+explanation_wrong.en: The answer is the roots. They grip soil.
+explanation_wrong.vi: Đáp án là rễ cây. Rễ bám giữ đất.
+> SK-193: câu Đúng/Sai cũ chép ý chính hai. Ảnh ba bộ phận cây dùng lại của *Cây quanh em*.
+
+#### option q2_leaf
+correct: false
+feedback.en: A leaf stays up in the air.
+feedback.vi: Chiếc lá ở trên cao, ngoài không khí.
+label.en: leaf
+label.vi: chiếc lá
+image.brief: Dùng lại hình `q5_leaf` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa`. Từ khoá tìm ảnh (EN): green leaf close up
+image.alt.en: A green leaf
+image.alt.vi: Một chiếc lá xanh
+
+#### option q2_roots
+correct: true
+label.en: roots
+label.vi: rễ cây
+image.brief: Dùng lại hình `q4_roots` ở bài `cay-quanh-em/cay-to-re-than-canh-la`. Từ khoá tìm ảnh (EN): big tree roots
+image.alt.en: Big roots at the bottom of a tree
+image.alt.vi: Những chiếc rễ lớn toả ra
+
+#### option q2_flower
+correct: false
+feedback.en: A flower opens above the ground.
+feedback.vi: Bông hoa nở ở phía trên mặt đất.
+label.en: flower
+label.vi: bông hoa
+image.brief: Dùng lại hình `q4_hibiscus` ở bài `cay-quanh-em/hoa-nhieu-mau-nhieu-hinh`. Từ khoá tìm ảnh (EN): red hibiscus flower
+image.alt.en: A red hibiscus
+image.alt.vi: Bông dâm bụt đỏ
 
 ### q3
 id: 69b797f5-933c-4336-978f-d372d8d14437
 format: true_false
-version: 1
+version: 2
 dok: 1
-> dựa trên ô Fansipan (câu chính "Fansipan is the tallest mountain in Vietnam.").
-prompt.en: Fansipan is the tallest mountain in Vietnam.
-prompt.vi: Phan Xi Păng là ngọn núi cao nhất Việt Nam.
-image.brief: Dùng lại hình `explore_fansipan`. Từ khoá tìm ảnh (EN): Fansipan mountain
-image.alt.en: Fansipan, tall, with clouds
-image.alt.vi: Phan Xi Păng cao vút, có mây
+> dựa trên ô Cool up high (`fact` "Some mountain tops are above the clouds.").
+> SK-193 (22/12): đổi từ câu chép ô Fansipan sang câu Đúng mà bé nghĩ mây luôn ở cao nhất sẽ cãi. Các dòng `>` cũ phía dưới là lịch sử.
+prompt.en: Some clouds sit below mountain tops.
+prompt.vi: Có đám mây nằm thấp hơn đỉnh núi.
+image.brief: Dùng lại hình `explore_cool`. Từ khoá tìm ảnh (EN): sea of clouds mountain tops
+image.alt.en: Dark tops above a white blanket
+image.alt.vi: Những đỉnh sẫm màu nhô lên trên biển mây trắng
 answer: true
-hint.en: Look how high it rises.
-hint.vi: Em nhìn xem núi vươn cao tới đâu nhé.
-explanation_correct.en: Yes! It stands near Sa Pa, in the north.
-explanation_correct.vi: Đúng rồi! Núi ở gần Sa Pa, miền Bắc.
-explanation_wrong.en: This is true. It is the tallest in Vietnam.
-explanation_wrong.vi: Câu này đúng. Đây là ngọn núi cao nhất Việt Nam.
-feedback_false.en: Clouds cover its high, steep slopes.
-feedback_false.vi: Mây phủ những sườn núi cao, dốc.
+hint.en: Think how high a mountain goes.
+hint.vi: Em nghĩ xem núi vươn cao tới đâu nhé.
+explanation_correct.en: Yes! Very high tops stand above clouds.
+explanation_correct.vi: Đúng rồi! Đỉnh núi rất cao nhô lên trên mây.
+explanation_wrong.en: This is true. Some tops are above clouds.
+explanation_wrong.vi: Câu này đúng. Có đỉnh núi cao hơn mây.
+feedback_false.en: Very tall mountains poke up past clouds.
+feedback_false.vi: Núi rất cao vươn lên quá những đám mây.
 > version giữ 1 (SK-163 vòng 3): "Mist" → "Clouds" (chữ đã dạy); cần clip.
 > DOK 1: nhớ lại câu chính ô Fansipan (bé kể được một nơi ở Việt Nam, mục tiêu SK-058). Gợi ý trỏ vào điều thấy trong hình (núi vươn rất cao), không gọi ô Học.
 > Lượt sửa 19/11 theo ảnh thật (designer lệch 1: núi mờ sương, không có mây quanh đỉnh): `hint` cũ "Think of the clouds around its top." → "Look how high it rises."; `feedback_false` cũ "Its top often hides in the clouds." → "Mist covers its high, steep slopes.".
@@ -458,30 +484,29 @@ image.alt.vi: Ngọn núi cao, sườn dốc đứng
 ### q5
 id: 0fc15ab2-8e38-4952-97b3-0d6a2c5efe0d
 format: single_choice
-version: 1
+version: 2
 dok: 2
-> dựa trên ô Cool up high (câu chính "High on a mountain, the air is cool."; `fact` "Some mountain tops are above the clouds."); mùa hè đã học ở Thời tiết và các mùa.
-prompt.en: Where is it cool even in summer?
-prompt.vi: Mùa hè, ở đâu vẫn mát?
+> dựa trên ô Mountain (`fact` "Mountain goats can stand on very steep rocks.")
+> SK-193 (22/12): tester vòng 1: câu "nơi nào mát" trả lời luôn câu q6.
+prompt.en: A goat climbs steep rocks. Where is it?
+prompt.vi: Dê leo trên vách đá dốc. Dê đang ở đâu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for clouds close by.
-hint.vi: Em tìm hình có mây ở ngay gần nhé.
-explanation_correct.en: Yes! The wind up there feels chilly.
-explanation_correct.vi: Đúng rồi! Trên đó gió thổi lạnh.
-explanation_wrong.en: The answer is the mountain top. It is high.
-explanation_wrong.vi: Đáp án là đỉnh núi. Ở đó rất cao.
-> DOK 2: áp ý chính ba vào mốc quen (mùa hè; trước SK-070 có ví dụ ba ô Cool up high "even in summer, it feels cool", từ lô 4 ví dụ thôi được đọc nên bé áp câu chính ô đó sang mùa hè). Hai ảnh bé đã gặp hôm nay (ô Cool up high, kệ Chơi). `alt` đáp án ("Clouds below the mountain tops" · "Mây trắng dưới các đỉnh núi") không có chữ của câu hỏi. Gợi ý chỉ điều nhìn thấy (mây ở gần), không nói "mát", "cao".
-> Lượt sửa 19/11 (tester n8): câu cũ "Where would you need a warm coat?" · "Ở đâu em cần mặc áo ấm?" nước đôi (mùa đông miền Bắc ở ruộng cũng cần áo ấm); chốt mốc mùa hè. Lời khen nói gió lạnh trên cao (tester n13, phương án b), không thêm lần thứ tư chữ "áo ấm".
+hint.en: Look for the steepest place.
+hint.vi: Em tìm nơi dốc nhất nhé.
+explanation_correct.en: Yes! Mountain sides can be very steep.
+explanation_correct.vi: Đúng rồi! Sườn núi có chỗ rất dốc.
+explanation_wrong.en: The answer is the mountain. Its sides are steep.
+explanation_wrong.vi: Đáp án là ngọn núi. Sườn núi rất dốc.
 
 #### option q5_cool
 correct: true
-label.en: mountain top
-label.vi: đỉnh núi
-image.brief: Dùng lại hình `explore_cool`. Từ khoá tìm ảnh (EN): sea of clouds mountains
-image.alt.en: Clouds below the mountain tops
-image.alt.vi: Mây trắng dưới các đỉnh núi
+label.en: mountain
+label.vi: ngọn núi
+image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak
+image.alt.en: A sharp peak in the mist
+image.alt.vi: Đỉnh nhọn trong sương mù
 
 #### option q5_fields
 correct: false
@@ -493,6 +518,16 @@ image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-da
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
 
+#### option q5_beach
+correct: false
+feedback.en: Beach sand is soft and low.
+feedback.vi: Bãi cát thì mềm và thấp.
+label.en: sandy beach
+label.vi: bãi cát
+image.brief: Dùng lại hình `q4_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): sandy beach palm trees Vietnam
+image.alt.en: A long shore with palm trees
+image.alt.vi: Bờ biển dài có hàng dừa
+
 ### q6
 id: f529f83b-45c3-4c0a-a6d4-2cc2e4b41cad
 format: true_false
@@ -502,9 +537,9 @@ misconception: mountain_top_warmer
 > dựa trên ô Cool up high (câu chính "High on a mountain, the air is cool.").
 prompt.en: It is hotter on top of a mountain.
 prompt.vi: Lên đỉnh núi thì trời nóng hơn.
-image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
-image.alt.en: A tall, steep mountain
-image.alt.vi: Ngọn núi cao, sườn dốc đứng
+image.brief: Dùng lại hình `explore_fansipan`. Từ khoá tìm ảnh (EN): Fansipan mountain
+image.alt.en: A tall mountain in blue haze
+image.alt.vi: Ngọn núi cao trong sương xanh
 answer: false
 hint.en: Think of clouds and wind up there.
 hint.vi: Em nghĩ tới mây và gió trên cao nhé.
@@ -587,6 +622,7 @@ image.alt.vi: Phan Xi Păng cao vút, có mây
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q2, q3, q5, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật (CC0, PD, PDM, CC BY có ghi công). Hình vẽ toàn cảnh của bài 1 (bản 4:3 `q6`) chỉ ở câu w1 (câu `true_false`, một hình).
 - **Ảnh mới (ba):** `explore_fansipan` (đỉnh Phan Xi Păng, **cần ảnh đúng nơi**, mở trang gốc kiểm địa điểm và giấy phép; không cột mốc có chữ, không cáp treo, không chùa), `explore_cool` (biển mây dưới đỉnh núi), `tray_grass_hills` (đồi cỏ thoai thoải).
 - **Thiếu ảnh Phan Xi Păng hợp lệ:** dùng ảnh núi cao chung giữa mây cho `explore_fansipan` (giữ key), đổi chữ theo các dòng "Câu dự phòng" (ô Học, món `tray_fansipan`, câu q3, từ `peak`, thẻ `misty_peak_card`), ghi vào mục "Tên nơi đã bỏ" ở `_topic.md`.

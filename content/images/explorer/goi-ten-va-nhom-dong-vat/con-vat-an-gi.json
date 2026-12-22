@@ -239,22 +239,6 @@
       "same_as": "q1",
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
-    "q3.q3_buffalo": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Water_buffalo._(9391143988).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Water_buffalo._%289391143988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Water buffalo drinking at a stream",
-      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0.1318,
-        "width": 0.9344,
-        "height": 0.5364
-      },
-      "note": "Chép mục gốc `w1_buffalo` ở discoverer/khung-long/trai-dat-rat-lau-ve-truoc (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
-    },
     "q3.q3_elephant": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Elephants_with_calf_(7568633672).jpg",
@@ -484,6 +468,10 @@
         "height": 1.0
       },
       "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_big_small vì khung khác tỉ lệ. · SK-114 vòng 2 (designer 01/12): chép từ q4.q4_elephant của goi-ten-va-nhom-dong-vat/dong-vat-co-vu (mục đó bỏ khi câu q4 thành single_choice); cùng ảnh, cùng crop vuông."
+    },
+    "q3.q3_dolphin": {
+      "same_as": "q4.q4_dolphin",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
     }
   }
 }

@@ -420,28 +420,50 @@ image.alt.vi: Băng nổi trên biển lạnh
 
 ### q3
 id: db17966a-04b8-4744-8beb-caaa634c93d1
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
-prompt.en: Swamp water is fresh, like a pond.
-prompt.vi: Nước đầm lầy là nước ngọt, giống nước ao.
-image.brief: [ảnh] Cận cảnh những lá sen xanh trong hồ sen, chỉ thấy lá (không hoa, không con vật, người, chữ, bờ hay nhà); crop 4:3; khác `explore_swamp` (đầm rộng nhìn xa). Ảnh đã chọn: File:Nelumbo_nucifera_leaves_in_Lotus_Pond_(Shinobazu_Pond)_01.jpg (CC BY 4.0). Từ khoá tìm ảnh (EN): lotus leaves lotus pond close up
-image.alt.en: Green lotus leaves on still water
-image.alt.vi: Lá sen xanh nổi trên mặt nước phẳng lặng
-answer: true
-hint.en: Think about rain falling on the swamp.
-hint.vi: Em nghĩ tới mưa rơi xuống đầm lầy nhé.
-explanation_correct.en: Yes! Rain and rivers bring fresh water here.
-explanation_correct.vi: Đúng rồi! Mưa và sông mang nước ngọt tới đây.
-explanation_wrong.en: This is true. Swamp water is fresh, like rain.
-explanation_wrong.vi: Câu này đúng. Nước đầm lầy ngọt như nước mưa.
-feedback_false.en: Lotus plants grow in this fresh water.
-feedback_false.vi: Cây sen mọc trong làn nước ngọt này.
-> dựa trên ô Swamp (câu chính "Swamp water is fresh, like a pond.").
-> SK-177 (content-editor 14/12): câu này đổi chỗ với câu SC "Which place is wet and muddy?" (cũ q3, nay q2; hai câu cùng DOK 1, chữ không đổi) để hai câu có đáp án "mangrove" không liền nhau (nay q2 và q4). Khoá lựa chọn của câu SC đổi theo chỗ thành `q2_mangrove`, `q2_desert`, `q2_ice`; khoá ảnh của câu TF này là `q3` (lá sen), câu q6 trỏ `same_as q3`.
-> SK-162: hình đổi sang cận cảnh lá sen (hình cũ `explore_swamp` đã ở ô, câu q6 và từ `swamp`, `twice_in_run`); lá sen không làm bằng chứng cho nước ngọt hay mặn.
-> DOK 1: nhớ lại câu chính ô "Swamp". Gợi ý trỏ tới cách nghĩ (nước mưa là nước ngọt), không nhắc ô Học. Phản hồi trỏ tới cây sen thấy trong ảnh (bé đã học "sen mọc ở ao" ở *Sinh vật sống ở đâu?* bài năm).
-> [CẦN KIỂM] Sen mọc ở nước ngọt; nước đầm lầy ngọt nhờ mưa và sông.
+> dựa trên ô Fiddler crab (câu chính "Fiddler crabs dig holes in the mud.")
+> SK-193 (22/12): câu đúng/sai thứ ba, đổi sang chọn hình.
+prompt.en: Which one digs a hole in mud?
+prompt.vi: Con nào đào hang trong bùn?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Look for the big claw.
+hint.vi: Em tìm con có chiếc càng to nhé.
+explanation_correct.en: Yes! It hides inside its hole.
+explanation_correct.vi: Đúng rồi! Còng trốn trong hang của nó.
+explanation_wrong.en: The answer is the crab. It digs.
+explanation_wrong.vi: Đáp án là con còng. Còng biết đào hang.
+
+#### option q3_crane
+correct: false
+feedback.en: A crane builds a nest of grass.
+feedback.vi: Sếu làm tổ bằng cỏ.
+label.en: crane
+label.vi: con sếu
+image.brief: Dùng lại hình `q1_crane`. Từ khoá tìm ảnh (EN): sarus crane
+image.alt.en: A tall bird with long legs
+image.alt.vi: Con chim cao, chân dài
+
+#### option q3_crab
+correct: true
+label.en: crab
+label.vi: con còng
+image.brief: Dùng lại hình `q5_crab` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): crab
+image.alt.en: Two claws and many legs
+image.alt.vi: Hai càng và nhiều chân
+
+#### option q3_duck
+correct: false
+feedback.en: A duck swims on top of the water.
+feedback.vi: Vịt bơi trên mặt nước.
+label.en: duck
+label.vi: con vịt
+image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing grass
+image.alt.en: A brown bird on the grass
+image.alt.vi: Con chim nâu trên cỏ
 
 ### q4
 id: 3d4245af-7b65-406e-abfd-7a219a4e5b73
@@ -519,23 +541,23 @@ feedback_true.vi: Mưa và sông làm đầy đầm lầy.
 ### q6
 id: 8680f2e4-1836-4f99-934c-907b6d5c9620
 format: true_false
-version: 1
+version: 2
 dok: 2
 misconception: swamps_have_no_life
-prompt.en: Animals stay away from muddy swamps.
-prompt.vi: Con vật tránh xa những đầm lầy đầy bùn.
-image.brief: Dùng lại ảnh cận cảnh lá sen của câu q3 bài này (manifest `q6` = `same_as q3`, không phải `explore_swamp`). Từ khoá tìm ảnh (EN): lotus leaves lotus pond close up
+prompt.en: Many animals live in muddy swamps.
+prompt.vi: Nhiều con vật sống ở đầm lầy đầy bùn.
+image.brief: [ảnh] Cận cảnh những lá sen xanh trong hồ sen, chỉ thấy lá, không hoa, con vật, người hay chữ. Từ khoá tìm ảnh (EN): lotus leaves lotus pond close up
 image.alt.en: Green lotus leaves on still water
 image.alt.vi: Lá sen xanh nổi trên mặt nước phẳng lặng
-answer: false
+answer: true
 hint.en: Think about the animals you tapped today.
 hint.vi: Em nghĩ tới những con vật em vừa chạm hôm nay nhé.
-explanation_correct.en: Swamps are full of birds, fish and plants.
-explanation_correct.vi: Đầm lầy có rất nhiều chim, cá và cây.
-explanation_wrong.en: This is false. Many animals live in swamps.
-explanation_wrong.vi: Câu này sai. Rất nhiều con vật sống ở đầm lầy.
-feedback_true.en: Cranes and fish find food in swamps.
-feedback_true.vi: Sếu và cá kiếm được thức ăn ở đầm lầy.
+explanation_correct.en: Yes! Birds, fish and frogs live there.
+explanation_correct.vi: Đúng rồi! Chim, cá và ếch sống ở đó.
+explanation_wrong.en: This is true. Cranes find food there.
+explanation_wrong.vi: Câu này đúng. Sếu kiếm được thức ăn ở đó.
+feedback_false.en: Think of frogs singing there at night.
+feedback_false.vi: Em nhớ tiếng ếch kêu ở đó ban đêm.
 > dựa trên ô Swamp (`fact` "At night, frogs here sing very loudly."), ô Crane (`fact` "Cranes dance and jump in the swamp!") và ô Fiddler crab (câu chính).
 > Câu misconception (`swamps_have_no_life`), bằng hình, DOK 2: bé còn nghĩ "chỗ bùn lầy thì chẳng có gì sống" sẽ chạm ngón cái lên. Bé áp điều đã học (ô "Swamp" với `fact` ếch kêu ban đêm từ SK-070, trước là ví dụ ba; ô "Fiddler crab", ô "Crane", kệ Chơi) để bác câu nói. Câu khẳng định, không có chữ phủ định; chỉ kiểm một việc: con vật có sống ở đầm lầy không.
 > Hình là lá sen xanh cận cảnh (cùng ảnh câu q3), không thấy con vật: không làm bằng chứng cho phía nào (cây sen xanh tốt cho thấy nơi này có sự sống, nhưng không phải con vật). SK-179 (content-editor 15/12): chọn hướng B, giữ ảnh và đổi `alt` thành đúng `alt` của q3 để VoiceOver khớp ảnh (trước đọc "đầm lầy có cây sen" trên ảnh lá sen cận cảnh); không chọn hướng A vì `explore_swamp` sẽ lên bốn chỗ trong bài và cùng ảnh ở q4 và q6 cách một câu (`twice_in_run`). Cả hai chữ `alt` đã có clip (q3, `swamp`), nên không cần clip mới. Lá sen xanh tốt không làm bằng chứng cho phía Sai. Gợi ý trỏ tới các con vật bé vừa gặp, không gọi tên con nào.
@@ -611,6 +633,7 @@ image.alt.vi: Con sếu đứng trong nước nông
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-193 (22/12):** đổi hình ở q3, q6, đều dùng ảnh có sẵn. Các ghi chú và số đếm ảnh bên dưới có từ trước SK-193.
 - **Loại hình:** toàn ảnh chụp thật. Không bản đồ, không quả địa cầu. Con vật hoang dã: không chuồng, lưới, vòng chân, người, thuyền, chữ. Không cảnh săn mồi, không con mồi trong mỏ.
 - **Ảnh mới (ba):** đầm lầy nước ngọt có sen, cỏ năng, không con vật (`explore_swamp`); con còng đực càng to trên bùn (`explore_crab`); sếu đầu đỏ đứng trong nước nông (`explore_crane`). Cả ba là hình gốc của chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key, `alt` và truy vấn đầu.
 - **Ảnh dùng lại:**

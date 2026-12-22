@@ -149,7 +149,18 @@
       "note": "SK-058 (designer 19/11): cùng ảnh learn.explore.explore_flat, crop ngang (khoảng 2:1) bỏ dải núi xa (n6), cho thẻ lựa chọn 5:2, 17:10 và thẻ từ 2:1."
     },
     "q2": {
-      "same_as": "learn.explore.explore_high"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q2.q2_fields": {
+      "same_as": "q1.q1_fields"
+    },
+    "q2.q2_hill": {
+      "same_as": "tray.tray_hill"
+    },
+    "q2.q2_beach": {
+      "same_as": "q4.q4_sandy",
+      "lesson": "nui-song-va-bien/bai-bien-dao-va-vinh"
     },
     "q3": {
       "same_as": "w1",

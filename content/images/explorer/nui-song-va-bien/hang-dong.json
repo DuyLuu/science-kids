@@ -108,7 +108,7 @@
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
     "tray.tray_pool": {
-      "same_as": "q3.q3_pool",
+      "same_as": "q5.q5_pool",
       "lesson": "nui-song-va-bien/song-va-ho"
     },
     "q1": {
@@ -146,8 +146,13 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q3.q3_path": {
-      "same_as": "learn.explore.explore_dark"
+    "q3.q3_sprouts": {
+      "same_as": "q5.q5_sprouts",
+      "lesson": "cay-quanh-em/cay-can-gi-de-lon"
+    },
+    "q3.q3_seedlings": {
+      "same_as": "q5.q5_seedlings",
+      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     },
     "q3.q3_icicles": {
       "same_as": "learn.explore.explore_rock_icicles"
@@ -196,37 +201,16 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q5.q5_stalactites": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Speleothems_in_Lehman_Cave_(GeoDIL_number_-_531).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Speleothems_in_Lehman_Cave_%28GeoDIL_number_-_531%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Speleothems in Lehman Cave",
-      "author": "Dexter Perkins",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0,
-        "width": 1,
-        "height": 0.892
-      },
-      "note": "SK-164 (designer 11/12): nhũ đá thứ hai, khác explore_rock_icicles (Rawhiti): rất nhiều nhũ đá mảnh, đầu nhọn rủ xuống từ trần hang tối, thấy rõ; không người, không chữ; crop 17:10 cho lựa chọn q5. Thay q5_cave (bỏ sau grep: không chỗ nào trỏ)."
+    "q5.q5_reef": {
+      "same_as": "q3.q3_reef",
+      "lesson": "noi-song-tren-trai-dat/bien-va-dai-duong"
     },
-    "q5.q5_cliff": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:El_Capitan_Granite_(mid-Cretaceous,_103_Ma;_El_Capitan,_Yosemite_Valley,_Sierra_Nevada_Mountains,_California,_USA)_5.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/El_Capitan_Granite_%28mid-Cretaceous%2C_103_Ma%3B_El_Capitan%2C_Yosemite_Valley%2C_Sierra_Nevada_Mountains%2C_California%2C_USA%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "El Capitan Granite (mid-Cretaceous, 103 Ma; El Capitan, Yosemite Valley, Sierra Nevada Mountains, California, USA) 5",
-      "author": "James St. John",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0,
-        "top": 0.054,
-        "width": 1,
-        "height": 0.9453
-      },
-      "note": "Designer (agent) 11/12, SK-163: ảnh mới thay q5_tunnel. Vách đá granit xám dựng đứng (El Capitan, Yosemite), liền một mảng, không miệng hang, không hốc tối, không đường, không người, không chữ; trời xanh ở mép trên, vài cây rất nhỏ trên đỉnh. Cắt 17:10 (khung thẻ hai lựa chọn). Khác rõ explore_cave bằng mắt. q5_tunnel và tray_tunnel (cùng ảnh Modestas Urbonas) bỏ sau khi grep same_as, brief Dùng lại hình và tên khoá toàn content: không chỗ nào trỏ."
+    "q5.q5_cave": {
+      "same_as": "q1.q1_cave"
+    },
+    "q5.q5_pond": {
+      "same_as": "q3.q3_pond",
+      "lesson": "noi-song-tren-trai-dat/bac-cuc"
     },
     "q6": {
       "source": "Openverse/Flickr",

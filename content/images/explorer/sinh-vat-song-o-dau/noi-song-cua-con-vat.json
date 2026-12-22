@@ -156,8 +156,8 @@
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q2": {
-      "same_as": "w2",
-      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q3": {
       "same_as": "learn.explore.explore_tadpoles",
@@ -195,8 +195,8 @@
       "note": "SK-046 (designer 14/11): cùng ảnh của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat `tray_forest`, crop riêng. Thẻ 5:2, dải tán rừng."
     },
     "q4": {
-      "same_as": "explore_fish",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_pond": {
       "same_as": "q1",
@@ -335,6 +335,18 @@
     },
     "tray.tray_sea": {
       "same_as": "learn.explore.explore_sea"
+    },
+    "q2.q2_goldfish": {
+      "same_as": "q5.q5_goldfish",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "q2.q2_mudskipper": {
+      "same_as": "q1.q1_mudskipper",
+      "lesson": "noi-song-tren-trai-dat/bac-cuc"
+    },
+    "q2.q2_carp": {
+      "same_as": "q5.q5_carp",
+      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
     }
   }
 }

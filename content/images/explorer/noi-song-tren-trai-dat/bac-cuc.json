@@ -306,13 +306,24 @@
       "note": "SK-048 (designer 16/11, lượt bài 2–8, theo rà chữ): ảnh riêng cho lựa chọn đúng q4, một con tuần lộc trên đồng rêu không tuyết (Denali, NPS, Public domain). Crop 5:2."
     },
     "q4.q4_buffalo": {
-      "same_as": "q3.q3_buffalo",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
+      "same_as": "q5.q5_buffalo",
+      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
     },
     "q5": {
-      "same_as": "tray.tray_tshirt",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
-      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `tray_tshirt` (thoi-tiet-va-cac-mua/thoi-tiet-hom-nay) → ảnh gốc thoi-tiet-va-cac-mua/thoi-tiet-hom-nay tray.tray_tshirt"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q5.q5_coat": {
+      "same_as": "q1.q1_coat",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    },
+    "q5.q5_raincoat": {
+      "same_as": "q1.q1_raincoat",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    },
+    "q5.q5_tshirt": {
+      "same_as": "q1.q1_tshirt",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
     },
     "q6": {
       "source": "Wikimedia Commons",
