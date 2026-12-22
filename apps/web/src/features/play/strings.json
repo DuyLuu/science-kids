@@ -1,1 +1,14 @@
-{}
+{
+  "web.play.keys.title": {"en": "Play with the keyboard", "vi": "Chơi bằng bàn phím"},
+  "web.play.keys.reach": {"en": "Tab: go to a card.", "vi": "Phím Tab để tới một thẻ."},
+  "web.play.keys.choose": {"en": "Enter: choose this card.", "vi": "Phím Enter để chọn thẻ này."},
+  "web.play.keys.zoom": {"en": "Enter: see it bigger.", "vi": "Phím Enter để xem hình to."},
+  "web.play.keys.basket": {"en": "Tab to a basket, then Enter.", "vi": "Phím Tab tới một giỏ, rồi bấm Enter."},
+  "web.play.keys.close": {"en": "Escape: close the big picture.", "vi": "Phím Escape để đóng hình to."},
+  "web.play.keys.lift": {"en": "Enter: pick it up.", "vi": "Phím Enter để nhấc thẻ lên."},
+  "web.play.keys.move": {"en": "Arrows: choose a place.", "vi": "Phím mũi tên để chọn chỗ đặt."},
+  "web.play.keys.drop": {"en": "Enter: put it there.", "vi": "Phím Enter để đặt thẻ vào đó."},
+  "web.play.keys.cancel": {"en": "Escape: put it back.", "vi": "Phím Escape để trả thẻ về."},
+  "web.play.a11y.cancelled": {"en": "The card is back.", "vi": "Thẻ đã về chỗ cũ."},
+  "web.play.a11y.shelf_hint": {"en": "Press Enter to see it bigger.", "vi": "Bấm Enter để xem to."}
+}

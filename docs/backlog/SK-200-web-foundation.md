@@ -132,3 +132,4 @@ Turbopack với gói `file:` nằm ngoài `apps/web`: cần đặt thư mục g�
   - Chữ dùng chung `web.*` chuyển từ `features/lesson/strings.json` sang `src/i18n/web.json` (khoá).
   - `build-content --out` từ chối đường dẫn trong `content/`, `tools/`, `apps/ios` và thư mục `--content`. Ô đã chấm giữ màu khi focus. Avatar lưu id như iOS (`ca`…). Nút "VI" có nhãn bắt đầu bằng "VI".
   - Kết quả: `typecheck` xanh, `npm test` 17/17, `e2e/200` + `e2e/208` 34/34 (hai `test.fail` của `208/contract.spec.ts` vẫn đúng là "chưa đạt" theo tiêu chí cũ; pm đã sửa tiêu chí SK-204, SK-210 nên tester có thể xoá).
+- (22/12, dev SK-206) Hai đề xuất cho tệp khoá, không chặn: (1) khoá `web.play.keys.*`, `web.play.a11y.*` chưa có trong `src/i18n/web.json`, đang nằm ở `features/play/strings.json`; (2) header bài chưa có chỗ cho thẻ "+10 XP" của Chơi như canvas, đang đặt ở góc bóng thoại.
