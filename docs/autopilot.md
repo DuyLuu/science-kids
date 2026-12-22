@@ -303,3 +303,24 @@ Cây làm việc sạch (`git status` 0 dòng); mọi việc tới `0696bc3` đ�
 **Ghi chú điều phối (lượt 2):** agent ios-dev và dev hay bị buộc bàn giao khi lệnh dài (xcodebuild test, check-pack) còn chạy nền, lệnh bị ngắt. Cách làm đang chạy được: ios-dev chỉ code + `build-for-testing`; tester chạy lượt test foreground và commit. Hai tester commit song song dùng `git commit -- <paths>`. Dòng đồng tác giả commit `2f1c2a0` ghi "Claude Opus 5" (cấu hình attribution của phiên tester), không amend.
 
 **Luật âm lượng (Duy 01/12):** simulator vừa boot phải bấm VOLUME_DOWN 20 lần bằng tool `mcp__Claude_Code_iOS_Simulator__control`. Agent tester không có tool này; ios-dev có nhưng lần iPad bị chờ cấp quyền. Lượt test của agent con phần lớn chạy âm lượng mặc định.
+
+## Hàng đợi web (Duy giao 22/12/2026)
+
+Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web-plan.md](web-plan.md) mục 8, 9. Hàng đợi này độc lập với hàng đợi iOS và nội dung ở trên; không dùng simulator. Ticket cùng đợt chạy song song; tester kiểm một lượt mỗi đợt, commit riêng từng ticket.
+
+| Đợt | Ticket | Việc | Agent | Trạng thái |
+| --- | --- | --- | --- | --- |
+| 0 | [SK-200](backlog/SK-200-web-foundation.md) | Khung `apps/web`, tokens CSS, font, chữ, script nội dung, server local (A, B); hợp đồng và trang bài tối thiểu (C, sau SK-201) | dev → tester | todo |
+| 0 | [SK-201](backlog/SK-201-lesson-engine-ts.md) | `packages/lesson-engine`: chấm điểm, phiên học, lời đọc; 236 ca vector | dev → tester | **done** (22/12, tester PASS 2 vòng; 298 test, 236/236 ca vector, đi hết 228 bài) |
+| 0 | [SK-202](backlog/SK-202-web-layout-spec.md) | Layout ba cỡ màn, trạng thái chuột/bàn phím, chữ riêng của web | designer, content-editor → tester | todo |
+| 1 | [SK-203](backlog/SK-203-web-home-topic-progress.md) | Hồ sơ, hành trình, chủ đề, lưu tiến độ, Cài đặt, Nguồn hình | dev → tester | todo |
+| 1 | [SK-204](backlog/SK-204-web-lesson-shell-audio-learn.md) | Khung bài, âm thanh, Học | dev → tester | todo |
+| 1 | [SK-205](backlog/SK-205-web-questions-recap.md) | Khởi động, Quiz, gợi ý, Tổng kết | dev → tester | todo |
+| 1 | [SK-206](backlog/SK-206-web-play.md) | Chơi: xếp giỏ, bảng sắp xếp | dev → tester | todo |
+| 2 | [SK-207](backlog/SK-207-web-reward-collection.md) | Thưởng, Thẻ, Huy hiệu, Từ vựng | dev → tester | todo |
+| 2 | [SK-210](backlog/SK-210-web-scientist-steps.md) | Đọc, Thí nghiệm, Câu hỏi mở (Scientist) | dev → tester | todo |
+| 2 | [SK-211](backlog/SK-211-web-motion-scene.md) | Cảnh động (3 bài) | dev → tester | todo |
+| 3 | [SK-208](backlog/SK-208-web-full-check.md) | Kiểm 228 bài, ba cỡ màn, bàn phím, trợ năng, riêng tư | tester → dev | todo |
+| 4 | [SK-209](backlog/SK-209-web-release-prep.md) | Chuẩn bị đưa lên mạng; đưa lên thật thì chờ `cho-duy.md` 23 | dev → Duy | todo |
+
+SK-192 → SK-199 để trống cho việc sau SK-191.
