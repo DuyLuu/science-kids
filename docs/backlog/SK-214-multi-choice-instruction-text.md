@@ -1,6 +1,6 @@
 # SK-214 · Câu chọn nhiều: chữ in trên màn phải khớp lời dặn được đọc (iPad và web)
 
-Trạng thái: todo · Ngày: 2026-12-22 · Phụ trách: dev (web), ios-dev (iPad) · Tester: tester
+Trạng thái: in_progress (web xong, còn iPad) · Ngày: 2026-12-22 · Phụ trách: dev (web), ios-dev (iPad) · Tester: tester
 Nguồn: SK-192 (lời dặn chung "Chọn đáp án đúng, có thể hơn một."); phiên chính thấy khi cập nhật nội dung web 22/12
 
 ## Mục tiêu
@@ -28,5 +28,6 @@ Bé nhìn và nghe cùng một lời dặn, và lời dặn không lộ là có 
 Không.
 
 ## Quyết định đã ghi
+- (22/12, phiên chính) Phần web sửa ở `features/quiz/choices.tsx`: in `item.instruction` theo chế độ ngôn ngữ, câu nào không có mới dùng khoá cố định; mô tả của nút Kiểm tra dùng cùng chữ. Test `e2e/205/instruction.spec.ts`: Scientist và Discoverer, ba chế độ ngôn ngữ, ở 390 × 844. Ở 1280 × 640 dòng này vẫn ẩn như trước, chỉ đọc.
 
 ## Thảo luận

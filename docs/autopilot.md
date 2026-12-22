@@ -325,7 +325,7 @@ Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web
 | 3 | [SK-208](backlog/SK-208-web-full-check.md) | Kiểm 228 bài, ba cỡ màn, bàn phím, trợ năng, riêng tư | tester → dev | todo |
 | 3 | [SK-212](backlog/SK-212-voice-both-wording.md) | Sửa câu giải thích giọng đọc "Cả hai" (iOS và web cùng sai) | content-editor → ios-dev → dev | todo |
 | 3 | [SK-213](backlog/SK-213-multi-choice-double-check.md) | iOS: bấm đúp Kiểm tra ở câu chọn nhiều mất cả hai lượt | ios-dev → tester | todo |
-| 2 | [SK-214](backlog/SK-214-multi-choice-instruction-text.md) | Câu chọn nhiều: chữ in khớp lời dặn được đọc (web, iPad) | dev, ios-dev → tester | todo |
+| 2 | [SK-214](backlog/SK-214-multi-choice-instruction-text.md) | Câu chọn nhiều: chữ in khớp lời dặn được đọc (web, iPad) | dev, ios-dev → tester | web xong (22/12), còn iPad |
 | 4 | [SK-209](backlog/SK-209-web-release-prep.md) | Chuẩn bị đưa lên mạng; đưa lên thật thì chờ `cho-duy.md` 23 | dev → Duy | todo |
 
 SK-193 → SK-199 để trống cho việc sau SK-192.

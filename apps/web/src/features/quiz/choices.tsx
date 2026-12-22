@@ -120,10 +120,12 @@ export function MultiChoice({ item, status, disabled, onTry, ctx }: QuestionBody
     setCooling(true);
     onTry({ selected: chosen });
   };
-  const why = tries.length > 0 && (same || cooling) && !disabled ? `${t('lesson.mark.wrong')}. ${t('lesson.multi.instruction')}` : undefined;
+  // The words the voice reads (SK-214): some say that there may be only one right answer.
+  const instruction = item.instruction ? spoken(item.instruction, ctx.languageMode).text : t('lesson.multi.instruction');
+  const why = tries.length > 0 && (same || cooling) && !disabled ? `${t('lesson.mark.wrong')}. ${instruction}` : undefined;
   return (
     <>
-      {status.kind !== 'done' && <p className={cx('sk-type-body', s.instruction)}>{t('lesson.multi.instruction')}</p>}
+      {status.kind !== 'done' && <p className={cx('sk-type-body', s.instruction)}>{instruction}</p>}
       <div className={cx(s.choices, s.multi, options.every((o) => !o.image) && s.texts)} role="group" aria-label={t('lesson.explorer.choices')} data-count={options.length}>
         {options.map((o, i) => {
           const look = multiLook(o.key, o.correct, chosen, wrong, status);
