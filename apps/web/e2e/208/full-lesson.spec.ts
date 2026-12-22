@@ -1,7 +1,7 @@
 // SK-206 / SK-208 (tester): đi trọn bài đầu tiên của bản web, từ /welcome tới Tổng kết rồi về
 // hành trình, bấm thật từng câu (không &step=, không nạp sẵn tiến độ). Chạy được cả trên bản dev
-// lẫn bản xuất tĩnh. Bước chưa có renderer (Đọc, Thí nghiệm, Câu hỏi mở: SK-210) đi qua bằng thẻ
-// giữ chỗ và được ghi ra log. Thưởng (SK-207): kiểm sao rồi về hành trình.
+// lẫn bản xuất tĩnh. Scientist (SK-210): đọc từng trang, làm thí nghiệm khi bài có, mở câu trả lời
+// mẫu và đánh dấu một ý. Thưởng (SK-207): kiểm sao rồi về hành trình.
 import { expect, test, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { countSources, lessons, sources, stats, watch, type Sample } from '../204/helpers.ts';
@@ -94,21 +94,46 @@ async function answerQuestion(page: Page, sample: Sample, phase: 'warmup' | 'qui
   await expect(page.locator(`[data-testid="question"][data-key="${key}"]`)).toHaveCount(0);
 }
 
-/** Every step up to the reward card; returns the steps seen and what a placeholder said. */
+/** Thí nghiệm: the grown-up box, a guess, every step, what was seen. */
+async function experiment(page: Page, sample: Sample) {
+  const e = sample.lesson.experiment as any;
+  const next = page.getByTestId('lesson-next');
+  const on = async () => {
+    await page.waitForTimeout(PAUSE);
+    await next.click();
+  };
+  await expect(next).toHaveAttribute('aria-disabled', 'true');
+  await page.getByTestId('experiment-adult').click();
+  await on();
+  await page.locator('[data-option]').first().click();
+  await on();
+  for (const [i] of e.steps.entries()) {
+    await expect(page.getByTestId(`experiment-step-${i + 1}`)).toBeVisible();
+    await on();
+  }
+  await page.locator('[data-option]').first().click();
+  await expect(page.getByTestId('experiment-explain')).toBeVisible();
+  await on();
+}
+
+/** Every step up to the reward card; returns the steps seen. */
 async function walk(page: Page, sample: Sample) {
   const seen: string[] = [];
-  const placeholders: string[] = [];
   await expect(page.getByTestId('lesson-step')).toBeVisible();
   for (let guard = 0; guard < 80; guard++) {
     const step = (await stepName(page))!;
     if (seen.at(-1) !== step) seen.push(step);
-    const later = page.getByRole('button', { name: 'Sau', exact: true });
-    const sau = page.getByTestId('lesson-step').getByRole('button', { name: 'Trước', exact: true });
     await page.waitForTimeout(250);
-    if (step === 'reward') return { seen, placeholders };
-    if (await sau.count()) {
-      placeholders.push(`${step}: ${(await page.getByTestId('lesson-step').innerText()).replace(/\s+/g, ' ').slice(0, 120)} | Sau ${(await later.isEnabled()) ? 'bật' : 'tắt'}`);
-      await later.click();
+    if (step === 'reward') return seen;
+    if (step === 'experiment') {
+      await experiment(page, sample);
+      await expect.poll(() => stepName(page)).not.toBe(step);
+    } else if (step === 'open_response') {
+      await page.waitForTimeout(PAUSE);
+      await page.getByTestId('lesson-next').click();
+      await page.getByRole('checkbox').first().click();
+      await page.waitForTimeout(PAUSE);
+      await page.getByTestId('lesson-next').click();
       await expect.poll(() => stepName(page)).not.toBe(step);
     } else if (step.startsWith('warmup') || step.startsWith('quiz')) {
       await answerQuestion(page, sample, step.split(':')[0] as 'warmup' | 'quiz');
@@ -137,7 +162,7 @@ const picks = {
   explorer: { grade: 1, ...firstLesson('explorer', (s) => playOf(s)?.type === 'sort_into_groups') },
   discoverer: { grade: 3, ...firstLesson('discoverer', (s) => playOf(s)?.type === 'arrange_board') },
   scientist: { grade: 5, ...firstLesson('scientist', (s) => !!playOf(s)) },
-  // Một bài Scientist có thí nghiệm (thẻ giữ chỗ tới SK-210).
+  // Một bài Scientist có thí nghiệm.
   lab: { grade: 5, ...firstLesson('scientist', (s) => !!s.lesson.experiment && !!playOf(s)) },
 };
 const runs: [keyof typeof picks, number, number][] = [
@@ -166,8 +191,8 @@ for (const [age, width, height] of runs) {
     if (await startButton.count()) await startButton.click();
 
     const began = Date.now();
-    const { seen, placeholders } = await walk(page, sample);
-    console.log(`${age} ${width}x${height} ${sample.id} (${topic} bài ${number}) ${Math.round((Date.now() - began) / 1000)}s\n  ${seen.join(' > ')}\n  giữ chỗ: ${placeholders.join('\n  ')}`);
+    const seen = await walk(page, sample);
+    console.log(`${age} ${width}x${height} ${sample.id} (${topic} bài ${number}) ${Math.round((Date.now() - began) / 1000)}s\n  ${seen.join(' > ')}`);
 
     const records = await table<{ lesson_id: string; stars: number; xp: number; local_date: string }>(page, 'records');
     console.log('  records', JSON.stringify(records.map(({ stars, xp, local_date }) => ({ stars, xp, local_date }))), 'in_progress', (await table(page, 'in_progress')).length);

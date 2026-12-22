@@ -1,0 +1,471 @@
+/* The three Scientist steps. One DOM for three sizes: a column on a phone and a tablet held
+   upright, two columns from 1024. Sizes without a token are ScientistMetrics.swift values. */
+.contents { display: contents; }
+.screen { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: var(--sk-space-s10); }
+.body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sk-space-s14);
+  /* Room for shadows and the focus ring. */
+  padding: var(--sk-space-s8);
+  margin: calc(-1 * var(--sk-space-s8));
+  overflow-wrap: break-word;
+}
+.body > * { flex-shrink: 0; }
+.zone { display: flex; flex-direction: column; gap: var(--sk-space-s12); min-width: 0; }
+.secondary { color: var(--sk-color-role-text-secondary); }
+
+/* ---- The way on ---- */
+.bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: var(--sk-space-s8) var(--sk-space-s12); flex-shrink: 0; }
+.main { flex: 100 1 9rem; min-width: 0; display: flex; }
+.arrow { flex: 0 0 132px; margin-left: auto; }
+.mainButton { flex: 1; }
+.mainButton[aria-disabled='true'] {
+  background: var(--sk-color-role-action-disabled);
+  color: var(--sk-color-role-text-on-disabled);
+  box-shadow: var(--sk-shadow-button-under-disabled);
+  cursor: default;
+}
+.later { display: flex; min-width: 0; }
+.later > button { min-height: max(58px, var(--sk-age-touch-target)); justify-content: center; padding-inline: var(--sk-space-s14); }
+.indicator { flex: 1 1 6rem; min-width: 0; display: flex; flex-direction: column; gap: var(--sk-space-s4); color: var(--sk-color-role-text-secondary); }
+.bars { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sk-space-s4); }
+.bar { width: 18px; height: 8px; border-radius: var(--sk-radius-bar); background: var(--sk-color-role-surface-inactive); }
+.diamond { width: 10px; height: 10px; margin-inline: 2px; rotate: 45deg; background: var(--sk-color-role-surface-inactive); }
+.done { background: var(--sk-color-palette-giay-lom-deep); }
+.now { background: var(--sk-color-role-state-current); }
+
+/* ---- Folder card ---- */
+.folder { display: flex; flex-direction: column; min-width: 0; }
+.tabRow { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--sk-space-s8); }
+.tab {
+  min-width: 0;
+  min-height: var(--sk-shape-folder-tab-height);
+  display: flex;
+  align-items: center;
+  padding: var(--sk-space-s2) calc(var(--sk-shape-folder-tab-slant) + var(--sk-space-s8)) 0 var(--sk-space-s14);
+  border-radius: var(--sk-shape-folder-corner) 0 0 0;
+  background: var(--sk-color-role-surface-paper);
+  color: var(--sk-color-palette-cham);
+  clip-path: polygon(0 0, calc(100% - var(--sk-shape-folder-tab-slant)) 0, 100% 100%, 0 100%);
+}
+.aside { display: flex; align-items: center; justify-content: flex-end; gap: var(--sk-space-s8); margin-bottom: var(--sk-space-s4); }
+.sheet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sk-space-s12);
+  padding: var(--sk-space-s16);
+  border-radius: 0 var(--sk-shape-folder-corner) var(--sk-shape-folder-corner) var(--sk-shape-folder-corner);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+}
+.vi {
+  width: var(--sk-age-touch-target);
+  height: var(--sk-age-touch-target);
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+  cursor: pointer;
+}
+.vi[aria-pressed='true'] { background: var(--sk-color-role-state-selected); }
+
+/* ---- A line with its speaker ---- */
+.line { display: flow-root; min-width: 0; }
+.line > p + p { margin-top: var(--sk-space-s4); }
+.listen { display: inline-flex; flex-direction: column; align-items: center; gap: var(--sk-space-s4); }
+.floated { float: right; margin: 0 0 var(--sk-space-s4) var(--sk-space-s10); }
+.speaker > span { background: var(--sk-color-palette-cham); color: var(--sk-color-role-text-on-accent); }
+.speaker[data-sounding] > span { background: var(--sk-color-role-state-current); color: var(--sk-color-role-text-primary); }
+
+/* ---- Pictures ---- */
+.figure { min-width: 0; display: flex; }
+.figure > * { width: 100%; }
+.whole img { object-fit: contain; }
+
+/* ---- Đọc ---- */
+.term {
+  position: relative;
+  white-space: nowrap;
+  padding: 0.2em 0.25em;
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-palette-giay-lom);
+  font-weight: var(--sk-font-weight-body-bold, 700);
+  cursor: pointer;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+/* A finger's height to press, without opening the lines up. */
+.term::after { content: ''; position: absolute; top: 50%; left: 0; width: 100%; height: max(100%, 48px); translate: 0 -50%; }
+.open { background: var(--sk-color-role-state-current); }
+.reading [data-testid='read-text'] { line-height: 1.75; }
+.sidePicture { display: none; }
+.cardPicture > * { height: clamp(88px, 17dvh, var(--sk-layout-scientist-read-picture-height)) !important; }
+.stopPicture { padding: var(--sk-space-s8); border-radius: var(--sk-radius-scientist); background: var(--sk-color-role-surface-paper); box-shadow: var(--sk-shadow-paper-2); }
+.stopPicture > * { height: 110px !important; }
+.factTag {
+  min-height: var(--sk-age-touch-target);
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.factTag > span {
+  padding: var(--sk-space-s4) var(--sk-space-s8);
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-palette-vang-hoe);
+  color: var(--sk-color-role-text-primary);
+  box-shadow: var(--sk-shadow-stamp);
+  rotate: -2deg;
+}
+.factNote { display: none; }
+.words { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sk-space-s12); }
+.wordItem { display: flex; min-width: 0; }
+.word {
+  flex: 1;
+  min-width: 0;
+  min-height: var(--sk-layout-scientist-choice-row-min-height);
+  display: flex;
+  align-items: center;
+  gap: var(--sk-space-s12);
+  padding: var(--sk-space-s8);
+  border-radius: var(--sk-radius-scientist);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+  text-align: left;
+  cursor: pointer;
+}
+.wordPicture { width: 48px !important; height: 48px !important; flex-shrink: 0; }
+.word > svg { flex-shrink: 0; }
+
+/* ---- Slip ---- */
+.slip {
+  width: min(var(--sk-layout-ipad-reading-max-width), calc(100% - 2 * var(--sk-space-s12)));
+  max-width: none;
+  max-height: calc(100dvh - 2 * var(--sk-space-s12));
+  margin: auto auto var(--sk-space-s12);
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--sk-color-role-text-primary);
+  overflow: auto;
+}
+.slip::backdrop { background: transparent; }
+.slipSheet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sk-space-s8);
+  margin: var(--sk-space-s8);
+  padding: var(--sk-space-s16);
+  border-radius: var(--sk-shape-folder-corner);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-3);
+  overflow-wrap: break-word;
+}
+.slipHead { display: flex; align-items: flex-start; gap: var(--sk-space-s10); }
+.slipHead > :first-child { flex: 1; min-width: 0; }
+
+/* ---- Choices and boxes ---- */
+.choices { display: flex; flex-direction: column; gap: var(--sk-space-s12); }
+.choice,
+.check {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sk-space-s12);
+  border-radius: var(--sk-radius-scientist);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-3);
+  text-align: left;
+  cursor: pointer;
+}
+.choice { min-height: var(--sk-layout-scientist-option-row-min-height); padding: var(--sk-space-s6) var(--sk-space-s10); }
+.check { min-height: var(--sk-layout-scientist-choice-row-min-height); padding: var(--sk-space-s8) var(--sk-space-s14); }
+.choice[aria-pressed='true'],
+.check[aria-checked='true'] { box-shadow: var(--sk-shadow-offset-accent); }
+.choicePicture { width: 84px !important; height: 54px !important; flex-shrink: 0; }
+.choiceText { flex: 1 1 6rem; min-width: 0; display: flex; flex-direction: column; gap: var(--sk-space-s2); text-align: left; }
+.chosen { position: absolute; top: calc(-1 * var(--sk-space-s8)); right: var(--sk-space-s8); display: flex; }
+.box {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-surface-inactive);
+  box-shadow: var(--sk-shadow-sunken);
+}
+
+/* ---- Thí nghiệm ---- */
+.materials { display: grid; grid-template-columns: repeat(auto-fit, minmax(4.75rem, 1fr)); gap: var(--sk-space-s8); }
+.material {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sk-space-s6);
+  padding: var(--sk-space-s8) var(--sk-space-s4);
+  border-radius: var(--sk-radius-scientist);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+  text-align: center;
+}
+.well { width: 54px; height: 54px; display: grid; place-items: center; border-radius: var(--sk-radius-scientist); background: var(--sk-color-palette-giay-lom); }
+.well img { width: 48px; height: 48px; object-fit: contain; filter: var(--sk-shadow-drop-tag-drop); }
+.safety { display: flex; align-items: flex-start; gap: var(--sk-space-s8); }
+.adult { position: relative; margin-top: var(--sk-space-s8); }
+/* The "required" slip hangs over the top edge: with large letters the words start below it. */
+.adult > button { padding-top: max(var(--sk-space-s8), calc(1.5rem - 10px)); }
+.required {
+  position: absolute;
+  right: var(--sk-space-s10);
+  top: calc(-1 * var(--sk-space-s10));
+  padding: var(--sk-space-s2) var(--sk-space-s8);
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-palette-cham);
+  color: var(--sk-color-role-text-on-accent);
+  box-shadow: var(--sk-shadow-stamp);
+  pointer-events: none;
+}
+.stepPicture > * { height: var(--sk-layout-scientist-experiment-picture-height) !important; }
+.stepBar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sk-space-s4); color: var(--sk-color-role-text-secondary); }
+.stepBar > span:last-child { margin-left: var(--sk-space-s4); }
+.grownUp {
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sk-space-s2);
+  padding: var(--sk-space-s6) var(--sk-space-s10);
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-palette-gi-dong);
+  color: var(--sk-color-role-text-on-content-gi-dong);
+  box-shadow: var(--sk-shadow-paper-2);
+}
+.guess {
+  display: flex;
+  align-items: center;
+  gap: var(--sk-space-s10);
+  padding: var(--sk-space-s8);
+  border-radius: var(--sk-radius-scientist);
+  background: var(--sk-color-role-surface-inactive);
+  box-shadow: var(--sk-shadow-sunken);
+}
+.guess p { min-width: 0; display: flex; flex-direction: column; gap: var(--sk-space-s2); }
+.guessPicture { width: 63px !important; height: 40px !important; flex-shrink: 0; }
+
+/* ---- Câu hỏi mở ---- */
+.openPicture > * { height: 130px !important; }
+.revealed .openPicture { display: none; }
+.revealed [data-testid='open-question'] .listen { display: none; }
+.thinking { display: flex; flex-direction: column; gap: var(--sk-space-s12); }
+.hints { display: flex; flex-direction: column; gap: var(--sk-space-s10); }
+.hint { display: flex; align-items: flex-start; gap: var(--sk-space-s8); padding: var(--sk-space-s10); border-radius: var(--sk-radius-tag); background: var(--sk-color-role-surface-paper); box-shadow: var(--sk-shadow-paper-2); }
+.hint > .line { flex: 1; }
+.dot { width: 8px; height: 8px; flex-shrink: 0; margin-top: var(--sk-space-s8); border-radius: 50%; background: var(--sk-color-role-text-accent); }
+.sayAloud {
+  --fold: var(--sk-shape-fold-corner);
+  padding: var(--sk-space-s14) var(--sk-space-s24) var(--sk-space-s14) var(--sk-space-s16);
+  background: var(--sk-color-role-surface-paper);
+  clip-path: polygon(0 0, calc(100% - var(--fold)) 0, 100% var(--fold), 100% 100%, 0 100%);
+}
+.answer,
+.explain { display: flex; flex-direction: column; gap: var(--sk-space-s12); scroll-margin-bottom: 7rem; }
+.answerZone:has(> .placeholder) { display: none; }
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sk-space-s10);
+  min-height: 240px;
+  padding: var(--sk-space-s16);
+  border-radius: var(--sk-shape-folder-corner);
+  background: var(--sk-color-role-surface-inactive);
+  box-shadow: var(--sk-shadow-sunken);
+  color: var(--sk-color-role-text-secondary);
+  text-align: center;
+}
+.pointsHead { display: flex; align-items: center; justify-content: space-between; gap: var(--sk-space-s10); }
+.xp { flex-shrink: 0; padding: var(--sk-space-s4) var(--sk-space-s10); border-radius: var(--sk-radius-tag); background: var(--sk-color-palette-vang-hoe); box-shadow: var(--sk-shadow-stamp); }
+.points { display: flex; flex-direction: column; gap: var(--sk-space-s10); }
+.feedback { display: none; }
+
+@media (hover: hover) and (pointer: fine) {
+  .choice:hover:not([aria-pressed='true']),
+  .check:hover:not([aria-checked='true']),
+  .word:hover,
+  .vi:hover { box-shadow: var(--sk-shadow-hover-lift); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .choice:active,
+  .check:active,
+  .word:active,
+  .vi:active { translate: var(--sk-motion-preset-press-to-translate); }
+}
+
+/* ---- Tablet upright and wider ---- */
+@media (min-width: 744px) {
+  .main { flex: 0 1 var(--sk-layout-ipad-primary-button-width); }
+  .arrow { flex: 0 0 var(--sk-layout-ipad-arrow-button-width); margin-left: 0; }
+  .later > button { min-width: 180px; }
+  .bar { width: 28px; }
+
+  .cardPicture { display: none; }
+  .sidePicture { display: flex; }
+  /* The picture takes what the card leaves. */
+  .reading .sidePicture { flex: 1 1 0; min-height: 180px; max-height: var(--sk-layout-ipad-read-picture-max-height-portrait); }
+  .reading .sidePicture > * { height: 100% !important; }
+  .reading [data-testid='read-text'] { font-size: var(--sk-typography-reading-regular-size); }
+  .stopPicture > * { height: clamp(110px, 26dvh, 300px) !important; }
+  .listen { flex-direction: row; align-items: center; gap: var(--sk-space-s8); }
+  .factTag { display: none; }
+  .factNote { display: flex; flex-direction: column; align-items: flex-start; gap: var(--sk-space-s6); margin-top: var(--sk-space-s12); padding: var(--sk-space-s12) var(--sk-space-s14); border-radius: var(--sk-radius-scientist); background: var(--sk-color-role-bg-screen); }
+  .factNote > .line { align-self: stretch; }
+  .words { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  .choices.cards { flex-direction: row; align-items: stretch; }
+  .choices.cards .choice { flex: 1; flex-direction: column; align-items: stretch; justify-content: flex-start; padding: var(--sk-space-s10); }
+  .choices.cards .choicePicture { width: 100% !important; height: 150px !important; }
+  .choices.cards .choiceText { flex: none; }
+  .materials { grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); }
+  .well { width: 112px; height: 112px; }
+  .well img { width: 96px; height: 96px; }
+  .stepPicture > * { height: var(--sk-layout-ipad-experiment-picture-height-portrait) !important; max-height: 40dvh; }
+  .openPicture > * { height: clamp(104px, 18dvh, 200px) !important; }
+  .revealed [data-testid='open-question'] .listen { display: inline-flex; }
+  .answerZone:has(> .placeholder) { display: flex; }
+  .feedback { display: block; }
+}
+
+/* ---- Landscape: two columns. Đọc scrolls inside its card; the other steps scroll the page ---- */
+@media (min-width: 1024px) {
+  .reading,
+  .stopping {
+    display: grid;
+    grid-template-columns: minmax(0, min(var(--sk-layout-ipad-reading-max-width), 55%)) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    column-gap: var(--sk-layout-ipad-zone-gap-landscape);
+    overflow: hidden;
+  }
+  /* The passage scrolls inside the card; its tab stays. */
+  .reading > .textCard,
+  .stopping > .textCard { grid-area: 1 / 1; min-height: 0; }
+  .reading > .textCard > :last-child,
+  .stopping > .textCard > :last-child { min-height: 0; overflow-y: auto; }
+  .reading > .sidePicture,
+  .stopping > .stopPicture { grid-area: 1 / 2; align-self: start; max-height: 100%; min-height: 0; margin-top: var(--sk-age-touch-target); }
+  /* The picture's own shape: a tall box would cut off what the words name. */
+  .reading > .sidePicture { width: 100%; height: auto; aspect-ratio: var(--ratio); max-height: min(var(--sk-layout-ipad-read-side-picture-height), 100% - var(--sk-age-touch-target)); }
+  .stopping > .stopPicture > * { height: min(var(--sk-layout-ipad-read-side-picture-height), 50dvh) !important; }
+
+  .zones {
+    display: grid;
+    /* The last term widens the words' side for large text only, so long words are not broken. */
+    grid-template-columns: max(clamp(var(--sk-layout-ipad-lead-width-min), 34%, var(--sk-layout-ipad-lead-width-max)), min(19rem, 45%)) minmax(0, 1fr);
+    align-content: start;
+    column-gap: var(--sk-layout-ipad-zone-gap-landscape);
+  }
+  /* Chuẩn bị: the name, the safety line and the box on the left; the things on the right. */
+  .zones.prepare { grid-template-rows: auto 1fr; row-gap: var(--sk-space-s14); }
+  .prepare > .zone { grid-column: 1; grid-row: 1; }
+  .prepare > section.zone { grid-column: 2; grid-row: 1 / -1; }
+  .prepare > .zone.under { grid-row: 2; }
+  /* One step: its words on the left, the picture on the right. */
+  .doing > .stepText { grid-area: 1 / 1; }
+  .doing > .stepPicture { grid-area: 1 / 2; align-self: start; margin-top: var(--sk-space-s24); }
+  .doing > .stepPicture > * { height: var(--sk-layout-ipad-experiment-picture-height-landscape) !important; max-height: calc(100dvh - 260px); }
+  .openPicture > * { height: 150px !important; }
+  .revealed .openPicture { display: flex; }
+  .hints { gap: 0; border-radius: var(--sk-radius-tag); background: var(--sk-color-role-surface-paper); box-shadow: var(--sk-shadow-paper-2); }
+  .hint { background: none; box-shadow: none; }
+}
+
+@media (min-width: 1024px) and (max-height: 759px) {
+  .openPicture > * { height: 104px !important; }
+}
+
+/* Who scrolls. The whole page does, with the way on stuck to its foot (web-layout-spec 1.1),
+   except Đọc with a picture in two columns, whose words scroll inside their card.
+   `.screen > .body`: ahead of the shell's one-window frame. */
+:global(html):has(.screen) { scroll-padding-bottom: 7rem; }
+/* On a phone the buttons are on two rows. */
+@media (max-width: 743px) { :global(html):has(.screen) { scroll-padding-bottom: 9rem; } }
+.bottom {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  margin-inline: calc(-1 * var(--sk-space-s12));
+  padding: var(--sk-space-s8) var(--sk-space-s12) max(var(--sk-space-s4), env(safe-area-inset-bottom));
+  background: var(--sk-color-role-bg-screen);
+}
+:global(body) main:has(.screen > .body:not(.reading, .stopping)) { height: auto; overflow: visible; }
+.body:not(.reading, .stopping) { min-height: auto; overflow: visible; }
+/* In one column Đọc scrolls with the page too: a scrolling box inside a scrolling page would hide
+   words under the way on. */
+@media (max-width: 1023px) {
+  :global(body) main:has(.screen > .body) { height: auto; overflow: visible; }
+  .body { min-height: auto; overflow: visible; }
+}
+/* Two columns with large text: the window grows with the letters, so the card never ends up a slit. */
+@media (min-width: 1024px) and (min-height: 640px) {
+  :global(body) main:has(.screen > .reading),
+  :global(body) main:has(.screen > .stopping) { min-height: 40rem; overflow: visible; }
+}
+@media (max-width: 743px), (max-height: 639px) {
+  :global(body) main:has(.screen > .body) { height: auto; overflow: visible; }
+  .body,
+  .zones > .zone,
+  .reading > .textCard > :last-child,
+  .stopping > .textCard > :last-child { overflow: visible; }
+  .body { min-height: auto; }
+}
+
+/* A phone on its side: what the child has to do sits beside what it is about, so that both are on
+   screen at once. */
+@media (orientation: landscape) and (max-height: 479px) {
+  .reading,
+  .stopping,
+  .zones { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-content: start; align-items: start; column-gap: var(--sk-space-s16); }
+  .reading,
+  .stopping { grid-template-columns: minmax(0, 1fr) minmax(0, 34%); }
+  .reading > .textCard,
+  .stopping > .textCard { grid-area: 1 / 1; }
+  .reading > .sidePicture,
+  .stopping > .stopPicture { display: flex; grid-area: 1 / 2; height: auto; max-height: none; min-height: 0; margin-top: var(--sk-age-touch-target); }
+  .reading > .sidePicture > *,
+  .stopping > .stopPicture > * { height: 160px !important; }
+  .cardPicture { display: none; }
+
+  .prepare > .zone { grid-area: 1 / 1; }
+  .prepare > .zone.under { grid-area: 1 / 2; }
+  .prepare > section.zone { grid-area: 2 / 1 / auto / -1; }
+  .doing > .stepText { grid-area: 1 / 1; }
+  .doing > .stepPicture { grid-area: 1 / 2; align-self: start; margin-top: var(--sk-age-touch-target); }
+  .doing > .stepPicture > * { height: 160px !important; max-height: none; }
+  .stepText > .stepBar { order: 1; }
+  /* The words take the wider side and sit close together: the grown-up's line must show too. */
+  .zones.doing { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  .stepText > section > :last-child { gap: var(--sk-space-s8); padding: var(--sk-space-s8) var(--sk-space-s12); }
+  .listen { flex-direction: row; align-items: center; gap: var(--sk-space-s8); }
+  .choices.cards { flex-direction: column; gap: var(--sk-space-s8); }
+  .choices.cards .choice { flex: none; flex-direction: row; align-items: center; padding: var(--sk-space-s6) var(--sk-space-s10); }
+  .choices.cards .choicePicture { width: 72px !important; height: 46px !important; }
+  .choices.cards .choiceText { flex: 1 1 6rem; }
+  .openPicture,
+  .revealed .openPicture { display: none; }
+  .answerZone:has(> .placeholder) { display: flex; }
+  .placeholder { min-height: 0; }
+}
+
+/* Narrow: the bars of the pages stay on one line. */
+@media (max-width: 400px) {
+  .bar { width: 12px; }
+  .main > .mainButton { padding-inline: var(--sk-space-s8); }
+}

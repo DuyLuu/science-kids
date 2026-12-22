@@ -9,6 +9,7 @@
 .titles p { color: var(--sk-color-role-text-secondary); }
 /* Phone: the named squares on their own row. */
 .steps { width: 100%; }
+.header:not(.explorer) .steps { container-type: inline-size; }
 .explorer .steps { width: auto; flex: 1; display: flex; flex-direction: column; align-items: center; gap: var(--sk-space-s4); }
 .explorer::after { content: ''; width: var(--sk-age-touch-target); }
 
@@ -55,4 +56,8 @@
 }
 @media (max-height: 479px) {
   .screen > main:has([data-fill='screen']) { height: auto; min-height: 480px; overflow: visible; }
+}
+/* A phone on its side: the notice over the top margin, so that it takes no height from the step. */
+@media (max-height: 479px) {
+  .notice { position: fixed; inset: 4px 0 auto; width: fit-content; margin-inline: auto; padding-block: 2px; z-index: 3; }
 }

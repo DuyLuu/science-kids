@@ -220,7 +220,8 @@
 /* ---- Progress squares ---- */
 .progress { display: flex; gap: var(--sk-space-s6); }
 .progressLabelled { gap: 0; }
-.progressLabelled .step { flex: 1; min-width: 0; }
+/* Equal, except that a square is never narrower than the longest word under it. */
+.progressLabelled .step { flex: 1 1 0; min-width: min-content; }
 .step { display: flex; flex-direction: column; align-items: center; gap: var(--sk-space-s4); }
 .square {
   width: 22px;
@@ -235,8 +236,14 @@
 .square.done { background: var(--sk-color-role-feedback-correct); }
 .square.current { background: var(--sk-color-role-state-current); }
 .square.upcoming { background: var(--sk-color-role-surface-inactive); }
-.stepLabel { color: var(--sk-color-role-text-secondary); text-align: center; overflow-wrap: anywhere; }
+.stepLabel { padding-inline: 2px; color: var(--sk-color-role-text-secondary); text-align: center; }
 .stepLabelCurrent { color: var(--sk-color-role-text-primary); }
+/* Large text: the words no longer fit side by side, so only the step under way keeps its name
+   (the strip's own label tells a screen reader where the child is). Only in a query container. */
+@container (max-width: 17rem) {
+  .stepLabel:not(.stepLabelCurrent) { display: none; }
+  .stepLabelCurrent { white-space: nowrap; }
+}
 
 /* ---- Fold note ---- */
 .foldShadow { position: relative; filter: var(--sk-shadow-drop-fold-drop); }
@@ -296,11 +303,11 @@
 
 /* ---- Pointer: lift by 2, deeper shadow; nothing on disabled pieces ---- */
 @media (hover: hover) and (pointer: fine) {
-  .button-secondary:enabled:hover,
-  .choice-idle:enabled:hover { box-shadow: var(--sk-shadow-hover-lift); }
-  .iconButton:enabled:hover .disc,
-  .secondVoice:enabled:hover .secondSlip { box-shadow: var(--sk-shadow-hover-lift); }
-  .button-primary:enabled:hover { box-shadow: var(--sk-shadow-button-under-hover); }
+  .button-secondary:enabled:not(:where([aria-disabled='true'])):hover,
+  .choice-idle:enabled:not(:where([aria-disabled='true'])):hover { box-shadow: var(--sk-shadow-hover-lift); }
+  .iconButton:enabled:not(:where([aria-disabled='true'])):hover .disc,
+  .secondVoice:enabled:not(:where([aria-disabled='true'])):hover .secondSlip { box-shadow: var(--sk-shadow-hover-lift); }
+  .button-primary:enabled:not(:where([aria-disabled='true'])):hover { box-shadow: var(--sk-shadow-button-under-hover); }
 }
 
 /* ---- Motion: only when the system does not ask for less ---- */
@@ -314,15 +321,15 @@
       box-shadow var(--sk-motion-preset-press-shadow-duration) var(--sk-motion-preset-press-shadow-easing),
       background-color var(--sk-motion-preset-press-background-color-duration) var(--sk-motion-preset-press-background-color-easing);
   }
-  .button:enabled:active,
-  .iconButton:enabled:active,
-  .secondVoice:enabled:active,
-  .choice:enabled:active { translate: var(--sk-motion-preset-press-to-translate); }
+  .button:enabled:not(:where([aria-disabled='true'])):active,
+  .iconButton:enabled:not(:where([aria-disabled='true'])):active,
+  .secondVoice:enabled:not(:where([aria-disabled='true'])):active,
+  .choice:enabled:not(:where([aria-disabled='true'])):active { translate: var(--sk-motion-preset-press-to-translate); }
   .square { transition: background-color var(--sk-motion-preset-press-background-color-duration) var(--sk-motion-preset-press-background-color-easing); }
 }
 @media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
-  .button:enabled:hover:not(:active),
-  .iconButton:enabled:hover:not(:active),
-  .secondVoice:enabled:hover:not(:active),
-  .choice:enabled:hover:not(:active) { translate: var(--sk-motion-preset-hover-to-translate); }
+  .button:enabled:not(:where([aria-disabled='true'])):hover:not(:active),
+  .iconButton:enabled:not(:where([aria-disabled='true'])):hover:not(:active),
+  .secondVoice:enabled:not(:where([aria-disabled='true'])):hover:not(:active),
+  .choice:enabled:not(:where([aria-disabled='true'])):hover:not(:active) { translate: var(--sk-motion-preset-hover-to-translate); }
 }

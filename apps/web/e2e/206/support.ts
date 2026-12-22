@@ -66,9 +66,18 @@ export async function mouseDrag(page: Page, from: Locator, to: Locator | { x: nu
   await page.mouse.up();
 }
 
+/**
+ * Brings the whole of a card on screen. The cards are shuffled, and in the strip of a phone the usual
+ * scroll may leave one half outside: its middle is then on the very edge, and a touch there misses it.
+ */
+export const reach = async (target: Locator) => {
+  await target.scrollIntoViewIfNeeded();
+  await target.evaluate((el) => el.scrollIntoView({ block: 'nearest', inline: 'start' }));
+};
+
 /** A finger (CDP): `hold` waits before moving, as on a page that scrolls. */
 export async function touchDrag(page: Page, from: Locator, to: Locator | { x: number; y: number }, hold = 300) {
-  await from.scrollIntoViewIfNeeded();
+  await reach(from);
   const client = await page.context().newCDPSession(page);
   const a = (await from.boundingBox())!;
   const start = { x: a.x + a.width / 2, y: a.y + a.height / 2 };

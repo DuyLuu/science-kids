@@ -230,6 +230,17 @@ function useBackToLearn(inGame: boolean, back: () => void) {
   }, [inGame]);
 }
 
+/** In a low window the page itself scrolls: every step and every question starts at its top. */
+function useStartAtTop(shown: string) {
+  const last = useRef(shown);
+  // After the effects of the step inside, so that one that takes the focus does not scroll past this.
+  useEffect(() => {
+    if (last.current === shown) return;
+    last.current = shown;
+    window.scrollTo(0, 0);
+  }, [shown]);
+}
+
 const onlineChanges = (changed: () => void) => {
   window.addEventListener('online', changed);
   window.addEventListener('offline', changed);
@@ -275,6 +286,7 @@ function Player({
   const inGame = opened.started && step.name === 'play' && session.content.steps.some((x) => x.name === 'learn');
   const backToLearn = () => dispatch({ type: 'back_to_learn' });
   useBackToLearn(inGame, backToLearn);
+  useStartAtTop(opened.started ? stepName(step) : 'start');
 
   return (
     <PaperFrame age={ctx.ageGroup} width="wide" className={s.screen}>

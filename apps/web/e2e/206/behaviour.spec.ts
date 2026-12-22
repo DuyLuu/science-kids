@@ -2,7 +2,7 @@
 import { expect, test, type Locator, type Page } from '@playwright/test';
 import { countSources, stats } from '../204/helpers.ts';
 import { at, itemOf, openQuestion, question, triesStored, watched } from '../205/helpers.ts';
-import { allBaskets, board, mouseDrag, oneBasket, open, saved, tabTo, touchDrag, watch } from './support.ts';
+import { allBaskets, board, mouseDrag, oneBasket, open, reach, saved, tabTo, touchDrag, watch } from './support.ts';
 
 const SETTLE = 500;
 const card = (page: Page, key: string) => page.locator(`button[data-card="${key}"]`);
@@ -19,7 +19,7 @@ test.describe('a phone and a finger', () => {
     await view.evaluate((el) => (el.scrollTop = el.scrollHeight));
     const before = await scrollTop(page);
     const from = card(page, top.answer);
-    await from.scrollIntoViewIfNeeded();
+    await reach(from);
     const client = await page.context().newCDPSession(page);
     const box = (await from.boundingBox())!;
     const start = { x: box.x + box.width / 2, y: box.y + box.height / 2 };
@@ -47,7 +47,7 @@ test.describe('a phone and a finger', () => {
           ? page.locator(`[data-testid="basket"][data-group="${game.block.items![moves - 1]!.group}"]`)
           : page.getByTestId(`slot-${game.block.slots!.at(-1)!.key}`);
         const from = card(page, key);
-        await from.scrollIntoViewIfNeeded();
+        await reach(from);
         const client = await page.context().newCDPSession(page);
         const box = (await from.boundingBox())!;
         const start = { x: box.x + box.width / 2, y: box.y + box.height / 2 };
@@ -119,7 +119,7 @@ test.describe('a phone and a finger', () => {
 
     await page.getByTestId('play').evaluate((el) => (el.scrollTop = 0));
     await page.waitForTimeout(600);
-    await card(page, item.key).scrollIntoViewIfNeeded();
+    await reach(card(page, item.key));
     const at = await scrollTop(page);
     const before = await card(page, item.key).boundingBox();
     await touchDrag(page, card(page, item.key), { x: 8, y: 600 });
@@ -129,7 +129,7 @@ test.describe('a phone and a finger', () => {
     expect((await saved(page, game.id))?.sort_placed ?? []).toEqual([]);
 
     // While the finger holds a card, nothing under it moves: not the page, not the other cards.
-    await card(page, item.key).scrollIntoViewIfNeeded();
+    await reach(card(page, item.key));
     const other = card(page, game.block.items![1]!.key);
     const where = { scroll: await scrollTop(page), other: await other.boundingBox() };
     const client = await page.context().newCDPSession(page);
