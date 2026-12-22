@@ -87,15 +87,17 @@ function ListeningStrip({ seconds, running }: { seconds: readonly number[]; runn
 }
 
 /**
- * The arrow forward. `held`: greyed with a speaker, shakes once when tapped, never `disabled`
- * (the tap must be felt). `listening`: the page's play, for the strip.
+ * The arrow forward. `held`: greyed, shakes once when tapped, never `disabled` (the tap must be
+ * felt); a speaker while the page is being heard, a lock before a scene has been guessed and seen.
+ * `listening`: the page's play, for the strip.
  */
 export function NextButton({
-  ctx, label, held, listening, onClick, className,
+  ctx, label, held, reason = 'listening', listening, onClick, className,
 }: {
   ctx: LessonContext;
   label: string;
   held?: boolean;
+  reason?: 'listening' | 'scene';
   listening?: Utterance | null;
   onClick(): void;
   className?: string;
@@ -117,12 +119,14 @@ export function NextButton({
         onAnimationEnd={(event) => event.target === event.currentTarget && setShaking(false)}
         aria-label={label}
         aria-disabled={held || undefined}
-        aria-description={held ? `${t('lesson.learn.listening')}. ${t('lesson.learn.locked_hint')}` : undefined}
+        aria-description={held ? (reason === 'scene'
+          ? `${t('lesson.scene.locked')}. ${t('lesson.scene.locked_hint')}`
+          : `${t('lesson.learn.listening')}. ${t('lesson.learn.locked_hint')}`) : undefined}
         data-testid="lesson-next"
         data-held={held || undefined}
         onClick={() => (held ? setShaking(true) : onClick())}
       >
-        {held && <PaperIcon name="speaker" size={26} />}
+        {held && <PaperIcon name={reason === 'scene' ? 'lock' : 'speaker'} size={26} />}
         <PaperIcon name="arrowForward" size={40} />
         {held && listening && <ListeningStrip key={String(sounding)} seconds={seconds} running={sounding} />}
       </button>

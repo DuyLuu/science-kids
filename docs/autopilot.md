@@ -323,7 +323,7 @@ Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web
 | 1 | [SK-206](backlog/SK-206-web-play.md) | Chơi: xếp giỏ, bảng sắp xếp | dev → tester | **done** (22/12, tester PASS có điều kiện, ba lỗi đã sửa ở vòng 2) |
 | 2 | [SK-207](backlog/SK-207-web-reward-collection.md) | Thưởng, Thẻ, Huy hiệu, Từ vựng | dev → tester | **done** (22/12, tester 2 vòng, PASS có điều kiện; hai lỗi còn lại đã sửa ở vòng 3) |
 | 2 | [SK-210](backlog/SK-210-web-scientist-steps.md) | Đọc, Thí nghiệm, Câu hỏi mở (Scientist) | dev → tester | **done** (23/12, tester 2 vòng, PASS có điều kiện; việc còn lại đã sửa ở vòng 3) |
-| 2 | [SK-211](backlog/SK-211-web-motion-scene.md) | Cảnh động (3 bài) | dev → tester | todo |
+| 2 | [SK-211](backlog/SK-211-web-motion-scene.md) | Cảnh động (3 bài) | dev → tester | **done** (23/12, tester PASS có điều kiện, ba lỗi đã sửa) |
 | 3 | [SK-208](backlog/SK-208-web-full-check.md) | Kiểm 228 bài, ba cỡ màn, bàn phím, trợ năng, riêng tư | tester → dev | todo |
 | 3 | [SK-212](backlog/SK-212-voice-both-wording.md) | Sửa câu giải thích giọng đọc "Cả hai" (iOS và web cùng sai) | content-editor → ios-dev → dev | todo |
 | 3 | [SK-213](backlog/SK-213-multi-choice-double-check.md) | iOS: bấm đúp Kiểm tra ở câu chọn nhiều mất cả hai lượt | ios-dev → tester | todo |

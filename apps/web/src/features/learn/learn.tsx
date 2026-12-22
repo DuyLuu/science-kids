@@ -174,7 +174,10 @@ export function Learn({ ctx }: { ctx: LessonContext }) {
   const prev = index > 0 && <IconButton icon="arrowBack" label={t('lesson.learn.prev_page')} onClick={() => go(index - 1)} />;
   const dots = <PageDots colors={pages.map(pageColor)} current={index} />;
   const next = (
-    <NextButton ctx={ctx} label={nextLabel} held={held} listening={opening && firstVoice(opening, languageMode)} onClick={forward} />
+    <NextButton
+      ctx={ctx} label={nextLabel} held={held} reason={page.kind === 'scene' ? 'scene' : 'listening'}
+      listening={opening && firstVoice(opening, languageMode)} onClick={forward}
+    />
   );
   const slide = cx(s.slide, turn.by < 0 && s.back);
 

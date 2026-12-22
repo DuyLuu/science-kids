@@ -74,8 +74,8 @@ button.words { cursor: pointer; }
   color: var(--sk-color-role-text-on-disabled);
   box-shadow: var(--sk-shadow-button-under-disabled);
   cursor: default;
-  padding-bottom: var(--sk-space-s14);
 }
+.held:has(.strip) { padding-bottom: var(--sk-space-s14); }
 .held svg:last-of-type { width: 30px; height: 30px; }
 .strip { position: absolute; left: var(--sk-space-s18); right: var(--sk-space-s18); bottom: var(--sk-space-s8); display: flex; gap: 3px; height: 7px; }
 .cell { flex: 1; overflow: hidden; border-radius: var(--sk-radius-bar); background: var(--sk-color-palette-giay-lom-deep); box-shadow: var(--sk-shadow-sunken-s); }

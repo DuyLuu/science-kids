@@ -1,5 +1,5 @@
 // What a lesson shows in this build (`LessonSession.init` of iOS): items, blocks and steps.
-import type { ArrangeBoard, ArrangeBoardItem, Lesson, QuizItem } from "@science-kids/content-schema";
+import type { ArrangeBoard, ArrangeBoardItem, Lesson, MotionScene, QuizItem } from "@science-kids/content-schema";
 import { arrangeBoard } from "../scoring/arrange.ts";
 import { sortIntoGroups } from "../scoring/sort.ts";
 import type { Presentation, Step } from "../types.ts";
@@ -22,6 +22,13 @@ export function isArrangePlayable(board: ArrangeFields): boolean {
   if (answers.size !== cards.size || ![...answers].every((k) => cards.has(k))) return false;
   if (bankCards(board).length === 0) return false;
   return !("error" in arrangeBoard(board, {}, [], { max_tries: 2 }));
+}
+
+/** A scene this build can play (`MotionScene.isPlayable` of iOS); any other is left out, so that its page never holds the child. */
+export function isScenePlayable({ version, axis, frame, cues, predict }: MotionScene): boolean {
+  if (version > 1 || !axis || !(axis.max > axis.min) || !(frame?.width > 0) || !(frame.height > 0)) return false;
+  if (!Array.isArray(cues) || cues.length === 0 || !((predict?.options?.length ?? 0) >= 2)) return false;
+  return cues.every((cue, i) => cue.t >= axis.min && cue.t <= axis.max && (i === 0 || cue.t > cues[i - 1]!.t));
 }
 
 const FORMATS: Record<Presentation, readonly string[]> = {
@@ -77,7 +84,7 @@ export function lessonContent(lesson: Lesson, presentation: Presentation, suppor
       content.wordList ??= block;
     } else if (block.type === "read_passage" && Array.isArray(block.paragraphs) && block.paragraphs.length > 0) {
       content.readPassage ??= block;
-    } else if (block.type === "motion_scene") {
+    } else if (block.type === "motion_scene" && isScenePlayable(block)) {
       scenes.push(block);
     } else {
       skip();

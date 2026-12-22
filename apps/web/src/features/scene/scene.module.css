@@ -1,0 +1,263 @@
+/* The scene page inside Học (web-layout-spec 1.2 "Cảnh động", canvas Discoverer-Scene): one column
+   below 1024, the scene left and the words right from 1024. Sizes without a token are
+   ScenePageMetrics (iOS) and canvas values. */
+.root {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sk-space-s10);
+  padding: var(--sk-space-s6) var(--sk-space-s8) 0;
+  overflow-wrap: break-word;
+}
+.words { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--sk-space-s2); }
+.secondary { color: var(--sk-color-role-text-secondary); }
+
+/* The way on stays at the bottom of the window. */
+.footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  margin-top: auto;
+  padding: var(--sk-space-s8) 0;
+  background: var(--sk-color-role-bg-screen);
+}
+.footer > div > :last-child { min-width: min(132px, 100%); }
+
+/* ---- The guess ---- */
+.question {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sk-space-s10);
+  padding: var(--sk-space-s10) var(--sk-space-s8) var(--sk-space-s10) var(--sk-space-s12);
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-2);
+}
+.question h2 { font-size: inherit; }
+.bullet { flex-shrink: 0; width: 7px; height: 7px; margin-top: var(--sk-space-s8); border-radius: 50%; background: var(--sk-color-role-action-primary); }
+.options { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sk-space-s10); }
+.options > li { display: flex; min-width: 0; }
+.option {
+  flex: 1;
+  min-width: 0;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  gap: var(--sk-space-s12);
+  padding: var(--sk-space-s8) var(--sk-space-s12) var(--sk-space-s8) var(--sk-space-s10);
+  border-radius: var(--sk-radius-discoverer);
+  background: var(--sk-color-role-surface-paper);
+  box-shadow: var(--sk-shadow-paper-3);
+  text-align: left;
+  cursor: pointer;
+}
+.optionPicture { width: 56px !important; flex-shrink: 0; border-radius: var(--sk-radius-tag) !important; }
+.hint {
+  display: flex;
+  align-items: center;
+  gap: var(--sk-space-s10);
+  padding: var(--sk-space-s12) var(--sk-space-s14);
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-surface-inactive);
+  box-shadow: var(--sk-shadow-sunken);
+  color: var(--sk-color-role-text-secondary);
+}
+.hint > svg { flex-shrink: 0; }
+
+/* ---- The scene ---- */
+/* The shadow sits on the wrapper: `clip-path` would cut it off the sheet itself. */
+.guessShadow { flex-shrink: 0; filter: var(--sk-shadow-drop-fold-drop); }
+.textShadow { flex-shrink: 0; filter: var(--sk-shadow-drop-sheet-up-drop); }
+.guess {
+  --fold: var(--sk-shape-fold-corner-s);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sk-space-s2);
+  padding: var(--sk-space-s8) var(--sk-space-s16) var(--sk-space-s8) var(--sk-space-s12);
+  background: var(--sk-color-role-surface-paper);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--fold)), calc(100% - var(--fold)) 100%, 0 100%);
+}
+.picture { display: flex; justify-content: center; }
+/* As wide as the column, but never so high that a low window cannot hold it. */
+.canvas {
+  display: block;
+  width: min(100%, 560px, max(216px, (100dvh - 140px) * 1.2));
+  height: auto;
+}
+/* In units of the drawing; `--label` makes up for a scene drawn small. */
+.canvas text { font-family: var(--sk-font-family-text); font-size: var(--label, 11px); }
+.labelFirst { font-weight: var(--sk-font-weight-text-bold); }
+.labelSecond { font-weight: var(--sk-font-weight-text-semibold); }
+.labelLight .labelFirst { fill: var(--sk-color-palette-giay); }
+.labelLight .labelSecond { fill: var(--sk-color-palette-giay-lom); }
+.labelDark .labelFirst { fill: var(--sk-color-palette-than-tre); }
+.labelDark .labelSecond { fill: var(--sk-color-palette-chu-phu); }
+.disc { filter: var(--sk-shadow-paper-1-drop); }
+
+.track { display: flex; flex-direction: column; gap: var(--sk-space-s8); min-width: 0; }
+.axis { display: flex; align-items: baseline; gap: var(--sk-space-s10); }
+
+/* A real range input: a sunken groove and a đỏ son thumb. Only sideways drags are its own. */
+.slider {
+  appearance: none;
+  width: 100%;
+  height: var(--sk-age-touch-target);
+  margin: 0;
+  border-radius: var(--sk-radius-tag);
+  background: transparent;
+  touch-action: pan-y;
+  cursor: pointer;
+}
+.slider::-webkit-slider-runnable-track {
+  height: 12px;
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-surface-inactive);
+  box-shadow: var(--sk-shadow-sunken-s);
+}
+.slider::-moz-range-track {
+  height: 12px;
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-surface-inactive);
+  box-shadow: var(--sk-shadow-sunken-s);
+}
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 26px;
+  height: var(--thumb, 40px);
+  margin-top: calc((12px - var(--thumb, 40px)) / 2);
+  border: 0;
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-action-primary);
+  box-shadow: 0 3px 0 var(--sk-color-role-action-primary-under), var(--sk-shadow-paper-2);
+}
+.slider::-moz-range-thumb {
+  width: 26px;
+  height: var(--thumb, 40px);
+  border: 0;
+  border-radius: var(--sk-radius-tag);
+  background: var(--sk-color-role-action-primary);
+  box-shadow: 0 3px 0 var(--sk-color-role-action-primary-under), var(--sk-shadow-paper-2);
+}
+
+.buttons { display: flex; align-items: center; gap: var(--sk-space-s10); }
+.play {
+  flex: 1;
+  min-width: 0;
+  min-height: var(--sk-age-touch-target);
+  padding: var(--sk-space-s4) var(--sk-space-s12);
+  border-radius: var(--sk-radius-discoverer);
+  background: var(--sk-color-palette-vang-hoe);
+  box-shadow: var(--sk-shadow-paper-3);
+  cursor: pointer;
+}
+
+/* The cue's line, or the explanation, on a slip with a torn top edge. */
+.text {
+  display: flex;
+  align-items: center;
+  gap: var(--sk-space-s10);
+  min-height: var(--sk-age-touch-target);
+  padding: var(--sk-space-s14) var(--sk-space-s8) var(--sk-space-s10) var(--sk-space-s14);
+  background: var(--sk-color-role-surface-paper);
+  clip-path: var(--sk-shape-torn-edge-top);
+}
+.explained { scroll-margin-bottom: 104px; }
+.sheet { align-items: flex-start; }
+.sheet > .words { gap: var(--sk-space-s6); }
+.verdict { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sk-space-s4) var(--sk-space-s8); }
+.mark { display: inline-flex; align-items: center; gap: var(--sk-space-s4); }
+.mark[data-right='false'] { padding: 2px var(--sk-space-s8); border-radius: var(--sk-radius-tag); background: var(--sk-color-role-feedback-wrong); }
+
+@media (max-width: 743px) {
+  .root { --label: 13px; }
+  .picture { margin-inline: calc(-1 * var(--sk-space-s8)); }
+  /* The scene gives up some width so that the buttons are in sight on a tall phone, and more when
+     the sheet is up (as the app does). */
+  .canvas { width: min(100%, max(264px, (100dvh - 590px) * 1.2)); }
+  .root[data-scene='done'] .canvas { width: min(100%, 264px); }
+}
+
+/* One column: the scene stays in sight while the words and the buttons scroll under it, as the app
+   (SK-189). It matters with large text. */
+@media (max-width: 1023px) and (min-height: 480px) {
+  .watch > .picture { position: sticky; top: 0; z-index: 1; padding-block: var(--sk-space-s4); background: var(--sk-color-role-bg-screen); }
+  .watch button, .watch .slider { scroll-margin-top: 260px; }
+}
+
+@media (min-width: 744px) and (max-width: 1023px) {
+  .predict .options { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+  .predict .option { flex-direction: column; justify-content: flex-start; text-align: center; padding: var(--sk-space-s14); }
+  .predict .optionPicture { width: 120px !important; height: 120px !important; }
+  .predict .option .words { flex: none; }
+  .track, .buttons, .textShadow, .guessShadow { width: min(100%, 600px); align-self: center; }
+}
+
+/* ---- Landscape: the scene and its slider left, the words and the buttons right ---- */
+@media (min-width: 1024px) {
+  .root {
+    flex: 1 1 0;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(var(--sk-layout-ipad-lead-width-min), 31.5%, var(--sk-layout-ipad-lead-width-max));
+    column-gap: var(--sk-space-s32);
+    padding-bottom: var(--sk-space-s4);
+  }
+  .watch {
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    grid-template-areas: 'picture guess' 'picture text' 'track buttons' 'track footer';
+  }
+  .predict {
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    grid-template-areas: 'question hint' 'options .' 'options footer';
+  }
+  .question { grid-area: question; align-self: start; }
+  .options { grid-area: options; align-content: start; min-height: 0; overflow-y: auto; padding: 4px; margin: -4px; }
+  .hint { grid-area: hint; align-self: start; }
+  .guessShadow { grid-area: guess; }
+  .picture { grid-area: picture; min-height: 0; align-items: center; }
+  .canvas { width: 100%; height: 100%; max-height: 440px; }
+  .track { grid-area: track; }
+  .buttons { grid-area: buttons; align-self: start; }
+  .textShadow { grid-area: text; align-self: start; max-height: 100%; min-height: 0; overflow-y: auto; }
+  .text { align-items: flex-start; }
+  .footer { grid-area: footer; position: static; margin-top: 0; padding: 0; background: none; align-self: end; }
+}
+
+/* A phone on its side: the scene beside its words and buttons, or the child presses Play without
+   seeing the scene move. */
+@media (orientation: landscape) and (max-width: 1023px) and (max-height: 479px) {
+  .root { --label: 17px; --thumb: 32px; }
+  .watch {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    grid-template-areas: 'picture guess' 'picture text' 'track buttons' 'footer footer';
+    column-gap: var(--sk-space-s16);
+  }
+  .guessShadow { grid-area: guess; width: auto; align-self: start; }
+  .guess { flex-flow: row wrap; align-items: baseline; gap: 0 var(--sk-space-s8); padding-block: var(--sk-space-s4); }
+  .picture { grid-area: picture; margin: 0; align-items: start; }
+  .canvas,
+  .root[data-scene='done'] .canvas { width: max(200px, (100dvh - 190px) * 1.2); }
+  .track { grid-area: track; width: auto; align-self: start; gap: 0; }
+  /* The handle is smaller than its touch area, which may reach under the name of the axis. */
+  .slider { margin-top: calc(-1 * var(--sk-space-s12)); }
+  /* Its focus ring too: around the whole area it would cover the name. */
+  .slider:focus-visible { box-shadow: none !important; }
+  .slider:focus-visible::-webkit-slider-thumb { box-shadow: var(--sk-shadow-focus-ring); }
+  .slider:focus-visible::-moz-range-thumb { box-shadow: var(--sk-shadow-focus-ring); }
+  .textShadow { grid-area: text; width: auto; align-self: start; }
+  .buttons { grid-area: buttons; width: auto; align-self: start; }
+  .footer { grid-area: footer; }
+}
+
+/* Too low: the whole page scrolls (lesson.module.css), so the scroll box of Học lets go. */
+@media (min-width: 744px) and (max-height: 639px), (max-height: 479px) {
+  :global([data-page='scene'] > div):has(> .root) { overflow: visible; }
+}
+@media (min-width: 1024px) and (max-height: 639px) {
+  .root { flex: 1 0 auto; }
+  .canvas { height: auto; }
+  .textShadow { max-height: none; overflow: visible; }
+  .footer { position: sticky; bottom: 0; background: var(--sk-color-role-bg-screen); padding-block: var(--sk-space-s8); }
+}

@@ -249,6 +249,25 @@ test("motion scene: its page, the guess once, nothing saved", () => {
   assert.equal(state.progress, saved);
 });
 
+test("motion scene: one this build cannot play is left out, the lesson goes on", () => {
+  const broken: [string, (scene: any) => void][] = [
+    ["a newer version", (s) => (s.version = 2)],
+    ["no cue", (s) => (s.cues = [])],
+    ["an empty axis", (s) => (s.axis.max = s.axis.min)],
+    ["cues out of order", (s) => s.cues.reverse()],
+    ["a cue off the axis", (s) => (s.cues.at(-1).t = s.axis.max + 1)],
+    ["a frame without an area", (s) => (s.frame.width = 0)],
+    ["one choice", (s) => (s.predict.options.length = 1)],
+  ];
+  for (const [name, change] of broken) {
+    const lesson = structuredClone(lessonOf("discoverer"));
+    change(lesson.learn!.find((b) => b.type === "motion_scene"));
+    const { scenes, skipped } = engine.lessonContent(lesson, "discoverer");
+    assert.deepEqual(scenes, [], name);
+    assert.ok(skipped.some((x) => x.type === "motion_scene"), name);
+  }
+});
+
 test("startAt opens a step; pause is kept until the lesson opens again", () => {
   let state = start("scientist", { startAt: { name: "quiz", index: 2 } });
   assert.deepEqual(state.progress.step, { name: "quiz", index: 2 });
