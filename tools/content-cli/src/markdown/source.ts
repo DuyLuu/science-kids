@@ -13,6 +13,8 @@ export type MdIssue = {
   code: string;
   severity: Severity;
   message: string;
+  /** SK-191 topic-level codes: the questions behind the line. */
+  related?: { file: string; line: number; pointer: string }[];
 };
 
 export function formatMdIssue(issue: MdIssue): string {

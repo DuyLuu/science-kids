@@ -243,6 +243,7 @@
         "read_passage": { "$ref": "#/$defs/ReadPassageRules" },
         "home_experiment": { "$ref": "#/$defs/HomeExperimentRules" },
         "open_response": { "$ref": "#/$defs/OpenResponseRules" },
+        "quiz_lint": { "$ref": "#/$defs/QuizLintRules" },
         "vocab_item_uses_lesson_word": {
           "description": "SK-047 (đề xuất quiz 4.6, 4.7): true = câu Từ mới phải dùng một từ trong vocab của bài, thiếu thì cảnh báo vocab_item_uses_lesson_word. Đợt 1: câu Từ mới là mọi fill_blank_bank ở Quiz, đạt khi ít nhất một từ trong answers có label.en trùng term.en của một từ vựng tier core, từ mới của bài (không phân biệt hoa thường, nhận biến thể -s, -es, -ed, -ing). Đợt 2 thêm câu có skill vocab. Thiếu khoá = false",
           "type": "boolean"
@@ -334,6 +335,45 @@
       "enum": ["question", "choice_option", "sequence_item", "true_false", "bank_word", "arrange_card", "read_paragraph", "read_choice", "experiment_choice", "experiment_step", "open_question"]
     },
     "FormatList": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/QuizFormat" } },
+    "QuizLintRules": {
+      "description": "SK-191: luật cảnh báo câu quiz bé đoán được mà không cần học (src/validate/quiz-lint.ts). Thiếu khoá = không kiểm luật đó",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "true_false_max": { "description": "quiz_true_false_count: số câu true_false tối đa trong Quiz (kể cả câu Na)", "type": "integer", "minimum": 0 },
+        "na_true_share": {
+          "description": "topic_na_balance: tỉ lệ câu Na đáp án Đúng trong chủ đề, từ floor(n × min) tới ceil(n × max)",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min", "max"],
+          "properties": { "min": { "$ref": "#/$defs/Share" }, "max": { "$ref": "#/$defs/Share" } }
+        },
+        "na_absolute_words": {
+          "description": "quiz_na_absolute: chữ tuyệt đối (nguyên từ, VI giữ dấu) trong lời Na có đáp án Sai",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["en", "vi"],
+          "properties": {
+            "en": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+            "vi": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+          }
+        },
+        "longest_answer": {
+          "description": "topic_longest_answer: tỉ lệ tối đa câu single_choice của chủ đề có đáp án đúng là lựa chọn dài nhất duy nhất; chủ đề ít hơn min_items câu thì không kiểm",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["max_share", "min_items"],
+          "properties": { "max_share": { "type": "number", "minimum": 0, "maximum": 1 }, "min_items": { "type": "integer", "minimum": 1 } }
+        },
+        "prompt_says_answer": { "description": "quiz_prompt_says_answer (single_choice, fill_blank_bank)", "type": "boolean" }
+      }
+    },
+    "Share": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["num", "den"],
+      "properties": { "num": { "type": "integer", "minimum": 0 }, "den": { "type": "integer", "minimum": 1 } }
+    },
     "QuizFormat": {
       "description": "Trùng enum format của packages/content-schema/schema/quiz-item.schema.json (test/age-rules.test.ts kiểm)",
       "enum": ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart", "arrange_board"]

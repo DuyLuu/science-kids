@@ -14,6 +14,7 @@ import { collectSpoken, locateCommon, type ContentKind } from "../spoken.ts";
 import { blockFirstAppVersion, firstAppVersion, playFirstAppVersion } from "./format-renderers.ts";
 import { charsOf, checkExperimentTopic, checkScientistLesson, scientistBlocks } from "./scientist-rules.ts";
 import { checkSceneLesson, sceneBlocks } from "./scene-rules.ts";
+import { lintLesson, lintTopic, type LintFinding, type QuizLintRules } from "./quiz-lint.ts";
 import { keyPointPictures, keyPointScores, keyPointWarnings, type KeyPointGroup } from "./key-points.ts";
 
 export type Severity = "error" | "warning";
@@ -29,6 +30,11 @@ export type IssueCode =
   | "age_dok_order"
   | "quiz_hard_run"
   | "quiz_last_item_hardest"
+  | "quiz_true_false_count"
+  | "topic_na_balance"
+  | "quiz_na_absolute"
+  | "topic_longest_answer"
+  | "quiz_prompt_says_answer"
   | "age_words_en"
   | "format_not_rendered"
   | "image_missing"
@@ -119,6 +125,13 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   age_dok_order: "warning",
   quiz_hard_run: "warning",
   quiz_last_item_hardest: "warning",
+  // SK-191: questions a child answers without learning (validate/quiz-lint.ts, authoring.quiz_lint).
+  // Warnings until the quizzes are rewritten in batches.
+  quiz_true_false_count: "warning",
+  topic_na_balance: "warning",
+  quiz_na_absolute: "warning",
+  topic_longest_answer: "warning",
+  quiz_prompt_says_answer: "warning",
   age_words_en: "warning",
   format_not_rendered: "build: error, validate: warning",
   image_missing: "warning",
@@ -257,9 +270,23 @@ export const ARCHIVED_SKIPS: ReadonlySet<IssueCode> = new Set([
   // SK-174: quiz pacing is a rewrite-time concern, not for archived lessons.
   "quiz_hard_run",
   "quiz_last_item_hardest",
+  // SK-191 (the topic-level ones only read live lessons).
+  "quiz_true_false_count",
+  "topic_na_balance",
+  "quiz_na_absolute",
+  "topic_longest_answer",
+  "quiz_prompt_says_answer",
 ]);
 
-export type Issue = { file: string; pointer: string; code: IssueCode; severity: Severity; message: string };
+export type Issue = {
+  file: string;
+  pointer: string;
+  code: IssueCode;
+  severity: Severity;
+  message: string;
+  /** SK-191 topic-level codes: the questions behind the line. */
+  related?: { file: string; pointer: string }[];
+};
 export type AgeDoc = {
   display: string;
   data: Record<string, unknown> & { kind: ContentKind };
@@ -487,8 +514,17 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
     // SK-175: Explorer only, and only when rules.json lists the function words.
     if (group === "explorer" && authoring?.choice_alt_function_words) for (const lesson of own) checkChoiceAlts(lesson, authoring.choice_alt_function_words, push);
     if (authoring && authoring.key_point_picture !== false) for (const lesson of own) checkKeyPoints(lesson, push);
+    if (authoring?.quiz_lint) checkQuizLint(topic, live, topic.data.archived === true, authoring.quiz_lint, group, issues);
   }
   return issues;
+}
+
+/** SK-191: validate/quiz-lint.ts on the live lessons of a topic (archived content gets no line). */
+function checkQuizLint(topic: AgeDoc, live: AgeDoc[], archived: boolean, rules: QuizLintRules, group: string, issues: Issue[]): void {
+  const findings: LintFinding<AgeDoc>[] = [...live.flatMap((lesson) => lintLesson(lesson, rules, sameWord, group)), ...(archived ? [] : lintTopic(topic, live, rules, group))];
+  for (const { doc, pointer, code, message, related } of findings) {
+    issues.push({ file: doc.display, pointer, code, severity: "warning", message, ...(related ? { related: related.map((entry) => ({ file: entry.doc.display, pointer: entry.pointer })) } : {}) });
+  }
 }
 
 /** imageRefs walks the schema (slow): once per document for checkBriefs, checkSort and checkAltWords. */

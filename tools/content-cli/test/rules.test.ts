@@ -311,8 +311,9 @@ describe("content/rules.json", () => {
   for (const group of AGE_GROUPS) {
     test(`${group}.authoring trùng bảng Đặc tả của SK-026`, () => {
       // SK-175: choice_alt_function_words is a word list for the choice_alt_* warnings, not a SK-026 number; tested in age-rules.test.ts.
+      // SK-191: `quiz_lint` (thresholds of the quiz lint) either; tested in quiz-lint.test.ts.
       // SK-188: `scene` (limits of motion_scene) is not a SK-026 number either; tested in scene.test.ts.
-      const { choice_alt_function_words: _words, scene: _scene, ...table } = rules![group]!.authoring as Record<string, unknown>;
+      const { choice_alt_function_words: _words, scene: _scene, quiz_lint: _lint, ...table } = rules![group]!.authoring as Record<string, unknown>;
       assert.deepEqual(table, AUTHORING[group]);
     });
   }

@@ -6,6 +6,7 @@ import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { Ajv2020 } from "ajv/dist/2020.js";
 import { CLI_ROOT } from "../paths.ts";
+import type { QuizLintRules } from "../validate/quiz-lint.ts";
 
 export const RULES_SCHEMA_FILE = path.join(CLI_ROOT, "schema", "rules.schema.json");
 export const AGE_GROUPS = ["explorer", "discoverer", "scientist"] as const;
@@ -65,6 +66,8 @@ export type Authoring = {
   choice_alt_function_words?: BilingualWords;
   /** SK-084: false turns the four hint_* warnings off; absent = on. */
   hint_warnings?: boolean;
+  /** SK-191: quiz lint thresholds (validate/quiz-lint.ts); absent = the five quiz_* / topic_* warnings are not checked. */
+  quiz_lint?: QuizLintRules;
   /** SK-069: false turns key_point_picture off; absent = on. */
   key_point_picture?: boolean;
   /** SK-128: false turns the five rubric_* warnings (K1, K5, K6, K14, K16) off; absent = on. */

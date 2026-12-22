@@ -131,7 +131,8 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
     const ageDocs: AgeDoc[] = docs.map(ageDocOf);
     for (const issue of checkAgeRules(ageDocs, rules, { minAppVersion: options.minAppVersion, mode: "validate", rulesDisplay, reuseLookup })) {
       const conv = docs.find((doc) => doc.doc.display === issue.file)!;
-      issues.push({ file: issue.file, line: conv.loc.line(issue.pointer), pointer: issue.pointer, code: issue.code, severity: issue.severity, message: mdWords(issue.message) });
+      const related = issue.related?.map((entry) => ({ file: entry.file, line: docs.find((doc) => doc.doc.display === entry.file)!.loc.line(entry.pointer), pointer: entry.pointer }));
+      issues.push({ file: issue.file, line: conv.loc.line(issue.pointer), pointer: issue.pointer, code: issue.code, severity: issue.severity, message: mdWords(issue.message), ...(related ? { related } : {}) });
     }
     // SK-128: rubric warnings (K1, K5, K6, K14, K16) of the lessons that are not archived.
     if (!isArchived(topic.doc) && authoringOf(rules, String(topic.data.age_group))?.rubric_warnings !== false) {

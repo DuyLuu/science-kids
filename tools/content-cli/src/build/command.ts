@@ -26,6 +26,7 @@ import { COVER_EDGE, DEFAULT_WEBP_DIR_NAME, ensureWebp, RoleSizes, webpKey, webp
 import { displayPointer, getAt } from "../json-pointer.ts";
 import { collectSpoken, locateCommon, type ContentKind, type Lang, type SpokenNode } from "../spoken.ts";
 import { checkAgeRules, formatIssue, IMAGE_WARNING_CODES, issueText } from "../validate/age-rules.ts";
+import { QUIZ_LINT_CODES } from "../validate/quiz-lint.ts";
 import { DEFAULT_IMAGE_CACHE_DIR, ImageCache, isComposedEntry, isOwnEntry, isSourceEntry, type Change, type ImageEntry } from "../images/cache.ts";
 import { sameCredit } from "../images/fetch.ts";
 import {
@@ -243,6 +244,7 @@ export async function runBuild(options: BuildOptions): Promise<number> {
   const problems: Problem[] = [];
   const warnings: string[] = [];
   const imageWarnings = new Map<string, number>();
+  let quizWarnings = 0;
 
   // 2. rules (B5.3): one source, copied into the manifest. Then the authoring rules of each
   //    topic's age group (SK-026), same lines as `validate`; a topic whose age group is not in the
@@ -254,9 +256,11 @@ export async function runBuild(options: BuildOptions): Promise<number> {
     for (const issue of checkAgeRules(inputs, rules, { minAppVersion: options.minAppVersion, mode: "build", rulesDisplay })) {
       if (issue.severity === "error") problems.push({ file: issue.file, pointer: issue.pointer, message: issueText(issue) });
       else if (IMAGE_WARNING_CODES.has(issue.code)) imageWarnings.set(issue.file, (imageWarnings.get(issue.file) ?? 0) + 1);
+      else if ((QUIZ_LINT_CODES as readonly string[]).includes(issue.code)) quizWarnings += 1;
       else warnings.push(formatIssue(issue));
     }
   }
+  if (quizWarnings > 0) warnings.push(`${quizWarnings} cảnh báo câu quiz (SK-191: quiz_*, topic_na_balance, topic_longest_answer); xem từng dòng bằng validate`);
   for (const [file, count] of imageWarnings) warnings.push(`${file}: ${count} cảnh báo hình (image_missing, image_brief_keywords); xem từng dòng bằng validate`);
 
   // 3. Every AssetHash, located through the schema: Spoken audio or Image asset, nothing else.
