@@ -374,7 +374,7 @@ image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình 
 image.alt.en: A full Moon
 image.alt.vi: Trăng tròn
 x: 272
-y: 238
+y: 250
 w: 70
 h: 70
 opacity: 0
@@ -384,7 +384,7 @@ image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình 
 image.alt.en: Earth's shadow on the Moon
 image.alt.vi: Bóng Trái Đất trên Mặt Trăng
 x: 208
-y: 238
+y: 250
 w: 92
 h: 92
 opacity: 0
@@ -394,7 +394,7 @@ image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình 
 image.alt.en: A dark red Moon
 image.alt.vi: Mặt Trăng đỏ sẫm
 x: 272
-y: 238
+y: 250
 w: 70
 h: 70
 opacity: 0
@@ -412,8 +412,8 @@ h: 300
 image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sun_cover" trong script cảnh.
 image.alt.en: The Moon in front of the Sun
 image.alt.vi: Mặt Trăng ở trước Mặt Trời
-x: 142
-y: 238
+x: 149
+y: 250
 w: 62
 h: 62
 opacity: 0
@@ -477,11 +477,11 @@ kf.6: 9 | 0
 #### track sun_cover_x
 layer: sun_cover
 prop: x
-kf.1: 0 | 146
-kf.2: 0.6 | 142
-kf.3: 2 | 92
-kf.4: 3.4 | 42
-kf.5: 9 | 42
+kf.1: 0 | 149
+kf.2: 0.6 | 149
+kf.3: 2 | 104
+kf.4: 3.4 | 54
+kf.5: 9 | 54
 
 #### track sun_cover_opacity
 layer: sun_cover
@@ -546,10 +546,10 @@ kf.3: 9 | 1
 layer: lab_day
 prop: opacity
 kf.1: 0 | 1
-kf.2: 1.7 | 1
-kf.3: 1.85 | 0
-kf.4: 2.2 | 0
-kf.5: 2.4 | 1
+kf.2: 1.6 | 1
+kf.3: 1.75 | 0
+kf.4: 2.35 | 0
+kf.5: 2.5 | 1
 kf.6: 9 | 1
 
 #### cue c_start

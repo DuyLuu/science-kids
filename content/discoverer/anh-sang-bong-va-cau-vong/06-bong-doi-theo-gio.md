@@ -296,7 +296,7 @@ image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình 
 image.alt.en: The tree's shadow to the right
 image.alt.vi: Bóng cây ngả sang phải
 x: 258
-y: 248
+y: 243
 w: 184
 h: 24
 
@@ -314,7 +314,7 @@ image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình 
 image.alt.en: The tree's shadow to the left
 image.alt.vi: Bóng cây ngả sang trái
 x: 268
-y: 248
+y: 243
 w: 184
 h: 24
 opacity: 0
@@ -334,7 +334,7 @@ image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình 
 image.alt.en: A small shadow under the tree
 image.alt.vi: Chút bóng dưới gốc cây
 x: 180
-y: 248
+y: 243
 w: 44
 h: 16
 

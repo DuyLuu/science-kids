@@ -11,6 +11,8 @@ const card = (bg, inner) => ({ w: 100, h: 100, body: g(R(-46, -46, 92, 92, bg, 6
 const full = (body) => ({ body });
 const spr = (w, h, body) => ({ w, h, body });
 const LEFT = [6, 8, 188, 284], RIGHT = [202, 8, 152, 284], ONE = [6, 8, 348, 284];
+// SK-197: bờ đất sẫm ở mép dưới tờ cỏ, để chữ giấy của nhãn đạt >= 4,5:1 (trên cỏ chỉ 3,5:1). Mép trên y ≈ 255: dưới gốc cây, bóng cây và nhà.
+const soil = () => g(P(blob([[-12, 255], [80, 253], [190, 256], [290, 253], [372, 255], [372, 312], [-12, 312]]), C.rockDark));
 
 // ========================================================================== 1. NGÀY VÀ ĐÊM (he-mat-troi/01)
 // t: 8 nhịp = một vòng quay. Nhìn từ phía bắc, Trái Đất quay ngược chiều kim đồng hồ. t0 = nhà ở mép trên (bình minh), t2 trưa, t4 hoàng hôn, t6 nửa đêm.
@@ -19,14 +21,14 @@ function dayNight() {
   const E = [120, 150], r = 46;
   const house = (s) => g(R(-7, -9, 14, 11, T.giay, 1), "paperD") + g(P("M-10 -8 L0 -18 L10 -8 Z", T.vang_hoe)) + (s ? "" : "");
   const images = {
-    bg_panels: full(g(R(...LEFT, C.space, 6) + R(...RIGHT, C.sky, 6), "paperD") + stars([[26, 60, 5], [170, 30, 5], [64, 34, 4], [178, 274, 5], [28, 236, 4], [222, 40, 5], [262, 26, 4], [332, 52, 5], [306, 84, 4], [232, 96, 4], [286, 128, 4], [338, 140, 4]])),
+    bg_panels: full(g(R(...LEFT, C.space, 6) + R(...RIGHT, C.sky, 6), "paperD") + stars([[26, 60, 5], [170, 30, 5], [64, 34, 4], [178, 232, 5], [28, 236, 4], [222, 40, 5], [262, 26, 4], [332, 52, 5], [306, 84, 4], [232, 96, 4], [286, 128, 4], [338, 140, 4]])),
     sun_arc: full(sunArc(LEFT, E[1], 84, -66)),
     earth_spin: spr(140, 140, move(0, -r + 1, house(), 1.05) + earthTop(r)),
     earth_shade: spr(140, 140, clipTo([-66, -70, 140, 140], g(nightHalf(r + 1), "paperCut") + P(`M0 ${-r - 19} L15 ${-r - 19} L15 ${-r + 1} L0 ${-r} Z M${r - 1} -13 L${r + 20} -13 L${r + 20} 13 L${r - 1} 13 Z M0 ${r} L15 ${r - 1} L15 ${r + 20} L0 ${r + 20} Z`, C.space, ' opacity="0"'))),
     sky_day: full(clipTo(RIGHT, R(...RIGHT, C.day) + g(P("M202 176 Q250 164 300 172 T354 168 L354 292 L202 292 Z", C.dayLow), "paperCut"))),
     sky_dusk: full(clipTo(RIGHT, R(...RIGHT, C.dusk) + g(P("M202 150 Q250 138 300 146 T354 142 L354 292 L202 292 Z", C.duskLow), "paperCut"))),
     sun_sky: spr(44, 44, sun(14, 10)),
-    ground: full(clipTo(RIGHT, g(P(blob([[190, 226], [236, 214], [280, 220], [330, 212], [370, 220], [370, 310], [190, 310]]), C.landDark)) + g(P(blob([[190, 248], [250, 238], [310, 244], [370, 236], [370, 310], [190, 310]]), C.ground)))),
+    ground: full(clipTo(RIGHT, g(P(blob([[190, 226], [236, 214], [280, 220], [330, 212], [370, 220], [370, 310], [190, 310]]), C.landDark)) + g(P(blob([[190, 248], [250, 238], [310, 244], [370, 236], [370, 310], [190, 310]]), C.ground)) + soil())),
     ground_night: full(clipTo(RIGHT, P(blob([[190, 226], [236, 214], [280, 220], [330, 212], [370, 220], [370, 310], [190, 310]]), C.night))),
     house_big: spr(80, 80, g(R(-20, -8, 40, 34, T.giay, 1)) + g(P("M-27 -6 L0 -32 L27 -6 Z", T.vang_hoe)) + g(R(-14, 6, 11, 20, C.rock, 1) + R(3, 4, 12, 11, mix(C.day, T.cham, 0.5), 1), "paperCut")),
     window_lit: spr(20, 20, g(R(-6, -5.5, 12, 11, T.vang_hoe_light, 1), "paperCut")),
@@ -137,7 +139,9 @@ function oneYear() {
 // Dưới: điều em thấy trên trời. Trăng dịch từ phải sang trái (nhìn về phía nam). Không giải thích vì sao không tháng nào cũng có.
 function eclipses() {
   const top = [6, 8, 348, 172], cardSun = [6, 188, 170, 104], cardMoon = [184, 188, 170, 104], E = [226, 94], rO = 60;
-  const daySky = C.day, nightSky = C.sky, sunP = [92, 238], moonP = [272, 238];
+  // SK-197: Mặt Trời lệch phải và xuống để "Trời ngày" (cả ở 17 u) không chạm vành; trăng hạ cùng cho hai ô ngang hàng.
+  // sun_cover xuất phát ở +45 để không lấn ra ngoài ô (ô tới x = 176, đĩa che bán kính 27).
+  const daySky = C.day, nightSky = C.sky, sunP = [104, 250], moonP = [272, 250];
   const orb = (q) => `M${E[0] - q} ${E[1]} A${q} ${q} 0 1 0 ${E[0] + q} ${E[1]} A${q} ${q} 0 1 0 ${E[0] - q} ${E[1]} Z`;
   const images = {
     bg_panels: full(g(R(...top, mix(C.space, T.cham, 0.75), 6) + R(...cardMoon, nightSky, 6), "paperD") + clipTo(top, g(P(`M${E[0]} ${E[1] - 19} L366 ${E[1] - 13} L366 ${E[1] + 13} L${E[0]} ${E[1] + 19} Z`, C.night), "paperCut")) + g(P(orb(rO + 1.5) + " " + orb(rO - 1.5), T.giay_lom, ' fill-rule="evenodd" opacity="0.32"'), "paperCut") + sunArc(top, E[1], 84, -62) + stars([[193, 197, 3.5], [340, 206, 5], [336, 276, 4], [201, 284, 3.5]])),
@@ -164,15 +168,15 @@ function eclipses() {
       layers: [
         IMG("bg_panels", ...FULL), IMG("earth_top", ...E, 48, 48), IMG("moon_shadow", ...FULL, { opacity: 0 }), IMG("moon_top", E[0] - 52, E[1] - 30, 26, 26, { orbit: { cx: E[0], cy: E[1], radius: rO }, orbit_angle: 150 }), IMG("moon_top_dark", E[0] + rO, E[1], 26, 26, { opacity: 0 }),
         IMG("moon_full", ...moonP, 70, 70, { opacity: 0 }), IMG("moon_cover", moonP[0] - 64, moonP[1], 92, 92, { opacity: 0 }), IMG("moon_red", ...moonP, 70, 70, { opacity: 0 }),
-        IMG("card_sun", ...FULL), IMG("sun_cover", sunP[0] + 50, sunP[1], 62, 62, { opacity: 0 }), IMG("sun_total", ...FULL, { opacity: 0 }),
+        IMG("card_sun", ...FULL), IMG("sun_cover", sunP[0] + 45, sunP[1], 62, 62, { opacity: 0 }), IMG("sun_total", ...FULL, { opacity: 0 }),
         LBL("lab_above", 62, 30, "Seen from above", "Nhìn từ trên xuống"), LBL("lab_day", 14, 204, "Day sky", "Trời ngày", { tone: "dark" }), LBL("lab_night", 306, 252, "Night", "Đêm"),
       ],
       tracks: [
         TRK("moon_top", "orbit_angle", th.slice(0, 5)), TRK("moon_shadow", "opacity", [[0, 0], [1.3, 0], [1.9, 1], [2.1, 1], [2.7, 0], [9, 0]]),
-        TRK("sun_cover", "x", [[0, sunP[0] + 54], [0.6, sunP[0] + 50], [2, sunP[0]], [3.4, sunP[0] - 50], [9, sunP[0] - 50]]), TRK("sun_cover", "opacity", [[0, 0], [0.5, 0], [0.6, 1], [3.3, 1], [3.4, 0], [9, 0]]),
+        TRK("sun_cover", "x", [[0, sunP[0] + 45], [0.6, sunP[0] + 45], [2, sunP[0]], [3.4, sunP[0] - 50], [9, sunP[0] - 50]]), TRK("sun_cover", "opacity", [[0, 0], [0.5, 0], [0.6, 1], [3.3, 1], [3.4, 0], [9, 0]]),
         TRK("sun_total", "opacity", [[0, 0], [1.75, 0], [1.95, 1], [2.1, 1], [2.35, 0], [9, 0]]),
         TRK("moon_full", "opacity", [[0, 0], [6.3, 0], [6.95, 1], [9, 1]]), TRK("moon_cover", "x", [[0, moonP[0] - 64], [7.2, moonP[0] - 64], [8.7, moonP[0] - 4], [9, moonP[0] - 4]]), TRK("moon_cover", "opacity", [[0, 0], [7.1, 0], [7.2, 1], [9, 1]]),
-        TRK("moon_red", "opacity", [[0, 0], [8.4, 0], [8.9, 1], [9, 1]]), TRK("moon_top_dark", "opacity", [[0, 0], [8.75, 0], [9, 1]]), TRK("lab_day", "opacity", [[0, 1], [1.7, 1], [1.85, 0], [2.2, 0], [2.4, 1], [9, 1]]),
+        TRK("moon_red", "opacity", [[0, 0], [8.4, 0], [8.9, 1], [9, 1]]), TRK("moon_top_dark", "opacity", [[0, 0], [8.75, 0], [9, 1]]), TRK("lab_day", "opacity", [[0, 1], [1.6, 1], [1.75, 0], [2.35, 0], [2.5, 1], [9, 1]]),
       ],
       cues: [
         cue("start", 0, "The Moon goes around Earth, lit by the Sun.", "Mặt Trăng đi quanh Trái Đất, được Mặt Trời chiếu sáng.", "The Moon is to the left of Earth, close to the line to the Sun.", "Mặt Trăng ở bên trái Trái Đất, gần đường thẳng tới Mặt Trời."),
@@ -202,12 +206,12 @@ function shadowDay() {
   const dark = mix(C.groundDark, T.than_tre, 0.35);
   // dải bóng nằm ngang: thân mảnh rồi tán ở đầu (tip ở phía +x), dẹt vì nhìn nghiêng mặt đất
   const strip = (dir) => g(P(`M${dir * -88} -2.2 L${dir * 40} -3 L${dir * 40} 3 L${dir * -88} 2.2 Z`, dark) + P(blob([[36, 0], [42, -7], [56, -9.5], [72, -8], [86, -1], [74, 7], [58, 9], [42, 7]].map(([x, y]) => [dir * x, y])), dark), "paperCut", ' opacity="0.82"');
-  const half = (x, w) => ({ body: clipTo(ONE, `<defs><clipPath id="hf${x}"><rect x="${x}" y="205" width="${w}" height="100"/></clipPath></defs><g clip-path="url(#hf${x})">${groundBody}</g>`) });
+  const half = (x, w) => ({ body: clipTo(ONE, `<defs><clipPath id="hf${x}"><rect x="${x}" y="205" width="${w}" height="100"/></clipPath></defs><g clip-path="url(#hf${x})">${groundBody}</g>` + soil()) }); // bờ đất vẽ trọn bề ngang, không cắt đôi: cắt ở giữa thì lộ đường nối
   const images = {
     sky_day: full(g(R(...ONE, C.day, 6), "paperD") + clipTo(ONE, g(P("M0 170 Q90 156 180 168 T372 160 L372 300 L0 300 Z", C.dayLow), "paperCut"))),
     sky_dusk: full(clipTo(ONE, R(...ONE, C.dusk) + g(P("M0 170 Q90 156 180 168 T372 160 L372 300 L0 300 Z", C.duskLow), "paperCut"))),
     sun_sky: spr(56, 56, sun(18, 12)),
-    ground: full(clipTo(ONE, groundBody)),
+    ground: full(clipTo(ONE, groundBody + soil())),
     shadow_e: spr(184, 24, strip(1)), shadow_w: spr(184, 24, strip(-1)),
     cover_left: half(0, gx + 0.6), cover_right: half(gx - 0.6, 200),
     base_shade: spr(44, 16, g(`<ellipse cx="0" cy="0" rx="17" ry="5" fill="${dark}" opacity="0.82"/>`, "paperCut")),
@@ -217,7 +221,7 @@ function shadowDay() {
     guess_high: card(C.day, move(0, -29, sun(10, 10)) + g(P(blob([[-60, 22], [0, 16], [60, 22], [60, 60], [-60, 60]]), C.ground)) + move(0, 30, tree(38), 0.9)),
     guess_late: card(mix(C.dusk, T.do_son, 0.25), move(30, 8, sun(12, 10)) + g(P(blob([[-60, 22], [0, 16], [60, 22], [60, 60], [-60, 60]]), C.groundDark)) + move(-16, 26, tree(44), 0.9)),
   };
-  const noon = 5.25, sy = 248;
+  const noon = 5.25, sy = 243;
   const L0 = (t) => Math.max(6, len(t)), L1 = (t) => Math.min(-6, len(t));
   return {
     id: "shadow", topic: tx("Light, shadows and rainbows", "Ánh sáng, bóng và cầu vồng"), order: 6, lesson: tx("Shadows change through the day", "Bóng đổi theo giờ"), path: "anh-sang-bong-va-cau-vong/06-bong-doi-theo-gio", images,

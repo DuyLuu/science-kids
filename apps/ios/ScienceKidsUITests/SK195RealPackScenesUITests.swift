@@ -119,6 +119,123 @@ final class SK195RealPackScenesUITests: XCTestCase {
     }
 }
 
+// MARK: - SK-197, tester
+
+extension SK195RealPackScenesUITests {
+    private static let nineScenes: [(slug: String, tag: String)] = [
+        ("mat-trang-trang-tron-trang-khuyet", "moon"), ("tieng-vong-trong-hang-va-trong-nui", "echo"),
+        ("giong-sam-va-set", "storm"), ("trai-dat-tu-quay-ngay-va-dem", "daynight"),
+        ("trai-dat-quay-quanh-mat-troi-mot-nam", "year"), ("nhat-thuc-va-nguyet-thuc", "eclipse"),
+        ("bong-doi-theo-gio", "shadow"), ("vong-tuan-hoan-cua-nuoc", "water"), ("nui-lua", "volcano"),
+    ]
+
+    /// Song ngữ, a wrong guess (the longest), the sheet as the page shows it by itself: the
+    /// slider (44 high) and the three buttons whole in the scroll view's own frame, under the
+    /// picture and above the arrow. No scroll by the test.
+    func testSK197ExplainedControlsWholeAllScenes() throws {
+        var problems: [String] = []
+        for scene in Self.nineScenes {
+            problems += try explainedProblems(slug: scene.slug, tag: scene.tag, pack: Self.repoPack).problems
+        }
+        XCTAssertTrue(problems.isEmpty, problems.joined(separator: "\n"))
+    }
+
+    /// Control: the same check on the pack of before SK-197 must see the Moon's slider cut, or
+    /// the check above proves nothing.
+    func testSK197CheckSeesTheOldMoonCut() throws {
+        let old = Self.repoPack + "-before-sk197"
+        try XCTSkipUnless(FileManager.default.fileExists(atPath: old + "/catalog/v1/manifest.json"), "no backup of the old pack")
+        let result = try explainedProblems(slug: "mat-trang-trang-tron-trang-khuyet", tag: "moon-old", pack: old)
+        XCTAssertTrue(result.said.contains("Watch it again."), "the old pack is the one shown: \(result.said)")
+        XCTAssertTrue(result.problems.contains { $0.contains("lesson.scene.slider") }, "the old cut is seen: \(result.problems)")
+    }
+
+    /// The eclipse around t 0.6 (the cover arrives) and around the hiding of "Day sky": shots by
+    /// dragging the slider, then a run by itself for the recording.
+    func testSK197EclipseBetweenCues() throws {
+        let still = try open(slug: "nhat-thuc-va-nguyet-thuc", pack: Self.repoPack, reduce: true)
+        let slider = A2Lesson.element(still.app, "lesson.scene.slider")
+        XCTAssertTrue(slider.waitForExistence(timeout: 5))
+        for t in [0.45, 0.55, 0.6, 0.7, 1.3, 1.65, 2.0, 2.45] {
+            let frame = slider.frame
+            let origin = still.app.coordinate(withNormalizedOffset: .zero)
+            let from = probe(still.app).split(separator: " ").first.flatMap { Double($0.dropFirst(2)) } ?? 0
+            let x = { (value: Double) in frame.minX + 13 + CGFloat(value / 9) * (frame.width - 26) }
+            origin.withOffset(CGVector(dx: x(from), dy: frame.midY))
+                .press(forDuration: 0.05, thenDragTo: origin.withOffset(CGVector(dx: x(t), dy: frame.midY)))
+            usleep(500_000)
+            print("SKT197 eclipse wanted \(t): \(probe(still.app))")
+            PackPlay.shot(self, "skt197-eclipse-t\(String(format: "%.2f", t))")
+        }
+        still.app.terminate()
+
+        let moving = try open(slug: "nhat-thuc-va-nguyet-thuc", pack: Self.repoPack, reduce: false)
+        print(String(format: "SKT197 eclipse run picked at %.2f", Date().timeIntervalSince1970))
+        sleep(8)
+        print("SKT197 eclipse run after 8 s: \(probe(moving.app))")
+    }
+
+    private func open(slug: String, pack: String, reduce: Bool) throws -> (app: XCUIApplication, explanation: [String: Any], cues: Int) {
+        let lesson = try Pack.load().lesson(slug)
+        let scene = try XCTUnwrap(lesson.learn.first { $0["type"] as? String == "motion_scene" })
+        let predict = scene["predict"] as? [String: Any] ?? [:]
+        let options = predict["options"] as? [[String: Any]] ?? []
+        let length = { (o: [String: Any]) in ((o["label"] as? [String: Any])?["en"] as? String ?? "").count }
+        let key = try XCTUnwrap(options.filter { $0["correct"] as? Bool != true }.max { length($0) < length($1) }?["key"] as? String)
+        let app = SKApp.make()
+        app.launchEnvironment["SK_CONTENT_PACK"] = pack
+        var arguments: [String] = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES"]
+        arguments += ["-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKOpenLesson", lesson.id]
+        if reduce { arguments += ["-SKReduceMotion", "YES"] }
+        arguments += PlayDrag.noHint
+        arguments += LearnGate.off
+        arguments += PlayDrag.probe
+        arguments += ["-SKPlayProbe", "YES"]
+        app.launchArguments = arguments
+        app.launch()
+        PackPlay.warmup(lesson, in: app)
+        try toScene(app)
+        A2Lesson.tap(app, "lesson.scene.option.\(key)")
+        XCTAssertTrue(A2Lesson.element(app, "lesson.scene.canvas").waitForExistence(timeout: 5))
+        return (app, predict["explanation_wrong"] as? [String: Any] ?? [:], (scene["cues"] as? [[String: Any]] ?? []).count)
+    }
+
+    private func explainedProblems(slug: String, tag: String, pack: String) throws -> (problems: [String], said: String) {
+        let (app, newWords, cues) = try open(slug: slug, pack: pack, reduce: true)
+        defer { app.terminate() }
+        for _ in 1..<cues { A2Lesson.tap(app, "lesson.scene.next") }
+        let explanation = A2Lesson.element(app, "lesson.scene.explanation")
+        XCTAssertTrue(explanation.waitForExistence(timeout: 3))
+        usleep(2_000_000)
+        PackPlay.shot(self, "skt197-explained-\(tag)")
+        var problems: [String] = []
+        let said = explanation.label
+        if pack == Self.repoPack {
+            for language in ["en", "vi"] where !said.contains(newWords[language] as? String ?? "?") {
+                problems.append("\(tag): the sheet does not say the pack's \(language) words: \(said)")
+            }
+        }
+        let canvas = A2Lesson.element(app, "lesson.scene.canvas").frame
+        let scroll = app.scrollViews.containing(.slider, identifier: "lesson.scene.slider").firstMatch.frame
+        let arrow = app.buttons["lesson.explorer.next"].firstMatch.frame
+        let top = max(scroll.minY, canvas.maxY), bottom = min(scroll.maxY, arrow.minY)
+        if abs(scroll.minY - canvas.maxY - 10) > 1 { problems.append("\(tag): scroll view \(scroll) not 10 under the scene \(canvas)") }
+        var seen: [String] = []
+        for id in ["lesson.scene.slider", "lesson.scene.prev", "lesson.scene.play", "lesson.scene.next"] {
+            let element = A2Lesson.element(app, id)
+            let frame = element.frame
+            seen.append(String(format: "%@ %.1f…%.1f", String(id.dropFirst(13)), frame.minY, frame.maxY))
+            if frame.height < 43.5 || frame.minY < top - 0.5 || frame.maxY > bottom + 0.5 {
+                problems.append("\(tag): \(id) \(frame) not whole between \(top) and \(bottom)")
+            }
+        }
+        print(String(format: "SKT197 %@: scene %.1f × %.1f to %.1f, visible %.1f…%.1f, sheet %.1f high, words %.1f high; %@", tag,
+                     canvas.width, canvas.height, canvas.maxY, top, bottom, A2Lesson.element(app, "lesson.scene.explained").frame.height,
+                     explanation.frame.height, seen.joined(separator: ", ")))
+        return (problems, said)
+    }
+}
+
 private extension PackPlay {
     /// A shot named `name`, the probe's text printed beside it.
     static func shot(_ test: XCTestCase, _ name: String, probe: String?) {

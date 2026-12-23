@@ -55,6 +55,7 @@ PORT=3208 npx playwright test e2e/208/network.spec.ts --workers=1 --output=test-
 PORT=3208 npx playwright test e2e/208/leftovers.spec.ts --workers=1 --output=test-results/208-tmp
 PORT=3208 npx playwright test e2e/208/round2.spec.ts --workers=1 --output=test-results/208-tmp      # giữ Enter, chuyển trang, máy hẹp (khoảng 25 phút)
 PORT=3208 npx playwright test e2e/195 e2e/211 --workers=1 --output=test-results/208-tmp                 # chín cảnh động; `195/labels` đo nhãn ở 7 cỡ màn (khoảng 16 phút)
+PORT=3208 npx playwright test e2e/197 --workers=1 --output=test-results/208-tmp                         # nhật thực: nhãn không chạm Mặt Trời và đĩa trăng (khoảng 1 phút)
 PORT=3208 npx playwright test e2e/215 --workers=1 --output=test-results/208-tmp                         # câu ở Cài đặt so với giọng phát, ba nhóm tuổi (khoảng 12 phút)
 SK_SHOT_DIR=<thư mục> PORT=3208 npx playwright test e2e/195/between.spec.ts --workers=1 --output=test-results/208-tmp  # chụp cảnh giữa các mốc để người xem
 ```
