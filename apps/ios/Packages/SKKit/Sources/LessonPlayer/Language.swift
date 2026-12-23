@@ -99,4 +99,11 @@ extension LanguageMode {
     public func secondSentence(_ spoken: Spoken) -> String {
         spoken.text(in: sentenceSecondLanguage)
     }
+
+    /// SK-214: a question's own `instruction`, the very words its voice says
+    /// (`LessonSession.questionSpoken`); `nil` without one, and the screen then uses its own line.
+    func instruction(of item: QuizItem) -> String? {
+        guard let text = item.instruction.map(sentence), !text.isEmpty else { return nil }
+        return text
+    }
 }

@@ -526,7 +526,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         #expect(session.step(after: .recap) == .reward)
     }
 
-    /// Criterion (pack): `ho-hap/01` Na wrong, words breathe, oxygen, chest (and gills since pack ceeb1eb6912a); `ho-hap/03` Na right;
+    /// Criterion (pack): `ho-hap/01` Na wrong, words breathe, oxygen, chest (and gills since pack ceeb1eb6912a); `ho-hap/02` Na right;
     /// Explorer `/08` (q6 true / false, false) has the card, `/06` (q6 single choice) and `/07`
     /// (q6 true / false, true) have none.
     @Test(.enabled(if: EmbeddedPack.isBuilt)) func mythCardsOfTheTicketLessons() async throws {
@@ -546,8 +546,9 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         #expect(breathe.recap.words.map(\.key) == ["breathe", "oxygen", "chest", "gills"])
         #expect(breathe.recap.objective.en == "I can say what each breath does for me.")
 
-        let running = try packSession(EmbeddedPack.lesson("ho-hap", "tho-khi-chay-nhay", in: library), presentation: .discoverer, directory: directory)
-        #expect(running.recap.myth?.claimIsTrue == true)
+        // SK-194 (pack 17f6051dd2d4, 23/12): Na is now wrong in `/03`; `/02` still has Na right.
+        let path = try packSession(EmbeddedPack.lesson("ho-hap", "duong-di-cua-khong-khi", in: library), presentation: .discoverer, directory: directory)
+        #expect(path.recap.myth?.claimIsTrue == true)
 
         let animals = "goi-ten-va-nhom-dong-vat"
         let sea = try packSession(EmbeddedPack.lesson(animals, "oc-bach-tuoc-va-con-vat-bien", in: library), presentation: .explorer, directory: directory)

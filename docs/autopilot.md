@@ -325,9 +325,10 @@ Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web
 | 2 | [SK-210](backlog/SK-210-web-scientist-steps.md) | Đọc, Thí nghiệm, Câu hỏi mở (Scientist) | dev → tester | **done** (23/12, tester 2 vòng, PASS có điều kiện; việc còn lại đã sửa ở vòng 3) |
 | 2 | [SK-211](backlog/SK-211-web-motion-scene.md) | Cảnh động (3 bài) | dev → tester | **done** (23/12, tester PASS có điều kiện, ba lỗi đã sửa) |
 | 3 | [SK-208](backlog/SK-208-web-full-check.md) | Kiểm 228 bài, ba cỡ màn, bàn phím, trợ năng, riêng tư | tester → dev | **done** (23/12, tester PASS có điều kiện, hai lỗi nhẹ đã sửa; Safari chờ `cho-duy.md` 23e) |
-| 3 | [SK-212](backlog/SK-212-voice-both-wording.md) | Sửa câu giải thích giọng đọc "Cả hai" (iOS và web cùng sai) | content-editor → ios-dev → dev | todo |
-| 3 | [SK-213](backlog/SK-213-multi-choice-double-check.md) | iOS: bấm đúp Kiểm tra ở câu chọn nhiều mất cả hai lượt | ios-dev → tester | todo |
-| 2 | [SK-214](backlog/SK-214-multi-choice-instruction-text.md) | Câu chọn nhiều: chữ in khớp lời dặn được đọc (web, iPad) | dev, ios-dev → tester | web xong (22/12), còn iPad |
+| 3 | [SK-212](backlog/SK-212-voice-both-wording.md) | Sửa câu giải thích giọng đọc "Cả hai" (iOS và web cùng sai) | content-editor → ios-dev → dev | **done** (23/12, web và iOS, tester PASS) |
+| 3 | [SK-213](backlog/SK-213-multi-choice-double-check.md) | iOS: bấm đúp Kiểm tra ở câu chọn nhiều mất cả hai lượt | ios-dev → tester | **done** (23/12, tester PASS có điều kiện: chưa thử VoiceOver thật) |
+| 2 | [SK-214](backlog/SK-214-multi-choice-instruction-text.md) | Câu chọn nhiều: chữ in khớp lời dặn được đọc (web, iPad) | dev, ios-dev → tester | web và mã iPad xong (23/12); còn chạy hai UI test trên simulator iPad, chờ Duy cho dùng máy iPad |
+| 3 | [SK-215](backlog/SK-215-ios-resume-multi-choice.md) | iOS mở lại bài dở giữ ô đúng đã chọn; câu "Cả hai" ở Cài đặt khi bé chỉ nghe một giọng | ios-dev, dev → tester | todo |
 | 4 | [SK-209](backlog/SK-209-web-release-prep.md) | Chuẩn bị đưa lên mạng; đưa lên thật thì chờ `cho-duy.md` 23 | dev → Duy | todo |
 
 SK-195 → SK-199 để trống cho việc sau SK-194.

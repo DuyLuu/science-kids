@@ -1,0 +1,37 @@
+{
+  "kind": "topic",
+  "schema_version": 1,
+  "id": "00000000-0000-4000-8000-0000002130b1",
+  "slug": "fixture-discoverer-multi",
+  "age_group": "discoverer",
+  "order": 93,
+  "title": {
+    "en": "Pick several test",
+    "vi": "Thử câu chọn nhiều"
+  },
+  "strand": "humans_health",
+  "level": 1,
+  "difficulty": {
+    "abstraction": 1,
+    "prior_knowledge": 1,
+    "misconception": 1,
+    "vocabulary": 1,
+    "science_skill": 1
+  },
+  "prerequisite_topic_ids": [],
+  "is_free": true,
+  "misconceptions": [
+    {
+      "id": "00000000-0000-4000-8000-0000002130a1",
+      "key": "brain_stops_when_resting",
+      "statement": {
+        "en": "Your brain stops when you rest.",
+        "vi": "Bộ não nghỉ khi em nghỉ."
+      },
+      "correction": {
+        "en": "Test data",
+        "vi": "Dữ liệu test"
+      }
+    }
+  ]
+}

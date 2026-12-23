@@ -101,9 +101,10 @@ final class SK112QuizIPadUITests: XCTestCase {
                     let check = app.buttons["lesson.check"].firstMatch.frame
                     let window = app.windows.firstMatch.frame
                     XCTAssertEqual(check.width, 360, accuracy: 2, "\(where_): Xong 360 \(check)")
-                    // D2: the arrow reads "Check" (vi "Kiểm tra"); the rule under the bubble.
+                    // D2: the arrow reads "Check" (vi "Kiểm tra"); the rule under the bubble, in
+                    // the question's own words (SK-214).
                     XCTAssertEqual(app.buttons["lesson.check"].firstMatch.label, "Check", "\(where_): the check arrow's label")
-                    XCTAssertEqual(A2Lesson.element(app, "lesson.multi.instruction").label, "Choose all the right answers.", "\(where_): the multi choice rule")
+                    XCTAssertEqual(A2Lesson.element(app, "lesson.multi.instruction").label, question.instructionEN, "\(where_): the multi choice rule")
                     assertInLead(app, "lesson.multi.instruction", where_)
                     XCTAssertEqual(check.maxX, window.width - margin, accuracy: 3, "\(where_): Xong at the right margin \(check)")
                     assertInDock(app, check, where_, "Xong")
@@ -129,6 +130,41 @@ final class SK112QuizIPadUITests: XCTestCase {
             A2Lesson.next(app)
         }
         XCTAssertTrue(A2Lesson.element(app, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết; \(A2Lesson.screenNow(app))")
+    }
+
+    /// SK-214: the rule under a multi choice's bubble is the question's `instruction`, the words
+    /// its voice says, in the lesson's language; a question without one gets the app's line. On
+    /// `TestContent/discoverer/fixture-discoverer-multi` (w1 with the standard instruction, w2
+    /// without), in the three language modes, portrait and landscape.
+    func testMultiChoiceRuleIsTheQuestionsInstruction() throws {
+        let appLine = try StringCatalog.load().value(of: "lesson.multi.instruction")
+        let rules: [(mode: String, own: String, app: String)] = [
+            ("bilingual", "Pick the right answer or answers.", appLine.en),
+            ("en_first", "Pick the right answer or answers.", appLine.en),
+            ("vi_first", "Chọn đáp án đúng, có thể hơn một.", appLine.vi),
+        ]
+        for rule in rules {
+            let app = SKApp.make()
+            app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
+                                   "-SKTestProfile", rule.mode, "-SKResetProfile", "YES",
+                                   "-SKContentFolder", SK071SortUITests.contentFolder(), "-SKOpenLesson", SK213DoubleCheckUITests.lessonID,
+                                   "-SKReduceMotion", "YES"]
+                + LearnGate.off
+            app.launch()
+            let line = A2Lesson.element(app, "lesson.multi.instruction")
+            XCTAssertTrue(line.waitForExistence(timeout: 20), "\(rule.mode): w1; \(A2Lesson.screenNow(app))")
+            try checkBothWays(app, "sk214-\(rule.mode)-own") { where_ in
+                XCTAssertEqual(line.label, rule.own, "\(rule.mode), \(where_)")
+                assertInLead(app, "lesson.multi.instruction", where_)
+            }
+            for key in ["w1_wells", "w1_fields"] { A2Lesson.tap(app, "lesson.choice.\(key)") }
+            A2Lesson.tap(app, "lesson.check")
+            A2Lesson.waitResult(app, "w1")
+            A2Lesson.next(app)
+            XCTAssertTrue(app.buttons["lesson.choice.w2_fish"].waitForExistence(timeout: 10), "\(rule.mode): w2; \(A2Lesson.screenNow(app))")
+            XCTAssertEqual(line.label, rule.app, "\(rule.mode): no instruction, the app's line")
+            app.terminate()
+        }
     }
 
     // MARK: Explorer

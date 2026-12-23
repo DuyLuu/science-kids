@@ -71,7 +71,8 @@ enum DiscovererMetrics {
 /// - Header without words: close and the question squares.
 /// - The question is one printed sentence with its speaker; it reads itself when the step opens
 ///   (`LessonPlayerView`). The instruction ("Chọn tất cả…", "Chọn từ còn thiếu", "Na nói đúng
-///   không?") is only read. "Cả hai" prints the English only; Vietnamese is on the "VI" button.
+///   không?") is only read; iPad also prints it on a multi choice (`multiRule`). "Cả hai" prints
+///   the English only; Vietnamese is on the "VI" button.
 /// - A tap is the answer (point 1) for single choice, true / false, Na and a one-blank fill;
 ///   multi choice has the arrow-only "Done" button; an order is checked once every place is full.
 /// - Picture cards carry no name (point 2); the right answer's name shows on it once scored.
@@ -96,6 +97,8 @@ struct DiscovererQuestionStep: View {
     @State private var naming: String?
     /// multi_choice: the cards chosen and not checked yet.
     @State private var chosen: [String] = []
+    /// multi_choice (SK-213): a check was made less than `MultiCheck.recheck` ago.
+    @State private var settling = false
     /// fill_blank_bank with several blanks: the words placed so far.
     @State private var placed: [String] = []
     /// arrange_board: the bank card lifted (tap a card, then a place).
@@ -146,6 +149,11 @@ struct DiscovererQuestionStep: View {
             guard naming != nil else { return }
             try? await Task.sleep(for: ExplorerMetrics.nameBeat)
             if !Task.isCancelled { naming = nil }
+        }
+        .task(id: settling) {
+            guard settling else { return }
+            try? await Task.sleep(for: MultiCheck.recheck)
+            if !Task.isCancelled { settling = false }
         }
     }
 
@@ -207,7 +215,7 @@ struct DiscovererQuestionStep: View {
             if case .multiChoice = item.answer {
                 // SK-112 D2 (designer, pm 01/12): choosing many is the rule, so it is printed
                 // under the bubble (Be Vietnam Pro 15, chữ phụ).
-                Text("lesson.multi.instruction", bundle: .main)
+                Text(verbatim: multiRule)
                     .typography(Tokens.Typography.body)
                     .foregroundStyle(Tokens.Role.textSecondary)
                     .fixedSize(horizontal: false, vertical: true)
@@ -233,6 +241,12 @@ struct DiscovererQuestionStep: View {
         } dock: {
             ipadDock
         }
+    }
+
+    /// SK-214: the multi choice rule in the words the voice says; a question without an
+    /// `instruction` gets the app's line.
+    private var multiRule: String {
+        mode.instruction(of: item) ?? LessonChrome.string("lesson.multi.instruction", language: LessonChrome.language(for: mode))
     }
 
     /// The question in the words zone: Na's line (her face, the bubble, the speaker, the bulb
@@ -976,12 +990,29 @@ struct DiscovererQuestionStep: View {
                 .accessibilityIdentifier("lesson.arrange.check")
         } else {
             // SK-112 D2 (designer): the arrow of a multi choice reads "Kiểm tra" / "Check".
-            ArrowButton(label: "lesson.check") {
-                answer(.selectedSet(chosen), pick: "", name: nil)
-            }
-            .disabled(chosen.isEmpty || !isEditing)
-            .accessibilityIdentifier("lesson.check")
+            ArrowButton(label: "lesson.check", action: multiCheck)
+                .disabled(multiLock != nil || !isEditing)
+                .accessibilityHint(Text(verbatim: multiCheckHint ?? ""))
+                .accessibilityIdentifier("lesson.check")
         }
+    }
+
+    /// SK-213: a double tap costs one try (`MultiCheck`).
+    private var multiLock: MultiCheck.Lock? {
+        MultiCheck.lock(chosen: chosen, tries: tries, settling: settling)
+    }
+
+    /// VoiceOver: why the check waits ("Not yet. Pick the right answer or answers.").
+    private var multiCheckHint: String? {
+        let wrong = LessonChrome.string("lesson.mark.wrong", language: LessonChrome.language(for: mode))
+        return MultiCheck.hint(multiLock, tried: !tries.isEmpty, wrong: wrong, rule: multiRule)
+    }
+
+    private func multiCheck() {
+        // Read here too: the second tap may land before the button is drawn disabled.
+        guard multiLock == nil else { return }
+        settling = true
+        answer(.selectedSet(chosen), pick: "", name: nil)
     }
 
     private var nextLabel: LocalizedStringKey {

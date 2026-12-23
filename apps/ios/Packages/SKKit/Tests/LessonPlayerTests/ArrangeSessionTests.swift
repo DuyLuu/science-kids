@@ -195,6 +195,27 @@ struct ArrangeSessionTests {
         #expect(session.arrangeQuizMove(.take("q5_s1"), for: item, in: phase) == nil)
     }
 
+    /// SK-213: a double tap on the board's check costs one try: a wrong check sends the wrong
+    /// cards back to the bank, so the board is no longer full (the arrow is locked, `arrangeFull`)
+    /// and the engine does not count a check of a board that is not full.
+    @Test func quizSecondCheckInARowIsNotATry() throws {
+        let session = try session(Self.discovererStack, .discoverer)
+        let item = try #require(session.quizItems.first { $0.format == "arrange_board" })
+        guard case .arrangeBoard(let board) = item.answer else { return }
+        for (slot, card) in zip(["q5_s1", "q5_s2", "q5_s3", "q5_s4"], ["q5_puddle", "q5_drop", "q5_pond", "q5_lake"]) {
+            session.arrangeQuizMove(.place(card, to: slot), for: item, in: .quiz)
+        }
+        session.arrangeQuizMove(.check, for: item, in: .quiz)
+        let after = try #require(session.arrangeQuizState(item, in: .quiz))
+        #expect(after.placed.count < board.slots.count)
+        session.arrangeQuizMove(.check, for: item, in: .quiz)
+        #expect(session.tries(for: item, in: .quiz).count == 1)
+        guard case .retry = session.status(of: item, in: .quiz) else {
+            Issue.record("status \(session.status(of: item, in: .quiz))")
+            return
+        }
+    }
+
     @Test func quizAxisRightFirstTimeEarnsXP() throws {
         let session = try session(Self.discovererStack, .discoverer)
         let item = try #require(session.quizItems.first { $0.format == "arrange_board" })

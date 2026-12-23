@@ -33,6 +33,8 @@ struct LessonFixture {
         /// `feedback` of what it picked when the content has one, else the hint (A2 point 4, SK-044).
         let retryEN: String
         let explanationWrongEN: String
+        /// SK-214: the question's own `instruction` (EN), "" without one.
+        let instructionEN: String
         /// How many strings the question says by itself (`LessonSpeech.questionSpoken`):
         /// instruction, prompt, and the sentence of a fill-in or the statement of a true/false.
         let spokenCount: Int
@@ -176,6 +178,7 @@ struct LessonFixture {
             hintEN: hint["en"] as? String ?? "", hintVI: hint["vi"] as? String ?? "",
             retryEN: retry.isEmpty ? hint["en"] as? String ?? "" : retry,
             explanationWrongEN: en(item["explanation_wrong"]),
+            instructionEN: en(item["instruction"]),
             spokenCount: spoken
         )
     }
@@ -247,7 +250,11 @@ enum A2Lesson {
     static func answer(_ question: LessonFixture.Question, _ keys: [String], check: Bool = true, in app: XCUIApplication,
                        file: StaticString = #filePath, line: UInt = #line) {
         for key in keys { tap(app, answerID(question.format, key), file: file, line: line) }
-        if check, question.format == "multi_choice" { tap(app, "lesson.check", file: file, line: line) }
+        if check, question.format == "multi_choice" {
+            // SK-213: after a wrong try the button waits 0.8 s; a tap before that is not taken.
+            _ = app.buttons["lesson.check"].firstMatch.wait(for: \.isEnabled, toEqual: true, timeout: 3)
+            tap(app, "lesson.check", file: file, line: line)
+        }
     }
 
     /// The result sheet of the question showing (right, or out of tries).
