@@ -331,6 +331,118 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080102).jpg",
       "note": "Nhật thực toàn phần 8/4/2024 (NASA/Keegan Barber, PD): quầng sáng rộng, có đốm hồng nhỏ ở mép đĩa; khác tray_total_solar (năm 2017)."
+    },
+    "learn.scene.bg_panels": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.bg_panels.svg",
+        "method": "drawn"
+      },
+      "title": "Space from above and a night sky",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.earth_top": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.earth_top.svg",
+        "method": "drawn"
+      },
+      "title": "Earth from above",
+      "note": "SK-195. Lớp cảnh động có alpha, 48 × 48 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.moon_shadow": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.moon_shadow.svg",
+        "method": "drawn"
+      },
+      "title": "The Moon's shadow reaching Earth",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.moon_top": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.moon_top.svg",
+        "method": "drawn"
+      },
+      "title": "The Moon from above",
+      "note": "SK-195. Lớp cảnh động có alpha, 26 × 26 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.moon_top_dark": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.moon_top_dark.svg",
+        "method": "drawn"
+      },
+      "title": "The Moon inside Earth's shadow",
+      "note": "SK-195. Lớp cảnh động có alpha, 26 × 26 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.moon_full": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.moon_full.svg",
+        "method": "drawn"
+      },
+      "title": "A full Moon",
+      "note": "SK-195. Lớp cảnh động có alpha, 70 × 70 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.moon_cover": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.moon_cover.svg",
+        "method": "drawn"
+      },
+      "title": "Earth's shadow on the Moon",
+      "note": "SK-195. Lớp cảnh động có alpha, 92 × 92 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.moon_red": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.moon_red.svg",
+        "method": "drawn"
+      },
+      "title": "A dark red Moon",
+      "note": "SK-195. Lớp cảnh động có alpha, 70 × 70 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.card_sun": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.card_sun.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun in the day sky",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sun_cover": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.sun_cover.svg",
+        "method": "drawn"
+      },
+      "title": "The Moon in front of the Sun",
+      "note": "SK-195. Lớp cảnh động có alpha, 62 × 62 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sun_total": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.sun_total.svg",
+        "method": "drawn"
+      },
+      "title": "A dark Sun with a bright ring",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_moon": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.guess_moon.svg",
+        "method": "drawn"
+      },
+      "title": "A dark disc in front of the Sun",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_shadow": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.guess_shadow.svg",
+        "method": "drawn"
+      },
+      "title": "A dark band across the Sun",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_set": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.learn.scene.guess_set.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun going down",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
     }
   }
 }

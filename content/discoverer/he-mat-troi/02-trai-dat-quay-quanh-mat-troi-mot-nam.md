@@ -205,6 +205,286 @@ examples.3.vi: thật ra, chúng to hơn và cách nhau xa hơn rất nhiều
 > Ví dụ ba là câu "không đúng tỉ lệ" thứ hai của bài (sửa ý sai phụ "các hành tinh ở sát nhau", SK-065 luật chung ba). SK-144: bỏ "Earth is one of the planets" (câu chính đã nói "Earth and other planets"; K15 ≤ 3). Không nói số hành tinh, không tên hành tinh (bài năm, sáu). Hình có tám chấm nhưng chữ không đếm.
 > Nếu designer dùng tranh "artist's concept" của NASA (PD, không chữ) thay hình giấy cắt thì đổi nhãn brief sang `[tranh]`; ô này đã có câu "không đúng tỉ lệ" (SK-065 mục E).
 
+### scene
+id: 684bfd4d-d7d8-4afe-be40-d786386e65b6
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_orbit
+title.en: From birthday to birthday
+title.vi: Từ sinh nhật tới sinh nhật
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 12
+axis.label.en: One trip around the Sun
+axis.label.vi: Một vòng quanh Mặt Trời
+predict.question.en: How long does Earth take to go around the Sun?
+predict.question.vi: Trái Đất đi hết một vòng quanh Mặt Trời mất bao lâu?
+predict.explanation_correct.en: Yes! Between two birthdays, Earth goes all the way around.
+predict.explanation_correct.vi: Đúng rồi! Từ sinh nhật này tới sinh nhật sau, Trái Đất đi trọn một vòng.
+predict.explanation_wrong.en: Not quite, and that is fine. One day is one spin. One month is part of the trip. One year is the whole trip.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Một ngày là một lần tự quay. Một tháng mới đi được một đoạn. Một năm mới đi trọn vòng.
+> SK-195 (Duy duyệt bản HTML 23/12, nháp AI): cảnh đứng **sau ô Quỹ đạo, trước ô Một năm**: bé đoán đi hết một vòng mất bao lâu rồi xem.
+> Giữ luật "Không dạy": không trục nghiêng, không vì sao có mùa, không trọng lực, không tên hai hành tinh kia, không chiều đi. Không đúng tỉ lệ: Trái Đất tự quay 12 vòng trong hình (thật khoảng 365), nên lời không đếm vòng.
+
+#### predict guess_day
+label.en: One day
+label.vi: Một ngày
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_day" trong script cảnh.
+image.alt.en: The Sun over a field
+image.alt.vi: Mặt Trời trên cánh đồng
+
+#### predict guess_month
+label.en: One month
+label.vi: Một tháng
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_month" trong script cảnh.
+image.alt.en: A round Moon
+image.alt.vi: Vầng trăng tròn
+
+#### predict guess_year
+label.en: One year
+label.vi: Một năm
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_year" trong script cảnh.
+image.alt.en: A birthday cake
+image.alt.vi: Chiếc bánh sinh nhật
+correct: true
+
+#### layer bg_panels
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg_panels" trong script cảnh.
+image.alt.en: Space with three orbits, and a side panel
+image.alt.vi: Vũ trụ có ba đường đi, và một tờ bên cạnh
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer sun_mid
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sun_mid" trong script cảnh.
+image.alt.en: The Sun in the middle
+image.alt.vi: Mặt Trời ở giữa
+x: 122
+y: 150
+w: 90
+h: 90
+
+#### layer start_flag
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "start_flag" trong script cảnh.
+image.alt.en: A small red flag at the start
+image.alt.vi: Lá cờ đỏ nhỏ ở chỗ bắt đầu
+x: 211
+y: 129
+w: 24
+h: 30
+
+#### layer planet_in
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "planet_in" trong script cảnh.
+image.alt.en: A yellow planet on the inner path
+image.alt.vi: Hành tinh màu vàng ở vòng trong
+x: 83.7
+y: 117.86
+w: 24
+h: 24
+orbit.cx: 122
+orbit.cy: 150
+orbit.radius: 50
+orbit_angle: 140
+
+#### layer planet_out
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "planet_out" trong script cảnh.
+image.alt.en: A red planet on the outer path
+image.alt.vi: Hành tinh màu đỏ ở vòng ngoài
+x: 176
+y: 56.47
+w: 24
+h: 24
+orbit.cx: 122
+orbit.cy: 150
+orbit.radius: 108
+orbit_angle: 60
+
+#### layer earth_spin
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "earth_spin" trong script cảnh.
+image.alt.en: Earth
+image.alt.vi: Trái Đất
+x: 204
+y: 150
+w: 40
+h: 40
+rotation: 0
+orbit.cx: 122
+orbit.cy: 150
+orbit.radius: 82
+orbit_angle: 0
+
+#### layer earth_shade
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "earth_shade" trong script cảnh.
+image.alt.en: The dark half of Earth
+image.alt.vi: Nửa tối của Trái Đất
+x: 204
+y: 150
+w: 40
+h: 40
+rotation: 0
+orbit.cx: 122
+orbit.cy: 150
+orbit.radius: 82
+orbit_angle: 0
+
+#### layer cake_one
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "cake_one" trong script cảnh.
+image.alt.en: A cake with one candle
+image.alt.vi: Bánh có một ngọn nến
+x: 303
+y: 82
+w: 70
+h: 80
+
+#### layer cake_two
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "cake_two" trong script cảnh.
+image.alt.en: A cake with two candles
+image.alt.vi: Bánh có hai ngọn nến
+x: 303
+y: 82
+w: 70
+h: 80
+opacity: 0
+
+#### layer month_wheel
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "month_wheel" trong script cảnh.
+image.alt.en: A wheel with twelve parts
+image.alt.vi: Vòng tròn chia mười hai phần
+x: 303
+y: 196
+w: 84
+h: 84
+
+#### layer month_hand
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "month_hand" trong script cảnh.
+image.alt.en: A red hand on the wheel
+image.alt.vi: Kim đỏ trên vòng tròn
+x: 303
+y: 196
+w: 84
+h: 84
+rotation: 0
+
+#### layer lab_birthday
+kind: label
+label.en: Birthday
+label.vi: Sinh nhật
+x: 303
+y: 134
+anchor: center
+tone: light
+
+#### layer lab_months
+kind: label
+label.en: Months
+label.vi: Các tháng
+x: 303
+y: 254
+anchor: center
+tone: light
+
+#### track earth_spin_orbit_angle
+layer: earth_spin
+prop: orbit_angle
+kf.1: 0 | 0
+kf.2: 12 | 360
+
+#### track earth_shade_orbit_angle
+layer: earth_shade
+prop: orbit_angle
+kf.1: 0 | 0
+kf.2: 12 | 360
+
+#### track earth_spin_rotation
+layer: earth_spin
+prop: rotation
+kf.1: 0 | 0
+kf.2: 12 | -4320
+
+#### track earth_shade_rotation
+layer: earth_shade
+prop: rotation
+kf.1: 0 | 0
+kf.2: 12 | -360
+
+#### track planet_in_orbit_angle
+layer: planet_in
+prop: orbit_angle
+kf.1: 0 | 140
+kf.2: 12 | 725.37
+
+#### track planet_out_orbit_angle
+layer: planet_out
+prop: orbit_angle
+kf.1: 0 | 60
+kf.2: 12 | 251.49
+
+#### track month_hand_rotation
+layer: month_hand
+prop: rotation
+kf.1: 0 | 0
+kf.2: 12 | 360
+
+#### track cake_one_opacity
+layer: cake_one
+prop: opacity
+kf.1: 0 | 1
+kf.2: 1 | 1
+kf.3: 1.6 | 0.3
+kf.4: 11.6 | 0.3
+kf.5: 12 | 0
+
+#### track cake_two_opacity
+layer: cake_two
+prop: opacity
+kf.1: 0 | 0
+kf.2: 11.6 | 0
+kf.3: 12 | 1
+
+#### cue c_start
+t: 0
+say.en: Today is your birthday! Earth starts a new trip.
+say.vi: Hôm nay sinh nhật em! Trái Đất bắt đầu một vòng mới.
+alt.en: Earth is at the little flag, to the right of the Sun. A cake has one candle.
+alt.vi: Trái Đất ở chỗ lá cờ nhỏ, bên phải Mặt Trời. Bánh có một ngọn nến.
+
+#### cue c_quarter
+t: 3
+run_seconds: 4
+say.en: Earth goes around the Sun. It spins as it goes.
+say.vi: Trái Đất đi quanh Mặt Trời, vừa đi vừa tự quay.
+alt.en: Three months later, Earth is above the Sun in the picture.
+alt.vi: Ba tháng sau, trong hình Trái Đất ở phía trên Mặt Trời.
+
+#### cue c_half
+t: 6
+run_seconds: 4
+say.en: Six months later, it is on the far side.
+say.vi: Sáu tháng sau, Trái Đất ở phía bên kia.
+alt.en: Earth is to the left of the Sun, halfway round.
+alt.vi: Trái Đất ở bên trái Mặt Trời, đi được nửa vòng.
+
+#### cue c_others
+t: 9
+run_seconds: 4
+say.en: Other planets go around the Sun too.
+say.vi: Các hành tinh khác cũng đi quanh Mặt Trời.
+alt.en: One planet moves inside Earth's path and one outside.
+alt.vi: Một hành tinh đi vòng trong, một hành tinh đi vòng ngoài.
+
+#### cue c_again
+t: 12
+run_seconds: 4
+say.en: Back at the flag! One trip takes one year.
+say.vi: Về tới lá cờ rồi! Đi hết một vòng là một năm.
+alt.en: Earth is back at the flag. The cake now has two candles.
+alt.vi: Trái Đất trở lại chỗ lá cờ. Bánh giờ có hai ngọn nến.
+
 ### new_words
 id: fca91356-52c3-4e7c-8b03-38223adfb942
 type: word_list

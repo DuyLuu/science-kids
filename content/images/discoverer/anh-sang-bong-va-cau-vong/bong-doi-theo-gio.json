@@ -332,6 +332,118 @@
         "height": 1.0
       },
       "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 3303x3064."
+    },
+    "learn.scene.sky_day": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.sky_day.svg",
+        "method": "drawn"
+      },
+      "title": "A blue day sky",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sky_dusk": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.sky_dusk.svg",
+        "method": "drawn"
+      },
+      "title": "An orange sky",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sun_sky": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.sun_sky.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun",
+      "note": "SK-195. Lớp cảnh động có alpha, 56 × 56 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.ground": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.ground.svg",
+        "method": "drawn"
+      },
+      "title": "Green ground",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.shadow_e": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.shadow_e.svg",
+        "method": "drawn"
+      },
+      "title": "The tree's shadow to the right",
+      "note": "SK-195. Lớp cảnh động có alpha, 184 × 24 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.shadow_w": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.shadow_w.svg",
+        "method": "drawn"
+      },
+      "title": "The tree's shadow to the left",
+      "note": "SK-195. Lớp cảnh động có alpha, 184 × 24 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.cover_left": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.cover_left.svg",
+        "method": "drawn"
+      },
+      "title": "Ground on the left",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.cover_right": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.cover_right.svg",
+        "method": "drawn"
+      },
+      "title": "Ground on the right",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.base_shade": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.base_shade.svg",
+        "method": "drawn"
+      },
+      "title": "A small shadow under the tree",
+      "note": "SK-195. Lớp cảnh động có alpha, 44 × 16 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.tree": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.tree.svg",
+        "method": "drawn"
+      },
+      "title": "A tree",
+      "note": "SK-195. Lớp cảnh động có alpha, 64 × 84 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.dim": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.dim.svg",
+        "method": "drawn"
+      },
+      "title": "Ground getting dark",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_low": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.guess_low.svg",
+        "method": "drawn"
+      },
+      "title": "A low Sun on the left",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_high": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.guess_high.svg",
+        "method": "drawn"
+      },
+      "title": "A Sun high above the tree",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_late": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.scene.guess_late.svg",
+        "method": "drawn"
+      },
+      "title": "A low Sun on the right",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
     }
   }
 }

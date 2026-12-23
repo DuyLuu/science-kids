@@ -400,6 +400,126 @@
       "same_as": "q1.q1_bedrock",
       "lesson": "da-va-dat/duoi-lop-dat-la-gi",
       "note": "Designer 29/11 chiều (SK-080 Khởi động mới): crop gốc đã là 5:2, dùng lại."
+    },
+    "learn.scene.sky": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.sky.svg",
+        "method": "drawn"
+      },
+      "title": "A blue sky",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sun_sky": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.sun_sky.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun",
+      "note": "SK-195. Lớp cảnh động có alpha, 80 × 80 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sea_back": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.sea_back.svg",
+        "method": "drawn"
+      },
+      "title": "The sea",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.vapour": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.vapour.svg",
+        "method": "drawn"
+      },
+      "title": "Pale dots for water vapour",
+      "note": "SK-195. Lớp cảnh động có alpha, 90 × 80 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.vapour_b": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.vapour_b.svg",
+        "method": "drawn"
+      },
+      "title": "Pale dots for water vapour",
+      "note": "SK-195. Lớp cảnh động có alpha, 90 × 80 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.land": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.land.svg",
+        "method": "drawn"
+      },
+      "title": "A mountain with a river to the sea",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.cloud": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.cloud.svg",
+        "method": "drawn"
+      },
+      "title": "A white cloud",
+      "note": "SK-195. Lớp cảnh động có alpha, 150 × 90 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.cloud_dark": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.cloud_dark.svg",
+        "method": "drawn"
+      },
+      "title": "A dark rain cloud",
+      "note": "SK-195. Lớp cảnh động có alpha, 150 × 90 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.rain_a": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.rain_a.svg",
+        "method": "drawn"
+      },
+      "title": "Falling rain",
+      "note": "SK-195. Lớp cảnh động có alpha, 96 × 90 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.rain_b": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.rain_b.svg",
+        "method": "drawn"
+      },
+      "title": "Falling rain",
+      "note": "SK-195. Lớp cảnh động có alpha, 96 × 90 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.drop_one": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.drop_one.svg",
+        "method": "drawn"
+      },
+      "title": "One drop of water",
+      "note": "SK-195. Lớp cảnh động có alpha, 36 × 40 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sea_front": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.sea_front.svg",
+        "method": "drawn"
+      },
+      "title": "Waves in front",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_sea": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.guess_sea.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun over the sea",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_new": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.guess_new.svg",
+        "method": "drawn"
+      },
+      "title": "A cloud making sparkles",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_smoke": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.scene.guess_smoke.svg",
+        "method": "drawn"
+      },
+      "title": "Smoke rising from a fire",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
     }
   }
 }

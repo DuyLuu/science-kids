@@ -227,6 +227,355 @@ examples.4.vi: ở Pháp cũng có núi lửa đã tắt
 > [CẦN KIỂM] Đất đỏ ba-dan ở Tây Nguyên hình thành từ đá do dung nham núi lửa thời xưa nguội lại, rồi bị phong hoá qua rất nhiều năm. Cách viết "ba-dan" hay "bazan" trong sách giáo khoa hiện hành: cả chủ đề viết "ba-dan" (bảng Tên gọi ở `_topic.md`), còn syllabus.md viết "bazan"; nên chọn một cách chung cho chủ đề này và *Đá và đất*. Nghe thử giọng VI đọc "ba-dan".
 > Dùng tên vùng (Tây Nguyên) và tên đảo (đảo Lý Sơn), không dùng tên tỉnh (tỉnh vừa sáp nhập). Tên núi (Thới Lới, Chư Đăng Ya) chỉ ở gợi ý hình, không có trong chữ bé đọc. Nghe thử giọng EN đọc "Ly Son Island" và "Central Highlands".
 
+### scene
+id: 1a4876c6-98af-4444-bbb2-ec35b0a7d74c
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_erupt
+title.en: Inside a volcano
+title.vi: Bên trong núi lửa
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 10
+axis.label.en: From magma to new rock
+axis.label.vi: Từ mác-ma tới đá mới
+predict.question.en: Where does the hot lava come from?
+predict.question.vi: Dung nham nóng từ đâu mà ra?
+predict.explanation_correct.en: Yes! Hot melted rock waits under the volcano, then pushes up.
+predict.explanation_correct.vi: Đúng rồi! Đá nóng chảy chờ bên dưới núi lửa, rồi đẩy lên.
+predict.explanation_wrong.en: Not quite, and that is fine. Nothing is burning. Rock melted below the volcano, not at Earth's centre.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Không có gì cháy cả. Đá nóng chảy nằm dưới núi lửa, không phải ở chính giữa Trái Đất.
+> SK-195 (Duy duyệt bản HTML 23/12, nháp AI): cảnh đứng **sau ô Núi lửa (hỏi "nó từ đâu ra?"), trước ô Mác-ma**. "Kem đánh răng trong tuýp" là so sánh của chính ô Mác-ma.
+> Không nói mảng. Lựa chọn "Chính giữa Trái Đất" là ý sai hay gặp, lời giải thích gạt đi. Khoang mác-ma vẽ gần mặt đất hơn thật.
+
+#### predict guess_fire
+label.en: The mountain is on fire
+label.vi: Ngọn núi đang cháy
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_fire" trong script cảnh.
+image.alt.en: Flames on a mountain
+image.alt.vi: Lửa cháy trên ngọn núi
+
+#### predict guess_deep
+label.en: Under the volcano
+label.vi: Bên dưới núi lửa
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_deep" trong script cảnh.
+image.alt.en: Melted rock under the ground
+image.alt.vi: Đá nóng chảy dưới mặt đất
+correct: true
+
+#### predict guess_core
+label.en: The very centre of Earth
+label.vi: Chính giữa Trái Đất
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_core" trong script cảnh.
+image.alt.en: A pipe from Earth's centre
+image.alt.vi: Đường ống từ giữa Trái Đất
+
+#### layer sky
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sky" trong script cảnh.
+image.alt.en: A blue sky
+image.alt.vi: Bầu trời xanh
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer ash
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "ash" trong script cảnh.
+image.alt.en: A cloud of ash
+image.alt.vi: Đám tro bụi
+x: 180
+y: 54
+w: 150
+h: 96
+opacity: 0
+scale: 0.4
+
+#### layer hollow
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "hollow" trong script cảnh.
+image.alt.en: The pipe inside the volcano
+image.alt.vi: Đường ống trong núi lửa
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer magma_rise
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "magma_rise" trong script cảnh.
+image.alt.en: Glowing magma
+image.alt.vi: Mác-ma đỏ rực
+x: 180
+y: 236
+w: 100
+h: 200
+scale: 0.26
+
+#### layer bubbles
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bubbles" trong script cảnh.
+image.alt.en: Bubbles in the magma
+image.alt.vi: Bọt trong mác-ma
+x: 180
+y: 262
+w: 110
+h: 44
+opacity: 0
+
+#### layer fountain
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "fountain" trong script cảnh.
+image.alt.en: Lava shooting up
+image.alt.vi: Dung nham phun lên
+x: 180
+y: 60
+w: 90
+h: 70
+opacity: 0
+scale: 0.4
+
+#### layer rock
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "rock" trong script cảnh.
+image.alt.en: A volcano cut open
+image.alt.vi: Núi lửa cắt đôi
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer flow_near
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "flow_near" trong script cảnh.
+image.alt.en: Lava near the top
+image.alt.vi: Dung nham gần miệng núi
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer flow_far
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "flow_far" trong script cảnh.
+image.alt.en: Lava flowing down
+image.alt.vi: Dung nham chảy xuống
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer new_rock
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "new_rock" trong script cảnh.
+image.alt.en: Dark new rock
+image.alt.vi: Đá mới sẫm màu
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer lab_magma
+kind: label
+label.en: Magma
+label.vi: Mác-ma
+x: 262
+y: 246
+anchor: leading
+tone: light
+
+#### layer lab_lava
+kind: label
+label.en: Lava
+label.vi: Dung nham
+x: 270
+y: 130
+anchor: leading
+tone: dark
+opacity: 0
+
+#### layer lab_rock
+kind: label
+label.en: New rock
+label.vi: Đá mới
+x: 44
+y: 130
+anchor: leading
+tone: dark
+opacity: 0
+
+#### track magma_rise_scale
+layer: magma_rise
+prop: scale
+kf.1: 0 | 0.26
+kf.2: 0.4 | 0.26 | ease_in_out
+kf.3: 3.4 | 0.96
+kf.4: 4.6 | 1
+kf.5: 8 | 0.98
+kf.6: 10 | 0.6
+
+#### track magma_rise_y
+layer: magma_rise
+prop: y
+kf.1: 0 | 236
+kf.2: 0.4 | 236 | ease_in_out
+kf.3: 3.4 | 166
+kf.4: 4.6 | 170
+kf.5: 8 | 172
+kf.6: 10 | 202
+
+#### track bubbles_opacity
+layer: bubbles
+prop: opacity
+kf.1: 0 | 0.9
+kf.2: 3.4 | 0.9
+kf.3: 8 | 0.6
+kf.4: 10 | 0.2
+
+#### track bubbles_y
+layer: bubbles
+prop: y
+kf.1: 0 | 254
+kf.2: 1.7 | 246
+kf.3: 3.4 | 254
+kf.4: 5.2 | 246
+kf.5: 7 | 254
+kf.6: 10 | 258
+
+#### track fountain_opacity
+layer: fountain
+prop: opacity
+kf.1: 0 | 0
+kf.2: 3.6 | 0
+kf.3: 4 | 1
+kf.4: 7.4 | 1
+kf.5: 8.2 | 0
+kf.6: 10 | 0
+
+#### track fountain_scale
+layer: fountain
+prop: scale
+kf.1: 0 | 0.4
+kf.2: 3.6 | 0.4
+kf.3: 5 | 1
+kf.4: 6 | 0.86
+kf.5: 6.8 | 0.98
+kf.6: 8.2 | 0.5
+kf.7: 10 | 0.5
+
+#### track fountain_y
+layer: fountain
+prop: y
+kf.1: 0 | 74
+kf.2: 3.6 | 74
+kf.3: 5 | 46
+kf.4: 6.8 | 48
+kf.5: 8.2 | 70
+kf.6: 10 | 70
+
+#### track ash_opacity
+layer: ash
+prop: opacity
+kf.1: 0 | 0
+kf.2: 3.7 | 0
+kf.3: 4.5 | 0.95
+kf.4: 7.6 | 0.9
+kf.5: 9.2 | 0
+kf.6: 10 | 0
+
+#### track ash_scale
+layer: ash
+prop: scale
+kf.1: 0 | 0.3
+kf.2: 3.7 | 0.3
+kf.3: 6.6 | 0.88
+kf.4: 10 | 0.92
+
+#### track ash_x
+layer: ash
+prop: x
+kf.1: 0 | 180
+kf.2: 4 | 180
+kf.3: 10 | 232
+
+#### track flow_near_opacity
+layer: flow_near
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4.6 | 0
+kf.3: 5.2 | 1
+kf.4: 10 | 1
+
+#### track flow_far_opacity
+layer: flow_far
+prop: opacity
+kf.1: 0 | 0
+kf.2: 5.6 | 0
+kf.3: 6.8 | 1
+kf.4: 10 | 1
+
+#### track new_rock_opacity
+layer: new_rock
+prop: opacity
+kf.1: 0 | 0
+kf.2: 7.8 | 0
+kf.3: 9.8 | 1
+kf.4: 10 | 1
+
+#### track lab_lava_opacity
+layer: lab_lava
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4.6 | 0
+kf.3: 5 | 1
+kf.4: 7.8 | 1
+kf.5: 8.4 | 0
+kf.6: 10 | 0
+
+#### track lab_rock_opacity
+layer: lab_rock
+prop: opacity
+kf.1: 0 | 0
+kf.2: 9 | 0
+kf.3: 9.6 | 1
+kf.4: 10 | 1
+
+#### cue c_wait
+t: 0
+say.en: Deep down, hot melted rock waits. This is magma.
+say.vi: Sâu dưới đất, đá nóng chảy đang chờ. Đó là mác-ma.
+alt.en: A volcano cut open. Glowing magma fills a space deep below.
+alt.vi: Núi lửa cắt đôi. Mác-ma đỏ rực nằm ở khoang sâu bên dưới.
+
+#### cue c_rise
+t: 3.4
+run_seconds: 4
+say.en: It pushes up, like toothpaste in a tube.
+say.vi: Nó đẩy lên, như kem đánh răng trong tuýp.
+alt.en: Magma has climbed up the pipe, close to the top.
+alt.vi: Mác-ma đã dâng lên trong ống, gần tới miệng núi.
+
+#### cue c_burst
+t: 5
+run_seconds: 2.5
+say.en: It bursts out! Now we call it lava.
+say.vi: Nó phun ra ngoài! Giờ ta gọi nó là dung nham.
+alt.en: Lava shoots out of the top, with a cloud of ash.
+alt.vi: Dung nham phun lên từ miệng núi, kèm đám tro.
+
+#### cue c_flow
+t: 7.2
+run_seconds: 3.5
+say.en: Hot lava flows down the sides.
+say.vi: Dung nham nóng chảy xuống hai bên sườn núi.
+alt.en: Two streams of lava run down the mountain.
+alt.vi: Hai dòng dung nham chảy xuống sườn núi.
+
+#### cue c_rock
+t: 10
+run_seconds: 4
+say.en: It cools and goes hard. Now it is new rock!
+say.vi: Nó nguội đi và cứng lại. Thành đá mới rồi!
+alt.en: The streams are now dark, hard rock. The mountain is bigger.
+alt.vi: Hai dòng chảy giờ là đá cứng, sẫm màu. Núi to hơn một chút.
+
 ### new_words
 id: e76ed455-9db5-4e2e-bbc4-a442f3e08768
 type: word_list

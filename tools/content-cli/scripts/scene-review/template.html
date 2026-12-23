@@ -217,13 +217,21 @@ function drawLabel(g, l, scale, unit, langs) {
 const $ = s => document.querySelector(s);
 const opt = { get audio(){return $("#optAudio").checked}, get voice(){return $("#optVoice").value}, get chain(){return $("#optChain").checked}, get speed(){return +$("#optSpeed").value},
   get langs(){ const v = $("#optLang").value; return v === "both" ? ["en","vi"] : [v]; } };
-$("#meta").textContent = `${SCENES.length} cảnh · lấy từ content/.build/pack (gói build ${BUILT}) · vẽ theo đúng hợp đồng motion_scene như app`;
+$("#meta").textContent = DRAFT ? DRAFT : `${SCENES.length} cảnh · lấy từ content/.build/pack (gói build ${BUILT}) · vẽ theo đúng hợp đồng motion_scene như app`;
 let views = [];
-let audio = null;
+let audio = null, spoken = null;
 function say(textObj, after) {
   if (audio) { audio.pause(); audio = null; }
   const h = textObj?.audio?.[opt.voice];
-  if (!opt.audio || !h || !MEDIA[h]) { if (after) setTimeout(after, 500); return; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  if (opt.audio && DRAFT && textObj?.[opt.voice] && window.speechSynthesis) { // bản nháp chưa có TTS: giọng tạm của trình duyệt
+    const u = new SpeechSynthesisUtterance(textObj[opt.voice]); u.lang = opt.voice === "vi" ? "vi-VN" : "en-US"; u.rate = 0.92;
+    const v = speechSynthesis.getVoices().find(x => x.lang.replace("_", "-").startsWith(opt.voice)); if (v) u.voice = v;
+    let done = false; const fin = () => { if (done || spoken !== u) return; done = true; after && setTimeout(after, 350); };
+    spoken = u; u.onend = fin; u.onerror = fin; setTimeout(fin, 1500 + textObj[opt.voice].length * 110);
+    speechSynthesis.speak(u); return;
+  }
+  if (!opt.audio || !h || !MEDIA[h]) { if (after) setTimeout(after, DRAFT ? 900 + (textObj?.[opt.voice]?.length ?? 0) * 45 : 500); return; }
   audio = new Audio(MEDIA[h]); audio.onended = () => after && setTimeout(after, 350);
   audio.play().catch(() => after && setTimeout(after, 500));
 }
@@ -261,7 +269,7 @@ function build() {
         <div class="card">
           <div class="where">Các mốc (bấm để nhảy tới)</div>
           <table>${sc.cues.map((c,k)=>`<tr class="cue" data-k="${k}"><td class="t">${fmt(c.t)}${c.run_seconds?`<br>${fmt(c.run_seconds)} s`:''}</td><td><b>${esc(c.say.en)}</b><div class="vi">${esc(c.say.vi)}</div><div class="note">${esc(c.alt?.vi)}</div></td></tr>`).join("")}</table>
-          <div class="note">${sc.layers.length} lớp · ${sc.tracks.length} track · ${sc.cues.length} mốc. Chạy theo run_seconds của từng mốc (mặc định 3 s). Lời đọc là bản TTS trong gói.</div>
+          <div class="note">${sc.layers.length} lớp · ${sc.tracks.length} track · ${sc.cues.length} mốc. Chạy theo run_seconds của từng mốc (mặc định 3 s). ${DRAFT ? 'Giọng đọc tạm của trình duyệt.' : 'Lời đọc là bản TTS trong gói.'}</div>
         </div>
       </div>`;
     main.appendChild(el);
@@ -299,7 +307,7 @@ function render(v) {
   v.el.querySelectorAll("tr.cue").forEach((tr, k) => tr.classList.toggle("on", k === ci));
   v.el.querySelector(".play").textContent = v.raf ? "Dừng" : (nextCue(v.sc, v.t) == null ? "Chạy lại" : "Chạy");
 }
-function stop(v) { if (v.raf) cancelAnimationFrame(v.raf); v.raf = null; v.target = null; if (audio) { audio.pause(); audio = null; } if (v.el && !v.el.hidden) render(v); }
+function stop(v) { if (v.raf) cancelAnimationFrame(v.raf); v.raf = null; v.target = null; if (audio) { audio.pause(); audio = null; } spoken = null; if (window.speechSynthesis) speechSynthesis.cancel(); if (v.el && !v.el.hidden) render(v); }
 function play(v) {
   if (nextCue(v.sc, v.t) == null) { v.t = v.sc.axis.min; render(v); }
   const step = () => {

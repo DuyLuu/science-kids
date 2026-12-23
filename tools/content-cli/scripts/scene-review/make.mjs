@@ -58,6 +58,6 @@ scenes.sort((a, b) => String(a.topic?.vi ?? "").localeCompare(String(b.topic?.vi
 console.log("cảnh", scenes.length, "media", Object.keys(media).length);
 
 const html = readFileSync(new URL("./template.html", import.meta.url), "utf8")
-  .replace("/*DATA*/", `const SCENES=${JSON.stringify(scenes)};const MEDIA=${JSON.stringify(media)};const PALETTE=${JSON.stringify(palette)};const BUILT=${JSON.stringify(new Date().toISOString().slice(0, 16).replace("T", " "))};`);
+  .replace("/*DATA*/", `const DRAFT=null;const SCENES=${JSON.stringify(scenes)};const MEDIA=${JSON.stringify(media)};const PALETTE=${JSON.stringify(palette)};const BUILT=${JSON.stringify(new Date().toISOString().slice(0, 16).replace("T", " "))};`);
 writeFileSync(out, html);
 console.log("ghi", out, (html.length / 1024 / 1024).toFixed(2), "MB");

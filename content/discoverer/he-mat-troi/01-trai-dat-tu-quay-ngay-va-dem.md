@@ -254,6 +254,347 @@ examples.3.vi: chính Trái Đất mới đang quay
 > Ô sửa misconception `sun_moves_around_earth` (câu q6) và là ô cuối, trả lời câu hỏi trục. So sánh với con tàu là cảnh quen, không phải ẩn dụ khó; gợi ý câu q6 trỏ vào ví dụ một (bằng chứng), không trỏ câu chính của ô (câu chính chính là phán quyết, SK-047). SK-144: bỏ ví dụ "the Sun does not go around Earth" (trùng lời Na ở q6, K15 ≤ 3).
 > Không có ảnh Mặt Trời ở ô này. Designer 23/11 (sau tester lượt 1 mục 4): không có ảnh hợp lệ thấy cả cửa sổ tàu và cây nhoè, nên ảnh là cảnh tĩnh nhìn qua cửa kính tàu; `alt` và brief đổi theo ảnh. Ý "ngồi trên tàu, hàng cây như đang chạy" nằm ở chữ (ví dụ hai, ba), ảnh chỉ đặt bé vào chỗ ngồi trên tàu; câu chính và bốn ví dụ không đổi chữ.
 
+### scene
+id: 979bf72d-aa0b-46fd-afcc-b0396b1e1e1e
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_ball
+title.en: One spin of Earth
+title.vi: Trái Đất quay một vòng
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 8
+axis.label.en: One full spin
+axis.label.vi: Một vòng quay
+predict.question.en: Why does night come?
+predict.question.vi: Vì sao trời tối?
+predict.explanation_correct.en: Yes! The Sun stays. Earth spins, and our side turns away from it.
+predict.explanation_correct.vi: Đúng rồi! Mặt Trời vẫn ở đó. Trái Đất quay, phía của mình quay đi.
+predict.explanation_wrong.en: Not quite, and that is fine. The Sun stays, even behind clouds. Earth spins, and our side turns away.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Mặt Trời vẫn ở đó, kể cả khi có mây. Trái Đất quay, nên phía của mình quay đi.
+> SK-195 (Duy duyệt bản HTML 23/12, nháp AI): cảnh đứng **sau ô Quả cầu, trước ô Tự quay**: bé đoán vì sao trời tối, xem, rồi mới đọc câu giải thích. Hai góc nhìn chạy cùng lúc: bên trái Trái Đất nhìn từ trên xuống, bên phải bầu trời ở đúng ngôi nhà vàng (cùng ngôi nhà ở ví dụ ba ô Tự quay).
+> Giữ luật "Không dạy": không trục, không chiều quay, không giờ, không múi giờ. Lời nói Mặt Trời "như lặn xuống", không nói Mặt Trời đi.
+> [CẦN KIỂM] Nhìn từ phía bắc, Trái Đất quay ngược chiều kim đồng hồ; bầu trời bên phải nhìn về phía nam nên Mặt Trời đi từ trái sang phải.
+
+#### predict guess_away
+label.en: The Sun goes away
+label.vi: Mặt Trời đi chỗ khác
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_away" trong script cảnh.
+image.alt.en: The Sun flying off
+image.alt.vi: Mặt Trời bay đi
+
+#### predict guess_turn
+label.en: Our side turns away
+label.vi: Phía mình quay đi
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_turn" trong script cảnh.
+image.alt.en: The house on the dark half of Earth
+image.alt.vi: Ngôi nhà ở nửa tối của Trái Đất
+correct: true
+
+#### predict guess_cloud
+label.en: Clouds hide the Sun
+label.vi: Mây che Mặt Trời
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_cloud" trong script cảnh.
+image.alt.en: A cloud over the Sun
+image.alt.vi: Đám mây che Mặt Trời
+
+#### layer bg_panels
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg_panels" trong script cảnh.
+image.alt.en: Two panels: space and the sky at the house
+image.alt.vi: Hai tờ nền: vũ trụ và bầu trời ở ngôi nhà
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer sun_arc
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sun_arc" trong script cảnh.
+image.alt.en: The Sun on the left
+image.alt.vi: Mặt Trời ở bên trái
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer earth_spin
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "earth_spin" trong script cảnh.
+image.alt.en: Earth from above, with a yellow house
+image.alt.vi: Trái Đất nhìn từ trên xuống, có ngôi nhà vàng
+x: 120
+y: 150
+w: 140
+h: 140
+rotation: 0
+
+#### layer earth_shade
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "earth_shade" trong script cảnh.
+image.alt.en: The dark half of Earth
+image.alt.vi: Nửa tối của Trái Đất
+x: 120
+y: 150
+w: 140
+h: 140
+
+#### layer sky_day
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sky_day" trong script cảnh.
+image.alt.en: A blue day sky
+image.alt.vi: Bầu trời ban ngày màu xanh
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0.35
+
+#### layer sky_dusk
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sky_dusk" trong script cảnh.
+image.alt.en: An orange sky
+image.alt.vi: Bầu trời màu cam
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0.9
+
+#### layer sun_sky
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sun_sky" trong script cảnh.
+image.alt.en: The Sun in the sky
+image.alt.vi: Mặt Trời trên bầu trời
+x: 222
+y: 214
+w: 44
+h: 44
+
+#### layer ground
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "ground" trong script cảnh.
+image.alt.en: Green ground
+image.alt.vi: Mặt đất xanh
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer ground_night
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "ground_night" trong script cảnh.
+image.alt.en: Dark ground
+image.alt.vi: Mặt đất lúc tối
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer house_big
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "house_big" trong script cảnh.
+image.alt.en: A house with a yellow roof
+image.alt.vi: Ngôi nhà mái vàng
+x: 280
+y: 226
+w: 80
+h: 80
+
+#### layer window_lit
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "window_lit" trong script cảnh.
+image.alt.en: A lit window
+image.alt.vi: Ô cửa sổ sáng đèn
+x: 289
+y: 235.5
+w: 20
+h: 20
+opacity: 0
+
+#### layer lab_above
+kind: label
+label.en: Seen from above
+label.vi: Nhìn từ trên xuống
+x: 22
+y: 264
+anchor: leading
+tone: light
+
+#### layer lab_house
+kind: label
+label.en: At the house
+label.vi: Ở ngôi nhà vàng
+x: 212
+y: 270
+anchor: leading
+tone: light
+
+#### track earth_spin_rotation
+layer: earth_spin
+prop: rotation
+kf.1: 0 | 0
+kf.2: 8 | -360
+
+#### track sky_day_opacity
+layer: sky_day
+prop: opacity
+kf.1: 0 | 0.35
+kf.2: 0.7 | 1
+kf.3: 3.3 | 1
+kf.4: 4 | 0.35
+kf.5: 4.7 | 0
+kf.6: 7.3 | 0
+kf.7: 8 | 0.35
+
+#### track sky_dusk_opacity
+layer: sky_dusk
+prop: opacity
+kf.1: 0 | 0.9
+kf.2: 0.8 | 0
+kf.3: 3.2 | 0
+kf.4: 4 | 0.9
+kf.5: 4.8 | 0
+kf.6: 7.2 | 0
+kf.7: 8 | 0.9
+
+#### track sun_sky_x
+layer: sun_sky
+prop: x
+kf.1: 0 | 224
+kf.2: 0.25 | 225.04
+kf.3: 0.5 | 228.11
+kf.4: 0.75 | 233.1
+kf.5: 1 | 239.82
+kf.6: 1.25 | 248
+kf.7: 1.5 | 257.34
+kf.8: 1.75 | 267.47
+kf.9: 2 | 278
+kf.10: 2.25 | 288.53
+kf.11: 2.5 | 298.66
+kf.12: 2.75 | 308
+kf.13: 3 | 316.18
+kf.14: 3.25 | 322.9
+kf.15: 3.5 | 327.89
+kf.16: 3.75 | 330.96
+kf.17: 4 | 332
+kf.18: 4.25 | 330.96
+kf.19: 4.5 | 327.89
+kf.20: 4.75 | 322.9
+kf.21: 5 | 316.18
+kf.22: 5.25 | 308
+kf.23: 5.5 | 298.66
+kf.24: 5.75 | 288.53
+kf.25: 6 | 278
+kf.26: 6.25 | 267.47
+kf.27: 6.5 | 257.34
+kf.28: 6.75 | 248
+kf.29: 7 | 239.82
+kf.30: 7.25 | 233.1
+kf.31: 7.5 | 228.11
+kf.32: 7.75 | 225.04
+kf.33: 8 | 224
+
+#### track sun_sky_y
+layer: sun_sky
+prop: y
+kf.1: 0 | 214
+kf.2: 0.25 | 184.35
+kf.3: 0.5 | 155.83
+kf.4: 0.75 | 129.55
+kf.5: 1 | 106.52
+kf.6: 1.25 | 87.62
+kf.7: 1.5 | 73.57
+kf.8: 1.75 | 64.92
+kf.9: 2 | 62
+kf.10: 2.25 | 64.92
+kf.11: 2.5 | 73.57
+kf.12: 2.75 | 87.62
+kf.13: 3 | 106.52
+kf.14: 3.25 | 129.55
+kf.15: 3.5 | 155.83
+kf.16: 3.75 | 184.35
+kf.17: 4 | 214
+kf.18: 4.25 | 225.86
+kf.19: 4.5 | 237.27
+kf.20: 4.75 | 247.78
+kf.21: 5 | 256.99
+kf.22: 5.25 | 264.55
+kf.23: 5.5 | 270.17
+kf.24: 5.75 | 273.63
+kf.25: 6 | 274.8
+kf.26: 6.25 | 273.63
+kf.27: 6.5 | 270.17
+kf.28: 6.75 | 264.55
+kf.29: 7 | 256.99
+kf.30: 7.25 | 247.78
+kf.31: 7.5 | 237.27
+kf.32: 7.75 | 225.86
+kf.33: 8 | 214
+
+#### track sun_sky_opacity
+layer: sun_sky
+prop: opacity
+kf.1: 0 | 1
+kf.2: 4.4 | 1
+kf.3: 4.7 | 0
+kf.4: 7.3 | 0
+kf.5: 7.6 | 1
+kf.6: 8 | 1
+
+#### track ground_night_opacity
+layer: ground_night
+prop: opacity
+kf.1: 0 | 0.35
+kf.2: 0.8 | 0
+kf.3: 3.2 | 0
+kf.4: 4 | 0.35
+kf.5: 4.8 | 0.78
+kf.6: 7.2 | 0.78
+kf.7: 8 | 0.35
+
+#### track window_lit_opacity
+layer: window_lit
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4 | 0
+kf.3: 4.6 | 1
+kf.4: 7 | 1
+kf.5: 7.4 | 0
+kf.6: 8 | 0
+
+#### cue c_morning
+t: 0
+say.en: Watch the yellow house. Morning comes.
+say.vi: Em nhìn ngôi nhà vàng nhé. Trời đang sáng.
+alt.en: The house is at the edge of the bright half. The Sun is low.
+alt.vi: Ngôi nhà ở mép nửa sáng. Mặt Trời còn thấp.
+
+#### cue c_noon
+t: 2
+run_seconds: 3.5
+say.en: The house faces the Sun. It is noon.
+say.vi: Ngôi nhà quay về phía Mặt Trời. Đang là buổi trưa.
+alt.en: The house is on the bright half. The Sun is high.
+alt.vi: Ngôi nhà ở giữa nửa sáng. Mặt Trời ở trên cao.
+
+#### cue c_evening
+t: 4
+run_seconds: 3.5
+say.en: Earth keeps spinning. The Sun seems to set.
+say.vi: Trái Đất vẫn quay. Em thấy Mặt Trời như lặn xuống.
+alt.en: The house reaches the dark edge. The Sun is low and the sky is orange.
+alt.vi: Ngôi nhà tới mép nửa tối. Mặt Trời thấp, trời màu cam.
+
+#### cue c_night
+t: 6
+run_seconds: 3.5
+say.en: Our half turns away from the Sun. It is night.
+say.vi: Nửa của mình quay đi khỏi Mặt Trời. Trời tối.
+alt.en: The house is on the dark half. Stars are out and its window is lit.
+alt.vi: Ngôi nhà ở giữa nửa tối. Trời có sao, cửa sổ sáng đèn.
+
+#### cue c_morning_again
+t: 8
+run_seconds: 3.5
+say.en: One full spin. Morning comes again!
+say.vi: Quay trọn một vòng rồi. Trời lại sáng!
+alt.en: The house is back at the edge of the bright half.
+alt.vi: Ngôi nhà trở lại mép nửa sáng.
+
 ### new_words
 id: 1d0eee6f-e53f-45e7-99b0-68ac069263b1
 type: word_list

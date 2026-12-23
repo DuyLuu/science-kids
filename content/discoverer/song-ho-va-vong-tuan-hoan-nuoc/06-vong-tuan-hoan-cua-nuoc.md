@@ -256,6 +256,388 @@ examples.3.vi: nước đi vòng mãi, như chạy vòng quanh sân
 > K4 (SK-155): so sánh "như chạy vòng quanh sân" (một vòng khép kín, hết vòng này tới vòng khác). [CẦN KIỂM] So sánh đúng ở điểm được so (đi hết vòng lại bắt đầu lại); không nói nước có "đích" hay "người chạy".
 > Ô không có ảnh chụp vì vòng tuần hoàn là sơ đồ không chụp được trong một khung (SK-068 mục E). Dải giấy khép kín không có điểm đầu, nên câu q4 cố định chỗ bắt đầu ở `prompt` (Quyết định 7). Designer thấy cảnh không đọc được nếu thiếu mũi tên thì ghi lệch vào ticket kèm ảnh, PM quyết; không tự thêm mũi tên.
 
+### scene
+id: 40ee9b93-fc47-427b-8673-acd16ce58f28
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_recall
+title.en: Follow one drop
+title.vi: Theo một giọt nước
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 10
+axis.label.en: One trip of a drop
+axis.label.vi: Một chuyến đi của giọt nước
+predict.question.en: Where does the water in rain come from?
+predict.question.vi: Nước mưa từ đâu mà có?
+predict.explanation_correct.en: Yes! It is the same water, going round and round.
+predict.explanation_correct.vi: Đúng rồi! Vẫn là nước đó, đi vòng mãi.
+predict.explanation_wrong.en: Not quite, and that is fine. Rain is old water from seas and lakes, not smoke.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Mưa là nước cũ từ biển, sông, hồ, không phải khói.
+> SK-195 (Duy duyệt bản HTML 23/12, nháp AI): cảnh đứng **sau ô Hơi nước và giọt nước, trước các ô từng bước**: bé theo một giọt nước đi trọn vòng rồi mới đọc từng bước.
+> Hơi nước không nhìn thấy được: chấm mờ chỉ là hình thay, lời nói rõ. Giữ luật "Không dạy": không hơi nước từ lá cây, không vì sao lên cao thì lạnh, không chữ "precipitation", không phần trăm.
+
+#### predict guess_new
+label.en: The sky makes new water
+label.vi: Trời tạo ra nước mới
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_new" trong script cảnh.
+image.alt.en: A cloud making sparkles
+image.alt.vi: Đám mây với những ngôi sao nhỏ
+
+#### predict guess_sea
+label.en: Seas, rivers and lakes
+label.vi: Biển, sông và hồ
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_sea" trong script cảnh.
+image.alt.en: The Sun over the sea
+image.alt.vi: Mặt Trời trên mặt biển
+correct: true
+
+#### predict guess_smoke
+label.en: Smoke from the ground
+label.vi: Khói bay lên từ mặt đất
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_smoke" trong script cảnh.
+image.alt.en: Smoke rising from a fire
+image.alt.vi: Khói bay lên từ đống lửa
+
+#### layer sky
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sky" trong script cảnh.
+image.alt.en: A blue sky
+image.alt.vi: Bầu trời xanh
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer sun_sky
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sun_sky" trong script cảnh.
+image.alt.en: The Sun
+image.alt.vi: Mặt Trời
+x: 58
+y: 62
+w: 80
+h: 80
+
+#### layer sea_back
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sea_back" trong script cảnh.
+image.alt.en: The sea
+image.alt.vi: Biển
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer vapour
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "vapour" trong script cảnh.
+image.alt.en: Pale dots for water vapour
+image.alt.vi: Chấm mờ thay cho hơi nước
+x: 80
+y: 220
+w: 90
+h: 80
+opacity: 0
+
+#### layer vapour_b
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "vapour_b" trong script cảnh.
+image.alt.en: Pale dots for water vapour
+image.alt.vi: Chấm mờ thay cho hơi nước
+x: 100
+y: 220
+w: 90
+h: 80
+opacity: 0
+
+#### layer land
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "land" trong script cảnh.
+image.alt.en: A mountain with a river to the sea
+image.alt.vi: Ngọn núi có dòng sông chảy ra biển
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer rain_a
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "rain_a" trong script cảnh.
+image.alt.en: Falling rain
+image.alt.vi: Mưa đang rơi
+x: 258
+y: 100
+w: 96
+h: 90
+opacity: 0
+
+#### layer rain_b
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "rain_b" trong script cảnh.
+image.alt.en: Falling rain
+image.alt.vi: Mưa đang rơi
+x: 284
+y: 92
+w: 96
+h: 90
+opacity: 0
+
+#### layer cloud
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "cloud" trong script cảnh.
+image.alt.en: A white cloud
+image.alt.vi: Đám mây trắng
+x: 120
+y: 66
+w: 150
+h: 90
+opacity: 0
+scale: 0.3
+
+#### layer cloud_dark
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "cloud_dark" trong script cảnh.
+image.alt.en: A dark rain cloud
+image.alt.vi: Đám mây mưa màu xám
+x: 262
+y: 66
+w: 150
+h: 90
+opacity: 0
+
+#### layer sea_front
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sea_front" trong script cảnh.
+image.alt.en: Waves in front
+image.alt.vi: Sóng biển phía trước
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer drop_one
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "drop_one" trong script cảnh.
+image.alt.en: One drop of water
+image.alt.vi: Một giọt nước
+x: 84
+y: 242
+w: 36
+h: 40
+
+#### track vapour_y
+layer: vapour
+prop: y
+kf.1: 0 | 232
+kf.2: 0.6 | 226
+kf.3: 3.6 | 92
+kf.4: 10 | 92
+
+#### track vapour_opacity
+layer: vapour
+prop: opacity
+kf.1: 0 | 0
+kf.2: 0.6 | 0
+kf.3: 1.1 | 0.9
+kf.4: 3 | 0.9
+kf.5: 3.7 | 0
+kf.6: 10 | 0
+
+#### track vapour_b_y
+layer: vapour_b
+prop: y
+kf.1: 0 | 236
+kf.2: 1.5 | 226
+kf.3: 4.5 | 86
+kf.4: 10 | 86
+
+#### track vapour_b_opacity
+layer: vapour_b
+prop: opacity
+kf.1: 0 | 0
+kf.2: 1.5 | 0
+kf.3: 2 | 0.9
+kf.4: 3.9 | 0.9
+kf.5: 4.5 | 0
+kf.6: 10 | 0
+
+#### track cloud_scale
+layer: cloud
+prop: scale
+kf.1: 0 | 0.3
+kf.2: 3 | 0.3
+kf.3: 4.4 | 1
+kf.4: 10 | 1
+
+#### track cloud_opacity
+layer: cloud
+prop: opacity
+kf.1: 0 | 0
+kf.2: 3 | 0
+kf.3: 3.5 | 1
+kf.4: 5.6 | 1
+kf.5: 6.3 | 0
+kf.6: 10 | 0
+
+#### track cloud_x
+layer: cloud
+prop: x
+kf.1: 0 | 120
+kf.2: 4.4 | 120 | ease_in_out
+kf.3: 6 | 262
+kf.4: 10 | 262
+
+#### track cloud_dark_x
+layer: cloud_dark
+prop: x
+kf.1: 0 | 120
+kf.2: 4.4 | 120 | ease_in_out
+kf.3: 6 | 262
+kf.4: 10 | 262
+
+#### track cloud_dark_opacity
+layer: cloud_dark
+prop: opacity
+kf.1: 0 | 0
+kf.2: 5.2 | 0
+kf.3: 6 | 1
+kf.4: 7.6 | 1
+kf.5: 8.8 | 0
+kf.6: 10 | 0
+
+#### track rain_a_opacity
+layer: rain_a
+prop: opacity
+kf.1: 0 | 0
+kf.2: 6 | 0
+kf.3: 6.4 | 1
+kf.4: 7.3 | 1
+kf.5: 7.8 | 0
+kf.6: 10 | 0
+
+#### track rain_a_y
+layer: rain_a
+prop: y
+kf.1: 0 | 92
+kf.2: 6 | 92
+kf.3: 7.8 | 138
+kf.4: 10 | 138
+
+#### track rain_b_opacity
+layer: rain_b
+prop: opacity
+kf.1: 0 | 0
+kf.2: 6.2 | 0
+kf.3: 6.6 | 1
+kf.4: 7.4 | 1
+kf.5: 8 | 0
+kf.6: 10 | 0
+
+#### track rain_b_y
+layer: rain_b
+prop: y
+kf.1: 0 | 84
+kf.2: 6.2 | 84
+kf.3: 8 | 140
+kf.4: 10 | 140
+
+#### track drop_one_x
+layer: drop_one
+prop: x
+kf.1: 0 | 84
+kf.2: 0.8 | 84
+kf.3: 2.6 | 96
+kf.4: 4.4 | 118
+kf.5: 6 | 262
+kf.6: 6.5 | 270
+kf.7: 7.3 | 270
+kf.8: 7.7 | 262
+kf.9: 8.1 | 266
+kf.10: 8.5 | 240
+kf.11: 8.9 | 226
+kf.12: 9.3 | 196
+kf.13: 9.6 | 168
+kf.14: 10 | 100
+
+#### track drop_one_y
+layer: drop_one
+prop: y
+kf.1: 0 | 242
+kf.2: 0.8 | 236
+kf.3: 2.6 | 150
+kf.4: 4.4 | 74
+kf.5: 6 | 62
+kf.6: 6.5 | 70
+kf.7: 7.3 | 156
+kf.8: 7.7 | 172
+kf.9: 8.1 | 192
+kf.10: 8.5 | 210
+kf.11: 8.9 | 226
+kf.12: 9.3 | 240
+kf.13: 9.6 | 250
+kf.14: 10 | 246
+
+#### track drop_one_opacity
+layer: drop_one
+prop: opacity
+kf.1: 0 | 1
+kf.2: 0.9 | 1
+kf.3: 1.5 | 0.35
+kf.4: 3.6 | 0.35
+kf.5: 4.4 | 1
+kf.6: 10 | 1
+
+#### track drop_one_scale
+layer: drop_one
+prop: scale
+kf.1: 0 | 1
+kf.2: 0.9 | 1
+kf.3: 1.5 | 0.6
+kf.4: 3.6 | 0.6
+kf.5: 4.4 | 0.7
+kf.6: 5.8 | 0.7
+kf.7: 6.5 | 1
+kf.8: 10 | 1
+
+#### cue c_sea
+t: 0
+say.en: The Sun warms this drop of sea water. Follow it!
+say.vi: Nắng làm ấm giọt nước biển này. Em theo nó nhé!
+alt.en: A drop of water at the top of the sea, under the Sun.
+alt.vi: Một giọt nước trên mặt biển, dưới nắng.
+
+#### cue c_vapour
+t: 2.6
+run_seconds: 3.5
+say.en: It becomes vapour, shown as dots. Real vapour is invisible.
+say.vi: Nó thành hơi nước, vẽ bằng chấm. Hơi nước thật, mắt không thấy được.
+alt.en: Pale dots rise from the sea. They stand for water vapour.
+alt.vi: Những chấm mờ bay lên từ biển, thay cho hơi nước.
+
+#### cue c_cloud
+t: 4.4
+run_seconds: 3
+say.en: Up high, it cools. Tiny drops make a cloud.
+say.vi: Lên cao, nó lạnh đi. Nhiều giọt li ti tụ thành mây.
+alt.en: A white cloud has formed high above the sea.
+alt.vi: Một đám mây trắng hiện ra trên cao.
+
+#### cue c_rain
+t: 7.2
+run_seconds: 4
+say.en: The drops grow big. They fall as rain.
+say.vi: Giọt nước to dần, rồi rơi xuống thành mưa.
+alt.en: A dark cloud rains on the mountain.
+alt.vi: Đám mây xám đổ mưa xuống núi.
+
+#### cue c_river
+t: 8.9
+run_seconds: 3.5
+say.en: The river carries it back to the sea.
+say.vi: Dòng sông đưa nó trở về biển.
+alt.en: The drop runs down the river, toward the sea.
+alt.vi: Giọt nước trôi theo dòng sông, về phía biển.
+
+#### cue c_again
+t: 10
+run_seconds: 2.5
+say.en: Now it can start again. This is the water cycle.
+say.vi: Giờ nó lại bắt đầu. Đó là vòng tuần hoàn của nước.
+alt.en: The drop is back in the sea.
+alt.vi: Giọt nước đã về tới biển.
+
 ### new_words
 id: 753b782b-6298-4a7e-bab7-9922199c16b6
 type: word_list

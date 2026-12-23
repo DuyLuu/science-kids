@@ -271,6 +271,326 @@ examples.3.vi: nguyệt thực thì xem được, nhưng đi cùng người lớ
 > Ô an toàn duy nhất của bài (SK-065 mục D, G3), nhóm cuối của khối `explore`, nhãn theo `_topic.md` ("With grown-ups" · "Cùng người lớn"). Không câu Khởi động, Quiz nào hỏi lại ô này; kệ Chơi không có món về an toàn.
 > [CẦN KIỂM] Kính xem nhật thực phải đạt chuẩn ISO 12312-2 (chữ cho trẻ nói "kính chuyên dụng"); kính râm thường không đủ; hộp lỗ kim chiếu ảnh Mặt Trời lên giấy là cách xem gián tiếp an toàn; nguyệt thực xem bằng mắt thường được.
 
+### scene
+id: 1ec93deb-460d-4479-b246-a78589f3176d
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_moon_path
+title.en: Who is in the middle?
+title.vi: Ai đứng ở giữa?
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 9
+axis.label.en: The Moon goes half way round
+axis.label.vi: Mặt Trăng đi nửa vòng
+predict.question.en: What can make the Sun go dark at midday?
+predict.question.vi: Giữa trưa, cái gì làm Mặt Trời tối sầm?
+predict.explanation_correct.en: Yes! The Moon passes in front and blocks the light. It does not happen every month.
+predict.explanation_correct.vi: Đúng rồi! Mặt Trăng đi vào giữa ta và Mặt Trời, nên che mất ánh sáng. Không phải tháng nào cũng có đâu.
+predict.explanation_wrong.en: Not quite, and that is fine. It is the Moon, not sunset or Earth's shadow. Eclipses are rare.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Đó là Mặt Trăng che, không phải Mặt Trời lặn hay bóng Trái Đất. Nhật thực rất hiếm.
+> SK-195 (Duy duyệt bản HTML 23/12, nháp AI): cảnh đứng **sau ô Đường đi của Mặt Trăng, trước ô Nhật thực, Nguyệt thực**. Ý duy nhất: ai đứng ở giữa. Lời giải thích nói "không phải tháng nào cũng có", không giải thích vì sao; không "điềm báo", không chuyện dân gian.
+> Hình không đúng tỉ lệ (ví dụ hai ô trước đã nói). Đĩa Mặt Trời ở ô trời ngày không có tia để thấy rõ miếng bị che.
+> [CẦN KIỂM] Nhìn về phía nam: Mặt Trăng đi từ phải sang trái qua Mặt Trời; khi nguyệt thực, bóng ăn vào từ mép trái.
+
+#### predict guess_set
+label.en: The Sun sets early
+label.vi: Mặt Trời lặn sớm
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_set" trong script cảnh.
+image.alt.en: The Sun going down
+image.alt.vi: Mặt Trời đang lặn
+
+#### predict guess_moon
+label.en: The Moon covers it
+label.vi: Mặt Trăng che mất
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_moon" trong script cảnh.
+image.alt.en: A dark disc in front of the Sun
+image.alt.vi: Đĩa tối đứng trước Mặt Trời
+correct: true
+
+#### predict guess_shadow
+label.en: Earth's shadow hits it
+label.vi: Bóng Trái Đất phủ lên
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_shadow" trong script cảnh.
+image.alt.en: A dark band across the Sun
+image.alt.vi: Dải tối phủ lên Mặt Trời
+
+#### layer bg_panels
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg_panels" trong script cảnh.
+image.alt.en: Space from above and a night sky
+image.alt.vi: Vũ trụ nhìn từ trên xuống và trời đêm
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer earth_top
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "earth_top" trong script cảnh.
+image.alt.en: Earth from above
+image.alt.vi: Trái Đất nhìn từ trên xuống
+x: 226
+y: 94
+w: 48
+h: 48
+
+#### layer moon_shadow
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "moon_shadow" trong script cảnh.
+image.alt.en: The Moon's shadow reaching Earth
+image.alt.vi: Bóng Mặt Trăng chạm tới Trái Đất
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer moon_top
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "moon_top" trong script cảnh.
+image.alt.en: The Moon from above
+image.alt.vi: Mặt Trăng nhìn từ trên xuống
+x: 174
+y: 64
+w: 26
+h: 26
+orbit.cx: 226
+orbit.cy: 94
+orbit.radius: 60
+orbit_angle: 150
+
+#### layer moon_top_dark
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "moon_top_dark" trong script cảnh.
+image.alt.en: The Moon inside Earth's shadow
+image.alt.vi: Mặt Trăng ở trong bóng Trái Đất
+x: 286
+y: 94
+w: 26
+h: 26
+opacity: 0
+
+#### layer moon_full
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "moon_full" trong script cảnh.
+image.alt.en: A full Moon
+image.alt.vi: Trăng tròn
+x: 272
+y: 238
+w: 70
+h: 70
+opacity: 0
+
+#### layer moon_cover
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "moon_cover" trong script cảnh.
+image.alt.en: Earth's shadow on the Moon
+image.alt.vi: Bóng Trái Đất trên Mặt Trăng
+x: 208
+y: 238
+w: 92
+h: 92
+opacity: 0
+
+#### layer moon_red
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "moon_red" trong script cảnh.
+image.alt.en: A dark red Moon
+image.alt.vi: Mặt Trăng đỏ sẫm
+x: 272
+y: 238
+w: 70
+h: 70
+opacity: 0
+
+#### layer card_sun
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "card_sun" trong script cảnh.
+image.alt.en: The Sun in the day sky
+image.alt.vi: Mặt Trời trên trời ban ngày
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer sun_cover
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sun_cover" trong script cảnh.
+image.alt.en: The Moon in front of the Sun
+image.alt.vi: Mặt Trăng ở trước Mặt Trời
+x: 142
+y: 238
+w: 62
+h: 62
+opacity: 0
+
+#### layer sun_total
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sun_total" trong script cảnh.
+image.alt.en: A dark Sun with a bright ring
+image.alt.vi: Mặt Trời tối, có vành sáng
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer lab_above
+kind: label
+label.en: Seen from above
+label.vi: Nhìn từ trên xuống
+x: 62
+y: 30
+anchor: leading
+tone: light
+
+#### layer lab_day
+kind: label
+label.en: Day sky
+label.vi: Trời ngày
+x: 14
+y: 204
+anchor: leading
+tone: dark
+
+#### layer lab_night
+kind: label
+label.en: Night
+label.vi: Đêm
+x: 306
+y: 252
+anchor: leading
+tone: light
+
+#### track moon_top_orbit_angle
+layer: moon_top
+prop: orbit_angle
+kf.1: 0 | 150
+kf.2: 2 | 180
+kf.3: 3.4 | 201
+kf.4: 7.2 | 334
+kf.5: 9 | 360
+
+#### track moon_shadow_opacity
+layer: moon_shadow
+prop: opacity
+kf.1: 0 | 0
+kf.2: 1.3 | 0
+kf.3: 1.9 | 1
+kf.4: 2.1 | 1
+kf.5: 2.7 | 0
+kf.6: 9 | 0
+
+#### track sun_cover_x
+layer: sun_cover
+prop: x
+kf.1: 0 | 146
+kf.2: 0.6 | 142
+kf.3: 2 | 92
+kf.4: 3.4 | 42
+kf.5: 9 | 42
+
+#### track sun_cover_opacity
+layer: sun_cover
+prop: opacity
+kf.1: 0 | 0
+kf.2: 0.5 | 0
+kf.3: 0.6 | 1
+kf.4: 3.3 | 1
+kf.5: 3.4 | 0
+kf.6: 9 | 0
+
+#### track sun_total_opacity
+layer: sun_total
+prop: opacity
+kf.1: 0 | 0
+kf.2: 1.75 | 0
+kf.3: 1.95 | 1
+kf.4: 2.1 | 1
+kf.5: 2.35 | 0
+kf.6: 9 | 0
+
+#### track moon_full_opacity
+layer: moon_full
+prop: opacity
+kf.1: 0 | 0
+kf.2: 6.3 | 0
+kf.3: 6.95 | 1
+kf.4: 9 | 1
+
+#### track moon_cover_x
+layer: moon_cover
+prop: x
+kf.1: 0 | 208
+kf.2: 7.2 | 208
+kf.3: 8.7 | 268
+kf.4: 9 | 268
+
+#### track moon_cover_opacity
+layer: moon_cover
+prop: opacity
+kf.1: 0 | 0
+kf.2: 7.1 | 0
+kf.3: 7.2 | 1
+kf.4: 9 | 1
+
+#### track moon_red_opacity
+layer: moon_red
+prop: opacity
+kf.1: 0 | 0
+kf.2: 8.4 | 0
+kf.3: 8.9 | 1
+kf.4: 9 | 1
+
+#### track moon_top_dark_opacity
+layer: moon_top_dark
+prop: opacity
+kf.1: 0 | 0
+kf.2: 8.75 | 0
+kf.3: 9 | 1
+
+#### track lab_day_opacity
+layer: lab_day
+prop: opacity
+kf.1: 0 | 1
+kf.2: 1.7 | 1
+kf.3: 1.85 | 0
+kf.4: 2.2 | 0
+kf.5: 2.4 | 1
+kf.6: 9 | 1
+
+#### cue c_start
+t: 0
+say.en: The Moon goes around Earth, lit by the Sun.
+say.vi: Mặt Trăng đi quanh Trái Đất, được Mặt Trời chiếu sáng.
+alt.en: The Moon is to the left of Earth, close to the line to the Sun.
+alt.vi: Mặt Trăng ở bên trái Trái Đất, gần đường thẳng tới Mặt Trời.
+
+#### cue c_solar
+t: 2
+run_seconds: 4
+say.en: The Moon is in the middle. It covers the Sun!
+say.vi: Mặt Trăng đứng giữa. Nó che mất Mặt Trời!
+alt.en: Sun, Moon and Earth line up. The day sky is dark, with a bright ring around the Moon.
+alt.vi: Mặt Trời, Mặt Trăng, Trái Đất thẳng hàng. Trời ban ngày tối, quanh Mặt Trăng có vành sáng.
+
+#### cue c_light
+t: 3.4
+run_seconds: 2.5
+say.en: The Moon moves on. Daylight comes back.
+say.vi: Mặt Trăng đi tiếp. Trời lại sáng.
+alt.en: The Moon has moved off the line. The Sun shines again.
+alt.vi: Mặt Trăng đã ra khỏi đường thẳng. Mặt Trời lại sáng.
+
+#### cue c_full
+t: 7.1
+run_seconds: 4
+say.en: Now we see a full Moon. Earth's shadow is near.
+say.vi: Giờ ta thấy trăng tròn. Bóng Trái Đất ở ngay gần.
+alt.en: The Moon is on the right of Earth, just outside the dark shadow band.
+alt.vi: Mặt Trăng ở bên phải Trái Đất, sát dải bóng tối.
+
+#### cue c_lunar
+t: 9
+run_seconds: 4
+say.en: Earth is in the middle. Its shadow covers the Moon.
+say.vi: Trái Đất đứng giữa. Bóng của nó phủ lên Mặt Trăng.
+alt.en: Sun, Earth and Moon line up. The Moon is dark red.
+alt.vi: Mặt Trời, Trái Đất, Mặt Trăng thẳng hàng. Mặt Trăng đỏ sẫm.
+
 ### new_words
 id: 1f2ccb76-b855-4b91-9228-d8d04fe99d4d
 type: word_list

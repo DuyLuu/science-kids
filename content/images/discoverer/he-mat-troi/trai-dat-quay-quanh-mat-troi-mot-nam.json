@@ -274,6 +274,118 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Earth_%26_Moon_by_Galileo.jpg",
       "note": "SK-065 (designer 23/11): ảnh NASA (tàu Galileo) Trái Đất và Mặt Trăng trên nền đen, Trái Đất quay về châu Mỹ; không thấy Đông Nam Á; không chữ."
+    },
+    "learn.scene.bg_panels": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.bg_panels.svg",
+        "method": "drawn"
+      },
+      "title": "Space with three orbits, and a side panel",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sun_mid": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.sun_mid.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun in the middle",
+      "note": "SK-195. Lớp cảnh động có alpha, 90 × 90 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.start_flag": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.start_flag.svg",
+        "method": "drawn"
+      },
+      "title": "A small red flag at the start",
+      "note": "SK-195. Lớp cảnh động có alpha, 24 × 30 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.earth_spin": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.earth_spin.svg",
+        "method": "drawn"
+      },
+      "title": "Earth",
+      "note": "SK-195. Lớp cảnh động có alpha, 40 × 40 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.earth_shade": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.earth_shade.svg",
+        "method": "drawn"
+      },
+      "title": "The dark half of Earth",
+      "note": "SK-195. Lớp cảnh động có alpha, 40 × 40 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.planet_in": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.planet_in.svg",
+        "method": "drawn"
+      },
+      "title": "A yellow planet on the inner path",
+      "note": "SK-195. Lớp cảnh động có alpha, 24 × 24 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.planet_out": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.planet_out.svg",
+        "method": "drawn"
+      },
+      "title": "A red planet on the outer path",
+      "note": "SK-195. Lớp cảnh động có alpha, 24 × 24 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.month_wheel": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.month_wheel.svg",
+        "method": "drawn"
+      },
+      "title": "A wheel with twelve parts",
+      "note": "SK-195. Lớp cảnh động có alpha, 84 × 84 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.month_hand": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.month_hand.svg",
+        "method": "drawn"
+      },
+      "title": "A red hand on the wheel",
+      "note": "SK-195. Lớp cảnh động có alpha, 84 × 84 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.cake_one": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.cake_one.svg",
+        "method": "drawn"
+      },
+      "title": "A cake with one candle",
+      "note": "SK-195. Lớp cảnh động có alpha, 70 × 80 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.cake_two": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.cake_two.svg",
+        "method": "drawn"
+      },
+      "title": "A cake with two candles",
+      "note": "SK-195. Lớp cảnh động có alpha, 70 × 80 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_day": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.guess_day.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun over a field",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_month": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.guess_month.svg",
+        "method": "drawn"
+      },
+      "title": "A round Moon",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_year": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.scene.guess_year.svg",
+        "method": "drawn"
+      },
+      "title": "A birthday cake",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
     }
   }
 }

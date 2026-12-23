@@ -208,6 +208,422 @@ examples.2.vi: buổi sáng, bóng ngả về phía tây
 examples.3.en: in the evening, the opposite way: east
 examples.3.vi: buổi chiều, bóng ngả ngược lại, về phía đông
 
+### scene
+id: f28ccd8f-20f7-4edc-b34f-ce0d624bc93d
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_path
+title.en: A tree's shadow all day
+title.vi: Bóng cây suốt một ngày
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 12
+axis.label.en: From morning to evening
+axis.label.vi: Từ sáng tới chiều
+predict.question.en: When is the tree's shadow the shortest?
+predict.question.vi: Lúc nào bóng cây ngắn nhất?
+predict.explanation_correct.en: Yes! The noon Sun is high, so the shadow is short.
+predict.explanation_correct.vi: Đúng rồi! Buổi trưa Mặt Trời ở trên cao, nên bóng ngắn.
+predict.explanation_wrong.en: Not quite, and that is fine. A low Sun makes a long shadow. The noon Sun is high, so the shadow is short.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Mặt Trời thấp thì bóng dài. Buổi trưa Mặt Trời lên cao, nên bóng ngắn.
+> SK-195 (Duy duyệt bản HTML 23/12, nháp AI): cảnh đứng **sau ô Đường đi của Mặt Trời, trước ô Mặt Trời thấp, Mặt Trời cao**. Chiều dài bóng tính từ đường thẳng Mặt Trời, ngọn cây, mặt đất, không vẽ áng chừng.
+> Giữ luật "Không dạy": không mùa, không vĩ độ. Hình câu đoán chỉ cho thấy chỗ Mặt Trời, không vẽ bóng, để không lộ đáp án.
+
+#### predict guess_low
+label.en: Early morning
+label.vi: Sáng sớm
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_low" trong script cảnh.
+image.alt.en: A low Sun on the left
+image.alt.vi: Mặt Trời thấp bên trái
+
+#### predict guess_high
+label.en: Noon
+label.vi: Buổi trưa
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_high" trong script cảnh.
+image.alt.en: A Sun high above the tree
+image.alt.vi: Mặt Trời ở cao trên ngọn cây
+correct: true
+
+#### predict guess_late
+label.en: Late afternoon
+label.vi: Chiều muộn
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_late" trong script cảnh.
+image.alt.en: A low Sun on the right
+image.alt.vi: Mặt Trời thấp bên phải
+
+#### layer sky_day
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sky_day" trong script cảnh.
+image.alt.en: A blue day sky
+image.alt.vi: Bầu trời ban ngày
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer sky_dusk
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sky_dusk" trong script cảnh.
+image.alt.en: An orange sky
+image.alt.vi: Bầu trời màu cam
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0.7
+
+#### layer sun_sky
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sun_sky" trong script cảnh.
+image.alt.en: The Sun
+image.alt.vi: Mặt Trời
+x: 50.32
+y: 161.8
+w: 56
+h: 56
+
+#### layer ground
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "ground" trong script cảnh.
+image.alt.en: Green ground
+image.alt.vi: Mặt đất xanh
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer shadow_e
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "shadow_e" trong script cảnh.
+image.alt.en: The tree's shadow to the right
+image.alt.vi: Bóng cây ngả sang phải
+x: 258
+y: 248
+w: 184
+h: 24
+
+#### layer cover_left
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "cover_left" trong script cảnh.
+image.alt.en: Ground on the left
+image.alt.vi: Mặt đất bên trái
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer shadow_w
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "shadow_w" trong script cảnh.
+image.alt.en: The tree's shadow to the left
+image.alt.vi: Bóng cây ngả sang trái
+x: 268
+y: 248
+w: 184
+h: 24
+opacity: 0
+
+#### layer cover_right
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "cover_right" trong script cảnh.
+image.alt.en: Ground on the right
+image.alt.vi: Mặt đất bên phải
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer base_shade
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "base_shade" trong script cảnh.
+image.alt.en: A small shadow under the tree
+image.alt.vi: Chút bóng dưới gốc cây
+x: 180
+y: 248
+w: 44
+h: 16
+
+#### layer tree
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "tree" trong script cảnh.
+image.alt.en: A tree
+image.alt.vi: Một cái cây
+x: 180
+y: 212
+w: 64
+h: 84
+
+#### layer dim
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "dim" trong script cảnh.
+image.alt.en: Ground getting dark
+image.alt.vi: Mặt đất tối dần
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer lab_east
+kind: label
+label.en: East
+label.vi: Phía đông
+x: 16
+y: 274
+anchor: leading
+tone: light
+
+#### layer lab_west
+kind: label
+label.en: West
+label.vi: Phía tây
+x: 292
+y: 274
+anchor: leading
+tone: light
+
+#### track sun_sky_x
+layer: sun_sky
+prop: x
+kf.1: 0 | 50.32
+kf.2: 0.38 | 54.93
+kf.3: 0.75 | 60.49
+kf.4: 1.13 | 66.96
+kf.5: 1.5 | 74.29
+kf.6: 1.88 | 82.42
+kf.7: 2.25 | 91.3
+kf.8: 2.63 | 100.85
+kf.9: 3 | 111
+kf.10: 3.38 | 121.68
+kf.11: 3.75 | 132.8
+kf.12: 4.13 | 144.28
+kf.13: 4.5 | 156.04
+kf.14: 4.88 | 167.97
+kf.15: 5.25 | 180
+kf.16: 5.63 | 192.03
+kf.17: 6 | 203.96
+kf.18: 6.38 | 215.72
+kf.19: 6.75 | 227.2
+kf.20: 7.13 | 238.32
+kf.21: 7.5 | 249
+kf.22: 7.88 | 259.15
+kf.23: 8.25 | 268.7
+kf.24: 8.63 | 277.58
+kf.25: 9 | 285.71
+kf.26: 9.38 | 293.04
+kf.27: 9.75 | 299.51
+kf.28: 10.13 | 305.07
+kf.29: 10.5 | 309.68
+kf.30: 10.88 | 313.3
+kf.31: 11.25 | 315.9
+kf.32: 11.63 | 317.47
+kf.33: 12 | 318
+
+#### track sun_sky_y
+layer: sun_sky
+prop: y
+kf.1: 0 | 161.8
+kf.2: 0.38 | 147.62
+kf.3: 0.75 | 134
+kf.4: 1.13 | 121.05
+kf.5: 1.5 | 108.87
+kf.6: 1.88 | 97.55
+kf.7: 2.25 | 87.18
+kf.8: 2.63 | 77.83
+kf.9: 3 | 69.58
+kf.10: 3.38 | 62.49
+kf.11: 3.75 | 56.61
+kf.12: 4.13 | 52
+kf.13: 4.5 | 48.67
+kf.14: 4.88 | 46.67
+kf.15: 5.25 | 46
+kf.16: 5.63 | 46.67
+kf.17: 6 | 48.67
+kf.18: 6.38 | 52
+kf.19: 6.75 | 56.61
+kf.20: 7.13 | 62.49
+kf.21: 7.5 | 69.58
+kf.22: 7.88 | 77.83
+kf.23: 8.25 | 87.18
+kf.24: 8.63 | 97.55
+kf.25: 9 | 108.87
+kf.26: 9.38 | 121.05
+kf.27: 9.75 | 134
+kf.28: 10.13 | 147.62
+kf.29: 10.5 | 161.8
+kf.30: 10.88 | 176.45
+kf.31: 11.25 | 191.44
+kf.32: 11.63 | 206.66
+kf.33: 12 | 222
+
+#### track sky_dusk_opacity
+layer: sky_dusk
+prop: opacity
+kf.1: 0 | 0.75
+kf.2: 1.6 | 0.1
+kf.3: 2.4 | 0
+kf.4: 8.4 | 0
+kf.5: 10 | 0.5
+kf.6: 12 | 1
+
+#### track shadow_e_x
+layer: shadow_e
+prop: x
+kf.1: 0 | 258
+kf.2: 0.19 | 258
+kf.3: 0.39 | 258
+kf.4: 0.58 | 258
+kf.5: 0.78 | 258
+kf.6: 0.97 | 234.14
+kf.7: 1.17 | 214.8
+kf.8: 1.36 | 199.36
+kf.9: 1.56 | 186.71
+kf.10: 1.75 | 176.1
+kf.11: 1.94 | 167.02
+kf.12: 2.14 | 159.14
+kf.13: 2.33 | 152.2
+kf.14: 2.53 | 146
+kf.15: 2.72 | 140.4
+kf.16: 2.92 | 135.3
+kf.17: 3.11 | 130.6
+kf.18: 3.31 | 126.24
+kf.19: 3.5 | 122.16
+kf.20: 3.69 | 118.31
+kf.21: 3.89 | 114.65
+kf.22: 4.08 | 111.15
+kf.23: 4.28 | 107.78
+kf.24: 4.47 | 104.5
+kf.25: 4.67 | 101.31
+kf.26: 4.86 | 98.18
+kf.27: 5.06 | 98
+kf.28: 5.25 | 98
+kf.29: 12 | 98
+
+#### track shadow_e_opacity
+layer: shadow_e
+prop: opacity
+kf.1: 0 | 1
+kf.2: 5.25 | 1
+kf.3: 5.27 | 0
+kf.4: 12 | 0
+
+#### track cover_left_opacity
+layer: cover_left
+prop: opacity
+kf.1: 0 | 1
+kf.2: 5.25 | 1 | hold
+kf.3: 5.28 | 0
+kf.4: 12 | 0
+
+#### track cover_right_opacity
+layer: cover_right
+prop: opacity
+kf.1: 0 | 0
+kf.2: 5.25 | 0 | hold
+kf.3: 5.26 | 1
+kf.4: 12 | 1
+
+#### track shadow_w_x
+layer: shadow_w
+prop: x
+kf.1: 0 | 262
+kf.2: 5.25 | 262
+kf.3: 5.43 | 262
+kf.4: 5.61 | 262
+kf.5: 5.79 | 259.32
+kf.6: 5.98 | 256.36
+kf.7: 6.16 | 253.33
+kf.8: 6.34 | 250.22
+kf.9: 6.52 | 247.01
+kf.10: 6.7 | 243.67
+kf.11: 6.88 | 240.18
+kf.12: 7.06 | 236.52
+kf.13: 7.25 | 232.64
+kf.14: 7.43 | 228.5
+kf.15: 7.61 | 224.06
+kf.16: 7.79 | 219.26
+kf.17: 7.97 | 214.03
+kf.18: 8.15 | 208.27
+kf.19: 8.33 | 201.87
+kf.20: 8.52 | 194.68
+kf.21: 8.7 | 186.51
+kf.22: 8.88 | 177.09
+kf.23: 9.06 | 166.06
+kf.24: 9.24 | 152.9
+kf.25: 9.42 | 136.87
+kf.26: 9.6 | 116.8
+kf.27: 9.79 | 102
+kf.28: 9.97 | 102
+kf.29: 10.15 | 102
+kf.30: 10.33 | 102
+kf.31: 10.51 | 102
+kf.32: 10.69 | 102
+kf.33: 10.87 | 102
+kf.34: 11.06 | 102
+kf.35: 11.24 | 102
+kf.36: 11.42 | 102
+kf.37: 11.6 | 102
+
+#### track shadow_w_opacity
+layer: shadow_w
+prop: opacity
+kf.1: 0 | 0
+kf.2: 5.25 | 0 | hold
+kf.3: 5.27 | 1
+kf.4: 11 | 1
+kf.5: 11.7 | 0
+kf.6: 12 | 0
+
+#### track base_shade_opacity
+layer: base_shade
+prop: opacity
+kf.1: 0 | 0.5
+kf.2: 2 | 1
+kf.3: 9 | 1
+kf.4: 11 | 0.5
+kf.5: 11.7 | 0
+kf.6: 12 | 0
+
+#### track dim_opacity
+layer: dim
+prop: opacity
+kf.1: 0 | 0.2
+kf.2: 1.6 | 0
+kf.3: 10 | 0
+kf.4: 12 | 0.5
+
+#### cue c_early
+t: 0
+say.en: Early morning. The Sun is low. The shadow is long.
+say.vi: Sáng sớm. Mặt Trời ở thấp. Bóng cây dài.
+alt.en: The Sun is low on the left. The shadow stretches far to the right.
+alt.vi: Mặt Trời ở thấp bên trái. Bóng cây kéo dài sang phải.
+
+#### cue c_climb
+t: 3
+run_seconds: 4
+say.en: The Sun climbs. The shadow shrinks.
+say.vi: Mặt Trời lên cao dần. Bóng co lại.
+alt.en: The Sun is higher. The shadow is about as long as the tree.
+alt.vi: Mặt Trời cao hơn. Bóng dài gần bằng cây.
+
+#### cue c_noon
+t: 5.25
+run_seconds: 3.5
+say.en: Noon. The Sun is high. The shadow is short.
+say.vi: Buổi trưa. Mặt Trời ở trên cao. Bóng ngắn.
+alt.en: The Sun is high above. Only a small shadow is left under the tree.
+alt.vi: Mặt Trời ở trên cao. Chỉ còn chút bóng dưới gốc cây.
+
+#### cue c_late
+t: 9.7
+run_seconds: 4
+say.en: Late afternoon. The shadow is long again, the other way.
+say.vi: Chiều muộn. Bóng lại dài ra, nhưng ngả về phía kia.
+alt.en: The Sun is low on the right. The shadow stretches far to the left.
+alt.vi: Mặt Trời ở thấp bên phải. Bóng cây kéo dài sang trái.
+
+#### cue c_set
+t: 12
+run_seconds: 3
+say.en: The Sun sets. The shadow is gone.
+say.vi: Mặt Trời lặn. Bóng cũng biến mất.
+alt.en: The Sun is at the ground on the right. There is no shadow.
+alt.vi: Mặt Trời sát mặt đất bên phải. Không còn bóng.
+
 ### new_words
 id: c7c5259e-2ac3-4d61-95e9-9839fd1c9849
 type: word_list

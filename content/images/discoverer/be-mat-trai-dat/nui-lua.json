@@ -331,6 +331,110 @@
       },
       "title": "Lava turning into dark rock on a slope",
       "note": "SK-169 (designer 12/12): hình giấy cắt style E mới, bóng paperE nướng sẵn, vẽ bằng sk169-volcano.mjs: cùng cảnh q3_out, dòng dung nham đã sẫm lại thành đá đen xám, còn vài vệt đỏ mờ ở mép. Thẻ dọc 0,72:1."
+    },
+    "learn.scene.sky": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.sky.svg",
+        "method": "drawn"
+      },
+      "title": "A blue sky",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.ash": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.ash.svg",
+        "method": "drawn"
+      },
+      "title": "A cloud of ash",
+      "note": "SK-195. Lớp cảnh động có alpha, 150 × 96 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.hollow": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.hollow.svg",
+        "method": "drawn"
+      },
+      "title": "The pipe inside the volcano",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.magma_rise": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.magma_rise.svg",
+        "method": "drawn"
+      },
+      "title": "Glowing magma",
+      "note": "SK-195. Lớp cảnh động có alpha, 100 × 200 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.bubbles": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.bubbles.svg",
+        "method": "drawn"
+      },
+      "title": "Bubbles in the magma",
+      "note": "SK-195. Lớp cảnh động có alpha, 110 × 44 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.fountain": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.fountain.svg",
+        "method": "drawn"
+      },
+      "title": "Lava shooting up",
+      "note": "SK-195. Lớp cảnh động có alpha, 90 × 70 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.rock": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.rock.svg",
+        "method": "drawn"
+      },
+      "title": "A volcano cut open",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.flow_near": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.flow_near.svg",
+        "method": "drawn"
+      },
+      "title": "Lava near the top",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.flow_far": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.flow_far.svg",
+        "method": "drawn"
+      },
+      "title": "Lava flowing down",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.new_rock": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.new_rock.svg",
+        "method": "drawn"
+      },
+      "title": "Dark new rock",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_deep": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.guess_deep.svg",
+        "method": "drawn"
+      },
+      "title": "Melted rock under the ground",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_fire": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.guess_fire.svg",
+        "method": "drawn"
+      },
+      "title": "Flames on a mountain",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_core": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/nui-lua.learn.scene.guess_core.svg",
+        "method": "drawn"
+      },
+      "title": "A pipe from Earth's centre",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
     }
   }
 }

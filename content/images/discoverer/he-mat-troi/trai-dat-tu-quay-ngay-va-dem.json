@@ -342,6 +342,118 @@
         "height": 0.785
       },
       "note": "SK-065 (designer 23/11): ảnh vệ tinh GOES-19 (NOAA, phạm vi công cộng) ngày Đông chí 21/12/2024 lúc 09:30 UTC: nửa bên phải sáng, phần còn lại chìm trong đêm, thấy châu Mỹ và Đại Tây Dương; không thấy Đông Nam Á; cắt gần vuông quanh đĩa Trái Đất (sau tester lượt 2), bỏ dải đáy có logo và chữ CIRA."
+    },
+    "learn.scene.bg_panels": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.bg_panels.svg",
+        "method": "drawn"
+      },
+      "title": "Two panels: space and the sky at the house",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sun_arc": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.sun_arc.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun on the left",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.earth_spin": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.earth_spin.svg",
+        "method": "drawn"
+      },
+      "title": "Earth from above, with a yellow house",
+      "note": "SK-195. Lớp cảnh động có alpha, 140 × 140 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.earth_shade": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.earth_shade.svg",
+        "method": "drawn"
+      },
+      "title": "The dark half of Earth",
+      "note": "SK-195. Lớp cảnh động có alpha, 140 × 140 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sky_day": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.sky_day.svg",
+        "method": "drawn"
+      },
+      "title": "A blue day sky",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sky_dusk": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.sky_dusk.svg",
+        "method": "drawn"
+      },
+      "title": "An orange sky",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.sun_sky": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.sun_sky.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun in the sky",
+      "note": "SK-195. Lớp cảnh động có alpha, 44 × 44 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.ground": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.ground.svg",
+        "method": "drawn"
+      },
+      "title": "Green ground",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.ground_night": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.ground_night.svg",
+        "method": "drawn"
+      },
+      "title": "Dark ground",
+      "note": "SK-195. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.house_big": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.house_big.svg",
+        "method": "drawn"
+      },
+      "title": "A house with a yellow roof",
+      "note": "SK-195. Lớp cảnh động có alpha, 80 × 80 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.window_lit": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.window_lit.svg",
+        "method": "drawn"
+      },
+      "title": "A lit window",
+      "note": "SK-195. Lớp cảnh động có alpha, 20 × 20 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_turn": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.guess_turn.svg",
+        "method": "drawn"
+      },
+      "title": "The house on the dark half of Earth",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_away": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.guess_away.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun flying off",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
+    },
+    "learn.scene.guess_cloud": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.scene.guess_cloud.svg",
+        "method": "drawn"
+      },
+      "title": "A cloud over the Sun",
+      "note": "SK-195. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch1.mjs."
     }
   }
 }

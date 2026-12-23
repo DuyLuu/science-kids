@@ -8699,6 +8699,25 @@
           ],
           "chosen_at": "2026-11-22T13:31:27.223Z"
         },
+        "Chưa đúng, không sao. Không có gì cháy, và cũng không phải từ chính giữa Trái Đất. Đá nóng chảy nằm dưới mặt đất, bên dưới núi lửa.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chưa đúng không sao không có gì cháy và cũng không phải từ chính giữa trái đất đá nóng chảy nằm dưới mặt đất bên dưới núi lửa",
+            "chưa đúng không sao không có gì cháy và cũng không phải từ chính giữa trái đất đá nóng chảy nằm dưới mặt đất bên dưới núi lửa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-23T07:34:35.157Z"
+        },
         "Chạm nhẹ vào, lá trinh nữ cụp lại.": {
           "variant": 1,
           "flags_before": [
@@ -28291,6 +28310,27 @@
           ],
           "chosen_at": "2026-12-02T22:10:02.100Z"
         },
+        "Dung nham nóng từ đâu mà ra?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dùng nhàm nóng từ đâu mà ra",
+            "dung nham nóng từ đâu mà ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-23T07:34:35.153Z"
+        },
         "Dung nham rất nóng tự phát sáng.": {
           "variant": 0,
           "flags_before": [
@@ -43796,6 +43836,27 @@
           ],
           "chosen_at": "2026-12-02T22:57:24.206Z"
         },
+        "Giữa trưa, cái gì làm Mặt Trời tối sầm?": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "giữa trưa cái gì làm mặt trời tối xăm",
+            "giữa trưa cái gì làm mặt trời tối xăm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-23T07:26:08.232Z"
+        },
         "Gà bới giun và nhặt hạt.": {
           "variant": 1,
           "flags_before": [
@@ -55504,6 +55565,27 @@
           ],
           "chosen_at": "2026-12-04T06:43:28.303Z"
         },
+        "Lên cao, nó lạnh đi. Nhiều giọt li ti tụ thành mây.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "lên cao nó lạnh đi nhiều giọt ly ti tụ thành mây",
+            "lên cao nó lạnh đi nhiều giọt ly ti tụ thành mây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-23T07:29:13.459Z"
+        },
         "Lòng trắng": {
           "variant": 0,
           "flags_before": [
@@ -62287,6 +62369,25 @@
             4
           ],
           "chosen_at": "2026-12-10T18:04:19.607Z"
+        },
+        "Mặt Trăng che mất": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mặt trăng che mất",
+            "mặt trăng che mất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-23T07:26:08.234Z"
         },
         "Mặt Trăng chỉ hắt lại một ít ánh nắng chiếu vào nó.": {
           "variant": 1,
@@ -73727,6 +73828,25 @@
           ],
           "chosen_at": "2026-12-03T10:47:14.377Z"
         },
+        "Nó nguội đi và cứng lại. Thành đá mới rồi!": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nó nguội đi và cứng lại thành đá mới rồi",
+            "nó nguội đi và cứng lại thành đá mới rồi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-23T07:34:35.153Z"
+        },
         "Nó ngậm một chiếc gai xương rồng để khều côn trùng ra khỏi gỗ!": {
           "variant": 1,
           "flags_before": [
@@ -73882,6 +74002,27 @@
             4
           ],
           "chosen_at": "2026-12-03T02:38:01.655Z"
+        },
+        "Nó đẩy lên, như kem đánh răng trong tuýp.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nó đẩy lên như kem đánh răng trong tuyếp",
+            "nó đẩy lên như kem đánh răng trong tuyếp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-23T07:34:35.153Z"
         },
         "Nón che nắng cho em ban ngày.": {
           "variant": 4,
@@ -135066,6 +135207,25 @@
           ],
           "chosen_at": "2026-11-19T03:35:52.032Z"
         },
+        "Đúng rồi! Buổi trưa Mặt Trời ở trên cao, nên bóng ngắn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi buổi trưa mặt trời ở trên cao nên bóng ngắn",
+            "đúng rồi buổi trưa mặt trời ở trên cao nên bóng ngắn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-23T08:27:50.638Z"
+        },
         "Đúng rồi! Bát sứ cứng, nhưng rơi vẫn vỡ.": {
           "variant": 0,
           "flags_before": [
@@ -140428,6 +140588,44 @@
             4
           ],
           "chosen_at": "2026-11-24T09:21:38.640Z"
+        },
+        "Đúng rồi! Đá nóng chảy chờ bên dưới núi lửa, rồi đẩy lên.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi đá nóng chảy chờ bên dưới núi lửa rồi đẩy lên",
+            "đúng rồi đá nóng chảy chờ bên dưới núi lửa rồi đẩy lên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-23T08:29:42.426Z"
+        },
+        "Đúng rồi! Đá nóng chảy chờ dưới mặt đất, rồi đẩy lên.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi đá nóng chảy chờ dưới mặt đất rồi đẩy lên",
+            "đúng rồi đá nóng chảy chờ dưới mặt đất rồi đẩy lên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-23T07:34:35.155Z"
         },
         "Đúng rồi! Đá nóng chảy trào ra từ núi lửa.": {
           "variant": 1,
