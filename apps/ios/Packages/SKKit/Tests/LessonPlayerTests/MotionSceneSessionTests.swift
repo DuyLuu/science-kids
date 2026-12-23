@@ -237,18 +237,21 @@ import Testing
         #expect(ScenePageLayout.fittedWidth(in: .zero, aspect: 1) == 0)
     }
 
-    /// Vòng 2 (tester lỗi 2): the scene takes what the other pieces leave, never under its least
-    /// nor over the full width; with no height (ViewThatFits, ScrollView) it is at its least.
+    /// Vòng 2 (tester lỗi 2): the scene takes what the controls leave, never under its least nor
+    /// over the full width; SK-196: under the least scene the controls take the room left (they
+    /// scroll), so the page is never taller than its room.
     @Test func sceneColumnGivesTheSceneTheRoomLeft() {
-        let range: ClosedRange<CGFloat> = 180...292
-        let fits = SceneColumnMath.height(others: 400, gaps: 50, sceneRange: range, proposed: 700)
-        #expect(fits.scene == 250 && fits.total == 700, "the room left: \(fits)")
-        let roomy = SceneColumnMath.height(others: 300, gaps: 50, sceneRange: range, proposed: 900)
-        #expect(roomy.scene == 292 && roomy.total == 642, "never over the full width")
-        let tight = SceneColumnMath.height(others: 500, gaps: 50, sceneRange: range, proposed: 700)
-        #expect(tight.scene == 180 && tight.total == 730, "never under its least: taller than the room, so the page scrolls")
-        let ideal = SceneColumnMath.height(others: 400, gaps: 50, sceneRange: range, proposed: nil)
-        #expect(ideal.scene == 180 && ideal.total == 630)
+        let range: ClosedRange<CGFloat> = 220...290
+        let fits = SceneColumnMath.heights(controls: 289, gap: 10, sceneRange: range, proposed: 526)
+        #expect(fits.scene == 227 && fits.controls == 289, "the room left: \(fits)")
+        let roomy = SceneColumnMath.heights(controls: 289, gap: 10, sceneRange: range, proposed: 900)
+        #expect(roomy.scene == 290 && roomy.controls == 289, "never over the full width")
+        let tight = SceneColumnMath.heights(controls: 378, gap: 10, sceneRange: range, proposed: 526)
+        #expect(tight.scene == 220 && tight.controls == 296, "never under its least: the controls scroll in what is left")
+        let ideal = SceneColumnMath.heights(controls: 378, gap: 10, sceneRange: range, proposed: nil)
+        #expect(ideal.scene == 220 && ideal.controls == 378)
+        let none = SceneColumnMath.heights(controls: 378, gap: 10, sceneRange: range, proposed: 200)
+        #expect(none.scene == 220 && none.controls == 0)
     }
 
     /// Vòng 2 (tester lỗi 3): the slider takes only a sideways drag; a touch that goes up or down

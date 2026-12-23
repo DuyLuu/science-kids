@@ -118,16 +118,34 @@ final class SK188RealPackScenesUITests: XCTestCase {
         XCTAssertTrue(A2Lesson.element(app, "lesson.scene.canvas").waitForExistence(timeout: 5), "the scene after the pick")
         usleep(1_000_000)
         PackPlay.shot(self, "sk188-real-\(tag)-01-cue1", probe: probe(app))
+        // SK-196: the running page of every cue, all of it on screen, the scene's words readable.
+        var problems = SK188MotionSceneUITests.runningFits(app, "\(tag) cue 1")
         for index in 1..<cues.count {
             A2Lesson.tap(app, "lesson.scene.next")
             usleep(1_000_000)
             PackPlay.shot(self, "sk188-real-\(tag)-\(String(format: "%02d", index + 1))-cue\(index + 1)", probe: probe(app))
+            if index < cues.count - 1 { problems += SK188MotionSceneUITests.runningFits(app, "\(tag) cue \(index + 1)") }
         }
         XCTAssertTrue(A2Lesson.element(app, "lesson.scene.explanation").waitForExistence(timeout: 3), "the explanation at the last cue")
         // Vòng 3 (tester lỗi A): the whole explanation readable (after scrolling if the page scrolls).
         let readable = SK188MotionSceneUITests.explanationReadable(app)
         XCTAssertTrue(readable.ok, "\(tag): \(readable.detail)")
         PackPlay.shot(self, "sk188-real-\(tag)-last-readable", probe: probe(app))
+        // SK-196: the sheet says the pick; the scene keeps its least size; the buttons are there.
+        let picked = try XCTUnwrap(options.first { $0["key"] as? String == key }?["label"] as? [String: Any])["en"] as? String ?? ""
+        XCTAssertTrue(SK188MotionSceneUITests.saysTheGuess(app, picked), "\(tag): 'You guessed: \(picked)' on the sheet")
+        let canvas = A2Lesson.element(app, "lesson.scene.canvas").frame
+        print("SK-196 \(tag) explained: scene \(canvas.size), sheet \(A2Lesson.element(app, "lesson.scene.explained").frame), \(readable.drags) scroll(s)")
+        if canvas.width < SK188MotionSceneUITests.leastSceneWidth - 0.5 { problems.append("\(tag) explained: the scene is \(canvas.width) wide") }
+        let row = SK188MotionSceneUITests.axisRow(app)
+        print("SK-196 \(tag) explained, axis row: \(row.detail)")
+        if row.whole != (row.ink > 0) { problems.append("\(tag) explained: the axis row is whole or not drawn; \(row.detail)") }
+        let back = SK188MotionSceneUITests.reachable(app, "lesson.scene.prev")
+        XCTAssertTrue(back.ok, "\(tag): the buttons from the explanation; \(back.detail)")
+        app.buttons["lesson.scene.prev"].firstMatch.tap()
+        XCTAssertTrue(A2Lesson.element(app, "lesson.scene.subtitle").waitForExistence(timeout: 3), "\(tag): back to the running page; \(back.detail)")
+        problems += SK188MotionSceneUITests.runningFits(app, "\(tag) back from the end")
+        XCTAssertTrue(problems.isEmpty, problems.joined(separator: "\n"))
         print("SK188 real \(tag): last cue reached, probe \(probe(app))")
     }
 

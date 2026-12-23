@@ -91,7 +91,8 @@
 .labelFirst { font-weight: var(--sk-font-weight-text-bold); }
 .labelSecond { font-weight: var(--sk-font-weight-text-semibold); }
 .labelLight .labelFirst { fill: var(--sk-color-palette-giay); }
-.labelLight .labelSecond { fill: var(--sk-color-palette-giay-lom); }
+/* SK-196: the same giấy as the first line, giấy lõm is too faint on the grass. */
+.labelLight .labelSecond { fill: var(--sk-color-palette-giay); }
 .labelDark .labelFirst { fill: var(--sk-color-palette-than-tre); }
 .labelDark .labelSecond { fill: var(--sk-color-palette-chu-phu); }
 .disc { filter: var(--sk-shadow-paper-1-drop); }

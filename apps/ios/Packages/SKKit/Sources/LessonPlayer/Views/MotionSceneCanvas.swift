@@ -12,7 +12,8 @@ import SwiftUI
 /// one picture, a stand-in box would hide the others.
 ///
 /// Labels (`kind: label`, vòng 2) are part of the picture: their size follows the frame (u), not
-/// Dynamic Type, in `languages` (the lesson's first language, then the second in Song ngữ).
+/// Dynamic Type, in `languages` (the lesson's first language, then the second in Song ngữ). On a
+/// phone, where the picture is small, they take more of it (SK-196, `SceneLabelStyle`).
 struct MotionSceneCanvas: View {
     let scene: MotionScene
     let t: Double
@@ -20,6 +21,7 @@ struct MotionSceneCanvas: View {
     var languages: [ContentLanguage] = [.en]
     @Environment(\.pictureStore) private var store
     @Environment(\.displayScale) private var displayScale
+    @Environment(\.layoutMetrics) private var metrics
     @State private var pictures: [String: CGImage] = [:]
 
     var body: some View {
@@ -28,6 +30,7 @@ struct MotionSceneCanvas: View {
         let pictures = pictures
         let scene = scene
         let languages = languages
+        let regular = metrics.isRegular
         let sheet = SceneSheet.index(in: scene)
         Canvas(rendersAsynchronously: false) { context, _ in
             for (index, (layer, state)) in zip(scene.layers, states).enumerated() {
@@ -40,11 +43,11 @@ struct MotionSceneCanvas: View {
                     let sheetState = states[sheet]
                     masked.clipToLayer { mask in
                         mask.addFilter(.alphaThreshold(min: SceneSheet.paperAlpha))
-                        Self.draw(sheetLayer, sheetState, unit: unit, pictures: pictures, in: &mask)
+                        Self.draw(sheetLayer, sheetState, frame: scene.frame, unit: unit, pictures: pictures, in: &mask)
                     }
-                    Self.draw(layer, state, unit: unit, pictures: pictures, languages: languages, in: &masked)
+                    Self.draw(layer, state, frame: scene.frame, unit: unit, pictures: pictures, in: &masked)
                 } else {
-                    Self.draw(layer, state, unit: unit, pictures: pictures, languages: languages, in: &context)
+                    Self.draw(layer, state, frame: scene.frame, unit: unit, pictures: pictures, languages: languages, regular: regular, in: &context)
                 }
             }
         }
@@ -82,8 +85,8 @@ struct MotionSceneCanvas: View {
     // MARK: Drawing
 
     static func draw(
-        _ layer: SceneLayer, _ state: SceneLayerState, unit: CGFloat, pictures: [String: CGImage],
-        languages: [ContentLanguage] = [.en], in context: inout GraphicsContext
+        _ layer: SceneLayer, _ state: SceneLayerState, frame: SceneFrame, unit: CGFloat, pictures: [String: CGImage],
+        languages: [ContentLanguage] = [.en], regular: Bool = false, in context: inout GraphicsContext
     ) {
         guard state.opacity > 0 else { return }
         var local = context
@@ -91,7 +94,7 @@ struct MotionSceneCanvas: View {
         local.translateBy(x: state.x * unit, y: state.y * unit)
         local.rotate(by: .degrees(state.rotation))
         if layer.kind == .label {
-            drawLabel(layer, scale: state.scale, unit: unit, languages: languages, in: &local)
+            drawLabel(layer, state, frame: frame, unit: unit, languages: languages, regular: regular, in: &local)
             return
         }
         let w = state.w * state.scale * unit
@@ -112,22 +115,31 @@ struct MotionSceneCanvas: View {
     }
 
     /// Two lines at the layer's point: the first language (EN in Song ngữ) bold, the second under
-    /// it smaller and dimmer. `(0, 0)` of the context is the first line's baseline, at its start
-    /// (`leading`) or its middle (`center`).
-    private static func drawLabel(_ layer: SceneLayer, scale: Double, unit: CGFloat, languages: [ContentLanguage], in context: inout GraphicsContext) {
-        guard let words = layer.labelText, let first = languages.first else { return }
+    /// it. `(0, 0)` of the context is the first line's baseline, at its start (`leading`) or its
+    /// middle (`center`). Lines that would leave the paper move back onto it together
+    /// (`SceneLabelRoom`, SK-196).
+    private static func drawLabel(
+        _ layer: SceneLayer, _ state: SceneLayerState, frame: SceneFrame, unit: CGFloat, languages: [ContentLanguage], regular: Bool,
+        in context: inout GraphicsContext
+    ) {
+        guard let words = layer.labelText else { return }
         let tone = SceneLabelStyle.colors(layer.labelTone)
-        let sizes = SceneLabelStyle.sizes(unit: unit * scale)
-        let firstLine = context.resolve(Text(verbatim: words.text(in: first)).font(SceneLabelStyle.font(.first, size: sizes.first)).foregroundColor(tone.first))
+        let type = SceneLabelStyle.type(regular: regular)
+        let scaled = unit * state.scale
         let anchorX: CGFloat = layer.labelAnchor == .center ? 0.5 : 0
-        let firstSize = firstLine.measure(in: CGSize(width: CGFloat.infinity, height: .infinity))
-        let firstBaseline = firstLine.firstBaseline(in: firstSize)
-        context.draw(firstLine, in: CGRect(x: -anchorX * firstSize.width, y: -firstBaseline, width: firstSize.width, height: firstSize.height))
-        guard languages.count > 1 else { return }
-        let secondLine = context.resolve(Text(verbatim: words.text(in: languages[1])).font(SceneLabelStyle.font(.second, size: sizes.second)).foregroundColor(tone.second))
-        let secondSize = secondLine.measure(in: CGSize(width: CGFloat.infinity, height: .infinity))
-        let secondBaseline = secondLine.firstBaseline(in: secondSize)
-        context.draw(secondLine, in: CGRect(x: -anchorX * secondSize.width, y: sizes.gap - secondBaseline, width: secondSize.width, height: secondSize.height))
+        let lines = zip([SceneLabelStyle.Line.first, .second], languages).map { line, language in
+            let text = context.resolve(Text(verbatim: words.text(in: language))
+                .font(SceneLabelStyle.font(line, size: type.size * scaled))
+                .foregroundColor(line == .first ? tone.first : tone.second))
+            let size = text.measure(in: CGSize(width: CGFloat.infinity, height: .infinity))
+            let baseline = line == .first ? 0 : type.baselineGap * scaled
+            return (text: text, rect: CGRect(x: -anchorX * size.width, y: baseline - text.firstBaseline(in: size), width: size.width, height: size.height))
+        }
+        let box = lines.reduce(CGRect.null) { $0.union($1.rect) }
+        let shift = SceneLabelRoom.shift(
+            box.offsetBy(dx: state.x * unit, dy: state.y * unit), frame: CGSize(width: frame.width * unit, height: frame.height * unit), unit: unit
+        )
+        for line in lines { context.draw(line.text, in: line.rect.offsetBy(dx: shift.dx, dy: shift.dy)) }
     }
 
     /// The dark disc, then its lit part (`LitDiscGeometry`), with the thin paper shadow.
@@ -221,18 +233,17 @@ enum SceneSheet {
 
 /// SK-188 vòng 2: the words of a `kind: label` layer, as the designer's spec ("Nhãn trên cảnh",
 /// artboard `Discoverer-Scene`, "From above · Nhìn từ trên"): Be Vietnam Pro (`caption_s`'s
-/// family) 11 u, EN bold (700), VI semibold (600) and dimmer, the VI baseline 12 u under the EN
-/// one. 11 u is the canvas size (no token has 11; like `ScenePageMetrics`). Never scaled by
-/// Dynamic Type: the words are part of the picture and must stay where they were put over it.
+/// family), EN bold (700), VI semibold (600) under it. Never scaled by Dynamic Type: the words are
+/// part of the picture and must stay where they were put over it.
+///
+/// Size and the gap between the two baselines in frame units (canvas, no token): 11 and 12 on an
+/// iPad; 13 and 1.1 × 13 on a phone (SK-196), at least 9.5 pt in a scene at its least size
+/// (`ScenePageMetrics.minSceneHeight`). Not more: at 15 the eclipse's "Day sky" covers its Sun.
 enum SceneLabelStyle {
     enum Line { case first, second }
 
-    /// Type size and the gap between the two baselines, in frame units (canvas).
-    static let size: CGFloat = 11
-    static let baselineGap: CGFloat = 12
-
-    static func sizes(unit: CGFloat) -> (first: CGFloat, second: CGFloat, gap: CGFloat) {
-        (size * unit, size * unit, baselineGap * unit)
+    static func type(regular: Bool) -> (size: CGFloat, baselineGap: CGFloat) {
+        regular ? (11, 12) : (13, 13 * 1.1)
     }
 
     static func font(_ line: Line, size: CGFloat) -> Font {
@@ -245,13 +256,31 @@ enum SceneLabelStyle {
         return Font(SKFont.uiFont(style, size: max(size, 1)) as CTFont)
     }
 
-    /// `light`: giấy over giấy lõm (designer: `giay_lom` for VI, ≥ 4.5:1 on the dusk sky; the
+    /// `light`: giấy, both lines (SK-196: giấy lõm for the second was 2.6:1 on the grass; the
     /// artboard's EN `#F6EBC4` is no token, giấy is the nearest); `dark`: than tre over chữ phụ.
     static func colors(_ tone: SceneLabelTone) -> (first: Color, second: Color) {
         switch tone {
-        case .light: (Tokens.Palette.giay, Tokens.Palette.giayLom)
+        case .light: (Tokens.Palette.giay, Tokens.Palette.giay)
         case .dark: (Tokens.Palette.thanTre, Tokens.Palette.chuPhu)
         }
+    }
+}
+
+/// SK-196: the room a label keeps to the frame's edges, as on the web (`LABEL_INSET` in
+/// `apps/web/src/features/scene/canvas.tsx`): the paper starts 6 u in.
+enum SceneLabelRoom {
+    /// Frame units, at the sides and over and under the words.
+    static let inset = CGSize(width: 12, height: 8)
+
+    /// How far `box` (the label's lines on the frame, `frame` points large, `unit` points a u)
+    /// moves to keep the inset: what it lacks and no more, `.zero` with room to spare. A box wider
+    /// than the room keeps its start.
+    static func shift(_ box: CGRect, frame: CGSize, unit: CGFloat) -> CGVector {
+        func into(_ from: CGFloat, _ to: CGFloat, inset: CGFloat, whole: CGFloat) -> CGFloat {
+            from < inset ? inset - from : min(whole - inset - to, 0)
+        }
+        return CGVector(dx: into(box.minX, box.maxX, inset: inset.width * unit, whole: frame.width),
+                        dy: into(box.minY, box.maxY, inset: inset.height * unit, whole: frame.height))
     }
 }
 

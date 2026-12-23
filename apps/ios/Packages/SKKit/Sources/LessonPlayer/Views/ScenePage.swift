@@ -9,13 +9,14 @@ import SwiftUI
 ///
 /// - Đoán trước: the question, 2–3 picture choices, a sunken strip "Pick one to open the scene".
 ///   The scene is not shown yet. One pick, never again (designer Q1).
-/// - Xem: the question folds into an "Em đoán" strip; the scene (the frame's 360 × 300 u scaled to
-///   the room left), the axis's words (never a number of the axis), the slider, ◀ Chạy ▶ and the
-///   cue's subtitle with its speaker. With Reduce Motion off the scene runs once by itself after
-///   the pick; the child may stop, drag or step at any time.
-/// - Giải thích: once the last cue was reached, the strip gets the mark (right, or "not quite,
-///   that is fine", never a cross, no shake) and the explanation; the last cue reads it after its
-///   own line.
+/// - Xem: the scene (the frame's 360 × 300 u scaled to the room left; on iPad under an "Em đoán"
+///   strip, on a phone the pick comes back with the explanation, SK-196), the axis's words (never
+///   a number of the axis), the slider, ◀ Chạy ▶ and the cue's subtitle with its speaker. With
+///   Reduce Motion off the scene runs once by itself after the pick; the child may stop, drag or
+///   step at any time.
+/// - Giải thích: once the last cue was reached, a sheet with the pick, its mark (right, or "not
+///   quite, that is fine", never a cross, no shake) and the explanation; the last cue reads it
+///   after its own line.
 /// - Reduce Motion: no run by itself; Chạy is "Bước kế" (the next cue at once); the slider still
 ///   moves the picture.
 /// - The page's arrow (the step's own) opens once the guess is picked and the last cue reached
@@ -196,48 +197,39 @@ struct ScenePage<Footer: View>: View {
 
     // MARK: Xem · Giải thích (phone)
 
-    /// Vòng 2 (tester lỗi 2): `SceneColumnLayout` gives the scene what is left once every other
-    /// piece (strip, axis row, slider, buttons, subtitle or explanation) has its own height, between
-    /// `minSceneHeight` and the full width; so the subtitle is always whole on 844 pt. Only when
-    /// even the least scene does not fit (large text) does the page scroll, the scene at its least.
+    /// The scene at the top, never scrolled away, over the controls and the subtitle or the
+    /// explanation. `SceneColumnLayout` gives the scene what is left once those have their own
+    /// height, between `minSceneHeight` and the full width (vòng 2, tester lỗi 2), so the subtitle
+    /// is always whole at the default text size.
     ///
-    /// Vòng 3 (tester lỗi A): the explanation can be longer than the room left even with the scene
-    /// at its least (the Moon's wrong guess in Song ngữ: EN 4 lines + VI 4 lines on 844 pt). Then
-    /// the page is the scrolling layout and, when the sheet appears (or the page turns into the
-    /// scrolling layout with the sheet on it), it scrolls so the sheet is on screen from its top,
-    /// as much of it as fits (all of it at the default text size). Nothing is cut, no text shrinks.
+    /// When even the least scene leaves too little (a long explanation, large text), what is under
+    /// it scrolls, nothing cut and no text shrunk, and goes to the explanation sheet when that
+    /// appears (vòng 3, tester lỗi A). The scene stays put, so its labels ("From above", "We see")
+    /// and the explanation the child reads about them are on screen together (SK-189 mục 2).
     ///
-    /// SK-189 mục 2: in that scrolling layout the scene is pinned (`pinnedSceneColumn`): the guess
-    /// strip and the scene at its least stay put, only the controls and the subtitle or the
-    /// explanation scroll under them. So the scene's labels ("From above", "We see") and the
-    /// explanation the child reads about them are on screen together.
+    /// SK-196: one layout, scrolling or not. With two of them the slider under the finger was
+    /// replaced when a drag left the last cue, and the drag died there. And no "Em đoán" strip on
+    /// a phone while the scene runs: its 62 pt go to the scene, so the words in it can be read. The
+    /// child has just picked, and the explanation says the pick again when there is something to
+    /// hold it against.
     private var phoneSceneBody: some View {
-        ViewThatFits(in: .vertical) {
-            sceneColumn
-            pinnedSceneColumn
-        }
-    }
-
-    /// The scrolling layout: strip and scene (`minSceneHeight`) at the top, never scrolled away;
-    /// under them the controls and the subtitle or the explanation in a `ScrollView`, which goes
-    /// to the explanation sheet when it appears.
-    private var pinnedSceneColumn: some View {
-        VStack(alignment: .leading, spacing: Tokens.Space.s10) {
-            if !explaining { guessStrip }
+        SceneColumnLayout(aspect: CGFloat(scene.frame.aspect), minScene: ScenePageMetrics.minSceneHeight, spacing: Tokens.Space.s10) {
             flexibleScene
-                .frame(height: ScenePageMetrics.minSceneHeight)
             ScrollViewReader { proxy in
                 ScrollView(.vertical) {
                     VStack(alignment: .leading, spacing: Tokens.Space.s10) { controls }
                         .frame(maxWidth: .infinity, alignment: .topLeading)
                 }
                 .scrollIndicators(.hidden)
+                .scrollBounceBehavior(.basedOnSize)
+                .scrollClipDisabled()
+                .clipShape(SceneControlsClip())
                 .onAppear { showExplanation(proxy) }
                 .onChange(of: explaining) { showExplanation(proxy) }
             }
         }
         .padding(.trailing, metrics.gridTrailingInset)
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+        .frame(maxWidth: .infinity, alignment: .topLeading)
     }
 
     /// Scrolls the explanation sheet into view once it is laid out (anchor `.top`: when the sheet
@@ -256,17 +248,6 @@ struct ScenePage<Footer: View>: View {
 
     /// `ScrollViewReader` id of the explanation sheet.
     private static var explanationMark: String { "lesson.scene.explained" }
-
-    private var sceneColumn: some View {
-        SceneColumnLayout(aspect: CGFloat(scene.frame.aspect), minScene: ScenePageMetrics.minSceneHeight, spacing: Tokens.Space.s10) {
-            if !explaining { guessStrip }
-            flexibleScene
-                .layoutValue(key: SceneSlot.self, value: true)
-            controls
-        }
-        .padding(.trailing, metrics.gridTrailingInset)
-        .frame(maxWidth: .infinity, alignment: .topLeading)
-    }
 
     /// The scene at the widest that fits the box `SceneColumnLayout` gives it, centred.
     private var flexibleScene: some View {
@@ -355,7 +336,7 @@ struct ScenePage<Footer: View>: View {
         LessonChrome.spokenLabel(mode: mode) { scene.axis.label.text(in: $0) }
     }
 
-    /// "Em đoán · You guessed" and the pick, on a slip with its corner folded (Xem).
+    /// "Em đoán · You guessed" and the pick, on a slip with its corner folded (Xem, iPad).
     private var guessStrip: some View {
         let option = guess.flatMap { scene.predict.option($0) }
         return VStack(alignment: .leading, spacing: Tokens.Space.s2) {
@@ -449,6 +430,12 @@ struct ScenePage<Footer: View>: View {
                 .accessibilityIdentifier("lesson.scene.cue_count")
         }
         .reveal(order: 3)
+        // SK-196: on a phone a long explanation scrolls this row under the scene's edge. Whole or
+        // not drawn, never half a line; it keeps its place and stays in the tree (VoiceOver, the
+        // slider's drag). With no scroll view around it (iPad) its top is never above 0.
+        .visualEffect { content, proxy in
+            content.opacity(proxy.frame(in: .scrollView).minY < -0.5 ? 0 : 1)
+        }
     }
 
     private var buttonsRow: some View {
@@ -587,8 +574,9 @@ enum ScenePageMetrics {
     static let sliderTrack: CGFloat = 12
     static let thumbSize = CGSize(width: 26, height: 40)
     static let thumbUnder: CGFloat = 3
-    /// Least height of the scene before the page scrolls (designer: the picture must stay readable).
-    static let minSceneHeight: CGFloat = 180
+    /// Least height of the scene before the page scrolls: 264 wide, so its words (13 u,
+    /// `SceneLabelStyle`) are 9.5 pt (designer SK-196).
+    static let minSceneHeight: CGFloat = 220
     /// Width when a layout is measured with no width proposed (never on a real page).
     static let fallbackWidth: CGFloat = 350
 }
@@ -731,15 +719,9 @@ enum SliderDrag {
     }
 }
 
-/// Marks the scene among the pieces of `SceneColumnLayout`.
-struct SceneSlot: LayoutValueKey {
-    static let defaultValue = false
-}
-
-/// SK-188 vòng 2 (tester lỗi 2): the phone's scene page, top to bottom, every piece at its own
-/// height and the scene (`SceneSlot`) in what is left, between `minScene` and the full width's
-/// height. Its ideal height (no height proposed: `ViewThatFits`, a `ScrollView`) has the scene at
-/// `minScene`, so the page picks the scrolling layout only when that does not fit.
+/// The phone's scene page: the scene, then the scroll view with the controls. The scene gets what
+/// the controls leave, between `minScene` and the full width's height; the scroll view gets the
+/// rest, so it scrolls only when the least scene leaves less than its content needs.
 struct SceneColumnLayout: Layout {
     var aspect: CGFloat
     var minScene: CGFloat
@@ -747,52 +729,44 @@ struct SceneColumnLayout: Layout {
 
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout Void) -> CGSize {
         let width = proposal.width ?? ScenePageMetrics.fallbackWidth
-        let height = SceneColumnMath.height(
-            others: others(subviews, width: width), gaps: gaps(subviews), sceneRange: sceneRange(width: width), proposed: proposal.height
-        )
-        return CGSize(width: width, height: height.total)
+        let heights = heights(subviews, width: width, proposed: proposal.height)
+        return CGSize(width: width, height: heights.scene + spacing + heights.controls)
     }
 
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout Void) {
-        let width = bounds.width
-        let scene = SceneColumnMath.height(
-            others: others(subviews, width: width), gaps: gaps(subviews), sceneRange: sceneRange(width: width), proposed: bounds.height
-        ).scene
+        let heights = heights(subviews, width: bounds.width, proposed: bounds.height)
         var y = bounds.minY
-        for subview in subviews {
-            let isScene = subview[SceneSlot.self]
-            let size = isScene ? CGSize(width: width, height: scene) : subview.sizeThatFits(ProposedViewSize(width: width, height: nil))
-            subview.place(at: CGPoint(x: bounds.minX, y: y), anchor: .topLeading, proposal: ProposedViewSize(width: width, height: size.height))
-            y += size.height + spacing
+        for (subview, height) in zip(subviews, [heights.scene, heights.controls]) {
+            subview.place(at: CGPoint(x: bounds.minX, y: y), anchor: .topLeading, proposal: ProposedViewSize(width: bounds.width, height: height))
+            y += height + spacing
         }
     }
 
-    private func others(_ subviews: Subviews, width: CGFloat) -> CGFloat {
-        subviews.filter { !$0[SceneSlot.self] }.reduce(0) { $0 + $1.sizeThatFits(ProposedViewSize(width: width, height: nil)).height }
-    }
-
-    private func gaps(_ subviews: Subviews) -> CGFloat {
-        CGFloat(max(subviews.count - 1, 0)) * spacing
-    }
-
-    private func sceneRange(width: CGFloat) -> ClosedRange<CGFloat> {
+    private func heights(_ subviews: Subviews, width: CGFloat, proposed: CGFloat?) -> (scene: CGFloat, controls: CGFloat) {
+        // With no height proposed a scroll view is as tall as its content.
+        let controls = subviews.dropFirst().first?.sizeThatFits(ProposedViewSize(width: width, height: nil)).height ?? 0
         let full = max(width * aspect, 0)
-        return min(minScene, full)...full
+        return SceneColumnMath.heights(controls: controls, gap: spacing, sceneRange: min(minScene, full)...full, proposed: proposed)
     }
 }
 
 /// The arithmetic of `SceneColumnLayout`, pure (unit test).
 enum SceneColumnMath {
-    /// The scene's height and the column's: the room left (`proposed − others − gaps`) clamped to
-    /// `sceneRange`; with no height proposed, the scene at its least.
-    static func height(others: CGFloat, gaps: CGFloat, sceneRange: ClosedRange<CGFloat>, proposed: CGFloat?) -> (scene: CGFloat, total: CGFloat) {
-        let scene: CGFloat
-        if let proposed, proposed.isFinite {
-            scene = min(max(proposed - others - gaps, sceneRange.lowerBound), sceneRange.upperBound)
-        } else {
-            scene = sceneRange.lowerBound
-        }
-        return (scene, others + gaps + scene)
+    /// The scene takes the room the controls leave (`proposed − controls − gap`) clamped to
+    /// `sceneRange`; the controls their own height or, under the scene at its least, the room
+    /// left (they scroll). With no height proposed: the scene at its least, the controls whole.
+    static func heights(controls: CGFloat, gap: CGFloat, sceneRange: ClosedRange<CGFloat>, proposed: CGFloat?) -> (scene: CGFloat, controls: CGFloat) {
+        guard let proposed, proposed.isFinite else { return (sceneRange.lowerBound, controls) }
+        let scene = min(max(proposed - controls - gap, sceneRange.lowerBound), sceneRange.upperBound)
+        return (scene, min(controls, max(proposed - scene - gap, 0)))
+    }
+}
+
+/// The controls are cut at their top edge, where they scroll under the scene; the paper shadows at
+/// their sides and bottom are not.
+struct SceneControlsClip: Shape {
+    func path(in rect: CGRect) -> Path {
+        Path(CGRect(x: rect.minX - Tokens.Space.s10, y: rect.minY, width: rect.width + 2 * Tokens.Space.s10, height: rect.height + Tokens.Space.s6))
     }
 }
 

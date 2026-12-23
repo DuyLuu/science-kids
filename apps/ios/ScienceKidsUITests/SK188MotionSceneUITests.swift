@@ -40,7 +40,7 @@ final class SK188MotionSceneUITests: XCTestCase {
 
         A2Lesson.tap(app, "lesson.scene.option.\(scene.wrongOption)")
         XCTAssertTrue(element(app, "lesson.scene.canvas").waitForExistence(timeout: 5), "the scene after the pick")
-        XCTAssertTrue(element(app, "lesson.scene.guess").exists, "the question folds into the guess strip")
+        XCTAssertFalse(element(app, "lesson.scene.guess").exists, "SK-196: on a phone the pick comes back with the explanation, not while the scene runs")
         XCTAssertFalse(element(app, "lesson.scene.option.\(scene.rightOption)").exists, "no second guess")
         XCTAssertTrue(waitProbe(app, timeout: 5) { $0.contains("playing=1") }, "Reduce Motion off: it runs by itself; \(probe(app))")
         A2Lesson.tap(app, "lesson.scene.play") // Dừng
@@ -71,10 +71,52 @@ final class SK188MotionSceneUITests: XCTestCase {
         XCTAssertTrue(element(app, "lesson.scene.page").exists, "still the scene page at the end")
         XCTAssertTrue(element(app, "lesson.scene.mark.not_yet").waitForExistence(timeout: 3), "the not-right mark at the end")
         XCTAssertTrue(element(app, "lesson.scene.explanation").label.contains(scene.explanationWrongEN), element(app, "lesson.scene.explanation").label)
+        XCTAssertTrue(Self.saysTheGuess(app, scene.optionEN[scene.wrongOption] ?? "?"), "SK-196: the sheet says what the child guessed")
         shot(app, "sk188-03-explained-wrong")
-        drag(slider, from: 1.0, to: 0.0)
+        // SK-196: from the thumb's middle (a scroll view takes no touch on its right edge itself).
+        // On the way the explanation gives way to the subtitle and the scene grows; the drag goes
+        // on under the finger to where it lifts.
+        drag(slider, from: 0.96, to: 0.0)
+        print("SK-196 dragged back from the explanation: \(probe(app))")
+        XCTAssertTrue(waitProbe(app, timeout: 3) { $0.contains("cue=0") }, "the drag goes on past the change of layout: \(probe(app))")
         XCTAssertTrue(element(app, "lesson.scene.subtitle").waitForExistence(timeout: 3), "back from the last cue: the running layout again")
         XCTAssertTrue(element(app, "lesson.scene.subtitle").label.contains(scene.cueSay[0]), "and the new Moon's line")
+        let problems = Self.runningFits(app, "fixture moon dragged back")
+        XCTAssertTrue(problems.isEmpty, problems.joined(separator: "\n"))
+        let row = Self.axisRow(app)
+        XCTAssertTrue(row.whole && row.ink > 0, "the axis's words are back with the running layout: \(row.detail)")
+        shot(app, "sk196-dragged-back")
+    }
+
+    /// SK-196: a long explanation scrolls the axis row (its words, the cue count) up to the scene:
+    /// the row is whole or not drawn, never cut through its words. It comes back when scrolled
+    /// back and on the running page, and VoiceOver has the count all the time.
+    func testSK196AxisRowIsNeverCut() throws {
+        let scene = try Scene.load()
+        let app = launch(reduceMotion: true)
+        toScene(app, warmup: scene.warmup)
+        A2Lesson.tap(app, "lesson.scene.option.\(scene.wrongOption)")
+        XCTAssertTrue(element(app, "lesson.scene.canvas").waitForExistence(timeout: 5))
+        let running = Self.axisRow(app)
+        print("SK-196 axis row, running: \(running.detail)")
+        XCTAssertTrue(running.whole && running.ink > 0, "running: \(running.detail)")
+
+        for _ in 1..<scene.cueCount { A2Lesson.tap(app, "lesson.scene.next") }
+        XCTAssertTrue(element(app, "lesson.scene.explanation").waitForExistence(timeout: 3))
+        usleep(1_000_000)
+        shot(app, "sk196-axis-row-explained")
+        let explained = Self.axisRow(app)
+        print("SK-196 axis row, explained: \(explained.detail)")
+        XCTAssertFalse(explained.whole, "the case to look at, the row partly past the edge: \(explained.detail)")
+        XCTAssertEqual(explained.ink, 0, "no half of a line under the scene: \(explained.detail)")
+        XCTAssertTrue(element(app, "lesson.scene.cue_count").label.contains("\(scene.cueCount)"), "VoiceOver still has the count: \(element(app, "lesson.scene.cue_count").label)")
+
+        let reach = Self.reachable(app, "lesson.scene.cue_count")
+        XCTAssertTrue(reach.ok, reach.detail)
+        let back = Self.axisRow(app)
+        print("SK-196 axis row, scrolled back: \(back.detail)")
+        shot(app, "sk196-axis-row-scrolled-back")
+        XCTAssertTrue(back.whole && back.ink > 0, "scrolled back: \(back.detail)")
     }
 
     /// Reduce Motion: no run by itself; "Next step" jumps cue by cue; the slider still moves it.
@@ -144,8 +186,10 @@ final class SK188MotionSceneUITests: XCTestCase {
         XCTAssertTrue(element(app, "lesson.scene.page").waitForNonExistence(timeout: 5), "open: the next page")
     }
 
-    /// iPhone 16 (844 pt): at the end (strip with the explanation) the page fits with the arrow
-    /// on screen; with large text (XXXL) the page scrolls and nothing is cut; the audit passes.
+    /// iPhone 16: at the end (the explanation sheet) the scene keeps its least size, the sheet
+    /// shows whole and the buttons are a scroll away at most, the arrow on screen; with large
+    /// text (XXXL) the page scrolls, running and at the end, and nothing is cut (SK-196: down to
+    /// the buttons and the subtitle's last line, the scene as large); the audit passes.
     func testSK188FitsAndLargeText() throws {
         let scene = try Scene.load()
         for category in ["UICTContentSizeCategoryL", "UICTContentSizeCategoryXXXL"] {
@@ -153,6 +197,16 @@ final class SK188MotionSceneUITests: XCTestCase {
             toScene(app, warmup: scene.warmup)
             A2Lesson.tap(app, "lesson.scene.option.\(scene.wrongOption)")
             XCTAssertTrue(element(app, "lesson.scene.canvas").waitForExistence(timeout: 5))
+            if category == "UICTContentSizeCategoryXXXL" {
+                shot(app, "sk196-xxxl-running")
+                XCTAssertGreaterThanOrEqual(element(app, "lesson.scene.canvas").frame.width, Self.leastSceneWidth - 0.5, "XXXL: the scene as large")
+                for id in ["lesson.scene.prev", "lesson.scene.play", "lesson.scene.next", "lesson.scene.subtitle"] {
+                    let reach = Self.reachable(app, id)
+                    print("SK-196 XXXL running, \(id): \(reach.detail)")
+                    XCTAssertTrue(reach.ok, "XXXL, running: \(id) by scrolling; \(reach.detail)")
+                }
+                shot(app, "sk196-xxxl-running-scrolled")
+            }
             for _ in 1..<scene.cueCount { A2Lesson.tap(app, "lesson.scene.next") }
             XCTAssertTrue(element(app, "lesson.scene.explanation").waitForExistence(timeout: 3))
             let window = app.windows.firstMatch.frame
@@ -161,11 +215,9 @@ final class SK188MotionSceneUITests: XCTestCase {
             XCTAssertTrue(window.contains(arrow.frame), "\(category): \(arrow.frame) in \(window)")
             if category == "UICTContentSizeCategoryL" {
                 XCTAssertFalse(element(app, "lesson.scene.guess").exists, "at the end the guess folds into the explanation sheet")
-                for id in ["lesson.scene.explained", "lesson.scene.canvas", "lesson.scene.slider", "lesson.scene.play"] {
-                    let frame = element(app, id).frame
-                    XCTAssertTrue(window.contains(frame), "\(id) fits 844 pt without scrolling: \(frame)")
-                }
-                XCTAssertGreaterThanOrEqual(element(app, "lesson.scene.canvas").frame.height, 180, "the scene stays readable")
+                let readable = Self.explanationReadable(app)
+                XCTAssertTrue(readable.ok, readable.detail)
+                XCTAssertGreaterThanOrEqual(element(app, "lesson.scene.canvas").frame.height, Self.leastSceneWidth * 300 / 360 - 0.5, "the scene stays readable")
                 try app.performAccessibilityAudit(for: [.hitRegion, .sufficientElementDescription, .trait, .textClipped]) { issue in
                     // The scene's slider is drawn paper (no text), its name comes from the axis.
                     print("SK188 audit: \(issue.auditType) \(issue.compactDescription) \(issue.element?.identifier ?? "")")
@@ -188,15 +240,20 @@ final class SK188MotionSceneUITests: XCTestCase {
                     middle.press(forDuration: 0.05, thenDragTo: middle.withOffset(CGVector(dx: 0, dy: -300)))
                 }
                 XCTAssertTrue(window.intersects(sheet.frame), "XXXL: the explanation reachable by scrolling: \(sheet.frame)")
+                for id in ["lesson.scene.prev", "lesson.scene.play", "lesson.scene.next", "lesson.scene.explained"] {
+                    let reach = Self.reachable(app, id)
+                    print("SK-196 XXXL explained, \(id): \(reach.detail)")
+                    XCTAssertTrue(reach.ok, "XXXL, explained: \(id) by scrolling; \(reach.detail)")
+                }
             }
             shot(app, "sk188-06-fit-\(category == "UICTContentSizeCategoryL" ? "default" : "xxxl")")
             app.terminate()
         }
     }
 
-    /// Vòng 2 (tester lỗi 2): iPhone 16 at the default text size, the running layout (guess
-    /// strip, scene, axis row, slider, buttons, subtitle) of every cue but the last fits on screen
-    /// above the arrow, the subtitle whole, the scene at least 180 pt; for the three scenes.
+    /// Vòng 2 (tester lỗi 2): iPhone 16 at the default text size, the running layout (scene, axis
+    /// row, slider, buttons, subtitle) of every cue but the last fits on screen above the arrow,
+    /// the subtitle whole; SK-196: the scene at least 264 pt wide; for the three scenes.
     func testSK188SubtitleFitsWhileRunning() throws {
         for (index, entry) in Self.allScenes.enumerated() {
             let scene = try Scene.load(Self.fixtureDir.appendingPathComponent(entry.file))
@@ -204,22 +261,17 @@ final class SK188MotionSceneUITests: XCTestCase {
             toScene(app, warmup: scene.warmup)
             A2Lesson.tap(app, "lesson.scene.option.\(scene.wrongOption)")
             XCTAssertTrue(element(app, "lesson.scene.canvas").waitForExistence(timeout: 5))
-            let window = app.windows.firstMatch.frame
-            let arrow = app.buttons["lesson.explorer.next"].firstMatch
+            var problems: [String] = []
             for cue in 0..<(scene.cueCount - 1) {
                 if cue > 0 { A2Lesson.tap(app, "lesson.scene.next") }
                 XCTAssertTrue(waitProbe(app, timeout: 3) { $0.contains("cue=\(cue) ") }, probe(app))
                 let subtitle = element(app, "lesson.scene.subtitle")
                 XCTAssertTrue(subtitle.waitForExistence(timeout: 2), "scene \(index + 1) cue \(cue + 1): the subtitle")
                 XCTAssertTrue(subtitle.label.contains(scene.cueSay[cue]), subtitle.label)
-                XCTAssertTrue(window.contains(subtitle.frame), "scene \(index + 1) cue \(cue + 1): the subtitle \(subtitle.frame) in \(window)")
-                XCTAssertLessThanOrEqual(subtitle.frame.maxY, arrow.frame.minY, "scene \(index + 1) cue \(cue + 1): above the arrow's bar")
-                for id in ["lesson.scene.guess", "lesson.scene.canvas", "lesson.scene.slider", "lesson.scene.play"] {
-                    XCTAssertTrue(window.contains(element(app, id).frame), "scene \(index + 1) cue \(cue + 1): \(id) \(element(app, id).frame)")
-                }
-                XCTAssertGreaterThanOrEqual(element(app, "lesson.scene.canvas").frame.height, 179.5, "the scene stays readable")
+                problems += Self.runningFits(app, "fixture \(["moon", "echo", "storm"][index]) cue \(cue + 1)")
                 if cue == 1 { shot(app, "sk188-07-running-\(["moon", "echo", "storm"][index])") }
             }
+            XCTAssertTrue(problems.isEmpty, problems.joined(separator: "\n"))
             app.terminate()
         }
     }
@@ -243,6 +295,7 @@ final class SK188MotionSceneUITests: XCTestCase {
             XCTAssertTrue(explanation.label.contains(scene.explanationWrongVI), "scene \(index + 1): the VI line too: \(explanation.label)")
             let readable = Self.explanationReadable(app)
             XCTAssertTrue(readable.ok, "scene \(index + 1): \(readable.detail)")
+            XCTAssertTrue(Self.saysTheGuess(app, scene.optionEN[scene.longestWrongOption] ?? "?"), "scene \(index + 1): the sheet says what the child guessed")
             shot(app, "sk188-08-explained-wrong-\(["moon", "echo", "storm"][index])")
             app.terminate()
         }
@@ -355,6 +408,93 @@ final class SK188MotionSceneUITests: XCTestCase {
         return (ok, detail + " after \(drags) scroll(s)", drags)
     }
 
+    /// SK-196: the least width of a scene on a phone: its words (13 of the frame's 360 u) are then
+    /// 9.5 pt.
+    static let leastSceneWidth: CGFloat = 264
+
+    /// SK-196: a phone's running page at the default text size. Everything is on screen in its
+    /// order, none under another, the subtitle above the arrow: the page does not scroll; the
+    /// scene is at least `leastSceneWidth` wide; the pick is not said again. What is wrong, in
+    /// words; the numbers are printed.
+    static func runningFits(_ app: XCUIApplication, _ what: String) -> [String] {
+        var problems: [String] = []
+        let window = app.windows.firstMatch.frame
+        let arrow = app.buttons["lesson.explorer.next"].firstMatch.frame
+        let scene = A2Lesson.element(app, "lesson.scene.canvas").frame
+        let subtitle = A2Lesson.element(app, "lesson.scene.subtitle")
+        print(String(format: "SK-196 %@: scene %.1f × %.1f, words %.2f pt, subtitle %.1f high to %.1f, arrow from %.1f", what,
+                     scene.width, scene.height, scene.width * 13 / 360, subtitle.frame.height, subtitle.frame.maxY, arrow.minY))
+        if scene.width < leastSceneWidth - 0.5 { problems.append("\(what): the scene is \(scene.width) wide") }
+        if A2Lesson.element(app, "lesson.scene.guess").exists { problems.append("\(what): the pick is on the running page") }
+        var above = scene
+        for id in ["lesson.scene.slider", "lesson.scene.play", "lesson.scene.subtitle"] {
+            let frame = A2Lesson.element(app, id).frame
+            if !window.contains(frame) || frame.minY < above.maxY - 0.5 { problems.append("\(what): \(id) \(frame) under \(above) in \(window)") }
+            above = frame
+        }
+        for id in ["lesson.scene.prev", "lesson.scene.next"] where !app.buttons[id].firstMatch.isHittable {
+            problems.append("\(what): \(id) cannot be tapped")
+        }
+        // The slip's paper goes 10 below its words.
+        if above.maxY + 10 > arrow.minY + 0.5 { problems.append("\(what): the subtitle \(above) under the arrow \(arrow)") }
+        return problems
+    }
+
+    /// SK-196: the axis row under the scene of a phone. `whole`: none of it is past the edge it
+    /// scrolls under (10 below the scene). `ink`: the dark pixels (words) drawn between that edge
+    /// and the slider.
+    static func axisRow(_ app: XCUIApplication) -> (whole: Bool, ink: Int, detail: String) {
+        let edge = A2Lesson.element(app, "lesson.scene.canvas").frame.maxY + 10
+        let count = A2Lesson.element(app, "lesson.scene.cue_count").frame
+        let slider = A2Lesson.element(app, "lesson.scene.slider").frame
+        let band = CGRect(x: slider.minX, y: edge, width: slider.width, height: max(slider.minY - edge, 0))
+        let ink = darkPixels(in: band)
+        return (count.minY >= edge - 0.5, ink, "count \(count), edge \(edge), slider from \(slider.minY), \(ink) dark pixels")
+    }
+
+    /// Pixels of the screen in `rect` (points) as dark as the app's text on its paper.
+    private static func darkPixels(in rect: CGRect) -> Int {
+        let image = XCUIScreen.main.screenshot().image
+        let pixels = rect.applying(CGAffineTransform(scaleX: image.scale, y: image.scale)).integral
+        guard rect.height >= 1, let crop = image.cgImage?.cropping(to: pixels) else { return 0 }
+        var bytes = [UInt8](repeating: 0, count: crop.width * crop.height)
+        bytes.withUnsafeMutableBytes { buffer in
+            let context = CGContext(data: buffer.baseAddress, width: crop.width, height: crop.height, bitsPerComponent: 8, bytesPerRow: crop.width,
+                                    space: CGColorSpaceCreateDeviceGray(), bitmapInfo: CGImageAlphaInfo.none.rawValue)
+            context?.draw(crop, in: CGRect(x: 0, y: 0, width: crop.width, height: crop.height))
+        }
+        return bytes.count { $0 < 128 }
+    }
+
+    /// SK-196: whether the explanation sheet says "You guessed: <option>".
+    static func saysTheGuess(_ app: XCUIApplication, _ option: String) -> Bool {
+        app.staticTexts.matching(NSPredicate(format: "label == %@", "You guessed: \(option)")).firstMatch.exists
+    }
+
+    /// SK-196: scrolls the part under the scene until `id` shows whole between the scene and the
+    /// arrow (or, taller than that part, until its last line does).
+    static func reachable(_ app: XCUIApplication, _ id: String) -> (ok: Bool, detail: String) {
+        let element = A2Lesson.element(app, id)
+        let top = A2Lesson.element(app, "lesson.scene.canvas").frame.maxY
+        let bottom = app.buttons["lesson.explorer.next"].firstMatch.frame.minY
+        let room = bottom - top
+        func ok() -> Bool {
+            let frame = element.frame
+            return frame.maxY <= bottom + 0.5 && frame.maxY > top && (frame.minY >= top - 0.5 || frame.height > room)
+        }
+        var drags = 0
+        while !ok(), drags < 6 {
+            let up = element.frame.maxY > bottom
+            let edge = app.windows.firstMatch.coordinate(withNormalizedOffset: .zero)
+            // The page's left margin, clear of the round buttons.
+            let start = edge.withOffset(CGVector(dx: 28, dy: up ? bottom - 0.2 * room : top + 0.2 * room))
+            start.press(forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 0, dy: (up ? -0.5 : 0.5) * room)))
+            usleep(600_000)
+            drags += 1
+        }
+        return (ok(), "\(element.frame) between \(top) and \(bottom) after \(drags) scroll(s)")
+    }
+
     // MARK: Helpers
 
     private func launch(reduceMotion: Bool = false, lesson: String = SK188MotionSceneUITests.lessonID, extra: [String] = []) -> XCUIApplication {
@@ -448,6 +588,8 @@ final class SK188MotionSceneUITests: XCTestCase {
         let explanationWrongVI: String
         /// The wrong choice with the longest EN words.
         let longestWrongOption: String
+        /// EN words of the choices by key.
+        let optionEN: [String: String]
         /// EN words of the `kind: label` layers.
         let labelsEN: [String]
         var cueCount: Int { cueSay.count }
@@ -471,8 +613,228 @@ final class SK188MotionSceneUITests: XCTestCase {
                 explanationWrongVI: (predict["explanation_wrong"] as? [String: Any])?["vi"] as? String ?? "",
                 longestWrongOption: options.filter { $0["correct"] as? Bool != true }
                     .max { en($0["label"]).count < en($1["label"]).count }?["key"] as? String ?? "",
+                optionEN: Dictionary(uniqueKeysWithValues: options.map { ($0["key"] as? String ?? "", en($0["label"])) }),
                 labelsEN: (scene["layers"] as? [[String: Any]] ?? []).filter { $0["kind"] as? String == "label" }.map { en($0["label"]) }
             )
+        }
+    }
+}
+
+// MARK: - SK-196, tester
+
+extension SK188MotionSceneUITests {
+    private static let testerPack = URL(filePath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
+        .appending(path: "../../content/.build/pack").standardizedFileURL.path
+
+    private func stamp(_ what: String) {
+        print(String(format: "SKT %.2f %@", Date().timeIntervalSince1970, what))
+    }
+
+    /// A scene of the built pack, up to the scene page, the guess picked.
+    private func openPackScene(_ slug: String, wrong: Bool, reduce: Bool, language: String = "YES",
+                               category: String? = nil) throws -> (app: XCUIApplication, pick: [String: Any], cues: Int) {
+        let lesson = try Pack.load().lesson(slug)
+        let scene = try XCTUnwrap(lesson.learn.first { $0["type"] as? String == "motion_scene" })
+        let options = (scene["predict"] as? [String: Any])?["options"] as? [[String: Any]] ?? []
+        let length = { (o: [String: Any]) in ((o["label"] as? [String: Any])?["en"] as? String ?? "").count }
+        let option = try XCTUnwrap(wrong ? options.filter { $0["correct"] as? Bool != true }.max { length($0) < length($1) }
+                                         : options.first { $0["correct"] as? Bool == true })
+        let app = SKApp.make()
+        app.launchEnvironment["SK_CONTENT_PACK"] = Self.testerPack
+        var arguments: [String] = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES"]
+        arguments += ["-SKTestProfile", language, "-SKResetProfile", "YES", "-SKOpenLesson", lesson.id]
+        if reduce { arguments += ["-SKReduceMotion", "YES"] }
+        if let category { arguments += ["-UIPreferredContentSizeCategoryName", category] }
+        arguments += PlayDrag.noHint
+        arguments += LearnGate.off
+        arguments += PlayDrag.probe
+        arguments += ["-SKPlayProbe", "YES"]
+        app.launchArguments = arguments
+        app.launch()
+        PackPlay.warmup(lesson, in: app)
+        XCTAssertTrue(A2Lesson.element(app, "lesson.learn.page").waitForExistence(timeout: 15))
+        var taps = 0
+        while !A2Lesson.element(app, "lesson.scene.page").exists, taps < 12 {
+            app.buttons["lesson.explorer.next"].firstMatch.tap()
+            taps += 1
+            _ = A2Lesson.element(app, "lesson.scene.page").waitForExistence(timeout: 1.5)
+        }
+        let button = A2Lesson.element(app, "lesson.scene.option.\(option["key"] as? String ?? "")")
+        XCTAssertTrue(button.waitForExistence(timeout: 5))
+        var scrolls = 0
+        while !button.isHittable, scrolls < 4 { app.swipeUp(); scrolls += 1 }
+        button.tap()
+        XCTAssertTrue(A2Lesson.element(app, "lesson.scene.canvas").waitForExistence(timeout: 5))
+        return (app, option, (scene["cues"] as? [[String: Any]] ?? []).count)
+    }
+
+    private func goToLastCue(_ app: XCUIApplication, cues: Int) {
+        for _ in 0..<cues where !probe(app).contains("cue=\(cues - 1) ") { app.buttons["lesson.scene.next"].firstMatch.tap() }
+        XCTAssertTrue(A2Lesson.element(app, "lesson.scene.explained").waitForExistence(timeout: 3), probe(app))
+        usleep(1_200_000)
+    }
+
+    private func drag(_ app: XCUIApplication, from: CGPoint, toX: CGFloat) {
+        let origin = app.coordinate(withNormalizedOffset: .zero)
+        origin.withOffset(CGVector(dx: from.x, dy: from.y))
+            .press(forDuration: 0.05, thenDragTo: origin.withOffset(CGVector(dx: toX, dy: from.y)))
+        usleep(1_000_000)
+    }
+
+    /// Where a finger can start on the thumb at the last cue: the right edge and around it, on
+    /// the fixture's sheet and on the real Moon's (the tallest: the slider partly under the scene).
+    func testSK196TesterSliderRightEdge() throws {
+        for slug in ["fixture", "mat-trang-trang-tron-trang-khuyet"] {
+            let app: XCUIApplication
+            let cues: Int
+            if slug == "fixture" {
+                let scene = try Scene.load()
+                app = launch(reduceMotion: true)
+                toScene(app, warmup: scene.warmup)
+                A2Lesson.tap(app, "lesson.scene.option.\(scene.wrongOption)")
+                cues = scene.cueCount
+            } else {
+                let open = try openPackScene(slug, wrong: true, reduce: true)
+                app = open.app
+                cues = open.cues
+            }
+            for offset in [-13.0, -4, -1, -0.5, 0, 3, 8] as [CGFloat] {
+                goToLastCue(app, cues: cues)
+                let slider = A2Lesson.element(app, "lesson.scene.slider").frame
+                let edge = A2Lesson.element(app, "lesson.scene.canvas").frame.maxY + 10
+                let y = (max(slider.minY, edge) + slider.maxY) / 2
+                drag(app, from: CGPoint(x: slider.maxX + offset, y: y), toX: slider.minX + 20)
+                let moved = !probe(app).contains("cue=\(cues - 1) ")
+                stamp("edge \(slug) offset \(offset): slider \(slider), cut at \(edge), visible \(slider.maxY - max(slider.minY, edge)) pt, moved=\(moved); \(probe(app))")
+                if offset <= -1 { XCTAssertTrue(moved, "\(slug) offset \(offset): the drag did not take; \(probe(app))") }
+            }
+            app.terminate()
+        }
+    }
+
+    /// Motion on: the scene runs to the end by itself, then back and forth across the last cue
+    /// by dragging and by ◀ ▶.
+    func testSK196TesterBackAndForth() throws {
+        for slug in ["nhat-thuc-va-nguyet-thuc", "mat-trang-trang-tron-trang-khuyet"] {
+            stamp("start \(slug)")
+            let (app, _, cues) = try openPackScene(slug, wrong: true, reduce: false)
+            stamp("running \(slug)")
+            let canvas = A2Lesson.element(app, "lesson.scene.canvas")
+            XCTAssertTrue(A2Lesson.element(app, "lesson.scene.explained").waitForExistence(timeout: 120), probe(app))
+            stamp("arrived \(slug)")
+            usleep(1_500_000)
+            var readable = SK188MotionSceneUITests.explanationReadable(app)
+            XCTAssertTrue(readable.ok && readable.drags == 0, "\(slug) arrived by itself: \(readable.detail)")
+            stamp("arrived \(slug): \(canvas.frame), \(Self.axisRow(app).detail)")
+            shot(app, "skt-\(slug)-arrived")
+
+            for round in 1...3 {
+                var slider = A2Lesson.element(app, "lesson.scene.slider").frame
+                let edge = canvas.frame.maxY + 10
+                drag(app, from: CGPoint(x: slider.maxX - 13, y: (max(slider.minY, edge) + slider.maxY) / 2), toX: slider.midX)
+                stamp("round \(round) back: \(probe(app)), canvas \(canvas.frame.size)")
+                XCTAssertFalse(A2Lesson.element(app, "lesson.scene.explained").exists, probe(app))
+                let problems = Self.runningFits(app, "\(slug) round \(round)")
+                XCTAssertTrue(problems.isEmpty, problems.joined(separator: "\n"))
+                let row = Self.axisRow(app)
+                XCTAssertTrue(row.whole && row.ink > 0, "\(slug) round \(round), running: \(row.detail)")
+
+                slider = A2Lesson.element(app, "lesson.scene.slider").frame
+                drag(app, from: CGPoint(x: slider.midX, y: slider.midY), toX: slider.maxX - 2)
+                usleep(600_000)
+                stamp("round \(round) forth: \(probe(app)), canvas \(canvas.frame.size)")
+                XCTAssertTrue(A2Lesson.element(app, "lesson.scene.explained").exists, probe(app))
+                readable = SK188MotionSceneUITests.explanationReadable(app)
+                XCTAssertTrue(readable.ok && readable.drags == 0, "\(slug) round \(round): \(readable.detail)")
+                let end = Self.axisRow(app)
+                XCTAssertEqual(end.whole, end.ink > 0, "\(slug) round \(round), end: \(end.detail)")
+            }
+
+            let prev = app.buttons["lesson.scene.prev"].firstMatch
+            let next = app.buttons["lesson.scene.next"].firstMatch
+            let atEnd = (canvas.frame, prev.frame, next.frame)
+            prev.tap()
+            usleep(1_000_000)
+            let before = (canvas.frame, prev.frame, next.frame)
+            stamp("\(slug) buttons: end canvas \(atEnd.0) prev \(atEnd.1); running canvas \(before.0) prev \(before.1); the buttons move \(before.1.midY - atEnd.1.midY) pt")
+            next.tap()
+            usleep(1_000_000)
+            stamp("rapid start")
+            for _ in 0..<6 { prev.tap(); next.tap() }
+            prev.tap(); prev.tap(); next.tap(); next.tap()
+            usleep(1_500_000)
+            stamp("rapid end \(probe(app))")
+            XCTAssertTrue(probe(app).contains("cue=\(cues - 1) "), probe(app))
+            readable = SK188MotionSceneUITests.explanationReadable(app)
+            XCTAssertTrue(readable.ok && readable.drags == 0, "\(slug) after rapid taps: \(readable.detail)")
+            XCTAssertEqual(canvas.frame.width, atEnd.0.width, accuracy: 0.5)
+            shot(app, "skt-\(slug)-after-rapid")
+            app.terminate()
+        }
+    }
+
+    /// English only and Tiếng Việt only: one line a label (shots), the page fits, the sheet says
+    /// the pick.
+    func testSK196TesterOneLanguage() throws {
+        for (language, key) in [("en_first", "en"), ("vi_first", "vi")] {
+            for slug in ["nhat-thuc-va-nguyet-thuc", "bong-doi-theo-gio", "trai-dat-tu-quay-ngay-va-dem", "mat-trang-trang-tron-trang-khuyet"] {
+                let (app, pick, cues) = try openPackScene(slug, wrong: true, reduce: true, language: language)
+                usleep(800_000)
+                var problems = Self.runningFits(app, "\(language) \(slug)")
+                shot(app, "skt-\(language)-\(slug)-cue1")
+                for _ in 1..<(cues - 1) { app.buttons["lesson.scene.next"].firstMatch.tap() }
+                usleep(800_000)
+                problems += Self.runningFits(app, "\(language) \(slug) cue \(cues - 1)")
+                shot(app, "skt-\(language)-\(slug)-cue\(cues - 1)")
+                goToLastCue(app, cues: cues)
+                let readable = Self.explanationReadable(app)
+                XCTAssertTrue(readable.ok, "\(language) \(slug): \(readable.detail)")
+                let words = (pick["label"] as? [String: Any])?[key] as? String ?? "?"
+                // Tiếng Việt: the interface is Vietnamese too.
+                let said = "\(key == "vi" ? "Em đoán" : "You guessed"): \(words)"
+                XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label == %@", said)).firstMatch.exists, "\(language) \(slug): '\(said)'")
+                stamp("\(language) \(slug) explained: canvas \(A2Lesson.element(app, "lesson.scene.canvas").frame.size), \(readable.detail), row \(Self.axisRow(app).detail)")
+                shot(app, "skt-\(language)-\(slug)-explained")
+                XCTAssertTrue(problems.isEmpty, problems.joined(separator: "\n"))
+                app.terminate()
+            }
+        }
+    }
+
+    /// XXXL on the real Moon and eclipse (long sheets), Song ngữ: every control by scrolling,
+    /// the sheet from its first line to its last.
+    func testSK196TesterLargeTextRealPack() throws {
+        for slug in ["mat-trang-trang-tron-trang-khuyet", "nhat-thuc-va-nguyet-thuc"] {
+            let (app, _, cues) = try openPackScene(slug, wrong: true, reduce: true, category: "UICTContentSizeCategoryXXXL")
+            usleep(800_000)
+            let canvas = A2Lesson.element(app, "lesson.scene.canvas")
+            stamp("XXXL \(slug) running: canvas \(canvas.frame)")
+            shot(app, "skt-xxxl-\(slug)-running")
+            for id in ["lesson.scene.slider", "lesson.scene.prev", "lesson.scene.play", "lesson.scene.next", "lesson.scene.subtitle"] {
+                let reach = Self.reachable(app, id)
+                XCTAssertTrue(reach.ok, "\(slug) running \(id): \(reach.detail)")
+            }
+            XCTAssertTrue(app.buttons["lesson.scene.next"].firstMatch.isHittable)
+            shot(app, "skt-xxxl-\(slug)-running-bottom")
+            for _ in 1..<cues {
+                let reach = Self.reachable(app, "lesson.scene.next")
+                XCTAssertTrue(reach.ok, reach.detail)
+                app.buttons["lesson.scene.next"].firstMatch.tap()
+            }
+            let sheet = A2Lesson.element(app, "lesson.scene.explained")
+            XCTAssertTrue(sheet.waitForExistence(timeout: 3))
+            usleep(1_500_000)
+            stamp("XXXL \(slug) explained: canvas \(canvas.frame), sheet \(sheet.frame), arrow \(app.buttons["lesson.explorer.next"].firstMatch.frame)")
+            shot(app, "skt-xxxl-\(slug)-explained-arrived")
+            XCTAssertTrue(sheet.frame.minY >= canvas.frame.maxY - 0.5, "the sheet shows from its first line: \(sheet.frame)")
+            for id in ["lesson.scene.explained", "lesson.scene.prev", "lesson.scene.play", "lesson.scene.next", "lesson.scene.slider", "lesson.scene.cue_count", "lesson.scene.explained"] {
+                let reach = Self.reachable(app, id)
+                stamp("XXXL \(slug) explained \(id): \(reach.detail)")
+                XCTAssertTrue(reach.ok, "\(slug) explained \(id): \(reach.detail)")
+                shot(app, "skt-xxxl-\(slug)-reach-\(id)")
+            }
+            XCTAssertTrue(app.buttons["lesson.explorer.next"].firstMatch.isHittable)
+            app.terminate()
         }
     }
 }
