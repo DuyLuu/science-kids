@@ -20,7 +20,11 @@
     "test": "node --test \"test/*.test.mjs\" \"src/**/*.test.ts\"",
     "test:e2e": "NEXT_TELEMETRY_DISABLED=1 playwright test",
     "postinstall": "node scripts/link-packages.mjs",
-    "texture": "node scripts/paper-texture.mjs"
+    "texture": "node scripts/paper-texture.mjs",
+    "release:check": "node scripts/release/check.mjs",
+    "release:build": "node scripts/release/build.mjs",
+    "release:inspect": "node scripts/release/inspect.mjs",
+    "release:content": "node scripts/release/content.mjs"
   },
   "dependencies": {
     "@science-kids/content-schema": "file:../../packages/content-schema",

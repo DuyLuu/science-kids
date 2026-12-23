@@ -28,6 +28,8 @@ tools/content-cli/.venv/
 
 # SK-123: khoá R2 của content-cli publish, chỉ ở máy Duy
 .env
+.env.*
+!.env.example
 tools/content-cli/.env
 
 # Database (SK-021): chuỗi kết nối staging có mật khẩu DB, Duy tự điền

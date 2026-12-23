@@ -329,6 +329,6 @@ Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web
 | 3 | [SK-213](backlog/SK-213-multi-choice-double-check.md) | iOS: bấm đúp Kiểm tra ở câu chọn nhiều mất cả hai lượt | ios-dev → tester | **done** (23/12, tester PASS có điều kiện: chưa thử VoiceOver thật) |
 | 2 | [SK-214](backlog/SK-214-multi-choice-instruction-text.md) | Câu chọn nhiều: chữ in khớp lời dặn được đọc (web, iPad) | dev, ios-dev → tester | web và mã iPad xong (23/12); còn chạy hai UI test trên simulator iPad, chờ Duy cho dùng máy iPad |
 | 3 | [SK-215](backlog/SK-215-ios-resume-multi-choice.md) | iOS mở lại bài dở giữ ô đúng đã chọn; câu "Cả hai" ở Cài đặt khi bé chỉ nghe một giọng | ios-dev, dev → tester | todo |
-| 4 | [SK-209](backlog/SK-209-web-release-prep.md) | Chuẩn bị đưa lên mạng; đưa lên thật thì chờ `cho-duy.md` 23 | dev → Duy | todo |
+| 4 | [SK-209](backlog/SK-209-web-release-prep.md) | Chuẩn bị đưa lên mạng; đưa lên thật thì chờ `cho-duy.md` 23 | dev → Duy | phần chuẩn bị **done** 23/12 (tester PASS có điều kiện, đã sửa hết); đưa lên thật **chờ Duy** |
 
 SK-195 → SK-199 để trống cho việc sau SK-194.

@@ -1,0 +1,3 @@
+# Closed to search engines until Duy opens the web version (SK-209, cho-duy.md 23b).
+User-agent: *
+Disallow: /
