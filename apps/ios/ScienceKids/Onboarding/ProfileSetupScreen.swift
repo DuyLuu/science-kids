@@ -309,10 +309,18 @@ struct ProfileSetupScreen: View {
                     .accessibilityIdentifier("profile.voice.\(voice.rawValue)")
                 }
             }
-            Text("profile.voice.hint")
+            Text(Self.voiceHint(for: model.languageMode))
                 .typography(Tokens.Typography.caption)
                 .foregroundStyle(Tokens.Role.textSecondary)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier("profile.voice.hint")
         }
+    }
+
+    /// What "Cả hai" sounds like: Song ngữ reads the English and keeps Vietnamese on the VI button
+    /// (`AppModel.applyVoiceSplit`); the other modes play both voices one after the other.
+    static func voiceHint(for mode: LanguageMode) -> LocalizedStringKey {
+        mode == .bilingual ? "profile.voice.hint" : "profile.voice.hint.joined"
     }
 
     private func voiceTitle(_ voice: VoiceMode) -> LocalizedStringKey {

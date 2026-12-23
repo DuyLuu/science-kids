@@ -185,6 +185,50 @@ final class OnboardingUITests: XCTestCase {
         XCTAssertTrue(app.buttons["profile.voice.vi"].isSelected, "the parent's choice stays")
     }
 
+    /// SK-212: the line under the voices (Tạo hồ sơ) says what "Cả hai" plays: Song ngữ the English
+    /// with Vietnamese on the VI button, the other modes both voices; the Cả hai row of Cài đặt says
+    /// the same as Song ngữ. Vietnamese and English interface; the shots show the lines whole.
+    func testVoiceLinesSayWhatIsHeard() throws {
+        let catalog = try StringCatalog.load()
+        for language in ["vi", "en"] {
+            func text(_ key: String) -> String {
+                let value = catalog.value(of: key)
+                return language == "vi" ? value.vi : value.en
+            }
+            let app = launch(reset: true, language: language)
+            for (mode, key) in [("en_first", "profile.voice.hint.joined"), ("vi_first", "profile.voice.hint.joined"), ("bilingual", "profile.voice.hint")] {
+                let choice = app.buttons["welcome.mode.\(mode)"]
+                XCTAssertTrue(choice.waitForExistence(timeout: 15), "Welcome (\(language), \(mode))")
+                choice.tap()
+                app.buttons["welcome.next"].tap()
+                let both = app.buttons["profile.voice.both"]
+                XCTAssertTrue(both.waitForExistence(timeout: 5), "Tạo hồ sơ (\(language), \(mode))")
+                let line = element(app, "profile.voice.hint")
+                var swipes = 0
+                while !(line.exists && line.isHittable), swipes < 4 {
+                    app.swipeUp(velocity: .slow)
+                    swipes += 1
+                }
+                XCTAssertFalse(text(key).isEmpty)
+                XCTAssertEqual(line.label, text(key), "\(language), \(mode)")
+                PackPlay.shot(self, "sk212-profile-\(mode)-\(language)")
+                swipes = 0
+                while !app.buttons["header.back"].isHittable, swipes < 4 {
+                    app.swipeDown()
+                    swipes += 1
+                }
+                app.buttons["header.back"].tap()
+            }
+            createProfile(app, mode: "bilingual")
+            app.buttons["home.settings"].firstMatch.tap()
+            let row = app.buttons["settings.language.both"]
+            XCTAssertTrue(row.waitForExistence(timeout: 5), "Cài đặt (\(language))")
+            XCTAssertTrue(row.label.contains(text("settings.language.both_detail")), row.label)
+            PackPlay.shot(self, "sk212-settings-\(language)")
+            app.terminate()
+        }
+    }
+
     /// The start button waits for name, avatar and grade.
     func testStartNeedsNameAvatarAndGrade() throws {
         let app = launch(reset: true)

@@ -1,3 +1,4 @@
+import AudioKit
 import ContentKit
 import ContentModel
 import Foundation
@@ -122,6 +123,29 @@ import UIKit
         // Duy 13/11: Cả hai says English by itself, Vietnamese on the VI button.
         #expect(model.speech.firstLanguageOnly == "en")
         #expect(AppModel(store: store, library: .empty).speech.firstLanguageOnly == "en")
+    }
+
+    /// SK-212: the line under the voices says what "Cả hai" then plays: Song ngữ the English, with
+    /// the Vietnamese on the VI button; the other modes both voices one after the other.
+    @Test(arguments: LanguageMode.allCases)
+    func voiceHintSaysWhatBothPlays(mode: LanguageMode) throws {
+        let (store, dir) = Self.tempStore()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let model = AppModel(store: store, library: .empty)
+        try model.createProfile(ChildProfile.create(displayName: "Minh", avatar: "ech", grade: 3, languageMode: mode, voiceMode: .both))
+        let line = Utterance(id: "line", clips: [
+            .init(hash: "a", language: "en", text: "Look"), .init(hash: "b", language: "vi", text: "Nhìn này"),
+        ])
+        let heard = model.speech.firstVoice(of: line).clips.map(\.language)
+        let onTheButton = model.speech.secondVoice(of: line)?.clips.map(\.language)
+        switch mode {
+        case .bilingual:
+            #expect(heard == ["en"] && onTheButton == ["vi"])
+            #expect(ProfileSetupScreen.voiceHint(for: mode) == "profile.voice.hint")
+        case .enFirst, .viFirst:
+            #expect(heard == ["en", "vi"] && onTheButton == nil)
+            #expect(ProfileSetupScreen.voiceHint(for: mode) == "profile.voice.hint.joined")
+        }
     }
 
     /// SK-047 (tester 16/11, `-SKTestProfile`): no profile → the test profile is saved (Lớp 3,

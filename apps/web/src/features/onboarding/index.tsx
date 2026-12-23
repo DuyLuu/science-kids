@@ -237,7 +237,7 @@ function Profile({
               value={voice}
               onChange={(v) => change({ voice: v })}
             />
-            <p className={cx('sk-type-caption', s.soft)}>{t('profile.voice.hint')}</p>
+            <p className={cx('sk-type-caption', s.soft)}>{t(draft.languageMode === 'bilingual' ? 'profile.voice.hint' : 'profile.voice.hint.joined')}</p>
           </div>
 
         </div>

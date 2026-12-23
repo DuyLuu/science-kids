@@ -7406,7 +7406,25 @@
       }
     },
     "profile.voice.hint" : {
-      "comment" : "Profile: line under the voice chips.",
+      "comment" : "Profile: line under the voice chips when the language mode is Both (bilingual): English plays, Vietnamese is on the VI button (SK-042, SK-212).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Both: English is read aloud. Tap VI to hear Vietnamese."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cả hai: đọc tiếng Anh, bấm nút VI để nghe tiếng Việt."
+          }
+        }
+      }
+    },
+    "profile.voice.hint.joined" : {
+      "comment" : "Profile: line under the voice chips when the language mode is English or Tiếng Việt: Both plays the two voices one after the other (SK-212).",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -7610,13 +7628,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "English with Vietnamese under it, both voices"
+            "value" : "English with Vietnamese under it. English is read aloud, tap VI to hear Vietnamese"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tiếng Anh kèm tiếng Việt bên dưới, đọc cả hai giọng"
+            "value" : "Tiếng Anh kèm tiếng Việt bên dưới. Đọc tiếng Anh, bấm nút VI để nghe tiếng Việt"
           }
         }
       }
