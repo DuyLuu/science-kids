@@ -3,7 +3,7 @@
 // SK-211: a motion scene drawn at `t` in SVG, as iOS `MotionSceneCanvas.swift`: layers bottom
 // first, pictures of the pack and the three primitives. No stroke on any shape (style E).
 import type { MotionScene } from '@science-kids/content-schema';
-import { useEffect, useId, useState } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import type { Assets } from '../../content/assets.ts';
 import type { Lang } from '../../i18n/index.ts';
 import {
@@ -22,6 +22,9 @@ const paint = (key: string) => `var(--sk-color-palette-${(colors.has(key) ? key 
 /** The contract's colours for a layer that names none (`SceneLayer.colorKey`, `darkColorKey`). */
 const light = (layer: SceneLayer) => paint(layer.color ?? (layer.shape === 'glow_dots' ? 'vang_hoe' : 'giay'));
 const dark = (layer: SceneLayer) => paint(layer.dark_color ?? 'cham_deep');
+
+/** Free space between a name and the frame, at its sides and over and under it: the paper starts 6 in. */
+const LABEL_INSET = { x: 12, y: 8 };
 
 const round = (v: number) => Math.round(v * 1000) / 1000;
 const path = (points: Point[]) => `M${points.map((p) => `${round(p.x)} ${round(p.y)}`).join('L')}Z`;
@@ -91,7 +94,7 @@ export function SceneCanvas({ scene, t, assets, languages, name }: SceneCanvasPr
         {scene.layers.map((layer) => {
           const state = layerState(scene, layer, t);
           if (!(state.opacity > 0)) return null;
-          const drawn = <Layer key={layer.key} layer={layer} state={state} url={url(layer)} loaded={loaded} languages={languages} />;
+          const drawn = <Layer key={layer.key} layer={layer} state={state} frame={scene.frame} url={url(layer)} loaded={loaded} languages={languages} />;
           return layer.shape === 'wave_ring' && masked
             ? <g key={layer.key} mask={`url(#${id}-sheet)`}>{drawn}</g>
             : drawn;
@@ -101,11 +104,51 @@ export function SceneCanvas({ scene, t, assets, languages, name }: SceneCanvasPr
   );
 }
 
+/**
+ * A name printed in the scene. Its letters are larger in a small picture (`--label`), so a name near
+ * the edge would run off the paper there: it is moved in, as far as needed.
+ */
+function Label({
+  layer, state, frame, languages,
+}: { layer: SceneLayer; state: LayerState; frame: MotionScene['frame']; languages: readonly Lang[] }) {
+  const ref = useRef<SVGGElement>(null);
+  const [shift, setShift] = useState({ x: 0, y: 0 });
+  const printed = languages.join();
+  useLayoutEffect(() => {
+    const fit = () => {
+      const box = ref.current?.getBBox();
+      if (!box?.width) return;
+      const into = (from: number, length: number, inset: number, whole: number) =>
+        Math.round(Math.max(inset - from, 0) || Math.min(whole - inset - from - length, 0));
+      const x = into(state.x + box.x * state.scale, box.width * state.scale, LABEL_INSET.x, frame.width);
+      const y = into(state.y + box.y * state.scale, box.height * state.scale, LABEL_INSET.y, frame.height);
+      setShift((now) => (now.x === x && now.y === y ? now : { x, y }));
+    };
+    fit();
+    void document.fonts.ready.then(fit);
+    window.addEventListener('resize', fit);
+    return () => window.removeEventListener('resize', fit);
+  }, [layer, state.x, state.y, state.scale, frame, printed]);
+  return (
+    <g transform={shift.x || shift.y ? `translate(${shift.x} ${shift.y})` : undefined}>
+      <g
+        ref={ref} transform={state.scale === 1 ? undefined : `scale(${state.scale})`}
+        className={layer.tone === 'dark' ? s.labelDark : s.labelLight} textAnchor={layer.anchor === 'center' ? 'middle' : 'start'}
+      >
+        {languages.map((lang, i) => (
+          <text key={lang} lang={lang} y={i ? '1.1em' : 0} className={i ? s.labelSecond : s.labelFirst}>{layer.label![lang]}</text>
+        ))}
+      </g>
+    </g>
+  );
+}
+
 function Layer({
-  layer, state, url, loaded, languages,
+  layer, state, frame, url, loaded, languages,
 }: {
   layer: SceneLayer;
   state: LayerState;
+  frame: MotionScene['frame'];
   url: string | undefined;
   loaded: ReadonlySet<string>;
   languages: readonly Lang[];
@@ -118,19 +161,7 @@ function Layer({
     'data-layer': layer.key,
   };
 
-  if (layer.kind === 'label') {
-    if (!layer.label) return null;
-    const tone = layer.tone === 'dark' ? s.labelDark : s.labelLight;
-    return (
-      <g {...group}>
-        <g transform={state.scale === 1 ? undefined : `scale(${state.scale})`} className={tone} textAnchor={layer.anchor === 'center' ? 'middle' : 'start'}>
-          {languages.map((lang, i) => (
-            <text key={lang} lang={lang} y={i ? '1.1em' : 0} className={i ? s.labelSecond : s.labelFirst}>{layer.label![lang]}</text>
-          ))}
-        </g>
-      </g>
-    );
-  }
+  if (layer.kind === 'label') return layer.label ? <g {...group}><Label layer={layer} state={state} frame={frame} languages={languages} /></g> : null;
   if (layer.kind === 'image') {
     if (!url || !loaded.has(url)) return null;
     return (

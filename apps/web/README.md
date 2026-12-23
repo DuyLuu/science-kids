@@ -54,6 +54,7 @@ PORT=3208 npx playwright test e2e/208/a11y.spec.ts --workers=1 --output=test-res
 PORT=3208 npx playwright test e2e/208/network.spec.ts --workers=1 --output=test-results/208-tmp
 PORT=3208 npx playwright test e2e/208/leftovers.spec.ts --workers=1 --output=test-results/208-tmp
 PORT=3208 npx playwright test e2e/208/round2.spec.ts --workers=1 --output=test-results/208-tmp      # giữ Enter, chuyển trang, máy hẹp (khoảng 25 phút)
+PORT=3208 npx playwright test e2e/195 e2e/211 --workers=1 --output=test-results/208-tmp                 # chín cảnh động; `195/labels` đo nhãn ở 7 cỡ màn (khoảng 16 phút)
 ```
 
 ## Chỗ cắm của các ticket
