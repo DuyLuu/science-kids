@@ -131,10 +131,11 @@ final class SK213DoubleCheckUITests: XCTestCase {
         XCTAssertTrue(app.buttons["lesson.choice.w1_wells"].waitForExistence(timeout: 20), "w1; \(A2Lesson.screenNow(app))")
         let w1 = ["w1_wells", "w1_fields", "w1_cars", "w1_books"]
         func places(_ app: XCUIApplication) -> [CGPoint] { w1.map { app.buttons["lesson.choice.\($0)"].frame.origin } }
-        let before = places(app)
         pick(app, "w1_cars", "w1_books")
         app.buttons["lesson.check"].firstMatch.tap()
         assertOneTry(app, "w1")
+        // SK-216: the page stands at the slip, right after the try and when opened again.
+        let before = places(app)
 
         app = reopen(app, "w1_wells")
         sleep(1)
@@ -162,12 +163,164 @@ final class SK213DoubleCheckUITests: XCTestCase {
         XCTAssertFalse(app.buttons["lesson.check"].exists, "w2: no third try")
         for key in w2 {
             XCTAssertFalse(app.buttons["lesson.choice.\(key)"].isEnabled, "\(key): done")
-            XCTAssertFalse(app.buttons["lesson.choice.\(key)"].isSelected, "\(key): as right after the try")
+            // SK-216: the last try was fish (right) and ant (wrong).
+            XCTAssertEqual(app.buttons["lesson.choice.\(key)"].isSelected, key == "w2_fish", "\(key): the tick")
         }
         sleep(1)
         PackPlay.shot(self, "sk215t-w2-done-reopened")
         A2Lesson.next(app)
 
+        XCTAssertTrue(app.buttons["lesson.choice.w3_sun"].waitForExistence(timeout: 10), "w3")
+        assertNothingChosen(app, ["w3_sun", "w3_candle", "w3_mirror", "w3_stone"], "w3")
+    }
+
+    /// SK-216: a question that is done keeps the tick on the right cards of the last try, right
+    /// after it and when the lesson is opened again; the others have none.
+    /// - w1: right on the first try.
+    /// - w2: both right cards and a wrong one, then one of the right ones alone: out of tries.
+    func testDoneQuestionKeepsTheTicks() throws {
+        continueAfterFailure = true
+        let catalog = try StringCatalog.load()
+        func assertTicks(_ app: XCUIApplication, _ cards: [(key: String, tick: Bool, mark: String?)], _ what: String) {
+            for card in cards {
+                let button = app.buttons["lesson.choice.\(card.key)"].firstMatch
+                XCTAssertEqual(button.isSelected, card.tick, "\(what): the tick of \(card.key)")
+                XCTAssertEqual(button.value as? String ?? "", card.mark.map { catalog.value(of: $0).en } ?? "", "\(what): \(card.key) read as")
+            }
+        }
+        var app = launchFixture(reset: true)
+        XCTAssertTrue(app.buttons["lesson.choice.w1_wells"].waitForExistence(timeout: 20), "w1; \(A2Lesson.screenNow(app))")
+        let w1: [(key: String, tick: Bool, mark: String?)] = [
+            ("w1_wells", true, "lesson.mark.correct"), ("w1_fields", true, "lesson.mark.correct"), ("w1_cars", false, nil), ("w1_books", false, nil),
+        ]
+        pick(app, "w1_wells", "w1_fields")
+        app.buttons["lesson.check"].firstMatch.tap()
+        A2Lesson.waitResult(app, "w1")
+        assertTicks(app, w1, "w1 right")
+        app = reopen(app, "w1_wells")
+        A2Lesson.waitResult(app, "w1 reopened")
+        assertTicks(app, w1, "w1 reopened")
+        sleep(1)
+        PackPlay.shot(self, "sk216-w1-right-reopened")
+        A2Lesson.next(app)
+
+        let w2: [(key: String, tick: Bool, mark: String?)] = [
+            ("w2_fish", true, "lesson.mark.answer"), ("w2_duck", false, "lesson.mark.answer"), ("w2_hen", false, "lesson.mark.wrong"), ("w2_ant", false, nil),
+        ]
+        pick(app, "w2_fish", "w2_duck", "w2_hen")
+        app.buttons["lesson.check"].firstMatch.tap()
+        assertOneTry(app, "w2")
+        A2Lesson.tap(app, "lesson.choice.w2_duck")
+        XCTAssertFalse(app.buttons["lesson.choice.w2_duck"].isSelected, "w2: duck taken out")
+        app.buttons["lesson.check"].firstMatch.tap()
+        A2Lesson.waitResult(app, "w2")
+        assertTicks(app, w2, "w2 out of tries")
+        sleep(1)
+        PackPlay.shot(self, "sk216-w2-out-of-tries")
+        app = reopen(app, "w2_fish")
+        A2Lesson.waitResult(app, "w2 reopened")
+        assertTicks(app, w2, "w2 reopened")
+        sleep(1)
+        PackPlay.shot(self, "sk216-w2-out-of-tries-reopened")
+    }
+
+    /// SK-216: a question opened again with a try left shows its slip whole, at the place it has
+    /// right after the wrong try: w1 (cards with the check button under them) in English and in
+    /// Vietnamese, then q2 (three photos, answered by a tap).
+    func testReopenedQuestionShowsTheWholeSlip() throws {
+        continueAfterFailure = true
+        func assertSlip(_ app: XCUIApplication, live: CGRect?, _ what: String) -> CGRect {
+            let hint = A2Lesson.element(app, "lesson.hint").frame
+            // The paper around the words: the mascot (44) or the words, and 12 above and below.
+            let bottom = hint.midY + max(hint.height, 44) / 2 + 12
+            let check = app.buttons["lesson.check"].firstMatch
+            let edge = check.exists ? check.frame.minY : app.windows.firstMatch.frame.maxY
+            print("SK-216 \(what): words \(hint), slip to \(bottom), edge \(edge)")
+            XCTAssertLessThanOrEqual(bottom, edge + 1, "\(what): the slip is hidden")
+            if let live { XCTAssertEqual(hint.minY, live.minY, accuracy: 1, "\(what): not where it was after the try") }
+            return hint
+        }
+        for (mode, language) in [("vi_first", "vi"), ("bilingual", "en")] {
+            var app = launchFixture(reset: true, mode: mode, language: language)
+            XCTAssertTrue(app.buttons["lesson.choice.w1_wells"].waitForExistence(timeout: 20), "w1; \(A2Lesson.screenNow(app))")
+            pick(app, "w1_cars", "w1_books")
+            app.buttons["lesson.check"].firstMatch.tap()
+            assertOneTry(app, "w1")
+            let live = assertSlip(app, live: nil, "w1 \(language), after the try")
+            app = reopen(app, "w1_wells", mode: mode, language: language)
+            sleep(1)
+            _ = assertSlip(app, live: live, "w1 \(language), reopened")
+            PackPlay.shot(self, "sk216-w1-slip-reopened-\(language)")
+            guard language == "en" else {
+                app.terminate()
+                continue
+            }
+            for (keys, what, explanation) in [
+                (["w1_wells", "w1_fields"], "w1", "Yes! Wells and fields hold the water."),
+                (["w2_fish", "w2_duck"], "w2", "Yes! Fish and ducks swim."),
+                (["w3_sun", "w3_candle"], "w3", "Yes! The Sun and a candle give light."),
+            ] {
+                for key in keys { pick(app, key) }
+                app.buttons["lesson.check"].firstMatch.tap()
+                assertRight(app, what, explanation)
+            }
+            A2Lesson.learnToQuiz(app)
+            A2Lesson.tap(app, "lesson.bank.q1_air", timeout: 10)
+            assertRight(app, "q1", "We need air to breathe.")
+            A2Lesson.tap(app, "lesson.choice.q2_hand", timeout: 10)
+            assertOneTry(app, "q2")
+            let photo = assertSlip(app, live: nil, "q2, after the try")
+            app = reopen(app, "q2_brain", mode: mode, language: language)
+            sleep(1)
+            _ = assertSlip(app, live: photo, "q2, reopened")
+            PackPlay.shot(self, "sk216-q2-slip-reopened")
+        }
+    }
+
+    /// Tester SK-216: right on the second try. The ticks, the values read and the dead cards, at
+    /// once and when opened again.
+    /// - w1: a right and a wrong card, then the two right ones.
+    /// - w2: every right card and a wrong one, then checked as left.
+    func testSecondTryRightKeepsTheTicks() throws {
+        continueAfterFailure = true
+        let catalog = try StringCatalog.load()
+        func assertCards(_ app: XCUIApplication, _ cards: [(key: String, tick: Bool, mark: String?)], _ what: String) {
+            for card in cards {
+                let button = app.buttons["lesson.choice.\(card.key)"].firstMatch
+                XCTAssertEqual(button.isSelected, card.tick, "\(what): the tick of \(card.key)")
+                XCTAssertEqual(button.value as? String ?? "", card.mark.map { catalog.value(of: $0).en } ?? "", "\(what): \(card.key) read as")
+                XCTAssertFalse(button.isEnabled, "\(what): \(card.key) takes no tap")
+            }
+        }
+        var app = launchFixture(reset: true)
+        XCTAssertTrue(app.buttons["lesson.choice.w1_wells"].waitForExistence(timeout: 20), "w1; \(A2Lesson.screenNow(app))")
+        for (question, first, second, cards) in [
+            ("w1", ["w1_wells", "w1_cars"], ["w1_fields"], [
+                ("w1_wells", true, "lesson.mark.correct"), ("w1_fields", true, "lesson.mark.correct"),
+                ("w1_cars", false, "lesson.mark.wrong"), ("w1_books", false, nil),
+            ] as [(String, Bool, String?)]),
+            ("w2", ["w2_fish", "w2_duck", "w2_hen"], [], [
+                ("w2_fish", true, "lesson.mark.correct"), ("w2_duck", true, "lesson.mark.correct"),
+                ("w2_hen", false, "lesson.mark.wrong"), ("w2_ant", false, nil),
+            ]),
+        ] {
+            let expected = cards.map { (key: $0.0, tick: $0.1, mark: $0.2) }
+            for key in first { pick(app, key) }
+            app.buttons["lesson.check"].firstMatch.tap()
+            assertOneTry(app, question)
+            for key in second { pick(app, key) }
+            app.buttons["lesson.check"].firstMatch.tap()
+            A2Lesson.waitResult(app, "\(question): right on the second try")
+            sleep(1)
+            assertCards(app, expected, "\(question) second try")
+            PackPlay.shot(self, "sk216t-\(question)-second-right")
+            app = reopen(app, expected[0].key)
+            A2Lesson.waitResult(app, "\(question) reopened")
+            sleep(1)
+            assertCards(app, expected, "\(question) reopened")
+            PackPlay.shot(self, "sk216t-\(question)-second-right-reopened")
+            A2Lesson.next(app)
+        }
         XCTAssertTrue(app.buttons["lesson.choice.w3_sun"].waitForExistence(timeout: 10), "w3")
         assertNothingChosen(app, ["w3_sun", "w3_candle", "w3_mirror", "w3_stone"], "w3")
     }
@@ -179,10 +332,10 @@ final class SK213DoubleCheckUITests: XCTestCase {
         XCTAssertFalse(app.buttons["lesson.check"].firstMatch.isEnabled, "\(what): check waits", file: file, line: line)
     }
 
-    private func launchFixture(reset: Bool) -> XCUIApplication {
+    private func launchFixture(reset: Bool, mode: String = "bilingual", language: String = "en") -> XCUIApplication {
         let app = SKApp.make()
-        app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
-                               "-SKTestProfile", "YES", "-SKReduceMotion", "YES",
+        app.launchArguments = ["-AppleLanguages", "(\(language))", "-AppleLocale", language == "vi" ? "vi_VN" : "en_US", "-SKSyncOff", "YES",
+                               "-SKTestProfile", mode, "-SKReduceMotion", "YES",
                                "-SKContentFolder", SK071SortUITests.contentFolder(), "-SKOpenLesson", Self.lessonID]
             + (reset ? ["-SKResetProfile", "YES"] : []) + LearnGate.off
         app.launch()
@@ -191,11 +344,11 @@ final class SK213DoubleCheckUITests: XCTestCase {
 
     /// Closes the lesson with its button, quits the app and opens the lesson again; `key` is a card
     /// of the question the child left.
-    private func reopen(_ app: XCUIApplication, _ key: String) -> XCUIApplication {
+    private func reopen(_ app: XCUIApplication, _ key: String, mode: String = "bilingual", language: String = "en") -> XCUIApplication {
         A2Lesson.tap(app, "lesson.back")
         XCTAssertTrue(app.buttons["lesson.choice.\(key)"].waitForNonExistence(timeout: 5), "the lesson did not close; \(A2Lesson.screenNow(app))")
         app.terminate()
-        let again = launchFixture(reset: false)
+        let again = launchFixture(reset: false, mode: mode, language: language)
         XCTAssertTrue(again.buttons["lesson.choice.\(key)"].waitForExistence(timeout: 20), "the same question; \(A2Lesson.screenNow(again))")
         return again
     }

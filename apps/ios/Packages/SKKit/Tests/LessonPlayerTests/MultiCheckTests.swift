@@ -89,15 +89,31 @@ import Testing
         #expect(again.submit(wrong, for: w2, in: .warmup) == .done(correct: false, firstTry: false, last: wrong))
     }
 
-    /// Nothing is chosen for the child before a try, once the question is done, when every pick was
-    /// wrong, or in another format.
+    /// SK-216: once done, right or out of tries, the right cards of the last try keep their tick; a
+    /// right card of an earlier try, taken out since, has none.
+    @Test func aDoneQuestionKeepsTheRightPicksOfTheLastTry() throws {
+        let harness = try SessionHarness(lesson: MultiInstructionTests.fixture())
+        defer { harness.cleanUp() }
+        let first = harness.session()
+        let w1 = first.warmupItems[0], w2 = first.warmupItems[1]
+        first.submit(.selectedSet(["w1_wells", "w1_fields"]), for: w1, in: .warmup)
+        first.submit(.selectedSet(["w2_fish", "w2_duck", "w2_hen"]), for: w2, in: .warmup)
+        first.submit(.selectedSet(["w2_fish"]), for: w2, in: .warmup)
+        for session in [first, harness.session()] {
+            #expect(MultiCheck.kept(w1, status: session.status(of: w1, in: .warmup)) == ["w1_wells", "w1_fields"])
+            #expect(session.status(of: w2, in: .warmup) == .done(correct: false, firstTry: false, last: .selectedSet(["w2_fish"])))
+            #expect(MultiCheck.kept(w2, status: session.status(of: w2, in: .warmup)) == ["w2_fish"])
+        }
+        let wrongLast = QuestionStatus.done(correct: false, firstTry: false, last: .selectedSet(["w1_cars", "w1_wells"]))
+        #expect(MultiCheck.kept(w1, status: wrongLast) == ["w1_wells"], "no tick on a wrong card")
+    }
+
+    /// Nothing is chosen for the child before a try, when every pick was wrong, or in another
+    /// format.
     @Test func nothingElseIsKept() throws {
         let lesson = try MultiInstructionTests.fixture()
         let item = lesson.warmup[0]
-        let right = Try.selectedSet(["w1_wells", "w1_fields"])
         #expect(MultiCheck.kept(item, status: .open) == [])
-        #expect(MultiCheck.kept(item, status: .done(correct: true, firstTry: false, last: right)) == [])
-        #expect(MultiCheck.kept(item, status: .done(correct: false, firstTry: false, last: .selectedSet(["w1_wells"]))) == [])
         #expect(MultiCheck.kept(item, status: .retry(last: .selectedSet(["w1_cars", "w1_books"]))) == [])
         let fill = try #require(lesson.quiz.first { $0.format == "fill_blank_bank" })
         #expect(MultiCheck.kept(fill, status: .retry(last: .filled(["q1_toys"]))) == [])

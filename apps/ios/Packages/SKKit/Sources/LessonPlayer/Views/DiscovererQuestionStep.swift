@@ -95,8 +95,8 @@ struct DiscovererQuestionStep: View {
 
     /// The card whose name is being read, before its result shows.
     @State private var naming: String?
-    /// multi_choice: the cards chosen and not checked yet; on a question opened again with a try
-    /// left, the right ones of that try (SK-215).
+    /// multi_choice: the cards chosen and not checked yet; after a try, and on a question opened
+    /// again, the right ones of the last try (`MultiCheck.kept`).
     @State private var chosen: [String]
     /// multi_choice (SK-213): a check was made less than `MultiCheck.recheck` ago.
     @State private var settling = false
@@ -135,8 +135,9 @@ struct DiscovererQuestionStep: View {
     /// The phone's room for the selected ring; none in an iPad zone (SK-112 T11, D).
     private var trailingInset: CGFloat { metrics.ipadZones == nil ? metrics.gridTrailingInset : 0 }
 
-    /// Where the screen scrolls after a try: the slip after a wrong try with a try left, the
-    /// bottom of the answers once done, so the result sheet never hides the card with the name.
+    /// Where the screen scrolls after a try, and stands when the question is opened again
+    /// (SK-216): the slip after a wrong try with a try left, the bottom of the answers once done,
+    /// so the result sheet never hides the card with the name. No try yet: the top.
     private enum ScrollMark: Hashable { case answers, slip }
 
     private var scrollTarget: ScrollMark? {
@@ -192,12 +193,14 @@ struct DiscovererQuestionStep: View {
                     .id(ScrollMark.slip)
                 }
             }
-            .onChange(of: scrollTarget) { _, target in
+            .onChange(of: scrollTarget, initial: true) { before, target in
                 guard let target else { return }
+                // The first call, as the screen opens, has no change: no glide then.
+                let opening = before == target
                 Task { @MainActor in
                     // After the sheet or the slip is laid out, so the inset is known.
                     try? await Task.sleep(for: .milliseconds(80))
-                    withAnimation(MotionPolicy.animation(.easeInOut(duration: Tokens.Motion.Preset.slide.duration), reduced: reduced)) {
+                    withAnimation(MotionPolicy.animation(.easeInOut(duration: Tokens.Motion.Preset.slide.duration), reduced: reduced || opening)) {
                         proxy.scrollTo(target, anchor: .bottom)
                     }
                 }
@@ -795,7 +798,8 @@ struct DiscovererQuestionStep: View {
 
     /// multi choice: chosen cards wear the vàng hoè ring while editing; after a wrong check only
     /// the wrong ones peel (the right ones stay chosen, the missing ones do not show); done: the
-    /// right cards in lá tre, or on vàng hoè nhạt when out of tries.
+    /// right cards in lá tre, or on vàng hoè nhạt when out of tries, with the tick on those the
+    /// child had chosen.
     private func multiLook(_ option: QuizItem.ChoiceOption) -> ExplorerCardLook {
         let wrongTried = Set(tries.flatMap { attempt -> [String] in
             if case .selectedSet(let keys) = attempt { return keys } else { return [] }
@@ -1082,15 +1086,9 @@ struct DiscovererQuestionStep: View {
         guard session.tries(for: item, in: phase).count > before else { return }
         if name != nil { naming = pick }
         speech?.play(session.explorerAnswerUtterance(item, name: name, status: after))
-        switch after {
-        case .retry:
-            // multi choice keeps the right cards chosen; a fill starts again from empty blanks.
-            chosen = MultiCheck.kept(item, status: after)
-            placed = []
-        case .done, .open:
-            chosen = []
-            placed = []
-        }
+        // multi choice keeps the right cards chosen; a fill starts again from empty blanks.
+        chosen = MultiCheck.kept(item, status: after)
+        placed = []
     }
 }
 

@@ -28,11 +28,12 @@ enum MultiCheck {
         return settling ? .settling : nil
     }
 
-    /// The cards still chosen while a try is left: the right ones of the last try (web:
-    /// `keptRight`). Same after the wrong try and when the lesson is opened again (SK-215): the
-    /// tries are in the progress file, the picks are not. Nothing before a try or once done.
+    /// The cards still chosen after a try: the right ones of the last try (web: `keptRight`), with
+    /// a try left and once done (SK-216: the ticks say which right cards the child found). Same
+    /// after the try and when the lesson is opened again (SK-215): the tries are in the progress
+    /// file, the picks are not. Nothing before a try.
     static func kept(_ item: QuizItem, status: QuestionStatus) -> [String] {
-        guard case .multiChoice(let choice) = item.answer, case .retry(last: .selectedSet(let last)) = status else { return [] }
+        guard case .multiChoice(let choice) = item.answer, case .selectedSet(let last)? = status.lastTry else { return [] }
         let right = Set(choice.options.filter(\.correct).map(\.key))
         return last.filter(right.contains)
     }

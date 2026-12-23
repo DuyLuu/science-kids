@@ -234,7 +234,7 @@ final class OnboardingUITests: XCTestCase {
     /// `AppModelTests.settingsRowSaysWhatIsHeard`.
     func testSettingsRowSaysTheVoiceInUse() throws {
         let catalog = try StringCatalog.load()
-        for (mode, voice, row, language) in [("bilingual", "vi", "both", "en"), ("vi_first", "both", "vi", "vi")] {
+        for (mode, voice, row, language) in [("bilingual", "vi", "both", "en"), ("bilingual", "vi", "both", "vi"), ("vi_first", "both", "vi", "vi")] {
             func text(_ key: String) -> String {
                 let value = catalog.value(of: key)
                 return language == "vi" ? value.vi : value.en
