@@ -689,7 +689,7 @@ image.alt.vi: Các hòn đảo ở vịnh Hạ Long
   - quả địa cầu và Trái Đất (`explore_globe`, từ `surface`, câu q5) quay về phía Đại Tây Dương hoặc châu Phi, không thấy vùng Đông Nam Á, kể cả ở mép ảnh; ảnh quả địa cầu đang quay thì phần nhoè không tính;
   - không dùng ảnh vệ tinh chụp vùng bờ biển Việt Nam (`explore_water` chụp từ máy bay hoặc flycam).
 
-  Bản đồ Việt Nam ở bài hai (`explore_vietnam`).
+  Bài hai cũng không còn bản đồ (Duy chốt 23/12: ô `explore_vietnam` dùng ảnh phong cảnh).
 - **Phần nước phải nhiều hơn rõ** trong ảnh `surface`, `explore_globe` và `explore_water`, vì đó là ý chính ba và là bằng chứng của câu sáu.
 - **Tám ảnh ở kệ Chơi** cùng kiểu chụp (từ xa, nhìn ngang hoặc hơi từ trên cao); mỗi ảnh một nơi; nhìn là biết nước hay đất. *(SK-079: kệ khay đã bỏ; tám ảnh giữ nguyên, nay là ba ảnh giỏ, hai thẻ, và ba ảnh chỉ còn ở Quiz hay bài khác. Các dòng dưới vẫn đúng cho từng ảnh.)*
   - Hòn đảo phải thấy rõ nước bao quanh cả bốn phía (đây là bẫy có chủ ý).

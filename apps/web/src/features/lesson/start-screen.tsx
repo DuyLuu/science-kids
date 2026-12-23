@@ -79,12 +79,13 @@ export function StartScreen({
               ref={button}
               type="button"
               className={cx(s.button, 'sk-motion-nudge')}
-              aria-label={t('web.start.a11y {0}', [name.text])}
+              // The word shown first: voice control finds the button by it.
+              aria-label={`${t(word)}${both ? ` ${translate(word, other)}` : ''}. ${t('web.start.a11y {0}', [name.text])}`}
               onClick={onStart}
             >
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5 20.5 12 6 20.5z" fill="currentColor" /></svg>
               <span className={s.label}>
-                <span>{t(word)}</span>
+                <span>{t(word)}</span>{' '}
                 {both && <span className={s.labelSecond} lang={other}>{translate(word, other)}</span>}
               </span>
             </button>

@@ -17,6 +17,7 @@ import { ContentPicture, cx, IconButton, PaperIcon, PaperTag, SecondVoiceButton 
 import { Companion, FactNote, NextButton, PageDots } from '../lesson/parts.tsx';
 import type { LessonContext } from '../lesson/registry.ts';
 import { useOpeningSpeech } from '../lesson/use-opening-speech.ts';
+import { carryFocus } from '../quiz/keys.ts';
 import { drawnPages, openingPage, swipeDirection } from './pages.ts';
 import s from './learn.module.css';
 
@@ -131,6 +132,8 @@ export function Learn({ ctx }: { ctx: LessonContext }) {
 
   const last = index === pages.length - 1;
   const complete = learnComplete(session);
+  // A page of another kind draws its own way on.
+  useEffect(carryFocus, [index]);
   const go = useCallback((to: number) => setTurn((now) => ({ index: to, by: to > now.index ? 1 : -1 })), []);
   const forward = () => {
     if (!last) return go(index + 1);
@@ -146,7 +149,7 @@ export function Learn({ ctx }: { ctx: LessonContext }) {
   const button = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const key = (event: KeyboardEvent) => {
-      if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+      if (event.defaultPrevented || event.repeat || event.altKey || event.ctrlKey || event.metaKey) return;
       if ((event.target as HTMLElement).closest('input, select, textarea, [role="slider"]')) return;
       if (event.key === 'ArrowLeft' && index > 0) go(index - 1);
       else if (event.key === 'ArrowRight' && !last) button.current?.querySelector('button')?.click();
@@ -182,7 +185,11 @@ export function Learn({ ctx }: { ctx: LessonContext }) {
   const slide = cx(s.slide, turn.by < 0 && s.back);
 
   return (
-    <div className={s.learn} data-fill="screen" data-page={page.kind} {...swipe}>
+    <div
+      className={s.learn} data-fill="screen" data-page={page.kind} {...swipe}
+      // Holding a key turns one page.
+      onKeyDownCapture={(e) => e.key === 'Enter' && e.repeat && e.preventDefault()}
+    >
       {page.kind === 'scene' && Scene ? (
         <div className={cx(s.scene, slide)} key={index}>
           <Scene

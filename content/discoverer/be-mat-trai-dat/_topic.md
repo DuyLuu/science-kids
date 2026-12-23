@@ -244,7 +244,7 @@ capstone: true
   - bài năm: máy đo động đất.
 - **Bài 2:**
   - Vùng biển của Việt Nam: tiếng Việt gọi "Biển Đông", tiếng Anh gọi "the East Sea".
-  - **Bản đồ** (Duy chốt 9/11, thay lưu ý cũ "không vẽ bản đồ khu vực"): hình có bản đồ hoặc quả địa cầu thấy vùng Đông Nam Á thì vẽ theo bản đồ chuẩn của Nhà nước, thể hiện đủ chủ quyền, kể cả quần đảo Hoàng Sa, Trường Sa. `image.brief` ghi rõ yêu cầu này và gắn [CẦN KIỂM] để người duyệt pháp lý xem trước khi phát hành. Bài hai có đúng một hình như vậy (`explore_vietnam`); mọi quả địa cầu khác của chủ đề quay để không thấy vùng Đông Nam Á.
+  - **Bản đồ** (Duy chốt 9/11, thay lưu ý cũ "không vẽ bản đồ khu vực"): hình có bản đồ hoặc quả địa cầu thấy vùng Đông Nam Á thì vẽ theo bản đồ chuẩn của Nhà nước, thể hiện đủ chủ quyền, kể cả quần đảo Hoàng Sa, Trường Sa. `image.brief` ghi rõ yêu cầu này và gắn [CẦN KIỂM] để người duyệt pháp lý xem trước khi phát hành. Từ 23/12 chủ đề không còn hình như vậy (ô `explore_vietnam` ở bài hai đổi sang ảnh phong cảnh, Duy chốt); mọi quả địa cầu của chủ đề quay để không thấy vùng Đông Nam Á.
   - **Số châu lục, đại dương** (Duy chốt 9/11): dạy bảy châu lục và năm đại dương theo sách tiếng Anh, kèm một câu nói sách ở trường có thể chia khác. Quiz không hỏi con số.
   - Ý "các đại dương nối liền với nhau": bài hai chưa dùng (chỉ ở gợi ý hình cho màn tóm tắt).
   - Không đưa diện tích hay độ sâu nếu chưa có người kiểm.
@@ -273,7 +273,7 @@ capstone: true
 
 **Đã chốt** (Duy 9/11, SK-031, Quyết định đã ghi)
 1. **Số châu lục và đại dương ở bài hai:** theo sách tiếng Anh, bảy châu lục và năm đại dương, kèm một câu nói sách ở trường có thể chia khác (ô `explore_more_oceans` của bài hai). Quiz không hỏi con số. [CẦN KIỂM] Sách giáo khoa hiện hành dạy mấy châu lục, mấy đại dương, để câu "sách ở trường có thể chia khác" đúng với điều bé học ở lớp.
-2. **Bản đồ:** hình có bản đồ hoặc quả địa cầu thấy vùng Đông Nam Á thì vẽ theo bản đồ chuẩn của Nhà nước, thể hiện đủ chủ quyền, kể cả quần đảo Hoàng Sa, Trường Sa; người duyệt pháp lý xem trước khi phát hành [CẦN KIỂM]. Cả chủ đề chỉ có một hình như vậy (`explore_vietnam` ở bài hai). Mọi quả địa cầu và hình Trái Đất khác quay để không thấy vùng Đông Nam Á.
+2. **Bản đồ:** hình có bản đồ hoặc quả địa cầu thấy vùng Đông Nam Á thì vẽ theo bản đồ chuẩn của Nhà nước, thể hiện đủ chủ quyền, kể cả quần đảo Hoàng Sa, Trường Sa; người duyệt pháp lý xem trước khi phát hành [CẦN KIỂM]. Từ 23/12 chủ đề không còn hình như vậy (ô `explore_vietnam` ở bài hai đổi sang ảnh phong cảnh, Duy chốt). Mọi quả địa cầu và hình Trái Đất quay để không thấy vùng Đông Nam Á.
 3. **Đổi tên bài một** thành "Land and water on Earth · Đất và nước trên Trái Đất": đồng ý.
 
 **Còn mở** (đề xuất, chờ PM hoặc Duy)

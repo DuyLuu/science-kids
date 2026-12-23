@@ -184,6 +184,7 @@ button.basket { cursor: pointer; }
 .lidPaper { position: absolute; inset: 0; border-radius: 50%; background: var(--sk-color-palette-giay); box-shadow: var(--sk-shadow-paper-3); }
 .lidSeal { position: absolute; left: 50%; top: 50%; translate: -50% -50%; }
 .slip { position: absolute; z-index: 3; left: 0; top: -20px; padding: var(--sk-space-s2) var(--sk-space-s6); border-radius: var(--sk-radius-tag); background: var(--sk-color-role-surface-paper); box-shadow: var(--sk-shadow-paper-2); }
+.slip::before { content: attr(data-slip); }
 .overMark { position: absolute; z-index: 3; right: -4px; top: -8px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: var(--sk-radius-tag); background: var(--sk-color-role-state-current); }
 
 /* ---- Baskets and shelf ---- */
@@ -237,7 +238,8 @@ button.basket { cursor: pointer; }
   .sort {
     display: grid;
     grid-template-columns: min(var(--sk-layout-web-play-column-width), 40%) minmax(0, 1fr);
-    grid-template-rows: auto minmax(0, 1fr);
+    /* With large text the words and the baskets need more than the window: the step scrolls. */
+    grid-template-rows: auto minmax(min-content, 1fr);
     grid-template-areas: 'words content' 'stage content';
     column-gap: var(--sk-space-s32);
   }

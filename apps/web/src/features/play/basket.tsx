@@ -13,6 +13,12 @@ import s from './play.module.css';
 export type Group = SortIntoGroups['groups'][number];
 export type Card = SortIntoGroups['items'][number];
 
+/** The words on the basket, in their order: one language, or both in "Cả hai". */
+export function basketName(group: Group, mode: LanguageMode, kind: 'sentence' | 'name' = 'sentence') {
+  const { text, second } = spoken(group.label, mode, kind);
+  return second ? `${text} ${second.text}` : text;
+}
+
 export function Basket({
   group, cards, assets, mode, size, nameKind = 'sentence', lit, dim, over, closed, slip, label, onClick, className, children, ...rest
 }: {
@@ -31,7 +37,7 @@ export function Basket({
   closed?: boolean;
   /** "1/3" over its top. */
   slip?: string;
-  /** Read by a screen reader. */
+  /** Read by a screen reader; holds `basketName`, which voice control finds it by. */
   label: string;
   onClick?(event: MouseEvent): void;
   className?: string;
@@ -74,7 +80,7 @@ export function Basket({
         </span>
         {size !== 'mini' && (
           <span className={s.basketName} style={{ color: `var(--sk-color-role-text-on-content-${color})` }}>
-            <span className={s.basketMain} data-fit>{name.text}</span>
+            <span className={s.basketMain} data-fit>{name.text}</span>{' '}
             {name.second && <span className={s.basketSecond} data-fit lang={name.second.lang}>{name.second.text}</span>}
           </span>
         )}
@@ -85,7 +91,8 @@ export function Basket({
           <span className={s.lidSeal}><Seal tone="correct" size="medium" icon="check" /></span>
         </span>
       )}
-      {slip && <span className={cx('sk-type-label', s.slip)} aria-hidden="true">{slip}</span>}
+      {/* Printed by the style sheet: "Basket 1 of 3" is already in the name. */}
+      {slip && <span className={cx('sk-type-label', s.slip)} data-slip={slip} aria-hidden="true" />}
       {over && <span className={s.overMark} aria-hidden="true"><PaperIcon name="check" size={18} /></span>}
       {children}
     </Root>

@@ -184,17 +184,22 @@ function LessonRow({
   const t = useT();
   const speech = useSpeech();
   const going = state.kind === 'inProgress';
-  const label = state.kind === 'done' ? t('topic.lesson.done_a11y', [number, title, state.stars])
-    : going ? t('topic.lesson.open_a11y', [number, title, minutes])
-      : isNext ? t('topic.lesson.next_a11y', [number, title, minutes])
-        : t('topic.lesson.ready_a11y', [number, title, minutes]);
+  const tag = isNext && t(going ? 'topic.lesson.tag_going' : 'topic.lesson.tag_next');
+  const status = state.kind === 'done' ? t('topic.lesson.number_done', [number])
+    : going && !isNext ? t('topic.lesson.number_going', [number])
+      : t('topic.lesson.number_min', [number, minutes]);
+  // The words shown, in their order (voice control finds the row by them), then the stars.
+  const label = [
+    tag, title, status, experimentSaved && t('topic.lesson.experiment_saved'),
+    state.kind === 'done' && t('home.journey.stars_a11y', [state.stars]),
+  ].filter((part) => typeof part === 'string').map((part) => (/[.?!…]$/.test(part) ? part : `${part}.`)).join(' ');
   return (
     <Link
       href={`/lesson/?id=${id}`}
       // Inside the click: the lesson may then read by itself.
       onClick={() => speech.unlock()}
       className={cx(s.row, isNext && s.next)}
-      aria-label={experimentSaved ? `${label}. ${t('topic.lesson.experiment_saved')}` : label}
+      aria-label={label}
       data-lesson={number}
     >
       <span className={s.thumb} aria-hidden="true">
@@ -202,11 +207,11 @@ function LessonRow({
         {state.kind === 'done' && <span className={s.done}><Seal tone="correct" size="small" icon="check" /></span>}
       </span>
       <span className={s.text} aria-hidden="true">
-        {isNext && <PaperTag variant="eyebrow">{t(going ? 'topic.lesson.tag_going' : 'topic.lesson.tag_next')}</PaperTag>}
-        <span className={s.name}>{title}</span>
+        {tag && <PaperTag variant="eyebrow">{tag}</PaperTag>}{' '}
+        <span className={s.name}>{title}</span>{' '}
         {state.kind === 'done' ? (
           <span className={cx('sk-type-caption', s.soft, s.status)}>
-            {t('topic.lesson.number_done', [number])}
+            {status}
             <span className={s.stars}>
               {[0, 1, 2].map((i) => (
                 <PaperIcon key={i} name="star" size={14} color={i < state.stars ? 'var(--sk-color-role-state-current)' : 'var(--sk-color-role-surface-inactive)'} />
@@ -215,9 +220,10 @@ function LessonRow({
           </span>
         ) : (
           <span className={cx('sk-type-caption', going && !isNext ? s.accent : s.soft)}>
-            {going && !isNext ? t('topic.lesson.number_going', [number]) : t('topic.lesson.number_min', [number, minutes])}
+            {status}
           </span>
         )}
+        {' '}
         {experimentSaved && <span className={cx('sk-type-caption-s', s.saved)}>{t('topic.lesson.experiment_saved')}</span>}
       </span>
       {isNext && (

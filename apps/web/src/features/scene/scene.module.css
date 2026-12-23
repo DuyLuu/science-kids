@@ -21,7 +21,9 @@
   padding: var(--sk-space-s8) 0;
   background: var(--sk-color-role-bg-screen);
 }
-.footer > div > :last-child { min-width: min(132px, 100%); }
+/* The arrow keeps its touch area: on a very narrow window it takes a line of its own. It is not the
+   last child, a line for screen readers follows it. */
+.footer > div > button { min-width: min(var(--sk-age-touch-target) + 16px, 100%); }
 
 /* ---- The guess ---- */
 .question {

@@ -13,7 +13,7 @@ import { spoken } from '../../i18n/spoken.ts';
 import { ContentPicture, cx, IconButton } from '../../ui/index.ts';
 import { NextButton, Speakers } from '../lesson/parts.tsx';
 import type { LessonContext } from '../lesson/registry.ts';
-import { Basket, type Card, type Group } from './basket.tsx';
+import { Basket, basketName, type Card, type Group } from './basket.tsx';
 import { fly, useDrag } from './drag.ts';
 import { after, byKeyboard, useLaterFocus } from './focus.ts';
 import { useGuard, useSettledRoot } from './guard.ts';
@@ -100,7 +100,8 @@ export function AllBaskets({ block, ctx }: { block: SortIntoGroups; ctx: LessonC
   const inside = (group: Group) => board.placed.filter((p) => p.group === group.key).map((p) => block.items.find((i) => i.key === p.item)!);
   const basketLabel = (group: Group) => {
     const cards = inside(group);
-    return cards.length ? t('lesson.play.a11y.basket_with', [name(group), cards.map(name).join('; ')]) : t('lesson.play.a11y.basket_empty', [name(group)]);
+    const shown = basketName(group, languageMode);
+    return cards.length ? t('lesson.play.a11y.basket_with', [shown, cards.map(name).join('; ')]) : t('lesson.play.a11y.basket_empty', [shown]);
   };
 
   const text = hint ? appLine(speechContext, sortHintKey(session, hint)) : sortBubble(session, speechContext) ?? block.messages.start;

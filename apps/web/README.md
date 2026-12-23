@@ -43,6 +43,19 @@ node e2e/208/ios/compare.mjs /tmp/sk208-ios/sk
 node e2e/208/ios/compare.mjs /tmp/sk208-ios/sk --records test-results/208-full
 ```
 
+Phần B (kết quả ghi vào `test-results/208-b/`):
+
+```sh
+# Bản không debug ở 3209: bàn phím, giảm chuyển động, riêng tư, số nền
+PORT=3209 npx playwright test e2e/208/journeys.spec.ts --workers=1 --output=test-results/208-tmp
+PORT=3209 npx playwright test e2e/208/baseline.spec.ts --workers=1 --output=test-results/208-tmp   # khoảng 12 phút
+# Bản debug ở 3208 (tắt 3209 trước): axe và chữ 200%, mạng và lưu trữ, việc cũ để lại
+PORT=3208 npx playwright test e2e/208/a11y.spec.ts --workers=1 --output=test-results/208-tmp
+PORT=3208 npx playwright test e2e/208/network.spec.ts --workers=1 --output=test-results/208-tmp
+PORT=3208 npx playwright test e2e/208/leftovers.spec.ts --workers=1 --output=test-results/208-tmp
+PORT=3208 npx playwright test e2e/208/round2.spec.ts --workers=1 --output=test-results/208-tmp      # giữ Enter, chuyển trang, máy hẹp (khoảng 25 phút)
+```
+
 ## Chỗ cắm của các ticket
 
 | Việc | File |

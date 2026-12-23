@@ -215,9 +215,9 @@ label.vi: Việt Nam
 color: do_son
 sentence.en: Vietnam is in Asia, next to the East Sea.
 sentence.vi: Việt Nam ở châu Á, bên bờ Biển Đông.
-image.brief: [bản đồ] Bản đồ chính thức của Việt Nam (nguồn nhà nước), không dùng bản đồ nước ngoài, không lấy từ kết quả tìm tự động; thể hiện đầy đủ chủ quyền, có quần đảo Hoàng Sa và quần đảo Trường Sa; khung cắt thấy Việt Nam và Biển Đông, phải thấy trọn cả hai quần đảo; giữ nguyên màu và chữ của bản chính thức, không tô lại. Từ khoá tìm ảnh (EN): Vietnam map official Hoang Sa Truong Sa
-image.alt.en: A map of Vietnam and the East Sea
-image.alt.vi: Bản đồ Việt Nam và Biển Đông
+image.brief: Dùng lại hình của từ `crust` ở bài `be-mat-trai-dat/ben-trong-trai-dat`: vịnh Kỳ Co, Nhơn Lý (Quy Nhơn) nhìn từ trên cao, thấy làng, bãi cát, thuyền và Biển Đông. Từ khoá tìm ảnh (EN): Ky Co bay Quy Nhon Vietnam
+image.alt.en: A village and a beach by the East Sea
+image.alt.vi: Ngôi làng và bãi cát bên bờ Biển Đông
 examples.1.en: Asia
 examples.1.vi: châu Á
 examples.2.en: East Sea
@@ -229,8 +229,7 @@ examples.4.vi: Bra-xin ở Nam Mỹ
 > SK-063 (tester lượt 1, bảng G5 dòng 1): thêm ví dụ ba, bốn, để Việt Nam không là ví dụ duy nhất của ý "một quốc gia nằm trên một châu lục". Nhật Bản đã có ở kệ Chơi (lá cờ, nhóm quốc gia) và lời Na câu q6; ví dụ ba không lộ đáp án câu q6, vì lời Na đã nêu cả hai quốc gia. Bra-xin là ví dụ ở châu lục khác. Khối `explore` lên `version` 2. **Chạy lại `tts`** cho hai ví dụ mới. Nghe thử giọng VI đọc "Bra-xin", giọng EN đọc "Brazil".
 > [CẦN KIỂM] Cách viết tên nước "Bra-xin" theo sách giáo khoa hiện hành (có nơi viết "Brazil", "Braxin").
 > SK-063 (22/11): ô giữ nguyên chữ và hình, làm ví dụ gần nhà (Duy chốt 20/11, bản rà mục 3: "Ô bản đồ Việt Nam giữ làm ví dụ"). Câu của ô không còn là ý chính ba.
-> [CẦN KIỂM] Duyệt pháp lý trước khi phát hành (Duy chốt 9/11): hình này là bản đồ có vùng Đông Nam Á, phải là bản đồ chính thức của Việt Nam, đủ chủ quyền, kể cả quần đảo Hoàng Sa và Trường Sa; người duyệt chốt nguồn bản đồ, khung cắt và chữ trên hình. Đây là hình bản đồ khu vực duy nhất của bài.
-> [CẦN KIỂM] Giấy phép (SK-033): bản đồ của nhà xuất bản nhà nước có thể không mang giấy phép CC0, phạm vi công cộng hay CC BY như quy tắc nguồn ảnh. Cần Duy chốt một cách: xin phép hoặc mua quyền dùng từ đơn vị phát hành; hoặc hoạ sĩ người thật vẽ lại bản đồ đơn giản theo đúng bản đồ chính thức, rồi qua duyệt pháp lý.
+> Duy chốt 23/12 (`docs/cho-duy.md` mục 4): thay bản đồ bằng ảnh phong cảnh Việt Nam cho bản đầu; bài không còn hình bản đồ nào cần duyệt pháp lý. Ảnh có biển để khớp câu "bên bờ Biển Đông"; không lấy Hạ Long vì giống ảnh đảo Cát Bà ở câu q4, không lấy bãi biển Đà Nẵng vì là hình câu q5. Khi có bản đồ nguồn nhà nước với giấy phép rõ, đủ quần đảo Hoàng Sa và Trường Sa, thì có thể đổi lại.
 
 ### new_words
 id: 231208d2-89b8-453b-ba7e-8edee282b910
@@ -287,7 +286,7 @@ color: do_son
 image.brief: [hình ghép] Năm quốc kỳ phạm vi công cộng trên năm cột cờ, nền trời xanh trơn: Jamaica, Colombia, Kenya, Thuỵ Điển, Ấn Độ (trải năm châu lục); không có cờ Việt Nam, không có cờ Nhật Bản (hai cờ đó là thẻ); chỉ cờ quốc gia thành viên Liên Hợp Quốc, không cờ vùng tranh chấp; không có người, toà nhà, biểu ngữ, logo hay chữ. Hình mới của màn giỏ (SK-079, SK-180, SK-181). Từ khoá tìm ảnh (EN): many national flags flagpoles sky
 image.alt.en: Many different flags on poles
 image.alt.vi: Nhiều lá cờ khác nhau trên cột cờ
-> **Ảnh mới.** Giỏ thật cho misconception `continent_is_country` (câu q6). Ô Học không có ảnh quốc gia nào ngoài bản đồ Việt Nam (`explore_vietnam`): không dùng, vì đó là hình bản đồ duy nhất cần duyệt pháp lý của bài, và bản đồ Việt Nam gợi thẳng thẻ cờ Việt Nam. Ảnh nhiều lá cờ cho bé thấy "quốc gia" là một loại nơi có cờ riêng, có rất nhiều quốc gia. **Trạng thái: đã có hình ghép (Duy cho dùng quốc kỳ 15/12, `docs/cho-duy.md` mục 20a, SK-181).** File: nguồn `content/images/own/be-mat-trai-dat/b02-tray.tray_countries.svg`, xuất `content/images/composed/be-mat-trai-dat/cac-chau-luc-va-dai-duong.tray.tray_countries.jpg`. Năm lá cờ Jamaica, Colombia, Kenya, Thuỵ Điển, Ấn Độ lấy nguyên từ Wikimedia Commons (Public domain, chỉ ghi hạn chế `insignia`), đặt trên cột cờ và đồi giấy cắt tự vẽ; nguồn từng lá ở manifest. Lá Canada bị thay vì file dùng ghi thêm `trademarked`. Không dùng ảnh chụp hàng cờ: ảnh hợp giấy phép duy nhất (Allée des Drapeaux, Geneva) có đủ 193 cờ, trong đó có cờ Việt Nam, và nhiều lá bị che. `alt` giữ nguyên. Màu đỏ son như ô Việt Nam ở phần Học (nhóm cũ màu vàng hoè).
+> **Ảnh mới.** Giỏ thật cho misconception `continent_is_country` (câu q6). Ô Học không có ảnh quốc gia nào ngoài ô Việt Nam (`explore_vietnam`): không dùng, vì ảnh đó gợi thẳng thẻ cờ Việt Nam. Ảnh nhiều lá cờ cho bé thấy "quốc gia" là một loại nơi có cờ riêng, có rất nhiều quốc gia. **Trạng thái: đã có hình ghép (Duy cho dùng quốc kỳ 15/12, `docs/cho-duy.md` mục 20a, SK-181).** File: nguồn `content/images/own/be-mat-trai-dat/b02-tray.tray_countries.svg`, xuất `content/images/composed/be-mat-trai-dat/cac-chau-luc-va-dai-duong.tray.tray_countries.jpg`. Năm lá cờ Jamaica, Colombia, Kenya, Thuỵ Điển, Ấn Độ lấy nguyên từ Wikimedia Commons (Public domain, chỉ ghi hạn chế `insignia`), đặt trên cột cờ và đồi giấy cắt tự vẽ; nguồn từng lá ở manifest. Lá Canada bị thay vì file dùng ghi thêm `trademarked`. Không dùng ảnh chụp hàng cờ: ảnh hợp giấy phép duy nhất (Allée des Drapeaux, Geneva) có đủ 193 cờ, trong đó có cờ Việt Nam, và nhiều lá bị che. `alt` giữ nguyên. Màu đỏ son như ô Việt Nam ở phần Học (nhóm cũ màu vàng hoè).
 > Ba tên giỏ là tên ô Học ("Continents", "Oceans") và từ `country` (số nhiều), mỗi tên dưới hai mươi ký tự.
 
 #### item tray_vietnam
@@ -710,7 +709,7 @@ example.vi: Việt Nam và Nhật Bản đều ở châu Á.
 image.brief: Dùng lại hình `tray_asia`. Từ khoá tìm ảnh (EN): rice terraces Vietnam mountains
 image.alt.en: Rice terraces on the mountains
 image.alt.vi: Ruộng bậc thang trên núi
-> Không dùng bản đồ cho từ này, để bài chỉ có một hình bản đồ cần duyệt pháp lý (`explore_vietnam`).
+> Không dùng bản đồ cho từ này: bài không có hình bản đồ nào (Duy chốt 23/12).
 
 ### pacific_ocean
 id: 721a6bb7-9786-499b-a937-4349bba984dd
@@ -797,7 +796,7 @@ image.alt.vi: Trái Đất với Thái Bình Dương rộng mênh mông
 
 - Bối cảnh Việt Nam ở ô Việt Nam, câu q5 (bãi biển Đà Nẵng), ảnh châu Á (ruộng bậc thang), đảo Cát Bà (q4), Biển Đông (q5), cánh đồng muối (từ `salty`).
 - **Bản đồ** (Duy chốt 9/11):
-  - Chỉ một hình là bản đồ có vùng Đông Nam Á: `explore_vietnam`. Dùng bản đồ chính thức của Việt Nam (nguồn nhà nước), không dùng bản đồ nước ngoài; đủ quần đảo Hoàng Sa và quần đảo Trường Sa, khung cắt thấy trọn cả hai. Gửi duyệt pháp lý trước khi phát hành, và chốt giấy phép (ghi chú dưới ô `explore_vietnam`) [CẦN KIỂM].
+  - Bài không còn hình nào là bản đồ có vùng Đông Nam Á (Duy chốt 23/12, ô `explore_vietnam` đổi sang ảnh phong cảnh). Sau này có dùng thì chỉ bản đồ chính thức của Việt Nam (nguồn nhà nước), đủ quần đảo Hoàng Sa và quần đảo Trường Sa, khung cắt thấy trọn cả hai, và qua duyệt pháp lý.
   - Ba ảnh Trái Đất (`explore_continents`, `explore_more_continents`, thẻ Thái Bình Dương) cố ý quay để không thấy vùng Đông Nam Á, kể cả ở mép. Ảnh thấy vùng này thì loại, không cắt bớt cho vừa.
   - Mọi hình khác không phải bản đồ, không dùng ảnh vệ tinh vùng Đông Nam Á.
   - Ảnh có Biển Đông (q5, từ `east_sea`) hay đảo của Việt Nam: tên ảnh ở trang nguồn hiện ở màn "Nguồn hình", nên người chọn ảnh kiểm tên gọi trước khi chọn; ưu tiên ảnh CC0 hoặc phạm vi công cộng.
@@ -807,7 +806,7 @@ image.alt.vi: Trái Đất với Thái Bình Dương rộng mênh mông
   - quốc gia là lá cờ thật bay trên cột cờ (Việt Nam, Nhật Bản), hai ảnh cùng kiểu, cờ đúng màu.
 - **Châu Nam Cực khác Bắc Băng Dương:** châu Nam Cực là đất có núi, băng phủ, chim cánh cụt Adélie hoặc gentoo đứng trên bờ đá và tuyết (không dùng chim cánh cụt hoàng đế đứng trên băng biển); Bắc Băng Dương là tảng băng trôi giữa nước, gấu trắng đứng trên băng. Không có ảnh nào có cả chim cánh cụt và gấu trắng. Ô `explore_more_oceans` là ảnh băng trôi, không có chim cánh cụt, không có gấu trắng.
 - **Ảnh châu Phi:** đồng cỏ là một trong nhiều cảnh của châu Phi. Nếu designer thấy cảnh này rập khuôn thì đề xuất cảnh khác, miễn nhìn là thấy một vùng đất rất rộng.
-- **Ảnh cần tìm (hai mươi ba, trong đó một bản đồ):**
+- **Ảnh cần tìm (hai mươi hai; ô `explore_vietnam` dùng lại ảnh có sẵn từ 23/12):**
   - năm ô ở Học (`explore_continents`, `explore_more_continents`, `explore_oceans`, `explore_more_oceans`, `explore_vietnam`);
   - tám ảnh thẻ ở màn giỏ (trước là kệ khay);
   - **mới (SK-079):** ảnh giỏ "Quốc gia" `tray_countries` (hình ghép năm quốc kỳ trên cột cờ, không có cờ Việt Nam, Nhật Bản; Duy cho dùng quốc kỳ 15/12, SK-181; tester kiểm từng lá cờ);
@@ -832,7 +831,6 @@ image.alt.vi: Trái Đất với Thái Bình Dương rộng mênh mông
   - `q2_europe`: cối xay gió ở Hà Lan, không có hoa tulip.
   - Chỗ chưa chắc: cùng một ảnh biển nay vừa là "nước" (lựa chọn w1, thẻ từ q1) vừa là "đại dương" (ô `explore_oceans`, câu hỏi q3). Không câu nào thành sai, nhưng mất ý "một từ đi với một ảnh". Tìm được ảnh thuyền nhỏ giữa đại dương thì trả ô `explore_oceans` về brief cũ.
 - **Khó tìm ảnh thật:**
-  - `explore_vietnam`: nguồn và giấy phép bản đồ chính thức (Duy chốt).
   - `explore_more_continents`: Bắc Mỹ, Nam Mỹ và châu Nam Cực trong một ảnh. Phương án: ảnh DSCOVR tháng mười hai, tháng một; không có thì bỏ châu Nam Cực khỏi alt.
   - `tray_africa`: hươu cao cổ và voi cùng khung; không có thì chỉ hươu cao cổ, sửa alt ba chỗ.
   - `q5_east_sea`: ảnh biển khơi có nguồn ghi rõ chụp ở Biển Đông, tên ảnh không dùng tên gọi khác.

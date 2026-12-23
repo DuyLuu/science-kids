@@ -69,6 +69,8 @@ test.describe('a phone and a finger', () => {
         else {
           await expect(target, `${moves} moves`).toHaveAttribute('data-card-in', key);
           await target.click();
+          // Saved before the next round opens the page again, or the card is still in its place there.
+          await expect.poll(async () => Object.values((await saved(page, game.id))?.arrange_placed ?? {})).not.toContain(key);
         }
       }
     });

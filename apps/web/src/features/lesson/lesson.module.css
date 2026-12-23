@@ -1,5 +1,7 @@
 /* The shell's frame (web-layout-spec 1). A step whose root has `data-fill="screen"` gets a page
    exactly as tall as the window: it scrolls inside, so its way on stays in sight. */
+/* A page slides in from the side: without this a phone's page is wider for that moment. */
+.screen { overflow-x: clip; }
 .screen > main { gap: var(--sk-space-s10); }
 .screen > main:has([data-fill='screen']) { height: 100dvh; overflow: hidden; }
 .step { flex: 1; min-height: 0; display: flex; flex-direction: column; }
@@ -57,7 +59,23 @@
 @media (max-height: 479px) {
   .screen > main:has([data-fill='screen']) { height: auto; min-height: 480px; overflow: visible; }
 }
-/* A phone on its side: the notice over the top margin, so that it takes no height from the step. */
+/* A phone on its side: the notice fills the top margin, so that it takes no height from the step.
+   Taller than the margin (large text), it moves the header down instead of lying on it. */
 @media (max-height: 479px) {
-  .notice { position: fixed; inset: 4px 0 auto; width: fit-content; margin-inline: auto; padding-block: 2px; z-index: 3; }
+  .notice {
+    --margin: var(--sk-layout-screen-padding-top);
+    --gap: var(--sk-space-s10);
+    order: -1;
+    position: sticky;
+    top: 4px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    min-height: calc(var(--margin) - 4px);
+    margin: calc(4px - var(--margin)) 0 calc(-1 * var(--gap));
+    padding-block: 2px;
+  }
+}
+@media (max-height: 479px) and (min-width: 744px) {
+  .notice { --margin: var(--sk-layout-ipad-margin-top); --gap: var(--sk-layout-ipad-header-gap); }
 }

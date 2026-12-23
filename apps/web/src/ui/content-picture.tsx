@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, type CSSProperties } from 'react';
+import { useEffect, useState, type CSSProperties } from 'react';
 import { useLang, useT } from '../i18n/react.tsx';
 import { cx } from './cx.ts';
 import s from './ui.module.css';
@@ -34,6 +34,13 @@ export function ContentPicture({
   const [state, setState] = useState<{ src?: string; failed?: boolean; contain?: boolean }>({});
   const current = state.src === src ? state : {};
   const label = alt?.[lang] ?? '';
+  // Lost with the connection: asked for again when it is back.
+  useEffect(() => {
+    if (!current.failed) return;
+    const again = () => setState({});
+    window.addEventListener('online', again);
+    return () => window.removeEventListener('online', again);
+  }, [current.failed]);
 
   const style: CSSProperties = {
     borderRadius: radius,

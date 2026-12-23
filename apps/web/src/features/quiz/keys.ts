@@ -62,18 +62,19 @@ export function useRoving(open: readonly string[]) {
  * not to the page. A question that follows takes it to its answers first.
  */
 export function useCarryFocus() {
-  useEffect(
-    () => () => {
-      if (!usedKeyboard()) return;
-      setTimeout(() => {
-        if (document.activeElement !== document.body) return;
-        const step = document.querySelector('[data-testid="lesson-step"]');
-        (step?.querySelector<HTMLElement>('[data-testid="lesson-next"]') ?? step?.querySelector<HTMLElement>('button, a[href]'))
-          ?.focus({ preventScroll: true });
-      }, 0);
-    },
-    [],
-  );
+  useEffect(() => carryFocus, []);
+}
+
+/** The same, for a step or a page that just took the place of another. */
+export function carryFocus() {
+  if (!usedKeyboard()) return;
+  setTimeout(() => {
+    if (document.activeElement !== document.body) return;
+    const step = document.querySelector('[data-testid="lesson-step"]');
+    // A guess comes before the way on, which waits for it.
+    (step?.querySelector<HTMLElement>('[data-page="scene"] [data-option]') ?? step?.querySelector<HTMLElement>('[data-testid="lesson-next"]')
+      ?? step?.querySelector<HTMLElement>('button, a[href]'))?.focus({ preventScroll: true });
+  }, 0);
 }
 
 /**

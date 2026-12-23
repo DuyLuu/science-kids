@@ -19,6 +19,7 @@ import { I18nProvider, useT } from '../../i18n/react.tsx';
 import type { ProgressStore } from '../../progress/types.ts';
 import { useProgressStore, useReducedMotion, useSpeech } from '../../services.tsx';
 import { ContentPicture, ListenButton, PaperButton, PaperCard, PaperFrame, PaperTag } from '../../ui/index.ts';
+import { carryFocus } from '../quiz/keys.ts';
 import { parseStep, speechContext, stepName, uuid } from './context.ts';
 import { LessonHeader, type Position } from './header.tsx';
 import { lessonRegistry, type LearnProps, type LessonContext } from './registry.ts';
@@ -286,7 +287,12 @@ function Player({
   const inGame = opened.started && step.name === 'play' && session.content.steps.some((x) => x.name === 'learn');
   const backToLearn = () => dispatch({ type: 'back_to_learn' });
   useBackToLearn(inGame, backToLearn);
-  useStartAtTop(opened.started ? stepName(step) : 'start');
+  const shown = opened.started ? stepName(step) : 'start';
+  useStartAtTop(shown);
+  // The button that led here is gone: by keyboard, on with the step and not back to the page.
+  useEffect(() => {
+    if (shown !== 'start') carryFocus();
+  }, [shown]);
 
   return (
     <PaperFrame age={ctx.ageGroup} width="wide" className={s.screen}>

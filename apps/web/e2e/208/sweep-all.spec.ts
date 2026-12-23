@@ -17,9 +17,6 @@ const engine = (s: Sample) =>
     attemptId: '00000000-0000-4000-8000-000000000000', childId: 'guest', ageGroup: s.age, timeZone: 'UTC', now: 0,
   });
 
-/** Bài đang chờ hình: bản đồ Việt Nam (cho-duy.md mục 4). Có hình rồi thì bỏ khỏi đây. */
-const WAITING = ['547449b6-09ca-4800-82fd-3c943a13c8ba'];
-
 interface Row { lesson: string; age: string; step: string; pages: number; problems: string[] }
 
 test.use({ locale: 'vi-VN' });
@@ -143,7 +140,7 @@ test('quét mọi bước của mọi bài, 1280x720', async ({ browser, baseURL
     });
     if (found.broken.length) problems.push(`${where}: hình không hiện ${found.broken.join(' ')}`);
     if (found.missing) problems.push(`${where}: ${found.missing} ô "Hình chưa hiện được"`);
-    if (found.none && !WAITING.some((id) => page.url().includes(id))) problems.push(`${where}: ${found.none} ô chưa có hình trong gói`);
+    if (found.none) problems.push(`${where}: ${found.none} ô chưa có hình trong gói`);
     if (found.placeholder) problems.push(`${where}: thẻ giữ chỗ`);
     if (found.wide > 0) problems.push(`${where}: cuộn ngang ${found.wide}px`);
     if (found.empty) problems.push(`${where}: bước trống`);

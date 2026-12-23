@@ -59,11 +59,12 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 
 ## Pháp lý, quyền riêng tư
 
-### 4. Bản đồ Việt Nam (`explore_vietnam`, Explorer #1 bài 2)
+### 4. Bản đồ Việt Nam (`explore_vietnam`, Discoverer *Các châu lục và đại dương*): Duy chốt 23/12, phương án (b)
+- **Đã làm (SK-208):** ô dùng ảnh phong cảnh vịnh Kỳ Co, Nhơn Lý, Quy Nhơn (Commons, phạm vi công cộng, ảnh đã có trong kho). Cả 228 bài không còn ô nào thiếu hình. Khi có bản đồ nguồn nhà nước với giấy phép rõ thì đổi lại được.
 - Luật cứng: bản đồ phải từ nguồn nhà nước và có Hoàng Sa, Trường Sa. Agent không tự lấy.
 - Lựa chọn: (a) Duy chọn nguồn (ví dụ bản đồ hành chính của Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam) và giấy phép dùng; (b) bỏ hình bản đồ khỏi bài, thay bằng ảnh phong cảnh Việt Nam; (c) để trống như hiện nay.
 - **Khuyến nghị:** (b) cho v1 (không rủi ro pháp lý), (a) khi có nguồn có giấy phép rõ.
-- *(23/12, SK-208)* Trong 228 bài, đây là hình duy nhất còn thiếu: Discoverer *Các châu lục và đại dương*, Học trang 5/6. Bản web hiện mảnh giấy trống ở ô này. Nên chốt trước khi mời người dùng thử.
+- *(23/12, SK-208)* Trong 228 bài, đây là hình duy nhất còn thiếu: Discoverer *Các châu lục và đại dương*, Học trang 5/6. Trước khi chốt, bản web hiện mảnh giấy trống ở ô này.
 
 ### 5. SK-085 đo bé bỏ quiz giữa chừng
 - *(pm 13/12, SK-174)* Phương án A (chỉ đếm trên máy, phụ huynh xem) **chưa làm**, sửa lại ghi chú cũ "team làm luôn". Lý do: chưa có ai dùng số liệu (playtest chưa duyệt, chưa beta). Màn Góc phụ huynh là màn mới. Bước dừng và thời lượng là dữ liệu hành vi của trẻ dù chỉ lưu trên máy.
@@ -337,7 +338,7 @@ Duy giao 22/12. Team làm và chạy thử trên máy (SK-200 → SK-208) mà kh
 - **23b. Ai vào được.** (a) Chỉ người có link và mật khẩu, không cho Google tìm; (b) ai có link cũng vào, không cho Google tìm; (c) công khai. **Khuyến nghị:** (a) cho tới khi có 23c, sau đó (b) cho nhóm thử.
 - **23c. Quyền riêng tư trẻ em (pháp lý, gộp với 21c).** Bản v1 không có tài khoản, không cookie bên thứ ba, không đo đạc; tên bé, lớp và tiến độ chỉ nằm trong trình duyệt của gia đình. Nhà cung cấp hosting vẫn có log truy cập gồm địa chỉ IP. Cần Duy: chính sách quyền riêng tư nêu bản web trước khi mở cho người ngoài, và duyệt chữ về lưu/xoá dữ liệu ở `content/ui/SK-202-web-strings.md` (file có khi SK-202 xong).
 - **23d. Lần đầu đưa nội dung ra dịch vụ ngoài.** Làm chung với upload R2 của app (1c): web dùng lại ảnh và clip `.caf` của gói iOS, thêm khoảng 302 MB clip `.ogg` và JSON từng bài. File trên R2 xem được bởi ai có địa chỉ. Duy tạo bucket và cho phép thì team chạy script (đã thử khô ở SK-209).
-- **23e. Thử trên iPhone, iPad thật** bằng Safari khi có link: team chỉ có Chrome và Safari trên Mac.
+- **23e. Thử trên iPhone, iPad thật** bằng Safari khi có link: team chỉ có Chrome và Safari trên Mac. *(23/12, SK-208)* Safari trên Mac cũng chưa kiểm: cho máy điều khiển Safari phải bật "Allow Remote Automation" (Safari → Settings → Developer), team không tự đổi cài đặt máy. Duy bật giúp, hoặc mở `http://localhost:3100` bằng Safari và học thử một bài.
 - **Xác nhận (team đang làm theo, Duy đổi được):** v1 là chế độ khách, chưa đăng nhập, chưa đồng bộ sao với app iOS; mở toàn bộ 228 bài như app hiện nay (Premium tắt, mục 3). Safari có thể xoá tiến độ nếu lâu không mở lại trang; muốn chắc chắn thì phải làm đăng nhập phụ huynh trên web, đề xuất làm ngay sau v1.
 
 ## Xác nhận không chặn (team đã làm theo, Duy đổi được)

@@ -55,6 +55,11 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
       "note": "Alt đề xuất: EN «A huge blue ocean» · VI «Đại dương xanh mênh mông»."
     },
+    "learn.explore.explore_vietnam": {
+      "same_as": "vocab.crust",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat",
+      "note": "23/12: Duy chốt thay bản đồ Việt Nam bằng ảnh phong cảnh (docs/cho-duy.md mục 4). Vịnh Kỳ Co, Nhơn Lý, Quy Nhơn."
+    },
     "learn.explore.explore_more_oceans": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Danmark_O,_Fohn_Fjord,_Renodde.70%C2%B0N_26%C2%B0W_(76566707).jpg",

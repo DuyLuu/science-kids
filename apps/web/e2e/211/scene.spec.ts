@@ -303,7 +303,7 @@ test('glow_dots, lit_disc, nhãn, mặt nạ sóng được vẽ', async ({ page
   await expect(canvas(page).locator('g[mask] [data-layer^="ring_"]').first()).toBeAttached();
 });
 
-const sizes = [[390, 844, 1], [360, 740, 1], [844, 390, 1], [820, 1180, 1], [1024, 768, 1], [1280, 640, 1], [390, 844, 2], [1280, 640, 2]] as const;
+const sizes = [[390, 844, 1], [360, 740, 1], [844, 390, 1], [820, 1180, 1], [1024, 768, 1], [1280, 640, 1], [390, 844, 2], [1280, 640, 2], [320, 568, 1], [320, 568, 2]] as const;
 
 for (const [width, height, zoom] of sizes) {
   test(`bố cục ${width}×${height}${zoom > 1 ? ' chữ 200%' : ''}: không cuộn ngang, vùng chạm, hàng nút thấy được`, async ({ page }) => {

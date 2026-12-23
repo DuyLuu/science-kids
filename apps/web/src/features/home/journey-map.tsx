@@ -146,13 +146,15 @@ function StopRow({
   const title = spoken(topic.title, mode, 'name');
   const started = stop.state !== 'notStarted';
   const counts = [done, total] as const;
-  const state = stop.state === 'done'
-    ? `${t('home.journey.done_a11y', counts)}, ${t('home.journey.stars_a11y', [stop.stars])}`
+  const caption = stop.state === 'done'
+    ? t('home.journey.done', counts)
     : stop.isCurrent || started
-      ? t('home.journey.learning_a11y', counts)
+      ? t('home.journey.learning', counts)
       : topic.level
-        ? t('home.journey.level_a11y', [topic.level, ...counts])
-        : t('home.journey.new_a11y', counts);
+        ? t('home.journey.level', [topic.level, ...counts])
+        : t('home.journey.new', counts);
+  // The words shown, so that saying them to voice control finds the stop; the stars after them.
+  const state = stop.state === 'done' ? `${caption}, ${t('home.journey.stars_a11y', [stop.stars])}` : caption;
   const disc = discSize(stop.isCurrent);
   const ring = stop.isCurrent || stop.state === 'inProgress';
   const art = stop.isCurrent ? 48 : ring ? 40 : 44;
@@ -190,7 +192,7 @@ function StopRow({
         )}
       </span>
       <span className={s.stopText} aria-hidden="true">
-        <span className="sk-type-item-title" lang={title.lang}>{title.text}</span>
+        <span className="sk-type-item-title" lang={title.lang}>{title.text}</span>{' '}
         {stop.state === 'done' ? (
           <span className={cx('sk-type-caption-s', s.stopDone)}>
             <span className={s.stars}>
@@ -198,15 +200,11 @@ function StopRow({
                 <PaperIcon key={i} name="star" size={13} color={i < stop.stars ? 'var(--sk-color-role-state-current)' : 'var(--sk-color-palette-giay-lom-deep)'} />
               ))}
             </span>
-            {t('home.journey.done', counts)}
+            {caption}
           </span>
         ) : (
           <span className={cx('sk-type-caption-s', stop.isCurrent ? s.accent : s.soft)}>
-            {stop.isCurrent || started
-              ? t('home.journey.learning', counts)
-              : topic.level
-                ? t('home.journey.level', [topic.level, ...counts])
-                : t('home.journey.new', counts)}
+            {caption}
           </span>
         )}
       </span>

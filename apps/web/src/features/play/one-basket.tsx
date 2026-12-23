@@ -13,7 +13,7 @@ import { spoken } from '../../i18n/spoken.ts';
 import { cx } from '../../ui/index.ts';
 import { NextButton } from '../lesson/parts.tsx';
 import type { LessonContext } from '../lesson/registry.ts';
-import { Basket, type Card, type Group } from './basket.tsx';
+import { Basket, basketName, type Card, type Group } from './basket.tsx';
 import { fly, useDrag } from './drag.ts';
 import { after, byKeyboard, useLaterFocus } from './focus.ts';
 import { useGuard, useSettledRoot } from './guard.ts';
@@ -180,7 +180,8 @@ export function OneBasket({ block, ctx }: { block: SortIntoGroups; ctx: LessonCo
   const basket = (group: Group, role: 'open' | 'done' | 'waiting') => {
     const at = block.groups.indexOf(group) + 1;
     const cards = inside(group);
-    const of = [at, block.groups.length, name(group)];
+    // The small baskets print no name.
+    const of = [at, block.groups.length, role === 'open' ? basketName(group, languageMode, 'name') : name(group)];
     const label = role === 'done' ? t('lesson.play.a11y.basket_done', of)
       : role === 'waiting' ? t('lesson.play.a11y.basket_waiting', of)
       : cards.length ? t('lesson.play.a11y.basket_open_with', [...of, cards.map(name).join('; ')])
