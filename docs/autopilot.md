@@ -226,6 +226,7 @@ Ticket SK-095–SK-098 tạo khi tới lượt (mẫu SK-068). Ticket chủ đ�
 | 34l | [SK-195](backlog/SK-195-motion-scenes-batch-1.md) | **Duy 23/12 (motion cho bài học):** chọn 40/228 bài hợp cảnh chuyển động; đợt đầu 6 cảnh Discoverer (ngày đêm, một năm, nhật thực và nguyệt thực, bóng đổi, vòng nước, núi lửa), HTML cho Duy duyệt trước ("Đưa lên"), rồi web và app | phiên chính, content-editor, ios-dev → tester | **done** (23/12, web và iPhone 16; tester vòng 2 PASS có điều kiện, câu cuối đã sửa; TTS, build, `check-pack` OK). Đợt 2–4 chờ Duy; hai dữ kiện `[CẦN KIỂM]` mới chờ chuyên môn duyệt |
 | 34m | [SK-196](backlog/SK-196-ios-scene-label-size.md) | Nhãn trong cảnh động đọc được trên iPhone (nay khoảng 6,4 pt, cả 9 cảnh) | ios-dev, designer → tester | **done** (23/12, tester PASS có điều kiện: chưa thử iPad, VoiceOver thật) |
 | 34n | [SK-197](backlog/SK-197-scene-label-room.md) | Cảnh động: cỏ dưới nhãn đậm hơn, "Trời ngày" không chạm Mặt Trời, lời giải thích Mặt Trăng ngắn lại | designer, content-editor → dev → tester | **done** (23/12, gói `5cb80af4d78c`, tester PASS có điều kiện: chưa có người nghe hai clip mới, chưa thử iPad, VoiceOver thật) |
+| 34o | [SK-198](backlog/SK-198-scene-artboard-sync.md) | Bản vẽ `Discoverer-Scene.dc.html` khớp với app sau SK-196 và SK-197 (chỉ file thiết kế) | designer | **done** (23/12, phiên chính xem ảnh; chưa mở trên canvas Claude Design) |
 | 35 | [SK-184](backlog/SK-184-sign-in-with-apple-parent-consent.md) | Sign in with Apple (liên kết vào khách, thu hồi token Apple khi xoá tài khoản), ghi nhận đồng ý `parent_accounts.consent_*` | dev, ios-dev, designer, content-editor → tester | **chờ Duy, khung**: Apple chờ `cho-duy.md` 2, đồng ý chờ `cho-duy.md` 21c |
 | 99 | SK-087 | Hai bé cùng lúc | pm | **sau release v1 (Duy 30/11), không làm.** *(17/12)* Phần hai máy và đổi hồ sơ làm ở SK-182 (dòng 33); còn lại chỉ phương án chơi chung một màn |
 
@@ -335,4 +336,4 @@ Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web
 | 3 | [SK-216](backlog/SK-216-ios-multi-choice-done-and-hint.md) | iOS: câu chọn nhiều đã xong giữ dấu tích ở ô bé chọn đúng; mở lại câu thì thấy ngay gợi ý | ios-dev → tester | **done** (23/12, tester PASS có điều kiện: chưa thử iPad, VoiceOver thật) |
 | 4 | [SK-209](backlog/SK-209-web-release-prep.md) | Chuẩn bị đưa lên mạng; đưa lên thật thì chờ `cho-duy.md` 23 | dev → Duy | phần chuẩn bị **done** 23/12 (tester PASS có điều kiện, đã sửa hết); đưa lên thật **chờ Duy** |
 
-SK-198 → SK-199 để trống cho việc sau SK-197.
+SK-199 để trống.
