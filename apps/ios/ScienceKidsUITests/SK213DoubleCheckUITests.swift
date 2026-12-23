@@ -78,6 +78,128 @@ final class SK213DoubleCheckUITests: XCTestCase {
         assertRight(app, "q1", "We need air to breathe.")
     }
 
+    /// SK-215: the lesson closed after a wrong try, the app quit, the lesson opened again: the right
+    /// cards of that try are still chosen, one try is left, and the button follows the rule above.
+    /// - w1: a wrong card had gone, so the button is open; the missing card added, right.
+    /// - w2: a card is missing, so the button waits; another wrong card is the last try.
+    /// - w3: what is left is the answer: checked without touching a card.
+    func testReopenedQuestionKeepsTheRightPicks() throws {
+        var app = launchFixture(reset: true)
+        XCTAssertTrue(app.buttons["lesson.choice.w1_wells"].waitForExistence(timeout: 20), "w1; \(A2Lesson.screenNow(app))")
+        pick(app, "w1_wells", "w1_cars")
+        app.buttons["lesson.check"].firstMatch.tap()
+        assertOneTry(app, "w1")
+
+        app = reopen(app, "w1_wells")
+        XCTAssertFalse(app.buttons["lesson.choice.w1_cars"].isEnabled, "w1: the wrong card is out")
+        XCTAssertTrue(app.buttons["lesson.choice.w1_wells"].isSelected, "w1: the right pick is still chosen")
+        XCTAssertFalse(app.buttons["lesson.choice.w1_fields"].isSelected, "w1: the missing card is not given away")
+        XCTAssertTrue(app.buttons["lesson.check"].firstMatch.isEnabled, "w1: the picks are not those checked")
+        PackPlay.shot(self, "sk215-w1-reopened")
+        pick(app, "w1_fields")
+        app.buttons["lesson.check"].firstMatch.tap()
+        assertRight(app, "w1", "Yes! Wells and fields hold the water.")
+
+        pick(app, "w2_fish")
+        app.buttons["lesson.check"].firstMatch.tap()
+        assertOneTry(app, "w2")
+        app = reopen(app, "w2_fish")
+        XCTAssertTrue(app.buttons["lesson.choice.w2_fish"].isSelected, "w2: the right pick is still chosen")
+        XCTAssertFalse(app.buttons["lesson.check"].firstMatch.isEnabled, "w2: the same card again would be wrong")
+        PackPlay.shot(self, "sk215-w2-reopened")
+        pick(app, "w2_ant")
+        XCTAssertTrue(app.buttons["lesson.check"].firstMatch.isEnabled, "w2: another choice opens the button")
+        app.buttons["lesson.check"].firstMatch.tap()
+        A2Lesson.waitResult(app, "w2: that was the last try")
+        A2Lesson.next(app)
+
+        pick(app, "w3_sun", "w3_candle", "w3_stone")
+        app.buttons["lesson.check"].firstMatch.tap()
+        assertOneTry(app, "w3")
+        app = reopen(app, "w3_sun")
+        XCTAssertTrue(app.buttons["lesson.choice.w3_sun"].isSelected && app.buttons["lesson.choice.w3_candle"].isSelected, "w3: both right picks")
+        app.buttons["lesson.check"].firstMatch.tap()
+        assertRight(app, "w3", "Yes! The Sun and a candle give light.")
+    }
+
+    /// Tester SK-215: the other shapes of a reopened question.
+    /// - w1: the try had no right card: nothing chosen, the button waits, the cards in place.
+    /// - w2: the next question starts with nothing chosen; out of tries, then opened again.
+    /// - w3: after a reopened (w2) question the next one carries no pick over.
+    func testReopenedQuestionOtherShapes() throws {
+        var app = launchFixture(reset: true)
+        XCTAssertTrue(app.buttons["lesson.choice.w1_wells"].waitForExistence(timeout: 20), "w1; \(A2Lesson.screenNow(app))")
+        let w1 = ["w1_wells", "w1_fields", "w1_cars", "w1_books"]
+        func places(_ app: XCUIApplication) -> [CGPoint] { w1.map { app.buttons["lesson.choice.\($0)"].frame.origin } }
+        let before = places(app)
+        pick(app, "w1_cars", "w1_books")
+        app.buttons["lesson.check"].firstMatch.tap()
+        assertOneTry(app, "w1")
+
+        app = reopen(app, "w1_wells")
+        sleep(1)
+        assertNothingChosen(app, w1, "w1 reopened")
+        XCTAssertEqual(places(app), before, "w1: the cards stay in place")
+        PackPlay.shot(self, "sk215t-w1-none-right")
+        pick(app, "w1_wells", "w1_fields")
+        app.buttons["lesson.check"].firstMatch.tap()
+        assertRight(app, "w1", "Yes! Wells and fields hold the water.")
+
+        let w2 = ["w2_fish", "w2_duck", "w2_hen", "w2_ant"]
+        XCTAssertTrue(app.buttons["lesson.choice.w2_fish"].waitForExistence(timeout: 10), "w2")
+        assertNothingChosen(app, w2, "w2 first shown")
+        pick(app, "w2_fish", "w2_hen")
+        app.buttons["lesson.check"].firstMatch.tap()
+        assertOneTry(app, "w2")
+        app = reopen(app, "w2_fish")
+        pick(app, "w2_ant")
+        app.buttons["lesson.check"].firstMatch.tap()
+        A2Lesson.waitResult(app, "w2: out of tries")
+        sleep(1)
+        PackPlay.shot(self, "sk215t-w2-done-live")
+        app = reopen(app, "w2_fish")
+        A2Lesson.waitResult(app, "w2: still done after reopening")
+        XCTAssertFalse(app.buttons["lesson.check"].exists, "w2: no third try")
+        for key in w2 {
+            XCTAssertFalse(app.buttons["lesson.choice.\(key)"].isEnabled, "\(key): done")
+            XCTAssertFalse(app.buttons["lesson.choice.\(key)"].isSelected, "\(key): as right after the try")
+        }
+        sleep(1)
+        PackPlay.shot(self, "sk215t-w2-done-reopened")
+        A2Lesson.next(app)
+
+        XCTAssertTrue(app.buttons["lesson.choice.w3_sun"].waitForExistence(timeout: 10), "w3")
+        assertNothingChosen(app, ["w3_sun", "w3_candle", "w3_mirror", "w3_stone"], "w3")
+    }
+
+    private func assertNothingChosen(_ app: XCUIApplication, _ keys: [String], _ what: String, file: StaticString = #filePath, line: UInt = #line) {
+        for key in keys {
+            XCTAssertFalse(app.buttons["lesson.choice.\(key)"].isSelected, "\(what): \(key)", file: file, line: line)
+        }
+        XCTAssertFalse(app.buttons["lesson.check"].firstMatch.isEnabled, "\(what): check waits", file: file, line: line)
+    }
+
+    private func launchFixture(reset: Bool) -> XCUIApplication {
+        let app = SKApp.make()
+        app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
+                               "-SKTestProfile", "YES", "-SKReduceMotion", "YES",
+                               "-SKContentFolder", SK071SortUITests.contentFolder(), "-SKOpenLesson", Self.lessonID]
+            + (reset ? ["-SKResetProfile", "YES"] : []) + LearnGate.off
+        app.launch()
+        return app
+    }
+
+    /// Closes the lesson with its button, quits the app and opens the lesson again; `key` is a card
+    /// of the question the child left.
+    private func reopen(_ app: XCUIApplication, _ key: String) -> XCUIApplication {
+        A2Lesson.tap(app, "lesson.back")
+        XCTAssertTrue(app.buttons["lesson.choice.\(key)"].waitForNonExistence(timeout: 5), "the lesson did not close; \(A2Lesson.screenNow(app))")
+        app.terminate()
+        let again = launchFixture(reset: false)
+        XCTAssertTrue(again.buttons["lesson.choice.\(key)"].waitForExistence(timeout: 20), "the same question; \(A2Lesson.screenNow(again))")
+        return again
+    }
+
     /// Tester SK-213: every right card picked, then two taps 200, 300 and 400 ms apart on Kiểm
     /// tra. The result sheet's arrow takes the check's place, so the second tap must not turn the
     /// page. Motion is on (the sheet rises). Both touches go in one event record: `tap()` waits

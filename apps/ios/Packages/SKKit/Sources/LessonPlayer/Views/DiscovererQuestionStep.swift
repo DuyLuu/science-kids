@@ -95,8 +95,9 @@ struct DiscovererQuestionStep: View {
 
     /// The card whose name is being read, before its result shows.
     @State private var naming: String?
-    /// multi_choice: the cards chosen and not checked yet.
-    @State private var chosen: [String] = []
+    /// multi_choice: the cards chosen and not checked yet; on a question opened again with a try
+    /// left, the right ones of that try (SK-215).
+    @State private var chosen: [String]
     /// multi_choice (SK-213): a check was made less than `MultiCheck.recheck` ago.
     @State private var settling = false
     /// fill_blank_bank with several blanks: the words placed so far.
@@ -114,6 +115,16 @@ struct DiscovererQuestionStep: View {
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @Environment(\.ageGroup) private var ageGroup
     @ReducedMotion private var reduced
+
+    init(session: LessonSession, phase: QuestionPhase, index: Int, item: QuizItem, isLast: Bool, onClose: @escaping () -> Void) {
+        self.session = session
+        self.phase = phase
+        self.index = index
+        self.item = item
+        self.isLast = isLast
+        self.onClose = onClose
+        _chosen = State(initialValue: MultiCheck.kept(item, status: session.status(of: item, in: phase)))
+    }
 
     private var mode: LanguageMode { session.languageMode }
     private var status: QuestionStatus { session.status(of: item, in: phase) }
@@ -1074,7 +1085,7 @@ struct DiscovererQuestionStep: View {
         switch after {
         case .retry:
             // multi choice keeps the right cards chosen; a fill starts again from empty blanks.
-            chosen = chosen.filter { rightKeys.contains($0) }
+            chosen = MultiCheck.kept(item, status: after)
             placed = []
         case .done, .open:
             chosen = []

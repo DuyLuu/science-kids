@@ -58,6 +58,92 @@ import Testing
         #expect(session.submit(last, for: other, in: .warmup) == .done(correct: false, firstTry: false, last: last))
     }
 
+    /// SK-215: the lesson closed after a wrong try and opened again (a new session on the same
+    /// store): the right cards of that try are chosen, one try is left, and the button follows the
+    /// same rule. w1: a wrong card went, so the button is open; w2: a card is missing, so the same
+    /// picks wait for another choice.
+    @Test func aReopenedQuestionKeepsTheRightPicks() throws {
+        let harness = try SessionHarness(lesson: MultiInstructionTests.fixture())
+        defer { harness.cleanUp() }
+        let first = harness.session()
+        first.submit(.selectedSet(["w1_cars", "w1_wells"]), for: first.warmupItems[0], in: .warmup)
+        first.submit(.selectedSet(["w2_fish"]), for: first.warmupItems[1], in: .warmup)
+
+        let again = harness.session()
+        let w1 = again.warmupItems[0], w2 = again.warmupItems[1]
+        func kept(_ item: QuizItem) -> [String] { MultiCheck.kept(item, status: again.status(of: item, in: .warmup)) }
+        func lock(_ item: QuizItem, _ chosen: [String]) -> MultiCheck.Lock? {
+            MultiCheck.lock(chosen: chosen, tries: again.tries(for: item, in: .warmup), settling: false)
+        }
+        #expect(kept(w1) == ["w1_wells"])
+        #expect(lock(w1, kept(w1)) == nil)
+        #expect(kept(w2) == ["w2_fish"])
+        #expect(lock(w2, kept(w2)) == .sameAsLastTry)
+        #expect(lock(w2, kept(w2) + ["w2_duck"]) == nil)
+
+        // One try left, not two.
+        #expect(again.tries(for: w1, in: .warmup).count == 1)
+        let right = Try.selectedSet(["w1_wells", "w1_fields"])
+        #expect(again.submit(right, for: w1, in: .warmup) == .done(correct: true, firstTry: false, last: right))
+        let wrong = Try.selectedSet(["w2_fish", "w2_ant"])
+        #expect(again.submit(wrong, for: w2, in: .warmup) == .done(correct: false, firstTry: false, last: wrong))
+    }
+
+    /// Nothing is chosen for the child before a try, once the question is done, when every pick was
+    /// wrong, or in another format.
+    @Test func nothingElseIsKept() throws {
+        let lesson = try MultiInstructionTests.fixture()
+        let item = lesson.warmup[0]
+        let right = Try.selectedSet(["w1_wells", "w1_fields"])
+        #expect(MultiCheck.kept(item, status: .open) == [])
+        #expect(MultiCheck.kept(item, status: .done(correct: true, firstTry: false, last: right)) == [])
+        #expect(MultiCheck.kept(item, status: .done(correct: false, firstTry: false, last: .selectedSet(["w1_wells"]))) == [])
+        #expect(MultiCheck.kept(item, status: .retry(last: .selectedSet(["w1_cars", "w1_books"]))) == [])
+        let fill = try #require(lesson.quiz.first { $0.format == "fill_blank_bank" })
+        #expect(MultiCheck.kept(fill, status: .retry(last: .filled(["q1_toys"]))) == [])
+    }
+
+    /// Tester SK-215: a try with no right card, in Khởi động and in the quiz, then the lesson opened
+    /// again: nothing chosen, one try left, the cards in the same order.
+    @Test func reopenedWithNoRightPick() throws {
+        let harness = try SessionHarness(lesson: MultiInstructionTests.fixture())
+        defer { harness.cleanUp() }
+        let first = harness.session()
+        let item = first.warmupItems[0]
+        let order = first.shownOptions(item).map(\.key)
+        first.submit(.selectedSet(["w1_cars", "w1_books"]), for: item, in: .warmup)
+
+        let again = harness.session()
+        let same = again.warmupItems[0]
+        let status = again.status(of: same, in: .warmup)
+        #expect(status == .retry(last: .selectedSet(["w1_cars", "w1_books"])))
+        #expect(MultiCheck.kept(same, status: status) == [])
+        #expect(MultiCheck.lock(chosen: [], tries: again.tries(for: same, in: .warmup), settling: false) == .nothingChosen)
+        #expect(again.shownOptions(same).map(\.key) == order)
+    }
+
+    /// Tester SK-215: a try saved on an older pack, with a card the question no longer has: the
+    /// question opens again and nothing is chosen.
+    @Test func aSavedTryOfARemovedCardKeepsNothing() throws {
+        let harness = try SessionHarness(lesson: MultiInstructionTests.fixture())
+        defer { harness.cleanUp() }
+        let first = harness.session()
+        first.submit(.selectedSet(["w1_wells", "w1_cars"]), for: first.warmupItems[0], in: .warmup)
+
+        let url = try Repo.find("apps/ios/TestContent/discoverer/fixture-discoverer-multi/01-fixture-discoverer-multi-lesson.json")
+        let text = try String(contentsOf: url, encoding: .utf8).replacingOccurrences(of: "\"w1_cars\"", with: "\"w1_trucks\"")
+        let newer = try SessionHarness(lesson: ContentDecoder().decodeLesson(from: Data(text.utf8)))
+        defer { newer.cleanUp() }
+        let session = LessonSession(
+            lesson: newer.lesson, rules: newer.rules,
+            context: .init(childId: harness.child, timeZone: TimeZone(identifier: "Asia/Ho_Chi_Minh")!, languageMode: .bilingual, voiceMode: .both),
+            store: harness.store, now: { harness.clock.now }
+        )
+        let item = session.warmupItems[0]
+        #expect(session.status(of: item, in: .warmup) == .open)
+        #expect(MultiCheck.kept(item, status: session.status(of: item, in: .warmup)) == [])
+    }
+
     /// VoiceOver on the locked button.
     @Test func hintSaysWhyTheButtonWaits() {
         #expect(MultiCheck.hint(nil, tried: true, wrong: "Not yet", rule: "Pick the right answer or answers.") == nil)

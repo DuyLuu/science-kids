@@ -229,6 +229,38 @@ final class OnboardingUITests: XCTestCase {
         }
     }
 
+    /// SK-215: a profile made with a voice that is not its language row's own: the row in use says
+    /// what the child hears; a tap keeps the row and gives its usual line. The nine pairs are in
+    /// `AppModelTests.settingsRowSaysWhatIsHeard`.
+    func testSettingsRowSaysTheVoiceInUse() throws {
+        let catalog = try StringCatalog.load()
+        for (mode, voice, row, language) in [("bilingual", "vi", "both", "en"), ("vi_first", "both", "vi", "vi")] {
+            func text(_ key: String) -> String {
+                let value = catalog.value(of: key)
+                return language == "vi" ? value.vi : value.en
+            }
+            let app = launch(reset: true, language: language)
+            fillProfile(app, mode: mode)
+            app.buttons["profile.voice.\(voice)"].tap()
+            XCTAssertTrue(app.buttons["profile.voice.\(voice)"].isSelected, "voice \(voice) not chosen")
+            app.buttons["profile.start"].tap()
+            XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5), "Home did not open")
+            app.buttons["home.settings"].firstMatch.tap()
+            let choice = app.buttons["settings.language.\(row)"]
+            XCTAssertTrue(choice.waitForExistence(timeout: 5), "Cài đặt (\(language))")
+            XCTAssertTrue(choice.isSelected, "\(row) is in use")
+            let now = text("settings.language.\(row)_detail.voice_\(voice)"), usual = text("settings.language.\(row)_detail")
+            XCTAssertFalse(now.isEmpty || usual.isEmpty)
+            let before = choice.label
+            XCTAssertTrue(before.contains(now), before)
+            PackPlay.shot(self, "sk215-settings-\(mode)-voice_\(voice)-\(language)")
+            choice.tap()
+            XCTAssertTrue(choice.wait(for: \.label, toEqual: before.replacingOccurrences(of: now, with: usual), timeout: 3), choice.label)
+            XCTAssertTrue(choice.isSelected, "\(row) stays in use")
+            app.terminate()
+        }
+    }
+
     /// The start button waits for name, avatar and grade.
     func testStartNeedsNameAvatarAndGrade() throws {
         let app = launch(reset: true)

@@ -148,6 +148,56 @@ import UIKit
         }
     }
 
+    /// SK-215: in Cài đặt the row in use says what the child hears, for the nine pairs of words and
+    /// voice; a tap on it gives the voice its line promises, and then the row's usual line. The
+    /// two other rows never change.
+    @Test(arguments: LanguageMode.allCases, VoiceMode.allCases)
+    func settingsRowSaysWhatIsHeard(mode: LanguageMode, voice: VoiceMode) throws {
+        let (store, dir) = Self.tempStore()
+        defer { try? FileManager.default.removeItem(at: dir) }
+        let model = AppModel(store: store, library: .empty)
+        try model.createProfile(ChildProfile.create(displayName: "Minh", avatar: "ech", grade: 3, languageMode: mode, voiceMode: voice))
+        /// What the listen button plays, then the VI button; the clips a line has for the voice
+        /// (`LessonSession.utterance`).
+        func heard() throws -> [[String]?] {
+            let clips: [Utterance.Clip] = switch try #require(model.profile?.voiceMode) {
+            case .en: [.init(hash: "a", language: "en", text: "Look")]
+            case .vi: [.init(hash: "b", language: "vi", text: "Nhìn này")]
+            case .both: [.init(hash: "a", language: "en", text: "Look"), .init(hash: "b", language: "vi", text: "Nhìn này")]
+            }
+            let line = Utterance(id: "line", clips: clips)
+            return [model.speech.firstVoice(of: line).clips.map(\.language), model.speech.secondVoice(of: line)?.clips.map(\.language)]
+        }
+        let usual: (key: String, heard: [[String]?]) = switch mode {
+        case .enFirst: ("settings.language.en_detail", [["en"], nil])
+        case .viFirst: ("settings.language.vi_detail", [["vi"], nil])
+        case .bilingual: ("settings.language.both_detail", [["en"], ["vi"]])
+        }
+        let now: (key: String, heard: [[String]?]) = switch (mode, voice) {
+        case (.enFirst, .vi): ("settings.language.en_detail.voice_vi", [["vi"], nil])
+        case (.enFirst, .both): ("settings.language.en_detail.voice_both", [["en", "vi"], nil])
+        case (.viFirst, .en): ("settings.language.vi_detail.voice_en", [["en"], nil])
+        case (.viFirst, .both): ("settings.language.vi_detail.voice_both", [["en", "vi"], nil])
+        case (.bilingual, .en): ("settings.language.both_detail.voice_en", [["en"], nil])
+        case (.bilingual, .vi): ("settings.language.both_detail.voice_vi", [["vi"], nil])
+        case (.enFirst, .en), (.viFirst, .vi), (.bilingual, .both): usual
+        }
+        #expect(SettingsScreen.detailKey(for: mode, selected: true, voice: voice) == now.key)
+        #expect(try heard() == now.heard)
+        // A row not in use says what it would give, whatever the voice.
+        #expect(SettingsScreen.detailKey(for: mode, selected: false, voice: voice) == usual.key)
+        // The app has the line in both languages.
+        for language in ["en", "vi"] {
+            let strings = try #require(Bundle.main.path(forResource: language, ofType: "lproj").flatMap(Bundle.init(path:)))
+            #expect(strings.localizedString(forKey: now.key, value: "missing", table: nil) != "missing", "\(now.key), \(language)")
+        }
+
+        #expect(model.setLanguage(mode))
+        #expect(model.profile?.voiceMode == .matching(mode))
+        #expect(try heard() == usual.heard)
+        #expect(SettingsScreen.detailKey(for: mode, selected: true, voice: .matching(mode)) == usual.key)
+    }
+
     /// SK-047 (tester 16/11, `-SKTestProfile`): no profile → the test profile is saved (Lớp 3,
     /// Discoverer, the mode asked) and Home opens; a saved profile is never replaced.
     @Test func testProfileOnlyWhenThereIsNone() throws {

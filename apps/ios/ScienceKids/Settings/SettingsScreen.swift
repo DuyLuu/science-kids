@@ -15,11 +15,29 @@ struct SettingsScreen: View {
     @State private var saveFailed = false
     @Environment(\.ageGroup) private var ageGroup
 
-    static let choices: [(mode: LanguageMode, title: LocalizedStringKey, detail: LocalizedStringKey, id: String)] = [
-        (.enFirst, "settings.language.en", "settings.language.en_detail", "settings.language.en"),
-        (.viFirst, "settings.language.vi", "settings.language.vi_detail", "settings.language.vi"),
-        (.bilingual, "settings.language.both", "settings.language.both_detail", "settings.language.both"),
+    static let choices: [(mode: LanguageMode, title: LocalizedStringKey, id: String)] = [
+        (.enFirst, "settings.language.en", "settings.language.en"),
+        (.viFirst, "settings.language.vi", "settings.language.vi"),
+        (.bilingual, "settings.language.both", "settings.language.both"),
     ]
+
+    /// SK-215: the string key of the line under a row. Words and voice are picked apart when the
+    /// profile is made, so the row in use can have another voice than its own
+    /// (`VoiceMode.matching`): its line then says what the child hears, and what a tap changes.
+    /// A row not in use says what it would give.
+    static func detailKey(for mode: LanguageMode, selected: Bool, voice: VoiceMode) -> String {
+        switch (mode, selected ? voice : .matching(mode)) {
+        case (.enFirst, .en): "settings.language.en_detail"
+        case (.enFirst, .vi): "settings.language.en_detail.voice_vi"
+        case (.enFirst, .both): "settings.language.en_detail.voice_both"
+        case (.viFirst, .vi): "settings.language.vi_detail"
+        case (.viFirst, .en): "settings.language.vi_detail.voice_en"
+        case (.viFirst, .both): "settings.language.vi_detail.voice_both"
+        case (.bilingual, .both): "settings.language.both_detail"
+        case (.bilingual, .en): "settings.language.both_detail.voice_en"
+        case (.bilingual, .vi): "settings.language.both_detail.voice_vi"
+        }
+    }
 
     var body: some View {
         PaperFrame(scrolls: true) {
@@ -40,7 +58,7 @@ struct SettingsScreen: View {
                         .fixedSize(horizontal: false, vertical: true)
                     VStack(spacing: Tokens.Space.s10) {
                         ForEach(Self.choices, id: \.id) { choice in
-                            row(choice.mode, title: choice.title, detail: choice.detail, id: choice.id)
+                            row(choice.mode, title: choice.title, id: choice.id)
                         }
                     }
                     .padding(.trailing, Tokens.Shadow.offsetAccent.layers.map(\.x).max() ?? 0)
@@ -58,15 +76,16 @@ struct SettingsScreen: View {
         }
     }
 
-    private func row(_ mode: LanguageMode, title: LocalizedStringKey, detail: LocalizedStringKey, id: String) -> some View {
+    private func row(_ mode: LanguageMode, title: LocalizedStringKey, id: String) -> some View {
         let selected = profile.languageMode == mode
+        let detail = Self.detailKey(for: mode, selected: selected, voice: profile.voiceMode)
         return Button {
             saveFailed = !app.setLanguage(mode)
         } label: {
             VStack(alignment: .leading, spacing: Tokens.Space.s2) {
                 Text(title)
                     .typography(Tokens.Typography.itemTitle)
-                Text(detail)
+                Text(LocalizedStringKey(detail))
                     .typography(Tokens.Typography.caption)
                     .foregroundStyle(Tokens.Role.textSecondary)
                     .fixedSize(horizontal: false, vertical: true)

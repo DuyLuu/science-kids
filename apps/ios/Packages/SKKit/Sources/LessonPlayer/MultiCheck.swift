@@ -1,3 +1,4 @@
+import ContentModel
 import LessonEngine
 
 /// Whether the check button of a `multi_choice` takes a tap (SK-213), without SwiftUI. Same rule
@@ -25,6 +26,15 @@ enum MultiCheck {
         if chosen.isEmpty { return .nothingChosen }
         if case .selectedSet(let last)? = tries.last, Set(last) == Set(chosen) { return .sameAsLastTry }
         return settling ? .settling : nil
+    }
+
+    /// The cards still chosen while a try is left: the right ones of the last try (web:
+    /// `keptRight`). Same after the wrong try and when the lesson is opened again (SK-215): the
+    /// tries are in the progress file, the picks are not. Nothing before a try or once done.
+    static func kept(_ item: QuizItem, status: QuestionStatus) -> [String] {
+        guard case .multiChoice(let choice) = item.answer, case .retry(last: .selectedSet(let last)) = status else { return [] }
+        let right = Set(choice.options.filter(\.correct).map(\.key))
+        return last.filter(right.contains)
     }
 
     /// What VoiceOver says of the locked button: the question's rule, after "Not yet" once a try

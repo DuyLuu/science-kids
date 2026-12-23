@@ -7639,6 +7639,42 @@
         }
       }
     },
+    "settings.language.both_detail.voice_en" : {
+      "comment" : "Settings screen: under the Both row while it is in use and the profile's voice is English only; what the child hears, then what a tap changes (SK-215).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Both languages shown, English voice only. Tap to add a VI button for Vietnamese"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chữ hai thứ tiếng, bé chỉ nghe tiếng Anh. Chạm để có thêm nút VI nghe tiếng Việt"
+          }
+        }
+      }
+    },
+    "settings.language.both_detail.voice_vi" : {
+      "comment" : "Settings screen: under the Both row while it is in use and the profile's voice is Vietnamese only; what the child hears, then what a tap changes (SK-215).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Both languages shown, Vietnamese voice only. Tap for English, with a VI button for Vietnamese"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chữ hai thứ tiếng, bé chỉ nghe tiếng Việt. Chạm để nghe tiếng Anh, nút VI đọc tiếng Việt"
+          }
+        }
+      }
+    },
     "settings.language.caption %@" : {
       "comment" : "Settings screen: under the section title: the child's name; the choice applies at once (SK-042).",
       "extractionState" : "manual",
@@ -7693,6 +7729,42 @@
         }
       }
     },
+    "settings.language.en_detail.voice_both" : {
+      "comment" : "Settings screen: under the English row while it is in use and the profile's voice is English, then Vietnamese; what the child hears, then what a tap changes (SK-215).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "English words. Your child hears English, then Vietnamese. Tap for English only"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chữ tiếng Anh, bé đang nghe tiếng Anh rồi tiếng Việt. Chạm để chỉ nghe tiếng Anh"
+          }
+        }
+      }
+    },
+    "settings.language.en_detail.voice_vi" : {
+      "comment" : "Settings screen: under the English row while it is in use and the profile's voice is Vietnamese only; what the child hears, then what a tap changes (SK-215).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "English words, but your child hears Vietnamese. Tap to hear English"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chữ tiếng Anh, bé đang nghe tiếng Việt. Chạm để nghe tiếng Anh"
+          }
+        }
+      }
+    },
     "settings.language.title" : {
       "comment" : "Settings screen: section title of the learning language (SK-042).",
       "extractionState" : "manual",
@@ -7743,6 +7815,42 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Chữ và giọng tiếng Việt; từ mới vẫn có từ tiếng Anh"
+          }
+        }
+      }
+    },
+    "settings.language.vi_detail.voice_both" : {
+      "comment" : "Settings screen: under the Vietnamese row while it is in use and the profile's voice is English, then Vietnamese; what the child hears, then what a tap changes (SK-215).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vietnamese words. Your child hears English, then Vietnamese. Tap for Vietnamese only"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chữ tiếng Việt, bé đang nghe tiếng Anh rồi tiếng Việt. Chạm để chỉ nghe tiếng Việt"
+          }
+        }
+      }
+    },
+    "settings.language.vi_detail.voice_en" : {
+      "comment" : "Settings screen: under the Vietnamese row while it is in use and the profile's voice is English only; what the child hears, then what a tap changes (SK-215).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vietnamese words, but your child hears English. Tap to hear Vietnamese"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chữ tiếng Việt, bé đang nghe tiếng Anh. Chạm để nghe tiếng Việt"
           }
         }
       }

@@ -15,6 +15,7 @@ import { onRadioKeys, radioTab } from '../nav/radio.ts';
 import { useChild, type BrowserData } from '../nav/use-browser.ts';
 import { matchingVoice } from '../onboarding/model.ts';
 import { Gate } from './gate.tsx';
+import { languageDetail } from './language-detail.ts';
 import s from './settings.module.css';
 
 const LANGUAGES = [
@@ -122,7 +123,7 @@ function Screen({ child }: { child: BrowserData & { profile: ChildProfile } }) {
                     <span className={s.dot} aria-hidden="true" />
                     <span>
                       <span className="sk-type-body-strong">{t(`settings.language.${key}`)}</span>
-                      <span className={cx('sk-type-caption', s.soft)}>{t(`settings.language.${key}_detail`)}</span>
+                      <span className={cx('sk-type-caption', s.soft)}>{t(languageDetail(mode, on, profile.voice_mode))}</span>
                     </span>
                   </button>
                 );

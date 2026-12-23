@@ -64,12 +64,9 @@ import UIKit
         }
     }
 
-    @Test(.enabled(if: ProcessInfo.processInfo.environment["SK_SHOT_DIR"] != nil), arguments: LanguageMode.allCases)
+    @Test(.enabled(if: HostedPicture.folder != nil), arguments: LanguageMode.allCases)
     func pictures(mode: LanguageMode) async throws {
-        let folder = URL(fileURLWithPath: try #require(ProcessInfo.processInfo.environment["SK_SHOT_DIR"]))
-        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         let rules = try LessonRules.load(from: Data(contentsOf: Self.repo("content/rules.json")), ageGroup: "discoverer")
-        let scene = try #require(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
         for (name, size) in Self.sizes.prefix(2) {
             let session = LessonSession(
                 lesson: try Self.lesson(), rules: rules,
@@ -83,18 +80,7 @@ import UIKit
             )
             .environment(\.layoutMetrics, Self.metrics(size))
             .environment(\.horizontalSizeClass, .regular)
-            .environment(\.reduceMotionOverride, true)
-            .frame(width: size.width, height: size.height)
-            let window = UIWindow(windowScene: scene)
-            window.frame = CGRect(origin: .zero, size: size)
-            window.rootViewController = UIHostingController(rootView: view)
-            window.isHidden = false
-            try await Task.sleep(for: .seconds(1.5))
-            let image = UIGraphicsImageRenderer(size: size).image { _ in
-                window.drawHierarchy(in: window.bounds, afterScreenUpdates: true)
-            }
-            window.isHidden = true
-            try #require(image.pngData()).write(to: folder.appendingPathComponent("sk214-layout-\(name)-\(mode.rawValue).png"))
+            try await HostedPicture.write(view, size: size, name: "sk214-layout-\(name)-\(mode.rawValue)")
         }
     }
 }
