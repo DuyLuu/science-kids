@@ -9,7 +9,7 @@ import s from './ui.module.css';
 export const MAX_CROP_RATIO = 2.2;
 
 export interface ContentPictureProps {
-  /** URL of the picture; `undefined` shows the missing state. */
+  /** URL of the picture; `undefined` (the content has none yet) draws a quiet piece of paper. */
   src: string | undefined;
   /** The content's `alt`; `null` when the picture is decorative. */
   alt: { en: string; vi: string } | null;
@@ -46,18 +46,26 @@ export function ContentPicture({
     }),
   };
 
-  if (!src || current.failed) {
+  const hills = (
+    <svg {...(src ? { width: 40, height: 24 } : { style: { width: 'min(40%, 200px)' } })} viewBox="0 0 40 24" aria-hidden="true">
+      <path d="M0 24C6 10 10 6 15 6s7 5 10 9c2-3 4-5 7-5s5 4 8 14z" fill="var(--sk-color-palette-giay-lom-deep)" />
+    </svg>
+  );
+  // Not a loading error, so it does not say one (iOS draws `PlaceholderArt`).
+  if (!src) {
+    return <span className={cx(s.picture, s.pictureMissing, className)} style={style} data-picture="none" aria-hidden="true">{hills}</span>;
+  }
+  if (current.failed) {
     const missing = t('web.image.missing');
     return (
       <span
         className={cx(s.picture, s.pictureMissing, className)}
         style={style}
+        data-picture="failed"
         role="img"
         aria-label={label ? `${missing}: ${label}` : missing}
       >
-        <svg width="40" height="24" viewBox="0 0 40 24" aria-hidden="true">
-          <path d="M0 24C6 10 10 6 15 6s7 5 10 9c2-3 4-5 7-5s5 4 8 14z" fill="var(--sk-color-palette-giay-lom-deep)" />
-        </svg>
+        {hills}
         <span className="sk-type-caption-s">{missing}</span>
         {label && <span className="sk-type-caption-s">{label}</span>}
       </span>

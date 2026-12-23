@@ -63,6 +63,7 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 - Luật cứng: bản đồ phải từ nguồn nhà nước và có Hoàng Sa, Trường Sa. Agent không tự lấy.
 - Lựa chọn: (a) Duy chọn nguồn (ví dụ bản đồ hành chính của Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam) và giấy phép dùng; (b) bỏ hình bản đồ khỏi bài, thay bằng ảnh phong cảnh Việt Nam; (c) để trống như hiện nay.
 - **Khuyến nghị:** (b) cho v1 (không rủi ro pháp lý), (a) khi có nguồn có giấy phép rõ.
+- *(23/12, SK-208)* Trong 228 bài, đây là hình duy nhất còn thiếu: Discoverer *Các châu lục và đại dương*, Học trang 5/6. Bản web hiện mảnh giấy trống ở ô này. Nên chốt trước khi mời người dùng thử.
 
 ### 5. SK-085 đo bé bỏ quiz giữa chừng
 - *(pm 13/12, SK-174)* Phương án A (chỉ đếm trên máy, phụ huynh xem) **chưa làm**, sửa lại ghi chú cũ "team làm luôn". Lý do: chưa có ai dùng số liệu (playtest chưa duyệt, chưa beta). Màn Góc phụ huynh là màn mới. Bước dừng và thời lượng là dữ liệu hành vi của trẻ dù chỉ lưu trên máy.

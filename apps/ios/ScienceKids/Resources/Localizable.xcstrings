@@ -1447,6 +1447,24 @@
         }
       }
     },
+    "collectible.set.living_things" : {
+      "comment" : "Name of the collectible set living_things (Explorer #2 Sinh vật sống ở đâu?, SK-046).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Living things cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ sinh vật"
+          }
+        }
+      }
+    },
     "collectible.set.moving_earth" : {
       "comment" : "Name of the collectible set moving_earth (Scientist #3 Trái Đất chuyển động, SK-104).",
       "extractionState" : "manual",

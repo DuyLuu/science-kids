@@ -5,6 +5,7 @@
 // anywhere on the page.
 import { secondVoice, utterance } from '@science-kids/lesson-engine';
 import type { Collectible } from '@science-kids/content-schema';
+import { useSearchParams } from 'next/navigation';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { assetsOf, type Assets } from '../../content/assets.ts';
 import { catalog } from '../../i18n/index.ts';
@@ -33,7 +34,9 @@ function CardList({ read }: { read: Read }) {
   const total = sets.reduce((n, set) => n + set.cards.length, 0);
   const speech = useCollectionSpeech(index, child, files);
   const [opened, setOpened] = useState<{ card: Collectible; key: string }>();
-  const [shown, setShown] = useState(STEP);
+  /** The lesson whose card was just won (Thưởng → Thẻ): the page opens at that card. */
+  const fresh = useSearchParams().get('new');
+  const [shown, setShown] = useState(() => Math.max(STEP, 1 + sets.findIndex((set) => set.cards.some((c) => c.card && c.lessonId === fresh))));
   const end = useRef<HTMLDivElement>(null);
   const more = shown < sets.length;
   useEffect(() => {
@@ -53,7 +56,7 @@ function CardList({ read }: { read: Read }) {
       {earned === 0 && <Invite message="cards.empty" read={read} />}
       {sets.slice(0, shown).map((set) => (
         <Set
-          key={set.key} set={set} assets={assets.get(set.key)!} mode={mode}
+          key={set.key} set={set} assets={assets.get(set.key)!} mode={mode} fresh={fresh}
           open={(card) => {
             speech.unlock();
             setOpened({ card, key: set.key });
@@ -74,8 +77,15 @@ function CardList({ read }: { read: Read }) {
   );
 }
 
-function Set({ set, assets, mode, open }: { set: CardSet; assets: Assets; mode: Read['child']['profile']['language_mode']; open(card: Collectible): void }) {
+function Set({ set, assets, mode, fresh, open }: {
+  set: CardSet; assets: Assets; mode: Read['child']['profile']['language_mode']; fresh: string | null; open(card: Collectible): void;
+}) {
   const t = useT();
+  const won = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    won.current?.scrollIntoView({ block: 'center' });
+    won.current?.focus({ preventScroll: true });
+  }, []);
   const topic = spoken(set.title, mode, 'name');
   return (
     <section className={s.set} data-testid="card-set" data-topic={set.key}>
@@ -107,6 +117,7 @@ function Set({ set, assets, mode, open }: { set: CardSet; assets: Assets; mode: 
             <li key={slot.lessonId} className={s.earned} data-odd={i % 2 === 1 || undefined}>
               <button
                 type="button" className={s.tile} data-testid="card-earned" data-lesson={slot.number} onClick={() => open(card)}
+                ref={slot.lessonId === fresh ? won : undefined} data-fresh={slot.lessonId === fresh || undefined}
               >
                 <ContentPicture src={asset?.url} alt={null} width={asset?.w} height={asset?.h} box="fill" size={72} className={s.tileArt} />
                 <span className="sk-type-body-strong" lang={name.lang}>{name.text}</span>

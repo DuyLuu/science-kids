@@ -24,6 +24,25 @@ npm run test:e2e     # Playwright với Google Chrome của máy, tắt tiếng
 
 Sinh file (được commit): `npm run strings` (từ `Localizable.xcstrings`), `npm run art`, `npm run texture` (nền giấy `src/styles/paper.webp` từ token `illustration.background_*`), và `npm run export:css` trong `packages/design-tokens`. Kiểm: `npm run check:strings`; `npm run check:css` chạy trong `packages/design-tokens`.
 
+## Kiểm toàn bộ (SK-208)
+
+Mỗi lúc một server preview. `--output` riêng để Playwright không xoá kết quả cũ trong `test-results/`.
+
+```sh
+# 1. Quét mọi bước của 228 bài (khoảng 30 phút), bản xuất có cờ debug
+SK_DIST_DIR=.next-208 NEXT_PUBLIC_SK_DEBUG=1 npm run build && PORT=3208 SK_DIST_DIR=.next-208 npm run preview
+SK_SWEEP=1 PORT=3208 npx playwright test e2e/208/sweep-all.spec.ts --workers=1 --output=test-results/208-tmp   # SK_SWEEP_ONLY=<đầu id> để quét một bài
+
+# 2. Chín lượt trọn luồng (khoảng 10 phút), bản xuất như người dùng nhận
+SK_DIST_DIR=.next-208r npm run build && PORT=3209 SK_DIST_DIR=.next-208r npm run preview
+PORT=3209 npx playwright test e2e/208/full-lesson.spec.ts --workers=1 --output=test-results/208-tmp
+
+# 3. So điểm, sao, XP, thứ tự lựa chọn với engine Swift (không cần simulator)
+e2e/208/ios/build.sh /tmp/sk208-ios
+node e2e/208/ios/compare.mjs /tmp/sk208-ios/sk
+node e2e/208/ios/compare.mjs /tmp/sk208-ios/sk --records test-results/208-full
+```
+
 ## Chỗ cắm của các ticket
 
 | Việc | File |

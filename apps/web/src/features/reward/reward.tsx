@@ -79,7 +79,7 @@ export function Reward({ ctx }: { ctx: LessonContext }) {
       </div>
       <div className={s.foot}>
         <div className={s.others}>
-          <PaperButton variant="secondary" leadingIcon icon="cards" onClick={() => leave('/cards/')} data-testid="reward-cards">
+          <PaperButton variant="secondary" leadingIcon icon="cards" onClick={() => leave(`/cards/?new=${session.lesson.id}`)} data-testid="reward-cards">
             {t('lesson.reward.cards')}
           </PaperButton>
           {next && (

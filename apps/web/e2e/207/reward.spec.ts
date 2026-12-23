@@ -119,8 +119,13 @@ test('"Học tiếp" bấm đúp chỉ sang một bài; bài cuối chủ đề 
   await expect(page.getByTestId('reward').getByRole('button', { name: /Học tiếp|Continue/ })).toHaveCount(0);
   await expect(next(page)).toContainText(/Về hành trình|Back to the journey/);
   await page.getByTestId('reward-cards').click();
-  await expect(page).toHaveURL(/\/cards\//);
+  await expect(page).toHaveURL(new RegExp(`/cards/\\?new=${lastId}`));
   await expect(page.getByTestId('card-earned')).toHaveCount(2);
+  // The page opens at the card just won.
+  const won = page.locator('[data-testid=card-earned][data-fresh]');
+  await expect(won).toHaveCount(1);
+  await expect(won).toBeInViewport({ ratio: 1 });
+  await expect(won).toBeFocused();
 });
 
 test('bấm đúp ở Tổng kết không nhảy qua Thưởng', async ({ page }) => {

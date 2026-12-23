@@ -10,14 +10,12 @@ import { Words } from './words.tsx';
 export function Collection({ tab }: { tab: 'cards' | 'badges' | 'words' }) {
   return (
     <TabShell tab={tab}>
-      {tab === 'cards' && <Cards />}
       {tab === 'badges' && <Badges />}
-      {/* The deck is in the address, which an export only knows in the browser. */}
-      {tab === 'words' && (
-        <Suspense>
-          <Words />
-        </Suspense>
-      )}
+      {/* The new card and the deck are in the address, which an export only knows in the browser. */}
+      <Suspense>
+        {tab === 'cards' && <Cards />}
+        {tab === 'words' && <Words />}
+      </Suspense>
     </TabShell>
   );
 }
