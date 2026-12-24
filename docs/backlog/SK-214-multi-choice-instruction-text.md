@@ -1,6 +1,6 @@
 # SK-214 · Câu chọn nhiều: chữ in trên màn phải khớp lời dặn được đọc (iPad và web)
 
-Trạng thái: review (web xong; iPad đã sửa và commit, còn hai UI test iPad chờ Duy cho dùng simulator iPad) · Ngày: 2026-12-22 · Phụ trách: dev (web), ios-dev (iPad) · Tester: tester
+Trạng thái: done có điều kiện (24/12: web xong; mã iPad xong nhưng **chưa chạy trên iPad**, Duy bảo bỏ qua) · Ngày: 2026-12-22 · Phụ trách: dev (web), ios-dev (iPad) · Tester: tester
 Nguồn: SK-192 (lời dặn chung "Chọn đáp án đúng, có thể hơn một."); phiên chính thấy khi cập nhật nội dung web 22/12
 
 ## Mục tiêu
@@ -41,3 +41,4 @@ Không.
 - Số câu trong mục Hiện trạng đã cũ: gói hiện tại có 86 câu Discoverer và 53 câu Scientist dùng lời dặn mới, 18 câu Discoverer còn "Pick all the right answers.", 5 câu có bản tiếng Việt "Em chọn đáp án đúng (có thể nhiều hơn một).".
 - (23/12, tester, phần iOS) **PASS có điều kiện**: phải chạy hai test iPad trước khi đóng ticket. Trên iPhone 16, tắt tiếng: `MultiInstructionTests` đạt (gói hiện tại: mọi câu chọn nhiều đều có `instruction`, chữ in trùng câu được đọc ở cả ba chế độ); `SK214IPadRuleLayoutTests` đạt (câu nào cũng một dòng ở cả bốn khung, rộng nhất 332pt trong cột hẹp nhất 357pt). Đã xem ảnh dựng khung 834 × 1210 dọc (vi) và ngang (Song ngữ): không cắt. Đọc mã: câu không có `instruction` dùng `lesson.multi.instruction` theo ngôn ngữ của bài.
   - **Chưa chạy:** `SK112QuizIPadUITests/testDiscovererQuizBothWays` và `/testMultiChoiceRuleIsTheQuestionsInstruction` (chưa được phép dùng iPad). Không tiêu chí nào được tick vì đều gồm iPad hoặc web.
+- (24/12, phiên chính) **Đóng có điều kiện.** Duy: "bỏ qua ipad đi". Chưa lần nào chạy trên iPad, kể cả simulator; hai UI test `SK112QuizIPadUITests/testDiscovererQuizBothWays` và `/testMultiChoiceRuleIsTheQuestionsInstruction` mới chỉ build xanh. Ba tiêu chí để trống vì đều gồm iPad; phần web của tiêu chí 1 và 2 có test `e2e/205/instruction.spec.ts`. Khi nào có lượt iPad (`cho-duy.md` 17) thì chạy hai test này trước.

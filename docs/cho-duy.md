@@ -261,6 +261,7 @@ Luồng chính ba nhóm tuổi xanh, vùng chạm đạt (Explorer 0/133 dưới
 Luật chạy 01/12 ghi "một simulator (iPhone 16)". Việc iPad còn mở đều cần một simulator iPad: SK-112 mục E (bố cục iPad của Bộ sưu tập, Bố mẹ, Cài đặt, Nguồn hình; canvas đã có), animation thẻ bay vào chậu `ac525b2`, chữ khung bài học SK-093, và lượt iPad tách khỏi SK-019. Trước đây SK-112 mục A–D (02–03/12) đã chạy iPad Air sau khi tắt iPhone 16, nhưng luật không ghi rõ được làm vậy.
 - Lựa chọn: (a) cho phép mỗi ticket iPad dùng **một** simulator iPad (iPad Air 11"), tắt iPhone 16 trước, tắt tiếng SK-113, một lượt; (b) chỉ iPhone 16, việc iPad để Duy xem trên iPad thật; (c) để sau beta.
 - **Khuyến nghị:** (a). App là universal, beta sẽ có người dùng iPad. Gom các việc trên thành một ticket, chạy một lượt iPad.
+- *(24/12)* Duy bảo bỏ qua iPad ở SK-214. Team không chạy simulator iPad cho tới khi Duy chọn ở mục này; hai UI test của SK-214 gộp vào lượt đó.
 - Team không chờ: đang làm SK-175 (không cần simulator).
 
 ### 18. ~~SK-175: cho chạy `import` + `tts` (cache) 10 chủ đề Explorer để build lại gói (13/12)~~ · **Xong 14/12**: Duy "Cho chạy"; gói build lại, SK-175 done.
