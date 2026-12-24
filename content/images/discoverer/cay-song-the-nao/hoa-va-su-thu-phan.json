@@ -331,6 +331,118 @@
     "q3.q3_sunlight": {
       "same_as": "tray_sunlight",
       "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "learn.scene.bg": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.bg.svg",
+        "method": "drawn"
+      },
+      "title": "Two green stems in a field",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.flower_a": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.flower_a.svg",
+        "method": "drawn"
+      },
+      "title": "A red flower with yellow pollen",
+      "note": "SK-217. Lớp cảnh động có alpha, 150 × 90 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.b_back": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.b_back.svg",
+        "method": "drawn"
+      },
+      "title": "The back petal of flower two",
+      "note": "SK-217. Lớp cảnh động có alpha, 150 × 90 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.b_heart": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.b_heart.svg",
+        "method": "drawn"
+      },
+      "title": "The green middle of flower two",
+      "note": "SK-217. Lớp cảnh động có alpha, 40 × 60 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.b_left": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.b_left.svg",
+        "method": "drawn"
+      },
+      "title": "The left petal of flower two",
+      "note": "SK-217. Lớp cảnh động có alpha, 80 × 70 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.b_right": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.b_right.svg",
+        "method": "drawn"
+      },
+      "title": "The right petal of flower two",
+      "note": "SK-217. Lớp cảnh động có alpha, 80 × 70 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.fruit": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.fruit.svg",
+        "method": "drawn"
+      },
+      "title": "The middle grown big, with seeds inside",
+      "note": "SK-217. Lớp cảnh động có alpha, 64 × 64 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.wing": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.wing.svg",
+        "method": "drawn"
+      },
+      "title": "The bee's wings",
+      "note": "SK-217. Lớp cảnh động có alpha, 44 × 44 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.bee": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.bee.svg",
+        "method": "drawn"
+      },
+      "title": "A bee",
+      "note": "SK-217. Lớp cảnh động có alpha, 64 × 50 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.bee_pollen": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.bee_pollen.svg",
+        "method": "drawn"
+      },
+      "title": "Pollen on the bee",
+      "note": "SK-217. Lớp cảnh động có alpha, 44 × 30 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.b_pollen": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.b_pollen.svg",
+        "method": "drawn"
+      },
+      "title": "Pollen on the middle of flower two",
+      "note": "SK-217. Lớp cảnh động có alpha, 24 × 14 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_bee": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.guess_bee.svg",
+        "method": "drawn"
+      },
+      "title": "A bee with yellow dots",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_roots": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.guess_roots.svg",
+        "method": "drawn"
+      },
+      "title": "Two plants joined by roots",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_touch": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.scene.guess_touch.svg",
+        "method": "drawn"
+      },
+      "title": "Two flowers leaning together",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
     }
   }
 }

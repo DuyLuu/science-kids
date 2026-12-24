@@ -339,6 +339,118 @@
     "q2.q2_wind": {
       "same_as": "tray.tray_air",
       "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "learn.scene.bg": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.bg.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun and a dark rainy sky",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.drop": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.drop.svg",
+        "method": "drawn"
+      },
+      "title": "One big raindrop",
+      "note": "SK-217. Lớp cảnh động có alpha, 200 × 200 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.ray_in": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.ray_in.svg",
+        "method": "drawn"
+      },
+      "title": "White sunlight going in",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.ray_split": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.ray_split.svg",
+        "method": "drawn"
+      },
+      "title": "Colours spreading inside the drop",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.ray_back": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.ray_back.svg",
+        "method": "drawn"
+      },
+      "title": "Colours bouncing back",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.ray_out": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.ray_out.svg",
+        "method": "drawn"
+      },
+      "title": "Colours coming out like a fan",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.bead_white": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.bead_white.svg",
+        "method": "drawn"
+      },
+      "title": "A white bead for sunlight",
+      "note": "SK-217. Lớp cảnh động có alpha, 26 × 26 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.bead_red": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.bead_red.svg",
+        "method": "drawn"
+      },
+      "title": "A red bead for red light",
+      "note": "SK-217. Lớp cảnh động có alpha, 26 × 26 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.bead_yellow": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.bead_yellow.svg",
+        "method": "drawn"
+      },
+      "title": "A yellow bead for yellow light",
+      "note": "SK-217. Lớp cảnh động có alpha, 26 × 26 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.bead_violet": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.bead_violet.svg",
+        "method": "drawn"
+      },
+      "title": "A violet bead for violet light",
+      "note": "SK-217. Lớp cảnh động có alpha, 26 × 26 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.view": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.view.svg",
+        "method": "drawn"
+      },
+      "title": "A child looking at a rainbow in the rain",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_light": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.guess_light.svg",
+        "method": "drawn"
+      },
+      "title": "Colours spreading from the Sun",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_rain": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.guess_rain.svg",
+        "method": "drawn"
+      },
+      "title": "Drops in many colours",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_cloud": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.learn.scene.guess_cloud.svg",
+        "method": "drawn"
+      },
+      "title": "A coloured cloud",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
     }
   }
 }

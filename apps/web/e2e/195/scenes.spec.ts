@@ -1,14 +1,14 @@
-// SK-195: the six new scenes of the built pack. Each opens at its page in Học, takes a guess, runs
+// SK-195, SK-217: the scenes of batches 1 and 2 in the built pack. Each opens at its page in Học, takes a guess, runs
 // to the last cue with the real narration, then every cue is stepped and shot (SK_SHOT_DIR).
 import { expect, test } from '@playwright/test';
 import { mkdirSync } from 'node:fs';
 import { lessons, next, pageNumber, stats, watch } from '../204/helpers.ts';
+import { SCENES } from './list.ts';
 
-const SIX = { daynight: 'b6bc7d0c', year: '4185216d', eclipse: 'b4b00574', shadow: '58c50fd7', water: 'f2afeece', volcano: '6f34422b' };
 const shots = process.env.SK_SHOT_DIR;
 if (shots) mkdirSync(shots, { recursive: true });
 
-for (const [name, id] of Object.entries(SIX)) {
+for (const [name, id] of Object.entries(SCENES)) {
   for (const [size, viewport] of [['1280', { width: 1280, height: 800 }], ['390', { width: 390, height: 844 }]] as const) {
     test(`${name} ${size}: đoán, chạy hết có tiếng, từng mốc`, async ({ page }) => {
       test.setTimeout(150_000);

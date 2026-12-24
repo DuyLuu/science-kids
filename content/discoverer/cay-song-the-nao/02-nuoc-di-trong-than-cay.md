@@ -258,6 +258,595 @@ examples.3.vi: không có máy bơm, chỉ có những ống nhỏ
 > [CẦN KIỂM] Ví dụ một (SK-168 A2): cây gỗ đỏ cao nhất khoảng một trăm mười lăm mét (cây Hyperion), sân bóng đá tiêu chuẩn dài một trăm tới một trăm mười mét, nên cây cao hơn chiều dài sân. Chữ cho bé không có số; so với vật bé biết, thay "toà nhà rất cao" mơ hồ. Nguồn: U.S. National Park Service, Redwood National and State Parks; FIFA, Laws of the Game (kích thước sân).
 > version giữ (SK-168): chỉ đổi ví dụ ô Tall trees (A2); câu ví dụ 10 từ, bằng câu cũ.
 
+### scene
+id: 3c9860a5-d0aa-4a82-8065-2554772d7f33
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_recall
+title.en: A drop climbs a plant
+title.vi: Giọt nước leo lên cây
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 12
+axis.label.en: From soil to leaf
+axis.label.vi: Từ đất lên lá
+predict.question.en: Water is in the root. How does it reach the leaves?
+predict.question.vi: Nước đã ở trong rễ. Làm sao nó lên tới lá?
+predict.explanation_correct.en: Yes! Tiny tubes inside the stem carry water up.
+predict.explanation_correct.vi: Đúng rồi! Trong thân có ống nhỏ li ti đưa nước lên tới lá.
+predict.explanation_wrong.en: Not quite, and that is fine. It is not rain, or water outside. Tiny tubes in the stem carry it up.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Không phải nước mưa hay nước bò bên ngoài. Ống nhỏ trong thân đưa nước lên.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Từ rễ, trước ô Lên theo thân**: bé đoán nước lên lá bằng đường nào, xem, rồi mới đọc.
+> Giữ luật "Không dạy": không nói nước rời lá, lá dùng nước làm gì, vì sao nước lên được. Ống vẽ to hơn thật rất nhiều.
+
+#### predict guess_rain
+label.en: Rain falls on the leaves
+label.vi: Mưa rơi vào lá
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_rain" trong script cảnh.
+image.alt.en: Rain on a leaf
+image.alt.vi: Mưa rơi trên lá
+
+#### predict guess_stem
+label.en: Up inside the stem
+label.vi: Đi lên trong thân
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_stem" trong script cảnh.
+image.alt.en: Drops in tubes inside a stem
+image.alt.vi: Giọt nước trong ống ở thân cây
+correct: true
+
+#### predict guess_outside
+label.en: Up the outside
+label.vi: Bò bên ngoài thân
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_outside" trong script cảnh.
+image.alt.en: Drops on the outside of a stem
+image.alt.vi: Giọt nước bám ngoài thân
+
+#### layer bg
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg" trong script cảnh.
+image.alt.en: Soil under a pale sky
+image.alt.vi: Lớp đất dưới bầu trời nhạt
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer plant
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "plant" trong script cảnh.
+image.alt.en: A plant with its stem cut open to show tubes
+image.alt.vi: Cây có thân cắt đôi, thấy các ống bên trong
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer d_right
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "drop_small" trong script cảnh.
+image.alt.en: A small drop of water
+image.alt.vi: Một giọt nước nhỏ
+x: 276
+y: 260
+w: 20
+h: 22
+opacity: 0
+
+#### layer d_mid
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "drop_small" trong script cảnh.
+image.alt.en: A small drop of water
+image.alt.vi: Một giọt nước nhỏ
+x: 184
+y: 284
+w: 20
+h: 22
+opacity: 0
+
+#### layer d_left
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "drop_small" trong script cảnh.
+image.alt.en: A small drop of water
+image.alt.vi: Một giọt nước nhỏ
+x: 92
+y: 262
+w: 20
+h: 22
+opacity: 0
+
+#### layer d_right_b
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "drop_small" trong script cảnh.
+image.alt.en: A small drop of water
+image.alt.vi: Một giọt nước nhỏ
+x: 276
+y: 260
+w: 20
+h: 22
+opacity: 0
+
+#### layer drop_one
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "drop_one" trong script cảnh.
+image.alt.en: One drop of water
+image.alt.vi: Một giọt nước
+x: 58
+y: 236
+w: 28
+h: 32
+
+#### layer lab_leaf
+kind: label
+label.en: Leaf
+label.vi: Lá
+x: 26
+y: 40
+anchor: leading
+tone: dark
+
+#### layer lab_stem
+kind: label
+label.en: Stem
+label.vi: Thân cây
+x: 214
+y: 146
+anchor: leading
+tone: dark
+
+#### layer lab_roots
+kind: label
+label.en: Roots
+label.vi: Rễ
+x: 286
+y: 238
+anchor: leading
+tone: light
+
+#### track drop_one_x
+layer: drop_one
+prop: x
+kf.1: 0 | 58
+kf.2: 0.25 | 61.69
+kf.3: 0.5 | 65.38
+kf.4: 0.75 | 69.18
+kf.5: 1 | 73.2
+kf.6: 1.25 | 77.63
+kf.7: 1.5 | 82.34
+kf.8: 1.75 | 87.16
+kf.9: 2 | 92
+kf.10: 2.25 | 101.27
+kf.11: 2.5 | 110.49
+kf.12: 2.75 | 119.53
+kf.13: 3 | 128.48
+kf.14: 3.25 | 137.29
+kf.15: 3.5 | 145.7
+kf.16: 3.75 | 153.24
+kf.17: 4 | 159.92
+kf.18: 4.25 | 166.21
+kf.19: 4.5 | 169.82
+kf.20: 4.75 | 169.35
+kf.21: 5 | 169.05
+kf.22: 5.25 | 168.95
+kf.23: 5.5 | 168.97
+kf.24: 5.75 | 169.01
+kf.25: 6 | 169.04
+kf.26: 6.25 | 169.03
+kf.27: 6.5 | 169.11
+kf.28: 6.75 | 169.53
+kf.29: 7 | 168.09
+kf.30: 7.25 | 163.71
+kf.31: 7.5 | 157.72
+kf.32: 7.75 | 151.1
+kf.33: 8 | 144.14
+kf.34: 8.25 | 136.97
+kf.35: 8.5 | 129.66
+kf.36: 8.75 | 122.25
+kf.37: 9 | 114.74
+kf.38: 9.25 | 107.11
+kf.39: 9.5 | 99.42
+kf.40: 9.75 | 91.71
+kf.41: 10 | 84
+
+#### track drop_one_y
+layer: drop_one
+prop: y
+kf.1: 0 | 236
+kf.2: 0.25 | 239.95
+kf.3: 0.5 | 243.91
+kf.4: 0.75 | 247.75
+kf.5: 1 | 251.37
+kf.6: 1.25 | 254.47
+kf.7: 1.5 | 257.13
+kf.8: 1.75 | 259.58
+kf.9: 2 | 262
+kf.10: 2.25 | 258.67
+kf.11: 2.5 | 255.2
+kf.12: 2.75 | 251.29
+kf.13: 3 | 247.18
+kf.14: 3.25 | 242.78
+kf.15: 3.5 | 237.67
+kf.16: 3.75 | 231.35
+kf.17: 4 | 224.11
+kf.18: 4.25 | 216.53
+kf.19: 4.5 | 208.77
+kf.20: 4.75 | 200.71
+kf.21: 5 | 192.63
+kf.22: 5.25 | 184.55
+kf.23: 5.5 | 176.48
+kf.24: 5.75 | 168.4
+kf.25: 6 | 160.32
+kf.26: 6.25 | 152.24
+kf.27: 6.5 | 144.16
+kf.28: 6.75 | 136.09
+kf.29: 7 | 128.21
+kf.30: 7.25 | 121.46
+kf.31: 7.5 | 116.05
+kf.32: 7.75 | 111.42
+kf.33: 8 | 107.32
+kf.34: 8.25 | 103.61
+kf.35: 8.5 | 100.17
+kf.36: 8.75 | 96.94
+kf.37: 9 | 93.97
+kf.38: 9.25 | 91.31
+kf.39: 9.5 | 88.82
+kf.40: 9.75 | 86.42
+kf.41: 10 | 84
+
+#### track d_right_x
+layer: d_right
+prop: x
+kf.1: 2.6 | 276
+kf.2: 2.84 | 265.32
+kf.3: 3.08 | 254.7
+kf.4: 3.32 | 244.3
+kf.5: 3.55 | 234.51
+kf.6: 3.79 | 224.47
+kf.7: 4.03 | 214.85
+kf.8: 4.27 | 206.27
+kf.9: 4.51 | 198.89
+kf.10: 4.75 | 192.05
+kf.11: 4.99 | 190.26
+kf.12: 5.23 | 190.62
+kf.13: 5.46 | 190.88
+kf.14: 5.7 | 191.02
+kf.15: 5.94 | 191.05
+kf.16: 6.18 | 191.02
+kf.17: 6.42 | 190.98
+kf.18: 6.66 | 190.95
+kf.19: 6.9 | 191
+kf.20: 7.14 | 190.78
+kf.21: 7.37 | 190.49
+kf.22: 7.61 | 192.77
+kf.23: 7.85 | 199.08
+kf.24: 8.09 | 207.12
+kf.25: 8.33 | 215.47
+kf.26: 8.57 | 224.07
+kf.27: 8.81 | 232.85
+kf.28: 9.05 | 241.76
+kf.29: 9.28 | 250.46
+kf.30: 9.52 | 259.61
+kf.31: 9.76 | 268.81
+kf.32: 10 | 278
+
+#### track d_right_y
+layer: d_right
+prop: y
+kf.1: 2.6 | 260
+kf.2: 2.84 | 257.52
+kf.3: 3.08 | 254.81
+kf.4: 3.32 | 251.36
+kf.5: 3.55 | 247.55
+kf.6: 3.79 | 243.14
+kf.7: 4.03 | 237.91
+kf.8: 4.27 | 231.12
+kf.9: 4.51 | 223.02
+kf.10: 4.75 | 214.45
+kf.11: 4.99 | 205.3
+kf.12: 5.23 | 195.85
+kf.13: 5.46 | 186.79
+kf.14: 5.7 | 177.33
+kf.15: 5.94 | 167.86
+kf.16: 6.18 | 158.4
+kf.17: 6.42 | 148.94
+kf.18: 6.66 | 139.48
+kf.19: 6.9 | 130.02
+kf.20: 7.14 | 120.56
+kf.21: 7.37 | 111.5
+kf.22: 7.61 | 102.41
+kf.23: 7.85 | 95.49
+kf.24: 8.09 | 90.51
+kf.25: 8.33 | 86.05
+kf.26: 8.57 | 82.13
+kf.27: 8.81 | 78.59
+kf.28: 9.05 | 75.41
+kf.29: 9.28 | 72.85
+kf.30: 9.52 | 70.47
+kf.31: 9.76 | 68.23
+kf.32: 10 | 66
+
+#### track d_right_opacity
+layer: d_right
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.6 | 0
+kf.3: 2.9 | 1
+kf.4: 12 | 1
+
+#### track d_mid_x
+layer: d_mid
+prop: x
+kf.1: 3.6 | 184
+kf.2: 3.84 | 181.48
+kf.3: 4.08 | 179.2
+kf.4: 4.32 | 177.96
+kf.5: 4.55 | 178.58
+kf.6: 4.79 | 180.03
+kf.7: 5.03 | 181
+kf.8: 5.27 | 180.98
+kf.9: 5.51 | 180.61
+kf.10: 5.75 | 180.12
+kf.11: 5.99 | 180
+kf.12: 6.23 | 180
+kf.13: 6.46 | 180
+kf.14: 6.7 | 180
+kf.15: 6.94 | 180
+kf.16: 7.18 | 180
+kf.17: 7.42 | 180
+kf.18: 7.66 | 180
+kf.19: 7.9 | 180
+kf.20: 8.14 | 180
+kf.21: 8.37 | 180
+kf.22: 8.61 | 180
+kf.23: 8.85 | 180
+kf.24: 9.09 | 180
+kf.25: 9.33 | 179.97
+kf.26: 9.57 | 179.94
+kf.27: 9.81 | 179.93
+kf.28: 10.05 | 179.99
+kf.29: 10.28 | 180.15
+kf.30: 10.52 | 180.4
+kf.31: 10.76 | 180.69
+kf.32: 11 | 181
+
+#### track d_mid_y
+layer: d_mid
+prop: y
+kf.1: 3.6 | 284
+kf.2: 3.84 | 276.51
+kf.3: 4.08 | 268.94
+kf.4: 4.32 | 261.15
+kf.5: 4.55 | 253.61
+kf.6: 4.79 | 245.84
+kf.7: 5.03 | 238
+kf.8: 5.27 | 230.09
+kf.9: 5.51 | 222.19
+kf.10: 5.75 | 214.3
+kf.11: 5.99 | 206.49
+kf.12: 6.23 | 198.7
+kf.13: 6.46 | 191.24
+kf.14: 6.7 | 183.46
+kf.15: 6.94 | 175.67
+kf.16: 7.18 | 167.89
+kf.17: 7.42 | 160.1
+kf.18: 7.66 | 152.32
+kf.19: 7.9 | 144.53
+kf.20: 8.14 | 136.75
+kf.21: 8.37 | 129.29
+kf.22: 8.61 | 121.5
+kf.23: 8.85 | 113.72
+kf.24: 9.09 | 105.93
+kf.25: 9.33 | 98.15
+kf.26: 9.57 | 90.37
+kf.27: 9.81 | 82.58
+kf.28: 10.05 | 74.8
+kf.29: 10.28 | 67.34
+kf.30: 10.52 | 59.56
+kf.31: 10.76 | 51.78
+kf.32: 11 | 44
+
+#### track d_mid_opacity
+layer: d_mid
+prop: opacity
+kf.1: 0 | 0
+kf.2: 3.6 | 0
+kf.3: 3.9 | 1
+kf.4: 12 | 1
+
+#### track d_left_x
+layer: d_left
+prop: x
+kf.1: 5 | 92
+kf.2: 5.23 | 99.8
+kf.3: 5.45 | 107.24
+kf.4: 5.68 | 114.92
+kf.5: 5.9 | 122.14
+kf.6: 6.13 | 129.66
+kf.7: 6.35 | 136.74
+kf.8: 6.58 | 143.89
+kf.9: 6.81 | 150.51
+kf.10: 7.03 | 156.14
+kf.11: 7.26 | 161.61
+kf.12: 7.48 | 166.64
+kf.13: 7.71 | 169.86
+kf.14: 7.94 | 169.46
+kf.15: 8.16 | 169.16
+kf.16: 8.39 | 168.99
+kf.17: 8.61 | 168.95
+kf.18: 8.84 | 168.97
+kf.19: 9.06 | 169
+kf.20: 9.29 | 169.04
+kf.21: 9.52 | 169.05
+kf.22: 9.74 | 169
+kf.23: 9.97 | 169.19
+kf.24: 10.19 | 169.53
+kf.25: 10.42 | 168.6
+kf.26: 10.65 | 165.42
+kf.27: 10.87 | 161.04
+kf.28: 11.1 | 155.72
+kf.29: 11.32 | 150.33
+kf.30: 11.55 | 144.47
+kf.31: 11.77 | 138.71
+kf.32: 12 | 132.59
+
+#### track d_left_y
+layer: d_left
+prop: y
+kf.1: 5 | 262
+kf.2: 5.23 | 259.2
+kf.3: 5.45 | 256.47
+kf.4: 5.68 | 253.37
+kf.5: 5.9 | 250.1
+kf.6: 6.13 | 246.62
+kf.7: 6.35 | 243.07
+kf.8: 6.58 | 238.89
+kf.9: 6.81 | 233.92
+kf.10: 7.03 | 228.35
+kf.11: 7.26 | 222.12
+kf.12: 7.48 | 216
+kf.13: 7.71 | 209.49
+kf.14: 7.94 | 202.71
+kf.15: 8.16 | 196.21
+kf.16: 8.39 | 189.42
+kf.17: 8.61 | 182.92
+kf.18: 8.84 | 176.12
+kf.19: 9.06 | 169.62
+kf.20: 9.29 | 162.83
+kf.21: 9.52 | 156.03
+kf.22: 9.74 | 149.53
+kf.23: 9.97 | 142.74
+kf.24: 10.19 | 136.25
+kf.25: 10.42 | 129.55
+kf.26: 10.65 | 123.57
+kf.27: 10.87 | 118.79
+kf.28: 11.1 | 114.57
+kf.29: 11.32 | 110.93
+kf.30: 11.55 | 107.49
+kf.31: 11.77 | 104.48
+kf.32: 12 | 101.52
+
+#### track d_left_opacity
+layer: d_left
+prop: opacity
+kf.1: 0 | 0
+kf.2: 5 | 0
+kf.3: 5.3 | 1
+kf.4: 12 | 1
+
+#### track d_right_b_x
+layer: d_right_b
+prop: x
+kf.1: 5.6 | 276
+kf.2: 5.81 | 266.93
+kf.3: 6.01 | 258.31
+kf.4: 6.22 | 249.36
+kf.5: 6.43 | 240.62
+kf.6: 6.63 | 232.38
+kf.7: 6.84 | 223.88
+kf.8: 7.05 | 215.69
+kf.9: 7.25 | 208.53
+kf.10: 7.46 | 201.97
+kf.11: 7.66 | 196.28
+kf.12: 7.87 | 190.46
+kf.13: 8.08 | 190.29
+kf.14: 8.28 | 190.58
+kf.15: 8.49 | 190.83
+kf.16: 8.7 | 190.99
+kf.17: 8.9 | 191.04
+kf.18: 9.11 | 191.04
+kf.19: 9.32 | 191.01
+kf.20: 9.52 | 190.98
+kf.21: 9.73 | 190.95
+kf.22: 9.94 | 190.97
+kf.23: 10.14 | 190.98
+kf.24: 10.35 | 190.63
+kf.25: 10.55 | 190.58
+kf.26: 10.76 | 192.8
+kf.27: 10.97 | 198
+kf.28: 11.17 | 204.39
+kf.29: 11.38 | 211.38
+kf.30: 11.59 | 218.59
+kf.31: 11.79 | 225.6
+kf.32: 12 | 233.07
+
+#### track d_right_b_y
+layer: d_right_b
+prop: y
+kf.1: 5.6 | 260
+kf.2: 5.81 | 257.89
+kf.3: 6.01 | 255.79
+kf.4: 6.22 | 253.18
+kf.5: 6.43 | 249.96
+kf.6: 6.63 | 246.67
+kf.7: 6.84 | 242.85
+kf.8: 7.05 | 238.42
+kf.9: 7.25 | 233.21
+kf.10: 7.46 | 226.6
+kf.11: 7.66 | 219.8
+kf.12: 7.87 | 212.52
+kf.13: 8.08 | 204.57
+kf.14: 8.28 | 196.91
+kf.15: 8.49 | 188.88
+kf.16: 8.7 | 180.84
+kf.17: 8.9 | 173.18
+kf.18: 9.11 | 165.14
+kf.19: 9.32 | 157.1
+kf.20: 9.52 | 149.44
+kf.21: 9.73 | 141.4
+kf.22: 9.94 | 133.36
+kf.23: 10.14 | 125.7
+kf.24: 10.35 | 117.67
+kf.25: 10.55 | 110.02
+kf.26: 10.76 | 102.35
+kf.27: 10.97 | 96.3
+kf.28: 11.17 | 92.1
+kf.29: 11.38 | 88.12
+kf.30: 11.59 | 84.56
+kf.31: 11.79 | 81.48
+kf.32: 12 | 78.5
+
+#### track d_right_b_opacity
+layer: d_right_b
+prop: opacity
+kf.1: 0 | 0
+kf.2: 5.6 | 0
+kf.3: 5.9 | 1
+kf.4: 12 | 1
+
+#### cue c_soil
+t: 0
+say.en: Rain wets the soil. One drop sits near a root.
+say.vi: Mưa thấm vào đất. Một giọt nước nằm gần rễ.
+alt.en: A drop of water in the soil, beside the tip of a root.
+alt.vi: Một giọt nước trong đất, cạnh đầu rễ.
+
+#### cue c_root
+t: 3.4
+run_seconds: 3.5
+say.en: The root takes the drop in.
+say.vi: Rễ hút giọt nước vào.
+alt.en: The drop is inside the root.
+alt.vi: Giọt nước đã ở trong rễ.
+
+#### cue c_stem
+t: 6.6
+run_seconds: 3.5
+say.en: It climbs a tiny tube inside the stem.
+say.vi: Nó đi lên theo một ống nhỏ li ti trong thân.
+alt.en: Three drops climb the tubes in the cut stem. One is ahead.
+alt.vi: Ba giọt nước leo trong các ống ở thân cây cắt dọc. Một giọt đi trước.
+
+#### cue c_leaf
+t: 10
+run_seconds: 3.5
+say.en: It reaches a leaf!
+say.vi: Nó lên tới lá rồi!
+alt.en: The first drop is in the left leaf. More drops follow.
+alt.vi: Giọt đầu tiên đã ở trong chiếc lá bên trái. Các giọt khác theo sau.
+
+#### cue c_more
+t: 12
+run_seconds: 2.5
+say.en: More drops keep coming, to every leaf.
+say.vi: Nhiều giọt khác vẫn theo lên, tới từng chiếc lá.
+alt.en: Drops are in the stem and in all three leaves.
+alt.vi: Các giọt nước ở trong thân và trong cả ba chiếc lá.
+
 ### new_words
 id: 44bed54a-1e88-4360-886e-60767ac83a0f
 type: word_list

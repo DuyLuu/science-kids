@@ -4,12 +4,12 @@
 import { expect, test } from '@playwright/test';
 import { mkdirSync } from 'node:fs';
 import { lessons, next } from '../204/helpers.ts';
+import { SCENES } from './list.ts';
 
 const dir = process.env.SK_SHOT_DIR;
 test.skip(!dir, 'chỉ chụp ảnh (SK_SHOT_DIR)');
 const step = Number(process.env.SK_SHOT_STEP ?? 0.5);
 
-const SCENES = { daynight: 'b6bc7d0c', year: '4185216d', eclipse: 'b4b00574', shadow: '58c50fd7', water: 'f2afeece', volcano: '6f34422b' };
 for (const [name, id] of Object.entries(SCENES)) {
   test(`${name}: chụp giữa các mốc`, async ({ page }) => {
     test.setTimeout(120_000);

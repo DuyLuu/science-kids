@@ -62,3 +62,13 @@ export const TRK = (layer, prop, frames) => ({ key: `${layer}_${prop}`, layer, p
 export const sampled = (layer, prop, t0, t1, f, n = 24) => TRK(layer, prop, Array.from({ length: n }, (_, i) => { const t = t0 + ((t1 - t0) * i) / (n - 1); return [t, f(t)]; }));
 export const svgFull = (body) => `<svg xmlns="http://www.w3.org/2000/svg" width="${W * 2}" height="${H * 2}" viewBox="0 0 ${W} ${H}">${defs}${body}</svg>`;
 export const svgSprite = (w, h, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w * 2}" height="${h * 2}" viewBox="${-w / 2} ${-h / 2} ${w} ${h}">${defs}${body}</svg>`;
+
+// ---- lời, mốc, câu đoán (dùng chung cho mọi đợt) ----
+export const tx = (en, vi) => ({ en, vi });
+export const cue = (key, t, en, vi, altEn, altVi, run_seconds) => ({ key, t: r2(t), ...(run_seconds ? { run_seconds } : {}), say: tx(en, vi), alt: tx(altEn, altVi) });
+export const opt = (key, en, vi, altEn, altVi, correct) => ({ key, label: tx(en, vi), image: { image: `guess_${key}`, alt: tx(altEn, altVi) }, ...(correct ? { correct: true } : {}) });
+export const rad = Math.PI / 180;
+/** Thẻ câu đoán 100 × 100, tâm (0,0). */
+export const card = (bg, inner) => ({ w: 100, h: 100, body: g(R(-46, -46, 92, 92, bg, 6), "paperE") + clipTo([-46, -46, 92, 92], inner) });
+export const full = (body) => ({ body });
+export const spr = (w, h, body) => ({ w, h, body });

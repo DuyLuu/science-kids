@@ -257,6 +257,360 @@ examples.3.vi: khủng long không sống sót, nên ta nói chúng đã tuyệt
 > Chim chỉ có ở đây, như một sự thật, theo quyết định Duy 9/11: không nói chim là khủng long.
 > [CẦN KIỂM] Cá sấu Xiêm có ở Bàu Sấu, Vườn quốc gia Cát Tiên (biên tập nhớ có dự án thả lại, chưa kiểm). Không tìm được ảnh giấy phép mở thì dùng ảnh cá sấu nước ngọt bất kỳ.
 
+### scene
+id: 5720aa5b-559a-42ba-890b-6c07a7244e3c
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_rock
+title.en: One rock, dust everywhere
+title.vi: Một khối đá, bụi khắp nơi
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 16
+axis.label.en: Long, long ago
+axis.label.vi: Ngày xưa, xưa lắm
+predict.question.en: The rock hit one place. Why did all of Earth change?
+predict.question.vi: Khối đá đâm xuống một nơi. Vì sao cả Trái Đất thay đổi?
+predict.explanation_correct.en: Yes! Dust spread around Earth and blocked the sunlight.
+predict.explanation_correct.vi: Đúng rồi! Bụi lan khắp Trái Đất và che mất ánh nắng.
+predict.explanation_wrong.en: Not quite, and that is fine. One giant rock hit. The sea did not dry up. Dust hid the Sun.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Chỉ một khối đá đâm xuống, biển cũng không cạn. Bụi đã che Mặt Trời.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Khối đá từ vũ trụ**: bé đoán vì sao đá đâm một nơi mà cả Trái Đất thay đổi, rồi xem bụi lan ra.
+> Không lửa, không con vật chết, không tên hố. Khủng long mờ dần, không ngã.
+
+#### predict guess_rocks
+label.en: Rocks fell everywhere
+label.vi: Đá rơi khắp nơi
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_rocks" trong script cảnh.
+image.alt.en: Many falling rocks
+image.alt.vi: Nhiều khối đá rơi
+
+#### predict guess_dust
+label.en: Dust hid the Sun
+label.vi: Bụi che Mặt Trời
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_dust" trong script cảnh.
+image.alt.en: Dust in front of the Sun
+image.alt.vi: Bụi che trước Mặt Trời
+correct: true
+
+#### predict guess_sea
+label.en: The sea dried up
+label.vi: Biển cạn khô
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_sea" trong script cảnh.
+image.alt.en: Cracked dry ground
+image.alt.vi: Mặt đất khô nứt
+
+#### layer bg
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg" trong script cảnh.
+image.alt.en: Space, and a side panel of sky
+image.alt.vi: Vũ trụ, và một tờ bầu trời bên cạnh
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer globe
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "globe" trong script cảnh.
+image.alt.en: Earth from space
+image.alt.vi: Trái Đất nhìn từ vũ trụ
+x: 81
+y: 158
+w: 130
+h: 130
+rotation: 0
+
+#### layer rock
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "rock" trong script cảnh.
+image.alt.en: A giant rock from space
+image.alt.vi: Khối đá khổng lồ từ vũ trụ
+x: 30
+y: 72
+w: 40
+h: 40
+
+#### layer dust_globe
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "dust_globe" trong script cảnh.
+image.alt.en: Dust around Earth
+image.alt.vi: Bụi phủ quanh Trái Đất
+x: 42.66
+y: 131.16
+w: 130
+h: 130
+opacity: 0
+scale: 0.05
+
+#### layer sun
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sun" trong script cảnh.
+image.alt.en: The Sun
+image.alt.vi: Mặt Trời
+x: 312
+y: 56
+w: 70
+h: 70
+
+#### layer sky_dust
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sky_dust" trong script cảnh.
+image.alt.en: Dust hiding the sky
+image.alt.vi: Bụi che kín bầu trời
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer ground
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "ground" trong script cảnh.
+image.alt.en: Green ground
+image.alt.vi: Mặt đất xanh
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer dino
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "dino" trong script cảnh.
+image.alt.en: A long-necked dinosaur
+image.alt.vi: Khủng long cổ dài
+x: 258
+y: 204
+w: 150
+h: 130
+
+#### layer plants_brown
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "plants_brown" trong script cảnh.
+image.alt.en: Brown, drooping plants
+image.alt.vi: Cây cối héo nâu
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer plants_green
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "plants_green" trong script cảnh.
+image.alt.en: Green plants
+image.alt.vi: Cây cối xanh tốt
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer gloom
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "gloom" trong script cảnh.
+image.alt.en: Darkness on the ground
+image.alt.vi: Bóng tối trên mặt đất
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer survivors
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "survivors" trong script cảnh.
+image.alt.en: A turtle, a frog and new plants
+image.alt.vi: Rùa, ếch và mầm cây mới
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer lab_space
+kind: label
+label.en: From space
+label.vi: Nhìn từ vũ trụ
+x: 20
+y: 262
+anchor: leading
+tone: light
+
+#### layer lab_ground
+kind: label
+label.en: On the ground
+label.vi: Trên mặt đất
+x: 176
+y: 34
+anchor: leading
+tone: dark
+
+#### track rock_x
+layer: rock
+prop: x
+kf.1: 0 | 30
+kf.2: 2.4 | 42.66
+kf.3: 16 | 42.66
+
+#### track rock_y
+layer: rock
+prop: y
+kf.1: 0 | 72
+kf.2: 2.4 | 131.16
+kf.3: 16 | 131.16
+
+#### track rock_scale
+layer: rock
+prop: scale
+kf.1: 0 | 1
+kf.2: 2.4 | 0.6
+kf.3: 16 | 0.6
+
+#### track rock_opacity
+layer: rock
+prop: opacity
+kf.1: 0 | 1
+kf.2: 2.4 | 1
+kf.3: 2.6 | 0
+kf.4: 16 | 0
+
+#### track dust_globe_opacity
+layer: dust_globe
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.4 | 0
+kf.3: 2.7 | 0.95
+kf.4: 12.8 | 0.95
+kf.5: 15.4 | 0
+kf.6: 16 | 0
+
+#### track dust_globe_scale
+layer: dust_globe
+prop: scale
+kf.1: 0 | 0.05
+kf.2: 2.4 | 0.05
+kf.3: 3.2 | 0.3
+kf.4: 6.4 | 1.02 | linear
+kf.5: 16 | 1.02
+
+#### track dust_globe_x
+layer: dust_globe
+prop: x
+kf.1: 0 | 42.66
+kf.2: 3 | 42.66
+kf.3: 6.4 | 81
+kf.4: 16 | 81
+
+#### track dust_globe_y
+layer: dust_globe
+prop: y
+kf.1: 0 | 131.16
+kf.2: 3 | 131.16
+kf.3: 6.4 | 158
+kf.4: 16 | 158
+
+#### track sky_dust_opacity
+layer: sky_dust
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4.2 | 0
+kf.3: 6.6 | 0.96
+kf.4: 12.8 | 0.96
+kf.5: 15.4 | 0
+kf.6: 16 | 0
+
+#### track gloom_opacity
+layer: gloom
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4.6 | 0
+kf.3: 6.6 | 0.42
+kf.4: 12.8 | 0.42
+kf.5: 15.4 | 0
+kf.6: 16 | 0
+
+#### track lab_ground_opacity
+layer: lab_ground
+prop: opacity
+kf.1: 0 | 1
+kf.2: 4.2 | 1
+kf.3: 5 | 0
+kf.4: 14.8 | 0
+kf.5: 15.6 | 1
+kf.6: 16 | 1
+
+#### track plants_green_opacity
+layer: plants_green
+prop: opacity
+kf.1: 0 | 1
+kf.2: 6.8 | 1
+kf.3: 9 | 0
+kf.4: 16 | 0
+
+#### track plants_brown_opacity
+layer: plants_brown
+prop: opacity
+kf.1: 0 | 0
+kf.2: 6.8 | 0
+kf.3: 8.6 | 1
+kf.4: 12.8 | 1
+kf.5: 14.6 | 0
+kf.6: 16 | 0
+
+#### track dino_opacity
+layer: dino
+prop: opacity
+kf.1: 0 | 1
+kf.2: 9.8 | 1
+kf.3: 12.2 | 0
+kf.4: 16 | 0
+
+#### track survivors_opacity
+layer: survivors
+prop: opacity
+kf.1: 0 | 0
+kf.2: 13 | 0
+kf.3: 15.2 | 1
+kf.4: 16 | 1
+
+#### cue c_rock
+t: 0
+say.en: A giant rock from space comes toward Earth.
+say.vi: Một khối đá khổng lồ từ vũ trụ bay tới Trái Đất.
+alt.en: Left: Earth and a rock in space. Right: a long-necked dinosaur among green plants.
+alt.vi: Bên trái: Trái Đất và khối đá trong vũ trụ. Bên phải: khủng long cổ dài giữa cây xanh.
+
+#### cue c_hit
+t: 3
+run_seconds: 3
+say.en: It hits one place. Dust flies up high.
+say.vi: Nó đâm xuống một nơi. Bụi bay lên rất cao.
+alt.en: A small brown cloud of dust on one side of Earth.
+alt.vi: Một đám bụi nâu nhỏ ở một phía Trái Đất.
+
+#### cue c_spread
+t: 6.6
+run_seconds: 4
+say.en: The dust spreads all around Earth and hides the Sun.
+say.vi: Bụi lan khắp Trái Đất, che mất Mặt Trời.
+alt.en: Dust covers all of Earth. On the ground, the sky is dark.
+alt.vi: Bụi phủ kín Trái Đất. Trên mặt đất, trời tối sầm.
+
+#### cue c_plants
+t: 9.4
+run_seconds: 3
+say.en: It is dark and cold. Many plants die.
+say.vi: Trời tối và lạnh. Nhiều cây cối chết.
+alt.en: The plants are brown and drooping.
+alt.vi: Cây cối úa nâu, rũ xuống.
+
+#### cue c_food
+t: 12.4
+run_seconds: 3
+say.en: With little food, the dinosaurs die out.
+say.vi: Thiếu thức ăn, khủng long dần tuyệt chủng.
+alt.en: The dinosaur has faded away.
+alt.vi: Hình khủng long đã mờ đi hẳn.
+
+#### cue c_after
+t: 16
+run_seconds: 3.5
+say.en: The dust settles. Turtles and frogs live on.
+say.vi: Bụi lắng xuống. Rùa và ếch vẫn sống sót.
+alt.en: The sky is clear. A turtle, a frog and new sprouts.
+alt.vi: Trời trong lại. Có rùa, ếch và mầm cây mới.
+
 ### new_words
 id: 8d7fbbac-1c4a-4b66-a0f8-a834940a091d
 type: word_list

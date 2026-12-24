@@ -1,4 +1,4 @@
-// SK-195: chép cảnh trong batch<N>.mjs vào bài học: mục `### scene` (trước `### new_words`), SVG vào content/images/own/, mục ảnh `learn.scene.*` vào file chọn ảnh của bài.
+// SK-195, SK-217: chép cảnh trong batch<N>.mjs vào bài học: mục `### scene` (trước `### new_words`), SVG vào content/images/own/, mục ảnh `learn.scene.*` vào file chọn ảnh của bài.
 // Chạy từ gốc repo:  node design/illustrations/motion-scene/to-content.mjs [batch1.mjs]     Chạy lại được: mục cũ bị thay, giữ nguyên id.
 // Từ khi có script này, sửa cảnh thì sửa ở batch<N>.mjs rồi chạy lại, không sửa tay trong bài.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
@@ -6,6 +6,8 @@ import { randomUUID } from "node:crypto";
 import path from "node:path";
 import { svgFull, svgSprite } from "./kit.mjs";
 const { SCENES } = await import("./" + (process.argv[2] ?? "batch1.mjs"));
+
+const TICKET = (process.argv[2] ?? "batch1.mjs") === "batch1.mjs" ? "SK-195" : "SK-217";
 
 for (const s of SCENES) {
   const [topic] = s.path.split("/"), md = `content/discoverer/${s.path}.md`, b = s.block, slug = s.path.split("/")[1].replace(/^\d+-/, "");
@@ -17,7 +19,9 @@ for (const s of SCENES) {
   for (const [name, im] of Object.entries(s.images)) {
     const file = `${dir}/${slug}.learn.scene.${name}.svg`;
     writeFileSync(file, (im.w ? svgSprite(im.w, im.h, im.body) : svgFull(im.body)) + "\n");
-    json.images[`learn.scene.${name}`] = { own: { file, method: "drawn" }, title: altOf(name).en, note: `SK-195. ${name.startsWith("guess_") ? "Hình lựa chọn câu đoán" : "Lớp cảnh động có alpha"}, ${im.w ? `${im.w} × ${im.h} u` : "đầy khung 360 × 300 u"}, nguồn design/illustrations/motion-scene/${process.argv[2] ?? "batch1.mjs"}.` };
+    // Khoá ảnh là khoá lớp: một hình dùng cho nhiều lớp thì mỗi lớp một mục, cùng một file.
+    const keys = b.layers.filter((l) => l.image === name).map((l) => l.key);
+    for (const key of keys.length ? keys : [name]) json.images[`learn.scene.${key}`] = { own: { file, method: "drawn" }, title: altOf(name).en, note: `${TICKET}. ${name.startsWith("guess_") ? "Hình lựa chọn câu đoán" : "Lớp cảnh động có alpha"}, ${im.w ? `${im.w} × ${im.h} u` : "đầy khung 360 × 300 u"}, nguồn design/illustrations/motion-scene/${process.argv[2] ?? "batch1.mjs"}.` };
   }
   writeFileSync(sel, JSON.stringify(json, null, 2) + "\n");
   // markdown

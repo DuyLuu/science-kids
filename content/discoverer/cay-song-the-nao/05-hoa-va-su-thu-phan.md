@@ -210,6 +210,576 @@ examples.2.vi: phấn dính vào mình chúng và đi theo
 examples.3.en: bright petals help animals find flowers
 examples.3.vi: cánh hoa rực rỡ giúp con vật tìm ra hoa
 
+### scene
+id: 680c3515-dc0b-4516-85e3-7bab42f12a36
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_pollen
+title.en: Pollen takes a ride
+title.vi: Phấn hoa đi nhờ
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 13
+axis.label.en: From flower to seeds
+axis.label.vi: Từ hoa tới hạt
+predict.question.en: How can pollen get to another flower?
+predict.question.vi: Phấn hoa sang bông khác bằng cách nào?
+predict.explanation_correct.en: Yes! Pollen sticks to the bee and rides along.
+predict.explanation_correct.vi: Đúng rồi! Phấn dính vào mình ong rồi sang bông kế tiếp.
+predict.explanation_wrong.en: Not quite, and that is fine. Roots do not carry pollen. Flowers do not bend over. A bee can take it.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Rễ không chuyền phấn, hoa cũng không cúi sang. Con ong mang phấn đi.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Phấn hoa**: bé đoán phấn sang bông khác bằng cách nào, xem ong chở phấn, rồi mới đọc ô Gió.
+> Không dùng tên nhị, nhuỵ, bầu. Ong chỉ là một ví dụ; gió nằm ở ô sau.
+
+#### predict guess_roots
+label.en: Roots pass it along
+label.vi: Rễ chuyền sang
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_roots" trong script cảnh.
+image.alt.en: Two plants joined by roots
+image.alt.vi: Hai cây nối nhau bằng rễ
+
+#### predict guess_touch
+label.en: The flowers bend and touch
+label.vi: Hai bông cúi chạm nhau
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_touch" trong script cảnh.
+image.alt.en: Two flowers leaning together
+image.alt.vi: Hai bông hoa nghiêng vào nhau
+
+#### predict guess_bee
+label.en: It rides on a bee
+label.vi: Đi nhờ trên mình ong
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_bee" trong script cảnh.
+image.alt.en: A bee with yellow dots
+image.alt.vi: Con ong dính chấm vàng
+correct: true
+
+#### layer bg
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg" trong script cảnh.
+image.alt.en: Two green stems in a field
+image.alt.vi: Hai thân cây xanh trên cánh đồng
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer flower_a
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "flower_a" trong script cảnh.
+image.alt.en: A red flower with yellow pollen
+image.alt.vi: Bông hoa đỏ có phấn vàng
+x: 92
+y: 118
+w: 150
+h: 90
+
+#### layer b_back
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "b_back" trong script cảnh.
+image.alt.en: The back petal of flower two
+image.alt.vi: Cánh hoa phía sau của bông thứ hai
+x: 262
+y: 118
+w: 150
+h: 90
+
+#### layer fruit
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "fruit" trong script cảnh.
+image.alt.en: The middle grown big, with seeds inside
+image.alt.vi: Phần giữa đã lớn, bên trong có hạt
+x: 262
+y: 136
+w: 64
+h: 64
+opacity: 0
+scale: 0.4
+
+#### layer b_heart
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "b_heart" trong script cảnh.
+image.alt.en: The green middle of flower two
+image.alt.vi: Phần giữa màu xanh của bông thứ hai
+x: 262
+y: 130
+w: 40
+h: 60
+
+#### layer b_pollen
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "b_pollen" trong script cảnh.
+image.alt.en: Pollen on the middle of flower two
+image.alt.vi: Phấn hoa trên phần giữa của bông thứ hai
+x: 262
+y: 114
+w: 24
+h: 14
+opacity: 0
+
+#### layer b_left
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "b_left" trong script cảnh.
+image.alt.en: The left petal of flower two
+image.alt.vi: Cánh hoa bên trái của bông thứ hai
+x: 230
+y: 128
+w: 80
+h: 70
+
+#### layer b_right
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "b_right" trong script cảnh.
+image.alt.en: The right petal of flower two
+image.alt.vi: Cánh hoa bên phải của bông thứ hai
+x: 294
+y: 128
+w: 80
+h: 70
+
+#### layer wing
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "wing" trong script cảnh.
+image.alt.en: The bee's wings
+image.alt.vi: Đôi cánh của ong
+x: 42
+y: 38
+w: 44
+h: 44
+
+#### layer bee
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bee" trong script cảnh.
+image.alt.en: A bee
+image.alt.vi: Một chú ong
+x: 42
+y: 38
+w: 64
+h: 50
+
+#### layer bee_pollen
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bee_pollen" trong script cảnh.
+image.alt.en: Pollen on the bee
+image.alt.vi: Phấn hoa trên mình ong
+x: 42
+y: 38
+w: 44
+h: 30
+opacity: 0
+
+#### layer lab_pollen
+kind: label
+label.en: Pollen
+label.vi: Phấn hoa
+x: 128
+y: 82
+anchor: leading
+tone: dark
+
+#### layer lab_seeds
+kind: label
+label.en: Seeds
+label.vi: Hạt
+x: 296
+y: 146
+anchor: leading
+tone: dark
+opacity: 0
+
+#### track bee_x
+layer: bee
+prop: x
+kf.1: 0 | 42
+kf.2: 0.4 | 43.25
+kf.3: 0.8 | 45.51
+kf.4: 1.2 | 56.45
+kf.5: 1.6 | 71.38
+kf.6: 2 | 82.63
+kf.7: 2.4 | 92
+kf.8: 4 | 92
+kf.9: 4.3 | 100.11
+kf.10: 4.6 | 108.99
+kf.11: 4.9 | 120.55
+kf.12: 5.2 | 134.67
+kf.13: 5.5 | 149.7
+kf.14: 5.8 | 165.37
+kf.15: 6.1 | 181.41
+kf.16: 6.4 | 197.12
+kf.17: 6.7 | 212.17
+kf.18: 7 | 226.5
+kf.19: 7.3 | 239.45
+kf.20: 7.6 | 249.84
+kf.21: 8 | 262
+kf.22: 9.2 | 262
+kf.23: 9.5 | 270.24
+kf.24: 9.8 | 279.33
+kf.25: 10.1 | 291.35
+kf.26: 10.4 | 305.9
+kf.27: 10.8 | 326
+kf.28: 13 | 326
+
+#### track bee_y
+layer: bee
+prop: y
+kf.1: 0 | 38
+kf.2: 0.4 | 53.24
+kf.3: 0.8 | 68.34
+kf.4: 1.2 | 75.55
+kf.5: 1.6 | 73.75
+kf.6: 2 | 83.92
+kf.7: 2.4 | 96
+kf.8: 4 | 96
+kf.9: 4.3 | 82.12
+kf.10: 4.6 | 68.72
+kf.11: 4.9 | 57.64
+kf.12: 5.2 | 49.97
+kf.13: 5.5 | 44.26
+kf.14: 5.8 | 40.71
+kf.15: 6.1 | 40.36
+kf.16: 6.4 | 43.7
+kf.17: 6.7 | 49.34
+kf.18: 7 | 56.63
+kf.19: 7.3 | 66.08
+kf.20: 7.6 | 78.34
+kf.21: 8 | 96
+kf.22: 9.2 | 96
+kf.23: 9.5 | 82.18
+kf.24: 9.8 | 68.9
+kf.25: 10.1 | 58.36
+kf.26: 10.4 | 51.51
+kf.27: 10.8 | 44
+kf.28: 13 | 44
+
+#### track wing_x
+layer: wing
+prop: x
+kf.1: 0 | 40
+kf.2: 0.4 | 41.25
+kf.3: 0.8 | 43.51
+kf.4: 1.2 | 54.45
+kf.5: 1.6 | 69.38
+kf.6: 2 | 80.63
+kf.7: 2.4 | 90
+kf.8: 4 | 90
+kf.9: 4.3 | 98.11
+kf.10: 4.6 | 106.99
+kf.11: 4.9 | 118.55
+kf.12: 5.2 | 132.67
+kf.13: 5.5 | 147.7
+kf.14: 5.8 | 163.37
+kf.15: 6.1 | 179.41
+kf.16: 6.4 | 195.12
+kf.17: 6.7 | 210.17
+kf.18: 7 | 224.5
+kf.19: 7.3 | 237.45
+kf.20: 7.6 | 247.84
+kf.21: 8 | 260
+kf.22: 9.2 | 260
+kf.23: 9.5 | 268.24
+kf.24: 9.8 | 277.33
+kf.25: 10.1 | 289.35
+kf.26: 10.4 | 303.9
+kf.27: 10.8 | 324
+kf.28: 13 | 324
+
+#### track wing_y
+layer: wing
+prop: y
+kf.1: 0 | 32
+kf.2: 0.4 | 47.24
+kf.3: 0.8 | 62.34
+kf.4: 1.2 | 69.55
+kf.5: 1.6 | 67.75
+kf.6: 2 | 77.92
+kf.7: 2.4 | 90
+kf.8: 4 | 90
+kf.9: 4.3 | 76.12
+kf.10: 4.6 | 62.72
+kf.11: 4.9 | 51.64
+kf.12: 5.2 | 43.97
+kf.13: 5.5 | 38.26
+kf.14: 5.8 | 34.71
+kf.15: 6.1 | 34.36
+kf.16: 6.4 | 37.7
+kf.17: 6.7 | 43.34
+kf.18: 7 | 50.63
+kf.19: 7.3 | 60.08
+kf.20: 7.6 | 72.34
+kf.21: 8 | 90
+kf.22: 9.2 | 90
+kf.23: 9.5 | 76.18
+kf.24: 9.8 | 62.9
+kf.25: 10.1 | 52.36
+kf.26: 10.4 | 45.51
+kf.27: 10.8 | 38
+kf.28: 13 | 38
+
+#### track bee_pollen_x
+layer: bee_pollen
+prop: x
+kf.1: 0 | 42
+kf.2: 0.4 | 43.25
+kf.3: 0.8 | 45.51
+kf.4: 1.2 | 56.45
+kf.5: 1.6 | 71.38
+kf.6: 2 | 82.63
+kf.7: 2.4 | 92
+kf.8: 4 | 92
+kf.9: 4.3 | 100.11
+kf.10: 4.6 | 108.99
+kf.11: 4.9 | 120.55
+kf.12: 5.2 | 134.67
+kf.13: 5.5 | 149.7
+kf.14: 5.8 | 165.37
+kf.15: 6.1 | 181.41
+kf.16: 6.4 | 197.12
+kf.17: 6.7 | 212.17
+kf.18: 7 | 226.5
+kf.19: 7.3 | 239.45
+kf.20: 7.6 | 249.84
+kf.21: 8 | 262
+kf.22: 9.2 | 262
+kf.23: 9.5 | 270.24
+kf.24: 9.8 | 279.33
+kf.25: 10.1 | 291.35
+kf.26: 10.4 | 305.9
+kf.27: 10.8 | 326
+kf.28: 13 | 326
+
+#### track bee_pollen_y
+layer: bee_pollen
+prop: y
+kf.1: 0 | 38
+kf.2: 0.4 | 53.24
+kf.3: 0.8 | 68.34
+kf.4: 1.2 | 75.55
+kf.5: 1.6 | 73.75
+kf.6: 2 | 83.92
+kf.7: 2.4 | 96
+kf.8: 4 | 96
+kf.9: 4.3 | 82.12
+kf.10: 4.6 | 68.72
+kf.11: 4.9 | 57.64
+kf.12: 5.2 | 49.97
+kf.13: 5.5 | 44.26
+kf.14: 5.8 | 40.71
+kf.15: 6.1 | 40.36
+kf.16: 6.4 | 43.7
+kf.17: 6.7 | 49.34
+kf.18: 7 | 56.63
+kf.19: 7.3 | 66.08
+kf.20: 7.6 | 78.34
+kf.21: 8 | 96
+kf.22: 9.2 | 96
+kf.23: 9.5 | 82.18
+kf.24: 9.8 | 68.9
+kf.25: 10.1 | 58.36
+kf.26: 10.4 | 51.51
+kf.27: 10.8 | 44
+kf.28: 13 | 44
+
+#### track wing_rotation
+layer: wing
+prop: rotation
+kf.1: 0 | 0
+kf.2: 0.2 | 16
+kf.3: 0.4 | -16
+kf.4: 0.6 | 16
+kf.5: 0.8 | -16
+kf.6: 1 | 16
+kf.7: 1.2 | -16
+kf.8: 1.4 | 16
+kf.9: 1.6 | -16
+kf.10: 1.8 | 16
+kf.11: 2 | -16
+kf.12: 2.2 | 16
+kf.13: 2.4 | 0
+kf.14: 4 | 0
+kf.15: 4.2 | 16
+kf.16: 4.4 | -16
+kf.17: 4.6 | 16
+kf.18: 4.8 | -16
+kf.19: 5 | 16
+kf.20: 5.2 | -16
+kf.21: 5.4 | 16
+kf.22: 5.6 | -16
+kf.23: 5.8 | 16
+kf.24: 6 | -16
+kf.25: 6.2 | 16
+kf.26: 6.4 | -16
+kf.27: 6.6 | 16
+kf.28: 6.8 | -16
+kf.29: 7 | 16
+kf.30: 7.2 | -16
+kf.31: 7.4 | 16
+kf.32: 7.6 | -16
+kf.33: 7.8 | 16
+kf.34: 8 | 0
+kf.35: 9.2 | 0
+kf.36: 9.4 | 16
+kf.37: 9.6 | -16
+kf.38: 9.8 | 16
+kf.39: 10 | -16
+kf.40: 10.2 | 16
+kf.41: 10.4 | -16
+kf.42: 10.6 | 16
+kf.43: 10.9 | 0
+
+#### track bee_opacity
+layer: bee
+prop: opacity
+kf.1: 0 | 1
+kf.2: 10.6 | 1
+kf.3: 10.9 | 0
+kf.4: 13 | 0
+
+#### track wing_opacity
+layer: wing
+prop: opacity
+kf.1: 0 | 1
+kf.2: 10.6 | 1
+kf.3: 10.9 | 0
+kf.4: 13 | 0
+
+#### track bee_pollen_opacity
+layer: bee_pollen
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.6 | 0
+kf.3: 3.4 | 1
+kf.4: 8.1 | 1
+kf.5: 8.8 | 0.45
+kf.6: 10.6 | 0.45
+kf.7: 10.9 | 0
+kf.8: 13 | 0
+
+#### track b_pollen_opacity
+layer: b_pollen
+prop: opacity
+kf.1: 0 | 0
+kf.2: 8.1 | 0
+kf.3: 8.8 | 1
+kf.4: 11 | 1
+kf.5: 11.6 | 0
+kf.6: 13 | 0
+
+#### track lab_pollen_opacity
+layer: lab_pollen
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.6 | 0
+kf.3: 3.2 | 1
+kf.4: 4 | 1
+kf.5: 4.4 | 0
+kf.6: 13 | 0
+
+#### track b_left_y
+layer: b_left
+prop: y
+kf.1: 0 | 128
+kf.2: 9.8 | 128
+kf.3: 11.4 | 224 | linear
+
+#### track b_right_y
+layer: b_right
+prop: y
+kf.1: 0 | 128
+kf.2: 10.2 | 128
+kf.3: 11.8 | 224
+
+#### track b_left_rotation
+layer: b_left
+prop: rotation
+kf.1: 0 | 0
+kf.2: 9.8 | 0
+kf.3: 11.4 | -38
+
+#### track b_right_rotation
+layer: b_right
+prop: rotation
+kf.1: 0 | 0
+kf.2: 10.2 | 0
+kf.3: 11.8 | 38
+
+#### track b_left_opacity
+layer: b_left
+prop: opacity
+kf.1: 0 | 1
+kf.2: 10.9 | 1
+kf.3: 11.5 | 0
+
+#### track b_right_opacity
+layer: b_right
+prop: opacity
+kf.1: 0 | 1
+kf.2: 11.3 | 1
+kf.3: 11.9 | 0
+
+#### track b_back_opacity
+layer: b_back
+prop: opacity
+kf.1: 0 | 1
+kf.2: 10.2 | 1
+kf.3: 11.6 | 0
+
+#### track fruit_opacity
+layer: fruit
+prop: opacity
+kf.1: 0 | 0
+kf.2: 10.8 | 0
+kf.3: 11.4 | 1
+kf.4: 13 | 1
+
+#### track fruit_scale
+layer: fruit
+prop: scale
+kf.1: 0 | 0.4
+kf.2: 10.8 | 0.4
+kf.3: 13 | 1.15 | linear
+
+#### track b_heart_opacity
+layer: b_heart
+prop: opacity
+kf.1: 0 | 1
+kf.2: 11.2 | 1
+kf.3: 12 | 0
+
+#### track lab_seeds_opacity
+layer: lab_seeds
+prop: opacity
+kf.1: 0 | 0
+kf.2: 12.4 | 0
+kf.3: 13 | 1
+
+#### cue c_start
+t: 0
+say.en: Two flowers. Here comes a hungry bee.
+say.vi: Có hai bông hoa. Một chú ong đói bụng bay tới.
+alt.en: Two pink flowers, and a bee flying in from the left.
+alt.vi: Hai bông hoa hồng, một con ong bay tới từ bên trái.
+
+#### cue c_stick
+t: 3.4
+say.en: Yellow pollen sticks to the bee.
+say.vi: Phấn hoa vàng dính vào mình ong.
+alt.en: The bee sits on the first flower, dusted with yellow pollen.
+alt.vi: Con ong đậu trên bông thứ nhất, mình dính phấn vàng.
+
+#### cue c_fly
+t: 6.1
+say.en: The bee flies on. The pollen rides along.
+say.vi: Ong bay đi. Phấn hoa đi nhờ theo.
+alt.en: The bee is between the two flowers, still carrying pollen.
+alt.vi: Con ong ở giữa hai bông hoa, vẫn mang phấn.
+
+#### cue c_land
+t: 8.8
+run_seconds: 3.5
+say.en: Pollen drops onto the middle of flower two.
+say.vi: Phấn rơi vào phần giữa của bông thứ hai.
+alt.en: Yellow grains are on the middle of the second flower.
+alt.vi: Hạt phấn vàng nằm ở giữa bông thứ hai.
+
+#### cue c_seeds
+t: 13
+run_seconds: 4
+say.en: The petals fall. Seeds grow in the middle.
+say.vi: Cánh hoa rụng. Hạt lớn lên ở phần giữa.
+alt.en: The petals are gone. A round fruit has three seeds inside.
+alt.vi: Cánh hoa không còn. Một quả tròn có ba hạt bên trong.
+
 ### new_words
 id: 9c82bbab-7e83-4afb-902b-337e7a54b891
 type: word_list

@@ -254,6 +254,300 @@ examples.3.vi: bài sau, mình xem nó trở lại thành giọt nước thế n
 > Ảnh biển khơi trời trong: chỗ có rất nhiều hơi nước mà mắt không thấy gì. Không vẽ làn khói hay làn trắng cho hơi nước (Quyết định 5). Ví dụ ba báo trước bài 6, không nói "ngưng tụ", không nói mây, mưa (để không thành vòng tuần hoàn).
 > Từ `water_vapour` dùng lại hình ô này.
 
+### scene
+id: f916c687-2790-4ca6-84cf-fd297e7c6ae5
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_salt_left
+title.en: The puddle that shrinks
+title.vi: Vũng nước nhỏ dần
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 12
+axis.label.en: After the rain
+axis.label.vi: Sau cơn mưa
+predict.question.en: The puddle dries up. Where does the water go?
+predict.question.vi: Vũng nước khô đi. Nước đi đâu?
+predict.explanation_correct.en: Yes! It goes up into the air. We cannot see it, but it is there.
+predict.explanation_correct.vi: Đúng rồi! Nước bay lên không khí. Mắt không thấy, nhưng nước vẫn ở đó.
+predict.explanation_wrong.en: Not quite, and that is fine. The Sun does not drink it. It is not lost. It goes into the air.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Mặt Trời không uống, nước cũng không mất. Nó bay lên không khí.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Muối còn lại**: bé đoán nước trong vũng đi đâu, rồi xem vũng nước nhỏ dần trong vạch phấn.
+> Hơi nước không nhìn thấy được: chấm mờ chỉ là cách vẽ, lời nói rõ. Không vòng tuần hoàn, không nước sôi, không ngưng tụ. Nền lát đá để không lẫn với nước thấm xuống đất.
+
+#### predict guess_gone
+label.en: It is gone for good
+label.vi: Biến mất hẳn
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_gone" trong script cảnh.
+image.alt.en: An empty chalk line
+image.alt.vi: Vạch phấn trống không
+
+#### predict guess_drink
+label.en: The Sun drinks it
+label.vi: Mặt Trời uống hết
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_drink" trong script cảnh.
+image.alt.en: A Sun with a straw
+image.alt.vi: Mặt Trời cầm ống hút
+
+#### predict guess_air
+label.en: Into the air
+label.vi: Vào không khí
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_air" trong script cảnh.
+image.alt.en: Dots rising from a puddle
+image.alt.vi: Chấm bay lên từ vũng nước
+correct: true
+
+#### layer bg
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg" trong script cảnh.
+image.alt.en: A chalk line on a stone path
+image.alt.vi: Vạch phấn trên lối đi lát đá
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer sun
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sun" trong script cảnh.
+image.alt.en: The Sun
+image.alt.vi: Mặt Trời
+x: 292
+y: 56
+w: 90
+h: 90
+opacity: 0.9
+
+#### layer cloud
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "cloud" trong script cảnh.
+image.alt.en: A white cloud
+image.alt.vi: Đám mây trắng
+x: 268
+y: 60
+w: 150
+h: 80
+
+#### layer air
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "air" trong script cảnh.
+image.alt.en: Tiny dots in the air
+image.alt.vi: Chấm li ti trong không khí
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer reed
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "reed" trong script cảnh.
+image.alt.en: Grass bending in the wind
+image.alt.vi: Khóm cỏ nghiêng theo gió
+x: 52
+y: 172
+w: 110
+h: 130
+
+#### layer puddle_water
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "puddle_water" trong script cảnh.
+image.alt.en: A puddle of water
+image.alt.vi: Một vũng nước
+x: 178
+y: 226
+w: 200
+h: 70
+
+#### layer vapour
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "vapour" trong script cảnh.
+image.alt.en: Pale dots for water vapour
+image.alt.vi: Chấm mờ thay cho hơi nước
+x: 178
+y: 204
+w: 140
+h: 44
+opacity: 0
+
+#### layer vapour_b
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "vapour_b" trong script cảnh.
+image.alt.en: Pale dots for water vapour
+image.alt.vi: Chấm mờ thay cho hơi nước
+x: 178
+y: 204
+w: 140
+h: 44
+opacity: 0
+
+#### layer wind
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "wind" trong script cảnh.
+image.alt.en: Curls of wind
+image.alt.vi: Những làn gió
+x: 80
+y: 118
+w: 120
+h: 60
+opacity: 0
+
+#### layer lab_line
+kind: label
+label.en: Chalk line
+label.vi: Vạch phấn
+x: 24
+y: 268
+anchor: leading
+tone: dark
+
+#### track cloud_x
+layer: cloud
+prop: x
+kf.1: 0 | 268
+kf.2: 2.6 | 96 | ease_in_out
+
+#### track cloud_opacity
+layer: cloud
+prop: opacity
+kf.1: 0 | 1
+kf.2: 2 | 1
+kf.3: 4 | 0
+kf.4: 12 | 0
+
+#### track puddle_water_scale
+layer: puddle_water
+prop: scale
+kf.1: 0 | 1
+kf.2: 2.4 | 1
+kf.3: 5.2 | 0.84
+kf.4: 7 | 0.66
+kf.5: 9.4 | 0.34
+kf.6: 11.2 | 0.05
+
+#### track puddle_water_opacity
+layer: puddle_water
+prop: opacity
+kf.1: 0 | 1
+kf.2: 10.8 | 1
+kf.3: 11.2 | 0
+
+#### track vapour_y
+layer: vapour
+prop: y
+kf.1: 0 | 204
+kf.2: 2.8 | 204
+kf.3: 5.75 | 84
+kf.4: 5.8 | 204
+kf.5: 6 | 204
+kf.6: 9 | 84
+
+#### track vapour_opacity
+layer: vapour
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.8 | 0
+kf.3: 3.5 | 0.75
+kf.4: 5.1 | 0.55
+kf.5: 5.75 | 0
+kf.6: 6 | 0
+kf.7: 6.6 | 0.75
+kf.8: 8.4 | 0.5
+kf.9: 9 | 0
+
+#### track vapour_b_y
+layer: vapour_b
+prop: y
+kf.1: 0 | 204
+kf.2: 4.2 | 204
+kf.3: 7.35 | 84
+kf.4: 7.4 | 204
+kf.5: 7.6 | 204
+kf.6: 10.6 | 84
+
+#### track vapour_b_opacity
+layer: vapour_b
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4.2 | 0
+kf.3: 4.9 | 0.75
+kf.4: 6.7 | 0.55
+kf.5: 7.35 | 0
+kf.6: 7.6 | 0
+kf.7: 8.2 | 0.75
+kf.8: 10 | 0.5
+kf.9: 10.6 | 0
+
+#### track wind_x
+layer: wind
+prop: x
+kf.1: 0 | 80
+kf.2: 6.2 | 80
+kf.3: 8.8 | 284
+kf.4: 12 | 284
+
+#### track wind_opacity
+layer: wind
+prop: opacity
+kf.1: 0 | 0
+kf.2: 6.2 | 0
+kf.3: 6.7 | 1
+kf.4: 8.3 | 1
+kf.5: 8.8 | 0
+kf.6: 12 | 0
+
+#### track reed_rotation
+layer: reed
+prop: rotation
+kf.1: 0 | 0
+kf.2: 6.2 | 0
+kf.3: 6.9 | 13
+kf.4: 7.5 | 6
+kf.5: 8.1 | 13
+kf.6: 8.7 | 5
+kf.7: 9.4 | 0
+kf.8: 12 | 0
+
+#### track air_opacity
+layer: air
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4 | 0
+kf.3: 12 | 0.8
+
+#### cue c_line
+t: 0
+say.en: After the rain, we draw around a puddle.
+say.vi: Mưa tạnh. Ta vẽ một vạch phấn quanh vũng nước.
+alt.en: A puddle on a stone path. A chalk line goes around its edge.
+alt.vi: Vũng nước trên nền đá. Một vạch phấn chạy quanh mép nước.
+
+#### cue c_warm
+t: 2.6
+run_seconds: 2.5
+say.en: The Sun comes out and warms the puddle.
+say.vi: Mặt Trời ló ra, sưởi ấm vũng nước.
+alt.en: The cloud has moved. The Sun shines on the puddle.
+alt.vi: Đám mây đã dạt đi. Nắng chiếu xuống vũng nước.
+
+#### cue c_rise
+t: 5.2
+run_seconds: 3.5
+say.en: Water goes up, unseen. We draw it as dots.
+say.vi: Nước bay lên mà mắt không thấy. Ta vẽ bằng chấm.
+alt.en: Pale dots rise. The puddle no longer reaches the chalk line.
+alt.vi: Chấm mờ bay lên. Mép nước đã lùi khỏi vạch phấn.
+
+#### cue c_wind
+t: 8
+run_seconds: 3.5
+say.en: Wind blows. The puddle shrinks faster.
+say.vi: Gió thổi. Vũng nước nhỏ đi nhanh hơn.
+alt.en: The grass bends. The puddle is half its first size.
+alt.vi: Bụi cỏ nghiêng. Vũng nước chỉ còn chừng một nửa.
+
+#### cue c_dry
+t: 12
+run_seconds: 4
+say.en: The puddle is gone. Its water is in the air.
+say.vi: Vũng nước khô rồi. Nước của nó ở trong không khí.
+alt.en: Only the chalk line is left. Pale dots are spread through the air.
+alt.vi: Chỉ còn vạch phấn. Chấm mờ rải khắp không khí.
+
 ### new_words
 id: f7296e84-13f7-4adc-a8d3-95d307b6618c
 type: word_list

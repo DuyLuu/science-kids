@@ -251,6 +251,320 @@ examples.4.vi: chưa chắc thì em hỏi người lớn
 > Ô "Cùng người lớn" (G3; SK-066 mục D). Câu chính đúng câu gợi ý của ticket. Câu an toàn chỉ ở đây; không câu Khởi động, Quiz nào hỏi về an toàn. Ô không doạ (không nói "chết đuối").
 > [CẦN KIỂM] Dòng chảy xa bờ (dòng rút) có thể kéo người bơi ra xa; ở bãi bằng phẳng rộng, nước triều lên có thể nhanh hơn người đi bộ.
 
+### scene
+id: bdfeb72a-1095-423f-90bc-8e07e36cb718
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_tide
+title.en: The sea goes up and down
+title.vi: Biển dâng lên rồi rút xuống
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 14
+axis.label.en: Hour after hour
+axis.label.vi: Giờ này qua giờ khác
+predict.question.en: What makes the sea rise up the beach each day?
+predict.question.vi: Cái gì làm nước biển dâng lên bãi mỗi ngày?
+predict.explanation_correct.en: Yes! The Moon is far away, but it pulls the sea.
+predict.explanation_correct.vi: Đúng rồi! Mặt Trăng ở rất xa mà vẫn kéo được nước biển.
+predict.explanation_wrong.en: Not quite, and that is fine. Wind makes waves, and rain adds little. The Moon pulls the sea up.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Gió chỉ tạo ra sóng, mưa thì thêm rất ít nước. Mặt Trăng kéo nước dâng lên.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Thuỷ triều**: bé đoán cái gì làm nước dâng, rồi xem nước lên và rút trên cùng một bãi.
+> Theo quyết định 3 của bài: chỉ "Mặt Trăng kéo nước biển"; không số lần mỗi ngày, không Mặt Trời, không nói trăng ở đâu thì nước lên.
+
+#### predict guess_moon
+label.en: The Moon
+label.vi: Mặt Trăng
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_moon" trong script cảnh.
+image.alt.en: The Moon over the sea
+image.alt.vi: Mặt Trăng trên biển
+correct: true
+
+#### predict guess_wind
+label.en: The wind
+label.vi: Gió
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_wind" trong script cảnh.
+image.alt.en: Curls of wind
+image.alt.vi: Những làn gió
+
+#### predict guess_rain
+label.en: The rain
+label.vi: Mưa
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_rain" trong script cảnh.
+image.alt.en: A rain cloud
+image.alt.vi: Đám mây mưa
+
+#### layer sky
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sky" trong script cảnh.
+image.alt.en: A night sky with stars
+image.alt.vi: Bầu trời đêm có sao
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer sky_day
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sky_day" trong script cảnh.
+image.alt.en: A blue day sky
+image.alt.vi: Bầu trời ban ngày màu xanh
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer moon
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "moon" trong script cảnh.
+image.alt.en: The Moon
+image.alt.vi: Mặt Trăng
+x: 66
+y: 59
+w: 70
+h: 70
+
+#### layer boat
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "boat" trong script cảnh.
+image.alt.en: A small boat
+image.alt.vi: Một chiếc thuyền nhỏ
+x: 218
+y: 190
+w: 80
+h: 110
+rotation: -15
+
+#### layer sea
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "sea" trong script cảnh.
+image.alt.en: The sea
+image.alt.vi: Biển
+x: 180
+y: 256
+w: 348
+h: 74
+
+#### layer beach
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "beach" trong script cảnh.
+image.alt.en: A sandy beach
+image.alt.vi: Bãi cát
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer line_high
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "line_high" trong script cảnh.
+image.alt.en: A red line at the highest water
+image.alt.vi: Vạch đỏ ở chỗ nước lên cao nhất
+x: 282
+y: 168
+w: 60
+h: 14
+opacity: 0
+
+#### layer lab_low
+kind: label
+label.en: Low tide
+label.vi: Triều xuống
+x: 118
+y: 258
+anchor: leading
+tone: dark
+opacity: 1
+
+#### layer lab_high
+kind: label
+label.en: High tide
+label.vi: Triều lên
+x: 270
+y: 200
+anchor: leading
+tone: dark
+opacity: 0
+
+#### track moon_scale
+layer: moon
+prop: scale
+kf.1: 0 | 1
+kf.2: 1.4 | 1
+kf.3: 2.2 | 1.18
+kf.4: 3 | 1
+kf.5: 14 | 1
+
+#### track sky_day_opacity
+layer: sky_day
+prop: opacity
+kf.1: 0 | 0
+kf.2: 8.6 | 0
+kf.3: 12 | 1
+kf.4: 14 | 1
+
+#### track sea_y
+layer: sea
+prop: y
+kf.1: 0 | 256
+kf.2: 0.5 | 256
+kf.3: 1 | 256
+kf.4: 1.5 | 255.24
+kf.5: 2 | 253.12
+kf.6: 2.5 | 249.86
+kf.7: 3 | 245.69
+kf.8: 3.5 | 240.84
+kf.9: 4 | 235.53
+kf.10: 4.5 | 230
+kf.11: 5 | 224.47
+kf.12: 5.5 | 219.16
+kf.13: 6 | 214.31
+kf.14: 6.5 | 210.14
+kf.15: 7 | 206.88
+kf.16: 7.5 | 204.76
+kf.17: 8 | 204
+kf.18: 8.5 | 204
+kf.19: 9 | 204
+kf.20: 9.5 | 205.46
+kf.21: 10 | 209.41
+kf.22: 10.5 | 215.23
+kf.23: 11 | 222.3
+kf.24: 11.5 | 230
+kf.25: 12 | 237.7
+kf.26: 12.5 | 244.77
+kf.27: 13 | 250.59
+kf.28: 13.5 | 254.54
+kf.29: 14 | 256
+
+#### track boat_y
+layer: boat
+prop: y
+kf.1: 0 | 190
+kf.2: 0.5 | 190
+kf.3: 1 | 190
+kf.4: 1.5 | 190
+kf.5: 2 | 190
+kf.6: 2.5 | 190
+kf.7: 3 | 190
+kf.8: 3.5 | 190
+kf.9: 4 | 190
+kf.10: 4.5 | 187
+kf.11: 5 | 181.47
+kf.12: 5.5 | 176.16
+kf.13: 6 | 171.31
+kf.14: 6.5 | 167.14
+kf.15: 7 | 163.88
+kf.16: 7.5 | 161.76
+kf.17: 8 | 161
+kf.18: 8.5 | 161
+kf.19: 9 | 161
+kf.20: 9.5 | 162.46
+kf.21: 10 | 166.41
+kf.22: 10.5 | 172.23
+kf.23: 11 | 179.3
+kf.24: 11.5 | 187
+kf.25: 12 | 190
+kf.26: 12.5 | 190
+kf.27: 13 | 190
+kf.28: 13.5 | 190
+kf.29: 14 | 190
+
+#### track boat_rotation
+layer: boat
+prop: rotation
+kf.1: 0 | -15
+kf.2: 0.5 | -15
+kf.3: 1 | -15
+kf.4: 1.5 | -15
+kf.5: 2 | -15
+kf.6: 2.5 | -15
+kf.7: 3 | -15
+kf.8: 3.5 | -15
+kf.9: 4 | -15
+kf.10: 4.5 | -10.5
+kf.11: 5 | -2.2
+kf.12: 5.5 | 0
+kf.13: 6 | 0
+kf.14: 6.5 | 0
+kf.15: 7 | 0
+kf.16: 7.5 | 0
+kf.17: 8 | 0
+kf.18: 8.5 | 0
+kf.19: 9 | 0
+kf.20: 9.5 | 0
+kf.21: 10 | 0
+kf.22: 10.5 | 0
+kf.23: 11 | 0
+kf.24: 11.5 | -10.5
+kf.25: 12 | -15
+kf.26: 12.5 | -15
+kf.27: 13 | -15
+kf.28: 13.5 | -15
+kf.29: 14 | -15
+
+#### track lab_low_opacity
+layer: lab_low
+prop: opacity
+kf.1: 0 | 1
+kf.2: 1 | 1
+kf.3: 2 | 0
+kf.4: 13 | 0
+kf.5: 14 | 1
+
+#### track lab_high_opacity
+layer: lab_high
+prop: opacity
+kf.1: 0 | 0
+kf.2: 7 | 0
+kf.3: 8 | 1
+kf.4: 9.4 | 1
+kf.5: 10.4 | 0
+kf.6: 14 | 0
+
+#### track line_high_opacity
+layer: line_high
+prop: opacity
+kf.1: 0 | 0
+kf.2: 7.6 | 0
+kf.3: 8.4 | 1
+kf.4: 14 | 1
+
+#### cue c_low
+t: 0
+say.en: The water is low. The boat rests on the sand.
+say.vi: Nước đang thấp. Chiếc thuyền nằm trên cát.
+alt.en: A tilted boat on a wide beach at night. The Moon is up.
+alt.vi: Chiếc thuyền nghiêng trên bãi cát rộng ban đêm. Trên trời có Mặt Trăng.
+
+#### cue c_pull
+t: 3
+run_seconds: 3
+say.en: Far away, the Moon pulls on the sea.
+say.vi: Ở rất xa, Mặt Trăng kéo nước biển.
+alt.en: The Moon shines far away. The water is a little higher.
+alt.vi: Mặt Trăng sáng ở rất xa. Nước cao hơn một chút.
+
+#### cue c_rise
+t: 5.6
+run_seconds: 3.5
+say.en: Slowly, the water rises. The boat floats!
+say.vi: Nước dâng lên từ từ. Chiếc thuyền nổi lên rồi!
+alt.en: The water is halfway up the beach. The boat floats level.
+alt.vi: Nước lên tới nửa bãi. Chiếc thuyền nổi thẳng.
+
+#### cue c_high
+t: 8.6
+run_seconds: 3.5
+say.en: Now the water is far up the beach. High tide!
+say.vi: Nước lên tới gần đầu bãi. Triều lên!
+alt.en: The sand is nearly covered. A red line marks the water's edge.
+alt.vi: Cát gần như bị ngập hết. Một vạch đỏ đánh dấu mép nước.
+
+#### cue c_fall
+t: 14
+run_seconds: 4
+say.en: Then it falls again. This happens every day.
+say.vi: Rồi nước lại rút xuống. Ngày nào cũng vậy.
+alt.en: The water is low again, far below the red line. The boat is back on the sand.
+alt.vi: Nước lại thấp, cách xa vạch đỏ. Chiếc thuyền lại nằm trên cát.
+
 ### new_words
 id: e25ec255-8091-412c-8cca-f7eaabad6b8f
 type: word_list

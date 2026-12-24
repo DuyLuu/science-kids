@@ -345,6 +345,110 @@
         "height": 1
       },
       "note": "SK-159 (designer 10/12): ảnh mới thay ảnh voi cũ. Trang gốc Commons đã mở 10/12: Public domain (ảnh của U.S. Fish and Wildlife Service, chụp Paula Gouse/USFWS, Charles M. Russell National Wildlife Refuge). Mây giông sẫm trên đồi cỏ rộng, không sét, không người, không nhà, không cột điện, không chữ. Khung 1:1; crop 0.75x1 từ left 0.2 giữ mảng mây tối và cây thông nhỏ. Nguồn 1632x1224."
+    },
+    "learn.scene.bg": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.bg.svg",
+        "method": "drawn"
+      },
+      "title": "Two wooden desks",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.books": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.books.svg",
+        "method": "drawn"
+      },
+      "title": "Books holding the rulers down",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.ruler_long": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.ruler_long.svg",
+        "method": "drawn"
+      },
+      "title": "A ruler sticking out a lot",
+      "note": "SK-217. Lớp cảnh động có alpha, 290 × 290 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.ruler_short": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.ruler_short.svg",
+        "method": "drawn"
+      },
+      "title": "A ruler sticking out a little",
+      "note": "SK-217. Lớp cảnh động có alpha, 160 × 160 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.wig_low": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.wig_low.svg",
+        "method": "drawn"
+      },
+      "title": "A wavy line with wide waves",
+      "note": "SK-217. Lớp cảnh động có alpha, 110 × 40 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.wig_high": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.wig_high.svg",
+        "method": "drawn"
+      },
+      "title": "A wavy line with close waves",
+      "note": "SK-217. Lớp cảnh động có alpha, 110 × 40 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.frog": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.frog.svg",
+        "method": "drawn"
+      },
+      "title": "A bullfrog",
+      "note": "SK-217. Lớp cảnh động có alpha, 110 × 80 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.frog_throat": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.frog_throat.svg",
+        "method": "drawn"
+      },
+      "title": "The bullfrog's throat",
+      "note": "SK-217. Lớp cảnh động có alpha, 60 × 40 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.bird": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.bird.svg",
+        "method": "drawn"
+      },
+      "title": "A small bird singing",
+      "note": "SK-217. Lớp cảnh động có alpha, 110 × 80 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.bird_throat": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.bird_throat.svg",
+        "method": "drawn"
+      },
+      "title": "The bird's throat",
+      "note": "SK-217. Lớp cảnh động có alpha, 30 × 30 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_long": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.guess_long.svg",
+        "method": "drawn"
+      },
+      "title": "A long ruler on a desk",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_short": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.guess_short.svg",
+        "method": "drawn"
+      },
+      "title": "A short ruler on a desk",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_same": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.scene.guess_same.svg",
+        "method": "drawn"
+      },
+      "title": "Two rulers",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
     }
   }
 }

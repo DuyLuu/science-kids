@@ -208,6 +208,314 @@ examples.2.vi: bọ rùa ăn rệp
 examples.3.en: frogs in rice fields eat insects too
 examples.3.vi: ếch ngoài ruộng lúa cũng ăn sâu bọ
 
+### scene
+id: 1272b62b-959c-4a4f-8613-05d18d91b842
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_hunt
+title.en: Up and down, year after year
+title.vi: Lên rồi xuống, năm này qua năm khác
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 15
+axis.label.en: Year after year
+axis.label.vi: Năm này qua năm khác
+predict.question.en: Lynx eat hares. Hares become many. What happens to the lynx?
+predict.question.vi: Linh miêu ăn thịt thỏ. Khi thỏ đông lên, linh miêu sẽ ra sao?
+predict.explanation_correct.en: Yes! More hares means more food, so lynx grow in number.
+predict.explanation_correct.vi: Đúng rồi! Nhiều thỏ thì nhiều mồi, nên linh miêu đông lên.
+predict.explanation_wrong.en: Not quite, and that is fine. The two are linked. More hares means more food, so there are more lynx.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Hai loài gắn với nhau. Thỏ đông thì nhiều mồi, nên linh miêu cũng đông lên.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Con săn mồi và con mồi**: bé đoán khi thỏ đông thì linh miêu ra sao, rồi xem hai số nối nhau lên xuống.
+> Không cảnh săn, không con vật bị bắt. Số con chỉ để minh hoạ; cột bên phải theo đúng số con trên bãi cỏ.
+
+#### predict guess_less
+label.en: Fewer lynx
+label.vi: Linh miêu ít đi
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_less" trong script cảnh.
+image.alt.en: One lynx
+image.alt.vi: Một con linh miêu
+
+#### predict guess_more
+label.en: More lynx
+label.vi: Linh miêu đông lên
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_more" trong script cảnh.
+image.alt.en: Three lynx
+image.alt.vi: Ba con linh miêu
+correct: true
+
+#### predict guess_same
+label.en: Nothing changes
+label.vi: Không có gì đổi
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_same" trong script cảnh.
+image.alt.en: Two lynx
+image.alt.vi: Hai con linh miêu
+
+#### layer bg
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg" trong script cảnh.
+image.alt.en: A green meadow with trees
+image.alt.vi: Bãi cỏ xanh có cây
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer grass
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "grass" trong script cảnh.
+image.alt.en: Tufts of grass
+image.alt.vi: Những khóm cỏ
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer lynx_a
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "lynx_a" trong script cảnh.
+image.alt.en: One lynx
+image.alt.vi: Một con linh miêu
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer lynx_b
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "lynx_b" trong script cảnh.
+image.alt.en: One more lynx
+image.alt.vi: Thêm một con linh miêu
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer lynx_c
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "lynx_c" trong script cảnh.
+image.alt.en: Two more lynx
+image.alt.vi: Thêm hai con linh miêu
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer hares_b
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "hares_b" trong script cảnh.
+image.alt.en: Three more hares
+image.alt.vi: Thêm ba con thỏ
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer hares_a
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "hares_a" trong script cảnh.
+image.alt.en: Three hares
+image.alt.vi: Ba con thỏ
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer hares_d
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "hares_d" trong script cảnh.
+image.alt.en: Three more hares
+image.alt.vi: Thêm ba con thỏ
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer hares_c
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "hares_c" trong script cảnh.
+image.alt.en: Three more hares
+image.alt.vi: Thêm ba con thỏ
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer bar_hare
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bar_hare" trong script cảnh.
+image.alt.en: A bar for the number of hares
+image.alt.vi: Cột cho biết số thỏ
+x: 247
+y: 219.5
+w: 40
+h: 170
+
+#### layer bar_lynx
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bar_lynx" trong script cảnh.
+image.alt.en: A bar for the number of lynx
+image.alt.vi: Cột cho biết số linh miêu
+x: 317
+y: 222
+w: 40
+h: 170
+
+#### layer board
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "board" trong script cảnh.
+image.alt.en: A board with a hare and a lynx
+image.alt.vi: Tấm bảng có hình thỏ và linh miêu
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer lab_hare
+kind: label
+label.en: Hares
+label.vi: Thỏ
+x: 242
+y: 250
+anchor: center
+tone: light
+
+#### layer lab_lynx
+kind: label
+label.en: Lynx
+label.vi: Linh miêu
+x: 316
+y: 250
+anchor: center
+tone: light
+
+#### track hares_b_opacity
+layer: hares_b
+prop: opacity
+kf.1: 0 | 0
+kf.2: 0.8 | 0
+kf.3: 1.6 | 1
+kf.4: 8.6 | 1
+kf.5: 9.4 | 0
+kf.6: 13 | 0
+kf.7: 14 | 1
+kf.8: 15 | 1
+
+#### track hares_c_opacity
+layer: hares_c
+prop: opacity
+kf.1: 0 | 0
+kf.2: 1.6 | 0
+kf.3: 2.4 | 1
+kf.4: 7.6 | 1
+kf.5: 8.4 | 0
+kf.6: 15 | 0
+
+#### track hares_d_opacity
+layer: hares_d
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.2 | 0
+kf.3: 3 | 1
+kf.4: 6.8 | 1
+kf.5: 7.6 | 0
+kf.6: 15 | 0
+
+#### track lynx_b_opacity
+layer: lynx_b
+prop: opacity
+kf.1: 0 | 0
+kf.2: 3.8 | 0
+kf.3: 4.8 | 1
+kf.4: 11 | 1
+kf.5: 12 | 0
+kf.6: 15 | 0
+
+#### track lynx_c_opacity
+layer: lynx_c
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4.8 | 0
+kf.3: 5.8 | 1
+kf.4: 10 | 1
+kf.5: 11 | 0
+kf.6: 15 | 0
+
+#### track bar_hare_y
+layer: bar_hare
+prop: y
+kf.1: 0 | 219.5
+kf.2: 0.8 | 219.5
+kf.3: 3 | 116
+kf.4: 6.8 | 116
+kf.5: 9.4 | 219.5
+kf.6: 13 | 219.5
+kf.7: 14 | 185
+kf.8: 15 | 185
+
+#### track bar_lynx_y
+layer: bar_lynx
+prop: y
+kf.1: 0 | 222
+kf.2: 3.8 | 222
+kf.3: 5.8 | 126
+kf.4: 10 | 126
+kf.5: 12 | 222
+kf.6: 15 | 222
+
+#### track grass_opacity
+layer: grass
+prop: opacity
+kf.1: 0 | 1
+kf.2: 2 | 1
+kf.3: 6 | 0.35
+kf.4: 9.4 | 0.35
+kf.5: 12 | 1
+kf.6: 15 | 1
+
+#### cue c_start
+t: 0
+say.en: Lots of grass, a few hares, and one lynx.
+say.vi: Cỏ nhiều, thỏ ít, và một con linh miêu.
+alt.en: Three hares and one lynx on a green meadow. Two bars count them.
+alt.vi: Ba con thỏ và một con linh miêu trên bãi cỏ. Hai cột bên cạnh đếm số con.
+
+#### cue c_hares
+t: 3
+run_seconds: 3.5
+say.en: Hares have many babies. Now there are lots!
+say.vi: Thỏ sinh nhiều con. Giờ thỏ đông lắm!
+alt.en: Twelve hares. The hare bar is tall.
+alt.vi: Mười hai con thỏ. Cột thỏ cao hẳn lên.
+
+#### cue c_lynx
+t: 6.2
+run_seconds: 3.5
+say.en: Lots of food for lynx, so lynx grow in number.
+say.vi: Linh miêu có nhiều mồi, nên đông lên.
+alt.en: Four lynx. Both bars are tall.
+alt.vi: Bốn con linh miêu. Hai cột đều cao.
+
+#### cue c_drop
+t: 9.6
+run_seconds: 3.5
+say.en: Many lynx hunt, so soon there are few hares.
+say.vi: Nhiều linh miêu cùng săn, nên thỏ ít dần đi.
+alt.en: Only three hares are left. The hare bar is short.
+alt.vi: Chỉ còn ba con thỏ. Cột thỏ thấp xuống.
+
+#### cue c_less
+t: 12.4
+run_seconds: 3
+say.en: With little food, lynx grow few too.
+say.vi: Thiếu mồi, linh miêu cũng ít đi.
+alt.en: One lynx is left. Both bars are short.
+alt.vi: Còn một con linh miêu. Hai cột đều thấp.
+
+#### cue c_again
+t: 15
+run_seconds: 3
+say.en: Then the hares grow in number again.
+say.vi: Rồi thỏ lại đông dần lên.
+alt.en: Six hares. The hare bar is rising again.
+alt.vi: Sáu con thỏ. Cột thỏ lại cao lên.
+
 ### new_words
 id: 0ed99313-3d67-443c-a785-1d53b2e44a7a
 type: word_list

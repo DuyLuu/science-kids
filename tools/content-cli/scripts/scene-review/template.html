@@ -156,22 +156,22 @@ function drawScene(cv, sc, t, langs) {
       if (mask) {
         const off = document.createElement("canvas"); off.width = W; off.height = H;
         const og = off.getContext("2d");
-        drawLayer(og, l, st, unit, langs);
+        drawLayer(og, l, st, unit, langs, sc.frame);
         og.globalCompositeOperation = "destination-in"; og.drawImage(mask, 0, 0);
         g.drawImage(off, 0, 0); return;
       }
     }
-    drawLayer(g, l, st, unit, langs);
+    drawLayer(g, l, st, unit, langs, sc.frame);
   });
   g.restore();
 }
-function drawLayer(g, l, st, unit, langs) {
+function drawLayer(g, l, st, unit, langs, frame) {
   g.save();
   g.globalAlpha = st.opacity;
   g.translate(st.x*unit, st.y*unit);
   g.rotate(st.rotation*Math.PI/180);
   const w = st.w*st.scale*unit, h = st.h*st.scale*unit;
-  if (l.kind === "label") drawLabel(g, l, st.scale, unit, langs);
+  if (l.kind === "label") drawLabel(g, l, st, unit, langs, frame);
   else if (l.kind === "image" || !l.shape) { const im = img(l.image?.asset); if (im) g.drawImage(im, -w/2, -h/2, w, h); }
   else if (l.shape === "lit_disc") {
     const r = Math.min(w, h)/2;
@@ -204,13 +204,16 @@ function drawLayer(g, l, st, unit, langs) {
   }
   g.restore();
 }
-function drawLabel(g, l, scale, unit, langs) {
-  const size = 11*unit*scale, light = (l.tone || "light") === "light";
-  const cols = light ? [PALETTE.giay, PALETTE.giay_lom] : [PALETTE.than_tre, PALETTE.chu_phu];
-  g.textAlign = l.anchor === "center" ? "center" : "left"; g.textBaseline = "alphabetic";
-  const fam = '"Be Vietnam Pro", -apple-system, system-ui, sans-serif';
-  g.font = `700 ${size}px ${fam}`; g.fillStyle = cols[0]; g.fillText(l.label[langs[0]], 0, 0);
-  if (langs[1]) { g.font = `600 ${size}px ${fam}`; g.fillStyle = cols[1]; g.fillText(l.label[langs[1]], 0, 12*unit*scale); }
+// Nhãn như iPhone (SK-196): chữ 13 u, hai dòng cách 14,3 u, cách mép 12 u ngang và 8 u dọc, dòng hai cùng màu giấy ở tông sáng.
+function drawLabel(g, l, st, unit, langs, frame) {
+  const size = 13*unit*st.scale, light = (l.tone || "light") === "light", center = l.anchor === "center";
+  const cols = light ? [PALETTE.giay, PALETTE.giay] : [PALETTE.than_tre, PALETTE.chu_phu];
+  g.textAlign = center ? "center" : "left"; g.textBaseline = "alphabetic";
+  const fam = '"Be Vietnam Pro", -apple-system, system-ui, sans-serif', fonts = [`700 ${size}px ${fam}`, `600 ${size}px ${fam}`];
+  const w = Math.max(...langs.map((k, i) => { g.font = fonts[i]; return g.measureText(l.label[k]).width; })) / unit, left = st.x - (center ? w/2 : 0);
+  const dx = left < 12 ? 12 - left : left + w > frame.width - 12 ? frame.width - 12 - left - w : 0;
+  const top = st.y - 13, bottom = st.y + (langs[1] ? 14.3 : 0) + 3, dy = top < 8 ? 8 - top : bottom > frame.height - 8 ? frame.height - 8 - bottom : 0;
+  langs.forEach((k, i) => { g.font = fonts[i]; g.fillStyle = cols[i]; g.fillText(l.label[k], dx*unit, (dy + 14.3*i)*unit); });
 }
 
 // ---------- UI ----------

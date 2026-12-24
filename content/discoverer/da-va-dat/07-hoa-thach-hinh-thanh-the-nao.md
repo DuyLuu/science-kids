@@ -205,6 +205,378 @@ examples.3.vi: vậy là ba cách: thành đá, dấu in, hổ phách
 > SK-063: ô mới, nhận ô "Amber" của bài chín cũ (ảnh chụp thay hình vẽ hai khung của bài đó, để ô Học không cần hình vẽ mới). [CẦN KIỂM] Nhựa cây cứng lại thành hổ phách qua rất lâu (chữ cho trẻ không nói số năm).
 > SK-139 (08/12): ba ví dụ (trước bốn, K15); câu chính chỉ nói "trap" (một sự kiện), "hardens into amber" chuyển sang ý chính ba và ví dụ hai (tên sau, K3). Ví dụ một so sánh băng keo dính ruồi (K4, quen với bé Việt Nam); ví dụ hai là chữ cho q5 (mật ong chỉ là bẫy vì không phải nhựa cây); ví dụ ba trả lời trục (K5). Bỏ "it takes millions of years" (K16, Quiz không hỏi), "a small insect gets stuck" (trùng câu chính).
 
+### scene
+id: 7b566fe3-3a42-4b98-9e46-ab0cc183875f
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_not_dino
+title.en: From shell to fossil
+title.vi: Từ vỏ ốc tới hoá thạch
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 15
+axis.label.en: A very, very long time
+axis.label.vi: Rất, rất lâu
+predict.question.en: For a shell to become a fossil, what comes first?
+predict.question.vi: Để vỏ ốc thành hoá thạch, trước tiên cần gì?
+predict.explanation_correct.en: Yes! Mud buries it. Then, very slowly, it turns to rock.
+predict.explanation_correct.vi: Đúng rồi! Bùn vùi nó lại, rồi rất chậm, nó hoá thành đá.
+predict.explanation_wrong.en: Not quite, and that is fine. In sun or waves, a shell breaks up. Mud must bury it first.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Phơi nắng hay để sóng đánh thì vỏ ốc vỡ dần. Phải có bùn vùi nó trước.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Không chỉ khủng long**: bé đoán vỏ ốc cần gì trước tiên để thành hoá thạch, xem, rồi mới đọc.
+> Không nói chất khoáng, không số năm. Cảnh chỉ cho thấy một cách trong ba cách của bài: hoá thành đá.
+
+#### predict guess_sun
+label.en: It dries in the sun
+label.vi: Phơi khô dưới nắng
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_sun" trong script cảnh.
+image.alt.en: A shell under the Sun
+image.alt.vi: Vỏ ốc dưới nắng
+
+#### predict guess_wave
+label.en: Waves wash it clean
+label.vi: Sóng rửa thật sạch
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_wave" trong script cảnh.
+image.alt.en: A shell in the waves
+image.alt.vi: Vỏ ốc trong sóng
+
+#### predict guess_mud
+label.en: Mud buries it
+label.vi: Bùn vùi nó lại
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_mud" trong script cảnh.
+image.alt.en: A shell under layers of mud
+image.alt.vi: Vỏ ốc dưới các lớp bùn
+correct: true
+
+#### layer bg
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg" trong script cảnh.
+image.alt.en: Sky and hills
+image.alt.vi: Bầu trời và đồi
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer water
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "water" trong script cảnh.
+image.alt.en: Deep sea water
+image.alt.vi: Nước biển sâu
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer mud_c
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "mud_c" trong script cảnh.
+image.alt.en: The top layer of mud
+image.alt.vi: Lớp bùn trên cùng
+x: 180
+y: 122
+w: 360
+h: 300
+opacity: 0
+
+#### layer mud_b
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "mud_b" trong script cảnh.
+image.alt.en: The middle layer of mud
+image.alt.vi: Lớp bùn ở giữa
+x: 180
+y: 122
+w: 360
+h: 300
+opacity: 0
+
+#### layer mud_a
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "mud_a" trong script cảnh.
+image.alt.en: The first layer of mud
+image.alt.vi: Lớp bùn đầu tiên
+x: 180
+y: 122
+w: 360
+h: 300
+opacity: 0
+
+#### layer rock_top
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "rock_top" trong script cảnh.
+image.alt.en: The upper rock
+image.alt.vi: Lớp đá phía trên
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer rock_low
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "rock_low" trong script cảnh.
+image.alt.en: The rock around the shell
+image.alt.vi: Lớp đá quanh vỏ ốc
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer floor
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "floor" trong script cảnh.
+image.alt.en: The sea floor
+image.alt.vi: Đáy biển
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer shell
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "shell" trong script cảnh.
+image.alt.en: A round shell
+image.alt.vi: Một vỏ ốc tròn
+x: 150
+y: 60
+w: 76
+h: 76
+
+#### layer shell_stone
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "shell_stone" trong script cảnh.
+image.alt.en: The shell turned to grey rock
+image.alt.vi: Vỏ ốc đã hoá thành đá xám
+x: 180
+y: 214
+w: 76
+h: 76
+opacity: 0
+
+#### layer brush
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "brush" trong script cảnh.
+image.alt.en: A small brush
+image.alt.vi: Cây cọ nhỏ
+x: 236
+y: 170
+w: 90
+h: 90
+opacity: 0
+
+#### layer lab_mud
+kind: label
+label.en: Mud
+label.vi: Bùn
+x: 24
+y: 200
+anchor: leading
+tone: light
+opacity: 0
+
+#### layer lab_rock
+kind: label
+label.en: Rock
+label.vi: Đá
+x: 24
+y: 210
+anchor: leading
+tone: light
+opacity: 0
+
+#### track shell_x
+layer: shell
+prop: x
+kf.1: 0 | 150
+kf.2: 0.8 | 166
+kf.3: 1.6 | 172
+kf.4: 2.2 | 180
+
+#### track shell_y
+layer: shell
+prop: y
+kf.1: 0 | 60
+kf.2: 2.2 | 214 | ease_in
+kf.3: 15 | 214
+
+#### track shell_rotation
+layer: shell
+prop: rotation
+kf.1: 0 | -50
+kf.2: 2.2 | 0
+
+#### track mud_a_opacity
+layer: mud_a
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.4 | 0
+kf.3: 3.1 | 1
+kf.4: 8 | 1
+kf.5: 8.4 | 0
+kf.6: 15 | 0
+
+#### track mud_a_y
+layer: mud_a
+prop: y
+kf.1: 0 | 122
+kf.2: 2.4 | 122
+kf.3: 3.5 | 150 | linear
+kf.4: 5.4 | 150
+kf.5: 7.4 | 164
+
+#### track mud_b_opacity
+layer: mud_b
+prop: opacity
+kf.1: 0 | 0
+kf.2: 3.3 | 0
+kf.3: 4 | 1
+kf.4: 8 | 1
+kf.5: 8.4 | 0
+kf.6: 15 | 0
+
+#### track mud_b_y
+layer: mud_b
+prop: y
+kf.1: 0 | 122
+kf.2: 3.3 | 122
+kf.3: 4.4 | 150 | linear
+kf.4: 5.4 | 150
+kf.5: 7.4 | 172
+
+#### track mud_c_opacity
+layer: mud_c
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4.2 | 0
+kf.3: 4.9 | 1
+kf.4: 8 | 1
+kf.5: 8.4 | 0
+kf.6: 15 | 0
+
+#### track mud_c_y
+layer: mud_c
+prop: y
+kf.1: 0 | 122
+kf.2: 4.2 | 122
+kf.3: 5.3 | 150 | linear
+kf.4: 5.4 | 150
+kf.5: 7.4 | 184
+
+#### track rock_low_opacity
+layer: rock_low
+prop: opacity
+kf.1: 0 | 0
+kf.2: 7 | 0
+kf.3: 8 | 1
+kf.4: 15 | 1
+
+#### track rock_top_opacity
+layer: rock_top
+prop: opacity
+kf.1: 0 | 0
+kf.2: 7 | 0
+kf.3: 8 | 1
+kf.4: 12.2 | 1
+kf.5: 13.6 | 0
+kf.6: 15 | 0
+
+#### track rock_top_y
+layer: rock_top
+prop: y
+kf.1: 0 | 150
+kf.2: 12.2 | 150
+kf.3: 13.6 | 162
+
+#### track rock_low_y
+layer: rock_low
+prop: y
+kf.1: 0 | 150
+kf.2: 13 | 150
+kf.3: 14.2 | 168
+
+#### track shell_stone_opacity
+layer: shell_stone
+prop: opacity
+kf.1: 0 | 0
+kf.2: 8.6 | 0
+kf.3: 10.8 | 1
+kf.4: 15 | 1
+
+#### track water_opacity
+layer: water
+prop: opacity
+kf.1: 0 | 1
+kf.2: 11 | 1
+kf.3: 12.4 | 0
+kf.4: 15 | 0
+
+#### track lab_mud_opacity
+layer: lab_mud
+prop: opacity
+kf.1: 0 | 0
+kf.2: 3.4 | 0
+kf.3: 4.2 | 1
+kf.4: 6.4 | 1
+kf.5: 7 | 0
+kf.6: 15 | 0
+
+#### track lab_rock_opacity
+layer: lab_rock
+prop: opacity
+kf.1: 0 | 0
+kf.2: 7.6 | 0
+kf.3: 8.2 | 1
+kf.4: 12.4 | 1
+kf.5: 13 | 0
+kf.6: 15 | 0
+
+#### track brush_opacity
+layer: brush
+prop: opacity
+kf.1: 0 | 0
+kf.2: 13.8 | 0
+kf.3: 14.4 | 1
+kf.4: 15 | 1
+
+#### track brush_x
+layer: brush
+prop: x
+kf.1: 0 | 246
+kf.2: 14.2 | 246
+kf.3: 15 | 218
+
+#### cue c_sink
+t: 0
+say.en: A shell sinks to the sea floor.
+say.vi: Một vỏ ốc chìm xuống đáy biển.
+alt.en: A curled shell in the water above a brown sea floor.
+alt.vi: Vỏ ốc cuộn tròn trong nước, phía trên đáy biển nâu.
+
+#### cue c_bury
+t: 5.3
+run_seconds: 4
+say.en: Mud covers it, layer after layer.
+say.vi: Bùn phủ lên nó, hết lớp này tới lớp khác.
+alt.en: Three layers of mud lie over the shell.
+alt.vi: Ba lớp bùn nằm trên vỏ ốc.
+
+#### cue c_press
+t: 8.2
+run_seconds: 3.5
+say.en: The layers press down. Mud turns to rock.
+say.vi: Các lớp đè xuống. Bùn dần thành đá.
+alt.en: The layers are thinner and harder.
+alt.vi: Các lớp mỏng hơn và cứng hơn.
+
+#### cue c_stone
+t: 11
+run_seconds: 3.5
+say.en: Very, very slowly, the shell turns to rock too.
+say.vi: Rất, rất chậm, vỏ ốc cũng hoá thành đá.
+alt.en: The shell is now grey stone.
+alt.vi: Vỏ ốc giờ là đá màu xám.
+
+#### cue c_found
+t: 15
+run_seconds: 4
+say.en: Long after, the rock wears away. A fossil!
+say.vi: Rất lâu sau, lớp đá mòn đi. Hoá thạch đây rồi!
+alt.en: The sea is gone. The stone shell shows at the top of the rock, beside a brush.
+alt.vi: Biển không còn. Vỏ ốc đá lộ ra trên mặt đá, cạnh một cây cọ.
+
 ### new_words
 id: 322f7738-e564-47ad-a852-ca5abd231138
 type: word_list

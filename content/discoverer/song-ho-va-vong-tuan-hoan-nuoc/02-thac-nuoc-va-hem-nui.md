@@ -254,6 +254,453 @@ examples.3.en: stay on the path with a grown-up
 examples.3.vi: em đi trên lối đi, cùng người lớn
 > Ô "Cùng người lớn" (G3; SK-068 mục D, Quyết định 8). Câu chính đúng câu gợi ý của ticket. Câu an toàn chỉ ở đây; không câu Khởi động, Quiz nào hỏi về an toàn. Ô không doạ, không nói tai nạn.
 
+### scene
+id: 4a8f1cee-675a-4fec-b1db-2a6dbee2e153
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_waterfall
+title.en: How a step becomes a waterfall
+title.vi: Bậc đá thành thác nước
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 12.5
+axis.label.en: A very long time
+axis.label.vi: Rất, rất lâu
+predict.question.en: A river runs over both. Which rock wears away faster?
+predict.question.vi: Sông chảy qua cả hai. Đá nào mòn nhanh hơn?
+predict.explanation_correct.en: Yes! Soft rock wears away faster, so a step forms.
+predict.explanation_correct.vi: Đúng rồi! Đá mềm mòn nhanh hơn, nên thành bậc đá.
+predict.explanation_wrong.en: Not quite, and that is fine. Hard rock wears away too, but slowly. Soft rock wears faster. A step forms.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Đá cứng cũng mòn, nhưng chậm. Đá mềm mòn nhanh hơn nên thành bậc.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Thác nước**: bé đoán đá nào mòn nhanh hơn, rồi xem bậc đá cao dần.
+> Bài cấm dạy ý thác lùi về phía nguồn: chỗ nước đổ đứng yên, chỉ có bậc cao dần.
+
+#### predict guess_hard
+label.en: Hard rock
+label.vi: Đá cứng
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_hard" trong script cảnh.
+image.alt.en: Dark hard rock
+image.alt.vi: Đá cứng sẫm màu
+
+#### predict guess_same
+label.en: Both the same
+label.vi: Cả hai như nhau
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_same" trong script cảnh.
+image.alt.en: Dark rock beside pale rock
+image.alt.vi: Đá sẫm cạnh đá nhạt
+
+#### predict guess_soft
+label.en: Soft rock
+label.vi: Đá mềm
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_soft" trong script cảnh.
+image.alt.en: Pale soft rock with loose bits
+image.alt.vi: Đá mềm nhạt màu có mảnh vụn
+correct: true
+
+#### layer back
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "back" trong script cảnh.
+image.alt.en: Hills, with falling water behind the rock
+image.alt.vi: Đồi, có dòng nước đổ phía sau đá
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer slab_a
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "slab_a" trong script cảnh.
+image.alt.en: The upper soft rock
+image.alt.vi: Lớp đá mềm phía trên
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer slab_b
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "slab_b" trong script cảnh.
+image.alt.en: The lower soft rock
+image.alt.vi: Lớp đá mềm phía dưới
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer base
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "base" trong script cảnh.
+image.alt.en: Rock at the bottom
+image.alt.vi: Lớp đá dưới cùng
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer river_low
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "river_low" trong script cảnh.
+image.alt.en: The river on the soft rock
+image.alt.vi: Dòng sông trên đá mềm
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer foam
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "foam" trong script cảnh.
+image.alt.en: White foam
+image.alt.vi: Bọt nước trắng
+x: 194
+y: 216
+w: 70
+h: 34
+opacity: 0
+
+#### layer grains_a
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "grains" trong script cảnh.
+image.alt.en: Grains of sand in the water
+image.alt.vi: Hạt cát trong nước
+x: 204
+y: 116
+w: 60
+h: 20
+opacity: 0
+
+#### layer grains_b
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "grains" trong script cảnh.
+image.alt.en: Grains of sand in the water
+image.alt.vi: Hạt cát trong nước
+x: 204
+y: 116
+w: 60
+h: 20
+opacity: 0
+
+#### layer cap
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "cap" trong script cảnh.
+image.alt.en: Dark hard rock on top of soft rock
+image.alt.vi: Đá cứng sẫm màu nằm trên đá mềm
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer river_top
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "river_top" trong script cảnh.
+image.alt.en: The river on the hard rock
+image.alt.vi: Dòng sông trên đá cứng
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer lab_hard
+kind: label
+label.en: Hard rock
+label.vi: Đá cứng
+x: 22
+y: 142
+anchor: leading
+tone: light
+
+#### layer lab_soft
+kind: label
+label.en: Soft rock
+label.vi: Đá mềm
+x: 246
+y: 262
+anchor: leading
+tone: dark
+
+#### track river_low_y
+layer: river_low
+prop: y
+kf.1: 0 | 150
+kf.2: 0.5 | 150
+kf.3: 1 | 150
+kf.4: 1.5 | 150
+kf.5: 2 | 150
+kf.6: 2.5 | 150
+kf.7: 3 | 153.14
+kf.8: 3.5 | 156.29
+kf.9: 4 | 159.43
+kf.10: 4.5 | 162.57
+kf.11: 5 | 165.71
+kf.12: 5.5 | 168.86
+kf.13: 6 | 172
+kf.14: 6.5 | 178.96
+kf.15: 7 | 185.93
+kf.16: 7.5 | 192.89
+kf.17: 8 | 199.86
+kf.18: 8.5 | 206.82
+kf.19: 9 | 213.79
+kf.20: 9.5 | 220.75
+kf.21: 10 | 227.71
+kf.22: 10.5 | 234.68
+kf.23: 11 | 241.64
+kf.24: 11.5 | 248.61
+kf.25: 12 | 250
+
+#### track slab_a_y
+layer: slab_a
+prop: y
+kf.1: 0 | 150
+kf.2: 0.5 | 150
+kf.3: 1 | 150
+kf.4: 1.5 | 150
+kf.5: 2 | 150
+kf.6: 2.5 | 150
+kf.7: 3 | 153.14
+kf.8: 3.5 | 156.29
+kf.9: 4 | 159.43
+kf.10: 4.5 | 162.57
+kf.11: 5 | 165.71
+kf.12: 5.5 | 168.86
+kf.13: 6 | 172
+kf.14: 6.5 | 178.96
+kf.15: 7 | 185.93
+kf.16: 7.5 | 192.89
+kf.17: 8 | 199.86
+kf.18: 8.5 | 206.82
+kf.19: 9 | 213.79
+kf.20: 9.5 | 220.75
+kf.21: 10 | 227.71
+kf.22: 10.5 | 234.68
+kf.23: 11 | 241.64
+kf.24: 11.5 | 248.61
+kf.25: 12 | 250
+
+#### track slab_b_y
+layer: slab_b
+prop: y
+kf.1: 0 | 150
+kf.2: 0.5 | 150
+kf.3: 1 | 150
+kf.4: 1.5 | 150
+kf.5: 2 | 150
+kf.6: 2.5 | 150
+kf.7: 3 | 150
+kf.8: 3.5 | 150
+kf.9: 4 | 150
+kf.10: 4.5 | 150
+kf.11: 5 | 150
+kf.12: 5.5 | 150
+kf.13: 6 | 150
+kf.14: 6.5 | 150
+kf.15: 7 | 150
+kf.16: 7.5 | 150
+kf.17: 8 | 150
+kf.18: 8.5 | 156.82
+kf.19: 9 | 163.79
+kf.20: 9.5 | 170.75
+kf.21: 10 | 177.71
+kf.22: 10.5 | 184.68
+kf.23: 11 | 191.64
+kf.24: 11.5 | 198.61
+kf.25: 12 | 200
+
+#### track slab_a_opacity
+layer: slab_a
+prop: opacity
+kf.1: 0 | 1
+kf.2: 8.05 | 1
+kf.3: 8.3 | 0
+kf.4: 12.5 | 0
+
+#### track foam_y
+layer: foam
+prop: y
+kf.1: 0 | 112
+kf.2: 0.5 | 112
+kf.3: 1 | 112
+kf.4: 1.5 | 112
+kf.5: 2 | 112
+kf.6: 2.5 | 112
+kf.7: 3 | 115.14
+kf.8: 3.5 | 118.29
+kf.9: 4 | 121.43
+kf.10: 4.5 | 124.57
+kf.11: 5 | 127.71
+kf.12: 5.5 | 130.86
+kf.13: 6 | 134
+kf.14: 6.5 | 140.96
+kf.15: 7 | 147.93
+kf.16: 7.5 | 154.89
+kf.17: 8 | 161.86
+kf.18: 8.5 | 168.82
+kf.19: 9 | 175.79
+kf.20: 9.5 | 182.75
+kf.21: 10 | 189.71
+kf.22: 10.5 | 196.68
+kf.23: 11 | 203.64
+kf.24: 11.5 | 210.61
+kf.25: 12 | 212
+
+#### track foam_opacity
+layer: foam
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4.5 | 0
+kf.3: 6.5 | 0.6
+kf.4: 11.6 | 1
+kf.5: 12.5 | 1
+
+#### track foam_scale
+layer: foam
+prop: scale
+kf.1: 0 | 0.5
+kf.2: 6 | 0.6
+kf.3: 11.6 | 1.05
+kf.4: 12.5 | 1.05
+
+#### track grains_a_x
+layer: grains_a
+prop: x
+kf.1: 1 | 204
+kf.2: 3.4 | 316
+kf.3: 4.38 | 318
+kf.4: 4.4 | 204
+kf.5: 6.8 | 316
+kf.6: 7.98 | 318
+kf.7: 8 | 204
+kf.8: 10.4 | 316
+
+#### track grains_a_y
+layer: grains_a
+prop: y
+kf.1: 1 | 116
+kf.2: 1.4 | 116
+kf.3: 1.8 | 116
+kf.4: 2.2 | 116
+kf.5: 2.6 | 116.63
+kf.6: 3 | 119.14
+kf.7: 3.4 | 121.66
+kf.8: 4.4 | 127.94
+kf.9: 4.8 | 130.46
+kf.10: 5.2 | 132.97
+kf.11: 5.6 | 135.49
+kf.12: 6 | 138
+kf.13: 6.4 | 143.57
+kf.14: 6.8 | 149.14
+kf.15: 8 | 165.86
+kf.16: 8.4 | 171.43
+kf.17: 8.8 | 177
+kf.18: 9.2 | 182.57
+kf.19: 9.6 | 188.14
+kf.20: 10 | 193.71
+kf.21: 10.4 | 199.29
+
+#### track grains_a_opacity
+layer: grains_a
+prop: opacity
+kf.1: 0 | 0
+kf.2: 1 | 0
+kf.3: 1.4 | 1
+kf.4: 3 | 1
+kf.5: 3.4 | 0
+kf.6: 4.4 | 0
+kf.7: 4.8 | 1
+kf.8: 6.4 | 1
+kf.9: 6.8 | 0
+kf.10: 8 | 0
+kf.11: 8.4 | 1
+kf.12: 10 | 1
+kf.13: 10.4 | 0
+kf.14: 12.5 | 0
+
+#### track grains_b_x
+layer: grains_b
+prop: x
+kf.1: 2.2 | 204
+kf.2: 4.6 | 316
+kf.3: 5.98 | 318
+kf.4: 6 | 204
+kf.5: 8.4 | 316
+kf.6: 9.38 | 318
+kf.7: 9.4 | 204
+kf.8: 11.8 | 316
+
+#### track grains_b_y
+layer: grains_b
+prop: y
+kf.1: 2.2 | 116
+kf.2: 2.6 | 116.63
+kf.3: 3 | 119.14
+kf.4: 3.4 | 121.66
+kf.5: 3.8 | 124.17
+kf.6: 4.2 | 126.69
+kf.7: 4.6 | 129.2
+kf.8: 6 | 138
+kf.9: 6.4 | 143.57
+kf.10: 6.8 | 149.14
+kf.11: 7.2 | 154.71
+kf.12: 7.6 | 160.29
+kf.13: 8 | 165.86
+kf.14: 8.4 | 171.43
+kf.15: 9.4 | 185.36
+kf.16: 9.8 | 190.93
+kf.17: 10.2 | 196.5
+kf.18: 10.6 | 202.07
+kf.19: 11 | 207.64
+kf.20: 11.4 | 213.21
+kf.21: 11.8 | 216
+
+#### track grains_b_opacity
+layer: grains_b
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.2 | 0
+kf.3: 2.6 | 1
+kf.4: 4.2 | 1
+kf.5: 4.6 | 0
+kf.6: 6 | 0
+kf.7: 6.4 | 1
+kf.8: 8 | 1
+kf.9: 8.4 | 0
+kf.10: 9.4 | 0
+kf.11: 9.8 | 1
+kf.12: 11.4 | 1
+kf.13: 11.8 | 0
+kf.14: 12.5 | 0
+
+#### cue c_flat
+t: 0
+say.en: A river runs over hard rock, then soft rock.
+say.vi: Sông chảy qua đá cứng, rồi qua đá mềm.
+alt.en: A river flows level. Dark hard rock is on the left and pale soft rock on the right.
+alt.vi: Dòng sông chảy ngang. Đá cứng sẫm màu ở bên trái, đá mềm nhạt màu ở bên phải.
+
+#### cue c_rub
+t: 3
+run_seconds: 3
+say.en: Water and sand rub the rock, day after day.
+say.vi: Nước và cát cọ vào đá, ngày này qua ngày khác.
+alt.en: Small grains move along with the water.
+alt.vi: Những hạt nhỏ trôi theo dòng nước.
+
+#### cue c_step
+t: 6
+run_seconds: 3.5
+say.en: Soft rock wears away faster. A step forms.
+say.vi: Đá mềm mòn nhanh hơn. Một bậc đá hiện ra.
+alt.en: The soft rock is a little lower than the hard rock.
+alt.vi: Mặt đá mềm thấp hơn đá cứng một chút.
+
+#### cue c_grow
+t: 9
+run_seconds: 3.5
+say.en: A long, long time passes. The step grows taller.
+say.vi: Rất, rất lâu trôi qua. Bậc đá cao dần.
+alt.en: The step is as tall as a small cliff. Water falls down it.
+alt.vi: Bậc đá cao như một vách nhỏ. Nước đổ xuống.
+
+#### cue c_fall
+t: 12.5
+run_seconds: 3.5
+say.en: The river drops over the step. It is a waterfall!
+say.vi: Sông đổ xuống từ bậc đá. Thành thác nước rồi!
+alt.en: A tall waterfall with white foam at the bottom.
+alt.vi: Thác nước cao, dưới chân thác có bọt trắng.
+
 ### new_words
 id: a7fd4db6-89fb-471f-bc63-e29270154dd8
 type: word_list

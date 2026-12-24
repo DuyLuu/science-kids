@@ -347,6 +347,102 @@
       },
       "title": "A big, gentle wave rolling onto an empty beach",
       "note": "SK-117 lô 4 (designer 06/12): hình giấy cắt style E, 1024 vuông: ban ngày, sóng lớn êm tràn lên bãi cát vắng, vài tảng đá, một cây dừa nhỏ ở xa. Không người, nhà, thuyền, đồ đổ nát, bọt dữ dội. Mã vẽ: design/illustrations/be-mat-trai-dat/sk117.mjs."
+    },
+    "learn.scene.bg": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.bg.svg",
+        "method": "drawn"
+      },
+      "title": "A blue sky",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.left": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.left.svg",
+        "method": "drawn"
+      },
+      "title": "The plate on the left",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.right": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.right.svg",
+        "method": "drawn"
+      },
+      "title": "The plate on the right",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.deep": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.deep.svg",
+        "method": "drawn"
+      },
+      "title": "Dark rock deep below",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.rings": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.rings.svg",
+        "method": "drawn"
+      },
+      "title": "Rings spreading from the slip",
+      "note": "SK-217. Lớp cảnh động có alpha, 120 × 120 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.house": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.house.svg",
+        "method": "drawn"
+      },
+      "title": "A house with a red roof",
+      "note": "SK-217. Lớp cảnh động có alpha, 90 × 110 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.tree": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.tree.svg",
+        "method": "drawn"
+      },
+      "title": "A tree",
+      "note": "SK-217. Lớp cảnh động có alpha, 80 × 160 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.tree_b": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.tree_b.svg",
+        "method": "drawn"
+      },
+      "title": "A smaller tree",
+      "note": "SK-217. Lớp cảnh động có alpha, 80 × 160 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.dust": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.dust.svg",
+        "method": "drawn"
+      },
+      "title": "A little dust",
+      "note": "SK-217. Lớp cảnh động có alpha, 70 × 40 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_wind": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.guess_wind.svg",
+        "method": "drawn"
+      },
+      "title": "Curls of wind over grass",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_thunder": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.guess_thunder.svg",
+        "method": "drawn"
+      },
+      "title": "A thunder cloud",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_plates": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.scene.guess_plates.svg",
+        "method": "drawn"
+      },
+      "title": "Two blocks of rock that slipped",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
     }
   }
 }

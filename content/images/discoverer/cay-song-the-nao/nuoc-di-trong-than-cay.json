@@ -302,6 +302,86 @@
         "height": 0.75
       },
       "note": "SK-095 designer 02/12 (lượt 6): thân gỗ đỏ ven biển vỏ nâu xù xì giữa rừng; cắt vuông. Không thấy rừng dương xỉ như brief."
+    },
+    "learn.scene.bg": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.scene.bg.svg",
+        "method": "drawn"
+      },
+      "title": "Soil under a pale sky",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.plant": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.scene.plant.svg",
+        "method": "drawn"
+      },
+      "title": "A plant with its stem cut open to show tubes",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.drop_one": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.scene.drop_one.svg",
+        "method": "drawn"
+      },
+      "title": "One drop of water",
+      "note": "SK-217. Lớp cảnh động có alpha, 28 × 32 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.d_right": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.scene.drop_small.svg",
+        "method": "drawn"
+      },
+      "title": "A small drop of water",
+      "note": "SK-217. Lớp cảnh động có alpha, 20 × 22 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.d_mid": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.scene.drop_small.svg",
+        "method": "drawn"
+      },
+      "title": "A small drop of water",
+      "note": "SK-217. Lớp cảnh động có alpha, 20 × 22 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.d_left": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.scene.drop_small.svg",
+        "method": "drawn"
+      },
+      "title": "A small drop of water",
+      "note": "SK-217. Lớp cảnh động có alpha, 20 × 22 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.d_right_b": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.scene.drop_small.svg",
+        "method": "drawn"
+      },
+      "title": "A small drop of water",
+      "note": "SK-217. Lớp cảnh động có alpha, 20 × 22 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_stem": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.scene.guess_stem.svg",
+        "method": "drawn"
+      },
+      "title": "Drops in tubes inside a stem",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_rain": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.scene.guess_rain.svg",
+        "method": "drawn"
+      },
+      "title": "Rain on a leaf",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_outside": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.scene.guess_outside.svg",
+        "method": "drawn"
+      },
+      "title": "Drops on the outside of a stem",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
     }
   }
 }

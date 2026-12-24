@@ -327,6 +327,126 @@
         "height": 1
       },
       "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1. Bầy sói Junction Butte đi trên tuyết, chụp từ máy bay nghiên cứu (NPS/Dan Stahler), bóng sói dài trên tuyết. Nguồn 5880x3920."
+    },
+    "learn.scene.bg": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.bg.svg",
+        "method": "drawn"
+      },
+      "title": "A green meadow with trees",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.grass": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.grass.svg",
+        "method": "drawn"
+      },
+      "title": "Tufts of grass",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.hares_a": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.hares_a.svg",
+        "method": "drawn"
+      },
+      "title": "Three hares",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.hares_b": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.hares_b.svg",
+        "method": "drawn"
+      },
+      "title": "Three more hares",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.hares_c": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.hares_c.svg",
+        "method": "drawn"
+      },
+      "title": "Three more hares",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.hares_d": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.hares_d.svg",
+        "method": "drawn"
+      },
+      "title": "Three more hares",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.lynx_a": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.lynx_a.svg",
+        "method": "drawn"
+      },
+      "title": "One lynx",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.lynx_b": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.lynx_b.svg",
+        "method": "drawn"
+      },
+      "title": "One more lynx",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.lynx_c": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.lynx_c.svg",
+        "method": "drawn"
+      },
+      "title": "Two more lynx",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.bar_hare": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.bar_hare.svg",
+        "method": "drawn"
+      },
+      "title": "A bar for the number of hares",
+      "note": "SK-217. Lớp cảnh động có alpha, 40 × 170 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.bar_lynx": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.bar_lynx.svg",
+        "method": "drawn"
+      },
+      "title": "A bar for the number of lynx",
+      "note": "SK-217. Lớp cảnh động có alpha, 40 × 170 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.board": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.board.svg",
+        "method": "drawn"
+      },
+      "title": "A board with a hare and a lynx",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_more": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.guess_more.svg",
+        "method": "drawn"
+      },
+      "title": "Three lynx",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_less": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.guess_less.svg",
+        "method": "drawn"
+      },
+      "title": "One lynx",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_same": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.learn.scene.guess_same.svg",
+        "method": "drawn"
+      },
+      "title": "Two lynx",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
     }
   }
 }

@@ -332,6 +332,110 @@
         "height": 0.3
       },
       "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (vệt cát khô chảy trên sườn đồi cát) từ ảnh của nuoc-doi-dang/the-ran-long-va-khi tray.tray_sand; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "learn.scene.back": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.back.svg",
+        "method": "drawn"
+      },
+      "title": "Hills, with falling water behind the rock",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.slab_a": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.slab_a.svg",
+        "method": "drawn"
+      },
+      "title": "The upper soft rock",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.slab_b": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.slab_b.svg",
+        "method": "drawn"
+      },
+      "title": "The lower soft rock",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.base": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.base.svg",
+        "method": "drawn"
+      },
+      "title": "Rock at the bottom",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.cap": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.cap.svg",
+        "method": "drawn"
+      },
+      "title": "Dark hard rock on top of soft rock",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.river_top": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.river_top.svg",
+        "method": "drawn"
+      },
+      "title": "The river on the hard rock",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.river_low": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.river_low.svg",
+        "method": "drawn"
+      },
+      "title": "The river on the soft rock",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.foam": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.foam.svg",
+        "method": "drawn"
+      },
+      "title": "White foam",
+      "note": "SK-217. Lớp cảnh động có alpha, 70 × 34 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.grains_a": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.grains.svg",
+        "method": "drawn"
+      },
+      "title": "Grains of sand in the water",
+      "note": "SK-217. Lớp cảnh động có alpha, 60 × 20 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.grains_b": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.grains.svg",
+        "method": "drawn"
+      },
+      "title": "Grains of sand in the water",
+      "note": "SK-217. Lớp cảnh động có alpha, 60 × 20 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_soft": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.guess_soft.svg",
+        "method": "drawn"
+      },
+      "title": "Pale soft rock with loose bits",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_hard": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.guess_hard.svg",
+        "method": "drawn"
+      },
+      "title": "Dark hard rock",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_same": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.scene.guess_same.svg",
+        "method": "drawn"
+      },
+      "title": "Dark rock beside pale rock",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
     }
   }
 }

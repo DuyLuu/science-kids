@@ -209,6 +209,385 @@ examples.2.vi: thác lớn tung lên những đám bụi nước
 examples.3.en: sunlight on the spray makes a rainbow
 examples.3.vi: nắng chiếu vào bụi nước tạo ra cầu vồng
 
+### scene
+id: fe3eda86-c684-4fdd-b5eb-2a7f72038c91
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_white
+title.en: Inside one raindrop
+title.vi: Bên trong một giọt mưa
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 14
+axis.label.en: Light through a raindrop
+axis.label.vi: Ánh sáng qua giọt mưa
+predict.question.en: Where do a rainbow's colours come from?
+predict.question.vi: Màu của cầu vồng từ đâu ra?
+predict.explanation_correct.en: Yes! The colours hide in sunlight. Raindrops split them apart.
+predict.explanation_correct.vi: Đúng rồi! Các màu ẩn trong ánh nắng. Giọt mưa tách chúng ra.
+predict.explanation_wrong.en: Not quite, and that is fine. Rain and clouds are not coloured. The colours hide in sunlight.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Mưa và mây không có sẵn màu. Các màu ẩn trong ánh nắng đấy.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Màu ẩn trong nắng**: bé đoán màu cầu vồng từ đâu ra, rồi theo ánh nắng đi qua một giọt mưa.
+> Không dùng "khúc xạ", "quang phổ". Đường đi tính theo định luật thật; độ lệch giữa các màu vẽ rộng hơn thật để mắt thấy được.
+> [CẦN KIỂM] Trong một giọt, đỏ ra dốc nhất nên nằm dưới cùng của quạt màu; trên cầu vồng đỏ ở ngoài cùng.
+
+#### predict guess_rain
+label.en: The rain is coloured
+label.vi: Nước mưa có màu
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_rain" trong script cảnh.
+image.alt.en: Drops in many colours
+image.alt.vi: Giọt mưa nhiều màu
+
+#### predict guess_light
+label.en: From the sunlight
+label.vi: Từ ánh nắng
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_light" trong script cảnh.
+image.alt.en: Colours spreading from the Sun
+image.alt.vi: Các màu toả ra từ Mặt Trời
+correct: true
+
+#### predict guess_cloud
+label.en: The clouds are coloured
+label.vi: Mây có màu
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_cloud" trong script cảnh.
+image.alt.en: A coloured cloud
+image.alt.vi: Đám mây nhiều màu
+
+#### layer bg
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg" trong script cảnh.
+image.alt.en: The Sun and a dark rainy sky
+image.alt.vi: Mặt Trời và bầu trời mưa sẫm màu
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer drop
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "drop" trong script cảnh.
+image.alt.en: One big raindrop
+image.alt.vi: Một giọt mưa phóng to
+x: 238
+y: 138
+w: 200
+h: 200
+
+#### layer ray_in
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "ray_in" trong script cảnh.
+image.alt.en: White sunlight going in
+image.alt.vi: Tia nắng trắng đi vào
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer ray_split
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "ray_split" trong script cảnh.
+image.alt.en: Colours spreading inside the drop
+image.alt.vi: Các màu tách ra trong giọt nước
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer ray_back
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "ray_back" trong script cảnh.
+image.alt.en: Colours bouncing back
+image.alt.vi: Các màu hắt trở lại
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer ray_out
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "ray_out" trong script cảnh.
+image.alt.en: Colours coming out like a fan
+image.alt.vi: Các màu đi ra, xoè như chiếc quạt
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer bead_white
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bead_white" trong script cảnh.
+image.alt.en: A white bead for sunlight
+image.alt.vi: Hạt trắng thay cho ánh nắng
+x: 60
+y: 69.12
+w: 26
+h: 26
+
+#### layer bead_violet
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bead_violet" trong script cảnh.
+image.alt.en: A violet bead for violet light
+image.alt.vi: Hạt tím thay cho ánh sáng tím
+x: 193.51
+y: 69.12
+w: 26
+h: 26
+opacity: 0
+
+#### layer bead_yellow
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bead_yellow" trong script cảnh.
+image.alt.en: A yellow bead for yellow light
+image.alt.vi: Hạt vàng thay cho ánh sáng vàng
+x: 193.51
+y: 69.12
+w: 26
+h: 26
+opacity: 0
+
+#### layer bead_red
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bead_red" trong script cảnh.
+image.alt.en: A red bead for red light
+image.alt.vi: Hạt đỏ thay cho ánh sáng đỏ
+x: 193.51
+y: 69.12
+w: 26
+h: 26
+opacity: 0
+
+#### layer view
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "view" trong script cảnh.
+image.alt.en: A child looking at a rainbow in the rain
+image.alt.vi: Một bạn nhỏ ngắm cầu vồng trong mưa
+x: 180
+y: 150
+w: 360
+h: 300
+opacity: 0
+
+#### layer lab_sun
+kind: label
+label.en: Sunlight
+label.vi: Ánh nắng
+x: 18
+y: 112
+anchor: leading
+tone: light
+
+#### layer lab_drop
+kind: label
+label.en: Raindrop
+label.vi: Giọt mưa
+x: 256
+y: 250
+anchor: leading
+tone: light
+
+#### track bead_white_x
+layer: bead_white
+prop: x
+kf.1: 0 | 60
+kf.2: 0.4 | 60
+kf.3: 3 | 193.51
+kf.4: 14 | 193.51
+
+#### track bead_white_opacity
+layer: bead_white
+prop: opacity
+kf.1: 0 | 1
+kf.2: 2.95 | 1
+kf.3: 3.2 | 0
+kf.4: 14 | 0
+
+#### track bead_red_x
+layer: bead_red
+prop: x
+kf.1: 0 | 193.51
+kf.2: 3 | 193.51
+kf.3: 4.6 | 314.27
+kf.4: 7 | 314.27
+kf.5: 8.4 | 252.57
+kf.6: 10.4 | 185.38
+kf.7: 14 | 185.38
+
+#### track bead_red_y
+layer: bead_red
+prop: y
+kf.1: 0 | 69.12
+kf.2: 3 | 69.12
+kf.3: 4.6 | 107.89
+kf.4: 7 | 107.89
+kf.5: 8.4 | 218.7
+kf.6: 10.4 | 281.55
+kf.7: 14 | 281.55
+
+#### track bead_red_opacity
+layer: bead_red
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.95 | 0
+kf.3: 3.2 | 1
+kf.4: 9.7 | 1
+kf.5: 10.4 | 0
+kf.6: 14 | 0
+
+#### track bead_yellow_x
+layer: bead_yellow
+prop: x
+kf.1: 0 | 193.51
+kf.2: 3 | 193.51
+kf.3: 4.6 | 315.18
+kf.4: 7 | 315.18
+kf.5: 8.4 | 247.48
+kf.6: 10.4 | 176.49
+kf.7: 14 | 176.49
+
+#### track bead_yellow_y
+layer: bead_yellow
+prop: y
+kf.1: 0 | 69.12
+kf.2: 3 | 69.12
+kf.3: 4.6 | 110.29
+kf.4: 7 | 110.29
+kf.5: 8.4 | 219.45
+kf.6: 10.4 | 277.97
+kf.7: 14 | 277.97
+
+#### track bead_yellow_opacity
+layer: bead_yellow
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.95 | 0
+kf.3: 3.2 | 1
+kf.4: 9.7 | 1
+kf.5: 10.4 | 0
+kf.6: 14 | 0
+
+#### track bead_violet_x
+layer: bead_violet
+prop: x
+kf.1: 0 | 193.51
+kf.2: 3 | 193.51
+kf.3: 4.6 | 316.58
+kf.4: 7 | 316.58
+kf.5: 8.4 | 238.49
+kf.6: 10.4 | 161.5
+kf.7: 14 | 161.5
+
+#### track bead_violet_y
+layer: bead_violet
+prop: y
+kf.1: 0 | 69.12
+kf.2: 3 | 69.12
+kf.3: 4.6 | 114.57
+kf.4: 7 | 114.57
+kf.5: 8.4 | 220
+kf.6: 10.4 | 270.37
+kf.7: 14 | 270.37
+
+#### track bead_violet_opacity
+layer: bead_violet
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.95 | 0
+kf.3: 3.2 | 1
+kf.4: 9.7 | 1
+kf.5: 10.4 | 0
+kf.6: 14 | 0
+
+#### track ray_in_opacity
+layer: ray_in
+prop: opacity
+kf.1: 0 | 0
+kf.2: 1 | 0
+kf.3: 2.8 | 1
+kf.4: 14 | 1
+
+#### track ray_split_opacity
+layer: ray_split
+prop: opacity
+kf.1: 0 | 0
+kf.2: 3.4 | 0
+kf.3: 4.8 | 1
+kf.4: 14 | 1
+
+#### track ray_back_opacity
+layer: ray_back
+prop: opacity
+kf.1: 0 | 0
+kf.2: 7.2 | 0
+kf.3: 8.4 | 1
+kf.4: 14 | 1
+
+#### track ray_out_opacity
+layer: ray_out
+prop: opacity
+kf.1: 0 | 0
+kf.2: 8.6 | 0
+kf.3: 10.2 | 1
+kf.4: 14 | 1
+
+#### track view_opacity
+layer: view
+prop: opacity
+kf.1: 0 | 0
+kf.2: 11.2 | 0
+kf.3: 13.4 | 1
+kf.4: 14 | 1
+
+#### track lab_sun_opacity
+layer: lab_sun
+prop: opacity
+kf.1: 0 | 1
+kf.2: 10.9 | 1
+kf.3: 11.4 | 0
+kf.4: 14 | 0
+
+#### track lab_drop_opacity
+layer: lab_drop
+prop: opacity
+kf.1: 0 | 1
+kf.2: 10.9 | 1
+kf.3: 11.4 | 0
+kf.4: 14 | 0
+
+#### cue c_shine
+t: 0
+say.en: White sunlight shines at one raindrop.
+say.vi: Ánh nắng trắng chiếu tới một giọt mưa.
+alt.en: The Sun on the left. One giant raindrop, drawn very big.
+alt.vi: Mặt Trời ở bên trái. Một giọt mưa vẽ thật to.
+
+#### cue c_split
+t: 5
+run_seconds: 4
+say.en: It goes in and splits into colours.
+say.vi: Ánh sáng đi vào, tách ra thành nhiều màu.
+alt.en: Inside the drop, the white light has opened into six colours.
+alt.vi: Trong giọt nước, ánh sáng trắng tách thành sáu màu.
+
+#### cue c_bounce
+t: 8.4
+run_seconds: 3
+say.en: The colours bounce off the back of the drop.
+say.vi: Các màu hắt lại ở mặt sau của giọt nước.
+alt.en: The colours turn back at the far side of the drop.
+alt.vi: Các màu quay lại ở phía xa của giọt nước.
+
+#### cue c_fan
+t: 10.8
+run_seconds: 2.5
+say.en: They come out, spread like a fan.
+say.vi: Rồi chúng đi ra, xoè như chiếc quạt.
+alt.en: Six colours fan out below the drop, red at the bottom.
+alt.vi: Sáu màu xoè ra phía dưới giọt nước, màu đỏ ở dưới cùng.
+
+#### cue c_bow
+t: 14
+run_seconds: 3
+say.en: Many, many drops do this. We see a rainbow!
+say.vi: Rất nhiều giọt cùng làm vậy. Ta thấy cầu vồng!
+alt.en: A child looks at a rainbow over the hills, red on the outside.
+alt.vi: Một bạn nhỏ ngắm cầu vồng trên đồi, màu đỏ ở ngoài cùng.
+
 ### new_words
 id: dbf2c7ac-002d-445b-b663-6988471168b5
 type: word_list

@@ -243,3 +243,57 @@ private extension PackPlay {
         shot(test, name)
     }
 }
+
+// MARK: - SK-217, batch 2
+
+/// The thirteen scenes of batch 2: every cue stepped, shot, the running page and the explanation
+/// whole on iPhone 16. Six with the right guess, seven with a wrong one, so both sheets are seen.
+/// Split in five tests so one can run again by itself.
+extension SK195RealPackScenesUITests {
+    func testSK217Plants() throws {
+        try play(slug: "nuoc-di-trong-than-cay", tag: "stem", pickWrong: false, reduce: true)
+        try play(slug: "hoa-va-su-thu-phan", tag: "pollination", pickWrong: true, reduce: true)
+        try play(slug: "san-moi-va-can-bang-tu-nhien", tag: "harelynx", pickWrong: false, reduce: true)
+    }
+
+    func testSK217Body() throws {
+        try play(slug: "duong-di-cua-khong-khi", tag: "breath", pickWrong: true, reduce: true)
+        try play(slug: "day-than-kinh-truyen-tin", tag: "nerves", pickWrong: false, reduce: true)
+        try play(slug: "am-cao-va-am-thap", tag: "rulers", pickWrong: true, reduce: true)
+    }
+
+    func testSK217Earth() throws {
+        try play(slug: "dong-dat-va-song-than", tag: "quake", pickWrong: true, reduce: true)
+        try play(slug: "hoa-thach-hinh-thanh-the-nao", tag: "fossil", pickWrong: false, reduce: true)
+        try play(slug: "vi-sao-khung-long-bien-mat", tag: "dust", pickWrong: true, reduce: true)
+    }
+
+    func testSK217Water() throws {
+        try play(slug: "song-va-thuy-trieu", tag: "tide", pickWrong: true, reduce: true)
+        try play(slug: "nuoc-bay-hoi", tag: "puddle", pickWrong: false, reduce: true)
+        try play(slug: "thac-nuoc-va-hem-nui", tag: "waterfall", pickWrong: true, reduce: true)
+    }
+
+    func testSK217Light() throws {
+        try play(slug: "cau-vong-anh-sang-co-nhieu-mau", tag: "rainbow", pickWrong: false, reduce: true)
+    }
+
+    /// Motion on: the two scenes with the most moving at once run by themselves to the end.
+    func testSK217QuakeRunsByItself() throws { try run(slug: "dong-dat-va-song-than", tag: "quake") }
+    func testSK217RainbowRunsByItself() throws { try run(slug: "cau-vong-anh-sang-co-nhieu-mau", tag: "rainbow") }
+
+    /// A wrong guess in all thirteen: the slider and the buttons whole on the page as it opens.
+    func testSK217ExplainedControlsWhole() throws {
+        var problems: [String] = []
+        for (slug, tag) in [
+            ("nuoc-di-trong-than-cay", "stem"), ("hoa-va-su-thu-phan", "pollination"), ("duong-di-cua-khong-khi", "breath"),
+            ("day-than-kinh-truyen-tin", "nerves"), ("song-va-thuy-trieu", "tide"), ("dong-dat-va-song-than", "quake"),
+            ("hoa-thach-hinh-thanh-the-nao", "fossil"), ("nuoc-bay-hoi", "puddle"), ("thac-nuoc-va-hem-nui", "waterfall"),
+            ("cau-vong-anh-sang-co-nhieu-mau", "rainbow"), ("am-cao-va-am-thap", "rulers"),
+            ("san-moi-va-can-bang-tu-nhien", "harelynx"), ("vi-sao-khung-long-bien-mat", "dust"),
+        ] {
+            problems += try explainedProblems(slug: slug, tag: tag, pack: Self.repoPack).problems
+        }
+        XCTAssertTrue(problems.isEmpty, problems.joined(separator: "\n"))
+    }
+}

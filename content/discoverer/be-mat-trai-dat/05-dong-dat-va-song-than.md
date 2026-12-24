@@ -275,6 +275,396 @@ examples.4.vi: tập cùng các bạn ở lớp
 > Không câu Khởi động, Quiz nào hỏi lại ô này; phần Chơi không dạy ba bước. Ba bước vẫn có trong câu, nên bé vẫn nghe đủ "cúi xuống, che đầu, bám chắc".
 > [CẦN KIỂM] Ba bước "cúi xuống, che đầu, bám chắc" (Drop, Cover, Hold On) theo khuyến cáo hiện hành, và cách dịch chính thức của cơ quan phòng chống thiên tai Việt Nam nếu có. Lời khuyên tránh xa cửa kính; ở gần biển mà thấy đất rung mạnh hoặc nước rút xa bất thường thì đi ngay lên chỗ cao, không ở lại xem; nên nói "chạy" hay "đi nhanh" (ví dụ hai viết "lên ngay"). Chuyên môn xác nhận.
 
+### scene
+id: ac7e7a59-afd1-4f4d-abf4-e53bdab28182
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_plates
+title.en: Stuck, then slip!
+title.vi: Bị kẹt, rồi trượt!
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 12
+axis.label.en: Before and after the slip
+axis.label.vi: Trước và sau khi trượt
+predict.question.en: What makes the ground shake in an earthquake?
+predict.question.vi: Khi động đất, cái gì làm mặt đất rung?
+predict.explanation_correct.en: Yes! The plates are stuck, then slip all at once.
+predict.explanation_correct.vi: Đúng rồi! Các mảng bị kẹt, rồi bỗng trượt đi.
+predict.explanation_wrong.en: Not quite, and that is fine. It is not thunder or wind. Deep down, stuck plates slip suddenly.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Không phải sấm hay gió đâu. Ở sâu dưới đất, các mảng bị kẹt bỗng trượt đi.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Các mảng**: bé đoán cái gì làm đất rung, xem hai mảng kẹt rồi trượt, rồi mới đọc.
+> Không nhà đổ, không người bị nạn, không sóng thần. Độ trượt và độ rung vẽ lớn hơn thật so với ngôi nhà.
+
+#### predict guess_thunder
+label.en: Very loud thunder
+label.vi: Tiếng sấm rất to
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_thunder" trong script cảnh.
+image.alt.en: A thunder cloud
+image.alt.vi: Đám mây có sét
+
+#### predict guess_plates
+label.en: Plates slip
+label.vi: Các mảng trượt
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_plates" trong script cảnh.
+image.alt.en: Two blocks of rock that slipped
+image.alt.vi: Hai khối đá bị trượt
+correct: true
+
+#### predict guess_wind
+label.en: Strong wind
+label.vi: Gió mạnh
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_wind" trong script cảnh.
+image.alt.en: Curls of wind over grass
+image.alt.vi: Những làn gió trên bãi cỏ
+
+#### layer bg
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg" trong script cảnh.
+image.alt.en: A blue sky
+image.alt.vi: Bầu trời xanh
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer left
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "left" trong script cảnh.
+image.alt.en: The plate on the left
+image.alt.vi: Mảng bên trái
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer tree_b
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "tree_b" trong script cảnh.
+image.alt.en: A smaller tree
+image.alt.vi: Một cái cây nhỏ hơn
+x: 312
+y: 150
+w: 80
+h: 160
+
+#### layer right
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "right" trong script cảnh.
+image.alt.en: The plate on the right
+image.alt.vi: Mảng bên phải
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer rings
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "rings" trong script cảnh.
+image.alt.en: Rings spreading from the slip
+image.alt.vi: Vòng tròn lan ra từ chỗ trượt
+x: 178
+y: 218
+w: 120
+h: 120
+opacity: 0
+scale: 0.2
+
+#### layer deep
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "deep" trong script cảnh.
+image.alt.en: Dark rock deep below
+image.alt.vi: Lớp đá sẫm ở dưới sâu
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer house
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "house" trong script cảnh.
+image.alt.en: A house with a red roof
+image.alt.vi: Ngôi nhà mái đỏ
+x: 74
+y: 142
+w: 90
+h: 110
+
+#### layer tree
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "tree" trong script cảnh.
+image.alt.en: A tree
+image.alt.vi: Một cái cây
+x: 246
+y: 144
+w: 80
+h: 160
+
+#### layer dust
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "dust" trong script cảnh.
+image.alt.en: A little dust
+image.alt.vi: Một chút bụi
+x: 164
+y: 138
+w: 70
+h: 40
+opacity: 0
+
+#### layer lab_left
+kind: label
+label.en: One plate
+label.vi: Một mảng
+x: 24
+y: 206
+anchor: leading
+tone: light
+
+#### layer lab_right
+kind: label
+label.en: Another plate
+label.vi: Mảng khác
+x: 250
+y: 206
+anchor: leading
+tone: light
+
+#### track left_x
+layer: left
+prop: x
+kf.1: 0 | 180
+kf.2: 5.2 | 180
+kf.3: 5.38 | 182.84
+kf.4: 5.55 | 180
+kf.5: 5.73 | 182.52
+kf.6: 5.9 | 180
+kf.7: 6.08 | 182.21
+kf.8: 6.25 | 180
+kf.9: 6.43 | 181.92
+kf.10: 6.6 | 180
+kf.11: 6.78 | 181.63
+kf.12: 6.95 | 180
+kf.13: 7.13 | 181.35
+kf.14: 7.3 | 180
+kf.15: 7.48 | 181.09
+kf.16: 7.65 | 180
+kf.17: 7.83 | 180.84
+kf.18: 8 | 180
+kf.19: 8.18 | 180.6
+kf.20: 8.35 | 180
+kf.21: 8.53 | 180.39
+kf.22: 8.7 | 180
+kf.23: 8.88 | 180.2
+kf.24: 9.05 | 180
+kf.25: 9.23 | 180.05
+kf.26: 9.4 | 180
+kf.27: 12 | 180
+
+#### track right_x
+layer: right
+prop: x
+kf.1: 0 | 180
+kf.2: 4.8 | 180
+kf.3: 5.2 | 180
+kf.4: 5.38 | 180
+kf.5: 5.55 | 177.32
+kf.6: 5.73 | 180
+kf.7: 5.9 | 177.63
+kf.8: 6.08 | 180
+kf.9: 6.25 | 177.94
+kf.10: 6.43 | 180
+kf.11: 6.6 | 178.23
+kf.12: 6.78 | 180
+kf.13: 6.95 | 178.51
+kf.14: 7.13 | 180
+kf.15: 7.3 | 178.78
+kf.16: 7.48 | 180
+kf.17: 7.65 | 179.04
+kf.18: 7.83 | 180
+kf.19: 8 | 179.28
+kf.20: 8.18 | 180
+kf.21: 8.35 | 179.51
+kf.22: 8.53 | 180
+kf.23: 8.7 | 179.71
+kf.24: 8.88 | 180
+kf.25: 9.05 | 179.88
+kf.26: 9.23 | 180
+kf.27: 9.4 | 180
+kf.28: 12 | 180
+
+#### track right_y
+layer: right
+prop: y
+kf.1: 0 | 150
+kf.2: 4.8 | 150
+kf.3: 5.2 | 134
+kf.4: 12 | 134
+
+#### track tree_y
+layer: tree
+prop: y
+kf.1: 0 | 144
+kf.2: 4.8 | 144
+kf.3: 5.2 | 128
+kf.4: 12 | 128
+
+#### track tree_b_y
+layer: tree_b
+prop: y
+kf.1: 0 | 150
+kf.2: 4.8 | 150
+kf.3: 5.2 | 134
+kf.4: 12 | 134
+
+#### track tree_rotation
+layer: tree
+prop: rotation
+kf.1: 0 | 0
+kf.2: 5 | 0
+kf.3: 5.27 | 6.5
+kf.4: 5.53 | -6.01
+kf.5: 5.8 | 5.52
+kf.6: 6.07 | -5.05
+kf.7: 6.33 | 4.59
+kf.8: 6.6 | -4.13
+kf.9: 6.87 | 3.69
+kf.10: 7.13 | -3.26
+kf.11: 7.4 | 2.84
+kf.12: 7.67 | -2.44
+kf.13: 7.93 | 2.05
+kf.14: 8.2 | -1.68
+kf.15: 8.47 | 1.32
+kf.16: 8.73 | -0.99
+kf.17: 9 | 0.68
+kf.18: 9.27 | -0.4
+kf.19: 9.53 | 0.16
+kf.20: 9.8 | 0
+kf.21: 12 | 0
+
+#### track tree_b_rotation
+layer: tree_b
+prop: rotation
+kf.1: 0 | 0
+kf.2: 5.1 | 0
+kf.3: 5.35 | 5.61
+kf.4: 5.59 | -5.23
+kf.5: 5.84 | 4.86
+kf.6: 6.08 | -4.49
+kf.7: 6.32 | 4.13
+kf.8: 6.57 | -3.77
+kf.9: 6.82 | 3.43
+kf.10: 7.06 | -3.09
+kf.11: 7.31 | 2.76
+kf.12: 7.55 | -2.44
+kf.13: 7.8 | 2.12
+kf.14: 8.04 | -1.82
+kf.15: 8.29 | 1.53
+kf.16: 8.53 | -1.25
+kf.17: 8.78 | 0.99
+kf.18: 9.02 | -0.74
+kf.19: 9.27 | 0.51
+kf.20: 9.51 | -0.3
+kf.21: 9.75 | 0.12
+kf.22: 10 | 0
+kf.23: 12 | 0
+
+#### track house_rotation
+layer: house
+prop: rotation
+kf.1: 0 | 0
+kf.2: 5 | 0
+kf.3: 5.17 | 1.7
+kf.4: 5.33 | -1.61
+kf.5: 5.5 | 1.51
+kf.6: 5.67 | -1.42
+kf.7: 5.83 | 1.33
+kf.8: 6 | -1.24
+kf.9: 6.17 | 1.15
+kf.10: 6.33 | -1.06
+kf.11: 6.5 | 0.98
+kf.12: 6.67 | -0.89
+kf.13: 6.83 | 0.81
+kf.14: 7 | -0.73
+kf.15: 7.17 | 0.65
+kf.16: 7.33 | -0.58
+kf.17: 7.5 | 0.5
+kf.18: 7.67 | -0.43
+kf.19: 7.83 | 0.36
+kf.20: 8 | -0.3
+kf.21: 8.17 | 0.23
+kf.22: 8.33 | -0.18
+kf.23: 8.5 | 0.12
+kf.24: 8.67 | -0.07
+kf.25: 8.83 | 0.03
+kf.26: 9 | 0
+kf.27: 12 | 0
+
+#### track rings_opacity
+layer: rings
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4.8 | 0
+kf.3: 5 | 0.9
+kf.4: 7.6 | 0
+kf.5: 12 | 0
+
+#### track rings_scale
+layer: rings
+prop: scale
+kf.1: 0 | 0.2
+kf.2: 4.8 | 0.2
+kf.3: 7.6 | 0.98
+kf.4: 12 | 0.98
+
+#### track dust_opacity
+layer: dust
+prop: opacity
+kf.1: 0 | 0
+kf.2: 4.8 | 0
+kf.3: 5.3 | 0.9
+kf.4: 8.6 | 0
+kf.5: 12 | 0
+
+#### track dust_y
+layer: dust
+prop: y
+kf.1: 0 | 138
+kf.2: 4.8 | 138
+kf.3: 8.6 | 116
+
+#### cue c_stuck
+t: 0
+say.en: Two giant plates press together. They are stuck.
+say.vi: Hai mảng rất lớn ép vào nhau. Chúng bị kẹt.
+alt.en: The ground cut open. Two blocks of rock meet at a slanted crack.
+alt.vi: Mặt đất cắt dọc. Hai khối đá gặp nhau ở một vết nứt nghiêng.
+
+#### cue c_push
+t: 4.6
+run_seconds: 3
+say.en: They push and push, very slowly, for many years.
+say.vi: Chúng cứ đẩy nhau, rất chậm, trong nhiều năm.
+alt.en: The two blocks are pressed tight.
+alt.vi: Hai khối đá ép sát vào nhau.
+
+#### cue c_slip
+t: 5.6
+run_seconds: 1
+say.en: Suddenly, they slip!
+say.vi: Bỗng nhiên, chúng trượt!
+alt.en: The right block has jumped up. The layers no longer line up.
+alt.vi: Khối bên phải nhảy lên. Các lớp đá không còn khớp nhau.
+
+#### cue c_shake
+t: 8
+run_seconds: 3.5
+say.en: The ground shakes. This is an earthquake.
+say.vi: Mặt đất rung lắc. Đó là động đất.
+alt.en: The trees and the house sway.
+alt.vi: Cây và ngôi nhà lắc lư.
+
+#### cue c_still
+t: 12
+run_seconds: 3
+say.en: The shaking stops. The ground is still again.
+say.vi: Hết rung rồi. Mặt đất lại đứng yên.
+alt.en: All is still. The right side stays a little higher.
+alt.vi: Mọi thứ đứng yên. Bên phải vẫn cao hơn một chút.
+
 ### new_words
 id: e9e1d858-9b8c-4673-b460-0c1090fc4083
 type: word_list

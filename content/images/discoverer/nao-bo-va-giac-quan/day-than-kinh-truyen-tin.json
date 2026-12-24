@@ -260,6 +260,102 @@
     },
     "reward.nerves_card": {
       "same_as": "learn.explore.explore_nerves"
+    },
+    "learn.scene.bg": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.bg.svg",
+        "method": "drawn"
+      },
+      "title": "A plain pale wall",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.body": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.body.svg",
+        "method": "drawn"
+      },
+      "title": "The shape of a child with one arm out",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.nerves": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.nerves.svg",
+        "method": "drawn"
+      },
+      "title": "Yellow nerves through the body",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.brain_shape": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.brain_shape.svg",
+        "method": "drawn"
+      },
+      "title": "The brain",
+      "note": "SK-217. Lớp cảnh động có alpha, 80 × 60 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.glow": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.glow.svg",
+        "method": "drawn"
+      },
+      "title": "A glow around the brain",
+      "note": "SK-217. Lớp cảnh động có alpha, 90 × 80 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.arm": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.arm.svg",
+        "method": "drawn"
+      },
+      "title": "The other arm",
+      "note": "SK-217. Lớp cảnh động có alpha, 270 × 270 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.mosquito": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.mosquito.svg",
+        "method": "drawn"
+      },
+      "title": "A mosquito",
+      "note": "SK-217. Lớp cảnh động có alpha, 50 × 50 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.msg_in": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.msg_in.svg",
+        "method": "drawn"
+      },
+      "title": "A yellow message going to the brain",
+      "note": "SK-217. Lớp cảnh động có alpha, 34 × 34 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.msg_out": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.msg_out.svg",
+        "method": "drawn"
+      },
+      "title": "A red message going to the hand",
+      "note": "SK-217. Lớp cảnh động có alpha, 34 × 34 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_blood": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.guess_blood.svg",
+        "method": "drawn"
+      },
+      "title": "A drop of blood",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_nerve": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.guess_nerve.svg",
+        "method": "drawn"
+      },
+      "title": "A bright dot on a nerve",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_eyes": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.learn.scene.guess_eyes.svg",
+        "method": "drawn"
+      },
+      "title": "Two eyes",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
     }
   }
 }

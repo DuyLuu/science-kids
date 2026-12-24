@@ -209,6 +209,344 @@ examples.2.vi: ễnh ương to kêu ộp ộp trầm
 examples.3.en: small throats are like short ruler ends
 examples.3.vi: cổ họng nhỏ giống đầu thước ngắn
 
+### scene
+id: 88f5de04-28e4-4b93-b947-1494266ecd64
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_loud
+title.en: Slow shake, fast shake
+title.vi: Rung chậm, rung nhanh
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 16
+axis.label.en: Low sound, then high sound
+axis.label.vi: Tiếng trầm, rồi tiếng cao
+predict.question.en: You flick both rulers. Which one sounds higher?
+predict.question.vi: Em búng cả hai cây thước. Cây nào nghe cao hơn?
+predict.explanation_correct.en: Yes! The short end shakes faster, so it sounds higher.
+predict.explanation_correct.vi: Đúng rồi! Đầu ngắn rung nhanh hơn, nên nghe cao hơn.
+predict.explanation_wrong.en: Not quite, and that is fine. The long end shakes slowly. The short end shakes fast, so it sounds higher.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Đầu dài rung chậm. Đầu ngắn rung nhanh nên nghe cao hơn.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Cao không phải là to**: bé đoán cây thước nào kêu cao, rồi xem hai cây rung.
+> Không đơn vị héc, không nhạc cụ. Số nhịp trong hình là quy ước (chiếu chậm), lời không nói con số.
+
+#### predict guess_long
+label.en: The long one
+label.vi: Cây dài
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_long" trong script cảnh.
+image.alt.en: A long ruler on a desk
+image.alt.vi: Cây thước dài trên bàn
+
+#### predict guess_short
+label.en: The short one
+label.vi: Cây ngắn
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_short" trong script cảnh.
+image.alt.en: A short ruler on a desk
+image.alt.vi: Cây thước ngắn trên bàn
+correct: true
+
+#### predict guess_same
+label.en: Both the same
+label.vi: Hai cây như nhau
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_same" trong script cảnh.
+image.alt.en: Two rulers
+image.alt.vi: Hai cây thước
+
+#### layer bg
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg" trong script cảnh.
+image.alt.en: Two wooden desks
+image.alt.vi: Hai mặt bàn gỗ
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer ruler_long
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "ruler_long" trong script cảnh.
+image.alt.en: A ruler sticking out a lot
+image.alt.vi: Cây thước thò ra dài
+x: 112
+y: 62
+w: 290
+h: 290
+
+#### layer ruler_short
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "ruler_short" trong script cảnh.
+image.alt.en: A ruler sticking out a little
+image.alt.vi: Cây thước thò ra ngắn
+x: 112
+y: 208
+w: 160
+h: 160
+
+#### layer books
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "books" trong script cảnh.
+image.alt.en: Books holding the rulers down
+image.alt.vi: Sách đè giữ hai cây thước
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer wig_low
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "wig_low" trong script cảnh.
+image.alt.en: A wavy line with wide waves
+image.alt.vi: Đường lượn sóng thưa
+x: 176
+y: 116
+w: 110
+h: 40
+opacity: 0
+
+#### layer wig_high
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "wig_high" trong script cảnh.
+image.alt.en: A wavy line with close waves
+image.alt.vi: Đường lượn sóng dày
+x: 176
+y: 258
+w: 110
+h: 40
+opacity: 0
+
+#### layer frog
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "frog" trong script cảnh.
+image.alt.en: A bullfrog
+image.alt.vi: Một con ễnh ương
+x: 300
+y: 108
+w: 110
+h: 80
+
+#### layer frog_throat
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "frog_throat" trong script cảnh.
+image.alt.en: The bullfrog's throat
+image.alt.vi: Cổ họng ễnh ương
+x: 300
+y: 122
+w: 60
+h: 40
+scale: 0.7
+
+#### layer bird
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bird" trong script cảnh.
+image.alt.en: A small bird singing
+image.alt.vi: Chú chim nhỏ đang hót
+x: 300
+y: 240
+w: 110
+h: 80
+
+#### layer bird_throat
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bird_throat" trong script cảnh.
+image.alt.en: The bird's throat
+image.alt.vi: Cổ họng chú chim
+x: 288
+y: 236
+w: 30
+h: 30
+scale: 0.7
+
+#### layer lab_low
+kind: label
+label.en: Low sound
+label.vi: Tiếng trầm
+x: 270
+y: 34
+anchor: leading
+tone: dark
+opacity: 0
+
+#### layer lab_high
+kind: label
+label.en: High sound
+label.vi: Tiếng cao
+x: 270
+y: 178
+anchor: leading
+tone: dark
+opacity: 0
+
+#### track ruler_long_rotation
+layer: ruler_long
+prop: rotation
+kf.1: 0 | 0
+kf.2: 0.4 | 0
+kf.3: 0.85 | 8.09
+kf.4: 1.3 | -7.15
+kf.5: 1.75 | 6.18
+kf.6: 2.2 | -5.17
+kf.7: 2.65 | 4.11
+kf.8: 3.1 | -2.97
+kf.9: 3.55 | 1.71
+kf.10: 4 | 0
+kf.11: 16 | 0
+
+#### track ruler_short_rotation
+layer: ruler_short
+prop: rotation
+kf.1: 0 | 0
+kf.2: 4.4 | 0
+kf.3: 4.51 | 10.72
+kf.4: 4.63 | -10.45
+kf.5: 4.74 | 10.17
+kf.6: 4.85 | -9.89
+kf.7: 4.96 | 9.6
+kf.8: 5.08 | -9.32
+kf.9: 5.19 | 9.03
+kf.10: 5.3 | -8.74
+kf.11: 5.41 | 8.45
+kf.12: 5.53 | -8.15
+kf.13: 5.64 | 7.85
+kf.14: 5.75 | -7.55
+kf.15: 5.86 | 7.25
+kf.16: 5.98 | -6.94
+kf.17: 6.09 | 6.63
+kf.18: 6.2 | -6.32
+kf.19: 6.31 | 6
+kf.20: 6.43 | -5.68
+kf.21: 6.54 | 5.35
+kf.22: 6.65 | -5.02
+kf.23: 6.76 | 4.68
+kf.24: 6.88 | -4.34
+kf.25: 6.99 | 3.99
+kf.26: 7.1 | -3.63
+kf.27: 7.21 | 3.26
+kf.28: 7.33 | -2.88
+kf.29: 7.44 | 2.49
+kf.30: 7.55 | -2.08
+kf.31: 7.66 | 1.66
+kf.32: 7.78 | -1.2
+kf.33: 7.89 | 0.69
+kf.34: 8 | 0
+kf.35: 16 | 0
+
+#### track wig_low_opacity
+layer: wig_low
+prop: opacity
+kf.1: 0 | 0
+kf.2: 1.2 | 0
+kf.3: 3.4 | 1
+kf.4: 16 | 1
+
+#### track wig_high_opacity
+layer: wig_high
+prop: opacity
+kf.1: 0 | 0
+kf.2: 5.2 | 0
+kf.3: 7.4 | 1
+kf.4: 16 | 1
+
+#### track lab_low_opacity
+layer: lab_low
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.4 | 0
+kf.3: 3.6 | 1
+kf.4: 16 | 1
+
+#### track lab_high_opacity
+layer: lab_high
+prop: opacity
+kf.1: 0 | 0
+kf.2: 6.4 | 0
+kf.3: 7.6 | 1
+kf.4: 16 | 1
+
+#### track frog_throat_scale
+layer: frog_throat
+prop: scale
+kf.1: 0 | 0.7
+kf.2: 8.4 | 0.7
+kf.3: 8.85 | 1.12
+kf.4: 9.3 | 0.74
+kf.5: 9.75 | 1.12
+kf.6: 10.2 | 0.74
+kf.7: 10.65 | 1.12
+kf.8: 11.1 | 0.74
+kf.9: 11.55 | 1.12
+kf.10: 12 | 0.7
+kf.11: 16 | 0.7
+
+#### track bird_throat_scale
+layer: bird_throat
+prop: scale
+kf.1: 0 | 0.7
+kf.2: 12.4 | 0.7
+kf.3: 12.51 | 1.1
+kf.4: 12.63 | 0.74
+kf.5: 12.74 | 1.1
+kf.6: 12.85 | 0.74
+kf.7: 12.96 | 1.1
+kf.8: 13.08 | 0.74
+kf.9: 13.19 | 1.1
+kf.10: 13.3 | 0.74
+kf.11: 13.41 | 1.1
+kf.12: 13.53 | 0.74
+kf.13: 13.64 | 1.1
+kf.14: 13.75 | 0.74
+kf.15: 13.86 | 1.1
+kf.16: 13.98 | 0.74
+kf.17: 14.09 | 1.1
+kf.18: 14.2 | 0.74
+kf.19: 14.31 | 1.1
+kf.20: 14.43 | 0.74
+kf.21: 14.54 | 1.1
+kf.22: 14.65 | 0.74
+kf.23: 14.76 | 1.1
+kf.24: 14.88 | 0.74
+kf.25: 14.99 | 1.1
+kf.26: 15.1 | 0.74
+kf.27: 15.21 | 1.1
+kf.28: 15.33 | 0.74
+kf.29: 15.44 | 1.1
+kf.30: 15.55 | 0.74
+kf.31: 15.66 | 1.1
+kf.32: 15.78 | 0.74
+kf.33: 15.89 | 1.1
+kf.34: 16 | 0.7
+
+#### cue c_two
+t: 0
+say.en: Two rulers on a desk. One sticks out more.
+say.vi: Hai cây thước trên bàn. Một cây thò ra dài hơn.
+alt.en: A long ruler above, a short one below. A bullfrog and a small bird sit beside them.
+alt.vi: Cây thước dài ở trên, cây ngắn ở dưới. Bên cạnh có một con ễnh ương và một chú chim nhỏ.
+
+#### cue c_long
+t: 4
+run_seconds: 4
+say.en: Flick the long one. It shakes slowly: a low sound.
+say.vi: Búng cây dài. Nó rung chậm, nghe tiếng trầm.
+alt.en: The long ruler swings up and down slowly. A wide wavy line shows it.
+alt.vi: Cây thước dài lắc lên xuống chậm. Một đường lượn thưa cho thấy điều đó.
+
+#### cue c_short
+t: 8
+run_seconds: 4
+say.en: Flick the short one. It shakes fast: a high sound.
+say.vi: Búng cây ngắn. Nó rung nhanh, nghe tiếng cao.
+alt.en: The short ruler shakes fast. A tight wavy line shows it.
+alt.vi: Cây thước ngắn rung nhanh. Một đường lượn dày cho thấy điều đó.
+
+#### cue c_frog
+t: 12
+run_seconds: 4
+say.en: A bullfrog's throat shakes slowly. It croaks low.
+say.vi: Cổ họng ễnh ương rung chậm, nên nó kêu trầm.
+alt.en: The bullfrog's throat moves in and out slowly.
+alt.vi: Cổ họng ễnh ương phập phồng chậm.
+
+#### cue c_bird
+t: 16
+run_seconds: 4
+say.en: A small bird's throat shakes fast. It sings high.
+say.vi: Cổ họng chim nhỏ rung nhanh, nên nó hót cao.
+alt.en: The bird's throat moves very fast.
+alt.vi: Cổ họng chú chim rung rất nhanh.
+
 ### new_words
 id: f966bb37-8a65-4034-ae29-dc449dcb9a0e
 type: word_list

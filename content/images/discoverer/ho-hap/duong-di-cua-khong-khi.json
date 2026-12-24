@@ -226,6 +226,110 @@
       },
       "title": "Two lungs",
       "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ hai lá phổi; thẻ thưởng reward.busy_lungs của bài 3 trỏ thẳng bản vuông (khung thưởng 1:1)."
+    },
+    "learn.scene.bg": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.bg.svg",
+        "method": "drawn"
+      },
+      "title": "A plain pale wall",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.body": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.body.svg",
+        "method": "drawn"
+      },
+      "title": "A child seen from the side",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.two_lungs": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.two_lungs.svg",
+        "method": "drawn"
+      },
+      "title": "Two pink lungs",
+      "note": "SK-217. Lớp cảnh động có alpha, 140 × 120 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.tube": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.tube.svg",
+        "method": "drawn"
+      },
+      "title": "The tube from the nose to the lungs",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.air_1": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.puff.svg",
+        "method": "drawn"
+      },
+      "title": "Blue dots for air",
+      "note": "SK-217. Lớp cảnh động có alpha, 24 × 24 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.air_2": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.puff.svg",
+        "method": "drawn"
+      },
+      "title": "Blue dots for air",
+      "note": "SK-217. Lớp cảnh động có alpha, 24 × 24 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.air_3": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.puff.svg",
+        "method": "drawn"
+      },
+      "title": "Blue dots for air",
+      "note": "SK-217. Lớp cảnh động có alpha, 24 × 24 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.air_4": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.puff.svg",
+        "method": "drawn"
+      },
+      "title": "Blue dots for air",
+      "note": "SK-217. Lớp cảnh động có alpha, 24 × 24 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.air_5": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.puff.svg",
+        "method": "drawn"
+      },
+      "title": "Blue dots for air",
+      "note": "SK-217. Lớp cảnh động có alpha, 24 × 24 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.lung_air": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.lung_air.svg",
+        "method": "drawn"
+      },
+      "title": "Blue dots inside the lungs",
+      "note": "SK-217. Lớp cảnh động có alpha, 140 × 120 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_belly": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.guess_belly.svg",
+        "method": "drawn"
+      },
+      "title": "A stomach",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_lungs": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.guess_lungs.svg",
+        "method": "drawn"
+      },
+      "title": "Two lungs",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_head": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.learn.scene.guess_head.svg",
+        "method": "drawn"
+      },
+      "title": "Dots in a head",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
     }
   }
 }

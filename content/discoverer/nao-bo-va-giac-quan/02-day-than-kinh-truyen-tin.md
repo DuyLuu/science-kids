@@ -221,6 +221,402 @@ examples.3.en: hit your toe, feel it at once
 examples.3.vi: vấp ngón chân, em thấy đau ngay
 > [CẦN KIỂM] Rụt tay khi chạm vật nóng là phản xạ đi qua tuỷ sống, tay rụt lại trước khi não kịp "thấy nóng". Bài không nói "não quyết định rụt tay", chỉ nói tay rụt lại rất nhanh. Bắt thước rơi là trò đo phản xạ quen thuộc (mục Thí nghiệm ở nhà, `_topic.md`).
 
+### scene
+id: e39fe666-507c-411d-a484-83fc33f9434a
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_nerves
+title.en: A mosquito on your arm
+title.vi: Con muỗi trên tay em
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 14
+axis.label.en: Message in, message out
+axis.label.vi: Tin vào, tin ra
+predict.question.en: A mosquito lands on your arm. How does your brain know?
+predict.question.vi: Muỗi đậu lên tay em. Làm sao não biết?
+predict.explanation_correct.en: Yes! Your skin feels it. A nerve takes the message to your brain.
+predict.explanation_correct.vi: Đúng rồi! Da em cảm thấy, rồi dây thần kinh mang tin về não.
+predict.explanation_wrong.en: Not quite, and that is fine. You can feel it with your eyes shut. A nerve carries the message, not blood.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Nhắm mắt em vẫn cảm thấy mà. Dây thần kinh mang tin về não, không phải máu.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Dây thần kinh**: bé đoán làm sao não biết có muỗi, xem tin chạy lên não rồi về tay, rồi mới đọc tiếp.
+> Không nói muỗi truyền bệnh, không nói não quyết định mọi cử động. Hình người là hình bóng; mốc cuối nói rõ đây là chiếu chậm.
+
+#### predict guess_eyes
+label.en: Only if my eyes see it
+label.vi: Chỉ khi mắt em thấy
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_eyes" trong script cảnh.
+image.alt.en: Two eyes
+image.alt.vi: Đôi mắt
+
+#### predict guess_blood
+label.en: Blood carries the news
+label.vi: Máu mang tin đi
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_blood" trong script cảnh.
+image.alt.en: A drop of blood
+image.alt.vi: Một giọt máu
+
+#### predict guess_nerve
+label.en: A nerve carries a message
+label.vi: Dây thần kinh mang tin
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_nerve" trong script cảnh.
+image.alt.en: A bright dot on a nerve
+image.alt.vi: Đốm sáng trên dây thần kinh
+correct: true
+
+#### layer bg
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg" trong script cảnh.
+image.alt.en: A plain pale wall
+image.alt.vi: Bức tường màu nhạt
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer body
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "body" trong script cảnh.
+image.alt.en: The shape of a child with one arm out
+image.alt.vi: Hình bóng một bạn nhỏ đưa một tay ra
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer glow
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "glow" trong script cảnh.
+image.alt.en: A glow around the brain
+image.alt.vi: Quầng sáng quanh não
+x: 180
+y: 49
+w: 90
+h: 80
+opacity: 0
+
+#### layer nerves
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "nerves" trong script cảnh.
+image.alt.en: Yellow nerves through the body
+image.alt.vi: Dây thần kinh màu vàng trong cơ thể
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer brain_shape
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "brain_shape" trong script cảnh.
+image.alt.en: The brain
+image.alt.vi: Bộ não
+x: 180
+y: 48
+w: 80
+h: 60
+
+#### layer arm
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "arm" trong script cảnh.
+image.alt.en: The other arm
+image.alt.vi: Cánh tay bên kia
+x: 213
+y: 134
+w: 270
+h: 270
+rotation: -4
+
+#### layer mosquito
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "mosquito" trong script cảnh.
+image.alt.en: A mosquito
+image.alt.vi: Một con muỗi
+x: 36
+y: 44
+w: 50
+h: 50
+
+#### layer msg_in
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "msg_in" trong script cảnh.
+image.alt.en: A yellow message going to the brain
+image.alt.vi: Tin màu vàng chạy lên não
+x: 88
+y: 151
+w: 34
+h: 34
+opacity: 0
+
+#### layer msg_out
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "msg_out" trong script cảnh.
+image.alt.en: A red message going to the hand
+image.alt.vi: Tin màu đỏ chạy tới bàn tay
+x: 180
+y: 62
+w: 34
+h: 34
+opacity: 0
+
+#### layer lab_brain
+kind: label
+label.en: Brain
+label.vi: Bộ não
+x: 246
+y: 44
+anchor: leading
+tone: dark
+
+#### layer lab_nerve
+kind: label
+label.en: Nerve
+label.vi: Dây thần kinh
+x: 28
+y: 184
+anchor: leading
+tone: dark
+
+#### track mosquito_x
+layer: mosquito
+prop: x
+kf.1: 0 | 36
+kf.2: 0.3 | 51.2
+kf.3: 0.6 | 65.73
+kf.4: 0.9 | 66.96
+kf.5: 1.2 | 57.41
+kf.6: 1.5 | 71.57
+kf.7: 1.8 | 88.42
+kf.8: 2.1 | 96.95
+kf.9: 2.4 | 90
+kf.10: 10.2 | 90
+kf.11: 10.4 | 80.18
+kf.12: 10.6 | 68.7
+kf.13: 10.8 | 52.96
+kf.14: 11 | 39.16
+kf.15: 11.4 | 30
+kf.16: 14 | 30
+
+#### track mosquito_y
+layer: mosquito
+prop: y
+kf.1: 0 | 44
+kf.2: 0.3 | 52
+kf.3: 0.6 | 61.11
+kf.4: 0.9 | 75.68
+kf.5: 1.2 | 89.72
+kf.6: 1.5 | 97.2
+kf.7: 1.8 | 100.49
+kf.8: 2.1 | 112.33
+kf.9: 2.4 | 128
+kf.10: 10.2 | 128
+kf.11: 10.4 | 110.74
+kf.12: 10.6 | 94.58
+kf.13: 10.8 | 82.51
+kf.14: 11 | 68.5
+kf.15: 11.4 | 30
+kf.16: 14 | 30
+
+#### track mosquito_opacity
+layer: mosquito
+prop: opacity
+kf.1: 0 | 1
+kf.2: 11 | 1
+kf.3: 11.4 | 0
+kf.4: 14 | 0
+
+#### track msg_in_x
+layer: msg_in
+prop: x
+kf.1: 2.6 | 88
+kf.2: 2.73 | 94.94
+kf.3: 2.86 | 101.89
+kf.4: 2.99 | 108.83
+kf.5: 3.12 | 115.74
+kf.6: 3.25 | 122.59
+kf.7: 3.38 | 129.34
+kf.8: 3.51 | 136.01
+kf.9: 3.64 | 142.61
+kf.10: 3.77 | 149.17
+kf.11: 3.9 | 155.72
+kf.12: 4.03 | 162.38
+kf.13: 4.17 | 169.63
+kf.14: 4.3 | 176.09
+kf.15: 4.43 | 180.79
+kf.16: 4.56 | 181.74
+kf.17: 4.69 | 180.97
+kf.18: 4.82 | 180.16
+kf.19: 4.95 | 180
+kf.20: 5.08 | 180
+kf.21: 5.21 | 180
+kf.22: 5.34 | 180
+kf.23: 5.47 | 180
+kf.24: 5.6 | 180
+
+#### track msg_in_y
+layer: msg_in
+prop: y
+kf.1: 2.6 | 151
+kf.2: 2.73 | 150.38
+kf.3: 2.86 | 149.78
+kf.4: 2.99 | 149.07
+kf.5: 3.12 | 148.15
+kf.6: 3.25 | 146.86
+kf.7: 3.38 | 145.12
+kf.8: 3.51 | 143.08
+kf.9: 3.64 | 140.84
+kf.10: 3.77 | 138.49
+kf.11: 3.9 | 136.1
+kf.12: 4.03 | 134.04
+kf.13: 4.17 | 132.08
+kf.14: 4.3 | 129.5
+kf.15: 4.43 | 124.52
+kf.16: 4.56 | 117.68
+kf.17: 4.69 | 110.75
+kf.18: 4.82 | 103.83
+kf.19: 4.95 | 96.86
+kf.20: 5.08 | 89.89
+kf.21: 5.21 | 82.92
+kf.22: 5.34 | 75.94
+kf.23: 5.47 | 68.97
+kf.24: 5.6 | 62
+
+#### track msg_in_opacity
+layer: msg_in
+prop: opacity
+kf.1: 0 | 0
+kf.2: 2.4 | 0
+kf.3: 2.7 | 1
+kf.4: 5.7 | 1
+kf.5: 6 | 0
+kf.6: 14 | 0
+
+#### track msg_out_x
+layer: msg_out
+prop: x
+kf.1: 6.4 | 180
+kf.2: 6.52 | 180
+kf.3: 6.64 | 180
+kf.4: 6.77 | 180
+kf.5: 6.89 | 180
+kf.6: 7.01 | 179.82
+kf.7: 7.13 | 178.82
+kf.8: 7.25 | 178.28
+kf.9: 7.37 | 181.82
+kf.10: 7.5 | 190.24
+kf.11: 7.62 | 198.39
+kf.12: 7.74 | 206.07
+kf.13: 7.86 | 212.71
+kf.14: 7.98 | 216.49
+kf.15: 8.1 | 218.72
+kf.16: 8.23 | 220.32
+kf.17: 8.35 | 221.34
+kf.18: 8.47 | 222.04
+kf.19: 8.59 | 222.36
+kf.20: 8.71 | 222.44
+kf.21: 8.83 | 222.4
+kf.22: 8.96 | 222.27
+kf.23: 9.08 | 222.12
+kf.24: 9.2 | 222
+
+#### track msg_out_y
+layer: msg_out
+prop: y
+kf.1: 6.4 | 62
+kf.2: 6.52 | 70.29
+kf.3: 6.64 | 78.57
+kf.4: 6.77 | 87.55
+kf.5: 6.89 | 95.83
+kf.6: 7.01 | 104.11
+kf.7: 7.13 | 112.34
+kf.8: 7.25 | 120.59
+kf.9: 7.37 | 127.74
+kf.10: 7.5 | 130.68
+kf.11: 7.62 | 132.17
+kf.12: 7.74 | 135.14
+kf.13: 7.86 | 140
+kf.14: 7.98 | 147.33
+kf.15: 8.1 | 155.3
+kf.16: 8.23 | 164.13
+kf.17: 8.35 | 172.35
+kf.18: 8.47 | 180.61
+kf.19: 8.59 | 188.89
+kf.20: 8.71 | 197.17
+kf.21: 8.83 | 205.46
+kf.22: 8.96 | 214.43
+kf.23: 9.08 | 222.72
+kf.24: 9.2 | 231
+
+#### track msg_out_opacity
+layer: msg_out
+prop: opacity
+kf.1: 0 | 0
+kf.2: 6.2 | 0
+kf.3: 6.5 | 1
+kf.4: 9.4 | 1
+kf.5: 9.7 | 0
+kf.6: 14 | 0
+
+#### track glow_opacity
+layer: glow
+prop: opacity
+kf.1: 0 | 0
+kf.2: 5.4 | 0
+kf.3: 5.9 | 1
+kf.4: 6.8 | 1
+kf.5: 7.6 | 0
+kf.6: 14 | 0
+
+#### track arm_rotation
+layer: arm
+prop: rotation
+kf.1: 0 | -4
+kf.2: 9.4 | -4
+kf.3: 10.5 | 92 | ease_in_out
+kf.4: 11.4 | 92
+kf.5: 13 | -4
+kf.6: 14 | -4
+
+#### cue c_fly
+t: 0
+say.en: A mosquito flies to your arm.
+say.vi: Một con muỗi bay tới cánh tay em.
+alt.en: A blue paper child with yellow nerves. A mosquito is near one arm.
+alt.vi: Hình bạn nhỏ màu xanh có dây thần kinh vàng. Con muỗi ở gần một cánh tay.
+
+#### cue c_feel
+t: 2.6
+run_seconds: 3
+say.en: It lands. Your skin feels it.
+say.vi: Nó đậu xuống. Da em cảm thấy ngay.
+alt.en: The mosquito is on the arm. A bright dot starts there.
+alt.vi: Con muỗi đậu trên tay. Một đốm sáng hiện ra ở đó.
+
+#### cue c_to_brain
+t: 5.9
+run_seconds: 3.5
+say.en: A message runs along a nerve to your brain.
+say.vi: Một tin chạy theo dây thần kinh lên não.
+alt.en: The dot has gone up the arm to the brain. The brain lights up.
+alt.vi: Đốm sáng đã đi dọc cánh tay lên não. Não sáng lên.
+
+#### cue c_from_brain
+t: 9.2
+run_seconds: 3.5
+say.en: The brain sends a message to your other hand.
+say.vi: Não gửi một tin khác tới bàn tay bên kia.
+alt.en: A red dot has gone down to the other hand.
+alt.vi: Đốm đỏ đã chạy xuống bàn tay bên kia.
+
+#### cue c_shoo
+t: 11.4
+run_seconds: 2
+say.en: Your hand moves. Shoo!
+say.vi: Bàn tay vung lên. Xua muỗi đi!
+alt.en: The other arm swings across. The mosquito has gone.
+alt.vi: Cánh tay kia vung sang. Con muỗi đã bay mất.
+
+#### cue c_fast
+t: 14
+run_seconds: 2.5
+say.en: Slow motion! Real messages are faster than a blink.
+say.vi: Đây là chiếu chậm! Ngoài đời, tin chạy nhanh hơn một cái chớp mắt.
+alt.en: The child rests again.
+alt.vi: Bạn nhỏ trở lại như lúc đầu.
+
 ### new_words
 id: f337cd4e-defc-4cf3-a514-d1398daace84
 type: word_list

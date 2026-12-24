@@ -208,6 +208,727 @@ examples.3.vi: nên bụng em phình ra một chút
 > SK-134: ô cuối, trả lời câu hỏi trục: không khí đi vào phổi, không vào bụng. Câu chính đã nói đủ hai đường (phổi, dạ dày; K1: không thuật ngữ mới, "lungs" đã học ở ô ba); ví dụ một đặt tên "food pipe" sau lời tả (K3, từ mới thứ ba của bài); ví dụ hai, ba giải thích vì sao bụng phình (K10 câu q6, "so" nối nguyên nhân). Bỏ "your belly moves when you breathe" (nay là kết quả ở ví dụ ba) và "but the air is in your lungs" (nay là câu chính).
 > Màu `nau_dat` cho ô này để khác màu ô Phổi.
 
+### scene
+id: 38799124-9db8-44f4-8e20-9b79a8f9c4e2
+type: motion_scene
+version: 1
+min_app_version: 0.5.0
+after_group: explore_nose
+title.en: One breath, in and out
+title.vi: Một hơi thở, vào rồi ra
+frame.width: 360
+frame.height: 300
+axis.unit: stage
+axis.min: 0
+axis.max: 14
+axis.label.en: One breath
+axis.label.vi: Một hơi thở
+predict.question.en: You breathe in. Where does the air go?
+predict.question.vi: Em hít vào. Không khí đi đâu?
+predict.explanation_correct.en: Yes! Air goes down a tube and fills your lungs.
+predict.explanation_correct.vi: Đúng rồi! Không khí xuống ống ở cổ rồi làm đầy hai lá phổi.
+predict.explanation_wrong.en: Not quite, and that is fine. Food goes to your belly. Air does not stay in your head. It fills your lungs.
+predict.explanation_wrong.vi: Chưa đúng, không sao. Thức ăn mới vào bụng. Không khí cũng không ở lại trong đầu, nó xuống phổi.
+> SK-217 (Duy duyệt bản HTML 24/12, nháp AI): cảnh đứng **sau ô Mũi**: bé đoán không khí đi đâu sau mũi, xem một hơi thở, rồi mới đọc tiếp.
+> Không khí vô hình: chấm xanh chỉ là cách vẽ, lời nói rõ. Không dùng "cơ", "xương sườn".
+
+#### predict guess_belly
+label.en: Into my belly
+label.vi: Vào bụng
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_belly" trong script cảnh.
+image.alt.en: A stomach
+image.alt.vi: Dạ dày
+
+#### predict guess_lungs
+label.en: Into my lungs
+label.vi: Vào phổi
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_lungs" trong script cảnh.
+image.alt.en: Two lungs
+image.alt.vi: Hai lá phổi
+correct: true
+
+#### predict guess_head
+label.en: It stays in my head
+label.vi: Ở lại trong đầu
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, hình "guess_head" trong script cảnh.
+image.alt.en: Dots in a head
+image.alt.vi: Các chấm trong đầu
+
+#### layer bg
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "bg" trong script cảnh.
+image.alt.en: A plain pale wall
+image.alt.vi: Bức tường màu nhạt
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer body
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "body" trong script cảnh.
+image.alt.en: A child seen from the side
+image.alt.vi: Một bạn nhỏ nhìn nghiêng
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer two_lungs
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "two_lungs" trong script cảnh.
+image.alt.en: Two pink lungs
+image.alt.vi: Hai lá phổi màu hồng
+x: 180
+y: 232
+w: 140
+h: 120
+scale: 0.84
+
+#### layer lung_air
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "lung_air" trong script cảnh.
+image.alt.en: Blue dots inside the lungs
+image.alt.vi: Chấm xanh ở trong phổi
+x: 180
+y: 232
+w: 140
+h: 120
+opacity: 0
+scale: 0.84
+
+#### layer tube
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "tube" trong script cảnh.
+image.alt.en: The tube from the nose to the lungs
+image.alt.vi: Cái ống từ mũi xuống phổi
+x: 180
+y: 150
+w: 360
+h: 300
+
+#### layer air_1
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "puff" trong script cảnh.
+image.alt.en: Blue dots for air
+image.alt.vi: Chấm xanh thay cho không khí
+x: 40
+y: 70
+w: 24
+h: 24
+
+#### layer air_2
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "puff" trong script cảnh.
+image.alt.en: Blue dots for air
+image.alt.vi: Chấm xanh thay cho không khí
+x: 32
+y: 100
+w: 24
+h: 24
+
+#### layer air_3
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "puff" trong script cảnh.
+image.alt.en: Blue dots for air
+image.alt.vi: Chấm xanh thay cho không khí
+x: 54
+y: 122
+w: 24
+h: 24
+
+#### layer air_4
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "puff" trong script cảnh.
+image.alt.en: Blue dots for air
+image.alt.vi: Chấm xanh thay cho không khí
+x: 30
+y: 132
+w: 24
+h: 24
+
+#### layer air_5
+image.brief: [hình vẽ] Giấy cắt style E, lớp nền trong suốt, hình "puff" trong script cảnh.
+image.alt.en: Blue dots for air
+image.alt.vi: Chấm xanh thay cho không khí
+x: 66
+y: 82
+w: 24
+h: 24
+
+#### layer lab_nose
+kind: label
+label.en: Nose
+label.vi: Mũi
+x: 62
+y: 54
+anchor: leading
+tone: dark
+
+#### layer lab_pipe
+kind: label
+label.en: Windpipe
+label.vi: Khí quản
+x: 230
+y: 132
+anchor: leading
+tone: dark
+
+#### layer lab_lungs
+kind: label
+label.en: Lungs
+label.vi: Phổi
+x: 292
+y: 216
+anchor: leading
+tone: dark
+
+#### track air_1_x
+layer: air_1
+prop: x
+kf.1: 0 | 40
+kf.2: 0.32 | 40
+kf.3: 0.6 | 40
+kf.4: 0.64 | 42.11
+kf.5: 0.97 | 59.18
+kf.6: 1.29 | 76.32
+kf.7: 1.61 | 95.75
+kf.8: 1.93 | 114.89
+kf.9: 2.25 | 134.91
+kf.10: 2.58 | 155.71
+kf.11: 2.9 | 171.72
+kf.12: 3.22 | 179.02
+kf.13: 3.54 | 179.92
+kf.14: 3.86 | 180.78
+kf.15: 4.19 | 178.29
+kf.16: 4.51 | 165.92
+kf.17: 4.83 | 156.68
+kf.18: 5 | 152
+kf.19: 5.15 | 152
+kf.20: 5.47 | 152
+kf.21: 5.8 | 152
+kf.22: 6.12 | 152
+kf.23: 6.44 | 152
+kf.24: 6.76 | 152
+kf.25: 7.08 | 152
+kf.26: 7.4 | 152
+kf.27: 7.73 | 152
+kf.28: 8.05 | 152
+kf.29: 8.37 | 152
+kf.30: 8.69 | 152
+kf.31: 9.01 | 152
+kf.32: 9.34 | 152
+kf.33: 9.4 | 152
+kf.34: 9.66 | 160.32
+kf.35: 9.98 | 172.97
+kf.36: 10.3 | 181.1
+kf.37: 10.62 | 179.92
+kf.38: 10.95 | 178.87
+kf.39: 11.27 | 169.21
+kf.40: 11.59 | 148.49
+kf.41: 11.91 | 125.06
+kf.42: 12.23 | 102.45
+kf.43: 12.56 | 79.21
+kf.44: 12.88 | 59.21
+kf.45: 13.2 | 40
+
+#### track air_1_y
+layer: air_1
+prop: y
+kf.1: 0 | 70
+kf.2: 0.32 | 70
+kf.3: 0.6 | 70
+kf.4: 0.64 | 71.42
+kf.5: 0.97 | 83.62
+kf.6: 1.29 | 94.56
+kf.7: 1.61 | 98.14
+kf.8: 1.93 | 91.43
+kf.9: 2.25 | 88.01
+kf.10: 2.58 | 90.3
+kf.11: 2.9 | 102.06
+kf.12: 3.22 | 120.88
+kf.13: 3.54 | 141.19
+kf.14: 3.86 | 161.51
+kf.15: 4.19 | 182.03
+kf.16: 4.51 | 198.13
+kf.17: 4.83 | 216.25
+kf.18: 5 | 226
+kf.19: 5.15 | 226
+kf.20: 5.47 | 226
+kf.21: 5.8 | 226
+kf.22: 6.12 | 226
+kf.23: 6.44 | 226
+kf.24: 6.76 | 226
+kf.25: 7.08 | 226
+kf.26: 7.4 | 226
+kf.27: 7.73 | 226
+kf.28: 8.05 | 226
+kf.29: 8.37 | 226
+kf.30: 8.69 | 226
+kf.31: 9.01 | 226
+kf.32: 9.34 | 226
+kf.33: 9.4 | 226
+kf.34: 9.66 | 208.76
+kf.35: 9.98 | 189.02
+kf.36: 10.3 | 167.73
+kf.37: 10.62 | 144.2
+kf.38: 10.95 | 119.96
+kf.39: 11.27 | 98.76
+kf.40: 11.59 | 88.85
+kf.41: 11.91 | 89.26
+kf.42: 12.23 | 95.55
+kf.43: 12.56 | 96.04
+kf.44: 12.88 | 83.64
+kf.45: 13.2 | 70
+
+#### track air_2_x
+layer: air_2
+prop: x
+kf.1: 0 | 32
+kf.2: 0.33 | 32
+kf.3: 0.65 | 32
+kf.4: 0.98 | 32
+kf.5: 1.31 | 32
+kf.6: 1.4 | 32
+kf.7: 1.63 | 46.57
+kf.8: 1.96 | 67.48
+kf.9: 2.29 | 88.32
+kf.10: 2.61 | 108.05
+kf.11: 2.94 | 128.54
+kf.12: 3.27 | 149.37
+kf.13: 3.6 | 168.02
+kf.14: 3.92 | 177.72
+kf.15: 4.25 | 179.92
+kf.16: 4.58 | 179.87
+kf.17: 4.9 | 179.71
+kf.18: 5.23 | 191.29
+kf.19: 5.56 | 201.41
+kf.20: 5.8 | 208
+kf.21: 5.88 | 208
+kf.22: 6.21 | 208
+kf.23: 6.54 | 208
+kf.24: 6.86 | 208
+kf.25: 7.19 | 208
+kf.26: 7.52 | 208
+kf.27: 7.84 | 208
+kf.28: 8.17 | 208
+kf.29: 8.5 | 208
+kf.30: 8.82 | 208
+kf.31: 9.15 | 208
+kf.32: 9.48 | 208
+kf.33: 9.55 | 208
+kf.34: 9.8 | 200.13
+kf.35: 10.13 | 187.49
+kf.36: 10.46 | 179.08
+kf.37: 10.79 | 179.92
+kf.38: 11.11 | 179.05
+kf.39: 11.44 | 169.71
+kf.40: 11.77 | 148.92
+kf.41: 12.09 | 125.86
+kf.42: 12.42 | 102.54
+kf.43: 12.75 | 79.05
+kf.44: 13.07 | 55.89
+kf.45: 13.4 | 32
+
+#### track air_2_y
+layer: air_2
+prop: y
+kf.1: 0 | 100
+kf.2: 0.33 | 100
+kf.3: 0.65 | 100
+kf.4: 0.98 | 100
+kf.5: 1.31 | 100
+kf.6: 1.4 | 100
+kf.7: 1.63 | 99.62
+kf.8: 1.96 | 99
+kf.9: 2.29 | 97.47
+kf.10: 2.61 | 92.85
+kf.11: 2.94 | 88.65
+kf.12: 3.27 | 88.97
+kf.13: 3.6 | 97.46
+kf.14: 3.92 | 115.05
+kf.15: 4.25 | 135.78
+kf.16: 4.58 | 156.69
+kf.17: 4.9 | 176.89
+kf.18: 5.23 | 194.03
+kf.19: 5.56 | 212.29
+kf.20: 5.8 | 226
+kf.21: 5.88 | 226
+kf.22: 6.21 | 226
+kf.23: 6.54 | 226
+kf.24: 6.86 | 226
+kf.25: 7.19 | 226
+kf.26: 7.52 | 226
+kf.27: 7.84 | 226
+kf.28: 8.17 | 226
+kf.29: 8.5 | 226
+kf.30: 8.82 | 226
+kf.31: 9.15 | 226
+kf.32: 9.48 | 226
+kf.33: 9.55 | 226
+kf.34: 9.8 | 209.69
+kf.35: 10.13 | 189.54
+kf.36: 10.46 | 168.07
+kf.37: 10.79 | 144.2
+kf.38: 11.11 | 121.06
+kf.39: 11.44 | 99.35
+kf.40: 11.77 | 88.9
+kf.41: 12.09 | 89.11
+kf.42: 12.42 | 94.32
+kf.43: 12.75 | 98.4
+kf.44: 13.07 | 99.38
+kf.45: 13.4 | 100
+
+#### track air_3_x
+layer: air_3
+prop: x
+kf.1: 0 | 54
+kf.2: 0.33 | 54
+kf.3: 0.66 | 54
+kf.4: 1 | 54
+kf.5: 1.33 | 54
+kf.6: 1.66 | 54
+kf.7: 1.99 | 54
+kf.8: 2.2 | 54
+kf.9: 2.32 | 59.95
+kf.10: 2.65 | 76.57
+kf.11: 2.99 | 96.84
+kf.12: 3.32 | 118.3
+kf.13: 3.65 | 139.78
+kf.14: 3.98 | 160.96
+kf.15: 4.31 | 175.12
+kf.16: 4.64 | 179.77
+kf.17: 4.98 | 180.07
+kf.18: 5.31 | 181.34
+kf.19: 5.64 | 167.71
+kf.20: 5.97 | 154.6
+kf.21: 6.3 | 145.67
+kf.22: 6.6 | 138
+kf.23: 6.63 | 138
+kf.24: 6.97 | 138
+kf.25: 7.3 | 138
+kf.26: 7.63 | 138
+kf.27: 7.96 | 138
+kf.28: 8.29 | 138
+kf.29: 8.62 | 138
+kf.30: 8.96 | 138
+kf.31: 9.29 | 138
+kf.32: 9.62 | 138
+kf.33: 9.7 | 138
+kf.34: 9.95 | 145.21
+kf.35: 10.28 | 155.32
+kf.36: 10.61 | 171.32
+kf.37: 10.95 | 181.47
+kf.38: 11.28 | 179.92
+kf.39: 11.61 | 178.13
+kf.40: 11.94 | 166.04
+kf.41: 12.27 | 143.09
+kf.42: 12.6 | 118.82
+kf.43: 12.94 | 93.9
+kf.44: 13.27 | 72.53
+kf.45: 13.6 | 54
+
+#### track air_3_y
+layer: air_3
+prop: y
+kf.1: 0 | 122
+kf.2: 0.33 | 122
+kf.3: 0.66 | 122
+kf.4: 1 | 122
+kf.5: 1.33 | 122
+kf.6: 1.66 | 122
+kf.7: 1.99 | 122
+kf.8: 2.2 | 122
+kf.9: 2.32 | 116.81
+kf.10: 2.65 | 102.83
+kf.11: 2.99 | 93.97
+kf.12: 3.32 | 90.7
+kf.13: 3.65 | 88.08
+kf.14: 3.98 | 92.24
+kf.15: 4.31 | 108.15
+kf.16: 4.64 | 129.21
+kf.17: 4.98 | 151.58
+kf.18: 5.31 | 173.22
+kf.19: 5.64 | 189.02
+kf.20: 5.97 | 206
+kf.21: 6.3 | 225.8
+kf.22: 6.6 | 244
+kf.23: 6.63 | 244
+kf.24: 6.97 | 244
+kf.25: 7.3 | 244
+kf.26: 7.63 | 244
+kf.27: 7.96 | 244
+kf.28: 8.29 | 244
+kf.29: 8.62 | 244
+kf.30: 8.96 | 244
+kf.31: 9.29 | 244
+kf.32: 9.62 | 244
+kf.33: 9.7 | 244
+kf.34: 9.95 | 226.89
+kf.35: 10.28 | 204.57
+kf.36: 10.61 | 186.53
+kf.37: 10.95 | 165.32
+kf.38: 11.28 | 140.88
+kf.39: 11.61 | 116.51
+kf.40: 11.94 | 95.59
+kf.41: 12.27 | 88.28
+kf.42: 12.6 | 90.58
+kf.43: 12.94 | 94.52
+kf.44: 13.27 | 105.96
+kf.45: 13.6 | 122
+
+#### track air_4_x
+layer: air_4
+prop: x
+kf.1: 0 | 30
+kf.2: 0.34 | 30
+kf.3: 0.67 | 30
+kf.4: 1.01 | 30
+kf.5: 1.35 | 30
+kf.6: 1.68 | 30
+kf.7: 2.02 | 30
+kf.8: 2.36 | 30
+kf.9: 2.69 | 30
+kf.10: 3 | 30
+kf.11: 3.03 | 31.79
+kf.12: 3.37 | 51.86
+kf.13: 3.7 | 71.55
+kf.14: 4.04 | 93.07
+kf.15: 4.38 | 116.84
+kf.16: 4.71 | 139.92
+kf.17: 5.05 | 163.13
+kf.18: 5.39 | 176.92
+kf.19: 5.72 | 179.91
+kf.20: 6.06 | 179.41
+kf.21: 6.4 | 183.17
+kf.22: 6.73 | 200.75
+kf.23: 7.07 | 212.14
+kf.24: 7.4 | 222
+kf.25: 7.74 | 222
+kf.26: 8.08 | 222
+kf.27: 8.41 | 222
+kf.28: 8.75 | 222
+kf.29: 9.09 | 222
+kf.30: 9.42 | 222
+kf.31: 9.76 | 222
+kf.32: 9.85 | 222
+kf.33: 10.1 | 213.69
+kf.34: 10.43 | 201.69
+kf.35: 10.77 | 181.98
+kf.36: 11.11 | 179.86
+kf.37: 11.44 | 179.77
+kf.38: 11.78 | 172.75
+kf.39: 12.12 | 151.27
+kf.40: 12.45 | 125.41
+kf.41: 12.79 | 98.97
+kf.42: 13.13 | 74.36
+kf.43: 13.46 | 52.38
+kf.44: 13.8 | 30
+
+#### track air_4_y
+layer: air_4
+prop: y
+kf.1: 0 | 132
+kf.2: 0.34 | 132
+kf.3: 0.67 | 132
+kf.4: 1.01 | 132
+kf.5: 1.35 | 132
+kf.6: 1.68 | 132
+kf.7: 2.02 | 132
+kf.8: 2.36 | 132
+kf.9: 2.69 | 132
+kf.10: 3 | 132
+kf.11: 3.03 | 130.85
+kf.12: 3.37 | 117.59
+kf.13: 3.7 | 105.03
+kf.14: 4.04 | 94.43
+kf.15: 4.38 | 91.02
+kf.16: 4.71 | 88.09
+kf.17: 5.05 | 93.43
+kf.18: 5.39 | 112.62
+kf.19: 5.72 | 135.66
+kf.20: 6.06 | 159.69
+kf.21: 6.4 | 182.47
+kf.22: 6.73 | 197.66
+kf.23: 7.07 | 218.83
+kf.24: 7.4 | 240
+kf.25: 7.74 | 240
+kf.26: 8.08 | 240
+kf.27: 8.41 | 240
+kf.28: 8.75 | 240
+kf.29: 9.09 | 240
+kf.30: 9.42 | 240
+kf.31: 9.76 | 240
+kf.32: 9.85 | 240
+kf.33: 10.1 | 222.13
+kf.34: 10.43 | 199.06
+kf.35: 10.77 | 181.18
+kf.36: 11.11 | 155.22
+kf.37: 11.44 | 129.21
+kf.38: 11.78 | 103.66
+kf.39: 12.12 | 89.29
+kf.40: 12.45 | 89.2
+kf.41: 12.79 | 93.22
+kf.42: 13.13 | 103.34
+kf.43: 13.46 | 117.25
+kf.44: 13.8 | 132
+
+#### track air_5_x
+layer: air_5
+prop: x
+kf.1: 0 | 66
+kf.2: 0.34 | 66
+kf.3: 0.68 | 66
+kf.4: 1.02 | 66
+kf.5: 1.37 | 66
+kf.6: 1.71 | 66
+kf.7: 2.05 | 66
+kf.8: 2.39 | 66
+kf.9: 2.73 | 66
+kf.10: 3.07 | 66
+kf.11: 3.41 | 66
+kf.12: 3.76 | 66
+kf.13: 3.8 | 66
+kf.14: 4.1 | 76.69
+kf.15: 4.44 | 93.43
+kf.16: 4.78 | 110.73
+kf.17: 5.12 | 128.42
+kf.18: 5.46 | 146.41
+kf.19: 5.8 | 163.55
+kf.20: 6.15 | 175.05
+kf.21: 6.49 | 179.53
+kf.22: 6.83 | 179.92
+kf.23: 7.17 | 180.68
+kf.24: 7.51 | 179.61
+kf.25: 7.85 | 170.6
+kf.26: 8.2 | 156
+kf.27: 8.54 | 156
+kf.28: 8.88 | 156
+kf.29: 9.22 | 156
+kf.30: 9.56 | 156
+kf.31: 9.9 | 156
+kf.32: 10 | 156
+kf.33: 10.24 | 167.66
+kf.34: 10.59 | 178.9
+kf.35: 10.93 | 180.71
+kf.36: 11.27 | 179.92
+kf.37: 11.61 | 179.2
+kf.38: 11.95 | 172.68
+kf.39: 12.29 | 157.87
+kf.40: 12.63 | 138.31
+kf.41: 12.98 | 118.12
+kf.42: 13.32 | 98.94
+kf.43: 13.66 | 79.81
+kf.44: 14 | 66
+
+#### track air_5_y
+layer: air_5
+prop: y
+kf.1: 0 | 82
+kf.2: 0.34 | 82
+kf.3: 0.68 | 82
+kf.4: 1.02 | 82
+kf.5: 1.37 | 82
+kf.6: 1.71 | 82
+kf.7: 2.05 | 82
+kf.8: 2.39 | 82
+kf.9: 2.73 | 82
+kf.10: 3.07 | 82
+kf.11: 3.41 | 82
+kf.12: 3.76 | 82
+kf.13: 3.8 | 82
+kf.14: 4.1 | 93.78
+kf.15: 4.44 | 97.38
+kf.16: 4.78 | 92.26
+kf.17: 5.12 | 88.67
+kf.18: 5.46 | 88.59
+kf.19: 5.8 | 93.71
+kf.20: 6.15 | 108
+kf.21: 6.49 | 125.38
+kf.22: 6.83 | 143.42
+kf.23: 7.17 | 161.45
+kf.24: 7.51 | 179.37
+kf.25: 7.85 | 194.89
+kf.26: 8.2 | 206
+kf.27: 8.54 | 206
+kf.28: 8.88 | 206
+kf.29: 9.22 | 206
+kf.30: 9.56 | 206
+kf.31: 9.9 | 206
+kf.32: 10 | 206
+kf.33: 10.24 | 198.38
+kf.34: 10.59 | 181.42
+kf.35: 10.93 | 161.82
+kf.36: 11.27 | 141.99
+kf.37: 11.61 | 122.16
+kf.38: 11.95 | 103.55
+kf.39: 12.29 | 90.98
+kf.40: 12.63 | 88.01
+kf.41: 12.98 | 90.74
+kf.42: 13.32 | 95.8
+kf.43: 13.66 | 96.16
+kf.44: 14 | 82
+
+#### track two_lungs_scale
+layer: two_lungs
+prop: scale
+kf.1: 0 | 0.84
+kf.2: 4.6 | 0.84
+kf.3: 8.6 | 1.12 | linear
+kf.4: 9.4 | 1.12
+kf.5: 13.4 | 0.84
+kf.6: 14 | 0.84
+
+#### track lung_air_scale
+layer: lung_air
+prop: scale
+kf.1: 0 | 0.84
+kf.2: 4.6 | 0.84
+kf.3: 8.6 | 1.12 | linear
+kf.4: 9.4 | 1.12
+kf.5: 13.4 | 0.84
+kf.6: 14 | 0.84
+
+#### track lung_air_opacity
+layer: lung_air
+prop: opacity
+kf.1: 0 | 0
+kf.2: 5 | 0
+kf.3: 8.6 | 1
+kf.4: 9.4 | 1
+kf.5: 12.8 | 0
+kf.6: 14 | 0
+
+#### cue c_air
+t: 0
+say.en: Air is invisible. Here we draw it as dots.
+say.vi: Mắt không thấy không khí. Ở đây ta vẽ bằng chấm.
+alt.en: A child from the side. Blue dots of air float by the nose.
+alt.vi: Một bạn nhỏ nhìn nghiêng. Chấm xanh thay không khí ở trước mũi.
+
+#### cue c_nose
+t: 3
+run_seconds: 3
+say.en: Breathe in! Air goes in through your nose.
+say.vi: Hít vào nào! Không khí đi vào qua mũi.
+alt.en: The first dots are inside the nose.
+alt.vi: Những chấm đầu tiên đã vào trong mũi.
+
+#### cue c_pipe
+t: 5.4
+run_seconds: 3
+say.en: Next, it goes down a tube in your neck.
+say.vi: Rồi nó đi xuống một cái ống ở cổ em.
+alt.en: Dots are in the windpipe in the neck.
+alt.vi: Các chấm đang ở trong khí quản ở cổ.
+
+#### cue c_lungs
+t: 9
+run_seconds: 3.5
+say.en: Air fills your two lungs. They get bigger.
+say.vi: Không khí làm đầy hai lá phổi. Phổi to ra.
+alt.en: Both lungs are full of dots and look bigger.
+alt.vi: Hai lá phổi đầy chấm và to hơn lúc đầu.
+
+#### cue c_out
+t: 14
+run_seconds: 4
+say.en: Breathe out. Air goes back up and out.
+say.vi: Thở ra. Không khí đi ngược lên rồi ra ngoài.
+alt.en: The dots are outside again and the lungs are smaller.
+alt.vi: Các chấm đã ra ngoài, hai lá phổi nhỏ lại.
+
 ### new_words
 id: ae2b047c-2ee6-4804-a2c3-9f882cf1061d
 type: word_list

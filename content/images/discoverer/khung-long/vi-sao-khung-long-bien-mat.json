@@ -397,6 +397,126 @@
       },
       "title": "A dry brown fern",
       "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ tray_dry_fern."
+    },
+    "learn.scene.bg": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.bg.svg",
+        "method": "drawn"
+      },
+      "title": "Space, and a side panel of sky",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.globe": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.globe.svg",
+        "method": "drawn"
+      },
+      "title": "Earth from space",
+      "note": "SK-217. Lớp cảnh động có alpha, 130 × 130 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.rock": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.rock.svg",
+        "method": "drawn"
+      },
+      "title": "A giant rock from space",
+      "note": "SK-217. Lớp cảnh động có alpha, 40 × 40 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.dust_globe": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.dust_globe.svg",
+        "method": "drawn"
+      },
+      "title": "Dust around Earth",
+      "note": "SK-217. Lớp cảnh động có alpha, 130 × 130 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.sun": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.sun.svg",
+        "method": "drawn"
+      },
+      "title": "The Sun",
+      "note": "SK-217. Lớp cảnh động có alpha, 70 × 70 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.ground": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.ground.svg",
+        "method": "drawn"
+      },
+      "title": "Green ground",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.dino": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.dino.svg",
+        "method": "drawn"
+      },
+      "title": "A long-necked dinosaur",
+      "note": "SK-217. Lớp cảnh động có alpha, 150 × 130 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.plants_green": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.plants_green.svg",
+        "method": "drawn"
+      },
+      "title": "Green plants",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.plants_brown": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.plants_brown.svg",
+        "method": "drawn"
+      },
+      "title": "Brown, drooping plants",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.sky_dust": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.sky_dust.svg",
+        "method": "drawn"
+      },
+      "title": "Dust hiding the sky",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.gloom": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.gloom.svg",
+        "method": "drawn"
+      },
+      "title": "Darkness on the ground",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.survivors": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.survivors.svg",
+        "method": "drawn"
+      },
+      "title": "A turtle, a frog and new plants",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_dust": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.guess_dust.svg",
+        "method": "drawn"
+      },
+      "title": "Dust in front of the Sun",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_rocks": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.guess_rocks.svg",
+        "method": "drawn"
+      },
+      "title": "Many falling rocks",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_sea": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.learn.scene.guess_sea.svg",
+        "method": "drawn"
+      },
+      "title": "Cracked dry ground",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
     }
   }
 }

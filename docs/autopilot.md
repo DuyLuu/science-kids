@@ -334,6 +334,7 @@ Kế hoạch, hợp đồng giữa các ticket và luật chạy song song: [web
 | 2 | [SK-214](backlog/SK-214-multi-choice-instruction-text.md) | Câu chọn nhiều: chữ in khớp lời dặn được đọc (web, iPad) | dev, ios-dev → tester | **done có điều kiện** (24/12: web và mã iPad xong; Duy bảo bỏ qua iPad nên hai UI test iPad chưa chạy lần nào) |
 | 3 | [SK-215](backlog/SK-215-ios-resume-multi-choice.md) | iOS mở lại bài dở giữ ô đúng đã chọn; câu ở Cài đặt nói đúng giọng bé đang nghe (cả ba dòng ngôn ngữ) | content-editor, ios-dev, dev → tester | **done** (23/12, iOS và web, tester PASS có điều kiện: chưa thử iPad, VoiceOver thật) |
 | 3 | [SK-216](backlog/SK-216-ios-multi-choice-done-and-hint.md) | iOS: câu chọn nhiều đã xong giữ dấu tích ở ô bé chọn đúng; mở lại câu thì thấy ngay gợi ý | ios-dev → tester | **done** (23/12, tester PASS có điều kiện: chưa thử iPad, VoiceOver thật) |
+| 3 | [SK-217](backlog/SK-217-motion-scenes-batch2.md) | Cảnh động đợt 2: 13 bài Discoverer | phiên chính → Duy → content-editor, dev, ios-dev, tester | **done** (24/12, Duy duyệt "Đưa lên"; web và iOS, tester PASS có điều kiện, đã sửa; chờ người nghe 19 câu tiếng Việt) |
 | 4 | [SK-209](backlog/SK-209-web-release-prep.md) | Chuẩn bị đưa lên mạng; đưa lên thật thì chờ `cho-duy.md` 23 | dev → Duy | phần chuẩn bị **done** 23/12 (tester PASS có điều kiện, đã sửa hết); đưa lên thật **chờ Duy** |
 
 SK-199 để trống.

@@ -375,6 +375,118 @@
         "height": 0.5
       },
       "note": "SK-125 (designer 08/12): chủ ảnh nhựa cây dời từ `vocab.resin` (khối từ vựng đã bỏ) sang đây; cùng ảnh, cùng crop. Bài 08 w1_resin trỏ về đây."
+    },
+    "learn.scene.bg": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.bg.svg",
+        "method": "drawn"
+      },
+      "title": "Sky and hills",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.water": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.water.svg",
+        "method": "drawn"
+      },
+      "title": "Deep sea water",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.mud_c": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.mud_c.svg",
+        "method": "drawn"
+      },
+      "title": "The top layer of mud",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.mud_b": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.mud_b.svg",
+        "method": "drawn"
+      },
+      "title": "The middle layer of mud",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.mud_a": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.mud_a.svg",
+        "method": "drawn"
+      },
+      "title": "The first layer of mud",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.floor": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.floor.svg",
+        "method": "drawn"
+      },
+      "title": "The sea floor",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.rock_top": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.rock_top.svg",
+        "method": "drawn"
+      },
+      "title": "The upper rock",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.rock_low": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.rock_low.svg",
+        "method": "drawn"
+      },
+      "title": "The rock around the shell",
+      "note": "SK-217. Lớp cảnh động có alpha, đầy khung 360 × 300 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.shell": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.shell.svg",
+        "method": "drawn"
+      },
+      "title": "A round shell",
+      "note": "SK-217. Lớp cảnh động có alpha, 76 × 76 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.shell_stone": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.shell_stone.svg",
+        "method": "drawn"
+      },
+      "title": "The shell turned to grey rock",
+      "note": "SK-217. Lớp cảnh động có alpha, 76 × 76 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.brush": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.brush.svg",
+        "method": "drawn"
+      },
+      "title": "A small brush",
+      "note": "SK-217. Lớp cảnh động có alpha, 90 × 90 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_mud": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.guess_mud.svg",
+        "method": "drawn"
+      },
+      "title": "A shell under layers of mud",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_sun": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.guess_sun.svg",
+        "method": "drawn"
+      },
+      "title": "A shell under the Sun",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
+    },
+    "learn.scene.guess_wave": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.learn.scene.guess_wave.svg",
+        "method": "drawn"
+      },
+      "title": "A shell in the waves",
+      "note": "SK-217. Hình lựa chọn câu đoán, 100 × 100 u, nguồn design/illustrations/motion-scene/batch2.mjs."
     }
   }
 }

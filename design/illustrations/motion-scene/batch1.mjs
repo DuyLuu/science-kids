@@ -1,15 +1,7 @@
 // SK-195 đợt 1: 6 cảnh Discoverer (nháp AI, chờ Duy duyệt). Mỗi cảnh trả về lớp hình SVG và block theo hợp đồng motion_scene v1 (SK-188).
 // Dựng HTML duyệt: node tools/content-cli/scripts/scene-review/draft.mjs   (đọc file này, không cần gói nội dung)
-import { W, H, T, C, mix, blob, poly, at, r2, g, P, Ci, R, move, star4, stars, clipTo, sun, sunArc, earthTop, nightHalf, moonTop, moonFace, kidBack, cloudShape, drop, cake, tree, FULL, IMG, LBL, TRK, sampled, rng } from "./kit.mjs";
+import { W, H, T, C, mix, blob, poly, at, r2, g, P, Ci, R, move, star4, stars, clipTo, sun, sunArc, earthTop, nightHalf, moonTop, moonFace, kidBack, cloudShape, drop, cake, tree, FULL, IMG, LBL, TRK, sampled, rng, tx, cue, opt, rad, card, full, spr } from "./kit.mjs";
 
-const tx = (en, vi) => ({ en, vi });
-const cue = (key, t, en, vi, altEn, altVi, run_seconds) => ({ key, t: r2(t), ...(run_seconds ? { run_seconds } : {}), say: tx(en, vi), alt: tx(altEn, altVi) });
-const opt = (key, en, vi, altEn, altVi, correct) => ({ key, label: tx(en, vi), image: { image: `guess_${key}`, alt: tx(altEn, altVi) }, ...(correct ? { correct: true } : {}) });
-const rad = Math.PI / 180;
-/** Thẻ câu đoán 100 × 100, tâm (0,0). */
-const card = (bg, inner) => ({ w: 100, h: 100, body: g(R(-46, -46, 92, 92, bg, 6), "paperE") + clipTo([-46, -46, 92, 92], inner) });
-const full = (body) => ({ body });
-const spr = (w, h, body) => ({ w, h, body });
 const LEFT = [6, 8, 188, 284], RIGHT = [202, 8, 152, 284], ONE = [6, 8, 348, 284];
 // SK-197: bờ đất sẫm ở mép dưới tờ cỏ, để chữ giấy của nhãn đạt >= 4,5:1 (trên cỏ chỉ 3,5:1). Mép trên y ≈ 255: dưới gốc cây, bóng cây và nhà.
 const soil = () => g(P(blob([[-12, 255], [80, 253], [190, 256], [290, 253], [372, 255], [372, 312], [-12, 312]]), C.rockDark));
